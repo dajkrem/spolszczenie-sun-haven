@@ -7,20 +7,20 @@ Poprawiamy polską wersję [Sun Haven](https://store.steampowered.com/app/143286
 <!-- status:start -->
 ## Postęp prac
 
-**28 416 z 48 156 unikalnych wpisów (59,01%)** jest już na gałęzi `main`. Do opracowania pozostaje 19 740 wpisów.
+**38 018 z 48 156 unikalnych wpisów (78,95%)** jest już na gałęzi `main`. Do opracowania pozostaje 10 138 wpisów.
 
 Stan na 1 stycznia 2027 r. dla wersji 3.1.3b. Liczymy każdy identyfikator tylko raz. Krótka nazwa i długi dialog mają tę samą wagę. Licznik obejmuje teksty dodane do projektu, także te, które czekają na test w grze.
 
 | Dział w repozytorium | Wpisy na `main` |
 |---|---:|
-| [Przedmioty](tlumaczenie/przedmioty/) | 13 516 |
+| [Przedmioty](tlumaczenie/przedmioty/) | 15 405 |
+| [Dialogi](tlumaczenie/dialogi/) | 7 752 |
 | [Fabuła](tlumaczenie/fabula/) | 4 971 |
 | [Świat](tlumaczenie/swiat/) | 3 829 |
 | [Zadania](tlumaczenie/zadania/) | 2 864 |
 | [Interfejs](tlumaczenie/interfejs/) | 2 183 |
 | [Postacie](tlumaczenie/postacie/) | 781 |
 | [Poczta](tlumaczenie/poczta/) | 233 |
-| [Dialogi](tlumaczenie/dialogi/) | 39 |
 
 ## Co już sprawdziliśmy
 
@@ -30,9 +30,9 @@ Stan na 1 stycznia 2027 r. dla wersji 3.1.3b. Liczymy każdy identyfikator tylko
 
 ## Nad czym pracujemy
 
-Gotowe są główna fabuła, zadania, poczta, menu i mapa, sklep z dodatkami oraz wszystkie teksty świata: festiwale, książki, muzeum i rozmowy z mieszkańcami tła. Zostały dialogi mieszkańców, wspólne wyjścia i nocne sceny oraz część opisów przedmiotów.
+Gotowe są główna fabuła, zadania, poczta, menu i mapa, sklep z dodatkami, wszystkie przedmioty z opisami oraz teksty świata: festiwale, książki, muzeum i rozmowy z mieszkańcami tła. Gotowe są też dialogi dwudziestu postaci, z którymi można się związać. Zostało pięć takich postaci, rozmowy z pozostałymi mieszkańcami oraz wspólne wyjścia i nocne sceny.
 
-Świat, sklep i większość menu czekają na test w grze. Niektóre angielskie kwestie są zapisane bezpośrednio w kodzie gry i wymagają osobnego rozwiązania.
+Świat, sklep, dialogi i większość menu czekają na test w grze. Niektóre angielskie kwestie są zapisane bezpośrednio w kodzie gry i wymagają osobnego rozwiązania.
 <!-- status:end -->
 
 [Ostatnie zmiany](https://github.com/dajkrem/spolszczenie-sun-haven/commits/main/) · [Otwarte PR-y](https://github.com/dajkrem/spolszczenie-sun-haven/pulls) · [Podział pracy](https://github.com/dajkrem/spolszczenie-sun-haven/issues/25) · [Kolejka testów](https://github.com/dajkrem/spolszczenie-sun-haven/issues/8)
