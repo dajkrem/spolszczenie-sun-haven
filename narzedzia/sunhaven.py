@@ -37,6 +37,13 @@ ZNACZNIKI = re.compile(
     re.IGNORECASE,
 )
 
+# Pary kluczy z zamienioną treścią w oryginale (#31). Polskie teksty stoją
+# odwrotnie niż angielskie, więc znaczniki porównujemy z drugim kluczem pary.
+ZAMIENIONE = {
+    f"ChildrenWishing.{kto}.{a}": f"ChildrenWishing.{kto}.{b}"
+    for kto in ("Elyssia", "Thorian") for a, b in ("YN", "NY")
+}
+
 
 def znaczniki(tekst):
     # W kilku oryginałach brakuje ">" po "</color". Traktujemy je jak poprawne.
@@ -124,7 +131,7 @@ def sprawdz(tlum, en=None):
             continue
         if wpis["en"] != skrot(en[klucz]):
             bledy.append(f"{plik}: {klucz}: oryginał się zmienił, sprawdź tłumaczenie")
-        a = znaczniki(en[klucz])
+        a = znaczniki(en[ZAMIENIONE.get(klucz, klucz)])
         b = znaczniki(pl)
         if a != b:
             bledy.append(f"{plik}: {klucz}: znaczniki: brakuje {dict(a - b)}, nadmiar {dict(b - a)}")
