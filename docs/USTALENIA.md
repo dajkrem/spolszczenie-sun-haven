@@ -90,8 +90,9 @@ Tych napisów nie ma w pliku językowym, więc sama podmiana pliku ich nie zmien
 ## Co wyszło w testach fabuły (#31)
 
 - W scenie z gryfem (`ANewHome4`) gra wstawia ikonę jagody, a nie jej nazwę. Nazwa musi być w tekście, a dwukropek przed ikoną jest zbędny.
+- `Tooltips.Armor.Text`, `Tooltips.FishingNet.Text` i `Food.BuffDescription.02` mają w oryginale dosłowne `\n\n`, a samouczek pokazuje te znaki graczowi. Błąd widziano w grze tylko przy pierwszym z nich. Po polsku wstawiamy spację. Kontrola zna te trzy klucze (`DOSLOWNE_N` w `sunhaven.py`).
+- `BonusReward` musi być krótki, inaczej łamie się i nachodzi na dopisek.
 - Studnia życzeń: `ChildrenWishing.X.Y` to odpowiedź po zgodzie, a `.N` po odmowie. U Elyssii i Thoriana angielskie teksty są zamienione, dlatego polskie celowo nie odpowiadają oryginałowi pod tym samym kluczem.
-- Zapis `\n\n` w `Tooltips.Armor.Text` gra pokazuje dosłownie. Ten sam zapis mają `Tooltips.FishingNet.Text` i `Food.BuffDescription.02`, których w grze jeszcze nie sprawdzono.
 
 Kolejne angielskie teksty wpisane w kod gry:
 
