@@ -1,0 +1,2030 @@
+{
+  "KaiIntro.D01": {
+    "en": "9ef0985b",
+    "pl": "<i>Ta osoba wciąż oddycha, ale chyba straciła przytomność!</i>"
+  },
+  "KaiIntro.D03": {
+    "en": "8173a1b9",
+    "pl": "H-hę? Gdzie... gdzie ja jestem...? Kto mnie szczypał...?"
+  },
+  "KaiIntro.D04": {
+    "en": "eeaae8b3",
+    "pl": "Ugh... dzień dobry.[]Trochę mi głupio o to prosić, ale... podasz mi rękę?"
+  },
+  "KaiIntro.D05": {
+    "en": "e5608a0f",
+    "pl": "O, dużo lepiej. Muszę przeprosić, zwykle nie tak wolę poznawać nowych przyjaciół."
+  },
+  "KaiIntro.D06": {
+    "en": "1a265a30",
+    "pl": "Zgadza się! Zdradził mnie wężowy ogon? Zwykle to przez niego."
+  },
+  "KaiIntro.D07": {
+    "en": "16728ced",
+    "pl": "Hę? Och! Nie, nic z tych rzeczy, przyjazna duszo. Jestem po prostu Nagą. Ty też, prawda? Czyżby... to było twoje pierwsze spotkanie z inną Nagą?"
+  },
+  "KaiIntro.D08": {
+    "en": "61b2f195",
+    "pl": "Hę? Och! Nie, nic z tych rzeczy, przyjazna duszo. Jestem po prostu Nagą. Czy... nie wiesz, co to Naga?"
+  },
+  "KaiIntro.D09": {
+    "en": "b4774ed0",
+    "pl": "Nie... jestem pewien. Chyba nic mi nie jest. Właściwie to... nie bardzo pamiętam."
+  },
+  "KaiIntro.D10": {
+    "en": "959c9237",
+    "pl": "Nie pamiętam, jak trafiłem na twoją plażę. Ani w ogóle niczego innego."
+  },
+  "KaiIntro.D11": {
+    "en": "df2cc6cc",
+    "pl": "Chyba mówi się \"<i>amnezja</i>\". Ale tak, nie pamiętam, jak trafiłem na twoją plażę. Ani w ogóle niczego innego."
+  },
+  "KaiIntro.D12": {
+    "en": "b2e4139f",
+    "pl": "Doktor? Miasteczko? Zaraz, <i>gdzie</i> mnie wyrzuciło?"
+  },
+  "KaiIntro.D13": {
+    "en": "b7b1d2d8",
+    "pl": "Sun Haven...[]Brzmi... jakby znajomo."
+  },
+  "KaiIntro.D14": {
+    "en": "4d901232",
+    "pl": "Zachodni Region?[]<i>Cztery Regiony</i>??"
+  },
+  "KaiIntro.D15": {
+    "en": "55430403",
+    "pl": "Wybacz. Mam trochę mętlik w głowie, a w dodatku czuję się, jakbym wypił beczkę morskiej wody."
+  },
+  "KaiIntro.D16": {
+    "en": "74acc121",
+    "pl": "Dziękuję, że pomagasz mi wydostać się z piasku. Słońce naprawdę zaczynało mnie przypiekać."
+  },
+  "KaiIntro.D17": {
+    "en": "07be65d4",
+    "pl": "Muszę się pozbierać i rozejrzeć po tej dziwnej krainie, na którą mnie wyrzuciło. Obyśmy się jeszcze spotkali!"
+  },
+  "KaiIntro.Inspect": {
+    "en": "24696ec9",
+    "pl": "<i>Wygląda na to, że morze kogoś wyrzuciło na brzeg!</i>"
+  },
+  "KaiIntro.O01": {
+    "en": "d905ce22",
+    "pl": "Sio, krabie!"
+  },
+  "KaiIntro.O02B": {
+    "en": "a96489b8",
+    "pl": "Hej, koleś, na plaży się nie śpi."
+  },
+  "KaiIntro.O03A": {
+    "en": "30adb735",
+    "pl": "Morze wyrzuciło cię w Sun Haven."
+  },
+  "KaiIntro.O03B": {
+    "en": "af36c37f",
+    "pl": "Nie wyglądasz na tutejszego."
+  },
+  "KaiIntro.O04A": {
+    "en": "fb72c4e6",
+    "pl": "Pomogę ci."
+  },
+  "KaiIntro.O04B": {
+    "en": "7859711d",
+    "pl": "Co, nie masz nóg?"
+  },
+  "KaiIntro.O05A": {
+    "en": "1867053d",
+    "pl": "Jesteś Nagą!"
+  },
+  "KaiIntro.O05B": {
+    "en": "fad60fe0",
+    "pl": "UWAŻAJ, OLBRZYMI WĄŻ PRÓBUJE CIĘ ZJEŚĆ!!"
+  },
+  "KaiIntro.O08": {
+    "en": "c90b0198",
+    "pl": "Skąd się wziąłeś na tej plaży?"
+  },
+  "KaiIntro.O11": {
+    "en": "b6ed332d",
+    "pl": "W miasteczku jest doktor..."
+  },
+  "KaiIntro.O12": {
+    "en": "c969ceea",
+    "pl": "W Sun Haven."
+  },
+  "KaiIntro.O13": {
+    "en": "b5b042f0",
+    "pl": "W Sun Haven, w Zachodnim Regionie Czterech Regionów."
+  },
+  "KaiIntro.O16A": {
+    "en": "d5749538",
+    "pl": "Dokąd idziesz?!"
+  },
+  "KaiIntro.O16B": {
+    "en": "fe4fce5a",
+    "pl": "Idziesz w złą stronę!"
+  },
+  "KaiIntro.O17": {
+    "en": "34621f0d",
+    "pl": "Czekaj!"
+  },
+  "KaiIntro.O9A": {
+    "en": "b7ab1458",
+    "pl": "Zupełnie nie pamiętasz, co się stało?"
+  },
+  "KaiIntro.O9B": {
+    "en": "d9d82609",
+    "pl": "Masz amnesję?"
+  },
+  "MiyeonIntro.D01": {
+    "en": "f9adc9f8",
+    "pl": "...Ależ oczywiście! Z dumą witamy w Sun Haven tak znamienitego profesora! Doprawdy, to zaszczyt <i>dla nas</i>."
+  },
+  "MiyeonIntro.D02": {
+    "en": "a54e1af7",
+    "pl": "To zaszczyt dla nas, Arcymagini. Sława i prestiż Sun Haven sięgają aż do Niebios."
+  },
+  "MiyeonIntro.D03": {
+    "en": "6178b1cb",
+    "pl": "Pomyśleć, że o naszym skromnym miasteczku słyszano nawet w ojczyźnie Aniołów! Doprawdy, to <i>my</i> jesteśmy zaszczyceni!"
+  },
+  "MiyeonIntro.D04": {
+    "en": "aeb3e38d",
+    "pl": "Och! XX, w samą porę, by poznać znamienitych gości Sun Haven!"
+  },
+  "MiyeonIntro.D05": {
+    "en": "e72ed28a",
+    "pl": "To Doyun, profesor Wielkiej Akademii i jeden z najwybitniejszych znawców magii. Zamieszka z rodziną w Sun Haven na czas swoich badań. Czy to nie ekscytujące?"
+  },
+  "MiyeonIntro.D06": {
+    "en": "bf870fe1",
+    "pl": "Nie, głuptasie. <i>Znamienitych</i>! To Doyun, profesor Wielkiej Akademii i jeden z najwybitniejszych znawców magii. Zamieszka z rodziną w Sun Haven na czas swoich badań. Czy to nie ekscytujące?"
+  },
+  "MiyeonIntro.D07": {
+    "en": "7d8ca485",
+    "pl": "To zaszczyt cię poznać, XX. Czy mogę zapytać, czym się zajmujesz w Sun Haven?"
+  },
+  "MiyeonIntro.D08": {
+    "en": "64d7f2b4",
+    "pl": "Ach, czyli to twoja farma? W tym wieku to bardzo imponujące osiągnięcie. Brawo."
+  },
+  "MiyeonIntro.D09": {
+    "en": "c009af47",
+    "pl": "Rozumiem! Masz wiele talentów, i to w tym wieku... Bardzo imponujące. Brawo."
+  },
+  "MiyeonIntro.D10": {
+    "en": "a5dc2d69",
+    "pl": "Hm. Po twojej postawie widać, że nie brak ci siły. I to w tym wieku... Bardzo imponujące. Brawo."
+  },
+  "MiyeonIntro.D11": {
+    "en": "d32e5aad",
+    "pl": "Och, profesorze, czy nie wspominał pan w liście o córce? Zatrzyma się tu z państwem, prawda?"
+  },
+  "MiyeonIntro.D12": {
+    "en": "ae753df4",
+    "pl": "Hm. O aniele mowa..."
+  },
+  "MiyeonIntro.D13": {
+    "en": "232f67c0",
+    "pl": "...<i>Spóźniła się</i>."
+  },
+  "MiyeonIntro.D14": {
+    "en": "47424695",
+    "pl": "Och..."
+  },
+  "MiyeonIntro.D15": {
+    "en": "05abee7e",
+    "pl": "Nie spodziewałam się... Ja... Przepraszam!"
+  },
+  "MiyeonIntro.D16": {
+    "en": "253682d4",
+    "pl": "Arcymagini musiała na ciebie czekać, Miyeon."
+  },
+  "MiyeonIntro.D17": {
+    "en": "0deae7a8",
+    "pl": "Cmok. Czy ojciec nie mówił ci, jak ważne będzie to spotkanie?"
+  },
+  "MiyeonIntro.D18": {
+    "en": "3c7f77a6",
+    "pl": "Masz rację, mamo... Przepraszam! Straciłam poczucie czasu i ja... ja..."
+  },
+  "MiyeonIntro.D19": {
+    "en": "096ced97",
+    "pl": "Dość. To już nieważne. Musisz się nauczyć przychodzić <i>na czas</i>, Miyeon."
+  },
+  "MiyeonIntro.D20": {
+    "en": "f99bb3d1",
+    "pl": "Ojej. Nic się nie stało, że Miyeon trochę się spóźniła. Przecież ja..."
+  },
+  "MiyeonIntro.D21": {
+    "en": "c5035a8e",
+    "pl": "Proszę, Arcymagini. Pani ma mnóstwo obowiązków. Miyeon <i>nie ma żadnych</i>."
+  },
+  "MiyeonIntro.D22": {
+    "en": "3fb543c8",
+    "pl": "Nauczyłem córkę szanować czas innych. Oczekuję, że będzie się zgodnie z tym zachowywać."
+  },
+  "MiyeonIntro.D23": {
+    "en": "3a601095",
+    "pl": "Słucham? Nauczyłem córkę szanować czas innych. Oczekuję, że będzie się zgodnie z tym zachowywać."
+  },
+  "MiyeonIntro.D24": {
+    "en": "2f91dbbb",
+    "pl": "Przepraszam... Wszystko zepsułam, prawda?"
+  },
+  "MiyeonIntro.D25": {
+    "en": "58b603fa",
+    "pl": "Proszę, moi drodzy! Pozwólcie, że jako pierwsza powitam Miyeon w Sun Haven!"
+  },
+  "MiyeonIntro.D26": {
+    "en": "13067690",
+    "pl": "O-och! Ja też was oboje witam... Ostatnio... No cóż..."
+  },
+  "MiyeonIntro.D27": {
+    "en": "95374f90",
+    "pl": "Czy nowa rodzina zechce towarzyszyć mi w zwiedzaniu miasteczka? Jest tyle do pokazania!"
+  },
+  "MiyeonIntro.D28": {
+    "en": "f4562545",
+    "pl": "Brzmi wspaniale, Arcymagini. Proszę prowadzić."
+  },
+  "MiyeonIntro.D29": {
+    "en": "f953a9eb",
+    "pl": "Hihi, oczywiście. Tędy proszę! I dziękuję, że znajdujesz czas, by poznać Doyuna i jego rodzinę, XX!"
+  },
+  "MiyeonIntro.D30": {
+    "en": "f9eeaa49",
+    "pl": "Najpierw KONIECZNIE musicie zobaczyć naszą bibliotekę..."
+  },
+  "MiyeonIntro.O03A": {
+    "en": "77f51133",
+    "pl": "Co się tu dzieje?"
+  },
+  "MiyeonIntro.O03B": {
+    "en": "86583b73",
+    "pl": "Rany, może jeszcze trochę słodyczy?"
+  },
+  "MiyeonIntro.O04A": {
+    "en": "1f399504",
+    "pl": "Kto to jest?"
+  },
+  "MiyeonIntro.O04B": {
+    "en": "59766967",
+    "pl": "Hm, nie widzę na nich żadnych znamion."
+  },
+  "MiyeonIntro.O07A": {
+    "en": "3b3a90df",
+    "pl": "Prowadzę farmę w Sun Haven."
+  },
+  "MiyeonIntro.O07B": {
+    "en": "64f18ddc",
+    "pl": "No wiesz... Ryby, kopalnia, rąbanie drewna..."
+  },
+  "MiyeonIntro.O07C": {
+    "en": "da18b246",
+    "pl": "Lubię tłuc potwory."
+  },
+  "MiyeonIntro.O21A": {
+    "en": "76b35c0f",
+    "pl": "Myślę, że naprawdę nic się nie stało."
+  },
+  "MiyeonIntro.O21B": {
+    "en": "f20cc3e2",
+    "pl": "Ej, zostawcie ją!"
+  },
+  "MiyeonIntro.O25A": {
+    "en": "16ad7b4f",
+    "pl": "No, witaj, Miyeon."
+  },
+  "MiyeonIntro.O25B": {
+    "en": "bb4608fa",
+    "pl": "Co tam, fajna anielska dziewczyno?"
+  },
+  "MiyeonIntro.O29A": {
+    "en": "438d4567",
+    "pl": "Mam nadzieję, że spodoba się wam w Sun Haven."
+  },
+  "MiyeonIntro.O29B": {
+    "en": "d85cfecd",
+    "pl": "Taki mam styl, Lucio."
+  },
+  "NewJourneyToWithergate1.D1": {
+    "en": "e745b3b7",
+    "pl": "Stać! Z upoważnienia Lucii i kapitana Nathaniela nie mogę cię...[]...Och, zaraz. Przecież ty to XX, prawda? Lucia przekazała, że wolno ci iść na północ. Nie wiem czemu, ale rozkaz to rozkaz.[]Możesz przejść. Tylko uważaj tam na siebie, rolni... yy, <i>odkrywcza duszo</i>."
+  },
+  "NewJourneyToWithergate1.O1A": {
+    "en": "5e292fde",
+    "pl": "Dzięki. Będę uważać."
+  },
+  "NewJourneyToWithergate1.O1B": {
+    "en": "e077abe9",
+    "pl": "Nie martw się o mnie."
+  },
+  "NewJourneyToWithergate10.D1": {
+    "en": "64efcb86",
+    "pl": "Hej, XX, chcesz mi pomóc przy podlewaniu?"
+  },
+  "NewJourneyToWithergate10.D2": {
+    "en": "c94774f9",
+    "pl": "Heh, no dobra. Proszę, możesz wziąć moją zapasową konewkę."
+  },
+  "NewJourneyToWithergate10.D3": {
+    "en": "6a1ffd4d",
+    "pl": "Dzięki, że mi pomagasz. Chyba nie muszę mówić, że uprawa nie idzie mi najlepiej. Od tego mamy ciebie, prawda?"
+  },
+  "NewJourneyToWithergate10.D4": {
+    "en": "404edb67",
+    "pl": "Długo tu jechaliśmy, ale Sun Haven to dobry dom dla mnie i moich sióstr. Ludzie są tu hojniejsi niż gdzie indziej. Zresztą na pewno już to wiesz, prawda?"
+  },
+  "NewJourneyToWithergate10.D5": {
+    "en": "cf3fbf60",
+    "pl": "Miałem w życiu sporo złych chwil. Jeśli mogę coś zrobić, żeby nikogo w Sun Haven nie spotkało nic złego... to po prostu muszę to zrobić.[]Między innymi dlatego ci pomagam, XX. Nie chcę, żeby komukolwiek stało się coś złego. Więc jeśli mogę się jakoś przydać..."
+  },
+  "NewJourneyToWithergate10.D6": {
+    "en": "e9167169",
+    "pl": "No, to już ostatnie! Wielkie dzięki, XX. Razem podlaliśmy wszystko w czasie o połowę krótszym, niż kiedy robię to sam.[]Jeszcze chwila i pomidory..."
+  },
+  "NewJourneyToWithergate10.D7": {
+    "en": "e4d5cee0",
+    "pl": "...będą dojrzałe! Chyba cała sztuka w tym, żeby pamiętać o podlewaniu...[]Proszę, tyle pomidorów wystarczy na sok pomidorowy. Po prostu ugotuj je w garnku z odrobiną cukru, a potem przynieś mi sok."
+  },
+  "NewJourneyToWithergate10.O1A": {
+    "en": "69ee770b",
+    "pl": "Bierzmy się do pracy, Liam."
+  },
+  "NewJourneyToWithergate10.O2B": {
+    "en": "5c0a9a17",
+    "pl": "Patrz, jak to się robi."
+  },
+  "NewJourneyToWithergate10.O3A": {
+    "en": "95fecc5d",
+    "pl": "Każdy ma tu coś do zrobienia."
+  },
+  "NewJourneyToWithergate10.O3B": {
+    "en": "fb6282b7",
+    "pl": "Tak, na świecie nie ma lepszej ręki do roślin. Wiem."
+  },
+  "NewJourneyToWithergate10.O4A": {
+    "en": "5a14457f",
+    "pl": "Nie znam bardziej przyjaznego miasteczka niż Sun Haven."
+  },
+  "NewJourneyToWithergate10.O4B": {
+    "en": "880cb1a7",
+    "pl": "Nikomu nic nie zawdzięczam."
+  },
+  "NewJourneyToWithergate10.O5A": {
+    "en": "50002f16",
+    "pl": "Spokojnie, z nami Sun Haven jest bezpieczne."
+  },
+  "NewJourneyToWithergate10.O5B": {
+    "en": "492e3906",
+    "pl": "Załatwię każdego, kto zadrze z Sun Haven."
+  },
+  "NewJourneyToWithergate10.O7A": {
+    "en": "8b6c3bdc",
+    "pl": "Nic trudnego. Zaraz wracam."
+  },
+  "NewJourneyToWithergate10.O7B": {
+    "en": "4f122854",
+    "pl": "Pomidory i cukier. Jasne."
+  },
+  "NewJourneyToWithergate13.D1": {
+    "en": "a560eea1",
+    "pl": "Hm? XX? Co tu robisz?"
+  },
+  "NewJourneyToWithergate13.D2": {
+    "en": "f0b770a8",
+    "pl": "Ale to...[]Skąd wiesz?"
+  },
+  "NewJourneyToWithergate13.D3": {
+    "en": "026ca755",
+    "pl": "To... bo Lucia ci powiedziała?[]Jun mówił... ?[]Liam ci pomógł?[]Ja...[]...[]Nie odpuścisz, prawda, XX?"
+  },
+  "NewJourneyToWithergate13.D4": {
+    "en": "9f227822",
+    "pl": "...[]...No dobrze."
+  },
+  "NewJourneyToWithergate13.D5": {
+    "en": "0f84e957",
+    "pl": "Posłuchaj. Spotkajmy się w moim ogrodzie. Jest zaraz za domem. Daj mi chwilę, a potem odpowiem na twoje pytania."
+  },
+  "NewJourneyToWithergate13.D6": {
+    "en": "a497ef2f",
+    "pl": "Aha, i dzięki za chleb."
+  },
+  "NewJourneyToWithergate13.O1A": {
+    "en": "9e0a7736",
+    "pl": "Specjalna dostawa!"
+  },
+  "NewJourneyToWithergate13.O1B": {
+    "en": "f0201a44",
+    "pl": "Przychodzę z łapówką. Jadalną."
+  },
+  "NewJourneyToWithergate13.O2A": {
+    "en": "af06116a",
+    "pl": "Pomogli mi Lucia, Jun i Liam."
+  },
+  "NewJourneyToWithergate13.O2B": {
+    "en": "322561ba",
+    "pl": "Muszę się dowiedzieć tego, co wiesz."
+  },
+  "NewJourneyToWithergate13.O3A": {
+    "en": "ea56ea34",
+    "pl": "Nie mogę odpuścić, Claude. Stawką jest przyszłość Sun Haven."
+  },
+  "NewJourneyToWithergate13.O3B": {
+    "en": "9b392233",
+    "pl": "Nie!"
+  },
+  "NewJourneyToWithergate13.O6A": {
+    "en": "225b84a0",
+    "pl": "Do zobaczenia na miejscu."
+  },
+  "NewJourneyToWithergate13.O6B": {
+    "en": "2b8085f0",
+    "pl": "Zobaczysz, będę tam przed tobą!"
+  },
+  "NewJourneyToWithergate14.D01": {
+    "en": "5a5307c2",
+    "pl": "Witaj w moim ogrodzie, XX."
+  },
+  "NewJourneyToWithergate14.D02": {
+    "en": "677bbccb",
+    "pl": "Próbujesz się dostać do Withergate, prawda? Inaczej Elios nie przysłałby cię do mnie.[]No cóż... w takim razie chyba powinienem ci coś powiedzieć."
+  },
+  "NewJourneyToWithergate14.D04": {
+    "en": "1a74b10a",
+    "pl": "A właściwie mieszkałem tam przez jakiś czas, zanim przeprowadziłem się do Sun Haven."
+  },
+  "NewJourneyToWithergate14.D05": {
+    "en": "6df23f98",
+    "pl": "Przez pewien czas, tak. To... niezłe miejsce, mimo wszystkich obaw, jakie budzi w mieszkańcach Sun Haven. Withergate jest naprawdę inne, a ludzie są tam... <i>inni</i>, że tak powiem. Chciałem po prostu zamieszkać gdzieś, gdzie jest trochę ciszej, to wszystko."
+  },
+  "NewJourneyToWithergate14.D06": {
+    "en": "a0fabb65",
+    "pl": "Niech zgadnę. Bariera z mgły?"
+  },
+  "NewJourneyToWithergate14.D07": {
+    "en": "a96454c8",
+    "pl": "Jeśli próbujesz dotrzeć do Withergate, mgła pewnie cię zatrzyma. Domyślam się, że odkąd się przez nią przedarłem, bariera jest tylko silniejsza."
+  },
+  "NewJourneyToWithergate14.D08": {
+    "en": "d30bf4ce",
+    "pl": "Nikt w Sun Haven o tym nie wie. No, poza Eliosem. On wiedział praktycznie od razu.[]Gdy tylko stanąłem przed nim na Smoczym Szczycie...[]Elios obiecał mi, że mimo miejsca, z którego pochodzę, zachowa moją przeszłość w tajemnicy.[]Gdyby ludzie wiedzieli, że przybyłem z \"miasta potworów\", no cóż... Delikatnie mówiąc, chyba przestaliby mnie podziwiać."
+  },
+  "NewJourneyToWithergate14.D09": {
+    "en": "b87a6498",
+    "pl": "Dzięki. Nie sądzę, żeby mieszkańcy Sun Haven byli już gotowi się o tym dowiedzieć."
+  },
+  "NewJourneyToWithergate14.D10": {
+    "en": "4390a3ce",
+    "pl": "Magia, która stworzyła tę barierę, to nie jest coś, z czym poradziłby sobie mag. Powiedziałbym raczej, że trzeba tu <i>czarownicy</i>.[]Ale czarownicy dość potężnej, by rozproszyć barierę, która chroni Withergate? Nikogo takiego w okolicy nie znajdziesz.[]Przykro mi, że nie mogę pomóc ci bardziej."
+  },
+  "NewJourneyToWithergate14.D11": {
+    "en": "dbc731e9",
+    "pl": "Aha, i XX? Naprawdę ufam, że zachowasz moją tajemnicę. Dobrze?"
+  },
+  "NewJourneyToWithergate14.D13": {
+    "en": "dcd4af2e",
+    "pl": "...Jasne. Po prostu <i>zachowaj</i> ją dla siebie."
+  },
+  "NewJourneyToWithergate14.O01A": {
+    "en": "527461d6",
+    "pl": "Piękne miejsce."
+  },
+  "NewJourneyToWithergate14.O01B": {
+    "en": "85d535bd",
+    "pl": "Ha! Jestem tu przed tobą!"
+  },
+  "NewJourneyToWithergate14.O02A": {
+    "en": "3d45eba7",
+    "pl": "O co chodzi, Claude?"
+  },
+  "NewJourneyToWithergate14.O02B": {
+    "en": "07c4ea6c",
+    "pl": "Oby to było coś ciekawego."
+  },
+  "NewJourneyToWithergate14.O04A": {
+    "en": "808b067c",
+    "pl": "MIESZKAŁEŚ w Withergate?!"
+  },
+  "NewJourneyToWithergate14.O04B": {
+    "en": "5a11b18b",
+    "pl": "Och, doprawdy?"
+  },
+  "NewJourneyToWithergate14.O05": {
+    "en": "bb085806",
+    "pl": "Czyli wiesz o..."
+  },
+  "NewJourneyToWithergate14.O07": {
+    "en": "9c5bc3ba",
+    "pl": "Czy ktoś jeszcze wie, że jesteś z Withergate?"
+  },
+  "NewJourneyToWithergate14.O08A": {
+    "en": "61f88bc5",
+    "pl": "Zachowam twoją tajemnicę."
+  },
+  "NewJourneyToWithergate14.O08B": {
+    "en": "d23dbb73",
+    "pl": "Nikomu nie powiem... chyba."
+  },
+  "NewJourneyToWithergate14.O09": {
+    "en": "ea48deb4",
+    "pl": "A co z mgłą? Można się jej jakoś pozbyć? Może Lucia..."
+  },
+  "NewJourneyToWithergate14.O10A": {
+    "en": "9400caa0",
+    "pl": "Czarownicy, hę?"
+  },
+  "NewJourneyToWithergate14.O10B": {
+    "en": "bb97b92e",
+    "pl": "Właściwie to chyba już bardzo mi to pomogło."
+  },
+  "NewJourneyToWithergate14.O11A": {
+    "en": "86f88d36",
+    "pl": "Nie martw się."
+  },
+  "NewJourneyToWithergate14.O11B": {
+    "en": "c1081dda",
+    "pl": "To całkiem smakowita tajemnica..."
+  },
+  "NewJourneyToWithergate17.D01": {
+    "en": "85ca866c",
+    "pl": "Dobrze, XX. Mam księżycową wodę. To powinno wystarczyć."
+  },
+  "NewJourneyToWithergate17.D02": {
+    "en": "84a6af64",
+    "pl": "Ależ proszę, częstujcie się."
+  },
+  "NewJourneyToWithergate17.D03": {
+    "en": "7ee72c81",
+    "pl": "Nie chcę być nieuprzejmy. Weźcie tyle wody, ile wam trzeba.[]Wiem, do czego jej potrzebujecie... ale musicie wiedzieć, że na nic się wam nie przyda."
+  },
+  "NewJourneyToWithergate17.D04": {
+    "en": "af470701",
+    "pl": "A skąd ty niby wiesz, że \"na nic się nie przyda\"?"
+  },
+  "NewJourneyToWithergate17.D05": {
+    "en": "570547ff",
+    "pl": "Tę barierę stworzyła potężna magia. Ktoś, kto <i>udaje</i> czarownicę, nie rozproszy jej tak łatwo."
+  },
+  "NewJourneyToWithergate17.D06": {
+    "en": "e49c974c",
+    "pl": "Niczego nie \"udaję\". <i>Jestem</i> czarownicą i <i>potrafię</i> to zrobić. Możesz sobie wierzyć, w co chcesz, ale przynajmniej warto <i>spróbować</i>."
+  },
+  "NewJourneyToWithergate17.D07": {
+    "en": "d778ce40",
+    "pl": "Czarownica to ktoś, kto całkowicie oddaje się czarom. A nie ktoś, kto ćwiczy głupiutkie zaklęcia na kwiatki...[]...Nieważne. Szkoda się o to dalej kłócić."
+  },
+  "NewJourneyToWithergate17.D08": {
+    "en": "a5ec600b",
+    "pl": "<i>Zgadzam się</i>."
+  },
+  "NewJourneyToWithergate17.D09": {
+    "en": "1a55e700",
+    "pl": "Po prostu weźcie, czego wam trzeba."
+  },
+  "NewJourneyToWithergate17.D10": {
+    "en": "3ca98585",
+    "pl": "...[]Jeśli <i>jednak</i> przejdziesz przez tę barierę, XX...[]Pozdrowisz ode mnie Charona?"
+  },
+  "NewJourneyToWithergate17.D11": {
+    "en": "4c2b3a97",
+    "pl": "Przepraszam za to, XX. Miałam nadzieję, że nie będzie nam przeszkadzał..."
+  },
+  "NewJourneyToWithergate17.D12": {
+    "en": "05036618",
+    "pl": "<i>Catherine wydaje się trochę wzburzona, ale odzyskuje panowanie nad sobą.</i>"
+  },
+  "NewJourneyToWithergate17.D13": {
+    "en": "255f331f",
+    "pl": "Mam już tyle księżycowej wody, ile nam trzeba. Teraz musimy tylko stanąć twarzą w twarz z tą magiczną mgłą."
+  },
+  "NewJourneyToWithergate17.D14": {
+    "en": "252b4547",
+    "pl": "Tylko ty we mnie nie wątp, XX. Hihi. Zaufaj mi, XX. Dam sobie radę.[]Spotkamy się przy barierze i zobaczymy, ile naprawdę warte są moje czary."
+  },
+  "NewJourneyToWithergate17.O01A": {
+    "en": "e211e78a",
+    "pl": "Na pewno to wszystko, czego nam trzeba?"
+  },
+  "NewJourneyToWithergate17.O01B": {
+    "en": "d1fae152",
+    "pl": "No nie, jesteś tu przede mną."
+  },
+  "NewJourneyToWithergate17.O02A": {
+    "en": "f74e9de8",
+    "pl": "O, cześć, Claude."
+  },
+  "NewJourneyToWithergate17.O02B": {
+    "en": "7bdc9b24",
+    "pl": "Yy... to był pomysł Catherine!"
+  },
+  "NewJourneyToWithergate17.O06A": {
+    "en": "8065da3c",
+    "pl": "Catherine ma rację."
+  },
+  "NewJourneyToWithergate17.O06B": {
+    "en": "8eb93563",
+    "pl": "Claude może mieć rację."
+  },
+  "NewJourneyToWithergate17.O06C": {
+    "en": "1a387658",
+    "pl": "Hej, nie ma się o co kłócić..."
+  },
+  "NewJourneyToWithergate17.O08A": {
+    "en": "62d51bc5",
+    "pl": "Yyy, słuchajcie..."
+  },
+  "NewJourneyToWithergate17.O08B": {
+    "en": "5149c669",
+    "pl": "Uuu, robi się gorąco."
+  },
+  "NewJourneyToWithergate17.O13": {
+    "en": "b7aeb0cc",
+    "pl": "Północna przełęcz jest zamknięta. Lucia dała mi zgodę na przejście, ale czy ciebie strażnicy nie zatrzymają?"
+  },
+  "NewJourneyToWithergate17.O14A": {
+    "en": "366e62c7",
+    "pl": "Dobrze, do zobaczenia na miejscu, Catherine."
+  },
+  "NewJourneyToWithergate17.O14B": {
+    "en": "d4f309af",
+    "pl": "Tylko nie zrób sobie krzywdy."
+  },
+  "NewJourneyToWithergate18.D1": {
+    "en": "965c55ac",
+    "pl": "No cześć, XX. Ile można na ciebie czekać! To co, próbujemy?"
+  },
+  "NewJourneyToWithergate18.D2": {
+    "en": "5bb85d05",
+    "pl": "Właściwie to niewiele. Po prostu usiądź i patrz, jak daję z siebie wszystko.[]...Oczywiście parę słów otuchy nie zaszkodzi."
+  },
+  "NewJourneyToWithergate18.D3": {
+    "en": "3cec809d",
+    "pl": "Auć! Trochę zapiekło!"
+  },
+  "NewJourneyToWithergate18.D4": {
+    "en": "71a4fdb9",
+    "pl": "Spokojnie, nic mi nie jest.[]Takie zaawansowane zaklęcia bywają... niebezpieczne. Claude nie myli się, że trzeba czarownicy, która zna się na rzeczy.[]Ale ja od lat uprawiam czary. Takie zaklęcia nie są mi obce. <i>Wiem</i>, że dam radę. Spróbuję jeszcze raz..."
+  },
+  "NewJourneyToWithergate18.D5": {
+    "en": "e6e27bac",
+    "pl": "Jest! Bariera zniknęła!"
+  },
+  "NewJourneyToWithergate18.D6": {
+    "en": "15fc817b",
+    "pl": "Ha! No proszę! Czyli jednak jestem \"prawdziwą\" czarownicą... nie żebym kiedykolwiek w siebie wątpiła.[]No nic, bariera zniknęła, ale ten las nadal spowija mnóstwo mgły. Na pewno dasz sobie radę?"
+  },
+  "NewJourneyToWithergate18.D7": {
+    "en": "2de5eff5",
+    "pl": "Dobrze, no to... powodzenia, XX. Nie wiem, co znajdziesz w tej mgle, ale wierzę w ciebie.[]Cieszę się, że mogłam pomóc w obronie Sun Haven. Nie zapomnę tego.[]Uważaj na siebie i nie znikaj na zbyt długo!"
+  },
+  "NewJourneyToWithergate18.D8": {
+    "en": "be83ed39",
+    "pl": "<i>Widok Catherine, która dała z siebie wszystko, by zaklęcie się udało, dodaje ci otuchy. Jakiekolwiek próby czekają na dalszej drodze, stawisz im czoła. Za Sun Haven!</i>"
+  },
+  "NewJourneyToWithergate18.O1A": {
+    "en": "41413390",
+    "pl": "Co dokładnie mam zrobić?"
+  },
+  "NewJourneyToWithergate18.O1B": {
+    "en": "00eeea79",
+    "pl": "Co mam robić?"
+  },
+  "NewJourneyToWithergate18.O2A": {
+    "en": "c51c799c",
+    "pl": "Dalej, Catherine, dasz radę!"
+  },
+  "NewJourneyToWithergate18.O2B": {
+    "en": "505e605a",
+    "pl": "Dasz radę! Mam nadzieję!"
+  },
+  "NewJourneyToWithergate18.O3A": {
+    "en": "8148b82e",
+    "pl": "Nic ci nie jest, Catherine?"
+  },
+  "NewJourneyToWithergate18.O3B": {
+    "en": "e5baa3aa",
+    "pl": "Oho, może Claude miał rację."
+  },
+  "NewJourneyToWithergate18.O5A": {
+    "en": "983ea6f0",
+    "pl": "Catherine, udało ci się!"
+  },
+  "NewJourneyToWithergate18.O5B": {
+    "en": "9f4b2ff6",
+    "pl": "No, na to wygląda."
+  },
+  "NewJourneyToWithergate18.O6A": {
+    "en": "dffca104",
+    "pl": "Dla dobra Sun Haven muszę."
+  },
+  "NewJourneyToWithergate19A.D1": {
+    "en": "06c65d91",
+    "pl": "Hę? Ach... podróżna dusza. Dawno nikogo takiego nie widziałem.[]Chcesz dostać się do Miasta Ciemności, tak? Honor każe mi z woli Króla Demonów Minosa przewozić zbłąkane dusze do Withergate, aż spłacę swój dług.[]Wejdź na pokład. Płyniemy do Withergate."
+  },
+  "NewJourneyToWithergate19A.O1A": {
+    "en": "51c457fb",
+    "pl": "Hm, dobrze."
+  },
+  "NewJourneyToWithergate19A.O1B": {
+    "en": "81aaab91",
+    "pl": "Podwózka prosto do Withergate? Ekstra!"
+  },
+  "NewJourneyToWithergate19B.D1": {
+    "en": "7f2302c8",
+    "pl": "Hmm."
+  },
+  "NewJourneyToWithergate19B.D2": {
+    "en": "c579b103",
+    "pl": "Wybacz. To jeszcze nie miasto. Wygląda na to, że dalsza droga jest... zablokowana.[]To niezwykle dziwne."
+  },
+  "NewJourneyToWithergate19B.D3": {
+    "en": "96e2634b",
+    "pl": "W teorii nic nie stoi na przeszkodzie. Ale coś takiego nigdy się jeszcze nie zdarzyło...[]Jeśli uparcie chcesz iść dalej, zaczekam tu i popilnuję łodzi. Gdy oczyścisz drogę, popłyniemy dalej."
+  },
+  "NewJourneyToWithergate19B.O1A": {
+    "en": "c4b68d37",
+    "pl": "...To jest Withergate?"
+  },
+  "NewJourneyToWithergate19B.O1B": {
+    "en": "ef477a39",
+    "pl": "Daleko jeszcze?"
+  },
+  "NewJourneyToWithergate19B.O2": {
+    "en": "693d7edf",
+    "pl": "Nie mogę po prostu odblokować drogi?"
+  },
+  "NewJourneyToWithergate19B.O3": {
+    "en": "4befb8a3",
+    "pl": "Pójdę się rozejrzeć."
+  },
+  "NewJourneyToWithergate20.D01": {
+    "en": "335114bf",
+    "pl": "Co my mamy zrobić z żarożmiją króla?! Jak tak dalej pójdzie, nie wykonamy rozkazu i książę zamknie nas w lochu...[]Nie chcę siedzieć w lochu!!"
+  },
+  "NewJourneyToWithergate20.D02": {
+    "en": "28082ee1",
+    "pl": "Przestań jęczeć! Nie trafimy znowu do żadnej obskurnej celi. Tym razem się wykażemy i całe Withergate pozna imię wielkiego Rastusa![]Gdy uratuję jego zaginionego pupila, sam król da mi honorowe miejsce w swojej radzie!"
+  },
+  "NewJourneyToWithergate20.D03": {
+    "en": "bbc63c30",
+    "pl": "No to... co robimy?"
+  },
+  "NewJourneyToWithergate20.D04": {
+    "en": "33bd1d03",
+    "pl": "<i>Myślę!</i> Daj mi chwilę!"
+  },
+  "NewJourneyToWithergate20.D05": {
+    "en": "9ef6c2a0",
+    "pl": "Yyy..."
+  },
+  "NewJourneyToWithergate20.D07": {
+    "en": "ffc36885",
+    "pl": "Moglibyśmy..."
+  },
+  "NewJourneyToWithergate20.D08": {
+    "en": "d1e78261",
+    "pl": "...Nie, to by się nigdy nie udało..."
+  },
+  "NewJourneyToWithergate20.D09": {
+    "en": "64d4be64",
+    "pl": "Argh!! Kto idzie?![]Ktoś obcy?!"
+  },
+  "NewJourneyToWithergate20.D10": {
+    "en": "522ec6fc",
+    "pl": "Nie potrzebujemy pomocy!"
+  },
+  "NewJourneyToWithergate20.D11": {
+    "en": "aaae1a9f",
+    "pl": "Czekaj, Rastusie, a może ta osoba nam pomoże? Przecież i tak nie wiemy, co robić."
+  },
+  "NewJourneyToWithergate20.D12": {
+    "en": "fdbe46a9",
+    "pl": "C-co ja właśnie powiedziałem, Linusie?! Jesteśmy elitarnymi strażnikami Withergate! Nie potrzebujemy pomocy od nikogo obcego!!"
+  },
+  "NewJourneyToWithergate20.D13": {
+    "en": "2c9ae58e",
+    "pl": "...No dobrze. Może i <i>przydałoby się</i> nam <i>trochę</i> pomocy.[]Ale tylko troszeczkę!!"
+  },
+  "NewJourneyToWithergate20.D14": {
+    "en": "a9f1c938",
+    "pl": "Ekhem, jak zapewne widzisz, mamy obecnie drobny problem, którego rozwiązanie powierzono mnie i mojemu podwładnemu..."
+  },
+  "NewJourneyToWithergate20.D15": {
+    "en": "1d2fb6e3",
+    "pl": "Otóż Król Demonów Withergate, król Minos, zgubił swoją żarożmiję. Dokładnie tę żarożmiję, którą tu widzisz.[]Co gorsza, sieje ona postrach w okolicy, wywołuje osuwiska i inne szkody.[]Musimy znaleźć sposób, by ją schwytać i oddać królowi.[]Choć mój spryt i zmysł strategiczny są niemałe, zwycięstwo wciąż mi się wymyka."
+  },
+  "NewJourneyToWithergate20.D16": {
+    "en": "e51ab927",
+    "pl": "Ja i Rastus niczego jeszcze nie próbowaliśmy."
+  },
+  "NewJourneyToWithergate20.D17": {
+    "en": "fab6f01d",
+    "pl": "Linusie! Nie zdradzaj naszych planów nikomu obcemu!"
+  },
+  "NewJourneyToWithergate20.D18": {
+    "en": "dbb1a890",
+    "pl": "Miałem pomysł... ale nie wiem, skąd wziąć to, czego mi trzeba."
+  },
+  "NewJourneyToWithergate20.D19": {
+    "en": "d0382e33",
+    "pl": "To dlatego, że twój pomysł jest głupi, Linusie. Mój jest o wiele lepszy.[]...Yy, choć ja też nie wiem, skąd wziąć to, czego mi trzeba."
+  },
+  "NewJourneyToWithergate20.D20": {
+    "en": "d96277ab",
+    "pl": "I zrobić krzywdę ukochanemu pupilowi króla Minosa?! Powodzenia.[]<i>Mój</i> genialny plan poradzi sobie z żarożmiją tak, że nikt nie będzie musiał unieść miecza ani wypuścić jednej strzały, i to bez <i>większej</i> szkody dla żarożmii."
+  },
+  "NewJourneyToWithergate20.D21": {
+    "en": "f045dc6b",
+    "pl": "...Linus też ma plan.[]Kiepski.[]Nie słuchaj go."
+  },
+  "NewJourneyToWithergate20.O08A": {
+    "en": "4a2e4d2e",
+    "pl": "Yyy, cześć?"
+  },
+  "NewJourneyToWithergate20.O08B": {
+    "en": "96e919be",
+    "pl": "No cześć!"
+  },
+  "NewJourneyToWithergate20.O09A": {
+    "en": "9715fb71",
+    "pl": "W czym problem?"
+  },
+  "NewJourneyToWithergate20.O09B": {
+    "en": "c7267ded",
+    "pl": "Pomóc wam?"
+  },
+  "NewJourneyToWithergate20.O13": {
+    "en": "f2f0cccb",
+    "pl": "To w czym problem?"
+  },
+  "NewJourneyToWithergate20.O15": {
+    "en": "5ebf0366",
+    "pl": "Czego już próbowaliście?"
+  },
+  "NewJourneyToWithergate20.O19": {
+    "en": "f19d85db",
+    "pl": "A nie mogę tej żarożmii po prostu sprać?"
+  },
+  "NewJourneyToWithergate20.O21": {
+    "en": "57bce326",
+    "pl": "Zaraz zdecyduję, co zrobimy."
+  },
+  "NewJourneyToWithergate21A.D1": {
+    "en": "ed81c381",
+    "pl": "Droga wolna. Dobra robota. Płyniemy dalej?"
+  },
+  "NewJourneyToWithergate21B.D01": {
+    "en": "40d1ae40",
+    "pl": "Dawno nikt nie potrzebował moich usług. Co chcesz osiągnąć w Withergate?"
+  },
+  "NewJourneyToWithergate21B.D02": {
+    "en": "75b2966d",
+    "pl": "Ach... W twoich słowach słychać determinację.[]Czyli w końcu dostrzegacie ciemność, która wypełza z Withergate? Z każdym dniem sięga dalej i wszędzie niesie spustoszenie."
+  },
+  "NewJourneyToWithergate21B.D03": {
+    "en": "dcbb9fd8",
+    "pl": "To ciemność, która pochłonie całe naturalne światło. Zrodziła ją potężna, pradawna magia. Magia, którą może władać tylko smok.[]Rozumiesz? Jeśli chcesz powstrzymać ciemność, musisz powstrzymać smoka, który za nią stoi."
+  },
+  "NewJourneyToWithergate21B.D04": {
+    "en": "3ec40055",
+    "pl": "Smok Księżyca ceni sobie dary, co może ci pomóc. Być może zyskasz jego przychylność, jeśli udobruchasz go wielką ofiarą.[]Oczywiście możesz go też powstrzymać starym, sprawdzonym sposobem."
+  },
+  "NewJourneyToWithergate21B.D05": {
+    "en": "6cf2ebca",
+    "pl": "Broń przy twoim pasie mówi sama za siebie. Ale pojedynek z Niezłomnym Dynusem skończyłby się teraz kiepsko. Wyglądasz groźnie, lecz to za mało.[]A na razie zbliżamy się do celu."
+  },
+  "NewJourneyToWithergate21B.D06": {
+    "en": "d4742c19",
+    "pl": "Jesteśmy na miejscu. Ruszaj naprzód i nie trać sił."
+  },
+  "NewJourneyToWithergate21B.D07": {
+    "en": "63c6fde3",
+    "pl": "Doprawdy? Hmm. Cieszę się, że pamięta o mnie ktoś tak ważny."
+  },
+  "NewJourneyToWithergate21B.O01A": {
+    "en": "497d1a5c",
+    "pl": "Muszę powstrzymać szerzącą się ciemność."
+  },
+  "NewJourneyToWithergate21B.O01B": {
+    "en": "eff8a07a",
+    "pl": "Muszę porozmawiać z Dynusem, Smokiem Księżyca."
+  },
+  "NewJourneyToWithergate21B.O02A": {
+    "en": "a0c0f7f3",
+    "pl": "Czym ona właściwie jest?"
+  },
+  "NewJourneyToWithergate21B.O02B": {
+    "en": "0dc9a4c9",
+    "pl": "Wiesz, skąd się bierze?"
+  },
+  "NewJourneyToWithergate21B.O04": {
+    "en": "96a74dea",
+    "pl": "Starym, sprawdzonym sposobem?"
+  },
+  "NewJourneyToWithergate21B.O06": {
+    "en": "edb5f6df",
+    "pl": "Aha, Claude przesyła pozdrowienia."
+  },
+  "NewJourneyToWithergate21B.O07A": {
+    "en": "e6e05d0f",
+    "pl": "Dziękuję za podwózkę."
+  },
+  "NewJourneyToWithergate3.D1": {
+    "en": "73ff1ec5",
+    "pl": "<i>Las przed tobą spowija gęsta mgła. Niczym mur nie pozwala ci iść dalej.</i>"
+  },
+  "NewJourneyToWithergate3.D2": {
+    "en": "ae941e48",
+    "pl": "<i>Chyba nic nie przebije się przez tę barierę... Może Smok Słońca zna odpowiedź.</i>"
+  },
+  "NewJourneyToWithergate3.O1": {
+    "en": "eb1b8af4",
+    "pl": "I co ja mam teraz zrobić?"
+  },
+  "NewJourneyToWithergate3.O2": {
+    "en": "fbf08a29",
+    "pl": "Lepiej poproszę Rozę o eskortę."
+  },
+  "NewJourneyToWithergate4.D1": {
+    "en": "2d4c1ce1",
+    "pl": "Co takiego? <i>Znowu</i> musisz się zobaczyć z Eliosem? Dobra, mnie to pasuje. Trzymaj się blisko i ruszajmy szybko, XX."
+  },
+  "NewJourneyToWithergate4.D2": {
+    "en": "432feadd",
+    "pl": "Dobrze, nie spiesz się i posłuchaj mądrości Smoka Słońca. Będę tu czekać, aż zechcesz wrócić."
+  },
+  "NewJourneyToWithergate4.O1": {
+    "en": "7d44f290",
+    "pl": "Dziękuję, Roza."
+  },
+  "NewJourneyToWithergate4.O2A": {
+    "en": "4010c34b",
+    "pl": "Jasne!"
+  },
+  "NewJourneyToWithergate4.O2B": {
+    "en": "8f5a7e73",
+    "pl": "Spokojnie, to nie powinno długo potrwać."
+  },
+  "NewJourneyToWithergate5.D1": {
+    "en": "845558ff",
+    "pl": "Witaj, XX. Czułem, że coś cię trapi."
+  },
+  "NewJourneyToWithergate5.D2": {
+    "en": "c1d98188",
+    "pl": "Rozumiem. Drogę do Withergate od zawsze skrywała wyczarowana mgła. Wydaje się jednak, że magię, która ją stworzyła, wzmocnili Dynus i jego poplecznicy.[]Dalsza droga będzie więc o tyle trudniejsza."
+  },
+  "NewJourneyToWithergate5.D3": {
+    "en": "d361e862",
+    "pl": "Wśród mieszkańców Sun Haven jest ktoś, kto może wiedzieć, jak pokonać tę barierę."
+  },
+  "NewJourneyToWithergate5.D4": {
+    "en": "6f7873cb",
+    "pl": "To Claude. Jestem pewien, że mógłby ci pomóc. Co zechce ci powiedzieć, zależy jednak tylko od niego.[]Claude ma dobry powód, by trzymać się na uboczu. Miej dla niego cierpliwość, bo może nie zechce od razu się otworzyć."
+  },
+  "NewJourneyToWithergate5.D5": {
+    "en": "ed39aa03",
+    "pl": "Na szczęście ten, kogo szukasz, ma znacznie więcej wolnego czasu.[]To Claude. Jestem pewien, że mógłby ci pomóc. Co zechce ci powiedzieć, zależy jednak tylko od niego.[]Claude ma dobry powód, by trzymać się na uboczu. Miej dla niego cierpliwość, bo może nie zechce od razu się otworzyć."
+  },
+  "NewJourneyToWithergate5.O1": {
+    "en": "1a8077dd",
+    "pl": "Withergate chroni jakaś bariera z mgły."
+  },
+  "NewJourneyToWithergate5.O2": {
+    "en": "5da9d2fe",
+    "pl": "Co możemy zrobić, Eliosie?"
+  },
+  "NewJourneyToWithergate5.O3A": {
+    "en": "4c799b44",
+    "pl": "Kto taki?"
+  },
+  "NewJourneyToWithergate5.O3B": {
+    "en": "bdcd8dbd",
+    "pl": "Czy to... Emmett?"
+  },
+  "ShangIntro.D01": {
+    "en": "e7ae2769",
+    "pl": "Hę? O, no cześć. Właśnie ogłaszałem, że wpływa statek. Wiesz, to <i>tak jakby</i> moja praca, oficjalnie ogłaszać wpływające statki."
+  },
+  "ShangIntro.D02": {
+    "en": "c72e97b7",
+    "pl": "To nie jego praca. Po prostu lubi to robić."
+  },
+  "ShangIntro.D03": {
+    "en": "1ad2ac7a",
+    "pl": "No co, ktoś musi! Czemu nie ja."
+  },
+  "ShangIntro.D04": {
+    "en": "c8c6c6b5",
+    "pl": "Czy to tu?"
+  },
+  "ShangIntro.D05": {
+    "en": "2a43644f",
+    "pl": "Tak sądzę, lordzie Shangu. Nasz nawigator nigdy się nie myli."
+  },
+  "ShangIntro.D06": {
+    "en": "2a70a695",
+    "pl": "Ach, tubylcy. Oni powinni to wyjaśnić."
+  },
+  "ShangIntro.D07": {
+    "en": "6a4fa4ff",
+    "pl": "Ta ziemia, do której przybiliśmy. Jak się nazywa?"
+  },
+  "ShangIntro.D08": {
+    "en": "ae1a93a8",
+    "pl": "Doskonale. Duizhangu, zabezpiecz statek z resztą załogi. Od tej pory będę kontynuował misję sam. Dbajcie o porządek w mojej kajucie, będę wracał na posiłki i sen."
+  },
+  "ShangIntro.D09": {
+    "en": "00cb286d",
+    "pl": "Tak jest, lordzie!"
+  },
+  "ShangIntro.D10": {
+    "en": "d57c19d7",
+    "pl": "Hm. Proszę mi zejść z drogi."
+  },
+  "ShangIntro.D11": {
+    "en": "de631d34",
+    "pl": "Co za burak przez duże B. Parkuje swoje wielkie łodzisko przy <i>moim</i> pomoście, a potem się panoszy, jakby był u siebie!"
+  },
+  "ShangIntro.D12": {
+    "en": "edfaa789",
+    "pl": "To nie twój pomost. Pomost należy do miasteczka."
+  },
+  "ShangIntro.D13": {
+    "en": "c7f635de",
+    "pl": "Ech, no dobra. Nieważne. W każdym razie nie zasłania mojego sklepu!"
+  },
+  "ShangIntro.D14": {
+    "en": "4e7bc48d",
+    "pl": "Aha. No, skoro nie przypłynął podbijać Sun Haven, to nie mam się czym martwić. Wracam do łowienia."
+  },
+  "ShangIntro.O03A": {
+    "en": "52833d9d",
+    "pl": "Yyy, statek chyba już wpływa."
+  },
+  "ShangIntro.O03B": {
+    "en": "11ba5906",
+    "pl": "Na Eliosa! Ale wielka łódź! Płynie prosto na pomost!"
+  },
+  "ShangIntro.O05A": {
+    "en": "b5c376e9",
+    "pl": "Dzień dobry, w czym możemy pomóc?"
+  },
+  "ShangIntro.O05B": {
+    "en": "37afc836",
+    "pl": "Lordzie Shangu?"
+  },
+  "ShangIntro.O06": {
+    "en": "01d8cbb0",
+    "pl": "Co wyjaśnić?"
+  },
+  "ShangIntro.O07A": {
+    "en": "4228609b",
+    "pl": "To jest Sun Haven."
+  },
+  "ShangIntro.O07B": {
+    "en": "fa3d9093",
+    "pl": "No, Sun Haven. Przecież widać."
+  },
+  "ShangIntro.O09A": {
+    "en": "8da9a00f",
+    "pl": "Cześć, zostajesz w Sun Haven?"
+  },
+  "ShangIntro.O09B": {
+    "en": "93f507a1",
+    "pl": "Nooo, a kim ty właściwie jesteś?"
+  },
+  "ShangIntro.O13A": {
+    "en": "acea2472",
+    "pl": "No, to było dziwne. Ale statek niezły."
+  },
+  "ShangIntro.O13B": {
+    "en": "eefac990",
+    "pl": "Czyli ta łódź już tu... zostanie? Na zawsze?"
+  },
+  "ShangIntro.O13C": {
+    "en": "ae0b7de9",
+    "pl": "Lepiej sprawdzę, czy ten facet nie potrzebuje pomocy."
+  },
+  "ShangIntro.O13D": {
+    "en": "15133016",
+    "pl": "To było... ciekawe. Chyba."
+  },
+  "TheCall1.D01": {
+    "en": "bab35ed8",
+    "pl": "Wszyscy przyszliście. Co za szczęśliwy traf."
+  },
+  "TheCall1.D02": {
+    "en": "ee7bcc5d",
+    "pl": "Zgadza się! Nie masz już dokąd uciec. Zaraz pokażemy ci trochę solankowej sprawiedliwości!"
+  },
+  "TheCall1.D03": {
+    "en": "ff3346f7",
+    "pl": "<i>On</i> będzie głodny. Wasza trójka to świetna przekąska ofiarna."
+  },
+  "TheCall1.D04": {
+    "en": "3d8f5a00",
+    "pl": "Nie. Nie pomyliłem się.[]Potężny Qwiz'lothro, wielki czempionie O'aj'lozy! Przebudź się! Niech ciemność doda ci sił! Pora pożreć ten świat!"
+  },
+  "TheCall1.D05": {
+    "en": "c6ff0d3f",
+    "pl": "\"Ten świat\" należy do Korsarki Redwash! Ty i twój pupilek nie wyjdziecie z tej rozpadliny!"
+  },
+  "TheCall1.D06": {
+    "en": "1feabf66",
+    "pl": "ZAWSZE O TYM MARZYŁEM. Zły do szpiku kości łotr, okropny potwór! Po tym wszystkim będę PRAWDZIWYM bohaterem!"
+  },
+  "TheCall1.O03": {
+    "en": "62f9a194",
+    "pl": "Zaraz, nie chodziło ci po prostu o \"ofiarę\"?"
+  },
+  "TheCall1.O06A": {
+    "en": "d30c9619",
+    "pl": "Nie boimy się ciebie ani twojego potwora."
+  },
+  "TheCall1.O06B": {
+    "en": "689015f0",
+    "pl": "Zapłacisz za wszystkie kłopoty, których narobiłeś."
+  },
+  "TheCall1.O06C": {
+    "en": "43862544",
+    "pl": "Przerobię cię na paluszki rybne!"
+  },
+  "TheCall1.O06D": {
+    "en": "fff8ff6a",
+    "pl": "Słuchajcie, yyy, Karish i Zaria... Poradzicie sobie, co? ...Prawda?"
+  },
+  "TheCall1.O07": {
+    "en": "cd9a2d3d",
+    "pl": "Dość tego. Qwiz'lothro, pożryj ich."
+  },
+  "TheCall2.D01": {
+    "en": "fc61897b",
+    "pl": "Qwiz'lothra? Co się stało? Co zrobiliście, robaki?!"
+  },
+  "TheCall2.D02": {
+    "en": "ac5eacd6",
+    "pl": "Qwiz'lothro!! PRZEBUDŹ SIĘ! Jeszcze nie pożarłeś świata! Wstawaj! LATAMI gromadziłem dość ciemności, nie pozwolę..."
+  },
+  "TheCall2.D03": {
+    "en": "167ce9b3",
+    "pl": "Co się dzieje? Jakby cała komnata się zapadała!"
+  },
+  "TheCall2.D04": {
+    "en": "55f8031f",
+    "pl": "Popieram. Chodźcie! Zostawcie mackogębnego!"
+  },
+  "TheCall2.D05": {
+    "en": "d070b30b",
+    "pl": "Qwiz'lothro!! Przebudź się! <i>PRZEBUDŹ SIĘ</i>!"
+  },
+  "TheCall2.D06": {
+    "en": "1ebc956e",
+    "pl": "Nie, nie zasypiaj Z POWROTEM!!! NIEEEEE...!!!"
+  },
+  "TheCall2.D07": {
+    "en": "981f6338",
+    "pl": "<i>Uciekasz razem z Zarią i Karishem, a komnata drga i się kurczy. Wasi wrogowie zostają w ciemności, uwięzieni. Oby tym razem na zawsze!</i>"
+  },
+  "TheCall2.D08": {
+    "en": "8d3de7dd",
+    "pl": "Uff! W ostatniej chwili!"
+  },
+  "TheCall2.D09": {
+    "en": "69e40d04",
+    "pl": "No! I na pewno NIC złego się nie stanie przez to, że ci dwaj utknęli tam w całej tej energii ciemności!"
+  },
+  "TheCall2.D10": {
+    "en": "34a9fd6f",
+    "pl": "Dość gadania. Mamy towarzystwo."
+  },
+  "TheCall2.D11": {
+    "en": "b6c9ab99",
+    "pl": "Hej, wy troje! Idziecie z nami! Boss Jabbu żąda, byście natychmiast się stawili!"
+  },
+  "TheCall2.D12": {
+    "en": "6748fbeb",
+    "pl": "No nie! Chyba mnie znowu nie aresztujecie, co? Słuchajcie, jeśli chodzi o te rzeczy, które wziąłem ze zbrojowni, to ja..."
+  },
+  "TheCall2.D13": {
+    "en": "2729495d",
+    "pl": "Lord Jabbu chce uhonorować każde z was za zasługi dla Głębin Brinestone!"
+  },
+  "TheCall2.D14": {
+    "en": "5e1367cd",
+    "pl": "Och! No, to co innego!"
+  },
+  "TheCall2.D15": {
+    "en": "4618036d",
+    "pl": "Ach, oto ci, którzy powstrzymali tego okropnego potwora. Moi ludzie mówią, że zatamowaliście też ciemność w grocie. Całe Głębiny Brinestone są wam wdzięczne."
+  },
+  "TheCall2.D16": {
+    "en": "98161aad",
+    "pl": "TAK! Bossie Jabbu, panie! Cała przyjemność po NASZEJ stronie! Gdy Brinestone potrzebowało bohaterów, z radością odpowiedzieliśmy na wezwanie!"
+  },
+  "TheCall2.D17": {
+    "en": "14238694",
+    "pl": "Co za głupoty. Mieszkańcom zdjęto te szlamy, tak? To idę się napić."
+  },
+  "TheCall2.D18": {
+    "en": "23ab3316",
+    "pl": "Aha! No, jej może nie zależy! Ale XX i mnie tak! Prawda, XX?"
+  },
+  "TheCall2.D19": {
+    "en": "1741058d",
+    "pl": "W rzeczy samej! Ogłaszam każde z was bohaterem Głębin Brinestone![]...A teraz wynocha z mojego biura! Nie macie pojęcia, jaki bałagan panuje w mieście po tych wszystkich bzdurach z mózgoszlamami, potworami z mackami i złą ciemnością!"
+  },
+  "TheCall2.D20": {
+    "en": "8a7b8e42",
+    "pl": "Dobrze, Bossie Jabbu! Już wychodzimy!"
+  },
+  "TheCall2.D21": {
+    "en": "14f525a1",
+    "pl": "To było niesamowite, XX! Wszystko po kolei! Od skoku do wiru, przez to, jak zakradliśmy się do fabryki, aż po... całą resztę! I ta walka!"
+  },
+  "TheCall2.D22": {
+    "en": "1c5444f5",
+    "pl": "Jesteśmy teraz bohaterami![]No, a co ważniejsze, uratowaliśmy też miasto!"
+  },
+  "TheCall2.D23": {
+    "en": "66eabfd7",
+    "pl": "Hej, nie oddawaj mi wszystkich zasług, XX! Przecież to ty CIĄGNIESZ całą naszą drużynę!"
+  },
+  "TheCall2.D24": {
+    "en": "d9829783",
+    "pl": "No raczej! Przecież to ty CIĄGNIESZ całą naszą drużynę, XX!"
+  },
+  "TheCall2.D25": {
+    "en": "79618d46",
+    "pl": "Wygląda na to, że wszystko już wraca do normy. Nie dziw się tak! Tu, w Głębinach, jesteśmy twardsi niż inni. Zła ciemność i szlamy kontrolujące umysły nie mogły nas na długo wytrącić z równowagi.[]Zostaniesz jeszcze w mieście, prawda? Każdy zechce poznać kogoś, kto uratował Głębiny Brinestone!"
+  },
+  "TheCall2.D26": {
+    "en": "eab94e0e",
+    "pl": "Pokochasz Głębiny Brinestone! Tu na dole pasują najtwardsi. Czyli świetnie sobie poradzisz!"
+  },
+  "TheCall2.D27": {
+    "en": "6845ce82",
+    "pl": "Ech, no pewnie! Ale chyba możesz wpadać do Głębin Brinestone, kiedy tylko zechcesz. Zobaczymy się, gdy znów będziesz w mieście, prawda?"
+  },
+  "TheCall2.D28": {
+    "en": "da45bc69",
+    "pl": "Aha, i XX?"
+  },
+  "TheCall2.D29": {
+    "en": "94cfc65a",
+    "pl": "Mówię serio! Dziękuję! Bez twojej pomocy wszyscy bylibyśmy zgubieni. A ja zamiast bohaterem byłbym karmą dla ryb!"
+  },
+  "TheCall2.O01A": {
+    "en": "8e1dc9fa",
+    "pl": "Tylko na tyle cię stać?"
+  },
+  "TheCall2.O01B": {
+    "en": "00541393",
+    "pl": "W sumie nie było tak źle, jak się zapowiadało..."
+  },
+  "TheCall2.O03A": {
+    "en": "ac9230c6",
+    "pl": "Musimy iść. Natychmiast!"
+  },
+  "TheCall2.O03B": {
+    "en": "86c51675",
+    "pl": "Hmm. CHYBA powinniśmy odpłynąć. Szybko."
+  },
+  "TheCall2.O08": {
+    "en": "23e33418",
+    "pl": "Ciemność chyba też przestała się wylewać z groty."
+  },
+  "TheCall2.O14": {
+    "en": "554e8826",
+    "pl": "Proszę prowadzić."
+  },
+  "TheCall2.O18A": {
+    "en": "47fecc58",
+    "pl": "Pomoc Głębinom Brinestone to naprawdę zaszczyt."
+  },
+  "TheCall2.O18B": {
+    "en": "4e244025",
+    "pl": "Po prostu zrobiliśmy, co trzeba."
+  },
+  "TheCall2.O20A": {
+    "en": "5b836f40",
+    "pl": "Tak, już idziemy."
+  },
+  "TheCall2.O20B": {
+    "en": "ff445de8",
+    "pl": "Trochę marne te fanfary..."
+  },
+  "TheCall2.O22A": {
+    "en": "371f8607",
+    "pl": "Świetnie ci tam poszło, Karish."
+  },
+  "TheCall2.O22B": {
+    "en": "8a5384d0",
+    "pl": "No, to w zasadzie głównie moja zasługa."
+  },
+  "TheCall2.O25A": {
+    "en": "3a79a182",
+    "pl": "Tak, do zobaczenia, Karish."
+  },
+  "TheCall2.O25B": {
+    "en": "df8007e4",
+    "pl": "Nie wiem. Mam ważne sprawy na suchym lądzie."
+  },
+  "TheCall2.O29A": {
+    "en": "674af1d1",
+    "pl": "Serio, nie ma o czym mówić."
+  },
+  "TheCall2.O29B": {
+    "en": "6ba61e61",
+    "pl": "Tak, dziękuję. Bohaterski ze mnie typ, wiem."
+  },
+  "UnwelcomeWelcoming1.D01": {
+    "en": "32abd493",
+    "pl": "Stać."
+  },
+  "UnwelcomeWelcoming1.D02": {
+    "en": "15b5cdb2",
+    "pl": "Nieważne, kim jesteś..."
+  },
+  "UnwelcomeWelcoming1.D03": {
+    "en": "101d4f38",
+    "pl": "Co my tu mamy, chłopcy? Fuj, ktoś obcy wyłazi z kanału. Cóż za prostactwo.[]To nie jest twój szczęśliwy dzień. Nazywam się Cordelia i zasiadam w królewskiej radzie Króla Demonów Minosa. Tak się składa, że właśnie szłam do księcia. Na pewno będzie <i>zachwycony</i> nową zabawką.[]Dalej ja się tym zajmę. Idziemy."
+  },
+  "UnwelcomeWelcoming1.D04": {
+    "en": "88ab29d3",
+    "pl": "Co to? Upolowałaś coś na obiad?"
+  },
+  "UnwelcomeWelcoming1.D05": {
+    "en": "469f5f30",
+    "pl": "Milczeć. Książę nie mówił do ciebie."
+  },
+  "UnwelcomeWelcoming1.D06": {
+    "en": "11bdea4a",
+    "pl": "Książę Dariusie, przyłapałam tę natrętną, obcą istotę, jak próbowała zakraść się do miasta kanałami."
+  },
+  "UnwelcomeWelcoming1.D07": {
+    "en": "afe5cdc8",
+    "pl": "Kanałami, powiadasz? Czyli stary Charon wciąż spłaca swój dług. Dobrze wiedzieć.[]Ważniejsze jednak, kto śmie zakradać się do <i>mojego</i> miasta?"
+  },
+  "UnwelcomeWelcoming1.D08": {
+    "en": "e4b0b446",
+    "pl": "<i>Sun Haven</i>? Wiedziałem, że prędzej czy później będziemy musieli się wami zająć."
+  },
+  "UnwelcomeWelcoming1.D09": {
+    "en": "d5bf93f0",
+    "pl": "Cordelio, CHYBA zamknęłaś zaklęciem mgły drogę z tego żałosnego ludzkiego miasteczka?"
+  },
+  "UnwelcomeWelcoming1.D10": {
+    "en": "b39ec49b",
+    "pl": "Najwyraźniej zaklęcie nie zadziałało. Cordelia musiała użyć za słabego, bo nie ma mowy, żeby ktokolwiek z ludzkiego miasteczka rozproszył <i>porządną</i> barierę."
+  },
+  "UnwelcomeWelcoming1.D11": {
+    "en": "ea73b032",
+    "pl": "Ty będziesz <i>mnie</i> pouczać o magii wody? Zapewniam cię, mój książę, że to była moja najpotężniejsza bariera."
+  },
+  "UnwelcomeWelcoming1.D12": {
+    "en": "84c9ea2d",
+    "pl": "Dajcie spokój barierze. Mówiłam królowi Minosowi, że kanały to słaby punkt... Powinieneś pogadać z tatuśkiem, Dariusie."
+  },
+  "UnwelcomeWelcoming1.D13": {
+    "en": "488402da",
+    "pl": "A ty powinnaś uważać na słowa, Xylo. Teraz się przyjaźnimy, ale przyjaciele przychodzą i odchodzą."
+  },
+  "UnwelcomeWelcoming1.D14": {
+    "en": "0393137c",
+    "pl": "Tak czy inaczej, kanały są już bez znaczenia. Po co tu jesteś?"
+  },
+  "UnwelcomeWelcoming1.D15": {
+    "en": "b8923cee",
+    "pl": "Chyba nie rozumiesz, w jakiej jesteś sytuacji. Masz do czynienia ze <i>mną</i>. Jeśli nie odpowiesz na <i>moje</i> pytanie, spędzisz pięć lat w <i>moim</i> lochu, zanim zechce mi się zapytać ponownie."
+  },
+  "UnwelcomeWelcoming1.D16": {
+    "en": "c8e55ccb",
+    "pl": "Czyli <i>przypadkiem</i> przypłynęła tu z tobą łódź Charona, <i>przypadkiem</i> przepuściła cię rozszalała żarożmija i <i>przypadkiem</i> próbujesz wejść do naszego miasta.[]Przestań kłamać, plebejska duszo. To twoja ostatnia szansa."
+  },
+  "UnwelcomeWelcoming1.D17": {
+    "en": "9270ab47",
+    "pl": "Smok Księżyca? Może i płynie w tobie demoniczna krew, ale na myśl o Demonie z Sun Haven robi mi się niedobrze. Pewnie nawet <i>lubisz</i> słońce."
+  },
+  "UnwelcomeWelcoming1.D18": {
+    "en": "613ec732",
+    "pl": "Smok Księżyca? Myślisz, że możesz się włamać do naszego miasta i tak po prostu wmaszerować do naszego smoka strażnika? Masz tupet, mały szczurze!"
+  },
+  "UnwelcomeWelcoming1.D19": {
+    "en": "5ceb589a",
+    "pl": "Poza tym każdy, kto chce stanąć przed Smokiem Księżyca, musi mieć zgodę króla Minosa.[]Na twoje nieszczęście król nie traci czasu na obcych. Rozmawia tylko ze swoimi obywatelami."
+  },
+  "UnwelcomeWelcoming1.D20": {
+    "en": "b02d0697",
+    "pl": "No właśnie. Chcesz pogadać z królem Minosem? To lepiej zacznij szukać tu mieszkania![]Och, w apartamentowcu jest akurat parę wolnych lokali. Wyobraźcie to sobie! Ktoś obcy w apartamentowcu."
+  },
+  "UnwelcomeWelcoming1.D21": {
+    "en": "add60ffa",
+    "pl": "Co takiego? Komuś się marzy szczur kanałowy za sąsiada?"
+  },
+  "UnwelcomeWelcoming1.D22": {
+    "en": "9a0e70b6",
+    "pl": "I tak nikt nie wynajmie mieszkania komuś takiemu. Moje kosztowało całe 10 000 biletów! Założę się, że to obce stworzenie nie ma nawet <i>jednego</i> biletu, a co dopiero tylu, żeby je było stać na własny kąt."
+  },
+  "UnwelcomeWelcoming1.D23": {
+    "en": "35f32470",
+    "pl": "Wystarczy, Xylo. Zostawmy naszego nieproszonego gościa. To dla nas żadne zagrożenie. Cordelio, każ strażnikom odprowadzić tego głupca do kanału, z którego wypełzł. I <i>nie</i> wpuszczać z powrotem do mojego miasta."
+  },
+  "UnwelcomeWelcoming1.D24": {
+    "en": "261a6c89",
+    "pl": "Tak, książę Dariusie. Z przyjemnością."
+  },
+  "UnwelcomeWelcoming1.D25": {
+    "en": "757ed4e0",
+    "pl": "Szkoda, że cię wyganiają, kanałowy szczurze. Zjadłabym smaczną obcą przekąskę. No trudno."
+  },
+  "UnwelcomeWelcoming1.O01A": {
+    "en": "cd175a2d",
+    "pl": "Dzień dobry, jestem..."
+  },
+  "UnwelcomeWelcoming1.O03A": {
+    "en": "e89a60a1",
+    "pl": "Zobaczę się z księciem?"
+  },
+  "UnwelcomeWelcoming1.O03B": {
+    "en": "6f31b6e3",
+    "pl": "Lepiej zaprowadź mnie do Dynusa!"
+  },
+  "UnwelcomeWelcoming1.O04A": {
+    "en": "4d114e37",
+    "pl": "Witaj, książę Withergate. Mam na imię XX."
+  },
+  "UnwelcomeWelcoming1.O04B": {
+    "en": "f061bb0b",
+    "pl": "Mam na imię XX."
+  },
+  "UnwelcomeWelcoming1.O07A": {
+    "en": "8e21bb95",
+    "pl": "Reprezentuję miasteczko Sun Haven."
+  },
+  "UnwelcomeWelcoming1.O07B": {
+    "en": "11b3476b",
+    "pl": "Jestem z Sun Haven i wcale się nie zakradam."
+  },
+  "UnwelcomeWelcoming1.O14B": {
+    "en": "ba934780",
+    "pl": "To nie twoja sprawa."
+  },
+  "UnwelcomeWelcoming1.O15": {
+    "en": "ffef2993",
+    "pl": "To przez mgłę, trafiam tu zupełnym przypadkiem."
+  },
+  "UnwelcomeWelcoming1.O16": {
+    "en": "d8036ad7",
+    "pl": "Szukam Dynusa."
+  },
+  "UnwelcomeWelcoming2.D1": {
+    "en": "30398995",
+    "pl": "Nie wpuścili cię? Widać w Withergate wciąż mało kto ufa komuś z ludzkiego miasteczka. Niestety sam nie mogę zabrać cię dalej.[]Chociaż... jeśli masz w sobie dość uporu... krata po drugiej stronie komory prowadzi kanałami głęboko pod miasto. To niebezpieczna droga, ale rozrabiaki często wymykają się tamtędy z Withergate i wracają."
+  },
+  "UnwelcomeWelcoming2.O1A": {
+    "en": "ba59b7ac",
+    "pl": "Dziękuję, Charonie."
+  },
+  "UnwelcomeWelcoming2.O1B": {
+    "en": "9e92b04e",
+    "pl": "Niebezpieczne kanały? Dawaj!"
+  },
+  "UnwelcomeWelcoming3.D01": {
+    "en": "74968d4f",
+    "pl": "Siema. Wracasz z kanałów, co? Spoko. I jak było?"
+  },
+  "UnwelcomeWelcoming3.D02": {
+    "en": "41b788f2",
+    "pl": "To na pewno nie miejsce dla tych, których łatwo zemdlić. A co ty tam w ogóle robisz?"
+  },
+  "UnwelcomeWelcoming3.D03": {
+    "en": "f3c7b8a7",
+    "pl": "Ach tak? Niech zgadnę. Darius, co? Uwielbia \"chronić miasto przed obcymi\" czy jak on to tam nazywa.[]Czyli nie chcieli cię wpuścić, co? Umiem wyniuchać kupę śmieci i wierz mi, to jest wielka kupa śmieci."
+  },
+  "UnwelcomeWelcoming3.D04": {
+    "en": "8fd5073e",
+    "pl": "Co? Smok Księżyca? Podobno wygląda całkiem czadowo, ale strażnicy nie wpuszczają obcych.[]Ale wiesz co? Olej to, co gadają Darius i jego królewscy lizusi. Postawimy cię przed tym smokiem."
+  },
+  "UnwelcomeWelcoming3.D05": {
+    "en": "4d5dc0eb",
+    "pl": "No, bo potrzebujesz pomocy. Nie mogę cię tak zostawić. Poza tym będzie fajnie.[] Wystarczy, że zyskasz obywatelstwo Withergate. Wtedy Darius <i>musi</i> pozwolić ci zostać![]Potem trzeba przekonać Minosa, ale to łatwizna. Po prostu całuj go po kopytach. Gość <i>uwielbia</i>, jak poddani się przed nim płaszczą."
+  },
+  "UnwelcomeWelcoming3.D06": {
+    "en": "21fffdac",
+    "pl": "Po prostu znajdź sobie mieszkanie. W apartamentowcu zawsze jest coś wolnego, bo ciągle kogoś wyrzucają.[]Przyjaźnię się z gospodarzem... no, tylko że on mnie tak jakby nie znosi. Ale bez obaw, pomogę ci to załatwić."
+  },
+  "UnwelcomeWelcoming3.D07": {
+    "en": "3e3e4da9",
+    "pl": "Nie no, nie dziękuj. Próbujesz po prostu iść za głosem przygody, nie? Nikt nie ma prawa stawać ci na drodze.[]Czekaj, skoczę po coś, żeby nie poznał cię żaden strażnik."
+  },
+  "UnwelcomeWelcoming3.D08": {
+    "en": "5c602557",
+    "pl": "Proszę bardzo. Załóż to."
+  },
+  "UnwelcomeWelcoming3.D09": {
+    "en": "81180b07",
+    "pl": "No i gotowe. Jedno przebranie potwora klasy premium. Sam je zrobiłem."
+  },
+  "UnwelcomeWelcoming3.D10": {
+    "en": "c3953587",
+    "pl": "Zaufaj mi. W tym niezawodnym przebraniu strażnicy w ogóle cię nie zauważą. Idź tylko szybko i trzymaj się blisko mnie, dobra?"
+  },
+  "UnwelcomeWelcoming3.D11": {
+    "en": "e5bf460c",
+    "pl": "Dobra, za mną!"
+  },
+  "UnwelcomeWelcoming3.D12": {
+    "en": "7d0a5158",
+    "pl": "Ugh, to Slobert. Ten to może gadać <i>bez końca</i>. Ale spokojnie, zajmę się tym. Ty zachowuj się naturalnie, dobra?"
+  },
+  "UnwelcomeWelcoming3.D13": {
+    "en": "3ee17331",
+    "pl": "Hej, Donovan, nie kręcił się tu ktoś obcy?"
+  },
+  "UnwelcomeWelcoming3.D14": {
+    "en": "61de8430",
+    "pl": "Obcy? Nie wiem, o czym mówisz, wielkoludzie."
+  },
+  "UnwelcomeWelcoming3.D15": {
+    "en": "606ce5c3",
+    "pl": "Ktoś obcy próbował się dziś dostać do miasta, ale Darius kazał strażnikom go wyrzucić! Podobno jest wielka nagroda za złapanie go, jeśli znów się tu zakradnie!"
+  },
+  "UnwelcomeWelcoming3.D16": {
+    "en": "fe45509a",
+    "pl": "Ach tak? No, tu nikogo obcego nie ma. Poszukaj gdzie indziej."
+  },
+  "UnwelcomeWelcoming3.D17": {
+    "en": "32aa8c7d",
+    "pl": "Hę? A ten twój nowy znajomy? Nie znam go..."
+  },
+  "UnwelcomeWelcoming3.D18": {
+    "en": "b37a59c2",
+    "pl": "Ach, to? Żaden nowy... To jest, yyy... Bagno... stopa."
+  },
+  "UnwelcomeWelcoming3.D19": {
+    "en": "a831f79c",
+    "pl": "Bagnostopa? Hę? Pierwszy raz widzę! Czy to znowu jakaś twoja sztuczka?"
+  },
+  "UnwelcomeWelcoming3.D20": {
+    "en": "91f58d42",
+    "pl": "No weź, Bagnostopa mieszka w Withergate od zawsze! Hej, Bagnostopa, pamiętasz, jak graliśmy przeciwko sobie w Podmiankę?"
+  },
+  "UnwelcomeWelcoming3.D21": {
+    "en": "baf44c1b",
+    "pl": "No, to były czasy..."
+  },
+  "UnwelcomeWelcoming3.D22": {
+    "en": "e855fe13",
+    "pl": "Och, Bagnostopa! Zawsze z ciebie taki żartowniś. <i>Na pewno</i> pamiętasz, i to, jak cię rozgromiłem."
+  },
+  "UnwelcomeWelcoming3.D23": {
+    "en": "d21566c8",
+    "pl": "No... dobra... ale jak zobaczysz kogoś obcego, lepiej mi powiedz! Chcę tę nagrodę!"
+  },
+  "UnwelcomeWelcoming3.D24": {
+    "en": "e3857f8a",
+    "pl": "Uff. Mało brakowało."
+  },
+  "UnwelcomeWelcoming3.D25": {
+    "en": "9cbbbf94",
+    "pl": "Hehe, sorki. Na poczekaniu nic lepszego nie wymyśliłem. Tak w ogóle to nie wiem, jak masz na imię, co nie? Mów mi Donovan."
+  },
+  "UnwelcomeWelcoming3.D26": {
+    "en": "d7ce47a7",
+    "pl": "XX, tak? Miło mi. Ale, yyy, chodźmy, zanim Slobert się skapnie, że masz na głowie zwykłą papierową torbę."
+  },
+  "UnwelcomeWelcoming3.D27": {
+    "en": "ad51d207",
+    "pl": "No właśnie! Won stąd! Mówiłem ci, żeby nie było szlamu na dywanach, koleś!!"
+  },
+  "UnwelcomeWelcoming3.D28": {
+    "en": "e98479a3",
+    "pl": "Ekstra! Wygląda na to, że coś się zwolniło. Chodźmy!"
+  },
+  "UnwelcomeWelcoming3.D29": {
+    "en": "0a585595",
+    "pl": "Ech, czego chce taki obibok jak ty, Donovan?"
+  },
+  "UnwelcomeWelcoming3.D30": {
+    "en": "301be0c4",
+    "pl": "Siemaaa, Flemmett! Chcieliśmy tylko zapytać o jeden z twoich światowej sławy apartamentów. XX szuka miejsca do mieszkania."
+  },
+  "UnwelcomeWelcoming3.D31": {
+    "en": "20bc4600",
+    "pl": "Tak? A bilety są?"
+  },
+  "UnwelcomeWelcoming3.D32": {
+    "en": "16917317",
+    "pl": "No, pewnie nie tyle, żeby starczyło na mieszkanie, ale..."
+  },
+  "UnwelcomeWelcoming3.D33": {
+    "en": "a413e3a8",
+    "pl": "No to <i>nie ma o czym gadać</i>!"
+  },
+  "UnwelcomeWelcoming3.D34": {
+    "en": "6de555d5",
+    "pl": "No nie bądź taki, Flem. To może tak: ty dasz XX mieszkanie na kredyt, a ja dam ci mojego <i>pluszowego Dynusa z limitowanej edycji</i>."
+  },
+  "UnwelcomeWelcoming3.D35": {
+    "en": "8736ff29",
+    "pl": "Zaraz, co?! To znaczy, że TY dorwałeś jednego z tych limitowanych pluszowych Dynusów od Arianelli?!"
+  },
+  "UnwelcomeWelcoming3.D36": {
+    "en": "17b679ea",
+    "pl": "No jasne. I może być twój, jeśli pomożesz XX."
+  },
+  "UnwelcomeWelcoming3.D37": {
+    "en": "89a5cd6e",
+    "pl": "Grrr... No dobra. Umowa stoi, kundlu. Ale lepiej dotrzymaj słowa. Pójdę przygotować mieszkanie. Wy dwoje zostańcie tutaj."
+  },
+  "UnwelcomeWelcoming3.D38": {
+    "en": "61cd17ec",
+    "pl": "Widzisz? A nie mówiłem!"
+  },
+  "UnwelcomeWelcoming3.D39": {
+    "en": "24ad7023",
+    "pl": "Nie no, spoko. Tylko widzisz... ja tak jakby już nie <i>mam</i> tego pluszowego Dynusa z limitowanej edycji. Więc, yyy, zanim Flemmett wróci i przerobi mnie na karmę dla węży, pójdę się schować."
+  },
+  "UnwelcomeWelcoming3.D40": {
+    "en": "1a6a6f2a",
+    "pl": "Nie ma o czym mówić.[]Nie, dosłownie. Nie mów o tym. Może Flemmett zapomni, że mu obiecałem... oho! Już idzie! Muszę spadać, XX. Ale jeszcze się zobaczymy, co?"
+  },
+  "UnwelcomeWelcoming3.D41": {
+    "en": "deda402b",
+    "pl": "Hę? Gdzie się podział ten obibok?[]No trudno. To ty wynajmujesz, tak? Chodź za mną. Szybko cię oprowadzę."
+  },
+  "UnwelcomeWelcoming3.D42": {
+    "en": "6878b037",
+    "pl": "To tutaj. Ładnie i czysto, odkąd wykopałem poprzedniego palanta. Możesz wziąć ten lokal na kredyt, ale to znaczy, że nie dostaniesz prawdziwego obywatelstwa, <i>dopóki nie spłacisz mi długu</i>!"
+  },
+  "UnwelcomeWelcoming3.D43": {
+    "en": "db7ad7bd",
+    "pl": "To jeden z tańszych lokali, więc powiedzmy, że to będzie... <color=#39CCFF>2000 biletów</color>."
+  },
+  "UnwelcomeWelcoming3.D44": {
+    "en": "117cccfa",
+    "pl": "No, tylko masz zapłacić co do bileta. Nie lubię obiboków w moich apartamentach.[]Chodź, dzieciaku, pokażę ci resztę budynku."
+  },
+  "UnwelcomeWelcoming3.D45": {
+    "en": "7a24aa6f",
+    "pl": "A to jest dach. Niewiele tu, tylko masa gratów i takich tam. Nikt tu nigdy nie przychodzi, więc rób sobie, co chcesz. Tylko bez bałaganu."
+  },
+  "UnwelcomeWelcoming3.D46": {
+    "en": "520497f2",
+    "pl": "Farma, nie farma. Mówię, rób, co chcesz.[]Jest też piwnica, ale <color=#39CCFF>na dole są tylko kanały</color>, więc na twoim miejscu bym tam nie zaglądał.[]Dobra, koniec zwiedzania. Bądź cicho, spłać kredyt i będzie git.[]...<i>Zwłaszcza</i> jak ten kundel obibok da mi pluszowego Dynusa... Ech, ale to już sprawa między mną a Donovanem."
+  },
+  "UnwelcomeWelcoming3.D47": {
+    "en": "2d13652d",
+    "pl": "Aha, dzieciaku? Zdejmij tę torbę z głowy. Wyglądasz idiotycznie."
+  },
+  "UnwelcomeWelcoming3.D48": {
+    "en": "128ef743",
+    "pl": "<i>Ta farma ma chyba własny stół rzemieślniczy, i to w potwornym stylu! Na pewno kryje mnóstwo nowych przepisów na rzeczy z tutejszych materiałów. Zajrzyj tu kiedyś!</i>"
+  },
+  "UnwelcomeWelcoming3.O01A": {
+    "en": "5e98c2fa",
+    "pl": "Błe, okropnie."
+  },
+  "UnwelcomeWelcoming3.O01B": {
+    "en": "213018de",
+    "pl": "Ech, bywało gorzej."
+  },
+  "UnwelcomeWelcoming3.O02A": {
+    "en": "b85a8162",
+    "pl": "Ja, yyy, zakradam się do miasta."
+  },
+  "UnwelcomeWelcoming3.O02B": {
+    "en": "5e0dfe14",
+    "pl": "Paru palantów nie chce mnie wpuścić do miasta."
+  },
+  "UnwelcomeWelcoming3.O03": {
+    "en": "0be04eac",
+    "pl": "Naprawdę muszę się spotkać z Dynusem."
+  },
+  "UnwelcomeWelcoming3.O04": {
+    "en": "45852890",
+    "pl": "Pomożesz mi? Ale dlaczego?"
+  },
+  "UnwelcomeWelcoming3.O05": {
+    "en": "9fa83fd9",
+    "pl": "Jak zdobyć obywatelstwo?"
+  },
+  "UnwelcomeWelcoming3.O06A": {
+    "en": "8182ca5e",
+    "pl": "Łał... dziękuję."
+  },
+  "UnwelcomeWelcoming3.O06B": {
+    "en": "15ab360d",
+    "pl": "Łał, równy z ciebie gość!"
+  },
+  "UnwelcomeWelcoming3.O08": {
+    "en": "5968fb9c",
+    "pl": "Yyy, no dobra."
+  },
+  "UnwelcomeWelcoming3.O09": {
+    "en": "9d8c0938",
+    "pl": "Na pewno to zadziała?"
+  },
+  "UnwelcomeWelcoming3.O20A": {
+    "en": "16b4207e",
+    "pl": "A tak, yyy... Dostałeś wtedy niezłe baty!"
+  },
+  "UnwelcomeWelcoming3.O20B": {
+    "en": "f1cfff2b",
+    "pl": "Nie mam pojęcia, o czym mówisz."
+  },
+  "UnwelcomeWelcoming3.O24": {
+    "en": "63ae7604",
+    "pl": "\"Bagnostopa?\""
+  },
+  "UnwelcomeWelcoming3.O26": {
+    "en": "7138e02b",
+    "pl": "Dobry pomysł."
+  },
+  "UnwelcomeWelcoming3.O28B": {
+    "en": "eab30987",
+    "pl": "Ty pierwszy, Donovan, stary."
+  },
+  "UnwelcomeWelcoming3.O38": {
+    "en": "fedb979f",
+    "pl": "Donovan, nie wiem, co powiedzieć..."
+  },
+  "UnwelcomeWelcoming3.O39A": {
+    "en": "e2881410",
+    "pl": "Naprawdę bardzo ci dziękuję."
+  },
+  "UnwelcomeWelcoming3.O39B": {
+    "en": "d7650839",
+    "pl": "Mam u ciebie wielki dług."
+  },
+  "UnwelcomeWelcoming3.O41": {
+    "en": "9c91348e",
+    "pl": "Prowadź."
+  },
+  "UnwelcomeWelcoming3.O42A": {
+    "en": "c56074ec",
+    "pl": "Długu?"
+  },
+  "UnwelcomeWelcoming3.O42B": {
+    "en": "b5a1392c",
+    "pl": "To ile wynosi ten dług?"
+  },
+  "UnwelcomeWelcoming3.O43A": {
+    "en": "d5b67404",
+    "pl": "Brzmi uczciwie. Dzięki."
+  },
+  "UnwelcomeWelcoming3.O43B": {
+    "en": "433d276e",
+    "pl": "2000 biletów?! To rozbój! ...Chyba."
+  },
+  "UnwelcomeWelcoming3.O45": {
+    "en": "540e1b8a",
+    "pl": "Zaraz... czy to farma?"
+  },
+  "UnwelcomeWelcoming3.O47": {
+    "en": "353440dc",
+    "pl": "Och. Yyy, no tak."
+  },
+  "ViviIntro.D01": {
+    "en": "7eff5a61",
+    "pl": "<i>Czemu ktoś tu śpi?</i>[]<i>Coś jest nie tak...</i>[]<i>...Masz wrażenie... że ktoś na ciebie...</i>[]<i>...Poluje...</i>"
+  },
+  "ViviIntro.D02": {
+    "en": "b4a623bd",
+    "pl": "<i>mmrf...</i> Głuptcze! Profsto w mofją pułfapkę!"
+  },
+  "ViviIntro.D03": {
+    "en": "73564b69",
+    "pl": "Wiedziałam, że nie oprzesz się mojej pułapce! Ślepa ofiara prosto w moich szponach!"
+  },
+  "ViviIntro.D04": {
+    "en": "925911e9",
+    "pl": "Jestem Vivi i wiem już o tobie wszystko, XX.[]Ej, zaraz! Nie witaj się ze mną! Przyszłam po twoją głowę!! Nie mówi się DZIEŃ DOBRY swojej zabójczyni!!"
+  },
+  "ViviIntro.D05": {
+    "en": "8d04b4fe",
+    "pl": "Rusz głową! Skoro już tu jesteś, to zaraz wyskoczę z kryjówki!"
+  },
+  "ViviIntro.D06": {
+    "en": "69666155",
+    "pl": "Nie jestem KLAUNEM!! Jestem <i>zabójczynią</i>!! I przyszłam po nagrodę za twoją głowę!!"
+  },
+  "ViviIntro.D07": {
+    "en": "fec17936",
+    "pl": "Tylko... daj... mi chwilę...[]...Hnng... au!"
+  },
+  "ViviIntro.D08": {
+    "en": "83fe2686",
+    "pl": "To głupie coś waży TONĘ!! ZŁAŹ ZE MNIE!!!"
+  },
+  "ViviIntro.D09": {
+    "en": "bf127c04",
+    "pl": "Zostań tam, gdzie jesteś! Nie ruszaj się!! Jak tylko się stąd wydostanę, już <i>po tobie</i>!"
+  },
+  "ViviIntro.D10": {
+    "en": "cf38973d",
+    "pl": "<i>Snaccoon chyba nie śpi zbyt głęboko. Może dałoby się go obudzić paroma dobrze dobranymi słowami.</i>"
+  },
+  "ViviIntro.D11": {
+    "en": "d0b8af8c",
+    "pl": "<i>Snaccoon budzi się i odchodzi szukać miejsca do spania, gdzie nikt tak nie wrzeszczy...</i>"
+  },
+  "ViviIntro.D12": {
+    "en": "5771ac4e",
+    "pl": "Uff... au, moje plecy...[]Skoro wyrwałam się już z łap tego stworzenia, pora powiedzieć dobranoc!"
+  },
+  "ViviIntro.D13": {
+    "en": "1a056c60",
+    "pl": "Pa, pa~"
+  },
+  "ViviIntro.D14": {
+    "en": "0d19d064",
+    "pl": "M-masz więcej siły, niż przypuszczałam...[]Grrr... Będę musiała dalej cię obserwować! Dowiem się o tobie wszystkiego, poznam twoje największe słabości! A potem... głowa z karku!"
+  },
+  "ViviIntro.D15": {
+    "en": "27e2da26",
+    "pl": "Wahaha!!![]...[]...No... Yyy, to cześć!"
+  },
+  "ViviIntro.D16": {
+    "en": "37e098de",
+    "pl": "<i>Chyba zyskujesz nową \"przyjaciółkę\"... Lepiej uważaj na plecy...</i>"
+  },
+  "ViviIntro.O02B": {
+    "en": "2c13936d",
+    "pl": "Przepraszam, możesz powtórzyć? Ledwo cię słychać."
+  },
+  "ViviIntro.O03": {
+    "en": "5a461fd2",
+    "pl": "Yyy, hej. Mam na imię XX. A ty to kto?"
+  },
+  "ViviIntro.O04A": {
+    "en": "28d07de7",
+    "pl": "Jak chcesz mnie zabić spod tego czegoś?"
+  },
+  "ViviIntro.O04B": {
+    "en": "3fb2480d",
+    "pl": "Co z ciebie za klaun?"
+  },
+  "ViviIntro.O05": {
+    "en": "3d94b4a1",
+    "pl": "Szykuj się do walki!"
+  },
+  "ViviIntro.O06": {
+    "en": "4b28058f",
+    "pl": "Czekam."
+  },
+  "ViviIntro.O08": {
+    "en": "63054caf",
+    "pl": "Utknęłaś?"
+  },
+  "ViviIntro.O09A": {
+    "en": "e3b47f27",
+    "pl": "(Trzeba jej pomóc)"
+  },
+  "ViviIntro.O09B": {
+    "en": "e9ae7ee8",
+    "pl": "(Lepiej by ją zostawić, ale wtedy nigdy nie przestanie wrzeszczeć...)"
+  },
+  "ViviIntro.O10": {
+    "en": "78c85035",
+    "pl": "WSTAWAJ!!"
+  },
+  "ViviIntro.O12A": {
+    "en": "33badf16",
+    "pl": "Dobranoc?"
+  },
+  "ViviIntro.O12B": {
+    "en": "ff828fe2",
+    "pl": "Wcale się nie wyrwałaś! To moja zasługa!"
+  },
+  "ViviIntro.O13B": {
+    "en": "7cab8f97",
+    "pl": "Łał, kiepsko ci to idzie."
+  },
+  "ViviIntro.O14A": {
+    "en": "66100863",
+    "pl": "Czekaj..."
+  },
+  "ViviIntro.O14B": {
+    "en": "bd55a729",
+    "pl": "Jak tam sobie chcesz, paniusiu."
+  },
+  "JourneyToDragonsMeet1.D01": {
+    "en": "3426c071",
+    "pl": "To już tutaj, Elios jest tuż przed nami. Niestety nie mogę iść z tobą. To musi być wyłącznie twój wybór. Powodzenia, XX! Będę tu czekać."
+  },
+  "JourneyToDragonsMeet1.D02": {
+    "en": "f0b02bbd",
+    "pl": "Idź porozmawiać z Eliosem."
+  },
+  "JourneyToDragonsMeet2.D01": {
+    "en": "0b4ddc50",
+    "pl": "Czekałem na ciebie, XX. Podejdź bliżej i pokaż mi, kim jesteś."
+  },
+  "JourneyToDragonsMeet2.D02": {
+    "en": "21b50c70",
+    "pl": "...Rozumiem, Anioł. Twoja obecność rozjaśnia Sun Haven. Jeśli zechcesz, ten blask może oświetlić wszystkim drogę ku nowej przyszłości."
+  },
+  "JourneyToDragonsMeet2.D03": {
+    "en": "e2b27606",
+    "pl": "...Rozumiem, Amari. Masz dzikie serce, wiedzione nieomylnym instynktem. Niektórzy Amari już nazywają Sun Haven swoim domem. Tak jak oni możesz pomóc zbudować dla nas wszystkich lepszą przyszłość."
+  },
+  "JourneyToDragonsMeet2.D04": {
+    "en": "13d3aabd",
+    "pl": "...Rozumiem, Demon. Demony to potężny lud, choć inni często im nie ufają. To na ciebie spada obowiązek, by wstawić się za nimi i dowieść, że wszystkie rasy mogą żyć nie tylko w zgodzie, ale i w przyjaźni."
+  },
+  "JourneyToDragonsMeet2.D05": {
+    "en": "19d4b9ee",
+    "pl": "...Rozumiem, Żywiołak. Rasa stara jak smoki, zrodzona z pierwotnych żywiołów. Zawsze pamiętaj, skąd pochodzisz, XX. Ale nigdy nie zapominaj, dokąd jeszcze możesz dojść."
+  },
+  "JourneyToDragonsMeet2.D06": {
+    "en": "3c9487b1",
+    "pl": "...Rozumiem, Elf. Pamiętam czasy, gdy wszystkie Elfy żyły w odosobnieniu. Twoja obecność w Sun Haven dowodzi, że świat się zmienia. Dzięki twoim staraniom może zmieniać się dalej."
+  },
+  "JourneyToDragonsMeet2.D07": {
+    "en": "07d69535",
+    "pl": "...Rozumiem, Człowiek. Sun Haven zawdzięcza Ludziom znaczną część swojej historii i dobrobytu. Noś z dumą swoje pochodzenie, XX. Wiedz jednak, że to od ciebie zależy, czy Sun Haven okaże się domem dla <i>wszystkich</i>."
+  },
+  "JourneyToDragonsMeet2.D08": {
+    "en": "9011dc89",
+    "pl": "...Rozumiem, Naga. Światu brakowało twojej rasy. Twoja obecność to dla Sun Haven zaszczyt. Dowodzisz, że dom w Sun Haven może znaleźć każdy."
+  },
+  "JourneyToDragonsMeet2.D09": {
+    "en": "8c3e06ea",
+    "pl": "Dobrze się stało, że Lucia przyprowadziła cię tu bezpiecznie.[]Jestem Elios, Smok Słońca i strażnik Sun Haven.[]Sun Haven to trwała wspólnota z obiecującą przyszłością. Spoczywa na mnie odpowiedzialność za jej pomyślność. Nie traktuję tego obowiązku lekko.[]Jako strażnik wolę osobiście poznać każdego, kto tu przybywa. XX, pozwól mi ujrzeć twoje najgłębsze ja.[]Oczyść umysł. Odpowiadaj tylko najczystszą prawdą."
+  },
+  "JourneyToDragonsMeet2.D10": {
+    "en": "6546c446",
+    "pl": "XX, dla kogo żyjesz?"
+  },
+  "JourneyToDragonsMeet2.O10a": {
+    "en": "0a98987c",
+    "pl": "Dla siebie."
+  },
+  "JourneyToDragonsMeet2.O10b": {
+    "en": "567da8ed",
+    "pl": "Dla przyjaciół."
+  },
+  "JourneyToDragonsMeet2.O10c": {
+    "en": "d1209a0d",
+    "pl": "Dla rodziny."
+  },
+  "JourneyToDragonsMeet2.O10d": {
+    "en": "65cf71a7",
+    "pl": "Dla przodków."
+  },
+  "JourneyToDragonsMeet2.D11a": {
+    "en": "e2bafc6a",
+    "pl": "Dla siebie, rozumiem. W istocie, każde drzewo w lesie musi samo wyrosnąć z ziemi.[]XX, z czym w naturze czujesz najsilniejszą więź?"
+  },
+  "JourneyToDragonsMeet2.D11b": {
+    "en": "f19fc354",
+    "pl": "Dla przyjaciół, rozumiem. W istocie, jedno drzewo lasu nie czyni.[]XX, z czym w naturze czujesz najsilniejszą więź?"
+  },
+  "JourneyToDragonsMeet2.D11c": {
+    "en": "2ae4eacc",
+    "pl": "Dla rodziny, rozumiem. W istocie, drzewo nie wyrośnie bez nasiona.[]XX, z czym w naturze czujesz najsilniejszą więź?"
+  },
+  "JourneyToDragonsMeet2.D11d": {
+    "en": "3e8d4b8a",
+    "pl": "Dla przodków, rozumiem. W istocie, ognie przeszłości użyźniają dzisiejszą ziemię.[]XX, z czym w naturze czujesz najsilniejszą więź?"
+  },
+  "JourneyToDragonsMeet2.O11a": {
+    "en": "ef411018",
+    "pl": "Z płonącym ogniem."
+  },
+  "JourneyToDragonsMeet2.O11b": {
+    "en": "932c5b4a",
+    "pl": "Z szybującą chmurą."
+  },
+  "JourneyToDragonsMeet2.O11c": {
+    "en": "88fef3ba",
+    "pl": "Z płynącą rzeką."
+  },
+  "JourneyToDragonsMeet2.O11d": {
+    "en": "81a4360f",
+    "pl": "Ze stojącym drzewem."
+  },
+  "JourneyToDragonsMeet2.D12": {
+    "en": "4ef4fd73",
+    "pl": "XX, co rozpala twoje serce?"
+  },
+  "JourneyToDragonsMeet2.O12a": {
+    "en": "f8a0aac7",
+    "pl": "Wypełnianie przeznaczenia."
+  },
+  "JourneyToDragonsMeet2.O12b": {
+    "en": "99bdb355",
+    "pl": "Życie chwilą."
+  },
+  "JourneyToDragonsMeet2.D13": {
+    "en": "22d6d823",
+    "pl": "Hm... Jakie to ciekawe. XX, drzemie w tobie moc. Twoja energia wydaje się niemal znajoma. Gdybym był ślepy, z pewnością uznałbym, że stoi przede mną młody smok.[]Nie potrafię powiedzieć, co to znaczy dla twojego losu, ale ta moc będzie tylko rosnąć. Zważaj na swoje czyny. Poznaj swoją więź z tą magią. Dbaj o siebie.[]I jeszcze jedno, XX: twoje moce bez wątpienia wpłyną na nasz świat. Choć ta odpowiedzialność spoczywa tylko na tobie, pamiętaj, że masz wokół siebie innych.[]Nie odsuwaj się od sąsiadów. Wesprą cię, gdy się zachwiejesz.[]Udzielam ci błogosławieństwa, XX.[]Masz teraz dostęp do wielkiej mocy, która w tobie mieszka, lecz zanim wyruszysz dalej, musisz doskonalić swoje umiejętności. Gdy nadejdzie czas, odezwę się, by cię poprowadzić.[]Opuszczając to miejsce, wkraczasz w nowe życie. Śmiało idź naprzeciw swojemu losowi, XX."
+  },
+  "JourneyToDragonsMeet2.D14": {
+    "en": "e5ced3a7",
+    "pl": "XX, Elios dał ci swoje <color=#39CCFF>błogosławieństwo</color>! To znaczy, że otacza cię jego <color=#39CCFF>łaska</color>, tak jak mnie![]Już przy pierwszym spotkaniu podejrzewałam, że jest w tobie magiczna energia, ale teraz Elios ją <i>przebudził</i>. Wprost z ciebie <i>tryska</i>![]Mnie pobłogosławił, gdy byłam dużo młodsza, więc wiem, że to może przytłaczać... Chcę powiedzieć, że zawsze możesz przyjść do mnie i porozmawiać.[]Ale na razie może wrócimy do domu?"
+  }
+}
