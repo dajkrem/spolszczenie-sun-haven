@@ -1,0 +1,1026 @@
+{
+  "NPC.Albert.Cycle00.D": {
+    "en": "9ecf291f",
+    "pl": "O? Ktoś nowy w sąsiedztwie czy po prostu zapomniałem, jak się nazywasz?"
+  },
+  "NPC.Albert.Cycle00.O1": {
+    "en": "c6be151c",
+    "pl": "Nazywam się XX, to ja przejmuję farmę."
+  },
+  "NPC.Albert.Cycle00.R1": {
+    "en": "6a712501",
+    "pl": "No jasne, że tak! Cóż, miło mi cię poznać, XX. Mów mi Albert, bo tak mam na imię!"
+  },
+  "NPC.Albert.Cycle01.D": {
+    "en": "ff51dbbe",
+    "pl": "Mieszkam tu od trzydziestu lat i jedno wiem na pewno: w Sun Haven nigdy nie jest nudno."
+  },
+  "NPC.Albert.Cycle01.O1": {
+    "en": "69a58372",
+    "pl": "Trzydzieści lat to kawał czasu."
+  },
+  "NPC.Albert.Cycle01.O1a": {
+    "en": "b483b0a9",
+    "pl": "Masz jakąś radę dla kogoś takiego jak ja?"
+  },
+  "NPC.Albert.Cycle01.O1b": {
+    "en": "4358e135",
+    "pl": "Czego cię to wszystko nauczyło?"
+  },
+  "NPC.Albert.Cycle01.O2": {
+    "en": "f048b600",
+    "pl": "Jakie jest twoje ulubione wspomnienie stąd?"
+  },
+  "NPC.Albert.Cycle01.O2a": {
+    "en": "5e6a14a7",
+    "pl": "Jakie to romantyczne!"
+  },
+  "NPC.Albert.Cycle01.O2b": {
+    "en": "27cb8792",
+    "pl": "Chyba masz za sobą dość nudne życie."
+  },
+  "NPC.Albert.Cycle01.R1": {
+    "en": "16d64a87",
+    "pl": "Wiem, stary ze mnie dziad. Ani trochę mi to nie przeszkadza! Mam mnóstwo doświadczenia, na którym mogę polegać."
+  },
+  "NPC.Albert.Cycle01.R1ab": {
+    "en": "44267eda",
+    "pl": "Hm, jeśli czegoś się w życiu nauczyłem... to nie jedz miski fasoli na ostro, zanim włożysz zbroję."
+  },
+  "NPC.Albert.Cycle01.R2": {
+    "en": "ca959dc4",
+    "pl": "Najlepszy dzień mojego życia to ten, w którym poznałem moją żonę Judith. Byłem jeszcze nowy w Sun Haven, a ona uśmiechnęła się do mnie z drugiego końca rynku. Aż mi dech zaparło!"
+  },
+  "NPC.Albert.Cycle01.R2a": {
+    "en": "7fd56024",
+    "pl": "Codziennie dziękuję losowi, że poznaliśmy się tak wcześnie. Od tamtej pory żyję jak w raju."
+  },
+  "NPC.Albert.Cycle01.R2b": {
+    "en": "290f2385",
+    "pl": "Tak dziś młodzież traktuje starszych? Co za wstyd..."
+  },
+  "NPC.Albert.Cycle02.D": {
+    "en": "1e1423c8",
+    "pl": "Widać, że masz zapał do pracy. Dobrze, że stara farma trafiła w takie ręce."
+  },
+  "NPC.Albert.Cycle02.O1": {
+    "en": "ff50367f",
+    "pl": "Wiesz, kto miał farmę przede mną?"
+  },
+  "NPC.Albert.Cycle02.O1a": {
+    "en": "adb78f17",
+    "pl": "Ciężko, gdy przyjaciele odchodzą."
+  },
+  "NPC.Albert.Cycle02.O1b": {
+    "en": "d69622e3",
+    "pl": "To trochę podejrzane."
+  },
+  "NPC.Albert.Cycle02.O2a": {
+    "en": "3092bb57",
+    "pl": "Zaraz, jakiej królowej?"
+  },
+  "NPC.Albert.Cycle02.O2b": {
+    "en": "204b8061",
+    "pl": "Nie gadaj, ale ekscytujące!"
+  },
+  "NPC.Albert.Cycle02.R1": {
+    "en": "5f1039e9",
+    "pl": "Pewnie, też harował jak wół. Był też drogim przyjacielem moim i Judith. Jakieś dziesięć lat temu wyjechał ni stąd, ni zowąd."
+  },
+  "NPC.Albert.Cycle02.R1a": {
+    "en": "5d2b9e3b",
+    "pl": "Oj tak.[]Dzięki za rozmowę. W tym zabieganym świecie nie każdy ma czas dla takich starych dziadów jak my, heh."
+  },
+  "NPC.Albert.Cycle02.R1b": {
+    "en": "910c0a17",
+    "pl": "Nigdy nie zwątpiłbym w honor tego człowieka. Był uczciwy jak mało kto."
+  },
+  "NPC.Albert.Cycle02.R2": {
+    "en": "1ddd36db",
+    "pl": "Oczywiście jestem rycerzem na dworze królowej!"
+  },
+  "NPC.Albert.Cycle02.R2ab": {
+    "en": "9308be3b",
+    "pl": "Tylko żartuję, dziecko. Miecz odłożyłem już jakiś czas temu. Zresztą Sun Haven nigdy nie miało nawet królowej!"
+  },
+  "NPC.Albert.IntroOL1": {
+    "en": "99ae7516",
+    "pl": "Withergate to podobno miasto pełne potworów, które żyją w wiecznej ciemności! Wyobrażasz to sobie?"
+  },
+  "NPC.Albert.IntroOL2": {
+    "en": "eb852d21",
+    "pl": "Skądkolwiek pochodzisz, teraz twój dom jest tutaj. Uwierz mi, nigdy nie zechcesz stąd wyjechać."
+  },
+  "NPC.Albert.OL1": {
+    "en": "d946d008",
+    "pl": "Też byłem kiedyś bohaterem. W czasach mojej świetności."
+  },
+  "NPC.Albert.OL2": {
+    "en": "13b1cf5b",
+    "pl": "Naprawdę się cieszę, że wylądowałem w Sun Haven. Gdy patrzę, jak wy, młodzi, jednoczycie to miasteczko... aż ciepło mi na sercu."
+  },
+  "NPC.Albert.OL3": {
+    "en": "6cd21da2",
+    "pl": "Judith to moja żona. Uwierzysz, że jesteśmy małżeństwem od 29 lat?!"
+  },
+  "NPC.Albert.OL4": {
+    "en": "c30184ba",
+    "pl": "Tylko mi się zdaje, czy tutejsi strażnicy wyglądają jak ofermy?"
+  },
+  "NPC.Albert.OL5": {
+    "en": "0d2f7263",
+    "pl": "W sile wieku rozwiązałbym ten problem \"miasta potworów\" w jedną noc!"
+  },
+  "NPC.Alfie.Cycle00.D": {
+    "en": "3510eab0",
+    "pl": "Z drogi, proszę. Mam dziś mnóstwo do zrobienia."
+  },
+  "NPC.Alfie.Cycle00.O1": {
+    "en": "537718b2",
+    "pl": "Och, przepraszam. Nie chcę przeszkadzać."
+  },
+  "NPC.Alfie.Cycle00.R1": {
+    "en": "106758c3",
+    "pl": "Nic się nie stało. Po prostu zawsze mamy tu pracę. Jak pszczoły."
+  },
+  "NPC.Alfie.Cycle01.D": {
+    "en": "c1407bb0",
+    "pl": "Przepraszam, proszę mnie przepuścić."
+  },
+  "NPC.Alfie.Cycle01.O1": {
+    "en": "8dff1c77",
+    "pl": "Wciąż pracujesz?"
+  },
+  "NPC.Alfie.Cycle01.O1a": {
+    "en": "e0b67690",
+    "pl": "Jakie dziewczyny?"
+  },
+  "NPC.Alfie.Cycle01.O1b": {
+    "en": "ed3c4b8e",
+    "pl": "Ile miodu robią wasze pszczoły?"
+  },
+  "NPC.Alfie.Cycle01.O2": {
+    "en": "3b828f47",
+    "pl": "Znasz jakieś żarty o pszczołach?"
+  },
+  "NPC.Alfie.Cycle01.O2a": {
+    "en": "b24f0933",
+    "pl": "Bzz-dura, na pewno znasz!"
+  },
+  "NPC.Alfie.Cycle01.O2b": {
+    "en": "80ecf56c",
+    "pl": "Niezbyt z tobą wesoło."
+  },
+  "NPC.Alfie.Cycle01.R1": {
+    "en": "d08d1e97",
+    "pl": "My zawsze pracujemy. Nasze dziewczyny robią dużo miodu, a my dbamy, by ich ule były czyste i gotowe na jeszcze więcej."
+  },
+  "NPC.Alfie.Cycle01.R1a": {
+    "en": "90e8559e",
+    "pl": "No tak. Pszczoły. Każda pszczoła, która robi miód, to robotnica, a wszystkie robotnice to samice. Ciekawe, co?"
+  },
+  "NPC.Alfie.Cycle01.R1b": {
+    "en": "89593ef0",
+    "pl": "Och, tak z kilkaset słoików. To znaczy dziennie. Może to niewiele w porównaniu z wielkimi pasiekami dalej na zachodzie, ale jakością nikt nas nie przebije."
+  },
+  "NPC.Alfie.Cycle01.R2": {
+    "en": "be2f9d0d",
+    "pl": "Co? Nie znam żadnych żartów o pszczołach."
+  },
+  "NPC.Alfie.Cycle01.R2a": {
+    "en": "15ece5fb",
+    "pl": "Bzz-dura? Co? [] ...Och, rozumiem. Tak, bardzo zabawne."
+  },
+  "NPC.Alfie.Cycle01.R2b": {
+    "en": "08305616",
+    "pl": "Zapomnij o żartach. Pracować jak pszczoła to najlepsza zabawa na świecie. Przynajmniej dla mnie."
+  },
+  "NPC.Alfie.IntroOL1": {
+    "en": "23bfdcb7",
+    "pl": "Gdy ma się pszczoły, zawsze jest coś do zrobienia."
+  },
+  "NPC.Alfie.OL1": {
+    "en": "79182ad5",
+    "pl": "Hm. Brakuje nam dziś tuzina słoików. Dziewczynom trzeba chyba więcej kwiatów."
+  },
+  "NPC.Alfie.OL2": {
+    "en": "df23429a",
+    "pl": "Nasz miód powstaje z dumy. No, z dumy i z pszczół."
+  },
+  "NPC.Alfie.OL3": {
+    "en": "01c7286d",
+    "pl": "Masz farmę, prawda? Załóż kiedyś własną pasiekę, jeśli jeszcze jej nie masz."
+  },
+  "NPC.Alfie.OL4": {
+    "en": "eea6ed2a",
+    "pl": "Czas na codzienne liczenie pszczół. Zobaczmy... 1, 2, 3, 4... Możesz mi nie przeszkadzać? To trochę potrwa."
+  },
+  "NPC.Alfie.OL5": {
+    "en": "56edeff9",
+    "pl": "Pszczoły ciągle pracują, a my, pszczelarze, musimy pracować jeszcze więcej."
+  },
+  "NPC.Alina.Cycle00.D": {
+    "en": "d9a70662",
+    "pl": "Hej, jestem Alina. Och... Ty też jesteś z powierzchni? Nie spotkałam tu jeszcze innego \"lądowca\"!"
+  },
+  "NPC.Alina.Cycle00.O1": {
+    "en": "f2959775",
+    "pl": "O, hej. Jestem XX, z Sun Haven."
+  },
+  "NPC.Alina.Cycle00.O1a": {
+    "en": "39c06d5b",
+    "pl": "Tak... Widzę to."
+  },
+  "NPC.Alina.Cycle00.R1": {
+    "en": "3c1bb32b",
+    "pl": "Wiedziałam, hehe. My, \"lądowcy\", strasznie się tu rzucamy w oczy. Uważaj na siebie, dobrze? Głębiny potrafią być niebezpieczne!"
+  },
+  "NPC.Alina.Cycle01.D": {
+    "en": "362d86ab",
+    "pl": "Czy cuda głębin nie są wspaniałe? Dla nich warto znosić wszystkie niebezpieczeństwa!"
+  },
+  "NPC.Alina.Cycle01.O1": {
+    "en": "945b9291",
+    "pl": "Jesteś jakąś odkrywczynią?"
+  },
+  "NPC.Alina.Cycle01.O1a": {
+    "en": "dcea0550",
+    "pl": "Po co badać Głębiny?"
+  },
+  "NPC.Alina.Cycle01.O1b": {
+    "en": "32d01973",
+    "pl": "Są bezpieczniejsze miejsca do odkrywania."
+  },
+  "NPC.Alina.Cycle01.O2": {
+    "en": "bd3bc1e0",
+    "pl": "Ciekawa ta bańka na twojej głowie."
+  },
+  "NPC.Alina.Cycle01.O2a": {
+    "en": "b6847958",
+    "pl": "Nie boisz się, że pęknie?"
+  },
+  "NPC.Alina.Cycle01.O2b": {
+    "en": "33fd2e0e",
+    "pl": "A skąd się tam wziął ten ptak?"
+  },
+  "NPC.Alina.Cycle01.R1": {
+    "en": "9f337b29",
+    "pl": "Czy jestem? Uważam się raczej za... gościa? Choć właściwie <i>odkrywam</i>, więc... chyba jednak jestem odkrywczynią!"
+  },
+  "NPC.Alina.Cycle01.R1a": {
+    "en": "4265cbf3",
+    "pl": "Och, to zabawna historia. Gdy byłam małą dziewczynką, rodzice zabrali mnie w rejs przez ocean. Bawiłam się z innymi dziećmi, gdy nagle statek się przechylił i wypadłam za burtę.[]Ale zanim ktoś z załogi zdążył po mnie skoczyć, przepływała tamtędy <i>syrena</i> i pomogła mi wrócić na statek! No bo... <i>kiedy coś takiego się zdarza</i>?? Niektórzy po wpadnięciu do oceanu pewnie śmiertelnie by się go bali... A dla mnie był to początek wielkiej fascynacji."
+  },
+  "NPC.Alina.Cycle01.R1b": {
+    "en": "d0451b5e",
+    "pl": "No tak. Wiem. Ale ja chcę odkrywać Głębiny! Gdy byłam małą dziewczynką, rodzice zabrali mnie w rejs przez ocean. Bawiłam się z innymi dziećmi, gdy nagle statek się przechylił i wypadłam za burtę.[]Ale zanim ktoś z załogi zdążył po mnie skoczyć, przepływała tamtędy <i>syrena</i> i pomogła mi wrócić na statek! No bo... <i>kiedy coś takiego się zdarza</i>?? Niektórzy po wpadnięciu do oceanu pewnie śmiertelnie by się go bali... A dla mnie był to początek wielkiej fascynacji."
+  },
+  "NPC.Alina.Cycle01.R2": {
+    "en": "5d21c11f",
+    "pl": "Podoba ci się? Zaklął ją dla mnie drogi przyjaciel, żebym mogła oddychać pod wodą. No, nie tyle \"drogi przyjaciel\", co raczej \"Elf, któremu za to zapłaciłam\"... Ale najważniejsze, że dzięki tej sprytnej bańce oddycham pod wodą!"
+  },
+  "NPC.Alina.Cycle01.R2a": {
+    "en": "00154b6b",
+    "pl": "No, to prawda, że bańka <i>może</i> pęknąć, ale czemu miałabym przez groźbę katastrofy rezygnować z zaspokajania ciekawości? Zresztą i tak się tego nie boję!"
+  },
+  "NPC.Alina.Cycle01.R2b": {
+    "en": "ef493cf8",
+    "pl": "...Ptak? Jaki ptak? Jak to? C-czy ja mam na głowie <i>ptaka</i>?? To przez cały ten czas dzieliłam bańkę z PTAKIEM i nie miałam o tym pojęcia? Ach... To by wyjaśniało, czemu czułam się, jakbym miała na głowie gniazdo..."
+  },
+  "NPC.Alina.OL1": {
+    "en": "e988ad66",
+    "pl": "Miasta w Głębinach nie są zbyt gościnne, zwłaszcza dla nas, \"lądowców\", prawda?"
+  },
+  "NPC.Alina.OL2": {
+    "en": "e3e3df4a",
+    "pl": "Woda jest dziś cudowna!"
+  },
+  "NPC.Alina.OL3": {
+    "en": "de536d38",
+    "pl": "Chyba można mówić, że mam pusto w głowie, hehe."
+  },
+  "NPC.Alina.OL4": {
+    "en": "df964cd0",
+    "pl": "Słyszałam, że jest podwodne miasto Nagów, choć znane tylko z legend. Poszukam go!"
+  },
+  "NPC.Alina.OL5": {
+    "en": "3d7eb80f",
+    "pl": "Uważaj na rekiny!"
+  },
+  "NPC.Allison.Cycle00.D": {
+    "en": "12a906e4",
+    "pl": "Nazywam się Allison, ale przyjaciele mówią mi Allie. A ty?"
+  },
+  "NPC.Allison.Cycle00.O1": {
+    "en": "8c2b6898",
+    "pl": "Jestem XX. Miło cię poznać!"
+  },
+  "NPC.Allison.Cycle00.R1": {
+    "en": "e42fe224",
+    "pl": "Bardzo mi miło, XX! Dobrze widzieć w miasteczku nowe twarze."
+  },
+  "NPC.Allison.Cycle01.D": {
+    "en": "7b9a1890",
+    "pl": "Jak miło, że znowu ktoś prowadzi u nas farmę! I jak, podoba ci się??"
+  },
+  "NPC.Allison.Cycle01.O1": {
+    "en": "63265a79",
+    "pl": "Skąd pochodzisz?"
+  },
+  "NPC.Allison.Cycle01.O1a": {
+    "en": "14c893b6",
+    "pl": "Jak się żyło w Petri?"
+  },
+  "NPC.Allison.Cycle01.O1b": {
+    "en": "e0b57121",
+    "pl": "Tęsknisz za nim?"
+  },
+  "NPC.Allison.Cycle01.O2": {
+    "en": "3cf676d5",
+    "pl": "Tryskasz energią!"
+  },
+  "NPC.Allison.Cycle01.O2a": {
+    "en": "11f38382",
+    "pl": "Żołnierz z takim podejściem to skarb."
+  },
+  "NPC.Allison.Cycle01.O2b": {
+    "en": "530bcfd5",
+    "pl": "Życie żołnierza brzmi okropnie."
+  },
+  "NPC.Allison.Cycle01.R1": {
+    "en": "5b5a5508",
+    "pl": "Z miasta dalej na zachodzie, nazywa się Petri. Leży pośrodku stromej doliny, więc właściwie jest tylko jedna droga tam i z powrotem."
+  },
+  "NPC.Allison.Cycle01.R1a": {
+    "en": "ba260560",
+    "pl": "To o wiele większe miasto niż Sun Haven i jest tam dużo więcej wojska. Żołnierzy bardzo się tam szanuje.[]W Sun Haven jest trochę luźniej, ale dla mnie jest tu absolutnie uroczo!"
+  },
+  "NPC.Allison.Cycle01.R1b": {
+    "en": "77663745",
+    "pl": "Nie, nie za bardzo. W Petri jest dużo więcej wojska. Żołnierzy bardzo się tam szanuje.[]W Sun Haven jest trochę luźniej, ale dla mnie jest tu absolutnie uroczo!"
+  },
+  "NPC.Allison.Cycle01.R2": {
+    "en": "52e07080",
+    "pl": "Uwielbiam służyć w Sun Haven. Mogłam trafić wszędzie, więc czuję, że z tym przydziałem mi się poszczęściło."
+  },
+  "NPC.Allison.Cycle01.R2a": {
+    "en": "a78f9468",
+    "pl": "Dzięki! Staram się brać przykład z Nathaniela. On zawsze ma dobry humor."
+  },
+  "NPC.Allison.Cycle01.R2b": {
+    "en": "25f9c074",
+    "pl": "Skądże! Widać, że wojsko to nie dla ciebie, więc tego nie zrozumiesz."
+  },
+  "NPC.Allison.Cycle02.D": {
+    "en": "37dfffbf",
+    "pl": "Sun Haven to już dla mnie drugi dom."
+  },
+  "NPC.Allison.Cycle02.O1": {
+    "en": "a4bc162c",
+    "pl": "Chyba naprawdę zależy ci na tym miasteczku."
+  },
+  "NPC.Allison.Cycle02.O1a": {
+    "en": "b34c3dde",
+    "pl": "To trochę dziwne."
+  },
+  "NPC.Allison.Cycle02.O1b": {
+    "en": "7a21b8fa",
+    "pl": "To naprawdę troskliwe."
+  },
+  "NPC.Allison.Cycle02.O2": {
+    "en": "0d3811c9",
+    "pl": "Słyszysz czasem plotki o mieście potworów?"
+  },
+  "NPC.Allison.Cycle02.O2a": {
+    "en": "4654bd89",
+    "pl": "Martwisz się?"
+  },
+  "NPC.Allison.Cycle02.O2b": {
+    "en": "bada486e",
+    "pl": "Nie brzmisz na zmartwioną."
+  },
+  "NPC.Allison.Cycle02.R1": {
+    "en": "c734945b",
+    "pl": "Jestem tu, by chronić Sun Haven, więc musi mi na nim zależeć. Czasem nawet udaję, że zamieniam się z kimś na życie, żeby lepiej go zrozumieć.[]Może to brzmi dziwacznie, ale pomaga."
+  },
+  "NPC.Allison.Cycle02.R1a": {
+    "en": "0d93e4c1",
+    "pl": "Dobra, niech ci będzie, że jestem trochę dziwna."
+  },
+  "NPC.Allison.Cycle02.R1b": {
+    "en": "a4558b32",
+    "pl": "Też tak myślę. A poza tym mam z tego zabawę! Tak dla jasności, najfajniejsze jest życie Solona."
+  },
+  "NPC.Allison.Cycle02.R2": {
+    "en": "f35d414f",
+    "pl": "O Withergate? Jasne! Kto by nie słyszał?"
+  },
+  "NPC.Allison.Cycle02.R2a": {
+    "en": "34ee9cbf",
+    "pl": "Chyba trochę tak. A może po prostu jestem ostrożna. Tak czy inaczej, cieszę się, że dzięki szkoleniu poradzę sobie z każdym atakiem."
+  },
+  "NPC.Allison.Cycle02.R2b": {
+    "en": "5a61fd8a",
+    "pl": "Jeśli ja spanikuję, to jak cywile mają zachować spokój? Muszę dawać przykład, tak jak mówi Nathaniel."
+  },
+  "NPC.Allison.IntroOL1": {
+    "en": "61713722",
+    "pl": "Nikt nie zna żołnierskiego kodeksu lepiej niż ja."
+  },
+  "NPC.Allison.IntroOL2": {
+    "en": "6a54a3d8",
+    "pl": "Szukasz drogi czy tylko zwiedzasz?"
+  },
+  "NPC.Allison.OL1": {
+    "en": "681b1d01",
+    "pl": "Sophie ciągle trenuje, a już jest jedną z najlepszych strażniczek w miasteczku."
+  },
+  "NPC.Allison.OL2": {
+    "en": "b298c395",
+    "pl": "Uwielbiam to, że tu zawsze świeci słońce. Przypomina mi, że ja też mam świecić!"
+  },
+  "NPC.Allison.OL3": {
+    "en": "3643b07e",
+    "pl": "Niektórzy moi koledzy chcieliby już wrócić do domu, a ja się po prostu cieszę, że mam pracę."
+  },
+  "NPC.Allison.OL4": {
+    "en": "51a81f4a",
+    "pl": "Z Lesterem świetnie się gada. Z Calvinem? Niezbyt."
+  },
+  "NPC.Allison.OL5": {
+    "en": "ac4b86ae",
+    "pl": "Atak potworów z Withergate? Nie mieliby szans!"
+  },
+  "NPC.Alondra.Cycle00.D": {
+    "en": "de54de4c",
+    "pl": "O wiele lepiej bez tego szlamu na głowie... Nie wiem nawet, czemu w ogóle włożyłam to paskudztwo. Krzyżyk na drogę, tyle powiem."
+  },
+  "NPC.Alondra.Cycle00.O1": {
+    "en": "a75a7f2f",
+    "pl": "Cieszę się, że już ci lepiej. Jestem XX, tak przy okazji."
+  },
+  "NPC.Alondra.Cycle00.R1": {
+    "en": "9ec5bf2a",
+    "pl": "Tak? Ten lądowiec, co uratował miasto? Miło mi. Jestem Alondra. Nie wiadomo, co by się z nami stało, gdyby nie ty... A jeśli <i>da się</i> to jakoś sprawdzić, to ja nie chcę wiedzieć."
+  },
+  "NPC.Alondra.Cycle01.D": {
+    "en": "c00f6482",
+    "pl": "Jesteś z Sun Haven, co? Słyszałam, że tam miło. Może zostawię Głębiny za sobą i przeniosę się na górę."
+  },
+  "NPC.Alondra.Cycle01.O1": {
+    "en": "ba61b429",
+    "pl": "Skąd wiesz, że jestem z Sun Haven?"
+  },
+  "NPC.Alondra.Cycle01.O1a": {
+    "en": "e36a59bb",
+    "pl": "Ląd to nic szczególnego. Zostań tutaj."
+  },
+  "NPC.Alondra.Cycle01.O1b": {
+    "en": "636a1e8a",
+    "pl": "Jeśli tu zostaniesz, ominie cię cały świat wrażeń i cudów."
+  },
+  "NPC.Alondra.Cycle01.O2": {
+    "en": "d386cf65",
+    "pl": "Jesteś piratką?"
+  },
+  "NPC.Alondra.Cycle01.O2a": {
+    "en": "d22352f2",
+    "pl": "To JESTEŚ piratką?"
+  },
+  "NPC.Alondra.Cycle01.O2b": {
+    "en": "bdd2c439",
+    "pl": "Czyli nie jesteś piratką?"
+  },
+  "NPC.Alondra.Cycle01.R1": {
+    "en": "a7f1895b",
+    "pl": "Wieści szybko się tu rozchodzą, zwłaszcza gdy Karish kłapie ci nad uchem. To powiedz, skoro jesteś z powierzchni, co radzisz? Dokąd mam iść?"
+  },
+  "NPC.Alondra.Cycle01.R1a": {
+    "en": "90c2080f",
+    "pl": "Naprawdę? Nie takiej odpowiedzi się spodziewałam, ale na pewno wiesz, co mówisz. Dzięki, lądowcu."
+  },
+  "NPC.Alondra.Cycle01.R1b": {
+    "en": "092090dc",
+    "pl": "Nieźle to zachwalasz. Pomyślę o tym, lądowcu. Może czas na jakąś zmianę w życiu, hmm..."
+  },
+  "NPC.Alondra.Cycle01.R2": {
+    "en": "62752091",
+    "pl": "Co? Myślisz, że każdy z przepaską na oku to pirat czy co? ...Bo w sumie coś w tym jest. No bo jeśli ktoś chodzi z przepaską na oku, to jest spora szansa, że to pirat."
+  },
+  "NPC.Alondra.Cycle01.R2a": {
+    "en": "571a5bd1",
+    "pl": "O tak, jasne, że jestem piratką. Szczerze mówiąc, nie wiem, po co w ogóle pytać. Zbieram w Brinestone informacje dla mojej załogi. I to właściwie wszystko, co musisz o tym wiedzieć."
+  },
+  "NPC.Alondra.Cycle01.R2b": {
+    "en": "d725b6c6",
+    "pl": "O nie, jasne, że jestem piratką. Szczerze mówiąc, nie wiem, po co w ogóle pytać. Zbieram w Brinestone informacje dla mojej załogi. I to właściwie wszystko, co musisz o tym wiedzieć."
+  },
+  "NPC.Alondra.OL1": {
+    "en": "91a93224",
+    "pl": "Pozdrowienia z głębin, lądowcu."
+  },
+  "NPC.Alondra.OL2": {
+    "en": "1f1fe9d8",
+    "pl": "Nie mrugam do ciebie. Ja po prostu... tak mrugam."
+  },
+  "NPC.Alondra.OL3": {
+    "en": "c6ca7a83",
+    "pl": "Nie zwracaj na mnie uwagi, ja tu tylko pracuję."
+  },
+  "NPC.Alondra.OL4": {
+    "en": "b5a4a24b",
+    "pl": "Miasto ma u ciebie dług."
+  },
+  "NPC.Alondra.OL5": {
+    "en": "9646ed49",
+    "pl": "Brinestone to niezłe miejsce. Lepsze niż większość dziur, w których stawałam."
+  },
+  "NPC.Alondra.Slugged.OL1": {
+    "en": "814bf9f9",
+    "pl": "Nie ukrywaj się przed Płonącą Gwiazdą. I tak nic ci to nie da..."
+  },
+  "NPC.Alondra.Slugged.R1": {
+    "en": "4a1ac4b6",
+    "pl": "Dzięki za radę...?"
+  },
+  "NPC.Amanda.Cycle00.D": {
+    "en": "9ee670d1",
+    "pl": "Witaj. Jestem Amanda, bibliotekarka. Proszę szanować moje książki."
+  },
+  "NPC.Amanda.Cycle00.O1": {
+    "en": "7c10e299",
+    "pl": "Nazywam się XX. Miło cię poznać."
+  },
+  "NPC.Amanda.Cycle00.R1": {
+    "en": "d67cdfda",
+    "pl": "Mhm, na pewno. W każdym razie proszę zachować tu ciszę."
+  },
+  "NPC.Amanda.Cycle01.D": {
+    "en": "f82888a2",
+    "pl": "Witaj. Jeśli niczego ode mnie nie potrzebujesz, weź sobie jakąś książkę."
+  },
+  "NPC.Amanda.Cycle01.O1": {
+    "en": "e2a8ac75",
+    "pl": "Pochodzisz z Sun Haven?"
+  },
+  "NPC.Amanda.Cycle01.O1a": {
+    "en": "b0776987",
+    "pl": "Czyli to była twoja wymarzona praca w dzieciństwie?"
+  },
+  "NPC.Amanda.Cycle01.O1b": {
+    "en": "bd442739",
+    "pl": "Nie dziwię się, biblioteki są takie przytulne."
+  },
+  "NPC.Amanda.Cycle01.O2": {
+    "en": "00ac5f83",
+    "pl": "Ile masz już za sobą przeczytanych książek?"
+  },
+  "NPC.Amanda.Cycle01.O2a": {
+    "en": "385ea568",
+    "pl": "Właściwie to w to wierzę!"
+  },
+  "NPC.Amanda.Cycle01.O2b": {
+    "en": "a44171d1",
+    "pl": "Nie musisz być niegrzeczna."
+  },
+  "NPC.Amanda.Cycle01.R1": {
+    "en": "dde50014",
+    "pl": "Tak, jestem stąd. Biblioteka była dla mnie w dzieciństwie miłym schronieniem. Zresztą dalej jest."
+  },
+  "NPC.Amanda.Cycle01.R1a": {
+    "en": "b3ed9a80",
+    "pl": "W dzieciństwie marzyłam, żeby zostać smokiem. To było zaraz na drugim miejscu."
+  },
+  "NPC.Amanda.Cycle01.R1b": {
+    "en": "4d2a7118",
+    "pl": "No i zwykle jest w nich tak cicho. Wiesz. Zwykle."
+  },
+  "NPC.Amanda.Cycle01.R2": {
+    "en": "f455860e",
+    "pl": "Nie wiem. Pewnie mniej więcej tyle, ile razy zdarzyło ci się uderzyć w głowę."
+  },
+  "NPC.Amanda.Cycle01.R2a": {
+    "en": "3d35a049",
+    "pl": "Trzeba przyznać, że znasz się na żartach."
+  },
+  "NPC.Amanda.Cycle01.R2b": {
+    "en": "9aa06538",
+    "pl": "A ty nie musisz mi przeszkadzać."
+  },
+  "NPC.Amanda.Cycle02.D": {
+    "en": "175dbfda",
+    "pl": "Właśnie czytałam o kimś z farmy, a tu nagle wchodzisz ty.[]Kurczę, gdzie jest ta książka o przystojnym czarodzieju?"
+  },
+  "NPC.Amanda.Cycle02.O1": {
+    "en": "6731c819",
+    "pl": "Jak się bawisz? Niech zgadnę... czytasz?"
+  },
+  "NPC.Amanda.Cycle02.O1a": {
+    "en": "594ff2cf",
+    "pl": "No weź, nie masz żadnego innego hobby?"
+  },
+  "NPC.Amanda.Cycle02.O1b": {
+    "en": "20d1158f",
+    "pl": "Trzeba było nie pytać."
+  },
+  "NPC.Amanda.Cycle02.O2": {
+    "en": "c88a1bae",
+    "pl": "Z kim lubisz spędzać czas w Sun Haven?"
+  },
+  "NPC.Amanda.Cycle02.O2a": {
+    "en": "fa0b3cb4",
+    "pl": "Brzmicie strasznie..."
+  },
+  "NPC.Amanda.Cycle02.O2b": {
+    "en": "080869dc",
+    "pl": "Na pewno jest ci milej, odkąd się tu przeprowadziła."
+  },
+  "NPC.Amanda.Cycle02.R1": {
+    "en": "cc8c4161",
+    "pl": "Cóż za przenikliwość, to niesamowite, jak działa twój mózg.[]Wiesz, co to sarkazm, prawda? Jeśli nie, wskażę ci książkę, z której dowiesz się wszystkiego."
+  },
+  "NPC.Amanda.Cycle02.R1ab": {
+    "en": "41e12574",
+    "pl": "Jeśli koniecznie chcesz wiedzieć, uczę się samoobrony od jednej ze strażniczek z koszar.[]Znasz Allison? To dobra nauczycielka. I umie przerzucić mnie przez cały pokój."
+  },
+  "NPC.Amanda.Cycle02.R2": {
+    "en": "6ea548fb",
+    "pl": "Zaprzyjaźniłam się z Camilą niedługo po tym, jak się tu przeprowadziła. Można powiedzieć, że patrzymy na świat podobnie. Ona też nie ma cierpliwości do utrapieńców."
+  },
+  "NPC.Amanda.Cycle02.R2a": {
+    "en": "c76ca776",
+    "pl": "To lepiej przestań mi przeszkadzać, bo cię te straszne panie dopadną."
+  },
+  "NPC.Amanda.Cycle02.R2b": {
+    "en": "4789be18",
+    "pl": "Jasne, miło mieć w miasteczku bratnią duszę. Ty pewnie też masz już jakichś przyjaciół, co?[]Tutaj to nic trudnego. Po prostu zacznij rozmawiać z ludźmi. Wszyscy tak się tu rwą do przyjaźni."
+  },
+  "NPC.Amanda.Cycle03.D": {
+    "en": "efb59eae",
+    "pl": "Jun prowadzi zajęcia na tyłach. Nie wiem, jak codziennie wytrzymuje z tymi wrzeszczącymi dziećmi."
+  },
+  "NPC.Amanda.Cycle03.O1": {
+    "en": "5c0a597d",
+    "pl": "Jun to łagodny człowiek, co?"
+  },
+  "NPC.Amanda.Cycle03.O1a": {
+    "en": "fa22c8ae",
+    "pl": "Czyli taka praca cię nie pociąga?"
+  },
+  "NPC.Amanda.Cycle03.O1b": {
+    "en": "0aa6f723",
+    "pl": "A ty w dzieciństwie hałasowałaś?"
+  },
+  "NPC.Amanda.Cycle03.O2": {
+    "en": "3b542495",
+    "pl": "To tam też udziela porad?"
+  },
+  "NPC.Amanda.Cycle03.O2a": {
+    "en": "9ae90044",
+    "pl": "Naprawdę nie powinnaś podsłuchiwać Juna."
+  },
+  "NPC.Amanda.Cycle03.O2b": {
+    "en": "97e581f6",
+    "pl": "I co... lubisz słuchać?"
+  },
+  "NPC.Amanda.Cycle03.R1": {
+    "en": "bc0dce85",
+    "pl": "Jeśli pracuje się z dziećmi, trzeba takim być. No, jeśli chce się to robić <i>dobrze</i>."
+  },
+  "NPC.Amanda.Cycle03.R1a": {
+    "en": "e2cfd999",
+    "pl": "Jestem bibliotekarką. Najlepiej czuję się w ciszy. Wyciągnij z tego wnioski."
+  },
+  "NPC.Amanda.Cycle03.R1b": {
+    "en": "5ff0e0a0",
+    "pl": "O ile pamiętam, nie. Zamiast biegać w kółko i wrzeszczeć, dużo rysowałam i czytałam."
+  },
+  "NPC.Amanda.Cycle03.R2": {
+    "en": "9678b4ad",
+    "pl": "Zgadza się.[]Nie ma tam tyle prywatności, ile by chciał, ale Junowi i tak udaje się czasem naprawdę komuś pomóc.[]... Wiem o tym, bo tak jak mówiłam, prywatności tam za dużo nie ma."
+  },
+  "NPC.Amanda.Cycle03.R2a": {
+    "en": "944d1be8",
+    "pl": "Nic nie poradzę na to, co słyszę. Mam uszy! Mogę tylko siedzieć, czytać i udawać, że nie słyszę."
+  },
+  "NPC.Amanda.Cycle03.R2b": {
+    "en": "311f8dab",
+    "pl": "Tak bym tego nie ujęła. To znaczy, nie przeszkadza mi, gdy słyszę rozmowy Juna...[]No dobrze, masz mnie. Trochę lubię się przysłuchiwać. Ale to nie moja wina! Przecież i tak wszystko słychać, uszu sobie nie wyłączę."
+  },
+  "NPC.Amanda.IntroOL1": {
+    "en": "88c86685",
+    "pl": "Kule ognia i błyskawice są sprytne, ale mnie wystarczy magia książek."
+  },
+  "NPC.Amanda.IntroOL2": {
+    "en": "f26fa8f4",
+    "pl": "Śmiało, rozejrzyj się. Tylko nie chuchaj na mnie, proszę, próbuję skończyć rozdział."
+  },
+  "NPC.Amanda.OL1": {
+    "en": "970c55bd",
+    "pl": "Szukasz książki czy zamierzasz gadać cały dzień?"
+  },
+  "NPC.Amanda.OL2": {
+    "en": "f1594eef",
+    "pl": "Książki to najważniejszy wynalazek w dziejach. Bez opowieści społeczeństwo nie mogłoby się rozwijać."
+  },
+  "NPC.Amanda.OL3": {
+    "en": "692aca95",
+    "pl": "Masz dobry dzień? To świetnie, tylko proszę, miej go po cichu."
+  },
+  "NPC.Amanda.OL4": {
+    "en": "9f1262fc",
+    "pl": "Ty teraz prowadzisz farmę, prawda? To wyjaśnia te brudne ślady butów."
+  },
+  "NPC.Amanda.OL5": {
+    "en": "b5e0c01f",
+    "pl": "Chętnie ci pomogę, gdy tylko faktycznie znajdziesz jakąś książkę."
+  },
+  "NPC.Ameena.Cycle00.D": {
+    "en": "baba70ae",
+    "pl": "Uch... Wciąż kręci mi się w głowie. I spójrz na moje biedne macki! Całe w okropnych odciskach... Co ten straszny szlam kazał mi robić?"
+  },
+  "NPC.Ameena.Cycle00.O1": {
+    "en": "60dec562",
+    "pl": "Zmuszali was do naprawdę dziwnej pracy. Cieszę się, że już po wszystkim."
+  },
+  "NPC.Ameena.Cycle00.R1": {
+    "en": "5eb23924",
+    "pl": "Mm, ja też. Sama myśl, że można stać się czyjąś marionetką, jest absolutnie okropna. No... właściwie <i>trochę</i> ekscytująca. Ale przede wszystkim okropna."
+  },
+  "NPC.Ameena.Cycle01.D": {
+    "en": "21dd7cb5",
+    "pl": "Nie wiem, co gorsze: że mroczny potwór nie z tego świata prawie zniszczył miasto... czy że wszystko dobrze się skończyło i znów mamy nudne, stare Brinestone. Ech."
+  },
+  "NPC.Ameena.Cycle01.O1": {
+    "en": "f3a39793",
+    "pl": "Nie podoba ci się w Brinestone?"
+  },
+  "NPC.Ameena.Cycle01.O1a": {
+    "en": "e1837633",
+    "pl": "To czemu nie wrócisz na wyspy?"
+  },
+  "NPC.Ameena.Cycle01.O1b": {
+    "en": "8e8252f9",
+    "pl": "Czemu utknęłaś w takim miejscu?"
+  },
+  "NPC.Ameena.Cycle01.O2": {
+    "en": "e1ea8b15",
+    "pl": "Na pewno jest tu mnóstwo ciekawych zajęć."
+  },
+  "NPC.Ameena.Cycle01.O2a": {
+    "en": "49dd7e9f",
+    "pl": "Lubisz pływać?"
+  },
+  "NPC.Ameena.Cycle01.O2b": {
+    "en": "b94eb062",
+    "pl": "Naprawdę? Pływasz dla zabawy?"
+  },
+  "NPC.Ameena.Cycle01.R1": {
+    "en": "4324ee77",
+    "pl": "Kiedyś mieszkałam na Wyspach Południowych. Codziennie tylko odpoczynek i przyjemności, zero trosk... Ale potem parę rzeczy w moim życiu się zmieniło i wylądowałam tutaj, w Brinestone. Jest dość przytulnie, ale to nie Wyspy Południowe."
+  },
+  "NPC.Ameena.Cycle01.R1ab": {
+    "en": "adb43e36",
+    "pl": "Tego ci nie zdradzę, lądowcu. Jak każdy tu na dole mam swoje sekrety."
+  },
+  "NPC.Ameena.Cycle01.R2": {
+    "en": "1503dbdb",
+    "pl": "No, mogę sobie popływać w głębinach, kiedy tylko chcę. O ile nie połknie mnie w całości jakiś paskudny morski potwór. Zawsze to coś."
+  },
+  "NPC.Ameena.Cycle01.R2a": {
+    "en": "04bd7490",
+    "pl": "Widoki pod wodą są piękne, a w morzu czuję się bardziej u siebie niż na piaszczystej plaży. Nawet jeśli na plaży jest ciepłe ognisko... I ciepła chata... I ciepłe jedzenie... Ech."
+  },
+  "NPC.Ameena.Cycle01.R2b": {
+    "en": "4d130a6a",
+    "pl": "Jasne. Sunąć cicho przez wodę i patrzeć na kolory, które się mija... To jedna z niewielu zalet życia w Głębinach. Niewiele, ale zawsze coś... I do szczęścia mi to wystarczy."
+  },
+  "NPC.Ameena.OL1": {
+    "en": "031ea1da",
+    "pl": "Nogi już przywykły do morza, lądowcu?"
+  },
+  "NPC.Ameena.OL2": {
+    "en": "9d80a579",
+    "pl": "Nowa zasada: koniec z noszeniem dziwnych kapeluszy ze szlamu."
+  },
+  "NPC.Ameena.OL3": {
+    "en": "57012df5",
+    "pl": "Chyba do końca życia będę mieć u ciebie dług, co? Super."
+  },
+  "NPC.Ameena.OL4": {
+    "en": "09ac20c2",
+    "pl": "Kolejny zimny dzień w Brinestone. Ech."
+  },
+  "NPC.Ameena.OL5": {
+    "en": "984954ed",
+    "pl": "Każdy ma coś do ukrycia, lądowcu."
+  },
+  "NPC.Ameena.Slugged.OL1": {
+    "en": "b7afc5ed",
+    "pl": "Rób, co mówią... Oni nas poprowadzą... Wszyscy dostąpimy wyzwolenia... Wystarczy dla każdego... By poczuć Błogosławieństwo..."
+  },
+  "NPC.Angel.Cycle01.D": {
+    "en": "8ca8657d",
+    "pl": "Witaj ponownie! Czyli Starszy chyba cię lubi, co? Inaczej już by cię tu nie było. Zresztą wiedziałam, że tak będzie."
+  },
+  "NPC.Angel.Cycle01.O1": {
+    "en": "ef7f45ec",
+    "pl": "Skąd ta pewność, że Starszy mnie polubi?"
+  },
+  "NPC.Angel.Cycle01.O1a": {
+    "en": "dc38a651",
+    "pl": "Przydatna umiejętność."
+  },
+  "NPC.Angel.Cycle01.O1b": {
+    "en": "e7a912ca",
+    "pl": "A jeśli w głębi duszy jestem potworem?"
+  },
+  "NPC.Angel.Cycle01.O2": {
+    "en": "66be8767",
+    "pl": "A co Starszy robi z tymi, których nie lubi?"
+  },
+  "NPC.Angel.Cycle01.O2a": {
+    "en": "1f66674a",
+    "pl": "Ty też możesz stać na straży!"
+  },
+  "NPC.Angel.Cycle01.O2b": {
+    "en": "28a870af",
+    "pl": "Brzmi, jakby bez niego wszyscy byli tu bezbronni."
+  },
+  "NPC.Angel.Cycle03.R1": {
+    "en": "9f818a57",
+    "pl": "Wyczuwam takie rzeczy. Jedni nazywają to intuicją, inni mówią, że to zmysł magiczny.[]Nie wiem, kto ma rację. Zresztą nieważne. Wiem tylko, że zawsze poznam, gdy ktoś ma dobrą duszę."
+  },
+  "NPC.Angel.Cycle03.R1a": {
+    "en": "f083d06a",
+    "pl": "Na pewno już nieraz mi pomogła. Właściwie bez niej mogłabym nigdy nie dotrzeć do Nel'Vari!"
+  },
+  "NPC.Angel.Cycle03.R1b": {
+    "en": "9ec3d7ef",
+    "pl": "Hah, akurat! A ja w głębi duszy mam palce u nóg!"
+  },
+  "NPC.Angel.Cycle03.R2": {
+    "en": "34d69ea4",
+    "pl": "Chyba nigdy się to nie zdarzyło, przynajmniej odkąd tu jestem. Mało kto znajduje tu drogę.[]Pewnie Salix wyprowadziłby taką osobę z Nel'Vari. To ten wielki drzewny strażnik przy wejściu.[]Nie potrzebujemy wielkiej ochrony, ale miło mieć go pod ręką na wszelki wypadek!"
+  },
+  "NPC.Angel.Cycle03.R2a": {
+    "en": "8a4ef899",
+    "pl": "Co! Ja?? No weź, robisz mnie w kopyto. Wiem, że mam róg, ale on wcale nie jest <i>bronią</i>.[]Wiesz, jeszcze nikt poza tobą nie pomyślał, że umiałabym walczyć! Ze mną włącznie, hehe."
+  },
+  "NPC.Angel.Cycle03.R2b": {
+    "en": "325bbc5e",
+    "pl": "Nie wyciągaj pochopnych wniosków, XX. Elfy mają własne zabezpieczenia i nie mówię tu o Saliksie."
+  },
+  "NPC.Angel.OL1": {
+    "en": "f61124a7",
+    "pl": "Czasem, gdy drzemię, na moim rogu siadają motyle."
+  },
+  "NPC.Angel.OL2": {
+    "en": "7a155648",
+    "pl": "Wiesz, że w Nel'Vari nikt nie biega szybciej ode mnie? No, poza centaurami. <i>Nikt</i> nie jest szybszy od centaura."
+  },
+  "NPC.Angel.OL3": {
+    "en": "adc94c6a",
+    "pl": "Gdy jestem głodna, kładę się pod drzewem i czekam, aż spadnie jakiś owoc."
+  },
+  "NPC.Angel.OL4": {
+    "en": "fcdf50cd",
+    "pl": "Choć nie jestem Elfem, Nel'Vari to najmilszy dom, jaki miałam."
+  },
+  "NPC.Angel.OL5": {
+    "en": "2a05da50",
+    "pl": "Hej! Dokąd ten pośpiech? Nie chcesz zanurzyć kopyt w rzece?"
+  },
+  "NPC.Archibald.OL1": {
+    "en": "7bca90bf",
+    "pl": "Kto rzuca zaklęcia, potrzebuje odpowiedniej zbroi. Rozejrzyj się."
+  },
+  "NPC.Archibald.OL2": {
+    "en": "916ba4d1",
+    "pl": "Niemało się trzeba napracować, żeby mieć na składzie porządne zbroje."
+  },
+  "NPC.Archibald.OL3": {
+    "en": "be19ec90",
+    "pl": "Nikt w Głębinach nie ma tego, co ja. Podejdź i zobacz."
+  },
+  "NPC.Archibald.OL4": {
+    "en": "aef39293",
+    "pl": "Trafiasz w dobre miejsce."
+  },
+  "NPC.Archibald.OL5": {
+    "en": "f4afaf78",
+    "pl": "Sprzedam każdemu, kto zapłaci."
+  },
+  "NPC.Archibald.Slugged.OL1": {
+    "en": "45fed12f",
+    "pl": "<i>Mężczyzna śmieje się, ale w jego głosie nie ma radości ani gniewu... nie ma w nim NICZEGO. Jest po prostu... głuchy. Pusty.</i>[]<i>Cokolwiek ten kupiec sprzedaje, teraz tego nie sprzeda... Może gdyby nie ten dziwny szlam przyklejony do głowy, dałoby się obejrzeć jego towary?</i>"
+  },
+  "NPC.Archibald.Slugged.R1": {
+    "en": "92ce5da2",
+    "pl": "...To na razie..."
+  },
+  "NPC.ArchmageKalandri.Cycle01.D": {
+    "en": "77f10661",
+    "pl": "Czego chcesz? Mam pracę."
+  },
+  "NPC.ArchmageKalandri.Cycle01.O2": {
+    "en": "a4fc59e6",
+    "pl": "Znasz Arcymaginię Lucię?"
+  },
+  "NPC.ArchmageKalandri.Cycle01.R1": {
+    "en": "27ccb7fe",
+    "pl": "Jestem matrycą dla całej magii portali w tej sali. Przede wszystkim pilnuję, żeby portale się nie zapadły. Ale w razie zagrożenia, na przykład gdyby przechodziły przez nie wrogie siły, mogę też wyłączyć wszystkie naraz. A teraz proszę... Psujesz mi skupienie!"
+  },
+  "NPC.ArchmageKalandri.Cycle01.R2": {
+    "en": "a8b108d9",
+    "pl": "Wiem, kto to. To bystra, młoda Arcymagini, która należała do najlepszych w Wielkiej Akademii. Nikt nie zdobył tytułu Arcymaga w młodszym wieku. Doprawdy imponujące osiągnięcie.[]...Zwłaszcza zważywszy na jej dziadka, ten <i>mierny zawód</i>. Ale nie mam czasu na wspomnienia, muszę się skupić."
+  },
+  "NPC.Arianella.Cycle00.D": {
+    "en": "9bb696b6",
+    "pl": "Tak myślałam, że czuję kogoś na swojej sieci! Witaj w moim sklepie, wędrowcze. Mam nadzieję, że coś ci się spodoba. Wszystko, co tu widzisz, to moja ręczna robota!"
+  },
+  "NPC.Arianella.Cycle00.R1": {
+    "en": "bd44c082",
+    "pl": "No witaj, XX. Nazywam się Arianella. Jestem jedyną krawcową w Withergate, która sama przędzie jedwab. Ogromnie się cieszę, że tu jesteś!"
+  },
+  "NPC.Arianella.Cycle01.D": {
+    "en": "885761df",
+    "pl": "Witaj ponownie, XX, tak? Tak myślałam, że wrócisz! Cudownie znów cię widzieć."
+  },
+  "NPC.Arianella.Cycle01.O1": {
+    "en": "d341d0e1",
+    "pl": "Całe życie jesteś krawcową?"
+  },
+  "NPC.Arianella.Cycle01.O1a": {
+    "en": "1c8e0258",
+    "pl": "Twój występ na pewno był niesamowity!"
+  },
+  "NPC.Arianella.Cycle01.O1b": {
+    "en": "b160a2ae",
+    "pl": "Cyrk? To by się zgadzało."
+  },
+  "NPC.Arianella.Cycle01.O2": {
+    "en": "4689ea2b",
+    "pl": "Pochodzisz z Withergate?"
+  },
+  "NPC.Arianella.Cycle01.O2a": {
+    "en": "efabfd1d",
+    "pl": "Podoba ci się tutaj?"
+  },
+  "NPC.Arianella.Cycle01.O2b": {
+    "en": "1f0c0810",
+    "pl": "Myślisz, że zostaniesz tu na zawsze?"
+  },
+  "NPC.Arianella.Cycle01.R1": {
+    "en": "9cc14d77",
+    "pl": "Nauczyłam się tego jako dziewczynka, ale to nie było moje jedyne zajęcie w życiu. Zanim trafiłam do Withergate, występowałam w wędrownym cyrku. Stepowałam!"
+  },
+  "NPC.Arianella.Cycle01.R1a": {
+    "en": "fed230c2",
+    "pl": "Jak miło z twojej strony! I masz rację. Nikt inny nie nadążał za mną w stepowaniu!"
+  },
+  "NPC.Arianella.Cycle01.R1b": {
+    "en": "f3c885ce",
+    "pl": "Wiesz, nie byłam tam jako \"dziwoląg\" ani nic równie poniżającego. Mam prawdziwy talent sceniczny. No cóż, nie poznasz się na talencie, nawet gdy macha ci przed nosem sześcioma rękami."
+  },
+  "NPC.Arianella.Cycle01.R2": {
+    "en": "c0442f30",
+    "pl": "Nikt tak naprawdę nie \"pochodzi\" z Withergate, głuptasie! Każdy jakoś tu trafia, tak jak ty dziś do mojego sklepu."
+  },
+  "NPC.Arianella.Cycle01.R2ab": {
+    "en": "8b60af29",
+    "pl": "Withergate to całkiem miłe miasto. Szkoda tylko, że nie jest czystsze, ale to niewielka cena za miejsce, gdzie wszyscy Potworzyńcy mogą żyć w spokoju. Drugiego takiego na świecie nie ma!"
+  },
+  "NPC.Arianella.IntroOL1": {
+    "en": "0dd67dff",
+    "pl": "Jeśli masz pytania, śmiało, możesz mi pobrzęczeć nad uchem!"
+  },
+  "NPC.Arianella.OL1": {
+    "en": "c0965a9e",
+    "pl": "Nikt nie przędzie jedwabiu tak szybko jak ja."
+  },
+  "NPC.Arianella.OL2": {
+    "en": "84bf698f",
+    "pl": "Szukasz nowego stylu? Nie szukaj dalej!"
+  },
+  "NPC.Arianella.OL3": {
+    "en": "54d086db",
+    "pl": "Nie bój się, skarbie, podejdź do samej lady."
+  },
+  "NPC.Arianella.OL4": {
+    "en": "9c55f30a",
+    "pl": "Miło, że wpadasz!"
+  },
+  "NPC.Arianella.OL5": {
+    "en": "ecdf9d60",
+    "pl": "Ależ z ciebie słodziak! Cieszę się, że mam cię w swojej sieci."
+  },
+  "NPC.Alyandra.Cycle01.D": {
+    "en": "fbed3af3",
+    "pl": "Mam teraz o wiele za dużo pracy. Może porozmawiaj z moją siostrą Elyandrą?"
+  },
+  "NPC.Amory.OL1": {
+    "en": "cc9e66a5",
+    "pl": "Auuu! Ludzie budują przedziwne miejsca, ale na jedzeniu to się znają!"
+  }
+}
