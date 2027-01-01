@@ -1,0 +1,33 @@
+name: Zlecenie pracy
+description: Zleć tłumaczenie, poprawki, narzędzie albo dokumentację
+title: "[Zlecenie] "
+body:
+  - type: textarea
+    id: cel
+    attributes:
+      label: Co zrobić
+      description: Jedno zadanie na zgłoszenie.
+      placeholder: Przetłumacz rozmowy Kitty od Cycle01 do Cycle05.
+    validations:
+      required: true
+  - type: textarea
+    id: zakres
+    attributes:
+      label: Zakres
+      description: Klucze, pliki albo tabela. Możesz zostawić puste, wtedy zakres ustali wykonawca.
+      placeholder: RNPC.Kitty.Cycle01-05, plik tlumaczenie/dialogi/kitty.json
+  - type: textarea
+    id: gotowe
+    attributes:
+      label: Kiedy uznamy to za gotowe
+      placeholder: PR przechodzi kontrolę, kwestie gracza są neutralne.
+  - type: dropdown
+    id: priorytet
+    attributes:
+      label: Priorytet
+      options:
+        - Zwykły
+        - Pilny
+        - Gdy będzie czas
+    validations:
+      required: true

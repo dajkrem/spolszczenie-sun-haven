@@ -1,0 +1,88 @@
+# Jak zbudowana jest gra i jej teksty
+
+Ustalone na plikach wersji Steam na Windows z 1 stycznia 2027 (Unity 2022.3.62f2). Nie zostało to jeszcze sprawdzone w uruchomionej grze.
+
+## Budowa gry
+
+Sun Haven działa na silniku Unity. Kod jest w zwykłych bibliotekach .NET (Mono), a nie w IL2CPP, więc można go przejrzeć na przykład w ILSpy.
+
+| Plik lub folder | Zawartość |
+|---|---|
+| `Sun Haven_Data/data.unity3d` | sceny i zasoby podstawowe, w tym główny zasób `I2Languages` |
+| `Sun Haven_Data/Managed/SunHaven.Core.dll` | logika gry: dialogi, zadania, interfejs |
+| `Sun Haven_Data/Managed/I2Localization.dll` | wczytywanie języków i wyszukiwanie tekstów |
+| `Sun Haven_Data/StreamingAssets/aa/catalog.json` | katalog Addressables: która paczka zawiera który zasób |
+| `Sun Haven_Data/StreamingAssets/aa/StandaloneWindows64/` | około 22 tysięcy paczek: przedmioty, grafiki, czcionki i języki |
+
+Droga tekstu na ekran:
+
+1. Kod prosi o tekst kluczem, na przykład `RNPC.Lynn.Cycle01.D`.
+2. I2 Localization szuka klucza w tabelach wczytanego języka.
+3. Gra podmienia znaczniki, takie jak `XX`, i dzieli dialog na strony w miejscach `[]`.
+4. TextMeshPro wyświetla tekst z formatowaniem.
+
+## Gdzie są teksty
+
+Każdy język ma osobny plik w `Sun Haven_Data/StreamingAssets/aa/StandaloneWindows64/`:
+
+- `otherassets_assets_english.bundle`: oryginał,
+- `otherassets_assets_polish.bundle`: obecne polskie tłumaczenie.
+
+Gra wczytuje wybrany język klasą `I2.Loc.LanguageLoader` przez Addressables. W pliku jest osiem tabel tekstów I2 Localization:
+
+| Tabela | Wpisy | Angielskie słowa | Zawartość |
+|---|---:|---:|---|
+| Items | 17 931 | 135 tys. | przedmioty, książki, część interfejsu |
+| RNPCs | 9 895 | 186 tys. | dialogi postaci, z którymi można nawiązać romans |
+| Cutscenes | 7 559 | 127 tys. | sceny fabularne |
+| NPCs | 5 539 | 82 tys. | dialogi pozostałych postaci |
+| World | 3 846 | 71 tys. | świat i obiekty |
+| Quests | 2 864 | 46 tys. | zadania |
+| UIAndMail | 2 117 | 30 tys. | interfejs, umiejętności, poczta |
+| DLCStore | 294 | 11 tys. | sklep z dodatkami |
+
+Część kluczy powtarza się w kilku tabelach, zawsze z tym samym tekstem. Unikalnych kluczy jest około 48 tysięcy. Narzędzie podmienia wszystkie wystąpienia.
+
+## Jak wczytać nasze tłumaczenie
+
+Wystarczy podmienić `otherassets_assets_polish.bundle`. Katalog Addressables ma dla niego `m_Crc: 0`, czyli gra nie powinna sprawdzać sumy kontrolnej. Mod ani BepInEx nie są potrzebne.
+
+Oryginał przywraca kopia zapasowa pliku albo sprawdzenie spójności plików w Steam. Aktualizacja gry może nadpisać spolszczenie.
+
+## Czcionka
+
+Plik źródłowy czcionki (`Gurajada-Regular`) zawiera wszystkie polskie litery. Atlas znaków jest dynamiczny, więc gra dorysowuje je w razie potrzeby.
+
+Czcionka **nie ma** znaków: `„` `”` `–` `—` `…` `’` `♥` `™`. Kontrola odrzuca je automatycznie.
+
+## Znaczniki
+
+| Znacznik | Znaczenie |
+|---|---|
+| `[]` | następna strona dialogu |
+| `XX` | imię postaci gracza |
+| `PPP` | „mama” albo „tata”, gdy do gracza mówi jego dziecko |
+| `1111`, `2222`, `3333`, `4444` | wartości wstawiane przez grę |
+| `ITEM1`, `ITEMA`, `UNLOCK`, `KEYBIND` | wartości w opisach umiejętności |
+| `{0}`, `{1}` | wartości wstawiane przez grę |
+| `<color=...>`, `<i>`, `<sprite=...>` | formatowanie TextMeshPro |
+
+Gra dokleja też własne fragmenty. Przykłady:
+
+- `RequiresLevel`: za tekstem pojawia się liczba,
+- `SkillLevelNotHighEnough`: za tekstem pojawiają się nazwa przedmiotu i wykrzyknik,
+- `A.M.` i `P.M.`: stoją za godziną w formacie 12-godzinnym.
+
+## Ograniczenia
+
+- Nie znaleźliśmy znaczników płci postaci gracza. Trzeba pisać neutralnie (zobacz [STYL.md](STYL.md)).
+- Część angielskich tekstów jest zapisana na stałe w `SunHaven.Core.dll`, na przykład `Right-Clicking` wstawiane za `KEYBIND`. Podmiana pliku językowego ich nie zmieni.
+
+## Co wyszło w testach w grze (#12)
+
+- Podmiana jednego pliku działa. Polskie litery i znaczniki wyświetlają się poprawnie.
+- W samouczkach gra wstawia spację po nazwie klawisza. Tekst po klawiszu nie może zaczynać się od przecinka: pisz "Naciśnij [klawisz] i otwórz mapę".
+- Przyciski i podsumowanie dnia mają mało miejsca. Krótki tekst jest ważniejszy niż dosłowny, np. "ODBIERZ I ZAMKNIJ", "Dalej: E".
+- Klucz `Chest` to zakładka tułowia w kreatorze postaci, a skrzynia to `Chest.Name`.
+
+Tych napisów nie ma w pliku językowym, więc sama podmiana pliku ich nie zmieni: ekran "Zmień sterowanie", okno zgody przy zmianie języka, "Loading Scenes..", nagłówek "Food Stats", "Chest" w polu nazwy skrzyni, litery dni tygodnia w kalendarzu, przyciski SAME i ALL.
