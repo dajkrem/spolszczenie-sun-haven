@@ -1,0 +1,1562 @@
+{
+  "RNPC.Wornhardt.Cycle11.D": {
+    "en": "daef281e",
+    "pl": "Hej, XX! Wyglądasz dziś absolutnie promiennie."
+  },
+  "RNPC.Wornhardt.Cycle11.O1": {
+    "en": "70e110a2",
+    "pl": "Hej, czemu masz dwa stetoskopy?"
+  },
+  "RNPC.Wornhardt.Cycle11.O1a": {
+    "en": "e7af2ddb",
+    "pl": "Dla mnie?"
+  },
+  "RNPC.Wornhardt.Cycle11.O1b": {
+    "en": "8b9409d3",
+    "pl": "A co ja mam z tym zrobić?"
+  },
+  "RNPC.Wornhardt.Cycle11.R1": {
+    "en": "b597306a",
+    "pl": "Ciii! Nie pytaj, tylko bierz!"
+  },
+  "RNPC.Wornhardt.Cycle11.R1a": {
+    "en": "bb90f1b7",
+    "pl": "Heh. Już wyjaśniam...[]To mój pierwszy stetoskop. Bez niego nie byłbym tu, gdzie jestem.[]Kiedyś słuchałem nim własnego serca... żeby przypomnieć sobie, po co żyję. Ale już go do tego nie potrzebuję, bo teraz przypominasz mi o tym <i>ty</i>, XX. Więc proszę, miej go blisko!"
+  },
+  "RNPC.Wornhardt.Cycle11.R1b": {
+    "en": "93c07494",
+    "pl": "To mój pierwszy stetoskop. Bez niego nie byłbym tu, gdzie jestem.[]Kiedyś słuchałem nim własnego serca... żeby przypomnieć sobie, po co żyję. Ale już go do tego nie potrzebuję, bo teraz przypominasz mi o tym <i>ty</i>, XX. Więc proszę, miej go blisko!"
+  },
+  "RNPC.Wornhardt.AcceptProposal": {
+    "en": "37536141",
+    "pl": "... Naprawdę mówisz poważnie?[]XX, ślub z tobą uczyniłby mnie najszczęśliwszym człowiekiem w miasteczku! Tak, zróbmy to! Zajmę się przygotowaniami, a ty bądź jutro o 16:00 przy ołtarzu."
+  },
+  "RNPC.Wornhardt.Cycle00.D": {
+    "en": "18e96adc",
+    "pl": "Hej, witam w sąsiedztwie! Jestem doktor Wornhardt. Jak dla mnie wyglądasz zdrowo, ale gdyby coś ci dolegało, przyjdź do mnie."
+  },
+  "RNPC.Wornhardt.Cycle00.O1": {
+    "en": "44991f44",
+    "pl": "O, dzięki! Jestem XX, miło mi, doktorze."
+  },
+  "RNPC.Wornhardt.Cycle00.R1": {
+    "en": "8565165f",
+    "pl": "Możesz mówić mi po prostu Wornhardt, jeśli nie chcesz \"doktorze\". Tak naprawdę wszystko mi jedno!"
+  },
+  "RNPC.Wornhardt.Cycle01.D": {
+    "en": "d5525d36",
+    "pl": "Dobrze się tu urządzasz?[]O czym myślisz?"
+  },
+  "RNPC.Wornhardt.Cycle01.O1": {
+    "en": "b8311162",
+    "pl": "Mieszkasz tu całe życie, doktorze?"
+  },
+  "RNPC.Wornhardt.Cycle01.O1a": {
+    "en": "37659845",
+    "pl": "Tęsknisz za południem?"
+  },
+  "RNPC.Wornhardt.Cycle01.O1b": {
+    "en": "e63c64a2",
+    "pl": "Z południa? Ale przecież jesteś taki..."
+  },
+  "RNPC.Wornhardt.Cycle01.O2": {
+    "en": "7b209aac",
+    "pl": "Jesteś jedynym lekarzem w Sun Haven?"
+  },
+  "RNPC.Wornhardt.Cycle01.O2a": {
+    "en": "2a292b54",
+    "pl": "Ktoś mógłby pomyśleć, że jesteś leniwy."
+  },
+  "RNPC.Wornhardt.Cycle01.O2b": {
+    "en": "4926331e",
+    "pl": "Więcej osób powinno się czasem ponudzić."
+  },
+  "RNPC.Wornhardt.Cycle01.R1": {
+    "en": "742d3fc6",
+    "pl": "Nie, przeniosłem się tu z Wysp Południowych jakiś rok temu. Południe jest wspaniałe, ale mam szczęście, że tu trafiłem. Sun Haven dobrze mi robi."
+  },
+  "RNPC.Wornhardt.Cycle01.R1a": {
+    "en": "3ec3a33f",
+    "pl": "Powiem ci, za czym tęsknię: za owocami. Drzewa owocowe rosną tam na każdym kroku. Codziennie w drodze do pracy zrywałem sobie darmowe śniadanie! Jedno zmartwienie mniej, prawda?"
+  },
+  "RNPC.Wornhardt.Cycle01.R1b": {
+    "en": "53d88b83",
+    "pl": "Wiem, co chcesz powiedzieć: bardzo blady. Uwierz mi, dorastać na tropikalnej wyspie z taką cerą to było wyzwanie."
+  },
+  "RNPC.Wornhardt.Cycle01.R2": {
+    "en": "9bc82650",
+    "pl": "Spokojnie, mam wszystko, czego trzeba, by zadbać o miasteczko. Zresztą prawie wszyscy są tu w świetnym zdrowiu. Szczerze mówiąc, trochę się nudzę, ale zdecydowanie wolę nudę od stresu."
+  },
+  "RNPC.Wornhardt.Cycle01.R2a": {
+    "en": "adb6ed30",
+    "pl": "Dobrze, że nie obchodzi mnie, co ktoś mógłby pomyśleć!"
+  },
+  "RNPC.Wornhardt.Cycle01.R2b": {
+    "en": "cd72aeff",
+    "pl": "W pełni się zgadzam. Zawsze czuję się lepiej, gdy zwolnię i złapię oddech. W Sun Haven mogę to robić częściej niż kiedykolwiek."
+  },
+  "RNPC.Wornhardt.Cycle02.D": {
+    "en": "8ab3de01",
+    "pl": "Sun Haven to takie miłe miasteczko. Aż trudno uwierzyć, że niektórzy boją się tu przyjeżdżać."
+  },
+  "RNPC.Wornhardt.Cycle02.O1": {
+    "en": "ae1da319",
+    "pl": "Martwią cię te plotki?"
+  },
+  "RNPC.Wornhardt.Cycle02.O1a": {
+    "en": "3d68ae52",
+    "pl": "Dobrze, że w razie czego mamy tu ciebie."
+  },
+  "RNPC.Wornhardt.Cycle02.O1b": {
+    "en": "15a8a0d1",
+    "pl": "Chyba do tego nie dojdzie."
+  },
+  "RNPC.Wornhardt.Cycle02.O2": {
+    "en": "b40a8c4c",
+    "pl": "Jak długo zamierzasz tu zostać, Wornhardcie?"
+  },
+  "RNPC.Wornhardt.Cycle02.O2a": {
+    "en": "0399445e",
+    "pl": "Trzeba pozwolić sobie na szczęście."
+  },
+  "RNPC.Wornhardt.Cycle02.O2b": {
+    "en": "b596e0b0",
+    "pl": "Czyli porzucisz Sun Haven, gdy tylko przestanie ci się podobać?"
+  },
+  "RNPC.Wornhardt.Cycle02.R1": {
+    "en": "47cb5621",
+    "pl": "Ach tak, Withergate, kraina potworów, miasto półświatka... Nic o tym nie wiem, ale sama myśl o napaści potworów jest niepokojąca, nawet jeśli mało prawdopodobna."
+  },
+  "RNPC.Wornhardt.Cycle02.R1a": {
+    "en": "8b9384f8",
+    "pl": "No tak, dobrze... Ale mam nadzieję, że do tego nie dojdzie. Przeniosłem się do Sun Haven, żeby uniknąć takich wrażeń."
+  },
+  "RNPC.Wornhardt.Cycle02.R1b": {
+    "en": "97e05b47",
+    "pl": "Ja też tak myślę, ale z tyłu głowy mam taki głosik, który wciąż mi przypomina o rzeczach, które mnie niepokoją. Od dawna próbuję go nie słuchać."
+  },
+  "RNPC.Wornhardt.Cycle02.R2": {
+    "en": "75d72105",
+    "pl": "Nie zastanawiałem się nad tym zbyt wiele, ale dopóki jest mi tu dobrze, nie widzę powodu, by wyjeżdżać."
+  },
+  "RNPC.Wornhardt.Cycle02.R2a": {
+    "en": "ad72390a",
+    "pl": "Zgadzam się. Powinniśmy cieszyć się drobnymi radościami, póki są.[]Lubię z tobą gadać, XX. Z jakiegoś powodu ta rozmowa po prostu płynie."
+  },
+  "RNPC.Wornhardt.Cycle02.R2b": {
+    "en": "8217e2c4",
+    "pl": "Tego nie powiedziałem, XX. Nie ma się co denerwować. Może weź parę głębokich oddechów i się odpręż?"
+  },
+  "RNPC.Wornhardt.Cycle03.D": {
+    "en": "6e84f905",
+    "pl": "Hej, XX, dobrze się bawisz? Tu zawsze jest co robić![]Dużo czasu spędzam na zwiedzaniu miasteczka. Oczywiście gdy nie pracuję."
+  },
+  "RNPC.Wornhardt.Cycle03.O1": {
+    "en": "ff8a8196",
+    "pl": "Masz jakieś hobby, tak dla przyjemności?"
+  },
+  "RNPC.Wornhardt.Cycle03.O1a": {
+    "en": "543a42be",
+    "pl": "Nie marnuj tak jedzenia."
+  },
+  "RNPC.Wornhardt.Cycle03.O1b": {
+    "en": "2ed79917",
+    "pl": "Brzmi świetnie! Na pewno fantastycznie gotujesz."
+  },
+  "RNPC.Wornhardt.Cycle03.O2": {
+    "en": "6dfc4310",
+    "pl": "Masz w okolicy jakieś ulubione miejsce?"
+  },
+  "RNPC.Wornhardt.Cycle03.O2a": {
+    "en": "e541b372",
+    "pl": "Muszę spróbować!"
+  },
+  "RNPC.Wornhardt.Cycle03.O2b": {
+    "en": "4806015b",
+    "pl": "Od kręcących się rzeczy mam zawroty głowy..."
+  },
+  "RNPC.Wornhardt.Cycle03.R1": {
+    "en": "651e818b",
+    "pl": "Lubię gotować sobie duże obiady, jeśli to się liczy. Zwykle wychodzi mi jednak za dużo. Może następnym razem dam ci trochę?"
+  },
+  "RNPC.Wornhardt.Cycle03.R1a": {
+    "en": "0ad435f2",
+    "pl": "Spokojnie, XX, nie marnuję jedzenia. Dzielę się z moją myszą, Charliem. Nie wyciągajmy o sobie pochopnych wniosków, dobrze?"
+  },
+  "RNPC.Wornhardt.Cycle03.R1b": {
+    "en": "558d64a5",
+    "pl": "Heh, o to trzeba zapytać moją mysz, Charliego. To z nim się dzielę, gdy ugotuję za dużo!"
+  },
+  "RNPC.Wornhardt.Cycle03.R2": {
+    "en": "3bbd232a",
+    "pl": "Uwielbiam wiatraki przy drodze na plażę. Na pewno już je znasz, prawda?[]Spróbuj tego: połóż się na trawie i patrz, jak kręcą się na tle nieba. To zawsze odrywa mnie od myśli. Hipnotyzuje mnie, jak kręcą się jednocześnie. Ciekawe, jak one to robią?"
+  },
+  "RNPC.Wornhardt.Cycle03.R2a": {
+    "en": "0692a9a0",
+    "pl": "Tylko uważaj, żeby się nie spalić. Raz tam zasnąłem i wróciłem czerwony jak krab Petera."
+  },
+  "RNPC.Wornhardt.Cycle03.R2b": {
+    "en": "74fc4eeb",
+    "pl": "W takim razie zawsze jest plaża. Tam też nie brakuje naturalnego piękna. Takie właśnie jest Sun Haven, piękno widać wszędzie, gdziekolwiek spojrzysz."
+  },
+  "RNPC.Wornhardt.Cycle04.D": {
+    "en": "7641c3cc",
+    "pl": "Miło cię widzieć, XX... Hola, dość mocno mi się przyglądasz. Coś nie tak?"
+  },
+  "RNPC.Wornhardt.Cycle04.O1": {
+    "en": "7597cba4",
+    "pl": "Już od jakiegoś czasu chcę to powiedzieć... masz naprawdę świetne włosy!"
+  },
+  "RNPC.Wornhardt.Cycle04.O1a": {
+    "en": "5ea12bed",
+    "pl": "Zdecydowanie ci pasują."
+  },
+  "RNPC.Wornhardt.Cycle04.O1b": {
+    "en": "bf2b6619",
+    "pl": "Widać, że teraz lepiej o siebie dbasz."
+  },
+  "RNPC.Wornhardt.Cycle04.O2": {
+    "en": "7be1cc35",
+    "pl": "Przepraszam, tak mi się zapatrzyło."
+  },
+  "RNPC.Wornhardt.Cycle04.O2a": {
+    "en": "5271bb0d",
+    "pl": "Właściwie to chcę powiedzieć, że całkiem dobrze wyglądasz!"
+  },
+  "RNPC.Wornhardt.Cycle04.O2b": {
+    "en": "75b46bf5",
+    "pl": "Porządny sen wszystko naprawi."
+  },
+  "RNPC.Wornhardt.Cycle04.R1": {
+    "en": "6cae8827",
+    "pl": "O! Hah, dziękuję. Urosły mi jeszcze przed przeprowadzką, gdy niezbyt o siebie dbałem. A potem postanowiłem je zostawić!"
+  },
+  "RNPC.Wornhardt.Cycle04.R1a": {
+    "en": "9e3f0d0f",
+    "pl": "Cieszę się, że tak myślisz. Zawsze miło dostać niespodziewany komplement."
+  },
+  "RNPC.Wornhardt.Cycle04.R1b": {
+    "en": "7c241408",
+    "pl": "Dzięki! Chyba mam dziś dobry dzień do włosów, haha!"
+  },
+  "RNPC.Wornhardt.Cycle04.R2": {
+    "en": "044cb664",
+    "pl": "Nic się nie stało, XX. Wiem, że czasem wyglądam na trochę zmęczonego. Nic dziwnego po dwunastu latach w tym zawodzie."
+  },
+  "RNPC.Wornhardt.Cycle04.R2a": {
+    "en": "a1efd316",
+    "pl": "O? Heh, umiesz człowieka oczarować, XX! Mam nadzieję, że spędzimy razem dużo czasu."
+  },
+  "RNPC.Wornhardt.Cycle04.R2b": {
+    "en": "5ef8f955",
+    "pl": "O? Hm. Nie do końca szukałem takiej rady, ale i tak dziękuję."
+  },
+  "RNPC.Wornhardt.Cycle05.D": {
+    "en": "68cb2069",
+    "pl": "Widzę, że czujesz się w Sun Haven jak u siebie! Mnie trochę zajęło, zanim naprawdę poczułem się tu miejscowym."
+  },
+  "RNPC.Wornhardt.Cycle05.O1": {
+    "en": "447eb97d",
+    "pl": "A co właściwie sprowadziło cię do Sun Haven?"
+  },
+  "RNPC.Wornhardt.Cycle05.O1a": {
+    "en": "2cb03c31",
+    "pl": "Ale na pewno tęsknisz za rodziną i przyjaciółmi."
+  },
+  "RNPC.Wornhardt.Cycle05.O1b": {
+    "en": "21093c08",
+    "pl": "Nie zastanawiasz się czasem, jak wyspa radzi sobie bez ciebie?"
+  },
+  "RNPC.Wornhardt.Cycle05.O2": {
+    "en": "151016b4",
+    "pl": "Byłeś kiedyś u Eliosa na Smoczym Szczycie?"
+  },
+  "RNPC.Wornhardt.Cycle05.O2a": {
+    "en": "d52892b6",
+    "pl": "Elios na pewno mógłby jakoś pomóc ci w pracy."
+  },
+  "RNPC.Wornhardt.Cycle05.O2b": {
+    "en": "454dc733",
+    "pl": "Chyba wiesz, co dla ciebie najlepsze. Zaufaj przeczuciu."
+  },
+  "RNPC.Wornhardt.Cycle05.R1": {
+    "en": "fc84199b",
+    "pl": "Można powiedzieć, że praca. Ale tak naprawdę po prostu potrzebowałem zmiany. Przyszedł taki czas, gdy zrozumiałem, że wyspa nie jest już moim domem."
+  },
+  "RNPC.Wornhardt.Cycle05.R1ab": {
+    "en": "fc7b21df",
+    "pl": "Teraz patrzę przed siebie. Nie ma co oglądać się za siebie, gdy czeka piękna przyszłość. Na pewno to rozumiesz, w końcu też mieszkasz tu od niedawna."
+  },
+  "RNPC.Wornhardt.Cycle05.R2": {
+    "en": "eded33db",
+    "pl": "Nie, nie odwiedziłem Smoka Słońca. Gdy tu przyjechałem, Lucia powiedziała mi, że powinienem z tym trochę poczekać.[]Zresztą nie wiem, co Elios mógłby dla mnie zrobić. Mówię to z całym szacunkiem, ale nie używam magii, jestem lekarzem. Trzymam się tego, co znam."
+  },
+  "RNPC.Wornhardt.Cycle05.R2a": {
+    "en": "e6ffd2f7",
+    "pl": "Nie chcę cię urazić, ale po prostu nie wiesz, o czym mówisz."
+  },
+  "RNPC.Wornhardt.Cycle05.R2b": {
+    "en": "2335e20a",
+    "pl": "Dziękuję, XX. Jasne, myśl, że Elios magicznie poprawi ci życie, jest kusząca, ale mnie to nie pomaga."
+  },
+  "RNPC.Wornhardt.Cycle06.D": {
+    "en": "8dceae3a",
+    "pl": "Odpoczywasz ostatnio trochę więcej? Naprawdę dobrze wyglądasz!"
+  },
+  "RNPC.Wornhardt.Cycle06.O1": {
+    "en": "fbbd4823",
+    "pl": "Ty też dobrze wyglądasz, doktorze!"
+  },
+  "RNPC.Wornhardt.Cycle06.O1a": {
+    "en": "0f664a05",
+    "pl": "Och, to tylko z grzeczności."
+  },
+  "RNPC.Wornhardt.Cycle06.O1b": {
+    "en": "1aa82cbe",
+    "pl": "Od razu widać, że coś zmieniłeś. Brawo, doktorku!"
+  },
+  "RNPC.Wornhardt.Cycle06.O2": {
+    "en": "6875bef3",
+    "pl": "A jak odpoczywa lekarz z Sun Haven?"
+  },
+  "RNPC.Wornhardt.Cycle06.O2a": {
+    "en": "11b65483",
+    "pl": "Jesteś blisko z Camilą?"
+  },
+  "RNPC.Wornhardt.Cycle06.O2b": {
+    "en": "1ee5ad60",
+    "pl": "Co zwykle zamawiasz w karczmie?"
+  },
+  "RNPC.Wornhardt.Cycle06.R1": {
+    "en": "19e0078c",
+    "pl": "Tak myślisz? Ostatnio staram się trochę więcej ćwiczyć. Dobrze wiedzieć, że to widać!"
+  },
+  "RNPC.Wornhardt.Cycle06.R1a": {
+    "en": "2458e8d7",
+    "pl": "Nie wiem, po co mi to mówisz, XX."
+  },
+  "RNPC.Wornhardt.Cycle06.R1b": {
+    "en": "0c245afc",
+    "pl": "Wiesz, XX, gdy z kimś rozmawiam, staram się, by poczuł się ze sobą dobrze. Ale sam nieczęsto mam okazję się tak czuć.[]Chyba po prostu próbuję powiedzieć: dzięki!"
+  },
+  "RNPC.Wornhardt.Cycle06.R2": {
+    "en": "8e9d9285",
+    "pl": "Karczma jest taka ciepła i przytulna, to najlepsze miejsce na odpoczynek. Z Ronaldem i Mari też dobrze się gada, a jak mam szczęście, to wieczorem spotykam tam Camilę. Często miło nam się rozmawia."
+  },
+  "RNPC.Wornhardt.Cycle06.R2a": {
+    "en": "f69b7291",
+    "pl": "Chyba można tak powiedzieć. Nie ma w tym nic romantycznego, jest na to dla mnie trochę za młoda. Ale to dobre towarzystwo w spokojne wieczory."
+  },
+  "RNPC.Wornhardt.Cycle06.R2b": {
+    "en": "290e3f61",
+    "pl": "Po prostu lubię wypić coś do porządnego, dużego burgera... O rany, teraz myślę tylko o jedzeniu. Mari cię przysłała? Jest sprytna, więc wcale bym się nie zdziwił!"
+  },
+  "RNPC.Wornhardt.Cycle07.D": {
+    "en": "7ff27aff",
+    "pl": "Witaj. Słyszysz dziś ptaki? Tyle pieśni do słuchania![]A tak w ogóle, o czym myślisz?"
+  },
+  "RNPC.Wornhardt.Cycle07.O1": {
+    "en": "b3ec47bf",
+    "pl": "Spotykasz się z kimś, Wornhardcie?"
+  },
+  "RNPC.Wornhardt.Cycle07.O1a": {
+    "en": "455b9280",
+    "pl": "Randka z tobą? Brzmi świetnie!"
+  },
+  "RNPC.Wornhardt.Cycle07.R1": {
+    "en": "903ec7f2",
+    "pl": "Ja? Och, nie. To znaczy, parę osób na pewno wpadło mi w oko, ale niezbyt się z tym \"wychylam\", jeśli wiesz, o co mi chodzi.[]Czemu pytasz? Chyba... nie chcesz zaprosić mnie na randkę, co?"
+  },
+  "RNPC.Wornhardt.Cycle07.R1a": {
+    "en": "28712e96",
+    "pl": "No nie mów! Cóż, dobrze. Znajdę dla ciebie trochę czasu, XX. Spotkajmy się jutro przed szpitalem. Powiedzmy... o 10:00?"
+  },
+  "RNPC.Wornhardt.Cycle07.R1b": {
+    "en": "c1238ab4",
+    "pl": "Ach, no, jeśli zmienisz zdanie, to może spotkajmy się jutro przed szpitalem? Powiedzmy... o 10:00? Oczywiście tylko jeśli chcesz."
+  },
+  "RNPC.Wornhardt.Cycle08.D": {
+    "en": "82187d82",
+    "pl": "No proszę, oto i moja ulubiona osoba z farmy! Życzę ci długiej i udanej pracy na roli, XX."
+  },
+  "RNPC.Wornhardt.Cycle08.O1": {
+    "en": "805439d5",
+    "pl": "Uważasz się za człowieka sukcesu, Wornhardcie?"
+  },
+  "RNPC.Wornhardt.Cycle08.O1a": {
+    "en": "c1b47cd2",
+    "pl": "Zaskakująco niewiele ci trzeba, Wornhardcie."
+  },
+  "RNPC.Wornhardt.Cycle08.O1b": {
+    "en": "ce1ab91a",
+    "pl": "Mam nadzieję, że mnie też się tak uda."
+  },
+  "RNPC.Wornhardt.Cycle08.O2": {
+    "en": "3ec3b9c6",
+    "pl": "A jakie masz plany na dłuższą metę, Wornhardcie?"
+  },
+  "RNPC.Wornhardt.Cycle08.O2a": {
+    "en": "ca7f0ace",
+    "pl": "To dość nieodpowiedzialne, zwłaszcza u lekarza."
+  },
+  "RNPC.Wornhardt.Cycle08.O2b": {
+    "en": "d0e5c20d",
+    "pl": "Dobrze jest skupić się na tym, co teraz."
+  },
+  "RNPC.Wornhardt.Cycle08.R1": {
+    "en": "58e33c71",
+    "pl": "Rety, poważne pytanie. Niech pomyślę...[]Wiesz co, chyba tak. Głównie dlatego, że znalazłem miejsce, które z radością nazywam domem. Więcej sukcesu mi nie trzeba."
+  },
+  "RNPC.Wornhardt.Cycle08.R1a": {
+    "en": "88144c53",
+    "pl": "Dzięki, ale możesz zmienić zdanie, gdy lepiej mnie poznasz!"
+  },
+  "RNPC.Wornhardt.Cycle08.R1b": {
+    "en": "cc3f644a",
+    "pl": "Po prostu się nie poddawaj, XX. Jestem zupełnie pewien, że niedługo ci się uda."
+  },
+  "RNPC.Wornhardt.Cycle08.R2": {
+    "en": "19c15237",
+    "pl": "Na dłuższą metę, co? Będę szczery. Wciąż jeszcze się tu urządzam. Ani trochę nie myślałem o jakiejś dalekiej przyszłości. Staram się po prostu cieszyć chwilą."
+  },
+  "RNPC.Wornhardt.Cycle08.R2a": {
+    "en": "8aa273b0",
+    "pl": "Nieodpowiedzialne jest oczekiwać zbyt wiele od siebie. I od innych."
+  },
+  "RNPC.Wornhardt.Cycle08.R2b": {
+    "en": "3f771d3e",
+    "pl": "W tym się zgadzamy! Łatwo dać się wciągnąć życiu i zapomnieć, że można się nim cieszyć."
+  },
+  "RNPC.Wornhardt.Cycle09.D": {
+    "en": "9cda1856",
+    "pl": "Hej, XX, kto według ciebie jest lepszym opiekunem? Ja czy Kitty?[]A wiesz co, nie ma co porównywać. Nie powinienem się nią przejmować."
+  },
+  "RNPC.Wornhardt.Cycle09.O1": {
+    "en": "fb294340",
+    "pl": "No, nikt nie mówi na nią \"doktor Kitty\", prawda?"
+  },
+  "RNPC.Wornhardt.Cycle09.O1a": {
+    "en": "f8505046",
+    "pl": "Nie przejmuj się Kitty, wiesz, co robisz."
+  },
+  "RNPC.Wornhardt.Cycle09.O1b": {
+    "en": "f12b6b8f",
+    "pl": "Mógłbyś mieć w sobie więcej ciepła."
+  },
+  "RNPC.Wornhardt.Cycle09.O2": {
+    "en": "143c76cd",
+    "pl": "Umiesz dbać o ludzi, a co ze zwierzętami?"
+  },
+  "RNPC.Wornhardt.Cycle09.O2a": {
+    "en": "e674077b",
+    "pl": "Czemu mysz?"
+  },
+  "RNPC.Wornhardt.Cycle09.O2b": {
+    "en": "c4d9b728",
+    "pl": "Myszy są świetne!"
+  },
+  "RNPC.Wornhardt.Cycle09.R1": {
+    "en": "8e1de708",
+    "pl": "Racja, mam na to papiery. Chodzi o to, że powiedziała, że powinienem dawać pacjentom więcej miłości. Chyba z ludźmi to tak nie działa."
+  },
+  "RNPC.Wornhardt.Cycle09.R1a": {
+    "en": "1fbf794e",
+    "pl": "No tak, no tak. Oczywiście, muszę po prostu trochę bardziej sobie zaufać. Dzięki, że ustawiasz mnie do pionu, XX."
+  },
+  "RNPC.Wornhardt.Cycle09.R1b": {
+    "en": "40adfcaf",
+    "pl": "Naprawdę tak myślisz? A tak się staram być przyjazny."
+  },
+  "RNPC.Wornhardt.Cycle09.R2": {
+    "en": "ca73ccc1",
+    "pl": "No jasne, mam mysz. Mówiłem ci o niej? To chłopak i ma na imię Charlie! Jest naprawdę mądry, aż trudno uwierzyć."
+  },
+  "RNPC.Wornhardt.Cycle09.R2a": {
+    "en": "24cdb418",
+    "pl": "Charlie mieszkał w moim domu, zanim się wprowadziłem, więc po prostu kupiłem mu klatkę i jedzenie i od tamtej pory jesteśmy kumplami."
+  },
+  "RNPC.Wornhardt.Cycle09.R2b": {
+    "en": "e9dba1cc",
+    "pl": "Zgadzam się! Do tego opieka nad Charliem jest naprawdę łatwa. Pomijając karmienie, pojenie, czyszczenie klatki, kąpiele i badania, właściwie dba o siebie sam!"
+  },
+  "RNPC.Wornhardt.Cycle10.D": {
+    "en": "c1c0a0fb",
+    "pl": "Hej, XX, właśnie o tobie myślałem. Właściwie to ostatnio dużo o tobie myślę."
+  },
+  "RNPC.Wornhardt.Cycle10.O1": {
+    "en": "594a3383",
+    "pl": "Mam nadzieję, że same dobre rzeczy."
+  },
+  "RNPC.Wornhardt.Cycle10.R1": {
+    "en": "1ec07879",
+    "pl": "Zdecydowanie. Tak naprawdę, XX, miałem nadzieję, że może pójdziemy na randkę. Co ty na to, hm?"
+  },
+  "RNPC.Wornhardt.Cycle10.R1a": {
+    "en": "1007cd78",
+    "pl": "Fantastycznie! Przyjdź jutro o 17:00 pod mój dom. XX, będzie świetnie!"
+  },
+  "RNPC.Wornhardt.Cycle10.R1b": {
+    "en": "ed03bc87",
+    "pl": "Och... naprawdę? Może źle odczytałem to, co jest między nami. Mój błąd. Jeśli zmienisz zdanie, śmiało przyjdź jutro o 17:00 pod mój dom. Będę wolny, gdyby naszła cię ochota."
+  },
+  "RNPC.Wornhardt.Cycle12.D": {
+    "en": "47f1a98e",
+    "pl": "Hej, XX, chyba usłyszałem wczoraj w karczmie, że ktoś o nas mówi.[]Nie znoszę, gdy ktoś obgaduje mnie za plecami..."
+  },
+  "RNPC.Wornhardt.Cycle12.O1": {
+    "en": "c44376cd",
+    "pl": "Aż tak cię to krępuje?"
+  },
+  "RNPC.Wornhardt.Cycle12.O1a": {
+    "en": "0f0a625c",
+    "pl": "Akurat, na pewno uwielbiasz być w centrum uwagi!"
+  },
+  "RNPC.Wornhardt.Cycle12.O1b": {
+    "en": "2c3b44a4",
+    "pl": "Tak myślę, nie przepadasz za byciem w centrum uwagi."
+  },
+  "RNPC.Wornhardt.Cycle12.O2": {
+    "en": "007b1a70",
+    "pl": "Postaraj się tym nie przejmować."
+  },
+  "RNPC.Wornhardt.Cycle12.O2a": {
+    "en": "51366edb",
+    "pl": "Możemy w odwecie obgadać całe miasteczko."
+  },
+  "RNPC.Wornhardt.Cycle12.O2b": {
+    "en": "b7165e0c",
+    "pl": "A kto to był?"
+  },
+  "RNPC.Wornhardt.Cycle12.R1": {
+    "en": "0d14a31f",
+    "pl": "Trochę, ale to nieważne. Chyba po prostu nie sądziłem, że jeszcze kiedyś będę wart plotek.[]Ale jeśli pytasz, czy lubię taką uwagę? Nie bardzo, nic mi to nie daje."
+  },
+  "RNPC.Wornhardt.Cycle12.R1a": {
+    "en": "7940e02c",
+    "pl": "No to zupełnie się co do mnie mylisz."
+  },
+  "RNPC.Wornhardt.Cycle12.R1b": {
+    "en": "bc0830dd",
+    "pl": "Heh, chyba już całkiem dobrze mnie znasz. Cieszę się, XX."
+  },
+  "RNPC.Wornhardt.Cycle12.R2": {
+    "en": "7b81638d",
+    "pl": "Wiem i naprawdę się staram. Niektóre rzeczy po prostu zachodzą mi za skórę. Mam złe wspomnienia z plotkami, i tyle."
+  },
+  "RNPC.Wornhardt.Cycle12.R2a": {
+    "en": "f081d9c6",
+    "pl": "Heh, to chyba nie będzie konieczne. Ale dzięki, że mnie rozśmieszasz, XX."
+  },
+  "RNPC.Wornhardt.Cycle12.R2b": {
+    "en": "0fdc1c00",
+    "pl": "Och, Calvin i paru strażników. Chyba nie powinno mnie to dziwić, Calvin ciągle o kimś gada."
+  },
+  "RNPC.Wornhardt.Cycle13.D": {
+    "en": "e9714a2f",
+    "pl": "Odkąd jesteśmy razem, przybieram na wadze. To dobrze, wcześniej byłem trochę za chudy."
+  },
+  "RNPC.Wornhardt.Cycle13.O1": {
+    "en": "552f7b5b",
+    "pl": "Właśnie mi się zdawało, że wyglądasz zdrowiej."
+  },
+  "RNPC.Wornhardt.Cycle13.O1a": {
+    "en": "f4192e4a",
+    "pl": "No dobrze: nikt nie nosi białego fartucha tak jak ty!"
+  },
+  "RNPC.Wornhardt.Cycle13.O1b": {
+    "en": "8eebe6c4",
+    "pl": "Nie chcę, żeby ci od tego uderzyła woda sodowa do głowy."
+  },
+  "RNPC.Wornhardt.Cycle13.O2": {
+    "en": "35cb201a",
+    "pl": "Skoro jesteśmy razem, to leczysz mnie za darmo?"
+  },
+  "RNPC.Wornhardt.Cycle13.O2a": {
+    "en": "1adde1d7",
+    "pl": "Z tym radź sobie sam, Wornhardcie."
+  },
+  "RNPC.Wornhardt.Cycle13.O2b": {
+    "en": "c5e8863b",
+    "pl": "Zawsze cię wesprę, nawet jeśli mam płacić twoje rachunki."
+  },
+  "RNPC.Wornhardt.Cycle13.R1": {
+    "en": "e9ea5eae",
+    "pl": "O, tak? No to następnym razem śmiało o tym wspomnij! Nie mam nic przeciwko pochlebstwom. Kto nie lubi miłego komplementu?"
+  },
+  "RNPC.Wornhardt.Cycle13.R1a": {
+    "en": "af7c8256",
+    "pl": "Pomijając to, że oprócz mnie nikt w Sun Haven nie nosi białego fartucha, przyjmuję komplement. Haha, dziękuję, XX!"
+  },
+  "RNPC.Wornhardt.Cycle13.R1b": {
+    "en": "88d9e3c9",
+    "pl": "Naprawdę się tego boisz? Jestem dorosły, XX. Umiem sobie radzić z własnym ego."
+  },
+  "RNPC.Wornhardt.Cycle13.R2": {
+    "en": "26d975fb",
+    "pl": "Wiesz, wciąż muszę z czegoś żyć. Chyba że chcesz płacić moje rachunki?"
+  },
+  "RNPC.Wornhardt.Cycle13.R2a": {
+    "en": "bd20ffe0",
+    "pl": "Haha, jakoś sobie poradzę! Lekarz całkiem nieźle zarabia."
+  },
+  "RNPC.Wornhardt.Cycle13.R2b": {
+    "en": "a494e938",
+    "pl": "Na szczęście do tego nie dojdzie. Lekarz całkiem nieźle zarabia."
+  },
+  "RNPC.Wornhardt.Cycle14.D": {
+    "en": "b87585f6",
+    "pl": "Gdy codziennie widzę twoją twarz, myślę, że jestem chyba największym szczęściarzem na świecie."
+  },
+  "RNPC.Wornhardt.Cycle14.O1": {
+    "en": "546538e7",
+    "pl": "Największy szczęściarz na świecie byłby też bogaty."
+  },
+  "RNPC.Wornhardt.Cycle14.O1a": {
+    "en": "0983808f",
+    "pl": "Buuuuu."
+  },
+  "RNPC.Wornhardt.Cycle14.O1b": {
+    "en": "981d35b6",
+    "pl": "Dobre!"
+  },
+  "RNPC.Wornhardt.Cycle14.O2": {
+    "en": "3cb944d5",
+    "pl": "To ty masz szczęście? Ty chodzisz z kimś z farmy, a ja z lekarzem!"
+  },
+  "RNPC.Wornhardt.Cycle14.O2a": {
+    "en": "5641d3ae",
+    "pl": "Nabijasz się z pacjenta? Tak chyba nie wolno?"
+  },
+  "RNPC.Wornhardt.Cycle14.O2b": {
+    "en": "290b1bd8",
+    "pl": "Czyli miasteczko ma szczęście, że ma nas oboje."
+  },
+  "RNPC.Wornhardt.Cycle14.R1": {
+    "en": "90a2a1dc",
+    "pl": "Jestem bogaty. W miłość i czułość! Hehe."
+  },
+  "RNPC.Wornhardt.Cycle14.R1a": {
+    "en": "bb0cd360",
+    "pl": "Rozumiem, moje żarty są za dobre. Nie musisz tłumaczyć, to oczywiste. Za bardzo kochasz moje poczucie humoru."
+  },
+  "RNPC.Wornhardt.Cycle14.R1b": {
+    "en": "9d3df683",
+    "pl": "Już myślałem, że masz same zalety, a tu jeszcze lubisz kiepskie żarty!"
+  },
+  "RNPC.Wornhardt.Cycle14.R2": {
+    "en": "a1c59933",
+    "pl": "XX, jesteś w miasteczku równie ważną osobą jak ja. Farmy potrzebujemy dokładnie tak samo jak lekarza![]No, z wyjątkiem Alberta. Jemu lekarz jest potrzebny o <i>wiele</i> bardziej niż farma..."
+  },
+  "RNPC.Wornhardt.Cycle14.R2a": {
+    "en": "ddac192f",
+    "pl": "Wybacz, XX, ale muszę zachować poczucie humoru. To mój lekarski mechanizm obronny."
+  },
+  "RNPC.Wornhardt.Cycle14.R2b": {
+    "en": "c1a255ef",
+    "pl": "Sun Haven naprawdę odmieniło mi życie pod każdym względem. Wiem, że u ciebie jest tak samo, XX. Masz rację, obojgu nam się poszczęściło, i to z wielu powodów."
+  },
+  "RNPC.Wornhardt.Cycle15.D": {
+    "en": "5a9d55c0",
+    "pl": "Twój uśmiech jest jasny jak słońce, XX. Mam nadzieję, że dobrze mija ci dzień!"
+  },
+  "RNPC.Wornhardt.Cycle15.O1": {
+    "en": "0896c09a",
+    "pl": "Uśmiecham się tak tylko na twój widok!"
+  },
+  "RNPC.Wornhardt.Cycle15.O1a": {
+    "en": "04bfb573",
+    "pl": "Jeśli to prawda, to będziemy żyć baaaardzo długo."
+  },
+  "RNPC.Wornhardt.Cycle15.O1b": {
+    "en": "be29f71d",
+    "pl": "To nie brzmi zbyt naukowo."
+  },
+  "RNPC.Wornhardt.Cycle15.O2": {
+    "en": "49fcd810",
+    "pl": "Jesteś ze mną szczęśliwy, Wornhardcie?"
+  },
+  "RNPC.Wornhardt.Cycle15.O2a": {
+    "en": "9e81541c",
+    "pl": "Ja też mogę spędzić z tobą resztę życia."
+  },
+  "RNPC.Wornhardt.Cycle15.O2b": {
+    "en": "97f78a15",
+    "pl": "Trudno mi sobie wyobrazić coś tak długiego..."
+  },
+  "RNPC.Wornhardt.Cycle15.R1": {
+    "en": "8c773def",
+    "pl": "Ale słodzisz! Słyszałem właściwie o badaniach nad uśmiechem. Podobno ludzie, którzy więcej się uśmiechają, są zdrowsi i żyją dłużej."
+  },
+  "RNPC.Wornhardt.Cycle15.R1a": {
+    "en": "cb7f56b2",
+    "pl": "Dopilnuję, żeby codziennie była dla ciebie dawka uśmiechu!"
+  },
+  "RNPC.Wornhardt.Cycle15.R1b": {
+    "en": "1250660e",
+    "pl": "Może i nie. Szczerze mówiąc, nie ręczę za te badania, ale myśl i tak jest miła.[]Wyobrażasz sobie, że wypisuję receptę na uśmiech?"
+  },
+  "RNPC.Wornhardt.Cycle15.R2": {
+    "en": "f0d26734",
+    "pl": "Czy jestem... XX, nigdy nie byłem szczęśliwszy! Gdybyśmy byli na siebie skazani do końca życia, to i tak byłoby za krótko![]Och, heh. Niczego tym nie sugerowałem..."
+  },
+  "RNPC.Wornhardt.Cycle15.R2a": {
+    "en": "1edb9a7d",
+    "pl": "Nie chcę psuć tej chwili, ale mówimy o ślubie, tak? Czasem nie wyłapuję aluzji, heh.[]W każdym razie jestem gotowy, kiedy tylko ty będziesz."
+  },
+  "RNPC.Wornhardt.Cycle15.R2b": {
+    "en": "46f6b2b6",
+    "pl": "Och, jasne, rozumiem. Może to dla ciebie za wcześnie na taki krok, XX, i to jest w porządku. Ale gdy tylko przyjdzie czas... będę tu."
+  },
+  "RNPC.Wornhardt.Cycle16.D": {
+    "en": "78f62aa6",
+    "pl": "XX, czyżby trochę cię ubyło? Myślałem, że po ślubie powinno się raczej <i>przytyć</i>."
+  },
+  "RNPC.Wornhardt.Cycle16.O1": {
+    "en": "b46d0efc",
+    "pl": "To dobra lekarska rada?"
+  },
+  "RNPC.Wornhardt.Cycle16.O1a": {
+    "en": "6b8b908f",
+    "pl": "Mam pełnię szczęścia, Wornhardcie, nawet jeśli nie tyję."
+  },
+  "RNPC.Wornhardt.Cycle16.O1b": {
+    "en": "8ee1d1e0",
+    "pl": "Nie jesteśmy jak inne małżeństwa."
+  },
+  "RNPC.Wornhardt.Cycle16.O2": {
+    "en": "70a64100",
+    "pl": "Boisz się, że przybędzie ci parę kilo?"
+  },
+  "RNPC.Wornhardt.Cycle16.O2a": {
+    "en": "5707ae18",
+    "pl": "Pewnie dobrze by ci to zrobiło."
+  },
+  "RNPC.Wornhardt.Cycle16.O2b": {
+    "en": "647cd64e",
+    "pl": "Bzdura, dobrze wyglądasz!"
+  },
+  "RNPC.Wornhardt.Cycle16.R1": {
+    "en": "edefa30a",
+    "pl": "To nie do końca rada, ale zauważyłem to u małżeństw. Wielu po ślubie trochę tyje i według mnie to oznaka szczęścia!"
+  },
+  "RNPC.Wornhardt.Cycle16.R1a": {
+    "en": "06ee3c53",
+    "pl": "Heh, no to miło słyszeć! Hm, może powinienem się zważyć w szpitalu..."
+  },
+  "RNPC.Wornhardt.Cycle16.R1b": {
+    "en": "44e63af4",
+    "pl": "Hehe, tak myślisz?[]Też zawsze uważałem, że jest w nas coś wyjątkowego. Ciekawe, czy wszyscy tak mają?"
+  },
+  "RNPC.Wornhardt.Cycle16.R2": {
+    "en": "d9ec0cc2",
+    "pl": "Ach! Czyli to widać??[]Na pewno nie ruszam się tyle co ty, XX. Może powinienem biegać rano z Tonyą..."
+  },
+  "RNPC.Wornhardt.Cycle16.R2a": {
+    "en": "8389d179",
+    "pl": "Wiesz, XX, są delikatniejsze sposoby, by powiedzieć komuś, że ma schudnąć."
+  },
+  "RNPC.Wornhardt.Cycle16.R2b": {
+    "en": "260fbff5",
+    "pl": "O! Hah, no, skoro o tym mowa, mam dobrą wagę jak na swój wzrost. Ale oczywiście będę jej pilnował, żeby zachować zdrowie!"
+  },
+  "RNPC.Wornhardt.Cycle17.D": {
+    "en": "a8f82595",
+    "pl": "I co sądzisz? Jak na razie dobry ze mnie mąż?"
+  },
+  "RNPC.Wornhardt.Cycle17.O1": {
+    "en": "164c7f7b",
+    "pl": "Przecież dopiero co był ślub!"
+  },
+  "RNPC.Wornhardt.Cycle17.O1a": {
+    "en": "09ba70e1",
+    "pl": "Mężowie za dużo się martwią? Bo w tym jesteś świetny."
+  },
+  "RNPC.Wornhardt.Cycle17.O1b": {
+    "en": "51151a9a",
+    "pl": "Obie nogi masz prawe, Wornhardcie."
+  },
+  "RNPC.Wornhardt.Cycle17.O2": {
+    "en": "14c1f5c4",
+    "pl": "Skąd takie pytanie?"
+  },
+  "RNPC.Wornhardt.Cycle17.O2a": {
+    "en": "5ab77885",
+    "pl": "Przecież lekarz zawsze pracuje pod presją!"
+  },
+  "RNPC.Wornhardt.Cycle17.O2b": {
+    "en": "d6e7fe2e",
+    "pl": "Nie staraj się tak. Po prostu wyluzuj!"
+  },
+  "RNPC.Wornhardt.Cycle17.R1": {
+    "en": "a8fd9f94",
+    "pl": "Wiem, ale chcę się tylko upewnić, że wstałem prawą nogą."
+  },
+  "RNPC.Wornhardt.Cycle17.R1a": {
+    "en": "1ddd6807",
+    "pl": "Auć, zrozumiano. Chyba nie będę cię już męczył swoimi głupimi zmartwieniami."
+  },
+  "RNPC.Wornhardt.Cycle17.R1b": {
+    "en": "7015cd16",
+    "pl": "Co? Nieprawda... och, rozumiem! Hah, chwilę mi to zajęło. To miłe, XX. Dzięki, że próbujesz poprawić mi humor."
+  },
+  "RNPC.Wornhardt.Cycle17.R2": {
+    "en": "43ea1332",
+    "pl": "No, nie wiem. Nigdy wcześniej nie byłem z nikim tak blisko. Chyba po prostu czuję trochę presji, odkąd jesteśmy małżeństwem."
+  },
+  "RNPC.Wornhardt.Cycle17.R2ab": {
+    "en": "c3d9c985",
+    "pl": "Heh, racja. Pewnie za dużo o tym myślę."
+  },
+  "RNPC.Wornhardt.Cycle18.D": {
+    "en": "957892d7",
+    "pl": "Gdy tu przyjechałem, nie sądziłem, że zostanę. To miał być kolejny przystanek w drodze.[]A teraz mam tu własny dom, gabinet i cudowną drugą połówkę, a nawet poznałem Smoka Słońca. Czuję się prawie tak jak kiedyś na wyspie."
+  },
+  "RNPC.Wornhardt.Cycle18.O1": {
+    "en": "0005c382",
+    "pl": "Mówisz, że jest jak na wyspie?"
+  },
+  "RNPC.Wornhardt.Cycle18.O1a": {
+    "en": "d6ae2f85",
+    "pl": "Nie wiem, czy chcę tu zostać."
+  },
+  "RNPC.Wornhardt.Cycle18.O1b": {
+    "en": "adee8d8f",
+    "pl": "Mam tak samo."
+  },
+  "RNPC.Wornhardt.Cycle18.O2": {
+    "en": "1ad29bf5",
+    "pl": "Wciąż tęsknisz za wyspą?"
+  },
+  "RNPC.Wornhardt.Cycle18.O2a": {
+    "en": "3d3d8552",
+    "pl": "Przyjaciele na pewno też o tobie myślą."
+  },
+  "RNPC.Wornhardt.Cycle18.O2b": {
+    "en": "f2fcee04",
+    "pl": "Jaka duma mnie rozpiera!"
+  },
+  "RNPC.Wornhardt.Cycle18.R1": {
+    "en": "d01676c8",
+    "pl": "Tak! Jakby moje życie naprawdę było tutaj. Chyba niektórzy nazywają to \"zapuszczaniem korzeni\". W każdym razie chodzi o to, że jeszcze długo nie wyjadę z Sun Haven."
+  },
+  "RNPC.Wornhardt.Cycle18.R1a": {
+    "en": "0087448e",
+    "pl": "Kurczę, serio? A ja byłem pewien, że chcesz zostać, zwłaszcza że masz farmę. Musimy niedługo o tym pogadać."
+  },
+  "RNPC.Wornhardt.Cycle18.R1b": {
+    "en": "7b7cdc0b",
+    "pl": "Domyślałem się, zwłaszcza że masz farmę. Oczywiście zostaję w ogromnej mierze dla ciebie... To chyba oczywiste, prawda?"
+  },
+  "RNPC.Wornhardt.Cycle18.R2": {
+    "en": "799f2509",
+    "pl": "Czasem tak. Miałem tam przyjaciół. Ale to już za mną i myślę o tym tylko z ciepłem. Nie musisz się bać, że ucieknę z powrotem na południe. Teraz mój dom jest tutaj."
+  },
+  "RNPC.Wornhardt.Cycle18.R2a": {
+    "en": "2843ae36",
+    "pl": "Mam nadzieję. Na pewno wszyscy są szczęśliwi. A przynajmniej mam taką nadzieję.[]Szkoda, że Jun tego nie słyszał. Byłby zachwycony moimi postępami, może dałby mi nawet cukierka![]Wiem, że cukierki są dla dzieci, ale czasem Jun pozwala mi wziąć jednego, hehe."
+  },
+  "RNPC.Wornhardt.Cycle18.R2b": {
+    "en": "f6f13d7c",
+    "pl": "Heh, dzięki! Chyba faktycznie robię ostatnio postępy.[]Szkoda, że Jun tego nie słyszał. Byłby zachwycony moimi postępami, może dałby mi nawet cukierka![]Wiem, że cukierki są dla dzieci, ale czasem Jun pozwala mi wziąć jednego, hehe."
+  },
+  "RNPC.Wornhardt.Cycle19.D": {
+    "en": "da19963b",
+    "pl": "Odkąd mamy ślub, moje życie jest jaśniejsze, niż kiedykolwiek mogłem sobie wyobrazić. Gdy o tobie myślę, XX, serce aż pęka mi z miłości. I zacząłem myśleć, by tą miłością się podzielić... z rodziną. Oczywiście mówię o dziecku."
+  },
+  "RNPC.Wornhardt.Cycle19.R1": {
+    "en": "53c12c85",
+    "pl": "W takim razie zacznijmy poważnie myśleć o rodzinie, XX! Oczywiście jeśli naprawdę tego chcesz. Według mnie nasze życie i tak jest idealne, ale skoro oboje tego chcemy... to chyba sprawa załatwiona!"
+  },
+  "RNPC.Wornhardt.Cycle19.R2": {
+    "en": "ca7b85f0",
+    "pl": "Nie? W porządku. Nie potrzebuję dzieci, by być z tobą szczęśliwym, XX. Możemy żyć wygodnie i spokojnie, tylko we dwoje. To mi zupełnie wystarcza."
+  },
+  "RNPC.Wornhardt.CycleP10.D": {
+    "en": "46061ed2",
+    "pl": "Och, XX. Nie masz jeszcze za sobą corocznego badania. Musimy się kiedyś umówić."
+  },
+  "RNPC.Wornhardt.CycleP10.O1": {
+    "en": "780188e9",
+    "pl": "Ty chyba ciągle pilnujesz wszystkich i ich zdrowia."
+  },
+  "RNPC.Wornhardt.CycleP10.O1a": {
+    "en": "0f841a3c",
+    "pl": "Czasem bywa to trochę irytujące, ale wiem, że to dla mojego dobra."
+  },
+  "RNPC.Wornhardt.CycleP10.O1b": {
+    "en": "2338c7ab",
+    "pl": "Sun Haven ma szczęście, że ma tak oddanego lekarza."
+  },
+  "RNPC.Wornhardt.CycleP10.O2": {
+    "en": "951802d2",
+    "pl": "A po co mi coroczne badanie?"
+  },
+  "RNPC.Wornhardt.CycleP10.O2a": {
+    "en": "3436cb24",
+    "pl": "Nie, dzięki, doktorku."
+  },
+  "RNPC.Wornhardt.CycleP10.O2b": {
+    "en": "431d27ef",
+    "pl": "Jasne, zapisz mnie na jakiś bliski termin."
+  },
+  "RNPC.Wornhardt.CycleP10.R1": {
+    "en": "4e36ff14",
+    "pl": "To chyba pochwała, prawda? W końcu jestem lekarzem. Na tym polega moja praca!"
+  },
+  "RNPC.Wornhardt.CycleP10.R1a": {
+    "en": "e81ce46e",
+    "pl": "Hehe. Wiem, że lekarz może sprawiać wrażenie marudy, ale zaufaj mi. Robimy to, żeby pomagać."
+  },
+  "RNPC.Wornhardt.CycleP10.R1b": {
+    "en": "5b129701",
+    "pl": "Hej, dzięki. To... naprawdę dużo dla mnie znaczy."
+  },
+  "RNPC.Wornhardt.CycleP10.R2": {
+    "en": "59979965",
+    "pl": "Dobrze po prostu mieć wszystko pod kontrolą, nie sądzisz? A zwłaszcza zdrowie. Ciągle dajesz swojemu ciału w kość, więc warto się upewnić, że jesteś w dobrej formie."
+  },
+  "RNPC.Wornhardt.CycleP10.R2a": {
+    "en": "9f8ca3a6",
+    "pl": "Rozumiem. No cóż, nie mogę cię zmusić, choć uważam, że to dość nierozsądne."
+  },
+  "RNPC.Wornhardt.CycleP10.R2b": {
+    "en": "2bcf4aea",
+    "pl": "Świetnie. Teraz mam właściwie pełny grafik, ale dobrze wiedzieć, że poważnie traktujesz wizyty. Dam znać, gdy zwolni się miejsce, i cię zapiszemy."
+  },
+  "RNPC.Wornhardt.CycleP11.D": {
+    "en": "7ef94d7a",
+    "pl": "Praca w Sun Haven to wyzwanie. Zanim tu przyjechałem, nigdy nie leczyłem Amari!"
+  },
+  "RNPC.Wornhardt.CycleP11.O1": {
+    "en": "27ff7c75",
+    "pl": "W twoich stronach łatwiej było być lekarzem?"
+  },
+  "RNPC.Wornhardt.CycleP11.O1a": {
+    "en": "42f3393c",
+    "pl": "Poszerzanie horyzontów nigdy nie szkodzi."
+  },
+  "RNPC.Wornhardt.CycleP11.O1b": {
+    "en": "e3a3544e",
+    "pl": "Czyli mówisz, że Catherine ma supersłuch?"
+  },
+  "RNPC.Wornhardt.CycleP11.O2": {
+    "en": "7e2efd48",
+    "pl": "Nie łatwiej byłoby cały dzień odpoczywać?"
+  },
+  "RNPC.Wornhardt.CycleP11.O2a": {
+    "en": "f34fbb83",
+    "pl": "Nie musisz się tak przejmować."
+  },
+  "RNPC.Wornhardt.CycleP11.O2b": {
+    "en": "a7a36865",
+    "pl": "Brzmi, jakbyś miał się za niezastąpionego."
+  },
+  "RNPC.Wornhardt.CycleP11.R1": {
+    "en": "a24e530b",
+    "pl": "Niekoniecznie \"łatwiej\". Dawniej leczyłem tylko ludzi, ale medycyna jest trudna, kogokolwiek się leczy, człowieka czy Amari.[]Może \"prościej\" to lepsze słowo. Wiesz na przykład, jak dobrze słyszy Catherine? Zbadać jej słuch to prawdziwe wyzwanie!"
+  },
+  "RNPC.Wornhardt.CycleP11.R1a": {
+    "en": "6408ea77",
+    "pl": "Przynajmniej nauczyłem się doceniać to, że poznaję tak różnych pacjentów. To trudna praca, ale ktoś musi ją wykonywać i cieszę się, że to ja."
+  },
+  "RNPC.Wornhardt.CycleP11.R1b": {
+    "en": "f91c3e56",
+    "pl": "Eee, dobra, zapomnijmy, że o tym mówiliśmy, dobrze? Catherine jest trochę drażliwa na punkcie tego, jak jej uszy działają w porównaniu z ludzkimi...[]Nie powinienem był tak się rozgadać i zdradzać spraw pacjentki. Ech, gdzie jest jakiś wiatrak, gdy go potrzeba?"
+  },
+  "RNPC.Wornhardt.CycleP11.R2": {
+    "en": "dcd99832",
+    "pl": "Łatwiej! Ale muszę jakoś zarabiać na życie. Poza tym gdybym się rozleniwił i przestał pracować, nikt by o ludzi nie zadbał. Jasne, zjawiłby się nowy lekarz, ale...[]Tylko wtedy, gdy sam to robię, mam pewność, że każdy dostaje to, czego potrzebuje."
+  },
+  "RNPC.Wornhardt.CycleP11.R2a": {
+    "en": "7aeb8ad3",
+    "pl": "Masz rację. Jun mówi mi to samo. Ale gdy robię sobie przerwę, ciągle martwię się o zdrowie wszystkich. Może faktycznie potrzebuję urlopu...[]Przynajmniej krótkiego."
+  },
+  "RNPC.Wornhardt.CycleP11.R2b": {
+    "en": "f7434296",
+    "pl": "Uch, tak to brzmi? Ja po prostu troszczę się o wszystkich."
+  },
+  "RNPC.Wornhardt.CycleP12.D": {
+    "en": "b5b56990",
+    "pl": "Dobrze dbasz o broń, XX?"
+  },
+  "RNPC.Wornhardt.CycleP12.O1": {
+    "en": "2ff78690",
+    "pl": "Pytanie o broń? Zupełnie nie w twoim stylu, Wornhardcie."
+  },
+  "RNPC.Wornhardt.CycleP12.O1a": {
+    "en": "9c159f78",
+    "pl": "Zrozumiano, doktorze!"
+  },
+  "RNPC.Wornhardt.CycleP12.O1b": {
+    "en": "aac2570b",
+    "pl": "Nic mi nie będzie, nie martw się tak."
+  },
+  "RNPC.Wornhardt.CycleP12.O2": {
+    "en": "6cad3f52",
+    "pl": "A ty? Dobrze dbasz o swoje rzeczy?"
+  },
+  "RNPC.Wornhardt.CycleP12.O2a": {
+    "en": "fc0d614e",
+    "pl": "Myślisz dwa kroki naprzód."
+  },
+  "RNPC.Wornhardt.CycleP12.O2b": {
+    "en": "4adb8073",
+    "pl": "To ma sens."
+  },
+  "RNPC.Wornhardt.CycleP12.R1": {
+    "en": "f0637730",
+    "pl": "Haha, no trochę, prawda? Ale najlepszym lekarstwem jest zapobieganie. Gdy narażasz się na niebezpieczeństwo, twoim pierwszym \"lekarstwem\" są zbroja i broń.[]Więc utrzymuj je w dobrym stanie i uważaj tam na siebie!"
+  },
+  "RNPC.Wornhardt.CycleP12.R1a": {
+    "en": "38389d44",
+    "pl": "Staram się nie przesadzać z mówieniem pacjentom, jak mają żyć, ale chcę mieć pewność, że każdy o siebie dba.[]Dzięki za zrozumienie, XX!"
+  },
+  "RNPC.Wornhardt.CycleP12.R1b": {
+    "en": "7b94e454",
+    "pl": "Nie myśl, proszę, że ci zrzędzę, XX. Po prostu martwię się o twoje zdrowie i bezpieczeństwo."
+  },
+  "RNPC.Wornhardt.CycleP12.R2": {
+    "en": "0d9d08e4",
+    "pl": "Słuszne pytanie! Oczywiście, że tak. Zawsze mam pod ręką świeże skalpele i igły! Tylko najostrzejsze, żeby wyszło jak najlepiej.[]Nigdy nie chcę dawać z siebie mniej niż wszystko. Inaczej zawiódłbym ludzi, na których mi zależy."
+  },
+  "RNPC.Wornhardt.CycleP12.R2ab": {
+    "en": "5ec676b1",
+    "pl": "Hej, Solonowi powtarzam, żeby nie przesadzał przy kowadle. Anne ciągle przypominam, żeby podnosiła skrzynie nogami, a nie plecami.[]Najlepszy sposób na kontuzję to w ogóle jej nie mieć!"
+  },
+  "RNPC.Wornhardt.CycleP13.D": {
+    "en": "ac72c98f",
+    "pl": "Hej, XX. Zjadłbym teraz porządne mango."
+  },
+  "RNPC.Wornhardt.CycleP13.O1": {
+    "en": "707d68b1",
+    "pl": "Mango?"
+  },
+  "RNPC.Wornhardt.CycleP13.O1a": {
+    "en": "23f413a6",
+    "pl": "Co w Sun Haven najlepiej zastąpi mango?"
+  },
+  "RNPC.Wornhardt.CycleP13.O1b": {
+    "en": "50aad65b",
+    "pl": "Da się tu wyhodować mango?"
+  },
+  "RNPC.Wornhardt.CycleP13.O2": {
+    "en": "5fbc882b",
+    "pl": "Co słychać u Charliego?"
+  },
+  "RNPC.Wornhardt.CycleP13.O2a": {
+    "en": "dd1eef8b",
+    "pl": "To tylko mysz, można się było jej pozbyć."
+  },
+  "RNPC.Wornhardt.CycleP13.O2b": {
+    "en": "ee00e411",
+    "pl": "Ale z ciebie mięczak o dobrym sercu."
+  },
+  "RNPC.Wornhardt.CycleP13.R1": {
+    "en": "981862ec",
+    "pl": "Och, może nie znasz. To owoc, który rośnie na całych Wyspach Południowych. Kiedyś mogłem jeść go codziennie, jeśli tylko chciałem."
+  },
+  "RNPC.Wornhardt.CycleP13.R1a": {
+    "en": "49e9bce7",
+    "pl": "Hm, co najlepiej zastąpi mango? Chyba najbliżej są jabłka, ale to nie to samo."
+  },
+  "RNPC.Wornhardt.CycleP13.R1b": {
+    "en": "a8c21876",
+    "pl": "Nie jestem pewien. Rośnie tylko na drzewach w bardzo ciepłym klimacie. Tak daleko na północy nigdy nie widziałem mangowca."
+  },
+  "RNPC.Wornhardt.CycleP13.R2": {
+    "en": "cf8704fa",
+    "pl": "Och, czyli pamiętasz moją myszkę? Heh, zwykle nikt nie pyta mnie o Charliego. Ma się świetnie. Przynajmniej jak na mysz.[]Większość ludzi ma myszy za szkodniki, ale to takie ograniczone podejście! Charlie wcale nie uważa się za szkodnika."
+  },
+  "RNPC.Wornhardt.CycleP13.R2a": {
+    "en": "c675d171",
+    "pl": "O nie. To nie w moim stylu, XX. Charlie mieszkał tam pierwszy, i tyle. Więcej tłumaczyć nie muszę. Ciekawe tylko, czy Charlie polubiłby mango?"
+  },
+  "RNPC.Wornhardt.CycleP13.R2b": {
+    "en": "ca057ebb",
+    "pl": "Co tu mówić? To, że Charlie jest myszą, nie znaczy, że jest mniej ważny ode mnie! Ciekawe tylko, czy polubiłby mango?"
+  },
+  "RNPC.Wornhardt.CycleP14.D": {
+    "en": "02ca6894",
+    "pl": "Lucia uhonorowała mnie niedawno medalem za moją pracę. Przepraszam, nie chwalę się, po prostu trochę się wzruszyłem."
+  },
+  "RNPC.Wornhardt.CycleP14.O1": {
+    "en": "2e0b12c4",
+    "pl": "W pełni ci się należał."
+  },
+  "RNPC.Wornhardt.CycleP14.O1a": {
+    "en": "89130401",
+    "pl": "Nie wątp tak w siebie, świetnie ci idzie."
+  },
+  "RNPC.Wornhardt.CycleP14.O1b": {
+    "en": "b677dc01",
+    "pl": "Czyli myślisz, że Lucia się pomyliła?"
+  },
+  "RNPC.Wornhardt.CycleP14.O2": {
+    "en": "7f0581e7",
+    "pl": "A jak wygląda ten medal?"
+  },
+  "RNPC.Wornhardt.CycleP14.O2a": {
+    "en": "87c331ea",
+    "pl": "Brzmi wytwornie."
+  },
+  "RNPC.Wornhardt.CycleP14.O2b": {
+    "en": "261bf3f5",
+    "pl": "Opraw go w ramkę."
+  },
+  "RNPC.Wornhardt.CycleP14.R1": {
+    "en": "98c3c2d6",
+    "pl": "Też tak myślisz? Bardzo ciężko pracuję i w ogóle, ale nie mogę pozbyć się wrażenia, że ten zaszczyt należał się komuś... bardziej godnemu. Czy naprawdę zasłużyłem?"
+  },
+  "RNPC.Wornhardt.CycleP14.R1a": {
+    "en": "f471c111",
+    "pl": "Wiem, że nie powinienem się tak dołować, ale czasem to trudne... Choć skoro i ty, i Arcymagini mówicie, że świetnie mi idzie, to może powinienem posłuchać![]Heh, dzięki za zastrzyk pewności siebie, XX."
+  },
+  "RNPC.Wornhardt.CycleP14.R1b": {
+    "en": "e19dad96",
+    "pl": "Lucia to bardzo mądra Arcymagini, wcale nie mówiłem, że się pomyliła. Po prostu nie wiem, <i>czemu</i> akurat ja. Nie zrozum mnie źle, XX."
+  },
+  "RNPC.Wornhardt.CycleP14.R2": {
+    "en": "f37e7766",
+    "pl": "Ach, jest naprawdę piękny. Pokazałbym ci go, ale schowałem go w bezpieczne miejsce.[]To złota odznaka z wyrzeźbioną podobizną Eliosa i napisem \"ZA ZASŁUGI DLA SUN HAVEN\".[]Jest na niej też wygrawerowany podpis Lucii, bardzo miły akcent."
+  },
+  "RNPC.Wornhardt.CycleP14.R2a": {
+    "en": "598ec429",
+    "pl": "Na pewno jest na co popatrzeć. Wciąż nie mogę uwierzyć, że wybrali właśnie mnie."
+  },
+  "RNPC.Wornhardt.CycleP14.R2b": {
+    "en": "36bc7018",
+    "pl": "Może kiedyś tak zrobię. Na razie wciąż nie mogę uwierzyć, że wybrali właśnie mnie."
+  },
+  "RNPC.Wornhardt.CycleP15.D": {
+    "en": "74cac860",
+    "pl": "Hej, XX! Tylko mi się zdaje, czy w całym miasteczku jest ostatnio żywiej?"
+  },
+  "RNPC.Wornhardt.CycleP15.O1": {
+    "en": "5bf12cff",
+    "pl": "Nie tylko tobie, też to czuję."
+  },
+  "RNPC.Wornhardt.CycleP15.O1a": {
+    "en": "aaae3c98",
+    "pl": "Drugiego takiego miasteczka naprawdę nie ma."
+  },
+  "RNPC.Wornhardt.CycleP15.O1b": {
+    "en": "a1502b49",
+    "pl": "Sun Haven chyba jeszcze nie całkiem stanęło na nogi."
+  },
+  "RNPC.Wornhardt.CycleP15.O2": {
+    "en": "737915f6",
+    "pl": "Może to dlatego, że tak dbasz o nasze zdrowie!"
+  },
+  "RNPC.Wornhardt.CycleP15.O2a": {
+    "en": "592562d9",
+    "pl": "Lubisz, gdy zaglądają tu nowi ludzie?"
+  },
+  "RNPC.Wornhardt.CycleP15.O2b": {
+    "en": "153df770",
+    "pl": "Miałeś kiedyś kłopoty z podróżnymi?"
+  },
+  "RNPC.Wornhardt.CycleP15.R1": {
+    "en": "2b4d18d8",
+    "pl": "Nie chcę robić sobie zbyt wielkich nadziei, ale naprawdę mam wrażenie, że Sun Haven ma najgorsze za sobą."
+  },
+  "RNPC.Wornhardt.CycleP15.R1a": {
+    "en": "47d5c8ff",
+    "pl": "Masz rację. Nawet na południu nie znalazłem tak zżytej społeczności. Naprawdę wierzę, że właśnie dlatego Sun Haven przetrwało: dzięki wspólnocie."
+  },
+  "RNPC.Wornhardt.CycleP15.R1b": {
+    "en": "2109e45e",
+    "pl": "No jasne, droga jeszcze długa. Ale nie powiesz mi, że nie jest lepiej niż parę tygodni temu.[]Chodzi o optymizm, XX. Możesz kiedyś spróbować."
+  },
+  "RNPC.Wornhardt.CycleP15.R2": {
+    "en": "fdba0359",
+    "pl": "Haha, miło z twojej strony, XX, ale nie sądzę. Chyba przyjeżdża do nas więcej podróżnych. Tu i ówdzie widzę nieznajome twarze."
+  },
+  "RNPC.Wornhardt.CycleP15.R2a": {
+    "en": "f49e5fc5",
+    "pl": "Jasne! Dobrze, gdy dzieje się coś nowego i ciekawego. Poza tym wielu podróżnych lubi się przebadać po długiej drodze."
+  },
+  "RNPC.Wornhardt.CycleP15.R2b": {
+    "en": "df85af90",
+    "pl": "Osobiście nie, ale widziałem, jak Mari wyrzuca z karczmy paru młodziaków.[]To trzeba było zobaczyć. Wyciągnęła ich za uszy! Ronald zauważył dopiero, gdy trzasnęła za nimi drzwiami."
+  },
+  "RNPC.Wornhardt.Dating.Accept": {
+    "en": "1d548794",
+    "pl": "Czyli <i>naprawdę</i> lubisz mnie tak, jak myślałem! Heh, co za ulga. Przy tobie czuję, że wracam na drogę do szczęścia, XX. Oczywiście, że będę twoim chłopakiem."
+  },
+  "RNPC.Wornhardt.Dating.Decline": {
+    "en": "26d428a8",
+    "pl": "Zanim zaczniemy ze sobą chodzić, musiałbym cię trochę lepiej poznać. Rozumiesz, prawda?[]<i>(Aby Wornhardt zgodził się z tobą chodzić, musisz mieć u niego 10 serc!)</i>"
+  },
+  "RNPC.Wornhardt.GR.Birthday.00": {
+    "en": "019b6b76",
+    "pl": "Miałem nadzieję, że mój prezent będzie trochę bardziej... przemyślany, w końcu mam urodziny. Chyba zawsze jest jeszcze przyszły rok."
+  },
+  "RNPC.Wornhardt.GR.Birthday.01": {
+    "en": "64bb6604",
+    "pl": "Och, ty też masz dla mnie prezent na urodziny? Nie trzeba było! Dzięki!"
+  },
+  "RNPC.Wornhardt.GR.Birthday.02": {
+    "en": "212de17d",
+    "pl": "Hej, czym sobie zasłużyłem na tak miły prezent urodzinowy! Hah, wielkie dzięki, XX. Jest naprawdę świetny."
+  },
+  "RNPC.Wornhardt.GR.Birthday.03": {
+    "en": "063b31b2",
+    "pl": "XX, naprawdę nie trzeba było aż tak się starać z okazji moich urodzin... ale muszę przyznać, że to wspaniały prezent. Dziękuję."
+  },
+  "RNPC.Wornhardt.GR.Dislike.00": {
+    "en": "defbc85b",
+    "pl": "Hę? ITEM? A na co mi to?"
+  },
+  "RNPC.Wornhardt.GR.Good.00": {
+    "en": "acfb22ba",
+    "pl": "ITEM! Dzięki! Niespodzianki są zawsze miłe."
+  },
+  "RNPC.Wornhardt.GR.Like.00": {
+    "en": "f1a83dbf",
+    "pl": "ITEM! To naprawdę przemyślany prezent, XX. Dziękuję."
+  },
+  "RNPC.Wornhardt.GR.Love.00": {
+    "en": "c9728998",
+    "pl": "ITEM! Nie mogę uwierzyć, że to dla mnie. Idealny prezent! Dziękuję, XX."
+  },
+  "RNPC.Wornhardt.GR.Unique.00": {
+    "en": "2bbe67d1",
+    "pl": "Rety, ta zielona zupa to twoja własna robota? Pachnie... dokładnie tak, jak gotowaliśmy ją na Wyspach Południowych. Naprawdę muszę ci podziękować, jest idealna!"
+  },
+  "RNPC.Wornhardt.GR.Unique.01": {
+    "en": "faf8bf89",
+    "pl": "Ach, moja ulubiona sałatka. Chyba naprawdę muszę pomyśleć o zdrowym jedzeniu. Dzięki za zachętę, XX. Nie ma nikogo lepszego od ciebie."
+  },
+  "RNPC.Wornhardt.GR.Unique.02": {
+    "en": "033da523",
+    "pl": "O rety, jaki piękny. Nie wiem, gdzie go postawię, ale jest piękny! Naprawdę cudowny, dziękuję, XX."
+  },
+  "RNPC.Wornhardt.GR.Unique.03": {
+    "en": "bed097e7",
+    "pl": "Ooch, uwielbiam tę rybę! Skąd wiesz, XX?"
+  },
+  "RNPC.Wornhardt.GR.Unique.04": {
+    "en": "e6bdb2a5",
+    "pl": "Uwielbiam kraby! Skąd wiesz, XX?"
+  },
+  "RNPC.Wornhardt.GR.Unique.05": {
+    "en": "8ccc45f1",
+    "pl": "Kawa! Dla mnie? Zawsze jej potrzebuję, heh. Wielkie dzięki, XX."
+  },
+  "RNPC.Wornhardt.GR.Unique.06": {
+    "en": "76710358",
+    "pl": "O rany... wiesz, ile ja dostaję jabłek? Przepraszam, nie chcę być niegrzeczny... po prostu nie wiem, co mam z nimi wszystkimi robić..."
+  },
+  "RNPC.Wornhardt.GR.Unique.07": {
+    "en": "11da232d",
+    "pl": "Co? Nie potrzebuję niczego takiego, XX. Naprawdę, świat byłby lepszy bez takich okropnych rzeczy..."
+  },
+  "RNPC.Wornhardt.GR.Unique.18": {
+    "en": "d0308f1f",
+    "pl": "Jagody świetnie się zbiera, tylko upewnij się, że nie jesz żadnych trujących!"
+  },
+  "RNPC.Wornhardt.GR.Unique.19": {
+    "en": "989fd71b",
+    "pl": "Węgiel to dla mnie nie najlepszy prezent, przepraszam. Tylko zabrudzi mi szpital sadzą."
+  },
+  "RNPC.Wornhardt.GR.Unique.20": {
+    "en": "6a06bc13",
+    "pl": "To z pokonanego listka? Jeśli naprawdę musisz walczyć z potworami, to chociaż uważaj na siebie, dobrze?"
+  },
+  "RNPC.Wornhardt.GR.Unique.21": {
+    "en": "c4c4764a",
+    "pl": "Dzięki za kłodę, ale... nie bardzo mam co z nią zrobić..."
+  },
+  "RNPC.Wornhardt.GR.Unique.22": {
+    "en": "a47617c8",
+    "pl": "Grzyb? Fuj, nigdy za nimi nie przepadałem."
+  },
+  "RNPC.Wornhardt.GR.Unique.23": {
+    "en": "2c5a37af",
+    "pl": "No, kamień może mi posłużyć za przycisk do papieru. Dzięki!"
+  },
+  "RNPC.Wornhardt.GR.Unique.24": {
+    "en": "9fa2a6e3",
+    "pl": "Ta deska to twoja robota? Całkiem nieźle, XX. Nie wiem, co z nią zrobię, ale to ładna deska."
+  },
+  "RNPC.Wornhardt.GR.Unique.25": {
+    "en": "4a86edb7",
+    "pl": "Masz tyle plonów, że się dzielisz, co? Chętnie wezmę trochę, dzięki!"
+  },
+  "RNPC.Wornhardt.GR.Unique.26": {
+    "en": "c9ff591f",
+    "pl": "Lepiej trzymaj nasiona u siebie. Więcej z nich pożytku, gdy je posadzisz, rozumiesz?"
+  },
+  "RNPC.Wornhardt.GR.Unique.27": {
+    "en": "c810fd64",
+    "pl": "Zielony korzeń najbardziej przypomina mi przyprawy z Wysp Południowych... Dziękuję!"
+  },
+  "RNPC.Wornhardt.GR.Unique.30": {
+    "en": "84e90750",
+    "pl": "Nie, dzięki! Nie lubię robaków w kawie..."
+  },
+  "RNPC.Wornhardt.GR.Unique.31": {
+    "en": "7f4941af",
+    "pl": "Och. Myślałem, że spodoba ci się taka muzyka. Myliłem się, co?"
+  },
+  "RNPC.Wornhardt.GR.Unique.32": {
+    "en": "d647fde1",
+    "pl": "Nie... powinno się mi tego oddawać. Wiesz o tym, prawda?"
+  },
+  "RNPC.Wornhardt.GR.Unique.33": {
+    "en": "b7a67d2a",
+    "pl": "Hej, dzięki za stetoskop! Wygląda... <i>dokładnie</i> tak jak ten ode mnie..."
+  },
+  "RNPC.Wornhardt.GR.Unique.34": {
+    "en": "e3a0cfcf",
+    "pl": "Hm? Co tam masz? Chętnie rzucę oki... OOSH'A WIXLIASHA! O'AJ'LOZA, O'AJ'LOZA, <color=#880808>O'AJ'LOZZZAAAAAA</color>!!!! RAAAA!![]...CZEMU?! Czemu?! Nie!!! Te... te... Zaraz... Co? Gdzie ja teraz jestem? Hm... Czy to było? Czemu ja? Ale... Och! Dzięki za... prezent. On... mi się podoba. Właściwie to go zatrzymam. Nie dostaniesz go z powrotem! Nigdy! Zostaw NAS w spokoju!"
+  },
+  "RNPC.Wornhardt.IntroOL1": {
+    "en": "c7742376",
+    "pl": "Praca na farmie bywa niebezpieczna, gdy używa się starych, zardzewiałych narzędzi. Mam nadzieję, że uważasz!"
+  },
+  "RNPC.Wornhardt.IntroOL2": {
+    "en": "9673c9bf",
+    "pl": "Miasteczko dobrze o mnie dba, a ja dbam o nie, gdy niedomaga!"
+  },
+  "RNPC.Wornhardt.Likes": {
+    "en": "20ffea3a",
+    "pl": "karaibska zielona zupa, sałatka Cobba, jabłko w miodzie, cytrusowa sałatka, sok z jarmużu, obrzydliwy zielony sok, drewniany wiatrak, bukiet czerwonych róż i bukiet niebieskich róż"
+  },
+  "RNPC.Wornhardt.MLP": {
+    "en": "ce1a2bb3",
+    "pl": "Mikstura? Hah, niech zgadnę, lecznicza, tak? Pewnie już wiesz, że uderzyłem się dziś w palec u nogi. Mogłem się domyślić, że zechcesz mnie podleczyć.[]<i>Wornhardt wypija miksturę... i zapomina o całym waszym związku!</i>[]Palec dalej boli... a teraz jeszcze czuję, jakbym o czymś zapomniał. Ale hej, przynajmniej liczą się chęci? Dzięki!"
+  },
+  "RNPC.Wornhardt.MLP.Married": {
+    "en": "784207ac",
+    "pl": "Mikstura? Hah, niech zgadnę, lecznicza, tak? Pewnie już wiesz, że uderzyłem się dziś w palec u nogi. Mogłem się domyślić, że zechcesz mnie podleczyć.[]<i>Wornhardt wypija miksturę... i zapomina o całym waszym małżeństwie!</i>[]No, palec dalej boli. I czemu mam na sobie ten pierścionek? Nosiłem go cały dzień? Kiedy ja go w ogóle włożyłem? Jakie to dziwne..."
+  },
+  "RNPC.Wornhardt.OL.Dating1": {
+    "en": "79ff51e0",
+    "pl": "Hej, XX, świetnie dziś wyglądasz!"
+  },
+  "RNPC.Wornhardt.OL.Dating2": {
+    "en": "3a0b69e5",
+    "pl": "Zawsze pachniesz świeżą ziemią. Uwielbiam to!"
+  },
+  "RNPC.Wornhardt.OL.Dating3": {
+    "en": "0530a53d",
+    "pl": "Hej, XX! Zawsze miło wpaść na ciebie w ciągu dnia."
+  },
+  "RNPC.Wornhardt.OL.Dating4": {
+    "en": "f93b9a87",
+    "pl": "Może powinienem spędzać więcej czasu na plaży... Jak myślisz?"
+  },
+  "RNPC.Wornhardt.OL.Dating5": {
+    "en": "7065a790",
+    "pl": "Mam nadzieję, że moja mysz Charlie ci nie przeszkadza. Na pewno by cię polubił!"
+  },
+  "RNPC.Wornhardt.OL.Fall1": {
+    "en": "1e752fa6",
+    "pl": "Topi powiedział mi, że Wornhardt to dziwne imię. Czy to dziwne imię? Nigdy się nad tym nie zastanawiałem."
+  },
+  "RNPC.Wornhardt.OL.Fall2": {
+    "en": "ecb4c822",
+    "pl": "Ciekawe, czy Elios czasem choruje. Chyba powinienem go kiedyś zapytać..."
+  },
+  "RNPC.Wornhardt.OL.Fall3": {
+    "en": "128284c4",
+    "pl": "Nathaniel ciągle przychodzi z jakimiś skaleczeniami i siniakami. Ten facet jest zbyt lekkomyślny!"
+  },
+  "RNPC.Wornhardt.OL.Fall4": {
+    "en": "9a94c811",
+    "pl": "Jesień to piękna pora, ale nie dotykaj roślin, których nie znasz! Przepraszam, to taka ogólna rada, którą lubię powtarzać o tej porze roku."
+  },
+  "RNPC.Wornhardt.OL.Fall5": {
+    "en": "237dd203",
+    "pl": "Dbasz o zdrowie, XX? Nie daj się zamęczyć pracy ani przygodom! Uważaj na siebie, dobrze?"
+  },
+  "RNPC.Wornhardt.OL.MarriedFall1": {
+    "en": "5be1085c",
+    "pl": "Pamiętaj, żeby zdrowo jeść, XX! Uwielbiam cię widywać, ale nie w gabinecie!"
+  },
+  "RNPC.Wornhardt.OL.MarriedFall2": {
+    "en": "f8f6257a",
+    "pl": "Jesienne powietrze naprawdę pomaga mi wrócić na ziemię. Z tobą jest tak samo, XX."
+  },
+  "RNPC.Wornhardt.OL.MarriedFall3": {
+    "en": "7d3d8158",
+    "pl": "Od razu lepiej na duszy! Twój widok stawia mnie na nogi prawie tak dobrze jak kawa."
+  },
+  "RNPC.Wornhardt.OL.MarriedFall4": {
+    "en": "5426460e",
+    "pl": "Czy to wizyta u osobistego lekarza, XX?"
+  },
+  "RNPC.Wornhardt.OL.MarriedFall5": {
+    "en": "43f5806e",
+    "pl": "Zaglądaj do mnie częściej, XX! Charlie chyba za tobą tęskni."
+  },
+  "RNPC.Wornhardt.OL.MarriedSpring1": {
+    "en": "a4c835f4",
+    "pl": "Mówię ci to tylko dlatego, że ci ufam... Nathaniel chyba zakrywa włosami łysinę. Ciii, nikomu ani słowa!"
+  },
+  "RNPC.Wornhardt.OL.MarriedSpring2": {
+    "en": "d2e63d12",
+    "pl": "Możesz u mnie spać, kiedy tylko chcesz, XX!"
+  },
+  "RNPC.Wornhardt.OL.MarriedSpring3": {
+    "en": "9435f7ba",
+    "pl": "Obrączkę zdejmuję tylko w pracy. Zaufaj mi, tak jest lepiej."
+  },
+  "RNPC.Wornhardt.OL.MarriedSpring4": {
+    "en": "7c1f1572",
+    "pl": "Najwyższy czas, żebym nauczył się czegoś o pracy na farmie, nie sądzisz?"
+  },
+  "RNPC.Wornhardt.OL.MarriedSpring5": {
+    "en": "d3bdee59",
+    "pl": "Może pójdziemy kiedyś razem do karczmy!"
+  },
+  "RNPC.Wornhardt.OL.MarriedSpring6": {
+    "en": "e9c606be",
+    "pl": "Dzień dobry, kochanie! Mamy wiosnę, wiesz... więc może coroczne badanie?"
+  },
+  "RNPC.Wornhardt.OL.MarriedSpring7": {
+    "en": "0bb5a389",
+    "pl": "Po zimie czasem się zastanawiam, czy nie tęsknię za tropikalnym klimatem Wysp Południowych... A potem przypominam sobie, że mam ciebie, XX."
+  },
+  "RNPC.Wornhardt.OL.MarriedSummer1": {
+    "en": "4708cb00",
+    "pl": "XX! Na twój widok zawsze mam lepszy dzień."
+  },
+  "RNPC.Wornhardt.OL.MarriedSummer2": {
+    "en": "a1f31250",
+    "pl": "Spędźmy kiedyś razem dzień. Może gdy oboje będziemy mieli wolne? Eee... czyli chyba nieprędko, co? Heh."
+  },
+  "RNPC.Wornhardt.OL.MarriedSummer3": {
+    "en": "03a9eb3f",
+    "pl": "O nie, XX! Wyglądasz na poważnie chorą osobę! Szybko, natychmiast do mojego gabinetu na badanie. Nie, tylko żartuję... no, przynajmniej z tą chorobą."
+  },
+  "RNPC.Wornhardt.OL.MarriedSummer4": {
+    "en": "fd71e751",
+    "pl": "Mam dużo pracy, ale dla ciebie zawsze znajdę czas, XX. Czego ci trzeba?"
+  },
+  "RNPC.Wornhardt.OL.MarriedSummer5": {
+    "en": "652ddeb4",
+    "pl": "Przyznam, że nie byłem pewien, czy kiedykolwiek znajdę w Sun Haven swoje miejsce. A potem znalazłem, z tobą u boku."
+  },
+  "RNPC.Wornhardt.OL.MarriedWinter1": {
+    "en": "40d0129f",
+    "pl": "Nie znoszę teraz, gdy mam dużo pracy, bo wolałbym odpoczywać z tobą, XX!"
+  },
+  "RNPC.Wornhardt.OL.MarriedWinter2": {
+    "en": "c1045cf5",
+    "pl": "Powinniśmy pojechać razem na wakacje w jakieś ciepłe miejsce, ale w miasteczku nie ma innego lekarza, prawda? Kurczę..."
+  },
+  "RNPC.Wornhardt.OL.MarriedWinter3": {
+    "en": "0683ee25",
+    "pl": "Co uprawiasz zimą, XX? Nie umiesz przypadkiem wyhodować, powiedzmy, <i>ziaren kawy</i>? Och, tak tylko pytam... no, \"z ciekawości\"..."
+  },
+  "RNPC.Wornhardt.OL.MarriedWinter4": {
+    "en": "8920ace2",
+    "pl": "Moja praca nie zawsze jest łatwa i czasem trudno nawet o satysfakcję, ale dopóki mam ciebie, poradzę sobie ze wszystkim."
+  },
+  "RNPC.Wornhardt.OL.MarriedWinter5": {
+    "en": "a4adc2cd",
+    "pl": "Ooch, czyżby to <i>ciebie</i> dostałem w prezencie na święta, XX?"
+  },
+  "RNPC.Wornhardt.OL.Platonic1": {
+    "en": "2c863645",
+    "pl": "Gdy widzę, jak Topi i Pod biegają, wiem, że to tylko kwestia czasu, zanim będę opatrywać czyjeś kolano. Na wszelki wypadek mam już bandaże w kieszeni."
+  },
+  "RNPC.Wornhardt.OL.Platonic2": {
+    "en": "10df6340",
+    "pl": "Hm? Ach, przepraszam, XX, myślę o pacjencie."
+  },
+  "RNPC.Wornhardt.OL.Platonic3": {
+    "en": "73addb9c",
+    "pl": "Nauka to też pewien rodzaj magii. Przynajmniej dla każdego, kto jej nie rozumie."
+  },
+  "RNPC.Wornhardt.OL.Platonic4": {
+    "en": "a5f4fd2a",
+    "pl": "Może ten \"długi biały fartuch\" wychodzi z mody..."
+  },
+  "RNPC.Wornhardt.OL.Platonic5": {
+    "en": "cf83d392",
+    "pl": "Nigdy nie nauczyłem się walczyć mieczem. Ciekawe, czy to problem?"
+  },
+  "RNPC.Wornhardt.OL.Spring1": {
+    "en": "a31762e7",
+    "pl": "Dzień dobry, XX!"
+  },
+  "RNPC.Wornhardt.OL.Spring2": {
+    "en": "710d2d8c",
+    "pl": "Myślałem o nowym fartuchu. Co ty na to? Tak, lepiej dmuchać na zimne."
+  },
+  "RNPC.Wornhardt.OL.Spring3": {
+    "en": "3f29aa0a",
+    "pl": "Dobrze się czujesz, XX? Masz trochę zielonkawą cerę. A nie, czekaj... Nieważne, to tylko gra światła."
+  },
+  "RNPC.Wornhardt.OL.Spring4": {
+    "en": "c8234903",
+    "pl": "Mam dziś ochotę coś ugotować! Ale co, ale co..."
+  },
+  "RNPC.Wornhardt.OL.Spring5": {
+    "en": "f006c956",
+    "pl": "To dobry dzień na patrzenie na wiatraki."
+  },
+  "RNPC.Wornhardt.OL.Spring6": {
+    "en": "d6cc26bc",
+    "pl": "Niech cię nie zwiedzie ciepłe wiosenne powietrze! Jeśli nie będziesz uważać, i tak się przeziębisz."
+  },
+  "RNPC.Wornhardt.OL.Spring7": {
+    "en": "b5acfba8",
+    "pl": "W moich stronach nie było łąk ani lasów. Zanim przyjechałem do Sun Haven, nie wiedziałem, co mnie omija!"
+  },
+  "RNPC.Wornhardt.OL.Summer1": {
+    "en": "6ed9703d",
+    "pl": "Wiesz, o wiele lepiej być lekarzem w małym miasteczku. Dobrze jest wszystkich znać!"
+  },
+  "RNPC.Wornhardt.OL.Summer2": {
+    "en": "e11c8de5",
+    "pl": "Ciekawe, czy Kitty dobrze się odżywia... Martwię się, że je za mało owoców i warzyw."
+  },
+  "RNPC.Wornhardt.OL.Summer3": {
+    "en": "fdbd5a82",
+    "pl": "Plaża to świetne miejsce na lato, ale nie zapomnij chronić się przed słońcem!"
+  },
+  "RNPC.Wornhardt.OL.Summer4": {
+    "en": "3962fb22",
+    "pl": "Piękne są dziś chmury, prawda? Czasem myślę, że mógłbym na nie patrzeć cały dzień."
+  },
+  "RNPC.Wornhardt.OL.Summer5": {
+    "en": "35a93a34",
+    "pl": "W Sun Haven latem bywa gorąco, ale na szczęście o wiele mniej niż na Wyspach Południowych."
+  },
+  "RNPC.Wornhardt.OL.Winter1": {
+    "en": "06707097",
+    "pl": "Mój przyjaciel Charlie chyba nie przepada za zimą. Dużo śpi... Szczęściarz."
+  },
+  "RNPC.Wornhardt.OL.Winter2": {
+    "en": "aad9fd7b",
+    "pl": "Na Wyspach Południowych nie ma śniegu. Gdybym kiedyś tam wrócił, naprawdę brakowałoby mi zimy."
+  },
+  "RNPC.Wornhardt.OL.Winter3": {
+    "en": "52c937fc",
+    "pl": "Rada na dziś: nie przykładaj języka do niczego zamarzniętego. Uwierz mi, to jedna z głównych przyczyn zimowych wizyt w szpitalu!"
+  },
+  "RNPC.Wornhardt.OL.Winter4": {
+    "en": "0bb0f711",
+    "pl": "Słyszę, jak woła mnie jedzenie z karczmy..."
+  },
+  "RNPC.Wornhardt.OL.Winter5": {
+    "en": "cafa782a",
+    "pl": "Dużo rozmawiasz z Claude'em? Ten facet nie chce przyjść na badania. Nie znoszę, gdy ktoś ryzykuje własne zdrowie, ale to w końcu jego wybór."
+  },
+  "RNPC.Wornhardt.GR.Unique.35": {
+    "en": "29c2393f",
+    "pl": "Kwiaty, dla mnie? I wyglądają tak niesamowicie! Heh, ale ze mnie szczęściarz. Dzięki!"
+  },
+  "RNPC.Wornhardt.GR.Unique.36": {
+    "en": "a376660c",
+    "pl": "Jeju, to jest KAWA? W Wielkim Mieście chyba lubią szaleć z napojami!"
+  },
+  "RNPC.Wornhardt.GR.Unique.37": {
+    "en": "efabcb92",
+    "pl": "Hmm, taka broń niesie ze sobą duże ryzyko kontuzji. Lepiej nie zmuszaj się do używania takich rzeczy."
+  }
+}
