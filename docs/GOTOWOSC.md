@@ -11,12 +11,14 @@ Tester ogłasza gotowość dopiero wtedy, gdy wszystkie punkty są zaznaczone.
 **Teksty**
 - [ ] Przetłumaczone są wszystkie wpisy używane w grze. Stan na 1 stycznia: 43 178 z 48 156.
 - [ ] `sprawdz --gra` nie pokazuje błędów, a wyniki `autotest.py` są przejrzane i nie ma w nich prawdziwych błędów.
-- [ ] Poprawione są błędy, które widzi każdy gracz: nazwy postaci nad dialogiem i angielskie kwestie w walce z Dynusem (#57).
+- [ ] Poprawione są błędy, które widzi każdy gracz: nazwy postaci nad dialogiem i angielskie kwestie w walce z Dynusem (#57), zły rodzaj u mieszkańców (#63).
 
 **Gra na postaci testowej**
 - [x] Menu główne i zakładki: plecak, umiejętności, relacje, zadania, mapa, statystyki, ustawienia.
-- [ ] Nowa gra: kreator, wprowadzenie, pierwsze dni i samouczki z klawiszami.
-- [ ] Po jednym przykładzie: sklep, książka, tablica ogłoszeń, list, święto, wyjście z postacią, nocna scena, ślub, okno nagrody.
+- [x] Nowa gra: kreator, wprowadzenie i pierwsze samouczki z klawiszami (#63).
+- [ ] Pierwsze dni po zadaniu Anne i pozostałe samouczki.
+- [x] Po jednym przykładzie: sklep, książka (#63), tablica ogłoszeń (#20), list (#12).
+- [ ] Po jednym przykładzie: święto, wyjście z postacią, nocna scena, ślub, okno nagrody.
 - [ ] Główna fabuła: po kilka scen z każdego etapu (Sun Haven, Nel'Vari, Withergate, zakończenie, Wielkie Miasto, mroczne wody).
 - [ ] Nic ważnego nie jest ucięte i żaden tekst nie przeszkadza w dalszej grze.
 
