@@ -1,0 +1,934 @@
+{
+  "Mail.Accept": {
+    "en": "c6e6b61e",
+    "pl": "ZAMKNIJ LIST"
+  },
+  "Mail.AcceptItems": {
+    "en": "87a10f58",
+    "pl": "ODBIERZ PRZEDMIOTY I ZAMKNIJ"
+  },
+  "Mail.NextMail": {
+    "en": "bf90634a",
+    "pl": "Następny list"
+  },
+  "Mail.ReceivedItems": {
+    "en": "34d57b47",
+    "pl": "Otrzymane przedmioty:"
+  },
+  "Mailbox": {
+    "en": "0a461c04",
+    "pl": "Skrzynka pocztowa"
+  },
+  "Mail.Albert.00": {
+    "en": "a0b0479a",
+    "pl": "Chyba nigdy nie jest się za starym na nowych przyjaciół. Dzięki tobie taki stary dureń jak ja znów poczuł się trochę młodziej. No więc, eee, dzięki. Zagrajmy kiedyś w szachy. Znasz zasady? Mam nadzieję, że tak, bo ja ich nigdy nie pamiętam..."
+  },
+  "Mail.Allison.00": {
+    "en": "edf25bee",
+    "pl": "Życie w koszarach jest ostatnio trochę nudne. Dobrze mieć kogoś takiego jak ty, kto wpada i je ożywia! Może kiedyś zrobię ci niespodziankę i wpadnę na farmę! Co ty na to?"
+  },
+  "Mail.Amanda.00": {
+    "en": "892ec109",
+    "pl": "Będę się streszczać. Nie przeszkadzasz mi. A przynajmniej nie aż tak bardzo. Wciąż działasz mi na nerwy, ale... no dobrze, możesz przesiadywać w bibliotece, jeśli chcesz. Tylko nie zawracaj mi głowy."
+  },
+  "Mail.Angel.DArgy.00": {
+    "en": "6a9a1b25",
+    "pl": "W powietrzu czuć ostatnio magię. Czujesz to? Migotanie many i życia. W ostatnich latach Nel'Vari gdzieś to zagubiło. Myślę, że to dzięki tobie ten blask wrócił do Nel'Vari, XX! Cieszę się z naszej przyjaźni i nie mogę się doczekać, co jeszcze wniesiesz do naszego domu."
+  },
+  "Mail.AnimalFoodMailA": {
+    "en": "9fe0bde6",
+    "pl": "Bardzo, bardzo dziękujemy za subskrypcję Superprofesjonalnej Dostawy Karmy dla Pupili od Kitty!\n\nTwój wybór to <b>Pakiet Małego Misia</b>, miau! To znaczy, że co tydzień dostaniesz aż <b>10</b> porcji karmy dla swoich słodkich puchatych towarzyszy. Pamiętaj, żeby często je głaskać i poświęcać im uwagę, dobrze? Pupile kochają głaskanie, miau!!"
+  },
+  "Mail.AnimalFoodMailB": {
+    "en": "1cabdd79",
+    "pl": "Bardzo, bardzo dziękujemy za subskrypcję Superprofesjonalnej Dostawy Karmy dla Pupili od Kitty!\n\nTwój wybór to <b>Pakiet Mamy Misia</b>, miau! To znaczy, że co tydzień dostaniesz aż <b>15</b> porcji karmy dla swoich słodkich puchatych towarzyszy. Pamiętaj, żeby często je głaskać i poświęcać im uwagę, dobrze? Pupile kochają głaskanie, miau!!"
+  },
+  "Mail.AnimalFoodMailC": {
+    "en": "e7d110ee",
+    "pl": "Bardzo, bardzo dziękujemy za subskrypcję Superprofesjonalnej Dostawy Karmy dla Pupili od Kitty!\n\nTwój wybór to <b>Pakiet Taty Misia</b>, miau! To znaczy, że co tydzień dostaniesz aż <b>20</b> porcji karmy dla swoich słodkich puchatych towarzyszy. Pamiętaj, żeby często je głaskać i poświęcać im uwagę, dobrze? Pupile kochają głaskanie, miau!!"
+  },
+  "Mail.Anne.00": {
+    "en": "ff681ecb",
+    "pl": "Cześć, farma!\n\nCiężko pracujesz, widzę to po twoim portfelu. Żartuję! Ale widać, że nabierasz pewności siebie, a to się chwali. Nie rozdaję prezentów, ale potrafię docenić kogoś, kto też prowadzi mały interes. Uznaj to za pożyczkę. Spłacisz ją, robiąc kiedyś zakupy w moim sklepie."
+  },
+  "Mail.Anne.01": {
+    "en": "568e4f8f",
+    "pl": "Hej, XX!\n\nNo, no, jestem pod wrażeniem! Interesuje mnie nie tylko rozwój twojej farmy, ale i to, jak mądrze inwestujesz w nią pieniądze. Masz talent do roli i do interesów! Dawno nie spotkałam kogoś tak oddanego i hojnego i chyba mnie to ruszyło. Teraz moja kolej na hojność, ale tylko ten jeden raz. To mój ulubiony deser, więc go nie zmarnuj: sernik malinowy na diamentowej paterze."
+  },
+  "Mail.Anne.02": {
+    "en": "0dc6b438",
+    "pl": "Słuchaj, XX,\n\nuzupełniałam drobiazgi w sklepie i przyszła do mnie dostawa porysowanych płyt. (Oto skutki kupowania hurtem!) Okazało się, że to moja ulubiona piosenka, więc potraktuj ją jak darmową próbkę moich towarów."
+  },
+  "Mail.Arianella.00": {
+    "en": "9fbf72da",
+    "pl": "Jak tam zwisa życie, XX? Świetnie, że tak często wskakujesz do mojego sklepu. Masz urok jak Donovan, ale nie gadasz tyle i nie prosisz mnie o irytujące przysługi. To cię stawia całkiem wysoko na liście moich przyjaciół. Uznaj to za zaszczyt, bo to bardzo elitarna lista! Może kiedyś pokażesz mi swoje miasteczko? Wiem, że należę do Potworzyńców, ale ufam, że przy tobie nic mi nie grozi. W ludzkich sklepach z ubraniami na pewno mogłabym podpatrzeć mnóstwo szalonych stylów!"
+  },
+  "Mail.Arnold.00": {
+    "en": "fa705f98",
+    "pl": "Hej!! Hej! Ale masz KRZEPĘ! Tak jest, przede mną tego nie ukryjesz! Za dobrze wszystko widzę! Wpadnij kiedyś poprężyć ze mną mięśnie! O każdej porze! Będziemy kumplami od prężenia! Prężącymi się kumplami? Nie wiem! Mało kto podchodzi do mnie tak często jak ty! To oczywiste, onieśmiela ich moja promienna energia! Ale ciebie? Zero strachu! Sama determinacja! Właśnie dlatego tak z nas wspaniali PRZYJACIELE!"
+  },
+  "Mail.Arvel.00": {
+    "en": "35e97516",
+    "pl": "Bardzo długo Claude był jedyną osobą w mieście, z którą mogłem naprawdę porozmawiać. A zanim się wprowadził, nie miałem praktycznie nikogo. Potem w Sun Haven zjawiasz się ty i wnosisz tu odrobinę kultury. Cieszę się, że nowe życie zaczynasz akurat w naszym miasteczku. Nie, naprawdę. Doceniam to. Z tobą rozmawia się o wiele łatwiej niż z Claude'em!"
+  },
+  "Mail.BabyCarePackage": {
+    "en": "92404416",
+    "pl": "Witaj, XX! W imieniu całego Sun Haven z największą przyjemnością witamy w naszym życiu i naszej społeczności twoją nową pociechę!\n\nDziecko to mnóstwo ciężkiej pracy, o czym wkrótce sam los cię przekona. Aby ulżyć świeżo upieczonym rodzicom, każdemu mieszkańcowi przysługuje <color=#86a3ff>paczka dla niemowlaka</color>. Pomoże ci na początek, ale będziesz potrzebować znacznie więcej rzeczy!\n\n<color=#86a3ff>Pieluchy</color> i <color=#86a3ff>jedzenie dla niemowląt</color> kupisz w sklepie wielobranżowym albo zrobisz na swoim <color=#86a3ff>stole dziecięcym</color>. Możesz na nim też przygotować kilka zabawek, więc koniecznie przejrzyj nowe receptury!\n\nDbaj o swoje maleństwo! Wszyscy chcemy zobaczyć, jak rośnie duże i silne w Sun Haven."
+  },
+  "Mail.BabyDragon": {
+    "en": "e3728142",
+    "pl": "Witaj, XX!\n\n\nBardzo dziękujemy za wsparcie prac nad Sun Haven! Dzięki twojej pomocy ta gra mogła ożyć. W załączniku czeka twoja nagroda: smocze pisklę! Aby zabrać je na spacer, kup smycz w sklepie dla pupili w Sun Haven!"
+  },
+  "Mail.BabyTiger": {
+    "en": "1bf41493",
+    "pl": "Witaj, XX!\n\n\nBardzo dziękujemy za wsparcie prac nad Sun Haven! Dzięki twojej pomocy ta gra mogła ożyć. W załączniku czeka twoja nagroda: tygrysek! Aby zabrać go na spacer, kup smycz w sklepie dla pupili w Sun Haven!"
+  },
+  "Mail.Beeanca.00": {
+    "en": "73d2d8f6",
+    "pl": "Przy pierwszym spotkaniu byłam pewna, że nie dotrzymasz mi kroku w pracy. Bez urazy, kochanie. Myślę tak o każdym, kogo poznaję. Ale proszę, proszę! Śmiem twierdzić, że masz na głowie nawet więcej niż JA! No, ociupinkę. I tylko być może. Miło wreszcie poznać kogoś, o kim mogę to powiedzieć! Masz mi się często pokazywać, słyszysz?"
+  },
+  "Mail.Bernard.00": {
+    "en": "63d035d9",
+    "pl": "Dzień dobry, XX. To żadna tajemnica, że twoja przeprowadzka do Sun Haven okazała się dla nas błogosławieństwem. Od niedawna jednak zaliczam cię też do grona moich osobistych przyjaciół. Piszę, by powiedzieć, jak bardzo cenię wszystko, co robisz. Dziękuję też za lekcję, że stary radny nie jest jeszcze za stary na nową przyjaźń."
+  },
+  "Mail.Bernard.Scarecrow": {
+    "en": "15ea5fec",
+    "pl": "Do XX, prosto na farmę\n\nWidzę, że na twojej farmie rośnie już sporo roślin. Mam nadzieję, że miejscowe szkodniki nie dają ci się zbytnio we znaki.\n\nA skoro mowa o złodziejaszkach: strachy na wróble ustawione na polach odstraszają szkodniki i chronią uprawy! Na dobry początek przesyłam ci <color=#86a3ff>wiosennego stracha na wróble</color>.\n\nZ poważaniem,"
+  },
+  "Mail.Bernard.Welcome": {
+    "en": "7d8c212d",
+    "pl": "Do XX, prosto na farmę\n\nNazywam się Bernard i jestem zarządcą ratusza w Sun Haven. W imieniu miasteczka przesyłam ci prezent na nowe mieszkanie. Mam nadzieję, że pomoże ci się urządzić. \n\nOdwiedź mnie w ratuszu przy samym rynku Sun Haven. Mogę sprzedać ci <color=#86a3ff>stodołę</color> dla zwierząt, a także <color=#86a3ff>pozwolenie na rozbudowę domu</color>, które pozwoli ulepszyć starą chatę. Jeśli zechcesz ulepszyć budynki, zdobądź odpowiednie pozwolenia, a potem skorzystaj ze <color=#86a3ff>stołu ulepszeń</color>. Oczywiście o ile masz potrzebne materiały.\n\nZ poważaniem,"
+  },
+  "Mail.Calvin.00": {
+    "en": "34968631",
+    "pl": "Hej! To ja, Calvin. Chciałem tylko powiedzieć, że naprawdę lubię spędzać z tobą czas. Dni mijają przy tobie trochę szybciej. A przynajmniej trochę <i>fajniej</i>. Dzięki!\n\nTwój kumpel,"
+  },
+  "Mail.Camila.00": {
+    "en": "bd6d6cad",
+    "pl": "Pozdrowienia na farmę! Chciałam tylko napisać i powiedzieć... dzięki, że wnosisz do miasteczka tyle dobrej energii. Uwielbiam nasze małe spotkania, a od ciebie aż bije pozytywnym nastrojem. Cieszę się, że łączy nas przyjaźń! Muszę lecieć, więc kończę, zanim zacznę się rozgadywać."
+  },
+  "Mail.Caspera.00": {
+    "en": "1061ca79",
+    "pl": "Cześć. Często się gubię. I nie pamiętam różnych rzeczy. Ale pamiętam ciebie. Jesteś dla mnie miłą osobą i widuję cię w okolicy. Nie wiem, czy kiedyś przestanę się gubić, ale dobrze, że jesteś. Myślisz, że to przyjaźń? Nie pamiętam, żebym kiedyś miała przyjaciół. Mam nadzieję, że dobrze mi to wychodzi. Obiecuję się starać."
+  },
+  "Mail.Caspian.00": {
+    "en": "ec870651",
+    "pl": "Ty, moja droga duszo, wnosisz do tego zakątka tyle klasy i uroku. Sceptycy oczywiście zawsze się znajdą. Gdy do naszej ukrytej wioski tanecznym krokiem wkracza ktoś nowy i olśniewający, ludzie gadają. Zawsze gadają. Ale wierz mi, nieważne, co mówią, byle mówili o tobie. Tak się zostaje na szczycie, skarbie. Ale komu ja to tłumaczę. Przecież ty to doskonale wiesz!"
+  },
+  "Mail.Caspian.PS.00": {
+    "en": "d7ccb8ba",
+    "pl": "PS Wybacz wszelkie niedostatki kaligrafii, dobrze? Pisanie łapami to spore wyzwanie."
+  },
+  "Mail.Cassia.01": {
+    "en": "ab5c2d06",
+    "pl": "Witaj, XX. Rozmawiamy już od jakiegoś czasu, prawda? Ciekawi mnie, jak ci się żyje w Withergate. Ja mam tu cudowny dom pełen otwartych ludzi, ale rozumiem, że nie wszyscy są traktowani tak samo. Wiem, że WYGLĄDAM, jakby moje miejsce było wśród Potworzyńców i Demonów, ale inni nie mają tak łatwo. Nikogo nie powinno się oceniać po wyglądzie ani po tym, kim jest. Mam nadzieję, że nie masz przez to zbyt wielu kłopotów. Pamiętaj, że zawsze możesz liczyć na moją pomocną dłoń (albo ogon)."
+  },
+  "Mail.Catherine.00": {
+    "en": "2c77367b",
+    "pl": "Witaj, XX!\n\nGdy zjem zielony korzeń, zawsze chodzę sprężystym krokiem. Tak ciężko pracujesz na farmie, że pomyślałam, że tobie też się przyda.\n\nKoniecznie spróbuj!"
+  },
+  "Mail.Catherine.01": {
+    "en": "9a8a45e2",
+    "pl": "Witaj, XX!\n\nUzupełniałam towar w sklepie i została mi garść nasion cynamonówki. Gdy je zobaczyłam, od razu wiedziałam, że pasują do twojej czerwonej aury i są ci pisane. Ciesz się nimi i dalej tak promieniej!"
+  },
+  "Mail.Catherine.02": {
+    "en": "33df993e",
+    "pl": "Witaj, XX!\n\nGotowałam wczoraj kolację i zauważyłam, jak kojąca jest ta piosenka po całym dniu mieszania w kociołku. To jedna z moich ulubionych, więc mam nadzieję, że i tobie przyniesie trochę spokoju."
+  },
+  "Mail.Cayde.00": {
+    "en": "604da21d",
+    "pl": "Pupile naprawdę się do ciebie przywiązują! Chyba czekają na nasze pogawędki tak samo jak ja. Sprzedaż też na tym zyskała. Wesołe, podekscytowane zwierzaki przyciągają klientów! Och, teraz to brzmi, jakbyśmy przyjaźnili się tylko dla sprzedaży. Wierz mi, to wcale nie tak! Argh, zrobiło się niezręcznie, a to dopiero list! Może zacząć od nowa? Eee, szkoda papieru. Wyślę go ze wszystkimi wpadkami. Ty to zrozumiesz. W końcu od czego są przyjaciele!"
+  },
+  "Mail.Christine.00": {
+    "en": "54096287",
+    "pl": "Hejka! Wiesz, lata temu przyjechałam do Withergate, otworzyłam sklep z nasionami... i pomyślałam: hej, ktoś w tym mieście musi mieć farmę, nie? No to się pomyliłam! Nie uwierzysz, jak mało kogo obchodzi tu rolnictwo. No dobrze, może uwierzysz. W każdym razie cudownie spotkać kogoś, kto interesuje się uprawą! Marzy mi się Withergate pełne bujnych, naturalnych roślin. Na każdym budynku, na każdej ulicy! Całe miasto oplecione niezliczonymi pnączami i liśćmi! Dziękuję, że zbliżasz mnie o krok do celu, czyli całkowitej i bezwzględnej władzy roślin nad wszystkim!"
+  },
+  "Mail.Claude.00": {
+    "en": "114f6bdf",
+    "pl": "Witaj, XX!\n\nChcę powitać cię w Sun Haven. Nawet mój najwierniejszy kontrabas czasem fałszuje, a ty jeszcze ani razu. Ciekawi mnie, jaką pieśń poprowadzisz w Sun Haven. Wydajesz się kimś naprawdę wyjątkowym, ale przekonamy się o tym dopiero przy kulminacji twojego utworu.\n\nMam nadzieję, że farma będzie się tu rozwijać. Być może będę miał nawet okazję lepiej cię poznać."
+  },
+  "Mail.Claude.01": {
+    "en": "02ba5888",
+    "pl": "Witaj, XX!\n\nPodróżowałem latami i słyszałem pieśni z całego świata, które po prostu do mnie nie przemawiały. Nic jednak nie pobudziło mojej twórczości tak jak ty. Od melodii po refren jesteś kimś jedynym w swoim rodzaju.\n\nGraj dalej swoją pieśń. Nie mogę się doczekać, by ją usłyszeć."
+  },
+  "Mail.Claude.02": {
+    "en": "6a5d7882",
+    "pl": "Witaj, XX!\n\nW życiu spędziłem wiele czasu sam na sam z muzyką. A jednak ukończyłem tylko jedną piosenkę, którą lubię. Nie znoszę się nią dzielić i zadałem sobie wiele trudu, by nikt tu nie znalazł moich płyt. Ty jednak słuchasz moich utworów, nawet niedokończonych i ledwie zaczętych, z uśmiechem. Mogę ci ją więc podarować z przekonaniem, że ci się spodoba i że jej nie osądzisz."
+  },
+  "Mail.Clay.00": {
+    "en": "5d8ce2ec",
+    "pl": "Nie bardzo pasuję do Nel'Vari. Nikomu o tym nie mówię, ale przez pewien czas chodziła mi po głowie przeprowadzka. A potem zjawiasz się ty. Ty czujesz mój klimat, XX. Wiesz, że trzeba być sobą bez względu na wszystko, prawda? Świat potrzebuje więcej takich osób. Dopóki jesteś w Nel'Vari, chętnie zapuszczę tu korzenie."
+  },
+  "Mail.Clemmett.00": {
+    "en": "360d2dec",
+    "pl": "Muszę przyznać, że często widuję cię w Nel'Vari. Dosłownie wszędzie w Nel'Vari. Tutejsi nie są zbyt pracowici, większość odpoczywa i robi, co chce. Ale ty? Ty wnosisz tu trochę energii, zupełnie jak ja! Nic dziwnego, że tak dobrze się dogadujemy. Perspektywy, srektywy. Jesteśmy jak dwa żołędzie w korcu maku."
+  },
+  "Mail.CombatTraining": {
+    "en": "c61add40",
+    "pl": "Witajcie, obywatele. W trosce o bezpieczeństwo Sun Haven <color=#86a3ff>koszary</color> Wielkiej Armii oferują zainteresowanym bezpłatne lekcje walki. Odwiedźcie koszary i weźcie udział w darmowym treningu pod okiem Rozy. Koszary znajdziecie na <color=#86a3ff>mapie</color> w północno-wschodniej części Sun Haven.\n\n-Oficjalna korespondencja Wielkiej Armii Czterech Regionów"
+  },
+  "Mail.Cordelia.00": {
+    "en": "9a247b0c",
+    "pl": "Nie wiem, jakie niemądre zamiary każą ci mnie nękać, ale przyjaźni z tego nigdy nie będzie. Mogę za to wziąć cię na służbę. Zniosłabym twoje nieustanne gadanie, gdyby przy okazji ktoś sprzątał moje mieszkanie. Tak, to mogłoby się udać..."
+  },
+  "Mail.Cynthia.00": {
+    "en": "b832dc1e",
+    "pl": "Tak wielu w tym miasteczku brakuje wyrafinowania. Z początku myślałam, że tobie też. Teraz widzę, że po prostu masz własny, wspaniały styl. Brawo, XX! Z przyjemnością zaliczam cię do przyjaciół."
+  },
+  "Mail.Darius.01": {
+    "en": "bb008106",
+    "pl": "Ty z zewnątrz,\n\nnie zamierzam uganiać się za tobą tak jak Xyla, ale jeśli naprawdę chcesz należeć do Withergate, musisz jeszcze wiele udowodnić. Weź to więc i pokaż, że królestwo mojej rodziny ma z ciebie jakiś pożytek. Żądam części plonów. W podzięce za moją hojność przynieś mi jarmuż krakena."
+  },
+  "Mail.Darius.02": {
+    "en": "f78f1704",
+    "pl": "Witaj, XX!\n\nMuszę przyznać, że robi się o tobie głośno na moim dworze. Uważaj, by nie podważać mojej pozycji, bo bez wahania cię zamknę za zbrodnię, jaką jest rywalizacja z księciem Withergate. Przypuszczam jednak, że wreszcie zaczynasz zasługiwać na moją obecność i na miejsce wśród moich poddanych, a nawet, śmiem rzec, wśród równych mi. Zyskujesz mój szacunek, więc ofiaruję ci jeden prezent. Nie licz na to, że się powtórzy."
+  },
+  "Mail.Darius.03": {
+    "en": "db7ad23f",
+    "pl": "Ty z zewnątrz,\n\nludzka kultura zawsze ustępowała kulturze Demonów. Gdy zaczynaliśmy budować Withergate, muzycy z całej krainy ośmielali się prezentować swoją muzykę mnie i mojemu ojcu. Oto nagranie najlepszych muzyków, jacy kiedykolwiek chodzili po tym świecie. Posłuchaj, a może zaczniesz rozumieć prawdziwą wartość kultury Withergate."
+  },
+  "Mail.Dew.00": {
+    "en": "2e7a4b32",
+    "pl": "Widzę, jak Wesley się peszy, gdy tylko się zjawiasz, hehe. Naucz mnie, jak tak skutecznie działasz mu na nerwy. Też chcę go wkurzać! W zamian zostaniemy przyjaciółmi. Umowa stoi?"
+  },
+  "Mail.Donovan.00": {
+    "en": "4209984d",
+    "pl": "Siemka, XX!\n\nFajnie rozruszać stare mięśnie mózgu i napisać list. Wiesz, jak rzadko mi się to zdarza? Głównie dlatego, że właz nr 3 nie liczy się jako adres zwrotny. Na szczęście mogłem pożyczyć adres Dariusa. Na pewno nikt nie zauważy. W każdym razie! Wychodziłem właśnie po żarcie, a tu jakiś gość wręcza mi kość. Uwierzysz?! Dla takiego Amari jak ja to istne cukierki. Korciło mnie, żeby od razu ją schrupać, ale pomyślałem, że tobie spodoba się bardziej. Spróbuj!"
+  },
+  "Mail.Donovan.01": {
+    "en": "b5978984",
+    "pl": "Siemka, XX!\n\nHau, co nie? Odkąd zaglądasz do Withergate, zrobiło się trochę szalenie. Ale to nudne miasto potrzebuje właśnie takiej pikanterii. Dzięki za to i za to, że czuję się tu jak w domu, choć formalnie nie powinienem się teraz zbliżać do miasta z powodu... *ekhem* okoliczności. \n\nNo, XX, udało ci się! Przez ciebie znowu polubiłem ludzką kulturę. Rany. Masz szczęście, że jesteś taką słodziną, bo inaczej stawiałbym prawdziwy opór."
+  },
+  "Mail.Donovan.02": {
+    "en": "7bcbf206",
+    "pl": "Siemka, XX!\n\nZjeżdżałem po drabinie, bo pomagałem jednemu szlamowi szukać kluczy, i aż przystanąłem, bo z mojego gramofonu leciał ten świetny kawałek! W tej samej chwili zdecydowałem, że musisz go mieć. Skoro ja mogę się bawić przy nim w kanałach, to ty możesz wszędzie."
+  },
+  "Mail.DrHopsanBarley.00": {
+    "en": "e9d063f9",
+    "pl": "Ach, przyjaźń! Liczyłem, że wpadniesz i pomożesz mi potwierdzić moje eksperymentalne metody. Jest mi tak ciężko, odkąd mój ostatni tonik zmienił tamtego jeża w szlam. Cóż poradzić? Warzelnictwo Potworzyńców to zupełnie nowy świat! Jeśli ktoś w całym Withergate na pewno nie straci we mnie wiary, to właśnie ty! A może rzucisz farmę i zaczniesz pracować w moim laboratorium? Przemyśl to! Mamy ŚWIETNE ubezpieczenie na życie!"
+  },
+  "Mail.DrWornhardt": {
+    "en": "cfbdb7c5",
+    "pl": "Doktor Wornhardt"
+  },
+  "Mail.Dwayne.00": {
+    "en": "7a8aa23f",
+    "pl": "Przerywasz mi monotonię pracy. Matka uczyła, żeby dziękować tym, którzy pomagają. Dzięki. Ale jeśli nie przestaniesz zawracać mi głowy, rozgniotę cię jak grobowy melon."
+  },
+  "Mail.Edwin.00": {
+    "en": "9f083ff2",
+    "pl": "Wiesz, mam w tawernie paru kumpli od kielicha, ale ty chyba po prostu chcesz pogadać. Z początku mnie to wkurzało, ale hej... może trochę cię polubiłem. Możesz mi stawiać, kiedy tylko chcesz."
+  },
+  "Mail.Elizabeth.00": {
+    "en": "10b8fcca",
+    "pl": "Hej, farma! Jak już urosnę i będę duża, to chcę być taka jak ty! Tylko nie mów Liamowi, dobrze? Może być mu smutno, że nie chcę piec chleba."
+  },
+  "Mail.Emma.00": {
+    "en": "fcecd436",
+    "pl": "Cześć! Fajnie, że taka miła i super osoba mieszka w Sun Haven. Możesz przychodzić na nasze herbatki, kiedy tylko chcesz!"
+  },
+  "Mail.Emmett.00": {
+    "en": "eb5fb558",
+    "pl": "Wiesz, tak sobie myślę. Jesteś chyba jedyną osobą w mieście, która kręci się po okolicy więcej niż ja. Jesteś wszędzie! Cały czas! Szanuję taką harówkę. Kurczę, nawet trochę zazdroszczę. Może to dlatego tak dobrze się dogadujemy, co? No nic, wracam do pracy. Do zobaczenia."
+  },
+  "Mail.Eris.00": {
+    "en": "0e88c88a",
+    "pl": "Byłam już na całym świecie, ale rzadko zawieram przyjaźnie. Muszę jednak przyznać, że masz w sobie upór. Mam pełną załogę i pierwszego oficera, ale gdy w końcu odbiję od brzegów tego miasta, może zechcesz popłynąć z nami. Przyda się trochę dodatkowej krzepy. To tylko propozycja. Przemyśl ją."
+  },
+  "Mail.Eve.00": {
+    "en": "2ea877c9",
+    "pl": "Cześć! To ja, Eve z biblioteki! Wiesz, gdy czytam, nikt się do mnie nie odzywa... pewnie dlatego, że to nieuprzejme. Ale ty? Ty po prostu podchodzisz i bez wahania zaczynasz rozmowę! Ktoś mógłby uznać to za gafę... ale ja się cieszę! Uwielbiam mieć nową bratnią duszę do rozmów. Dzięki za brak manier!"
+  },
+  "Mail.Faeyon.00": {
+    "en": "496861f7",
+    "pl": "Obserwowanie tych mrocznych ulic nie jest moim najprzyjemniejszym zadaniem. Potworzyńcy są nieokrzesani, zuchwali i głośni. Demony są... Demonami. Panuje tu jednak równowaga. Życie rozkwita i się zmienia. Cieszę się, że łączy nas przyjaźń, XX. Masz w sobie dobro i siłę. Stoimy u progu zupełnie nowego świata. Będzie potrzebował takich osób jak ty, by zachować w nim porządek. Pamiętaj o tym, proszę."
+  },
+  "Mail.Felicity.00": {
+    "en": "eb9380a4",
+    "pl": "<i>Gdy otwierasz list, wysypuje się z niego garść brokatu. Słowa napisano jaskraworóżowym atramentem...</i>\n\n\nJoł! XX! Nawet nie wiesz, jak super jest mieć taką przyjaźń w Withergate! Wszyscy tu są spoko, ale ciągłe robienie tego samego trochę się nudzi. A ty zawsze coś robisz albo idziesz gdzieś w nowe miejsce. Niesamowicie się na to patrzy! Mówiłam Felixowi, że też powinniśmy tak podróżować, ale on tylko wzdycha. Jest leniwy i nic mu się nie chce. To takie urocze! No nic, patrzenie na ciebie to wystarczająca frajda! Dzięki, że jesteś taką super osobą."
+  },
+  "Mail.Felix.00": {
+    "en": "37f3d205",
+    "pl": "Jak leci, XX? Mam nadzieję, że odnajdujesz się w Withergate. Patrząc na Felicity, wiem, że niełatwo tu na niektórych zrobić wrażenie. To niesprawiedliwe, ale cóż, takie życie. Liczę, że udowodnisz, że ktoś z zewnątrz może tu pasować. Bo jeśli tobie się uda, to znaczy, że uda się każdemu. Wiem, to spora presja. Przepraszam. Ale będę ci kibicował. Przynajmniej po cichu. W myślach. Nikt inny się nie dowie. Ale właśnie dlatego to takie wyjątkowe, prawda?"
+  },
+  "Mail.Fidget.00": {
+    "en": "4943797f",
+    "pl": "Powiem ci... nie jest z tobą tak źle. Trochę się bałem, kiedy zamieszkał tu ktoś z Sun Haven. Ludzie niezbyt lubią nas, Potworzyńców... a nietoperzy to już najmniej. Ale ty jesteś dla mnie prawie zawsze w porządku. Podoba mi się to. Szkoda, że nie wszyscy tacy są, ale jak trzeba, zadowolę się tobą. Dzięki, że jesteś spoko."
+  },
+  "Mail.Flemmett.00": {
+    "en": "d63a8102",
+    "pl": "Ze wszystkich lokatorów ty sprawiasz najmniej kłopotów. Żadnych głośnych imprez, żadnych dziur w podłodze ani w ścianach, żadnych gróźb, jakimi zawsze częstuje mnie Xyla... tak, zdecydowanie masz zadatki na lokatora miesiąca. Gdyby wszyscy byli tacy, moja praca byłaby duuużo łatwiejsza. No cóż. Przynajmniej ty jesteś dobrym początkiem."
+  },
+  "Mail.FlowerMailA": {
+    "en": "fd669a7c",
+    "pl": "Dziękuję za udział w mojej cotygodniowej dostawie nasion! Naprawdę doceniamy, że jesteś z nami. \n\nTwój wybór to <b>Pakiet Pąk</b>, więc co tydzień do twojej skrzynki magicznie trafi <b>10</b> nasion. Jakież to ekscytujące!\n\nJeszcze raz dziękuję i do następnego razu!"
+  },
+  "Mail.FlowerMailB": {
+    "en": "98691580",
+    "pl": "Dziękuję za udział w mojej cotygodniowej dostawie nasion! Naprawdę doceniamy, że jesteś z nami. \n\nTwój wybór to <b>Pakiet Kwiat</b>, więc co tydzień do twojej skrzynki magicznie trafi <b>15</b> nasion. Jakież to ekscytujące!\n\nJeszcze raz dziękuję i do następnego razu!"
+  },
+  "Mail.FlowerMailC": {
+    "en": "4442c30a",
+    "pl": "Dziękuję za udział w mojej cotygodniowej dostawie nasion! Naprawdę doceniamy, że jesteś z nami. \n\nTwój wybór to <b>Pakiet Pełny Rozkwit</b>, więc co tydzień do twojej skrzynki magicznie trafi <b>20</b> nasion. Jakież to ekscytujące!\n\nJeszcze raz dziękuję i do następnego razu!"
+  },
+  "Mail.Fonzo.00": {
+    "en": "3fdcdd8b",
+    "pl": "Czemu ciągle przesiadujesz w moim sklepie i zamęczasz biednego starego Fonzo? Tak się kiedyś zastanawiałem, ale potem zacząłem cię lubić. Jak widać, nigdy nie należy sądzić białego lwa po okładce. Zaraz, tak to szło? A, nieważne. Wpadaj mnie zamęczać, kiedy tylko chcesz!"
+  },
+  "Mail.Giuseppe.00": {
+    "en": "e7fcbfd0",
+    "pl": "Hej!! Ostatnio nie szło mi z malowaniem... ale po naszych rozmowach aż kipię od natchnienia. Naprawdę muszę ci podziękować, XX. Dobrze znów złapać rytm, przynajmniej w sztuce!"
+  },
+  "Mail.GoldenRecord": {
+    "en": "5bde3c0a",
+    "pl": "Witaj, XX!\n\n\nBardzo dziękujemy za wsparcie prac nad Sun Haven na Kickstarterze! Dzięki twojej hojności i sercu do tego projektu mogliśmy dodać mnóstwo wspaniałych funkcji i szczegółów. W załączniku czekają twoje nagrody: złoty gramofon i wszystkie 5 specjalnych płyt."
+  },
+  "Mail.Gorwin.00": {
+    "en": "452dddc3",
+    "pl": "To ja, twój przyjaciel Gorwin. Obserwuję cię. Przychodzi mi to zadziwiająco łatwo, skoro spędzamy razem tyle czasu! Ale odbiegam od tematu. Świetnie odnajdujesz się w Nel'Vari. Rzekłbym, że nie gorzej niż rodowici mieszkańcy. Nasza społeczność nie może się już bez ciebie obejść, a ja cieszę się z naszej przyjaźni.\n\nMam nadzieję, że zostaniesz z nami na długo, XX."
+  },
+  "Mail.GrapeSeedsMail": {
+    "en": "edf5e190",
+    "pl": "Uwaga, klienci! Dzięki nowemu dostawcy sklep rolniczy w Sun Haven ma już w ofercie rzadkie nasiona elfich winogron. Zajrzyjcie, jeśli chcecie spróbować sił w uprawie tych niezwykłych owoców."
+  },
+  "Mail.GreatVaultDLC": {
+    "en": "fb8bef86",
+    "pl": "Pozdrowienia, XX. \n\nWielkie Towarzystwo Muzeów i Zapisków Historycznych jest dozgonnie wdzięczne za twój wkład przekazany przez sklep Steam. W dowód wdzięczności Towarzystwo załącza do tej wiadomości szereg egzotycznych i niezwykłych rzeczy, które zaspokoją twoją ciekawość.\n\nPamiętaj, by przygotować w ekwipunku miejsce na wszystkie przedmioty. Każdy przedmiot kupiony w dodatku możesz odebrać ponownie w Wielkim Skarbcu. Wystarczy wskoczyć do portalu handlowego. Nietrudno nas znaleźć.\n\nSkarbce Towarzystwa sięgają głęboko. Może w przyszłości znów będziemy mogli liczyć na twój wkład? Oczywiście za stosowną nagrodą z naszej strony."
+  },
+  "Mail.Gren.00": {
+    "en": "82420e5c",
+    "pl": "Hejka! Cieszę się, że udało ci się znaleźć Nel'Vari! Mało komu się to udaje, a większość nie ma ochoty gadać z żabą... ale ty to co innego! Co jest złego w przyjaźni z żabą? Niełatwo żyć z zieloną skórą... ale przynajmniej mam ciebie."
+  },
+  "Mail.HalloweenFestival.00": {
+    "en": "1672a319",
+    "pl": "Witajcie, obywatele! Przypominamy, że festiwal Halloween odbędzie się za tydzień, <color=#86a3ff>28. dnia jesieni</color>. Jeśli chcecie wziąć udział, znajdźcie na rynku Bernarda, który odprowadzi was na miejsce.\n\nW programie cukierek albo psikus, przebrania i festiwalowe osobliwości na sprzedaż. Do zobaczenia!"
+  },
+  "Mail.HalloweenFestival.01": {
+    "en": "ad02afc6",
+    "pl": "Ostatnie przypomnienie: do festiwalu Halloween został <color=#86a3ff>już tylko jeden dzień</color>! Jeśli chcecie wziąć udział, jutro, 28. dnia miesiąca, porozmawiajcie na rynku z <color=#86a3ff>Bernardem</color>!"
+  },
+  "Mail.Harris.00": {
+    "en": "3498e27c",
+    "pl": "O żesz, tak! Znalazłem trochę węgla i papier, więc mogę do ciebie napisać! Równa z ciebie osoba, XX. Lubię, jak ktoś jest szczery. Pogadajmy znowu, jak będę w mieście, co?"
+  },
+  "Mail.Honey.00": {
+    "en": "05aa227c",
+    "pl": "Niektórzy mówią, że Withergate to nie miejsce dla takiej dziewczyny jak ja. Dlaczego? Bo nie jestem mroczna i ponura? Niech się zajmą swoimi sprawami! Ty mnie rozumiesz, prawda? Withergate ma zadatki na wspaniałe miasto, ale niektórzy miejscowi muszą się nauczyć życzliwości, jak ty i ja! Połączmy siły i pokazujmy im dalej, jak traktują się prawdziwi przyjaciele. Może trochę tego na nich przejdzie?"
+  },
+  "Mail.Iris.00": {
+    "en": "8c55e8ff",
+    "pl": "Witaj, XX!\n\nZwykle nie wysyłam listów poza Nel'Vari, ale po prostu musiałam pokazać ci ten wspaniały koszyk borówek, które zebrałam. Udało mi się sprawić, że krzew odrodził się w zaledwie godzinę!\n\nPS Wolno ci je zjeść. Smacznego, ciesz się owocami mojej pracy."
+  },
+  "Mail.Iris.01": {
+    "en": "24168846",
+    "pl": "Witaj, XX!\n\nPo naszych rozmowach postanowiłam chwilę odpocząć i dokończyć mebel, który zbyt długo odkładałam. Podoba mi się efekt, więc chciałam ci pokazać, co powstało dzięki twoim zachętom.\n\nPS Dołączyłam kilka moich maleństw. Dobrze je podlewaj!"
+  },
+  "Mail.Iris.02": {
+    "en": "fef2d5ad",
+    "pl": "Witaj, XX!\n\nRozmawiałam dziś z Nivarą, która opowiadała, jak bardzo kocha śpiew ptaków. Dopiero wtedy dotarło do mnie, jak lubię muzykę w swojej pracowni i jak zachęca mnie ona do jeszcze cięższej pracy. Chcę więc podarować ci płytę z piosenką, którą tak lubię."
+  },
+  "Mail.Jade.00": {
+    "en": "f20da152",
+    "pl": "Hej, tu Jade. Nie przeszkadza ci ten list, prawda? Muszę ci napisać, bo wpadł mi do głowy genialny pomysł na opowieść. Jest o małym miasteczku, tak? Pewnego dnia pojawia się ktoś nowy, robi mnóstwo niesamowitych rzeczy i zdobywa całą masę przyjaciół. Kto wie, skąd u mnie pomysł na taką historię. Może jak skończę szkic, rzucisz na niego okiem! Powinno mi to zająć... och, powiedzmy jakieś pięć lat. Hej, pisanie trwa, a to będzie długa historia!"
+  },
+  "Mail.Jarrod.00": {
+    "en": "f4fe47e5",
+    "pl": "Przyglądam ci się uważnie, XX. Wybacz, nie zrozum mnie źle. Robię tak z każdym nowym. A ty jesteś tu najnowszą osobą z najnowszych. Znam plotki co bardziej nieufnych mieszkańców Nel'Vari. Słyszę, jak wątpią, czy się tu odnajdziesz. Wierz mi, od razu im mówię, jak bardzo się mylą. Po prostu muszą cię trochę poznać, tak jak ja. To wszystko. Więc jeśli ktoś tu znowu zacznie ci robić kłopoty, pamiętaj, że stary kumpel Jarrod stoi za tobą murem, dobra?"
+  },
+  "Mail.Jordan.00": {
+    "en": "3fc6f867",
+    "pl": "Hej, to ten facet z piekarni, który NIE jest Liamem. Tak, ja! Ostatnio dużo gadamy i coraz lepiej się znamy, więc postanowiłem napisać. Chyba tak wypada, skoro się przyjaźnimy. Nie jestem nawet w połowie tak lubiany jak Liam, więc byłem naprawdę zaskoczony, że wciąż chcesz ze mną rozmawiać. Nie wiem, jak on to robi, ale wszyscy go lubią. Hej, a może ty też nie masz szczęścia w miłości i przyjaźni? Nic dziwnego, że tak dobrze się dogadujemy! Tak, to na pewno to."
+  },
+  "Mail.Judith.00": {
+    "en": "9e577982",
+    "pl": "Dzień dobry, XX. Muszę przyznać, że nie spodziewałam się przyjaźni z kimś o tyle lat młodszym, a jednak! Na pewno myślisz o mnie podobnie. W końcu wielkie umysły myślą tak samo. To miła odmiana po moim mężu, który jest nudny jak flaki z olejem! Ocho, żartuję. Odwiedź mnie znowu niedługo, dobrze?"
+  },
+  "Mail.JudithAndAlbert": {
+    "en": "5c83b3eb",
+    "pl": "Judith (i Albert)"
+  },
+  "Mail.Jun.00": {
+    "en": "4a4b3143",
+    "pl": "Serdeczności, XX!\n\nWczoraj odprowadzałem Topiego i Poda ze szkoły i myślami błądziłem daleko stąd. Tak się zamyśliłem, że wszedłem prosto na jabłoń! W tamtej chwili było to nawet zabawne, a przy okazji zostało mi mnóstwo jabłek. Proszę, częstuj się!"
+  },
+  "Mail.Jun.01": {
+    "en": "9717ca33",
+    "pl": "Serdeczności, XX!\n\nUważam, że po długiej i pełnej emocji sesji najlepiej odpocząć przy malowaniu.\n\nPracując nad tym obrazem, zauważyłem, że myślę o tobie. Chcę więc, by był twój. Niech przypomina ci, by czasem przystanąć i docenić drobiazgi. Takie jak obraz."
+  },
+  "Mail.Jun.02": {
+    "en": "e560bec6",
+    "pl": "Serdeczności, XX!\n\nPoranna medytacja świetnie ćwiczy uważność. Gdy cieszyłem się medytacyjnym transem, zauważyłem, że bezwiednie nucę swoją muzykę. Posłuchaj jej, myślę, że spodoba ci się jej kojące działanie."
+  },
+  "Mail.Kai.00": {
+    "en": "820e7a90",
+    "pl": "XX!\n\nZnalazłem pióro i kawałek pergaminu, które wyrzuciły fale. Miejscowa listonoszka obiecała dostarczyć ci tę wiadomość. Chciałem jeszcze raz podziękować za pomoc na plaży. Zadomowiłem się w miasteczku i chyba zostanę na dłużej. Może nasze drogi będą się często krzyżować."
+  },
+  "Mail.Kai.01": {
+    "en": "c70cc0a6",
+    "pl": "Cześć, XX!\n\nNie chcę być ciężarem dla mieszkańców Sun Haven, choć wszyscy są tacy pomocni. Aż mnie to przytłacza! Wiedźma Catherine była tak miła, że upiekła mi tartę. Jak dla mnie była odrobinę za gorzka, ale pomyślałem, że tobie może zasmakować. Niech będzie skromnym podziękowaniem za wyciągnięcie mnie z piasku!"
+  },
+  "Mail.Kai.02": {
+    "en": "74cfe542",
+    "pl": "Cześć, XX!\n\nZnalazłem na brzegu kilka rzeczy z moich rodzinnych stron. Przypomniałem sobie, że zabrałem je ze sobą, gdy odchodziłem. Złote błyskotki, nic szczególnego. Wziąłem je, by sprzedać kupcom i kupić sobie porządny dom. Tylko że ja JUŻ MAM porządny dom! Anne chętnie je ode mnie odkupiła, a ja zrozumiałem, że te pieniądze nie są mi zbyt potrzebne. Chcę, żeby były twoje. Uznaj to za zapłatę za całe wsparcie, naprawdę ci się należy. Kup za nie coś, co będzie ci o mnie przypominać, dobrze?"
+  },
+  "Mail.Kai.03": {
+    "en": "92f92781",
+    "pl": "Cześć, XX!\n\nNie uwierzysz, co można znaleźć wśród fal! Ocean to jakby zbiór wszystkiego, co ludzie kiedykolwiek wyrzucili. Daje do myślenia, prawda? Bardzo polubiłem płytę, którą znalazłem. Jej melodia w dziwny sposób przypomina mi dom. Ciekawe, o czym przypomni tobie?"
+  },
+  "Mail.Kara.00": {
+    "en": "6f8b545c",
+    "pl": "Cześć, XX. Chciałam napisać, jak bardzo doceniam, że ostatnio jesteś przy mnie. Wiem, że nie jestem najweselszą osobą w miasteczku i robię wszystko trochę wolniej niż inni. Dobrze mieć takich przyjaciół, którym nie przeszkadza, że muszę żyć małymi krokami. Dziękuję."
+  },
+  "Mail.Karish.00": {
+    "en": "b735bea3",
+    "pl": "<i>Wiadomość jest ciasno owinięta kilkoma warstwami taśmy klejącej... Otwarcie paczki zajmuje trochę czasu...</i>\n\nHej, XX!\n\nRobisz TAK WIELE dla Brinestone. Nie, naprawdę. Nikt nie ma w sobie tyle bezinteresowności i bohaterstwa... nawet ja! Chciałem ci dać coś w podzięce, ale nie wyłowiłem nic dobrego. Znalazłem za to parę soczystych robaków! Więc proszę! Jeśli w kopercie ich nie ma, to pewnie udało im się wypełznąć. Użyłem dodatkowej taśmy, żeby na pewno nie uciekły! Powinno ich być dokładnie 13!"
+  },
+  "Mail.Karish.01": {
+    "en": "2fc4834d",
+    "pl": "Hej, znowu i znowu, XX!\n\nOd pierwszego spotkania wiedziałem, że łączy nas pokrewieństwo dusz. To znaczy, PO tym twoim skoku na główkę w szalejący wir. Nie spodziewałem się jednak tak wielkiej przyjaźni. Dzięki tobie wciąż chcę być najlepszy, jak potrafię! I przekraczać swoje granice! Nie mogę się doczekać naszej następnej niesamowitej przygody, XX! A, właśnie, znalazłem ostatnio na dnie oceanu puste szklane pudełko. Wygląda na coś, co cię zainteresuje, więc ci je daję!"
+  },
+  "Mail.Karish.02": {
+    "en": "c068c436",
+    "pl": "Hej, znowu ja, XX!\n\nTeraz, gdy w Brinestone się uspokoiło, nocami słucham prądów oceanu, które przepływają za oknem mojej sypialni. Wiem, że dla kogoś z lądu Głębiny to pewnie dość ciemne i ponure miejsce, ale moim zdaniem ta pustka ma w sobie pewne piękno. Może dzięki tej muzyce zrozumiesz, o czym mówię!"
+  },
+  "Mail.Kelsey.00": {
+    "en": "a33ed006",
+    "pl": "Może tylko mi się zdaje, ale słońce w Sun Haven świeci coraz jaśniej i jaśniej, tak, tak! Gdy znów będę w mieście, koniecznie przyjdź pogadać! Będę czekać, tak!"
+  },
+  "Mail.Kitty.00": {
+    "en": "39d488fb",
+    "pl": "Hejka, XX!\n\nWracałam dziś ze sklepu dla pupili i zobaczyłam najsłooodszego pluszaka na świecie. Wygląda DOKŁADNIE jak ty i MUSIAŁAM ci go pokazać! Czyż nie jest uroczy, miau!?"
+  },
+  "Mail.Kitty.01": {
+    "en": "59a8668c",
+    "pl": "Hejka, XX!\n\nZawsze jesteś dla mnie bardzo, bardzo miłą osobą. Naprawdę mnie słuchasz i spędzasz ze mną czas, a to jest suuuper! Więc chciałam ci coś podarować, żeby pokazać, że ciągle MIAUŚlę o tobie! Łapiesz?? Hihi!"
+  },
+  "Mail.Kitty.02": {
+    "en": "2031b8ea",
+    "pl": "Hejka, XX!\n\nTak strasznie KOCHAM tę piosenkę, że musisz ją usłyszeć. Posłuchaj i też się w niej zakochaj, zupełnie jak Kitty. Aż mam ochotę wstać i pokręcić ogonem, miau!"
+  },
+  "Mail.LanternFestival.00": {
+    "en": "52611bc3",
+    "pl": "Do XX, prosto na farmę\n\nJak może wiesz, Święto Latarni w Sun Haven odbędzie się <color=#86a3ff>28.</color> dnia tego miesiąca. Niestety przez błąd w obliczeniach brakuje nam <color=#86a3ff>tkaniny</color>. Bez wystarczającej ilości <color=#86a3ff>tkaniny</color> niektórzy mieszkańcy nie będą mogli puścić w tym roku latarni z życzeniem. Rozumiesz więc powagę sytuacji. Prowadzisz farmę, więc mam nadzieję, że pomożesz nam rozwiązać ten problem.\n\nJeśli możesz pomóc, odwiedź mnie dziś w ratuszu!\n\nZ poważaniem,"
+  },
+  "Mail.Lars.00": {
+    "en": "e730eadc",
+    "pl": "Hej, muszę przyznać, że coś w tobie jest. Na początku myślałem, że to kolejny pajac z ludzkiego miasteczka. A w najgorszym razie ktoś, kto ściągnie na Nel'Vari kłopoty. Ale im częściej się widujemy, tym bardziej muszę przyznać... jesteś w porządku. Nie, serio! Nel'Vari potrzebuje takich osób, żeby wyrwać się ze \"starego\" myślenia. Dzięki tobie nie mogę się doczekać przyszłości. Będzie wspaniale, prawda? Prawda?"
+  },
+  "Mail.Lester.00": {
+    "en": "8f83acb2",
+    "pl": "Hej, XX! To ja, Lester! Pamiętasz, twój kumpel z koszar? No nic, piszę, żeby ci powiedzieć, że naprawdę urozmaicasz mi monotonne żołnierskie życie. Myślałem o tym kiedyś po wieczornej musztrze. Roza naprawdę daje nam w kość, ale dzięki takim rozmowom jak nasze łatwiej przetrwać najgorsze chwile. W każdym razie chyba chciałem po prostu podziękować."
+  },
+  "Mail.Level10Combat": {
+    "en": "fa0b9e11",
+    "pl": "Uwaga, XX!\n\nPiszę, bo zauważyłem ostatnio dwie rzeczy. Po pierwsze, często znikasz w lesie. Po drugie, potworów w okolicy jest znacznie mniej.\n\nRobisz tam kawał dobrej roboty i to widać. Pamiętaj tylko, żeby regularnie ulepszać sprzęt, jeśli jeszcze tego nie robisz. Dobry miecz ułatwia życie, a do tego świetnie pasuje do każdego stroju. Uwierz mi na słowo."
+  },
+  "Mail.Level10Farming": {
+    "en": "38538921",
+    "pl": "Hej, XX!\n\nEmmett mówił mi, że kupujesz mnóstwo nasion w sklepie wielobranżowym. Chyba łapiesz już, o co chodzi w rolnictwie. Cieszę się, że ktoś wreszcie zrobił użytek z tej starej ziemi.\n\nA zaglądasz ostatnio do <color=#86a3ff>sklepu rolniczego</color>? Mamy mnóstwo świetnych narzędzi, a <color=#86a3ff>w każdej porze roku sprzedajemy wyjątkowe sezonowe nasiona</color>!\n\nJesteśmy tuż obok sklepu wielobranżowego! Mam nadzieję, że do zobaczenia wkrótce!"
+  },
+  "Mail.Level5Exploration": {
+    "en": "30caf608",
+    "pl": "Dzień dobry, XX!\n\nZdaje się, że jesteś dosłownie wszędzie! Hehe... po prostu mam na ciebie oko. Świetnie się patrzy, jak zaglądasz w każdy zakamarek miasteczka!\n\nGdy odkrywasz dalekie krainy, pamiętaj, by zbierać dary natury do jedzenia. Dodadzą ci sił w walce z dziczą i nieznanym! Powodzenia w przygodach, XX."
+  },
+  "Mail.Level5Mining": {
+    "en": "ef431a00",
+    "pl": "Witaj, XX. \n\nOstatnio kawał ciężkiej roboty odwalasz w kopalni. Piszę tylko, żeby powiedzieć, że, no cóż, miło na to patrzeć. To wszystko. Tak trzymaj.\n\n...A, właśnie, umiesz już wykuwać klucze na kowadle? Te zardzewiałe, które znajdujesz, są tylko na jeden raz, XX! Jeśli chcesz na stałe otworzyć jakieś piętro, musisz wykuć ze sztabek porządny metalowy klucz. Tak tylko mówię, żeby było wiadomo."
+  },
+  "Mail.Level5Mining.PS": {
+    "en": "592564b5",
+    "pl": "Zresztą masz, weź to. Przyda ci się przy kuciu."
+  },
+  "Mail.LewisHouseMail": {
+    "en": "fc1e2d46",
+    "pl": "Pozdrowienia! Otrzymujesz tę wiadomość, bo masz w Sun Haven <color=#86a3ff>własny dom</color>! Jest ładny i przytulny, ale może warto dopasować go do własnego gustu? Zajrzyj do <color=#86a3ff>salonu wykończenia domów</color> i zobacz, jak bajecznie może wyglądać! Zapraszam serdecznie."
+  },
+  "Mail.LewisHouseMail.PS": {
+    "en": "f86e4119",
+    "pl": "Właściciel sklepu budowlanego w Sun Haven"
+  },
+  "Mail.Liam.00": {
+    "en": "3aabea13",
+    "pl": "Cześć, XX!\n\nPiekłem ciasteczka, żeby uczcić szkolny projekt Elizabeth (dostała naklejkę SUPER!), i chyba trochę przesadziłem. Zostało nam ich o wiele za dużo, a sklep był już zamknięty, więc pomyślałem: hej, może XX będzie mieć ochotę.\n\nNo więc oto parę smakołyków dla ciebie! Mam nadzieję, że będą smakować!"
+  },
+  "Mail.Liam.01": {
+    "en": "22440048",
+    "pl": "Cześć, XX!\n\nTo dzięki tobie naprawdę się tu zadomowiłem, a przecież to ty masz być tą nową osobą w sąsiedztwie! Pomyślałem więc, że najwyższy czas przynieść ci prezent na nowe mieszkanie. Tyle że nie znalazłem chwili, żeby go przynieść, więc go wysyłam. Mam nadzieję, że to nie problem!\n\nDziękuję ci za przyjaźń, twoje wsparcie wiele dla mnie znaczy... i wiesz... Witaj w Sun Haven. Nie wyobrażam sobie tego miasteczka bez ciebie!"
+  },
+  "Mail.Liam.02": {
+    "en": "57b18a76",
+    "pl": "Cześć, XX!\n\nNa dzisiejszej sesji Jun przypomniał mi, że czasem dobrze zwolnić i odpocząć. Poświęciłem więc dzień na słuchanie ulubionej piosenki. W pewnym sensie cały dzień tylko dla siebie był dość stresujący.\n\nWięc ty też. To znaczy, też powinno się tak robić. Wziąć dzień wolny... i słuchać muzyki, którą się lubi. Podpiszę się, zanim zrobi się z tego kompletna katastrofa."
+  },
+  "Mail.Lily.00": {
+    "en": "20225fb8",
+    "pl": "Od początku było dla mnie jasne, że zostaniemy przyjaciółmi, XX! Wciąż pamiętam dzień twojego przybycia do Nel'Vari. Hehe, Wesley był taki wściekły. Ścieżką do Nel'Vari nie mógł przyjść nikt fajniejszy. Och, a może kiedyś ja przejdę ścieżką do Sun Haven? To byłaby moja własna misja!"
+  },
+  "Mail.LostLetter": {
+    "en": "40bb0319",
+    "pl": "Bracia i siostry! Oto nadeszła noc, gdy nasze mroczne trudy wydadzą owoce! Dokończymy rytuał i przywołamy niepowstrzymanego...\n\n\n<i>Podczas lektury dociera do ciebie, że ten list nie był do ciebie zaadresowany... najlepiej będzie oddać tę zagubioną przesyłkę Tonyi.</i>"
+  },
+  "Mail.Lucia.00": {
+    "en": "601da130",
+    "pl": "Witaj, XX!\n\nChciałam zajrzeć i zobaczyć, jak się urządzasz, ale praca pochłaniała cię bez reszty, a w oczach płonął ci prawdziwy ogień. Piszę więc list, by pochwalić twój trud.\n\nW podzięce za tę sumienną pracę dołączam mały prezent: nasiona zielonego korzenia. Tak się składa, że to też jeden z moich przysmaków. Nie miałabym nic przeciwko, gdyby ktoś się ze mną podzielił!"
+  },
+  "Mail.Lucia.01": {
+    "en": "03a0062b",
+    "pl": "Witaj, XX!\n\nOdkąd jesteś w Sun Haven, wciąż się rozwijasz i zmieniasz. I pomyśleć, że ciebie też pobłogosławił Elios. To zbliża nas do siebie bardziej, niż ktokolwiek może sobie wyobrazić.\n\nW dowód podziwu dla kogoś o tak potężnym błogosławieństwie przesyłam ci te księgi many. Mnie pomagają wyostrzyć manę tuż przed wieczornym treningiem."
+  },
+  "Mail.Lucia.02": {
+    "en": "162df026",
+    "pl": "Witaj, XX!\n\nWczoraj do późna kończyłam kilka obowiązków Arcymagini, które przyszły za mną do domu. Lubię przy pracy słuchać muzyki i myślę, że tobie też by się to spodobało. Przyjmij więc ten prezent: piosenkę, której słucham najchętniej. Może i dla ciebie stanie się ulubioną."
+  },
+  "Mail.Lucius.00": {
+    "en": "d450fefd",
+    "pl": "Ach, księżyc. Koniecznie musisz kiedyś zanurzyć się ze mną w jego łagodnym blasku, XX. Możemy bez pośpiechu podziwiać, jak jego uroda rośnie i maleje. W końcu łączy nas przyjaźń, nieprawdaż? Mało kto w Nel'Vari naprawdę mnie rozumie, nawet inni słudzy. A ty? Ty nigdy nie patrzysz na mnie dziwnie i nie prosisz, żebym przestał mówić o księżycu. Podoba mi się to. Jesteś w porządku. Nie tak jak księżyc, ale cóż... robisz, co możesz. Dziękuję."
+  },
+  "Mail.Lucius.01": {
+    "en": "ef17e0cb",
+    "pl": "Witaj, XX!\n\nPiszę do ciebie w trakcie obowiązków. Bardzo dobrze pracuje mi się w ciemności nocy, ale pisanie to zupełnie inne wyzwanie. Blask przewodnika many chyba jednak wystarczy. Podczas służby natrafiłem na nasiona indiglowu, które same nie chciały rosnąć. Pomyślałem, że nikt lepiej niż ty nie zaopiekuje się nimi, aż wyrosną na dorodne i zdrowe rośliny!"
+  },
+  "Mail.Lucius.02": {
+    "en": "466eaa6f",
+    "pl": "Witaj, XX!\n\nStarszy Plato powiedział mi kiedyś, że blask księżyca jest odbiciem dnia, a dzień i noc to dwie strony tego samego wirującego kręgu. Przyznaję, że głębszy sens jego słów zupełnie mi umknął. Ale całe to gadanie o odbiciach i księżycu nasunęło mi myśl: księżycowe lustro. Teraz możesz mieć refleksje na temat zagadkowych mądrości, którymi uraczy cię jakiś Starszy, i na każdy inny. Bo to lustro!"
+  },
+  "Mail.Lucius.03": {
+    "en": "b0e20594",
+    "pl": "Witaj, XX!\n\nOdgłosy nocy to piękna muzyka sama w sobie. Cykanie świerszczy, odległe powarkiwanie lisów na łowach. Pomyślałem, że warto, by dotarła też do ciebie, więc mam dla ciebie płytę! Niech przyniesie ci ten sam błogi spokój co mnie, XX."
+  },
+  "Mail.Luke.00": {
+    "en": "9a9f49e4",
+    "pl": "Wiesz, że przypominasz mi Vaana? Ciągle gdzieś latasz i wracasz do wioski. Jeden taki jak Vaan to już dość, a teraz jest was dwoje? I w dodatku zaczynam cię lubić. Argh, jeszcze trochę i sam ruszę z wioski na wyprawę. A jestem na takie rzeczy za leniwy. Więc chyba wielkie dzięki?"
+  },
+  "Mail.Lynn.00": {
+    "en": "18ce781a",
+    "pl": "Cześć, XX!\n\nWiem, że wciąż się urządzasz, ale zauważyłam, że gdy idziesz do lasu, masz na sobie dość lekką zbroję. Trochę się o ciebie martwię, więc pomyślałam, że to pomoże ci na początek zdobyć coś solidnego!\n\nUważaj na siebie!"
+  },
+  "Mail.Lynn.01": {
+    "en": "23689409",
+    "pl": "Cześć, XX!\n\nZauważyłam, że twoje ostrze trochę się stępiło. Koniecznie dbaj, żeby miecz był ostry! Byłabym załamana, gdyby jakiś leśny potwór zrobił ci krzywdę przez wadliwą broń, którą mogłam pomóc naprawić!\n\nOstrego ostrza!"
+  },
+  "Mail.Lynn.02": {
+    "en": "a8ecc0ee",
+    "pl": "Cześć, XX!\n\nChciałam podziękować, że spędzasz ze mną ostatnio tyle czasu i że dzięki tobie czuję się w Sun Haven jak w domu. Może kojarzysz tę piosenkę. Nucę ją, gdy majsterkuję, i śpiewam na spacerach... och, aż mi wstyd, jak o tym myślę. Mam nadzieję, że nikt mnie wtedy nie słyszał...\n\nW każdym razie bardzo ją lubię i chcę, żeby sprawiła ci tyle samo radości co mnie."
+  },
+  "Mail.Mari.00": {
+    "en": "714e5281",
+    "pl": "Zdrowie dopisuje, XX? Mam nadzieję! W tawernie jest jakoś przytulniej, gdy jesteś w pobliżu, więc dbaj o siebie, skarbie, dobrze? Bardzo cię tu potrzebujemy!"
+  },
+  "Mail.Miyeon.00": {
+    "en": "f6883ef1",
+    "pl": "<i>W twojej skrzynce leży list bez nadawcy... Słowa napisano drżącą ręką, jakby ktoś bardzo się przy tym denerwował.</i>\n\n\"Dzień dobry. Spotkaliśmy się w ratuszu... ale może mnie nie pamiętasz. Moja rodzina ma dom w Sun Haven, ale, no cóż... mieszkamy na chmurze, daleko na północny wschód od ratusza. Mój ojciec ceni prywatność, ale... chciałabym lepiej poznać ludzi z miasteczka. Widzę, jak dobrze radzisz sobie z uprawą... Nie mówię, że wiem, skąd się tam wzięły, ale... ktoś zostawił garść <color=#86a3ff>magicznych fasolek anielskiej trąby</color> na ziemi, daleko pod domem mojej rodziny. Gdyby je podlać... może udałoby ci się nas odwiedzić?\"\n\n<i>Wygląda na to, że ktoś zaczął się podpisywać, ale się rozmyślił i zamazał podpis grubymi pociągnięciami pióra. Można odczytać litery \"M\" \"I\" \"Y\"...</i>"
+  },
+  "Mail.Miyeon.01": {
+    "en": "e4f0d9b8",
+    "pl": "Witaj, XX!\n\nMam nadzieję, że znajdziesz ten list. Na pewno dostajesz mnóstwo poczty od różnych osób, więc mój łatwo mógłby się zgubić. Jeśli to czytasz, chciałam powiedzieć, że dzięki tobie czuję się w Sun Haven bardziej jak w domu. Ty masz tyle zajęć, a ja nie, więc to, że znajdujesz dla mnie czas... Proszę, nie myśl, że musisz mi okazywać tyle dobroci. Wiem, że pewnie lepiej skupić się na ważnych sprawach.\n\nKupiłam to mleko truskawkowe, ale pomyślałam, że tobie chłodny napój przyda się bardziej niż mnie. Wypij je, gdy będziesz mieć ochotę."
+  },
+  "Mail.Miyeon.02": {
+    "en": "0c80b5cc",
+    "pl": "Witaj, XX! \n\nOd dawna chciałam napisać do ciebie w zaufaniu, ale to nie było łatwe. Niezliczoną ilość razy zaczynałam i przerywałam każdy list, zanim znalazłam dość spokoju i odwagi, by go dokończyć. Teraz jednak coraz mniej się boję i wstydzę, że ktoś zobaczy, jak do ciebie piszę. Jakby obudziła się we mnie śmiałość, o której nie miałam pojęcia. Czuję się jak maleńki pączek, który zaczął rozkwitać w coś większego.\n\nNa farmie wszystko dobrze rośnie, prawda? Chciałam ci pokazać, że ja też potrafię coś wyhodować! Te olbrzymie słoneczniki są dla ciebie. Mam wielką nadzieję, że spełnią twoje oczekiwania."
+  },
+  "Mail.Miyeon.03": {
+    "en": "32dd59c5",
+    "pl": "Witaj, XX!\n\nWiem, że tak nie jest, ale wciąż mam wyrzuty sumienia, gdy do ciebie piszę! Jakbym zabierała ci zbyt wiele czasu... Potem jednak przypominam sobie, że chyba lubisz spędzać ze mną czas, i poczucie winy maleje. Troszeczkę. \n\nGdy pielęgnowałam w domu kwiaty, na niebie zaczął się deszcz sigili. Widziałam ich już wiele, ale ten wyjątkowo mnie poruszył. Zrozumiałam, że chcę ci kiedyś pokazać mnóstwo rzeczy z mojego świata. Gdy czuję, że przygniatają mnie oczekiwania, słucham tej płyty. Dzięki niej wierzę, że kiedyś będę mogła swobodnie latać. Może tobie też pomoże, XX. Zatrzymaj ją tak długo, jak potrzebujesz. Naprawdę, to nic takiego."
+  },
+  "Mail.Morgan.00": {
+    "en": "45d4ec65",
+    "pl": "Przybywasz do nas z krain leżących za naszymi granicami. Są wśród nas tacy, którym mądrość nie pozwala ufać ci tak otwarcie. Przyznaję jednak, że twoja dalsza obecność w Nel'Vari dowodzi, że być może zasługujesz na zaufanie. Nazwać to przyjaźnią byłoby przesadą, ale mogę zgodzić się na... obopólny pokój. Oby nie było czego żałować."
+  },
+  "Mail.MusicFestival.00": {
+    "en": "eb305d84",
+    "pl": "Witajcie, obywatele! Zaznaczcie w kalendarzach, że już <color=#86a3ff>14. dnia miesiąca</color> odbędzie się doroczny festiwal muzyki! Miejscowi artyści zagrają na żywo, a na stoiskach znajdziecie mnóstwo wspaniałości! Do zobaczenia!\n\nJeśli chcecie wziąć udział, 14. dnia miesiąca porozmawiajcie na rynku z <color=#86a3ff>Bernardem</color>!"
+  },
+  "Mail.MusicFestival.01": {
+    "en": "ded06835",
+    "pl": "Ostatnie przypomnienie: do festiwalu muzyki został <color=#86a3ff>już tylko jeden dzień</color>! Jeśli chcecie wziąć udział, jutro, 14. dnia miesiąca, porozmawiajcie na rynku z <color=#86a3ff>Bernardem</color>!"
+  },
+  "Mail.Nathaniel.00": {
+    "en": "550977f0",
+    "pl": "Witaj, XX!\n\nRoza opowiadała mi, jak dobrze radzisz sobie w walce. Podobno świetnie władasz mieczem. Wpadnij więc kiedyś do koszar! Chciałbym, żeby rekruci zobaczyli w akcji prawdziwy talent. Może sam też podsunę ci kilka wskazówek."
+  },
+  "Mail.Nathaniel.01": {
+    "en": "bfd8e7d0",
+    "pl": "Witaj, XX!\n\nSzkoda, że nie było cię wczoraj na wielkiej kolacji. Każdy w koszarach przyniósł jakieś danie! Prawdziwa rodzinna składkowa uczta, za jaką tęsknię od czasów, gdy jako rekrut służyłem pod dowództwem mojej matki.\n\nMoże nie należysz do straży, ale uważam cię za część naszej rodziny, XX. Dołącz do nas następnym razem! Chętnie cię ugościmy. Oczywiście jeśli przyniesiesz własne danie!"
+  },
+  "Mail.Nathaniel.02": {
+    "en": "cd4f15a0",
+    "pl": "Witaj, XX!\n\nMyślisz czasem o walce jak o tańcu? Każdy krok i każde cięcie miecza łączą się w ruchu, jakby powstawał twój własny taniec. Im więcej ćwiczysz, tym doskonalszy jest każdy gest.\n\nPrzyjmij więc tę płytę. Jeśli będziesz jej słuchać podczas treningu, to tak, jakbyśmy tańczyli razem, nawet gdy jesteśmy daleko od siebie."
+  },
+  "Mail.Nim.00": {
+    "en": "81455501",
+    "pl": "Wiesz, praca w sklepie dla pupili to niewdzięczne zajęcie! Każdy, kto wchodzi, chce tylko przytulać zwierzaki. Gdy po raz pierwszy stajesz w drzwiach, myślę sobie: kolejna osoba, która porobi maślane oczy do uroczych pupili i pójdzie dalej... a tu niespodzianka. Ty naprawdę podchodzisz i ze mną rozmawiasz! Aż trudno uwierzyć. A potem ciągle wracasz. Większość ludzi znajduje w moim sklepie pupila, a tu ktoś znalazł <i>przyjaźń</i>. Chodzi o mnie, XX! O mnie, haha!"
+  },
+  "Mail.Opal.00": {
+    "en": "c845aa0d",
+    "pl": "Nel'Vari to cudowny dom, ale wciąż musimy się wiele nauczyć. Myślę, że właśnie po to naprawdę tu jesteś. Zmiany są straszne, ale może to w porządku, że coś jest straszne? Gdy rozmawiamy, czuję, że mogę ci zaufać, choć to też jest straszne. Nel'Vari zmierza w dobrym kierunku, prawda? No cóż... chyba przekonamy się prędzej niż później, co?"
+  },
+  "Mail.PenPal.01": {
+    "en": "69e6c35a",
+    "pl": "<i>Twój 1. list w ramach korespondencji Sun Haven przysyła Peter</i>\n\n\"Hej ho! Zapisałem się na tę całą korespondencję, bo myślałem, że będę miał dużo do powiedzenia. Ale szczerze mówiąc, teraz, gdy siedzę i piszę... nie bardzo wiem, co chcę powiedzieć. Dobrze to jednak zabija czas przy łowieniu. Między braniami trzeba mieć bystry umysł, bo inaczej przyśniesz i przegapisz.\n\n<i>Tu tekst urywa się na plamie atramentu. Ciąg dalszy znajduje się tuż pod nią.</i>\n\nEee, wybacz. Właśnie miałem branie. W każdym razie nie jestem pewien, czy ta korespondencja to coś dla mnie. Oby tobie poszło lepiej."
+  },
+  "Mail.PenPal.02": {
+    "en": "08e04c3d",
+    "pl": "<i>Twój 2. list w ramach korespondencji Sun Haven przysyła Camila</i>\n\nCześć! Zawsze lubiłam pisać listy, ale nigdy nie miałam zbyt wielu osób, do których mogłabym je wysyłać! Tak się ucieszyłam, gdy usłyszałam, że uruchamiamy korespondencję. To świetny pomysł, żeby dzielić się listami i historiami. \n\nNie wiem, czy wiesz, ale przyjmuję gości w wolnym pokoju. Wyobraź sobie, że parę tygodni temu nocowały u mnie Demony! Nie byłam pewna, czy mój zwyczajny stary pokój będzie dla nich wygodny, ale były zadowolone i bardzo uprzejme. Dziwnie to brzmi, ale w takim fachu jak mój trzeba być gotowym przenocować każdego. Fajnie jest poznawać nowych ludzi. W Sun Haven ich nie brakuje i zawsze zastanawiało mnie, co w tym miasteczku przyciąga tak różne osoby. Ciekawe, prawda? \n\nChwila, by usiąść i spisać myśli, to przywilej. Mam nadzieję, że się zgodzisz. No dobrze, dbaj o siebie!"
+  },
+  "Mail.PenPal.03": {
+    "en": "642894cd",
+    "pl": "<i>Twój 3. list w ramach korespondencji Sun Haven przysyła Emmett</i>\n\nNie mam zbyt wiele czasu na pisanie. Odpuszczam nawet obiad, bo Bernard mówił, że to dobre dla społeczności.\n\nWiesz co? Brakuje mi już niewiele złota, żeby spłacić długi! Ale potem nadal będę ciężko pracował. Różnica jest taka, że wtedy będę odkładał dla siebie! Zawsze marzyłem o własnym ładnym domu z luksusową wanną i wieeelkim, miękkim łóżkiem... Widzę już światełko w tunelu.\n\nI już kończy mi się czas. Przerwy obiadowe zawsze są za krótkie, co nie?"
+  },
+  "Mail.PenPal.04": {
+    "en": "fdbb83b2",
+    "pl": "<i>Twój 4. list w ramach korespondencji Sun Haven przysyła Pod</i>\n\nczesć  to  ja  pod  pisze  rzeby  powiedzieć  czesć . mama  muwi  rze  ludzie  lubią  pisać  do  siebie  listy  ale  ja  nie  lubie  pisać\n\n<i>Kilka następnych stron wypełniają bazgroły i rysunki, a potem znów pojawiają się słowa.</i>\n\nmama  muwi  rze  musze  pisać  i  nie  moge  tylko  rysować.  ona  calymi  dniami  ciensko  pracuje . hciałbym  rzeby  ktoś  raz  przyniusł  jej  obiad."
+  },
+  "Mail.PenPal.05": {
+    "en": "b883b8c2",
+    "pl": "<i>Twój 5. list w ramach korespondencji Sun Haven przysyła Amanda</i>\n\nPozdrawiam. Nie wiem, kim jesteś, ale zakładam, że mogę z tobą porozmawiać o książkach. Szczerze mówiąc, nie obchodzi mnie nawet, czy to przeczytasz. Po prostu muszę to z siebie wyrzucić. \n\nSkończyłam niedawno powieść Harriet T. T. Gerning. To najnowsza publikacja HTTG i naprawdę, jej dzieła są przereklamowane. Wątki donikąd nie prowadzą, a setki stron budowania napięcia nie dają na końcu absolutnie niczego. \n\nPowinnam rzucić pracę w bibliotece i recenzować książki zawodowo! Gazety Wielkiego Miasta stoczyłyby wojnę o prawa do moich recenzji. W każdym razie mam nadzieję, że doceniasz moje przenikliwe opinie. A jeśli nie, to i tak udaję, że doceniasz."
+  },
+  "Mail.PenPal.06": {
+    "en": "5ee670b5",
+    "pl": "<i>Twój 6. list w ramach korespondencji Sun Haven przysyła Raimi</i>\n\nHej, nie znam się na takiej korespondencji, ale to chyba idealna okazja, żeby dać znać, jak wygląda sytuacja wokół Sun Haven. Liściastych potworów jest z dnia na dzień więcej. Jakby rosły na drzewach czy coś. Jeśli cię kiedyś otoczą, zachowaj spokój. Są groźne, ale małe. Poziom zagrożenia ze strony liściastych: zielony.\n\nOstatnio natykam się też na ogromne fioletowe potwory. Wygląda na to, że cały czas śpią, ale na pewno po przebudzeniu nie będą miały dobrych zamiarów. Próbowałem jednego pokonać, ale wszystkie strzały po prostu zniknęły mu w futrze. A on się nawet nie obudził! Gdy podszedłem bliżej, żeby zbadać sprawę, przez sen trzepnął mnie łapą. Poziom zagrożenia ze strony tych bestii: podwójny czerwony.\n\nWszelkie informacje o tym, jak sobie radzić z fioletową plagą, należy zgłaszać mnie i straży Sun Haven. To tylko kwestia czasu, aż któryś się obudzi, a wtedy nie wiadomo, jaki nikczemny spisek wyjdzie na jaw."
+  },
+  "Mail.PenPal.07": {
+    "en": "fc7a2d6b",
+    "pl": "<i>Twój 7. list w ramach korespondencji Sun Haven przysyła Ronald</i>\n\n\nMasz ochotę na dobre jedzenie? Szukasz miłego towarzystwa? Wpadnij do tawerny, a my się wszystkim zajmiemy. Ach, wybacz. Mari powiedziała, że jeśli już mam się bawić w pisanie listów, to muszę przy okazji zareklamować tawernę. Jak ci się podobała ta zachęta? Kusi, żeby zajrzeć? No dobrze, a co tam u ciebie? W tawernie ruch jak zawsze. Ciągle brakuje nam jedzenia i picia, żeby wszystkich obsłużyć. Ale dobrze jest narzekać na nadmiar, prawda? Sun Haven nie jest największym miasteczkiem na mapie, ale cieszę się, że mimo wszystko należymy do tych najlepiej prosperujących.\n\n\nWpadnij kiedyś do tawerny, a postawię ci posiłek na koszt firmy."
+  },
+  "Mail.PenPal.08": {
+    "en": "94c48cb9",
+    "pl": "<i>Twój 8. list w ramach korespondencji Sun Haven przysyła Tonya</i>\n\nPisałam takie listy, gdy byłam mała. No, mama mi kazała. Wcale nie miałam ochoty, ale nalegała. Mówiła, że to dla poprawy charakteru pisma... Cóż, na początku <i>naprawdę</i> pisałam okropnie. Mama mawiała, że z pisaniem jest jak z bieganiem: trzeba ćwiczyć, żeby poprawić czas. Czy jakoś tak. Pismo oczywiście mi się poprawiło. Po tylu ćwiczeniach <i>musiało</i>. Kto wie, może miała rację. Heh, dziwne. Od dawna tyle o niej nie myślałam! Może do niej też powinnam napisać.\n\nDobrze, postanowione. Topi od jutra rana zaczyna ćwiczenia z kaligrafii! Będzie ich nie znosił, ale jego pismo jest <i>potworne</i>.\n\nŁapie mnie skurcz w dłoni, muszę ją rozprostować. Na tym kończę. Dzięki za wspólne pisanie! Może zobaczymy się, gdy będę doręczać ten list."
+  },
+  "Mail.PenPal.09": {
+    "en": "1a663bce",
+    "pl": "<i>Twój 9. list w ramach korespondencji Sun Haven przysyła Judith</i>\n\nGdy usłyszałam, że w Sun Haven rusza korespondencja, uznałam ją za stratę czasu. Teraz widzę, ile osób bierze w niej udział, i muszę przyznać, że bardzo się myliłam. Nie doceniłam sąsiadów ani ich zamiłowania do papieru i atramentu. Za mojej młodości łączyło nas mnóstwo festiwali, ale z czasem miasteczko zrobiło się zbyt zabiegane. Na tak częste zabawy po prostu zabrakło czasu. Dzięki listom znów czujemy się sobie bliżsi... Cieszę się więc, że nawet na emeryturze Sun Haven wciąż przypomina mi stare dobre czasy.\n\nOch, a może urządzimy też więcej festiwali? Ach, młoda dziewczyna może sobie chociaż pomarzyć. O, wiem, poproszę Alberta, żeby też coś napisał.\n\n<i>Tekst się urywa, a od następnej linijki zaczyna się znacznie bardziej niechlujne pismo</i>.\n\nDzień dobry, kiepsko mi idzie pisanie, ale Judith bardzo chce, żebym spróbował. Więc oto dowcip. Co mówi koperta, gdy się ją poliże? Nic, zamyka się. Och, teraz Judith dziwnie na mnie patrzy. Trzymaj się."
+  },
+  "Mail.PenPal.10": {
+    "en": "cdfc80e2",
+    "pl": "<i>Twój ostatni list w ramach korespondencji Sun Haven przysyła Bernard</i>\n\nDo XX\n\nOd pewnego czasu bierzesz udział w naszej korespondencji i masz już sporo listów od mieszkańców. Wiele osób wciąż wysyła i odbiera przesyłki. Wspólnie z Junem zbadałem też wrażenia uczestników. Okazuje się, że większość osób, które pisały listy, czuje się w swojej społeczności bardziej \"połączona\", jak to ujął Jun.\n\nZ dumą ogłaszam więc, że program korespondencji w Sun Haven okazał się dla naszej małej społeczności pełnym sukcesem!\n\nDziękujemy, że wspólnie z nami piszesz. To naprawdę nas zbliżyło. Wiele to znaczy dla mnie, dla Arcymagini i dla wszystkich, którzy biorą udział w programie.\n\nZ serdecznymi pozdrowieniami,"
+  },
+  "Mail.PenPal.PS.07": {
+    "en": "530b02d4",
+    "pl": "(PS Nie mów Mari o tym \"na koszt firmy\")"
+  },
+  "Mail.PenPal.PS.10": {
+    "en": "fa8551ef",
+    "pl": "<i>Na końcu listu odkrywasz niespodziankę przyczepioną do pergaminu...</i>"
+  },
+  "Mail.Phoebe.00": {
+    "en": "3e329e57",
+    "pl": "Jakie były szanse, że dwie osoby z zewnątrz, takie jak my, spotkają się w Withergate? W mojej pracy czasem trudno zachować zimną krew, ale gdy cię od czasu do czasu widzę, łatwiej mi twardo stąpać po ziemi. Życie wśród Potworzyńców nie jest łatwe, jak pewnie wiesz. Działałam pod przykrywką w jednym z ich nocnych klubów... ta podstępna muzyka i światła... Prawie zaczęłam przytupywać do rytmu! Trzeba się tu pilnować. Dobrze wiedzieć, że mam w tobie oparcie."
+  },
+  "Mail.Pinto.00": {
+    "en": "584f233d",
+    "pl": "Hej, nie sądziłem, że znajdę w Sun Haven wielu przyjaciół. Nie wiem, czemu tak często ze mną rozmawiasz, ale dzięki temu czuję, że lepiej tu pasuję. Naprawdę dzięki."
+  },
+  "Mail.Pod.00": {
+    "en": "b6f05671",
+    "pl": "czesć farma . myślisz rze sie pszyjaźnimy? ja myśle rze tak jak z topim . z nim jest fajna zabawa i z tobą tesz .\n\n<i>(Resztę listu Pod wypełnił rysunkiem. Dwa patyczaki walczą na nim chyba ze smokiem ziejącym ogniem... albo z olbrzymim zielonym domem. Trudno powiedzieć. Podpis pod obrazkiem głosi: \"ja i XX\".)</i> "
+  },
+  "Mail.Poppy.00": {
+    "en": "07163f7a",
+    "pl": "Tyle możemy się od siebie nauczyć, XX! Och, przepraszam. Może trochę mnie poniosło. To z emocji! Mało kto chce słuchać, jak opowiadam o kowalstwie i kuciu, a ty tak dużo o tym wiesz. Znasz też różne sposoby kucia z ludzkich miast... i kto wie, co JESZCZE?! Ojej, przepraszam, znowu się nakręcam. Tak się cieszę, że ze mną rozmawiasz! Obiecaj, że kiedyś nauczysz mnie ludzkich sztuczek kowalskich, dobrze?"
+  },
+  "Mail.Quincy.00": {
+    "en": "0aa88c30",
+    "pl": "Często łowisz w Nel'Vari, XX? Patrzę, jak pracujesz, i teraz nie daje mi spokoju myśl, jak jeszcze można łowić na tym świecie. Gah, to niesprawiedliwe! Kiedyś łowienie było po prostu łatwe, a teraz wciąż się zastanawiam, jakie dzikie ryby pływają w Sun Haven. Grr, chyba musisz mi je kiedyś pokazać! Na pewno macie tam świetnych wędkarzy, prawda?"
+  },
+  "Mail.Raimi.00": {
+    "en": "edf27acf",
+    "pl": "Ostatnio trochę się poznaliśmy. Nie rzucam słów na wiatr, ale czuję, że gdyby co, staniesz po mojej stronie. Chyba wiesz, że ja po twojej też. Muszę przyznać, że dobrze się z tobą przyjaźnić, XX. Niech tak zostanie."
+  },
+  "Mail.Reed.00": {
+    "en": "3a43a74c",
+    "pl": "Podczas wygrzewania się w słońcu dotarło do mnie coś ważnego. Myślę, że łączy nas przyjaźń, XX. Popraw mnie, jeśli się mylę, ale często się widujemy i rozmawiamy. Hm, na tym to chyba polega, prawda? Jeśli się mylę, po prostu daj mi znać. Nie obrażę się, obiecuję. A jeśli się nie mylę, to czekam na następne spotkanie."
+  },
+  "Mail.RelTar.00": {
+    "en": "cd9825fc",
+    "pl": "Tak między nami, nie bardzo pasuję do Nel'Vari. Wszyscy tu albo kochają pokój i przytulają drzewa, albo są tak podejrzliwi, że boją się własnego cienia. Ale nie ty. Ty masz w sobie śmiałość. Lubię śmiałość. Ty i ja się dogadamy."
+  },
+  "Mail.Renee.00": {
+    "en": "1a5ba7de",
+    "pl": "Hejka! Uwielbiam pisać do przyjaciół, a chyba można śmiało powiedzieć, że już całkiem dobrze się przyjaźnimy, nie sądzisz? Sun Haven to radosne miejsce, pełne ducha wspólnoty, a jeśli wszyscy się postaramy, będzie coraz lepsze!\n\nDzięki, że robisz swoje. Zaglądaj do mnie często!"
+  },
+  "Mail.Rex.00": {
+    "en": "49a5ff30",
+    "pl": "Muszę przyznać, że zacząłem czekać na nasze pogawędki na targu. Niewiele jest w Sun Haven osób, o których mogę to powiedzieć. Dobrze wiedzieć, że gdy wtaczam wóz do miasta, jest przynajmniej ktoś, z kim warto pogadać. Dzięki, że wybijasz się ponad resztę, XX."
+  },
+  "Mail.Romana.00": {
+    "en": "3a776690",
+    "pl": "Przyjeżdżam do Sun Haven już od kilku lat, ale nikt nigdy nie próbował się ze mną zaprzyjaźnić. To znaczy, aż do teraz! Dzięki tobie czekam na każdą wizytę w miasteczku. Mam nadzieję, że będziemy się widywać częściej!"
+  },
+  "Mail.Rona": {
+    "en": "24d5e1eb",
+    "pl": "Rona"
+  },
+  "Mail.Ronald.00": {
+    "en": "be481028",
+    "pl": "Witam w gronie ulubionych klientów! Tu Ronald z tawerny. Przepraszam, jeśli trudno odczytać ten list. Piszę go na odwrocie jednego ze starych rachunków Edwina. Chciałem ci osobiście powiedzieć, jak się cieszę, że do nas zaglądasz i wnosisz tyle dobrego nastroju. Nigdy nie byłem dobry w pisaniu listów, a do tego kończy mi się miejsce na rachunku. Zaglądaj częściej!"
+  },
+  "Mail.Ronald.PS.00": {
+    "en": "b5166cf5",
+    "pl": "<i>(Ronaldowi zabrakło miejsca, więc jego podpis urywa się w połowie...)</i>"
+  },
+  "Mail.Sable.00": {
+    "en": "f851db75",
+    "pl": "Dużo wiem o ludziach, bo z nimi rozmawiam. Stąd cała moja wiedza! Widzę, że robisz to samo. Jesteśmy tacy sami! Gdybyśmy połączyli to, co wiemy, na pewno udałoby się nam przejąć Nel'Vari, muahaha! Przepraszam, żartuję. Chyba że...?"
+  },
+  "Mail.Scott.00": {
+    "en": "0b1b289c",
+    "pl": "Zwykle nie piszę takich rzeczy, ale z takimi klientami to sama przyjemność. A przynajmniej dobrze mieć cię w pobliżu. Przy moim wozie zawsze jest dla ciebie miejsce, XX."
+  },
+  "Mail.Shang.00": {
+    "en": "fb2ac6b3",
+    "pl": "XX!\n\nDobrze mieć zaufanego sojusznika. Jeśli mam odnieść sukces, będę potrzebował takich zdolnych przyjaciół, a to ty jako pierwsza osoba ofiarujesz mi przyjaźń i talent. Wierz mi, nie zapomnę o tym. Przed nami z pewnością jeszcze wiele bitew. Przyjmij te zaawansowane mikstury ataku. Niech jeszcze szybciej prowadzą cię do zwycięstwa."
+  },
+  "Mail.Shang.01": {
+    "en": "bb9a675a",
+    "pl": "XX!\n\nNikomu nie ufam tak jak tobie, a nasz sojusz jest dla mnie najcenniejszy. Mówię ci to, bo w nadchodzących dniach będę musiał na tobie polegać. Wiem, że mnie nie zawiedziesz, XX. Dlatego należysz do nielicznych, którzy zasługują na moje zaufanie. Moi ludzie zdobyli dla ciebie ten prezent. Przyjmij go i bądź w gotowości, by użyć go, gdy nadejdzie właściwa chwila."
+  },
+  "Mail.Shang.02": {
+    "en": "79cc86d1",
+    "pl": "XX!\n\nOdkąd mój okręt przybił do Sun Haven, sprawy toczą się może inaczej, niż zakładałem, ale jedno jest jasne jak zawsze: musimy być w gotowości. Chcę, żeby ta płyta była twoja. Słuchaj jej. Niech muzyka rozgrzewa ci krew, byśmy mogli ruszyć do działania, gdy nadejdzie właściwa chwila. Przyszłość może być niepewna, ale nasze czyny nie muszą."
+  },
+  "Mail.Silas.00": {
+    "en": "f33c5722",
+    "pl": "Witaj, moja bratnia duszo! Wiem, to naturalne, że lgniesz do mnie. W końcu mam wszystko. Umiarkowany majątek, dwójka wspaniałych dzieci, bujna czupryna... naprawdę nie ma powodu, by <i>nie</i>  chcieć się ze mną przyjaźnić. Ach, ale odbiegam od tematu. Dobrze mieć cię w pobliżu. Trzymaj się mnie, a myślę, że daleko zajdziesz. Ba, ja to wiem!"
+  },
+  "Mail.Slate.00": {
+    "en": "395fa927",
+    "pl": "W Nel'Vari wszyscy uwielbiają miodowar. Ktokolwiek siada przy moim barze, zamawia miodowar. Nie narzekam, ale długo się zastanawiałem, czy tylko to mnie w życiu czeka. A potem zjawiasz się ty i dajesz mi nadzieję, że mogę rozwinąć swoją sztukę daleko poza zwykły miodowar. Kto wie? Może kiedyś będę serwował drinki w twoim ludzkim miasteczku. Najróżniejsze, a wszystkie mojego autorstwa! No cóż, przynajmniej mam dzięki tobie o czym marzyć. Dzięki."
+  },
+  "Mail.Slobert.00": {
+    "en": "9bbb646c",
+    "pl": "Hej, ty. Czemu ciągle ze mną gadasz? Szlamy i nieszlamy nie powinny się przyjaźnić! Przestań sprawiać, że cię lubię! Natychmiast! Mówię poważnie!\n\n\nTwój ziomek,"
+  },
+  "Mail.SnacconMailA": {
+    "en": "460252ea",
+    "pl": "<i>(Ze skrzynki wystaje niezwykle duży zwój papieru. Na zewnątrz widnieją dwa słowa: \"od snaccoonów\"... Na rozwiniętym szorstkim pergaminie jest wiadomość.)</i>\n\n\"dziękować, farma. gdy snaccoony nie śpią, snaccoony patrzą na ciebie. robisz dużo dobrego dla lasu. walczysz z potworami i sprzątasz. snaccoony cię lubią.\"\n\n<i>(Zamiast podpisu jest duży odcisk łapy, a za atrament posłużyły rozgniecione jagody...)</i>"
+  },
+  "Mail.SnacconMailB": {
+    "en": "cd6f3c1b",
+    "pl": "<i>(Ze skrzynki wystaje niezwykle duży zwój papieru. Na zewnątrz widnieją trzy słowa: \"znowu od snaccoonów\"... Na rozwiniętym szorstkim pergaminie jest wiadomość.)</i>\n\n\"w lasach mało kto już bywa, farma. ty chodzisz po lesie bez strachu, snaccoon lubić patrzeć, jak inni cieszą się lasem tak jak my.\"\n\n<i>(Zamiast podpisu są dwa duże odciski łap. Tym razem wyglądają na zrobione maliną)</i>"
+  },
+  "Mail.SnacconMailC": {
+    "en": "c222db4e",
+    "pl": "<i>(Ze skrzynki wystaje niezwykle duży zwój papieru. Na zewnątrz widnieją cztery słowa: \"znowu, znowu od snaccoonów\"... Na rozwiniętym szorstkim pergaminie jest wiadomość.)</i>\n\n\"las ma szczęście, że ktoś dobrze go chroni, nawet snaccoony czują się bezpieczniej. ja lubić ciebie. ty i ja przyjaźń. ja teraz wprowadzać się.\"\n\n<i>(Zamiast podpisu jest tylko jeden duży odcisk łapy i chyba coś jeszcze dużego przyczepiono do listu...)</i>"
+  },
+  "Mail.Sophie.00": {
+    "en": "e05229fe",
+    "pl": "Przyzwyczaiłam się, że widuję cię w koszarach! W zasadzie nie powinnam spotykać się z mieszkańcami po służbie, więc naprawdę doceniam twoje odwiedziny! Dobrze się z tobą przyjaźnić."
+  },
+  "Mail.SparklingSet": {
+    "en": "e52a90d6",
+    "pl": "Witaj, XX!\n\nBardzo dziękujemy za wsparcie prac nad Sun Haven! Dzięki twojej pomocy ta gra mogła ożyć. W załączniku czekają twoje nagrody: połyskująca słoneczna suknia i połyskująca słoneczna zbroja!"
+  },
+  "Mail.Spectral Knight.00": {
+    "en": "71197c94",
+    "pl": "Przepięknego dnia, bratnia duszo! Niedawno udało mi się poruszyć palcami tej starej zbroi i teraz umiem pisać! I co ty na to, hę? Zastanawiało mnie, do kogo napisać najpierw, i od razu przyszła mi do głowy twoja osoba. Kto jak kto, ale ty zasługujesz na pierwszy list, więc oto i on! W duchu życzliwości mam nadzieję, że twoje dni nadal będą pogodne i że gdziekolwiek się udasz, będziesz szerzyć radość!\n\n\n-Widmowy Rycerz z miasta Withergate"
+  },
+  "Mail.Stephen.00": {
+    "en": "3fac47f2",
+    "pl": "Wciąż pamiętam tamten dzień na moście i kajdany strażników zaciśnięte na moich nadgarstkach. Myślałem, że na... kto wie jak długo zagoszczę w miłej celi. I na to zasłużyłem. Ale wtedy od ciebie usłyszeli: \"Nie, dajcie mu jeszcze jedną szansę\". I na tym nie koniec. Zaglądasz do tawerny i ze mną rozmawiasz. Dzięki tobie naprawdę czuję, że moje miejsce jest w Sun Haven. Żałuję tylko, że nie trafiłem tu, zanim zszedłem na złą drogę, heh. No nic, wracam do mycia podłogi w tawernie. Dbaj o siebie i swoich bliskich, dobra?"
+  },
+  "Mail.SummerBBQ.00": {
+    "en": "69037423",
+    "pl": "Witajcie, obywatele! Zaznaczcie w kalendarzach, że już <color=#86a3ff>28. dnia miesiąca</color> odbędzie się doroczny grill na plaży! W programie konkurs jedzenia hot dogów, a na stoiskach mnóstwo wspaniałości! Do zobaczenia!\n\nJeśli chcecie wziąć udział, 28. dnia miesiąca porozmawiajcie na rynku z <color=#86a3ff>Bernardem</color>!"
+  },
+  "Mail.SummerBBQ.01": {
+    "en": "86660e03",
+    "pl": "Ostatnie przypomnienie: do grilla na plaży został <color=#86a3ff>już tylko jeden dzień</color>! Jeśli chcecie wziąć udział, jutro, 28. dnia miesiąca, porozmawiajcie na rynku z <color=#86a3ff>Bernardem</color>!"
+  },
+  "Mail.SunHavenLeadership": {
+    "en": "3d0a30cf",
+    "pl": "Władze Sun Haven"
+  },
+  "Mail.Sylvia.00": {
+    "en": "398e6d19",
+    "pl": "Pozdrowienia, XX. Ostatnio bardzo się zaprzyjaźniliśmy. W Nel'Vari rzadko widuje się kogoś z zewnątrz, więc dobrze, że trafił nam się ktoś z głową na karku."
+  },
+  "Mail.Sylvius.00": {
+    "en": "b898e493",
+    "pl": "Okazujesz się wspaniałym źródłem inspiracji dla naszych wyrobów z drewna. Poza Nel'Vari naprawdę jest cały świat, prawda? Świat pełen kultur i wzorów, które czekają, by uwiecznić je w naszym rzemiośle. Może dzięki tobie kiedyś zobaczę je na własne oczy."
+  },
+  "Mail.Tali.00": {
+    "en": "f3200c2e",
+    "pl": "Hehe, hej, cudaku! Mam nadzieję, że umiesz czytać. Dobry z ciebie cudak. Lubię, gdy takie są w pobliżu. Zostań tu. Withergate potrzebuje takich jak ty, bo inaczej byłoby tu za nudno. Wiesz, o co mi chodzi, cudaku?"
+  },
+  "Mail.TheGreatCurator": {
+    "en": "896bc58f",
+    "pl": "Wielki Kustosz"
+  },
+  "Mail.Tony.00": {
+    "en": "53daecba",
+    "pl": "Ty. Jesteś w porządku. Więcej nie powiem, ale możemy się kumplować, kiedy chcesz. Tylko trzymaj fason, dobra?"
+  },
+  "Mail.Tonya.00": {
+    "en": "98820e36",
+    "pl": "Cześć! Wrzuciłam ci ten list do skrzynki podczas porannego obchodu! Chciałam powiedzieć, że stajesz się dla mnie inspiracją. Te twoje biegi po całym miasteczku! Aż czuję, że zostaję w tyle, więc podkręcę tempo i dam z siebie wszystko. Nie dam się prześcignąć! Możesz na to liczyć."
+  },
+  "Mail.Topi.00": {
+    "en": "ae7d1584",
+    "pl": "Hej, farma! Wielu dorosłych jest tu nudnych! Ale ty ciągle przeżywasz przygody. Musisz mnie wytrenować, żebym jak dorosnę, był taki jak ty! Wtedy też będę przeżywał przygody i bronił Sun Haven. Tak, jak dorosnę, zostanę poszukiwaczem przygód, zupełnie jak ty!"
+  },
+  "Mail.Tornn.00": {
+    "en": "9f2df3cf",
+    "pl": "Nie rozmawiam z wieloma osobami i mało kto rozmawia ze mną. Lubię to. Życie jest spokojniejsze i mogę skupić się na pracy. Ty jednak jesteś inną historią. Wciąż do mnie mówisz. Z początku nie bardzo to rozumiałem, ale teraz chyba już rozumiem. Jesteś jedną z niewielu osób w tej wiosce, z którymi się przyjaźnię. Nic dziwnego, że ze wszystkich ludzi na świecie to właśnie ty znajdujesz drogę do Nel'Vari."
+  },
+  "Mail.Triberius.00": {
+    "en": "11e23242",
+    "pl": "Razem z pozostałymi głowami trochę sobie pomyśleliśmy. Znasz nas już dość dobrze, więc może do nas dołączysz? Dodatkowa głowa zawsze się przyda. Co powiesz na imię Kwadrariusz? Wszyscy, których pytamy, odmawiają, ale co do ciebie mamy dobre przeczucie. Przemyśl to, dobrze?\n\n\nPowiedz to na głos parę razy. \"Kwadrariusz, Kwadrariusz\"... ładnie brzmi, prawda?"
+  },
+  "Mail.Vaan.00": {
+    "en": "ba3aab3b",
+    "pl": "XX, mój skarbie!\n\nWzbijam się w powietrze, by pomyśleć i oczyścić umysł. To wyzwalające uczucie, którego zapewne nie było ci jeszcze dane zaznać.\n\nJest jednak coś, co oczyszcza mi umysł równie dobrze: ta pieśń, prawdziwy walc w formie symfonii. Gdy nadejdzie dzień naszego wspólnego tańca, to będzie nasza melodia. Naucz się jej więc dobrze. Chciałbym, by nasz taniec był doskonały."
+  },
+  "Mail.Vaan.01": {
+    "en": "d3c699b5",
+    "pl": "Do XX\n\nW drodze do Sun Haven przelatuję nad twoją farmą i widzę, jakie ciekawe rzeczy robisz. W Nel'Vari obserwuję, jak przy swoich roślinach pracuje Iris, elfia Zaklinaczka... ale ty robisz to inaczej. Pielęgnujesz uprawy tak delikatnie i z taką troską. Naprawdę zachwyca mnie, że dbasz o naturę, więc do listu dołączam prezent, który powinien pomóc ci w pracy. Żegnaj."
+  },
+  "Mail.Vaan.02": {
+    "en": "31236d8c",
+    "pl": "Pozdrowienia, mój skarbie XX!\n\nIm więcej podróżuję, tym więcej spotykam osób, które podziwiają moje umiejętności i mnie samego. Ty jednak wciąż tylko patrzysz na mnie z uśmiechem. Dzięki tobie doceniam chwile, które spędzam bliżej ziemi. Nie mogę zabrać cię na mój podniebny obłok, ale chcę, by i tobie było jak w chmurach. Własną magią stworzyłem dla ciebie równie miękkie łóżko, więc ciesz się nim, mój skarbie. Tak ciężko pracowałem, że prawie się spociłem!"
+  },
+  "Mail.VitasVarnas.00": {
+    "en": "f5654802",
+    "pl": "Nie spodziewałem się w tym mieście przyjaźni, ale niektóre osoby po prostu zapadają w pamięć. Należysz do nich, XX. Będę się streszczał: dzięki, że dotrzymujesz mi towarzystwa. Naprawdę zacząłem na to czekać."
+  },
+  "Mail.Vivi.00": {
+    "en": "0fa3d417",
+    "pl": "HEJ\n\nTWOJE DNI SĄ POLICZONE. TAK TYLKO MÓWIĘ, ŻEBY BYŁO WIADOMO.\n\n<i>List nie jest podpisany</i>"
+  },
+  "Mail.Vivi.01": {
+    "en": "cae01a36",
+    "pl": "HEJ\n\n\nCIĄGLE ROBISZ NIEBEZPIECZNE RZECZY. PRZESTAŃ. TO JA MAM ZGARNĄĆ NAGRODĘ ZA TWOJĄ GŁOWĘ, JASNE? NIKT INNY NIE MOŻE CIĘ WYKOŃCZYĆ! WEŹ TO I PRZESTAŃ TAK RYZYKOWAĆ. CHYBA ŻE ZE MNĄ.\n\n\nTWOJA ZGUBA,"
+  },
+  "Mail.Vivi.02": {
+    "en": "d689d775",
+    "pl": "HEJ\n\n\nZBIERAŁAM OSTATNIO DARY NATURY NA GÓRZE, NA KTÓREJ SIEDZI SMOK. ZNALAZŁAM W PYLE TĘ STRAAASZNIE BŁYSZCZĄCĄ BROŃ. NIE WIERZĘ, ŻE NIKT JEJ JESZCZE NIE ZNALAZŁ. WSZYSCY W SUN HAVEN MUSZĄ BYĆ KIEPSCY W ZBIERANIU! NA PEWNO ZGUBIŁ JĄ JAKIŚ PAJAC, KTÓREGO POBIŁY POTWORY. TO DOBRA BROŃ, ZASŁUGUJE NA KOGOŚ, KTO MA DOŚĆ SIŁY, BY JEJ UŻYWAĆ.\n\n\nTWOJA PRZYJACIÓŁKA,"
+  },
+  "Mail.Vivi.03": {
+    "en": "461b4b6e",
+    "pl": "HEJ\n\n\nMUZYKA JEST BARDZO WAŻNA, WIESZ? TO JAKBY OPOWIADANIE HISTORII. CHCĘ, ŻEBY TA PŁYTA BYŁA TWOJA, BO TO JAKBY MOJA HISTORIA DLA CIEBIE. JASNE? WIĘC LEPIEJ JEJ SŁUCHAJ! ZAWSZE MAM CIĘ NA OKU I BĘDĘ WIEDZIEĆ, JEŚLI TEGO NIE ZROBISZ!\n\n\nTWOJA ZGUBA,"
+  },
+  "Mail.Wedding.00": {
+    "en": "1f75bad8",
+    "pl": "XX!\n\nLepiej nie spóźnić się na własny ślub. Nie ma się jednak czym martwić. Po prostu przyjdź na rynek. Będę czekał przed fontanną Eliosa. Porozmawiaj ze mną, a zaprowadzę cię na miejsce ceremonii! \n\nZ poważaniem,"
+  },
+  "Mail.Wesley.00": {
+    "en": "3fce6cba",
+    "pl": "Witaj, XX!\n\n\nPorządkowałem ostatnio zastrzeżone przedmioty Nel'Vari i w małej skrzyni znalazłem kilka metalowych kluczy. Musiał je znaleźć gdzieś w lesie któryś z naszych strażników. W Nel'Vari nikomu się nie przydadzą, a zajmują miejsce. Uznałem, że rozsądnie będzie przekazać je komuś, kto zrobi z nich użytek. Tak się składa, że wiem, kto przekupuje Wilta kluczami, by dostać się do korzeni Wielkiego Drzewa."
+  },
+  "Mail.Wesley.01": {
+    "en": "e37c49ef",
+    "pl": "Witaj, XX!\n\n\nGdy Nel'Vari dopiero cię poznawało, Starszy Gorwin powiedział mi, że nie jesteś wrogiem, lecz mostem. Mostem, który może połączyć Sun Haven i Nel'Vari. Nie miałem wtedy pojęcia, o czym mówi. Teraz rozumiem, że to była metafora. Jesteś metaforycznym mostem. Chcę uczcić tę myśl mostem, który nie jest metaforyczny. To znaczy, prawdziwym. Niech zawsze przypomina ci o przyjaciołach, których masz po <i>obu</i>  stronach."
+  },
+  "Mail.Wesley.02": {
+    "en": "6b8f317f",
+    "pl": "XX!\n\nMam przez ciebie wiele do przemyślenia. Mój dawny obraz świata nieodwracalnie się roztrzaskał. Nie wiem, kiedy i jak pogodzę się z tym wszystkim, co teraz wiruje mi w głowie, ale chcę, żeby było to dla ciebie jasne: czekam na naszą następną rozmowę.\n\nTwój przyjaciel,"
+  },
+  "Mail.Wesley.03": {
+    "en": "203f4b2a",
+    "pl": "Witaj, XX!\n\n\nLas tworzy najpiękniejszą muzykę. Liście ocierające się o siebie w ciemnych konarach, rozśpiewane przez wiatr. Snaccoony chrapiące w środku nocy. Las jest pieśnią tak samo jak wszystkim innym. Chcę się z tobą podzielić odgłosami Nel'Vari, bo wiem, że docenisz je tak samo jak ja."
+  },
+  "Mail.Willow.00": {
+    "en": "c6b296c4",
+    "pl": "Hej! Ciągle ze mną rozmawiasz, więc na pewno chcesz się zaprzyjaźnić. Nie mam nic przeciwko, ale moja przyjaźń będzie KOSZTOWAĆ! Musisz mi pomóc w nauce zaklinania, dobra? Na razie możemy się przyjaźnić... ale nie zapominaj, że masz u mnie dług!"
+  },
+  "Mail.WithergateMask": {
+    "en": "c46391a1",
+    "pl": "Witaj, XX!\n\n\nBardzo dziękujemy za wsparcie prac nad Sun Haven! Dzięki twojej pomocy ta gra mogła ożyć. W załączniku czeka twoja nagroda: maska z Withergate!"
+  },
+  "Mail.Wornhardt.00": {
+    "en": "7adecbff",
+    "pl": "Witaj, XX!\n\nJedno jabłko dziennie na pewno nie trzyma lekarza z daleka, ale i mały smakołyk od czasu do czasu nikomu nie zaszkodzi. Dbaj o siebie i nie bój się zajrzeć na kontrolę do szpitala albo do mnie do domu. Lubię mieć pewność, że wszyscy w Sun Haven są pod dobrą opieką, zwłaszcza ci, którzy ciężko pracują w słońcu. Wpadaj, kiedy tylko chcesz!"
+  },
+  "Mail.Wornhardt.01": {
+    "en": "83c9282d",
+    "pl": "Witaj, XX!\n\nWygląda na to, że ostatnio bardzo ciężko pracujesz. Myślę, że naprawdę przyda ci się chwila, by się położyć, popatrzeć na chmury i zaznać trochę ciszy. Ten prezent może ci w tym pomóc. No już, XX, to zalecenie lekarza!"
+  },
+  "Mail.Wornhardt.02": {
+    "en": "3a8c529c",
+    "pl": "Witaj, XX!\n\nPrzeglądając plan spotkań i wizyt na przyszły miesiąc, zauważyłem, że kołyszę się do muzyki. To naprawdę mój ulubiony utwór, szkoda, że nie wiem, kto go napisał. W każdym razie popytałem w sklepie z płytami i mieli używany egzemplarz, niestety też bez okładki. Szkoda, ale teraz i ty możesz go mieć. Posłuchaj tej melodii, kołysz się jak drzewa na wietrze i na chwilę zatrać się w muzyce!"
+  },
+  "Mail.Wyatt.00": {
+    "en": "d73bbec9",
+    "pl": "Nie dziwi mnie, że ciągle ze mną gadasz. Ludzie naturalnie do mnie lgną, zajrzyj kiedyś na mojego bloga. Zobaczysz tam mnóstwo kciuków w dół, ale one wszystkie są ironiczne. Ironia to nowa nieironia. Nie zrozumiesz tego. Może kiedyś cię nauczę. Porównamy typy czakr i poćwiczymy z katanami."
+  },
+  "Mail.Xyla.00": {
+    "en": "6e4b79f0",
+    "pl": "Witaj, szczurze kanałowy!\n\nTaki z ciebie utrapieniec, że całe Withergate gada o tym, jak zakradasz się do <i>mojego</i> miasta. Słuchaj uważnie: ZAPŁACĘ ci, ale trzymaj się z daleka. Bierz więc łapówkę i siedź na swojej wygodnej farmie w Sun Haven. Jasne?"
+  },
+  "Mail.Xyla.01": {
+    "en": "9a4478ec",
+    "pl": "Cześć, XX!\n\nWygląda na to, że wreszcie rozumiesz, jak ważna jest moja praca. Budynki, układ miasta, sklepy, wesołe miasteczko. To wszystko moje dzieło! Nie mogłam przestać o tym myśleć, gdy tamtej nocy na tarasie patrzyłam, jak je podziwiasz. Proszę, choć raz nie mnie, tylko mój kunszt, moją pracę. W pewnym sensie było to lepsze niż zwykły komplement. Weź więc to, a będziesz mieć moje dzieło zawsze przed oczami i później mnie za nie pochwalisz."
+  },
+  "Mail.Xyla.02": {
+    "en": "286a7fb0",
+    "pl": "Hej, <s>szczurze kanałowy</s> XX!\n\nNie spotkałam jeszcze nikogo z ludzkiego miasteczka, kto miałby dla mnie jakąś wartość, i to się nie zmieniło. Nie pozwolę ci wnosić tych ludzkich bzdur do mojego miasta i robić w nim bałaganu. Weź więc to, co grało w twoim mieszkaniu, i natychmiast wyrzuć. To tutaj to prawdziwa muzyka i oczekuję, że będziesz jej słuchać. Zrozumiano?!"
+  },
+  "Mail.Zaria.00": {
+    "en": "1b41ec18",
+    "pl": "XX!\n\n\"Znalazłam\" te klucze w kieszeni pewnej łajzy z koralem zamiast mózgu, która próbowała mnie wykiwać. Między błaganiami, żebym nie wrzucała jej głową w dół do rowu oceanicznego, wygadała się, że te klucze podobno przydają się na powierzchni. Nie bywam tam zbyt często i miałam je już wyrzucić, ale przypomniałam sobie o tobie. Może znajdziesz dla nich zastosowanie. Nie dziękuj, nie robię tego z dobroci serca. Szkoda marnować coś, co ma choć odrobinę wartości. To wszystko."
+  },
+  "Mail.Zaria.01": {
+    "en": "f935bfad",
+    "pl": "Witaj, XX!\n\nParu moich znajomych w końcu zapłaciło mi za robotę sprzed lat. Zapłacili meblami, które \"kupili\" ze statku handlowego... Jakbym miała pożytek z takich gratów jak stoły i krzesła. Wśród nich był wielki, nieporęczny zegar stojący. Pod wodą żaden zegar długo nie pochodzi, a mnie czas i tak do niczego nie jest potrzebny. Szkoda by było go zmarnować, więc pomyślałam, że może będziesz go chcieć. Heh, może nawet pomyślisz o mnie, gdy zobaczysz którąś z plam po morskiej wodzie. W każdym razie mam nadzieję, że spodoba ci się ten wielki głupi zegar. Może jeszcze kiedyś pogadamy, jeśli będziesz w mieście."
+  },
+  "Mail.Zaria.02": {
+    "en": "18f87e52",
+    "pl": "XX!\n\nPochodzimy z dwóch różnych światów. Tyle to już wiesz. Pewnie najlepiej będzie, jeśli każde z nas zostanie na swoim \"właściwym\" miejscu, ale pomyślałam, że może spodoba ci się trochę muzyki z głębin. Zawsze chętnie pakujesz się w niewyobrażalne kłopoty, byle tylko zbadać nową skałę, znaleźć nowy kapsel czy cokolwiek innego, co każe ci tak zuchwale czynić dobro. Może przy muzyce trochę zwolnisz."
+  },
+  "Mail.Zaria.03": {
+    "en": "258ffb61",
+    "pl": "Wygląda na to, że masz, czego chcesz, \"bohaterska duszo\". Brinestone uratowane, a w nagrodę typowy dla Głębin brak wdzięczności.\n\nW mieście pojawiło się trochę nowych okazji, odkąd miejscowym nie wysysają mózgów szlamy kontrolujące umysły, więc na razie będę działać w Brinestone. Karish rozpowiadał, że nie może się doczekać, aż odwiedzi cię na festiwalach w Sun Haven. Tylko nie płacz, gdy nie będzie mnie z nim. Nie wychodzę z wody... Więc nawet nie pytaj, dobra? Jest, jak jest."
+  },
+  "Mail.Zeke.00": {
+    "en": "704fbd03",
+    "pl": "Hej, obserwuję cię! Tak jest! Za każdym razem, gdy mnie zagadujesz i gdy biegasz po wesołym miasteczku. Nic mi nie umknie. Masz siłę. Dużo siły. A to znaczy, że warto poświęcić ci czas! Zaprzyjaźnijmy się. Kiedyś spotkamy się w walce i zobaczymy, kto jest silniejszy. Ja nie zwalniam z treningiem, XX. A ty? Pokaż, co potrafisz!"
+  },
+  "Mail.Spring.FurnitureFest": {
+    "en": "7d504e8e",
+    "pl": "Pozdrowienia! Czas na sezonowe przypomnienie: wielki <color=#39CCFF>Festiwal Mebli</color> w Sun Haven zbliża się wielkimi krokami! Tym razem poświęcony jest <color=#39CCFF>Zachodniemu Regionowi</color>! Przyjadą sprzedawcy wyjątkowych mebli z całych Czterech Regionów, a z nimi niesamowite towary!\n\nZabierz dużo pieniędzy, bo miejscowi sprzedawcy z Sun Haven wystawią rzeczy, których na co dzień nie znajdziesz!\n\nNa wiosennym Festiwalu Mebli:\nstoisko z surowcami\nstoisko z płytami\nstoisko ze zbrojami\nstoisko z bronią\n\nNie zapomnij o głównej atrakcji: wyjątkowej <color=#39CCFF>aukcji na żywo</color>! Wszystko zaczyna się w tę <color=#39CCFF>sobotę</color>, <color=#39CCFF>21. dnia wiosny</color>! \n\nZainteresowani powinni w dniu festiwalu porozmawiać na rynku z <color=#39CCFF>Bernardem</color>, który odprowadzi ich na miejsce."
+  },
+  "Mail.Summer.FurnitureFest": {
+    "en": "d1c1dca5",
+    "pl": "Pozdrowienia! Czas na sezonowe przypomnienie: wielki <color=#39CCFF>Festiwal Mebli</color> w Sun Haven zbliża się wielkimi krokami! Tym razem poświęcony jest <color=#39CCFF>Regionowi Wysp Południowych</color>! Przyjadą sprzedawcy wyjątkowych mebli z całych Czterech Regionów, a z nimi niesamowite towary!\n\nZabierz dużo pieniędzy, bo miejscowi sprzedawcy z Sun Haven wystawią rzeczy, których na co dzień nie znajdziesz!\n\nNa letnim Festiwalu Mebli:\nubrania\npeleryny\njedzenie\n\nNie zapomnij o głównej atrakcji: wyjątkowej <color=#39CCFF>aukcji na żywo</color>! Wszystko zaczyna się w tę <color=#39CCFF>sobotę</color>, <color=#39CCFF>21. dnia lata</color>! \n\nZainteresowani powinni w dniu festiwalu porozmawiać na rynku z <color=#39CCFF>Bernardem</color>, który odprowadzi ich na miejsce."
+  },
+  "Mail.Fall.FurnitureFest": {
+    "en": "33439a17",
+    "pl": "Pozdrowienia! Czas na sezonowe przypomnienie: wielki <color=#39CCFF>Festiwal Mebli</color> w Sun Haven zbliża się wielkimi krokami! Tym razem poświęcony jest <color=#39CCFF>Wschodniemu Regionowi</color>! Przyjadą sprzedawcy wyjątkowych mebli z całych Czterech Regionów, a z nimi niesamowite towary!\n\nZabierz dużo pieniędzy, bo miejscowi sprzedawcy z Sun Haven wystawią rzeczy, których na co dzień nie znajdziesz!\n\nNa jesiennym Festiwalu Mebli:\nwędkarstwo\nuprawy\n\nNie zapomnij o głównej atrakcji: wyjątkowej <color=#39CCFF>aukcji na żywo</color>! Wszystko zaczyna się w tę <color=#39CCFF>sobotę</color>, <color=#39CCFF>21. dnia jesieni</color>! \n\nZainteresowani powinni w dniu festiwalu porozmawiać na rynku z <color=#39CCFF>Bernardem</color>, który odprowadzi ich na miejsce."
+  },
+  "Mail.Winter.FurnitureFest": {
+    "en": "f2253ae9",
+    "pl": "Pozdrowienia! Czas na sezonowe przypomnienie: wielki <color=#39CCFF>Festiwal Mebli</color> w Sun Haven zbliża się wielkimi krokami! Tym razem poświęcony jest <color=#39CCFF>Północnemu Regionowi</color>! Przyjadą sprzedawcy wyjątkowych mebli z całych Czterech Regionów, a z nimi niesamowite towary!\n\nZabierz dużo pieniędzy, bo miejscowi sprzedawcy z Sun Haven wystawią rzeczy, których na co dzień nie znajdziesz!\n\nNa zimowym Festiwalu Mebli:\nwierzchowce\npupile\n\nNie zapomnij o głównej atrakcji: wyjątkowej <color=#39CCFF>aukcji na żywo</color>! Wszystko zaczyna się w tę <color=#39CCFF>sobotę</color>, <color=#39CCFF>21. dnia zimy</color>! \n\nZainteresowani powinni w dniu festiwalu porozmawiać na rynku z <color=#39CCFF>Bernardem</color>, który odprowadzi ich na miejsce."
+  },
+  "Mail.FurnitureFestAuction": {
+    "en": "f39c3837",
+    "pl": "Gratulujemy wygranej na aukcji! W załączniku znajdziesz wspaniały przedmiot wylicytowany na Festiwalu Mebli. Miłego użytkowania!"
+  },
+  "Mail.SnaccoonFest": {
+    "en": "21668a35",
+    "pl": "Witaj, XX.\n\nDrzewa szepczą mi o wielu rzeczach. Ostatnio powiedziały, jak bardzo leśne stworzenia są ci wdzięczne za to, że je karmisz. Zdaje się, że znasz je jako \"snaccoony\". Chcą urządzić uroczystość na twoją cześć! Szczegóły poznam, gdy wsłucham się w naturę, ale myślę, że zacznie się ona <color=#39CCFF>7. dnia zimy</color>.\n\nW dniu uroczystości na twojej farmie w Nel'Vari zjawi się Lily i zaprowadzi cię do krainy snaccoonów. Na pewno z radością do nas dołączysz!\n\nZ przyjaźnią,"
+  },
+  "Mail.Thorian.00": {
+    "en": "d5c717bf",
+    "pl": "Wiadomość dla przedsiębiorstwa rolnego w Sun Haven - opłata pocztowa uiszczona\n\nMoje życie w mieście wywraca się do góry nogami, więc pozbywam się wszystkich dóbr materialnych z biura. Podczas porządków odkryłem zapieczętowane pudło z zupełnie nowymi ubraniami. Musiały należeć do poprzedniego najemcy, a ja nie mam z nich pożytku. To jednak bardzo ładne rzeczy, więc pomyślałem, że oddam je komuś, kto je doceni. Są twoje."
+  },
+  "Mail.Thorian.01": {
+    "en": "b291a863",
+    "pl": "Wiadomość dla przedsiębiorstwa rolnego w Sun Haven - opłata pocztowa uiszczona\n\nGdy mnie odwiedzasz, w moim obskurnym biurze w dokach aż iskrzy. Tak dobre towarzystwo nie tylko trudno znaleźć, to wręcz graniczyło z cudem. Może zechcesz wpadać częściej? A gdy cię tu nie ma, myśl o mnie."
+  },
+  "Mail.Thorian.02": {
+    "en": "7e330dc4",
+    "pl": "Wiadomość dla przedsiębiorstwa rolnego w Sun Haven - opłata pocztowa uiszczona\n\nWszedłem w posiadanie pewnego wyjątkowego i potężnego hełmu. Zanim zaczniesz się martwić: nie, nie ukradłem go! Znajomy uznał, że mi się przyda, ale jestem dziś zbyt wytwornym dżentelmenem, by bawić się w wojownika w metalowym hełmie. Pomyślałem, że ty zrobisz z niego użytek albo przynajmniej docenisz piękno jego wykonania."
+  },
+  "Mail.Elyssia.00": {
+    "en": "4d650156",
+    "pl": "Witaj, XX!\n\nMogę sobie tylko wyobrazić, jak bardzo musisz tęsknić za ulicznymi przysmakami Wielkiego Miasta. Ciekawi mnie też, jak hot dogi zniosą podróż pocztą. Sprawdźmy to! Uznaj je za drobny dowód mojej bezgranicznej wdzięczności za całą twoją pomoc.\n\nZ przyjaźnią,"
+  },
+  "Mail.Elyssia.01": {
+    "en": "179df845",
+    "pl": "Witaj, XX!\n\nCieszę się, że tak często widuję cię w Wielkim Mieście. Wiem, że Sun Haven zajmuje w twoim sercu szczególne miejsce, więc tym milej, że poświęcasz miastu tyle uwagi. Chcę podarować ci tę płytę. Nawet gdy będziesz pracować na farmie w Sun Haven, będziesz mieć o czym myśleć: o mieście, a może nawet o mnie.\n\nZ przyjaźnią,"
+  },
+  "Mail.Elyssia.02": {
+    "en": "b0b51d33",
+    "pl": "Witaj, XX!\n\nMam szczerą nadzieję, że nie uznasz tego za zbyt śmiałe, ale chciałam dać ci szansę urządzić dom w Sun Haven w stylu przypominającym techniczne cuda Wielkiego Miasta. To pewnie dziwny sposób, by pozostać w twoich myślach, nawet gdy jesteś gdzieś daleko, na tym wielkim, szalonym świecie. Mam nadzieję, że prezent przypadnie ci do gustu i że będę cię widywać w mieście jeszcze częściej.\n\nZ przyjaźnią,"
+  }
+}
