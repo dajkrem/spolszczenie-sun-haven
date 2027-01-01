@@ -1,0 +1,2002 @@
+{
+  "MushroomFestivalHarvestRug.Description": {
+    "en": "70482128",
+    "pl": "Dywan z rogiem obfitości pełnym jesiennych rozkoszy."
+  },
+  "PatchedPumpkinPlushie.Description": {
+    "en": "49846472",
+    "pl": "Na placek się nie nadaje, ale do tulenia jest świetna."
+  },
+  "AcornPlushie.Description": {
+    "en": "2c972d7f",
+    "pl": "Myślisz, że wyrośnie z niego pluszowy dąb?"
+  },
+  "MushroomFestivalSnaccoonPlushie.Description": {
+    "en": "c9d2e5f4",
+    "pl": "Podobno mityczne snaccoony są najbardziej ruchliwe w porze żniw, gdy pola są pełne plonów, a niejeden placek stoi bez opieki."
+  },
+  "MushroomWindow.Description": {
+    "en": "977c3b15",
+    "pl": "Od razu widać, że ktoś tu mieszka w grzybie."
+  },
+  "FallLeafWindow.Description": {
+    "en": "d7d45b94",
+    "pl": "Pory roku się zmieniają, a liście opadają. Cały ten majestat natury możesz oglądać z domu!"
+  },
+  "SmorePainting.Description": {
+    "en": "adcacb85",
+    "pl": "Czy istnieje słodsze dzieło sztuki?"
+  },
+  "PumpkinPainting.Description": {
+    "en": "885ffa3a",
+    "pl": "Portret trzech przystojnych dyń."
+  },
+  "FallForestPainting.Description": {
+    "en": "1b53b390",
+    "pl": "Droga, która wije się ku bezkresnemu jesiennemu horyzontowi. Może to opowieść o zmianach?"
+  },
+  "PumpkinPiePainting.Description": {
+    "en": "b078af93",
+    "pl": "Niestety ten obraz tylko WYGLĄDA jak placek. Nie smakuje jak placek. Nie lekceważ tego ostrzeżenia."
+  },
+  "AcornPainting.Description": {
+    "en": "7d639d61",
+    "pl": "Wielu uważa, że żołędzie oznaczają nieodkryty jeszcze potencjał nowego życia. Dlatego to klasyczny symbol jesiennych świąt."
+  },
+  "GrapeHarvestPainting.Description": {
+    "en": "69bfd385",
+    "pl": "Kiść winogron prosto z winorośli, w samym środku zbiorów."
+  },
+  "FallLeavesWallpaper.Description": {
+    "en": "ea7bd09a",
+    "pl": "Tapeta dla tych, którzy wiedzą, że jesienna moda nigdy nie opada."
+  },
+  "ForestFloorWallpaper.Description": {
+    "en": "0185a3de",
+    "pl": "Mnóstwo grzybów, korzeni i nasion, dzięki którym ściany będą jak bujne leśne runo."
+  },
+  "MushroomSpottedWallpaper.Description": {
+    "en": "868b6c21",
+    "pl": "Mieszkasz w domu z grzyba? I co z tego. Wszyscy inni po prostu ci zazdroszczą."
+  },
+  "FallSunHat.Description": {
+    "en": "daf545d9",
+    "pl": "Odchyl rondo i ciesz się chłodnym światłem jesiennego słońca."
+  },
+  "FallDress.Description": {
+    "en": "f89146cc",
+    "pl": "Urocza, a do tego dość ciepła, by nie wpuścić nadciągającego jesiennego chłodu."
+  },
+  "FallTights.Description": {
+    "en": "a419f781",
+    "pl": "Świetne na grzybobranie."
+  },
+  "FallNewsboyHat.Description": {
+    "en": "5c87eefa",
+    "pl": "Tak duży i workowaty, że można wziąć cię za grzyba."
+  },
+  "MushroomJersey.Description": {
+    "en": "2158dc89",
+    "pl": "Noś grzyba. Reprezentuj grzyba."
+  },
+  "FallBoots.Description": {
+    "en": "5dbccb40",
+    "pl": "Mocne buty do wędrówek po lesie w poszukiwaniu darów jesieni."
+  },
+  "AutumnGolfCap.Description": {
+    "en": "c2e2de57",
+    "pl": "Masz ochotę na kilka dołków?"
+  },
+  "AutumnCoat.Description": {
+    "en": "55edc3e8",
+    "pl": "Coś lekkiego i przewiewnego na jesienne wyprawy."
+  },
+  "AutumnSlacks.Description": {
+    "en": "0794ea2c",
+    "pl": "Jesienna moda nie musi być dramatyczna. Zwykłe spodnie w zupełności wystarczą."
+  },
+  "PatchedBucketHat.Description": {
+    "en": "9afadc1f",
+    "pl": "Na szczęście nosi się go o wiele wygodniej niż wiadro na ryby."
+  },
+  "AutumnStripedShirt.Description": {
+    "en": "b9c85bd9",
+    "pl": "Elegancka koszulka w jesiennych barwach."
+  },
+  "AutumnPants.Description": {
+    "en": "a6e2b0b6",
+    "pl": "Liście są brązowe, więc czemu nie spodnie?"
+  },
+  "MushroomFestivalPumpkinBread.Description": {
+    "en": "e63711c0",
+    "pl": "Upieczony tak, by wyglądał jak dynia... I tak, by smakował jak ona."
+  },
+  "MushroomFestivalPumpkinPie.Description": {
+    "en": "2df32775",
+    "pl": "Jesienna tradycja każe zjeść kawałek. Albo dwa."
+  },
+  "MushroomFestivalPeachCobbler.Description": {
+    "en": "fcb57eea",
+    "pl": "Zapiekane specjalnie po to, by je pochłonąć."
+  },
+  "MushroomFestivalElote.Description": {
+    "en": "c06300fa",
+    "pl": "Kukurydza w kolbie z pikantnymi przyprawami i kremowym sosem."
+  },
+  "MushroomFestivalPumpkinSeeds.Description": {
+    "en": "9455a750",
+    "pl": "Nie zapomnij o najlepszej części dyni!"
+  },
+  "MushroomFestivalAppleKebab.Description": {
+    "en": "37dfbcf4",
+    "pl": "Kawałki jabłka na patyku, obsypane ciekawymi jesiennymi przyprawami."
+  },
+  "SnowFestivalCouch.Description": {
+    "en": "80444949",
+    "pl": "Zatrać się w śnieżycy (wygody)."
+  },
+  "SnowFestivalLamp.Description": {
+    "en": "b39a33ed",
+    "pl": "To tylko jedna świeczka, a świeci jak każda lampa dzięki sile przyjaźni i świątecznej radości (oraz zaklęciu oświetlenia)."
+  },
+  "SnowFestivalBed.Description": {
+    "en": "54ee4a9c",
+    "pl": "Z tą ciężką wełnianą pościelą możesz śmiać się w twarz mroźnym zimowym nocom."
+  },
+  "SnowFestivalTable.Description": {
+    "en": "66bd406c",
+    "pl": "Magiczne białe drewno, wyrzeźbione w niewiarygodnie piękny kształt zimowej śnieżynki."
+  },
+  "SnowFestivalRug.Description": {
+    "en": "417acc85",
+    "pl": "Zrobiony na drutach z prawdziwego futra yeti. Pozostanie śnieżnobiały, cokolwiek na niego wylejesz."
+  },
+  "SnowglobeRug.Description": {
+    "en": "56dc474e",
+    "pl": "No, nie jest to do końca kula. Raczej śnieżna mata..."
+  },
+  "TraditionalSnowyRug.Description": {
+    "en": "207f6601",
+    "pl": "Łatwo zgubić wzrok wśród niewiarygodnie misternych splotów tego dywanu, na wzór śnieżynki."
+  },
+  "ClassicSnowyRug.Description": {
+    "en": "207f6601",
+    "pl": "Łatwo zgubić wzrok wśród niewiarygodnie misternych splotów tego dywanu, na wzór śnieżynki."
+  },
+  "WinterSnaccoonPlushie.Description": {
+    "en": "0b240812",
+    "pl": "Wiele stworzeń przesypia całą zimę, ale nie magiczny snaccoon. Jest zbyt wiele zimowych pyszności do zjedzenia!"
+  },
+  "GiantPolarBearPlushie.Description": {
+    "en": "9052997b",
+    "pl": "To dopiero pluszak wielki jak niedźwiedź!"
+  },
+  "SnowmanPlushie.Description": {
+    "en": "a840f6f3",
+    "pl": "Jeden z nowych, wytwornych modeli, które \"nigdy nie topnieją\"."
+  },
+  "LargeThinWinterWindow.Description": {
+    "en": "d6dc8a94",
+    "pl": "Podziwiaj mroźny wdzięk zimy z ciepłej strony tego kutego okna."
+  },
+  "MediumThinWinterWindow.Description": {
+    "en": "d6dc8a94",
+    "pl": "Podziwiaj mroźny wdzięk zimy z ciepłej strony tego kutego okna."
+  },
+  "SmallThinWinterWindow.Description": {
+    "en": "d6dc8a94",
+    "pl": "Podziwiaj mroźny wdzięk zimy z ciepłej strony tego kutego okna."
+  },
+  "LargeWoodenWinterWindow.Description": {
+    "en": "d04bf8bc",
+    "pl": "Kto potrafi wyrzeźbić tak piękne okno, a co ważniejsze, zrobić to na śniegu?!"
+  },
+  "MediumWoodenWinterWindow.Description": {
+    "en": "d04bf8bc",
+    "pl": "Kto potrafi wyrzeźbić tak piękne okno, a co ważniejsze, zrobić to na śniegu?!"
+  },
+  "SmallWoodenWinterWindow.Description": {
+    "en": "d04bf8bc",
+    "pl": "Kto potrafi wyrzeźbić tak piękne okno, a co ważniejsze, zrobić to na śniegu?!"
+  },
+  "PoinsettiaPainting.Description": {
+    "en": "ae66b313",
+    "pl": "Kwiat zimy. Jaskrawy i pięknie czerwony, choć świat na zewnątrz jest biały i powściągliwy."
+  },
+  "WInterVisitorPainting.Description": {
+    "en": "93d1d83e",
+    "pl": "Rzadki wizerunek obłąkanego magicznego człowieka, który lata po świecie i rozwozi prezenty."
+  },
+  "SilentNightPainting.Description": {
+    "en": "57f7e941",
+    "pl": "Łagodny ruch zimowej nocy, na zawsze uchwycony farbą na płótnie."
+  },
+  "JollyPainting.Description": {
+    "en": "c9d2dd0b",
+    "pl": "Pamiętaj: On zawsze patrzy."
+  },
+  "SnowflakePaintingTrio.Description": {
+    "en": "79c6476a",
+    "pl": "Zestaw obrazów ze śnieżynkami."
+  },
+  "FestiveTreePainting.Description": {
+    "en": "1de28d04",
+    "pl": "Nawet gdy zajdzie zimowe słońce, wszystko rozjaśni świąteczny blask."
+  },
+  "SnowflakeWallpaper.Description": {
+    "en": "74ba75cc",
+    "pl": "Czy na tej tapecie są dwie takie same śnieżynki? Popatrz na nią chwilę i daj znać, co z tego wyszło."
+  },
+  "UglySweaterWallpaper.Description": {
+    "en": "e33d985d",
+    "pl": "Idealnie brzydka tapeta, właśnie taka, jakiej ci trzeba."
+  },
+  "FestiveWallpaper.Description": {
+    "en": "f391fe27",
+    "pl": "Wszystkie barwy i kształty, które kojarzą się z zimowymi świętami, teraz na tapecie!"
+  },
+  "PomPomHat.Description": {
+    "en": "d4d8d833",
+    "pl": "Pompon nie ma żadnego praktycznego zastosowania. Ale jest naprawdę uroczy!"
+  },
+  "OversizedWinterSweater.Description": {
+    "en": "b7788296",
+    "pl": "Przyjemnie puchaty, żeby odgonić zimowy chłód."
+  },
+  "BrownWinterBoots.Description": {
+    "en": "bd667a3f",
+    "pl": "Z certyfikatem na brnięcie przez najgłębszy zimowy śnieg."
+  },
+  "KnittedCap.Description": {
+    "en": "d0151bcf",
+    "pl": "Trochę gryzie, ale na pewno czuć całą miłość, z jaką ją dziergano."
+  },
+  "KnittedWinterSweater.Description": {
+    "en": "30be3380",
+    "pl": "W takich swetrach na drutach ludzie stawiają czoła zimie od niepamiętnych czasów."
+  },
+  "BlueWinterBoots.Description": {
+    "en": "8a18a787",
+    "pl": "Twoje palce u stóp nie boją się śniegu."
+  },
+  "WinterHuntingHat.Description": {
+    "en": "77154073",
+    "pl": "Futrzana podszewka chroni oczy przed świeżym śniegiem w chwilach wytężonej obserwacji."
+  },
+  "WinterHuntingCoat.Description": {
+    "en": "2e16e1eb",
+    "pl": "Grube futro zatrzymuje powietrze i ciepło, więc nawet na mrozie będzie ci gorąco."
+  },
+  "BrownCuffedBoots.Description": {
+    "en": "c6715d3e",
+    "pl": "Futrzane mankiety chronią twoje paluszki przed mokrym śniegiem."
+  },
+  "WinterBeanie.Description": {
+    "en": "cbecc44e",
+    "pl": "Chroni łepetynę przed zamarznięciem."
+  },
+  "WinterStripedSweater.Description": {
+    "en": "08aea24a",
+    "pl": "Nigdy nie jest się zbyt ciepło ubranym."
+  },
+  "WinterPants.Description": {
+    "en": "eb241ef8",
+    "pl": "Grube, puchate spodnie, odporne na topniejący śnieg."
+  },
+  "SnowFestivalFrostedDonut.Description": {
+    "en": "c827c981",
+    "pl": "Mmm, pączek..."
+  },
+  "SnowFestivalSugarCookies.Description": {
+    "en": "501a0545",
+    "pl": "Bez cukrowych ciastek to nie zima."
+  },
+  "SnowFestivalFruitCake.Description": {
+    "en": "003ef30f",
+    "pl": "Owoce upieczone w cieście to nadal zdrowa żywność, prawda?"
+  },
+  "SnowFestivalEggnog.Description": {
+    "en": "8cbb0da1",
+    "pl": "Oficjalny napój zimowych wygłupów."
+  },
+  "SnowFestivalCranberryJuice.Description": {
+    "en": "4125259d",
+    "pl": "Dość kwaśny, ale porządnie cię oczyści przed nadchodzącym nowym rokiem."
+  },
+  "SnowFestivalHam.Description": {
+    "en": "0834539b",
+    "pl": "Gwóźdź programu każdej wielkiej świątecznej uczty."
+  },
+  "FestivalMushroom.Description": {
+    "en": "ec4351ad",
+    "pl": "Zbierz jak najwięcej grzybów, by wygrać Wielkie Grzybobranie!"
+  },
+  "MushroomFestivalPlushie.Description": {
+    "en": "b0f06b71",
+    "pl": "Po co puchar, gdy ma się tak uroczego pluszaka."
+  },
+  "MushroomFestivalTeaSet.Description": {
+    "en": "6243b12c",
+    "pl": "Ręczna robota samych grzybowych ludków. Nagroda za pierwsze miejsce na Festiwalu Grzybów."
+  },
+  "SnowFestival.SnowLauncher.Description": {
+    "en": "8cf313e2",
+    "pl": "Po co mi kusza, skoro mogę mieć śnieżkę!"
+  },
+  "GardenFestivalFlowerPatch.Description": {
+    "en": "7d32f726",
+    "pl": "Piękne kwiaty, które Catherine wyhodowała z twoją pomocą na Festiwalu Ogrodów!"
+  },
+  "EmberRug.Description": {
+    "en": "d54c05a6",
+    "pl": "Chodzenie po ogniu jeszcze nigdy nie było tak przytulne."
+  },
+  "FrighteningMask.Description": {
+    "en": "157345d4",
+    "pl": "Maska w kształcie oblicza grozy. Na pewno zrobi furorę na każdym balu maskowym."
+  },
+  "PowerfulMask.Description": {
+    "en": "dd1cbf3e",
+    "pl": "Maska w kształcie oblicza potęgi. Na pewno zrobi furorę na każdym balu maskowym."
+  },
+  "AlluringMask.Description": {
+    "en": "981120eb",
+    "pl": "Maska w kształcie oblicza pokusy. Na pewno zrobi furorę na każdym balu maskowym."
+  },
+  "SimpleMask.Description": {
+    "en": "bc5240e4",
+    "pl": "Maska w kształcie raczej prostego, zwykłego oblicza. Zawsze to coś..."
+  },
+  "ShinyMask.Description": {
+    "en": "3246306a",
+    "pl": "Maska w kształcie olśniewająco lśniącego oblicza. Na pewno zrobi furorę na każdym balu maskowym."
+  },
+  "TwistedMask.Description": {
+    "en": "a80fe364",
+    "pl": "Maska w kształcie diabelnie pokręconego oblicza. Na pewno zrobi furorę na każdym balu maskowym."
+  },
+  "SpareCrown.Description": {
+    "en": "7f5847e9",
+    "pl": "Fałszywa korona, która ma zmylić złodziei. Hej, skoro złodziejom wystarcza, to tobie też wystarczy!"
+  },
+  "WitherballInvitation.Description": {
+    "en": "72a1e8aa",
+    "pl": "Niegodziwe zaproszenie, które pozwala wejść na Witherball."
+  },
+  "AncientDemonShirt.Description": {
+    "en": "6309301c",
+    "pl": "Koszula w stylu dawnej demonicznej mody, zaginionej, ale nie zapomnianej."
+  },
+  "AncientDemonPants.Description": {
+    "en": "736d5ed4",
+    "pl": "Założyciele miasta Withergate zostawili za sobą całe wieki demonicznego stylu. Te spodnie składają mu hołd."
+  },
+  "ModDemonShirt.Description": {
+    "en": "e28fae57",
+    "pl": "Demoniczny styl przeszedł długą drogę od początków diabelskiej kultury. Te szaty to hołd dla stylów dawno minionych."
+  },
+  "ModDemonPants.Description": {
+    "en": "ac942ca1",
+    "pl": "Przewiewne ceremonialne legginsy dawnej demonicznej kultury."
+  },
+  "CrossedOutMask.Description": {
+    "en": "0ab9a737",
+    "pl": "Nie pokazuj im twarzy, gdy burzysz wszystko, w co wierzą."
+  },
+  "NeonPunkShirt.Description": {
+    "en": "7e4d6ed2",
+    "pl": "Jest podarta i neonowa. Trzeba się z tym pogodzić!"
+  },
+  "NeonPunkSkirt.Description": {
+    "en": "cfe6490b",
+    "pl": "Spódnica, która nie krępuje ruchów, gdy walczysz z kulturą."
+  },
+  "MonsterCropTop.Description": {
+    "en": "c8a0eb44",
+    "pl": "Potworzyńcy nie boją się dobrze bawić, i to przez cały czas."
+  },
+  "MonsterGogoBoots.Description": {
+    "en": "a9532833",
+    "pl": "Wymachujcie płetwami, kopytami, mackami... Czym tam macie, ludzie."
+  },
+  "FangMask.Description": {
+    "en": "292ced2b",
+    "pl": "Ukryj pod tą maską z kłami swoje prawdziwe kły! Nikt się nie dowie!"
+  },
+  "MonsterWorkoutShirt.Description": {
+    "en": "00467506",
+    "pl": "Nadaje się na siłownię, na parkiet albo do kanałów. W sumie gdziekolwiek."
+  },
+  "MonsterBoots.Description": {
+    "en": "09a3808b",
+    "pl": "Wysoka odporność na kanałowe brudy i porzucone papierki po cukierkach."
+  },
+  "GraffitiArtistHelmet.Description": {
+    "en": "876bbf87",
+    "pl": "Malowanie po mieście to nie hobby, to prawdziwa wojna."
+  },
+  "GraffitiArtistShirt.Description": {
+    "en": "59bb7adc",
+    "pl": "Dość ciemna, by wtopić się w cienie, gdy na ogonie siedzi ci straż Withergate."
+  },
+  "GraffitiArtistBoots.Description": {
+    "en": "455d1da4",
+    "pl": "To straż Withergate! Wiejemy!"
+  },
+  "GoldEmbossedShirt.Description": {
+    "en": "a718a39a",
+    "pl": "Tłoczona prawdziwym złotem, oczywiście. A czym innym?"
+  },
+  "ElitePlatinumBoots.Description": {
+    "en": "6e1d32be",
+    "pl": "Ciężkie i niepraktyczne, a przez to o niebo bardziej stylowe."
+  },
+  "GoldXShirt.Description": {
+    "en": "3d799c30",
+    "pl": "Jeden z najgorętszych nowych trendów na ulicach Withergate."
+  },
+  "FingerlessGloves.Description": {
+    "en": "b91e462f",
+    "pl": "Rękawiczki bez palców nigdy nie wychodzą z mody."
+  },
+  "EliteSilverBoots.Description": {
+    "en": "36de456b",
+    "pl": "Prawdziwe srebro, nawet sznurówki! (Uwaga: butów nie da się zasznurować)"
+  },
+  "WithergateBallEliteCorndog.Description": {
+    "en": "ba12ae0d",
+    "pl": "Demoniczna elita Withergate uwielbia śmieciowe jedzenie... Oczywiście pod warunkiem, że podano je odpowiednio wytwornie."
+  },
+  "WithergateBallChocolateBanana.Description": {
+    "en": "4fce9dea",
+    "pl": "Śmietanka towarzyska Withergate osobliwie zasmakowała w bananach w czekoladzie. Kto by pomyślał?"
+  },
+  "WithergateBallGlowingBobaTea.Description": {
+    "en": "5115d634",
+    "pl": "Mmm, herbata boba. Ale zaraz, czemu ona właściwie świeci...?"
+  },
+  "WithergateBallSweetCreamPie.Description": {
+    "en": "28498acf",
+    "pl": "Starannie upieczony przez królewskich piekarzy w służbie króla Minosa."
+  },
+  "WithergateBallTaco.Description": {
+    "en": "e1588788",
+    "pl": "Bal bez taco to nie bal, prawda?"
+  },
+  "GummyBearPlushie.Description": {
+    "en": "ad316191",
+    "pl": "Bez obaw, nie lepi się. Jest po prostu pluszowy."
+  },
+  "DonutPlushie.Description": {
+    "en": "2f901e97",
+    "pl": "Wygląda przepysznie, ale uwierz nam... Nie próbuj."
+  },
+  "ClassicWithergateJesterPlushie.Description": {
+    "en": "6f924007",
+    "pl": "Demony naprawdę mają pokręcone poczucie humoru. Widać to po ich pluszakach."
+  },
+  "DemonRisingPainting.Description": {
+    "en": "a3a1a6b8",
+    "pl": "Obraz demonicznej postaci, która powstaje z mroku w geście triumfu, a może... buntu?"
+  },
+  "ChaoticPainting.Description": {
+    "en": "b3dfcce9",
+    "pl": "Podobno ten styl malarstwa to \"abstrakcyjny industrialny remodernistyczny postdekonstrukcyjny rewizjonizm\". Yyy, super."
+  },
+  "YoungPrincePainting.Description": {
+    "en": "49f1f755",
+    "pl": "Portret Dariusa, księcia Withergate. Wygląda bardzo po królewsku i dość poważnie, jak na młodego księcia przystało."
+  },
+  "WithergateKingPainting.Description": {
+    "en": "0f279ace",
+    "pl": "Portret Minosa, króla Withergate. Jego oczy zdają się przewiercać cię na wylot i oceniać, ile warta jest twoja wierność."
+  },
+  "PumpkinForestPainting.Description": {
+    "en": "15babeb8",
+    "pl": "Złowieszcza scena: pole dyń, które zdecydowanie coś knują."
+  },
+  "BatShapedWindow.Description": {
+    "en": "87cfd79f",
+    "pl": "Nada twojemu skromnemu wiejskiemu domkowi wygląd \"cytadeli wampirów\", ostatnio niezwykle szykowny."
+  },
+  "AllSeeingWindow.Description": {
+    "en": "7d13fd9f",
+    "pl": "Możesz wyglądać przez to okno, ale zadaj sobie pytanie: czy okno nie patrzy na ciebie?"
+  },
+  "EyeballWallpaper.Description": {
+    "en": "c20f0e18",
+    "pl": "Z tą tapetą miej oko na wszystko (i odwrotnie) każdego dnia."
+  },
+  "DemonicSuitsWallpaper.Description": {
+    "en": "b69ab590",
+    "pl": "Powieś tę tapetę w domu, by pamiętać: jakiekolwiek karty rozda los, korona zawsze wygrywa."
+  },
+  "SwirlingVoidWallpaper.Description": {
+    "en": "9c347311",
+    "pl": "Czy to portal do bezdennej otchłani chaosu i szaleństwa? Nie, to tylko ta szalona tapeta."
+  },
+  "SlimeWallpaper.Description": {
+    "en": "c2ee043a",
+    "pl": "Z tą tapetą pora na szlam jest zawsze."
+  },
+  "CuteBatWallpaper.Description": {
+    "en": "794e16db",
+    "pl": "Z tymi nocnymi słodziakami na ścianie aż chce się rozwinąć skrzydła."
+  },
+  "SpiderWallpaper.Description": {
+    "en": "2d7a3d76",
+    "pl": "Ostrzeżenie: trzymać z dala od arachnofobów."
+  },
+  "CardDeckWallpaper.Description": {
+    "en": "0b5714c8",
+    "pl": "Czy twoja tapeta gra znaczoną talią?"
+  },
+  "HeartWebRug.Description": {
+    "en": "a386da43",
+    "pl": "Utkany prosto z serca."
+  },
+  "SeaoftheSewerRug.Description": {
+    "en": "84887aeb",
+    "pl": "Bez obaw, nie pachnie kanałami (tylko dywanem)."
+  },
+  "SpadesRug.Description": {
+    "en": "664fc3fa",
+    "pl": "Wytworne dywany to twój mocny kolor."
+  },
+  "VaporwaveRug.Description": {
+    "en": "30dd40f4",
+    "pl": "Tak falisty, że aż trudno po nim chodzić..."
+  },
+  "WitherballBed.Description": {
+    "en": "5756eada",
+    "pl": "Po co spać jak plebs, skoro można drzemać jak prawdziwa szlachta z Withergate?"
+  },
+  "WitherballCouch.Description": {
+    "en": "6e380a5e",
+    "pl": "Na takiej kanapie dobito niejednego mrocznego targu i szepnięto niejedną skandaliczną dworską plotkę."
+  },
+  "WitherballChair.Description": {
+    "en": "4ec1be08",
+    "pl": "Krzesło na wzór królewskiego tronu Minosa. Zapadnia do kupienia osobno."
+  },
+  "WitherballCandlestick.Description": {
+    "en": "8c2b3c88",
+    "pl": "Dwór Withergate woli, by nastrojowe oświetlenie było odpowiednio mroczne i z pazurem."
+  },
+  "WitherballBlossom.Description": {
+    "en": "75bc0f1d",
+    "pl": "Niezwykle trujący kwiat. To oczywiście ulubiona ozdoba elity Withergate."
+  },
+  "WitherballBookshelf.Description": {
+    "en": "504a1db9",
+    "pl": "Bogaci i wpływowi z Withergate raczej nie zajmują się czymś tak przyziemnym jak czytanie książek... Ale regał i tak wygląda super."
+  },
+  "AncientDemonWig.Description": {
+    "en": "b161f504",
+    "pl": "Spiczaste rogi w stylu, który oddaje hołd zaginionemu rodowi Demonów."
+  },
+  "ModDemonWig.Description": {
+    "en": "986e1c59",
+    "pl": "Dostojne rogi, przycięte w stylu dawnej demonicznej arystokracji."
+  },
+  "NeonPunkWig.Description": {
+    "en": "9da9a0bd",
+    "pl": "Nie podoba ci się kultura? Walcz z nią."
+  },
+  "MonsterWingWig.Description": {
+    "en": "b0ae7457",
+    "pl": "Groźne skrzydła noszone jak korona."
+  },
+  "MonsterWorkoutWig.Description": {
+    "en": "a9408d92",
+    "pl": "Idealna na iście potworny trening."
+  },
+  "WithergateBraidsWig.Description": {
+    "en": "69557128",
+    "pl": "W modzie Withergate chodzi tylko o kolce."
+  },
+  "DemonSpikesWig.Description": {
+    "en": "c7a95695",
+    "pl": "Ci, którzy nie mają na głowie rogów, często próbują je naśladować fryzurą."
+  },
+  "SnaccoonRiderBlouse.Description": {
+    "en": "636eba38",
+    "pl": "Bluzka idealnie skrojona do sztuki ujeżdżania potężnego snaccoona."
+  },
+  "SnaccoonRiderGloves.Description": {
+    "en": "8e72c19e",
+    "pl": "Dzięki nim mocno uchwycisz futro snaccoona."
+  },
+  "SnaccoonRidingSkirt.Description": {
+    "en": "8e57f6f9",
+    "pl": "Spódnica idealnie skrojona do sztuki ujeżdżania potężnego snaccoona."
+  },
+  "SnaccoonPalShirt..Description": {
+    "en": "beb3ddec",
+    "pl": "Pokaż światu styl snaccoonów."
+  },
+  "SnaccoonPalPants.Description": {
+    "en": "b9225130",
+    "pl": "Dodatkowe kieszenie na więcej przekąsek."
+  },
+  "SnaccoonPalTail.Description": {
+    "en": "25efae21",
+    "pl": "Snaccoon bez ogona snaccoona to nie snaccoon, prawda?"
+  },
+  "SnaccoonFestivalJuiceBox.Description": {
+    "en": "fb151bc0",
+    "pl": "Nie zapominaj pić podczas całego tego ucztowania."
+  },
+  "SnaccoonFestivalPopsicle.Description": {
+    "en": "b980dc87",
+    "pl": "Mmm, smakuje jak snaccoon!"
+  },
+  "SnaccoonFestivalDumpling.Description": {
+    "en": "8b4ffdf2",
+    "pl": "Chwila nieuwagi i zjesz ich ze sto."
+  },
+  "SnaccoonFestivalGummy.Description": {
+    "en": "774e0b55",
+    "pl": "Snaccoony jeszcze nigdy nie wyglądały tak smakowicie."
+  },
+  "SnaccoonFestivalPancakes.Description": {
+    "en": "62661bec",
+    "pl": "Co, nie ma gofrów ze snaccoonem?"
+  },
+  "SnaccoonSquishyPlushie.Description": {
+    "en": "299bacba",
+    "pl": "To ściskaccoon!"
+  },
+  "JumboSleepySnaccoonPlushie.Description": {
+    "en": "4a50146d",
+    "pl": "Snaccoony wiedzą, że najlepsza pora na sen to... Zawsze!"
+  },
+  "JumboSnaccoonTeddyBear.Description": {
+    "en": "5703b597",
+    "pl": "Snaccoon w wersji pluszowego misia, potraktowanej bardzo dosłownie."
+  },
+  "SnaccoonofLovePainting.Description": {
+    "en": "b15b5758",
+    "pl": "Czy malarz uchwycił snaccoona z jego lepszej strony?"
+  },
+  "SnaccoonPainting.Description": {
+    "en": "6ade87c9",
+    "pl": "Obraz twarzy, którą każdy pokocha."
+  },
+  "SnaccooninaMeadowPainting.Description": {
+    "en": "4db92343",
+    "pl": "Wielu ludzi na świecie nie wierzy w snaccoony. Powinni czasem wyjrzeć na dwór."
+  },
+  "RenaissanceSnaccoonPainting.Description": {
+    "en": "ff21e1ce",
+    "pl": "Co za uśmiech!"
+  },
+  "SleepingSnaccoonPainting.Description": {
+    "en": "303c6a61",
+    "pl": "Nieuchwytny snaccoon w naturze, w swojej ulubionej pozycji: w głębokim śnie."
+  },
+  "SnaccoonPawPrintWindow.Description": {
+    "en": "63b2ff7d",
+    "pl": "Tak... futrzanego okna świat jeszcze nie widział."
+  },
+  "SnaccoonSnackTimeWindow.Description": {
+    "en": "8b25304b",
+    "pl": "Popatrz na całe to jedzenie, którego jeszcze nikt nie zjadł."
+  },
+  "SnaccoonHeadWallpaper.Description": {
+    "en": "2052065f",
+    "pl": "Wypełnij ściany snaccoonową dumą."
+  },
+  "LoveSnaccoonWallpaper.Description": {
+    "en": "35c6e762",
+    "pl": "No dalej, bierz tę tapetę. Wszyscy wiemy, że kochasz snaccoony."
+  },
+  "SummerSnaccoonWallpaper.Description": {
+    "en": "8f34a8a6",
+    "pl": "Leniuchuj całymi dniami z tymi wyluzowanymi gośćmi na tapecie."
+  },
+  "SleepySnaccoonRug.Description": {
+    "en": "204d6a7e",
+    "pl": "Od samego patrzenia na ten dywan... ziew... można zasnąć!"
+  },
+  "SnaccoonFestivalRug.Description": {
+    "en": "f0e88fd9",
+    "pl": "Podczas tworzenia tego dywanu nie ucierpiał żaden snaccoon."
+  },
+  "SnaccoonFestivalBed.Description": {
+    "en": "2f817795",
+    "pl": "Snaccoony dużo śpią. Bierz z nich przykład!"
+  },
+  "SnaccoonFestivalCouch.Description": {
+    "en": "4cf9fe5f",
+    "pl": "Czy ta kanapa właśnie zachrapała...?"
+  },
+  "SnaccoonFestivalChair.Description": {
+    "en": "750846ac",
+    "pl": "Snaccoony wiedzą, że w życiu najlepiej zwolnić i wyluzować. Usiądź sobie."
+  },
+  "SnaccoonFestivalLamp.Description": {
+    "en": "f7679ddb",
+    "pl": "Mały snaccoon, który rozświetli ci życie."
+  },
+  "SnaccoonFestivalWallClock.Description": {
+    "en": "d82ea0bb",
+    "pl": "Jego wskazówki chodzą od \"Pory jedzenia\" do \"Pory spania\"."
+  },
+  "SnaccoonPalWig.Description": {
+    "en": "d65f3c27",
+    "pl": "Zabieraj kumpla snaccoona wszędzie tam, gdzie idziesz ty (albo twoje włosy)!"
+  },
+  "HugeSnaccoonPigtailsWig.Description": {
+    "en": "06a03f04",
+    "pl": "Ta fryzura to nie przekąska, to cała uczta."
+  },
+  "HugeSnaccoonPalWig.Description": {
+    "en": "2237b69b",
+    "pl": "Co jest, snaccoon chodzi ci po głowie?"
+  },
+  "OnceUponaTimeBed.Description": {
+    "en": "39682622",
+    "pl": "Dawno, dawno temu ktoś położył się spać. Koniec."
+  },
+  "OnceUponaTimeWardrobe.Description": {
+    "en": "7540867c",
+    "pl": "W sam raz na suknie, magiczne pantofelki, zaklęte diademy, gadające żaby do towarzystwa i tak dalej."
+  },
+  "OnceUponaTimeEverRose.Description": {
+    "en": "47004b12",
+    "pl": "Jedna róża, którą na wieki zachowała moc bajki. Na szczęście nie trzeba jej podlewać."
+  },
+  "OnceUponaTimeRug.Description": {
+    "en": "02e427c2",
+    "pl": "Nareszcie dywan, z którego twoja dobra wróżka będzie dumna."
+  },
+  "OnceUponaTimeCouch.Description": {
+    "en": "c7cdb91e",
+    "pl": "Po co szukać \"żyli długo i szczęśliwie\", skoro można odpocząć na tej niesamowitej kanapie?"
+  },
+  "PrinceCrownWig.Description": {
+    "en": "ffd7b200",
+    "pl": "Urocza mała korona dla początkującego bajkowego księcia."
+  },
+  "FairytalePrinceShirt.Description": {
+    "en": "36df4d84",
+    "pl": "Rękawy można podwinąć na wypadek brawurowego pojedynku na miecze."
+  },
+  "PrinceCharmingPants.Description": {
+    "en": "f5d4028f",
+    "pl": "Porządnie wyprasowane portki prawdziwego księcia, przydatne podczas przygód pełnych przedziwnych przypadków."
+  },
+  "KingCrownWig.Description": {
+    "en": "0306ebba",
+    "pl": "Dobry i mądry król, a może raczej niegodziwy i zły? Wybór należy do ciebie."
+  },
+  "KingShirt.Description": {
+    "en": "33aeab8c",
+    "pl": "Królewski płaszcz dla bajkowego władcy."
+  },
+  "KingPants.Description": {
+    "en": "1404064e",
+    "pl": "To dopiero wytworne spodnie, rety!"
+  },
+  "PrincessWig.Description": {
+    "en": "b20dd54d",
+    "pl": "Idealna na królewski bal... albo na walkę z potworami, kopanie w ziemi i inne kłopoty, w które się wpakujesz."
+  },
+  "PrincessDress.Description": {
+    "en": "9250ad8f",
+    "pl": "Niestety, choćby śpiewać cały dzień, ptaszki i myszki nie pomogą ci jej włożyć."
+  },
+  "PrincessGloves.Description": {
+    "en": "09c78c2b",
+    "pl": "Tak jedwabiste i miękkie, że można uwierzyć w bajki."
+  },
+  "FairytaleCarriageMountWhistle.Description": {
+    "en": "008fbc87",
+    "pl": "Ten gwizdek przywoła twoją magiczną karocę."
+  },
+  "Bippity.Description": {
+    "en": "10b5232e",
+    "pl": "Nie jest jeszcze prawdziwą dobrą wróżką, ale trzeba przyznać, że bardzo się stara."
+  },
+  "CyberknightHelm.Description": {
+    "en": "28762928",
+    "pl": "Cyberhełm z dalekiej przyszłości, wykuty z gloritu i płonący energią many."
+  },
+  "CyberknightChestplate.Description": {
+    "en": "af58f849",
+    "pl": "Zaawansowana technika przyszłości łączy się z mocą many w pancerz, jakiego świat jeszcze nie widział."
+  },
+  "CyberknightPants.Description": {
+    "en": "77a7de05",
+    "pl": "Superciężkie nogawice z cybernetycznego gloritu. Nie da się w nich ruszyć, dopóki nie włączysz siłowników w kolanach."
+  },
+  "CyberknightGloves.Description": {
+    "en": "04fce7ba",
+    "pl": "Rękawice z niesamowitą techniką przyszłości, zdolne do niesamowitych rzeczy (gdyby tylko było wiadomo, jak działają)."
+  },
+  "CyberknightCape.Description": {
+    "en": "0fd535b1",
+    "pl": "To tak naprawdę nie peleryna, tylko widmowa projekcja dużej mocy. Tworzą ją nanokryształy, które odbijają światło pod bardzo ostrym kątem. Zwykła cyberfizyka."
+  },
+  "CyberknightSpeederMountWhistle.Description": {
+    "en": "3fba0693",
+    "pl": "Ten gwizdek przywoła twój cybernetyczny motocykl przyszłości."
+  },
+  "Neon.Description": {
+    "en": "1fc202eb",
+    "pl": "W dalekiej przyszłości wszystko jest cyber. Cyberkoty, cyberdrzewa, cyberkrzesła.... W każdym razie ten zaawansowany robokot chce razem z tobą stawić czoła prymitywnej przeszłości."
+  },
+  "CyberKnightChest.Description": {
+    "en": "8e242419",
+    "pl": "Skrzynia ze wszystkimi łupami z dodatku \"Cyberrycerz\"!"
+  },
+  "FairytaleChest.Description": {
+    "en": "b3a7aae0",
+    "pl": "Skrzynia ze wszystkimi łupami z dodatku \"Dawno, dawno temu\"!"
+  },
+  "NivaraPlushie.Description": {
+    "en": "09f47177",
+    "pl": "Nivara nieczęsto pozwala Nelvarianom używać swojej podobizny do posążków i darów. Podobno jednak dla pluszaków Smoczyca Świata chętnie zrobi wyjątek."
+  },
+  "MismatchedWoodenCheckeredFlooring.Description": {
+    "en": "04b4cf70",
+    "pl": "Ktoś chyba źle ułożył tę podłogę! No cóż, szczęśliwy wypadek, prawda?"
+  },
+  "CleanWoodenBoardFlooring.Description": {
+    "en": "0137edf3",
+    "pl": "Porządnie ułożona drewniana podłoga, bardzo ładna."
+  },
+  "DeluxeWoodenPatternedFlooring.Description": {
+    "en": "c385615f",
+    "pl": "Luksusowy wzór z przeplatanych belek barwionego drewna."
+  },
+  "WoodenHoneycombFlooring.Description": {
+    "en": "7ee87623",
+    "pl": "Sześciokąt, szczytowe osiągnięcie natury."
+  },
+  "BlackandWhiteMarbleTileFlooring.Description": {
+    "en": "653c5162",
+    "pl": "Supergładka i superwytworna marmurowa podłoga."
+  },
+  "ModernMarbleFlooring.Description": {
+    "en": "904b5564",
+    "pl": "Nowoczesne spojrzenie na klasyczny marmur z dawnych dni."
+  },
+  "RedCarpetFlooring.Description": {
+    "en": "0c3f0c7e",
+    "pl": "Każdy krok jest jak stąpanie po skrawku aksamitnego nieba."
+  },
+  "FishScaleFlooring.Description": {
+    "en": "fa8216c6",
+    "pl": "Podczas tworzenia tej podłogi nie ucierpiała żadna ryba."
+  },
+  "ColorfulPuzzleFlooring.Description": {
+    "en": "58f34d81",
+    "pl": "Każdy kawałek ma swoje miejsce, nawet w tym kolorowym chaosie."
+  },
+  "WoodenPuzzleFlooring.Description": {
+    "en": "6a6b7303",
+    "pl": "Ktoś nieźle się przy niej nagłowił."
+  },
+  "IceFlooring.Description": {
+    "en": "0f3a29d5",
+    "pl": "Superśliska!"
+  },
+  "RoseStoneFlooring.Description": {
+    "en": "b2ef8d8f",
+    "pl": "Gładkie kolorowe kamienie ułożone w elegancką podłogę."
+  },
+  "FakeGrassFlooring.Description": {
+    "en": "369b0364",
+    "pl": "Nie trzeba jej podlewać i nie ma w niej robaków. Proste."
+  },
+  "ThinChevronWoodenFlooring.Description": {
+    "en": "391d6f27",
+    "pl": "Cienkie paski drewna tworzą razem podłogę z przykuwającym wzrok wzorem."
+  },
+  "CheckeredFakeGrassFlooring.Description": {
+    "en": "2e47e442",
+    "pl": "Zielono nam!"
+  },
+  "ExpensiveRedStoneFlooring.Description": {
+    "en": "ae54b9b5",
+    "pl": "Ciężkie płytki z czerwonego kamienia. Aż czuć pod stopami, jakie są solidne."
+  },
+  "SmallMarbleTileFlooring.Description": {
+    "en": "5feb5277",
+    "pl": "Płytki może i są małe, ale razem tworzą całkiem ładną podłogę."
+  },
+  "TealCarpetFlooring.Description": {
+    "en": "e35a2cb9",
+    "pl": "Odporna na sierść i zapach pupili!"
+  },
+  "BlueMismatchedTileFlooring.Description": {
+    "en": "23bd68af",
+    "pl": "Niezwykły styl podłogi, który na pewno doprowadzi perfekcjonistów do szału."
+  },
+  "LavaFlooring.Description": {
+    "en": "1c776854",
+    "pl": "Panowie, muszę was ostrzec: podłoga to lawa."
+  },
+  "SpiderwebFlooring.Description": {
+    "en": "16a726e2",
+    "pl": "Poczujesz się jak robak, który wpadł w sieć... super podłogi!"
+  },
+  "HeartCheckeredFlooring.Description": {
+    "en": "99c1e7fe",
+    "pl": "Podłoga, która naprawdę czuje miłość."
+  },
+  "GalaxyFlooring.Description": {
+    "en": "83e9a4ac",
+    "pl": "Jakby iść przez bezkres Wieczności, tylko o wiele bardziej miękki."
+  },
+  "ArcadeFlooring.Description": {
+    "en": "90762da6",
+    "pl": "Klasyczna podłoga z salonu gier, jak z dzieciństwa. Plamy po oranżadzie nie wchodzą w skład zestawu."
+  },
+  "BoltedSteelFlooring.Description": {
+    "en": "7d99b27c",
+    "pl": "Ta podłoga nigdzie się nie wybiera, uwierz nam."
+  },
+  "SteelPanelFlooring.Description": {
+    "en": "22c7fb85",
+    "pl": "To na pewno najtwardsza podłoga na świecie."
+  },
+  "GrayStoneFlooring.Description": {
+    "en": "4b558210",
+    "pl": "Prosta, ale klasyczna kamienna podłoga."
+  },
+  "ThickChevronWoodenFlooring.Description": {
+    "en": "80ef8de2",
+    "pl": "Łatwo zgubić się w tym zygzaku, więc uważaj."
+  },
+  "WovenWoodenFlooring.Description": {
+    "en": "b902c6cc",
+    "pl": "Skoro można upleść kosz, to czemu nie podłogę?"
+  },
+  "TatamiMatFlooring.Description": {
+    "en": "073b79ce",
+    "pl": "Z suszonej trawy, a mimo to zaskakująco trwała i sprężysta."
+  },
+  "StrawMatFlooring.Description": {
+    "en": "ec7fd044",
+    "pl": "Po co się wysilać, skoro stara dobra słoma sprawdza się równie dobrze?"
+  },
+  "BasicWoodenFlooring.Description": {
+    "en": "3d2a935e",
+    "pl": "Standardowa podłoga nowych domów. Większość uważa, że jest tylko po to, by ją wymienić, ale niektórzy cenią jej wiejską prostotę."
+  },
+  "WithergateApartmentFlooring.Description": {
+    "en": "562d4e4a",
+    "pl": "Standardowa podłoga nowych apartamentów. Większość uważa, że jest tylko po to, by ją wymienić, ale niektórzy cenią jej wiejską prostotę."
+  },
+  "NelVariTreehouseFlooring.Description": {
+    "en": "a32c8c6f",
+    "pl": "Standardowa podłoga nowych domków na drzewie. Większość uważa, że jest tylko po to, by ją wymienić, ale niektórzy cenią jej wiejską prostotę."
+  },
+  "SnaccoonFestPlushie.Description": {
+    "en": "cd08ba2f",
+    "pl": "Pluszak za twój trud na święcie snaccoonów!"
+  },
+  "PurpleCheckeredFlooring.Description": {
+    "en": "737a2e78",
+    "pl": "Fiolet tu, fiolet tam... Gdzie nie stąpniesz, wszędzie fiolet!"
+  },
+  "FlowerFieldFlooring.Description": {
+    "en": "0289b946",
+    "pl": "Kwietne łąki zawsze pod stopami, od kuchni po sypialnię."
+  },
+  "GreenDiagonalPlankFlooring.Description": {
+    "en": "518eb185",
+    "pl": "Ułożyć deski na ukos to wielka sztuka... a pomalować je na zielono to śmiała wizja."
+  },
+  "OceanFlooring.Description": {
+    "en": "6a95587f",
+    "pl": "O dnie oceanu słyszał każdy, ale kto ma je we własnym domu?"
+  },
+  "RedWoodenFlooring.Description": {
+    "en": "5bcf4630",
+    "pl": "Płytki z pięknych czerwonych drzew Wysp Południowych, ułożone ku radości twoich stóp."
+  },
+  "NaturalDiagonalPlankFlooring.Description": {
+    "en": "048bf880",
+    "pl": "Niewypolerowana, niebejcowana, niewzruszona."
+  },
+  "FallCrosshatchFlooring.Description": {
+    "en": "ac90144e",
+    "pl": "Jak myślisz, jak udało się tak dokładnie ułożyć te płytki?"
+  },
+  "WoodenOvergrowthFlooring.Description": {
+    "en": "a8f89e0d",
+    "pl": "Zdaje się, że pierwotna siła natury odbiera te płytki. Jakie to dekoracyjne!"
+  },
+  "WellWornRedFlooring.Description": {
+    "en": "88f2fa9e",
+    "pl": "Podłoga, po której przeszło o wiele więcej stóp, niż powinno."
+  },
+  "IceBrickFlooing.Description": {
+    "en": "38740505",
+    "pl": "Kto mówi, że od podłogi musi być ciepło w stopy?"
+  },
+  "FestiveFlooring.Description": {
+    "en": "4c52c95d",
+    "pl": "Teraz możesz wypełnić dom świąteczną radością, od progu aż po podłogę."
+  },
+  "HearthWoodenFlooring.Description": {
+    "en": "5e845c61",
+    "pl": "Wystarczy przejść po tych płytkach w gwiazdki, a już robi się wesoło."
+  },
+  "CandyBoneFlooring.Description": {
+    "en": "85a185e4",
+    "pl": "Na szczęście nie zrobiono jej z prawdziwych cukierków. Kleiłaby się okropnie!"
+  },
+  "CrossBoneFlooring.Description": {
+    "en": "2a2f9fb1",
+    "pl": "Doda twojemu ponuremu lochowi albo strasznej wieży uroczej odrobiny nędzy i rozpaczy."
+  },
+  "MonsterSigilFlooring.Description": {
+    "en": "ade562e9",
+    "pl": "Poczuj klimat Potworzyńców i wyłóż podłogę tymi złowrogimi symbolami."
+  },
+  "PurpleFluffyTiledFlooring.Description": {
+    "en": "231c4cc6",
+    "pl": "Twoje stopy ciężko pracują. Niech w domu mają po czym miękko stąpać."
+  },
+  "PurpleScaleFlooring.Description": {
+    "en": "1966d1d9",
+    "pl": "Ktoś wyraźnie wzorował się na smoczych łuskach i to był strzał w dziesiątkę!"
+  },
+  "SnaccoonFurCarpetFlooring.Description": {
+    "en": "551b21b0",
+    "pl": "Ciekawostka: snaccoony bardzo linieją. Jeszcze ciekawsza ciekawostka: można z tego robić dywany!"
+  },
+  "FallLeavesRug.Description": {
+    "en": "bff7159d",
+    "pl": "Jesienne liście to ulotne piękno, ale ten dywan zostanie z tobą na dłużej."
+  },
+  "FoldedUmbrella.Description": {
+    "en": "f1c4058a",
+    "pl": "Teraz trzeba już tylko plaży i imprezy!"
+  },
+  "OpenBeachCooler.Description": {
+    "en": "bd951d58",
+    "pl": "Może być coś fajniejszego niż bycie na luzie i w chłodzie?"
+  },
+  "LumpySandcastle.Description": {
+    "en": "9b25d05d",
+    "pl": "No cóż... Liczą się chęci?"
+  },
+  "SmallGreenShovel.Description": {
+    "en": "b965eaaf",
+    "pl": "Bardzo zaawansowane narzędzie do rzeźbienia w piasku."
+  },
+  "ClosedBeachCooler.Description": {
+    "en": "446e7e45",
+    "pl": "Chłód ma zostać w środku, a nie uciekać!"
+  },
+  "TealPoolFloat.Description": {
+    "en": "31cd8837",
+    "pl": "Stres i zmartwienia? Niech odpłyną..."
+  },
+  "FlamingoPoolFloat.Description": {
+    "en": "5e477aa4",
+    "pl": "Z tym wielkim różowym ptakiem zrobisz plusk na każdej imprezie przy basenie."
+  },
+  "PinkBucketofSand.Description": {
+    "en": "92ba43ff",
+    "pl": "Pełne plażowych wspomnień. I piasku."
+  },
+  "StripedPoolFloat.Description": {
+    "en": "4b61740f",
+    "pl": "Nie pozwoli ci pójść na dno."
+  },
+  "UnpackedBeachBag.Description": {
+    "en": "73dc310e",
+    "pl": "Ważne przybory na plażową imprezę, wyjęte i gotowe do użycia."
+  },
+  "HotBarbequeGrill.Description": {
+    "en": "1c5d2a51",
+    "pl": "O tak, to dopiero ładny grill."
+  },
+  "ColdBarbequeGrill.Description": {
+    "en": "1d6ea4b5",
+    "pl": "Instrukcja: dodać ogień i hot dogi."
+  },
+  "StripedLoungeChair.Description": {
+    "en": "5fe87b25",
+    "pl": "Czy w tych paskach wyglądam na luzie?"
+  },
+  "StripedUmbrella.Description": {
+    "en": "ba2ff69a",
+    "pl": "Daje to, co latem najważniejsze: cień!"
+  },
+  "InflatablePool.Description": {
+    "en": "57b30584",
+    "pl": "Przenośny basen? Idealnie."
+  },
+  "LargeDragonChest.Description": {
+    "en": "8c75229e",
+    "pl": "Pojemna skrzynia z mithrilu, rzeźbiona w smoczym stylu."
+  },
+  "LargeWithergateChest.Description": {
+    "en": "0279ad93",
+    "pl": "Pojemna skrzynia z martwego twardego drewna, rzeźbiona w potwornym stylu."
+  },
+  "LargeBrinestoneDeepsChest.Description": {
+    "en": "ce252eaa",
+    "pl": "Pojemna skrzynia z twardego drewna, rzeźbiona w podmorskim stylu."
+  },
+  "LargeNelVariChest.Description": {
+    "en": "98599607",
+    "pl": "Pojemna skrzynia z elfickiego twardego drewna, rzeźbiona w naturalnym stylu."
+  },
+  "LargeCuteChest.Description": {
+    "en": "f0abb7cc",
+    "pl": "Pojemna skrzynia z twardego drewna, rzeźbiona w rozkosznie uroczym stylu."
+  },
+  "ClamShellBed.Description": {
+    "en": "f1a7cefb",
+    "pl": "Przytulne jak małż dla perły."
+  },
+  "NightmaresBed.Description": {
+    "en": "bf906077",
+    "pl": "Odpędzasz koszmary... A może je zapraszasz?"
+  },
+  "GreenFloralBed.Description": {
+    "en": "ca2450b8",
+    "pl": "Dotyk świeżo rozwiniętych płatków i wiosennej bryzy co noc ukołysze cię do snu."
+  },
+  "JustRightBed.Description": {
+    "en": "98977442",
+    "pl": "O tak, to jest w sam raz..."
+  },
+  "WroughtIronBed.Description": {
+    "en": "d3af5a61",
+    "pl": "Z kutego żelaza, a mimo to miękkie jak puch."
+  },
+  "SweetestDreamsBed.Description": {
+    "en": "b272a329",
+    "pl": "Niech każdy sen będzie tak słodki jak poprzedni, a nawet słodszy."
+  },
+  "InflatableBed.Description": {
+    "en": "0ab25aa0",
+    "pl": "Nie masz zwykłego materaca? Po prostu nadmuchaj łóżko!"
+  },
+  "KingdomofQhaabBed.Description": {
+    "en": "2e147af7",
+    "pl": "Królestwo Nagów słynie z bogactw. Nawet meble mają tam złote i olśniewające!"
+  },
+  "StoneCarvedBed.Description": {
+    "en": "a0b4a1b7",
+    "pl": "Jak to mówią? Kto mieszka w szklanym domu, nie powinien spać na kamieniach? Coś w tym stylu..."
+  },
+  "GreenWroughtIronChair.Description": {
+    "en": "a3906dd0",
+    "pl": "To nie do końca żelazny tron, ale wystarczy."
+  },
+  "ButtonStool.Description": {
+    "en": "7c402541",
+    "pl": "Uroczy jak guziczek i przydatny jak stół!"
+  },
+  "OfficeChair.Description": {
+    "en": "719bdc1e",
+    "pl": "Świetne do pracy, o ile oprzesz się pokusie, by jeździć na nim po całym pokoju."
+  },
+  "TealInflatableChair.Description": {
+    "en": "5162202d",
+    "pl": "Jakby siedzieć na powietrzu... I to dosłownie!"
+  },
+  "CandyChair.Description": {
+    "en": "692268b3",
+    "pl": "Kto ugryzł moje krzesło?!"
+  },
+  "StoneAgeCouch.Description": {
+    "en": "047d380c",
+    "pl": "Jaskiniowcy nie mieli nawet stylowych poduszek na kanapy? Auć!"
+  },
+  "OrangeFlowerCouch.Description": {
+    "en": "53d53791",
+    "pl": "Plecy proste, kanapa pomarańczowa. Niczego więcej nie trzeba."
+  },
+  "CabinCouch.Description": {
+    "en": "9fc14271",
+    "pl": "Skoro już masz siedzieć w czterech ścianach, to przynajmniej na tak wytwornej kanapie."
+  },
+  "NostalgicCouch.Description": {
+    "en": "34c26372",
+    "pl": "Ta kanapa wygląda jak dom."
+  },
+  "OvergrownBookshelf.Description": {
+    "en": "97baa3a1",
+    "pl": "Podobno dzięki książkom rośnie nie tylko \"wiedza\"!"
+  },
+  "ArtistSupplyBookshelf.Description": {
+    "en": "8e1ff357",
+    "pl": "Arsenał artysty."
+  },
+  "CabinBookshelf.Description": {
+    "en": "308c0083",
+    "pl": "Pełen głównie magazynów o przyrodzie i powieści o sztuce przetrwania."
+  },
+  "NelVariBookshelf.Description": {
+    "en": "563b1d09",
+    "pl": "Nelvarianie rzadko przelewają słowa na papier, ale gdy już to zrobią, trzymają je na zaklętych regałach."
+  },
+  "RainbowBookshelf.Description": {
+    "en": "314e5906",
+    "pl": "Patrz, tęcza do czytania!"
+  },
+  "CircusBigtopRug.Description": {
+    "en": "7e10aa43",
+    "pl": "Wchodź i błaznuj do woli."
+  },
+  "MonsterUndertheRug.Description": {
+    "en": "fe51603e",
+    "pl": "O potworze pod łóżkiem słyszał każdy, ale to już przesada!"
+  },
+  "FlowerPowerRug.Description": {
+    "en": "7165221c",
+    "pl": "Siła kwiatów, gustownie uchwycona w formie dywanu."
+  },
+  "MirrorPoolRug.Description": {
+    "en": "08ce7cec",
+    "pl": "Idealny dywan do długiego, głębokiego wpatrywania się w dal."
+  },
+  "RetroSynthRug.Description": {
+    "en": "671e5b5f",
+    "pl": "Prawie słychać, jak w jego niciach pulsują syntezatory."
+  },
+  "RetroRainbowRug.Description": {
+    "en": "7588d7ef",
+    "pl": "Kolorowy wir neonowej nostalgii."
+  },
+  "MoonElfRug.Description": {
+    "en": "8ca21687",
+    "pl": "Może i księżyc cię nie wybrał, ale ty możesz wybrać ten super dywan!"
+  },
+  "SpaceOctopusRug.Description": {
+    "en": "d15d9306",
+    "pl": "Co ośmiornica robi w kosmosie? I czemu jest dywanem? Nie pytaj, po prostu podziwiaj ten majestat."
+  },
+  "PinkHeartsRug.Description": {
+    "en": "49827efd",
+    "pl": "Te serca wyszyto miłością i różową nicią. Nigdy nie pękną, choćby deptać po nich bez końca!"
+  },
+  "SepiaGlobeRug.Description": {
+    "en": "3b173319",
+    "pl": "W osiem kroków dookoła świata."
+  },
+  "OvercastLamp.Description": {
+    "en": "525f05b1",
+    "pl": "Dzień może być pochmurny, ale światła nigdy ci nie zabraknie."
+  },
+  "SleepyMoonRug.Description": {
+    "en": "131fb3c7",
+    "pl": "Bycie dywanem to ciężka praca. Każdy chciałby się zdrzemnąć!"
+  },
+  "CloudyDayWardrobe.Description": {
+    "en": "b1a58253",
+    "pl": "Pochmurny dzień nie zwalnia z bycia na czasie z modą."
+  },
+  "MoonandStarsCouch.Description": {
+    "en": "77c10a4c",
+    "pl": "Brakuje na niej największej gwiazdy... Ciebie!"
+  },
+  "MiniMoonChair.Description": {
+    "en": "be1180fc",
+    "pl": "O wiele łatwiej na nim usiąść niż na pełnowymiarowym księżycu."
+  },
+  "BrightStarTable.Description": {
+    "en": "9730b509",
+    "pl": "Gwiazda wśród twoich mebli."
+  },
+  "CloudyDayEndTable.Description": {
+    "en": "50b7cb85",
+    "pl": "Chłodne barwy i spokojny nastrój, jak w pochmurny dzień."
+  },
+  "MoonandStarsBed.Description": {
+    "en": "f40523d7",
+    "pl": "Owiń się kocem z blasku gwiazd i odpłyń w niebiańskie sny."
+  },
+  "MoonandStarsWallpaper.Description": {
+    "en": "4e88a413",
+    "pl": "Zamień ściany w spokojne, rozgwieżdżone nocne niebo."
+  },
+  "SnowmanFridge.Description": {
+    "en": "78b8e11f",
+    "pl": "Zadba o to, by twoje jedzenie było zimniutkie."
+  },
+  "TreeStumpFridge.Description": {
+    "en": "c2160a1e",
+    "pl": "Jedzenie ma być zdrowe jak pień, a nie zepsute!"
+  },
+  "MeltingIcePopFridge.Description": {
+    "en": "3614b481",
+    "pl": "Cóż za ironia... Potrafi ocalić przed stopieniem wszystkie lody, tylko nie siebie."
+  },
+  "GothicFridge.Description": {
+    "en": "3c6b1cf6",
+    "pl": "Drodzy zebrani, zgromadziliśmy się tu dzisiaj, by opłakać twój głód."
+  },
+  "BaroqueFridge.Description": {
+    "en": "5d1f3eda",
+    "pl": "Jedzenie pozostaje chłodne, a kuchnia wytworna."
+  },
+  "BrinestoneDeepsSellingPortal.Description": {
+    "en": "bf1b0476",
+    "pl": "Mistyczny portal, połączony wprost z podmorskimi kupcami, którzy chętnie kupią to, co masz na sprzedaż."
+  },
+  "StoneGardenLamp.Description": {
+    "en": "05246b69",
+    "pl": "Ozdobnie rzeźbiona lampa, która oświetli ogrodową ścieżkę."
+  },
+  "GildedTallLamp.Description": {
+    "en": "75e88e5f",
+    "pl": "Starannie owinięta złotem, przez co jej płomień świeci jeszcze piękniej."
+  },
+  "SickleBranchLamp.Description": {
+    "en": "ffeb5f7a",
+    "pl": "Lampa w nietypowym, ale całkiem wytwornym stylu."
+  },
+  "KingdomofQhaabLamp.Description": {
+    "en": "4417a7d9",
+    "pl": "Królestwo Nagów leży na zrujnowanym kontynencie. Jego styl to przepych złota z pewną szorstkością, którą rodzą przetrwanie i upór."
+  },
+  "TallCandlestickLamp.Description": {
+    "en": "43f18843",
+    "pl": "Jedna świeca, która rozświetli twój dom. Dramatycznie, a mimo to całkiem praktycznie."
+  },
+  "GoldenVanity.Description": {
+    "en": "0e7fcf77",
+    "pl": "Czy istnieje coś próżniejszego niż złoto?"
+  },
+  "GoldenHutch.Description": {
+    "en": "7aa1932f",
+    "pl": "Do wystawiania równie drogich bibelotów."
+  },
+  "SimpleGreatSword.Description": {
+    "en": "87d9a8e5",
+    "pl": "Nieporęczny dwuręczny miecz marnej jakości. Trzeba odwagi, żeby nim wymachiwać."
+  },
+  "SimpleSuniteGreatSword.Description": {
+    "en": "48140f39",
+    "pl": "Ogromne ostrze marnej jakości. Aż się rwie, by rozcinać wrogów na pół."
+  },
+  "SimpleHammer.Description": {
+    "en": "4e8549ac",
+    "pl": "Za duży młot marnej jakości, przydatny do grzmocenia wrogów."
+  },
+  "SimpleSuniteHammer.Description": {
+    "en": "aec1e73a",
+    "pl": "Młot bojowy marnej jakości. Przez niego wszystko wygląda jak gwóźdź..."
+  },
+  "SimpleFarmerWindow.Description": {
+    "en": "18ad2806",
+    "pl": "Nic krzykliwego, po prostu czyste, zwykłe okno w sam raz na skromną farmę."
+  },
+  "DoubleArchingWindow.Description": {
+    "en": "bffa2015",
+    "pl": "No cóż, co dwa łuki, to nie jeden!"
+  },
+  "FactoryArchedWindow.Description": {
+    "en": "0df80925",
+    "pl": "Wytworne okno na wzór tych, które robi się w fabrykach Wielkiego Miasta."
+  },
+  "MythsandMusesRug.Description": {
+    "en": "6676be6a",
+    "pl": "Szorstki niebieski dywan, haftowany złotą nicią, która snuje resztki dawno minionych mitów i legend."
+  },
+  "MythsandMusesWardrobe.Description": {
+    "en": "07e16365",
+    "pl": "Zrobiono ją na epickie togi, ale zmieści wszystko, co możesz na siebie włożyć."
+  },
+  "MythsandMusesBed.Description": {
+    "en": "bbc0b4e9",
+    "pl": "Nawet wielcy bohaterowie starożytności musieli sypiać i na pewno umieli robić to z klasą."
+  },
+  "MythsandMusesEndTable.Description": {
+    "en": "c490762b",
+    "pl": "Skoro marmurowe kolumny utrzymały dachy z ciężkich dachówek, to utrzymają i twoje ozdoby."
+  },
+  "MythsandMusesTable.Description": {
+    "en": "1af343f1",
+    "pl": "Stuprocentowy czysty wapień. Strasznie ciężki, ale przetrwa wieki."
+  },
+  "MythsandMusesPainting.Description": {
+    "en": "73770922",
+    "pl": "Ogromny obraz ze sceną o iście legendarnym rozmachu."
+  },
+  "MythsandMusesVase.Description": {
+    "en": "e6c0a8a7",
+    "pl": "Jedna z najstarszych form wytwornych ozdób. Dawni bohaterowie na pewno doprowadzili garncarstwo do perfekcji."
+  },
+  "MythsandMusesStatue.Description": {
+    "en": "bb7f6fb9",
+    "pl": "W każdym drobiazgu tej pięknej rzeźby widać szczegóły jak żywe, pozornie niemożliwe do oddania w kamieniu."
+  },
+  "MythsandMusesCandelabra.Description": {
+    "en": "9fb3bc74",
+    "pl": "Perłowe świece, na których płoną widmowe ognie dawno minionych mitów."
+  },
+  "MythsandMusesChair.Description": {
+    "en": "80c95c7e",
+    "pl": "Zasiądź jak prawdziwa legenda, niewzruszenie i na wieki."
+  },
+  "MythsandMusesChaise.Description": {
+    "en": "5072b0cf",
+    "pl": "Zaskakująco wygodny, choć zrobiono go z ciężkich marmurowych płyt!"
+  },
+  "HeroicChampionChest.Description": {
+    "en": "96c467ef",
+    "pl": "Trochę zakurzony po tylu wiekach, ale wygląda równie bohatersko jak dawniej."
+  },
+  "HeroicChampionSandals.Description": {
+    "en": "7dad1607",
+    "pl": "Prawdziwi bohaterowie chodzą z palcami na wierzchu."
+  },
+  "Gladiator'sChest.Description": {
+    "en": "12255fd5",
+    "pl": "Napierśnik, który niejeden raz widział arenę od środka."
+  },
+  "MessengerCrown.Description": {
+    "en": "cab7e3d2",
+    "pl": "Nakrycie głowy starożytnego bohatera, który podobno latał z wiatrem, by dostarczać wiadomości wielkiej wagi."
+  },
+  "MessengerToga.Description": {
+    "en": "7f1287e4",
+    "pl": "Uszyta specjalnie tak, by opierała się wiatrom podczas niezwykle szybkiego lotu."
+  },
+  "WarriorSpiritDress.Description": {
+    "en": "4f4c2e65",
+    "pl": "Choć wojownik obraca się w pył, niezwyciężony duch trwa."
+  },
+  "InnocentFlowerWig.Description": {
+    "en": "7c9669db",
+    "pl": "Białe lilie ze spokojnego stawu. Oznaczają pokój nawet pośród burzliwego chaosu."
+  },
+  "InnocentFlowerShirt.Description": {
+    "en": "87cd6cb5",
+    "pl": "Radzimy unikać granatów, by nie poplamić tego pięknego stroju."
+  },
+  "InnocentFlowerSkirt.Description": {
+    "en": "1696287d",
+    "pl": "Spódnica z czystego jedwabiu, idealna do tańca wśród wiosennych kwiatów albo w głębi podziemi."
+  },
+  "ThunderingWisdomWig.Description": {
+    "en": "2d3eb283",
+    "pl": "Z wiekiem przychodzi mądrość i pewien autorytet."
+  },
+  "ThunderingWisdomToga.Description": {
+    "en": "5195d7e8",
+    "pl": "Toga w stylu legendarnego dawnego bohatera, który podobno ciskał we wrogów błyskawicami."
+  },
+  "ThunderingWisdomSandals.Description": {
+    "en": "6340c4a4",
+    "pl": "Sandały w stylu legendarnego dawnego bohatera, który podobno ciskał we wrogów błyskawicami."
+  },
+  "Lover'sKissWig.Description": {
+    "en": "896c4283",
+    "pl": "Łatwo zatracić się w rozkoszy czystej miłości, ale strzeż się ślepoty, którą ona przynosi."
+  },
+  "Lover'sKissTiara.Description": {
+    "en": "3b81dfaf",
+    "pl": "Odbija światło niemal hipnotycznie, więc inni tracą przy niej czujność."
+  },
+  "Lover'sKissDress.Description": {
+    "en": "59e84d28",
+    "pl": "Zwiewna suknia z białej satyny. Podobno należała dawno temu do bohaterki, która umiała robić użytek ze swojego uroku."
+  },
+  "WebWovenCrown.Description": {
+    "en": "40209bd0",
+    "pl": "Mrożąca krew w żyłach korona, utkana z pajęczyny i złych uczuć."
+  },
+  "WebWovenDress.Description": {
+    "en": "08e3ad30",
+    "pl": "Suknia tragicznej bohaterki starożytnego mitu, utkana jej własną ręką."
+  },
+  "WebWovenBoots.Description": {
+    "en": "3fb4e8fa",
+    "pl": "Mocno znoszone buty, które tak jak ich dawna właścicielka niejedno przeszły."
+  },
+  "RoyalRobe.Description": {
+    "en": "66745923",
+    "pl": "Władcy istnieli już w starożytności i lubili te same wygody co władcy dzisiaj."
+  },
+  "LostKing'sToga.Description": {
+    "en": "90ac4fba",
+    "pl": "Toga króla, który wędrował po świecie. Tak jak jej właściciel widziała ogrom świata, ale o wiele za mało domu."
+  },
+  "LostKing'sSandals.Description": {
+    "en": "bbf79d8a",
+    "pl": "Te sandały zostawiły ślady w każdym kraju świata. Z tobą zostawią ich jeszcze więcej."
+  },
+  "CursedSnakeWig.Description": {
+    "en": "1d472456",
+    "pl": "Dla dawnych bohaterów zły dzień włosów był znacznie groźniejszy."
+  },
+  "CursedSnakeToga.Description": {
+    "en": "fdb01d91",
+    "pl": "Toga starożytnej bohaterki, na którą spadła klątwa: miała błąkać się po świecie jako straszna bestia (i zawodowa rzeźbiarka)."
+  },
+  "CursedSnakeBoots.Description": {
+    "en": "73834415",
+    "pl": "Z jakiegoś powodu pokrywa je pył z posągów..."
+  },
+  "EtherealPegasusMountWhistle.Description": {
+    "en": "7e3313f7",
+    "pl": "Ten gwizdek przywoła twojego bohaterskiego pegaza z dawnych legend."
+  },
+  "Kimmy.Description": {
+    "en": "5be2fedb",
+    "pl": "Strzeż się, oto groźna, straszna i.... malutka, urocza chimera?"
+  },
+  "Athena.Description": {
+    "en": "ccbf334b",
+    "pl": "Mała sówka z legendarnego rodu mądrych ptasich bohaterów. Chce wyruszyć z tobą na własną przygodę."
+  },
+  "AstralWallpaper.Description": {
+    "en": "6784204b",
+    "pl": "Tapeta malowana ciemnymi gwiazdami astralnej otchłani."
+  },
+  "AstralFlooring.Description": {
+    "en": "7ccac91c",
+    "pl": "Deski, w których zdaje się straszyć niewidzialna, niezwykle odległa istota... Ale przynajmniej świetnie wyglądają!"
+  },
+  "AstralWindow.Description": {
+    "en": "73fdfc77",
+    "pl": "Jakie odległe wizje nieopisanych kosmicznych mocy przez nie widzisz?"
+  },
+  "AstralTable.Description": {
+    "en": "05abb937",
+    "pl": "Pod gładkim szklanym blatem uwięziono miniaturową czarną dziurę. Bardzo niebezpieczne, ale też bardzo ładne."
+  },
+  "AstralCouch.Description": {
+    "en": "6a89f2d3",
+    "pl": "Poczuj, jak zapadasz się coraz głębiej w odległą krainę astralnej wygody."
+  },
+  "CosmicCouch.Description": {
+    "en": "77f0e16c",
+    "pl": "Poczuj, jak zapadasz się coraz głębiej w odległą krainę kosmicznej wygody."
+  },
+  "AstralRug.Description": {
+    "en": "cf4c8e8b",
+    "pl": "Planety i galaktyki wirują w niekończącym się niebiańskim tańcu, a wszystko na twoim dywanie."
+  },
+  "AstralStaff.Description": {
+    "en": "39c255d3",
+    "pl": "Laska o niepojętej astralnej mocy... Szkoda, że nie dołączono instrukcji."
+  },
+  "CosmicStaff.Description": {
+    "en": "e08bd8ae",
+    "pl": "Laska o niepojętej kosmicznej mocy... Szkoda, że nie dołączono instrukcji."
+  },
+  "AstralLamp.Description": {
+    "en": "1a96fcc6",
+    "pl": "Okruchy gwiezdnej materii rozświetlą twój dom blaskiem dawno minionych wszechświatów."
+  },
+  "AstralTraineeWig.Description": {
+    "en": "be05cd64",
+    "pl": "Wielka moc czeka na tych, którzy zdołają po nią sięgnąć. Ale najpierw trzeba się wyszkolić."
+  },
+  "AstralTraineeShoulderPads.Description": {
+    "en": "02b690dc",
+    "pl": "Szaty z niebiańskiej energii, które chronią przed potężną energią otchłani. Przynajmniej w teorii."
+  },
+  "AstralTraineeSkirt.Description": {
+    "en": "dff6902a",
+    "pl": "Mroczna energia otchłani jest niezwykle niebezpieczna, a uczniów może nawet zranić."
+  },
+  "SpaceDemonPonytailWig.Description": {
+    "en": "aed5710a",
+    "pl": "Bohaterskie Anioły poleciały poza sam skraj Wieczności i tam znalazły ciemność..."
+  },
+  "SpaceDemonCape.Description": {
+    "en": "b6b093b4",
+    "pl": "Zrodzone z bezdennej pustki Demony szybko wyrobiły sobie elegancki gust."
+  },
+  "SpaceDemonShirt.Description": {
+    "en": "a62a296d",
+    "pl": "Astralna tkanina nasączona mocą bezdennej pustki, idealna dla Demona, który pnie się w górę."
+  },
+  "SpaceDemonPants.Description": {
+    "en": "195dcf1e",
+    "pl": "Przeszły po samych gwiazdach, by dotrzeć do nowego domu w świecie materialnym. To MUSZĄ być świetne buty."
+  },
+  "AstralKnightHelm.Description": {
+    "en": "01aca2b3",
+    "pl": "Hełm wykuty z samych gwiazd otchłani, by chronić w bitwach przez całą wieczność."
+  },
+  "AstralKnightGloves.Description": {
+    "en": "ebaaacb1",
+    "pl": "Rękawice, które potrafiłyby zgnieść meteor."
+  },
+  "AstralKnightCape.Description": {
+    "en": "42264b3c",
+    "pl": "Odrzuceni przez swój lud, sięgnęli po mroczną moc otchłani, by okryć się nową siłą."
+  },
+  "AstralKnightPants.Description": {
+    "en": "c2c66f8e",
+    "pl": "Strzeż się, wszechświecie. Nadchodzi nowa siła."
+  },
+  "SpacePrincessBowWig.Description": {
+    "en": "2b5e6bbd",
+    "pl": "W mroku otchłani powstał nowy królewski ród."
+  },
+  "SpacePrincessShirt.Description": {
+    "en": "5a1eb76e",
+    "pl": "Migotanie gasnących gwiazd to wszystko, czego trzeba księżniczce otchłani."
+  },
+  "SpacePrincessSkirt.Description": {
+    "en": "ebb2a890",
+    "pl": "Zwiewna, w sam raz do szybowania przez bezkresny mrok."
+  },
+  "AstralDemonWig.Description": {
+    "en": "be52ebc2",
+    "pl": "To, że masz teraz rogi, nie znaczy, że nie możesz nosić odjazdowej fryzury."
+  },
+  "AstralDemonDress.Description": {
+    "en": "9b5f947e",
+    "pl": "Demony otchłani wybrały ubrania o wiele groźniejsze niż ich dawne anielskie szaty."
+  },
+  "AstralDemonPants.Description": {
+    "en": "c07f540f",
+    "pl": "W tych butach idzie się tylko naprzód, więc nawet nie oglądaj się za siebie."
+  },
+  "SpaceQueenWig.Description": {
+    "en": "a675875a",
+    "pl": "Z pustej otchłani królowa w koronie."
+  },
+  "SpaceQueenWings.Description": {
+    "en": "a8a19ffb",
+    "pl": "Skrzydła mroku z otchłani, które poniosą naprzód nowe cesarstwo."
+  },
+  "SpaceQueenDress.Description": {
+    "en": "71184bc6",
+    "pl": "Jej aksamit to światło gasnących gwiazd, a falbanki to skorupa zapomnianych światów. Czyścić tylko chemicznie."
+  },
+  "RadiantRoyaltyFlooring.Description": {
+    "en": "33d3b880",
+    "pl": "Przepych promiennego dworu w twoim własnym domu, pod twoimi własnymi stopami?! Super."
+  },
+  "RadiantRoyaltyWallpaper.Description": {
+    "en": "656c7328",
+    "pl": "Bezkresne gwiazdy i wszystkie promienne barwy kosmosu. Na twoich ścianach."
+  },
+  "RadiantRoyaltyWindow.Description": {
+    "en": "835e369f",
+    "pl": "Szkło mieni się wszystkimi kolorami i maluje świat za oknem mnóstwem promiennych barw."
+  },
+  "RadiantRoyaltyBed.Description": {
+    "en": "29afa261",
+    "pl": "Jeśli gdzieś śnią się kolorowe sny, to właśnie tu...."
+  },
+  "RadiantRoyaltyChair.Description": {
+    "en": "c2601076",
+    "pl": "Wygoda? Wręcz promienna!"
+  },
+  "RadiantStainedGlassEndTable.Description": {
+    "en": "36db4d68",
+    "pl": "Szkło przesycone promiennymi barwami stworzenia, a do tego odporne na zadrapania."
+  },
+  "RadiantRoyaltyEndTable.Description": {
+    "en": "5edd86e6",
+    "pl": "Ten stolik pasowałby do wyniosłej, ociekającej przepychem rezydencji. Albo do twojej farmy."
+  },
+  "RadiantRoyaltyRug.Description": {
+    "en": "39097773",
+    "pl": "Nawet dywany są tu promienne!"
+  },
+  "RadiantRoyaltyHelmet.Description": {
+    "en": "8daff0be",
+    "pl": "Blask potrzebuje porządnego obrońcy. Włóż hełm i podejmij się tego zadania."
+  },
+  "RadiantRoyaltyCape.Description": {
+    "en": "85592798",
+    "pl": "Promienny płaszcz, który widział niejedną bitwę i ma na dowód niejedno rozdarcie."
+  },
+  "RadiantRoyaltyGloves.Description": {
+    "en": "45356262",
+    "pl": "Gruby metal, a mimo to promiennie stylowy."
+  },
+  "RadiantRoyaltyPants.Description": {
+    "en": "ac604824",
+    "pl": "Zaskakująco miękko i przewiewnie się w nich maszeruje, jak na ciężkie metalowe nogawice!"
+  },
+  "RadiantRibbonHat.Description": {
+    "en": "e20f3b12",
+    "pl": "Kto włoży ten kapelusz, będzie tak promienny jak jego niebiańska wstążka."
+  },
+  "RadiantRibbonMask.Description": {
+    "en": "d898d1eb",
+    "pl": "Ukryj swoją tożsamość za maską czystej promiennej mocy."
+  },
+  "RadiantRibbonCape.Description": {
+    "en": "9671c2d5",
+    "pl": "Zwiewna peleryna z delikatnie lśniącego niebiańskiego blasku. To dopiero tajemnicze!"
+  },
+  "RadiantRibbonGloves.Description": {
+    "en": "bbe17947",
+    "pl": "Nieskazitelnie białe rękawiczki. Też na swój sposób promienne."
+  },
+  "RadiantRibbonShirt.Description": {
+    "en": "b878a389",
+    "pl": "Idealnie wyprasowana i gotowa na najbliższy promienny bal."
+  },
+  "RadiantRibbonPants.Description": {
+    "en": "181a74de",
+    "pl": "Eleganckie spodnie, ciemne jak odległy kosmos."
+  },
+  "DarkRadiantEmpressWig.Description.Description": {
+    "en": "ad045c0d",
+    "pl": "Czasem wszechświat potrzebuje odrobiny mroku i cesarzowej, która będzie nim władać."
+  },
+  "DarkRadiantEmpressBlouse.Description": {
+    "en": "87441f87",
+    "pl": "Faluje i powiewa jak żałobne wichry niebiańskich pustkowi."
+  },
+  "DarkRadiantEmpressPants.Description": {
+    "en": "ab40ecff",
+    "pl": "Promienna cesarzowa może nosić takie legginsy, jakie tylko chce."
+  },
+  "DarkRadiantEmpressCape.Description": {
+    "en": "27d14012",
+    "pl": "Masz już w szafie tęczę, którą można nosić jako pelerynę?"
+  },
+  "RadiantQueenWig.Description": {
+    "en": "54f6290b",
+    "pl": "Władza sama w sobie promienieje... Ale lśniąca korona pomaga to podkreślić."
+  },
+  "RadiantQueenDress.Description": {
+    "en": "e71e3448",
+    "pl": "Kto chce władać blaskiem, musi też odpowiednio wyglądać."
+  },
+  "RadiantRoyaltyPrincessWig.Description.Description": {
+    "en": "f397a58d",
+    "pl": "Wiecznie zmienne barwne wstążki, wplecione w twoje królewskie (i super wyglądające) włosy."
+  },
+  "RadiantRoyaltyPrincessDress.Description": {
+    "en": "ae9a21cf",
+    "pl": "Utkana z prawdziwych tęcz. Prać z podobnymi kolorami w chłodnej wodzie, suszyć na wolnych obrotach."
+  },
+  "DarkRadiantRulerWig.Description": {
+    "en": "efa6ce28",
+    "pl": "Dwa warkocze mrocznie promieniującej mocy. Wyraźny znak dla tych, którzy są zbyt pewni swojej cennej królewskiej władzy."
+  },
+  "DarkRadiantRulerWings.Description": {
+    "en": "77203af8",
+    "pl": "Nie wzbijesz się ponad innych, jeśli boisz się rozwinąć skrzydła."
+  },
+  "DarkRadiantRulerGloves.Description": {
+    "en": "e27105bb",
+    "pl": "Żeby nie dotykać palcami tych paskudnych królewskich głów."
+  },
+  "DarkRadiantRulerPants.Description": {
+    "en": "d8eefabd",
+    "pl": "Obcisłe i gładkie, idealne do kroczenia po pokonanych władcach."
+  },
+  "DarkRadiantRulerDress.Description": {
+    "en": "e9e09169",
+    "pl": "Nie wszystko, co lśni, jest promienne. Pokaż im, że mrok ma swój własny urok."
+  },
+  "AstralKnightRobes.Description": {
+    "en": "42264b3c",
+    "pl": "Odrzuceni przez swój lud, sięgnęli po mroczną moc otchłani, by okryć się nową siłą."
+  },
+  "AstralDemonShirt.Description": {
+    "en": "9b5f947e",
+    "pl": "Demony otchłani wybrały ubrania o wiele groźniejsze niż ich dawne anielskie szaty."
+  },
+  "MythsAndMusesChest.Description": {
+    "en": "86025a29",
+    "pl": "Skrzynia ze wszystkimi łupami z dodatku \"Mity i muzy\"!"
+  },
+  "AstralChest.Description": {
+    "en": "832ac2ab",
+    "pl": "Skrzynia ze wszystkimi łupami z dodatku \"Astralne niebo\"!"
+  },
+  "RadiantRoyaltyChest.Description": {
+    "en": "47d4a98f",
+    "pl": "Skrzynia ze wszystkimi łupami z dodatku \"Promienni władcy\"!"
+  },
+  "GreatCityWindow.Description": {
+    "en": "65514b4b",
+    "pl": "Ze słynnego brązowionego żelaza z Wielkiego Miasta. Doda twoim oknom rozmachu."
+  },
+  "SteampunkLamp.Description": {
+    "en": "7ca1ceeb",
+    "pl": "Mechanizmy tej lampy napędza para, która daje elektryczny blask. Bardzo fajne i trochę niebezpieczne!"
+  },
+  "SteampunkCouch.Description": {
+    "en": "fd553dd5",
+    "pl": "Rury i zębatki jeszcze nigdy nie wyglądały tak wygodnie i zachęcająco."
+  },
+  "SteampunkChair.Description": {
+    "en": "15c7328f",
+    "pl": "W Wielkim Mieście moda nigdy długo nie stoi w miejscu. Teraz w modzie jest para."
+  },
+  "SteampunkEndTable.Description": {
+    "en": "7e4a1742",
+    "pl": "Ogromny zestaw zębatek z rozebranych maszyn, które zbudowały miasto. Teraz dostały nowe życie jako stolik!"
+  },
+  "SteampunkTable.Description": {
+    "en": "93d9a1b3",
+    "pl": "Gotowy na podejrzane interesy i partyjki kart na zapleczu."
+  },
+  "SteampunkGearRug.Description": {
+    "en": "1283d3c8",
+    "pl": "Dywan, w którym styl wskoczył na najwyższy bieg."
+  },
+  "SteampunkClockRug.Description": {
+    "en": "d656367e",
+    "pl": "No proszę! To już wpół do stopy."
+  },
+  "SteampunkBed.Description": {
+    "en": "daf26e56",
+    "pl": "Terkotanie zębatek ma być swego rodzaju kołysanką, naprawdę."
+  },
+  "MageDistrictLamp.Description": {
+    "en": "1e7d27b0",
+    "pl": "Mistyczna lampa w stylu słynnej Dzielnicy Magów z Wielkiego Miasta."
+  },
+  "MageDistrictCouch.Description": {
+    "en": "9454d209",
+    "pl": "Mistyczna kanapa w stylu słynnej Dzielnicy Magów z Wielkiego Miasta."
+  },
+  "MageDistrictChair.Description": {
+    "en": "ea4cde91",
+    "pl": "Mistyczne krzesło w stylu słynnej Dzielnicy Magów z Wielkiego Miasta."
+  },
+  "MageDistrictEndTable.Description": {
+    "en": "e2d4d0c4",
+    "pl": "Mistyczny stolik w stylu słynnej Dzielnicy Magów z Wielkiego Miasta."
+  },
+  "MageDistrictTable.Description": {
+    "en": "b26d7c70",
+    "pl": "Mistyczny stół w stylu słynnej Dzielnicy Magów z Wielkiego Miasta."
+  },
+  "MageDistrictPotionSet.Description": {
+    "en": "d576d862",
+    "pl": "Mistyczny zestaw mikstur w stylu słynnej Dzielnicy Magów z Wielkiego Miasta."
+  },
+  "MageDistrictThrone.Description": {
+    "en": "6443ed41",
+    "pl": "Mistyczny tron w stylu słynnej Dzielnicy Magów z Wielkiego Miasta."
+  },
+  "MageDistrictRug.Description": {
+    "en": "57544163",
+    "pl": "Mistyczny dywan w stylu słynnej Dzielnicy Magów z Wielkiego Miasta."
+  },
+  "MageDistrictBed.Description": {
+    "en": "7ccc8e15",
+    "pl": "Mistyczne łóżko w stylu słynnej Dzielnicy Magów z Wielkiego Miasta."
+  },
+  "MageDistrictWallShelf.Description": {
+    "en": "4fec32db",
+    "pl": "Mistyczna półka w stylu słynnej Dzielnicy Magów z Wielkiego Miasta."
+  },
+  "ContemporaryWallpaper.Description": {
+    "en": "690d56e6",
+    "pl": "Tapeta ze złoconym, współczesnym sznytem elity Wielkiego Miasta."
+  },
+  "ExposedGearWallpaper.Description": {
+    "en": "0c7841dd",
+    "pl": "Tapeta z zabawnym widokiem na koła i zębatki, które bez ustanku pracują za kulisami Wielkiego Miasta."
+  },
+  "CreamBrickWallpaper.Description": {
+    "en": "2f17ecf3",
+    "pl": "Tapeta w polerowane cegły, bardzo industrialna i typowa dla początków Wielkiego Miasta."
+  },
+  "BronzeInventorsFlooring.Description": {
+    "en": "9bf355c9",
+    "pl": "Nic nie jest tak trwałe ani tak lśniące jak podłoga z brązu."
+  },
+  "ContemporaryFlooring.Description": {
+    "en": "bdf82c2b",
+    "pl": "Deski, które są I praktyczne, I ładne."
+  },
+  "GreatCityBrickFlooring.Description": {
+    "en": "a789fba8",
+    "pl": "Na wzór ceglanego bruku z najstarszych i najbardziej klasycznych ulic Wielkiego Miasta."
+  },
+  "GreatCityRoof.Description": {
+    "en": "04cf96c0",
+    "pl": "Nadaje dachowi twojego domu styl Wielkiego Miasta."
+  },
+  "GreatCityDoor.Description": {
+    "en": "83f968e9",
+    "pl": "Nadaje drzwiom twojego domu styl Wielkiego Miasta."
+  },
+  "GreatCityPatio.Description": {
+    "en": "e25af7c2",
+    "pl": "Nadaje tarasowi twojego domu styl Wielkiego Miasta."
+  },
+  "GreatCityWalls.Description": {
+    "en": "2fa1d537",
+    "pl": "Nadaje ścianom twojego domu styl Wielkiego Miasta."
+  },
+  "PotofChrysanthemums.Description": {
+    "en": "2048cb3f",
+    "pl": "Jeśli nie umiesz wymówić słowa \"chryzantemy\", mów po prostu \"ładne kwiatki z pnączami\"."
+  },
+  "WiltedLilyBloom.Description": {
+    "en": "92f085e1",
+    "pl": "Trochę zwiędły, ale to nic nie szkodzi."
+  },
+  "HollowLilyBloom.Description": {
+    "en": "67471f20",
+    "pl": "Jego duże płatki opadają tak, że w środku robi się pusto. Od razu wiadomo, skąd ta nazwa."
+  },
+  "SimpleChrysanthemumPot.Description": {
+    "en": "3e2c6a24",
+    "pl": "Ten maluch musi jeszcze trochę urosnąć."
+  },
+  "WoodenPotofRoses.Description": {
+    "en": "ba10f8c0",
+    "pl": "Róże były dawniej oficjalnym kwiatem Wielkiego Miasta, aż zwykłe kwiaty zastąpiono bardziej egzotycznymi."
+  },
+  "ForgottenBouquet.Description": {
+    "en": "17a25d7f",
+    "pl": "Jaki piękny! Gdyby tylko było go w co wstawić. No nic, na pewno ktoś go pokocha!"
+  },
+  "MiniLatticePlanter.Description": {
+    "en": "90cd8be7",
+    "pl": "Dla tych, którzy chcą uroku kratki, ale bez kłopotów z wielką ścianą pnączy!"
+  },
+  "ManaBloomVase.Description": {
+    "en": "70dbf26c",
+    "pl": "Kwiaty many powstają, gdy ich nasiona wystawi się na ogromne ilości many. To dowód potęgi, bogactwa i możliwości Wielkiego Miasta."
+  },
+  "BloomingFlowerArrangement.Description": {
+    "en": "3c6d708f",
+    "pl": "Kompozycja z najpopularniejszych kwiatów miasta, która świętuje spotkanie jego różnych gustów."
+  },
+  "BuddedFlowerArrangement.Description": {
+    "en": "9d46c8ea",
+    "pl": "Cztery różne kwiaty (i jedna paproć). Każdy z nich to ulubiona roślina jednego z członków Wielkiej Rady, która rządzi miastem."
+  },
+  "WeldedBronzeFlower.Description": {
+    "en": "633edec8",
+    "pl": "Ten kwiat nigdy nie zwiędnie i nie potrzebuje wody! Właściwie radzimy nigdy go nie moczyć."
+  },
+  "BronzeFlowerSculpture.Description": {
+    "en": "075f14a0",
+    "pl": "Brąz to najstarszy zaawansowany metal odkryty przez ludzi. Takie rzeźby oddają cześć stopowi, który zbudował imperium."
+  },
+  "KidsWorkbench.Description": {
+    "en": "c5e4069d",
+    "pl": "Mały warsztat dla dzieci! (Albo dla dorosłych, którym nie można powierzyć prawdziwych narzędzi.)"
+  },
+  "BittyDoll.Description": {
+    "en": "c92b5898",
+    "pl": "Bitty uwielbia nowości, ale najbardziej lubi spędzać czas ze swoimi najlepszymi przyjaciółkami."
+  },
+  "TrishyDoll.Description": {
+    "en": "5095ee02",
+    "pl": "Trishy chce spędzić czas ze swoją najlepszą przyjaciółką Bitty! (Lalka Bitty sprzedawana osobno.)"
+  },
+  "CrissyDoll.Description": {
+    "en": "cfa33adf",
+    "pl": "Crissy chce spędzić czas ze swoją najlepszą przyjaciółką Bitty! (Lalka Bitty sprzedawana osobno.)"
+  },
+  "MitzyDoll.Description": {
+    "en": "0b794e6a",
+    "pl": "Mitzy chce spędzić czas ze swoją najlepszą przyjaciółką Bitty! (Lalka Bitty sprzedawana osobno.)"
+  },
+  "Robo-HeroActionFigure.Description": {
+    "en": "eb1e5797",
+    "pl": "Robot z jednym jedynym zadaniem: być bohaterem. Chłopcy od 6 do 11 lat za nim szaleją."
+  },
+  "RedRiderWagon.Description": {
+    "en": "cc9b84bb",
+    "pl": "Zaawansowany pojazd na dziecięcy napęd, który służy do zbierania i przewożenia zabawek oraz młodszego rodzeństwa."
+  },
+  "HandStitchedSoccerBall.Description": {
+    "en": "fb115bb1",
+    "pl": "Dzieło mistrzów rzemiosła z Wielkiego Miasta. Takich samych piłek używają zawodowcy!"
+  },
+  "DeluxeModelTrainSet.Description": {
+    "en": "bc7d6a99",
+    "pl": "Pociągi odmieniły podróże po Czterech Regionach. Teraz możesz podziwiać ich moc i technikę w postaci zabawki!"
+  }
+}
