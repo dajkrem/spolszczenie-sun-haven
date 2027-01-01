@@ -1,0 +1,2002 @@
+{
+  "ReinforcedFence.Description": {
+    "en": "e93fcd5f",
+    "pl": "Mocno wzmocniony płot do domu i na farmę."
+  },
+  "ReinforcedGate.Description": {
+    "en": "dc6cf323",
+    "pl": "W pełni wzmocniona furtka. Dzięki niej wszystko zostanie na farmie (albo poza nią)."
+  },
+  "RoseStoneFloorTile.Description": {
+    "en": "0614a436",
+    "pl": "Kamienna płytka nakrapiana drobinkami lśniącego różowego kwarcu."
+  },
+  "RoundedStoneFloorTile.Description": {
+    "en": "c1a868ad",
+    "pl": "Kwadratowa płytka z zaokrąglonych rzecznych kamieni."
+  },
+  "SandFloorTile.Description": {
+    "en": "1b507aaf",
+    "pl": "Nie podoba ci się podłoga? Rzuć na nią garść piasku!"
+  },
+  "SeashellCheckeredFloorTile.Description": {
+    "en": "6efbac4d",
+    "pl": "Kto lubi muszelki, ten przy tej podłodze w kratkę odhaczy wszystkie kratki."
+  },
+  "SimpleStonesFloorTile.Description": {
+    "en": "c12709c9",
+    "pl": "Gładkie kamienie wciśnięte w zaprawę."
+  },
+  "SimpleWovenFloorTile.Description": {
+    "en": "f8da5995",
+    "pl": "Płytka w elfickim stylu, zwanym drzewnym splotem."
+  },
+  "SpookyFloorTile.Description": {
+    "en": "4f642570",
+    "pl": "Teraz twoja podłoga może być równie upiorna jak reszta farmy!"
+  },
+  "SteelPlateFloorTile.Description": {
+    "en": "3659a3ec",
+    "pl": "Nareszcie płytka, która wytrzyma długo. Wiecznie."
+  },
+  "SteppingStoneFloorTile.Description": {
+    "en": "9b5bf7ee",
+    "pl": "Urocze kamienie na ścieżkę. Tylko patrz pod nogi!"
+  },
+  "StitchedSpookyFloorTile.Description": {
+    "en": "85d7d998",
+    "pl": "Przypadkowe skrawki zszyte byle jak w pstrokatą płytkę."
+  },
+  "SwashbucklerFence.Description": {
+    "en": "2226b541",
+    "pl": "Płot ze słonych lin do domu i na farmę."
+  },
+  "SwashbucklerGate.Description": {
+    "en": "ea7f9989",
+    "pl": "Arrrgh, nie wejdziesz na tę farmę (ani z niej nie wyjdziesz), kamracie."
+  },
+  "TeddyBearFloorTile.Description": {
+    "en": "fbc78fd8",
+    "pl": "Wykonana w opatentowanej technologii Misio-Płytka (TM)."
+  },
+  "WoodenSteppingStoneFloorTile.Description": {
+    "en": "eb34fdf7",
+    "pl": "DREWno pod stopami i w drogę. Idziesz na spacer?"
+  },
+  "Default.Description": {
+    "en": "f9b6676b",
+    "pl": "Świetnie wyglądałoby w twoim domu albo na farmie."
+  },
+  "BarrelOfFlowers.Description": {
+    "en": "5308a68e",
+    "pl": "Olśniewająco piękna kompozycja kwiatów w rustykalnej drewnianej beczce."
+  },
+  "BasicWoodenChair.Description": {
+    "en": "828aafc8",
+    "pl": "Podstawowe z wyglądu, ale nie z jakości."
+  },
+  "BeachTowel.Description": {
+    "en": "0e087fde",
+    "pl": "Bez niego nie ma udanego dnia na plaży."
+  },
+  "Bed.Description": {
+    "en": "9fd60348",
+    "pl": "Wygodne miejsce, by położyć głowę po długim dniu pracy."
+  },
+  "BoardGame.Description": {
+    "en": "a021509f",
+    "pl": "Planszówka od twórców gier z Wielkiego Miasta. Chyba nie trafiła jeszcze do sprzedaży... Więc skąd ma ją Viktor?"
+  },
+  "BohoRoundRug.Description": {
+    "en": "cb2fab96",
+    "pl": "Dywan w stylu skromnej artystycznej bohemy."
+  },
+  "Book.Description": {
+    "en": "3e5f89e3",
+    "pl": "Stary pamiętnik. Ma własną klamrę, która chroni jego strony przed wścibskim wzrokiem."
+  },
+  "BunnyChair.Description": {
+    "en": "cba2c911",
+    "pl": "Idealne krzesło do chrupania marchewek, kopania nor i wszelkich innych ważnych króliczych spraw."
+  },
+  "Carpet.Description": {
+    "en": "55c6e619",
+    "pl": "Bardziej miękki od zwykłego dywanu i misternie szyty. Dopełni każdy pokój."
+  },
+  "CatPlushie.Description": {
+    "en": "168d5d35",
+    "pl": "Może nie mruczy, gdy go głaszczesz, ale i tak jest niesamowicie przytulny."
+  },
+  "CauldronOfMysteriousLiquid.Description": {
+    "en": "ce17820e",
+    "pl": "Może lepiej, żeby zawartość tego kotła pozostała tajemnicą."
+  },
+  "ChaiseCouch.Description": {
+    "en": "6949e6b0",
+    "pl": "Długa kanapa bez oparcia z jednej strony, więc jest mnóstwo miejsca, by wyciągnąć nogi."
+  },
+  "BlackBishop.Description": {
+    "en": "0c25f02f",
+    "pl": "Gońce utrudniają ruchy figurom przeciwnika i trzymają szachownicę w szachu."
+  },
+  "ChessKing.Description": {
+    "en": "a7988405",
+    "pl": "Chroń króla!"
+  },
+  "BlackKnight.Description": {
+    "en": "9905a868",
+    "pl": "Rusza się śmiesznie, w kształcie litery L. Świetnie nadaje się do dziwnych i mylących ataków."
+  },
+  "BlackPawn.Description": {
+    "en": "73aa0682",
+    "pl": "Pionki to bezużyteczne mięso armatnie, które popełnia zbrodnie takie jak en passant."
+  },
+  "BlackQueen.Description": {
+    "en": "087b2679",
+    "pl": "Najpotężniejsza figura na szachownicy. Jej utrata to zwykle pierwszy krok do porażki."
+  },
+  "BlackRook.Description": {
+    "en": "c063c41d",
+    "pl": "Potężna wieża to fundament twojej obrony."
+  },
+  "CouchSeat.Description": {
+    "en": "b181b976",
+    "pl": "Twój dom to twoja twierdza, a ta wygodna kanapa może być twoim tronem."
+  },
+  "CrateOfRecords.Description": {
+    "en": "950be76c",
+    "pl": "Skrzynka pełna różnych płyt. Każdy didżej będzie miał co robić."
+  },
+  "CushionChair.Description": {
+    "en": "d4089d8c",
+    "pl": "Sposób wyrobu specjalnego wypełnienia tego krzesła to pilnie strzeżona tajemnica. Jest bardzo wygodne i na pewno nigdy się nie zbije ani nie stwardnieje."
+  },
+  "CushionedCouch.Description": {
+    "en": "b1f9d570",
+    "pl": "Miła, wygodna kanapa. Ta stoi bokiem do ściany."
+  },
+  "CushionStool.Description": {
+    "en": "7430b8f8",
+    "pl": "Wygodny mały stołek."
+  },
+  "CyberpopHoverBike.Description": {
+    "en": "a310c16f",
+    "pl": "Bez hasłobajta silnik tej cybermaszyny nie ruszy. Teraz nadaje się tylko do oglądania."
+  },
+  "DogBiscuitRug.Description": {
+    "en": "9ccf15e8",
+    "pl": "Dywan, który wygląda zupełnie jak pyszny smakołyk, któremu nie sposób się oprzeć."
+  },
+  "Doormat.Description": {
+    "en": "c88c1bdd",
+    "pl": "Mocna mata z plecionego włókna. Zniesie najgorszy brud, jaki przyniosą twoje stopy."
+  },
+  "ElectricGuitar.Description": {
+    "en": "2501a748",
+    "pl": "Nowiutka gitara, która wykorzystuje moc elektryczności, by dać CZADU."
+  },
+  "ElephantPlushie.Description": {
+    "en": "d60bb9b3",
+    "pl": "Znacznie mniejszy i bardziej miękki od prawdziwego słonia."
+  },
+  "FloorCushion.Description": {
+    "en": "9424770c",
+    "pl": "Zamienia podłogę w krzesło, a na dodatek jest wygodna."
+  },
+  "FluffyDoormat.Description": {
+    "en": "e11f05f6",
+    "pl": "Z jakiejś szorstkiej tkaniny. Świetnie zbiera brud z podeszew, zanim wejdziesz do środka."
+  },
+  "FringeCarpet.Description": {
+    "en": "53b7c25d",
+    "pl": "Krótki dywan, zrobiony specjalnie tak, by podkreślać brzegi mebli."
+  },
+  "GameTable.Description": {
+    "en": "e3e6fb4e",
+    "pl": "Luksusowy stół do gier. Na metce widnieje napis \"Zabawki premium McSmitty'ego\", a to sklep z Wielkiego Miasta. Czemu więc ktoś sprzedaje go w kanałach pod Sun Haven...?"
+  },
+  "GemBottle.Description": {
+    "en": "fd7a5249",
+    "pl": "Starannie hartowana szklana butelka, która przypomina klejnot."
+  },
+  "GiantBunnyPlushie.Description": {
+    "en": "a4fb5a9b",
+    "pl": "Ten pluszak jest tak uroczy, że nie można się doczekać, aż przykica przez próg!"
+  },
+  "GiantTeddyPlushie.Description": {
+    "en": "6f0581a3",
+    "pl": "Ten pluszak jest tak wielki, że ledwo przeciśnie się przez drzwi. To prawdziwy MISIowy rozmiar!"
+  },
+  "GreatCityFridge.Description": {
+    "en": "1e3bb171",
+    "pl": "Wielkie Miasto tworzy najróżniejsze cuda nowoczesnego przemysłu."
+  },
+  "LargeFluffyRug.Description": {
+    "en": "cf7d0ec5",
+    "pl": "Duży dywan z puszystego włókna. Jest miękki i łaskocze skórę."
+  },
+  "LavaLamp.Description": {
+    "en": "d3ce163d",
+    "pl": "Magia, która zamyka płynną lawę w szklanej lampie, nie wydaje się bezpieczna... ani specjalnie legalna!"
+  },
+  "BlueAndGreenBottles.Description": {
+    "en": "de790f85",
+    "pl": "Małe butelki. Prosta, ale skuteczna ozdoba domu."
+  },
+  "Mailbox.Description": {
+    "en": "f55c87e1",
+    "pl": "Niestandardowa skrzynka pocztowa na twoją farmę."
+  },
+  "MushroomDecoration.Description": {
+    "en": "0b4ec273",
+    "pl": "Gliniany grzyb, dzieło zręcznych elfickich garncarzy. Wygląda zaskakująco prawdziwie!"
+  },
+  "MushroomLampPost.Description": {
+    "en": "9a1b92c6",
+    "pl": "Grzyb wyhodowany za pomocą magii. Sam z siebie świeci i daje miły, ciepły blask."
+  },
+  "OilDrum.Description": {
+    "en": "eb139dc7",
+    "pl": "Trzymanie czegokolwiek w beczce z nawiedzonego drewna nie działa najlepiej. Demony szybko przerzuciły się na metal."
+  },
+  "OrnateOvalRug.Description": {
+    "en": "eba7424a",
+    "pl": "Nici do tego zdobnego dywanu wybierano ręcznie, i to tylko te najlepsze."
+  },
+  "PaperLantern.Description": {
+    "en": "d45d7e24",
+    "pl": "Z papieru ryżowego w świątecznych kolorach. Weź go do domu, a każda noc będzie twoim małym Świętem Latarni!"
+  },
+  "PetHouse.Description": {
+    "en": "1b3b91fd",
+    "pl": "Maleńki domek, idealny dla twoich najmniejszych najlepszych przyjaciół."
+  },
+  "PetalRug.Description": {
+    "en": "0f67c218",
+    "pl": "Jeśli wejdziesz na niego w zbroi, to czy płatki się nie pogną?"
+  },
+  "Pinata.Description": {
+    "en": "011df054",
+    "pl": "Instrukcja: walnij kijem, odbierz cukierki. (Cukierki nie są częścią zestawu!)"
+  },
+  "RockNRollGuitar.Description": {
+    "en": "7800691d",
+    "pl": "Gdy demoniczni inżynierowie dorwali się do gitar, od razu wiedzieli, że przyda im się parę... przeróbek."
+  },
+  "RockNRollRug.Description": {
+    "en": "e6968b03",
+    "pl": "Absolutnie brutalny, zwłaszcza jak na dywan."
+  },
+  "Scissors.Description": {
+    "en": "c05a2829",
+    "pl": "Naprawdę nie należy z nimi biegać."
+  },
+  "PinkShaggyRug.Description": {
+    "en": "e8088a95",
+    "pl": "Nie wiadomo, z czego zrobiono ten dywan, ale na pewno jest... włochaty!"
+  },
+  "SeasideShellRug.Description": {
+    "en": "689a0a10",
+    "pl": "Perły w nim nie ma, ale ta muszla to całkiem niezły dywan."
+  },
+  "ShinyLeatherStool.Description": {
+    "en": "ddf9a165",
+    "pl": "Obity gładkim, lśniącym materiałem. Trochę się na nim ślizga, ale na pewno świetnie wygląda."
+  },
+  "SideCouchSeat.Description": {
+    "en": "0fa191f5",
+    "pl": "Miła, wygodna kanapa ze sztucznej skóry. Ta stoi bokiem do ściany."
+  },
+  "SmallColumn.Description": {
+    "en": "634d0574",
+    "pl": "Wyrzeźbiona ze sztucznego marmuru na wzór kolumn ze starożytnych ruin."
+  },
+  "Sneakers.Description": {
+    "en": "42ba3931",
+    "pl": "Nowy rodzaj butów od projektantów z Wielkiego Miasta. To tylko modele na wystawę: kiepskie do chodzenia, ale dobre do ozdoby."
+  },
+  "SodaCan.Description": {
+    "en": "8f17b818",
+    "pl": "Naczynie niezbędne do przechowywania oranżady."
+  },
+  "SpoolOfThread.Description": {
+    "en": "879cf838",
+    "pl": "Nić przydaje się nie tylko krawcom. W Regionie Północnym często zawiązuje się ją na palcu, by nie zapomnieć o czymś ważnym."
+  },
+  "SeasideStarfishRug.Description": {
+    "en": "c927df08",
+    "pl": "Czy wiesz, że rozgwiazda może mieć na ciele nawet 15 000 przyssawek? Ta akurat nie. Bo ta jest dywanem."
+  },
+  "Stocking.Description": {
+    "en": "a97ea472",
+    "pl": "Świąteczne skarpety. Legenda mówi, że jeśli je powiesisz, gruby pan w czerwieni włamie się nocą do twojego domu i coś w nich zostawi!"
+  },
+  "TWindow.Description": {
+    "en": "51e84e54",
+    "pl": "Dramatycznie wysokie i wąskie okno. Dzięki niemu twój dom poczuje się jak gotycka rezydencja."
+  },
+  "TableLamp.Description": {
+    "en": "52b99334",
+    "pl": "Szykowna lampa stołowa, która rozświetli twój dom."
+  },
+  "FallScarecrow.Description": {
+    "en": "1b18eed2",
+    "pl": "Zwykły strach na wróble, który odstrasza jesienne szkodniki, czyhające na twoje plony."
+  },
+  "FallTotem.Description": {
+    "en": "f18d06d5",
+    "pl": "Sezonowy totem, który odpędza chwasty oplątujące twoje rośliny."
+  },
+  "FireFertilizerTotem.Description": {
+    "en": "06984c70",
+    "pl": "Zaklęty totem, nasycony magiczną mocą... nawozu!"
+  },
+  "NelVariTotem.Description": {
+    "en": "b6bef266",
+    "pl": "Zaklęty totem nasycony nelvariańską maną. Użyźnia glebę, więc w Sun Haven mogą rosnąć rośliny z Nel'Vari."
+  },
+  "SpringTotem.Description": {
+    "en": "a9878983",
+    "pl": "Sezonowy totem, który przynosi korzyści twojej farmie!"
+  },
+  "SummerTotem.Description": {
+    "en": "a8eea114",
+    "pl": "Sezonowy totem, który chroni pobliskie rośliny przed spaleniem."
+  },
+  "SunHavenTotem.Description": {
+    "en": "19b65a01",
+    "pl": "Zaklęty totem nasycony maną z Sun Haven. Użyźnia glebę, więc w Withergate i Nel'Vari mogą rosnąć rośliny z Sun Haven."
+  },
+  "Totem.Description": {
+    "en": "9cbeabb8",
+    "pl": "Zaklęty totem, który przynosi korzyści twojej farmie!"
+  },
+  "WateringCanTotem.Description": {
+    "en": "acb50849",
+    "pl": "Zaklęty totem z przyczepioną konewką. Proste, ale skuteczne urządzenie do podlewania!"
+  },
+  "WinterTotem.Description": {
+    "en": "f9ef7761",
+    "pl": "Sezonowy totem, który chroni pobliskie rośliny przed zamarznięciem."
+  },
+  "WithergateTotem.Description": {
+    "en": "376ebe66",
+    "pl": "Zaklęty totem nasycony maną z Withergate. Użyźnia glebę, więc w Sun Haven mogą rosnąć rośliny z Withergate."
+  },
+  "TreeWindow.Description": {
+    "en": "948c023b",
+    "pl": "Szyby osadzone w gałęziach drzewa. Mimo nieregularnych kształtów szkło idealnie do nich pasuje."
+  },
+  "VelvetFringeRug.Description": {
+    "en": "0ff93448",
+    "pl": "Zrzuć buty i daj stopom odrobinę aksamitnego nieba na tym bardzo miękkim dywanie."
+  },
+  "WelcomeMat.Description": {
+    "en": "53a612a9",
+    "pl": "Nie zapomnij wytrzeć łap!"
+  },
+  "WoodenLongTable.Description": {
+    "en": "2320f5d0",
+    "pl": "Długi stół z miejscem dla mnóstwa przyjaciół i rodziny."
+  },
+  "WoodenRoundTable.Description": {
+    "en": "647f5620",
+    "pl": "Król Artur sprzedawany oddzielnie."
+  },
+  "WovenRug.Description": {
+    "en": "a6b7c30c",
+    "pl": "Ręcznie tkany dywan z barwionych włókien. Choć to ręczna robota, jest równie trwały jak z maszyny."
+  },
+  "PerfectTulip.Description": {
+    "en": "fdfc57ed",
+    "pl": "Pojedynczy nieskazitelny tulipan, wybrany ręcznie za idealne płatki i łodygę."
+  },
+  "BambooDoor.Description": {
+    "en": "7beb7027",
+    "pl": "Nadaje drzwiom twojego domu styl tropikalnego bambusa."
+  },
+  "BambooPatio.Description": {
+    "en": "72f04bed",
+    "pl": "Nadaje tarasowi twojego domu styl tropikalnego bambusa."
+  },
+  "BambooRoof.Description": {
+    "en": "25aa3981",
+    "pl": "Nadaje dachowi twojego domu styl tropikalnego bambusa."
+  },
+  "BambooWalls.Description": {
+    "en": "4cbf4c97",
+    "pl": "Nadaje ścianom twojego domu styl tropikalnego bambusa."
+  },
+  "BambooWindows.Description": {
+    "en": "78afd35d",
+    "pl": "Nadaje oknom twojego domu styl tropikalnego bambusa."
+  },
+  "BasicDoor.Description": {
+    "en": "03bb1599",
+    "pl": "Zwykłe drzwi do twojego domu."
+  },
+  "BasicPatio.Description": {
+    "en": "a864f46d",
+    "pl": "Zwykły taras do twojego domu."
+  },
+  "BasicRoof.Description": {
+    "en": "2e95dea9",
+    "pl": "Zwykły dach do twojego domu."
+  },
+  "BasicWalls.Description": {
+    "en": "1b8d25b8",
+    "pl": "Zwykłe ściany do twojego domu."
+  },
+  "BasicWindows.Description": {
+    "en": "5b72003b",
+    "pl": "Zwykłe okna do twojego domu."
+  },
+  "BluePolkaDotDoor.Description": {
+    "en": "69fbeaa7",
+    "pl": "Nadaje drzwiom twojego domu wzór w niebieskie grochy."
+  },
+  "BluePolkaDotPatio.Description": {
+    "en": "9dcd2535",
+    "pl": "Nadaje tarasowi twojego domu wzór w niebieskie grochy."
+  },
+  "BluePolkaDotRoof.Description": {
+    "en": "906444c5",
+    "pl": "Nadaje dachowi twojego domu wzór w niebieskie grochy."
+  },
+  "BluePolkaDotWalls.Description": {
+    "en": "11a468d4",
+    "pl": "Nadaje ścianom twojego domu wzór w niebieskie grochy."
+  },
+  "BluePolkaDotWindows.Description": {
+    "en": "f65b06ea",
+    "pl": "Nadaje oknom twojego domu wzór w niebieskie grochy."
+  },
+  "BlueStripedDoor.Description": {
+    "en": "b846d6b1",
+    "pl": "Nadaje drzwiom twojego domu wzór w niebieskie paski."
+  },
+  "BlueStripedPatio.Description": {
+    "en": "6aa0cb75",
+    "pl": "Nadaje tarasowi twojego domu wzór w niebieskie paski."
+  },
+  "BlueStripedRoof.Description": {
+    "en": "0acd271c",
+    "pl": "Nadaje dachowi twojego domu wzór w niebieskie paski."
+  },
+  "BlueStripedWalls.Description": {
+    "en": "f1e8c4d5",
+    "pl": "Nadaje ścianom twojego domu wzór w niebieskie paski."
+  },
+  "BlueStripedWindows.Description": {
+    "en": "ce0f6da6",
+    "pl": "Nadaje oknom twojego domu wzór w niebieskie paski."
+  },
+  "BlueTiledDoor.Description": {
+    "en": "ef4e35f8",
+    "pl": "Nadaje drzwiom twojego domu styl niebieskich dachówek."
+  },
+  "BlueTiledPatio.Description": {
+    "en": "c9855ef4",
+    "pl": "Nadaje tarasowi twojego domu styl niebieskich dachówek."
+  },
+  "BlueTiledRoof.Description": {
+    "en": "94fd84b3",
+    "pl": "Nadaje dachowi twojego domu styl niebieskich dachówek."
+  },
+  "BlueTiledWalls.Description": {
+    "en": "a4bfe1bd",
+    "pl": "Nadaje ścianom twojego domu styl niebieskich dachówek."
+  },
+  "BlueTiledWindows.Description": {
+    "en": "92873a39",
+    "pl": "Nadaje oknom twojego domu styl niebieskich dachówek."
+  },
+  "BrownCobblestoneDoor.Description": {
+    "en": "4b1add3f",
+    "pl": "Nadaje drzwiom twojego domu styl skleconego bruku."
+  },
+  "BrownCobblestonePatio.Description": {
+    "en": "93689d38",
+    "pl": "Nadaje tarasowi twojego domu styl skleconego bruku."
+  },
+  "BrownCobblestoneRoof.Description": {
+    "en": "98543096",
+    "pl": "Nadaje dachowi twojego domu styl skleconego bruku."
+  },
+  "BrownCobblestoneWalls.Description": {
+    "en": "b0845f17",
+    "pl": "Nadaje ścianom twojego domu styl skleconego bruku."
+  },
+  "BrownCobblestoneWindows.Description": {
+    "en": "a5b4e7ef",
+    "pl": "Nadaje oknom twojego domu styl skleconego bruku."
+  },
+  "BrownStoneDoor.Description": {
+    "en": "866bc9aa",
+    "pl": "Nadaje drzwiom twojego domu styl brązowych kamiennych płytek."
+  },
+  "BrownStonePatio.Description": {
+    "en": "d1817c47",
+    "pl": "Nadaje tarasowi twojego domu styl brązowych kamiennych płytek."
+  },
+  "BrownStoneRoof.Description": {
+    "en": "7e29e0b8",
+    "pl": "Nadaje dachowi twojego domu styl brązowych kamiennych płytek."
+  },
+  "BrownStoneWalls.Description": {
+    "en": "e9baed4f",
+    "pl": "Nadaje ścianom twojego domu styl brązowych kamiennych płytek."
+  },
+  "BrownStoneWindows.Description": {
+    "en": "0de4a4d2",
+    "pl": "Nadaje oknom twojego domu styl brązowych kamiennych płytek."
+  },
+  "CardboardDoor.Description": {
+    "en": "5322d289",
+    "pl": "Nadaje drzwiom twojego domu styl pięknie kartonowy."
+  },
+  "CardboardPatio.Description": {
+    "en": "a0ee41e1",
+    "pl": "Nadaje tarasowi twojego domu styl pięknie kartonowy."
+  },
+  "CardboardRoof.Description": {
+    "en": "6f423785",
+    "pl": "Nadaje dachowi twojego domu styl pięknie kartonowy."
+  },
+  "CardboardWalls.Description": {
+    "en": "3c497003",
+    "pl": "Nadaje ścianom twojego domu styl pięknie kartonowy."
+  },
+  "CardboardWindows.Description": {
+    "en": "e1b1e3b7",
+    "pl": "Nadaje oknom twojego domu styl pięknie kartonowy."
+  },
+  "CastleDoor.Description": {
+    "en": "d5efa64e",
+    "pl": "Nadaje drzwiom twojego domu styl średniowiecznego zamku."
+  },
+  "CastlePatio.Description": {
+    "en": "05137459",
+    "pl": "Nadaje tarasowi twojego domu styl średniowiecznego zamku."
+  },
+  "CastleRoof.Description": {
+    "en": "6d715490",
+    "pl": "Nadaje dachowi twojego domu styl średniowiecznego zamku."
+  },
+  "CastleWalls.Description": {
+    "en": "a6a83fa4",
+    "pl": "Nadaje ścianom twojego domu styl średniowiecznego zamku."
+  },
+  "CastleWindows.Description": {
+    "en": "b5c68167",
+    "pl": "Nadaje oknom twojego domu styl średniowiecznego zamku."
+  },
+  "CatDoor.Description": {
+    "en": "9b70d599",
+    "pl": "Nadaje drzwiom twojego domu styl miauczącego kota."
+  },
+  "CatPatio.Description": {
+    "en": "bfbc71db",
+    "pl": "Nadaje tarasowi twojego domu styl miauczącego kota."
+  },
+  "CatRoof.Description": {
+    "en": "987e0c03",
+    "pl": "Nadaje dachowi twojego domu styl miauczącego kota."
+  },
+  "CatWalls.Description": {
+    "en": "4489c7ed",
+    "pl": "Nadaje ścianom twojego domu styl miauczącego kota."
+  },
+  "CatWindows.Description": {
+    "en": "8f3a5e9a",
+    "pl": "Nadaje oknom twojego domu styl miauczącego kota."
+  },
+  "CharmingDoor.Description": {
+    "en": "b3cd71cd",
+    "pl": "Nadaje drzwiom twojego domu styl cudownie uroczy."
+  },
+  "CharmingPatio.Description": {
+    "en": "011b9c9d",
+    "pl": "Nadaje tarasowi twojego domu styl cudownie uroczy."
+  },
+  "CharmingRoof.Description": {
+    "en": "58ef5737",
+    "pl": "Nadaje dachowi twojego domu styl cudownie uroczy."
+  },
+  "CharmingWalls.Description": {
+    "en": "5ac1a785",
+    "pl": "Nadaje ścianom twojego domu styl cudownie uroczy."
+  },
+  "CharmingWindows.Description": {
+    "en": "8e7812a4",
+    "pl": "Nadaje oknom twojego domu styl cudownie uroczy."
+  },
+  "ClassicBrickDoor.Description": {
+    "en": "ed87e92f",
+    "pl": "Nadaje drzwiom twojego domu styl klasycznej cegły."
+  },
+  "ClassicBrickPatio.Description": {
+    "en": "0909fd80",
+    "pl": "Nadaje tarasowi twojego domu styl klasycznej cegły."
+  },
+  "ClassicBrickRoof.Description": {
+    "en": "f62c9aff",
+    "pl": "Nadaje dachowi twojego domu styl klasycznej cegły."
+  },
+  "ClassicBrickWalls.Description": {
+    "en": "35a8b38d",
+    "pl": "Nadaje ścianom twojego domu styl klasycznej cegły."
+  },
+  "ClassicBrickWindows.Description": {
+    "en": "3ac7acef",
+    "pl": "Nadaje oknom twojego domu styl klasycznej cegły."
+  },
+  "CottageCoreDoor.Description": {
+    "en": "592e42a4",
+    "pl": "Nadaje drzwiom twojego domu styl sielskiej chatki."
+  },
+  "CottageCorePatio.Description": {
+    "en": "66423534",
+    "pl": "Nadaje tarasowi twojego domu styl sielskiej chatki."
+  },
+  "CottageCoreRoof.Description": {
+    "en": "fb3fe2fe",
+    "pl": "Nadaje dachowi twojego domu styl sielskiej chatki."
+  },
+  "CottageCoreWalls.Description": {
+    "en": "4206b776",
+    "pl": "Nadaje ścianom twojego domu styl sielskiej chatki."
+  },
+  "CottageCoreWindows.Description": {
+    "en": "c8ea0402",
+    "pl": "Nadaje oknom twojego domu styl sielskiej chatki."
+  },
+  "CowPrintDoor.Description": {
+    "en": "4c8554e8",
+    "pl": "Nadaje drzwiom twojego domu styl muuuczącej krowy."
+  },
+  "CowPrintPatio.Description": {
+    "en": "7f9255be",
+    "pl": "Nadaje tarasowi twojego domu styl muuuczącej krowy."
+  },
+  "CowPrintRoof.Description": {
+    "en": "27d51d33",
+    "pl": "Nadaje dachowi twojego domu styl muuuczącej krowy."
+  },
+  "CowPrintWalls.Description": {
+    "en": "9bb76a24",
+    "pl": "Nadaje ścianom twojego domu styl muuuczącej krowy."
+  },
+  "CowPrintWindows.Description": {
+    "en": "0192db86",
+    "pl": "Nadaje oknom twojego domu styl muuuczącej krowy."
+  },
+  "EasternDoor.Description": {
+    "en": "d4dcbe9e",
+    "pl": "Nadaje drzwiom twojego domu styl wschodni."
+  },
+  "EasternPatio.Description": {
+    "en": "e19e8a64",
+    "pl": "Nadaje tarasowi twojego domu styl wschodni."
+  },
+  "EasternRoof.Description": {
+    "en": "d187b1d8",
+    "pl": "Nadaje dachowi twojego domu styl wschodni."
+  },
+  "EasternWalls.Description": {
+    "en": "a01b3764",
+    "pl": "Nadaje ścianom twojego domu styl wschodni."
+  },
+  "EasternWindows.Description": {
+    "en": "164e59be",
+    "pl": "Nadaje oknom twojego domu styl wschodni."
+  },
+  "GingerbreadDoor.Description": {
+    "en": "5de2b772",
+    "pl": "Nadaje drzwiom twojego domu styl chrupiącego piernika."
+  },
+  "GingerbreadPatio.Description": {
+    "en": "5ebad2a8",
+    "pl": "Nadaje tarasowi twojego domu styl chrupiącego piernika."
+  },
+  "GingerbreadRoof.Description": {
+    "en": "501394e5",
+    "pl": "Nadaje dachowi twojego domu styl chrupiącego piernika."
+  },
+  "GingerbreadWalls.Description": {
+    "en": "36baf097",
+    "pl": "Nadaje ścianom twojego domu styl chrupiącego piernika."
+  },
+  "GingerbreadWindows.Description": {
+    "en": "c332fd6d",
+    "pl": "Nadaje oknom twojego domu styl chrupiącego piernika."
+  },
+  "GreenhouseDoor.Description": {
+    "en": "d3417b1d",
+    "pl": "Nadaje drzwiom twojego domu styl szklanej szklarni."
+  },
+  "GreenhousePatio.Description": {
+    "en": "926e0b61",
+    "pl": "Nadaje tarasowi twojego domu styl szklanej szklarni."
+  },
+  "GreenhouseRoof.Description": {
+    "en": "86cc1864",
+    "pl": "Nadaje dachowi twojego domu styl szklanej szklarni."
+  },
+  "GreenhouseWalls.Description": {
+    "en": "b4fb7924",
+    "pl": "Nadaje ścianom twojego domu styl szklanej szklarni."
+  },
+  "GreenhouseWindows.Description": {
+    "en": "e1dc9174",
+    "pl": "Nadaje oknom twojego domu styl szklanej szklarni."
+  },
+  "GreenPlankDoor.Description": {
+    "en": "96acd6c1",
+    "pl": "Nadaje drzwiom twojego domu styl zielonych desek."
+  },
+  "GreenPlankPatio.Description": {
+    "en": "8b5fb2da",
+    "pl": "Nadaje tarasowi twojego domu styl zielonych desek."
+  },
+  "GreenPlankRoof.Description": {
+    "en": "7ebf57b2",
+    "pl": "Nadaje dachowi twojego domu styl zielonych desek."
+  },
+  "GreenPlankWalls.Description": {
+    "en": "05d2f5e3",
+    "pl": "Nadaje ścianom twojego domu styl zielonych desek."
+  },
+  "GreenPlankWindows.Description": {
+    "en": "6c553e17",
+    "pl": "Nadaje oknom twojego domu styl zielonych desek."
+  },
+  "GreenPolkaDotDoor.Description": {
+    "en": "ebcb75cd",
+    "pl": "Nadaje drzwiom twojego domu wzór w zielone grochy."
+  },
+  "GreenPolkaDotPatio.Description": {
+    "en": "5eba67e0",
+    "pl": "Nadaje tarasowi twojego domu wzór w zielone grochy."
+  },
+  "GreenPolkaDotRoof.Description": {
+    "en": "54642f5c",
+    "pl": "Nadaje dachowi twojego domu wzór w zielone grochy."
+  },
+  "GreenPolkaDotWalls.Description": {
+    "en": "f209addd",
+    "pl": "Nadaje ścianom twojego domu wzór w zielone grochy."
+  },
+  "GreenPolkaDotWindows.Description": {
+    "en": "f4475201",
+    "pl": "Nadaje oknom twojego domu wzór w zielone grochy."
+  },
+  "GreenStripedDoor.Description": {
+    "en": "70ca42c2",
+    "pl": "Nadaje drzwiom twojego domu wzór w zielone paski."
+  },
+  "GreenStripedPatio.Description": {
+    "en": "23ea1bc5",
+    "pl": "Nadaje tarasowi twojego domu wzór w zielone paski."
+  },
+  "GreenStripedRoof.Description": {
+    "en": "36730188",
+    "pl": "Nadaje dachowi twojego domu wzór w zielone paski."
+  },
+  "GreenStripedWalls.Description": {
+    "en": "877a1195",
+    "pl": "Nadaje ścianom twojego domu wzór w zielone paski."
+  },
+  "GreenStripedWindows.Description": {
+    "en": "28ece706",
+    "pl": "Nadaje oknom twojego domu wzór w zielone paski."
+  },
+  "HoneycombDoor.Description": {
+    "en": "e8acb76f",
+    "pl": "Nadaje drzwiom twojego domu styl bzzz-pięknego plastra miodu."
+  },
+  "HoneycombPatio.Description": {
+    "en": "b46b3e31",
+    "pl": "Nadaje tarasowi twojego domu styl bzzz-pięknego plastra miodu."
+  },
+  "HoneycombRoof.Description": {
+    "en": "50a93cdc",
+    "pl": "Nadaje dachowi twojego domu styl bzzz-pięknego plastra miodu."
+  },
+  "HoneycombWalls.Description": {
+    "en": "3160b8b8",
+    "pl": "Nadaje ścianom twojego domu styl bzzz-pięknego plastra miodu."
+  },
+  "HoneycombWindows.Description": {
+    "en": "b658bb7b",
+    "pl": "Nadaje oknom twojego domu styl bzzz-pięknego plastra miodu."
+  },
+  "IceDoor.Description": {
+    "en": "27f8f709",
+    "pl": "Nadaje drzwiom twojego domu styl zamarznięty na kość."
+  },
+  "IcePatio.Description": {
+    "en": "0052399e",
+    "pl": "Nadaje tarasowi twojego domu styl zamarznięty na kość."
+  },
+  "IceRoof.Description": {
+    "en": "f52133ae",
+    "pl": "Nadaje dachowi twojego domu styl zamarznięty na kość."
+  },
+  "IceWalls.Description": {
+    "en": "3edeb7b6",
+    "pl": "Nadaje ścianom twojego domu styl zamarznięty na kość."
+  },
+  "IceWindows.Description": {
+    "en": "70b65181",
+    "pl": "Nadaje oknom twojego domu styl zamarznięty na kość."
+  },
+  "LogCabinDoor.Description": {
+    "en": "375c0d8e",
+    "pl": "Nadaje drzwiom twojego domu styl staroświeckiej chaty z bali."
+  },
+  "LogCabinPatio.Description": {
+    "en": "0ddf9226",
+    "pl": "Nadaje tarasowi twojego domu styl staroświeckiej chaty z bali."
+  },
+  "LogCabinRoof.Description": {
+    "en": "eab5b883",
+    "pl": "Nadaje dachowi twojego domu styl staroświeckiej chaty z bali."
+  },
+  "LogCabinWalls.Description": {
+    "en": "82264bf0",
+    "pl": "Nadaje ścianom twojego domu styl staroświeckiej chaty z bali."
+  },
+  "LogCabinWindows.Description": {
+    "en": "5bc7778f",
+    "pl": "Nadaje oknom twojego domu styl staroświeckiej chaty z bali."
+  },
+  "MiniBluePolkaDotDoor.Description": {
+    "en": "130cea50",
+    "pl": "Nadaje drzwiom twojego domu wzór w małe niebieskie grochy."
+  },
+  "MiniBluePolkaDotPatio.Description": {
+    "en": "09ecb07f",
+    "pl": "Nadaje tarasowi twojego domu wzór w małe niebieskie grochy."
+  },
+  "MiniBluePolkaDotRoof.Description": {
+    "en": "71f67bf3",
+    "pl": "Nadaje dachowi twojego domu wzór w małe niebieskie grochy."
+  },
+  "MiniBluePolkaDotWalls.Description": {
+    "en": "0b0a35a2",
+    "pl": "Nadaje ścianom twojego domu wzór w małe niebieskie grochy."
+  },
+  "MiniBluePolkaDotWindows.Description": {
+    "en": "b98c6f44",
+    "pl": "Nadaje oknom twojego domu wzór w małe niebieskie grochy."
+  },
+  "MiniGreenPolkaDotDoor.Description": {
+    "en": "5b7b3c82",
+    "pl": "Nadaje drzwiom twojego domu wzór w małe zielone grochy."
+  },
+  "MiniGreenPolkaDotPatio.Description": {
+    "en": "289d6568",
+    "pl": "Nadaje tarasowi twojego domu wzór w małe zielone grochy."
+  },
+  "MiniGreenPolkaDotRoof.Description": {
+    "en": "3bcb2946",
+    "pl": "Nadaje dachowi twojego domu wzór w małe zielone grochy."
+  },
+  "MiniGreenPolkaDotWalls.Description": {
+    "en": "5af1d0b1",
+    "pl": "Nadaje ścianom twojego domu wzór w małe zielone grochy."
+  },
+  "MiniGreenPolkaDotWindows.Description": {
+    "en": "1d2ac034",
+    "pl": "Nadaje oknom twojego domu wzór w małe zielone grochy."
+  },
+  "MiniPurplePolkaDotDoor.Description": {
+    "en": "1372b13c",
+    "pl": "Nadaje drzwiom twojego domu wzór w małe fioletowe grochy."
+  },
+  "MiniPurplePolkaDotPatio.Description": {
+    "en": "dfb03d1d",
+    "pl": "Nadaje tarasowi twojego domu wzór w małe fioletowe grochy."
+  },
+  "MiniPurplePolkaDotRoof.Description": {
+    "en": "b128dbf2",
+    "pl": "Nadaje dachowi twojego domu wzór w małe fioletowe grochy."
+  },
+  "MiniPurplePolkaDotWalls.Description": {
+    "en": "9df37d4e",
+    "pl": "Nadaje ścianom twojego domu wzór w małe fioletowe grochy."
+  },
+  "MiniPurplePolkaDotWindows.Description": {
+    "en": "777ae676",
+    "pl": "Nadaje oknom twojego domu wzór w małe fioletowe grochy."
+  },
+  "MiniRedPolkaDotDoor.Description": {
+    "en": "c155ebd1",
+    "pl": "Nadaje drzwiom twojego domu wzór w małe czerwone grochy."
+  },
+  "MiniRedPolkaDotPatio.Description": {
+    "en": "329a4abd",
+    "pl": "Nadaje tarasowi twojego domu wzór w małe czerwone grochy."
+  },
+  "MiniRedPolkaDotRoof.Description": {
+    "en": "77404e34",
+    "pl": "Nadaje dachowi twojego domu wzór w małe czerwone grochy."
+  },
+  "MiniRedPolkaDotWalls.Description": {
+    "en": "09a329e8",
+    "pl": "Nadaje ścianom twojego domu wzór w małe czerwone grochy."
+  },
+  "MiniRedPolkaDotWindows.Description": {
+    "en": "a8f37444",
+    "pl": "Nadaje oknom twojego domu wzór w małe czerwone grochy."
+  },
+  "MiniYellowPolkaDotDoor.Description": {
+    "en": "6862427c",
+    "pl": "Nadaje drzwiom twojego domu wzór w małe żółte grochy."
+  },
+  "MiniYellowPolkaDotPatio.Description": {
+    "en": "cae0223d",
+    "pl": "Nadaje tarasowi twojego domu wzór w małe żółte grochy."
+  },
+  "MiniYellowPolkaDotRoof.Description": {
+    "en": "1cc338f2",
+    "pl": "Nadaje dachowi twojego domu wzór w małe żółte grochy."
+  },
+  "MiniYellowPolkaDotWalls.Description": {
+    "en": "4151955f",
+    "pl": "Nadaje ścianom twojego domu wzór w małe żółte grochy."
+  },
+  "MiniYellowPolkaDotWindows.Description": {
+    "en": "9cedb879",
+    "pl": "Nadaje oknom twojego domu wzór w małe żółte grochy."
+  },
+  "MonsterMouthDoor.Description": {
+    "en": "7a0288b0",
+    "pl": "Nadaje drzwiom twojego domu styl zębatej potwornej paszczy."
+  },
+  "MonsterMouthPatio.Description": {
+    "en": "8c7c8417",
+    "pl": "Nadaje tarasowi twojego domu styl zębatej potwornej paszczy."
+  },
+  "MonsterMouthRoof.Description": {
+    "en": "c663c62e",
+    "pl": "Nadaje dachowi twojego domu styl zębatej potwornej paszczy."
+  },
+  "MonsterMouthWalls.Description": {
+    "en": "ee72e14b",
+    "pl": "Nadaje ścianom twojego domu styl zębatej potwornej paszczy."
+  },
+  "MonsterMouthWindows.Description": {
+    "en": "33909f88",
+    "pl": "Nadaje oknom twojego domu styl zębatej potwornej paszczy."
+  },
+  "NatureDoor.Description": {
+    "en": "6b57f1c6",
+    "pl": "Nadaje drzwiom twojego domu styl bujnej natury."
+  },
+  "NaturePatio.Description": {
+    "en": "4daf091f",
+    "pl": "Nadaje tarasowi twojego domu styl bujnej natury."
+  },
+  "NatureRoof.Description": {
+    "en": "c3db1bf3",
+    "pl": "Nadaje dachowi twojego domu styl bujnej natury."
+  },
+  "NatureWalls.Description": {
+    "en": "9955e746",
+    "pl": "Nadaje ścianom twojego domu styl bujnej natury."
+  },
+  "NatureWindows.Description": {
+    "en": "f8884a93",
+    "pl": "Nadaje oknom twojego domu styl bujnej natury."
+  },
+  "NeonDoor.Description": {
+    "en": "b9f7c8a3",
+    "pl": "Nadaje drzwiom twojego domu styl świecącego neonu."
+  },
+  "NeonPatio.Description": {
+    "en": "c78c3602",
+    "pl": "Nadaje tarasowi twojego domu styl świecącego neonu."
+  },
+  "NeonRoof.Description": {
+    "en": "bd61bae7",
+    "pl": "Nadaje dachowi twojego domu styl świecącego neonu."
+  },
+  "NeonWalls.Description": {
+    "en": "2e5ceb23",
+    "pl": "Nadaje ścianom twojego domu styl świecącego neonu."
+  },
+  "NeonWindows.Description": {
+    "en": "d0f65345",
+    "pl": "Nadaje oknom twojego domu styl świecącego neonu."
+  },
+  "OldStoneDoor.Description": {
+    "en": "1225938a",
+    "pl": "Nadaje drzwiom twojego domu styl rustykalnego starego kamienia."
+  },
+  "OldStonePatio.Description": {
+    "en": "badce3f7",
+    "pl": "Nadaje tarasowi twojego domu styl rustykalnego starego kamienia."
+  },
+  "OldStoneRoof.Description": {
+    "en": "1398043c",
+    "pl": "Nadaje dachowi twojego domu styl rustykalnego starego kamienia."
+  },
+  "OldStoneWalls.Description": {
+    "en": "13cfc1b8",
+    "pl": "Nadaje ścianom twojego domu styl rustykalnego starego kamienia."
+  },
+  "OldStoneWindows.Description": {
+    "en": "9e8cb133",
+    "pl": "Nadaje oknom twojego domu styl rustykalnego starego kamienia."
+  },
+  "OrangeTiledDoor.Description": {
+    "en": "f8093859",
+    "pl": "Nadaje drzwiom twojego domu styl pomarańczowych dachówek."
+  },
+  "OrangeTiledPatio.Description": {
+    "en": "db0564dc",
+    "pl": "Nadaje tarasowi twojego domu styl pomarańczowych dachówek."
+  },
+  "OrangeTiledRoof.Description": {
+    "en": "ef389e08",
+    "pl": "Nadaje dachowi twojego domu styl pomarańczowych dachówek."
+  },
+  "OrangeTiledWalls.Description": {
+    "en": "63ed6050",
+    "pl": "Nadaje ścianom twojego domu styl pomarańczowych dachówek."
+  },
+  "OrangeTiledWindows.Description": {
+    "en": "c441be22",
+    "pl": "Nadaje oknom twojego domu styl pomarańczowych dachówek."
+  },
+  "PurplePolkaDotDoor.Description": {
+    "en": "9fc05923",
+    "pl": "Nadaje drzwiom twojego domu wzór w fioletowe grochy."
+  },
+  "PurplePolkaDotPatio.Description": {
+    "en": "600606e6",
+    "pl": "Nadaje tarasowi twojego domu wzór w fioletowe grochy."
+  },
+  "PurplePolkaDotRoof.Description": {
+    "en": "166c7485",
+    "pl": "Nadaje dachowi twojego domu wzór w fioletowe grochy."
+  },
+  "PurplePolkaDotWalls.Description": {
+    "en": "1b30526a",
+    "pl": "Nadaje ścianom twojego domu wzór w fioletowe grochy."
+  },
+  "PurplePolkaDotWindows.Description": {
+    "en": "3f7be872",
+    "pl": "Nadaje oknom twojego domu wzór w fioletowe grochy."
+  },
+  "PurpleRuffledDoor.Description": {
+    "en": "e8814cc8",
+    "pl": "Nadaje drzwiom twojego domu styl modnych fioletowych falbanek."
+  },
+  "PurpleRuffledPatio.Description": {
+    "en": "908823da",
+    "pl": "Nadaje tarasowi twojego domu styl modnych fioletowych falbanek."
+  },
+  "PurpleRuffledRoof.Description": {
+    "en": "e39fbcc1",
+    "pl": "Nadaje dachowi twojego domu styl modnych fioletowych falbanek."
+  },
+  "PurpleRuffledWalls.Description": {
+    "en": "2ba6fcfc",
+    "pl": "Nadaje ścianom twojego domu styl modnych fioletowych falbanek."
+  },
+  "PurpleRuffledWindows.Description": {
+    "en": "33d0a8e7",
+    "pl": "Nadaje oknom twojego domu styl modnych fioletowych falbanek."
+  },
+  "PurpleStripedDoor.Description": {
+    "en": "112c7314",
+    "pl": "Nadaje drzwiom twojego domu wzór w fioletowe paski."
+  },
+  "PurpleStripedPatio.Description": {
+    "en": "9c2e635a",
+    "pl": "Nadaje tarasowi twojego domu wzór w fioletowe paski."
+  },
+  "PurpleStripedRoof.Description": {
+    "en": "d9aea52d",
+    "pl": "Nadaje dachowi twojego domu wzór w fioletowe paski."
+  },
+  "PurpleStripedWalls.Description": {
+    "en": "db530232",
+    "pl": "Nadaje ścianom twojego domu wzór w fioletowe paski."
+  },
+  "PurpleStripedWindows.Description": {
+    "en": "ae1d8c9a",
+    "pl": "Nadaje oknom twojego domu wzór w fioletowe paski."
+  },
+  "RedDoor.Description": {
+    "en": "bb5f2124",
+    "pl": "Nadaje drzwiom twojego domu styl czerwonych ceglanych płytek."
+  },
+  "RedPatio.Description": {
+    "en": "a4710fdb",
+    "pl": "Nadaje tarasowi twojego domu styl czerwonych ceglanych płytek."
+  },
+  "RedPolkaDotDoor.Description": {
+    "en": "e6a2c2de",
+    "pl": "Nadaje drzwiom twojego domu wzór w czerwone grochy."
+  },
+  "RedPolkaDotPatio.Description": {
+    "en": "4943c600",
+    "pl": "Nadaje tarasowi twojego domu wzór w czerwone grochy."
+  },
+  "RedPolkaDotRoof.Description": {
+    "en": "76ac64fe",
+    "pl": "Nadaje dachowi twojego domu wzór w czerwone grochy."
+  },
+  "RedPolkaDotWalls.Description": {
+    "en": "afc449dd",
+    "pl": "Nadaje ścianom twojego domu wzór w czerwone grochy."
+  },
+  "RedPolkaDotWindows.Description": {
+    "en": "e5d31984",
+    "pl": "Nadaje oknom twojego domu wzór w czerwone grochy."
+  },
+  "RedPrismDoor.Description": {
+    "en": "225506e1",
+    "pl": "Nadaje drzwiom twojego domu styl czerwonych pryzmatycznych płytek."
+  },
+  "RedPrismPatio.Description": {
+    "en": "d6bbbb3c",
+    "pl": "Nadaje tarasowi twojego domu styl czerwonych pryzmatycznych płytek."
+  },
+  "RedPrismRoof.Description": {
+    "en": "35f9e7b2",
+    "pl": "Nadaje dachowi twojego domu styl czerwonych pryzmatycznych płytek."
+  },
+  "RedPrismWalls.Description": {
+    "en": "eebc0584",
+    "pl": "Nadaje ścianom twojego domu styl czerwonych pryzmatycznych płytek."
+  },
+  "RedPrismWindows.Description": {
+    "en": "40179864",
+    "pl": "Nadaje oknom twojego domu styl czerwonych pryzmatycznych płytek."
+  },
+  "RedRoof.Description": {
+    "en": "5058a03d",
+    "pl": "Nadaje dachowi twojego domu styl czerwonych ceglanych płytek."
+  },
+  "RedStripedDoor.Description": {
+    "en": "10eab7da",
+    "pl": "Nadaje drzwiom twojego domu wzór w czerwone paski."
+  },
+  "RedStripedPatio.Description": {
+    "en": "ba2b1fd3",
+    "pl": "Nadaje tarasowi twojego domu wzór w czerwone paski."
+  },
+  "RedStripedRoof.Description": {
+    "en": "e2305f4a",
+    "pl": "Nadaje dachowi twojego domu wzór w czerwone paski."
+  },
+  "RedStripedWalls.Description": {
+    "en": "f016a466",
+    "pl": "Nadaje ścianom twojego domu wzór w czerwone paski."
+  },
+  "RedStripedWindows.Description": {
+    "en": "fa321a8c",
+    "pl": "Nadaje oknom twojego domu wzór w czerwone paski."
+  },
+  "RedWalls.Description": {
+    "en": "e3221fb8",
+    "pl": "Nadaje ścianom twojego domu styl czerwonych ceglanych płytek."
+  },
+  "RedWindows.Description": {
+    "en": "afc3bdb3",
+    "pl": "Nadaje oknom twojego domu styl czerwonych ceglanych płytek."
+  },
+  "RickityDoor.Description": {
+    "en": "589fb3ef",
+    "pl": "Nadaje drzwiom twojego domu styl wątpliwie stabilnej rudery."
+  },
+  "RickityPatio.Description": {
+    "en": "310aa1ad",
+    "pl": "Nadaje tarasowi twojego domu styl wątpliwie stabilnej rudery."
+  },
+  "RickityRoof.Description": {
+    "en": "5c7f34b6",
+    "pl": "Nadaje dachowi twojego domu styl wątpliwie stabilnej rudery."
+  },
+  "RickityWalls.Description": {
+    "en": "f3716d4a",
+    "pl": "Nadaje ścianom twojego domu styl wątpliwie stabilnej rudery."
+  },
+  "RickityWindows.Description": {
+    "en": "22dfe5dd",
+    "pl": "Nadaje oknom twojego domu styl wątpliwie stabilnej rudery."
+  },
+  "RoboticDoor.Description": {
+    "en": "5cc02b7a",
+    "pl": "Nadaje drzwiom twojego domu styl futurystycznego robota."
+  },
+  "RoboticPatio.Description": {
+    "en": "8a57a45e",
+    "pl": "Nadaje tarasowi twojego domu styl futurystycznego robota."
+  },
+  "RoboticRoof.Description": {
+    "en": "6ff3ac76",
+    "pl": "Nadaje dachowi twojego domu styl futurystycznego robota."
+  },
+  "RoboticWalls.Description": {
+    "en": "8c58493f",
+    "pl": "Nadaje ścianom twojego domu styl futurystycznego robota."
+  },
+  "RoboticWindows.Description": {
+    "en": "ab4014e6",
+    "pl": "Nadaje oknom twojego domu styl futurystycznego robota."
+  },
+  "SimpleBlueDoor.Description": {
+    "en": "0f870c81",
+    "pl": "Nadaje drzwiom twojego domu styl zwykły niebieski."
+  },
+  "SimpleBluePatio.Description": {
+    "en": "f536be7f",
+    "pl": "Nadaje tarasowi twojego domu styl zwykły niebieski."
+  },
+  "SimpleBlueRoof.Description": {
+    "en": "d74eebd4",
+    "pl": "Nadaje dachowi twojego domu styl zwykły niebieski."
+  },
+  "SimpleBlueWalls.Description": {
+    "en": "c529febd",
+    "pl": "Nadaje ścianom twojego domu styl zwykły niebieski."
+  },
+  "SimpleBlueWindows.Description": {
+    "en": "ef0a1f52",
+    "pl": "Nadaje oknom twojego domu styl zwykły niebieski."
+  },
+  "SimpleGreenDoor.Description": {
+    "en": "e9909071",
+    "pl": "Nadaje drzwiom twojego domu styl zwykły zielony."
+  },
+  "SimpleGreenPatio.Description": {
+    "en": "64a979cf",
+    "pl": "Nadaje tarasowi twojego domu styl zwykły zielony."
+  },
+  "SimpleGreenRoof.Description": {
+    "en": "01124628",
+    "pl": "Nadaje dachowi twojego domu styl zwykły zielony."
+  },
+  "SimpleGreenWalls.Description": {
+    "en": "c3a97274",
+    "pl": "Nadaje ścianom twojego domu styl zwykły zielony."
+  },
+  "SimpleGreenWindows.Description": {
+    "en": "64ecae5e",
+    "pl": "Nadaje oknom twojego domu styl zwykły zielony."
+  },
+  "SimplePurpleDoor.Description": {
+    "en": "1e07a339",
+    "pl": "Nadaje drzwiom twojego domu styl zwykły fioletowy."
+  },
+  "SimplePurplePatio.Description": {
+    "en": "122156c0",
+    "pl": "Nadaje tarasowi twojego domu styl zwykły fioletowy."
+  },
+  "SimplePurpleRoof.Description": {
+    "en": "83fc75a8",
+    "pl": "Nadaje dachowi twojego domu styl zwykły fioletowy."
+  },
+  "SimplePurpleWalls.Description": {
+    "en": "bdc0a1ad",
+    "pl": "Nadaje ścianom twojego domu styl zwykły fioletowy."
+  },
+  "SimplePurpleWindows.Description": {
+    "en": "976084f2",
+    "pl": "Nadaje oknom twojego domu styl zwykły fioletowy."
+  },
+  "SimpleRedDoor.Description": {
+    "en": "20d77010",
+    "pl": "Nadaje drzwiom twojego domu styl zwykły czerwony."
+  },
+  "SimpleRedPatio.Description": {
+    "en": "8db40609",
+    "pl": "Nadaje tarasowi twojego domu styl zwykły czerwony."
+  },
+  "SimpleRedRoof.Description": {
+    "en": "8981bcd3",
+    "pl": "Nadaje dachowi twojego domu styl zwykły czerwony."
+  },
+  "SimpleRedWalls.Description": {
+    "en": "15ac64e4",
+    "pl": "Nadaje ścianom twojego domu styl zwykły czerwony."
+  },
+  "SimpleRedWindows.Description": {
+    "en": "8a388dc9",
+    "pl": "Nadaje oknom twojego domu styl zwykły czerwony."
+  },
+  "SimpleYellowDoor.Description": {
+    "en": "20dc11e7",
+    "pl": "Nadaje drzwiom twojego domu styl zwykły żółty."
+  },
+  "SimpleYellowPatio.Description": {
+    "en": "9773742c",
+    "pl": "Nadaje tarasowi twojego domu styl zwykły żółty."
+  },
+  "SimpleYellowRoof.Description": {
+    "en": "cae1be77",
+    "pl": "Nadaje dachowi twojego domu styl zwykły żółty."
+  },
+  "SimpleYellowWalls.Description": {
+    "en": "a33e1d9e",
+    "pl": "Nadaje ścianom twojego domu styl zwykły żółty."
+  },
+  "SimpleYellowWindows.Description": {
+    "en": "53534cfa",
+    "pl": "Nadaje oknom twojego domu styl zwykły żółty."
+  },
+  "SlimeDropDoor.Description": {
+    "en": "7df120c9",
+    "pl": "Nadaje drzwiom twojego domu styl lepkich kropli szlamu."
+  },
+  "SlimeDropPatio.Description": {
+    "en": "7afed812",
+    "pl": "Nadaje tarasowi twojego domu styl lepkich kropli szlamu."
+  },
+  "SlimeDropRoof.Description": {
+    "en": "7124903c",
+    "pl": "Nadaje dachowi twojego domu styl lepkich kropli szlamu."
+  },
+  "SlimeDropWalls.Description": {
+    "en": "ed99d9aa",
+    "pl": "Nadaje ścianom twojego domu styl lepkich kropli szlamu."
+  },
+  "SlimeDropWindows.Description": {
+    "en": "a7eacb32",
+    "pl": "Nadaje oknom twojego domu styl lepkich kropli szlamu."
+  },
+  "SlimeyDoor.Description": {
+    "en": "553a1803",
+    "pl": "Nadaje drzwiom twojego domu styl wybornie szlamowy."
+  },
+  "SlimeyPatio.Description": {
+    "en": "bf202a71",
+    "pl": "Nadaje tarasowi twojego domu styl wybornie szlamowy."
+  },
+  "SlimeyRoof.Description": {
+    "en": "82f0f3bc",
+    "pl": "Nadaje dachowi twojego domu styl wybornie szlamowy."
+  },
+  "SlimeyWalls.Description": {
+    "en": "b63bb060",
+    "pl": "Nadaje ścianom twojego domu styl wybornie szlamowy."
+  },
+  "SlimeyWindows.Description": {
+    "en": "34adac4e",
+    "pl": "Nadaje oknom twojego domu styl wybornie szlamowy."
+  },
+  "SteelDoor.Description": {
+    "en": "66adaf76",
+    "pl": "Nadaje drzwiom twojego domu styl stalowych płyt."
+  },
+  "SteelPatio.Description": {
+    "en": "20cc9f05",
+    "pl": "Nadaje tarasowi twojego domu styl stalowych płyt."
+  },
+  "SteelRoof.Description": {
+    "en": "1af720c0",
+    "pl": "Nadaje dachowi twojego domu styl stalowych płyt."
+  },
+  "SteelWalls.Description": {
+    "en": "7693a6c7",
+    "pl": "Nadaje ścianom twojego domu styl stalowych płyt."
+  },
+  "SteelWindows.Description": {
+    "en": "0bfb1b9d",
+    "pl": "Nadaje oknom twojego domu styl stalowych płyt."
+  },
+  "StoneBrickDoor.Description": {
+    "en": "e43909aa",
+    "pl": "Nadaje drzwiom twojego domu styl murowanej cegły."
+  },
+  "StoneBrickPatio.Description": {
+    "en": "4ced3b76",
+    "pl": "Nadaje tarasowi twojego domu styl murowanej cegły."
+  },
+  "StoneBrickRoof.Description": {
+    "en": "8741ed47",
+    "pl": "Nadaje dachowi twojego domu styl murowanej cegły."
+  },
+  "StoneBrickWalls.Description": {
+    "en": "02a61a32",
+    "pl": "Nadaje ścianom twojego domu styl murowanej cegły."
+  },
+  "StoneBrickWindows.Description": {
+    "en": "f6eaa0d2",
+    "pl": "Nadaje oknom twojego domu styl murowanej cegły."
+  },
+  "StoneDoor.Description": {
+    "en": "6ca1de82",
+    "pl": "Nadaje drzwiom twojego domu styl polerowanego kamienia."
+  },
+  "StonePatio.Description": {
+    "en": "c52fe10c",
+    "pl": "Nadaje tarasowi twojego domu styl polerowanego kamienia."
+  },
+  "StoneRoof.Description": {
+    "en": "6c3b8236",
+    "pl": "Nadaje dachowi twojego domu styl polerowanego kamienia."
+  },
+  "StoneWalls.Description": {
+    "en": "640578e4",
+    "pl": "Nadaje ścianom twojego domu styl polerowanego kamienia."
+  },
+  "StoneWindows.Description": {
+    "en": "425257da",
+    "pl": "Nadaje oknom twojego domu styl polerowanego kamienia."
+  },
+  "StrawDoor.Description": {
+    "en": "6f0a6fd8",
+    "pl": "Nadaje drzwiom twojego domu styl wiązanej słomy."
+  },
+  "StrawPatio.Description": {
+    "en": "ea49e63a",
+    "pl": "Nadaje tarasowi twojego domu styl wiązanej słomy."
+  },
+  "StrawRoof.Description": {
+    "en": "87bdb707",
+    "pl": "Nadaje dachowi twojego domu styl wiązanej słomy."
+  },
+  "StrawWalls.Description": {
+    "en": "6c278164",
+    "pl": "Nadaje ścianom twojego domu styl wiązanej słomy."
+  },
+  "StrawWindows.Description": {
+    "en": "82d30a79",
+    "pl": "Nadaje oknom twojego domu styl wiązanej słomy."
+  },
+  "StuccoDoor.Description": {
+    "en": "861b5239",
+    "pl": "Nadaje drzwiom twojego domu styl chropowatego cementu."
+  },
+  "StuccoPatio.Description": {
+    "en": "7f2f9c00",
+    "pl": "Nadaje tarasowi twojego domu styl chropowatego cementu."
+  },
+  "StuccoRoof.Description": {
+    "en": "f05e28e8",
+    "pl": "Nadaje dachowi twojego domu styl chropowatego cementu."
+  },
+  "StuccoWalls.Description": {
+    "en": "9dfe2a1a",
+    "pl": "Nadaje ścianom twojego domu styl chropowatego cementu."
+  },
+  "StuccoWindows.Description": {
+    "en": "a298ad1a",
+    "pl": "Nadaje oknom twojego domu styl chropowatego cementu."
+  },
+  "TerracottaDoor.Description": {
+    "en": "877f6022",
+    "pl": "Nadaje drzwiom twojego domu styl ziemistej terakoty."
+  },
+  "TerracottaPatio.Description": {
+    "en": "4a0ca4fc",
+    "pl": "Nadaje tarasowi twojego domu styl ziemistej terakoty."
+  },
+  "TerracottaRoof.Description": {
+    "en": "7d2107ca",
+    "pl": "Nadaje dachowi twojego domu styl ziemistej terakoty."
+  },
+  "TerracottaShackleDoor.Description": {
+    "en": "ce325c4d",
+    "pl": "Nadaje drzwiom twojego domu styl niedopasowanych płytek z terakoty."
+  },
+  "TerracottaShacklePatio.Description": {
+    "en": "a603d0a0",
+    "pl": "Nadaje tarasowi twojego domu styl niedopasowanych płytek z terakoty."
+  },
+  "TerracottaShackleRoof.Description": {
+    "en": "53568c84",
+    "pl": "Nadaje dachowi twojego domu styl niedopasowanych płytek z terakoty."
+  },
+  "TerracottaShackleWalls.Description": {
+    "en": "000259b1",
+    "pl": "Nadaje ścianom twojego domu styl niedopasowanych płytek z terakoty."
+  },
+  "TerracottaShackleWindows.Description": {
+    "en": "a691c6eb",
+    "pl": "Nadaje oknom twojego domu styl niedopasowanych płytek z terakoty."
+  },
+  "TerracottaWalls.Description": {
+    "en": "e4eabd80",
+    "pl": "Nadaje ścianom twojego domu styl ziemistej terakoty."
+  },
+  "TerracottaWindows.Description": {
+    "en": "bcc6d351",
+    "pl": "Nadaje oknom twojego domu styl ziemistej terakoty."
+  },
+  "WithergateDoor.Description": {
+    "en": "d99f6344",
+    "pl": "Nadaje drzwiom twojego domu styl gotyckiego Withergate."
+  },
+  "WithergatePatio.Description": {
+    "en": "2c6533bf",
+    "pl": "Nadaje tarasowi twojego domu styl gotyckiego Withergate."
+  },
+  "WithergateRoof.Description": {
+    "en": "735da059",
+    "pl": "Nadaje dachowi twojego domu styl gotyckiego Withergate."
+  },
+  "WithergateWalls.Description": {
+    "en": "55c9911d",
+    "pl": "Nadaje ścianom twojego domu styl gotyckiego Withergate."
+  },
+  "WithergateWindows.Description": {
+    "en": "41e9cc1e",
+    "pl": "Nadaje oknom twojego domu styl gotyckiego Withergate."
+  },
+  "YellowDoor.Description": {
+    "en": "745b24d7",
+    "pl": "Nadaje drzwiom twojego domu styl żółtej cegły."
+  },
+  "YellowPatio.Description": {
+    "en": "fe1c54bf",
+    "pl": "Nadaje tarasowi twojego domu styl żółtej cegły."
+  },
+  "YellowPolkaDotDoor.Description": {
+    "en": "043419bb",
+    "pl": "Nadaje drzwiom twojego domu wzór w żółte grochy."
+  },
+  "YellowPolkaDotPatio.Description": {
+    "en": "1e8b06b4",
+    "pl": "Nadaje tarasowi twojego domu wzór w żółte grochy."
+  },
+  "YellowPolkaDotRoof.Description": {
+    "en": "0340b5dc",
+    "pl": "Nadaje dachowi twojego domu wzór w żółte grochy."
+  },
+  "YellowPolkaDotWalls.Description": {
+    "en": "a23ba127",
+    "pl": "Nadaje ścianom twojego domu wzór w żółte grochy."
+  },
+  "YellowPolkaDotWindows.Description": {
+    "en": "3a672e0c",
+    "pl": "Nadaje oknom twojego domu wzór w żółte grochy."
+  },
+  "YellowRoof.Description": {
+    "en": "4b47ca38",
+    "pl": "Nadaje dachowi twojego domu styl żółtej cegły."
+  },
+  "YellowStripedDoor.Description": {
+    "en": "af896972",
+    "pl": "Nadaje drzwiom twojego domu wzór w żółte paski."
+  },
+  "YellowStripedPatio.Description": {
+    "en": "8b517f0d",
+    "pl": "Nadaje tarasowi twojego domu wzór w żółte paski."
+  },
+  "YellowStripedRoof.Description": {
+    "en": "0eb7ae9c",
+    "pl": "Nadaje dachowi twojego domu wzór w żółte paski."
+  },
+  "YellowStripedWalls.Description": {
+    "en": "76d287c2",
+    "pl": "Nadaje ścianom twojego domu wzór w żółte paski."
+  },
+  "YellowStripedWindows.Description": {
+    "en": "269fc543",
+    "pl": "Nadaje oknom twojego domu wzór w żółte paski."
+  },
+  "YellowWalls.Description": {
+    "en": "761fea29",
+    "pl": "Nadaje ścianom twojego domu styl żółtej cegły."
+  },
+  "YellowWindows.Description": {
+    "en": "532359e6",
+    "pl": "Nadaje oknom twojego domu styl żółtej cegły."
+  },
+  "BlackDiamond.Description": {
+    "en": "eafc889b",
+    "pl": "Rzadki czarny diament. Nieczęsto się go znajduje, więc górnicy uważają go za błogosławieństwo."
+  },
+  "AdamantBar.Description": {
+    "en": "3bca3daa",
+    "pl": "Sztabka oczyszczonego adamantu, jeszcze mocniejszego niż żelazo."
+  },
+  "AdamantKey.Description": {
+    "en": "96a21cc4",
+    "pl": "Adamantowy klucz, zrobiony specjalnie do bram w kopalniach."
+  },
+  "AdvancedEarthFertilizer.Description": {
+    "en": "b83b29e8",
+    "pl": "Nawóz bogaty w magię ziemi. Znacznie zwiększa plony."
+  },
+  "AdvancedFireFertilizer.Description": {
+    "en": "95920752",
+    "pl": "Nawóz bogaty w magię ognia. Rośliny rosną po nim znacznie szybciej."
+  },
+  "AdvancedMagicFertilizerRecipe.Description": {
+    "en": "cb09b8e8",
+    "pl": "Odblokuj wszystkim graczom możliwość robienia zaawansowanego magicznego nawozu!"
+  },
+  "AdventurerPotion.Description": {
+    "en": "58278b55",
+    "pl": "Dzika niebieska mikstura. Można by zgadywać, że smakuje jak mięso."
+  },
+  "AdventurersBarrelPotion.Description": {
+    "en": "9f7b3744",
+    "pl": "Chcesz mieć ostry wygląd? W takim razie to mikstura dla ciebie."
+  },
+  "AirMagePotion.Description": {
+    "en": "da2f0da0",
+    "pl": "Musująca pomarańczowa mikstura. Jeśli się jej nie obciąży, od razu odfrunie."
+  },
+  "Amethyst.Description": {
+    "en": "e51ea324",
+    "pl": "Cudownie fioletowy ametyst, wydobyty z głębi ziemi."
+  },
+  "AngelicPotion.Description": {
+    "en": "0aaa38d6",
+    "pl": "Idealnie biała mikstura, a nad nią unosi się maleńka aureola. Jaka urocza!"
+  },
+  "AnimalFeeder.Description": {
+    "en": "f8d5add8",
+    "pl": "Sam karmi zwierzęta."
+  },
+  "AnimalNameTag.Description": {
+    "en": "9303dc2b",
+    "pl": "Specjalna zawieszka, dzięki której możesz nadać imię swoim pupilom i zwierzętom z obory."
+  },
+  "Antler.Description": {
+    "en": "d0bb7b83",
+    "pl": "Gdy dobrze się przyjrzeć, widać, że to poroże pokrywają maleńkie łuski."
+  },
+  "AppleCore.Description": {
+    "en": "8ac934f2",
+    "pl": "To lśniące, czerwone jabłko. A przynajmniej to, co z niego zostało."
+  },
+  "ApprenticePotion.Description": {
+    "en": "ccced66a",
+    "pl": "Łagodna pomarańczowa mikstura. Pachnie jak wnętrze wysłużonej kuźni, ale w sumie całkiem miło."
+  },
+  "ArchmagePotion.Description": {
+    "en": "4e40808d",
+    "pl": "Ognistoczerwona mikstura. Zapieczętowano ją woskiem z herbem Sun Haven."
+  },
+  "AssassinsPotion.Description": {
+    "en": "b3532565",
+    "pl": "Pachnie orzechami z leciutką nutą zardzewiałego sztyletu. Pewnie smakuje równie dziwnie, jak pachnie."
+  },
+  "AssistantsPotion.Description": {
+    "en": "a90a94f5",
+    "pl": "Mikstura zielona jak liść. Wygląda na trochę lepką, jakby trudno było ją przełknąć. Hmph!"
+  },
+  "AttendantPotion.Description": {
+    "en": "4cdd5c6e",
+    "pl": "Mikstura w kształcie księżyca, która migocze przyćmionym blaskiem samotnej leśnej nocy."
+  },
+  "BabyBinky.Description": {
+    "en": "f9b4c972",
+    "pl": "W pierwszych dniach niemowlęta rosną jak na drożdżach. Smoczek uspokoi je w najgorszych chwilach."
+  },
+  "BabyBlanket.Description": {
+    "en": "7bfc1391",
+    "pl": "Idealny do zawijania bobasa!"
+  },
+  "BabyBottle.Description": {
+    "en": "57585419",
+    "pl": "Butelka lekko podgrzanego mleka, idealna dla niemowląt!"
+  },
+  "BabyRattle.Description": {
+    "en": "f9ce6af5",
+    "pl": "Grzech, grzech, grzech!"
+  },
+  "BadLuckPotion.Description": {
+    "en": "fbd89690",
+    "pl": "Rzadka mikstura jak atrament, od której bije coś dziwnego i złowrogiego. Nazwa to tylko taki żarcik... prawda?"
+  },
+  "BagOfKibble.Description": {
+    "en": "0e97afdd",
+    "pl": "Pieczone kulki karmy. Uwielbiają je psy i koty... a skoro już o tym mowa, to psi i koci Amari też."
+  },
+  "BakerPotion.Description": {
+    "en": "7a8e8240",
+    "pl": "Jasnobrązowa mikstura. Pachnie pieczonym chlebem z lekką nutą pluszaków."
+  },
+  "BananaPotion.Description": {
+    "en": "843c554f",
+    "pl": "Ta mikstura wygląda trochę jak koktajl bananowy. Może też tak smakuje?"
+  },
+  "BarnPermit.Description": {
+    "en": "3afb186c",
+    "pl": "Bez niego nie zbudujesz obory na stole budowlanym. Obora to świetne miejsce dla zwierząt!"
+  },
+  "BasicFishBait.Buff.Description": {
+    "en": "0155ecc9",
+    "pl": "Przez godzinę w minigrze wędkarskiej strefa sukcesu i strefa idealna są o 12% większe."
+  },
+  "BenchPotion.Description": {
+    "en": "e8a08e8e",
+    "pl": "Czasem chce się po prostu usiąść na ławce i popatrzeć na zachód słońca... A gdyby tak zostać ławką?"
+  },
+  "BigDeliciousCake.Description": {
+    "en": "a0c2a882",
+    "pl": "Skuś gości tym nieodparcie pysznie wyglądającym ciastem."
+  },
+  "BlackForestCakeSlice.Description": {
+    "en": "de2305e9",
+    "pl": "Warstwy tortu czekoladowego przełożone sosem wiśniowym. Jeden kawałek zaspokoi każdego łasucha."
+  },
+  "BloomAndDoomChest.Description": {
+    "en": "f013cb82",
+    "pl": "Skrzynia ze wszystkimi łupami z dodatku \"Kwiaty i zagłada\"!"
+  },
+  "BlueRoseBouquetRecipe.Description": {
+    "en": "991143aa",
+    "pl": "Odblokuj wszystkim graczom możliwość robienia bukietu niebieskich róż!"
+  },
+  "BoneGift.Description": {
+    "en": "5927cd05",
+    "pl": "Świetny prezent dla nietypowych przyjaciół!"
+  },
+  "BonusAttackDamage.Description": {
+    "en": "10c4fcb8",
+    "pl": "Na stałe zwiększa obrażenia ataku."
+  },
+  "BonusHealth.Description": {
+    "en": "bd30ad9a",
+    "pl": "Na stałe zwiększa maksymalne zdrowie. Zniesiesz więcej obrażeń, zanim zemdlejesz!"
+  },
+  "BonusMana.Description": {
+    "en": "736716a4",
+    "pl": "Na stałe zwiększa maksymalną manę. Rzucisz więcej zaklęć, zanim się wyczerpie!"
+  },
+  "BonusMovementSpeed.Description": {
+    "en": "107b7e62",
+    "pl": "Na stałe zwiększa szybkość ruchu."
+  },
+  "BonusSpellDamage.Description": {
+    "en": "30a422ef",
+    "pl": "Na stałe zwiększa obrażenia zaklęć."
+  },
+  "BookwormPotion.Description": {
+    "en": "ae54a9f1",
+    "pl": "Podobno tę miksturę destyluje się z plazmy pewnego rodzaju zjawy. No to do dna?"
+  },
+  "BreathStone.Description": {
+    "en": "e89fb825",
+    "pl": "Dziwny kamień z dna oceanu. Dzięki pradawnemu zaklęciu ten, kto go trzyma, może oddychać pod wodą. Nie wiadomo czemu, ale moc kamienia wydaje się dziwna i... obca."
+  },
+  "BugShell.Description": {
+    "en": "46c193da",
+    "pl": "To tylko skorupa, ale jest twardsza niż żelazo."
+  },
+  "BunnyPotion.Description": {
+    "en": "2f777819",
+    "pl": "Biała mikstura z ledwie widoczną nutą różu. Coś mówi, że smakuje marchewką."
+  },
+  "BushPotion.Description": {
+    "en": "793c448a",
+    "pl": "Kiedyś za najlepszą kryjówkę uchodziło pudło, ale nikt nie spodziewa się krzaka!"
+  },
+  "CactusPotion.Description": {
+    "en": "334d844c",
+    "pl": "Wodnista zielona mikstura. Mocno pachnie kwiatami kaktusa."
+  },
+  "CampingPotion.Description": {
+    "en": "812b80b4",
+    "pl": "Na szczęście pachnie płonącymi polanami i topiącymi się piankami, a nie na przykład wnętrzem namiotu."
+  },
+  "CandyCorn.Description": {
+    "en": "c337465f",
+    "pl": "Chyba najbardziej kontrowersyjne ze wszystkich cukierków. Podobno kto ich nie kocha, ten nie jest prawdziwym mieszkańcem Withergate."
+  },
+  "CandyCornPieces.Description": {
+    "en": "4693dbd0",
+    "pl": "Waluta Potworzyńców, przyjmowana w sklepach w metrze Withergate. Myślisz, że hodują je na cukierkowych farmach?"
+  },
+  "CardboardBoxPiece.Description": {
+    "en": "1a92d5d1",
+    "pl": "Kawałek kartonu. Gdyby mieć ich dość, może dałoby się stworzyć coś niesamowitego?"
+  },
+  "CatNip.Description": {
+    "en": "d3a5bb39",
+    "pl": "Koty zwykle pilnie strzegą tego silnego zioła, ale z wrażenia czasem trochę upuszczą."
+  },
+  "CelestialChest.Description": {
+    "en": "bc828b88",
+    "pl": "Skrzynia ze wszystkimi łupami z dodatku \"Niebiosa\"!"
+  },
+  "CentipedePotion.Description": {
+    "en": "d2f372ee",
+    "pl": "Mikstura stonogi? Czy jest coś, z czego w dzisiejszych czasach NIE robi się mikstur?"
+  },
+  "CheesySlimePotion.Description": {
+    "en": "9617584e",
+    "pl": "Wyjątkowo gęsta mikstura, która powoli przelewa się w butelce. Na pewno mocno pachnie serem."
+  },
+  "ChestPotion.Description": {
+    "en": "6e0a34be",
+    "pl": "Prawdziwym skarbem w tej skrzyni jesteś ty."
+  },
+  "Clam.Description": {
+    "en": "05444c21",
+    "pl": "Świetnie pasowałby do zupy z małży."
+  },
+  "ClawsAndPawsChest.Description": {
+    "en": "f604875b",
+    "pl": "Skrzynia ze wszystkimi łupami z dodatku \"Pazury i łapy\"!"
+  },
+  "CluckPotion.Description": {
+    "en": "0f3833ed",
+    "pl": "Mikstura w kremowym kolorze świeżych skorupek. Czy zniesiesz po niej jajko?"
+  },
+  "Coal.Description": {
+    "en": "0cb76327",
+    "pl": "Twarda bryła węgla, wydobyta z głębi ziemi."
+  },
+  "CombatEXP.Description": {
+    "en": "70dec1f6",
+    "pl": "Doświadczenie w umiejętności walki."
+  },
+  "CombatSkillTome.Description": {
+    "en": "f6268c95",
+    "pl": "Mistyczna księga, nasycona samą esencją walki. Jej lektura daje większą biegłość i doświadczenie w boju."
+  },
+  "CopperBar.Description": {
+    "en": "a6bcc405",
+    "pl": "Sztabka oczyszczonej miedzi. Nie jest to najmocniejszy metal, ale wystarczy."
+  },
+  "CopperKey.Description": {
+    "en": "c20f42b0",
+    "pl": "Miedziany klucz, zrobiony specjalnie do bram w kopalniach."
+  },
+  "CoralChunk.Description": {
+    "en": "d354879c",
+    "pl": "To bryła koralowca, ale jest twarda jak skała."
+  },
+  "CoralPiece.Description": {
+    "en": "3160d7b2",
+    "pl": "To tylko kawałek koralowca, ale jest twardy jak skała."
+  },
+  "CorsairPotion.Description": {
+    "en": "0383d25e",
+    "pl": "Mikstura zalana wodą morską... Wygląda na BARDZO kwaśną."
+  },
+  "CrocScale.Description": {
+    "en": "9f0bf564",
+    "pl": "Dawno temu w dzikich bagnach Withergate żyły groźne krokodyle. Odkąd demony zbudowały tu miasto, całkiem nieźle przystosowały się do życia w kanałach."
+  },
+  "CrystalCluster.Description": {
+    "en": "89ad2700",
+    "pl": "Małe skupisko kryształów. Wyglądają na świeżo powstałe i kipią maną."
+  },
+  "CutStumpPotion.Description": {
+    "en": "54f3a635",
+    "pl": "Wypij miksturę, zostań pniakiem. Plan idealny."
+  },
+  "Dandelion.Description": {
+    "en": "745a7ff3",
+    "pl": "Wyhodował go potwór Weedil. Wbrew pozorom ten \"kwiat\" to tak naprawdę chwast."
+  },
+  "DarknessEssence.Description": {
+    "en": "74293c51",
+    "pl": "Gęsta kropla mrocznej energii. Dziwnie przypomina manę, ale... jest w niej coś wypaczonego i złego."
+  },
+  "DeadCrop.Description": {
+    "en": "c53295ac",
+    "pl": "Uschnięta i krucha. Wygląda, jakby te pnącza nie dostały dość energii..."
+  },
+  "DeadHardwood.Description": {
+    "en": "2020a9b1",
+    "pl": "Ożywiona po śmierci kłoda nawiedzonego drzewa o twardym drewnie, gotowa, by pociąć ją na deski."
+  },
+  "DeadHardwoodPlank.Description": {
+    "en": "20a75eb7",
+    "pl": "Noc żywych desek? E tam, to tylko ciężka deska z martwego drewna. Używa się jej w rzemiośle Withergate."
+  },
+  "DeadHeavystone.Description": {
+    "en": "a69415dd",
+    "pl": "Wyjątkowo twardy ciemny kamień z nawiedzonych lasów Withergate. Nie wiadomo czemu, ale coś w nim wydaje się... nie tak."
+  },
+  "DeadLog.Description": {
+    "en": "fc33b387",
+    "pl": "Ożywiona po śmierci kłoda nawiedzonego drzewa, gotowa, by pociąć ją na deski."
+  },
+  "DeadPlank.Description": {
+    "en": "d13ea328",
+    "pl": "Noc żywych desek? E tam, to tylko deska z martwego drewna. Używa się jej w rzemiośle Withergate."
+  },
+  "DeadStone.Description": {
+    "en": "500ed738",
+    "pl": "Ciemny kamień z nawiedzonych lasów Withergate. Nie wiadomo czemu, ale coś w nim wydaje się... nie tak."
+  },
+  "DeepSeaChest.Description": {
+    "en": "0f93df64",
+    "pl": "Skrzynia ze wszystkimi łupami z dodatku \"Głębiny\"!"
+  },
+  "DeerPotion.Description": {
+    "en": "5209239a",
+    "pl": "Gęsta brązowa mikstura, od której bije dziwna aura leśnego wdzięku."
+  },
+  "DeliciousPotion.Description": {
+    "en": "e0ac40aa",
+    "pl": "Nazwa chyba pasuje, ta mikstura wygląda absolutnie przepysznie."
+  },
+  "DemolitionKit.Description": {
+    "en": "ed70f11b",
+    "pl": "Nie podoba ci się miejsce domu albo obory? Po prostu przenieś je gdzie indziej!"
+  },
+  "Diamond.Description": {
+    "en": "6df1a8dd",
+    "pl": "Najlepszy przyjaciel człowieka."
+  },
+  "Diapers.Description": {
+    "en": "718150ad",
+    "pl": "Będzie ich trzeba NAPRAWDĘ dużo..."
+  },
+  "DoctorPotion.Description": {
+    "en": "a3b0d481",
+    "pl": "Gładka szara mikstura. Pachnie lekarskimi szpatułkami i wacikami."
+  },
+  "Doubloons.Description": {
+    "en": "0890c6cc",
+    "pl": "Stare monety, wypolerowane na wysoki połysk i opatrzone oficjalną pieczęcią Głębin."
+  },
+  "Dragonfly.Description": {
+    "en": "93fdd623",
+    "pl": "Wielkie oczy, cztery skrzydła i ani krzty strachu!"
+  },
+  "DragonPotion.Description": {
+    "en": "a0c51aca",
+    "pl": "Biała i chłodna z koloru, a w rękach bardzo ciepła."
+  },
+  "DragonScale.Description": {
+    "en": "c163fada",
+    "pl": "Jest maleńka w porównaniu z łuską dorosłego smoka, a mimo to twardsza niż mithril."
+  },
+  "DreamyPetChest.Description": {
+    "en": "0c2fe35f",
+    "pl": "Skrzynia ze wszystkimi łupami z dodatku \"Pupile ze snów\"!"
+  },
+  "DreamyRamChest.Description": {
+    "en": "628aaf8c",
+    "pl": "Skrzynia ze wszystkimi łupami z dodatku \"Rozmarzony baran\"!"
+  },
+  "Driftwood.Description": {
+    "en": "0b704374",
+    "pl": "Trochę nasiąkło wodą podczas dryfowania, ale i tak wyjdą z niego dobre deski."
+  },
+  "DrillBit.Description": {
+    "en": "2c85f968",
+    "pl": "Imponująca kończyna, idealnie przystosowana do życia pod ziemią."
+  },
+  "DummyPotion.Description": {
+    "en": "c5192f66",
+    "pl": "Mikstura w kolorze siana. Dzięki temu napojowi jeszcze nigdy nie było tak łatwo zostać kukłą."
+  },
+  "DynusBlanket.Description": {
+    "en": "f33b1f7d",
+    "pl": "Koc z wizerunkiem Dynusa, Smoka Księżyca."
+  },
+  "EarthCrystal.Description": {
+    "en": "2fe94aa5",
+    "pl": "Siła żywiołu ziemi, zastygła w kryształ."
+  },
+  "EarthRune.Description": {
+    "en": "90522d68",
+    "pl": "Magiczna runa pieczęci, w której kryje się żywioł ziemi."
+  },
+  "EconomyTicket.Description": {
+    "en": "0bad4d94",
+    "pl": "Bilet na jeden przejazd metrem Withergate. Bilet ekonomiczny częściej zawiezie cię do małej lub średniej dzielnicy.\n\n\"Po prostu każemy płacić za metro BILETAMI! Bilety to rozwiązanie wszystkich problemów! Buahaha!\" - Xyla"
+  },
+  "EliosBlanket.Description": {
+    "en": "1a61d9f9",
+    "pl": "Koc z wizerunkiem Eliosa, Smoka Słońca."
+  },
+  "ElixirOfCombat.Description": {
+    "en": "d48dac56",
+    "pl": "Eliksir uwarzony z esencji bitwy i zwycięstwa. Kto go wypije, lepiej rozumie walkę."
+  },
+  "ElixirOfExploration.Description": {
+    "en": "821ce86f",
+    "pl": "Eliksir uwarzony z esencji nieokiełznanej dziczy. Kto go wypije, lepiej rozumie eksplorację."
+  }
+}

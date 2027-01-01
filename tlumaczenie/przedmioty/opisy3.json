@@ -1,0 +1,2002 @@
+{
+  "KittysPetBed.Description": {
+    "en": "b975a617",
+    "pl": "Zdaniem Kitty legowisk nigdy za wiele."
+  },
+  "KittysBanquetTable.Description": {
+    "en": "5f1a9fdd",
+    "pl": "Prawdziwa uczta! A przynajmniej stół dość duży, by ją pomieścić."
+  },
+  "KittysNappingChair.Description": {
+    "en": "df07ad9a",
+    "pl": "Na tym krześle odbyła się niejedna kocia drzemka."
+  },
+  "KittysNappingCouch.Description": {
+    "en": "5aa75f3b",
+    "pl": "Dość duża, by się na niej rozłożyć, gdy drzemka jest naprawdę głęboka."
+  },
+  "KittysVanity.Description": {
+    "en": "0034c2b5",
+    "pl": "Jedna z wielu toaletek Kitty. Miała nadzieję, że weźmiesz od niej chociaż tę jedną."
+  },
+  "KittysBed.Description": {
+    "en": "752a103a",
+    "pl": "Pod poduszkami schowano kilka pluszowych myszek, ale przez taki stos prawie ich nie czuć."
+  },
+  "KittysEndTable.Description": {
+    "en": "7c1068d4",
+    "pl": "Kitty trzyma na tym stoliku zapasową kocią zabawkę, tak na wszelki wypadek."
+  },
+  "KittysLamp.Description": {
+    "en": "7ca3a95b",
+    "pl": "Ta lampa bez dwóch zdań należy do Kitty."
+  },
+  "KittysTable.Description": {
+    "en": "c61cecc1",
+    "pl": "Łapki precz ze stołu, proszę!"
+  },
+  "KittysPawPrintRug.Description": {
+    "en": "24ba7985",
+    "pl": "Odciski łapek to nie ozdoba. Kitty po prostu nie umyła swojemu kociakowi nóg po farbowaniu."
+  },
+  "KittysCatHeadRug.Description": {
+    "en": "2a69cca4",
+    "pl": "Mrrrucząco idealne dywany w stylu Kitty do twojego domu."
+  },
+  "KittyPlushie.Description": {
+    "en": "cd8dd4ae",
+    "pl": "Oto przeurocza Kitty. W pluszu."
+  },
+  "BakerWrappedWig.Description": {
+    "en": "1e0a8ece",
+    "pl": "Solidny kawał materiału, który trzyma włosy z dala, gdy pracujesz w piekarni."
+  },
+  "FrillyApronSet.Description": {
+    "en": "e645a82a",
+    "pl": "Uroczy fartuszek z ozdobnymi falbankami."
+  },
+  "BaguetteBeretWig.Description": {
+    "en": "3948b362",
+    "pl": "Mmm, pachnie świeżą bagietką."
+  },
+  "CozyBakerSweater.Description": {
+    "en": "e56ee5da",
+    "pl": "Przytulny sweter na chłodne noce w Regionie Północnym."
+  },
+  "CozyBakerSkirt.Description": {
+    "en": "c384bcf1",
+    "pl": "Przytulna spódnica na chłodne noce w Regionie Północnym."
+  },
+  "CookieBunWig.Description": {
+    "en": "853bd4dc",
+    "pl": "Nie, to nie bułeczki! To ciastka!"
+  },
+  "WarmHeartScarfShirt.Description": {
+    "en": "f8262d3f",
+    "pl": "Gruby szalik, który wygląda na domową robotę."
+  },
+  "WarmHeartPants.Description": {
+    "en": "951873ca",
+    "pl": "Może to przez miłość, z jaką je uszyto, ale te spodnie po prostu ogrzewają serce."
+  },
+  "BakerHeroSet.Description": {
+    "en": "ca5cb448",
+    "pl": "Szczerze mówiąc, pieczenie ciastek i ciast to całkiem bohaterskie zajęcie."
+  },
+  "LiamWig.Description": {
+    "en": "71ac2ec9",
+    "pl": "Jak widać, Liam nie zawsze ma rano czas, by okiełznać włosy."
+  },
+  "LiamShirt.Description": {
+    "en": "06a82a0a",
+    "pl": "Puchaty wełniany płaszcz w ulubionym kolorze Liama: brązowym."
+  },
+  "LiamShorts.Description": {
+    "en": "bbf08f6b",
+    "pl": "Stare szczęśliwe szorty Liama. Czemu postanowił się ich pozbyć?"
+  },
+  "AwardWinningWig.Description": {
+    "en": "d7157157",
+    "pl": "Liam uczesał się wyjątkowo elegancko w dniu, gdy wygrał konkurs wypieków w rodzinnym mieście."
+  },
+  "AwardWinningSet.Description": {
+    "en": "42583b24",
+    "pl": "Ubranie dość eleganckie, by odebrać w nim nagrodę."
+  },
+  "FireMageWig.Description": {
+    "en": "1a8f5994",
+    "pl": "Czupryna ognistorudych włosów na miarę twojego talentu do magii."
+  },
+  "FireMageSet.Description": {
+    "en": "eb5d34fe",
+    "pl": "Ogień to najbardziej niszczycielska szkoła magii, a magowie ognia muszą uważać, by nie przypalić sobie pięknych szat."
+  },
+  "MageStudentSet.Description": {
+    "en": "eab4585d",
+    "pl": "Studenci magii z Wielkiej Akademii muszą nosić ubrania, które tłumią magię i pomagają okiełznać moc."
+  },
+  "MageMasterSet.Description": {
+    "en": "ecf80324",
+    "pl": "Kto zostaje Arcymagiem, ten powinien wyglądać na Arcymaga w każdym calu."
+  },
+  "InauguralArchmageSet.Description": {
+    "en": "fe54dff4",
+    "pl": "Dzień zaprzysiężenia Arcymaga to wielkie święto, bo spośród magów, którzy o tym marzą, udaje się to tylko nielicznym."
+  },
+  "ArchmageTeacherSet.Description": {
+    "en": "5be44e22",
+    "pl": "Jedyną rzeczą trudniejszą od bycia Arcymagiem może być szkolenie magów, którzy dopiero chcą nimi zostać."
+  },
+  "LuciaPantSet.Description": {
+    "en": "82cf92ce",
+    "pl": "\"W żadnym dniu nie wyglądałaś piękniej niż w dniu ukończenia szkoły. Zawsze będę z ciebie dumny.\" - dziadek Luciano"
+  },
+  "WinterMoonWig.Description": {
+    "en": "ea6fba45",
+    "pl": "Lucius zmaga się z odwiecznym pytaniem: długie włosy czy krótkie?"
+  },
+  "WinterMoonSweater.Description": {
+    "en": "829715da",
+    "pl": "Wiesz, nocą w lesie robi się chłodno."
+  },
+  "WinterMoonGloves.Description": {
+    "en": "21ba7f5e",
+    "pl": "Dzięki nim palce Luciusa nie marzły nocą w lesie. Jest pewien, że tobie też się przydadzą."
+  },
+  "WinterMoonPants.Description": {
+    "en": "c2afcc27",
+    "pl": "Te buty są idealne do wędrówek przez głęboki leśny śnieg."
+  },
+  "LuciusWig.Description": {
+    "en": "1057f14c",
+    "pl": "Marzą ci się odlotowe włosy Luciusa? No jasne!"
+  },
+  "LuciusShirt.Description": {
+    "en": "5903f6dd",
+    "pl": "Prosta peleryna, którą Lucius często się owija. Taka koszulo-poncho-szata czy coś."
+  },
+  "LuciusShoes.Description": {
+    "en": "8b5d46c6",
+    "pl": "Standardowe buty ze Świątyni Księżyca."
+  },
+  "MoonElfPleatherHat.Description": {
+    "en": "e62efa79",
+    "pl": "Ze sztucznej skóry najwyższej jakości, czyli skóry z roślin."
+  },
+  "MoonElfSet.Description": {
+    "en": "e6d9f7f1",
+    "pl": "Dla tych, którzy chcą godnie wyglądać w świątyni."
+  },
+  "ElvenSpaceSet.Description": {
+    "en": "c086e212",
+    "pl": "Elfy ze Świątyni mają własny styl i wygląd, a ich zamknięta społeczność trzyma go w tajemnicy."
+  },
+  "FormalElvenTopHat.Description": {
+    "en": "dafa1d95",
+    "pl": "\"Lucius, już ci mówiłem... Pozbądź się tego głupiego kapelusza!\" - starszy Plato."
+  },
+  "FormalElvenSet.Description": {
+    "en": "794609c5",
+    "pl": "Uroczysty strój ze Świątyni na uroczyste sprawy w Świątyni."
+  },
+  "MoonTempleHeadband.Description": {
+    "en": "8dd4dd03",
+    "pl": "Taką opaskę często noszą we włosach młodsi bywalcy Świątyni."
+  },
+  "MoonTempleDress.Description": {
+    "en": "709e8cb7",
+    "pl": "Błyszcząca sukieneczka, która migocze jak nocne niebo."
+  },
+  "MoonTempleShoes.Description": {
+    "en": "935a422b",
+    "pl": "Drewniane pantofle, których stukot niesie się echem po całej Świątyni."
+  },
+  "BlacksmithFlowerBandana.Description": {
+    "en": "36d87248",
+    "pl": "Lynn lubi czasem wpiąć kwiat we włosy do pracy. To prawda, że kwiat zwykle spala się na popiół w ogniu kuźni, ale i tak..."
+  },
+  "BlacksmithSet.Description": {
+    "en": "f212e517",
+    "pl": "Gruba skóra, która chroni przed odpryskami żużlu i innymi paskudnymi drobiazgami."
+  },
+  "BlacksmithDirtySet.Description": {
+    "en": "f05acdb6",
+    "pl": "Wygląda na to, że Lynn trochę to pobrudziła. No, może BARDZO."
+  },
+  "EasternRegionHat.Description": {
+    "en": "0e703f43",
+    "pl": "Wełniany kapelusz w stylu Regionu Wschodniego."
+  },
+  "EasternRegionSet.Description": {
+    "en": "d86a418c",
+    "pl": "W Regionie Wschodnim bywa dość chłodno, zwłaszcza zimą. Te ciężkie futra na pewno pomagają."
+  },
+  "EngineerSet.Description": {
+    "en": "8faead11",
+    "pl": "Inżynierowie z Regionu Wschodniego może nie mają wymyślnej techniki z Wielkiego Miasta na zachodzie, ale to dzięki nim pociągi w Czterech Regionach jeżdżą na czas."
+  },
+  "LynnWig.Description": {
+    "en": "c8b88b04",
+    "pl": "Lynn nigdy specjalnie nie dbała o fryzurę. Zawsze uważała, że włosy niech robią, co chcą."
+  },
+  "LynnShirt.Description": {
+    "en": "12d08aec",
+    "pl": "Stara koszula, którą Lynn często nosiła w domu, w Regionie Wschodnim."
+  },
+  "LynnGloves.Description": {
+    "en": "3bbbda61",
+    "pl": "Stare rękawiczki, które Lynn często nosiła w domu, w Regionie Wschodnim."
+  },
+  "LynnPants.Description": {
+    "en": "e970177c",
+    "pl": "Stare spodnie, które Lynn często nosiła w domu, w Regionie Wschodnim."
+  },
+  "CasualEasternSet.Description": {
+    "en": "86bdeeae",
+    "pl": "W Regionie Wschodnim ubierają się raczej skromnie. To zwyczajni ludzie, którzy żyją swoim życiem."
+  },
+  "AngelicFloralWig.Description": {
+    "en": "11125429",
+    "pl": "Fryzura spięta koralikami z białego obsydianu z dalekiej Wieczności."
+  },
+  "WideSpreadWings.Description": {
+    "en": "71a83fbb",
+    "pl": "No co? Niektóre anioły po prostu mają sterczące skrzydła."
+  },
+  "AngelicFloralDress.Description": {
+    "en": "fa0dbf83",
+    "pl": "Jedna z ulubionych sukienek Miyeon... W której już nigdy nie chodzi. No cóż, może ty ją chcesz?"
+  },
+  "AngelicFloralShoes.Description": {
+    "en": "4f61bb22",
+    "pl": "Eleganckie buty. Nie są najwygodniejsze, ale na pewno wyglądają ślicznie."
+  },
+  "ClassyAngelicWig.Description": {
+    "en": "c7675b74",
+    "pl": "Najbardziej szykowne anioły z Niebios często wplatają we fryzurę skrzydła. No przecież to wygląda super!"
+  },
+  "ClassyAngelicDress.Description": {
+    "en": "a65a2ef9",
+    "pl": "Delikatne pióra z czystego światła. Na tym świecie nie ma nic bardziej szykownego."
+  },
+  "ClassyAngelicShoes.Description": {
+    "en": "10ce2966",
+    "pl": "Wyrzeźbione z najlepszego białego obsydianu po tej stronie Niebios (no, szczerze mówiąc, po każdej ich stronie)."
+  },
+  "ShootingStarWig.Description": {
+    "en": "484aff8b",
+    "pl": "Migocząca gwiazda, którą złapano, gdy spadała przez Wieczność, i posadzono na tej uroczej fryzurce."
+  },
+  "ShootingStarSet.Description": {
+    "en": "ed61fd6d",
+    "pl": "Utkany w 100% z prawdziwego pyłu spadających gwiazd. Bez żartów."
+  },
+  "FoldedTightWings.Description": {
+    "en": "ee6423c4",
+    "pl": "Złożone skrzydła to oznaka szacunku, powściągliwości i klasy."
+  },
+  "SettingSunWig.Description": {
+    "en": "e9655c68",
+    "pl": "Aureola w stylu \"zachodzące słońce\", bardzo popularna wśród zbuntowanych nastolatków w Niebiosach."
+  },
+  "SettingSunDress.Description": {
+    "en": "1e33f8c5",
+    "pl": "Klejnoty w tej sukience lśnią jak zachodzące słońce."
+  },
+  "SettingSunBoots.Description": {
+    "en": "26b3f5ac",
+    "pl": "Klejnoty w tych butach lśnią jak zachodzące słońce."
+  },
+  "FluffyFeatheredWings.Description": {
+    "en": "34c68eff",
+    "pl": "Napuszone i gotowe do lotu."
+  },
+  "RisingSunWig.Description": {
+    "en": "9107487b",
+    "pl": "Aureola w stylu \"wschodzące słońce\", klasyczny wybór porządnych obywateli Niebios."
+  },
+  "RisingSunDress.Description": {
+    "en": "a0cac09d",
+    "pl": "Złote pasy tej sukienki lśnią, jakby sama była wschodzącym słońcem."
+  },
+  "RisingSunShoes.Description": {
+    "en": "ec38116a",
+    "pl": "Złote pasy tych butów lśnią, jakby same były wschodzącym słońcem."
+  },
+  "AngelicKeunMeoriWig.Description": {
+    "en": "3fb16ba3",
+    "pl": "Fryzura keun meori z lśniącym niebiańskim akcentem."
+  },
+  "TraditionalAngelicGown.Description": {
+    "en": "e3fa4435",
+    "pl": "Zwiewna suknia, często noszona na wytwornych wieczorach w Niebiosach."
+  },
+  "SimpleSunWig.Description": {
+    "en": "a9df4b97",
+    "pl": "Aureola w stylu \"zwykłe słońce\" dla tych, którzy widzą klasę w skromności."
+  },
+  "SimpleAngelicCoat.Description": {
+    "en": "9c8d8365",
+    "pl": "Prosty płaszcz spięty eterycznym skrzydłem."
+  },
+  "SimpleAngelicPants.Description": {
+    "en": "031cf093",
+    "pl": "Zwykłe spodnie. A przynajmniej tak zwykłe, jak tylko mogą być magiczne anielskie spodnie."
+  },
+  "AngelicFlippedWig.Description": {
+    "en": "6efbee79",
+    "pl": "Zabawna i sportowa fryzura z wywiniętymi końcówkami, a nad nią prosta złota aureola."
+  },
+  "AngelicTunic.Description": {
+    "en": "bcbb5060",
+    "pl": "Tunika z anielskich skrzydeł, bardzo miękka i delikatna."
+  },
+  "AngelicPants.Description": {
+    "en": "d2252e32",
+    "pl": "Spodnie bez wątpienia godne Niebios."
+  },
+  "BasicClassyWig.Description": {
+    "en": "0106284b",
+    "pl": "Aureola w stylu \"słońce w południe\", zwykła, a mimo to całkiem szykowna."
+  },
+  "SharpAngelicWings.Description": {
+    "en": "1f5eb899",
+    "pl": "W dzieciństwie Miyeon przymierzała się do układania skrzydeł w taki... \"niegrzeczny\" sposób."
+  },
+  "BasicClassyDress.Description": {
+    "en": "99db96b9",
+    "pl": "Jedna z prostych sukienek Miyeon. Wybrała ją dla niej mama."
+  },
+  "BasicClassyPants.Description": {
+    "en": "cc487d0d",
+    "pl": "Jedne z prostych legginsów Miyeon. Wybrała je dla niej mama."
+  },
+  "MessyShortWig.Description": {
+    "en": "21b62eb8",
+    "pl": "Jak widać, nawet w Niebiosach wstaje się z potarganymi włosami."
+  },
+  "DraggingWings.Description": {
+    "en": "b237503a",
+    "pl": "Ciągłe trzymanie skrzydeł na baczność robi się nudne. Czasem miło jest po prostu... pozwolić im opaść."
+  },
+  "AngelicHanbok.Description": {
+    "en": "8465bb84",
+    "pl": "Szata w stylu hanboku, dostosowana do mody w Niebiosach."
+  },
+  "AngelicHanbokPants.Description": {
+    "en": "be07de11",
+    "pl": "Spodnie do szaty w stylu hanboku, dostosowane do mody w Niebiosach."
+  },
+  "AgedAngelWig.Description": {
+    "en": "b57897a2",
+    "pl": "Anioły się starzeją, choć niezwykle powoli. I robią to z największym wdziękiem."
+  },
+  "AgedAngelDress.Description": {
+    "en": "325172a2",
+    "pl": "Prosta, ale elegancka sukienka dla anioła, który woli żyć odrobinę wolniej."
+  },
+  "AgedAngelPants.Description": {
+    "en": "0dc7193f",
+    "pl": "Proste, ale eleganckie spodnie dla anioła, który woli żyć odrobinę wolniej."
+  },
+  "ElegantBowlCut.Description": {
+    "en": "7390f8eb",
+    "pl": "Taa... Przykro nam, ale nawet w Niebiosach fryzura od garnka nie wygląda dobrze."
+  },
+  "ElegantFlowySet.Description": {
+    "en": "869fa0a0",
+    "pl": "Płynie jak światło po nocnym niebie."
+  },
+  "ArmoredCrest.Description": {
+    "en": "9424be86",
+    "pl": "Przyłbica Korpusu Rycerzy Wielkiej Armii. Nathaniel myślał kiedyś o wstąpieniu do niego, ale uznał, że woli dowodzić koszarami."
+  },
+  "ArmoredCape.Description": {
+    "en": "c8a54e8d",
+    "pl": "Peleryna Korpusu Rycerzy Wielkiej Armii. Nathaniel myślał kiedyś o wstąpieniu do niego, ale uznał, że woli dowodzić koszarami."
+  },
+  "ArmoredSet.Description": {
+    "en": "34ff1b39",
+    "pl": "Zbroja Korpusu Rycerzy Wielkiej Armii. Nathaniel myślał kiedyś o wstąpieniu do niego, ale uznał, że woli dowodzić koszarami."
+  },
+  "PrincessoftheBarracksSet.Description": {
+    "en": "8bec9de3",
+    "pl": "Nathaniel znalazł te niezwykłe rzeczy w tajnej skrytce Rozy. Roza zapewniła kapitana, że to tylko jakieś przypadkowe graty, naprawdę..."
+  },
+  "NathanielWig.Description": {
+    "en": "fdd001ee",
+    "pl": "NIE uwierzysz, że Nathaniel nosił kiedyś taką fryzurę..."
+  },
+  "SideCapeShirt.Description": {
+    "en": "557c1cf5",
+    "pl": "Szykowna pelerynka na ramię, którą Nathaniel szpanował w młodości, w akademii przy koszarach."
+  },
+  "SideCapePants.Description": {
+    "en": "8c60b263",
+    "pl": "Szykowne buty do pelerynki, którymi Nathaniel szpanował w młodości, w akademii przy koszarach."
+  },
+  "ValkyrieSet.Description": {
+    "en": "1b599067",
+    "pl": "Korpus Walkirii to konni żołnierze walczący kopiami. W Wielkiej Armii mało kto ma tyle odznaczeń i budzi tyle westchnień."
+  },
+  "PrinceoftheBarracksSet.Description": {
+    "en": "3c28dfb5",
+    "pl": "Wygląda na to, że Pinto znów przepuścił wypłatę w sklepie z kostiumami..."
+  },
+  "KnightlyWig.Description": {
+    "en": "96a55e49",
+    "pl": "Przez krótką chwilę Nathaniel bardzo poważnie myślał o Korpusie Rycerzy. Nosił nawet ich charakterystyczną fryzurę."
+  },
+  "SweepingCapeShirt.Description": {
+    "en": "517903d5",
+    "pl": "Peleryna Wielkiej Armii, dramatycznie odrzucona na bok."
+  },
+  "SweepingCapePants.Description": {
+    "en": "4448e367",
+    "pl": "Olśniewająca ozdoba nóg!"
+  },
+  "WinterTigerHood.Description": {
+    "en": "ee144117",
+    "pl": "Grzeje uszy w zimowe chłody."
+  },
+  "WinterTigerJacket.Description": {
+    "en": "517ac348",
+    "pl": "Ciężka, a mimo to dość wygodna do walki."
+  },
+  "WinterTigerPants.Description": {
+    "en": "301318e4",
+    "pl": "Nie zostawia śladów nawet na najdelikatniejszym świeżym śniegu."
+  },
+  "WinterTigerTail.Description": {
+    "en": "4b46b875",
+    "pl": "Wtapia się w biele i szarości zimowego krajobrazu."
+  },
+  "HighSeaLoopsWig.Description": {
+    "en": "87f49ca0",
+    "pl": "Ładne włosy upięte w ciasne pętle, by nie zniszczyły się na słonym morskim powietrzu."
+  },
+  "HighSeaSet.Description": {
+    "en": "5c699fba",
+    "pl": "Lekki i wygodny, a przy tym odporny na morską bryzę i sól."
+  },
+  "ShangSet.Description": {
+    "en": "d6295823",
+    "pl": "W dzieciństwie tygrys popiskiwał i był nieśmiały. Przebudził się naprawdę dopiero wtedy, gdy chłopiec stał się mężczyzną."
+  },
+  "OrangeTigerWig.Description": {
+    "en": "a5c068c2",
+    "pl": "Tygrysi Amari lubią odważne kolory, na przykład lśniące złote włosy."
+  },
+  "OrangeTigerSet.Description": {
+    "en": "aeb40ba5",
+    "pl": "Pełno tu rozdarć i dziur. Shang musiał przeżyć w tym stroju niejedną przygodę."
+  },
+  "OrangeTigressWig.Description": {
+    "en": "afe764b2",
+    "pl": "Gęsta grzywa, jaką nosi każda tygrysica Amari."
+  },
+  "OrangeTigressSet.Description": {
+    "en": "c01ac469",
+    "pl": "Delikatny i uroczy, ale bez wątpienia to wciąż strój tygrysa."
+  },
+  "SilverTigerWig.Description": {
+    "en": "e36a682a",
+    "pl": "Dzikie włosy nieokiełznanego wojownika."
+  },
+  "SilverTigerSet.Description": {
+    "en": "e6fa2096",
+    "pl": "Dzikie szaty nieokiełznanego wojownika."
+  },
+  "ShangTigerTail.Description": {
+    "en": "06a778f3",
+    "pl": "Kim jest tygrysi Amari bez swojego tygrysiego ogona?"
+  },
+  "SilverTigressWig.Description": {
+    "en": "8aefabd8",
+    "pl": "Wytworne i gładkie jak u każdego szanującego się tygrysa."
+  },
+  "SilverTigressSet.Description": {
+    "en": "cd783940",
+    "pl": "Dzikie futra, które porywa każdy szybki ruch."
+  },
+  "VineCrown.Description": {
+    "en": "1cb110e7",
+    "pl": "Vaan uwielbia dramatyzm czegoś tak prostego jak korona z pnączy."
+  },
+  "WildWindWig.Description": {
+    "en": "66308512",
+    "pl": "Ktoś tu chyba złapał prąd strumieniowy, hm?"
+  },
+  "WildWindPoncho.Description": {
+    "en": "e20c1946",
+    "pl": "Grube poncho, dzięki któremu Vaan nie zamarza na kość w najzimniejszych podmuchach."
+  },
+  "WildWindSandals.Description": {
+    "en": "72d80d2a",
+    "pl": "Vaan zawsze zapina te sandały wyjątkowo mocno... Jeszcze by odfrunęły!"
+  },
+  "FeatherFlightHeadband.Description": {
+    "en": "dc736f2a",
+    "pl": "Wesoła opaska w stylu Vaana."
+  },
+  "FeatherFlightTunic.Description": {
+    "en": "816edd38",
+    "pl": "Tunika ozdobiona różnymi piórami, które Vaan znalazł podczas lotów."
+  },
+  "FeatherFlightPants.Description": {
+    "en": "16413f61",
+    "pl": "Pantalony ozdobione różnymi piórami, które Vaan znalazł podczas lotów."
+  },
+  "NaturesGiftSet.Description": {
+    "en": "c343c0b9",
+    "pl": "Prezent od Nivary dla Vaana. Nigdy mu się nie podobał."
+  },
+  "WindMageWig.Description": {
+    "en": "002ded46",
+    "pl": "Górskie wiatry naprawdę dodają fryzurze objętości!"
+  },
+  "WindMageSet.Description": {
+    "en": "847d3b25",
+    "pl": "Vaan szybko zrozumiał, że jeśli ma latać tak wysoko, jak starczy mu odwagi, musi się bardzo ciepło ubierać."
+  },
+  "NelVarianFallFeather.Description": {
+    "en": "4fdae447",
+    "pl": "Piękne pióro, które Vaan szczególnie sobie ceni."
+  },
+  "NelVarianFallShirt.Description": {
+    "en": "6ff7383d",
+    "pl": "Luźna koszula, która zdaniem Vaana pasuje do nelvariańskiej jesieni."
+  },
+  "NelVarianFallSkirt.Description": {
+    "en": "68ffcf63",
+    "pl": "Luźna spódnica, która zdaniem Vaana pasuje do nelvariańskiej jesieni."
+  },
+  "VaanWig.Description": {
+    "en": "70bed4c8",
+    "pl": "Charakterystyczny styl Vaana, specjalnie dla ciebie."
+  },
+  "VaanShirt.Description": {
+    "en": "2ae0deb2",
+    "pl": "Vaan naprawdę, ale to naprawdę zakochał się w poncho. Trudno to przesadnie podkreślić."
+  },
+  "VaanShorts.Description": {
+    "en": "c1766745",
+    "pl": "Spodnie tak... krępują. Vaan woli latać swobodnie."
+  },
+  "TrainingSet.Description": {
+    "en": "79c504a3",
+    "pl": "Z początków Vivi, gdy uczyła się nadziewać żołędzie na włócznię i polować na grzyby."
+  },
+  "WildSquirrelTail.Description": {
+    "en": "9d239e95",
+    "pl": "\"Vivian, uczesz ogon.\" \"Nie!\""
+  },
+  "AcornWig.Description": {
+    "en": "d8350a33",
+    "pl": "Żołędzie ci w głowie?"
+  },
+  "AcornShirt.Description": {
+    "en": "be0fc91b",
+    "pl": "Koszula, w której Vivi zawsze poluje na żołędzie."
+  },
+  "AcornPants.Description": {
+    "en": "3e77c174",
+    "pl": "Spodnie, w których Vivi zawsze poluje na żołędzie."
+  },
+  "SlickSquirrelTail.Description": {
+    "en": "2c470a9a",
+    "pl": "Zaczesany do tyłu leśną rosą."
+  },
+  "AmariAssassinSet.Description": {
+    "en": "74828775",
+    "pl": "Strzeż się łowczyni, bo ona... poluje na ciebie."
+  },
+  "ViviWig.Description": {
+    "en": "9e627fde",
+    "pl": "Marzy ci się styl Vivi? Tylko jej o tym nie mów!"
+  },
+  "ViviMask.Description": {
+    "en": "edc2891a",
+    "pl": "Maska jak maska, zwykłe wyposażenie łowczyni nagród."
+  },
+  "ViviShirt.Description": {
+    "en": "1446cefe",
+    "pl": "Fajna tkana koszula, którą Vivi dawno temu ukradła jakiemuś elfowi."
+  },
+  "ViviPants.Description": {
+    "en": "5b85cef9",
+    "pl": "Buciki z falbankami, które tłumią każdy dźwięk, gdy skradasz się między drzewami."
+  },
+  "ViviTail.Description": {
+    "en": "dd159c77",
+    "pl": "Mocno zwinięty ogon. Może z niecierpliwości?"
+  },
+  "WoolyWinterSet.Description": {
+    "en": "2aaf8faf",
+    "pl": "Zimą trzeba się ciepło ubrać. Chyba nie chcesz zamienić się w sopel, co?"
+  },
+  "ShortSquirrelTail.Description": {
+    "en": "1cd78440",
+    "pl": "Czasem wielki puszysty ogon tylko przeszkadza w pracy łowczyni nagród."
+  },
+  "AllNaturalSquirrelWig.Description": {
+    "en": "e75b994f",
+    "pl": "Dary wiosennych zbiorów wplecione we włosy."
+  },
+  "AllNaturalSquirrelSet.Description": {
+    "en": "664e5ad1",
+    "pl": "Lekki i prosty, akurat na wiosnę."
+  },
+  "CurledSquirrelTail.Description": {
+    "en": "0781bf7d",
+    "pl": "Zwinięty z niecierpliwości..."
+  },
+  "RamberryWoolSet.Description": {
+    "en": "6efc8e46",
+    "pl": "Wesley sam kieruje w Nel'Vari pracami nad ubraniami z wełny baranojagody. Jeszcze będzie wyznaczać trendy, on to wie."
+  },
+  "WesleysWig.Description": {
+    "en": "e183b1f1",
+    "pl": "Nabłyszczona miodem. To ulubiony kosmetyk zabieganych Nelvarian."
+  },
+  "WesleysCoat.Description": {
+    "en": "287573a3",
+    "pl": "Ciężki uroczysty płaszcz, który Wesley nosi na wyjątkowe okazje."
+  },
+  "WesleysPants.Description": {
+    "en": "b90d0089",
+    "pl": "Uroczyste spodnie, które Wesley nosi na wyjątkowe okazje."
+  },
+  "TraditionalWinterHat.Description": {
+    "en": "68d64e6f",
+    "pl": "Zimowy kapelusz tradycyjnej nelvariańskiej roboty."
+  },
+  "TraditionalWinterPoncho.Description": {
+    "en": "e0f2ab24",
+    "pl": "Zimowe poncho tradycyjnej nelvariańskiej roboty."
+  },
+  "TraditionalWinterSet.Description": {
+    "en": "5014ab8a",
+    "pl": "Zimowe spodnie tradycyjnej nelvariańskiej roboty."
+  },
+  "ElderinTrainingWig.Description": {
+    "en": "baaf3fad",
+    "pl": "\"Nigdy nie stracę z oczu tego, co ważne.\" - Wesley"
+  },
+  "ElderinTrainingSet.Description": {
+    "en": "cdc93748",
+    "pl": "Honorowe szaty, które Wesley nosił podczas nauki u starszego Gorwina."
+  },
+  "GrandTreeVineHeadband.Description": {
+    "en": "59933480",
+    "pl": "Pnącze Wielkiego Drzewa w kształcie opaski."
+  },
+  "GrandTreeSet.Description": {
+    "en": "80ae1b24",
+    "pl": "W dawnych czasach elfy z Nel'Vari oddawały cześć Wielkiemu Drzewu. Wesley odtworzył część ceremonialnych strojów, które mogły wtedy nosić."
+  },
+  "HistorianWig.Description": {
+    "en": "9229d89e",
+    "pl": "Historia jest super!"
+  },
+  "HistorianPoncho.Description": {
+    "en": "7d4d2eef",
+    "pl": "Ciepłe poncho, które pomaga przetrwać nocne nauki."
+  },
+  "HistorianGloves.Description": {
+    "en": "952131b9",
+    "pl": "Specjalne rękawiczki do delikatnych zabytków."
+  },
+  "HistorianPants.Description": {
+    "en": "ea766dea",
+    "pl": "Podobno to superwyjątkowe spodnie historyka. Tak twierdzi Wesley."
+  },
+  "WornhardtWig.Description": {
+    "en": "58b06da4",
+    "pl": "Klasyczna fryzura Wornhardta: \"przepracowany lekarz\"."
+  },
+  "WornhardtSet.Description": {
+    "en": "14c8b3fe",
+    "pl": "Lekkie ubranie z Wysp Południowych."
+  },
+  "MedicsSet.Description": {
+    "en": "5a902e1f",
+    "pl": "Pomoc medyczna jeszcze nigdy nie wyglądała tak uroczo."
+  },
+  "CleanCrewCutWig.Description": {
+    "en": "caa4994f",
+    "pl": "Lekarz powinien mieć starannie przycięte włosy. Takie są zasady."
+  },
+  "CleanSet.Description": {
+    "en": "dd595ca7",
+    "pl": "Świeżo wyprany strój lekarski, gotowy do pracy w gabinecie."
+  },
+  "HealingTouchWig.Description": {
+    "en": "4d343e88",
+    "pl": "Dwa kucyki są nie tylko urocze. Dzięki nim włosy nie wpadają do oczu podczas pracy medyka."
+  },
+  "HealingTouchFingerlessGloves.Description": {
+    "en": "b6dbc6ef",
+    "pl": "Rękawiczki bez palców dla maksymalnie taktycznego leczenia."
+  },
+  "HealingTouchDress.Description": {
+    "en": "86f1b0cb",
+    "pl": "Śnieżnobiała sukienka, na której chyba nigdy nie zostają plamy. Bez względu na to, jak brudna jest robota!"
+  },
+  "HealingTouchSandals.Description": {
+    "en": "e058b0a8",
+    "pl": "Proste sandały medyka z Wysp Południowych."
+  },
+  "FieldMedicWig.Description": {
+    "en": "a380c0cb",
+    "pl": "Obciachowa fryzura od garnka, którą noszą polowi medycy w Czterech Regionach."
+  },
+  "FieldMedicMask.Description": {
+    "en": "da2c651c",
+    "pl": "Maska ważna dla bezpieczeństwa i lekarza, i pacjenta."
+  },
+  "FieldMedicGloves.Description": {
+    "en": "fcc93446",
+    "pl": "Zrobione z grubego, magicznego materiału zwanego \"plastikiem\". Nie pozwalają przenosić żadnych zarazków, w żadną stronę."
+  },
+  "FieldMedicSet.Description": {
+    "en": "1915cba7",
+    "pl": "Wyjątkowo mocny jak na strój medyka, ale do pracy w terenie właśnie taki jest potrzebny."
+  },
+  "NurseWig.Description": {
+    "en": "4f781c3a",
+    "pl": "Pielęgniarka jest nie mniej ważna od lekarza."
+  },
+  "NurseDress.Description": {
+    "en": "762599ef",
+    "pl": "Elegancka biała suknia pielęgniarki, gotowa na trudy medycyny."
+  },
+  "NurseGloves.Description": {
+    "en": "fad899a1",
+    "pl": "Jedwabne białe rękawiczki, które mają brzydki zwyczaj niedługo pozostawać białe."
+  },
+  "NurseShoes.Description": {
+    "en": "6810f220",
+    "pl": "Próba pracy pielęgniarki w szpilkach? To nie takie łatwe, jak się wydaje!"
+  },
+  "DemonQueenSet.Description": {
+    "en": "1a7c449b",
+    "pl": "Niech żyje królowa."
+  },
+  "XylaWig.Description": {
+    "en": "6669afb9",
+    "pl": "Czasem Xyla zmienia styl, ale zawsze daje z siebie więcej niż wszystko."
+  },
+  "XylaShirt.Description": {
+    "en": "03402d61",
+    "pl": "Stara koszula, którą Xyla często nosiła, zanim awansowała do rady Withergate."
+  },
+  "XylaSleeves.Description": {
+    "en": "4b44f575",
+    "pl": "Stare rękawy, które Xyla często nosiła, zanim awansowała do rady Withergate."
+  },
+  "XylaPants.Description": {
+    "en": "d355716c",
+    "pl": "Stare buty, które Xyla często nosiła, zanim awansowała do rady Withergate."
+  },
+  "ArchitectWig.Description": {
+    "en": "29e07196",
+    "pl": "Gdy praca architektki pochłaniała Xylę bez reszty, jej fryzura bywała trochę w nieładzie."
+  },
+  "ArchitectSet.Description": {
+    "en": "baf5bc08",
+    "pl": "Oficjalny strój architektki, który Xyla zrobiła sama. Gdy go wkłada, wszystkie małe budyneczki ruszają się i tańczą na jej rozkaz!"
+  },
+  "ArchitectTail.Description": {
+    "en": "b9bbe7ae",
+    "pl": "Czarny ogon poplamiony atramentem."
+  },
+  "WithercouncilSet.Description": {
+    "en": "4b718581",
+    "pl": "Uroczysty strój Xyla zniesie, ale tylko przez chwilę. Z naciskiem na \"chwilę\"."
+  },
+  "QueensGambitSet.Description": {
+    "en": "8b745929",
+    "pl": "Może ród królów Withergate dobiegł kresu?"
+  },
+  "DesignerSet.Description": {
+    "en": "a0164f91",
+    "pl": "Xyla spróbowała kiedyś swoich pazurów w projektowaniu mody i poszło jej całkiem nieźle. Jeśli wierzyć jej słowom."
+  },
+  "FishyPirateWig.Description": {
+    "en": "164d952c",
+    "pl": "Wspaniały piracki kapelusz, który Zaria odebrała pokonanemu rywalowi."
+  },
+  "FishyPirateSet.Description": {
+    "en": "dfe0369e",
+    "pl": "Wielu piratów próbowało stawić czoła Korsarce Redwash. Wszyscy tak samo: krótko."
+  },
+  "SmugglersSet.Description": {
+    "en": "9a4dee18",
+    "pl": "Marni przemytnicy noszą ciemne kaptury i przemykają w cieniu. Wielcy przemytnicy noszą, co chcą."
+  },
+  "ShelltasticWig.Description": {
+    "en": "cc1d01d8",
+    "pl": "Życie w Głębinach ma tę zaletę, że do nowej fryzury wystarczy jedna muszla."
+  },
+  "SeaweedSet.Description": {
+    "en": "5e0f9db6",
+    "pl": "Zarii nieobce są trudne warunki. Zrobiła ten strój z wodorostów w potrzebie i z jakiegoś powodu postanowiła go zachować."
+  },
+  "OceanBeautyWig.Description": {
+    "en": "b6a6dc68",
+    "pl": "Zaria prędzej by umarła, niż pokazała się w takiej fryzurze."
+  },
+  "OceanBeautyDress.Description": {
+    "en": "cfbc5992",
+    "pl": "\"Nie, dzięki.\" - Zaria."
+  },
+  "CorsairWig.Description": {
+    "en": "618fe1d6",
+    "pl": "Krzykliwy kapelusz korsarza. Nie do końca w stylu Zarii, ale trzyma go do kolekcji."
+  },
+  "CorsairCloak.Description": {
+    "en": "f0a3b9c4",
+    "pl": "Ciężki płaszcz, który pomaga znieść najgorsze zimno Głębin."
+  },
+  "CorsairGloves.Description": {
+    "en": "a512e125",
+    "pl": "Twarda morska skóra, która nie zawiedzie nawet przy najcięższej robocie."
+  },
+  "CorsairPants.Description": {
+    "en": "332dcc95",
+    "pl": "Opancerzone nogawice. W fachu Zarii to ważne."
+  },
+  "ZariaWig.Description": {
+    "en": "f80a69d7",
+    "pl": "\"Jak to \"ładne masz dziś włosy\"?!\" - Zaria"
+  },
+  "ZariaSet.Description": {
+    "en": "023eac2c",
+    "pl": "Część oryginalnego stroju Zarii, Korsarki Redwash."
+  },
+  "PhoenixGuardianSet.Description": {
+    "en": "fd5dd173",
+    "pl": "Strażnicy feniksa to wojownicy, którzy przysięgli bronić magów, którym służą."
+  },
+  "PhoenixPrincessSet.Description": {
+    "en": "4a919c81",
+    "pl": "Kto zostanie księżniczką feniksa?"
+  },
+  "PhoenixCaretakerSet.Description": {
+    "en": "e37902c1",
+    "pl": "Feniksy to bardzo delikatne ptaki i wymagają wprawnej ręki. Właśnie tym zajmuje się ten odłam wyznawców feniksa."
+  },
+  "PhoenixPrinceSet.Description": {
+    "en": "722b8ead",
+    "pl": "Kto zostanie księciem feniksa?"
+  },
+  "RisenPhoenixHood.Description": {
+    "en": "1fa7ae2d",
+    "pl": "Kaptur tych, którzy dotknęli płomieni feniksa i powstali z popiołów."
+  },
+  "RisenPhoenixSet.Description": {
+    "en": "545bd5e5",
+    "pl": "Szaty tych, którzy dotknęli płomieni feniksa i powstali z popiołów."
+  },
+  "ElderofthePhoenixSet.Description": {
+    "en": "442daf15",
+    "pl": "Starszy wyznawców feniksa prowadzi zakon na co dzień, w sprawach mistycznych i przyziemnych."
+  },
+  "FireWizardSet.Description": {
+    "en": "6c080f62",
+    "pl": "Pokryty ognioodpornym lakierem z... oczywistych względów."
+  },
+  "SimplePhoenixHeadband.Description": {
+    "en": "41308694",
+    "pl": "Jedno pióro feniksa, uroczyście umieszczone na złotej opasce."
+  },
+  "SimplePhoenixSet.Description": {
+    "en": "251532d6",
+    "pl": "Prosty strój nowicjuszy zakonu magów feniksa."
+  },
+  "DeluxePhoenixHeadband.Description": {
+    "en": "d6c66a79",
+    "pl": "Olśniewająca opaska tych, którzy awansowali w zakonie wyznawców feniksa."
+  },
+  "DeluxePhoenixSet.Description": {
+    "en": "a18b9d97",
+    "pl": "Strój tych, którzy awansowali w zakonie wyznawców feniksa."
+  },
+  "PhoenixQueenCrest.Description": {
+    "en": "21db6635",
+    "pl": "Złoty diadem jedynej prawdziwej królowej feniksów."
+  },
+  "PhoenixQueenDress.Description": {
+    "en": "2b198324",
+    "pl": "Wysadzana klejnotami sukienka jedynej prawdziwej królowej feniksów."
+  },
+  "SunRisingHalo.Description": {
+    "en": "787ee48b",
+    "pl": "Prosta aureola z Niebios, stworzona ze schwytanego blasku wschodzącego słońca."
+  },
+  "SimpleSunHalo.Description": {
+    "en": "aa62dd34",
+    "pl": "Prosta aureola z Niebios, stworzona ze schwytanego blasku płonącego słońca."
+  },
+  "SunSettingHalo.Description": {
+    "en": "b4d44d3a",
+    "pl": "Prosta aureola z Niebios, stworzona ze schwytanego blasku zachodzącego słońca."
+  },
+  "ShootingStarHalo.Description": {
+    "en": "b18ec111",
+    "pl": "Prosta aureola z Niebios, stworzona ze schwytanego blasku spadającej gwiazdy."
+  },
+  "ElegantHalo.Description": {
+    "en": "9aa57057",
+    "pl": "Pasma świetlnej energii, ukształtowane anielską magią. Piękne nawet jak na aureolę!"
+  },
+  "PuppyGloves.Description": {
+    "en": "46f8472c",
+    "pl": "Dłonie to łapy, które się poddały."
+  },
+  "IceCreamDress.Description": {
+    "en": "f4d0286c",
+    "pl": "Bez obaw, zrobiono ją z magicznych lodów, które się nie topią."
+  },
+  "IceCreamTwinTailWig.Description": {
+    "en": "490fadb4",
+    "pl": "Gdyby zamienić włosy w lody, pewnie od razu by się stopiły. Na szczęście od tego mamy peruki!"
+  },
+  "FluffyPetLoverCoat.Description": {
+    "en": "dccc0f71",
+    "pl": "Sierść pupili wchodzi wszędzie i na każde ubranie. Skoro nie możesz z nią wygrać, to czemu się nie przyłączyć?"
+  },
+  "BonusAttack.Buff.Description": {
+    "en": "382919f8",
+    "pl": "Daje +5 do ataku"
+  },
+  "AdvancedFurnitureTable.Description": {
+    "en": "83af766d",
+    "pl": "Specjalistyczny stół stolarski do wyrobu mebli i dekoracji. Zawiera zaawansowane przepisy dla doświadczonych rzemieślników.\n\nDrożej niż w sklepie z meblami, ale za to jak wygodnie."
+  },
+  "AlchemyTable.Description": {
+    "en": "6676ea85",
+    "pl": "Stół ze wszystkimi narzędziami do warzenia własnych mikstur. Mikstury dają tymczasowe efekty."
+  },
+  "Anvil.Description": {
+    "en": "6f788a69",
+    "pl": "Ciężkie kowadło. Bez niego nie przekujesz metalowych sztabek na przydatne zbroje i narzędzia."
+  },
+  "BakersStation.Description": {
+    "en": "5e83e5ac",
+    "pl": "Zaawansowane stanowisko do pieczenia chleba i innych wypieków."
+  },
+  "BasicFurnitureTable.Description": {
+    "en": "bff68206",
+    "pl": "Specjalistyczny stół stolarski do wyrobu mebli i dekoracji.\n\nDrożej niż w sklepie z meblami, ale za to jak wygodnie."
+  },
+  "BeeBox.Description": {
+    "en": "48a7c2ec",
+    "pl": "Dom dla pszczół. Jeśli otoczysz ul 12 w pełni wyrośniętymi kwiatami, pszczoły zaczną robić miód z losowego kwiatu. Smak i działanie miodu zależą od tego, z jakich kwiatów zbierają pyłek."
+  },
+  "Compost.Description": {
+    "en": "22f1dbff",
+    "pl": "Bezużyteczne śmieci dostają nowe życie jako przydatny kompost."
+  },
+  "Composter.Description": {
+    "en": "64e511b5",
+    "pl": "Podstawa na farmie. Kompostownik zamienia surowce w kompost i nawóz."
+  },
+  "ConstructionTable.Description": {
+    "en": "2b15c470",
+    "pl": "Solidny stół budowlany ze wszystkimi narzędziami potrzebnymi do stawiania domów i obór."
+  },
+  "CookingPot.Description": {
+    "en": "d1db886d",
+    "pl": "Niezawodny garnek, w którym składniki i plony zamienisz w pyszne posiłki."
+  },
+  "CraftingTable.Description": {
+    "en": "acc5ac12",
+    "pl": "Solidny stół roboczy, przy którym zrobisz najróżniejsze ciekawe rzeczy."
+  },
+  "ElvenCraftingTable.Description": {
+    "en": "43d92007",
+    "pl": "Zaczarowany pniak pełen specjalistycznych elfickich narzędzi."
+  },
+  "ElvenFurnace.Description": {
+    "en": "7885e301",
+    "pl": "Metalowy piec, który rozgrzewa się tak, że przetapia rudy z Nel'Vari na przydatny materiał.\n\n\"Stara metoda z innej epoki, owszem. Ale myślę, że warto ją zachować.\" - Gorwin"
+  },
+  "ElvenFurnitureTable.Description": {
+    "en": "41012b2f",
+    "pl": "Stół meblarski ze specjalistycznymi narzędziami do wyrobu mebli w pięknym stylu elfów z Nel'Vari"
+  },
+  "ElvenJuicer.Description": {
+    "en": "8a8cf0b4",
+    "pl": "Zamienia plony z Nel'Vari w sok. Działa tak dobrze, że można by przysiąc, że to magia! Soki przywracają siły."
+  },
+  "ElvenLoom.Description": {
+    "en": "9ea43c99",
+    "pl": "Nikt nie tka lepiej niż elfy, a zwłaszcza Nelvarianie. Zamienia jedwab z Nel'Vari w najróżniejsze przydatne rzeczy."
+  },
+  "ElvenSeedMaker.Description": {
+    "en": "0f4250e8",
+    "pl": "Specjalistyczna maszyna, która z plonów z Nel'Vari wydobywa dodatkowe nasiona."
+  },
+  "FarmersTable.Description": {
+    "en": "0f2335e7",
+    "pl": "Stół rzemieślniczy specjalnie dla rolników! Zrobisz tu strachy na wróble, totemy, a nawet broń z rzeczy z farmy."
+  },
+  "FishGrill.Description": {
+    "en": "1bca482b",
+    "pl": "Grill to podstawa kuchni Wysp Południowych. Idealnie piecze ryby na fantastyczne posiłki."
+  },
+  "Furnace.Description": {
+    "en": "faa06c3b",
+    "pl": "Tu przetopisz rudę na sztabki."
+  },
+  "FurnitureTable.Description": {
+    "en": "310078ed",
+    "pl": "Specjalistyczny stół stolarski do wyrobu mebli i dekoracji."
+  },
+  "GloriteMiningMachine.Description": {
+    "en": "d0396e04",
+    "pl": "Zasilana węglem albo runami ognia maszyna wydobywa z ziemi energię many i skrapla ją w kryształy... ale jakim kosztem?"
+  },
+  "IceCreamCart.Description": {
+    "en": "27eef638",
+    "pl": "Specjalna magia wody utrzymuje w nim mróz, więc zamrozisz tu składniki na lodowe smakołyki."
+  },
+  "JewelersDesk.Description": {
+    "en": "45a7b9b9",
+    "pl": "Stół ze wszystkimi narzędziami do wyrobu własnej biżuterii. Biżuteria daje efekty temu, kto ją nosi."
+  },
+  "Juicer.Description": {
+    "en": "f2ea77ae",
+    "pl": "Wyciskaj świeże soki z owoców (albo z czegokolwiek, na co starczy ci odwagi). Soki przywracają siły."
+  },
+  "Loom.Description": {
+    "en": "41831a65",
+    "pl": "Z jedwabiu i innych materiałów krosno zrobi narzuty, koce, rękawiczki, a nawet sieci rybackie!"
+  },
+  "ManaAnvil.Description": {
+    "en": "6d9deaf9",
+    "pl": "Niezbędne, by przekuwać metale z Nel'Vari na przydatne narzędzia.\n\nNelvarianie nigdy nie chcieli wyrabiać narzędzi wojny. Gdy rzemiosło przestało być potrzebne, wielu w Nel'Vari o nim zapomniało."
+  },
+  "ManaComposter.Description": {
+    "en": "b5dda8f1",
+    "pl": "W Nel'Vari nawet kompostowniki są piękne! Zamienia surowce z Nel'Vari w nawóz. Nasyca ziemię maną i robi z niej wspaniałą glebę dla twoich nelvariańskich upraw."
+  },
+  "ManaInfuserTable.Description": {
+    "en": "211a665f",
+    "pl": "Stół do zaklinania, który pomaga nasycać rzeczy maną. Przy tym stanowisku zrobisz magiczne mikstury."
+  },
+  "ManaSiphoner.Description": {
+    "en": "33759013",
+    "pl": "Zasilany węglem albo runami ognia zaklęty kwiat wysysa z ziemi energię many i skrapla ją w kule many."
+  },
+  "MonsterAnvil.Description": {
+    "en": "cb44814c",
+    "pl": "Niezbędne, by przekuwać metale z Withergate na przydatne rzeczy.\n\nPotworzyńcy mogą wydawać się brutalni i nieokrzesani, ale mają własne zaawansowane techniki rzemieślnicze."
+  },
+  "MonsterComposter.Description": {
+    "en": "bc202372",
+    "pl": "Zwykły kompostownik... z potwornym apetytem! Zamienia surowce z Withergate w kompost."
+  },
+  "MonsterCraftingTable.Description": {
+    "en": "b7a07048",
+    "pl": "Potworny stół roboczy z dziwnymi narzędziami, jakich nie ma nigdzie indziej."
+  },
+  "MonsterFurnace.Description": {
+    "en": "b4cb18bf",
+    "pl": "Ciężki metalowy piec, który rozgrzewa się tak, że przetapia rudy z Withergate na przydatny materiał."
+  },
+  "MonsterFurnitureTable.Description": {
+    "en": "44640c4e",
+    "pl": "Stół meblarski ze specjalistycznymi narzędziami do wyrobu mebli w stylu demonów i Potworzyńców z Withergate."
+  },
+  "MonsterJuicer.Description": {
+    "en": "16865de4",
+    "pl": "Zamienia potworne plony w potworny sok. Soki przywracają siły."
+  },
+  "MonsterLoom.Description": {
+    "en": "ad2eca00",
+    "pl": "Potwory świetnie tkają, zwłaszcza w upiornych lasach i starych zamkach! To potworne krosno zamieni jedwab z Withergate w najróżniejsze przydatne rzeczy."
+  },
+  "MonsterSeedMaker.Description": {
+    "en": "c836b93d",
+    "pl": "Specjalistyczna maszyna, która z plonów z Withergate wydobywa dodatkowe nasiona."
+  },
+  "MonsterSushiTable.Description": {
+    "en": "57d2e671",
+    "pl": "Potworny stół ze wszystkimi specjalnymi narzędziami do sushi.\n\n\"Potworzyńcy KOCHAJĄ sushi... ale gdzie się u licha nauczyli je robić?!\" - Phoebe"
+  },
+  "NurseryCraftingTable.Description": {
+    "en": "327f427e",
+    "pl": "Bardzo wyjątkowy stół ze wszystkim, co trzeba, by zrobić górę rzeczy dla dziecka... Uwierz nam, przydadzą się!"
+  },
+  "Oven.Description": {
+    "en": "f07e842f",
+    "pl": "Lepszy od zwykłego garnka. Zamienia twoje plony w pyszne ciasta i desery."
+  },
+  "RecyclingMachine.Description": {
+    "en": "7bc8b0d7",
+    "pl": "Nawet Potworzyńcy dbają o recykling! Ta maszyna przerabia dary natury z Withergate na przydatne materiały."
+  },
+  "SeltzerKeg.Description": {
+    "en": "9058f0b6",
+    "pl": "Szczelna beczułka, niezbędna do warzenia butelek bombowych bąbelków.\n\n\"Ludzie, elfy, Amari... tak, chyba każda rasa wymyśliła własne napitki.\" - Ronald"
+  },
+  "SodaMachine.Description": {
+    "en": "957d7fbf",
+    "pl": "Cud demonicznej inżynierii. Ta maszyna jest pełna napojów, które same wyskakują, kiedy tylko zechcesz!"
+  },
+  "SushiTable.Description": {
+    "en": "5a90d8b8",
+    "pl": "Stół przeznaczony do robienia sushi, popularnego i egzotycznego dania z ryb zza Morza Wschodniego."
+  },
+  "TicketCounterfeiter.Description": {
+    "en": "776eab5d",
+    "pl": "Maszyna do drukowania biletów, zrobiona według skradzionych planów. Jeśli Xyla dorwie w swoje pazury łotrów, którzy drukują własne bilety..."
+  },
+  "TileMaker.Description": {
+    "en": "6dbc1479",
+    "pl": "Stół do cięcia i formowania płytek podłogowych na twoją farmę."
+  },
+  "WizardCraftingTable.Description": {
+    "en": "4c082185",
+    "pl": "Biurko maga, przy którym można wyczarować mistyczne przepisy. Między innymi warzy i przemienia taniej niż stoły alchemiczne."
+  },
+  "Acorn.Description": {
+    "en": "4daf613e",
+    "pl": "Surowy jest gorzki, ale po upieczeniu słodki i orzechowy. To słynny składnik nelvariańskich placków."
+  },
+  "Armoranth.Description": {
+    "en": "cf4997a3",
+    "pl": "Ten puszysty kwiat wygląda na miękki, ale jego płatki są twarde jak żelazo."
+  },
+  "BalloonFruit.Description": {
+    "en": "b51332d4",
+    "pl": "Ten dziki owoc naprawdę wzlatuje w niebo i w ten sposób rozsiewa nasiona."
+  },
+  "Barley.Description": {
+    "en": "eaafcfc1",
+    "pl": "Ziarno tej rośliny ma dużo błonnika, ale co ważniejsze, przydaje się do warzenia!"
+  },
+  "Beet.Description": {
+    "en": "36148232",
+    "pl": "Trzeba przyznać, że te buraki nie mają sobie równych, nawet na talerzu."
+  },
+  "BlizzardBerry.Description": {
+    "en": "7f8fb281",
+    "pl": "Te jagody najlepiej rosną pod śniegiem świeżych zamieci."
+  },
+  "BlueMoonFruit.Description": {
+    "en": "a113ccfa",
+    "pl": "Ten owoc rośnie od wielkiego dzwonu, ale warto czekać, by poczuć smak nocy."
+  },
+  "BlueRose.Description": {
+    "en": "35cff556",
+    "pl": "Pełne wdzięku niebieskie róże to symbol spokoju i elegancji. W Regionie Wschodnim zastępują czerwone podczas ślubów."
+  },
+  "BrrNana.Description": {
+    "en": "7336d2b8",
+    "pl": "Ktoś wyhodował gatunek banana, który rośnie w mroźnym Regionie Północnym. Naturalne lody bananowe!"
+  },
+  "Butternut.Description": {
+    "en": "ee0755f7",
+    "pl": "Lepsza dynia w garści niż ananas na dachu."
+  },
+  "CandyCane.Description": {
+    "en": "d501eecb",
+    "pl": "Najpopularniejszy zimowy cukierek."
+  },
+  "Carrot.Description": {
+    "en": "d4ad186c",
+    "pl": "Ma zaskakująco dużo cukru. Marchewka to podstawa smaku w wielu różnych daniach."
+  },
+  "CatTail.Description": {
+    "en": "1fe4f131",
+    "pl": "Trawiaste łodygi z puchatym brązowym \"ogonem\", któremu nie oprze się żaden kot."
+  },
+  "Chocoberry.Description": {
+    "en": "a6a342fb",
+    "pl": "Sama smakuje jak zwykła półsłodka czekolada, ale dopiero w przepisach wydobywa się jej prawdziwa słodycz."
+  },
+  "Cinnaberry.Description": {
+    "en": "5349606a",
+    "pl": "Chrupiące i pełne wyjątkowej przyprawy jagody. Bez nich nie ma idealnego deseru."
+  },
+  "Clover.Description": {
+    "en": "01921875",
+    "pl": "Myślisz, że to ta szczęśliwa?"
+  },
+  "CoffeeBean.Description": {
+    "en": "12ee587a",
+    "pl": "Zaparzone w beczułce ziarno zamienia się w magiczny napój."
+  },
+  "Corn.Description": {
+    "en": "2512303d",
+    "pl": "Świeża kolba kukurydzy. Na surowo nie jest zbyt dobra, ale wychodzi z niej znakomity popcorn."
+  },
+  "Cotton.Description": {
+    "en": "a52ba794",
+    "pl": "Może i ustępuje wełnie, ale bez niej ani rusz."
+  },
+  "Cranberry.Description": {
+    "en": "73c7f4ee",
+    "pl": "Żurawina jest bardzo ceniona za słodki sos, który podaje się na świątecznych ucztach."
+  },
+  "Daisy.Description": {
+    "en": "662caf0a",
+    "pl": "Takie dzikie stokrotki rosną wszędzie na wsi, ale to odmiana hodowlana."
+  },
+  "DemonOrb.Description": {
+    "en": "f8a76a27",
+    "pl": "Idealnie okrągła kula demonicznej energii. Do czego może służyć?"
+  },
+  "DragonFruit.Description": {
+    "en": "75d5b5e7",
+    "pl": "Uwielbiają go smoki i wszyscy, którzy zniosą ostrość jego ognistych nasion."
+  },
+  "Durian.Description": {
+    "en": "ff4995ec",
+    "pl": "Ten owoc śmierdzi! Dosłownie!"
+  },
+  "Eggplant.Description": {
+    "en": "60825391",
+    "pl": "Skórka tej dziwnej rośliny przypomina skorupkę jajka, ale nie brzmi, jakby była pusta. Ciekawe, jak smakuje środek?"
+  },
+  "FireFruit.Description": {
+    "en": "fd65a519",
+    "pl": "Płonie z gorąca. Trudno go utrzymać, a jeszcze trudniej zjeść, ale mało który owoc ma tak wściekły smak."
+  },
+  "FizzyFruit.Description": {
+    "en": "25dda0d5",
+    "pl": "Ta ciekawa roślina przy warzeniu sama wytwarza bąbelki, więc każdy napój z nią musuje."
+  },
+  "Garlic.Description": {
+    "en": "66c6f29f",
+    "pl": "Czosnek może i mocno pachnie, ale to świetny dodatek do wielu dań."
+  },
+  "GhostPepper.Description": {
+    "en": "061be100",
+    "pl": "Jeśli starczy ci odwagi, by spróbować tej piekielnie ostrej papryczki, pamiętaj: popijaj mlekiem, nie wodą!"
+  },
+  "Grapes.Description": {
+    "en": "6bc111a6",
+    "pl": "Niezrównana słodycz tych winogron z nawiązką wynagradza trud ich uprawy."
+  },
+  "GreenBeans.Description": {
+    "en": "b99f9f18",
+    "pl": "To fasolka i z całą pewnością jest zielona."
+  },
+  "Greenroot.Description": {
+    "en": "6ee44f7c",
+    "pl": "Większość uważa go za chwast, ale po zmieleniu to przyprawa, która ożywi każde danie."
+  },
+  "GuavaBerry.Description": {
+    "en": "1437ccc5",
+    "pl": "Ten owoc można zjeść w całości, od nasion po skórkę!"
+  },
+  "HeartBerry.Description": {
+    "en": "041c9409",
+    "pl": "Sok z tej jagody często podaje się podczas romantycznych kolacji."
+  },
+  "HeatFruit.Description": {
+    "en": "bbc1c30c",
+    "pl": "Ten owoc dosłownie żarzy się z gorąca. Uważaj na palce!"
+  },
+  "HexagonBerry.Description": {
+    "en": "319828f9",
+    "pl": "Sześciokąt to najdoskonalszy kształt w naturze. A więc to najdoskonalsza jagoda w naturze."
+  },
+  "Hibiscus.Description": {
+    "en": "0ed479ce",
+    "pl": "Mieszkańcy Wysp Południowych często wpinają te kwiaty we włosy na wyjątkowe okazje. Ta moda jeszcze nie całkiem dotarła do reszty krain."
+  },
+  "HoneyFlower.Description": {
+    "en": "56421fdc",
+    "pl": "Wbrew nazwie nie smakują miodem, tylko kwiatami. Prawdziwy smak miodu, no cóż, od tego są pszczoły."
+  },
+  "Honeysuckle.Description": {
+    "en": "e157224c",
+    "pl": "Kwitnące pnącza, które rosną dziko w tundrze Regionu Północnego."
+  },
+  "Hops.Description": {
+    "en": "33878872",
+    "pl": "Maleńkie pąki kwiatów, bez których nie da się nic porządnie uwarzyć."
+  },
+  "Indiglow.Description": {
+    "en": "3aed96db",
+    "pl": "Pojedyncza lilia świeci słabo, ale całe bukiety to popularna ozdoba i źródło światła w nelvariańskich domach."
+  },
+  "Kale.Description": {
+    "en": "9ea1b024",
+    "pl": "Może nie smakuje jakoś szczególnie, ale jest superzdrowy."
+  },
+  "KiwiBerry.Description": {
+    "en": "920af34e",
+    "pl": "Owoc z jednej jedynej wyspy w archipelagu Wysp Południowych."
+  },
+  "KrakenKale.Description": {
+    "en": "8b664d3c",
+    "pl": "Wiele potworów twierdzi, że ta dziwna roślina świetnie smakuje z makaronem. Może lepiej uwierzyć im na słowo."
+  },
+  "Lavender.Description": {
+    "en": "5caeab84",
+    "pl": "Legendy mówią, że ten żywofioletowy kwiat rósł kiedyś w głębi elfickich lasów, zanim przywykł do mniej magicznej gleby Sun Haven."
+  },
+  "Lemon.Description": {
+    "en": "ee315f9a",
+    "pl": "Kwaśny owoc. Można go złagodzić cukrem."
+  },
+  "Lettuce.Description": {
+    "en": "d0dccee7",
+    "pl": "Bardzo łagodny smak sprawia, że to warzywo świetnie łączy się z wieloma składnikami."
+  },
+  "Lily.Description": {
+    "en": "c255b259",
+    "pl": "Te piękne kwiaty sprowadzono z dalekiego kontynentu. Choć to nie rodzimy gatunek, świetnie tu rosną."
+  },
+  "Lotus.Description": {
+    "en": "7a1a4bfb",
+    "pl": "Kwiaty lotosu symbolizują odnowę, bo każdego dnia rozkwitają z nowym pięknem."
+  },
+  "ManaGem.Description": {
+    "en": "a6fde3e6",
+    "pl": "Te piękne klejnoty, nasycone maną wielu różnych istot, świecą kojącą aurą."
+  },
+  "Mango.Description": {
+    "en": "8424f37f",
+    "pl": "To taki kuzyn jabłka z tropikalnej wyspy."
+  },
+  "MarshmallowBean.Description": {
+    "en": "fca1b9c5",
+    "pl": "Wygląda trochę jak fasola, ale smakuje jak pianka. Nazwa się zgadza."
+  },
+  "Melon.Description": {
+    "en": "5167e39a",
+    "pl": "Miękki, dojrzały i idealny na upalny letni dzień."
+  },
+  "Moonplant.Description": {
+    "en": "63546c86",
+    "pl": "Kwiat tej rośliny odbija światło, więc zgodnie z nazwą zdaje się świecić jak księżyc."
+  },
+  "Onion.Description": {
+    "en": "8c83c231",
+    "pl": "Tradycyjny składnik, gdy danie ma mieć słodki, wyrazisty smak. Tylko spróbuj nie płakać przy krojeniu!"
+  },
+  "Orchid.Description": {
+    "en": "1326a06e",
+    "pl": "W niektórych stronach orchidea oznacza siłę i wierność, a w innych zwiastuje pecha."
+  },
+  "Peas.Description": {
+    "en": "d0b2a518",
+    "pl": "Groch o ścianę? Lepiej do garnka."
+  },
+  "Pepper.Description": {
+    "en": "06b9a8c7",
+    "pl": "Niektórzy mówią, że do ostrości trzeba się przyzwyczaić, ale ta ognista papryka doda pazura każdemu daniu."
+  },
+  "Pineapple.Description": {
+    "en": "a1d276e1",
+    "pl": "Dobry do mieszkania na dnie morza."
+  },
+  "Pumpkin.Description": {
+    "en": "e0630a71",
+    "pl": "Technicznie rzecz biorąc, owoc. Wielki, twardy, pomarańczowy owoc."
+  },
+  "PurpleEggplant.Description": {
+    "en": "206fb4c6",
+    "pl": "Znany też jako oberżyna, a to o wiele zabawniejsze słowo."
+  },
+  "PythagoreanBerry.Description": {
+    "en": "d60dcfd1",
+    "pl": "Nie próbuj wymawiać tej nazwy. Po prostu zjedz owoc!"
+  },
+  "Razorstalk.Description": {
+    "en": "f0a3b6d0",
+    "pl": "Łodygi są włókniste i przypominają liście, a mimo to ostre jak brzytwa."
+  },
+  "RedRose.Description": {
+    "en": "905b1b29",
+    "pl": "Olśniewające czerwone róże to symbol królów i wiecznej miłości. Nie może ich zabraknąć w romantycznym bukiecie."
+  },
+  "Rice.Description": {
+    "en": "4813871a",
+    "pl": "Jest pełen skrobi. Aż dziw, jak te małe ziarenka potrafią nasycić."
+  },
+  "RockFruit.Description": {
+    "en": "1a871514",
+    "pl": "\"Twardy jak skała\" to mało powiedziane. Nie złam sobie zęba!"
+  },
+  "ShiiwalkiMushroom.Description": {
+    "en": "95d2de37",
+    "pl": "Chuda łodyga, którą zostawił grzyb shiiwalki w podzięce za pomoc w rośnięciu."
+  },
+  "Shimmeroot.Description": {
+    "en": "8007728d",
+    "pl": "Migocze płatkami złota, więc łatwo zgadnąć, skąd wzięła się jego nazwa."
+  },
+  "SnappyPlant.Description": {
+    "en": "6b02791b",
+    "pl": "Kłapie i gryzie wszystko, co się do niej zbliży. Dla wielu w Withergate to ulubiona roślina doniczkowa."
+  },
+  "SnowBallCrop.Description": {
+    "en": "083c77af",
+    "pl": "Te śnieżki nie są do rzucania!"
+  },
+  "SnowPea.Description": {
+    "en": "7d52ae20",
+    "pl": "Nie ma to jak śnieżny groszek."
+  },
+  "SodaPopCrop.Description": {
+    "en": "15661c3a",
+    "pl": "Pąki tej rośliny musują, więc to najważniejszy składnik nowego przeboju wśród napojów w Czterech Regionach: oranżady!"
+  },
+  "SoulOrb.Description": {
+    "en": "8dbd6476",
+    "pl": "Zwiewna kula czystej energii. Porusza się jak płomień, ale w dotyku jest lekko chłodna."
+  },
+  "StarFruit.Description": {
+    "en": "4196b0eb",
+    "pl": "W każdym daniu będzie prawdziwą gwiazdą."
+  },
+  "Stormelon.Description": {
+    "en": "51f1d7bd",
+    "pl": "Gatunek melona, który stworzyli zaklinacze Żywiołaków. Kryje w sobie moc burzy."
+  },
+  "Suckerstem.Description": {
+    "en": "8684832b",
+    "pl": "Wygląda jak zwykła przekąska, ale mdląco słodki sok, który z niej kapie, potrafi przytłoczyć."
+  },
+  "SugarCane.Description": {
+    "en": "49aaf97c",
+    "pl": "Wygląda jak zwykła roślina, ale jest słodka jak cukier. Dosłownie!"
+  },
+  "Sunflower.Description": {
+    "en": "072b24be",
+    "pl": "Oficjalny kwiat Sun Haven, często wyraz wdzięczności dla Eliosa, Smoka Słońca. A więc słoneczniki w słonecznym Sun Haven dla Smoka Słońca."
+  },
+  "SunOrb.Description": {
+    "en": "4c2dd01c",
+    "pl": "Płonąca kula energii. Samo jej ciepło dodaje sił."
+  },
+  "TeaLeaves.Description": {
+    "en": "49caac90",
+    "pl": "Jak komuś może się znudzić herbata? To tak, jakby znudziło się oddychanie!"
+  },
+  "Tomato.Description": {
+    "en": "22619182",
+    "pl": "Skoro pomidor to owoc, to czy zupa pomidorowa jest rodzajem soku? Idealne pytanie do rozmyślań przy gotowaniu."
+  },
+  "Tombmelon.Description": {
+    "en": "01107668",
+    "pl": "Ten niesamowity melon rośnie dziko wokół grobów, więc w miejscu takim jak Withergate jest dość pospolity."
+  },
+  "Tulip.Description": {
+    "en": "8144818f",
+    "pl": "Tulipany rosną tysiącami na falujących polach w cieplejszych częściach Regionu Północnego."
+  },
+  "Turnip.Description": {
+    "en": "d6cc7b9f",
+    "pl": "Każdy, kto wie, co dobre, ciągnie rzepkę."
+  },
+  "WalkChoy.Description": {
+    "en": "6115c6e5",
+    "pl": "Chrupiący liść, który zostawiło drep choi w podzięce za pomoc w rośnięciu."
+  },
+  "WaterFruit.Description": {
+    "en": "238effe3",
+    "pl": "Miękka kula wody. Najłatwiej wbić w ten melon słomkę i pić do woli!"
+  },
+  "Watermelon.Description": {
+    "en": "b9d6a4a0",
+    "pl": "Najlepszy w plasterkach."
+  },
+  "WindChime.Description": {
+    "en": "6a121ce8",
+    "pl": "Niektóre elfy z Nel'Vari twierdzą, że umieją grać na tym zwiewnym pędzie jak na instrumencie."
+  },
+  "Yam.Description": {
+    "en": "58b6a8a8",
+    "pl": "Dżem z batata? Czemu nie."
+  },
+  "BagOfDoubloons.Description": {
+    "en": "b91f2bb8",
+    "pl": "Sakiewka z 10 dublonami. Dostaniesz ją w kantorze w Głębinach Brinestone za złoto, kule many lub bilety."
+  },
+  "BlackBottleCap.Description": {
+    "en": "96152e89",
+    "pl": "Wyrzucony kapsel od butelki, pomalowany na czarno chyba na kpinę ze złotych monet."
+  },
+  "Coins.Description": {
+    "en": "dd6c5f55",
+    "pl": "Podobno to one kręcą tym światem."
+  },
+  "ManaOrbs.Description": {
+    "en": "e62bdfa9",
+    "pl": "Kula czystej energii, cenny surowiec."
+  },
+  "Ticket.Description": {
+    "en": "d5131d72",
+    "pl": "Dziwnie wyglądający bilet."
+  },
+  "AcornAnchovy.Description": {
+    "en": "ed8f2ac0",
+    "pl": "Chyba najmniej lubiany dodatek do pizzy na świecie."
+  },
+  "AlbinoSquid.Description": {
+    "en": "b4efc55e",
+    "pl": "Na dworze króla Minosa szepcze się o mackowatej kałamarnicy, podobno tak bladej i lśniącej jak sam księżyc."
+  },
+  "Angelfin.Description": {
+    "en": "c7b12dc5",
+    "pl": "Sunie przez wodę z niezrównaną, anielską gracją. Brakuje jej tylko chóru trąb."
+  },
+  "AngelFish.Description": {
+    "en": "af1bea5c",
+    "pl": "Czasem myli się go z pokolcem zwanym \"rybą lekarzem\". Zupełnie jak Wornhardt!"
+  },
+  "AutumnLeafSole.Description": {
+    "en": "593043a2",
+    "pl": "Jesienią ta ryba zmienia wygląd i wtapia się w spadające liście."
+  },
+  "AveragemouthBass.Description": {
+    "en": "48b13e96",
+    "pl": "Ani zły, ani dobry. Po prostu przeciętny."
+  },
+  "Axolotl.Description": {
+    "en": "8c94f0ca",
+    "pl": "Te dziwne salamandry dorastają, choć nigdy się nie przeobrażają. To dosłownie wielkie dzieciaki!"
+  },
+  "BarkFish.Description": {
+    "en": "41b886ac",
+    "pl": "Z kory, ale bez korzeni. Szczekać też nie umie."
+  },
+  "BashfulPike.Description": {
+    "en": "0deefd42",
+    "pl": "Ta ryba woli kryć się wśród skał i trzcin przed wścibskim wzrokiem. Jest dość nieśmiała!"
+  },
+  "Bitterling.Description": {
+    "en": "843091c6",
+    "pl": "Ta ryba słynie z gorzkiego smaku, ale doświadczeni kucharze umieją zrobić z niej coś całkiem pysznego."
+  },
+  "BlackBass.Description": {
+    "en": "45aaa994",
+    "pl": "W wielu stronach świata łowi się go dla sportu. Wielu początkujących wędkarzy marzy o swoim pierwszym."
+  },
+  "Blazeel.Description": {
+    "en": "f6d8fa6d",
+    "pl": "Choć ten węgorz pochodzi z Wysp Magmowych, w upały można go spotkać nawet tak daleko na północy jak w Sun Haven."
+  },
+  "BlazingHerring.Description": {
+    "en": "ccb7f66a",
+    "pl": "Ten śledź pływa jak błyskawica, więc nawet w zimowe chłody jest mu ciepło."
+  },
+  "BloomingBass.Description": {
+    "en": "ed4af0da",
+    "pl": "Ten sprytny okoń zwabia owady świeżo rozkwitłymi liliami wodnymi."
+  },
+  "BlueGill.Description": {
+    "en": "5c27e40e",
+    "pl": "Coś mi nie wygląda na błękitnego!"
+  },
+  "BlueTang.Description": {
+    "en": "5f694c5c",
+    "pl": "Grupę tych ryb nazywa się klanem."
+  },
+  "BluntedSwordfish.Description": {
+    "en": "f0ca1ee5",
+    "pl": "Nie jest to najbystrzejsza ryba w morzu."
+  },
+  "BombFish.Description": {
+    "en": "dd9acd67",
+    "pl": "Ryba jak każda inna, normalna i zwyczajna... tylko że wybucha!!"
+  },
+  "BonemouthBass.Description": {
+    "en": "d56f8046",
+    "pl": "Idealna ryba, jeśli akurat jesteś psem."
+  },
+  "BrainJelly.Description": {
+    "en": "b0c121f8",
+    "pl": "Mózgomeduzy to najmądrzejsze meduzy na świecie. Skoro jednak inne meduzy nie mają mózgów, to żadne osiągnięcie."
+  },
+  "Bubblefish.Description": {
+    "en": "ee726e78",
+    "pl": "Mityczna ryba żywiołów, której nie widać w wodzie. Kto ją złowi, ten naprawdę zasłuży na pieśń."
+  },
+  "Bucketfish.Description": {
+    "en": "d9c1c839",
+    "pl": "Często spotykana na dnie zalanych wiader. Poza tym... smakuje jak wiadro."
+  },
+  "Butterflyfish.Description": {
+    "en": "15ee2201",
+    "pl": "Czy wykluła się z morskiego kokonu?"
+  },
+  "Carp.Description": {
+    "en": "2735b7f7",
+    "pl": "Jak na rybę, która całymi dniami je glony, jest zaskakująco smaczna."
+  },
+  "Catfish.Description": {
+    "en": "480617c8",
+    "pl": "Wąsy ma jak kot, ale na tym podobieństwa się kończą!"
+  },
+  "ChristmasLightfish.Description": {
+    "en": "cfe1f38d",
+    "pl": "Mieszkańcy Wysp Południowych mają przedziwny zwyczaj: wieszają tę świąteczną rybę na czubku choinki."
+  },
+  "Chromafin.Description": {
+    "en": "afdbfbdf",
+    "pl": "Legendy mówią o rybie, która zeszła z tęczy, a jej barwne łuski bez końca mienią się i zmieniają kolor."
+  },
+  "ClownFish.Description": {
+    "en": "8c3fc06c",
+    "pl": "Opowiedz nam żart, błazenku. ...A nie, czekaj, ryby nie mówią."
+  },
+  "Coalfish.Description": {
+    "en": "917a3315",
+    "pl": "Na szczęście smakuje o wiele lepiej niż węgiel."
+  },
+  "Coducopia.Description": {
+    "en": "14ec88e2",
+    "pl": "Hej, świetnie wyglądałby w rogu obfitości."
+  },
+  "CommonFish.Description": {
+    "en": "52b58a42",
+    "pl": "Dowolna pospolita ryba"
+  },
+  "Crab.Description": {
+    "en": "4f51b6f7",
+    "pl": "Gdyby ktoś złapał cię na haczyk, też by cię szczypało!"
+  },
+  "Creepfish.Description": {
+    "en": "41b1dc25",
+    "pl": "Ta dziwna ryba słynie z tego, że skrada się w mule i zaskakuje nieświadomą ofiarę."
+  },
+  "CrystalTetra.Description": {
+    "en": "763932ed",
+    "pl": "Wytrzymała ryba o łuskach z klejnotów, które migoczą w świetle."
+  },
+  "Cuddlefish.Description": {
+    "en": "7b716a0c",
+    "pl": "Wygląda tak uroczo, że chce się ją przytulić, ale odradzamy."
+  },
+  "DeadeyeShrimp.Description": {
+    "en": "417594d1",
+    "pl": "Na szczęście skończyły jej się naboje!"
+  },
+  "Devilfin.Description": {
+    "en": "4ff40662",
+    "pl": "Wędkarze z Withergate pracują w ciągłym strachu, że przez pecha na końcu ich żyłki pojawi się diabłopłetwa."
+  },
+  "Dorado.Description": {
+    "en": "b40d2e11",
+    "pl": "Ta ryba słynie z siły i szybkości. Bez trudu pędzi prawie 100 kilometrów na godzinę!"
+  },
+  "DragonGulper.Description": {
+    "en": "cdd2121a",
+    "pl": "Groźna drapieżna ryba. Jej kolczaste płetwy są niemal tak ostre jak zęby niczym noże."
+  },
+  "DumboOctopus.Description": {
+    "en": "c2aa9273",
+    "pl": "Jakim cudem taka urocza ośmiorniczka trafiła do upiornych wód Withergate?"
+  },
+  "Duorado.Description": {
+    "en": "74c8da5a",
+    "pl": "Ryba o tak ładnej twarzy, że ma ją dwa razy."
+  },
+  "Earlygator.Description": {
+    "en": "62c6d570",
+    "pl": "Kto rano wstaje, ten ma ostre zęby."
+  },
+  "Eel.Description": {
+    "en": "f7af92ec",
+    "pl": "Mam nadzieję, że to nie ten elektryczny!"
+  },
+  "EelLikeThing.Description": {
+    "en": "dd116397",
+    "pl": "To... jakieś takie... węgorzo... podobne coś... z twarzą. Hm."
+  },
+  "ElectricEel.Description": {
+    "en": "a1e87d4b",
+    "pl": "Uwierz nam, lepiej nigdy nie sprawdzać, dlaczego nazywa się \"elektryczny\"."
+  },
+  "EpicFish.Description": {
+    "en": "a2ade59f",
+    "pl": "Dowolna epicka ryba"
+  },
+  "Flamefish.Description": {
+    "en": "e05b8d81",
+    "pl": "Komu potrzebne prawa fizyki?"
+  },
+  "FlameRay.Description": {
+    "en": "045d3bfc",
+    "pl": "Gdy ta płaszczka sunie przez fale, wygląda zupełnie jak lecąca kula ognia."
+  },
+  "FloralTrout.Description": {
+    "en": "1a770d4d",
+    "pl": "Wzór na łuskach tego pstrąga niesamowicie przypomina kwiaty. Stąd jego nazwa."
+  },
+  "FlowerFlounder.Description": {
+    "en": "e7283146",
+    "pl": "Badacze twierdzą, że wyjątkowa budowa ciała pomaga tej rybie przetrwać w naturze. No, skoro tak mówią..."
+  },
+  "FrilledBetta.Description": {
+    "en": "9e794d48",
+    "pl": "Dumny bojownik o pięknych płetwach. Tej zaciekłej rybie nieobce są podwodne pojedynki!"
+  },
+  "Frostfin.Description": {
+    "en": "d4d2753c",
+    "pl": "Zamarznięta ryba, która lubi wtopić się w zimowy tłum."
+  },
+  "FrozenTuna.Description": {
+    "en": "6a0ac245",
+    "pl": "Nie każda ryba tak dobrze znosi zimę."
+  },
+  "FungusFish.Description": {
+    "en": "8275ff42",
+    "pl": "Nie daj się zwieść pozorom! Ta \"ryba\" to tak naprawdę rodzaj wodnego grzyba! Fascynujące, prawda?"
+  },
+  "Ghostfish.Description": {
+    "en": "e5c69d99",
+    "pl": "Niegroźna meduza, której w wodzie zupełnie nie widać. Mimo to wędkarze uważają, że przynosi pecha."
+  },
+  "GhostheadTuna.Description": {
+    "en": "fb9da0fb",
+    "pl": "Ten tuńczyk ma przezroczystą głowę jak z galaretki i dwoje wielkich oczu, które świecą jak latarki. Idealnie pasuje do swojego domu i idealnie dziwnie wygląda."
+  },
+  "GhoulFish.Description": {
+    "en": "48c23e44",
+    "pl": "Przezroczyste łuski sprawiają, że w wodzie ta wyjątkowo upiorna ryba jest prawie niewidzialna."
+  },
+  "Globfish.Description": {
+    "en": "2aea5c40",
+    "pl": "Ryby gluty świetnie nadają się do gotowania, bo nie mają ości! Tylko... glut."
+  },
+  "GoblinShark.Description": {
+    "en": "18f97d99",
+    "pl": "Trudno powiedzieć, czy z tym dziwnym nosem rekin wygląda uroczo, czy po prostu dziwacznie."
+  },
+  "GoldenCarp.Description": {
+    "en": "f88da908",
+    "pl": "Żeglarze na wszystkich oceanach opowiadają sobie o jaskrawo lśniącym karpiu, który płynie przez fale jak żywy kawałek złota."
+  },
+  "GoldFish.Description": {
+    "en": "586c303b",
+    "pl": "Czasem trzyma się je w szklanych kulach, ale na wolności potrafią całkiem urosnąć."
+  },
+  "Haloopbut.Description": {
+    "en": "3a2ad8d3",
+    "pl": "Ciało tej ryby tworzy pętlę. Z jakiegoś powodu. Badacze... wciąż nie wiedzą, po co."
+  },
+  "Hayfish.Description": {
+    "en": "d93c7ab1",
+    "pl": "Siano jest dla koni. I najwyraźniej dla ryb."
+  },
+  "HearthAngler.Description": {
+    "en": "ca860a6d",
+    "pl": "Światło jej wabika nie tylko przyciąga ofiary, ale też piecze je na pyszną chrupkość."
+  },
+  "Heatfin.Description": {
+    "en": "3e37b509",
+    "pl": "Piękna płonąca ryba. Jaskrawopomarańczowy kolor odróżnia ją od typowych zimowych gatunków."
+  },
+  "HollyCarp.Description": {
+    "en": "320c00c6",
+    "pl": "Przystrójcie dom karpiem z ostrokrzewu, fa la la la..."
+  },
+  "Horsefish.Description": {
+    "en": "fd88824e",
+    "pl": "Jeśli siano jest dla koni, to co jest dla końskich ryb?"
+  },
+  "IcicleCarp.Description": {
+    "en": "b230b9d3",
+    "pl": "Leniwy karp, który rusza się tak wolno, że czasem z płetw zwisają mu sople!"
+  },
+  "InfernoGuppy.Description": {
+    "en": "cb3617b9",
+    "pl": "Mały, ale ostry!"
+  },
+  "IronheadSturgeon.Description": {
+    "en": "96236f97",
+    "pl": "Głowa jak z żelaza, a ciało jak u ryby."
+  },
+  "Jackofin.Description": {
+    "en": "0d6ce96b",
+    "pl": "Trochę ryba, trochę dynia, a w całości straszydło."
+  },
+  "JingleBass.Description": {
+    "en": "cfa5450d",
+    "pl": "Dzwoni zupełnie jak dzwonek! I WYGLĄDA też zupełnie jak dzwonek..."
+  },
+  "KelpEel.Description": {
+    "en": "ba2bd284",
+    "pl": "Często wyciągany przez pomyłkę zamiast wodorostów, więc zwykle trafia z powrotem do wody."
+  },
+  "KingSalmon.Description": {
+    "en": "19445bcf",
+    "pl": "Racz odczepić jego królewską wysokość z haczyka, nikczemny i nader nieokrzesany wieśniaku."
+  },
+  "KoiFish.Description": {
+    "en": "dd3e5206",
+    "pl": "Te ryby sprowadzono z dalekiego kontynentu. Gdy mają dość miejsca i jedzenia, potrafią całkiem urosnąć."
+  },
+  "Kraken.Description": {
+    "en": "42a3073a",
+    "pl": "Młody kraken. Za kilka tysięcy lat na pewno warto będzie wypuścić go na wrogów."
+  },
+  "LeafSole.Description": {
+    "en": "a371552f",
+    "pl": "Dziwna płaska ryba, która udaje liść. Unosi się na wodzie i czeka na przelatujące owady."
+  },
+  "LegendaryFish.Description": {
+    "en": "7bb0c762",
+    "pl": "Dowolna legendarna ryba"
+  },
+  "LivingJelly.Description": {
+    "en": "10ddfcd5",
+    "pl": "Dobrze smakuje z żywym masłem orzechowym."
+  },
+  "Lobster.Description": {
+    "en": "d6edc0eb",
+    "pl": "Przysmak Sun Haven. Mieszkańcy najchętniej topią go w świeżym maśle."
+  },
+  "MagmaStar.Description": {
+    "en": "bc09f68d",
+    "pl": "Daleko za Wyspami Południowymi leżą Wyspy Magmowe. Nie przeżyje tam nic, co nie zniesie odrobiny płynnej lawy... jak ta mała rozgwiazda!"
+  },
+  "MoltenSlug.Description": {
+    "en": "27305f1e",
+    "pl": "Badacze chętnie dowiedzieliby się więcej o wodnych stworzeniach z Wysp Magmowych, ale dotrzeć tam prawie się nie da."
+  },
+  "Moonfish.Description": {
+    "en": "f8753e5c",
+    "pl": "Gatunek ryby słonecznej, pomysłowo nazwany \"księżycową\", bo żyje w Withergate. Łapiesz?"
+  },
+  "MudCatfish.Description": {
+    "en": "133ac3b0",
+    "pl": "Tłusty, leniwy sum, który najchętniej tkwi w piasku i mule i czeka, aż przepłynie zdobycz."
+  },
+  "MummyTrout.Description": {
+    "en": "c3634b6d",
+    "pl": "Pamiętaj, by przed gotowaniem zdjąć bandaże."
+  },
+  "NeapolitanFish.Description": {
+    "en": "98ec73b2",
+    "pl": "Podobno ta wielobarwna ryba zaraz po wykluciu jest cała różowa, a kolorów nabiera, gdy rośnie."
+  },
+  "NeonTetra.Description": {
+    "en": "e9191ae9",
+    "pl": "Zuchwała rybka, której neonowe barwy to nie ostrzeżenie dla drapieżników, tylko wyzwanie!"
+  },
+  "NorthernPike.Description": {
+    "en": "343c7494",
+    "pl": "W lodowatych wodach Regionu Północnego niełatwo przeżyć. Wędrówka na południe to jeden ze sposobów, by zimą znaleźć dość jedzenia."
+  },
+  "PaintedEgg.Description": {
+    "en": "7e02b138",
+    "pl": "Czy w tych trudnych czasach można poczęstować cię jajkiem?"
+  },
+  "PiratePerch.Description": {
+    "en": "7ac832d4",
+    "pl": "Ta ryba wygląda na twardą i zaprawioną w bojach, ale, arrrgh, jest całkiem smaczna."
+  },
+  "PopeyeGoldfish.Description": {
+    "en": "f8853e2c",
+    "pl": "Dzięki zwariowanym oczom ta ryba świetnie widzi, więc szybko wypatrzy zdobycz. Albo twój haczyk!"
+  },
+  "PrincelyFrog.Description": {
+    "en": "1d341ec6",
+    "pl": "Następca tronu wszystkiego, co skacze i jest zielone. Jego rywale z żabiego dworu na pewno wzniosą toast za twój połów."
+  },
+  "Pufferfish.Description": {
+    "en": "143ad9c0",
+    "pl": "Słynie z tego, że w razie zagrożenia nadyma się w kolczastą kulę."
+  },
+  "PumpkinJelly.Description": {
+    "en": "0dbaabfa",
+    "pl": "Uważaj, jej macki potrafią boleśnie poparzyć... ale w placku jest świetna."
+  },
+  "Purrmaid.Description": {
+    "en": "4912db94",
+    "pl": "Dzika kotosyrena! Uwaga na pazury!"
+  },
+  "PygmyTuna.Description": {
+    "en": "9f589865",
+    "pl": "Może to i duża ryba, ale przy kuzynach z głębin oceanu to zwykła płotka!"
+  },
+  "Pyrelus.Description": {
+    "en": "3becafa9",
+    "pl": "Ten łodzik pochodzi z Wysp Magmowych, a latem rusza na północ w poszukiwaniu świeżej zdobyczy."
+  },
+  "RainbowTrout.Description": {
+    "en": "bef7bd12",
+    "pl": "Może nie ma wszystkich barw tęczy, ale jak na rybę i tak jest dość kolorowy."
+  },
+  "RaincloudRay.Description": {
+    "en": "cc3322bc",
+    "pl": "Wędkarze lubią powtarzać, że tę płaszczkę najłatwiej złowić podczas ulewy."
+  },
+  "RareFish.Description": {
+    "en": "1ef8d9d8",
+    "pl": "Dowolna rzadka ryba"
+  },
+  "RedeyePiranha.Description": {
+    "en": "1cc8880c",
+    "pl": "Złowić ją nietrudno. Sztuka polega na tym, by zdjąć ją z haczyka i nie stracić palca!"
+  },
+  "RedfinnedPincher.Description": {
+    "en": "1015c456",
+    "pl": "Ten gatunek piranii przystosował się do wód Withergate dzięki jednej zasadzie: jedz albo zjedzą ciebie."
+  },
+  "RedSnapper.Description": {
+    "en": "a2b49fba",
+    "pl": "Ta ryba może żyć ponad 100 lat i ważyć ponad 20 kilogramów!"
+  },
+  "RedTieGuppy.Description": {
+    "en": "9f6c4c4e",
+    "pl": "Maleńki gupik. Większość wędkarzy łowi go tylko na przynętę."
+  },
+  "RibbonEel.Description": {
+    "en": "b682ed60",
+    "pl": "Niemożliwie cienki węgorz. Jego budowa do dziś wprawia uczonych w zdumienie."
+  },
+  "RobedParrotfish.Description": {
+    "en": "f0efec1e",
+    "pl": "Papuga chce przynętę?"
+  },
+  "RockBass.Description": {
+    "en": "8a82aa88",
+    "pl": "Ten okoń jest twardy jak skała! Przybrał na wadze przed długą zimą."
+  },
+  "RoyalHerring.Description": {
+    "en": "dc579b79",
+    "pl": "Niech żyje jego królewska wysokość z oceanu!"
+  },
+  "RoyalKoi.Description": {
+    "en": "92b02836",
+    "pl": "Nie jest spokrewniona z żadnym królem, ale bardzo ładnie wygląda."
+  },
+  "Salmon.Description": {
+    "en": "0e64df9e",
+    "pl": "Zwykle żyje w rzekach, choć bywa też w jeziorach, stawach, oceanach, wyjątkowo dużych kałużach itd..."
+  },
+  "SandstoneFish.Description": {
+    "en": "a004fd5e",
+    "pl": "Jest średniej wielkości, ale przez łuski z litego piaskowca sporo waży."
+  },
+  "Scarffish.Description": {
+    "en": "739c3dab",
+    "pl": "Wygląda na ciepłą i puchatą, a w rzeczywistości jest mokra i śliska. Przykro nam."
+  },
+  "ScorchingSquid.Description": {
+    "en": "c9f2ce62",
+    "pl": "Wędrowna kałamarnica z dalekich Wysp Magmowych, łańcucha spopielonych wysepek, które podwodne wulkany wciąż rozbijają i tworzą od nowa."
+  },
+  "SeaBass.Description": {
+    "en": "1062d580",
+    "pl": "I co tam, panie, w morzu?"
+  },
+  "SeaBat.Description": {
+    "en": "f0ee8a8f",
+    "pl": "(Nie)ciekawostka: każda z 6790 falbanek tej ryby jest niesamowicie jadowita!"
+  },
+  "Seahorse.Description": {
+    "en": "066d9434",
+    "pl": "Niestety wygląda na trochę za małego, by na nim jeździć."
+  },
+  "Searback.Description": {
+    "en": "918fca29",
+    "pl": "Jego płetwy grzbietowe płoną. Dosłownie! Hm, trochę przypomina Żywiołaka ognia..."
+  },
+  "ShadowTuna.Description": {
+    "en": "e0b75deb",
+    "pl": "Ikra tej mrocznej ryby to ulubiony przysmak wyższych sfer Withergate."
+  },
+  "SilverCarp.Description": {
+    "en": "fd3f0e9d",
+    "pl": "Błyszczy jak prawdziwe srebro, ale nie jest nawet w części tak cenny."
+  },
+  "SkyRay.Description": {
+    "en": "9ccc4651",
+    "pl": "Nazwa bierze się stąd, że płynie przez wodę tak szybko i gładko, jakby leciała po niebie."
+  }
+}

@@ -1,0 +1,2002 @@
+{
+  "SlimeLeech.Description": {
+    "en": "9fbf9aad",
+    "pl": "Oślizgła w dotyku, nazywana czasem \"komarem z Withergate\"."
+  },
+  "Snobfish.Description": {
+    "en": "05893c66",
+    "pl": "W naturze wszystko jest piękne. Poza snobfishem."
+  },
+  "SpikedSalmon.Description": {
+    "en": "1bf6083c",
+    "pl": "W wodach Withergate niełatwo przeżyć, więc wiele gatunków wytworzyło specjalne sposoby obrony."
+  },
+  "SquawkmouthBass.Description": {
+    "en": "d2a3964a",
+    "pl": "Często siaduje na ramieniu podwodnych piratów."
+  },
+  "StreamlineCod.Description": {
+    "en": "ba001df1",
+    "pl": "Białe, delikatne mięso sprawia, że ta ryba jest idealna do smażenia."
+  },
+  "Sunfish.Description": {
+    "en": "13846ffa",
+    "pl": "Ta ryba lubi pływać tuż pod powierzchnią, gdzie jej migotliwe łuski łapią światło słońca."
+  },
+  "Tadpole.Description": {
+    "en": "ff139144",
+    "pl": "Taki tam mały żabi brzdąc."
+  },
+  "TigerTrout.Description": {
+    "en": "934002c6",
+    "pl": "Ta pręgowana ryba skrada się wśród podwodnych trzcin zupełnie jak tygrys. Stąd jej nazwa."
+  },
+  "TinderTurtle.Description": {
+    "en": "74b43854",
+    "pl": "Żółw morski z płonącym wulkanem zamiast skorupy nie jest zbyt przytulny."
+  },
+  "ToothyAngler.Description": {
+    "en": "5b49ab63",
+    "pl": "Upiorne światło na jej głowie to idealne narzędzie do pływania w ciemnych, mętnych wodach Withergate."
+  },
+  "TrickOrTrout.Description": {
+    "en": "0dc5baa3",
+    "pl": "Lepiej nie znaleźć go w worku z cukierkami."
+  },
+  "Tuna.Description": {
+    "en": "b86ac9ae",
+    "pl": "Mówią na niego \"kurczak morza\", ale gdzie on ma pióra?!"
+  },
+  "Turkeyfish.Description": {
+    "en": "9bc39edf",
+    "pl": "Gul, gul? Raczej bul, bul."
+  },
+  "UncommonFish.Description": {
+    "en": "6a82b5f7",
+    "pl": "Dowolna niepospolita ryba"
+  },
+  "Unicornfish.Description": {
+    "en": "e60e2f37",
+    "pl": "Ryba tak cudowna i majestatyczna, że to od niej wzięły nazwę jednorożce."
+  },
+  "VampirePiranha.Description": {
+    "en": "debacba3",
+    "pl": "Nazwę zawdzięcza ciemnoczerwonemu brzuchowi, a nie, na szczęście, skłonności do wysysania krwi!"
+  },
+  "VampireSquid.Description": {
+    "en": "6da3672b",
+    "pl": "Krwistoczerwona wampirza kałamarnica. Wiele szlacheckich rodów Withergate umieszcza ją w swoich herbach."
+  },
+  "VelveteenBetta.Description": {
+    "en": "75aa2915",
+    "pl": "Elfickie dzieci często trzymają je jako pupile. Jego aksamitne falbanki w ruchu są wręcz hipnotyzujące."
+  },
+  "Viperfish.Description": {
+    "en": "e255b854",
+    "pl": "Kły, jad i naprawdę paskudny charakter. Jeśli nie wiesz, co robisz, zdecydowanie nie bierz jej do ręki."
+  },
+  "WaterBear.Description": {
+    "en": "a7cf5797",
+    "pl": "W dawnym języku demonów nazywa się \"tardigrada\", ale \"niesporczak\" brzmi o wiele uroczej."
+  },
+  "WhitebellyShark.Description": {
+    "en": "36aefd4b",
+    "pl": "A już się wydawało, że można bezpiecznie wejść do wody."
+  },
+  "ZombieFish.Description": {
+    "en": "ca9d8a8e",
+    "pl": "Śmierdzi gorzej niż większość ryb."
+  },
+  "AcaiBowl.Description": {
+    "en": "f5eeb900",
+    "pl": "Słodki jogurt z mnóstwem jagód, popularne śniadanie w całej krainie."
+  },
+  "AcornMilk.Description": {
+    "en": "96e6df02",
+    "pl": "Gorzkie, orzechowe \"mleko\" na czas, gdy w magicznym elfickim lesie nie ma pod ręką krów."
+  },
+  "AdvancedAttackPotion.Buff.Description": {
+    "en": "b1871085",
+    "pl": "Daje <color=#FFC332><sprite=\"max_attack_damage_icon\" index=0> +11 obrażeń ataku</color> na 10 minut."
+  },
+  "AdvancedAttackPotion.Description": {
+    "en": "da5c5481",
+    "pl": "Mikstura nasycona niesamowitą siłą samych smoków. Na krótko zwiększa siłę ataków."
+  },
+  "AdvancedDefensePotion.Buff.Description": {
+    "en": "3e062d24",
+    "pl": "Daje <color=#FFC332><sprite=\"max_defense_icon\" index=0> +11 obrony</color> na 10 minut."
+  },
+  "AdvancedDefensePotion.Description": {
+    "en": "015c8b78",
+    "pl": "Mikstura nasycona nieugiętym duchem samych smoków. Na krótko zwiększa obronę."
+  },
+  "AdvancedFishBait.Buff.Description": {
+    "en": "f70357e4",
+    "pl": "Przez godzinę w minigrze wędkarskiej strefa sukcesu i strefa idealna są o 25% większe."
+  },
+  "AdvancedFishBait.Description": {
+    "en": "4cbacc26",
+    "pl": "Przynęta z dobrych składników, lepsza niż zwykła."
+  },
+  "AdvancedSpellDamagePotion.Buff.Description": {
+    "en": "b903ae84",
+    "pl": "Daje <color=#FFC332><sprite=\"magic_damage_icon\" index=0> +10 obrażeń zaklęć</color> na 20 minut."
+  },
+  "AdvancedSpellDamagePotion.Description": {
+    "en": "bf3a78fd",
+    "pl": "Mikstura nasycona tajemną mocą samych smoków. Na krótko zwiększa siłę zaklęć."
+  },
+  "AlbinoSquidRings.Description": {
+    "en": "9efb25bf",
+    "pl": "Nawet jak na kałamarnicę są trochę zbyt gumowate, ale zaskakująco smaczne."
+  },
+  "Apple.Description": {
+    "en": "1b789531",
+    "pl": "Chrupiące, słodkie i świetnie trzyma lekarzy z daleka."
+  },
+  "AppleCake.Description": {
+    "en": "f7521fff",
+    "pl": "To ciasto na pewno nie odstraszy żadnego lekarza."
+  },
+  "AppleCider.Description": {
+    "en": "2b922e85",
+    "pl": "Dojrzałe jabłka wyciśnięte na mętny sok i idealnie przyprawione."
+  },
+  "AppleCrispIceCream.Description": {
+    "en": "79143df5",
+    "pl": "Zupełnie jak gorąca szarlotka prosto z pieca, tylko lodowata i w rożku."
+  },
+  "AppleJam.Description": {
+    "en": "966b480e",
+    "pl": "Słodki dżem z jabłek i dużej ilości cukru, nasycony maną. Po zjedzeniu zwiększa umiejętność uprawy."
+  },
+  "AppleJuice.Description": {
+    "en": "c283355c",
+    "pl": "Nie ma większej klasyki niż szklanka chłodnego soku jabłkowego."
+  },
+  "AppleSauce.Description": {
+    "en": "c4e4dbf8",
+    "pl": "Delikatny mus z rozgniecionych jabłek. Łatwo go zrobić, a jeszcze łatwiej zjeść."
+  },
+  "ArcaneEssence.Description": {
+    "en": "0db3b94a",
+    "pl": "Destylowana esencja dawnej nelvariańskiej many. Daje tajemną moc, gdy się jej użyje."
+  },
+  "AttackPotion.Buff.Description": {
+    "en": "4af237ed",
+    "pl": "Daje <color=#FFC332><sprite=\"max_attack_damage_icon\" index=0> +8 obrażeń ataku</color> na 20 minut."
+  },
+  "AttackPotion.Description": {
+    "en": "fd43d61e",
+    "pl": "Alchemiczna mieszanka, która na pewien czas zwiększa siłę i moc ataku."
+  },
+  "BabyFood.Description": {
+    "en": "5e4db7e9",
+    "pl": "Papka bez smaku. Dla ciebie fuj, dla bobasa pycha."
+  },
+  "BaconBurger.Description": {
+    "en": "5832b005",
+    "pl": "Burger pełen plastrów bekonu. Czego chcieć więcej?"
+  },
+  "BagOfJellyBeans.Description": {
+    "en": "12055135",
+    "pl": "Czyżby wyhodowano je na farmie żelków?"
+  },
+  "BakedBeans.Description": {
+    "en": "70050946",
+    "pl": "Słynna wędzona fasola Ronalda. Świetna na grilla, przyjęcie albo do jedzenia samotnie w kuchni!"
+  },
+  "BananaBread.Description": {
+    "en": "86a28281",
+    "pl": "Miękki i sprężysty jak poduszka. Chlebowa poduszka. Z bananów."
+  },
+  "BananaJam.Description": {
+    "en": "c1692b49",
+    "pl": "Słodki dżem z bananów i dużej ilości cukru, nasycony maną. Po zjedzeniu zwiększa umiejętność uprawy i eksploracji."
+  },
+  "BananaPeelPie.Description": {
+    "en": "822c70cd",
+    "pl": "Skórka jest tu tylko dla ozdoby i trzeba ją zdjąć przed jedzeniem. Ale jeśli masz ochotę na przygodę..."
+  },
+  "BasicFishBait.Description": {
+    "en": "6f23250e",
+    "pl": "Prosta przynęta z prostych składników."
+  },
+  "BeginnersApplePie.Description": {
+    "en": "f1dd8d6b",
+    "pl": "Jabłka w słodkim syropie, zapieczone w kruchym cieście."
+  },
+  "Berry.Description": {
+    "en": "0a82e965",
+    "pl": "Zwykła jagoda, rośnie w lasach prawie wszędzie."
+  },
+  "BerryFruitSalad.Description": {
+    "en": "038e3c50",
+    "pl": "Orzeźwiająca sałatka z jagód. Klasyk na ciepłe wiosenne dni, a w sumie na każde inne też."
+  },
+  "BerryGlazedPretzel.Description": {
+    "en": "e2cc7b6b",
+    "pl": "Chrupiący precel prosto z pieca, polany słodkim syropem jagodowym."
+  },
+  "BerryIceCream.Description": {
+    "en": "8a090eab",
+    "pl": "Lody o smaku świeżych jagód. Idealne na upalny letni dzień albo na każdą inną porę!"
+  },
+  "BirthdayCake.Description": {
+    "en": "529fd163",
+    "pl": "Przecież gdzieś ktoś zawsze ma urodziny."
+  },
+  "BitterSeltzer.Description": {
+    "en": "50949bda",
+    "pl": "Zrobiona bez grama cukru, więc nic dziwnego, że nazywają ją gorzką!"
+  },
+  "BlizzardBerryStew.Description": {
+    "en": "a90fcdac",
+    "pl": "Ten gulasz ochłodzi cię już po jednym kęsie. Brrrr!"
+  },
+  "BLT.Description": {
+    "en": "33e4d423",
+    "pl": "Dość prosta, ale niezaprzeczalnie smaczna kanapka."
+  },
+  "Blueberry.Description": {
+    "en": "ac5a0771",
+    "pl": "Na pewno jest niebieska i na pewno rośnie na krzaczku, więc wszystko się zgadza."
+  },
+  "BlueberryIceCream.Description": {
+    "en": "9b5f4aa6",
+    "pl": "Lody o smaku świeżych borówek. Idealne na upalny letni dzień albo na każdą inną porę!"
+  },
+  "BlueberryJam.Description": {
+    "en": "b731b388",
+    "pl": "Słodki dżem z borówek i dużej ilości cukru, nasycony maną. Po zjedzeniu zwiększa umiejętność wędkarstwa."
+  },
+  "BlueberryMuffin.Description": {
+    "en": "d7b28394",
+    "pl": "Idealnie wypieczony muffin pełen soczystych małych borówek."
+  },
+  "BlueberrySalad.Description": {
+    "en": "17ac6479",
+    "pl": "Orzeźwiająca sałatka, najlepsza w słoneczne dni."
+  },
+  "BlueberrySmoothie.Description": {
+    "en": "c50428b2",
+    "pl": "Niesamowity nowy napój ze zmiksowanych owoców i soku, przebój Wielkiego Miasta! Ten koktajl jest z borówek."
+  },
+  "BlueRoseCake.Description": {
+    "en": "044272bf",
+    "pl": "Ciasto zwieńczone efektowną niebieską różą. Jeśli masz fantazję, możesz ją zjeść w całości."
+  },
+  "BlueRosesHoney.Description": {
+    "en": "849a9b54",
+    "pl": "Miód z pyłku niebieskich róż. Pokrzepia ducha i przywraca manę."
+  },
+  "BrainJellySalad.Description": {
+    "en": "74a5599a",
+    "pl": "Trzęsie się, dygocze i... smakuje mniej więcej tak, jak myślisz."
+  },
+  "Bread.Description": {
+    "en": "cd62560c",
+    "pl": "Zwykły bochenek chleba prosto z pieca."
+  },
+  "BrineBerry.Description": {
+    "en": "7eab53f6",
+    "pl": "Gorzka jagoda w dziwnie puchatej skorupce. Jej obezwładniająco słony smak w pełni uzasadnia nazwę."
+  },
+  "BrineBerryJam.Description": {
+    "en": "50bd31c7",
+    "pl": "Słony dżem z słonojagód i dużej ilości cukru, nasycony maną. Po zjedzeniu zwiększa umiejętność eksploracji."
+  },
+  "BrineBerrySalad.Description": {
+    "en": "47de6e1f",
+    "pl": "Sałatka równie nieprzyjemna i słona jak podwodni mieszkańcy, którzy ją robią."
+  },
+  "BrineBerrySorbet.Description": {
+    "en": "524aa2b9",
+    "pl": "Niezwykle egzotyczny przysmak o smaku niepodobnym do niczego. Ma w sam raz słodyczy i soli."
+  },
+  "BrinestoneBoil.Description": {
+    "en": "d514d35a",
+    "pl": "Oficjalne danie Głębin Brinestone. Nie tylko dlatego, że robi się je z tutejszych plonów, ale też dlatego, że tak się składa, że to ulubiony posiłek Bossa Jabbu."
+  },
+  "Brisket.Description": {
+    "en": "d3e3da82",
+    "pl": "Oblepiony przyprawami i powoli pieczony nad żarem mostek to marzenie każdego miłośnika mięsa."
+  },
+  "BrrnanaSmoothie.Description": {
+    "en": "40e6aa09",
+    "pl": "Niesamowity nowy napój ze zmiksowanych owoców i soku, przebój Wielkiego Miasta! Ten koktajl jest z brr-nanów."
+  },
+  "BubbleTea.Description": {
+    "en": "c9cc13b0",
+    "pl": "Bąbelki w niej są naturalne i łaskoczą w wargi, gdy próbujesz ją wypić."
+  },
+  "BucketfishSashimi.Description": {
+    "en": "90f32031",
+    "pl": "Surowe wiadro. Mniam."
+  },
+  "Butter.Description": {
+    "en": "0e116640",
+    "pl": "Połowa składników tosta z masłem."
+  },
+  "ButternutMacAndCheese.Description": {
+    "en": "218a7c4d",
+    "pl": "W razie wątpliwości dodaj sera!"
+  },
+  "CakeMix.Description": {
+    "en": "a9053723",
+    "pl": "Podstawowe składniki ciasta. Jaki smak do nich dodasz?"
+  },
+  "CakePop.Description": {
+    "en": "4b8b539a",
+    "pl": "Nowoczesna wersja tradycyjnego ciasta. Teraz możesz je zabrać wszędzie!"
+  },
+  "CaliforniaRoll.Description": {
+    "en": "c9649749",
+    "pl": "Rodzaj sushi z bardzo, bardzo dalekiej mitycznej krainy, o której opowiadają tylko legendy."
+  },
+  "CandyApple.Description": {
+    "en": "8b1bc44d",
+    "pl": "Słodkie czerwone jabłko w grubej polewie z cukru. Cukier z polewy naprawdę podkreśla cukier z jabłka."
+  },
+  "CandyCornFruit.Description": {
+    "en": "e953905a",
+    "pl": "Nie, to się nie liczy jako warzywo. Nie powinno się nawet liczyć jako owoc! To CUKIERKI!"
+  },
+  "CandyCornFruitSmoothie.Description": {
+    "en": "55bcbf50",
+    "pl": "Zmiksowane kukurydziane cukierki. E tam... Czemu nie?"
+  },
+  "CandycornPopcorn.Description": {
+    "en": "b71006d9",
+    "pl": "Skoro to kukurydza, to może strzelać."
+  },
+  "CandyKebab.Description": {
+    "en": "6d087cd5",
+    "pl": "Kawałki cukierków nabite na cukierkowy szpikulec. Nie wiadomo, kto wpadł na taki pomysł, ale nie ma co pytać. Do chrupania!"
+  },
+  "Caramel.Description": {
+    "en": "fb22c9c2",
+    "pl": "Cukier podgrzewany tak długo, aż rozpadnie się i odrodzi jako niebiański karmel."
+  },
+  "CaramelApple.Description": {
+    "en": "af943f1e",
+    "pl": "Kwaśne zielone jabłko zanurzone w dużej ilości sosu karmelowego. Kwaśność jabłka świetnie pasuje do słodyczy karmelu."
+  },
+  "CaribbeanGreenSoup.Description": {
+    "en": "9296b062",
+    "pl": "Pikantna zupa popularna na Wyspach Południowych."
+  },
+  "CarrotJuice.Description": {
+    "en": "b046ea4c",
+    "pl": "Ulubiony napój króliczych Amari."
+  },
+  "CatchOfTheDay.Description": {
+    "en": "d130661b",
+    "pl": "\"Ty łowisz, ja grilluję. Nieważne, co to będzie.\" - Ronald"
+  },
+  "Catsup.Description": {
+    "en": "4b5663a0",
+    "pl": "Ketchup czy keczup? Ważne, że pomidorowy."
+  },
+  "CharcuterieBoard.Description": {
+    "en": "a1607021",
+    "pl": "Deska pełna różnych przekąsek. Idealna na przyjęcie albo tylko dla mnie."
+  },
+  "Cheese.Description": {
+    "en": "60004b0a",
+    "pl": "Kawałek świeżego sera, który tylko czeka, by wylądować w jakimś daniu."
+  },
+  "Cheeseburger.Description": {
+    "en": "e4889e11",
+    "pl": "Jest w nim sałata, więc jest zdrowy. Prawda?"
+  },
+  "CheesecakeIceCream.Description": {
+    "en": "69c7a507",
+    "pl": "Nie możesz wybrać między sernikiem a lodami? Teraz już nie musisz!"
+  },
+  "CheeseDip.Description": {
+    "en": "0e367dff",
+    "pl": "W dipie można zanurzyć wszystko. Ogranicza cię tylko wyobraźnia (i odwaga)."
+  },
+  "ChickenBastilla.Description": {
+    "en": "cb23e427",
+    "pl": "Szarpany kurczak owinięty warstwami ciasta cienkiego jak papier. To popisowe danie Raine, światowej sławy szefowej kuchni i kulinarnej wizjonerki."
+  },
+  "ChickenNoodleSoup.Description": {
+    "en": "c33985c7",
+    "pl": "Miska makaronu, ładnie przystrojona jajkiem."
+  },
+  "ChickenTenders.Description": {
+    "en": "3d64b2a6",
+    "pl": "Jedzenie godne najgrzeczniejszych chłopców."
+  },
+  "ChickenWings.Description": {
+    "en": "a5433325",
+    "pl": "E tam, kurczak i tak z tych skrzydeł nie korzystał."
+  },
+  "Chili.Description": {
+    "en": "485918d7",
+    "pl": "Solidny posiłek, po którym przez wiele godzin nie myśli się o jedzeniu."
+  },
+  "ChillyFishingBait.Description": {
+    "en": "c7e17fd4",
+    "pl": "Coś jak lody na patyku, tylko dla ryb."
+  },
+  "Chocolate.Description": {
+    "en": "09d0fbb3",
+    "pl": "Zrobienie jadalnej czekolady z czekojagód jest dość skomplikowane, ale zdecydowanie warto."
+  },
+  "ChocolateIceCream.Description": {
+    "en": "35fb2780",
+    "pl": "Klasyczny smak lodów, który nie ma sobie równych (poza wanilią)."
+  },
+  "ChocolateMilk.Description": {
+    "en": "1756b7fe",
+    "pl": "Być może największy kulinarny wynalazek wszech czasów."
+  },
+  "ChocolatePretzel.Description": {
+    "en": "b4b79a68",
+    "pl": "Jakiś kompletny szaleniec zanurzył tego precla w roztopionej czekoladzie. Czy świat był na to gotowy? Może nie, ale i tak jest pyszny."
+  },
+  "ChocolatePudding.Description": {
+    "en": "8bb7c4d1",
+    "pl": "By się przekonać, trzeba spróbować."
+  },
+  "ChocolateTart.Description": {
+    "en": "9e08d922",
+    "pl": "Technicznie to krem czekoladowy, ale dzięki gorzkiej czekoladzie nie jest zbyt słodki."
+  },
+  "ChowMein.Description": {
+    "en": "62c4139c",
+    "pl": "\"Chow mein\" znaczy \"smażony makaron\". Bardzo trafna nazwa, skoro to danie składa się głównie ze smażonego makaronu!"
+  },
+  "Churros.Description": {
+    "en": "32d1e499",
+    "pl": "Paluchy z ciasta smażone w oleju i obtoczone w cukrze. Proste, a jakie pyszne."
+  },
+  "CinnaberryJam.Description": {
+    "en": "8f6a9dd5",
+    "pl": "Pikantny dżem z cynamonówek i kryształów ognia, nasycony maną. Po zjedzeniu zwiększa umiejętność walki i uprawy."
+  },
+  "Cinnamon.Description": {
+    "en": "c0e8a798",
+    "pl": "Ten pyszny proszek doda twoim potrawom charakteru."
+  },
+  "CinnamonApplePie.Description": {
+    "en": "add28047",
+    "pl": "Jabłkowy placek z cynamonowym pazurem."
+  },
+  "CinnamonCake.Description": {
+    "en": "fc872ec1",
+    "pl": "Jest w nim mnóstwo cynamonu, więc nie jedz zbyt szybko!"
+  },
+  "CinnamonIceCream.Description": {
+    "en": "18e50cd1",
+    "pl": "Ostry cynamon i słodkie lody dają dość złożony smak. Pycha!"
+  },
+  "CinnamonSpiceLatte.Description": {
+    "en": "e0adb872",
+    "pl": "Nowy napój z Wielkiego Miasta. Szybko podbił wszystkie Cztery Regiony."
+  },
+  "CitrusSalad.Description": {
+    "en": "ee67811c",
+    "pl": "Aromatyczna i lekko kwaskowa. Jak na \"zwykłą\" sałatkę bardzo orzeźwia."
+  },
+  "CitrusStarFruit.Description": {
+    "en": "eb14b3d4",
+    "pl": "Te gwiazdki rosną na plażach Wysp Południowych, ale wyjątkowo dobrze przyjęły się też pod wodą."
+  },
+  "CitrusStarJam.Description": {
+    "en": "00971e32",
+    "pl": "Słony dżem z cytrusowych gwiazdek i dużej ilości cukru, nasycony maną. Po zjedzeniu zwiększa umiejętność górnictwa."
+  },
+  "CitrusStarJuice.Description": {
+    "en": "07ef77c5",
+    "pl": "Świeżo wyciśnięty, w sam raz do sączenia nad morzem... Albo gdziekolwiek masz ochotę go sączyć."
+  },
+  "CitrusStarSoup.Description": {
+    "en": "4aae1552",
+    "pl": "Mieszkańcy Głębin chętnie ją jedzą, gdy (dosłownie) zielenieją im skrzela."
+  },
+  "CitrusStarTart.Description": {
+    "en": "84fef461",
+    "pl": "Solidna nuta morskiej wody zaskakująco dobrze pasuje do niezwykłego smaku tej tarty."
+  },
+  "ClamChowder.Description": {
+    "en": "31dd9aa5",
+    "pl": "Miska parującej, gorącej zupy z małży."
+  },
+  "ClefNotePretzel.Description": {
+    "en": "556786c5",
+    "pl": "W muzyce klucze decydują o brzmieniu piosenki. W ustach precle są po prostu pyszne."
+  },
+  "CobbSalad.Description": {
+    "en": "b765bd66",
+    "pl": "Składników jest tyle, że trudno zliczyć, więc ta \"zwykła\" sałatka syci jak każdy inny posiłek."
+  },
+  "CoconutWater.Description": {
+    "en": "4c168f5c",
+    "pl": "Prosta i orzeźwiająca. Klasyczny tropikalny napój."
+  },
+  "CodSashimi.Description": {
+    "en": "d8178cf0",
+    "pl": "Cienko krojony dorsz. Pięknie podany i na surowo!"
+  },
+  "Coffee.Description": {
+    "en": "a2cfd2a6",
+    "pl": "Sen to marna namiastka kawy."
+  },
+  "Cookies.Description": {
+    "en": "e611bbf3",
+    "pl": "Specjalność babć na całym świecie."
+  },
+  "CookieSpider.Description": {
+    "en": "c770507f",
+    "pl": "Pyszny I straszny!"
+  },
+  "CooledLavaHoney.Description": {
+    "en": "66ac2edc",
+    "pl": "Ostygł o wiele szybciej, niż można się było spodziewać."
+  },
+  "CornDog.Description": {
+    "en": "ce947c56",
+    "pl": "Hot dog w panierce z mąki kukurydzianej, nabity na patyk i usmażony w oleju. Coś tak niezdrowego nie powinno być tak dobre."
+  },
+  "CornFlour.Description": {
+    "en": "b3c1556e",
+    "pl": "Mąka z drobno zmielonej kukurydzy. Jest cięższa od pszennej i nieco słodsza."
+  },
+  "CottonCandy.Description": {
+    "en": "a163fa7a",
+    "pl": "Demoniczni kucharze z Withergate odkryli, jak wirować w misie gorący cukier, by zastygał w słodkie nitki. Lekkie jak bawełna, pyszne jak cukierek. Genialne."
+  },
+  "CrabRoll.Description": {
+    "en": "616f8020",
+    "pl": "Ten krab nieźle się wkręcił!"
+  },
+  "CreamSeltzer.Description": {
+    "en": "bddd6d30",
+    "pl": "Pełna kremowej, delikatnej wanilii o wybornym smaku."
+  },
+  "CreamyBeefStew.Description": {
+    "en": "d425b00d",
+    "pl": "Wegańska wersja popularnego dania z mięsem i śmietaną. Smakuje prawie jak prawdziwa!"
+  },
+  "CreamyMushroomSoup.Description": {
+    "en": "f1516a0c",
+    "pl": "Dawniej gotowano tę prostą zupę, gdy brakowało lepszych składników. Dziś to staroświecki klasyk na poprawę humoru."
+  },
+  "CupcakeMix.Description": {
+    "en": "274ee706",
+    "pl": "Dodaj dobry smak, a z tej mieszanki upieczesz, no cóż, babeczki!"
+  },
+  "Custard.Description": {
+    "en": "2a4d3538",
+    "pl": "Trzęsący się deser, który kiedyś jadali bogaci panowie. Dziś stać na niego każdego."
+  },
+  "DaisyHoney.Description": {
+    "en": "9dc82bc1",
+    "pl": "Miód z pyłku stokrotek. Ma lecznicze właściwości."
+  },
+  "DeadEyeShrimpCocktail.Description": {
+    "en": "ba24b4f4",
+    "pl": "Demony mówią na takie koktajle hors d'oeuvres. Ogólnie to wytworne przekąski na wytworne przyjęcia demonów."
+  },
+  "DefenseEssence.Description": {
+    "en": "a704fe6f",
+    "pl": "Destylowana esencja dawnej nelvariańskiej many. Zwiększa obronę, gdy się jej użyje."
+  },
+  "DefensePotion.Description": {
+    "en": "799344c8",
+    "pl": "Gęsta, syropowata mikstura, która na pewien czas utwardza skórę i zwiększa obronę."
+  },
+  "DemonCoffee.Description": {
+    "en": "2f56675c",
+    "pl": "Gęsta jak błoto i równie paskudnie pachnie, ale demony żłopią ją na dobry początek dnia."
+  },
+  "DemonDrink.Description": {
+    "en": "aa39f3d6",
+    "pl": "Diabelski napar, który demony często piją na wyjątkowe okazje i w święta."
+  },
+  "DemonEnergyJuice.Description": {
+    "en": "fd013a2c",
+    "pl": "Nie od razu Withergate zbudowano, ale ten napój na pewno przyśpieszył prace."
+  },
+  "DemonsoulLatte.Description": {
+    "en": "c787db80",
+    "pl": "Uwarzona z esencji demonicznych kul. Świeci bladym, niesamowitym światłem."
+  },
+  "DevilDonut.Description": {
+    "en": "4bae0469",
+    "pl": "Diabelnie pyszne ciastko smażone w oleju i oblane grubą warstwą lukru. Jeśli jedzenie tego pączka to grzech, to uwierz nam, warto zgrzeszyć."
+  },
+  "DeviledEggs.Description": {
+    "en": "d0c7699c",
+    "pl": "Jedyne, co w nich diabelskie, to pyszny smak!"
+  },
+  "DevilishlyGoodStew.Description": {
+    "en": "4fd5db9b",
+    "pl": "Gulasz tak smaczny, że skusiłby nawet anioła."
+  },
+  "DoubleScoopMonster.Description": {
+    "en": "004ded9f",
+    "pl": "Ani się waż prosić o mniej niż dwie gałki!"
+  },
+  "Dough.Description": {
+    "en": "a60eeddc",
+    "pl": "Tylko go nie zaciastkuj!"
+  },
+  "DragonFruitJam.Description": {
+    "en": "af7e8fb0",
+    "pl": "Pikantny dżem z smoczych owoców i kryształów ziemi, nasycony maną. Po zjedzeniu zwiększa umiejętność górnictwa i wędkarstwa."
+  },
+  "DragonTea.Description": {
+    "en": "e2e4b735",
+    "pl": "Ma tylko odrobinę ostrości, ale naprawdę stawia na nogi."
+  },
+  "DrinkingChocolate.Description": {
+    "en": "222e625a",
+    "pl": "Mniej oficjalnie: gorąca czekolada. Niezbędny napój na mroźną zimę."
+  },
+  "Dumplings.Description": {
+    "en": "71d14760",
+    "pl": "Czym byłoby Święto Latarni bez pierożków? Obyśmy nigdy nie musieli się przekonać."
+  },
+  "EarlygatorRoll.Description": {
+    "en": "2ae03402",
+    "pl": "Ten gator zwinął się z samego rana."
+  },
+  "Eclair.Description": {
+    "en": "3a9be343",
+    "pl": "W zasadzie to bardzo wytworny pączek z nadzieniem."
+  },
+  "EelRoll.Description": {
+    "en": "490a5560",
+    "pl": "Węgorze całkiem łatwo zwinąć."
+  },
+  "EelSkewer.Description": {
+    "en": "b13746c2",
+    "pl": "Na szpikulcu nikt nie czułby się najlepiej."
+  },
+  "Egg.Description": {
+    "en": "2a5e6a39",
+    "pl": "Nieważne, co było pierwsze. Cieszymy się, że mamy i jajko, i kurę."
+  },
+  "EggHash.Description": {
+    "en": "daf801da",
+    "pl": "Pyszne podsmażone ziemniaki, idealnie przypieczone z jajkiem."
+  },
+  "EggplantRavioli.Description": {
+    "en": "c2a5b016",
+    "pl": "Małe kieszonki pełne czasu, miłości i bakłażana."
+  },
+  "EggRamen.Description": {
+    "en": "653f2cd1",
+    "pl": "Delikatny jajeczny makaron w aromatycznym bulionie, a na nim jajka na twardo. Jajecznie idealna miska ramenu."
+  },
+  "EggTarts.Description": {
+    "en": "c6b8f4cf",
+    "pl": "Małe wytrawne kęsy z jajkiem, idealne na przekąskę."
+  },
+  "ElementalCocktail.Description": {
+    "en": "7c060066",
+    "pl": "Moce ziemi, wody i ognia łączą się w koktajl o cudownie złożonym smaku."
+  },
+  "EliosGingerbreadCookie.Description": {
+    "en": "20ed7c36",
+    "pl": "Wygląda zupełnie jak Elios, mimo że to ciastko!"
+  },
+  "ElixirOfArcaneMight.Description": {
+    "en": "b67aa3c3",
+    "pl": "Eliksir destylowany z jadu rośliny z dżungli. Ten silny napar daje temu, kto go wypije, talent do magii."
+  },
+  "ElixirOfFerocity.Description": {
+    "en": "4256aa9b",
+    "pl": "Sok z kaktusa wężocierń, sfermentowany na silny eliksir. Zwiększa siłę i wściekłość."
+  },
+  "ElixirOfFortitude.Description": {
+    "en": "30e54e66",
+    "pl": "Eliksir uwarzony ze zrzuconej łuski potężnego ognistego smoka. Daje długowieczność."
+  },
+  "ElixirOfIronWill.Description": {
+    "en": "e79500c7",
+    "pl": "Eliksir uwarzony z kruszonych skał legendarnej góry. Kto go wypije, przejmuje cząstkę jej nieugiętości."
+  },
+  "ElixirOfMind.Description": {
+    "en": "fdc3af37",
+    "pl": "Eliksir z wody z zaklętej sadzawki, którą można znaleźć tylko w zaginionej elfickiej wiosce Nel'Vari. Poszerza umysł i rozjaśnia myśli."
+  },
+  "ElixirOfSpeed.Description": {
+    "en": "53981e6a",
+    "pl": "Eliksir z rzadkiej i egzotycznej jagody. Zbyt duża ilość może przynieść... wyjątkowo szybkie efekty."
+  },
+  "ElvenForestCake.Description": {
+    "en": "fdee245b",
+    "pl": "Elfickie lasy uchodzą za nieco niesamowite. Ciasto elfickiego lasu uchodzi za to za absolutnie pyszne."
+  },
+  "EnergySmoothie.Description": {
+    "en": "5b260ec4",
+    "pl": "Ta mieszanka owoców, nasycona kryształem wody, na pewno doda ci energii."
+  },
+  "EyeballCocktail.Description": {
+    "en": "20d539f7",
+    "pl": "Czy ten napój właśnie do ciebie mrugnął?"
+  },
+  "EyeballPizza.Description": {
+    "en": "a12e40b3",
+    "pl": "Kto by pomyślał, że pizza wygra z tobą w pojedynku na spojrzenia, a jednak."
+  },
+  "FairyCherry.Description": {
+    "en": "7eba792c",
+    "pl": "Wróżkowa wiśnia, trochę inna niż wróżkowa jagoda. Ale nie bardzo."
+  },
+  "FairyCherryIceCream.Description": {
+    "en": "b2cf5ad9",
+    "pl": "Dość wiśniowe i zdecydowanie dość wróżkowe. Wróżkowo-wiśniowe lody, że ho, ho."
+  },
+  "FairyCherryJuice.Description": {
+    "en": "f768694e",
+    "pl": "Zrobiony w 100% z prawdziwego soku wiśniowego (może zawierać śladowe ilości wróżkowego pyłu)"
+  },
+  "FairyCherryWater.Description": {
+    "en": "d768a205",
+    "pl": "Nasycona bajecznie pysznym smakiem wiśni!"
+  },
+  "FancyGrapeJuice.Description": {
+    "en": "2732c2e8",
+    "pl": "Superwytworny sok z winogron dla najbardziej elitarnych znawców soków."
+  },
+  "FathomFruit.Description": {
+    "en": "3f48ffa3",
+    "pl": "Tak naprawdę to odmiana lotosu. Gdy rośnie pod falami, jego kwiat zmienia się w cierpki, ale kremowy owoc."
+  },
+  "FathomFruitJam.Description": {
+    "en": "0e0a4074",
+    "pl": "Słony dżem z owoców głębin i dużej ilości cukru, nasycony maną. Po zjedzeniu zwiększa umiejętność wędkarstwa i eksploracji."
+  },
+  "FathomFruitLinguine.Description": {
+    "en": "3459946e",
+    "pl": "Kto by pomyślał, żeby połączyć linguine z owocem?"
+  },
+  "FestiveOranges.Description": {
+    "en": "6f5b00d4",
+    "pl": "Specjalne pomarańcze zebrane na Święto Latarni."
+  },
+  "FiggyPudding.Description": {
+    "en": "422b1721",
+    "pl": "Zdrowy? Figa z makiem. Ale pyszny!"
+  },
+  "FireJuice.Description": {
+    "en": "4181fc8b",
+    "pl": "To sok, ale smakuje raczej jak ostry sos!"
+  },
+  "FishAndChips.Description": {
+    "en": "9d44a383",
+    "pl": "Ryba smażona w głębokim tłuszczu z frytkami. Chrupie tak, że słychać w całym porcie!"
+  },
+  "FishermansEssence.Description": {
+    "en": "98d28a93",
+    "pl": "Dawna nelvariańska mana, przedestylowana na miksturę. W tej kryje się esencja rzek i strumieni."
+  },
+  "FishTaco.Description": {
+    "en": "791a214d",
+    "pl": "Trochę inne, niż większość wyobraża sobie \"taco\", ale i tak bardzo smaczne."
+  },
+  "FishTempura.Description": {
+    "en": "864fecbe",
+    "pl": "W cieście i z głębokiego tłuszczu. Na pewno niezdrowa, ale na pewno przepyszna."
+  },
+  "FizzyFruitFuel.Description": {
+    "en": "61867191",
+    "pl": "Zawiera 60 gramów cukru i zero soku z owoców. Przebój wśród dzieciaków."
+  },
+  "FizzySeltzer.Description": {
+    "en": "b8bc34a3",
+    "pl": "Delikatne bąbelki tego ciemnego napoju pobudzają apetyt przed kolacją."
+  },
+  "Flan.Description": {
+    "en": "541c2e13",
+    "pl": "Jedwabisty krem. Najlepiej piec go w kąpieli wodnej, by był naprawdę gładki."
+  },
+  "Flour.Description": {
+    "en": "b4100af8",
+    "pl": "Ważny składnik chleba i mnóstwa innych kulinarnych rozkoszy."
+  },
+  "FortitudeEssence.Description": {
+    "en": "2a46a8f5",
+    "pl": "Destylowana esencja dawnej nelvariańskiej many. Daje hart ciała, gdy się jej użyje."
+  },
+  "FrenchFries.Description": {
+    "en": "7822573a",
+    "pl": "Cienko krojone ziemniaki, smażone w oleju, aż będą złociste, chrupiące i gotowe na deszcz soli."
+  },
+  "FriedCarp.Description": {
+    "en": "e9aaa5c6",
+    "pl": "Chudy i zdrowy posiłek ze smażonej ryby."
+  },
+  "FriedRice.Description": {
+    "en": "a0c354ff",
+    "pl": "Ryż usmażony na idealną chrupkość, a do tego jajko, tak dla pewności."
+  },
+  "FrostfinSeltzer.Description": {
+    "en": "f46e6a67",
+    "pl": "Z tym napojem będą o tobie mówić na każdym przyjęciu!"
+  },
+  "FruitBlastSmoothie.Description": {
+    "en": "80f8dbe3",
+    "pl": "Niesamowity nowy napój ze zmiksowanych owoców i soku, przebój Wielkiego Miasta! Ten koktajl smakuje wybuchowo... dosłownie!"
+  },
+  "FruitCupcake.Description": {
+    "en": "51b8df01",
+    "pl": "Urocza miniwersja świątecznego keksa."
+  },
+  "FruitPunch.Description": {
+    "en": "00e565c9",
+    "pl": "Tropikalny napój ze słonecznych Wysp Południowych. Bez niego nie ma już przyjęcia ani święta."
+  },
+  "FruitSnacks.Description": {
+    "en": "41d22f0b",
+    "pl": "Małe miękkie przekąski. Jeszcze zabawniejszy sposób na jedzenie owoców."
+  },
+  "FruitTart.Description": {
+    "en": "c2eacc40",
+    "pl": "Zgodnie z nazwą ma cierpki pazur, który kontrastuje ze słodkimi owocami i kruchym ciastem."
+  },
+  "GingerbreadHouse.Description": {
+    "en": "d4f89867",
+    "pl": "Puk, puk, jest tam kto?"
+  },
+  "GingerbreadMan.Description": {
+    "en": "45a56da3",
+    "pl": "Ten nie zdążył uciec do domu."
+  },
+  "GingerJuice.Description": {
+    "en": "da2cf87d",
+    "pl": "Podobno jest zdrowy na wszystko... jeśli tylko da się go wypić!"
+  },
+  "GlassOfPureWater.Description": {
+    "en": "a4ff0e06",
+    "pl": "Zwykła woda, oczyszczona z zanieczyszczeń, ma zaskakująco silne działanie lecznicze."
+  },
+  "Gnocchi.Description": {
+    "en": "2dea1acd",
+    "pl": "Te kluseczki pasują do prawie każdego sosu."
+  },
+  "GoldenApple.Description": {
+    "en": "34c156c8",
+    "pl": "Lśniące złote jabłko. Ten złoty produkt sprzedasz za wysoką cenę."
+  },
+  "GoldenBerry.Description": {
+    "en": "bed27765",
+    "pl": "Lśniąca złota jagoda. Ten złoty produkt sprzedasz za wysoką cenę."
+  },
+  "GoldenBlueberry.Description": {
+    "en": "acfd68fc",
+    "pl": "Lśniące złote borówki. Ten złoty produkt sprzedasz za wysoką cenę."
+  },
+  "GoldenBrineBerry.Description": {
+    "en": "31b9e5bb",
+    "pl": "Złota słonojagoda! Kto mówił, że pod falami nie ma złota, arrr?"
+  },
+  "GoldenCandyCornFruit.Description": {
+    "en": "6af2edc5",
+    "pl": "Lśniący złoty kukurydziany cukierkowiec. Ten złoty produkt sprzedasz za wysoką cenę."
+  },
+  "GoldenCitrusStarFruit.Description": {
+    "en": "9cc3f7a1",
+    "pl": "Złota cytrusowa gwiazdka! Kto mówił, że pod falami nie ma złota, arrr?"
+  },
+  "GoldenEgg.Description": {
+    "en": "6f7160d2",
+    "pl": "Myślisz, że żółtko też jest złote? Ten złoty produkt zwierzęcy sprzedasz za wysoką cenę."
+  },
+  "GoldenFairyCherry.Description": {
+    "en": "abb11d0a",
+    "pl": "Lśniąca złota wróżkowa wiśnia. Ten złoty produkt sprzedasz za wysoką cenę."
+  },
+  "GoldenFathomFruit.Description": {
+    "en": "1b631196",
+    "pl": "Złoty owoc głębin! Kto mówił, że pod falami nie ma złota, arrr?"
+  },
+  "GoldenGrayScale.Description": {
+    "en": "c989e521",
+    "pl": "Lśniący złoty szary owoc. Ten złoty produkt sprzedasz za wysoką cenę."
+  },
+  "GoldenMilk.Description": {
+    "en": "066bb41c",
+    "pl": "Płynne złoto. Dosłownie! Ten złoty produkt sprzedasz za wysoką cenę."
+  },
+  "GoldenMonsterFruit.Description": {
+    "en": "81faf485",
+    "pl": "Lśniący złoty potworny owoc. Ten złoty produkt sprzedasz za wysoką cenę."
+  },
+  "GoldenMushroom.Description": {
+    "en": "01772c56",
+    "pl": "Lśniący złoty grzyb. Ten złoty produkt sprzedasz za wysoką cenę."
+  },
+  "GoldenNautitrineFruit.Description": {
+    "en": "2e80b10c",
+    "pl": "Złoty nautitryn! Kto mówił, że pod falami nie ma złota, arrr?"
+  },
+  "GoldenNectarine.Description": {
+    "en": "c7ef39d3",
+    "pl": "Lśniąca złota nektar-ynka. Ten złoty produkt sprzedasz za wysoką cenę."
+  },
+  "GoldenOrange.Description": {
+    "en": "456e20a2",
+    "pl": "Lśniąca złota pomarańcza. Ten złoty produkt sprzedasz za wysoką cenę."
+  },
+  "GoldenPeach.Description": {
+    "en": "dc9162b8",
+    "pl": "Lśniąca złota brzoskwinia. Ten złoty produkt sprzedasz za wysoką cenę."
+  },
+  "GoldenPomegranate.Description": {
+    "en": "2ee2fd28",
+    "pl": "Podróżnicy opowiadają o lśniących złotych granatach, które widzą tylko doświadczeni odkrywcy."
+  },
+  "GoldenPomegranateJam.Description": {
+    "en": "18fe657c",
+    "pl": "Złoty dżem z złotych granatów, nasycony maną. Po zjedzeniu zwiększa umiejętność eksploracji i uprawy."
+  },
+  "GoldenRaspberry.Description": {
+    "en": "362f236e",
+    "pl": "Lśniące złote maliny. Ten złoty produkt sprzedasz za wysoką cenę."
+  },
+  "GoldenScallopapaya.Description": {
+    "en": "508d3654",
+    "pl": "Złota muszlopapaja! Kto mówił, że pod falami nie ma złota, arrr?"
+  },
+  "GoldenSourPlum.Description": {
+    "en": "b3b6c522",
+    "pl": "Lśniąca złota kwaśna śliwka. Ten złoty produkt sprzedasz za wysoką cenę."
+  },
+  "GoldenStrawberry.Description": {
+    "en": "7ce4c93e",
+    "pl": "Lśniące złote truskawki. Ten złoty produkt sprzedasz za wysoką cenę."
+  },
+  "GoldenSugarPlum.Description": {
+    "en": "1862b9e5",
+    "pl": "Lśniąca złota cukrowa śliwka. Ten złoty produkt sprzedasz za wysoką cenę."
+  },
+  "GoldenTrenchNut.Description": {
+    "en": "25ae44d7",
+    "pl": "Złoty orzech głębinowy! Kto mówił, że pod falami nie ma złota, arrr?"
+  },
+  "GrapeJam.Description": {
+    "en": "8d8e7bdb",
+    "pl": "Słodki dżem z elfickich winogron i dużej ilości cukru, nasycony maną. Po zjedzeniu zwiększa umiejętność górnictwa."
+  },
+  "GrapeJuice.Description": {
+    "en": "b15a83f5",
+    "pl": "Winogrona, które jako pierwsze uprawiały elfy, mają z natury dużo many. Dzięki temu sok z nich pomaga ją odnowić."
+  },
+  "GrayScale.Description": {
+    "en": "04b8403c",
+    "pl": "Dziwny owoc, twardy i suchy w dotyku. Kto je takie rzeczy?"
+  },
+  "GrayScaleSmoothie.Description": {
+    "en": "8abbc64f",
+    "pl": "Elfy z Nel'Vari ostrożnie podchodzą do wynalazków obcych, ale koktajle przyjęły z entuzjazmem."
+  },
+  "GrayScaleTea.Description": {
+    "en": "d89a1647",
+    "pl": "To smaczna herbata, ale szara jak gęsta poranna mgła."
+  },
+  "Greenspice.Description": {
+    "en": "5f1db4c7",
+    "pl": "Może to i pospolita przyprawa, ale dodaje potrawom akurat tyle charakteru, ile trzeba."
+  },
+  "GrilledBucketfish.Description": {
+    "en": "ffb54bbf",
+    "pl": "Żar grilla nadaje tej rybie kruchy, suchy smak... grillowanego wiadra."
+  },
+  "GrilledCheese.Description": {
+    "en": "2d0edba6",
+    "pl": "Pierwsze danie niejednego początkującego kucharza. Jest proste, ale wcale przez to nie mniej pyszne."
+  },
+  "GrilledCorn.Description": {
+    "en": "1b568207",
+    "pl": "Mieszkańcy Wysp Południowych wrzucą na grill wszystko, więc nic dziwnego, że to oni wymyślili kukurydzę z rusztu."
+  },
+  "GrilledEarlygator.Description": {
+    "en": "caf94a73",
+    "pl": "Mmm. Smakuje jak kurczak. O ile wiadomo, jak smakuje kurczak."
+  },
+  "GrilledPineapple.Description": {
+    "en": "60a5f8de",
+    "pl": "Podobno zgrillować można prawie wszystko. Pytanie tylko, czy trzeba?"
+  },
+  "GuavaJam.Description": {
+    "en": "6d64e73b",
+    "pl": "Tropikalny dżem ze świeżo zmiażdżonej guawy. Po zjedzeniu zwiększa umiejętność górnictwa."
+  },
+  "HaloopbutSashimi.Description": {
+    "en": "3bbd4b5f",
+    "pl": "Kęs sashimi, przy którego nazwie można połamać sobie język."
+  },
+  "HardButterscotchGem.Description": {
+    "en": "53b5e3e3",
+    "pl": "Ten klejnot wygląda zupełnie jak pyszne toffi. Oby tak też smakował.\n\nTen cukierkowy klejnot może być składnikiem mikstur na stole alchemicznym."
+  },
+  "HealthPotion.Description": {
+    "en": "ffe6e345",
+    "pl": "Silny napar leczniczy. Przyśpiesza powrót do zdrowia i goi rany."
+  },
+  "HeartyArmorPie.Description": {
+    "en": "7574c527",
+    "pl": "Żołnierze Wielkiej Armii na jeden dzień czekają bardziej niż na inne: na dzień placka w stołówce."
+  },
+  "HibiscusHoney.Description": {
+    "en": "ba8c13f0",
+    "pl": "Miód z pyłku hibiskusa. Ma lecznicze właściwości."
+  },
+  "HolidayHotCocoa.Description": {
+    "en": "fb12560f",
+    "pl": "Gęste kakao z miętą pieprzową. Grzeje I chłodzi."
+  },
+  "Honey.Description": {
+    "en": "855ab35d",
+    "pl": "Bzz-dura, że miód jest tylko dla misiów. Jest pyszny!"
+  },
+  "Honeybrew.Description": {
+    "en": "87298094",
+    "pl": "Napój warzony z miodu z Wielkiego Drzewa w Nel'Vari. Gęsty, treściwy i niebezpiecznie uzależniający."
+  },
+  "HoneycombCake.Description": {
+    "en": "64579f0a",
+    "pl": "Podczas robienia tego ciasta nie ucierpiała żadna pszczoła."
+  },
+  "HoneyglazedApple.Description": {
+    "en": "8e1d2209",
+    "pl": "Zdrowe, pożywne jabłko skąpane w słodkim miodzie. Mniam!"
+  },
+  "HotChocolate.Description": {
+    "en": "d599363c",
+    "pl": "Najlepsza w zimne zimowe wieczory, ale każda inna pora też jest dobra."
+  },
+  "HotDog.Description": {
+    "en": "04f1a0d3",
+    "pl": "Oficjalne danie konkursu jedzenia hot dogów w Sun Haven."
+  },
+  "Hummus.Description": {
+    "en": "55ddab5f",
+    "pl": "Cudowna przekąska. Pasuje do chipsów, krakersów i prawie wszystkiego, co da się w nim zanurzyć."
+  },
+  "HydrangeaCupcake.Description": {
+    "en": "af5cb7e7",
+    "pl": "Babeczka z misternie wyciskaną dekoracją z kremu. Za twórcę tego stylu uchodzi światowej sławy cukiernik Ramiro."
+  },
+  "IceCream.Description": {
+    "en": "c1dc72c7",
+    "pl": "To tylko mleko i miód ubijane w lodzie, ale nie sposób im się oprzeć."
+  },
+  "IceCreamBase.Description": {
+    "en": "4fcb0f2d",
+    "pl": "Gotowa baza do lodów, która czeka, aż zmieszasz ją z czymkolwiek, co podsunie ci wyobraźnia."
+  },
+  "IceCreamSandwich.Description": {
+    "en": "95a61195",
+    "pl": "Porcja lodów ściśnięta między dwoma czekoladowymi waflami. Nie, nie możesz zjeść jej na obiad, \"bo to kanapka\"."
+  },
+  "IceCreamWhip.Description": {
+    "en": "f5080703",
+    "pl": "W letnim upale lody powoli topnieją w tropikalnym soku i powstaje kremowy napój."
+  },
+  "IncredibleAttackPotion.Description": {
+    "en": "b0ce6a16",
+    "pl": "Potężna mikstura z cukierkowych klejnotów z krainy Potworzyńców.\n\nIleż mocy jest w tym \"cukierku\"... Może jednak Potworzyńcy mają mi coś do zaoferowania. - Dynus"
+  },
+  "IncredibleDefensePotion.Description": {
+    "en": "9647b0e1",
+    "pl": "Potężna mikstura z cukierkowych klejnotów z krainy Potworzyńców.\n\nPotworzyńcy będą mieć dom w Withergate... a ja będę mieć ich daninę. - Dynus"
+  },
+  "IncredibleSpellDamagePotion.Description": {
+    "en": "261290d1",
+    "pl": "Potężna mikstura z cukierkowych klejnotów z krainy Potworzyńców.\n\nChcecie mojej łaski... a dajecie mi zwykłe cukierki? Potworzyńcy... są tacy głupi. - Dynus"
+  },
+  "IndiglowTea.Description": {
+    "en": "5c7b7aa5",
+    "pl": "Lekka i słodka. Idealna na poprawę humoru i przywrócenie wewnętrznego blasku."
+  },
+  "IslandPunch.Description": {
+    "en": "278590a9",
+    "pl": "Zabójcza mieszanka soków z cytrusów. Łyknij, a zrozumiesz, że ten poncz naprawdę ma CIOS!"
+  },
+  "IslandSkewer.Description": {
+    "en": "ba19a375",
+    "pl": "Tropikalne owoce lekko opieczone na szpikulcu, orzeźwiające i chrupiące."
+  },
+  "JawbreakerGem.Description": {
+    "en": "03fe7280",
+    "pl": "Myślisz, że zwykłe landrynki są twarde? Spróbuj takiej z litego klejnotu!\n\nTen cukierkowy klejnot może być składnikiem mikstur na stole alchemicznym."
+  },
+  "JustPeachyDoubleScoop.Description": {
+    "en": "0acb3210",
+    "pl": "Przy dwóch gałkach lodów każdy się rozbrzoskwinia."
+  },
+  "KaleJuice.Description": {
+    "en": "e21f5573",
+    "pl": "Może nie jest to najsłodszy sok świata, ale za to superzdrowy. To całkiem fajnie, prawda? Prawda?"
+  },
+  "KettleChips.Description": {
+    "en": "122df045",
+    "pl": "Wyjątkowo grube plastry ziemniaków, obtoczone w cukrze i smażone w głębokim tłuszczu. Superniezdrowe, ale jeszcze bardziej superpyszne."
+  },
+  "KiwiJuice.Description": {
+    "en": "d713c90f",
+    "pl": "Ma delikatną cytrusową nutę, więc świetnie pasowałby do ponczu owocowego."
+  },
+  "KrakenStew.Description": {
+    "en": "c690b11b",
+    "pl": "Potworny gulasz, idealny dla każdego, kto ma potworny apetyt!"
+  },
+  "Lasagna.Description": {
+    "en": "9ed2dd5a",
+    "pl": "Klasyczne danie z Regionu Wschodniego. Warstwy sosu i makaronu dają sycącą kolację."
+  },
+  "LavenderHoney.Description": {
+    "en": "88040c57",
+    "pl": "Miód z pyłku lawendy. Pokrzepia ducha i przywraca manę."
+  },
+  "LegendaryFishBait.Buff.Description": {
+    "en": "e2b2bf37",
+    "pl": "Przez godzinę w minigrze wędkarskiej strefa sukcesu i strefa idealna są o 99% większe."
+  },
+  "LegendaryFishBait.Description": {
+    "en": "9ed8fec2",
+    "pl": "Tajny skarb Sun Haven: przynęta o legendarnej mocy."
+  },
+  "Lemonade.Description": {
+    "en": "01fb5897",
+    "pl": "Gdy życie daje ci cytryny, brutalnie je zmiażdż i wypij ich sok - przysłowie demonów"
+  },
+  "LemonJam.Description": {
+    "en": "a2c22967",
+    "pl": "Kwaskowy dżem ze świeżo zmiażdżonych cytryn. Po zjedzeniu zwiększa umiejętność uprawy."
+  },
+  "LemonMeringue.Description": {
+    "en": "e9011c16",
+    "pl": "Ręczne ubijanie to żadna zabawa, ale ten puszysty krem jest (w zasadzie) wart zachodu."
+  },
+  "LilyHoney.Description": {
+    "en": "0c84bbc7",
+    "pl": "Miód z pyłku lilii. Ma lecznicze właściwości."
+  },
+  "LinguineWithClams.Description": {
+    "en": "636e3755",
+    "pl": "Gęsty sos i makaron z małżami na parze. Świetny wybór na sycące danie z owoców morza."
+  },
+  "LivingJellySalad.Description": {
+    "en": "09eb967c",
+    "pl": "Popularne danie na piknikach i zjazdach rodzinnych Potworzyńców. Dzieci zwykle trzymają się od niego z daleka."
+  },
+  "LobsterBisque.Description": {
+    "en": "cc4d6389",
+    "pl": "Kawałki delikatnego mięsa homara w gęstej, kremowej zupie."
+  },
+  "LobsterRoll.Description": {
+    "en": "fbf0fbe6",
+    "pl": "Przyprawione mięso homara w, o dziwo, bułce do hot dogów. Trochę to dziwne, ale zupełnie się sprawdza."
+  },
+  "LobsterSushi.Description": {
+    "en": "53d2c3cd",
+    "pl": "Delikatne mięso homara z odrobiną sosu, gotowe na spotkanie z twoim brzuchem."
+  },
+  "LotusHoney.Description": {
+    "en": "c565e8f4",
+    "pl": "Miód z pyłku lotosu. Pokrzepia ducha i przywraca manę."
+  },
+  "LuckyFishBait.Buff.Description": {
+    "en": "675ff5e4",
+    "pl": "Przez godzinę strefa sukcesu w minigrze wędkarskiej jest o 20% większa."
+  },
+  "LuckyFishBait.Description": {
+    "en": "e571af26",
+    "pl": "Dla robaka to nie jest szczęśliwy dzień, ale dla ciebie na pewno!"
+  },
+  "MagicallyDeliciousDrink.Description": {
+    "en": "52aa8bd9",
+    "pl": "Jakim cudem ten napój jest taki pyszny? Magia. Dosłownie, magia. Jakiś mag rzucił na niego zaklęcie. Właśnie takim cudem."
+  },
+  "MagicalWater.Description": {
+    "en": "e9046617",
+    "pl": "Idealnie pasuje do magicznej fasoli."
+  },
+  "ManaGemJam.Description": {
+    "en": "1a037d04",
+    "pl": "Iskrzący dżem z klejnotów many i kryształów wody, nasycony maną. Po zjedzeniu zwiększa umiejętność wędkarstwa."
+  },
+  "ManaWater.Description": {
+    "en": "072b6fa0",
+    "pl": "Czysta woda nasycona promienną energią many."
+  },
+  "MarshmallowGhost.Description": {
+    "en": "098acc33",
+    "pl": "Pianka wycięta w kształt duszka. Prosta, ale urocza i zabawna."
+  },
+  "MashedPotatoes.Description": {
+    "en": "bd79e6a4",
+    "pl": "Kto by pomyślał, że utłuczonym ziemniakom tak trudno się oprzeć?"
+  },
+  "Meat.Description": {
+    "en": "3ee12faf",
+    "pl": "Kawał pierwszorzędnego mięsa. Mmm, mięsko."
+  },
+  "MeatSkewer.Description": {
+    "en": "29362d55",
+    "pl": "Kilka rodzajów mięsa na szpikulcu, pieczonych nad otwartym ogniem. Znakomite."
+  },
+  "MicrophoneIceCream.Description": {
+    "en": "532f9a5a",
+    "pl": "O wiele smaczniejsze od prawdziwego mikrofonu, uwierz mi."
+  },
+  "Milk.Description": {
+    "en": "893f1b4e",
+    "pl": "Dobre na kości."
+  },
+  "MilkAndCookies.Description": {
+    "en": "0a6fe785",
+    "pl": "Posiłek Świętego Mikołaja."
+  },
+  "MindEssence.Description": {
+    "en": "792f6661",
+    "pl": "Destylowana esencja dawnej nelvariańskiej many. Daje wytrzymałość umysłu, gdy się jej użyje."
+  },
+  "MiniJawbreaker.Description": {
+    "en": "5f7eb6ee",
+    "pl": "Dla małych szczęk, ale wielkich łasuchów.\n\nPo tym słodkim cukierku na pewno ogarnie cię cukrowy szał!"
+  },
+  "MiningEssence.Description": {
+    "en": "deaeb0ce",
+    "pl": "Dawna nelvariańska mana, przedestylowana na miksturę. W tej kryje się esencja podziemnych jaskiń i skał."
+  },
+  "MixedBerrySmoothie.Description": {
+    "en": "b5d620b9",
+    "pl": "Niesamowity nowy napój ze zmiksowanych owoców i soku, przebój Wielkiego Miasta! Ten koktajl jest z owoców leśnych."
+  },
+  "Mochi.Description": {
+    "en": "ac04b4a2",
+    "pl": "Słodkie ciasto ryżowe, uformowane w sprężysty krążek i ugotowane na parze przed pieczeniem."
+  },
+  "MochiCoveredStrawberry.Description": {
+    "en": "7b06786c",
+    "pl": "Truskawka w cienkiej warstwie smakowego mochi. Lekki, ale śliczny deser."
+  },
+  "MonsterBurger.Description": {
+    "en": "dded76bb",
+    "pl": "Lepiej go zjedz... zanim ON zje CIEBIE!"
+  },
+  "MonsterFruit.Description": {
+    "en": "fed9e5ef",
+    "pl": "Ten owoc jest jeszcze mniej słodki, niż na to wygląda."
+  },
+  "MonsterFruitFuel.Description": {
+    "en": "04e798e9",
+    "pl": "Dostępne w jednym smaku: X-TREMALNA N-ERGIA\n\nTen napój zwiększa szybkość ruchu o 5% na 5 minut."
+  },
+  "MonsterFruitGranolaBar.Description": {
+    "en": "290c61e7",
+    "pl": "Żuje się go dziesięć minut, ale nieźle stawia na nogi."
+  },
+  "MonsterFruitJam.Description": {
+    "en": "0745cbd2",
+    "pl": "Słodki dżem z potwornych owoców i dużej ilości cukru, nasycony maną. Po zjedzeniu zwiększa umiejętność walki."
+  },
+  "MonsterFruitMocha.Description": {
+    "en": "f2678000",
+    "pl": "Owocowa nuta w tej lekko gorzkiej mokce naprawdę dodaje sił. Trzeba to przyznać.\n\nTen napój zwiększa regenerację zdrowia o 20% na 5 minut."
+  },
+  "MoonCake.Description": {
+    "en": "d7bc1ca8",
+    "pl": "Świąteczne i pyszne ciasto. Najlepiej podzielić się nim z rodziną i przyjaciółmi, by naprawdę uczcić Święto Latarni."
+  },
+  "MoonCream.Description": {
+    "en": "f05ed1ec",
+    "pl": "Ubity ze śmietanki demonicznej krowy w bladym świetle krwawego księżyca... z MNÓSTWEM cukru. Elegancki deser godny królów."
+  },
+  "MoonCreamPie.Description": {
+    "en": "252fbaa4",
+    "pl": "Delikatne i lekkie ciastko francuskie z ubitym pomarańczowym kremem. Aż się prosi, by zjeść jedno... albo dwa. Albo trzy. Albo osiem."
+  },
+  "MulledCider.Description": {
+    "en": "c966f294",
+    "pl": "Cydr podgrzany ze świątecznymi przyprawami i owocami."
+  },
+  "Mushroom.Description": {
+    "en": "d1bd80fb",
+    "pl": "Uwaga, mamy między sobą grzyba."
+  },
+  "MushroomRisotto.Description": {
+    "en": "62908563",
+    "pl": "Wymaga sporo pracy, ale aromatyczne grzyby i dwa razy gotowany ryż to znakomita nagroda."
+  },
+  "MushroomStroganoff.Description": {
+    "en": "63f2389a",
+    "pl": "Pieczone grzyby w gęstym, aromatycznym sosie. Wiejski posiłek, a godny króla."
+  },
+  "MushroomToast.Description": {
+    "en": "c5f6f5fe",
+    "pl": "Wykwintna kuchnia... czy nieudana kanapka?"
+  },
+  "MusicNoteCupcake.Description": {
+    "en": "412aefff",
+    "pl": "Posypka ma kształt małych nutek! To pieśń o pyszności."
+  },
+  "MusicNoteDip.Description": {
+    "en": "e88520a6",
+    "pl": "Paluchy chlebowe są z muzyki! Sos serowy jest z sera."
+  },
+  "Nachos.Description": {
+    "en": "1048570a",
+    "pl": "Czyje to nachosy? Moje!"
+  },
+  "NautitrineCrabKabob.Description": {
+    "en": "24329b6f",
+    "pl": "Soczyste kawałki owoców i lekko opieczony krab. Lekki dla żołądka, a smak ma mocny."
+  },
+  "NautitrineFruit.Description": {
+    "en": "1d4bba1c",
+    "pl": "Niezwykle delikatny owoc. W dotyku jak drżąca galaretka, a poza wodą odrobinę więdnie."
+  },
+  "NautitrineFruitJam.Description": {
+    "en": "cbb79f79",
+    "pl": "Słony dżem z nautitrynów i dużej ilości cukru, nasycony maną. Po zjedzeniu zwiększa umiejętność wędkarstwa."
+  },
+  "NautitrineJuice.Description": {
+    "en": "1fe4106a",
+    "pl": "Mdląco słodki i niebezpiecznie uzależniający."
+  },
+  "NautitrineSorbet.Description": {
+    "en": "cf27595f",
+    "pl": "Coś jak mrożona galaretka, tylko trudno go zjeść, zanim wypłynie z rożka."
+  },
+  "NeapolitanIceCream.Description": {
+    "en": "02e815f2",
+    "pl": "Coś w tych wielobarwnych lodach wyraźnie zalatuje rybą."
+  },
+  "Nectarine.Description": {
+    "en": "65227664",
+    "pl": "Słodki, słodziutki nektar w wygodnej postaci owocu!"
+  },
+  "NectarineCrumble.Description": {
+    "en": "6eb5837f",
+    "pl": "Kruszy się na pyszne, nektarowe, kruche okruszki."
+  },
+  "NectarineJam.Description": {
+    "en": "d3021669",
+    "pl": "Słodki dżem z nektar-ynek i dużej ilości cukru, nasycony maną. Po zjedzeniu zwiększa umiejętność uprawy."
+  },
+  "NectarineSmoothie.Description": {
+    "en": "74e94a64",
+    "pl": "Elfy z Nel'Vari ostrożnie podchodzą do wynalazków obcych, ale koktajle przyjęły z entuzjazmem.\n\nTen napój zwiększa regenerację many o 15% na 5 minut."
+  },
+  "NectarineSorbet.Description": {
+    "en": "ff89811f",
+    "pl": "Mrożony nektar, ubity na kremowy elficki sorbet."
+  },
+  "NectarineTea.Description": {
+    "en": "8f9462c0",
+    "pl": "Herbata słodka jak nektar."
+  },
+  "Noodles.Description": {
+    "en": "e28ef0fa",
+    "pl": "Zwykły makaron, podstawa wielu dań."
+  },
+  "Omelet.Description": {
+    "en": "f3452aaa",
+    "pl": "Proste danie z jajek, świetne na śniadanie. Albo na obiad. Albo na kolację. Albo kiedykolwiek!"
+  },
+  "OnionRings.Description": {
+    "en": "45d5d3e1",
+    "pl": "Plastry cebuli w panierce, smażone w oleju. Warzywa nie smakują lepiej."
+  },
+  "Orange.Description": {
+    "en": "b1651e83",
+    "pl": "Dawniej rosła tylko na ciepłych Wyspach Południowych, ale całkiem nieźle przywykła do klimatu północy."
+  },
+  "OrangeJam.Description": {
+    "en": "da77b57f",
+    "pl": "Słodki dżem z pomarańczy i dużej ilości cukru, nasycony maną. Po zjedzeniu zwiększa umiejętność eksploracji."
+  },
+  "OrangeJuice.Description": {
+    "en": "6718e709",
+    "pl": "Pełen witaminy C: ce-lująco orzeźwia!"
+  },
+  "OrchidHoney.Description": {
+    "en": "a4f7a7e7",
+    "pl": "Miód z pyłku orchidei. Pokrzepia ducha i przywraca manę."
+  },
+  "OverlyIcedCupcake.Description": {
+    "en": "ca054ae2",
+    "pl": "Góra słodkiego różowego lukru. Przysięgamy, że gdzieś tam jest babeczka!"
+  },
+  "PadThai.Description": {
+    "en": "df6fe09a",
+    "pl": "Smażony makaron z orzechami, popularne danie uliczne w miastach Czterech Regionów."
+  },
+  "Panettone.Description": {
+    "en": "30658345",
+    "pl": "Puszyste i delikatne ciasto z owocami, w sam raz na zimę."
+  },
+  "Peach.Description": {
+    "en": "aefff56b",
+    "pl": "Brzoskwiniowo nam."
+  },
+  "PeachCobbler.Description": {
+    "en": "286ccb27",
+    "pl": "Słodkie plastry brzoskwiń pod kruszonką, klasyczny deser."
+  },
+  "PeachesAndCream.Description": {
+    "en": "3a8f3177",
+    "pl": "Krojone brzoskwinie w śmietankowym sosie. Czasem służą za nadzienie do placka, ale same są równie dobre."
+  },
+  "PeachJam.Description": {
+    "en": "00fa71a0",
+    "pl": "Słodki dżem z brzoskwiń i dużej ilości cukru, nasycony maną. Po zjedzeniu zwiększa umiejętność uprawy i wędkarstwa."
+  },
+  "PepperoniMusicPizza.Description": {
+    "en": "943df4f3",
+    "pl": "Pizza to ulubiony instrument każdego z nas."
+  },
+  "PersianLoveCake.Description": {
+    "en": "107ceeba",
+    "pl": "Dawna legenda mówi o pannie, która zakochała się w księciu i upiekła mu to ciasto. Pewnie to tylko bajka, ale ciasto naprawdę świetnie smakuje!"
+  },
+  "PianoCake.Description": {
+    "en": "9e73e10b",
+    "pl": "Czekoladowy tort z białym kremem. Zupełnie jak klawisze pianina!"
+  },
+  "PianoPanini.Description": {
+    "en": "971590a2",
+    "pl": "Claude może i jest mistrzem pianina, ale ty możesz być mistrzem kanapek."
+  },
+  "PickledVeggieSalad.Description": {
+    "en": "8dd7f85b",
+    "pl": "Ostra w zapachu mieszanka marynowanych warzyw."
+  },
+  "PieCrust.Description": {
+    "en": "9b9a9d5a",
+    "pl": "O prawdziwej jakości placka nie świadczy nadzienie, tylko kruchość spodu."
+  },
+  "PinaColada.Description": {
+    "en": "bb7260b8",
+    "pl": "Najlepsza, gdy złapie cię deszcz."
+  },
+  "PineappleJam.Description": {
+    "en": "0b12d7b4",
+    "pl": "Słodki cytrusowy dżem ze świeżo zmiażdżonych ananasów. Po zjedzeniu zwiększa umiejętność eksploracji."
+  },
+  "PineappleJuice.Description": {
+    "en": "5ece3c74",
+    "pl": "Mieszkańcy Wysp Południowych uwielbiają robić z tego soku tropikalne drinki."
+  },
+  "Pizza.Description": {
+    "en": "5710fa1d",
+    "pl": "Legenda głosi, że nie istnieje coś takiego jak zła pizza."
+  },
+  "PlainPretzel.Description": {
+    "en": "bc8beea8",
+    "pl": "Zwykłe ciasto chlebowe, obgotowane przed pieczeniem... Skąd ten piękny brąz i pyszny smak?"
+  },
+  "PlainTart.Description": {
+    "en": "f2e1a19f",
+    "pl": "Trochę słodka, trochę kwaśna... po prostu tarta!"
+  },
+  "PoachedTrenchNut.Description": {
+    "en": "4bc7150f",
+    "pl": "Gotowanie to chyba jedyny sposób, by wydobyć je z twardych jak skała łupin, ale smak jest wart zachodu."
+  },
+  "PokeBowl.Description": {
+    "en": "befb349e",
+    "pl": "Przyprawiona ryba na ryżu. Proste danie, które żeglarze często jadają na morzu."
+  },
+  "Popcorn.Description": {
+    "en": "b460878a",
+    "pl": "Kto by pomyślał, że ze zwykłej, nudnej kukurydzy da się zrobić coś tak dobrego?"
+  },
+  "PorkRamen.Description": {
+    "en": "a09813bf",
+    "pl": "Makaron ryżowy robi się z ryżu, więc to jakby dwa dania w jednym. Tak jakby."
+  },
+  "PotatoSalad.Description": {
+    "en": "869b4490",
+    "pl": "Gęsta mieszanka ziemniaków i jajek. Nie przypomina zwykłej sałatki, ale jest całkiem smaczna."
+  },
+  "PotPie.Description": {
+    "en": "01a7f1eb",
+    "pl": "Solidna zapiekanka z głębokiego, ciężkiego garnka. W Regionie Zachodnim to zwykłe danie rolników, a mimo to bardzo smaczne."
+  },
+  "PotRoast.Description": {
+    "en": "ac51cb2a",
+    "pl": "Duszona tak długo, aż prawie się rozpada. Pełnia doskonałości."
+  },
+  "PricklepopPearJam.Description": {
+    "en": "d9acaa58",
+    "pl": "Zaskakująco słodki dżem z dojrzałej kolczatkowej gruszki, nasycony maną. Po zjedzeniu zwiększa umiejętność eksploracji."
+  },
+  "PrickletotPearJam.Description": {
+    "en": "e7347184",
+    "pl": "Zaskakująco słodki dżem z młodej kolczatkowej gruszki, nasycony maną. Po zjedzeniu zwiększa umiejętność walki."
+  },
+  "PrincessPop.Description": {
+    "en": "339417fc",
+    "pl": "Naprawdę czuć w nim brzoskwiniowy róż! Porządnie dodaje energii."
+  },
+  "PufferfishSashimi.Description": {
+    "en": "b9b080d7",
+    "pl": "Cienko krojona rozdymka... niebezpieczny, ale pyszny przysmak."
+  },
+  "PulledPorkSandwich.Description": {
+    "en": "9310c2c9",
+    "pl": "Nie pytaj, kto ją tak poszarpał."
+  },
+  "PurpleVelvetPancakes.Description": {
+    "en": "8686a333",
+    "pl": "Wytworne aksamitne naleśniki, zupełnie jak z klubów kolacyjnych Wielkiego Miasta."
+  },
+  "RainbowRoll.Description": {
+    "en": "8917f3b1",
+    "pl": "Dwie porcje to już podwójna tęcza."
+  },
+  "Raspberry.Description": {
+    "en": "f2afe56c",
+    "pl": "Te soczyste owoce są zdradliwie cierpkie."
+  },
+  "RaspberryCrepes.Description": {
+    "en": "1f03a857",
+    "pl": "To takie wytworne cienkie naleśniczki. Ze słodkimi malinami są jeszcze pyszniejsze."
+  },
+  "RaspberryDoughnuts.Description": {
+    "en": "d7a11afd",
+    "pl": "Zimą nie ma sezonu na maliny, więc do tych pączków idą słodkie konfitury."
+  },
+  "RaspberryJam.Description": {
+    "en": "0157284a",
+    "pl": "Słodki dżem z malin i dużej ilości cukru, nasycony maną. Po zjedzeniu zwiększa umiejętność górnictwa."
+  },
+  "RaspberrySmoothie.Description": {
+    "en": "443a07b1",
+    "pl": "Niesamowity nowy napój ze zmiksowanych owoców i soku, przebój Wielkiego Miasta! Ten koktajl jest z malin."
+  },
+  "RaspberrySorbet.Description": {
+    "en": "adf69ecb",
+    "pl": "Sorbet? Szorbet? No, jakkolwiek to powiesz, jest pyszny i orzeźwiający!"
+  },
+  "RazorStalkTea.Description": {
+    "en": "eb2f43c1",
+    "pl": "Pyszna herbata, tylko trzeba najpierw bardzo starannie odcedzić wszystkie ostre kolce."
+  },
+  "ReallySpicyFishingBait.Description": {
+    "en": "c24440aa",
+    "pl": "Od samego patrzenia na tego robaka łzawią oczy."
+  },
+  "RedRosesHoney.Description": {
+    "en": "d2c05197",
+    "pl": "Miód z pyłku czerwonych róż. Ma lecznicze właściwości."
+  },
+  "RedSnapperSashimi.Description": {
+    "en": "8adc86bc",
+    "pl": "Cienko krojony lucjan czerwony. Pięknie podany i na surowo!"
+  },
+  "RedVeggieSoup.Description": {
+    "en": "f8bf10e8",
+    "pl": "Pyszne połączenie aromatu i ostrości, idealne na rozgrzewkę w zimne dni."
+  },
+  "RiceBallSoup.Description": {
+    "en": "3690e6f7",
+    "pl": "Kulki wcale nie są z ryżu, tylko z ciasta z mąki ryżowej. Ale \"zupa z kulkami z mąki ryżowej\" nie brzmi już tak ładnie."
+  },
+  "RicePilaf.Description": {
+    "en": "e2323f5f",
+    "pl": "Wymaga znacznie więcej pracy niż zwykły ryż, ale warto."
+  },
+  "RoastedEarlygator.Description": {
+    "en": "b13fec7e",
+    "pl": "Późno wstał, więc trafił na ruszt."
+  },
+  "RoastedOldBoot.Description": {
+    "en": "23ac64e3",
+    "pl": "Wypieczony idealnie, średnio krwisty."
+  },
+  "RoastedSquawkmouthBass.Description": {
+    "en": "1012006d",
+    "pl": "Jak na tak dziwny wygląd smakuje całkiem nieźle."
+  },
+  "RoastedTurnip.Description": {
+    "en": "8be86137",
+    "pl": "W Regionie Wschodnim pieczona rzepa uchodzi za jedzenie dla biedaków, ale na zachodzie to swego rodzaju przysmak."
+  },
+  "RockCandyGem.Description": {
+    "en": "27f44384",
+    "pl": "Ktoś trochę zbyt dosłownie potraktował \"twarde cukierki\"...\n\nTen cukierkowy klejnot może być składnikiem mikstur na stole alchemicznym."
+  },
+  "RockyRoadSmoothie.Description": {
+    "en": "524b844f",
+    "pl": "Zimny i pełen kawałków. Nic dziwnego, że to ulubiony koktajl Nel'Vari."
+  },
+  "RootBeer.Description": {
+    "en": "1965d0a1",
+    "pl": "Napój, który jako pierwsze warzyły elfy. Był zbyt pyszny, by długo pozostał tajemnicą."
+  },
+  "SalmonRoll.Description": {
+    "en": "9230deec",
+    "pl": "Cienko krojony łosoś. Pięknie podany i na surowo!"
+  },
+  "Salsa.Description": {
+    "en": "eebabc5f",
+    "pl": "Rzadki sos z pomidorów i przypraw. Jego pikantny pazur ożywi najróżniejsze dania."
+  },
+  "SaltedPretzel.Description": {
+    "en": "d73c3d6a",
+    "pl": "Precel wysmarowany świeżym masłem i posypany kawałkami soli morskiej."
+  },
+  "SandstoneSashimi.Description": {
+    "en": "147d611e",
+    "pl": "Szczerze mówiąc, trochę trudno to ugryźć."
+  },
+  "SandyIceCream.Description": {
+    "en": "ccc21285",
+    "pl": "Wyglądają zupełnie jak lody upuszczone na plaży! I tak samo smakują."
+  },
+  "Sausage.Description": {
+    "en": "3ef760b7",
+    "pl": "Kuzynka hot doga z Regionu Wschodniego."
+  },
+  "Scallopapaya.Description": {
+    "en": "7d211ad5",
+    "pl": "Niech nazwa cię nie zwiedzie. To po prostu zwykły małż."
+  },
+  "ScallopapayaFritters.Description": {
+    "en": "de6f8f6e",
+    "pl": "Hej, mówią, że to owoc, więc musi być zdrowa, prawda?"
+  },
+  "ScallopapayaJam.Description": {
+    "en": "87e43ac3",
+    "pl": "Słony dżem z muszlopapai i dużej ilości cukru, nasycony maną. Po zjedzeniu zwiększa umiejętność uprawy."
+  },
+  "ScallopapayaSmoothie.Description": {
+    "en": "b71a8899",
+    "pl": "Trzeba przyznać, że smakuje O WIELE lepiej, niż można by się spodziewać."
+  },
+  "ScrambledEggs.Description": {
+    "en": "ca9d6bc0",
+    "pl": "Idealne śniadanie przed poranną gimnastyką... albo po długiej nocy w karczmie."
+  },
+  "SeafoodGumbo.Description": {
+    "en": "3ad672e4",
+    "pl": "Rzadki gulasz z różnych skorupiaków. Jego ostrość idealnie podkreśla delikatne owoce morza."
+  },
+  "Seaweed.Description": {
+    "en": "deb0c409",
+    "pl": "Nawet morze ma swoje chwasty."
+  },
+  "SeaweedIceCream.Description": {
+    "en": "70f9c8a9",
+    "pl": "Te lody dowodzą, że nie wszystko, co MOŻNA zrobić, zrobić TRZEBA."
+  },
+  "SesameRiceBall.Description": {
+    "en": "bdd92f7e",
+    "pl": "Przepis z dalekiej krainy. Ryż jeszcze nigdy tak nie smakował."
+  },
+  "ShimmerootJam.Description": {
+    "en": "f6fe919f",
+    "pl": "Pikantny dżem z migokorzeni i kryształów ognia, nasycony maną. Po zjedzeniu zwiększa umiejętność eksploracji."
+  },
+  "ShimmerootTreat.Description": {
+    "en": "c3612e2c",
+    "pl": "Deser równie wykwintny, co drogi."
+  },
+  "ShortRibs.Description": {
+    "en": "472f8ab6",
+    "pl": "Idealnie upieczone, mięso samo odchodzi od kości."
+  },
+  "ShrimpSkewer.Description": {
+    "en": "aaf320c1",
+    "pl": "Krewetki na grillu? Raczej krewetki w moim brzuchu."
+  },
+  "SmallBlueGloriteCrystal.Description": {
+    "en": "e52083e3",
+    "pl": "Skrystalizowana moc w postaci niebieskiego gloritu. Możesz ją wyssać, by zwiększyć maksymalną manę. Elios ostrzegał przed skutkami pochłaniania mocy gloritu... ale przecież teraz go tu nie ma, prawda?\n\nNiebieski glorit podobno zasila niewyczerpane pokłady mocy Dynusa."
+  },
+  "SmallGloriteCrystal.Description": {
+    "en": "35076922",
+    "pl": "Maleńki odłamek gloritu. Choć mały, wciąż pulsuje energią."
+  },
+  "SmallMagentaGloriteCrystal.Description": {
+    "en": "15844a81",
+    "pl": "Skrystalizowana moc w postaci karmazynowego gloritu. Możesz ją wyssać, by zwiększyć maksymalne obrażenia zaklęć. Elios ostrzegał przed skutkami pochłaniania mocy gloritu... ale przecież teraz go tu nie ma, prawda?\n\nKarmazynowy glorit podobno zasila niewyczerpane pokłady mocy Dynusa."
+  },
+  "SmallPurpleGloriteCrystal.Description": {
+    "en": "108e96e2",
+    "pl": "Skrystalizowana moc w postaci fioletowego gloritu. Możesz ją wyssać, by zwiększyć maksymalną obronę. Elios ostrzegał przed skutkami pochłaniania mocy gloritu... ale przecież teraz go tu nie ma, prawda?\n\nFioletowy glorit podobno zasila niewyczerpane pokłady mocy Dynusa."
+  },
+  "SmallRedGloriteCrystal.Description": {
+    "en": "99651215",
+    "pl": "Skrystalizowana moc w postaci czerwonego gloritu. Możesz ją wyssać, by zwiększyć maksymalne zdrowie. Elios ostrzegał przed skutkami pochłaniania mocy gloritu... ale przecież teraz go tu nie ma, prawda?\n\nCzerwony glorit podobno zasila niewyczerpane pokłady mocy Dynusa."
+  },
+  "SnappyJuice.Description": {
+    "en": "f9748070",
+    "pl": "Ten sok ma pazur! A dokładniej zęby. Serio."
+  },
+  "SnowCone.Description": {
+    "en": "77f84541",
+    "pl": "Najlepszy w upalne letnie dni, ale każda inna pora też jest dobra."
+  },
+  "SombasusFortune1.Description": {
+    "en": "f25be4a0",
+    "pl": "Nadarzy ci się wielka szansa na miłość, ale musisz ją chwycić...\n\n...Twoje szczęśliwe liczby to 9, 37, 78..."
+  },
+  "SombasusFortune10.Description": {
+    "en": "b7174127",
+    "pl": "Będziesz mieć wiele strojów... ale nigdy nie zmienisz bielizny...\n\n...Twoje szczęśliwe liczby to 7, 13, 18..."
+  },
+  "SombasusFortune11.Description": {
+    "en": "8c0a730c",
+    "pl": "Duchy mówią mi... że jutro punktualnie o 8:00 otworzy się sklep wielobranżowy w Sun Haven...\n\n...Twoje szczęśliwe liczby to 11, 24, 55..."
+  },
+  "SombasusFortune12.Description": {
+    "en": "3383731e",
+    "pl": "Gdy następnym razem zetniesz drzewo, znajdziesz drewno...\n\n...Twoje szczęśliwe liczby to 16, 33, 56..."
+  },
+  "SombasusFortune13.Description": {
+    "en": "5bae34eb",
+    "pl": "Słyszę dwa duchy... Jeden mówi, że gdy następnym razem pójdziesz na ryby, nic nie złowisz. Drugi mówi, że gdy następnym razem pójdziesz na ryby, jednak złowisz rybę...\n\n...Duchy nie mogą się dogadać... czasem tak już jest...\n\n...Twoje szczęśliwe liczby to 74, 5, 23..."
+  },
+  "SombasusFortune14.Description": {
+    "en": "93bbf780",
+    "pl": "Gdy następnym razem włożysz przedmioty do portalu wysyłkowego, otrzymasz mnóstwo monet...\n\n...Twoje szczęśliwe liczby to 25, 74, 38..."
+  },
+  "SombasusFortune15.Description": {
+    "en": "0cd36892",
+    "pl": "Widzę... w odległej przyszłości... kogoś, kogo zwą \"Emmett\"... wciąż... z długami...\n\n...Twoje szczęśliwe liczby to 63, 37, 19..."
+  },
+  "SombasusFortune16.Description": {
+    "en": "8579846b",
+    "pl": "Będziesz się zastanawiać, co oznaczają twoje szczęśliwe liczby...\n\n...Twoje szczęśliwe liczby to 4, 21, 48..."
+  },
+  "SombasusFortune17.Description": {
+    "en": "6c3e538d",
+    "pl": "Widzę, jak idziesz po plaży... stopy masz całe w piasku. Jest szorstki i chropowaty, drażni... i wchodzi wszędzie...\n\n...Twoje szczęśliwe liczby to 16, 9, 71..."
+  },
+  "SombasusFortune2.Description": {
+    "en": "8920767c",
+    "pl": "Zaprzyjaźnisz się z wieloma zwierzętami i zapełnisz nimi oborę, ale strzeż się... sprzątania...\n\n...Twoje szczęśliwe liczby to 4, 33, 17..."
+  },
+  "SombasusFortune3.Description": {
+    "en": "8134fb48",
+    "pl": "Spora fortuna czeka, by do ciebie dotrzeć, ale nadawca nie ma znaczka, żeby ją wysłać...\n\n...Twoje szczęśliwe liczby to 66, 23, 1..."
+  },
+  "SombasusFortune4.Description": {
+    "en": "eb1b4c4d",
+    "pl": "Gdzieś tam snaccoon czeka, aż go nakarmisz...\n\n...Twoje szczęśliwe liczby to 83, 21, 67..."
+  },
+  "SombasusFortune5.Description": {
+    "en": "1befa0fe",
+    "pl": "Gdy nadejdzie świt, poczujesz potrzebę podlania wszystkiego, co uprawiasz...\n\n...Twoje szczęśliwe liczby to 17, 41, 36..."
+  },
+  "SombasusFortune6.Description": {
+    "en": "945aa3b2",
+    "pl": "Spłynie na ciebie ogromna sława i uwielbienie ze wszystkich krańców świata... w najbliższy słoneczny dzień w Withergate...\n\n...Twoje szczęśliwe liczby to 12, 25, 14..."
+  },
+  "SombasusFortune7.Description": {
+    "en": "5c3a521f",
+    "pl": "Nagle z przerażeniem uświadomisz sobie, że od przyjazdu do Sun Haven nie było żadnej kąpieli...\n\n...Twoje szczęśliwe liczby to 8, 3, 13..."
+  },
+  "SombasusFortune8.Description": {
+    "en": "0fdbbdc3",
+    "pl": "Dziś równo o północy poczujesz potrzebę pójścia spać...\n\n...Twoje szczęśliwe liczby to 2, 77, 32..."
+  },
+  "SombasusFortune9.Description": {
+    "en": "fc9ffb9d",
+    "pl": "Widzę... farmę... gdzieś w twojej przyszłości...\n\n...Twoje szczęśliwe liczby to 14, 37, 4..."
+  },
+  "SoulFizz.Description": {
+    "en": "60304065",
+    "pl": "Musuje niezdrowym blaskiem, ale jest pyszna!"
+  },
+  "SoulOrbJam.Description": {
+    "en": "12f0b7f9",
+    "pl": "Lekko świecący dżem z kul duszy i dużej ilości iskrzącego pyłu, nasycony maną. Po zjedzeniu ogromnie zwiększa umiejętność uprawy i wędkarstwa."
+  },
+  "SourPlum.Description": {
+    "en": "0e93107c",
+    "pl": "Przy nich cytryny są jak kostki cukru. Fuj!"
+  },
+  "SourPlumJam.Description": {
+    "en": "2ae6494b",
+    "pl": "Jadalny dżem z kwaśnych śliwek i dużej ilości cukru, nasycony maną. Po zjedzeniu zwiększa umiejętność górnictwa."
+  },
+  "SourPlumSoda.Description": {
+    "en": "5bdf5d84",
+    "pl": "Napełnia cię mocą... kwasu.\n\nTen napój zwiększa szybkość ruchu o 5% na 5 minut."
+  },
+  "SourPlumSorbet.Description": {
+    "en": "dd847fa8",
+    "pl": "Czy sorbet może być kwaśny? Tak. Oj, tak."
+  },
+  "SourPlumTea.Description": {
+    "en": "581d26da",
+    "pl": "Herbata, która na skali kwaśności ma solidny poziom \"dosłownie nie do zniesienia\".\n\nTen napój zwiększa regenerację many o 20% na 5 minut."
+  },
+  "Spaghetti.Description": {
+    "en": "81a2d4f9",
+    "pl": "Makaron w słodkawym sosie pomidorowym, podstawa kuchni Regionu Wschodniego."
+  },
+  "SpeedPotion.Description": {
+    "en": "4aec4b22",
+    "pl": "Musująca, rozedrgana mikstura, która próbuje wyrwać ci się z rąk. Na pewien czas zwiększa szybkość i zwinność."
+  },
+  "SpicedCider.Description": {
+    "en": "373fc0ca",
+    "pl": "Cydr z pianką z mocnych przypraw."
+  },
+  "SpicedCocoa.Description": {
+    "en": "a1711fc1",
+    "pl": "Mdląco słodkie kakao z miętą, które pija się w święta (o ile ktoś potrafi je przełknąć)."
+  },
+  "SpicyCatsup.Description": {
+    "en": "9b12827e",
+    "pl": "Starszy i bardziej zadziorny kuzyn ketchupu."
+  },
+  "SpicyFishingBait.Description": {
+    "en": "583e63ce",
+    "pl": "Oj, ostry ten robak."
+  },
+  "SpicyNoodles.Description": {
+    "en": "6f68d892",
+    "pl": "Rety, ale ostre! Od samego zapachu lecą łzy!"
+  },
+  "SpicyRamen.Description": {
+    "en": "6a3e308a",
+    "pl": "Miska makaronu, podkręcona papryką."
+  },
+  "SpicyShrimpRamen.Description": {
+    "en": "4654108e",
+    "pl": "Małe krewetki smażone w bardzo ostrym sosie paprykowym. Groźniejszego ramenu nie ma."
+  },
+  "SpiderPie.Description": {
+    "en": "da6beeff",
+    "pl": "Od pająków, z pająków, dla pająków."
+  },
+  "SpringRoll.Description": {
+    "en": "3c85fcc0",
+    "pl": "Drobno krojone warzywa, usmażone w cienkim cieście."
+  },
+  "SquawkmouthBassRoll.Description": {
+    "en": "23a292b7",
+    "pl": "Rolka tak dobra, że aż skrzeczy."
+  },
+  "SquidTacos.Description": {
+    "en": "3f49c1af",
+    "pl": "Przydałoby się tu więcej atramentu."
+  },
+  "Steak.Description": {
+    "en": "4c9e3d08",
+    "pl": "Stawka jest wysoka, a stek jeszcze lepszy."
+  },
+  "SteamedEggplant.Description": {
+    "en": "a18fa0d8",
+    "pl": "Prosty, ale daje radę... jeśli nie ma nic lepszego do jedzenia."
+  },
+  "Strawberry.Description": {
+    "en": "329dccec",
+    "pl": "Te pyszne owocki słyną z tego, że trudno je wyhodować. Rosną tylko w najżyźniejszej glebie."
+  },
+  "StrawberryBananaSmoothie.Description": {
+    "en": "bc65ab0e",
+    "pl": "Niesamowity nowy napój ze zmiksowanych owoców i soku, przebój Wielkiego Miasta! Ten koktajl jest z truskawek i bananów."
+  },
+  "StrawberryIceCream.Description": {
+    "en": "29e05ca5",
+    "pl": "Lody o smaku świeżych truskawek. Idealne na upalny letni dzień albo na każdą inną porę!"
+  },
+  "StrawberryJam.Description": {
+    "en": "4531b8e5",
+    "pl": "Słodki dżem z truskawek i dużej ilości cukru, nasycony maną. Po zjedzeniu zwiększa umiejętność walki."
+  },
+  "StrawberryJuice.Description": {
+    "en": "2ff13ec1",
+    "pl": "Pyszny i orzeźwiający sok, idealny do każdego posiłku."
+  },
+  "StrawberryMilk.Description": {
+    "en": "bcbde59a",
+    "pl": "Mleko... z truskawki? E tam, to zwykłe krowie mleko o smaku truskawkowym!"
+  },
+  "StrawberrySalad.Description": {
+    "en": "6edc12c8",
+    "pl": "Słodka i orzeźwiająca. Idealna na dobry początek dnia."
+  },
+  "StrawberryShortcake.Description": {
+    "en": "11673bd2",
+    "pl": "Warstwy biszkoptu, bitej śmietany i świeżych truskawek."
+  },
+  "StrengthEssence.Description": {
+    "en": "29eebd4e",
+    "pl": "Destylowana esencja dawnej nelvariańskiej many. Daje wielką siłę, gdy się jej użyje."
+  },
+  "StuffedCasserole.Description": {
+    "en": "cd180601",
+    "pl": "Zapiekanka, która pęka w szwach od sera i grzybów."
+  },
+  "StuffedPeppers.Description": {
+    "en": "1768d508",
+    "pl": "Aż się przelewają od pysznych smaków. Na jednej się nie skończy!"
+  },
+  "Sugar.Description": {
+    "en": "028c554a",
+    "pl": "Wszystko jest słodkie, jeśli doda się dość cukru."
+  },
+  "SugarcaneJuice.Description": {
+    "en": "45764214",
+    "pl": "No i co z tego, że to czysty syrop cukrowy? To sok! A więc jest zdrowy!"
+  },
+  "SugarPlum.Description": {
+    "en": "84559893",
+    "pl": "Nelvarianie hodują te bajecznie kolorowe śliwki specjalnie na święta."
+  },
+  "SugarPlumJam.Description": {
+    "en": "07b86446",
+    "pl": "Supersłodki dżem z cukrowych śliwek i dużej ilości cukru, nasycony maną. Po zjedzeniu zwiększa umiejętność eksploracji."
+  },
+  "SugarPlumJuice.Description": {
+    "en": "917719cf",
+    "pl": "Słodki sok śliwkowy, po którym nogi same rwą się do biegu!\n\nTen napój zwiększa szybkość ruchu o 15% na 5 minut."
+  },
+  "SugarPlumPie.Description": {
+    "en": "f7ef4254",
+    "pl": "Cukrowe śliwki same są słodkie jak placek, więc to logiczne, by go nimi wypełnić."
+  },
+  "SugarPlumTea.Description": {
+    "en": "9085258b",
+    "pl": "Tu naprawdę nie trzeba już cukru."
+  },
+  "SugarTeeth.Description": {
+    "en": "acd56ab6",
+    "pl": "Kto lubi słodycze, temu psują się zęby. Ale tu ktoś trochę przesadził."
+  },
+  "SunFlowerHoney.Description": {
+    "en": "9cd64ea1",
+    "pl": "Miód z pyłku słoneczników. Ma lecznicze właściwości."
+  },
+  "SupperSkillet.Description": {
+    "en": "fcb8e6cb",
+    "pl": "Ziemniaki, papryka, grzyby, ser i jajka z jednej patelni."
+  },
+  "SweetAndSpicyShrimp.Description": {
+    "en": "a9f266f9",
+    "pl": "W tych krewetkach słodycz i ostrość walczą o pierwszeństwo. Kto wygrywa pojedynek? Twoje kubki smakowe."
+  },
+  "SweetFishBait.Description": {
+    "en": "19f65b2f",
+    "pl": "Dla ryb, które lubią słodycze."
+  },
+  "SwordfishSashimi.Description": {
+    "en": "c93da137",
+    "pl": "Cienko krojony miecznik. Pięknie podany i na surowo!"
+  },
+  "TavernBurger.Description": {
+    "en": "f00fb271",
+    "pl": "Jak karczmarze robią tak pyszne burgery? Jaki jest ten ich karczemny sekret?"
+  },
+  "Tea.Description": {
+    "en": "138b5081",
+    "pl": "Bez niej nie ma podwieczorku."
+  },
+  "TekkaMaki.Description": {
+    "en": "d6bbdf48",
+    "pl": "Czerwony tuńczyk ciasno zawinięty w kleisty ryż."
+  },
+  "TentacleFries.Description": {
+    "en": "f377c3f1",
+    "pl": "Chrupiące, usmażone i (na szczęście) już się nie wiją."
+  },
+  "TentacleKebab.Description": {
+    "en": "c0f6e4e2",
+    "pl": "Kawałki soczystych macek na szpikulcu, zanurzone w oleju. Nie może ich zabraknąć w wesołym miasteczku Withergate."
+  },
+  "ThePrehistoricSpecial.Description": {
+    "en": "2b4d14f1",
+    "pl": "Deser prosto z epoki kamienia. Można połamać sobie zęby."
+  }
+}

@@ -1,0 +1,2002 @@
+{
+  "SquidStaff.Description": {
+    "en": "73ee92d2",
+    "pl": "Kałamarnice to potężni sojusznicy, jeśli starczy ci śmiałości, by zaufać słudze Głębin.\n\nGdy laska jest wybrana na pasku narzędzi, daje +11 do obrażeń zaklęć i 0,2 regeneracji many na sekundę."
+  },
+  "FrogHood.Description": {
+    "en": "e2aa2cf4",
+    "pl": "Rodzice się mylili: gdy dorośniesz, MOŻESZ zostać żabą."
+  },
+  "RainbowShellHat.Description": {
+    "en": "8728173d",
+    "pl": "Niesamowity tęczowy wzór tej spiralnej muszli to zasługa jednego z najwspanialszych cudów natury: wodoodpornej farby!"
+  },
+  "SimpleJellyfishHat.Description": {
+    "en": "12669305",
+    "pl": "Jazda na twojej głowie to miła odmiana po bezcelowym dryfowaniu w oceanie."
+  },
+  "ArchedBridge.Description": {
+    "en": "4f6c4d15",
+    "pl": "Solidny łukowy most na twoją farmę."
+  },
+  "CobbleStoneBridge.Description": {
+    "en": "af170fdd",
+    "pl": "Solidny most z bruku na twoją farmę."
+  },
+  "ElvenBridge.Description": {
+    "en": "82132bef",
+    "pl": "Most w elfickim stylu na twoją farmę."
+  },
+  "MarbleBridge.Description": {
+    "en": "43715667",
+    "pl": "Solidny marmurowy most na twoją farmę."
+  },
+  "ModernBridge.Description": {
+    "en": "50fcb49a",
+    "pl": "Most w nowoczesnym stylu na twoją farmę."
+  },
+  "MonsterBridge.Description": {
+    "en": "5b7b3abf",
+    "pl": "Most w stylu Potworzyńców na twoją farmę."
+  },
+  "SpringBridge.Description": {
+    "en": "e36a11b5",
+    "pl": "Most z wiosenną nutą na twoją farmę."
+  },
+  "StoneBridge.Description": {
+    "en": "c3e55184",
+    "pl": "Solidny kamienny most na twoją farmę."
+  },
+  "ToyBridge.Description": {
+    "en": "c6723c7c",
+    "pl": "Most z marzeń każdego dziecka! Zrobiony specjalnie na twoją farmę."
+  },
+  "WoodBridge.Description": {
+    "en": "8e8a7d08",
+    "pl": "Solidny drewniany most na twoją farmę."
+  },
+  "ZenBridge.Description": {
+    "en": "22fb3f09",
+    "pl": "Most w stylu zen z krain za Morzem Wschodnim, na twoją farmę."
+  },
+  "Leftovers.Description": {
+    "en": "0f25a4e7",
+    "pl": "<i>(Resztki)</i>"
+  },
+  "Barn.Description": {
+    "en": "b3c4a4c7",
+    "pl": "W tej solidnej drewnianej oborze zwierzętom będzie miło i przytulnie."
+  },
+  "BasicShed.Description": {
+    "en": "d539d871",
+    "pl": "Będziesz tu trzymać narzędzia? Zimowe ozdoby? Nadmiar pluszowych snaccoonów?! Kuszących możliwości jest bez liku."
+  },
+  "ChickenCoop.Description": {
+    "en": "f3fc4eef",
+    "pl": "To taki mały domek, tylko że dla kur!"
+  },
+  "CraftingWorkshop.Description": {
+    "en": "e7641409",
+    "pl": "Porządek w pracowni to radość z pracy, a w tym warsztacie wszystko masz w jednym miejscu! W środku warsztaty są OGROMNE!"
+  },
+  "ElvenBarn.Description": {
+    "en": "8d435a3f",
+    "pl": "Dom dla twoich elfickich zwierzęcych przyjaciół."
+  },
+  "Greenhouse.Description": {
+    "en": "7f842229",
+    "pl": "Dziwne, wcale nie kwitnie."
+  },
+  "House.Description": {
+    "en": "2fe9f8ca",
+    "pl": "Postaw swój dom!"
+  },
+  "NelVariButterflyGarden.Description": {
+    "en": "b0651f51",
+    "pl": "Ogrodowy dom dla twoich ciem. Będą w nim szczęśliwe i dadzą większe plony."
+  },
+  "NelvariWorkshop.Description": {
+    "en": "88596cce",
+    "pl": "Elfy zwykle nie majstrują przy tym, co nieznane i obce. Ale gdy już to robią, robią to w leśnym stylu."
+  },
+  "WithergateWorkshop.Description": {
+    "en": "1ac9fcad",
+    "pl": "Postęp techniczny Withergate nie ma sobie równych w Czterech Regionach. Bo w Withergate jest tylko jedna zasada dotycząca wynalazków: im większe i groźniejsze, tym lepsze."
+  },
+  "FakeSlugHat.Description": {
+    "en": "57983a0d",
+    "pl": "E, prawie jak prawdziwy szlam. Najbardziej przekonują oczy."
+  },
+  "LongElvishTwintailsWig.Description": {
+    "en": "39ef523a",
+    "pl": "Elfy długo obchodziły własny Festiwal Zimowy, ale ich dawne tradycje zaginęły w mrokach dziejów."
+  },
+  "PiratePants.Description": {
+    "en": "72e17b1d",
+    "pl": "Nie zapomnij sprawdzić, czy w kieszeniach nie ma jakichś dublonów."
+  },
+  "TistheSeasonBakerDress.Description": {
+    "en": "f90d317e",
+    "pl": "Myślisz, że te góry ciastek upieką się same?"
+  },
+  "TistheSeasonBeanieWig.Description": {
+    "en": "efa3704c",
+    "pl": "Festiwal Zimowy nie słynie z ciepłej pogody. Wszyscy goście powinni się odpowiednio ubrać."
+  },
+  "TistheSeasonBoots.Description": {
+    "en": "8ed7f249",
+    "pl": "Pięknie lśnią nawet podczas brodzenia w zaspach."
+  },
+  "TistheSeasonDress.Description": {
+    "en": "71e69ea0",
+    "pl": "Sukienka w stylu tradycyjnego Festiwalu Zimowego."
+  },
+  "TistheSeasonElvishBobWig.Description": {
+    "en": "0d919562",
+    "pl": "Zna się w życiu paru Bobów, ale żaden nie był elfem."
+  },
+  "TistheSeasonGloves.Description": {
+    "en": "48835fc2",
+    "pl": "Nie wychodź bez rękawiczek, głuptasie."
+  },
+  "TistheSeasonHollyBunsWig.Description": {
+    "en": "c944bf73",
+    "pl": "Przystrój włosy gałązkami ostrokrzewu."
+  },
+  "TistheSeasonLongJohns.Description": {
+    "en": "3687e902",
+    "pl": "Długie i ciepłe, idealne na zimowe chłody."
+  },
+  "TistheSeasonMiniWings.Description": {
+    "en": "aee93b85",
+    "pl": "Jeśli chcesz odlecieć w zimową noc, przydadzą ci się większe skrzydła."
+  },
+  "TistheSeasonOverallPants.Description": {
+    "en": "e3657021",
+    "pl": "Możesz mieć pewność, że w kieszeniach są dzwoneczki."
+  },
+  "TistheSeasonReindeerOverallTop.Description": {
+    "en": "2d34c33d",
+    "pl": "Wio, na farmę!"
+  },
+  "TistheSeasonReindeerWig.Description": {
+    "en": "05890c58",
+    "pl": "Teraz i TY możesz wyglądać, jakbyś na rozkaz grubego pana w czerwieni ciągnął sanie pełne gratów!"
+  },
+  "TistheSeasonTopElfCoat.Description": {
+    "en": "01d9fb96",
+    "pl": "W tym płaszczu idziesz w świątecznym nastroju. I przy dźwięku dzwoneczków (dosłownie)."
+  },
+  "TistheSeasonTopElfPants.Description": {
+    "en": "ae066482",
+    "pl": "Na ucztę podczas Festiwalu Zimowego nie da się ubrać zbyt elegancko."
+  },
+  "TistheSeasonTrenchCoat.Description": {
+    "en": "c340e97a",
+    "pl": "Długi płaszcz, który bardziej niż trochę przypomina wielki świąteczny wieniec..."
+  },
+  "TistheSeasonUglySweaterDress.Description": {
+    "en": "01dceca5",
+    "pl": "Brzydota to nie wada, tylko zaleta."
+  },
+  "TistheSeasonWoolSkirt.Description": {
+    "en": "c55e78e2",
+    "pl": "W Regionie Wschodnim podczas Festiwalu Zimowego nosi się długie, ciężkie stroje z wełny. Grzeją i gryzą, ale na pewno wyglądają uroczo i tradycyjnie."
+  },
+  "Apollo.Description": {
+    "en": "76f0edd5",
+    "pl": "Ten baranek narodził się z dalekiego migotania pierwotnych gwiazd i przebył długą drogę, by zostać twoim przyjacielem."
+  },
+  "BeeAntennaHat.Description": {
+    "en": "6ea0faa6",
+    "pl": "Dzikorodni z Iseron porozumiewają się bez słów, co zdumiało i zachwyciło badających krainę Kustoszy."
+  },
+  "BeeChestPlate.Description": {
+    "en": "41c49f14",
+    "pl": "Kto chce przetrwać w bezlitosnej dżungli, potrzebuje ciężkiego pancerza."
+  },
+  "BeeGrieves.Description": {
+    "en": "25e4c7b0",
+    "pl": "\"Te nagolenniki są bzzz-konkurencyjne\" - nieznany Kustosz i jego suchar."
+  },
+  "BeeWingCape.Description": {
+    "en": "c357e144",
+    "pl": "Cienka jak papier ryżowy, ale dość mocna, by unieść w powietrze dorosłego dzikorodnego Amari."
+  },
+  "BloomingWarriorCape.Description": {
+    "en": "a9953210",
+    "pl": "\"Miażdż chitynę wrogów swoimi wspaniałymi kolcami\" - stara rada z Iseron."
+  },
+  "BloomingWarriorCrest.Description": {
+    "en": "4a6601f0",
+    "pl": "Wojownicy z Iseron słyną z tego, że zastraszają rywali groźnymi, kłującymi zbrojami."
+  },
+  "BloomingWarriorSkirt.Description": {
+    "en": "a89b39f5",
+    "pl": "Strój bojowy z roślinnej skóry, wzmocniony jakimś lakierem."
+  },
+  "BloomingWarriorTop.Description": {
+    "en": "069fe6dc",
+    "pl": "\"Ich stroje bojowe naśladują chyba najbardziej zabójcze z miejscowych roślin\" - uwaga nieznanego Kustosza o zbrojach z Iseron."
+  },
+  "BluePuppyBeanie.Description": {
+    "en": "77baf7aa",
+    "pl": "Hau-dowy wygląd."
+  },
+  "BluePuppyBoots.Description": {
+    "en": "120ada6e",
+    "pl": "Raz, dwa, hau, cztery..."
+  },
+  "BluePuppyHood.Description": {
+    "en": "628f527f",
+    "pl": "Wypuść swojego wewnętrznego psa na zewnątrz."
+  },
+  "BluePuppyMittens.Description": {
+    "en": "663a2b0e",
+    "pl": "Łapki: już nie tylko dla kociaków."
+  },
+  "BluePuppyPants.Description": {
+    "en": "f775381d",
+    "pl": "Ekstrapuchate spodnie, w których wyglądasz zupełnie jak szczeniak."
+  },
+  "BluePuppyShirt.Description": {
+    "en": "c8da063c",
+    "pl": "Ekstrapuchata koszula, w której wyglądasz zupełnie jak szczeniak."
+  },
+  "BluePuppySweaterDress.Description": {
+    "en": "6b59a688",
+    "pl": "Miękki niebieski sweter z klasycznym odciskiem psiej łapy."
+  },
+  "CarnivorousBonnet.Description": {
+    "en": "de245410",
+    "pl": "\"To tylko roślinni Amari, chodźmy z nimi pogadać\" - nieznany Kustosz i jego głupi pomysł."
+  },
+  "CarnivorousCropTop.Description": {
+    "en": "e510a413",
+    "pl": "Iseron było niegdyś niezmiernie żyzne, aż zraniła je pradawna katastrofa. Bogata gleba wyschła i wyjałowiała, więc tamtejsi roślinni Amari musieli przestawić się na \"inny\" rodzaj pożywienia."
+  },
+  "CarnivorousSkirt.Description": {
+    "en": "25a3c517",
+    "pl": "Każdy kocha kwiaty, dopóki stokrotce nie wyrosną zęby i nie nabierze apetytu na mięso!"
+  },
+  "CelestialBraidWig.Description": {
+    "en": "49763798",
+    "pl": "W te warkocze wplecione są gwiazdy i galaktyki."
+  },
+  "CelestialDress.Description": {
+    "en": "da42a6df",
+    "pl": "Wysadzana migoczącymi gwiazdami, które wirują w galaktycznym tańcu."
+  },
+  "CelestialMatadorPants.Description": {
+    "en": "bb34a1c4",
+    "pl": "Stylowe i eleganckie, a zarazem dość praktyczne, by stanąć oko w oko z rozjuszoną bestią."
+  },
+  "CelestialMatadorShirt.Description": {
+    "en": "696f4495",
+    "pl": "Krocz z pewnością siebie i zadziornością matadora... Matadora Z KOSMOSU!!"
+  },
+  "CloudHalo.Description": {
+    "en": "62548b5e",
+    "pl": "Mały krąg puszystych chmurek, który otoczy twoją głowę zwiewnym splendorem."
+  },
+  "CloudWig.Description": {
+    "en": "24461208",
+    "pl": "To dopiero głowa w chmurach..."
+  },
+  "CostumeMouseEarHeadband.Description": {
+    "en": "a9e89e90",
+    "pl": "Nie pomoże ci usłyszeć sera."
+  },
+  "CostumeMouseRobe.Description": {
+    "en": "8b09dca2",
+    "pl": "Pi-pi-piękna i czysta szata, w sam raz do zabawy."
+  },
+  "DragonflyAntennaHeadband.Description": {
+    "en": "5bb09fe6",
+    "pl": "Badając parne dżungle Iseron, Kustosze opisali, jak tamtejsi Amari porozumiewają się czułkami."
+  },
+  "DragonflyPants.Description": {
+    "en": "82430010",
+    "pl": "Wyściełane stopy naprawdę amortyzują skoki z gałęzi na gałąź."
+  },
+  "DragonflyShirt.Description": {
+    "en": "a52bf698",
+    "pl": "Dzikorodni Amari z Iseron śmigają przez swój dom, dżunglę, z niesamowitą prędkością i w mgnieniu oka doganiają zdobycz."
+  },
+  "DragonflyWingCape.Description": {
+    "en": "267c43bb",
+    "pl": "Utkana z przezroczystych nici na wzór zwiewnych skrzydeł ważkowych Amari z Iseron."
+  },
+  "GalaxyHalo.Description": {
+    "en": "5ee4bf55",
+    "pl": "Wiesz, że galaktyka nie kręci się wokół ciebie? No, chyba że..."
+  },
+  "GalaxyWig.Description": {
+    "en": "7ec2cd60",
+    "pl": "Mierz w księżyc, a wylądujesz wśród gwiazd (tej peruki)."
+  },
+  "GalaxyWitchHat.Description": {
+    "en": "df524cd6",
+    "pl": "W Niebiosach też nie brakuje wiedźm!"
+  },
+  "IceCreamGloves.Description": {
+    "en": "76825b45",
+    "pl": "Nie. Smakują po prostu jak rękawiczki, a niech to."
+  },
+  "IceCreamLeggings(Pink).Description": {
+    "en": "2d625928",
+    "pl": "Chłodne jak każde lody."
+  },
+  "IceFistHelmet.Description": {
+    "en": "4108b58d",
+    "pl": "Jakby nosić kostkę lodu zamiast kapelusza."
+  },
+  "IceSpikeBunsWig.Description": {
+    "en": "7485754d",
+    "pl": "Lodowaty zimowy chłód jak najbardziej da się wpleść we fryzurę."
+  },
+  "JellyfishDress.Description": {
+    "en": "619cb8c4",
+    "pl": "Meduzy wiedzą, jak żyć. Wyluzuj się i płyń z prądem..."
+  },
+  "JellyfishHat.Description": {
+    "en": "2182706f",
+    "pl": "Rety! Ten kapelusz jest jak żywy! Naprawdę wygląda, leży i nawet pachnie jak PRAWDZIWA meduza!"
+  },
+  "KittyBandeau.Description": {
+    "en": "68060502",
+    "pl": "Elegancka przepaska, w której wyglądasz mrrrucząco dobrze."
+  },
+  "KittyEarHeadband.Description": {
+    "en": "19b7192c",
+    "pl": "Urocza opaska, tylko że uszka nie kładą się po sobie, gdy ktoś cię zdenerwuje."
+  },
+  "KittyMascotHead.Description": {
+    "en": "1dcae761",
+    "pl": "Pokaż kocią dumę!"
+  },
+  "KittyMascotRobe.Description": {
+    "en": "fe866c23",
+    "pl": "Szata tak puszysta jak każdy kotek."
+  },
+  "KittyPawSkirt.Description": {
+    "en": "981a21d4",
+    "pl": "Przewiewna spódnica, która nie przeszkadza we wspinaniu się na drzewa, gonieniu ptaków i ogólnym psoceniu."
+  },
+  "LilyBlossomCape.Description": {
+    "en": "60f959ea",
+    "pl": "Skoro masz iść przez zdradliwą dżunglę, to przynajmniej w fajnej pelerynie."
+  },
+  "LilyBlossomHat.Description": {
+    "en": "bdc5b7fd",
+    "pl": "Kustosze odkryli, że z lilii z dżungli Iseron można szyć wygodne ubrania, które chronią przed bezlitosnym upałem."
+  },
+  "LilyBlossomPants.Description": {
+    "en": "1ba97532",
+    "pl": "Kustosze byli pewni, że ubrania przywiezione z wyprawy do Iseron zachwycą ich przywódcę, Wielkiego Kustosza. E, widywał lepsze."
+  },
+  "LilyBlossomRobe.Description": {
+    "en": "4608f0df",
+    "pl": "Chroni przed brzytwołodygami z dżungli, a do tego wyglądasz jak piękny kwiat!"
+  },
+  "MantisAntennaHeadband.Description": {
+    "en": "2026f829",
+    "pl": "Kustosze opisali, jak dzikorodne modliszki z Iseron potrafią siedzieć nieruchomo niczym posągi, aż nadejdzie idealna chwila, by uderzyć."
+  },
+  "MantisCloak.Description": {
+    "en": "c7a80ac5",
+    "pl": "Życie w nieprzyjaznej dżungli to dla modliszkowych Amari żadna wymówka, by nie ubierać się jak najlepiej... Może i są dzikorodni, ale to nie zwierzęta."
+  },
+  "MantisPants.Description": {
+    "en": "4358a9db",
+    "pl": "Kustosze znaleźli w Iseron kilka cennych rzeczy, na przykład fascynujące stroje, które szyją i noszą tamtejsi dzikorodni."
+  },
+  "MermaidCrown.Description": {
+    "en": "65c0273b",
+    "pl": "Nagów, którzy przywykli do życia w morzu, zaczęto nazywać morskim ludem. Syreny i trytony stworzyły własną, wyjątkową kulturę. Z monarchią włącznie."
+  },
+  "MermaidDress.Description": {
+    "en": "bf40d352",
+    "pl": "Uszyta specjalnie tak, by wygodnie leżała i na nogach, i na ogonie."
+  },
+  "MessyDollHairWig.Description": {
+    "en": "1b52f72f",
+    "pl": "Mówią, że kto ma wielkie włosy, ten ma jeszcze większy charakterek."
+  },
+  "MoonCrest.Description": {
+    "en": "37c1cf68",
+    "pl": "Księżyc ci w głowie?"
+  },
+  "MoonForeheadMarking.Description": {
+    "en": "eb8f1cfa",
+    "pl": "Znak, który otrzymują ci, których dotknął Księżyc."
+  },
+  "MothAntennaHeadband.Description": {
+    "en": "66386e33",
+    "pl": "\"Przynajmniej te ćmy są miłe\" - nieznany Kustosz, który raz miał rację."
+  },
+  "MothChestPlate.Description": {
+    "en": "eeef7d60",
+    "pl": "Zrobiony z bardzo miękkiego, lekko puszystego i odrobinę zakurzonego materiału, jak naprawdę fajny sweter."
+  },
+  "MothGrieves.Description": {
+    "en": "98c92fcc",
+    "pl": "W dzień w Iseron jest gorąco i parno, ale nocą robi się całkiem chłodno. Ćmy wśród dzikorodnych mają więc odpowiednio gęsty puch."
+  },
+  "MothWingCape.Description": {
+    "en": "ece6ef18",
+    "pl": "Miękka i cicha jak skrzydła ćmy, a do tego pasuje do każdego klimatu!"
+  },
+  "OctopusHat.Description": {
+    "en": "51fae10c",
+    "pl": "Ta przylga mocno trzyma się głowy!"
+  },
+  "PinkKittyBeanie.Description": {
+    "en": "ea7c4828",
+    "pl": "Miau-dny wygląd."
+  },
+  "PinkKittyBoots.Description": {
+    "en": "04306f9e",
+    "pl": "Specjalne buciki dla kotków albo dla ludzi, którzy chcą BYĆ kotkami."
+  },
+  "PinkKittyHood.Description": {
+    "en": "eeeda2c4",
+    "pl": "Wypuść swojego wewnętrznego kota na zewnątrz."
+  },
+  "PinkKittyPants.Description": {
+    "en": "22a8decd",
+    "pl": "Ekstrapuszyste spodnie, w których wyglądasz zupełnie jak kotek."
+  },
+  "PinkKittyShirt.Description": {
+    "en": "e562021d",
+    "pl": "Ekstrapuszysta koszula, w której wyglądasz zupełnie jak kotek."
+  },
+  "PinkKittySweaterDress.Description": {
+    "en": "afecf32d",
+    "pl": "Miękki różowy sweter z klasycznym odciskiem kociej łapy."
+  },
+  "PinkKittySweaterMittens.Description": {
+    "en": "e4123f60",
+    "pl": "Każdy kociak potrzebuje swoich łapek."
+  },
+  "PopSensationCoolGloves.Description": {
+    "en": "b53eb576",
+    "pl": "To nie rękawiczki czynią gwiazdę, ale na pewno pomagają."
+  },
+  "PopSensationCoolHat.Description": {
+    "en": "72eadd03",
+    "pl": "Tak, ten kapelusz MIAŁ być noszony tył na przód. Hejterzy muszą z tym żyć."
+  },
+  "PopSensationCoolJacket.Description": {
+    "en": "5ae78b35",
+    "pl": "Kto nosi tę puchową kurtkę, ten wie, że najgłośniej brzmi czasem to, co mówi się najciszej."
+  },
+  "PopSensationCoolPants.Description": {
+    "en": "0e1678e1",
+    "pl": "Wielkie i bufiaste, a mimo to lekkie i fajne."
+  },
+  "PopSensationCoolWig.Description": {
+    "en": "d4cee1e0",
+    "pl": "Świat może ci wmawiać, że nie masz zadatków na gwiazdę popu. Nie słuchaj go."
+  },
+  "PopSensationCuteGloves.Description": {
+    "en": "81787d0b",
+    "pl": "Diamenty tak naprawdę nie świecą, tylko odbijają światło. Zupełnie jak te bardzo błyszczące diamentowe rękawiczki!"
+  },
+  "PopSensationCuteMicrophone.Description": {
+    "en": "6bd90be2",
+    "pl": "Jedno naciśnięcie guzika i ten mikrofon przy policzku niesie twój głos do tłumów rozwrzeszczanych fanów."
+  },
+  "PopSensationCuteShirt.Description": {
+    "en": "67be4f70",
+    "pl": "Ta koszula jest ustawiona na wieczny blask."
+  },
+  "PopSensationCuteSkirt.Description": {
+    "en": "1e1b0863",
+    "pl": "W tej spódnicy najważniejsze są oczywiście olśniewające buty."
+  },
+  "PopSensationDancerGloves.Description": {
+    "en": "2d66c3ba",
+    "pl": "Gładkie jak jedwab, ale dość mocne, by wytrzymać dziesiątki występów."
+  },
+  "PopSensationDancerPants.Description": {
+    "en": "90fcaef5",
+    "pl": "Tak, zakłada się je okropnie niewygodnie. Ale idealna moda ma swoją cenę!"
+  },
+  "PopSensationDancerShirt.Description": {
+    "en": "2c60aecb",
+    "pl": "Włóż tę koszulę i powiedz: kto tu jest niegrzeczny?"
+  },
+  "PopSensationDancerWig.Description": {
+    "en": "df5f3974",
+    "pl": "Popowa grupa jest tak silna jak osoba w jej środku, która spaja wszystkie układy taneczne."
+  },
+  "PopSensationEmoGloves.Description": {
+    "en": "8437c61e",
+    "pl": "Postaw na styl gwiazdy emo, od czubka głowy po czubki palców."
+  },
+  "PopSensationEmoHeadgear.Description": {
+    "en": "cb07e4ac",
+    "pl": "Ozdoby emo na głowę i uszy."
+  },
+  "PopSensationEmoJacket.Description": {
+    "en": "3ed2d610",
+    "pl": "Luźna kurtka, która trzyma się na łańcuchach i melodramacie."
+  },
+  "PopSensationEmoPants.Description": {
+    "en": "dacd37f8",
+    "pl": "Czarne. Jak smoła."
+  },
+  "PopSensationEmoWig.Description": {
+    "en": "961253e5",
+    "pl": "Kto powiedział, że pop nie może spotkać emo?"
+  },
+  "PopSensationHeartBarrette.Description": {
+    "en": "0a231ff7",
+    "pl": "W stroju gwiazdy każdy szczegół musi być starannie obmyślony, by rzucić na kolana kochającą publiczność."
+  },
+  "PopSensationHeartthrobGloves.Description": {
+    "en": "ae714c71",
+    "pl": "Nie pobrudzisz sobie palców, gdy będziesz szarpać struny serc."
+  },
+  "PopSensationHeartthrobHorns.Description": {
+    "en": "6888e59f",
+    "pl": "Sztuczne rogi, które na scenie wydobywają z gwiazdy niegrzeczną naturę."
+  },
+  "PopSensationHeartthrobPants.Description": {
+    "en": "d4e8b5cc",
+    "pl": "Kieszenie dość duże, by pomieścić mnóstwo złamanych serc."
+  },
+  "PopSensationHeartthrobShirt.Description": {
+    "en": "9d036743",
+    "pl": "Rzuć płomienne spojrzenie, a serca zabiją mocniej."
+  },
+  "PopSensationHeartthrobTail.Description": {
+    "en": "b39bf948",
+    "pl": "Diabeł? Ty? Skądże..."
+  },
+  "PopSensationHeartthrobWig.Description": {
+    "en": "2df24919",
+    "pl": "Zaprojektowana specjalnie tak, by zawsze ponętnie opadała na oczy."
+  },
+  "PopSensationLeadSkirt.Description": {
+    "en": "31426bad",
+    "pl": "Te buty ważą prawie tyle co ty!"
+  },
+  "PopSensationLeadSweater.Description": {
+    "en": "b37022b8",
+    "pl": "Niech paparazzi nie przyłapią cię w niczym innym niż najbardziej odjazdowy sweter."
+  },
+  "PopSensationLeadWig.Description": {
+    "en": "33d11865",
+    "pl": "Każdej popowej grupie potrzebny jest główny głos."
+  },
+  "PopSensationPerformanceGloves.Description": {
+    "en": "ba570e3e",
+    "pl": "Im mniej palców ma rękawiczka, tym lepiej działa."
+  },
+  "PopSensationPerformanceMicrophone.Description": {
+    "en": "0ee2bcbf",
+    "pl": "Mikrofony muszą być mocne, ale dyskretne. Wymaga tego magia widowiska."
+  },
+  "PopSensationPerformancePants.Description": {
+    "en": "dc268749",
+    "pl": "Liczy się moda, a nie wygoda."
+  },
+  "PopSensationPerformanceShirt.Description": {
+    "en": "d90f389b",
+    "pl": "Główna atrakcja wielkiego koncertu musi być odpowiednio ubrana."
+  },
+  "PopSensationSeriousDress.Description": {
+    "en": "a0e8e744",
+    "pl": "Skromniejsza niż typowy strój gwiazdy, ale o to właśnie chodzi."
+  },
+  "PopSensationSeriousShoes.Description": {
+    "en": "0edf6b79",
+    "pl": "Te buty robią dokładnie to, co trzeba: wsuwa się je na nogi i wyglądają fantastycznie."
+  },
+  "PopSensationSeriousWig.Description": {
+    "en": "765a9925",
+    "pl": "Milczenie i spokój zawsze mają fanów, nawet w krzykliwej popowej grupie."
+  },
+  "PopSensationSingerGlasses.Description": {
+    "en": "d586a53d",
+    "pl": "Czemu by nie oglądać całego świata przez jaskraworóżowe szkła?"
+  },
+  "PopSensationSingerGloves.Description": {
+    "en": "cd803b61",
+    "pl": "Śnieżnobiałe, ale odporne na plamy."
+  },
+  "PopSensationSingerPants.Description": {
+    "en": "df9dd90c",
+    "pl": "Nie najłatwiej się w nich tańczy... I właśnie dlatego taniec w tych spodniach robi takie wrażenie."
+  },
+  "PopSensationSingerShirt.Description": {
+    "en": "260379be",
+    "pl": "Bez obaw, uszyto ją z myślą o tańcu."
+  },
+  "PopSensationSingerWig.Description": {
+    "en": "48693f14",
+    "pl": "Chórki może nie są główną atrakcją, ale to one pilnują, by piosenka się nie rozjechała."
+  },
+  "PopSensationWeebGloves.Description": {
+    "en": "1bdf2de8",
+    "pl": "Życie gwiazdy jest błyszczące i bajeczne, dokładnie jak w mangach."
+  },
+  "PopSensationWeebHeadphones.Description": {
+    "en": "23e89cfb",
+    "pl": "Wysyłają muzykę prosto do uszu. Modne I praktyczne."
+  },
+  "PopSensationWeebShirt.Description": {
+    "en": "96350a33",
+    "pl": "Prawdziwe gwiazdy nie wstydzą się tego, co kochają."
+  },
+  "PopSensationWeebSkirt.Description": {
+    "en": "206a2c1b",
+    "pl": "Gwiazda nigdy nie powinna bać się wyznaczać trendów."
+  },
+  "PopSensationWeebWig.Description": {
+    "en": "af8da09b",
+    "pl": "Peruka ma być niebieska czy różowa? A czemu nie taka i taka?"
+  },
+  "PuppyBandana.Description": {
+    "en": "6377cdf7",
+    "pl": "Ta bandana to znak, że należysz do przytulnej psiej paczki."
+  },
+  "PuppyEarHeadband.Description": {
+    "en": "cb4c4fd4",
+    "pl": "Przykro nam, to tylko opaska. Uszka nie zadrżą, gdy ktoś podrapie cię tam, gdzie trzeba."
+  },
+  "PuppyMascotHead.Description": {
+    "en": "7693d600",
+    "pl": "Pokaż psią dumę!"
+  },
+  "PuppyMascotRobe.Description": {
+    "en": "64273b85",
+    "pl": "Szata tak potargana jak każdy szczeniak."
+  },
+  "PuppyPawPants.Description": {
+    "en": "c400ba75",
+    "pl": "Szczeniaki ziają ze szczęścia na widok spodni (sprostowanie: szczeniaki po prostu ziają, a spodni nosić nie lubią)."
+  },
+  "RaggedyDollWig.Description": {
+    "en": "e8452f1d",
+    "pl": "Tak, z prawdziwej włóczki!"
+  },
+  "RoyalBlossomDress.Description": {
+    "en": "c1a059eb",
+    "pl": "W prostocie królewskich strojów z Iseron jest osobliwe piękno."
+  },
+  "RoyalBlossomHairpiece.Description": {
+    "en": "10e95c38",
+    "pl": "Przepych władców Iseron wprawił Kustoszy w zachwyt. Takie to prymitywne, a zarazem takie królewskie. Nigdy nie widzieli czegoś podobnego."
+  },
+  "SimpleOctopusDress.Description": {
+    "en": "299461e8",
+    "pl": "Kto by pomyślał, że ośmiornica umie tak się wystroić?"
+  },
+  "SleepyKittyHat.Description": {
+    "en": "1d366ba8",
+    "pl": "Kto tu jest śpiącym kotkiem?"
+  },
+  "SleepyPuppyHat.Description": {
+    "en": "e449fe4d",
+    "pl": "Kto tu jest śpiącym pieskiem?"
+  },
+  "SnowDayBaggyPants.Description": {
+    "en": "afa96141",
+    "pl": "Ekstraduże kieszenie na wszystko, co zechcesz (ale głównie na śnieg)."
+  },
+  "SnowDayBeanie.Description": {
+    "en": "56a6400f",
+    "pl": "Czy wiesz, ile ciepła ucieka przez uszy? Opatul się!"
+  },
+  "SnowDayBeautyTiara.Description": {
+    "en": "2f25c62d",
+    "pl": "Lodowa korona na twoją głowę."
+  },
+  "SnowDayButtonedSkirt.Description": {
+    "en": "59c1a09d",
+    "pl": "Zapięta ciasno na guziki, by odeprzeć śnieżny chłód."
+  },
+  "SnowDayCasualPants.Description": {
+    "en": "cdd7cbb9",
+    "pl": "Niech śnieżny dzień będzie na luzie."
+  },
+  "SnowDayCozyShirt.Description": {
+    "en": "20edfc5c",
+    "pl": "Poczuj przytulność. Bądź przytulnością."
+  },
+  "SnowDayCropTop.Description": {
+    "en": "46d507fe",
+    "pl": "Dla tych, którym odrobina mroźnego śniegu nie popsuje stylu."
+  },
+  "SnowDayDress.Description": {
+    "en": "31c9e09a",
+    "pl": "Kto potrzebuje sukienki na śnieżny dzień? Ty. Właśnie ty."
+  },
+  "SnowDayHood.Description": {
+    "en": "4ec205f7",
+    "pl": "Pomaga głowie nie zamienić się w lodową kulę."
+  },
+  "SnowDayHoodie.Description": {
+    "en": "4235e7ac",
+    "pl": "Na dworze mróz i zamieć, a w tej bluzie aż chce się żyć."
+  },
+  "SnowDayHornsHat.Description": {
+    "en": "7d6a3541",
+    "pl": "Nie musi być gorąco, żeby było diabelnie."
+  },
+  "SnowDayLongCoat.Description": {
+    "en": "ba2db3db",
+    "pl": "Stylowy długi płaszcz, który ogrzeje cię modnie."
+  },
+  "SnowDayLongSkirt.Description": {
+    "en": "ab95deef",
+    "pl": "Długa i ciepła. Chłód będzie cię omijać tego śnieżnego dnia (i każdego innego)."
+  },
+  "SnowDayNinjaPants.Description": {
+    "en": "04720559",
+    "pl": "Nie zostawiaj na śniegu ani jednego śladu."
+  },
+  "SnowDayNinjaScarf.Description": {
+    "en": "4e822544",
+    "pl": "Ninja też musi nosić szalik."
+  },
+  "SnowDayNinjaTop.Description": {
+    "en": "187bf4d0",
+    "pl": "Czy ktoś wspominał o śnieżnych shurikenach?"
+  },
+  "SnowDayPants.Description": {
+    "en": "1188b242",
+    "pl": "Grube wełniane spodnie, które chronią twoje nóżki przed śniegiem."
+  },
+  "SnowDayPuffBallMittens.Description": {
+    "en": "99c3496a",
+    "pl": "Takie puchate i puszyste, że aż trudno w nich cokolwiek podnieść."
+  },
+  "SnowDaySchoolDress.Description": {
+    "en": "70a76aa0",
+    "pl": "Śnieżny dzień to jedyny dzień w szkole, którego nie chcesz opuścić."
+  },
+  "SnowDayShawl.Description": {
+    "en": "f2364991",
+    "pl": "Kto lubi zimne ramiona? Ogrzej je tym szalem."
+  },
+  "SnowDaySleeves.Description": {
+    "en": "84845c36",
+    "pl": "Ręce też marzną. Nie zapomnij ich ogrzać."
+  },
+  "SnowDaySweaterDress.Description": {
+    "en": "b21ace7f",
+    "pl": "Lekka i puszysta, zupełnie jak śnieg, na którym ją wzorowano."
+  },
+  "SnowDayThermalPants.Description": {
+    "en": "6a5fbcb3",
+    "pl": "Zrobione ze specjalnej tkaniny, która zatrzymuje ciepło, więc nie zmarzniesz."
+  },
+  "SnowDayVCoat.Description": {
+    "en": "e5011764",
+    "pl": "Nosi się go dużo łatwiej niż płaszcz w gorgonzolę."
+  },
+  "SnowDayWindsweptWig.Description": {
+    "en": "b9ceed2b",
+    "pl": "Oszronione końcówki? A może ZAMROŻONE?"
+  },
+  "SnowflakeHairPiece.Description": {
+    "en": "c35298c6",
+    "pl": "Największy płatek śniegu na świecie. Tak wielki, że idealnie nadaje się na spinkę."
+  },
+  "StarEarrings.Description": {
+    "en": "53c92ceb",
+    "pl": "Dwie małe gwiazdki przerobione na urocze kolczyki. Myślisz, że są ładne? Poczekaj, aż wybuchną jak supernowe!"
+  },
+  "StarGlasses.Description": {
+    "en": "326f8579",
+    "pl": "Gwiezdne okulary dla gwiazdy wieczoru (czyli ciebie)."
+  },
+  "StarlightAmethystDress.Description": {
+    "en": "52af140f",
+    "pl": "Ze szkła niebios, które powstaje w sercu zapadających się gwiazd. Nic nie jest tak wytrzymałe (ani tak eleganckie) jak ta zaklęta zbroja."
+  },
+  "StarlightAmethystGloves.Description": {
+    "en": "fd791c8e",
+    "pl": "Czasem Krzyżowiec musi wbić lśniące obcasy w ziemię i złapać horyzont zdarzeń za sferę fotonową."
+  },
+  "StarlightAmethystPants.Description": {
+    "en": "8935cdc3",
+    "pl": "Mroźna pustka Wieczności to nie jest pogoda na spódnice, ale moda jest WAŻNA, do licha."
+  },
+  "StarlightAmethystWig.Description": {
+    "en": "1c736f56",
+    "pl": "Ametystowe Skrzydła Gwiezdnych Krzyżowców badają i obserwują najgroźniejsze zjawiska Wieczności: czarne dziury."
+  },
+  "StarlightArmoredChest.Description": {
+    "en": "597c420b",
+    "pl": "Czasem Gwiezdni Krzyżowcy potrzebują zbroi godnej bitwy. Pilnują wtedy, by ich strój bojowy odpowiednio błyszczał."
+  },
+  "StarlightArmoredPants.Description": {
+    "en": "74751c9b",
+    "pl": "Te niebiańskie sabatony są niemal niezniszczalne, a dzięki rzepom zakłada się je bardzo łatwo."
+  },
+  "StarlightChampionCape.Description": {
+    "en": "8dac77cc",
+    "pl": "Peleryna godna niebiańskiego mistrza."
+  },
+  "StarlightChampionCoat.Description": {
+    "en": "c6533b21",
+    "pl": "Mistrzowie Gwiezdnego Blasku to legendy, sławne z niesamowitych czynów podczas swojej wiecznej służby."
+  },
+  "StarlightChampionPants.Description": {
+    "en": "ece41dfb",
+    "pl": "Wypolerowane na niebiański połysk."
+  },
+  "StarlightCoat.Description": {
+    "en": "caa50f4f",
+    "pl": "W tym płaszczu przemkniesz przez Wieczność w blasku złota."
+  },
+  "StarlightEmeraldBoots.Description": {
+    "en": "35307638",
+    "pl": "Eleganckie buty, które zdają się wręcz lśnić w pięknym świetle gwiazd."
+  },
+  "StarlightEmeraldCloak.Description": {
+    "en": "af2126f7",
+    "pl": "Błyszczący jak szmaragd, a lekki jak wiatr."
+  },
+  "StarlightEmeraldGloves.Description": {
+    "en": "b445b1e7",
+    "pl": "Te lśniące szmaragdowe rękawiczki wyglądają w mrocznej pustce Wieczności równie dobrze jak na ziemi."
+  },
+  "StarlightEmeraldWig.Description": {
+    "en": "5127e575",
+    "pl": "Szmaragdowe Skrzydła Gwiezdnych Krzyżowców szukają planet, na których życie przybrało postać lasów, strumieni i łąk."
+  },
+  "StarlightGloves.Description": {
+    "en": "26ebab63",
+    "pl": "Pierwsza gwiazdka już świeci. Dziś wieczorem noszę gwiezdne rękawiczki."
+  },
+  "StarlightHeadWings.Description": {
+    "en": "cedbf7af",
+    "pl": "Skoro skrzydła na plecach dodają prędkości, to może warto przypiąć drugą parę do głowy? Spróbować nie zaszkodzi."
+  },
+  "StarlightLapisBoots.Description": {
+    "en": "3a4ed213",
+    "pl": "Bez obaw, wszystkie ślady po roztopionych ogonach komet zostały wypolerowane."
+  },
+  "StarlightLapisCloak.Description": {
+    "en": "2b43e295",
+    "pl": "Lapisowe Skrzydła zostawiają za sobą ogony równie imponujące jak te, za którymi bez końca gonią przez Wieczność."
+  },
+  "StarlightLapisGloves.Description": {
+    "en": "7ae829cf",
+    "pl": "Specjalne uchwyty na rękawiczkach pomagają zaganiać meteoryty."
+  },
+  "StarlightLapisWig.Description": {
+    "en": "7e599ef1",
+    "pl": "Lapisowe Skrzydła Gwiezdnych Krzyżowców uprawiają intensywny sport: polują na grasujące spadające gwiazdy i łapią je w sidła."
+  },
+  "StarlightLeaderBoots.Description": {
+    "en": "663d81ac",
+    "pl": "Pozłacane buty, w których można skakać z gwiazdy na gwiazdę. To najdłuższa gra w klasy w całej Wieczności."
+  },
+  "StarlightLeaderDress.Description": {
+    "en": "6a3b9161",
+    "pl": "Wygląda jak zwykłe ubranie, ale to zaklęta zbroja, która wytrzyma żar podróży przez Wieczność z prędkością światła. A do tego jest bardzo stylowa."
+  },
+  "StarlightLeaderGloves.Description": {
+    "en": "0bbd5aa4",
+    "pl": "W tych zaklętych rękawiczkach można dotykać słońc bez najmniejszego oparzenia. To zdecydowanie nie są kuchenne rękawice twojej babci..."
+  },
+  "StarlightLeaderWig.Description": {
+    "en": "da691356",
+    "pl": "Najsłynniejsi z Krzyżowców to ich kapitanowie, którzy prowadzą wierne oddziały w nieskończone morze gwiazd."
+  },
+  "StarlightMascotHat.Description": {
+    "en": "6196f0bd",
+    "pl": "Nie, Gwiezdni Krzyżowcy nie POTRZEBOWALI maskotki. Ale czemu by jej <i>nie</i> mieć? Pytanie całkiem na serio."
+  },
+  "StarlightMascotPants.Description": {
+    "en": "a8ee75eb",
+    "pl": "Pachną stopami i dumą maskotki."
+  },
+  "StarlightMascotShirt.Description": {
+    "en": "edd115f7",
+    "pl": "Naprzód, Krzyżowcy, dacie radę, dorzućcie trochę gwiezdnego pyłu."
+  },
+  "StarlightPants.Description": {
+    "en": "a4bb2da8",
+    "pl": "Te buty są stworzone do chodzenia (po bezkresnych niebiosach) i właśnie to będą robić."
+  },
+  "StarlightPinkBoots.Description": {
+    "en": "85d8fcc3",
+    "pl": "Utkane z nici światła. Nieuchwytne pasma energii jakimś cudem zamieniają się w prawdziwe buty. W sumie nie wiemy, jak to działa..."
+  },
+  "StarlightPinkDress.Description": {
+    "en": "d7e7af38",
+    "pl": "Kto powiedział, że Krzyżowcom nie wolno nosić różu?"
+  },
+  "StarlightPinkGloves.Description": {
+    "en": "4df825fc",
+    "pl": "Nie, nie, te rękawiczki nie są haftowane w gwiazdy. Gwiazdy są w nich OSADZONE!"
+  },
+  "StarlightPinkWig.Description": {
+    "en": "9ca69418",
+    "pl": "Głębokie, wirujące barwy i światła Wieczności przewyższa tylko blask Gwiezdnych Krzyżowców."
+  },
+  "StarlightRubyGloves.Description": {
+    "en": "08df4808",
+    "pl": "Chcesz kiedyś uderzyć słońce? Te rękawiczki to potrafią. No dalej, znajdź słońce. Uderz je. Przekonaj się na własnej skórze."
+  },
+  "StarlightRubyPants.Description": {
+    "en": "76e9f8ac",
+    "pl": "Żadni Krzyżowcy nie zostawiają śladu tak jasnego i lśniącego jak Rubinowe Skrzydła."
+  },
+  "StarlightRubyShirt.Description": {
+    "en": "bcec1f67",
+    "pl": "Utkana ze słonecznych rubinów. Jest bardzo mocna, a mimo to jakoś bardzo wygodna."
+  },
+  "StarlightRubyWig.Description": {
+    "en": "a910b66f",
+    "pl": "Rubinowe Skrzydła Gwiezdnych Krzyżowców szukają energii w sercach największych słońc i ją zbierają."
+  },
+  "StarlightStreakWig.Description": {
+    "en": "718187bc",
+    "pl": "Jak smuga pierwszego łagodnego światła poranka, która przecina mroczną pustkę nocy. Tylko że, no wiesz, na peruce."
+  },
+  "StarlightTiara.Description": {
+    "en": "880b0489",
+    "pl": "Niebiańskie klejnoty to jedne z najcenniejszych skarbów Wieczności. Ten osadzono w złotej tiarze."
+  },
+  "StarlightWings.Description": {
+    "en": "bd980843",
+    "pl": "Skrzydła z chmur, zaczesane do tyłu przez niebiańskie wiatry."
+  },
+  "StarryNightWig.Description": {
+    "en": "ae20dc81",
+    "pl": "Spada gwiazda... Życzenie na dziś: super fryzura!"
+  },
+  "StrawberryPartyDress.Description": {
+    "en": "fd118dae",
+    "pl": "To truskawkowe przyjęcie i każdy jest zaproszony."
+  },
+  "StrawberryPartyShoes.Description": {
+    "en": "e5188e4b",
+    "pl": "Z truskawkami krok w krok."
+  },
+  "StrawberryPartyWig.Description": {
+    "en": "19e6fad2",
+    "pl": "Mówili ci kiedyś, że od zbyt wielu truskawek głowa zmieni ci się w truskawkę? No cóż..."
+  },
+  "ToyBearGloves.Description": {
+    "en": "4c17652d",
+    "pl": "Na pewno ściskasz miękko jak miś!"
+  },
+  "ToyBearHat.Description": {
+    "en": "0c4b8b39",
+    "pl": "Raczej nikt nie uwierzy, że masz w sobie coś z prawdziwego niedźwiedzia."
+  },
+  "ToyBearPants.Description": {
+    "en": "c169c45c",
+    "pl": "Czy niedźwiedzie zwykle noszą spodnie?"
+  },
+  "ToyBearShirt.Description": {
+    "en": "a52550d3",
+    "pl": "Zabawkowe misie mają w środku watę, a TEN miś ma w środku CIEBIE!"
+  },
+  "ToyCatDress.Description": {
+    "en": "d6239c93",
+    "pl": "Najpuszystsza sukieneczka, jaką można sobie wyobrazić."
+  },
+  "ToyCatMask.Description": {
+    "en": "eeb8244d",
+    "pl": "Jestem człowiek-kot."
+  },
+  "ToyDogMask.Description": {
+    "en": "ddf104be",
+    "pl": "Nikogo nie obchodziło, kto to jest, aż pojawiła się maska. Hau."
+  },
+  "ToyDogShorts.Description": {
+    "en": "cc304002",
+    "pl": "Pasek to wielka psia obroża..."
+  },
+  "ToyDogVest.Description": {
+    "en": "e7aa90e2",
+    "pl": "Spójrz na tę kamizelkę: pierś jak u prawdziwego pieska."
+  },
+  "ToyPhoneCostume.Description": {
+    "en": "fc813923",
+    "pl": "Ten kostium dzwoni, gdzie trzeba."
+  },
+  "ToyPhoneHat.Description": {
+    "en": "b8e3ea54",
+    "pl": "Czy twój kapelusz odbiera rozmowy międzymiastowe?"
+  },
+  "ToyPotatoCostume.Description": {
+    "en": "067586e1",
+    "pl": "No i na co się gapisz, ty krążku hokejowy?"
+  },
+  "ToyPotatoWigAndMustache.Description": {
+    "en": "e64814c0",
+    "pl": "Niestety peruki nie zrobiono z prawdziwych ziemniaków."
+  },
+  "ToyRobotBoots.Description": {
+    "en": "baf7ea0f",
+    "pl": "BŁĄD: \"stopy\" nie znajdują się w \"butach\". Wczytywanie protokołu obuwia..."
+  },
+  "ToyRobotGloves.Description": {
+    "en": "9ee3b652",
+    "pl": "Czy te rękawiczki właśnie zrobiły \"bip bup\"?"
+  },
+  "ToyRobotHelmet.Description": {
+    "en": "ca6d054f",
+    "pl": "Ja robot. Ona robot. On robot. My roboty."
+  },
+  "ToyRobotShirt.Description": {
+    "en": "a6c2f2aa",
+    "pl": "Blaszany elegant."
+  },
+  "ToySoldierGloves.Description": {
+    "en": "4086de53",
+    "pl": "Melduję: rękawiczki na rękach!"
+  },
+  "ToySoldierHelmet.Description": {
+    "en": "31e38421",
+    "pl": "No dalej, pokaż mi swoją bojową minę!"
+  },
+  "ToySoldierPants.Description": {
+    "en": "01a5ecdd",
+    "pl": "Na wojnie nie wolno dać się przyłapać bez broni ani z opuszczonymi spodniami."
+  },
+  "ToySoldierShirt.Description": {
+    "en": "cfb1678e",
+    "pl": "Co to ma być za wygląd, żołnierzu?"
+  },
+  "VenusFlyTrapCape.Description": {
+    "en": "39c20958",
+    "pl": "Może i są wredne, ale z ich liści wychodzi wygodna peleryna."
+  },
+  "VenusFlyTrapHood.Description": {
+    "en": "c673045c",
+    "pl": "\"Nie zbliżajmy się do wielkiej rośliny z zębami...\" - nieznany Kustosz i jego mądra decyzja."
+  },
+  "VenusFlyTrapShawl.Description": {
+    "en": "d02c755c",
+    "pl": "Otulony liśćmi dżungli drapieżnik czeka na niczego niepodejrzewającą ofiarę."
+  },
+  "VenusFlyTrapSkirt.Description": {
+    "en": "fb0b087f",
+    "pl": "Co jest gorsze od potwornej rośliny, która chce cię ugryźć? Taka, która ma nogi!"
+  },
+  "WaspChestPlate.Description": {
+    "en": "e839e6c4",
+    "pl": "Lakierowany napierśnik w kształcie dzikorodnej osy Amari."
+  },
+  "WaspGrieves.Description": {
+    "en": "2b7c520f",
+    "pl": "Lakierowane nogawice w kształcie dzikorodnej osy Amari."
+  },
+  "WaspHelmet.Description": {
+    "en": "8be08779",
+    "pl": "\"Może nie zaatakują, jeśli będziemy wyglądać jak one?\" - nieznany Kustosz i jego fatalny pomysł."
+  },
+  "WetsuitPants.Description": {
+    "en": "44e62023",
+    "pl": "Jakby chodzić w największych klapkach na świecie."
+  },
+  "WetsuitScubaGoggles.Description": {
+    "en": "b2d43764",
+    "pl": "Twój własny przenośny aparat do oddychania w głębinach. No, przynajmniej gogle."
+  },
+  "WetsuitTop.Description": {
+    "en": "1cb8aff7",
+    "pl": "Kombinezon moknie, a ty nie!"
+  },
+  "WildMermaidDress.Description": {
+    "en": "636d8186",
+    "pl": "Dzikorodne syreny szyją stroje z darów pływów."
+  },
+  "WildMermaidKelpWig.Description": {
+    "en": "b31bd2f0",
+    "pl": "W bezlitosnym morzu trudno dbać o włosy. Dzikorodne syreny odkryły, że wodorosty to proste i lekkie rozwiązanie."
+  },
+  "KanmuriWig.Description": {
+    "en": "82fbbde0",
+    "pl": "Wschodnie nakrycie głowy z lakierowanego jedwabiu. Oznacza wysoką pozycję w społeczeństwie."
+  },
+  "TraditionalYukata.Description": {
+    "en": "abf23685",
+    "pl": "W zasadzie to bardzo elegancki szlafrok. Zrób z tą wiedzą, co chcesz."
+  },
+  "TraditionalHakama.Description": {
+    "en": "ceb1b5ce",
+    "pl": "Przewiewne spodnie, które nadają się i do ceremonii herbacianej, i do walki z konia."
+  },
+  "TealKimono.Description": {
+    "en": "6cab713d",
+    "pl": "Bardzo wygodna szata w kwiecisty wzór."
+  },
+  "HighKanzashiBunWig.Description": {
+    "en": "e5d0f239",
+    "pl": "W komplecie eleganckie szpilki do włosów, czyli kanzashi."
+  },
+  "TwinKanzashiBunWig.Description": {
+    "en": "b80551f3",
+    "pl": "Dwa koki, podwójna frajda."
+  },
+  "JetBlackKimono.Description": {
+    "en": "93232ced",
+    "pl": "Bardzo wygodna szata, czarna jak smoła."
+  },
+  "BlackKimonoShoes.Description": {
+    "en": "898f531d",
+    "pl": "Buty, które dopełnią strój z kimonem."
+  },
+  "TenguHelmet.Description": {
+    "en": "8bafde25",
+    "pl": "Maska z obliczem tengu, ducha z dawnych legend."
+  },
+  "TenguShirt.Description": {
+    "en": "69e41843",
+    "pl": "Typowa koszula, którą noszą tengu, gdy robią... cokolwiek robią tengu."
+  },
+  "TenguPants.Description": {
+    "en": "5a9814c5",
+    "pl": "Standardowe obuwie dla psocących tengu."
+  },
+  "TenguWings.Description": {
+    "en": "4fe9ac76",
+    "pl": "Bo tengu najwyraźniej umieją też latać!"
+  },
+  "TempleSpiritWig.Description": {
+    "en": "dfb21cd5",
+    "pl": "Mówi się, że duchy to potężne istoty, a wiele z nich ma niesamowite włosy."
+  },
+  "TempleSpiritRobe.Description": {
+    "en": "bf7e42fb",
+    "pl": "Cienka, powiewna szata, która zdecydowanie kojarzy się z duchami."
+  },
+  "TempleSpiritSleeves.Description": {
+    "en": "0651e72c",
+    "pl": "Szerokie rękawy. Kto wie, jakie sztuczki yokai się w nich kryją?"
+  },
+  "ElegantEmeraldHelm.Description": {
+    "en": "7eb780f8",
+    "pl": "Maska z czystego szmaragdu, by twoja elegancja sięgnęła szczytu."
+  },
+  "ElegantEmeraldTunic.Description": {
+    "en": "947b201f",
+    "pl": "Tunika ze szmaragdu. Lśniąca i praktyczniejsza, niż można by sądzić."
+  },
+  "ElegantEmeraldPants.Description": {
+    "en": "24433499",
+    "pl": "Strój, który odpowiada na odwieczne pytanie: \"Czy moje spodnie mogą być ze szmaragdów?\"."
+  },
+  "ElegantEmeraldArmoredGloves.Description": {
+    "en": "d46540e0",
+    "pl": "Klejnotowe rękawice wykute ze szmaragdu."
+  },
+  "EmeraldOtterMask.Description": {
+    "en": "b5746201",
+    "pl": "Szmaragdowa maska w kształcie wydry. Elegancka I urocza!"
+  },
+  "EmeraldRobe.Description": {
+    "en": "747d658f",
+    "pl": "Elegancka szata. Choć wymyślna, w razie potrzeby jest w pełni gotowa do walki."
+  },
+  "EmeraldOtterBoots.Description": {
+    "en": "9add7b04",
+    "pl": "Tak naprawdę nie pasują na wydrę."
+  },
+  "EmeraldBountyHunterWig.Description": {
+    "en": "a5734029",
+    "pl": "Łowcy szmaragdów przeczesują krainę w poszukiwaniu cennych klejnotów i świetnie przy tym wyglądają."
+  },
+  "EmeraldBountyHunterArmor.Description": {
+    "en": "080cdca6",
+    "pl": "Wypolerowany lakier tej zbroi odbija światło, więc nie jest ona zbyt praktyczna podczas cichych misji."
+  },
+  "EmeraldBountyHunterGloves.Description": {
+    "en": "7755f66c",
+    "pl": "Są równie giętkie, co szmaragdowe, a przy tym dość mocne, by wykonać zadanie."
+  },
+  "EmeraldBountyHunterPants.Description": {
+    "en": "1b65114e",
+    "pl": "Lśniące szmaragdowe spodnie. Po co nadążać za modą, skoro można ją tworzyć?"
+  },
+  "ElegantEarthMageWig.Description": {
+    "en": "0d50d356",
+    "pl": "Magowie ziemi często noszą szmaragdy: by szlifować magię, ale też dlatego, że fajnie wyglądają."
+  },
+  "ElegantEarthMageDress.Description": {
+    "en": "561501b0",
+    "pl": "Jakie najpotężniejsze zaklęcie można rzucić w tej szacie? Zaklęcie mody ostatecznej."
+  },
+  "ElegantEarthMageGloves.Description": {
+    "en": "03fe3e7e",
+    "pl": "Palce wyglądają świetnie nawet wtedy, gdy rzucasz zaklęcia na rozmaitych wrogów imperium."
+  },
+  "EmeraldEdgyWig.Description": {
+    "en": "6e43f288",
+    "pl": "Szmaragd to nowa czerń."
+  },
+  "EmeraldEdgyRobe.Description": {
+    "en": "d590b9cd",
+    "pl": "Moda Imperium jest równie legendarna jak wszystkie inne jego wyczyny."
+  },
+  "EmeraldEdgyGloves.Description": {
+    "en": "53032d0f",
+    "pl": "Szmaragdy, które leżą jak ulał."
+  },
+  "EmeraldEdgyPants.Description": {
+    "en": "3edd6938",
+    "pl": "To tylko spodnie, jak ostre mogą być? Włóż je i przekonaj się."
+  },
+  "ElegantQueenWig.Description": {
+    "en": "6b613e34",
+    "pl": "Diamenty są wieczne, ale szmaragdy są dla królowych."
+  },
+  "ElegantQueenDress.Description": {
+    "en": "2a43cd89",
+    "pl": "Głęboko szmaragdowa sukienka, by pokazać się w niej uwielbiającym cię tłumom."
+  },
+  "ElegantQueenGloves.Description": {
+    "en": "074c649c",
+    "pl": "Dłonie królowej są zbyt eleganckie, by bez ochrony dotykać brudów tego świata."
+  },
+  "FlameJesterHat.Description": {
+    "en": "b8aef190",
+    "pl": "Żywiołaki ognia to urodzeni figlarze. Może krótki żywot płomienia przypomina im nasz własny.... A może po prostu bawi je palenie wszystkiego."
+  },
+  "FlameJesterShirt.Description": {
+    "en": "43473c91",
+    "pl": "Gorąco pod kołnierzykiem? Taa... Witaj w świecie komedii, dzieciaku."
+  },
+  "FlameJesterPants.Description": {
+    "en": "5015388a",
+    "pl": "Jaki but najlepiej grzeje? Taki, który się PALI! - \"przezabawny\" żart Żywiołaka ognia"
+  },
+  "BlazingHotEarrings.Description": {
+    "en": "2364a052",
+    "pl": "Wykute ze złotej lawy. Żadna inna biżuteria nie migocze w słońcu tak promiennie."
+  },
+  "BlazingHotGown.Description": {
+    "en": "167f66aa",
+    "pl": "Płonie jak słońce i wygląda przy tym diabelnie szykownie."
+  },
+  "FlamingFeatherHat.Description": {
+    "en": "461233ef",
+    "pl": "Skwiercząco stylowy kapelusz z płonącym piórem feniksa."
+  },
+  "FlamingFeatherCape.Description": {
+    "en": "6c09653a",
+    "pl": "Kto zadrze z kimś, kto nosi pelerynę z płonących piór? Nikt."
+  },
+  "FlamingPinstripeSuitJacket.Description": {
+    "en": "7b645616",
+    "pl": "Żywiołaki ognia rzadko widzą sens w noszeniu ubrań, ale jeśli już coś włożą, zawsze jest gorące."
+  },
+  "FlamingPinstripePants.Description": {
+    "en": "59ba4d7a",
+    "pl": "Nazywają się \"w prążki\", bo paski są cienkie. Nazywają się \"ogniste\", bo... w środku jest ogień."
+  },
+  "HairRollerWig.Description": {
+    "en": "a0a45c85",
+    "pl": "By trwała była naprawdę trwała."
+  },
+  "SqueakyCleanBubbleCoverUp.Description": {
+    "en": "62151965",
+    "pl": "Oby żadna nie pękła!"
+  },
+  "SqueakyCleanBathrobe.Description": {
+    "en": "eaf73045",
+    "pl": "Może to nie najbardziej magiczna z szat, ale po porządnej kąpieli jest idealna."
+  },
+  "TowelWrap.Description": {
+    "en": "faebbf06",
+    "pl": "Koniec kąpieli, czas się zawinąć."
+  },
+  "TowelTurbanWrap.Description": {
+    "en": "d35e08f0",
+    "pl": "Idealnie zawinięty, by mokre włosy zostały na swoim miejscu."
+  },
+  "SnowYetiWig.Description": {
+    "en": "cd72a014",
+    "pl": "Wypuść na wolność swojego wewnętrznego śnieżnego yeti."
+  },
+  "SnowYetiCoat.Description": {
+    "en": "5bafe217",
+    "pl": "Bez obaw, nie jest zrobiony ZE śnieżnego yeti... Zrobił go śnieżny yeti!"
+  },
+  "SnowYetiPants.Description": {
+    "en": "7b6b0a1b",
+    "pl": "Ktoś próbował kiedyś ogolić śnieżnego yeti? No właśnie, dlatego wymyślono sztuczne futro."
+  },
+  "BlueSnowYetiMountWhistle.Description": {
+    "en": "c4948324",
+    "pl": "Ten gwizdek wezwie do ciebie straszliwego śnieżnego yeti."
+  },
+  "PinkSnowYetiLamp.Description": {
+    "en": "c2263e78",
+    "pl": "Futro śnieżnego yeti było niegdyś popularnym towarem z Regionu Północnego. Dziś takie sztuczne futro jest znacznie milszym rozwiązaniem."
+  },
+  "PinkSnowGlobeLamp.Description": {
+    "en": "44493dbd",
+    "pl": "Modna lampa z rzeźbionego jasnorubinowego lodu z Regionu Północnego."
+  },
+  "WavyDeluxeWig.Description": {
+    "en": "1520f422",
+    "pl": "Klasy nie kupisz za pieniądze, ale modę jak najbardziej."
+  },
+  "WavyDeluxeDress.Description": {
+    "en": "0c45dc04",
+    "pl": "Luksusowa szata z równie luksusową ceną. Żeby ją nosić, trzeba by zbić małą fortunę."
+  },
+  "WavyDeluxeSleeves.Description": {
+    "en": "3358b379",
+    "pl": "Najlepsi kupcy zawsze mają w rękawie mnóstwo sztuczek i jeszcze sporo miejsca."
+  },
+  "LooseWavyBunWig.Description": {
+    "en": "a88048cd",
+    "pl": "Czasem przed porannym targiem nie ma czasu na porządną fryzurę. Wtedy wystarczy szybki kok albo dwa."
+  },
+  "LooseWavyShirtPants.Description": {
+    "en": "b2c7bdfe",
+    "pl": "Lekkie i przewiewne, ale na pewno nie tanie. W każdym stylu wyglądaj jak kupiecka arystokracja."
+  },
+  "AnneWig.Description": {
+    "en": "ab9f2695",
+    "pl": "Styl kosztuje Anne sporo pieniędzy, ale uroda jest w pełni naturalna."
+  },
+  "AnneCape.Description": {
+    "en": "55a4f734",
+    "pl": "Dorastanie w sierocińcu, gdzie nikt się nią nie przejmował, nauczyło Anne jednego: ZMUŚ ich, by cię zauważyli. Najlepsze futra i powiewna peleryna zwykle wystarczą."
+  },
+  "AnneSet.Description": {
+    "en": "bbaeb347",
+    "pl": "Te wspaniałości utkano z najdelikatniejszego złotego jedwabiu, a Anne od razu kazała je zafarbować na fioletowo."
+  },
+  "ElderMerchantWig.Description": {
+    "en": "4669b094",
+    "pl": "Kto ma wdzięk, starzeje się z godnością. Kto ma bogactwo, starzeje się z godnością... i w pięknych złotych obręczach."
+  },
+  "ElderMerchantSet.Description": {
+    "en": "8cc5eabb",
+    "pl": "Wielu kupców wcześnie kończy karierę, gdy straci pieniądze na złych interesach. Najlepsi z wiekiem się bogacą."
+  },
+  "KingoftheMerchantsWig.Description": {
+    "en": "0b2702b4",
+    "pl": "Co sprawia, że zasługujesz na koronę? Oczywiście to, że cię na nią stać."
+  },
+  "KingoftheMerchantsSet.Description": {
+    "en": "54265b13",
+    "pl": "Anne uwielbia zbierać ubrania. Także takie, których sama by nie włożyła."
+  },
+  "SimpleSellerWig.Description": {
+    "en": "c4fb69a6",
+    "pl": "Każdy król handlu musi od czegoś zacząć, prawda?"
+  },
+  "SimpleSellerSet.Description": {
+    "en": "68493165",
+    "pl": "Elegancja za małe pieniądze, idealna dla początkującego kupca."
+  },
+  "CardboardSuit.Description": {
+    "en": "16a39ef9",
+    "pl": "Najtańszy garnitur, jaki kiedykolwiek będziesz mieć!"
+  },
+  "CardboardCap.Description": {
+    "en": "3950332f",
+    "pl": "Komu w ogóle potrzebne wymyślne i drogie kapelusze?"
+  },
+  "NatureWitchPigtailWig.Description": {
+    "en": "9ed4900a",
+    "pl": "Wsłuchując się w naturę, można się wiele nauczyć. Na przykład świetnych fryzur."
+  },
+  "NatureWitchDress.Description": {
+    "en": "2ed044b7",
+    "pl": "Kwiaty to nie tylko ozdoba czy składnik mikstur. Mogą też być uroczą sukienką."
+  },
+  "NatureWitchBoots.Description": {
+    "en": "121343d4",
+    "pl": "Miękkie buty na leśne ścieżki, gdy szukasz grzybów, ropuch i innych rzeczy, które interesują wiedźmy."
+  },
+  "WinterRabbitSet.Description": {
+    "en": "c3daf55b",
+    "pl": "Króliczy Amari radzą sobie z zimnem dzięki miękkim, puchatym płaszczom. Chociaż w zasadzie tak samo radzą sobie z nim wszyscy."
+  },
+  "WinterRabbitTail.Description": {
+    "en": "252301a9",
+    "pl": "Tak, króliczy Amari mają ogony. To nic dziwnego!"
+  },
+  "CatherineWig.Description": {
+    "en": "3af608c9",
+    "pl": "Różowy czy fioletowy? E, kto po mistrzowsku miesza farby, może mieć oba."
+  },
+  "CatherineDress.Description": {
+    "en": "0beaad94",
+    "pl": "Catherine zawsze lubiła sukienki... Udawała, że to szaty wiedźmy."
+  },
+  "CatherineCape.Description": {
+    "en": "5dc73e0c",
+    "pl": "Zwykła peleryna natarta ziołami, które odstraszają złe duchy. A może przyciągają żaby?"
+  },
+  "CatherineShoes.Description": {
+    "en": "6a3c054f",
+    "pl": "W tych butach nie ma nic szczególnego. Catherine po prostu uważa, że są wyjątkowo wygodne."
+  },
+  "PurpleCurledWig.Description": {
+    "en": "9e185cd3",
+    "pl": "Czasem Catherine lubi zaszaleć z lokami."
+  },
+  "NaturePrinceSet.Description": {
+    "en": "c967dbd4",
+    "pl": "Catherine znalazła kiedyś stare, porzucone szaty. Trochę farby, parę szwów i zrobiła z nich wspaniały książęcy strój."
+  },
+  "EnchantedBraidedWig.Description": {
+    "en": "092965f4",
+    "pl": "Czasem Catherine zaplata włosy, szepcząc zaklęcia wiedźm. Gdy ładnie się ją poprosi, chętnie zrobi to samo każdemu."
+  },
+  "EnchantedOverallSet.Description": {
+    "en": "28c30364",
+    "pl": "Wiedźmy świetnie rzucają uroki, ale niestety wielu myśli, że \"urok\" to zawsze coś złego. Dlatego Catherine woli mówić \"zaklęcie\"."
+  },
+  "VexxedSet.Description": {
+    "en": "3062ea26",
+    "pl": "Uroki potrafią dać w kość, więc najlepiej zostawić je zawodowcom (takim jak Catherine)."
+  },
+  "FamousBandWig.Description": {
+    "en": "c491b44b",
+    "pl": "Claude miał kiedyś okres fryzur, który dziś wspomina z... głębokim żalem i zażenowaniem."
+  },
+  "FamousBandShirt.Description": {
+    "en": "de62dc37",
+    "pl": "Pojedyncza róża ma być dramatyczna, ale poza tym ładnie pachnie."
+  },
+  "FamousBandPants.Description": {
+    "en": "04260e54",
+    "pl": "Potrójnie sznurowane, by na wielkiej scenie nikt się nie potknął."
+  },
+  "FeatheredRockerSet.Description": {
+    "en": "fd3e8f83",
+    "pl": "Te krzykliwe pióra można pokochać albo sobie darować. Claude zdecydowanie woli to drugie. Może tobie będą pasować?"
+  },
+  "EmoViolinistWig.Description": {
+    "en": "d7fb289e",
+    "pl": "Pamiętasz, jak Claude miał kruczoczarne włosy? Cóż, on raczej liczy, że nie..."
+  },
+  "EmoViolinistShirt.Description": {
+    "en": "ffdf4a3a",
+    "pl": "W tej koszuli powstało wiele pełnych bólu utworów na skrzypce."
+  },
+  "EmoViolinistPants.Description": {
+    "en": "938367b7",
+    "pl": "Wygląda na to, że dziury na kolanach ktoś już zacerował."
+  },
+  "FamousMusicianWig.Description": {
+    "en": "2c0e8213",
+    "pl": "Jak można grać na instrumencie, gdy te wszystkie włosy wchodzą w drogę?!"
+  },
+  "FamousMusicianDress.Description": {
+    "en": "5ded9e2b",
+    "pl": "Zapierająca dech sukienka w kolorze różanej czerwieni. Świetnie pasuje do epickiego koncertu z orkiestrą."
+  },
+  "DarkArtistSet.Description": {
+    "en": "31d0bf63",
+    "pl": "Dawno temu, w młodości, Claude miał inny przydomek: \"Mroczny Artysta\". Ależ to było ostre."
+  },
+  "LostMusicianVeilWig.Description": {
+    "en": "e41fff0a",
+    "pl": "Lekki i upiorny. Faluje, gdy gra muzyka."
+  },
+  "LostMusicianDress.Description": {
+    "en": "869b2432",
+    "pl": "Zwiewne falbany kołyszą się jak cienie. A do tego jest mnóstwo miejsca na nogi, gdy przybierasz epickie pozy na scenie."
+  },
+  "MusicalMaidSet.Description": {
+    "en": "0829bc92",
+    "pl": "Pokojówka, która gra jak z nut."
+  },
+  "DariusWig.Description": {
+    "en": "2bc0ab13",
+    "pl": "Taką fryzurę nosił Darius, gdy dorastał w mrokach dworu Withergate."
+  },
+  "DariusCoat.Description": {
+    "en": "4b10dbf7",
+    "pl": "Jeden ze starych płaszczy Dariusa. Kieszenie są pełne cukierków z wesołego miasteczka."
+  },
+  "DariusPants.Description": {
+    "en": "833f2d5d",
+    "pl": "Jedne ze starych spodni Dariusa. Kieszenie są pełne cukierków z wesołego miasteczka."
+  },
+  "WithergateQueenWig.Description": {
+    "en": "08aa2fc4",
+    "pl": "Kto chce rządzić u boku Księcia Withergate, musi wyglądać odpowiednio od stóp do głów. Zwłaszcza na głowie."
+  },
+  "WithergateQueenDress.Description": {
+    "en": "15f146f9",
+    "pl": "Nieznośnie elegancka sukienka, którą pewna pretendentka włożyła, by zdobyć serce Księcia."
+  },
+  "DemonLordWig.Description": {
+    "en": "03f1928f",
+    "pl": "Władcy demonów z Withergate wiedzą, że dobry styl zaczyna się od włosów."
+  },
+  "DemonLordShirt.Description": {
+    "en": "5b728d41",
+    "pl": "Na dworze Withergate obowiązuje jedna szczególnie ważna zasada: im większy kołnierz, tym ważniejszy władca."
+  },
+  "DemonLordGloves.Description": {
+    "en": "11f93cab",
+    "pl": "Aksamitne rękawiczki na twardą rękę władcy demonów."
+  },
+  "DemonLordPants.Description": {
+    "en": "6cb839b8",
+    "pl": "Pasek jest wyjątkowo ciasny, bo żaden władca nie powinien zostać przyłapany z opuszczonymi spodniami."
+  },
+  "PrinceWig.Description": {
+    "en": "420334c8",
+    "pl": "Jedna z bardziej zadziornych fryzur Dariusa."
+  },
+  "DemonFangs.Description": {
+    "en": "a7f4f2e8",
+    "pl": "Kły księcia demonów, bez dwóch zdań."
+  },
+  "PrinceCape.Description": {
+    "en": "9d23a551",
+    "pl": "Książęca peleryna demonicznego kroju, uszyta specjalnie dla Dariusa."
+  },
+  "PrinceShirt.Description": {
+    "en": "47bb64b0",
+    "pl": "Sztywna koszula, z której Darius chętnie by zrezygnował, ale wie, że trzeba dbać o pozory."
+  },
+  "PrinceGloves.Description": {
+    "en": "871d53aa",
+    "pl": "Delikatne rękawiczki na twarde ręce."
+  },
+  "PrincePants.Description": {
+    "en": "d0725188",
+    "pl": "Buty z krwistoczerwonej skóry, równie wielkopańskie, co gotowe do walki."
+  },
+  "PhantomMonsterMask.Description": {
+    "en": "cba51a4e",
+    "pl": "Maska, którą ktoś miał kiedyś na sobie podczas Witherballu."
+  },
+  "PhantomMonsterSet.Description": {
+    "en": "2601cdcc",
+    "pl": "Demony wyprawiają najbardziej wytworne i najbardziej pretensjonalne przyjęcia. Oczywiście wszyscy goście muszą się odpowiednio ubrać."
+  },
+  "PrincessMasqueradeMask.Description": {
+    "en": "adecbdfb",
+    "pl": "Maskarada, czyli bal w maskach, to stały punkt Witherballu. Tę maskę zrobiono dla księżniczki demonów."
+  },
+  "PrincessMasqueradeDress.Description": {
+    "en": "0f3a5315",
+    "pl": "Ciasno tkana peleryna, która zakrywa całe ciało, by goście maskarady mogli tylko zgadywać twój następny ruch."
+  },
+  "AdventurePupWig.Description": {
+    "en": "10d95795",
+    "pl": "Donovan był kiedyś dzikim szczeniakiem, który bez cienia ostrożności zwiedzał świat."
+  },
+  "AdventurePupShirt.Description": {
+    "en": "0236f2e6",
+    "pl": "Niechlujna, ale skuteczna koszula do wędrówek po całym świecie."
+  },
+  "AdventurePupTails.Description": {
+    "en": "70537731",
+    "pl": "Chcesz pokazać zapał do przygód? Porządnie pomerdaj."
+  },
+  "AdventurePupLegs.Description": {
+    "en": "5f99558f",
+    "pl": "Stopy są oblepione błotem ze stu przygód. Chcesz dołożyć jeszcze trochę?"
+  },
+  "WitherPunkWig.Description": {
+    "en": "74609e3c",
+    "pl": "Donovana różnie w życiu nazywano. \"Punk\" akurat mu się podoba."
+  },
+  "WitherPunkShirt.Description": {
+    "en": "205cd5f9",
+    "pl": "Stary szalik ze śmietnika, podarta skórzana kurtka... Tak, to na pewno Donovana."
+  },
+  "WitherPunkPants.Description": {
+    "en": "b4a9f883",
+    "pl": "Zaskakująco ciasne jak na coś, co nosiłby Donovan."
+  },
+  "TrashBagHelm.Description": {
+    "en": "c811e4bd",
+    "pl": "Kilka prostych przeróbek i Donovan zrobił z tego worka na śmieci hełm. Sprytnie."
+  },
+  "TrashShirt.Description": {
+    "en": "990e5717",
+    "pl": "\"Nosisz śmieci!\" - krzyczeli ludzie. \"Wiem, dzięki, że widzicie!\" - odpowiadał Donovan."
+  },
+  "TrashGloves.Description": {
+    "en": "ae71764c",
+    "pl": "Co dla jednego jest śmieciem, to dla drugiego też jest śmieciem. Tylko że ten drugi nosi go na rękach."
+  },
+  "TrashPants.Description": {
+    "en": "d052d494",
+    "pl": "Dasz wiarę, że Arianella je wyrzuciła? I to tylko dlatego, że zapomniała wszyć zamek do rozporka!"
+  },
+  "BarkingBeretWig.Description": {
+    "en": "20e84694",
+    "pl": "Wierz lub nie, ale Donovan miał kiedyś okres beretów."
+  },
+  "BarkingShirt.Description": {
+    "en": "a5eb859f",
+    "pl": "Miła i ciepła na zimne noce w Withergate."
+  },
+  "BarkingBoots.Description": {
+    "en": "8f1e8626",
+    "pl": "Buty do szczekania, a nie do maszerowania."
+  },
+  "DonovanWig.Description": {
+    "en": "bd818406",
+    "pl": "Fryzura na wzór samego dzikiego podróżnika."
+  },
+  "DonovanShirt.Description": {
+    "en": "52fee458",
+    "pl": "Porwana dokładnie tak, jak lubi Donovan."
+  },
+  "DonovanGlove.Description": {
+    "en": "1077a5c1",
+    "pl": "W rękawiczkach nie ubrudzisz rąk, grzebiąc w błocie."
+  },
+  "DonovanPants.Description": {
+    "en": "e601c1cb",
+    "pl": "Workowate spodnie, za którymi Donovan nigdy nie przepadał. Trudno było w nich uciekać przed Strażą Withergate."
+  },
+  "DonovanTails.Description": {
+    "en": "f0111d93",
+    "pl": "Potargany przypinany ogon, dokładnie taki jak u Donovana. Tylko że jego jest prawdziwy, a ten sztuczny. Ale wygląda tak samo!"
+  },
+  "Dono-DogWig.Description": {
+    "en": "b5786b61",
+    "pl": "Donovan znajduje czasem butelkę farby do włosów, więc czemu by nie poeksperymentować?"
+  },
+  "DonoDogSet.Description": {
+    "en": "d284dfb4",
+    "pl": "Najwspanialsze ubranie, jakie Donovan kiedykolwiek znalazł. Jest tylko trochę poplamione!"
+  },
+  "MorningDewWig.Description": {
+    "en": "d5896f41",
+    "pl": "Iris wstydzi się przyznać, ale bardzo lubi nelvariański zwyczaj zbierania porannej rosy do ozdoby włosów."
+  },
+  "MorningDewDress.Description": {
+    "en": "21869def",
+    "pl": "Ta sukienka jest zaklęta świeżością porannej rosy, więc prawie nigdy nie trzeba jej czyścić. Jakie to wygodne."
+  },
+  "MorningDewShoes.Description": {
+    "en": "c0d180b3",
+    "pl": "Dwie krople rosy, zaklęte tak, by służyły za buty."
+  },
+  "IrisWig.Description": {
+    "en": "cf89bac9",
+    "pl": "Gdy człowiek jest zajęty zaklinaniem, czasem najłatwiej rozpuścić włosy."
+  },
+  "IrisShirt.Description": {
+    "en": "0b63df89",
+    "pl": "Skóra z liści jest miękka i nie krzywdzi zwierząt. Same zalety."
+  },
+  "IrisSkirt.Description": {
+    "en": "e196e177",
+    "pl": "Iris do perfekcji opanowała wyrób skóry z liści i szyje z niej takie spódnice."
+  },
+  "GlimmeringSproutWig.Description": {
+    "en": "d5210bcd",
+    "pl": "Nivara nazywa cię czasem \"kiełkiem\", ale to już przesada!"
+  },
+  "GlimmeringSproutShirt.Description": {
+    "en": "bbf4a9f1",
+    "pl": "Koszula z liści, w której czujesz się jak kiełek świeżo wyrosły z ziemi."
+  },
+  "GlimmeringSproutPants.Description": {
+    "en": "c1f755b5",
+    "pl": "Czy spodnie zwykle kiełkują? No, te kiełkują."
+  },
+  "ElvenEnchanterWig.Description": {
+    "en": "4d57476f",
+    "pl": "Zaklinanie daje satysfakcję, ale uważaj. Jeden mały błąd i przez tygodnie będzie cuchnąć spalonymi włosami."
+  },
+  "ElvenEnchanterCape.Description": {
+    "en": "92f7522d",
+    "pl": "Wiele współczesnych elfów nie rodzi się już ze skrzydłami, które mieli ich przodkowie. Sztuka zaklinania może cofnąć zegar ewolucji."
+  },
+  "ElvenEnchanterCropTop.Description": {
+    "en": "dbd1caee",
+    "pl": "Prosta bluzka, która nie krępuje rąk, gdy po łokcie tkwisz w zaklinaniu."
+  },
+  "ElvenEnchanterPants.Description": {
+    "en": "5489e107",
+    "pl": "Ściśle przylegają do nóg, by podczas zaklinania nie doszło do wypadku."
+  },
+  "HiddenMagicSet.Description": {
+    "en": "2e3798c0",
+    "pl": "Czasem Iris najłatwiej wyjść z domu, gdy opatuli się przed wścibskimi spojrzeniami."
+  },
+  "ElvenEnchantressWig.Description": {
+    "en": "20fca2e9",
+    "pl": "Początkujący zaklinacze noszą we włosach liście. To znak: \"Dopiero uczę się zaklinać. Nie podchodź!\"."
+  },
+  "ElvenEnchantressShirt.Description": {
+    "en": "e885f156",
+    "pl": "Prosty strój dla początkującej osoby. Nie będzie go szkoda, gdy przypadkiem zmieni się w gałązkę czy coś takiego."
+  },
+  "ElvenEnchantressGloves.Description": {
+    "en": "8ae40e65",
+    "pl": "Nici tych rękawiczek zaklęto tak, by pomagały panować nad formułami. A przynajmniej tak mówi się początkującym."
+  },
+  "ElvenEnchantressShorts.Description": {
+    "en": "445c0def",
+    "pl": "Nauka porządnego zaklinania nie jest łatwa, zwłaszcza w tak śmiesznych spodniach."
+  },
+  "JunWig.Description": {
+    "en": "e2b984c0",
+    "pl": "Jun zawsze wyraża siebie fryzurą, więc spędził wiele godzin, dopracowując to wyjątkowe uczesanie."
+  },
+  "JunHanbok.Description": {
+    "en": "a65584a7",
+    "pl": "Elegancka szata z ojczyzny Juna."
+  },
+  "JunPants.Description": {
+    "en": "bafefe65",
+    "pl": "Miękkie kapcie do noszenia w domu. Ale ty oczywiście będziesz w nich biegać po całym świecie, prawda?"
+  },
+  "ConfidantWig.Description": {
+    "en": "2d5991fe",
+    "pl": "Jun ma w Sun Haven kilka zajęć, ale najcenniejsza jest dla niego rola powiernika."
+  },
+  "UrbanArtistSet.Description": {
+    "en": "2c6bef98",
+    "pl": "Przed przyjazdem Juna w Sun Haven nie było żadnych malarzy. Doradca szybko to zmienił."
+  },
+  "BeautifulArtistWig.Description": {
+    "en": "247fac40",
+    "pl": "Fryzura według pomysłu Juna. Gdyby życie potoczyło się inaczej, z pewnością byłby z niego świetny fryzjer."
+  },
+  "BeautifulArtistCropTop.Description": {
+    "en": "440bc949",
+    "pl": "Przewiewna krótka bluzka, która chłodzi w upalne dni przy sztaludze."
+  },
+  "BeautifulArtistSweatpants.Description": {
+    "en": "34c5c40a",
+    "pl": "Przewiewne spodnie, które chłodzą w upalne dni przy sztaludze."
+  },
+  "SimpleSweepWig.Description": {
+    "en": "f0dc1cde",
+    "pl": "Nie każda fryzura musi być skomplikowana. Niektórzy wolą prostotę, a Jun to szanuje."
+  },
+  "SimpleFurShirt.Description": {
+    "en": "0affb656",
+    "pl": "Bez obaw, to nie jest prawdziwe futro. Za kogo masz Juna?"
+  },
+  "SimpleSweatpants.Description": {
+    "en": "a135d18f",
+    "pl": "\"Wygodne ubranie to klucz do wygodnej duszy\" - przysłowie, które Jun wymyślił, by móc wylegiwać się w dresie."
+  },
+  "TeachersPonytailWig.Description": {
+    "en": "4190a0c0",
+    "pl": "Nauczyciele muszą wyglądać schludnie, a to dotyczy też włosów."
+  },
+  "TeachersSet.Description": {
+    "en": "e54d997f",
+    "pl": "Stary strój nauczyciela, który Jun nosił, gdy był bardziej surowy w sprawie programu nauczania."
+  },
+  "KaiWig.Description": {
+    "en": "68456a77",
+    "pl": "Na pustyni piasek smaga bezlitośnie. Ciasne warkocze chronią włosy przed najgorszym."
+  },
+  "KaiSnakeShirt.Description": {
+    "en": "6140eca0",
+    "pl": "Tradycyjny strój Nagów."
+  },
+  "KaiPants.Description": {
+    "en": "bc8daa8a",
+    "pl": "Po co... Po co Kaiowi spodnie...?"
+  },
+  "BlueLocsWig.Description": {
+    "en": "6c0b7ba9",
+    "pl": "Włosy splecione w dredy: dla mody, ale i dla wygody."
+  },
+  "DesertAdventureShirt.Description": {
+    "en": "93850244",
+    "pl": "Mocna koszula, która wytrzyma próbę pustyni."
+  },
+  "DesertAdventurePants.Description": {
+    "en": "6b6c7e06",
+    "pl": "Mocne spodnie, które wytrzymają próbę pustyni."
+  },
+  "OceanicDesertDwellerWig.Description": {
+    "en": "9b30f8e8",
+    "pl": "Kontynent Dolne Iseron to nieprzyjazna pustynia, ale część ludu żyje nad brzegiem morza, gdzie wiatr jest chłodniejszy, a powietrze bardziej słone."
+  },
+  "OceanicDesertDwellerSet.Description": {
+    "en": "5d448886",
+    "pl": "Pachnie lekko solą i solanką."
+  },
+  "DesertRoyaltyWig.Description": {
+    "en": "254dab87",
+    "pl": "Przepyszne złoto, klejnoty i inne szpanerskie błyskotki, którymi obwieszają się władcy Dolnego Iseron. Kaiowi nie są już potrzebne, więc czemu miałyby nie trafić do ciebie?"
+  },
+  "DesertRoyaltyShirt.Description": {
+    "en": "3273fd7b",
+    "pl": "Najdroższa koszula, jaką można sobie wyobrazić. Kai naprawdę już jej nie chce?!"
+  },
+  "DesertRoyaltySkirt.Description": {
+    "en": "ce9fa04b",
+    "pl": "Spódnica Nagów, jaką nosi każdy mieszkaniec ojczyzny Kaia. Aha, jest też warta jakiś... miliard sztuk złota."
+  },
+  "HoodedTravelerWig.Description": {
+    "en": "4d599b24",
+    "pl": "Gruby kaptur z rzecznych trzcin, który chroni przed prażącym słońcem."
+  },
+  "HoodedTravelerCape.Description": {
+    "en": "82b28095",
+    "pl": "Wygląda na ciężką i grubą, ale w upały ta peleryna tak naprawdę chłodzi."
+  },
+  "HoodedTravelerShirt.Description": {
+    "en": "5b35566b",
+    "pl": "Odpycha piasek, chroni przed słońcem i modnie przy tym wygląda."
+  },
+  "HoodedTravelerSkirt.Description": {
+    "en": "dc45b838",
+    "pl": "Te buty Kai znalazł we wraku statku. Tak na wypadek, gdyby miał kiedyś oddać ten strój komuś, kto ma nogi."
+  },
+  "GildedUpdoWig.Description": {
+    "en": "9c4adf0d",
+    "pl": "Złote obręcze podtrzymują włosy, a do tego wyglądają niezwykle wytwornie."
+  },
+  "GildedSet.Description": {
+    "en": "b634d9db",
+    "pl": "Pokryty cienką warstwą złota płatkowego, prawdziwa uczta dla oczu."
+  },
+  "DecoratedOceanWig.Description": {
+    "en": "8dd4a43c",
+    "pl": "Drobiazgi z dna oceanu każdemu dodają elegancji. Tak przynajmniej mówi Karish."
+  },
+  "DecoratedOceanDress.Description": {
+    "en": "46e4b282",
+    "pl": "W Głębinach wodorosty to wszechstronny i przydatny materiał na ubrania."
+  },
+  "WildWigglingWig.Description": {
+    "en": "496ec3e8",
+    "pl": "Włosy, które żyją własnym życiem. Dosłownie."
+  },
+  "WildAdventurerCloak.Description": {
+    "en": "c6547ee4",
+    "pl": "Gdy Karish spędza dużo czasu nad wodą, chętnie nosi takie ciężkie płaszcze. Dzięki nim jego skóra jest przyjemnie wilgotna."
+  },
+  "WildAdventurerPants.Description": {
+    "en": "f7870550",
+    "pl": "Karish nie znosi butów, ale jeszcze bardziej nie znosi chodzić po kamieniach!"
+  },
+  "KrakenEyeWig.Description": {
+    "en": "5011b723",
+    "pl": "Uwolnij (swojego wewnętrznego) krakena."
+  },
+  "DolphinTailRunwayDress.Description": {
+    "en": "3f58a029",
+    "pl": "Piękna sukienka z innej sukienki, którą ktoś znalazł w wielkim małżu."
+  },
+  "PufferWig.Description": {
+    "en": "49e20125",
+    "pl": "Wielkie rozdymki to groźne bestie, ale ich skóra świetnie nadaje się na modne stroje."
+  },
+  "UnderwaterWarriorPauldrons.Description": {
+    "en": "c53c5425",
+    "pl": "W Głębinach walki bywają bardzo ostre. Mieszkańcy mórz wiedzą, ile warta jest solidna zbroja."
+  },
+  "UnderwaterWarriorPants.Description": {
+    "en": "00112f74",
+    "pl": "Chronią nogi (albo płetwy) i nie krępują ruchów. Doskonały strój dla wojownika."
+  },
+  "KarishWig.Description": {
+    "en": "503f76a9",
+    "pl": "Jedna ze starych fryzur Karisha. Idealna, gdy trzeba się śpieszyć na ratunek!"
+  },
+  "KarishShirt.Description": {
+    "en": "cb66ab48",
+    "pl": "Powgniatane żelazne naramienniki, odbarwione przez morze."
+  },
+  "KarishShorts.Description": {
+    "en": "ffa892af",
+    "pl": "Kiedyś to były spodnie, ale wielki krab obciął nogawki!"
+  },
+  "FoolsRoyalWig.Description": {
+    "en": "5e64c35b",
+    "pl": "W Głębinach nie ma królów ani królowych, ale Bossowie rządzą mniej więcej tak samo. Korony to naturalna część ich stroju."
+  },
+  "FoolsRoyalCoat.Description": {
+    "en": "5910bfe1",
+    "pl": "Bossowie z Głębin noszą tyle krzykliwego złota, ile tylko wpadnie im w płetwy. Chodzi o pokaz siły, nie o modę."
+  },
+  "FoolsRoyalPants.Description": {
+    "en": "814380f5",
+    "pl": "Miękkie płetwy ochronią ci stopy, gdy będziesz deptać wszystkich swoich rywali."
+  },
+  "RetroCheerWig.Description": {
+    "en": "c2cc4bd5",
+    "pl": "Fryzura z czasów, gdy Kitty przefarbowała się na srebrno."
+  },
+  "RetroCheerTop.Description": {
+    "en": "7f68bf85",
+    "pl": "Kitty ma radości na pęczki."
+  },
+  "RetroCheerSkirt.Description": {
+    "en": "12267d4d",
+    "pl": "Urocza i delikatna z wyglądu, a zarazem dość mocna, by znieść trudy sceny."
+  },
+  "SelfCutPonytailWig.Description": {
+    "en": "d67bf8b6",
+    "pl": "Kitty od małego uczyła się układać sobie włosy, bo przecież tylko Kitty wie, jak dokładnie mają wyglądać!"
+  },
+  "HomeMadeHoodie.Description": {
+    "en": "798c66e4",
+    "pl": "Nie możesz znaleźć uroczych ubrań? To uszyj sobie własne, miau!"
+  },
+  "HomemadePants.Description": {
+    "en": "127545ad",
+    "pl": "Kitty sama zrobiła te spodnie. Wystarczyło trochę białej farby, wstążka i para spodni."
+  },
+  "ChillyPigtailsWig.Description": {
+    "en": "7456e667",
+    "pl": "To, że jest zimno, nie znaczy, że nie możesz wyglądać uroczo."
+  },
+  "ChillySweater.Description": {
+    "en": "a9a1bdc6",
+    "pl": "Grzeje I dobrze wygląda. Kitty sprawdziła i Kitty poleca."
+  },
+  "ChillyTights.Description": {
+    "en": "fd9a1c8a",
+    "pl": "W chłodne dni przyjemnie grzały nogi Kitty. Kitty wie, że u ciebie też się sprawdzą."
+  },
+  "KittyWig.Description": {
+    "en": "a567a924",
+    "pl": "Czy jest fryzura lepsza od oryginalnej fryzury samej Kitty?"
+  },
+  "KittyShirt.Description": {
+    "en": "dbae4662",
+    "pl": "Jedna ze starych sukienek Kitty. Czysta i ładna jak w dniu, gdy Kitty ją uszyła."
+  },
+  "KittySkirt.Description": {
+    "en": "f98211c6",
+    "pl": "Jedna ze starych spódnic Kitty. Czysta i ładna jak w dniu, gdy Kitty ją uszyła."
+  },
+  "KittyTail.Description": {
+    "en": "c9241ae1",
+    "pl": "Kitty tak kocha swój ogon, że musiała zrobić jeden superuroczy specjalnie dla ciebie, miau!"
+  },
+  "NyaWig.Description": {
+    "en": "5c083b01",
+    "pl": "Kitty uwielbia układać innym włosy. Może pozwolisz, by ułożyła twoje?"
+  },
+  "NyaShirt.Description": {
+    "en": "36b5e129",
+    "pl": "Kitty bardzo się starała, by ta koszula była jak najbardziej urocza."
+  },
+  "NyaPants.Description": {
+    "en": "7689e4fc",
+    "pl": "Wygodne spodnie, które uszyła sama Kitty."
+  },
+  "KittyPopWig.Description": {
+    "en": "ef39d0c0",
+    "pl": "Kitty uwielbia wspominać czasy, gdy występowała na scenie i jeździła z zespołem po Czterech Regionach. Może powspominasz razem z nią?"
+  },
+  "KittyPopShirt.Description": {
+    "en": "dcc3844a",
+    "pl": "Oficjalna koszulka zespołu Kitty. Super!"
+  },
+  "KittyPopPants.Description": {
+    "en": "5168e8c2",
+    "pl": "Kitty naprawdę miała je kiedyś na sobie na scenie. To w zasadzie rzecz dla kolekcjonera."
+  },
+  "KittysWardrobe.Description": {
+    "en": "d40d042a",
+    "pl": "Jest... pełna brokatu."
+  },
+  "KittysComfyChair.Description": {
+    "en": "d73c206f",
+    "pl": "Czy ten fotel właśnie na mnie \"miauknął\"...?"
+  },
+  "KittysChair.Description": {
+    "en": "84d61c7e",
+    "pl": "Proste krzesełko do toaletki, które bardzo się Kitty przydało."
+  }
+}
