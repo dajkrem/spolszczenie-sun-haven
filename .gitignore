@@ -1,0 +1,49 @@
+# Lokalne kopie gry, pliki Unity i środowisko modów
+/Sun Haven/
+/Sun Haven_Data/
+/MonoBleedingEdge/
+/BepInEx/
+*.exe
+*.dll
+*.pdb
+*.assets
+*.bundle
+*.resS
+*.resource
+*.unity3d
+*.bank
+
+# Eksporty źródłowe, kopie robocze i zapisy gry
+/local/
+/private/
+/exports/
+/backups/
+/Saves/
+*.sav
+*.save
+*.backup
+*.bak
+*.log
+
+# Wyniki kompilacji, paczki i pliki tymczasowe
+[Bb]in/
+[Oo]bj/
+/dist/
+/build/
+*.zip
+*.7z
+*.tmp
+~$*
+__pycache__/
+.venv/
+.vs/
+.idea/
+.vscode/
+Thumbs.db
+.DS_Store
+
+# Lokalne ustawienia i sekrety
+.env
+.env.*
+*.key
+*.pem
