@@ -1,0 +1,1614 @@
+{
+  "RNPC.Kai.AcceptProposal": {
+    "en": "815409b8",
+    "pl": "Kto by pomyślał, że gdy morze wyrzuci mnie na brzeg, a ja ledwo ujdę z życiem z wraku własnego statku, obudzi mnie ktoś, z kim spędzę życie? Los lubi płatać figle, prawda?[]A wszystko po to, żeby powiedzieć: oczywiście! Weźmy ślub! Przygotowania zostaw mnie. Po prostu bądź jutro o 16:00! Zaufaj mi, wszystkim się zajmę."
+  },
+  "RNPC.Kai.Cycle01.D": {
+    "en": "d8ca316c",
+    "pl": "Sun Haven, Sun Haven... Myślałem o tym i jestem prawie pewien, że już kiedyś o Sun Haven czytałem."
+  },
+  "RNPC.Kai.Cycle01.O1": {
+    "en": "f5efbce6",
+    "pl": "Co czytałeś o Sun Haven?"
+  },
+  "RNPC.Kai.Cycle01.O1a": {
+    "en": "2702a7bd",
+    "pl": "Chodzi ci o Wielkie Miasto."
+  },
+  "RNPC.Kai.Cycle01.O1b": {
+    "en": "f02abef1",
+    "pl": "To na pewno nie to miejsce."
+  },
+  "RNPC.Kai.Cycle01.O2": {
+    "en": "a8307b7e",
+    "pl": "Nie chcesz wrócić do domu?"
+  },
+  "RNPC.Kai.Cycle01.O2a": {
+    "en": "a6070531",
+    "pl": "Nie masz rodziny?"
+  },
+  "RNPC.Kai.Cycle01.O2b": {
+    "en": "b0676514",
+    "pl": "A co z twoją rodziną?"
+  },
+  "RNPC.Kai.Cycle01.R1": {
+    "en": "e9630afc",
+    "pl": "To słynne miasto. Po tym, co czytałem, wyobrażałem sobie chyba coś większego. Czy Sun Haven to nie największe miasto w Czterech Regionach? Jak małe są w takim razie wszystkie inne?!"
+  },
+  "RNPC.Kai.Cycle01.R1a": {
+    "en": "553af327",
+    "pl": "Wielkie Miasto? Och, no dobrze. Widocznie Cztery Regiony mają więcej niż jedno słynne miasto. Musiały mi się pomieszać wspomnienia."
+  },
+  "RNPC.Kai.Cycle01.R1b": {
+    "en": "3d79f934",
+    "pl": "...'Wielkie Miasto'? Och, no dobrze. Widocznie Cztery Regiony mają więcej niż jedno słynne miasto. Musiały mi się pomieszać wspomnienia."
+  },
+  "RNPC.Kai.Cycle01.R2": {
+    "en": "5f7908c9",
+    "pl": "Do domu? Nie pamiętam, gdzie jest mój 'dom'. Z tego, co wiem, mogłem przed czymś uciekać. Może byłem piratem! Albo rybakiem. Albo utknąłem na jakimś statku.[]Tak czy inaczej jestem teraz w Sun Haven. Chyba zostanę tu na trochę."
+  },
+  "RNPC.Kai.Cycle01.R2ab": {
+    "en": "bc46152d",
+    "pl": "Ach, tak. Moja żona i sześcioro dzieci...[]Nie, tylko żartuję! Pamiętam dość, żeby wiedzieć, że byłem wężem do wzięcia, zanim... stało się to, co się stało. A co do reszty rodziny czy przyjaciół, których mogłem zostawić, cóż... teraz nic sobie nie przypominam."
+  },
+  "RNPC.Kai.Cycle02.D": {
+    "en": "2e3afd5d",
+    "pl": "Witaj znowu, XX. Hm? Na co tak patrzysz? Mam coś między zębami?"
+  },
+  "RNPC.Kai.Cycle02.O1": {
+    "en": "201c85be",
+    "pl": "No więc... te ręce..."
+  },
+  "RNPC.Kai.Cycle02.O1a": {
+    "en": "3a58cbea",
+    "pl": "Wyglądasz z nimi bardzo wyjątkowo!"
+  },
+  "RNPC.Kai.Cycle02.O1b": {
+    "en": "dd93a5d4",
+    "pl": "Po prostu dziwnie wyglądają..."
+  },
+  "RNPC.Kai.Cycle02.O2": {
+    "en": "4cd4cf3f",
+    "pl": "Jak ci się tu na razie wiedzie?"
+  },
+  "RNPC.Kai.Cycle02.O2a": {
+    "en": "739a5375",
+    "pl": "Mogę ci pomóc zdobyć drewno."
+  },
+  "RNPC.Kai.Cycle02.O2b": {
+    "en": "9c5a7c68",
+    "pl": "Tak, na pewno niełatwo zmienić jaskinię w dom."
+  },
+  "RNPC.Kai.Cycle02.R1": {
+    "en": "163851e9",
+    "pl": "Ręce? Och! Tak, moje <i>cztery</i> ręce! Chyba rzadko widujesz kogoś, kto wygląda tak jak ja. Mam je od urodzenia. Nietrudno z nimi żyć, jeśli o to się martwisz.[]Wręcz przeciwnie! Bardzo się przydają. Czuję się z nimi kimś wyjątkowym, jakby świadczyły o czymś wielkim."
+  },
+  "RNPC.Kai.Cycle02.R1a": {
+    "en": "ec06e582",
+    "pl": "Ciepło mi się robi na sercu, kiedy tak mówisz. Uważam, że dobrą osobę poznaje się po tym, że umie docenić, czym różnią się inni."
+  },
+  "RNPC.Kai.Cycle02.R1b": {
+    "en": "b2511ae5",
+    "pl": "Mam przepraszać, że moje ciało cię razi? Smutno patrzeć na taką ciasnotę umysłu."
+  },
+  "RNPC.Kai.Cycle02.R2": {
+    "en": "8538e046",
+    "pl": "Całkiem dobrze! Wciąż urządzam się w swojej jaskini, ale na pewno mam dość umiejętności, żeby doprowadzić wszystko do porządku. Trochę trudno mi znaleźć tyle drewna, ile potrzebuję, ale w końcu uzbieram."
+  },
+  "RNPC.Kai.Cycle02.R2a": {
+    "en": "504a9db9",
+    "pl": "O nie. Nie chcę sprawiać ci kłopotu. ...Ach, ale jeśli nalegasz, to z radością przyjmę pomoc! Dziękuję!"
+  },
+  "RNPC.Kai.Cycle02.R2b": {
+    "en": "74a8b21e",
+    "pl": "Niełatwo, ale dobrze mi z tą odrobiną, którą mam. To... wyzwalające."
+  },
+  "RNPC.Kai.Cycle03.D": {
+    "en": "6ebb0e2f",
+    "pl": "Witaj, XX. Jak ci dziś idą interesy?"
+  },
+  "RNPC.Kai.Cycle03.O1": {
+    "en": "a611f442",
+    "pl": "Co porabiasz, Kai?"
+  },
+  "RNPC.Kai.Cycle03.O1a": {
+    "en": "c450212a",
+    "pl": "Znasz już naszą Arcymaginię?"
+  },
+  "RNPC.Kai.Cycle03.O1b": {
+    "en": "ab57ab34",
+    "pl": "Jeśli jeszcze nie znasz naszej Arcymagini, to ją poznaj."
+  },
+  "RNPC.Kai.Cycle03.O2": {
+    "en": "9f11fdbc",
+    "pl": "Przypominasz już sobie coś jeszcze?"
+  },
+  "RNPC.Kai.Cycle03.O2a": {
+    "en": "ed177633",
+    "pl": "Jak myślisz, kim byłeś?"
+  },
+  "RNPC.Kai.Cycle03.O2b": {
+    "en": "b08ed019",
+    "pl": "Byłeś PIRATEM?!"
+  },
+  "RNPC.Kai.Cycle03.R1": {
+    "en": "9f56702c",
+    "pl": "Zacząłem zwiedzać Sun Haven. To prawda, co mówisz: ludzie są tu przyjaźni. Chyba nikomu nie przeszkadza, że jestem tu nowy, ani nikt nie traktuje mnie przez to inaczej. Do nikogo jeszcze sam nie podszedłem, ale pierwsze wrażenie jest wspaniałe."
+  },
+  "RNPC.Kai.Cycle03.R1ab": {
+    "en": "75c34fca",
+    "pl": "Arcymagini? Ten tytuł brzmi tak znajomo... czy to ona rządzi miasteczkiem? Arcymagini, Arcymagini... jakbym już wiele razy słyszał ten tytuł.[]...Ale nie. Jeszcze nie. Może wkrótce ją poznam?"
+  },
+  "RNPC.Kai.Cycle03.R2": {
+    "en": "650c55ff",
+    "pl": "Nie. Ale przeszukuję szczątki wraku, które razem ze mną dopłynęły do brzegu. Z tego, co znajduję, próbuję ułożyć, kim <i>musiałem</i> być. Krótko mówiąc, szukam tropów."
+  },
+  "RNPC.Kai.Cycle03.R2a": {
+    "en": "25691951",
+    "pl": "Cóż... Znalazłem beczki solonego mięsa, parę szabli zatopionych wśród koralowców, kawałki zbroi... Moim zdaniem musiałem należeć do wędrownej drużyny wojowników! A może byłem odkrywcą albo jakimś najemnikiem? Jakie to ekscytujące!"
+  },
+  "RNPC.Kai.Cycle03.R2b": {
+    "en": "dff7f077",
+    "pl": "Haha! <i>Tego</i> to nie wiem, ale znalazłem beczki solonego mięsa, parę szabli zatopionych wśród koralowców, kawałki zbroi... Moim zdaniem musiałem należeć do wędrownej drużyny wojowników! A może byłem odkrywcą albo jakimś najemnikiem? Jakie to ekscytujące!"
+  },
+  "RNPC.Kai.Cycle04.D": {
+    "en": "5cdffd6e",
+    "pl": "Witaj, XX! Nie zwracaj na mnie uwagi, po prostu odnajduję się w Sun Haven. Mogę jednak być z tobą szczery? Mijam ludzi, a wciąż wstydzę się do nich podejść.[]Może nie mam talentu do zawierania znajomości? To dziwne, bo zanim straciłem pamięć, musiał być ze mnie niezły czaruś!"
+  },
+  "RNPC.Kai.Cycle04.O1": {
+    "en": "5f08095f",
+    "pl": "A może oprowadzę cię po miasteczku? Może nawet coś ci się przypomni."
+  },
+  "RNPC.Kai.Cycle04.O1a": {
+    "en": "70d3bd3d",
+    "pl": "O której ci pasuje?"
+  },
+  "RNPC.Kai.Cycle04.O1b": {
+    "en": "99bab3cf",
+    "pl": "Chociaż nie, jednak mogę nie mieć czasu."
+  },
+  "RNPC.Kai.Cycle04.R1": {
+    "en": "ebee0b43",
+    "pl": "Coś jak wycieczka? To cudowny pomysł!! Możesz mi pokazać wszystkie ważne miejsca w miasteczku. Może nawet trafimy na kogoś, kogo znasz, i nas sobie przedstawisz.[]No i tak, może to pomóc moim ulotnym wspomnieniom. Hah, bardzo mi się to przyda. Z góry dziękuję."
+  },
+  "RNPC.Kai.Cycle04.R1a": {
+    "en": "caa4452d",
+    "pl": "Powiedzmy, jutro o 12:00? Spotkajmy się tuż przed moją jaskinią! Będę czekać!"
+  },
+  "RNPC.Kai.Cycle04.R1b": {
+    "en": "48b578b3",
+    "pl": "Naprawdę? Oczywiście rozumiem, jeśli tak jest. Gdyby los się odmienił, to powiedzmy, jutro o 12:00? Spotkajmy się tuż przed moją jaskinią! Będę czekać."
+  },
+  "RNPC.Kai.Cycle05.D": {
+    "en": "7b8f07d8",
+    "pl": "Hm? Ach, witaj, XX! Przepraszam, jeśli wydaję się nieobecny. Mam teraz sporo do przemyślenia."
+  },
+  "RNPC.Kai.Cycle05.O1": {
+    "en": "33d5b316",
+    "pl": "Dobrze się czujesz, Kai?"
+  },
+  "RNPC.Kai.Cycle05.O1a": {
+    "en": "ffb40d9c",
+    "pl": "Jakby wracała ci pamięć?"
+  },
+  "RNPC.Kai.Cycle05.O1b": {
+    "en": "65f6a892",
+    "pl": "...jakby LUCIA wpadła ci w oko?!"
+  },
+  "RNPC.Kai.Cycle05.O2": {
+    "en": "050b69a9",
+    "pl": "Zaczynasz się dobrze czuć w Sun Haven?"
+  },
+  "RNPC.Kai.Cycle05.O2a": {
+    "en": "307db0bb",
+    "pl": "Sun Haven z radością cię przyjmie."
+  },
+  "RNPC.Kai.Cycle05.O2b": {
+    "en": "0b6c5390",
+    "pl": "Jesteś trochę zbyt dziwny jak na Sun Haven."
+  },
+  "RNPC.Kai.Cycle05.R1": {
+    "en": "c937fab9",
+    "pl": "Fizycznie czuję się doskonale. Ale po rozmowie z waszą Arcymaginią myśli pędzą mi jak szalone. Nie jestem pewien czemu, ale czuję się tak..."
+  },
+  "RNPC.Kai.Cycle05.R1a": {
+    "en": "153cb0d7",
+    "pl": "...Może. Zeszłej nocy miałem dziwny sen. Rozmawiałem w nim z całymi rzędami Arcymagów w tych ich wymyślnych szatach. Nasze rozmowy były odległe i zniekształcone, jak pod wodą.[]Ale jedno czułem na pewno: byłem <i>niezmiernie znudzony</i> tym gadaniem, które zdawało się nie mieć końca. Mam nadzieję, że to nie znaczy, że rozmowa z Lucią mnie nudzi! Wydaje się bardzo miłą panią."
+  },
+  "RNPC.Kai.Cycle05.R1b": {
+    "en": "293a663d",
+    "pl": "Nie, nic z tych rzeczy. Ale po rozmowie z nią miałem niedawno dziwny sen. Rozmawiałem w nim z całymi rzędami Arcymagów w tych ich wymyślnych szatach. Nasze rozmowy były odległe i zniekształcone, jak pod wodą.[]Ale jedno czułem na pewno: byłem <i>niezmiernie znudzony</i> tym gadaniem, które zdawało się nie mieć końca. Mam nadzieję, że to nie znaczy, że rozmowa z Lucią mnie nudzi! Wydaje się bardzo miłą panią."
+  },
+  "RNPC.Kai.Cycle05.R2": {
+    "en": "24c923ca",
+    "pl": "Chyba tak! To cudowne miejsce. Gdybym wiedział, że istnieje taka urocza perełka, przybyłbym tu <i>całe lata</i> temu. Śmiem nawet twierdzić, że zaczynam tu pasować."
+  },
+  "RNPC.Kai.Cycle05.R2a": {
+    "en": "e9067343",
+    "pl": "Dziękuję! Wierz mi, z twoich ust to dla mnie bardzo wiele. Skoro ty tak uważasz, to reszta Sun Haven na pewno się zgodzi."
+  },
+  "RNPC.Kai.Cycle05.R2b": {
+    "en": "afaa8e98",
+    "pl": "Doprawdy?! Ja... rozumiem. Wiem, że trochę różnię się od tych, których zwykle widuje się w Sun Haven. Może nie wpasuję się tu tak dobrze, jak liczyłem..."
+  },
+  "RNPC.Kai.Cycle06.D": {
+    "en": "446efb41",
+    "pl": "Jakich przemiłych mieszkańców ma Sun Haven! Jakby w powietrzu unosiła się gościnna aura, zwłaszcza teraz, gdy poznaję coraz więcej osób."
+  },
+  "RNPC.Kai.Cycle06.O1": {
+    "en": "2f1f034c",
+    "pl": "Poznajesz już mieszkańców Sun Haven?"
+  },
+  "RNPC.Kai.Cycle06.O1a": {
+    "en": "11ae3da6",
+    "pl": "Trudno ci rozmawiać z innymi?"
+  },
+  "RNPC.Kai.Cycle06.O1b": {
+    "en": "fd0a7681",
+    "pl": "Wyglądasz na urodzonego gawędziarza."
+  },
+  "RNPC.Kai.Cycle06.O2": {
+    "en": "8f80907f",
+    "pl": "A co z tą opryskliwą bibliotekarką?"
+  },
+  "RNPC.Kai.Cycle06.O2a": {
+    "en": "3bc083e2",
+    "pl": "Rany, świetnie umiesz się dogadać z ludźmi!"
+  },
+  "RNPC.Kai.Cycle06.O2b": {
+    "en": "8e7984d3",
+    "pl": "Co? Nie wierzę!"
+  },
+  "RNPC.Kai.Cycle06.R1": {
+    "en": "705c20c3",
+    "pl": "Tak! Miałem wrażenie, że Sun Haven to miłe miejsce, ale dopiero teraz widzę, jak naprawdę jest przyjazne. Gdy morze wyrzuciło mnie na wasz brzeg, przyznaję, że nie wiedziałem, jak zagadywać do innych.[]Wciąż nie jestem pewien, czy wszystko robię dobrze, ale ludzie chyba uważają mnie za dość uroczego, hehe."
+  },
+  "RNPC.Kai.Cycle06.R1a": {
+    "en": "3b704670",
+    "pl": "Nie jestem pewien. Czuję, że to powinno być łatwe, ale gdy już wymienimy uprzejmości, brakuje mi tematów...[]Na szczęście przynajmniej z tobą łatwo się rozmawia. Może to tylko dlatego, że to dzięki tobie nie leżę już w piasku, ale z tobą łatwiej mi się porozumieć."
+  },
+  "RNPC.Kai.Cycle06.R1b": {
+    "en": "d1aedc2e",
+    "pl": "<i>Czuję</i>, że to powinno być łatwe, ale gdy już wymienimy uprzejmości, brakuje mi tematów...[]Na szczęście przynajmniej z tobą łatwo się rozmawia. Może to tylko dlatego, że to dzięki tobie nie leżę już w piasku, ale z tobą łatwiej mi się porozumieć."
+  },
+  "RNPC.Kai.Cycle06.R2": {
+    "en": "c320db17",
+    "pl": "Ach, chodzi ci o Amandę? Nie miałem z nią żadnych kłopotów. Właściwie była całkiem pomocna. Powiedziała, że to miła odmiana, kiedy ktoś nie chce gadać, tylko czytać."
+  },
+  "RNPC.Kai.Cycle06.R2a": {
+    "en": "115f6958",
+    "pl": "O zgodę łatwo, jeśli wiesz, czego chce druga strona. Niektórzy nie lubią, gdy im się przeszkadza. Amanda jest jak śpiący tygrys... Zostaw ją w spokoju, a nie rozszarpie cię na strzępy."
+  },
+  "RNPC.Kai.Cycle06.R2b": {
+    "en": "62ed7667",
+    "pl": "Nie myśl, proszę, że mógłbym cię okłamać. Trzeba tylko umieć rozgryźć ludzi, a niektórzy nie lubią, gdy im się przeszkadza. Amanda jest jak śpiący tygrys... Zostaw ją w spokoju, a nie rozszarpie cię na strzępy."
+  },
+  "RNPC.Kai.Cycle07.D": {
+    "en": "118c8530",
+    "pl": "Często łowisz ryby, XX? W Sun Haven łowi się niesamowicie! To może być najlepsze łowisko, na jakim byłem, o ile pamięć mnie nie myli. A... myli!"
+  },
+  "RNPC.Kai.Cycle07.O1": {
+    "en": "54aff69a",
+    "pl": "Umiesz posługiwać się wędką?"
+  },
+  "RNPC.Kai.Cycle07.O1a": {
+    "en": "da22a712",
+    "pl": "Porozmawiaj z Peterem."
+  },
+  "RNPC.Kai.Cycle07.O1b": {
+    "en": "29e13b49",
+    "pl": "W Sun Haven wielu ludzi może nauczyć cię łowić."
+  },
+  "RNPC.Kai.Cycle07.O2": {
+    "en": "bbc22b0a",
+    "pl": "A masz jakieś inne hobby?"
+  },
+  "RNPC.Kai.Cycle07.O2a": {
+    "en": "0d6457db",
+    "pl": "Czytanie to świetny sposób na poznawanie świata."
+  },
+  "RNPC.Kai.Cycle07.O2b": {
+    "en": "1d17d8e7",
+    "pl": "Ani trochę nie wyglądasz na mola książkowego."
+  },
+  "RNPC.Kai.Cycle07.R1": {
+    "en": "c4132cf6",
+    "pl": "Uwielbiam jeść ryby i sądziłem, że znam się na łowieniu, jak większość Nagów, wiesz. A tu się okazuje, że wcale nie jestem w tym dobry! Wyobraź sobie: taki morski łotrzyk jak ja, a nie umie złowić ryby![]To naprawdę bardzo dziwne. Łowienie wydaje się umiejętnością, której nigdy się nie zapomina, choćby nie wiem co. ...Może gdy niosło mnie do brzegu, wyjątkowo mocno uderzyłem głową o rafę?"
+  },
+  "RNPC.Kai.Cycle07.R1a": {
+    "en": "cdec9c54",
+    "pl": "Peter, powiadasz? Ach, mój sąsiad ze sklepu wędkarskiego! To pewnie ktoś, z kim się przyjaźnisz, mam rację? Hah! Porozmawiam z nim, gdy go zobaczę. Może obudzi we mnie dawny talent do wędki."
+  },
+  "RNPC.Kai.Cycle07.R1b": {
+    "en": "5a29a81f",
+    "pl": "Rzeczywiście widuję wielu wędkarzy na pomoście przy plaży. Może ten staruszek? Chociaż chyba częściej drzemie, niż łowi, heh. Ale na pewno ktoś obudzi we mnie dawny talent do wędki."
+  },
+  "RNPC.Kai.Cycle07.R2": {
+    "en": "3684f646",
+    "pl": "Czytanie mnie odpręża. W bibliotece w Sun Haven jest mnóstwo książek o tutejszej historii i o dalekich krainach. Amanda powiedziała mi, że to niedorzeczne, żeby taki poszukiwacz przygód jak ja aż tak lubił książki."
+  },
+  "RNPC.Kai.Cycle07.R2a": {
+    "en": "b33668ee",
+    "pl": "Może nie jest tak ekscytujące jak wyprawa w świat, ale czytanie <i>jest</i> bardzo wygodne. I bezpieczniejsze, hehe. Raczej nie lądujesz na plaży, gdy tylko <i>czytasz</i> o krainach za morzem."
+  },
+  "RNPC.Kai.Cycle07.R2b": {
+    "en": "0680a1e8",
+    "pl": "...<i>Mola</i>? Co to znaczy? Wcale nie twierdziłem, że <i>czymś</i> jestem, mówiłem tylko, że lubię czytać o świecie."
+  },
+  "RNPC.Kai.Cycle08.D": {
+    "en": "1c71605e",
+    "pl": "Sun Haven to urocze miejsce. Mógłbym tu zostać na dłużej, zwłaszcza z tobą."
+  },
+  "RNPC.Kai.Cycle08.O1": {
+    "en": "17f999bb",
+    "pl": "Myślisz o wyjeździe z Sun Haven?"
+  },
+  "RNPC.Kai.Cycle08.O1a": {
+    "en": "282f239c",
+    "pl": "Przeznaczenie nie istnieje, to był tylko zbieg okoliczności."
+  },
+  "RNPC.Kai.Cycle08.O1b": {
+    "en": "f117ecb3",
+    "pl": "Też wierzę, że to przeznaczenie."
+  },
+  "RNPC.Kai.Cycle08.O2": {
+    "en": "8db1f7b3",
+    "pl": "Wyprowadzisz się kiedyś z tej jaskini?"
+  },
+  "RNPC.Kai.Cycle08.O2a": {
+    "en": "5bd15f5d",
+    "pl": "Spanie w jaskini daje ci poczucie wolności?"
+  },
+  "RNPC.Kai.Cycle08.O2b": {
+    "en": "e2034050",
+    "pl": "Zasypianie przy szumie fal naprawdę brzmi miło..."
+  },
+  "RNPC.Kai.Cycle08.R1": {
+    "en": "8c6641fa",
+    "pl": "Gdy tu trafiłem, nie byłem do końca pewien, czy zostanę. Czuję jednak, że to miejsce może dać mi coś, czego nie znajdę nigdzie indziej. Może to przeznaczenie, że morze wyrzuciło mnie właśnie na ten brzeg?"
+  },
+  "RNPC.Kai.Cycle08.R1a": {
+    "en": "83d8ca79",
+    "pl": "Może masz rację, ale ta myśl wydała mi się romantyczna."
+  },
+  "RNPC.Kai.Cycle08.R1b": {
+    "en": "ca1c6cd6",
+    "pl": "Czyli ty też wierzysz w przeznaczenie, XX? A więc to prawda: nasze serca są dwa, ale biją jednym rytmem."
+  },
+  "RNPC.Kai.Cycle08.R2": {
+    "en": "f42ac418",
+    "pl": "Cóż, to nie najwygodniejsze z mieszkań, ale chyba całkiem je lubię! To miejsce tylko moje, a to daje wielkie poczucie wolności. Poza tym nocą szum fal na plaży bardzo odpręża."
+  },
+  "RNPC.Kai.Cycle08.R2a": {
+    "en": "d7d35579",
+    "pl": "Nie chodzi <i>konkretnie</i> o spanie w jaskini. Raczej o to, że... mam własny kąt. Jest mój i niczyj więcej! Może lepiej mieć własną jaskinię niż zamek, w którym jest się uwięzionym?[]...Jak dziwnie to ująłem. Musiałem kiedyś przeczytać to w jakiejś książce, hehe."
+  },
+  "RNPC.Kai.Cycle08.R2b": {
+    "en": "172f2a4a",
+    "pl": "Fale są miłe, ale chodzi o coś więcej... Mam własny kąt. Jest mój i niczyj więcej! Może lepiej mieć własną jaskinię niż zamek, w którym jest się uwięzionym?[]...Jak dziwnie to ująłem. Musiałem kiedyś przeczytać to w jakiejś książce, hehe."
+  },
+  "RNPC.Kai.Cycle09.D": {
+    "en": "af3bcc83",
+    "pl": "Powinniśmy częściej się widywać, XX."
+  },
+  "RNPC.Kai.Cycle09.O1": {
+    "en": "e89e93dc",
+    "pl": "Przecież często się widujemy."
+  },
+  "RNPC.Kai.Cycle09.O1a": {
+    "en": "2d15ad52",
+    "pl": "Och. No tak. Randka! Brzmi miło."
+  },
+  "RNPC.Kai.Cycle09.O1b": {
+    "en": "002a9d03",
+    "pl": "Mam teraz trochę na głowie."
+  },
+  "RNPC.Kai.Cycle09.R1": {
+    "en": "3e89dc73",
+    "pl": "Nie, nie, chodzi mi o spotkanie sam na sam! Randkę, wiesz. Mam ci to przeliterować, kochanie?"
+  },
+  "RNPC.Kai.Cycle09.R1a": {
+    "en": "9369fa05",
+    "pl": "Aż za dobrze cię znam. Przygotowuję coś wyjątkowego, co naprawdę może ci się spodobać. Spotkamy się jutro o 17:00 przed moim domem?"
+  },
+  "RNPC.Kai.Cycle09.R1b": {
+    "en": "c07ba54e",
+    "pl": "Czyżby? Mam nadzieję, że znajdziesz wolną chwilę. Przygotowuję coś wyjątkowego, co naprawdę może ci się spodobać. Jeśli dasz radę, spotkajmy się jutro o 17:00 przed moim domem."
+  },
+  "RNPC.Kai.Cycle10.D": {
+    "en": "6e5e2e4f",
+    "pl": "Ach, witaj, XX... Przepraszam, trudno mi się z tym wszystkim pogodzić. Już zaczynałem czuć się tu dobrze, a teraz wróciła mi pamięć... i nie wiem, co o tym myśleć."
+  },
+  "RNPC.Kai.Cycle10.O1": {
+    "en": "a38e9f0f",
+    "pl": "Co pamiętasz, Kai?"
+  },
+  "RNPC.Kai.Cycle10.O1a": {
+    "en": "5eb45636",
+    "pl": "Dla mnie nic się nie zmieniło, Kai."
+  },
+  "RNPC.Kai.Cycle10.O1b": {
+    "en": "091ade86",
+    "pl": "Nikt nie będzie cię traktować inaczej tylko dlatego, że jesteś synem niesamowicie bogatego i niesamowicie potężnego cesarza. ...Chyba?"
+  },
+  "RNPC.Kai.Cycle10.O2": {
+    "en": "0d645161",
+    "pl": "Czyli... nie jesteś doświadczonym poszukiwaczem przygód?"
+  },
+  "RNPC.Kai.Cycle10.O2a": {
+    "en": "00d60278",
+    "pl": "Dla mnie jesteś numerem jeden, Kai."
+  },
+  "RNPC.Kai.Cycle10.O2b": {
+    "en": "4335ff84",
+    "pl": "To niezbyt ekscytujące."
+  },
+  "RNPC.Kai.Cycle10.R1": {
+    "en": "94c97a80",
+    "pl": "Jestem szóstym synem cesarza Xarazika, władcy królestwa daleko za Morzem Wschodnim. Dorastałem w <i>Seraglio</i>, pałacu mojego ojca.[]Jako szósty syn nie miałem większego znaczenia. Spotykałem się z dostojnikami i wypełniałem wszystkie obowiązki, które przystoją komuś takiemu jak ja. Innymi słowy, wiodłem bardzo nudne życie![]Dlatego uciekłem. Bez wspomnień mogłem być, kim tylko chciałem. Ale teraz muszę być sobą i boję się, że przez moją przeszłość inni zaczną patrzeć na mnie inaczej."
+  },
+  "RNPC.Kai.Cycle10.R1ab": {
+    "en": "70defad4",
+    "pl": "Dziękuję, XX. Już samo to rozwiewa wiele moich obaw. Po prostu nie chcę być traktowany inaczej, ale nie chcę też oszukiwać innych i kłamać o przeszłości. Nie mogę już zmieniać swojej historii."
+  },
+  "RNPC.Kai.Cycle10.R2": {
+    "en": "d2a2e73a",
+    "pl": "Przyznaję, nie znam się ani na przygodach, ani na walce. Pamiętam, że zawsze chciałem nauczyć się walczyć, ale ojciec nigdy mi na to nie pozwolił. Byłem jego szóstym synem i niezbyt się mną interesował.[]Najstarsi bracia byli ważniejsi, więc bardziej zasługiwali na jego uwagę."
+  },
+  "RNPC.Kai.Cycle10.R2a": {
+    "en": "8830eab0",
+    "pl": "Naprawdę tak myślisz, XX? Hehe, zawsze chciałem znaczyć coś więcej niż dowód na to, że ojciec umie płodzić synów. Naprawdę być dla kogoś ważnym... Przepełnia mnie to radością."
+  },
+  "RNPC.Kai.Cycle10.R2b": {
+    "en": "376fe957",
+    "pl": "Gdybym tylko mógł być dziarskim poszukiwaczem przygód, ale to nie moje życie. Przepraszam, jeśli rozbudziłem nadzieje, których nie mogę już spełnić, XX."
+  },
+  "RNPC.Kai.Cycle11.D": {
+    "en": "ca5b272c",
+    "pl": "Witaj, mój skarbie. Wybacz, jeśli wydaję się nieobecny. Pamięć mi wróciła, ale w głowie wciąż mam burzę."
+  },
+  "RNPC.Kai.Cycle11.O1": {
+    "en": "ea95592c",
+    "pl": "Jak się ostatnio czujesz?"
+  },
+  "RNPC.Kai.Cycle11.O1a": {
+    "en": "527c1359",
+    "pl": "Czy wszyscy Arcymagowie wyglądają tak wytwornie jak Lucia?"
+  },
+  "RNPC.Kai.Cycle11.O1b": {
+    "en": "4db41c03",
+    "pl": "Znasz wielu Arcymagów?"
+  },
+  "RNPC.Kai.Cycle11.O2": {
+    "en": "7ba5e23c",
+    "pl": "Opowiesz mi więcej o swoim życiu księcia?"
+  },
+  "RNPC.Kai.Cycle11.O2a": {
+    "en": "d6643480",
+    "pl": "Przykro mi, Kai."
+  },
+  "RNPC.Kai.Cycle11.O2b": {
+    "en": "b0bbe055",
+    "pl": "Mogłeś bardziej doceniać to, co masz."
+  },
+  "RNPC.Kai.Cycle11.R1": {
+    "en": "98cf1aa5",
+    "pl": "Całkiem dobrze. Po prostu rozmyślam o czasie spędzonym w Sun Haven. Nagle rozumiem na przykład, czemu rozmowy z Lucią zawsze poruszały coś w mojej pamięci.[]Gdy byłem księciem, rozmawiałem z wieloma Arcymagami. Z tymi z dworu ojca i z tymi z obcych krain... a konkretnie z Czterech Regionów. Rozmowy z Lucią jakby przenosiły mnie do czasów audiencji u Arcymagów."
+  },
+  "RNPC.Kai.Cycle11.R1a": {
+    "en": "b65e0a65",
+    "pl": "O tak! Gdy widziałem ich niesamowite szaty i słuchałem, jak mówią o sprawach dalekich krain, zawsze przypominało mi się, że za murami pałacu ojca jest cały świat."
+  },
+  "RNPC.Kai.Cycle11.R1b": {
+    "en": "acf30c7f",
+    "pl": "Dziesiątki. Ba, dziesiątki dziesiątek! Gdy widziałem ich niesamowite szaty i słuchałem, jak mówią o sprawach dalekich krain, zawsze przypominało mi się, że za murami pałacu ojca jest cały świat."
+  },
+  "RNPC.Kai.Cycle11.R2": {
+    "en": "f8a54753",
+    "pl": "Nie lubię się nad tym zbytnio rozwodzić, ale dla ciebie zrobię wyjątek.[]W mojej rodzinie było bardzo zimno. Nigdy nie poznałem matki i choć wiedziałem, że mam siostry, nigdy ich nie spotkałem. Wychowywali mnie i uczyli słudzy ojca. Robili to z obowiązku... i z niczego więcej.[]Gdy myślę o swoim dzieciństwie, widzę, że nie było ani szczęśliwe, ani właściwie <i>smutne</i>. Było... nijakie. A to chyba jeszcze gorsze."
+  },
+  "RNPC.Kai.Cycle11.R2a": {
+    "en": "1e23a007",
+    "pl": "...Dziękuję. Wiem, że może to trochę rozczarowuje, ale mimo królewskiego wychowania wiodłem bardzo nudne życie i nie mam wielu historii do opowiadania."
+  },
+  "RNPC.Kai.Cycle11.R2b": {
+    "en": "f097fa69",
+    "pl": "Doceniać samotne życie? Wolałbym dorastać jako biedny wieśniak, gdybym tylko miał matkę i ojca, którzy by o mnie dbali."
+  },
+  "RNPC.Kai.Cycle12.D": {
+    "en": "c4955930",
+    "pl": "Nocami patrzę na morze i zastanawiam się, co kryje się za bezkresnym horyzontem. Chcę przez to powiedzieć <i>*ziewa*</i>, że ostatnio niespokojnie sypiam."
+  },
+  "RNPC.Kai.Cycle12.O1": {
+    "en": "fce285c7",
+    "pl": "Pamiętasz już, jak to się stało, że morze wyrzuciło cię na brzeg w Sun Haven?"
+  },
+  "RNPC.Kai.Cycle12.O1a": {
+    "en": "aef30974",
+    "pl": "Czyli jednak masz w sobie coś z poszukiwacza przygód, Kai!"
+  },
+  "RNPC.Kai.Cycle12.O1b": {
+    "en": "29608184",
+    "pl": "Samotna wyprawa przez ocean to skrajna lekkomyślność."
+  },
+  "RNPC.Kai.Cycle12.O2": {
+    "en": "2d646d05",
+    "pl": "Udaje ci się nie myśleć o przeszłości?"
+  },
+  "RNPC.Kai.Cycle12.O2a": {
+    "en": "97757d76",
+    "pl": "Zapomnij o ojcu. Możesz być księciem Sun Haven!"
+  },
+  "RNPC.Kai.Cycle12.O2b": {
+    "en": "466cd605",
+    "pl": "Nie przejmuj się tym, co kto myśli."
+  },
+  "RNPC.Kai.Cycle12.R1": {
+    "en": "b318bb7b",
+    "pl": "Ach, to wspomnienie akurat wróciło. To właściwie zabawna historia. Widzisz, gdy postanowiłem opuścić ojczyznę, wiedziałem, że chcę przepłynąć Morze Wschodnie i znaleźć krainę zwaną <i>Sun Haven</i>.[]Hehe, właśnie tak! Pamiętam, że czytałem o Sun Haven jako o miejscu, w którym można znaleźć to, czego komuś brakuje. Próbowałem po cichu wynająć kilka statków, ale żaden kapitan nie śmiał 'porwać' syna cesarza.[]W końcu kupiłem mały statek i załadowałem na niego zapasy. Nagowie czują się na morzu jak u siebie, prawda? Cóż... Szło mi dobrze, dopóki szalejąca bestia nie rozbiła mi statku! Jej olbrzymie białe macki roztrzaskały go w drzazgi. To cud, że dotarłem do brzegu bez szwanku."
+  },
+  "RNPC.Kai.Cycle12.R1a": {
+    "en": "4fa27544",
+    "pl": "Chyba rzeczywiście, co? Hehe. I to cud, że to właśnie ty stoisz nade mną, gdy się budzę na plaży. Nie miałem wtedy pojęcia, że od ciebie zacznie się moja jasna, świetlana przyszłość."
+  },
+  "RNPC.Kai.Cycle12.R1b": {
+    "en": "1116563a",
+    "pl": "Tak, z perspektywy czasu to nie był najlepszy pomysł. Ale proszę, nie besztaj mnie. Zrobiłem, co musiałem, żeby znaleźć szczęście."
+  },
+  "RNPC.Kai.Cycle12.R2": {
+    "en": "55eac2c1",
+    "pl": "Jest łatwiej, niż sądziłem. Mimo moich obaw, gdy opowiadam innym o swojej przeszłości, traktują mnie tak samo jak wcześniej. Oczywiście ta historia ich zdumiewa, ale nie mogę mieć im tego za złe. W końcu przez cały ten czas mieszkał wśród nich tajemniczy książę!"
+  },
+  "RNPC.Kai.Cycle12.R2a": {
+    "en": "295e61c5",
+    "pl": "Kusząca propozycja, ale czy się obrazisz, jeśli odmówię? Hehe, chcę być po prostu zwykłym Kaiem, który mieszka w jaskini i chodzi z kimś z farmy. Zresztą co powiedziałaby na to Lucia, hehe?"
+  },
+  "RNPC.Kai.Cycle12.R2b": {
+    "en": "bc5aad3f",
+    "pl": "Może i nie powinienem, ale i tak cieszę się, że jestem wśród ludzi, którzy akceptują mnie takiego, jakim chcę być. Nigdy wcześniej nie znałem tego uczucia, wiesz?"
+  },
+  "RNPC.Kai.Cycle13.D": {
+    "en": "b57b250a",
+    "pl": "XX! Właśnie cię szukałem."
+  },
+  "RNPC.Kai.Cycle13.O1": {
+    "en": "317a98b0",
+    "pl": "Co tam masz, Kai?"
+  },
+  "RNPC.Kai.Cycle13.O1a": {
+    "en": "73154ae0",
+    "pl": "Jest piękny. Na pewno chcesz mi go dać?"
+  },
+  "RNPC.Kai.Cycle13.O1b": {
+    "en": "75b1a165",
+    "pl": "Bije z niego moc. Na pewno chcesz go oddać?"
+  },
+  "RNPC.Kai.Cycle13.R1": {
+    "en": "5025eaac",
+    "pl": "To coś, co znalazłem. Właściwie to <i>mój</i> medalion, ale znalazłem go na plaży, gdy 'przybyłem' do Sun Haven. W środku osadzono potężny klejnot. To błyskotka z czasów, gdy byłem jeszcze księciem Kaiem.[]To symbol życia, które zostawiłem za sobą i któremu jestem już gotów całkiem pozwolić odejść. Chcę, żeby był twój, XX. Moje dawne życie zostało za Morzem Wschodnim. Ale od tej chwili moje życie należy do ciebie.[]Dziękuję ci za cierpliwość, gdy układałem sobie wspomnienia i lęki. Rozmowy i czas z tobą pozwoliły mi przez cały ten czas twardo stać na nogach. Cóż, właściwie to <i>nie mam</i> nóg, ale... wiesz, o co mi chodzi."
+  },
+  "RNPC.Kai.Cycle13.R1a": {
+    "en": "d6057ab3",
+    "pl": "Tak! Mówiłem już, że go nie potrzebuję. Nie obchodzi mnie, jaki jest piękny. Przy tobie jest niczym. Ale wiem, że tobie się przyda. Niech będzie symbolem nowego życia dla nas obojga."
+  },
+  "RNPC.Kai.Cycle13.R1b": {
+    "en": "e84cbc44",
+    "pl": "Tak! Mówiłem już, że go nie potrzebuję. Nie obchodzi mnie, jaką ma moc. Ale wiem, że tobie się przyda. Niech będzie symbolem nowego życia dla nas obojga."
+  },
+  "RNPC.Kai.Cycle14.D": {
+    "en": "d0885a95",
+    "pl": "Kitty powiedziała, że powinienem urządzić 'jaskiniówkę'. Taką jak parapetówka, tylko że w jaskini."
+  },
+  "RNPC.Kai.Cycle14.O1": {
+    "en": "21cf3d15",
+    "pl": "Zamierzasz kiedyś zdobyć dom?"
+  },
+  "RNPC.Kai.Cycle14.O1a": {
+    "en": "7bde9037",
+    "pl": "Byle ci było wygodnie."
+  },
+  "RNPC.Kai.Cycle14.O1b": {
+    "en": "3a3e5700",
+    "pl": "Mógłbyś chociaż załatwić drzwi do swojego 'domu'."
+  },
+  "RNPC.Kai.Cycle14.O2": {
+    "en": "65b872c4",
+    "pl": "Lubisz ryby, a co jeszcze lubisz jeść?"
+  },
+  "RNPC.Kai.Cycle14.O2a": {
+    "en": "d17618e9",
+    "pl": "W takim razie łatwo dla ciebie gotować!"
+  },
+  "RNPC.Kai.Cycle14.O2b": {
+    "en": "13c77146",
+    "pl": "Czyli nie mogę ci ugotować nic specjalnego?"
+  },
+  "RNPC.Kai.Cycle14.R1": {
+    "en": "6bd50019",
+    "pl": "Ale jaskinia <i>to</i> dom! A przynajmniej dla mnie. W mojej ojczyźnie mówiło się: 'Jedwabiu bez dziury nie da się załatać'. Choć w Sun Haven słyszałem inną wersję: 'Jak coś działa, to nie naprawiaj'."
+  },
+  "RNPC.Kai.Cycle14.R1a": {
+    "en": "e20dd6bc",
+    "pl": "Wierz mi, że jest! Spokojna jaskinia to raj w porównaniu z tym, przed czym uciekłem."
+  },
+  "RNPC.Kai.Cycle14.R1b": {
+    "en": "bf56021c",
+    "pl": "Ach, ale wtedy ludzie będą w nie pukać i robić hałas. Lepiej, żeby po prostu wsunęli głowę do środka i dali znać, że wpadli!"
+  },
+  "RNPC.Kai.Cycle14.R2": {
+    "en": "6769f8ac",
+    "pl": "Jestem prostym wężem. Daj mi coś dobrze przyprawionego, a zjem. Znasz smak skorpiona? Przepyszny, z odrobiną jabłkowego wina i w panierce z przypraw."
+  },
+  "RNPC.Kai.Cycle14.R2a": {
+    "en": "8b70a0ad",
+    "pl": "Jeśli o mnie chodzi, możesz mi gotować, co chcesz i kiedy chcesz, XX."
+  },
+  "RNPC.Kai.Cycle14.R2b": {
+    "en": "0b146efa",
+    "pl": "Och, XX. Nie mów tak. Wszystko, co dla mnie ugotujesz, będzie wyjątkowe. Nie muszę mieć żadnego specjalnego dania."
+  },
+  "RNPC.Kai.Cycle15.D": {
+    "en": "fe79ec8e",
+    "pl": "Palce robią mi się szorstkie. Odkąd sam pracuję, moje ciało naprawdę się zmienia."
+  },
+  "RNPC.Kai.Cycle15.O1": {
+    "en": "ac173cc1",
+    "pl": "Tęsknisz za służbą?"
+  },
+  "RNPC.Kai.Cycle15.O1a": {
+    "en": "dd41bed0",
+    "pl": "Jestem tu, kiedy tylko potrzebujesz pomocy."
+  },
+  "RNPC.Kai.Cycle15.O1b": {
+    "en": "f0506b23",
+    "pl": "Nie powinieneś tak często na mnie polegać."
+  },
+  "RNPC.Kai.Cycle15.O2": {
+    "en": "a9ade265",
+    "pl": "Życie prostego wieśniaka bardzo różni się od życia księcia, co?"
+  },
+  "RNPC.Kai.Cycle15.O2a": {
+    "en": "d0682688",
+    "pl": "A jeśli nie znajdziesz tego, czego szukasz?"
+  },
+  "RNPC.Kai.Cycle15.O2b": {
+    "en": "ba1a1552",
+    "pl": "Czyżby rosły ci mięśnie?"
+  },
+  "RNPC.Kai.Cycle15.R1": {
+    "en": "7eef2032",
+    "pl": "Hmm, tak zupełnie szczerze? Może tylko <i>odrobiiinkę</i>. Czasami. Ale zwykle nie. Jestem dumny, że sam o siebie dbam, nawet jeśli wciąż codziennie się tego uczę. Oczywiście bardzo mi w tym pomagasz."
+  },
+  "RNPC.Kai.Cycle15.R1a": {
+    "en": "30c4dab6",
+    "pl": "I nigdy, przenigdy tego nie zapomnę. Wiele ci zawdzięczam i przysięgam, że odpłacę ci takim oddaniem i wiernością, na jakie tylko stać węża. Masz moje słowo, XX."
+  },
+  "RNPC.Kai.Cycle15.R1b": {
+    "en": "b1084343",
+    "pl": "Nie myśl, że chcę cię wykorzystać, XX. Jeśli tego się obawiasz, to oczywiście zawsze mogę się usunąć..."
+  },
+  "RNPC.Kai.Cycle15.R2": {
+    "en": "98786720",
+    "pl": "O tak! Choć nie <i>wszystko</i> jest inne. Zrozumiałem na przykład, skąd mam talent do godzenia innych... gdy przypomniałem sobie, ile musiałem łagodzić sporów i być miłym w dawnym życiu, heh.[]<i>Najbardziej</i> inne jest to, że nikt mnie nigdzie nie prowadzi. Przywykłem do przewodników na każdym kroku, ale radzić sobie samemu jest o wiele przyjemniej."
+  },
+  "RNPC.Kai.Cycle15.R2a": {
+    "en": "461d5632",
+    "pl": "To prawda. Czasem ponoszę porażkę. Ale wtedy to <i>moja</i> porażka. Moja i niczyja więcej. To moje decyzje, moje doświadczenia i moje nauczki. I nikt mi nie mówi, że coś robię źle albo że czeka mnie kolejne nudne spotkanie z drętwym dyplomatą!"
+  },
+  "RNPC.Kai.Cycle15.R2b": {
+    "en": "9be5f361",
+    "pl": "Chyba tak! Całe to zbieranie drewna na opał i jedzenia zaczyna się opłacać! Patrz, napnę je dla ciebie![]...I co, i co? Widzisz te wielkie mięśnie?? ...Oj no weź, są tam! Ech, może to po prostu słabe światło..."
+  },
+  "RNPC.Kai.Cycle16.D": {
+    "en": "877a57c4",
+    "pl": "Byłem niedawno na Smoczym Szczycie. Lucia nalegała, żebym wyruszył w tę podróż."
+  },
+  "RNPC.Kai.Cycle16.O1": {
+    "en": "e76a6d6b",
+    "pl": "Poznałeś Eliosa?"
+  },
+  "RNPC.Kai.Cycle16.O1a": {
+    "en": "a456c5cb",
+    "pl": "Zadawał ci pytania, prawda?"
+  },
+  "RNPC.Kai.Cycle16.O2": {
+    "en": "29fe509d",
+    "pl": "Czy podróż na Smoczy Szczyt była bezpieczna?"
+  },
+  "RNPC.Kai.Cycle16.O2a": {
+    "en": "52c91886",
+    "pl": "Myślisz, że przy mnie byłoby mniej bezpiecznie?"
+  },
+  "RNPC.Kai.Cycle16.O2b": {
+    "en": "4a59da93",
+    "pl": "Nie bez powodu Lucia jest Arcymaginią!"
+  },
+  "RNPC.Kai.Cycle16.R1": {
+    "en": "49d0e855",
+    "pl": "Tak! Z bliska jest na pewno o wiele większy. Widywałem już smoki, ale żaden nie może się równać ze Smokiem Strażnikiem. Nic dziwnego, że Sun Haven jest takie bezpieczne. A jego niezrównana mądrość to osobna sprawa.[]Znał też mojego ojca i wiele wiedział o krainach, z których pochodzę. Zdumiało mnie, jak rozległa jest jego wiedza o świecie! Dobrze, że Elios tak chętnie dzieli się mądrością i mocą."
+  },
+  "RNPC.Kai.Cycle16.R1a": {
+    "en": "ca3c43c0",
+    "pl": "Tak! Na początku czułem się nieswojo, ale nie mogłem się oprzeć, żeby nie odpowiedzieć Eliosowi szczerze. Jakby patrzył mi prosto w duszę.[]Powiedział, że dla mojego zbłąkanego ducha jest miejsce w Sun Haven i że widział, jak coraz bardziej do niego należę. Gdy słyszy się to od tak wielkiej istoty, znikają resztki wątpliwości."
+  },
+  "RNPC.Kai.Cycle16.R1b": {
+    "en": "6298fcb1",
+    "pl": "Powiedział, że dla mojego zbłąkanego ducha jest miejsce w Sun Haven i że widział, jak coraz bardziej do niego należę. Gdy słyszy się to od tak wielkiej istoty, znikają resztki wątpliwości."
+  },
+  "RNPC.Kai.Cycle16.R2": {
+    "en": "8329fec8",
+    "pl": "Tak! Lucia to bardzo utalentowana magini, chyba dlatego nazywają ją Arcymaginią. Poznałem w życiu wielu Arcymagów, ale zobaczyć Arcymaginię w akcji to zupełnie co innego."
+  },
+  "RNPC.Kai.Cycle16.R2a": {
+    "en": "a4d1e00d",
+    "pl": "Co właściwie sugerujesz, XX? Nie wiem, czy pytasz o to z zazdrości, ale chyba dobrze mnie znasz."
+  },
+  "RNPC.Kai.Cycle16.R2b": {
+    "en": "125e9052",
+    "pl": "Właśnie! Przypomnij mi, żebym nigdy nie podpadł Lucii. Lubię, gdy jest gorąco, ale nie tak gorąco jak w 'huczącej nawałnicy płomieni'!"
+  },
+  "RNPC.Kai.Cycle17.D": {
+    "en": "2fb9402f",
+    "pl": "Powietrze w Sun Haven jest takie czyste. Świetnie przewietrza głowę z wątpliwości... i uporczywych wspomnień."
+  },
+  "RNPC.Kai.Cycle17.O1": {
+    "en": "5e151bd9",
+    "pl": "Co widzisz w swojej przyszłości?"
+  },
+  "RNPC.Kai.Cycle17.O1a": {
+    "en": "473f0f3a",
+    "pl": "Chyba dokładnie wiesz, czego chcesz."
+  },
+  "RNPC.Kai.Cycle17.O1b": {
+    "en": "873fde6c",
+    "pl": "Nie możesz być pewien, co przyniesie przyszłość."
+  },
+  "RNPC.Kai.Cycle17.O2": {
+    "en": "e37da701",
+    "pl": "Kai, czy jesteś szczęśliwy w naszym związku?"
+  },
+  "RNPC.Kai.Cycle17.O2a": {
+    "en": "ecbaf860",
+    "pl": "Czuję to samo, Kai."
+  },
+  "RNPC.Kai.Cycle17.O2b": {
+    "en": "f13273f6",
+    "pl": "Chcę być z tobą na zawsze."
+  },
+  "RNPC.Kai.Cycle17.R1": {
+    "en": "a83a2885",
+    "pl": "Widzę, jak starzeję się w Sun Haven w otoczeniu przyjaciół i rodziny. Oczywiście jesteś tam ze mną. Tam, gdzie twoje miejsce: u mego boku!"
+  },
+  "RNPC.Kai.Cycle17.R1a": {
+    "en": "a6996d38",
+    "pl": "To dobrze! Bo wiem. Sun Haven przyrosło mi do serca. To teraz mój dom i nie widzę powodu, żeby go prędko opuszczać. Właściwie to nigdy."
+  },
+  "RNPC.Kai.Cycle17.R1b": {
+    "en": "8d0a9125",
+    "pl": "Cóż, nie. Może i nie mogę... ale to nie znaczy, że nie mogę w to wierzyć. Sądziłem, że ucieszysz się, gdy powiem, co czuję."
+  },
+  "RNPC.Kai.Cycle17.R2": {
+    "en": "0f8e250c",
+    "pl": "Oczywiście, że tak. Z tobą jestem szczęśliwszy niż kiedykolwiek. Nieważne, ile statków rozbiję... Ciebie nigdy nie zapomnę."
+  },
+  "RNPC.Kai.Cycle17.R2a": {
+    "en": "0c7b2b63",
+    "pl": "W takim razie stwórzmy razem wspomnienia na całe życie, XX. Takie, do których będę wracał z radością."
+  },
+  "RNPC.Kai.Cycle17.R2b": {
+    "en": "f824914e",
+    "pl": "Hehe, wiesz, zawsze to bardzo długo. Ale to chyba nie znaczy, że nie warto spróbować, prawda?"
+  },
+  "RNPC.Kai.Cycle18.D": {
+    "en": "448dd0dc",
+    "pl": "Czuję, jakby zamknął się jeden rozdział mojego życia, a nowy miał się dopiero zapisać. Czujesz to samo, XX?"
+  },
+  "RNPC.Kai.Cycle18.O1": {
+    "en": "1760c7ee",
+    "pl": "Jaki tytuł miałaby książka o twoim życiu?"
+  },
+  "RNPC.Kai.Cycle18.O1a": {
+    "en": "aff022a0",
+    "pl": "Skoro oddaje, o co chodzi, to świetny tytuł."
+  },
+  "RNPC.Kai.Cycle18.O1b": {
+    "en": "67e2d6ed",
+    "pl": "A może \"Kai: życie nieznane\"?"
+  },
+  "RNPC.Kai.Cycle18.O2": {
+    "en": "78a6a783",
+    "pl": "Naprawdę chcesz zostawić przeszłość za sobą?"
+  },
+  "RNPC.Kai.Cycle18.O2a": {
+    "en": "f6bc7203",
+    "pl": "Wiem, że nie powinno mnie to martwić."
+  },
+  "RNPC.Kai.Cycle18.O2b": {
+    "en": "c4d17c2b",
+    "pl": "Nic nie poradzę, że się martwię."
+  },
+  "RNPC.Kai.Cycle18.R1": {
+    "en": "f5baf9e9",
+    "pl": "Zabawne pytanie. Niech pomyślę... Pewnie <i>\"Przystojny Naga, którego morze wyrzuciło na plażę i który znalazł miłość na farmie\"</i>. To nie najlepszy tytuł, ale naprawdę dobrze oddaje, o co chodzi."
+  },
+  "RNPC.Kai.Cycle18.R1a": {
+    "en": "4235f4be",
+    "pl": "Chyba masz rację. Ale czy dość chwytliwy? Teraz będę o tym myśleć cały dzień!"
+  },
+  "RNPC.Kai.Cycle18.R1b": {
+    "en": "3c23422c",
+    "pl": "Ooch, tajemnicze. Nawet mi się podoba. Teraz będę o tym myśleć cały dzień!"
+  },
+  "RNPC.Kai.Cycle18.R2": {
+    "en": "2b271817",
+    "pl": "Niezłe pytanie jak na czas PO ślubie, hehe. Ale proszę, kochanie. Nie martw się tym. Na pewno już wiesz, że naprawdę nie myślę o przeszłości, tylko o przyszłości. Z tobą."
+  },
+  "RNPC.Kai.Cycle18.R2a": {
+    "en": "4e12dd28",
+    "pl": "Będę po prostu musiał porządnie ci udowodnić, że nigdy nie opuszczę Sun Haven. Mam na to parę pomysłów..."
+  },
+  "RNPC.Kai.Cycle18.R2b": {
+    "en": "c7dc73cb",
+    "pl": "Musisz nauczyć się nie martwić, XX. Inaczej to pytanie będzie cię dręczyć bez końca. Tak się nie da żyć."
+  },
+  "RNPC.Kai.Cycle19.D": {
+    "en": "642fb425",
+    "pl": "Wiesz, powinienem ci pomagać na farmie! Mógłbym zostać twoim parobkiem."
+  },
+  "RNPC.Kai.Cycle19.O1": {
+    "en": "a3036713",
+    "pl": "Nie masz dość innych zajęć?"
+  },
+  "RNPC.Kai.Cycle19.O1a": {
+    "en": "68ac7695",
+    "pl": "I tak robisz dość, Kai."
+  },
+  "RNPC.Kai.Cycle19.O1b": {
+    "en": "e9db6862",
+    "pl": "W porządku, nie potrzebuję pomocy."
+  },
+  "RNPC.Kai.Cycle19.O2": {
+    "en": "28df3dcf",
+    "pl": "Pewnie byłby z ciebie dobry parobek."
+  },
+  "RNPC.Kai.Cycle19.O2a": {
+    "en": "4d8678f0",
+    "pl": "Jaki tam parobek, twoje ręce świetnie nadają się do wielkich przytulasów."
+  },
+  "RNPC.Kai.Cycle19.O2b": {
+    "en": "4dec1b3f",
+    "pl": "A może górnik? Cztery kilofy."
+  },
+  "RNPC.Kai.Cycle19.R1": {
+    "en": "5e281fbf",
+    "pl": "Cóż, wciąż uczę się łowić. Czasem pomagam Peterowi wyciągać sieci. Pomagam też Amandzie układać książki w bibliotece. Cztery ręce to lepiej niż dwie, czy chodzi o ryby w sieci, czy o książki na półce."
+  },
+  "RNPC.Kai.Cycle19.R1a": {
+    "en": "1ce8951c",
+    "pl": "Czy to źle, że słyszę to z ulgą? Uwielbiam pomagać, ale jeszcze bardziej uwielbiam patrzeć, jak pracujesz."
+  },
+  "RNPC.Kai.Cycle19.R1b": {
+    "en": "e272674a",
+    "pl": "Heh, nie mówisz tego chyba dlatego, że twoim zdaniem kiepski byłby ze mnie farmer? Może lepiej się o tym nie przekonywać. Oszczędzę sobie wstydu!"
+  },
+  "RNPC.Kai.Cycle19.R2": {
+    "en": "589ede12",
+    "pl": "Cóż, mam cztery ręce. Mógłbym naraz spulchniać ziemię, sadzić nasiona i je podlewać! Choć nawet dla mnie mogłoby to być trochę trudne."
+  },
+  "RNPC.Kai.Cycle19.R2a": {
+    "en": "17d7d578",
+    "pl": "To chyba najsłodsza i najbardziej farmerska rzecz, jaką ktokolwiek powiedział o moich rękach. Chodź tu, kochanie. Należy ci się przytulas!"
+  },
+  "RNPC.Kai.Cycle19.R2b": {
+    "en": "99738369",
+    "pl": "To prawda. Rozbiję skały w połowę krótszym czasie! Wyobraź sobie, ile znajdę klejnotów."
+  },
+  "RNPC.Kai.Cycle20.D": {
+    "en": "80dae609",
+    "pl": "Nie pracujesz chyba za ciężko, kochanie? Mam wrażenie, że ciągle dajesz z siebie wszystko!"
+  },
+  "RNPC.Kai.Cycle20.O1": {
+    "en": "72c25f4e",
+    "pl": "Gdybyś nie trafił do Sun Haven, to gdzie chciałbyś mieszkać?"
+  },
+  "RNPC.Kai.Cycle20.O1a": {
+    "en": "6d461c77",
+    "pl": "Chętnie zobaczę z tobą wschodnią pustynię."
+  },
+  "RNPC.Kai.Cycle20.O1b": {
+    "en": "fa6a5c61",
+    "pl": "Wolę zostać w Sun Haven."
+  },
+  "RNPC.Kai.Cycle20.O2": {
+    "en": "78291815",
+    "pl": "Wiesz, chyba pasowałbyś do innego miasta w okolicy..."
+  },
+  "RNPC.Kai.Cycle20.O2a": {
+    "en": "8dc53357",
+    "pl": "Do Withergate, miasta potworów."
+  },
+  "RNPC.Kai.Cycle20.O2b": {
+    "en": "ff31ea50",
+    "pl": "Do Nel'Vari, wioski Elfów."
+  },
+  "RNPC.Kai.Cycle20.R1": {
+    "en": "7e93e067",
+    "pl": "Hm, nie wiem. Nigdy się nad tym nie zastanawiałem. Dużo ostatnio czytam i słyszałem, że we Wschodnim Regionie jest pustynia. Chciałbym ją kiedyś zwiedzić, jeśli wybierzesz się ze mną."
+  },
+  "RNPC.Kai.Cycle20.R1a": {
+    "en": "2e2ae8ef",
+    "pl": "Może kiedyś wybierzemy się tam razem. Na razie jednak skupmy się na naszym życiu tutaj!"
+  },
+  "RNPC.Kai.Cycle20.R1b": {
+    "en": "535cc714",
+    "pl": "To zapomnij o pustyni. Ja już zapomniałem! O jakiej pustyni mówimy? Nie znam żadnych pustyń."
+  },
+  "RNPC.Kai.Cycle20.R2": {
+    "en": "f25c16b4",
+    "pl": "Och, naprawdę? Jakiego, kochanie?"
+  },
+  "RNPC.Kai.Cycle20.R2a": {
+    "en": "ecb7a176",
+    "pl": "Withergate? Nazwa brzmi intrygująco, ale i niebezpiecznie. Musisz iść ze mną. Wiesz, dla ochrony!"
+  },
+  "RNPC.Kai.Cycle20.R2b": {
+    "en": "c8ec10d3",
+    "pl": "Znam paru dobrych Elfów. Zobaczyć ich prastarą wioskę to byłoby coś niezwykłego. Jeśli przyjaźnie witają obcych, to czemu miałbym ich nie odwiedzić?"
+  },
+  "RNPC.Kai.Cycle21.D": {
+    "en": "f54ff46e",
+    "pl": "Wiesz, tak sobie myślałem i... Może pójdziemy w naszym małżeństwie o krok dalej, XX? Oczywiście mówię o dzieciach! Może czas na nasze własne?"
+  },
+  "RNPC.Kai.Cycle21.R1": {
+    "en": "00409686",
+    "pl": "Wiedziałem, że poczujesz to samo! Jestem gotów zostać rodzicem, kiedy tylko zechcesz, kochanie!"
+  },
+  "RNPC.Kai.Cycle21.R2": {
+    "en": "566fbce6",
+    "pl": "Naprawdę? Jeśli nie chcesz mieć dzieci, to zupełnie mi to odpowiada. Dopóki jesteś przy mnie i jest ci dobrze, mnie też będzie dobrze."
+  },
+  "RNPC.Kai.CycleP06.D": {
+    "en": "84a7b08d",
+    "pl": "Jakie żywe dzieci są w tym miasteczku! Chwila nieuwagi i kręcisz się za nimi w kółko."
+  },
+  "RNPC.Kai.CycleP06.O1": {
+    "en": "690cb3d2",
+    "pl": "To chyba znasz już Topiego i Poda?"
+  },
+  "RNPC.Kai.CycleP06.O1a": {
+    "en": "03aa4522",
+    "pl": "Fort... na górze?"
+  },
+  "RNPC.Kai.CycleP06.O1b": {
+    "en": "02f0b4b9",
+    "pl": "Górski fort brzmi trochę niebezpiecznie."
+  },
+  "RNPC.Kai.CycleP06.O2": {
+    "en": "2513f9dd",
+    "pl": "Wróciły ci jakieś wspomnienia?"
+  },
+  "RNPC.Kai.CycleP06.O2a": {
+    "en": "1da5bf79",
+    "pl": "Szkoda, że nie mogę ci jakoś pomóc."
+  },
+  "RNPC.Kai.CycleP06.O2b": {
+    "en": "5d6d05d8",
+    "pl": "Na pewno wszystko w porządku, Kai?"
+  },
+  "RNPC.Kai.CycleP06.R1": {
+    "en": "ca75367e",
+    "pl": "Tak, ci dwaj ludzcy chłopcy? Zapominam, ile dzieci mają energii. Byli zachwyceni moimi czterema rękami i trudno mi było odmówić, gdy poprosili o pomoc przy budowie górskiego fortu."
+  },
+  "RNPC.Kai.CycleP06.R1ab": {
+    "en": "15d546c3",
+    "pl": "Cóż, nie budowaliśmy na <i>prawdziwej</i> górze. To był raczej mały pagórek, ale wiesz, jakie są dzieci. Dla nich i dla ich wyobraźni to była góra!"
+  },
+  "RNPC.Kai.CycleP06.R2": {
+    "en": "08f4b531",
+    "pl": "Ach... niestety, tu nie mam szczęścia. Miałem nadzieję, że gdy lepiej poznam Sun Haven, coś mi się przypomni, ale na razie nic z tego. To nic. Mam tu coraz więcej przyjaciół. Wspomnienia chyba mogą poczekać."
+  },
+  "RNPC.Kai.CycleP06.R2a": {
+    "en": "b5fb06c4",
+    "pl": "Proszę cię. I tak już aż nadto mi pomagasz. Jeśli mogę mieć dobre życie w otoczeniu przyjaciół, to może mi to wystarczy...[]<i>Kai uśmiecha się, ale zbywa ten temat</i>."
+  },
+  "RNPC.Kai.CycleP06.R2b": {
+    "en": "22f79c45",
+    "pl": "Tak! Proszę, nie martw się o mnie. Jeśli mogę mieć dobre życie w otoczeniu przyjaciół, to może mi to wystarczy...[]<i>Kai uśmiecha się, ale zbywa ten temat</i>."
+  },
+  "RNPC.Kai.CycleP07.D": {
+    "en": "c143be52",
+    "pl": "Ach, czy mój ogon wciąż wygląda na mokry? Miałem nadzieję, że łuski już wyschną..."
+  },
+  "RNPC.Kai.CycleP07.O1": {
+    "en": "969e8b63",
+    "pl": "Czemu masz cały mokry ogon?"
+  },
+  "RNPC.Kai.CycleP07.O1a": {
+    "en": "0d3700dc",
+    "pl": "Nic ci nie jest?!"
+  },
+  "RNPC.Kai.CycleP07.O1b": {
+    "en": "3a6cb32b",
+    "pl": "Uch, znam to. Moją farmę najechał wielki gadający chwast."
+  },
+  "RNPC.Kai.CycleP07.O2": {
+    "en": "372c7f41",
+    "pl": "Mieszkanie tak blisko oceanu musi być ryzykowne."
+  },
+  "RNPC.Kai.CycleP07.O2a": {
+    "en": "ec165a78",
+    "pl": "Czego nauczył cię Peter?"
+  },
+  "RNPC.Kai.CycleP07.O2b": {
+    "en": "5c1d03a2",
+    "pl": "Coraz lepiej idzie ci łowienie?"
+  },
+  "RNPC.Kai.CycleP07.R1": {
+    "en": "bd649111",
+    "pl": "Och, nic strasznego. Po prostu zeszłej nocy, gdy drzemałem w łóżku... cóż, <i>przypływ</i> tak jakby... był silniejszy niż zwykle. No i trochę zalał mi jaskinię."
+  },
+  "RNPC.Kai.CycleP07.R1a": {
+    "en": "212c9879",
+    "pl": "Oczywiście, że nie! Wody nie było dużo, tylko trochę mnie zaskoczyła. Dobrze, że przed snem pozbierałem książki. Woda na pewno by je zniszczyła."
+  },
+  "RNPC.Kai.CycleP07.R1b": {
+    "en": "742196f1",
+    "pl": "Ojej! Przy tym mój kłopot rzeczywiście wygląda na drobiazg. Może powinienem się cieszyć z takich problemów, jakie mam, hehe."
+  },
+  "RNPC.Kai.CycleP07.R2": {
+    "en": "c8ca4436",
+    "pl": "Przyznaję, że tak. Ale nigdzie tak dobrze się nie łowi! Peter daje mi ostatnio lekcje. Kto jak kto, ale on na pewno docenia życie blisko wody."
+  },
+  "RNPC.Kai.CycleP07.R2a": {
+    "en": "91ada0dc",
+    "pl": "Oczywiście sekretów wędkarza! A przynajmniej zaczyna mnie ich uczyć. Niełatwo to opanować, ale Peter chyba lubi uczyć. Byłby świetnym nauczycielem, gdyby kiedyś się na to zdecydował!"
+  },
+  "RNPC.Kai.CycleP07.R2b": {
+    "en": "7174f19f",
+    "pl": "Robię postępy! Umiem już bez większego trudu złowić sobie obiad. Oczywiście nie łowię <i>najlepszych</i> ryb, ale każdą umiejętność da się opanować. Przynajmniej mam w tym czasie pełno jedzenia!"
+  },
+  "RNPC.Kai.CycleP08.D": {
+    "en": "0fa30f5c",
+    "pl": "Uwielbiam bibliotekę, ale obawiam się, że cierpliwość Amandy jest ostatnio na wyczerpaniu..."
+  },
+  "RNPC.Kai.CycleP08.O1": {
+    "en": "4103e091",
+    "pl": "Jakie książki ostatnio czytasz?"
+  },
+  "RNPC.Kai.CycleP08.O1a": {
+    "en": "af729c05",
+    "pl": "O jakiej krainie najbardziej lubisz czytać?"
+  },
+  "RNPC.Kai.CycleP08.O1b": {
+    "en": "968de5ad",
+    "pl": "Naprawdę myślisz, że w książkach są odpowiedzi?"
+  },
+  "RNPC.Kai.CycleP08.O2": {
+    "en": "1445d02b",
+    "pl": "Amanda potrafi być okropna."
+  },
+  "RNPC.Kai.CycleP08.O2a": {
+    "en": "c3fc12f0",
+    "pl": "Jasne, akurat. Amanda jest wredna."
+  },
+  "RNPC.Kai.CycleP08.O2b": {
+    "en": "11a741b2",
+    "pl": "Możesz mieć rację..."
+  },
+  "RNPC.Kai.CycleP08.R1": {
+    "en": "50172e00",
+    "pl": "Historyczne i geograficzne! Obie te dziedziny mnie fascynują. Poza tym jest szansa, że podczas czytania coś sobie przypomnę. Czuję, jak strzępki wspomnień igrają na skraju mojej świadomości. To właściwie dość irytujące, hehe."
+  },
+  "RNPC.Kai.CycleP08.R1a": {
+    "en": "85f052ed",
+    "pl": "Teraz o Sun Haven! W końcu tu mieszkam. Jak na takie małe miasteczko ma mnóstwo ważnej i niezwykłej historii. Może to dziwne, ale czuję się tak, jakby było mi pisane tu trafić."
+  },
+  "RNPC.Kai.CycleP08.R1b": {
+    "en": "84f804db",
+    "pl": "Może są, a może ich nie ma. Nie czytam po to, żeby znaleźć odpowiedzi. Robię to dla przyjemności. Jeśli coś obudzi moje wspomnienia, to tym lepiej. Teraz akurat dużo czytam o Sun Haven.[]Jak na takie małe miasteczko nasze Sun Haven ma mnóstwo ważnej i niezwykłej historii. Może to dziwne, ale czuję się tak, jakby było mi pisane tu trafić."
+  },
+  "RNPC.Kai.CycleP08.R2": {
+    "en": "72c7ec8c",
+    "pl": "Nie przeczę, że możesz mieć z nią inne doświadczenia, ale myślę, że ludzie po prostu jej nie rozumieją. Chyba bardzo się cieszyła, że może polecić mi swoje ulubione książki. Po prostu trudno jej otworzyć się przed innymi!"
+  },
+  "RNPC.Kai.CycleP08.R2a": {
+    "en": "b69ec78f",
+    "pl": "Nie myśl tak, XX! Trzeba kogoś poznać, zanim naprawdę oceni się jego charakter."
+  },
+  "RNPC.Kai.CycleP08.R2b": {
+    "en": "67c59dc5",
+    "pl": "Myślę, że trzeba najpierw kogoś poznać, zanim naprawdę oceni się jego charakter. Na pewno warto mieć otwarty umysł."
+  },
+  "RNPC.Kai.CycleP09.D": {
+    "en": "c4211e5d",
+    "pl": "Uf! Czemu nikt mnie nie ostrzegł, jak niebezpieczna potrafi być dzicz?!"
+  },
+  "RNPC.Kai.CycleP09.O1": {
+    "en": "ae809715",
+    "pl": "Co się stało, Kai?"
+  },
+  "RNPC.Kai.CycleP09.O1a": {
+    "en": "4ce7e27b",
+    "pl": "Dobrze, że była tam Roza!"
+  },
+  "RNPC.Kai.CycleP09.O1b": {
+    "en": "a7cd611f",
+    "pl": "Nie umiałeś sam pokonać chimchucków?"
+  },
+  "RNPC.Kai.CycleP09.O2": {
+    "en": "97ac012f",
+    "pl": "Nie przywykłeś do tego, że musisz się bronić?"
+  },
+  "RNPC.Kai.CycleP09.O2a": {
+    "en": "cb7797bb",
+    "pl": "Dobrze chociaż, że nic ci nie jest."
+  },
+  "RNPC.Kai.CycleP09.O2b": {
+    "en": "d2f1f242",
+    "pl": "Jesteś w jednym kawałku i to się liczy."
+  },
+  "RNPC.Kai.CycleP09.R1": {
+    "en": "919b9547",
+    "pl": "Szedłem sobie na spacer do wschodniej dziczy, gdy zaatakowała mnie banda niesfornych małpek! Udało mi się uciec przed gradem bananów i wrócić do miasteczka, gdzie Roza je przegoniła."
+  },
+  "RNPC.Kai.CycleP09.R1a": {
+    "en": "6d4b2371",
+    "pl": "O tak, i to bardzo. Ale gdy podziękowałem jej za ratunek, nazwała mnie 'mięczakiem'! Jak myślisz, co miała na myśli?"
+  },
+  "RNPC.Kai.CycleP09.R1b": {
+    "en": "a79d1033",
+    "pl": "Ach, przyznaję... nie. Były szybkie! I rzucały BANANAMI! Ach, może walka to nie moja mocna strona. Po wszystkim Roza nazwała mnie 'mięczakiem'. Jak myślisz, co miała na myśli?"
+  },
+  "RNPC.Kai.CycleP09.R2": {
+    "en": "d484325c",
+    "pl": "Jeśli mam za sobą przeszłość awanturniczego łotrzyka, to na pewno umiem się bronić. Chociaż podczas ostatniej wyprawy do lasu do odwrotu zmusiła mnie banda wściekłych małp!"
+  },
+  "RNPC.Kai.CycleP09.R2a": {
+    "en": "8e55a020",
+    "pl": "Ucierpiała chyba tylko moja duma. Ale te małpy <i>były</i> uzbrojone w banany i skakały z drzewa na drzewo. Nawet najwięksi wojownicy nie byliby dla nich wyzwaniem!"
+  },
+  "RNPC.Kai.CycleP09.R2b": {
+    "en": "ef3ba691",
+    "pl": "W pełni się zgadzam, XX. Dziękuję, że też tak uważasz!"
+  },
+  "RNPC.Kai.CycleP10.D": {
+    "en": "af94d584",
+    "pl": "Przyjacielska rada: w jaskini nie da się piec..."
+  },
+  "RNPC.Kai.CycleP10.O1": {
+    "en": "c5efb923",
+    "pl": "...Czemu chciałeś piec w jaskini?"
+  },
+  "RNPC.Kai.CycleP10.O1a": {
+    "en": "6d8109bb",
+    "pl": "Niech zgadnę, pole Liama?"
+  },
+  "RNPC.Kai.CycleP10.O1b": {
+    "en": "5c71af18",
+    "pl": "Wiem, do czego to zmierza."
+  },
+  "RNPC.Kai.CycleP10.O2": {
+    "en": "fd13cf78",
+    "pl": "Myślisz, że w 'dawnym' życiu dużo piekłeś?"
+  },
+  "RNPC.Kai.CycleP10.O2a": {
+    "en": "6c26524c",
+    "pl": "Liam też piecze całkiem wykwintne rzeczy."
+  },
+  "RNPC.Kai.CycleP10.O2b": {
+    "en": "232ca9b5",
+    "pl": "A jak bardzo wykwintne były te wypieki?"
+  },
+  "RNPC.Kai.CycleP10.R1": {
+    "en": "9bf5147a",
+    "pl": "Chciałem upiec ciasto! Na przeprosiny. Pozwól, że wyjaśnię... Widzisz, gdy niedawno spacerowałem po Sun Haven, trafiłem na ogromne pole pszenicy..."
+  },
+  "RNPC.Kai.CycleP10.R1ab": {
+    "en": "119faea6",
+    "pl": "Hehe, tak... chyba już znasz tę historię. Myślałem, że pszenica jest niczyja, i wziąłem sobie trochę. Wyobraź sobie moje zdumienie, gdy podbiega do mnie biedny Liam i gorączkowo pyta, czemu kradnę mu plony![]Zrozumiał, gdy wyjaśniłem, że nie wiedziałem, że to jego własność, ale i tak chciałem zrobić dla niego coś miłego. Żeby pokazać, że naprawdę nie miałem złych zamiarów."
+  },
+  "RNPC.Kai.CycleP10.R2": {
+    "en": "c820c6f8",
+    "pl": "Hm... cóż, jeśli <i>tak</i>, to zupełnie zapomniałem, jak to się robi! Zabawne, bo bardzo lubię chleb i słodkie wypieki. Mgliście pamiętam, jak jadłem wykwintne ciasta podawane na lśniących półmiskach.[]Hm... może byłem synem piekarza? Albo... może tylko mieszkałem obok piekarza? Ech, teraz będę o tym myśleć cały dzień!"
+  },
+  "RNPC.Kai.CycleP10.R2a": {
+    "en": "fabba1dd",
+    "pl": "O tak! Nie wiem dokładnie czemu, ale wypieki Liama smakują mi jeszcze lepiej. Może dlatego, że Liam jest mi bliższy niż ktokolwiek, kto piekł ciasta z moich wspomnień? Hmm..."
+  },
+  "RNPC.Kai.CycleP10.R2b": {
+    "en": "56d7abb0",
+    "pl": "Na pewno były dość 'wykwintne'! Mimo to wypieki Liama smakują mi jeszcze lepiej. Może dlatego, że Liam jest mi bliższy niż ktokolwiek, kto piekł ciasta z moich wspomnień? Hmm..."
+  },
+  "RNPC.Kai.Dating.Accept": {
+    "en": "37266827",
+    "pl": "Naprawdę lubisz mnie w ten sposób, XX? A więc postanowione! Zgadzam się! To początek naszego pięknego wspólnego życia, XX."
+  },
+  "RNPC.Kai.Dating.Decline": {
+    "en": "8f8e0118",
+    "pl": "Ach, schlebia mi, że tak do mnie czujesz, ale może najpierw lepiej się poznajmy?[]<i>(Aby Kai zgodził się z tobą chodzić, musisz mieć u niego 10 serc!)</i>"
+  },
+  "RNPC.Kai.DeclineProposal.00": {
+    "en": "5c70d92c",
+    "pl": "Schlebia mi to, ale nie szukam teraz małżeństwa"
+  },
+  "RNPC.Kai.DeclineProposal.01": {
+    "en": "1d8b528b",
+    "pl": "Chwila, czy to TY tracisz pamięć?! Przecież jesteśmy już po ślubie, mój skarbie!"
+  },
+  "RNPC.Kai.DeclineProposal.02": {
+    "en": "abec298d",
+    "pl": "Masz już kogoś, z kim łączy cię ślub, prawda? Nie chcę mieszać w szczęśliwym małżeństwie."
+  },
+  "RNPC.Kai.GR.Birthday.00": {
+    "en": "eb2ca0b1",
+    "pl": "To miało mnie ucieszyć na urodziny? Ojej..."
+  },
+  "RNPC.Kai.GR.Birthday.01": {
+    "en": "b1f58167",
+    "pl": "Hej, całkiem... nieźle! Nie świetnie! Ale też nieźle. Przyzwoity prezent na urodziny."
+  },
+  "RNPC.Kai.GR.Birthday.02": {
+    "en": "56a191c9",
+    "pl": "Od kogo wiesz, że właśnie to chciałem na urodziny?! Dziękuję, XX."
+  },
+  "RNPC.Kai.GR.Birthday.03": {
+    "en": "b5105309",
+    "pl": "Nie wiem, co dziwi mnie bardziej: że to idealny prezent na urodziny... czy że w ogóle pamiętałem o swoich urodzinach!"
+  },
+  "RNPC.Kai.GR.Dislike.00": {
+    "en": "0c7158dd",
+    "pl": "ITEM? Takie rzeczy mnie nie interesują."
+  },
+  "RNPC.Kai.GR.Like.00": {
+    "en": "52a27697",
+    "pl": "ITEM? Jakie to miłe! Dziękuję."
+  },
+  "RNPC.Kai.GR.Love.00": {
+    "en": "a986b1df",
+    "pl": "ITEM? Jaki zacny prezent! Dziękuję bardzo!"
+  },
+  "RNPC.Kai.GR.Unique.00": {
+    "en": "40c55ed1",
+    "pl": "Och! Wodorosty w lodach? Niesamowite! Dziękuję!"
+  },
+  "RNPC.Kai.GR.Unique.01": {
+    "en": "12950b0a",
+    "pl": "Czy to lody?! Z przyjemnością, dzięki!"
+  },
+  "RNPC.Kai.GR.Unique.02": {
+    "en": "aa105144",
+    "pl": "Poke bowl? Czemu to się nazywa 'poke' bowl? Och, wygląda przepysznie! Dziękuję."
+  },
+  "RNPC.Kai.GR.Unique.03": {
+    "en": "e1142f64",
+    "pl": "Ooch, czy to krab z rusztu? Z WIELKĄ przyjemnością! Dziękuję!"
+  },
+  "RNPC.Kai.GR.Unique.04": {
+    "en": "d79c7bd5",
+    "pl": "Ojej, złowię tym mnóstwo ryb! Muszę poprosić Petera, żeby pokazał mi, jak tego używać. Dziękuję!"
+  },
+  "RNPC.Kai.GR.Unique.05": {
+    "en": "286976fc",
+    "pl": "Wędka? Zawsze przyda mi się kolejna, dziękuję!"
+  },
+  "RNPC.Kai.GR.Unique.06": {
+    "en": "b2e40286",
+    "pl": "T-tak się błyszczy! I jest złota!! Zawsze będę jej strzec!"
+  },
+  "RNPC.Kai.GR.Unique.07": {
+    "en": "8cc363af",
+    "pl": "Solidny pierścień. Świetny prezent! Wielkie dzięki."
+  },
+  "RNPC.Kai.GR.Unique.08": {
+    "en": "649b3592",
+    "pl": "Czy to poncz? Z przyjemnością! Dziękuję!"
+  },
+  "RNPC.Kai.GR.Unique.09": {
+    "en": "55ddaea1",
+    "pl": "Czy to <i>lemoniada</i>? Dla mnie? Naprawdę nie trzeba było!"
+  },
+  "RNPC.Kai.GR.Unique.10": {
+    "en": "be247121",
+    "pl": "HOMAR!! Mój ULUBIONY!! Och, to znaczy dziękuję! To niezwykle miłe z twojej strony."
+  },
+  "RNPC.Kai.GR.Unique.11": {
+    "en": "438ac0be",
+    "pl": "Ach, mała, ale na pewno się nada! Dziękuję."
+  },
+  "RNPC.Kai.GR.Unique.12": {
+    "en": "4b3a99ac",
+    "pl": "Przynęty na ryby nigdy za wiele! Dziękuję bardzo."
+  },
+  "RNPC.Kai.GR.Unique.13": {
+    "en": "5222c13c",
+    "pl": "Wodorosty? Możesz wierzyć lub nie, ale to prawdziwy przysmak! Dzięki!"
+  },
+  "RNPC.Kai.GR.Unique.14": {
+    "en": "c5ff9241",
+    "pl": "Oj, ktoś tu chodzi dziś rakiem! Hehe, dziękuję!"
+  },
+  "RNPC.Kai.GR.Unique.15": {
+    "en": "5e6772da",
+    "pl": "Piaskowy dolar! Wiesz, zaczynam je zbierać."
+  },
+  "RNPC.Kai.GR.Unique.16": {
+    "en": "5c04090b",
+    "pl": "Ach, przyda mi się łyk wody na pragnienie. Skąd wiesz?"
+  },
+  "RNPC.Kai.GR.Unique.17": {
+    "en": "172d84ed",
+    "pl": "Yyy. Fuj? Nie, dziękuję."
+  },
+  "RNPC.Kai.GR.Unique.18": {
+    "en": "1b5a2260",
+    "pl": "To... naprawdę ładny but, ale... ja nie noszę butów?"
+  },
+  "RNPC.Kai.GR.Unique.19": {
+    "en": "9ba4b6b8",
+    "pl": "Lody!! Dzięk... Och. Są całe w piasku. No tak, wielkie dzięki..."
+  },
+  "RNPC.Kai.GR.Unique.20": {
+    "en": "294168ef",
+    "pl": "Przepraszam, ale takie śmieci na nic mi się nie przydadzą... Czy ja wyglądam na zbieracza <i>rupieci</i>?"
+  },
+  "RNPC.Kai.GR.Unique.21": {
+    "en": "f95286a5",
+    "pl": "Przejrzana ze mnie ryba! Zawsze wiję się z radości na widok węgorza! Dziękuję!"
+  },
+  "RNPC.Kai.GR.Unique.22": {
+    "en": "a3bd93ba",
+    "pl": "Eee... co to za SZKARADA, XX? Jakiś... taki... węgorzopodobny... stwór? Fuj, czy on właśnie do mnie MRUGNĄŁ?! Ja... raczej tego nie zjem, dzięki..."
+  },
+  "RNPC.Kai.GR.Unique.23": {
+    "en": "5086bb1a",
+    "pl": "XX, kochanie, to twój pierścionek, leżał na ziemi! ...Zaraz, czyli chcesz mi go oddać? Och, rozumiem... Mam się martwić, kochanie...?"
+  },
+  "RNPC.Kai.GR.Unique.24": {
+    "en": "e12fff3a",
+    "pl": "Co jest nie tak z moim prezentem, XX? Może po prostu czujesz, że to jeszcze nie pora. Rozumiem... To mój błąd, że dałem ci go za wcześnie."
+  },
+  "RNPC.Kai.GR.Unique.25": {
+    "en": "8ffe73c3",
+    "pl": "Och, jajko! Jak miło. Dziękuję!"
+  },
+  "RNPC.Kai.GR.Unique.26": {
+    "en": "549dabb7",
+    "pl": "Czy to... tarteletka jajeczna? Z WIELKĄ przyjemnością! Wielkie dzięki!"
+  },
+  "RNPC.Kai.GR.Unique.27": {
+    "en": "7115c975",
+    "pl": "Jakie piękne kwiaty! Czym sobie zasłużyłem na tak niesamowity prezent?"
+  },
+  "RNPC.Kai.GR.Unique.28": {
+    "en": "1f368e82",
+    "pl": "Och. Dałem ci tę płytę, żeby podzielić się muzyką. Czyżby... ci się nie spodobała?"
+  },
+  "RNPC.Kai.GR.Unique.29": {
+    "en": "106285dd",
+    "pl": "Co tam masz? Niech no się przyjrzę-... OOSH'A WIXLIASHA! O'AJ'LOZA, O'AJ'LOZA, <color=#880808>O'AJ'LOZZZAAAAAA</color>!!!! RAAAA!![]...Nieee!! C-czekaj, c-c-co?! A-ale... ja... Co... Nie! Zatrzymam to! Jaki uroczy prezent! Tak, taki uroczy... Nie oddam go! NIGDY!!"
+  },
+  "RNPC.Kai.GR.Unique.30": {
+    "en": "8accb274",
+    "pl": "Wspaniały pokaz naturalnego piękna! Aż mi głupio, że dostaję tak cudowny prezent, XX!"
+  },
+  "RNPC.Kai.Likes": {
+    "en": "a424ff5d",
+    "pl": "Lody z wodorostów, neapolitańskie lody, poke bowl, krab z rusztu, duża sieć rybacka, wodorostowy węgorz, węgorz wstęgowy, bardzo dobra wędka, złota wędka, mithrilowy pierścień, mithrilowy klucz, tropikalny poncz, lemoniada, obsmażony homar, rolka z homarem, krem z homara, pożywny placek, tarteletki jajeczne, bukiet czerwonych róż i bukiet niebieskich róż"
+  },
+  "RNPC.Kai.MLP": {
+    "en": "03763ee9",
+    "pl": "Co to, XX? Jakaś dziwna mikstura... Chyba już gdzieś taką widziałem, ale nie pamiętam, jak działa. Cóż, skoro mi ją dajesz, to na pewno coś dobrego! No to do dna![]<i>Kai wypija miksturę... i zapomina o całym waszym związku!</i>[]...Dziwne, mam wrażenie, że o czymś zapomniałem. Chociaż z zapominania akurat słynę, prawda? Heh."
+  },
+  "RNPC.Kai.MLP.Married": {
+    "en": "ccd7fda1",
+    "pl": "Co to, XX? Jakaś dziwna mikstura... Chyba już gdzieś taką widziałem, ale nie pamiętam, jak działa. Cóż, skoro mi ją dajesz, to na pewno coś dobrego! No to do dna![]<i>Kai wypija miksturę... i zapomina o całym waszym małżeństwie!</i>[]...Dziwne, mam wrażenie, że o czymś zapomniałem. Chociaż z zapominania akurat słynę, prawda? Heh. Hej, skąd się wzięła ta obrączka na moim palcu?"
+  },
+  "RNPC.Kai.OL.Dating1": {
+    "en": "4321e463",
+    "pl": "Kogo ja widzę, XX. <i>Musimy</i> częściej tak na siebie wpadać."
+  },
+  "RNPC.Kai.OL.Dating2": {
+    "en": "c42b420c",
+    "pl": "Przepraszam, nie mam teraz czasu na rozmowę! Hah, żartuję. Dla ciebie zawsze mam czas, XX."
+  },
+  "RNPC.Kai.OL.Dating3": {
+    "en": "20e55193",
+    "pl": "Chyba ci burczy w brzuchu, XX. Chodź do mojej jaskini, usmażę ci rybę. Co, nie masz teraz czasu? Ach, to innym razem."
+  },
+  "RNPC.Kai.OL.Dating4": {
+    "en": "ead67b94",
+    "pl": "Twoja twarz była pierwszą, jaką zobaczyłem, gdy ocknąłem się na plaży. Teraz jest ostatnią, jaką widzę w myślach, zanim zasnę."
+  },
+  "RNPC.Kai.OL.Dating5": {
+    "en": "584c9c19",
+    "pl": "Czytałem książkę, której bohater przypominał mi ciebie, tylko że był smokiem. I tak uważam, że macie ze sobą sporo wspólnego."
+  },
+  "RNPC.Kai.OL.Fall1": {
+    "en": "05802e8c",
+    "pl": "Ach, liście na drzewach zmieniają jesienią kolory? Tak jest tylko w Sun Haven czy w całych Czterech Regionach?"
+  },
+  "RNPC.Kai.OL.Fall2": {
+    "en": "a3010a13",
+    "pl": "Wszystko jest takie... pomarańczowe. Trochę potrwa, zanim się przyzwyczaję."
+  },
+  "RNPC.Kai.OL.Fall3": {
+    "en": "8463662a",
+    "pl": "Na drogach jest ostatnio chyba mniej podróżnych. Mam nadzieję, że karczma Mari i Ronalda na tym nie ucierpi."
+  },
+  "RNPC.Kai.OL.Fall4": {
+    "en": "f13f5fca",
+    "pl": "Jesień to pora wielkich kolacji i beztroskich wieczorów."
+  },
+  "RNPC.Kai.OL.Fall5": {
+    "en": "b222f6fe",
+    "pl": "Czytałem w książkach o kolorach jesieni, ale zobaczyć je na własne oczy to zupełnie co innego."
+  },
+  "RNPC.Kai.OL.MarriedFall1": {
+    "en": "55e91297",
+    "pl": "Z tobą nawet coś tak błahego jak siedzenie i patrzenie na spadające liście byłoby miłym sposobem na spędzenie czasu."
+  },
+  "RNPC.Kai.OL.MarriedFall2": {
+    "en": "faa0a6ae",
+    "pl": "Kolory jesieni są piękne i żywe, ale żaden nie może się równać z tobą, XX."
+  },
+  "RNPC.Kai.OL.MarriedFall3": {
+    "en": "50d5c45f",
+    "pl": "Gdy patrzę na dzieci bawiące się w stertach liści, ogarnia mnie dziwna tęsknota. Chyba za własnym dzieciństwem."
+  },
+  "RNPC.Kai.OL.MarriedFall4": {
+    "en": "edd97b0c",
+    "pl": "Masz ochotę przejść się kiedyś ze mną wśród kolorowych liści, kochanie?"
+  },
+  "RNPC.Kai.OL.MarriedFall5": {
+    "en": "af3958eb",
+    "pl": "Jesienne powietrze naprawdę mnie usypia. Może przytulimy się do siebie, żeby się ogrzać?"
+  },
+  "RNPC.Kai.OL.MarriedSpring1": {
+    "en": "0a26f86d",
+    "pl": "Czytałem kiedyś, że wiosna to pora świeżo rozkwitłej miłości. I co ty na to, XX?"
+  },
+  "RNPC.Kai.OL.MarriedSpring2": {
+    "en": "ba898734",
+    "pl": "Zerwałem dla ciebie rano wiosenną stokrotkę, ale chyba ją zgubiłem..."
+  },
+  "RNPC.Kai.OL.MarriedSpring3": {
+    "en": "c19bd9f4",
+    "pl": "Chodźmy kiedyś na kolację do karczmy. Ja stawiam! Chwila, sprawdzę, ile mam złota... och, yyy. To może <i>ty</i> stawiasz?"
+  },
+  "RNPC.Kai.OL.MarriedSpring4": {
+    "en": "64f16181",
+    "pl": "Czasem łapię się na tym, że wpatruję się w ocean i myślę o świecie. I wtedy dociera do mnie, że to <i>ty</i> jesteś moim światem, XX."
+  },
+  "RNPC.Kai.OL.MarriedSpring5": {
+    "en": "4ea67885",
+    "pl": "Pracowity dzień, jak zwykle, kochanie?"
+  },
+  "RNPC.Kai.OL.MarriedSpring6": {
+    "en": "fdd81bb2",
+    "pl": "Zastanawiam się nad nowym tatuażem. Może twoje imię w sercu? Tylko żartuję!!"
+  },
+  "RNPC.Kai.OL.MarriedSummer1": {
+    "en": "e730b35b",
+    "pl": "Wiesz, w mojej nadmorskiej jaskini jest miło i chłodno..."
+  },
+  "RNPC.Kai.OL.MarriedSummer2": {
+    "en": "7b089811",
+    "pl": "Co się stało, XX? Pocisz się na widok mojego gorącego ciała? A może to po prostu... przegrzanie? Lepiej napij się wody..."
+  },
+  "RNPC.Kai.OL.MarriedSummer3": {
+    "en": "6ad8a075",
+    "pl": "Wdychanie gorącego, suchego powietrza budzi we mnie nostalgię."
+  },
+  "RNPC.Kai.OL.MarriedSummer4": {
+    "en": "7cdac7c5",
+    "pl": "Kąpiel to dobry sposób na upał. Może pokażę ci, jak to się robi, kochanie."
+  },
+  "RNPC.Kai.OL.MarriedSummer5": {
+    "en": "dad3bc2a",
+    "pl": "Słyszałem, że Północny Region jest zimny i skuty lodem. Fuj, ja zostaję w Sun Haven."
+  },
+  "RNPC.Kai.OL.MarriedWinter1": {
+    "en": "52cdf063",
+    "pl": "Podobno zimą zakochani piją razem gorącą czekoladę. Jaka romantyczna i smakowita tradycja."
+  },
+  "RNPC.Kai.OL.MarriedWinter2": {
+    "en": "b9d3e673",
+    "pl": "Och, niech zgadnę! Trzeba cię ogrzać?"
+  },
+  "RNPC.Kai.OL.MarriedWinter3": {
+    "en": "187e235c",
+    "pl": "Zima to nie moja ulubiona pora, ale łatwo się do niej przyzwyczajam. Na pewno nie przeszkodzi mi być z tobą, XX."
+  },
+  "RNPC.Kai.OL.MarriedWinter4": {
+    "en": "5ded2fa5",
+    "pl": "Szukam gałązki jemioły. Pytasz po co? Och, tak sobie!"
+  },
+  "RNPC.Kai.OL.MarriedWinter5": {
+    "en": "bef99bb4",
+    "pl": "A może utniemy sobie razem porządną, długą zimową drzemkę?"
+  },
+  "RNPC.Kai.OL.Platonic1": {
+    "en": "5f557b13",
+    "pl": "Miło mija ci dzień, XX?"
+  },
+  "RNPC.Kai.OL.Platonic2": {
+    "en": "62db0979",
+    "pl": "Pamiętaj zawsze, że życie jest po to, żeby żyć!"
+  },
+  "RNPC.Kai.OL.Platonic3": {
+    "en": "eda8a543",
+    "pl": "Hm... Zjeść dziś na kolację rybę... czy rybę?"
+  },
+  "RNPC.Kai.OL.Platonic4": {
+    "en": "6b851509",
+    "pl": "Coraz lepiej znam ulice Sun Haven."
+  },
+  "RNPC.Kai.OL.Platonic5": {
+    "en": "e75dd770",
+    "pl": "Ach, właśnie sobie przypomniałem... Och, nie, uciekło. Znowu zapomniałem!"
+  },
+  "RNPC.Kai.OL.Spring1": {
+    "en": "b8c9bf92",
+    "pl": "Ach, wiosenne słońce. Mógłbym się w nim wygrzewać cały dzień, gdybym tylko się nie przegrzewał."
+  },
+  "RNPC.Kai.OL.Spring2": {
+    "en": "af1b22ac",
+    "pl": "Cieszysz się wiosenną pogodą? O żadnej innej porze roku świat nie jest tak piękny."
+  },
+  "RNPC.Kai.OL.Spring3": {
+    "en": "6b03d24c",
+    "pl": "Mam jakieś łuski między zębami? Przepraszam, właśnie zjadłem rybę na obiad."
+  },
+  "RNPC.Kai.OL.Spring4": {
+    "en": "2b128f74",
+    "pl": "Chyba zwinę się później w kłębek z dobrą książką. Może z powieścią przygodową? Albo z czymś, w czym są mapy."
+  },
+  "RNPC.Kai.OL.Spring5": {
+    "en": "376b7c02",
+    "pl": "Hej, czy rozwiązał mi się but? Hahah! Nabrałem cię!"
+  },
+  "RNPC.Kai.OL.Spring6": {
+    "en": "82ceee3d",
+    "pl": "Mógłbym całą noc stać przed karczmą. Zapach świeżo ugotowanego jedzenia jest nie do odparcia. No i te konie są urocze!"
+  },
+  "RNPC.Kai.OL.Summer1": {
+    "en": "01515248",
+    "pl": "Letnie słońce mocno pali w Sun Haven. Przypomina mi dom."
+  },
+  "RNPC.Kai.OL.Summer2": {
+    "en": "756d3852",
+    "pl": "Mam nadzieję, że wiesz, jakie to szczęście mieszkać tak blisko oceanu. Plaże są najlepsze latem."
+  },
+  "RNPC.Kai.OL.Summer3": {
+    "en": "f58be7b4",
+    "pl": "Latem w wodach Sun Haven można złowić ryby z dalekich Wysp Magmowych. Czy byłem kiedyś na Wyspach Magmowych? Jakoś nie mogę sobie przypomnieć..."
+  },
+  "RNPC.Kai.OL.Summer4": {
+    "en": "3b727c8a",
+    "pl": "Oto rada na najgorętsze godziny dnia: utnij sobie drzemkę!"
+  },
+  "RNPC.Kai.OL.Summer5": {
+    "en": "07a74b3e",
+    "pl": "Claude chyba nie przepada za letnim upałem. Dziwne, sądziłem, że Ludziom słońce nie przeszkadza."
+  },
+  "RNPC.Kai.OL.Winter1": {
+    "en": "485d5328",
+    "pl": "Muszę przyznać, że pełzanie po śniegu to nie najlepsza zabawa."
+  },
+  "RNPC.Kai.OL.Winter2": {
+    "en": "82dd1d48",
+    "pl": "Nigdy nie wdawaj się w bitwę na śnieżki z przeciwnikiem, który ma cztery ręce. Spytaj Topiego i Poda, jak to się dla nich skończyło!"
+  },
+  "RNPC.Kai.OL.Winter3": {
+    "en": "aafabc12",
+    "pl": "Wszyscy są w takich radosnych nastrojach. Czy tym właśnie jest zima w Sun Haven? To piękne."
+  },
+  "RNPC.Kai.OL.Winter4": {
+    "en": "a130b615",
+    "pl": "Mówią, że nie ma dwóch takich samych płatków śniegu, ale ciekawe, skąd to wiedzą? Przecież są takie malutkie!"
+  },
+  "RNPC.Kai.OL.Winter5": {
+    "en": "bd7b3cc2",
+    "pl": "Nagowie z dawnych czasów marnie radziliby sobie zimą. Na szczęście my, dzisiejsi, mamy ciepłe ubrania."
+  }
+}

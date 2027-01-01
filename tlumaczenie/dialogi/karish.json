@@ -1,0 +1,1610 @@
+{
+  "RNPC.Karish.AcceptProposal": {
+    "en": "43ae4cd0",
+    "pl": "Ślub? Ja i ty?! No tak! Odpowiedź brzmi tak, XX! Jasne, że wezmę z tobą ślub! Zróbmy to! To ty pytasz mnie, a nie ja ciebie, więc uczciwie będzie urządzić go u ciebie, w Sun Haven!! Nie martw się, wszystkim się zajmę![]Przyjdź jutro o 16:00, okej?! Tylko się nie spóźnij!"
+  },
+  "RNPC.Karish.Cycle01.D": {
+    "en": "c178ac80",
+    "pl": "Hej! XX! Co słychać?!"
+  },
+  "RNPC.Karish.Cycle01.O1": {
+    "en": "59fd2f6e",
+    "pl": "Czyli możesz wreszcie wrócić do domu?"
+  },
+  "RNPC.Karish.Cycle01.O1a": {
+    "en": "47f18874",
+    "pl": "Chętnie wpadnę."
+  },
+  "RNPC.Karish.Cycle01.O1b": {
+    "en": "2f89ac34",
+    "pl": "Cóż, mam okropnie dużo pracy... "
+  },
+  "RNPC.Karish.Cycle01.O2": {
+    "en": "7d9e8f3b",
+    "pl": "Nigdy nie było okazji zapytać: czemu chciałeś zostać bohaterem?"
+  },
+  "RNPC.Karish.Cycle01.O2a": {
+    "en": "7203b8a8",
+    "pl": "Czyli sam jesteś dla siebie inspiracją?"
+  },
+  "RNPC.Karish.Cycle01.O2b": {
+    "en": "d33414dd",
+    "pl": "Pomaga pewnie to, że nie znasz strachu."
+  },
+  "RNPC.Karish.Cycle01.R1": {
+    "en": "55161f12",
+    "pl": "Tak! Przyznaję, mieszkanie we własnym domu nie jest tak ekscytujące jak skradanie się i życie w kryjówce, ale jest O WIELE wygodniejsze! OCH, a właściwie to wpadnij kiedyś!"
+  },
+  "RNPC.Karish.Cycle01.R1a": {
+    "en": "b4af3eca",
+    "pl": "Dobra! Czyli chyba powinienem tam posprzątać. Eee, ktoś tak twardy i zahartowany jak ty nie ma chyba nic przeciwko, co?!"
+  },
+  "RNPC.Karish.Cycle01.R1b": {
+    "en": "e058fdf2",
+    "pl": "TAK! No jasne! Ale jak już znajdziesz wolną chwilę, to wpadaj!"
+  },
+  "RNPC.Karish.Cycle01.R2": {
+    "en": "f650585c",
+    "pl": "Co? To trzeba CHCIEĆ być bohaterem? W Głębinach życie bywa ciężkie. Nie tylko w Brinestone, ale <i>wszędzie</i> tu na dole. Nie każdy umie się obronić.[]Większość mówi, że przetrwają najsilniejsi, ale to nie musi tak wyglądać! Czemu silni nie mieliby bronić słabszych?"
+  },
+  "RNPC.Karish.Cycle01.R2ab": {
+    "en": "d2f8a678",
+    "pl": "No, nie! Będę szczery, XX. Pamiętasz, jak odwracałem dla ciebie uwagę strażników w fabryce? Umierałem ze strachu! Musiałem zebrać całą odwagę, żeby to zrobić.[]...Ale musiałem, rozumiesz? Bo są tacy, którzy nie mogą. To mnie napędza. Kiedy myślę o wszystkich, którzy POTRZEBUJĄ kogoś, na kim mogą polegać, nie mogę się powstrzymać. Choćby nie wiem co, muszę działać!"
+  },
+  "RNPC.Karish.Cycle02.D": {
+    "en": "00a53323",
+    "pl": "XX! Chodźmy tłuc pięściami w koral, aż nas rozbolą!"
+  },
+  "RNPC.Karish.Cycle02.O1": {
+    "en": "a190570e",
+    "pl": "Kiedy nie ratujesz miasta przed złym gościem z mackami, co robisz dla zabawy?"
+  },
+  "RNPC.Karish.Cycle02.O1a": {
+    "en": "4a3b879d",
+    "pl": "Przezorności nigdy za wiele."
+  },
+  "RNPC.Karish.Cycle02.O1b": {
+    "en": "7be33491",
+    "pl": "Nie, nie, pytam, co robisz dla ZABAWY."
+  },
+  "RNPC.Karish.Cycle02.O2": {
+    "en": "b0c483cb",
+    "pl": "No więc... Urodziłeś się w tym miejscu?"
+  },
+  "RNPC.Karish.Cycle02.O2a": {
+    "en": "26dcc389",
+    "pl": "\"Brinestone\"?"
+  },
+  "RNPC.Karish.Cycle02.O2b": {
+    "en": "4e1a2436",
+    "pl": "W Głębinach Brinestone pewnie niełatwo się dorasta."
+  },
+  "RNPC.Karish.Cycle02.R1": {
+    "en": "246493d3",
+    "pl": "Co rano lubię wstać bardzo wcześnie i patrolować miasto! Znam najlepsze punkty widokowe, z których można ogarnąć całą okolicę. Oczywiście prawie nigdy nic się nie dzieje, ale warto być przygotowanym! Kiedy pojawią się zło i niebezpieczeństwo... będę czekał!"
+  },
+  "RNPC.Karish.Cycle02.R1a": {
+    "en": "0f583366",
+    "pl": "Nie?! Spodziewaj się niespodziewanego, wiesz, co mam na myśli?"
+  },
+  "RNPC.Karish.Cycle02.R1b": {
+    "en": "e95a7a81",
+    "pl": "Hę? Za dużo słonej wody, XX? Przecież właśnie mówię, co robię dla zabawy!"
+  },
+  "RNPC.Karish.Cycle02.R2": {
+    "en": "e261fb97",
+    "pl": "\"W tym miejscu\"? To znaczy w naszym mieście, w Głębinach Brinestone? Pewnie! Urodziłem się i wychowałem właśnie tutaj. 'Brinestone' daje w kość każdemu, zwłaszcza dzieciom. Ale dałem radę, heh."
+  },
+  "RNPC.Karish.Cycle02.R2a": {
+    "en": "757f938d",
+    "pl": "Och, tak niektórzy z nas mówią w skrócie na Głębiny Brinestone. Chwytliwe, co?! Brzmimy dzięki temu na jeszcze większych twardzieli! Podoba mi się!"
+  },
+  "RNPC.Karish.Cycle02.R2b": {
+    "en": "21b5451e",
+    "pl": "Tak! Dlatego mówimy na nie krótko i twardo: \"Brinestone\"! Ale twarde miejsce rodzi twardych ludzi, a tu na dole każdy jest naprawdę twardy!"
+  },
+  "RNPC.Karish.Cycle03.D": {
+    "en": "3c18a67b",
+    "pl": "Widzę, że coraz lepiej ci idzie pod wodą. Nieźle jak na kogoś, kto urodził się na skale ponad wodą!"
+  },
+  "RNPC.Karish.Cycle03.O1": {
+    "en": "0e11a86e",
+    "pl": "Masz jakieś wspomnienia z dzieciństwa?"
+  },
+  "RNPC.Karish.Cycle03.O1a": {
+    "en": "8d92b729",
+    "pl": "Nie cierpiałeś przegrywać z bratem?"
+  },
+  "RNPC.Karish.Cycle03.O1b": {
+    "en": "ad1553d0",
+    "pl": "Miałeś brata?"
+  },
+  "RNPC.Karish.Cycle03.O2": {
+    "en": "e51949dc",
+    "pl": "Masz złe zdanie o ludziach urodzonych 'na górze'?"
+  },
+  "RNPC.Karish.Cycle03.O2a": {
+    "en": "bf598190",
+    "pl": "Cieszę się, że umiesz zmienić zdanie."
+  },
+  "RNPC.Karish.Cycle03.O2b": {
+    "en": "8f99c5f1",
+    "pl": "To chyba nie warto nas lekceważyć, tych z góry."
+  },
+  "RNPC.Karish.Cycle03.R1": {
+    "en": "d481665a",
+    "pl": "No, kiedy mama jeszcze z nami była, razem z bratem ciągle szukaliśmy dla niej najbardziej błyszczących muszli. On zawsze znajdował najlepsze, bo był większy i szybszy!"
+  },
+  "RNPC.Karish.Cycle03.R1a": {
+    "en": "21c84b70",
+    "pl": "Co? No coś ty! To mój starszy brat, więc jasne, że był silniejszy i szybszy! Poza tym mama zasługiwała na <i>najlepsze</i> muszle, a brat zawsze je znajdował!"
+  },
+  "RNPC.Karish.Cycle03.R1b": {
+    "en": "b0bc49a9",
+    "pl": "Tak! To mój starszy brat, więc jasne, że nigdy nie mogłem z nim wygrać. Ale to nic, mama zasługiwała na <i>najlepsze</i> muszle, a on zawsze je znajdował!"
+  },
+  "RNPC.Karish.Cycle03.R2": {
+    "en": "f2689523",
+    "pl": "\"Na górze\"? Haha! Super! Muszę tak mówić, nie masz nic przeciwko, że to sobie przywłaszczę, co? A odpowiadając na pytanie: nie![]...No, trochę! Chyba nigdy się nad tym nie zastanawiałem, ale przy naszym pierwszym spotkaniu nie przyszło mi do głowy, że ktoś <i>z góry</i> da radę... skoczyć prosto w wir wodny. Może po prostu zupełnie mnie zaskakujesz!"
+  },
+  "RNPC.Karish.Cycle03.R2a": {
+    "en": "9a03700f",
+    "pl": "Nie wiem wszystkiego, XX. Kurczę, pewnie prawie nic nie wiem. Gdybym nie miał otwartego umysłu, mogłoby tak zostać na zawsze!"
+  },
+  "RNPC.Karish.Cycle03.R2b": {
+    "en": "ebf33a4b",
+    "pl": "Teraz muszę się dowiedzieć, czy na górze jest jeszcze ktoś z takim sercem bohatera jak ty!"
+  },
+  "RNPC.Karish.Cycle04.D": {
+    "en": "d2f5d06e",
+    "pl": "Wiesz co, XX? Kogoś mi przypominasz... Coś w tobie jest. To podejście i ta nieustraszoność![]Czekaj, już wiem! Przypominasz mi starszego brata! Szczerze mówiąc, bardzo za nim tęsknię. Dobrze znać kogoś, kto mi go przypomina!"
+  },
+  "RNPC.Karish.Cycle04.O1": {
+    "en": "665ac1e3",
+    "pl": "Twój brat nie żyje? Przykro mi to słyszeć."
+  },
+  "RNPC.Karish.Cycle04.O1a": {
+    "en": "7b83fb03",
+    "pl": "Ale z niego drań, że cię tak zostawił."
+  },
+  "RNPC.Karish.Cycle04.O1b": {
+    "en": "f290b6be",
+    "pl": "No to się nie martw, teraz masz mnie!"
+  },
+  "RNPC.Karish.Cycle04.O2": {
+    "en": "ec1e8d5a",
+    "pl": "Czy brat był dla ciebie wzorem?"
+  },
+  "RNPC.Karish.Cycle04.O2a": {
+    "en": "1c4c6d0e",
+    "pl": "Musiał być całkiem silny."
+  },
+  "RNPC.Karish.Cycle04.O2b": {
+    "en": "43ef47a8",
+    "pl": "Kiedyś mu dorównasz."
+  },
+  "RNPC.Karish.Cycle04.R1": {
+    "en": "4e57c513",
+    "pl": "...Hę? ...OCH! Haha! Nie, nie <i>o to</i> chodzi. On nadal jest, yyy, \"<i>wśród nas</i>\". Po prostu poznał naprawdę śliczną dziewczynę z rasy Naga. Wzięli ślub i przenieśli się do Południowych Głębin. Czasem wciąż za nim tęsknię, ale takie jest życie, no nie?"
+  },
+  "RNPC.Karish.Cycle04.R1a": {
+    "en": "972b89b3",
+    "pl": "Hej, nikogo nie zostawił. Poznał miłą dziewczynę i założył własną rodzinę. Pamiętaj, że u nas w Głębinach ludzie są trochę bardziej szorstcy i twardzi niż u ciebie. Tu na dole każdy wie coś o stracie. Nie oceniaj nas, dobra?"
+  },
+  "RNPC.Karish.Cycle04.R1b": {
+    "en": "e96a13b3",
+    "pl": "Tak! Raz trochę tracisz, raz trochę zyskujesz! W tym przypadku zyskałem chyba bardzo dużo, skoro mam tu ciebie!"
+  },
+  "RNPC.Karish.Cycle04.R2": {
+    "en": "42875c38",
+    "pl": "Och, XX! NIE MASZ POJĘCIA!! Mój starszy brat to był najsilniejszy i najtwardszy pogromca korali po tej stronie pływów. Widziałem kiedyś, jak rozwalił ślimaka goliata... DRUGIM ŚLIMAKIEM GOLIATEM. Przy nim Głębiny Brinestone były bezpieczne jak nigdy.[]Dlatego zawsze musiałem go zastępować! I wierz mi, lekko nie było! Yyy, zwłaszcza że od wieków nic tak naprawdę nie zagrażało miastu! Ale to nigdy nie był powód, żeby się obijać."
+  },
+  "RNPC.Karish.Cycle04.R2a": {
+    "en": "ff7e6a56",
+    "pl": "Nie masz pojęcia! Chciałbym być tak wspaniały jak on, ale zawsze będę płotką, a on zawsze będzie moim starszym bratem![]Ale to nic! Bo dzięki temu zawsze mam kogoś, komu chcę dorównać! Nawet jeśli go tu już nie ma!"
+  },
+  "RNPC.Karish.Cycle04.R2b": {
+    "en": "036798d7",
+    "pl": "Hahah! Chciałbym! Mógłbym harować, ile wlezie, ale zawsze będę płotką, a on zawsze będzie moim starszym bratem![]Ale to nic! Bo dzięki temu zawsze mam kogoś, komu chcę dorównać! Nawet jeśli go tu już nie ma!"
+  },
+  "RNPC.Karish.Cycle05.D": {
+    "en": "4b3632bc",
+    "pl": "Skoro już od jakiegoś czasu kręcisz się po Głębinach Brinestone, to muszę spytać: jak tu jest w porównaniu z twoimi stronami? No wiesz, yyy... Kurczę, na pewno wiem, skąd jesteś, co?"
+  },
+  "RNPC.Karish.Cycle05.O1": {
+    "en": "45434c2d",
+    "pl": "Z miasteczka o nazwie Sun Haven."
+  },
+  "RNPC.Karish.Cycle05.O1a": {
+    "en": "5b1e0d25",
+    "pl": "Dwa słowa: Mamy. Tam. Wielkie. Gadające. Smoki."
+  },
+  "RNPC.Karish.Cycle05.O1b": {
+    "en": "5573ef24",
+    "pl": "No, jest tam moja farma, ratusz i taki jeden Emmett..."
+  },
+  "RNPC.Karish.Cycle05.O2": {
+    "en": "d7094d2e",
+    "pl": "Chciałeś kiedyś odwiedzić powierzchnię?"
+  },
+  "RNPC.Karish.Cycle05.O2a": {
+    "en": "111b575d",
+    "pl": "A co cię teraz powstrzymuje?"
+  },
+  "RNPC.Karish.Cycle05.O2b": {
+    "en": "b07e15c0",
+    "pl": "Przecież płynąłeś za wirem na powierzchnię."
+  },
+  "RNPC.Karish.Cycle05.R1": {
+    "en": "fb890202",
+    "pl": "Sun Haven! No taaak! Wiesz, nie znam nikogo innego z powierzchni. Na pewno są tam niesamowite rzeczy, co?"
+  },
+  "RNPC.Karish.Cycle05.R1a": {
+    "en": "059ea20d",
+    "pl": "To było... dużo więcej niż dwa słowa! Ale łał, naprawdę? Taki \"smok\" to coś jak megajeżowiec czy raczej jak lewiatan? Chociaż ani jeden, ani drugi NIE GADA!"
+  },
+  "RNPC.Karish.Cycle05.R1b": {
+    "en": "fb013711",
+    "pl": "Hę? \"Emmett\"? Niezbyt groźne to imię, ale skoro TY go znasz, to musi być całkiem silny!"
+  },
+  "RNPC.Karish.Cycle05.R2": {
+    "en": "bf2d9f13",
+    "pl": "TAK! No, nie! To znaczy, myślałem, że fajnie byłoby tam pomyszkować, ale... Ech. Chyba miałem tu za dużo na głowie. Nigdy się nie złożyło."
+  },
+  "RNPC.Karish.Cycle05.R2a": {
+    "en": "ba51402c",
+    "pl": "Trafna uwaga, XX. Może muszę po prostu stawić czoła bąbelkom i zobaczyć, co jest na górze."
+  },
+  "RNPC.Karish.Cycle05.R2b": {
+    "en": "919f6cc3",
+    "pl": "No, <i>to</i> było co innego! Próbowałem ratować Głębiny Brinestone, więc miałem powód, żeby popłynąć na górę i się rozejrzeć."
+  },
+  "RNPC.Karish.Cycle06.D": {
+    "en": "799e022b",
+    "pl": "O, hej! XX! Właśnie o tobie myślałem!"
+  },
+  "RNPC.Karish.Cycle06.O1": {
+    "en": "c7b59979",
+    "pl": "O mnie?"
+  },
+  "RNPC.Karish.Cycle06.O1a": {
+    "en": "4499c6d2",
+    "pl": "Czyli chyba jednak coś zawdzięczamy temu z mackami, co?"
+  },
+  "RNPC.Karish.Cycle06.O1b": {
+    "en": "a081418e",
+    "pl": "\"Na zawsze\"? Trochę szybko."
+  },
+  "RNPC.Karish.Cycle06.O2": {
+    "en": "a4726931",
+    "pl": "Czy bycie bohaterem to twoje jedyne marzenie?"
+  },
+  "RNPC.Karish.Cycle06.O2a": {
+    "en": "65e1d8c8",
+    "pl": "Czyli... największy jest bossem...?"
+  },
+  "RNPC.Karish.Cycle06.O2b": {
+    "en": "ce362085",
+    "pl": "Chyba nie rozumiem..."
+  },
+  "RNPC.Karish.Cycle06.R1": {
+    "en": "dc81aac9",
+    "pl": "Tak, o tym, jak super, że się znamy! No i to był czysty przypadek. Moglibyśmy przeżyć całe życie i nawet o sobie nie wiedzieć, a tu nagle znikąd magiczny wir i bum! Kto by pomyślał, że będziemy razem na zawsze, co?!"
+  },
+  "RNPC.Karish.Cycle06.R1a": {
+    "en": "fd831449",
+    "pl": "Hah! Właśnie! Gdyby nie jego niecne czyny, bylibyśmy sobie teraz obcy! Zabawnie się to układa, no nie?"
+  },
+  "RNPC.Karish.Cycle06.R1b": {
+    "en": "b51b4a9c",
+    "pl": "Ach, racja. Trochę wcześnie na takie tempo, co? Muszę trochę przyhamować."
+  },
+  "RNPC.Karish.Cycle06.R2": {
+    "en": "574973af",
+    "pl": "No, przede wszystkim chcę pomagać ludziom! Prawdziwym celem siły jest ochrona tych, którzy sami nie umieją się obronić.[]Ale zanim się tego nauczyłem, zawsze chciałem zostać Bossem! Marzyłem, że będę Bossem Brinestone, ale Jabbu jest za duży! On je <i>cały dzień</i>. Haha, zrozumiałem, że nigdy nie będę od niego większy, więc dałem sobie spokój z tym marzeniem."
+  },
+  "RNPC.Karish.Cycle06.R2a": {
+    "en": "8b55fce0",
+    "pl": "Tak to działa, no. Każde miasto w Głębinach ma Bossa, a Bossem zawsze jest największy. Jak ktoś inny urośnie większy, to <i>on</i> zostaje nowym Bossem."
+  },
+  "RNPC.Karish.Cycle06.R2b": {
+    "en": "37912b10",
+    "pl": "To proste. Każde miasto w Głębinach ma Bossa, a Bossem jest ten, kto urośnie największy. Jak ktoś inny urośnie większy, to <i>on</i> jest Bossem."
+  },
+  "RNPC.Karish.Cycle07.D": {
+    "en": "9bf662f0",
+    "pl": "Masz już dość siły, żeby się bronić, ale i tak dam z siebie wszystko, żeby być przy tobie, kiedy tylko będę potrzebny!"
+  },
+  "RNPC.Karish.Cycle07.O1": {
+    "en": "49005acc",
+    "pl": "Opowiedz mi więcej o byciu Bossem."
+  },
+  "RNPC.Karish.Cycle07.O1a": {
+    "en": "5ddb9e7e",
+    "pl": "Czemu nie wybierzecie przywódcy albo nie macie króla czy coś?"
+  },
+  "RNPC.Karish.Cycle07.O1b": {
+    "en": "b4970b06",
+    "pl": "To okropny sposób na wybieranie przywódcy."
+  },
+  "RNPC.Karish.Cycle07.O2": {
+    "en": "784d3f8d",
+    "pl": "Opowiedz mi więcej o swojej rodzinie."
+  },
+  "RNPC.Karish.Cycle07.O2a": {
+    "en": "938549ff",
+    "pl": "I tak brzmi to jak wspaniała rodzina."
+  },
+  "RNPC.Karish.Cycle07.O2b": {
+    "en": "49a34daa",
+    "pl": "Problemy z ojcem? Auć."
+  },
+  "RNPC.Karish.Cycle07.R1": {
+    "en": "4d77d617",
+    "pl": "Co tu opowiadać? Każde miasto potrzebuje przywódcy, a zostaje nim największy. I tyle! Boss Jabbu jest całkiem bystry jak na Bossa. Głębiny Brinestone są o wiele bogatsze niż większość miejsc w Głębinach."
+  },
+  "RNPC.Karish.Cycle07.R1a": {
+    "en": "48345e98",
+    "pl": "Dobre pytanie, XX! A odpowiedź brzmi: bo czemu mielibyśmy klękać przed jakimś rozpuszczonym królem tylko dlatego, że wcześniej królem był jego tata? A nikt tu na dole nie zgadza się co do tylu rzeczy, żeby wybory miały sens. Nie, przywódcą jest największy. To proste i działa![]Zadawanie pytań to świetny sposób na otwarty umysł! Uwielbiam to!"
+  },
+  "RNPC.Karish.Cycle07.R1b": {
+    "en": "da737844",
+    "pl": "Okropny? Czemu mielibyśmy klękać przed jakimś rozpuszczonym królem tylko dlatego, że wcześniej królem był jego tata? A nikt tu na dole nie zgadza się co do tylu rzeczy, żeby wybory miały sens. Nie, przywódcą jest największy. To proste i działa.[]Wiem, że nasza kultura może być dla ciebie bardzo dziwna, ale postaraj się mieć otwarty umysł, co?"
+  },
+  "RNPC.Karish.Cycle07.R2": {
+    "en": "bae1024c",
+    "pl": "No, o starszym bracie już wiesz, prawda? I była nasza mama...[]No i jest jeszcze mój stary... Ale...[]Ech... Wolę o nim nie gadać. Serio, kiedy myślę o rodzinie, to jestem tylko ja, brat i mama."
+  },
+  "RNPC.Karish.Cycle07.R2a": {
+    "en": "22f5f9fe",
+    "pl": "Hej, wiesz co... Dzięki, że tak mówisz. Nikt w Głębinach nie jest tak głupi, żeby oczekiwać <i>zbyt wiele</i> od starych, ale my nawet jak na tutejsze warunki zostaliśmy na lodzie. Ale i tak uważam, że mam świetną rodzinę! Super, że też tak myślisz."
+  },
+  "RNPC.Karish.Cycle07.R2b": {
+    "en": "872c3050",
+    "pl": "Hej, czy ja coś mówiłem o <i>problemie</i>? Haha! Po prostu nie wspominam go najlepiej i tyle! A zresztą wcale go nie potrzebowaliśmy. We trójkę świetnie dawaliśmy sobie radę."
+  },
+  "RNPC.Karish.Cycle08.D": {
+    "en": "eebc5baa",
+    "pl": "Hej! Mam wrażenie, że serce bije mi szybciej, kiedy tylko cię widzę! Naprawdę czuję, jak pompuje mi krew."
+  },
+  "RNPC.Karish.Cycle08.O1": {
+    "en": "2c910e28",
+    "pl": "Patrzysz na mnie trochę dziwnie..."
+  },
+  "RNPC.Karish.Cycle08.O1a": {
+    "en": "99ef4120",
+    "pl": "Dobra, wchodzę w to."
+  },
+  "RNPC.Karish.Cycle08.R1": {
+    "en": "1735fe20",
+    "pl": "Och, serio? No, muszę cię o coś zapytać! XX, chcę ci pokazać coś, czego jeszcze nikomu nie pokazałem! Mam nosa do takich rzeczy, XX, i wiem, że znaczysz dla mnie więcej niż ktokolwiek inny.[]Chcę się z tobą podzielić wszystkim, co mam! Co ty na to, XX?"
+  },
+  "RNPC.Karish.Cycle08.R1a": {
+    "en": "a7b058d1",
+    "pl": "TAK! DOSKONALE! Dobra, przyjdź do mnie jutro o 17:00, okej? Nie mogę się doczekać!"
+  },
+  "RNPC.Karish.Cycle08.R1b": {
+    "en": "20bae1ac",
+    "pl": "A, no tak... Rozumiem. No, jak znajdziesz czas, będę czekał u siebie w domu jutro o 17:00! Jak nie dasz rady, nie będę zły, tylko trochę smutny!"
+  },
+  "RNPC.Karish.Cycle09.D": {
+    "en": "6bfa34a5",
+    "pl": "Czy prąd robi się cieplejszy, kiedy tu jesteś, XX? A może to tylko ja!"
+  },
+  "RNPC.Karish.Cycle09.O1": {
+    "en": "15921dc5",
+    "pl": "Opuściłbyś kiedyś Głębiny?"
+  },
+  "RNPC.Karish.Cycle09.O1a": {
+    "en": "17ec5671",
+    "pl": "A przeprowadzka ze mną do Sun Haven?"
+  },
+  "RNPC.Karish.Cycle09.O1b": {
+    "en": "cc75d600",
+    "pl": "A może podróż po świecie?"
+  },
+  "RNPC.Karish.Cycle09.O2": {
+    "en": "6ce611fc",
+    "pl": "Czemu mieszkasz w Głębinach, skoro tu tak niebezpiecznie?"
+  },
+  "RNPC.Karish.Cycle09.O2a": {
+    "en": "b908570d",
+    "pl": "Rozumiem, że można być dumnym ze swojego domu."
+  },
+  "RNPC.Karish.Cycle09.O2b": {
+    "en": "485cb2b8",
+    "pl": "Powinieneś się przenieść gdzieś, gdzie jest bezpieczniej."
+  },
+  "RNPC.Karish.Cycle09.R1": {
+    "en": "ac978678",
+    "pl": "Nigdy się nad tym nie zastanawiałem, ale gdyby był dobry powód, to czemu nie. Może wybuch podwodnego wulkanu albo inwazja małży piranii?"
+  },
+  "RNPC.Karish.Cycle09.R1a": {
+    "en": "dc42efe3",
+    "pl": "O, chodzi ci o to... że tak jak brat, który wyjechał, żeby zamieszkać z żoną gdzie indziej? Tak! <i>To</i> mógłbym zrobić, XX! A poza tym Sun Haven jest tylko o jeden wir stąd, haha! Kiedy tylko zechcę odwiedzić Brinestone, mogę wrócić![]Przeprowadzka z tobą do Sun Haven to na pewno coś, nad czym warto pomyśleć, XX."
+  },
+  "RNPC.Karish.Cycle09.R1b": {
+    "en": "defbbb7d",
+    "pl": "Nie wiem. Nie jestem typem podróżnika. Wolę siedzieć w jednym miejscu, chyba że mam powód, żeby się ruszyć. Na przykład... no nie wiem, a gdybym przeniósł się z tobą do Sun Haven? Tak jak starszy brat z żoną! To byłby godny powód, żeby opuścić dom!"
+  },
+  "RNPC.Karish.Cycle09.R2": {
+    "en": "e02f860e",
+    "pl": "Bo... tu jest moje miejsce! Tu jest miejsce nas wszystkich. Dla kogoś z zewnątrz brzmi to pewnie trochę szalenie, ale hej, może my tu na dole jesteśmy trochę szaleni! Haha! Poza tym wiesz już, że jesteśmy też twardzi."
+  },
+  "RNPC.Karish.Cycle09.R2a": {
+    "en": "adc24a3d",
+    "pl": "Właśnie! Tu na dole jesteśmy dumni z Brinestone! Dzięki, że nie mierzysz nas swoją mięczacką miarą powietrzojadów. Eee... bez urazy!"
+  },
+  "RNPC.Karish.Cycle09.R2b": {
+    "en": "e3fd7d7b",
+    "pl": "Nigdy nie przekonasz ludzi z Głębin, żeby stąd odeszli. Tu się urodziliśmy i trzeba czegoś więcej niż paru wielkich, głodnych potworów, żeby kogoś stąd wykurzyć. Powód musiałby być o wiele lepszy!"
+  },
+  "RNPC.Karish.Cycle10.D": {
+    "en": "ebb9fbaf",
+    "pl": "...Hę? OCH! Hej, XX! Nie zauważyłem cię!"
+  },
+  "RNPC.Karish.Cycle10.O1": {
+    "en": "07ebdfe4",
+    "pl": "Chyba błądzisz myślami gdzie indziej."
+  },
+  "RNPC.Karish.Cycle10.O1a": {
+    "en": "506832eb",
+    "pl": "Chcę dalej pomagać tam, gdzie mieszkam."
+  },
+  "RNPC.Karish.Cycle10.O1b": {
+    "en": "0eac52d0",
+    "pl": "Nicnierobienie jest nudne. Chcę robić COKOLWIEK."
+  },
+  "RNPC.Karish.Cycle10.O2": {
+    "en": "995e6dc6",
+    "pl": "Jak tam praca bohatera?"
+  },
+  "RNPC.Karish.Cycle10.O2a": {
+    "en": "1b86313d",
+    "pl": "Możesz też inaczej zrobić coś dobrego dla miasta."
+  },
+  "RNPC.Karish.Cycle10.O2b": {
+    "en": "1281e2da",
+    "pl": "Strasznie eksploatujesz to całe \"bohaterstwo\", Karish."
+  },
+  "RNPC.Karish.Cycle10.R1": {
+    "en": "18c4c62b",
+    "pl": "Chodzi o CIEBIE, XX![]<i>Zawsze</i> chciałem tylko jednego: zostać bohaterem. Teraz jestem prawdziwym bohaterem miasta i wiem, że brat i mama są ze mnie dumni! Ale ty... Też jesteś kimś takim, a widzę, jak biegasz z farmy do Sun Haven.[]Zbierasz najróżniejsze niesamowite rzeczy i na pewno robisz niesamowite rzeczy. Czy bohaterstwo ci nie wystarczyło? Co cię pcha dalej?"
+  },
+  "RNPC.Karish.Cycle10.R1a": {
+    "en": "65510e20",
+    "pl": "...To znaczy, nawet kiedy <i>nie</i> ratujesz miasta przed straszną katastrofą albo złoczyńcą? Tak po prostu... pomagać? Nigdy tak na to nie patrzyłem. Hm... Teraz boli mnie głowa! Muszę to porządnie przemyśleć!"
+  },
+  "RNPC.Karish.Cycle10.R1b": {
+    "en": "dcc54898",
+    "pl": "...To znaczy, nawet kiedy <i>nie</i> ratujesz miasta przed straszną katastrofą albo złoczyńcą? Robić coś dla sąsiadów, a przy okazji nie wychodzić z wprawy? Nigdy tak na to nie patrzyłem. Hm... Teraz boli mnie głowa! Muszę to porządnie przemyśleć!"
+  },
+  "RNPC.Karish.Cycle10.R2": {
+    "en": "33f7f8fb",
+    "pl": "Szczerze, kochanie, idzie... Nie najlepiej! Chyba nie co dzień na Głębiny Brinestone napadają dziwaczne szlamy od kontroli umysłu i prastara rasa złych potworów. Fajnie było przez parę dni być bohaterem miasta, ale wszyscy już o tym zapominają."
+  },
+  "RNPC.Karish.Cycle10.R2a": {
+    "en": "6d6c2d39",
+    "pl": "Masz rację, XX! Może za bardzo skupiałem się na całości? Może zza rafy nie widzę korali?[]<i>Karish nagle głęboko się zamyśla, jakby w głowie wykluwały mu się pomysły...</i>"
+  },
+  "RNPC.Karish.Cycle10.R2b": {
+    "en": "b532a746",
+    "pl": "Ech... Naprawdę tak myślisz, XX?! Bo chyba masz rację. Może za bardzo skupiałem się na całości? Może zza rafy nie widzę korali?[]<i>Karish nagle głęboko się zamyśla, jakby w głowie wykluwały mu się pomysły...</i>"
+  },
+  "RNPC.Karish.Cycle11.D": {
+    "en": "ccb1aa05",
+    "pl": "Hej, XX!! Muszę cię o coś jeszcze zapytać!"
+  },
+  "RNPC.Karish.Cycle11.O1": {
+    "en": "368530e2",
+    "pl": "Czego ci trzeba, mój drogi Karishu?"
+  },
+  "RNPC.Karish.Cycle11.O1a": {
+    "en": "d06c98d8",
+    "pl": "To była Tonya. Roznosi pocztę."
+  },
+  "RNPC.Karish.Cycle11.O1b": {
+    "en": "3f9d8e2b",
+    "pl": "Yyy, to była Tonya. Roznosi tylko listy, a nie... racje ratujące życie."
+  },
+  "RNPC.Karish.Cycle11.O2": {
+    "en": "7954efaa",
+    "pl": "Myślisz o nowym rozdziale w życiu?"
+  },
+  "RNPC.Karish.Cycle11.O2a": {
+    "en": "73121968",
+    "pl": "Z tobą przyszłość zapowiada się ekscytująco, Karish."
+  },
+  "RNPC.Karish.Cycle11.O2b": {
+    "en": "b58f30b8",
+    "pl": "Myślisz o znalezieniu prawdziwej pracy?"
+  },
+  "RNPC.Karish.Cycle11.R1": {
+    "en": "e639eeb1",
+    "pl": "Robiłem parę dni temu rano oględziny Sun Haven (nie, 'oględziny' to wcale nie szpiegowanie!) i zobaczyłem niesamowicie szybką babkę, która biegała po całym miasteczku i rzucała czymś ludziom w domy![]Wszyscy chyba się cieszyli, że do nich zajrzała. Wyglądało na to, że coś im przynosi. To na pewno racje ratujące życie, co? A może dodatkowa zbroja i broń do obrony?"
+  },
+  "RNPC.Karish.Cycle11.R1ab": {
+    "en": "55790278",
+    "pl": "LISTY? A, no tak, JASNE! To oczywiste! My też mamy tu rybę pocztową, ale to leń i nigdy nie pracuje. Brinestone działałoby o niebo lepiej, gdyby robił, co do niego należy! Ciekawe, czemu nikt go jeszcze nie zastąpił?[]Hmm..."
+  },
+  "RNPC.Karish.Cycle11.R2": {
+    "en": "bda20341",
+    "pl": "\"Nowym rozdziale\"? To jakieś dziwne powiedzonko lądowców? Ale chyba łapię, o co pytasz! Tak, zastanawiam się, co ze sobą zrobić. Spełniłem marzenie, ale co dalej? Muszę myśleć o przyszłości!"
+  },
+  "RNPC.Karish.Cycle11.R2a": {
+    "en": "9f78ec82",
+    "pl": "O tak?! No to ja mogę powiedzieć to samo o przyszłości z TOBĄ, XX! Nie mogę się doczekać, co przyniesie jutro, a już NAPRAWDĘ nie mogę się doczekać, aż zacznę je budować! Zwłaszcza z <i>tobą</i>!"
+  },
+  "RNPC.Karish.Cycle11.R2b": {
+    "en": "54f6f7ef",
+    "pl": "Co...? \"Prawdziwej pracy\"? Nie wiem, co przez to rozumiesz, XX, ale brzmi to złośliwie. Nie podoba mi się to."
+  },
+  "RNPC.Karish.Cycle12.D": {
+    "en": "33078980",
+    "pl": "XX! Mam to!! To wszystko dzięki tobie!"
+  },
+  "RNPC.Karish.Cycle12.O1": {
+    "en": "f473bbd9",
+    "pl": "Co takiego 'masz', Karish?"
+  },
+  "RNPC.Karish.Cycle12.O1a": {
+    "en": "4830620e",
+    "pl": "Zawsze będę cię wspierać, Karish. Przyjdę."
+  },
+  "RNPC.Karish.Cycle12.O1b": {
+    "en": "04de0ea3",
+    "pl": "Twardy z ciebie gość, sam dasz radę."
+  },
+  "RNPC.Karish.Cycle12.R1": {
+    "en": "c578fe38",
+    "pl": "Przemyślałem wszystko, co widziałem i o czym rozmawialiśmy, odkąd się znamy, i postanowiłem zrobić coś, co przyda się wszystkim w Głębinach Brinestone! Chcę, żeby pierwszego oficjalnego dnia nie zabrakło cię przy mnie, XX.[]To był twój pomysł! Twoje miejsce jest więc u mojego boku! Co ty na to, XX? Zrobisz to ze mną?"
+  },
+  "RNPC.Karish.Cycle12.R1a": {
+    "en": "ee3ef7a1",
+    "pl": "TAK! Przyjdź do mnie jutro o 10:00, XX! Będę czekał! To będzie LEGENDARNE!"
+  },
+  "RNPC.Karish.Cycle12.R1b": {
+    "en": "312a0a3e",
+    "pl": "No, tu się nie mylisz. Rozumiem, że możesz mieć inne plany, ale jak coś się zmieni, to przyjdź do mnie jutro o 10:00!"
+  },
+  "RNPC.Karish.Cycle13.D": {
+    "en": "612f8d51",
+    "pl": "Hej-hej, XX! Yyy... Hej! Co słychać?!"
+  },
+  "RNPC.Karish.Cycle13.O1": {
+    "en": "077c36d0",
+    "pl": "No to co do twojego brata... Czemu właściwie uważałeś go za takiego wspaniałego?"
+  },
+  "RNPC.Karish.Cycle13.O1a": {
+    "en": "61ed3011",
+    "pl": "Możesz być, kim chcesz, Karish. Nie pozwól sobie mówić, jaki masz być."
+  },
+  "RNPC.Karish.Cycle13.O1b": {
+    "en": "670cbd58",
+    "pl": "Czemu przejmujesz się tym palantem? Zapomnij o nim."
+  },
+  "RNPC.Karish.Cycle13.O2": {
+    "en": "9e62641b",
+    "pl": "Czy mogę ci jakoś pomóc?"
+  },
+  "RNPC.Karish.Cycle13.O2a": {
+    "en": "a0b0846d",
+    "pl": "Jestem tu, gdybyś mnie potrzebował."
+  },
+  "RNPC.Karish.Cycle13.O2b": {
+    "en": "a07e1e4b",
+    "pl": "Na pewno to najzdrowszy sposób radzenia sobie z takimi sprawami, Karish?"
+  },
+  "RNPC.Karish.Cycle13.R1": {
+    "en": "2c2f1ad1",
+    "pl": "No, on JEST wspaniały, XX. To znaczy BYŁ. Kiedy byliśmy mali, był moim bohaterem! Nadal nim jest! Po prostu... się zmienił. Ale to nic. Ludzie się zmieniają, prawda?[]Ale czy on ma rację? Czy ja też muszę się zmienić? Chcę być bardziej taki jak on... Żona, rodzina... Ale czy to znaczy, że muszę być taki jak on?"
+  },
+  "RNPC.Karish.Cycle13.R1a": {
+    "en": "38170cc6",
+    "pl": "N-naprawdę?[]...Tak! Jasne, że tak, XX!! Ale to mądre! Trzeba było od razu cię spytać! Dzięki, że pomagasz mi to poukładać, mój mózg miał z tym naprawdę duży kłopot!"
+  },
+  "RNPC.Karish.Cycle13.R1b": {
+    "en": "d7dfb4be",
+    "pl": "Ach, XX... Ale nie mogę po prostu o nim <i>zapomnieć</i>. To mój brat! Mój bohater! Miałem nadzieję, że pomożesz mi to poukładać, ale chyba będę musiał zrobić to sam..."
+  },
+  "RNPC.Karish.Cycle13.R2": {
+    "en": "9cf4309b",
+    "pl": "Chyba dam sobie radę, XX. Nie mogę pozwolić, żeby złe uczucia stanęły mi na drodze! Przejdzie mi, nie martw się o mnie, heh."
+  },
+  "RNPC.Karish.Cycle13.R2a": {
+    "en": "6cde5bb9",
+    "pl": "Dzięki, XX. Odkąd mam ciebie, czuję się silniejszy niż kiedykolwiek. Jakbym mógł przetrwać wszystko!"
+  },
+  "RNPC.Karish.Cycle13.R2b": {
+    "en": "fc5f8a5c",
+    "pl": "Nie! Ale tylko taki znam i zawsze działał. Chyba po prostu potrzebuję czasu na myślenie, nawet jeśli nie znoszę marnować czasu na rozmyślanie!"
+  },
+  "RNPC.Karish.Cycle14.D": {
+    "en": "e26ec451",
+    "pl": "Hej, XX! Muszę cię o coś zapytać!"
+  },
+  "RNPC.Karish.Cycle14.O1": {
+    "en": "6bb27028",
+    "pl": "O co chcesz mnie zapytać?"
+  },
+  "RNPC.Karish.Cycle14.O1a": {
+    "en": "49c7d28b",
+    "pl": "Karish, lubię cię takiego, jaki jesteś. Jesteś MOIM bohaterem!"
+  },
+  "RNPC.Karish.Cycle14.O1b": {
+    "en": "34bf62f7",
+    "pl": "Za bardzo przejmujesz się tym, co myślą inni."
+  },
+  "RNPC.Karish.Cycle14.O2": {
+    "en": "d3adb146",
+    "pl": "Masz wątpliwości, czy Brinestone to miejsce dla ciebie?"
+  },
+  "RNPC.Karish.Cycle14.O2a": {
+    "en": "30ae9cf8",
+    "pl": "Moim zdaniem idealnie tu pasujesz."
+  },
+  "RNPC.Karish.Cycle14.O2b": {
+    "en": "4ecd68bb",
+    "pl": "No weź, DOPIERO CO mają tu kogoś, kto roznosi pocztę. Naprawdę chcesz im to odebrać?"
+  },
+  "RNPC.Karish.Cycle14.R1": {
+    "en": "3a5b74d1",
+    "pl": "Postanowiłem coś, XX. Nie będę taki jak mój brat. Ani jak ojciec! Będę... taki jak ja! Nie umiem inaczej! Ale muszę wiedzieć... Na pewno ci to odpowiada? To, że jestem sobą.[]Czy jestem dla ciebie dość... \"dorosły\"?"
+  },
+  "RNPC.Karish.Cycle14.R1a": {
+    "en": "3ed21c01",
+    "pl": "TAK! Miałem nadzieję, że powiesz coś takiego, XX! Skoro lubisz mnie takiego, jaki jestem, to muszę być idealny! No, w każdym razie dość idealny! Dobra... Ulżyło mi! Przyszłość wygląda chyba teraz trochę jaśniej!"
+  },
+  "RNPC.Karish.Cycle14.R1b": {
+    "en": "ed1dba10",
+    "pl": "Nie, nie! Nie obchodzi mnie, co myślą <i>inni</i>. Obchodzi mnie, co myślisz <i>TY</i>!! Uch, zepsułem to, co?"
+  },
+  "RNPC.Karish.Cycle14.R2": {
+    "en": "df464044",
+    "pl": "Nie! No... Tak! No, może. Trochę. Grrr, wiesz przecież, że nie lubię myśleć, co?"
+  },
+  "RNPC.Karish.Cycle14.R2a": {
+    "en": "35b43c9a",
+    "pl": "Tak, XX? Skoro już o tym mowa, ludzie mówią mi, że strasznie się cieszą, że wreszcie dostają pocztę. Naprawdę jestem tu ważny, no nie? A zresztą co złego w byciu kimś ważnym w takim miejscu jak Głębiny Brinestone?!"
+  },
+  "RNPC.Karish.Cycle14.R2b": {
+    "en": "b32fdd66",
+    "pl": "Właściwie to trafna uwaga! Ludzie mówią mi, że strasznie się cieszą, że wreszcie dostają pocztę. Naprawdę jestem tu ważny, no nie? A zresztą co złego w byciu kimś ważnym w takim miejscu jak Głębiny Brinestone?!"
+  },
+  "RNPC.Karish.Cycle15.D": {
+    "en": "9ef73906",
+    "pl": "XX! Chcę ci coś dać!"
+  },
+  "RNPC.Karish.Cycle15.O1": {
+    "en": "af571b9c",
+    "pl": "Naprawdę, Karish? Co takiego?"
+  },
+  "RNPC.Karish.Cycle15.O1a": {
+    "en": "41ef3fcd",
+    "pl": "Na pewno chcesz, żeby to... yyy, trofeum było u mnie?"
+  },
+  "RNPC.Karish.Cycle15.O1b": {
+    "en": "62368752",
+    "pl": "\"Mam w rękach twoją przeszłość\"? Dość poetyckie."
+  },
+  "RNPC.Karish.Cycle15.R1": {
+    "en": "46ef453b",
+    "pl": "To trójząb! No, raczej powyginane resztki trójzębu, heh.[]Kiedy byłem jeszcze mały, widziałem, jak brat rzucił tym trójzębem w megajeżowca tak mocno, że go <i>zmiotło</i>. Przeszukałem krater po wybuchu i znalazłem to, co zostało z trójzębu.[]Trzymałem go jako osobiste trofeum. Kiedy zaczynałem myśleć, że mogę zwolnić i odpuścić, patrzyłem na trójząb brata i przypominałem sobie, jak daleka droga jeszcze przede mną.[]...Ale teraz chyba czas skupić się na przyszłości, XX! Nie, nie rezygnuję z Brinestone, z nowej roboty ani nic z tych rzeczy! Ale może brat miał rację co do jednego... Czas pomyśleć o jutrze.[]Chcę, żeby to było u ciebie. Wiesz o mnie rzeczy, których nie wie nikt inny, więc tylko tobie mogę to dać. Masz w rękach moją przeszłość, XX!"
+  },
+  "RNPC.Karish.Cycle15.R1a": {
+    "en": "3ac7273e",
+    "pl": "Nigdy w całym swoim życiu nie byłem niczego bardziej pewien! Chcę oddać ci się cały, XX. Przeszłość, teraźniejszość i przyszłość!"
+  },
+  "RNPC.Karish.Cycle15.R1b": {
+    "en": "4a8960b3",
+    "pl": "Tak? Hm, nigdy nie pomyślałem, że to poetyckie! Mówiłem dosłownie: ten trójząb to dosłownie moja przeszłość! A teraz <i>dosłownie</i> masz go w rękach! Chcę oddać ci się cały, XX. Przeszłość, teraźniejszość i przyszłość!"
+  },
+  "RNPC.Karish.Cycle16.D": {
+    "en": "7cf522d3",
+    "pl": "Życie jest piękne, XX! Aż się cieszę na myśl, o ile lepsze będzie w przyszłości!"
+  },
+  "RNPC.Karish.Cycle16.O1": {
+    "en": "bf596540",
+    "pl": "W ogóle nie martwisz się o przyszłość?"
+  },
+  "RNPC.Karish.Cycle16.O1a": {
+    "en": "3a85d1c5",
+    "pl": "Mam przeczucie, że się nie mylisz."
+  },
+  "RNPC.Karish.Cycle16.O1b": {
+    "en": "98044bf3",
+    "pl": "Masz w sobie za dużo optymizmu."
+  },
+  "RNPC.Karish.Cycle16.O2": {
+    "en": "281c1e23",
+    "pl": "Karish, czy jesteś szczęśliwy w naszym związku?"
+  },
+  "RNPC.Karish.Cycle16.O2a": {
+    "en": "ce1150dc",
+    "pl": "Nie mogę się z tym spierać."
+  },
+  "RNPC.Karish.Cycle16.O2b": {
+    "en": "abb7742d",
+    "pl": "Twoja pewność siebie jest niezaprzeczalna."
+  },
+  "RNPC.Karish.Cycle16.R1": {
+    "en": "1e47dcd4",
+    "pl": "Czemu miałbym się martwić? Dopóki mam ciebie, nic mnie nie powstrzyma. Od teraz będzie już tylko <i>lepiej</i>, XX. Czuję to! Nigdy się nie mylę, chyba że akurat nie mam racji!"
+  },
+  "RNPC.Karish.Cycle16.R1a": {
+    "en": "f7a649fa",
+    "pl": "WIDZISZ? Też to czujesz! Płyniemy z tym samym prądem, XX. Jakbyśmy byli dla siebie stworzeni!"
+  },
+  "RNPC.Karish.Cycle16.R1b": {
+    "en": "a8d5a36a",
+    "pl": "Co? No coś ty, XX. Wcale NIE JESTEM optymistą! Mówię po prostu, jak jest. Jak możesz myśleć, że optymizm mnie zaślepia?"
+  },
+  "RNPC.Karish.Cycle16.R2": {
+    "en": "93e48c79",
+    "pl": "TAK! Jeszcze nigdy nie byłem taki szczęśliwy! Czuję, że właśnie ciebie szukałem przez całe życie, XX. Wypełniasz w moim sercu puste miejsce, o którym nawet nie wiedziałem! Brzmi to pewnie strasznie zawile, ale wierz mi, to zupełnie proste!"
+  },
+  "RNPC.Karish.Cycle16.R2a": {
+    "en": "7a74e17b",
+    "pl": "Nie?! Bo to prawda! Czuję, że dzień, w którym cię poznałem, to nie tylko dzień, w którym zostałem bohaterem Brinestone, ale też dzień, w którym wreszcie poczułem się cały!"
+  },
+  "RNPC.Karish.Cycle16.R2b": {
+    "en": "317ae61d",
+    "pl": "\"Niezaprzeczalna\"? Podoba mi się!! Nic nie jest bardziej niezaprzeczalne niż my razem, XX! Jesteśmy niepowstrzymani! Niepokonani! Nieuniknieni! Nie... Nie... Yyy... <i>NIEZAPRZECZALNI</i>! Tak, właśnie!"
+  },
+  "RNPC.Karish.Cycle17.D": {
+    "en": "4c380240",
+    "pl": "Łał! A więc tak to jest być PO ŚLUBIE, co? Podoba mi się! Naprawdę mi się podoba, XX! Kocham to uczucie i kocham też ciebie!"
+  },
+  "RNPC.Karish.Cycle17.O1": {
+    "en": "5e8fbb69",
+    "pl": "Rozumiem, że małżeństwo ci się podoba?"
+  },
+  "RNPC.Karish.Cycle17.O1a": {
+    "en": "75e00033",
+    "pl": "Może znajdziemy jakieś morskie potwory i z nimi powalczymy?"
+  },
+  "RNPC.Karish.Cycle17.O1b": {
+    "en": "29e653aa",
+    "pl": "Na spokojnie. Nie ma co szaleć..."
+  },
+  "RNPC.Karish.Cycle17.O2": {
+    "en": "451b80c1",
+    "pl": "Napiszesz rodzinie o naszym ślubie?"
+  },
+  "RNPC.Karish.Cycle17.O2a": {
+    "en": "f75b7772",
+    "pl": "Czemu by tego nie zrobić?"
+  },
+  "RNPC.Karish.Cycle17.O2b": {
+    "en": "2ddbd8d6",
+    "pl": "Już cię widzę pod drzwiami brata, z wielkim zębatym uśmiechem..."
+  },
+  "RNPC.Karish.Cycle17.R1": {
+    "en": "3db7837f",
+    "pl": "Podoba mi się wszystko! Wszystko jest teraz takie pełne! Znalazłem <i>kogoś</i> na całe życie, XX. Ciebie! Powinniśmy to jakoś uczcić, co ty na to?"
+  },
+  "RNPC.Karish.Cycle17.R1a": {
+    "en": "5ff7c34d",
+    "pl": "TAK! To brzmi tak romantycznie, XX! Będziemy mieć najlepsze randki wszech czasów!"
+  },
+  "RNPC.Karish.Cycle17.R1b": {
+    "en": "e62b9e23",
+    "pl": "Ale ja tak się cieszę, XX! Chociaż pewnie jak zwykle masz rację. Może przez chwilę podejdźmy do tego na spokojnie."
+  },
+  "RNPC.Karish.Cycle17.R2": {
+    "en": "5c25a7c9",
+    "pl": "Już wysłałem bratu wieści! Ale powinienem był dostarczyć je osobiście. Wyobraź sobie jego minę, gdybym stanął w progu z wiadomością o własnym ślubie. Kompletnie by zwariował!"
+  },
+  "RNPC.Karish.Cycle17.R2a": {
+    "en": "b3a1fc4f",
+    "pl": "Eee, może! Ale on mieszka aż w wodach Wysp Południowych. Podróż w obie strony trochę by trwała, ale BYŁOBY warto, no nie?"
+  },
+  "RNPC.Karish.Cycle17.R2b": {
+    "en": "2ef09a87",
+    "pl": "OCH! Wiesz, co byłoby jeszcze lepsze, XX? Gdyby udało nam się tam popłynąć razem! Ale... Podróż na Wyspy Południowe bywa niebezpieczna. Nie chcę, żeby tuż po ślubie pożarł cię potwór morski!"
+  },
+  "RNPC.Karish.Cycle18.D": {
+    "en": "b65cbe82",
+    "pl": "Hej, XX! Patrz! Coraz lepiej oddycham suchym powietrzem! HNNNNNHHHHGG... <i>b</i>HHHHHHHHFHHHH</b>...[]Widzisz?! Prawie daję już radę oddychać nosem! Niedługo na lądzie będzie mi całkiem wygodnie!"
+  },
+  "RNPC.Karish.Cycle18.O1": {
+    "en": "520157e8",
+    "pl": "To dla mnie nowość, że trudno ci oddychać powietrzem."
+  },
+  "RNPC.Karish.Cycle18.O1a": {
+    "en": "0730150e",
+    "pl": "Jak ktoś może coś 'przezwyciężyć', to właśnie ty."
+  },
+  "RNPC.Karish.Cycle18.O1b": {
+    "en": "cee7db76",
+    "pl": "Tylko się nie przemęczaj, kochanie."
+  },
+  "RNPC.Karish.Cycle18.O2": {
+    "en": "cfd058f3",
+    "pl": "Wolałbyś zostać w Głębinach?"
+  },
+  "RNPC.Karish.Cycle18.O2a": {
+    "en": "aeed4cc6",
+    "pl": "Nie musisz tego dla mnie robić, Karish."
+  },
+  "RNPC.Karish.Cycle18.O2b": {
+    "en": "57bb9c5b",
+    "pl": "Nie powinieneś tego dla mnie robić, Karish."
+  },
+  "RNPC.Karish.Cycle18.R1": {
+    "en": "9eafab3e",
+    "pl": "Och, to nie TRUDNE, XX. Po prostu bardzo <i>inne</i>. Nie przywykłem! Suche powietrze łaskocze mnie w nos i dziwnie mi od niego w gardle. Ale zachowuję się jak DZIECIAK. Przezwyciężę to, wierz mi!"
+  },
+  "RNPC.Karish.Cycle18.R1a": {
+    "en": "9937150b",
+    "pl": "Za dobrze mnie znasz, XX! Chyba dlatego wzięliśmy ślub, co? OPANUJĘ oddychanie suchym powietrzem, zapamiętaj moje słowa!"
+  },
+  "RNPC.Karish.Cycle18.R1b": {
+    "en": "ffd8c8b7",
+    "pl": "No weź, nie martw się! Nigdy nie przemęczyłbym się ZA BARDZO, przecież wiesz! Ale i tak OPANUJĘ oddychanie suchym powietrzem!"
+  },
+  "RNPC.Karish.Cycle18.R2": {
+    "en": "5b2b44c1",
+    "pl": "XX, nie pochodzisz z Głębin. Nigdy nie oczekiwałbym, że się tam ze mną przeniesiesz. Jesteśmy po ślubie, więc uda się to tylko wtedy, kiedy to ja przeniosę się do Sun Haven!"
+  },
+  "RNPC.Karish.Cycle18.R2a": {
+    "en": "92ef81e4",
+    "pl": "Nie, XX! MUSZĘ! Jestem teraz twoim mężem, więc muszę stanąć na wysokości zadania i zadbać, żeby dobrze nam się razem mieszkało! Serio, nie martw się o mnie!"
+  },
+  "RNPC.Karish.Cycle18.R2b": {
+    "en": "4c6238f8",
+    "pl": "Jak to, XX? Przecież jesteśmy po ślubie! Jak to małżeństwo ma się udać, jeśli nie będziemy mogli wygodnie mieszkać w jednym miejscu? Życie w Głębinach nie jest dla ciebie... Nie sądziłem, że będziesz mieć coś przeciwko takiemu rozwiązaniu..."
+  },
+  "RNPC.Karish.Cycle19.D": {
+    "en": "03dcffef",
+    "pl": "Wiesz, XX, dotarło do mnie, że pierwszy raz od wyprowadzki brata mam rodzinę. Nie wiedziałem, czy jeszcze kiedyś będę ją miał, ale bardzo się cieszę, że to z TOBĄ!"
+  },
+  "RNPC.Karish.Cycle19.O1": {
+    "en": "cec86752",
+    "pl": "Czy dwie osoby to już rodzina?"
+  },
+  "RNPC.Karish.Cycle19.O1a": {
+    "en": "c4be0962",
+    "pl": "Nasza rodzina będzie idealna bez względu na liczbę osób."
+  },
+  "RNPC.Karish.Cycle19.O1b": {
+    "en": "3ee830a2",
+    "pl": "Obawiam się, że nasza 'rodzina' jest trochę smutna i mizerna."
+  },
+  "RNPC.Karish.Cycle19.O2": {
+    "en": "c868d377",
+    "pl": "Brakowało ci rodziny?"
+  },
+  "RNPC.Karish.Cycle19.O2a": {
+    "en": "a48632bc",
+    "pl": "Gdybyś się trochę skupił, trzeba by się z tobą liczyć."
+  },
+  "RNPC.Karish.Cycle19.O2b": {
+    "en": "8ca3dec6",
+    "pl": "Ja też myślę o naszej przyszłości, Karish."
+  },
+  "RNPC.Karish.Cycle19.R1": {
+    "en": "9f9ea6be",
+    "pl": "No jasne! ...Chyba! Jesteśmy własną rodziną, XX! Kogo obchodzi, jaka jest \"oficjalna\" liczba. Poza tym, jakbyśmy chcieli więcej, to zawsze możemy mieć dzieci, no nie?"
+  },
+  "RNPC.Karish.Cycle19.R1a": {
+    "en": "e6715eec",
+    "pl": "Właśnie o tym mówię, XX! Nieważne, czy będzie nas 2, 5 czy 100. Zawsze będzie nas w sam raz, bo to zawsze będziemy my!"
+  },
+  "RNPC.Karish.Cycle19.R1b": {
+    "en": "2541e974",
+    "pl": "Oj, no weź, XX. Nie mów tak! To do ciebie niepodobne, XX! Chyba nie żałujesz naszego ślubu?"
+  },
+  "RNPC.Karish.Cycle19.R2": {
+    "en": "e807e2c8",
+    "pl": "Nie wiem na pewno, czy mi jej \"brakowało\", ale miło znowu być rodziną. Lepiej się skupiam, jakbym miał wyraźniejszy cel, do którego dążę. Mówię o naszym wspólnym życiu, XX!"
+  },
+  "RNPC.Karish.Cycle19.R2a": {
+    "en": "7d3dd1f8",
+    "pl": "Naprawdę tak myślisz, XX? No to się chyba przekonamy, bo teraz to ja jestem samym skupieniem! Mam nagrodę na oku i za nic nie odwrócę wzroku! O rany, aż mam ochotę napiąć mięśnie!"
+  },
+  "RNPC.Karish.Cycle19.R2b": {
+    "en": "628f4ebc",
+    "pl": "Mówiłem to już, XX. Ty i ja? Jesteśmy z tej samej gliny! Niesamowicie jest tak się z kimś rozumieć!"
+  },
+  "RNPC.Karish.Cycle20.D": {
+    "en": "3fbb7b22",
+    "pl": "Wiesz co, XX?! Myślę, że powinniśmy powiększyć rodzinę! Właśnie tak! Mówię o dziecku! Co ty na to?"
+  },
+  "RNPC.Karish.Cycle20.R1": {
+    "en": "88afc049",
+    "pl": "No i super! Czyli oboje czujemy to samo, tak? Będziemy świetnymi rodzicami... No, nawet jeśli ze mnie będzie marny rodzic, to dziecko będzie miało przynajmniej ciebie, żeby to nadrobić!"
+  },
+  "RNPC.Karish.Cycle20.R2": {
+    "en": "92a07296",
+    "pl": "Na pewno? Nie musimy tego robić, jeśli nie chcesz! Bez dziecka też będziemy zupełnie szczęśliwi, no nie?"
+  },
+  "RNPC.Karish.CycleP06.D": {
+    "en": "23990cf0",
+    "pl": "Ciągle tu jesteś, XX? Wiedziałem, że twarda z ciebie sztuka! Nie jesteś zwykłym powietrzojadem, to na pewno."
+  },
+  "RNPC.Karish.CycleP06.O1a": {
+    "en": "30dce534",
+    "pl": "Ciśnienie w ogóle mi nie przeszkadza."
+  },
+  "RNPC.Karish.CycleP06.O1b": {
+    "en": "2e046576",
+    "pl": "Nie powinieneś mnie oceniać."
+  },
+  "RNPC.Karish.CycleP06.O2": {
+    "en": "f3ca2002",
+    "pl": "Czy tutejsi nie lubią 'powietrzojadów'?"
+  },
+  "RNPC.Karish.CycleP06.O2a": {
+    "en": "6d9b1254",
+    "pl": "Czy wszystko tu na dole to \"Głębiny\"?"
+  },
+  "RNPC.Karish.CycleP06.O2b": {
+    "en": "b3bb7926",
+    "pl": "To znaczy, że na dole są jeszcze inne osady?"
+  },
+  "RNPC.Karish.CycleP06.R1": {
+    "en": "24885c9b",
+    "pl": "Hej, nie miałbym ci tego za złe. Ciśnienie tu na dole jest ogromne i wszystko chce cię zjeść. Ale ciebie to nie odstrasza! Wcale mnie to nie dziwi."
+  },
+  "RNPC.Karish.CycleP06.R1a": {
+    "en": "337cf739",
+    "pl": "Na pewno wszyscy tutaj już to widzą! Jesteś dowodem, że powietrzojady są twardsze, niż ktokolwiek by tu sądził!"
+  },
+  "RNPC.Karish.CycleP06.R1b": {
+    "en": "3a38bbfa",
+    "pl": "Oceniać?! Nie, nic z tych rzeczy, XX. Ach, znowu palnąłem coś głupiego?"
+  },
+  "RNPC.Karish.CycleP06.R2": {
+    "en": "3fc2b2e7",
+    "pl": "Ach, nie bierz tego do siebie. Większość ludzi w Głębinach ma złe zdanie o wszystkich! Niczego tu na dole nie kochamy bardziej niż dobrej rywalizacji. Jak z tymi lizaczami wodorostów z Głębin Slimelight!"
+  },
+  "RNPC.Karish.CycleP06.R2a": {
+    "en": "4ddb0450",
+    "pl": "No, są Głębiny Slimelight, Głębiny Riptide, Głębiny Serpentfin... No i jeszcze to jedno miejsce... Nie, ono też ma w nazwie \"Głębiny\", no nie?... Hm! Chyba nigdy się nad tym nie zastanawiałem, ale tak! Wszystko to u nas \"Głębiny\"!"
+  },
+  "RNPC.Karish.CycleP06.R2b": {
+    "en": "be6d983d",
+    "pl": "No jasne. Chyba nie myślisz, że to jedyna? Są Głębiny Slimelight, Głębiny Riptide, Głębiny Serpentfin... A to tylko te, które znam! W całych Głębinach jest mnóstwo miast."
+  },
+  "RNPC.Karish.CycleP07.D": {
+    "en": "b6441176",
+    "pl": "Co dziś porabiasz, XX? Ratujesz kogoś przed strasznym losem? Bronisz miasta przed złem?"
+  },
+  "RNPC.Karish.CycleP07.O1": {
+    "en": "2e0ddbde",
+    "pl": "Zwykle po prostu uprawiam rolę, kopię w kopalni i... właściwie takie tam."
+  },
+  "RNPC.Karish.CycleP07.O1a": {
+    "en": "5309cfd5",
+    "pl": "No wiesz, sadzę coś w ziemi i patrzę, jak rośnie."
+  },
+  "RNPC.Karish.CycleP07.O1b": {
+    "en": "eb3dd590",
+    "pl": "To złożony naukowy proces: malutkie nasiona zmieniają się w potężne rośliny."
+  },
+  "RNPC.Karish.CycleP07.O2": {
+    "en": "b42c5ced",
+    "pl": "Masz w mieście jakichś przyjaciół?"
+  },
+  "RNPC.Karish.CycleP07.O2a": {
+    "en": "6f76f9a0",
+    "pl": "Od teraz ja będę najbliżej ciebie, Karish."
+  },
+  "RNPC.Karish.CycleP07.O2b": {
+    "en": "cf24cc1e",
+    "pl": "Rany, aż tak trudno cię polubić?"
+  },
+  "RNPC.Karish.CycleP07.R1": {
+    "en": "74d63503",
+    "pl": "Hm? <i>Rolę</i>? A co <i>to</i> właściwie znaczy?"
+  },
+  "RNPC.Karish.CycleP07.R1a": {
+    "en": "ebd291c5",
+    "pl": "Sadzisz? Jak to, wodorosty? ...<i>Kukurydzę</i>? A co to, u licha, KUKURYDZA? Dziwnie brzmi!"
+  },
+  "RNPC.Karish.CycleP07.R1b": {
+    "en": "2673e4c8",
+    "pl": "Hę? A co jest złożonego w tym, że coś rośnie? Ciągle widzę, jak rosną wodorosty! Co może być bardziej złożone niż wodorosty? ...<i>Kukurydza</i>? A co to, u licha, KUKURYDZA? Dziwnie brzmi!"
+  },
+  "RNPC.Karish.CycleP07.R2": {
+    "en": "5bcea861",
+    "pl": "Nie, z nikim się nie zadaję. Moim najlepszym przyjacielem był brat, ale wyjechał i założył własną rodzinę. Chyba nawet nie zauważyłem, że nie znalazłem sobie nowego przyjaciela..."
+  },
+  "RNPC.Karish.CycleP07.R2a": {
+    "en": "6a8d0015",
+    "pl": "Co, naprawdę? SERIO? Super wieść, XX! No i nie muszę sam nikogo szukać! Postanowione. Od teraz ty i ja trzymamy się razem! Po tym wszystkim, co razem przeszliśmy, to chyba oczywiste, no nie?"
+  },
+  "RNPC.Karish.CycleP07.R2b": {
+    "en": "3994e393",
+    "pl": "NIE! Strasznie łatwo mnie polubić! Po prostu... Nikt tutaj... To dlatego, że... Grr! Kurczę, XX! Ty to umiesz zdenerwować!"
+  },
+  "RNPC.Karish.CycleP08.D": {
+    "en": "b68e3372",
+    "pl": "Umieram z głodu! Może powinienem popływać i znaleźć jakąś rybę."
+  },
+  "RNPC.Karish.CycleP08.O1": {
+    "en": "6148a12d",
+    "pl": "Ja zwykle łowię ryby wędką."
+  },
+  "RNPC.Karish.CycleP08.O1a": {
+    "en": "45d51e14",
+    "pl": "To chyba rzeczywiście wygodne."
+  },
+  "RNPC.Karish.CycleP08.O1b": {
+    "en": "af00193b",
+    "pl": "Złowię więcej ryb tym \"kijem ze sznurkiem\" niż ty."
+  },
+  "RNPC.Karish.CycleP08.O2": {
+    "en": "1bb15651",
+    "pl": "Co najbardziej lubisz jeść?"
+  },
+  "RNPC.Karish.CycleP08.O2a": {
+    "en": "81ba439e",
+    "pl": "Och, czyli lubisz świeżutkie ryby, co?"
+  },
+  "RNPC.Karish.CycleP08.O2b": {
+    "en": "9ffb7d5e",
+    "pl": "Surowa ryba? Fuj..."
+  },
+  "RNPC.Karish.CycleP08.R1": {
+    "en": "c65c006e",
+    "pl": "Hę? Aaa, chodzi ci o kij ze sznurkiem? Hah! Na dole nie potrzebujemy takich rzeczy. Kiedy <i>my</i> zgłodniejemy, po prostu łapiemy rybę prosto w wodzie! To o wiele lepsze niż kij ze sznurkiem."
+  },
+  "RNPC.Karish.CycleP08.R1a": {
+    "en": "5102521a",
+    "pl": "W Głębinach każdy uczy się łapać ryby. Albo nauczysz się polować, albo głodować! To twarda zasada, ale dzięki niej jakoś żyjemy."
+  },
+  "RNPC.Karish.CycleP08.R1b": {
+    "en": "00fdd9cd",
+    "pl": "O TAK?! Chętnie to zobaczę! Zróbmy kiedyś zawody, XX! Przekonamy się, kto jest mistrzem łapania ryb! Nie mogę się doczekać!"
+  },
+  "RNPC.Karish.CycleP08.R2": {
+    "en": "3ab109f7",
+    "pl": "No, ryby, to chyba jasne! <i>Patrzysz</i> w ogóle na mnie? Nikt nie kocha ryb bardziej niż ja! Chrupiące łuski, ciągnące się mięsko! Tylko nie psuj ich gotowaniem, fuj!"
+  },
+  "RNPC.Karish.CycleP08.R2a": {
+    "en": "7614652f",
+    "pl": "Właśnie!! Cieszę się, że rozumiesz, XX. Myślisz jak prawdziwe dziecko Głębin."
+  },
+  "RNPC.Karish.CycleP08.R2b": {
+    "en": "e7b7a272",
+    "pl": "Tak?! No i co z tego? Nie masz z tym chyba problemu, co?"
+  },
+  "RNPC.Karish.CycleP09.D": {
+    "en": "386fdfc4",
+    "pl": "Cieszę się, że uratowaliśmy miasto, ale odtąd jest nudno. A nuda jest do kitu!"
+  },
+  "RNPC.Karish.CycleP09.O1": {
+    "en": "feaa7a1c",
+    "pl": "Wolałbyś, żeby Głębiny Brinestone były w niebezpieczeństwie?"
+  },
+  "RNPC.Karish.CycleP09.O1a": {
+    "en": "2b29011e",
+    "pl": "Jak znowu zdarzy się coś \"ekscytującego\", będziemy czekać."
+  },
+  "RNPC.Karish.CycleP09.O1b": {
+    "en": "3c512bfd",
+    "pl": "Lepiej nudno i bezpiecznie niż ekscytująco i groźnie."
+  },
+  "RNPC.Karish.CycleP09.O2": {
+    "en": "13a59c9b",
+    "pl": "Nie martwisz się tym, co myślą o tobie inni w mieście?"
+  },
+  "RNPC.Karish.CycleP09.O2a": {
+    "en": "d39b31d1",
+    "pl": "Opinia jest ważna."
+  },
+  "RNPC.Karish.CycleP09.O2b": {
+    "en": "80ac66c0",
+    "pl": "Masz w sobie dużo pewności."
+  },
+  "RNPC.Karish.CycleP09.R1": {
+    "en": "c48a5f8b",
+    "pl": "Nie, no jasne, że nie! Po prostu wolę życie z odrobiną akcji. Trochę werwy, trochę emocji! Po co żyć, jak się cały dzień obija i nic nie robi?"
+  },
+  "RNPC.Karish.CycleP09.R1a": {
+    "en": "ff743743",
+    "pl": "<i>Będziemy</i>, co? Dobra! Podoba mi się to! No to do tego czasu znajdę sobie chyba coś innego. Może lepiej odpocznę, póki mogę, no nie?"
+  },
+  "RNPC.Karish.CycleP09.R1b": {
+    "en": "e11dd385",
+    "pl": "No coś ty, XX! Naprawdę tak myślisz? Ale życiem trzeba się cieszyć! Jak mam się nim cieszyć, kiedy cały dzień tylko się obijam?"
+  },
+  "RNPC.Karish.CycleP09.R2": {
+    "en": "29b1e97f",
+    "pl": "Nie, nigdy. ...A czemu? Powinienem? Mam wrażenie, że nie. Właściwie to jestem prawie pewien, że nie. Kogo obchodzi, co oni myślą?"
+  },
+  "RNPC.Karish.CycleP09.R2a": {
+    "en": "cd481288",
+    "pl": "Eee, takie nudy zostawię nudziarzom. Mam na głowie zbyt wiele, żeby w ogóle <i>myśleć</i> o tym, co ktoś o mnie myśli! No, może oprócz <i>ciebie</i>, XX."
+  },
+  "RNPC.Karish.CycleP09.R2b": {
+    "en": "077866b3",
+    "pl": "Mam na głowie zbyt wiele, żeby w ogóle <i>myśleć</i> o tym, co ktoś o mnie myśli! No, może oprócz <i>ciebie</i>, XX."
+  },
+  "RNPC.Karish.CycleP10.D": {
+    "en": "bb5f5abf",
+    "pl": "Nie widzę zbyt wielu łodzi, które by pływały do waszego Sun Haven i z powrotem. Coś jest u was nie tak?"
+  },
+  "RNPC.Karish.CycleP10.O1": {
+    "en": "53e719c9",
+    "pl": "Sun Haven ma teraz trochę złą passę."
+  },
+  "RNPC.Karish.CycleP10.O1a": {
+    "en": "3da3a779",
+    "pl": "Mam nadzieję, że się nie mylisz."
+  },
+  "RNPC.Karish.CycleP10.O1b": {
+    "en": "c2e5e5ce",
+    "pl": "Mam przeczucie, że idą dobre czasy."
+  },
+  "RNPC.Karish.CycleP10.O2": {
+    "en": "eea769ab",
+    "pl": "Obserwujesz Sun Haven?"
+  },
+  "RNPC.Karish.CycleP10.O2a": {
+    "en": "86499966",
+    "pl": "Sun Haven słynie jako legendarne miasteczko."
+  },
+  "RNPC.Karish.CycleP10.O2b": {
+    "en": "9f6f71ae",
+    "pl": "Serio nie masz pojęcia, że Sun Haven jest wyjątkowe?"
+  },
+  "RNPC.Karish.CycleP10.R1": {
+    "en": "925bb728",
+    "pl": "A, racja! Wasze miasteczko też zaatakowała taka sama dziwna ciemność, prawda?[]No, nie martw się! Złe czasy nie trwają wiecznie. Skoro pomagasz, to passa Sun Haven odmieni się RAZ A DOBRZE!"
+  },
+  "RNPC.Karish.CycleP10.R1a": {
+    "en": "dce99325",
+    "pl": "Ach, spokojnie! Na <i>pewno</i> się nie mylę! ...A przynajmniej tak mi się wydaje!"
+  },
+  "RNPC.Karish.CycleP10.R1b": {
+    "en": "dc933b17",
+    "pl": "TAK! Święta prawda! Jak to czujesz, to możesz sprawić, że tak będzie!"
+  },
+  "RNPC.Karish.CycleP10.R2": {
+    "en": "311b8c9e",
+    "pl": "No, tylko jego wody. Nawet z dna morza widzę statki w porcie w Sun Haven. Woda koło Sun Haven jest dziwnie cieplejsza... <i>bogatsza</i>. W Sun Haven jest coś wyjątkowego, to na pewno."
+  },
+  "RNPC.Karish.CycleP10.R2a": {
+    "en": "278bac2d",
+    "pl": "A ja NIGDY o nim nie słyszałem! Chyba mnóstwo rzeczy na świecie nas omija, jak nie mamy oczu szeroko otwartych, co?"
+  },
+  "RNPC.Karish.CycleP10.R2b": {
+    "en": "36a68b1a",
+    "pl": "No, yyy, nie. Chyba nie miałem. Przecież wiesz, że nie znam nikogo innego z Sun Haven."
+  },
+  "RNPC.Karish.Dating.Accept": {
+    "en": "91b49963",
+    "pl": "Czekaj, co? Ty i ja? Mamy CHODZIĆ ze sobą? ...Dobra! Zróbmy to, XX! Chodzić z kimś tak legendarnym jak ty to dla mnie zaszczyt!"
+  },
+  "RNPC.Karish.Dating.Decline": {
+    "en": "f201b64d",
+    "pl": "Hej, lubię cię, XX, ale może najpierw trochę lepiej się poznamy, co ty na to?[]<i>(Aby Karish zgodził się z tobą chodzić, musisz mieć u niego 10 serc!)</i>"
+  },
+  "RNPC.Karish.DeclineProposal.00": {
+    "en": "24d82d4f",
+    "pl": "Jesteś niesamowitą osobą, XX! Ale chyba jeszcze nie czuję tego samego co ty!"
+  },
+  "RNPC.Karish.DeclineProposal.01": {
+    "en": "fbc2c7da",
+    "pl": "TAK! JASNE, ŻE WEZMĘ Z TOBĄ ŚLUB![]...Czekaj! Przecież my już jesteśmy po ślubie, no nie?! Jak mogliśmy o tym zapomnieć?!?!"
+  },
+  "RNPC.Karish.DeclineProposal.02": {
+    "en": "69b9749f",
+    "pl": "Hę?! Przecież masz już z kimś ślub za sobą, XX. Jak można zapomnieć o czymś tak ważnym jak małżeństwo!"
+  },
+  "RNPC.Karish.GR.Birthday.00": {
+    "en": "26b54f72",
+    "pl": "Serio? W moje urodziny, XX? Słabo!"
+  },
+  "RNPC.Karish.GR.Birthday.01": {
+    "en": "698cc8b8",
+    "pl": "Hej, dzięki! Ostatnio prawie nic nie dostaję na urodziny!"
+  },
+  "RNPC.Karish.GR.Birthday.02": {
+    "en": "dfbcf794",
+    "pl": "Pamiętasz o moich urodzinach, XX? I masz dla mnie coś naprawdę fajnego! Super!"
+  },
+  "RNPC.Karish.GR.Birthday.03": {
+    "en": "7f73116a",
+    "pl": "NAPRAWDĘ masz dla mnie coś wyjątkowego w mój wyjątkowy dzień! Idziesz na CAŁOŚĆ, XX!!"
+  },
+  "RNPC.Karish.GR.Dislike.00": {
+    "en": "adeebe60",
+    "pl": "ITEM? Yyy, chyba dzięki!"
+  },
+  "RNPC.Karish.GR.Good.00": {
+    "en": "e4b4d564",
+    "pl": "ITEM? Łał, ale super! Wielkie dzięki, XX!"
+  },
+  "RNPC.Karish.GR.Like.00": {
+    "en": "1d7240ef",
+    "pl": "ITEM? Dla mnie? Fajnie, XX! Wielkie dzięki!"
+  },
+  "RNPC.Karish.GR.Love.00": {
+    "en": "fc4b2f4b",
+    "pl": "ITEM? Nie wierzę! Uwielbiam to, XX! Co za niesamowity prezent!"
+  },
+  "RNPC.Karish.GR.Unique.01": {
+    "en": "e7e8eb96",
+    "pl": "Łoo! Czy to dzięki temu wy, lądowcy, łapiecie tyle ryb?! Nie mogę się doczekać, aż to wypróbuję, XX! Dzięki!"
+  },
+  "RNPC.Karish.GR.Unique.02": {
+    "en": "db815d47",
+    "pl": "Nigdy nie widziałem, żeby karp wyglądał tak dobrze! Jak to się robi, że jest cały taki... chrupiący? Smakuje po prostu NIESAMOWICIE! Uwielbiam to!"
+  },
+  "RNPC.Karish.GR.Unique.03": {
+    "en": "6fb89e2e",
+    "pl": "Karp... z rusztu...? O tak!! Na powierzchni możecie rozpalać ogień! Ogień jest niesamowity! Ryby smakują dzięki niemu jeszcze lepiej!"
+  },
+  "RNPC.Karish.GR.Unique.04": {
+    "en": "4daea82c",
+    "pl": "Cała MISKA ryb?! Uwielbiam to!"
+  },
+  "RNPC.Karish.GR.Unique.05": {
+    "en": "e7c912c6",
+    "pl": "\"Nigiri z tuńczykiem\"? Rozumiem tylko słowo \"tuńczyk\", ale więcej wiedzieć nie muszę! Dzięki!"
+  },
+  "RNPC.Karish.GR.Unique.06": {
+    "en": "5c33dc46",
+    "pl": "Nigdy nie przyszło mi do głowy, żeby UPIEC tuńczyka! Głównie dlatego, że mieszkam pod wodą i w ogóle... Ale to niesamowity pomysł, XX! Dziękuję!"
+  },
+  "RNPC.Karish.GR.Unique.07": {
+    "en": "2f8516c6",
+    "pl": "Sashimi z tuńczyka? To jest \"sashi-mi\" czy \"sashi-tobie\"? Haha!! Łapiesz, XX? ...Eee, może zostawię żarty komuś, kto się na tym zna. W każdym razie dzięki za rybę!"
+  },
+  "RNPC.Karish.GR.Unique.08": {
+    "en": "9dbd2ed1",
+    "pl": "Musisz mnie kiedyś nauczyć tego \"rusztu\", XX! Świeże jedzenie jest świetne, ale to z rusztu jest NIESAMOWITE!"
+  },
+  "RNPC.Karish.GR.Unique.09": {
+    "en": "adf302b1",
+    "pl": "Łooooo, kraba da się zrolować? SUPER! Dziękuję!"
+  },
+  "RNPC.Karish.GR.Unique.10": {
+    "en": "c431740d",
+    "pl": "Łoo, ale MOCNA zbroja! Lepiej zacznę trenować, żeby nosić ją i nie iść na dno!"
+  },
+  "RNPC.Karish.GR.Unique.11": {
+    "en": "3cd43f1c",
+    "pl": "Kurczę, to jest ostrzejsze niż wszystkie korale, jakie znalazłem. Będzie mi się tym świetnie machać! Dzięki!"
+  },
+  "RNPC.Karish.GR.Unique.12": {
+    "en": "fee4d3bc",
+    "pl": "O tak, SIECI! Zapomniałem, że można nimi złapać MASĘ ryb! Dzięki, XX!"
+  },
+  "RNPC.Karish.GR.Unique.13": {
+    "en": "4f6f0fa9",
+    "pl": "To mi pomoże łapać ryby? Niesamowite! Dziękuję, że się ze mną dzielisz, XX!"
+  },
+  "RNPC.Karish.GR.Unique.14": {
+    "en": "6442dd33",
+    "pl": "Nie ma nic lepszego niż wielki, soczysty karp! Dzięki!"
+  },
+  "RNPC.Karish.GR.Unique.15": {
+    "en": "eaf813dd",
+    "pl": "Nie ma nic lepszego niż wielki, soczysty tuńczyk! No... Może oprócz karpia! Ale i tak dzięki!"
+  },
+  "RNPC.Karish.GR.Unique.16": {
+    "en": "18c8aa1a",
+    "pl": "Ale okoń! Dzięki!"
+  },
+  "RNPC.Karish.GR.Unique.17": {
+    "en": "dd2d8c82",
+    "pl": "Super, KOCHAM te maluchy! Dzięki![]<i>Karish... zjada przy tobie robaka jak ziarenko prażonej kukurydzy...</i>"
+  },
+  "RNPC.Karish.GR.Unique.18": {
+    "en": "a350ce05",
+    "pl": "Łał, to zbroja lądowców? Chcę zobaczyć, jak sprawdzi się w walce!"
+  },
+  "RNPC.Karish.GR.Unique.19": {
+    "en": "f2033b56",
+    "pl": "Czyli ludzie na powierzchni robią broń z metalu? Niesamowite! Czas sprawdzić, co to cacko potrafi!"
+  },
+  "RNPC.Karish.GR.Unique.20": {
+    "en": "6204011f",
+    "pl": "Ale to przepysznie pachnie! Założę się, że zwabi najróżniejsze ryby! Dzięki!"
+  },
+  "RNPC.Karish.GR.Unique.21": {
+    "en": "9a0c2334",
+    "pl": "\"Stępiony\" miecznik? No tak, bo wcześniej walnąłem go pięścią w pysk! Co za przypadek, że trafiła ci się akurat ta ryba, którą walnąłem, ha!"
+  },
+  "RNPC.Karish.GR.Unique.22": {
+    "en": "4a44eabf",
+    "pl": "KOCHAM je! Najlepsze jest to, jak ta żelazna głowa łamie mi zęby! Nic tak nie chrupie!"
+  },
+  "RNPC.Karish.GR.Unique.23": {
+    "en": "1fb65da1",
+    "pl": "Hej, nawet jak na karpia wygląda nieźle. Dzięki!"
+  },
+  "RNPC.Karish.GR.Unique.24": {
+    "en": "20a4c711",
+    "pl": "Nigdy nie odmawiam dobrego łososia! Złego zresztą też nie!"
+  },
+  "RNPC.Karish.GR.Unique.25": {
+    "en": "e33e9703",
+    "pl": "Fuj... Co to? Z wody powinno się wyławiać tylko... no, ryby!"
+  },
+  "RNPC.Karish.GR.Unique.26": {
+    "en": "b1fcada0",
+    "pl": "Łał, to cuchnie jeszcze gorzej, kiedy jest ciepłe! Nie, dzięki!"
+  },
+  "RNPC.Karish.GR.Unique.27": {
+    "en": "437b4a71",
+    "pl": "Hę? Bez robaków? Fuj..."
+  },
+  "RNPC.Karish.GR.Unique.28": {
+    "en": "9043b31e",
+    "pl": "Ooo, to jakaś fajna metalowa ryba?[]<i>Karish próbuje odgryźć wielki kawał puszki...</i>[]...Yyy... Ohyda! To zwykły śmieć, XX! Czemu mi to dajesz?!"
+  },
+  "RNPC.Karish.GR.Unique.29": {
+    "en": "8df5fecd",
+    "pl": "O kurczę, XX... Lubię ryby, ale ta jest zbyt słodka, żeby ją zjeść!"
+  },
+  "RNPC.Karish.GR.Unique.30": {
+    "en": "214bea62",
+    "pl": "Fuj... Sum smakuje jak ziemia!"
+  },
+  "RNPC.Karish.GR.Unique.31": {
+    "en": "c03be8ae",
+    "pl": "Eee... Nie przepadam za kotami, XX. Nie, dzięki!"
+  },
+  "RNPC.Karish.GR.Unique.32": {
+    "en": "38fb519d",
+    "pl": "C-czemu ktoś w ogóle miałby dawać to do ryby? Ohyda!"
+  },
+  "RNPC.Karish.GR.Unique.33": {
+    "en": "70fa91ba",
+    "pl": "Hę? Czy ja ci wyglądam na kota, XX??"
+  },
+  "RNPC.Karish.GR.Unique.34": {
+    "en": "1a4f2d9e",
+    "pl": "Nie sądziłem, że sum może być jeszcze gorszy... A potem dajesz mi coś takiego! Fuj!"
+  },
+  "RNPC.Karish.GR.Unique.35": {
+    "en": "34201c3e",
+    "pl": "Yyy, XX... Lepiej... Odłóż ten kamień... Nie, nie chcę go! Kurczę, trzymaj to z dala ode mnie! Wy tam na powierzchni nie wiecie, że takich rzeczy się nie dotyka?"
+  },
+  "RNPC.Karish.GR.Unique.36": {
+    "en": "6a1cb647",
+    "pl": "Hej! Czekaj, chciałem, żeby to było <i>twoje</i>! A może... Jest dla ciebie aż zbyt super?! Heh, rozumiem. Spokojnie, przechowam to, aż przyjdzie pora!"
+  },
+  "RNPC.Karish.GR.Unique.37": {
+    "en": "a3eaf191",
+    "pl": "O-o, nie podoba ci się pierścionek ode mnie? Kurczę! Myślałem, że wybrałem coś naprawdę dobrego! No cóż. Kiedyś znowu weźmiemy ślub i następnym razem mi się uda!"
+  },
+  "RNPC.Karish.GR.Unique.38": {
+    "en": "c49580cb",
+    "pl": "Hę? O, te kwiaty wyrosły na powierzchni, prawda? Fajnie! Chętnie je wezmę, XX, dzięki!"
+  },
+  "RNPC.Karish.GR.Unique.39": {
+    "en": "1c26a554",
+    "pl": "To jest cięższe niż megajeżowiec! Lepiej od razu zacznę z tym trenować, bo inaczej nigdy nie nauczę się porządnie tym machać!"
+  },
+  "RNPC.Karish.Likes": {
+    "en": "93737d89",
+    "pl": "Karp, smażony karp, karp z rusztu, srebrny karp, okoń morski, stępiony miecznik, żelaznogłowy jesiotr, łosoś, tuńczyk, pieczony tuńczyk, sashimi z tuńczyka, nigiri z tuńczykiem, poke bowl, krab z rusztu, rolka z krabem, adamantowy napierśnik, żelazny napierśnik, miedziany napierśnik, adamantowy miecz, żelazny miecz, miedziany miecz, duża sieć rybacka, mała sieć rybacka, wędkarski totem, księga umiejętności wędkarstwa, podstawowa wędka, bardzo dobra wędka, zaczarowana wędka, robak, legendarna przynęta na ryby, słodka przynęta na ryby i spławik domowej roboty"
+  },
+  "RNPC.Karish.MLP": {
+    "en": "e50ab40e",
+    "pl": "Nie mam pojęcia, co to jest, XX! Ale mówisz, że mam to wypić? Dobra! Na pewno bardzo mi to pomoże! No to siup![]<i>Karish wypija miksturę... i zapomina o całym waszym związku!</i>[]Łał! Czemu ja to wypiłem? Okropny smak! Dzięki za to paskudztwo, XX!"
+  },
+  "RNPC.Karish.MLP.Married": {
+    "en": "7e86a7e1",
+    "pl": "Nie mam pojęcia, co to jest, XX! Ale mówisz, że mam to wypić? Dobra! Na pewno bardzo mi to pomoże! No to siup![]<i>Karish wypija miksturę... i zapomina o całym waszym małżeństwie!</i>[]Łał! Czemu ja to wypiłem? Okropny smak! I czemu boli mnie palec? Hę? Obrączka? Skąd się tu wzięła? W każdym razie dzięki za to paskudztwo, XX!"
+  },
+  "RNPC.Karish.OL.Dating1": {
+    "en": "422d80ca",
+    "pl": "Musimy znowu połączyć siły, XX? Proszę, powiedz, że tak!"
+  },
+  "RNPC.Karish.OL.Dating2": {
+    "en": "5fd8c50e",
+    "pl": "Stoję za tobą murem, XX. Kiedy tylko mnie potrzebujesz i gdziekolwiek idziesz!"
+  },
+  "RNPC.Karish.OL.Dating3": {
+    "en": "63ab26c8",
+    "pl": "Nie mogę przestać o tobie myśleć, XX! Hę? \"Obsesja\"? Tak, to dobre słowo!"
+  },
+  "RNPC.Karish.OL.Dating4": {
+    "en": "c5309597",
+    "pl": "Woda jest zawsze cieplejsza, kiedy tu jesteś, XX!"
+  },
+  "RNPC.Karish.OL.Dating5": {
+    "en": "9e689dec",
+    "pl": "Czekaj, muszę znowu zrobić ci oględziny. ...Dobra, jeszcze raz. ...Czekaj, ostatni. Co? No coś ty, to wcale nie jest \"tylko wymówka, żeby się na ciebie gapić\"!"
+  },
+  "RNPC.Karish.OL.Fall1": {
+    "en": "893e6768",
+    "pl": "Hej, możecie postarać się nie wrzucać nam liści do wody?"
+  },
+  "RNPC.Karish.OL.Fall2": {
+    "en": "797534c9",
+    "pl": "Koral przybiera jesienią niesamowite kolory."
+  },
+  "RNPC.Karish.OL.Fall3": {
+    "en": "0ebb1650",
+    "pl": "Kogo ja widzę, XX, żywa legenda tych stron. Co cię sprowadza znowu do Brinestone?"
+  },
+  "RNPC.Karish.OL.Fall4": {
+    "en": "412624db",
+    "pl": "Nie mów, że znowu zdarzyła się katastrofa, XX! O? Nie zdarzyła się. Szkoda."
+  },
+  "RNPC.Karish.OL.Fall5": {
+    "en": "d099435a",
+    "pl": "Mam ochotę potrenować! Masz ochotę potrenować, XX?"
+  },
+  "RNPC.Karish.OL.MarriedFall1": {
+    "en": "59f25d12",
+    "pl": "Kiedy tylko cię widzę, czuję się, jakbym zakochiwał się od nowa! Uwielbiam to!"
+  },
+  "RNPC.Karish.OL.MarriedFall2": {
+    "en": "4476d7a5",
+    "pl": "Widziałem kawałek korala, który wyglądał zupełnie jak ty, XX! No, przynajmniej <i>moim</i> zdaniem."
+  },
+  "RNPC.Karish.OL.MarriedFall3": {
+    "en": "95de3c48",
+    "pl": "Powinniśmy razem popływać, XX!"
+  },
+  "RNPC.Karish.OL.MarriedFall4": {
+    "en": "19251eed",
+    "pl": "Na twój widok serce pracuje mi po godzinach, XX!"
+  },
+  "RNPC.Karish.OL.MarriedFall5": {
+    "en": "d84b919a",
+    "pl": "Nieważne, jak bardzo powietrze wysusza mi skórę! Nigdzie się bez ciebie nie ruszam, XX."
+  },
+  "RNPC.Karish.OL.MarriedSpring1": {
+    "en": "0e823dd0",
+    "pl": "Będziemy najlepszą drużyną w dziejach, XX! Ja i ty!"
+  },
+  "RNPC.Karish.OL.MarriedSpring2": {
+    "en": "59432944",
+    "pl": "Masz mnie całego w garści, XX. Nikomu nie ufam tak jak tobie!"
+  },
+  "RNPC.Karish.OL.MarriedSpring3": {
+    "en": "b879e34e",
+    "pl": "Czemu się tak na mnie gapisz, XX? Robisz MI oględziny?!"
+  },
+  "RNPC.Karish.OL.MarriedSpring4": {
+    "en": "19b74175",
+    "pl": "Od pierwszej chwili wiedziałem, że masz w sobie coś wyjątkowego, XX."
+  },
+  "RNPC.Karish.OL.MarriedSpring5": {
+    "en": "3ccabce7",
+    "pl": "Jestem z tobą na całe życie, XX!"
+  },
+  "RNPC.Karish.OL.MarriedSummer1": {
+    "en": "3745c214",
+    "pl": "Latem jeszcze trudniej wciągać powietrze, ale to niska cena za czas z tobą, XX!"
+  },
+  "RNPC.Karish.OL.MarriedSummer2": {
+    "en": "013bf279",
+    "pl": "Nigdy nie zauważyłem, jak jasno świeci latem słońce na wodzie. Jak to możliwe, że nie oślepia cię za każdym razem, kiedy na nią patrzysz?!"
+  },
+  "RNPC.Karish.OL.MarriedSummer3": {
+    "en": "364516b8",
+    "pl": "Czy małżeństwo jest dla ciebie tak super jak dla mnie, XX?"
+  },
+  "RNPC.Karish.OL.MarriedSummer4": {
+    "en": "1f958cb5",
+    "pl": "Chodźmy kiedyś razem potrenować!"
+  },
+  "RNPC.Karish.OL.MarriedSummer5": {
+    "en": "bc49beca",
+    "pl": "Następny zły gość, który się tu pokaże, dostanie ŁOMOT, no nie, XX?"
+  },
+  "RNPC.Karish.OL.MarriedWinter1": {
+    "en": "a72569a5",
+    "pl": "Woda jest zimna, ale moje serce jest gorące, XX!"
+  },
+  "RNPC.Karish.OL.MarriedWinter2": {
+    "en": "14a30d30",
+    "pl": "Razem na zawsze, XX. No nie?"
+  },
+  "RNPC.Karish.OL.MarriedWinter3": {
+    "en": "1a4e53cf",
+    "pl": "Podobno każdy płatek śniegu jest wyjątkowy... Ale... Przecież wszystkie są malutkie, skąd to niby wiadomo?!"
+  },
+  "RNPC.Karish.OL.MarriedWinter4": {
+    "en": "06450ee1",
+    "pl": "Czy jestem teraz trochę zimny, XX? Masz, weź mnie za rękę i powiedz, co myślisz!"
+  },
+  "RNPC.Karish.OL.MarriedWinter5": {
+    "en": "6b30ecae",
+    "pl": "Od myślenia boli mnie mózg, więc dobrze, że nad tobą nie musiałem się zastanawiać!"
+  },
+  "RNPC.Karish.OL.Platonic1": {
+    "en": "3269842c",
+    "pl": "Napniemy kiedyś razem mięśnie, XX?"
+  },
+  "RNPC.Karish.OL.Platonic2": {
+    "en": "6537bd99",
+    "pl": "Trenujesz ostatnio? Widać po tobie formę!"
+  },
+  "RNPC.Karish.OL.Platonic3": {
+    "en": "9bfdec95",
+    "pl": "OGROMNA fala wyrzuciła mnie niedawno wysoko nad wodę, ale to nic. Upadek złagodził mi kawał korala."
+  },
+  "RNPC.Karish.OL.Platonic4": {
+    "en": "26fc4fa2",
+    "pl": "Hej, dziwne pytanie, ale... Czy to ci wygląda na gnicie płetw? O, to tylko kawałek wodorostu? Hah, mój błąd!"
+  },
+  "RNPC.Karish.OL.Platonic5": {
+    "en": "bc77840b",
+    "pl": "Za dużo dziś piasku w wodzie. Wszystko mnie od niego swędzi..."
+  },
+  "RNPC.Karish.OL.Spring1": {
+    "en": "4f9df23a",
+    "pl": "Hej, stań na chwilę! Robię ci swoje słynne oględziny! ...Dobra, w porządku."
+  },
+  "RNPC.Karish.OL.Spring2": {
+    "en": "10ca6c0b",
+    "pl": "Widujesz ostatnio jakieś rozszalałe morskie potwory, którym trzeba spuścić łomot?"
+  },
+  "RNPC.Karish.OL.Spring3": {
+    "en": "76b6615a",
+    "pl": "Co to?! ...A, tylko kawałek wyrzuconego drewna."
+  },
+  "RNPC.Karish.OL.Spring4": {
+    "en": "9c529eba",
+    "pl": "Jakby co, to po prostu daj mi znać!"
+  },
+  "RNPC.Karish.OL.Spring5": {
+    "en": "b602ecb3",
+    "pl": "Zjadłbym teraz rybę. Świeżutką, jeszcze się wijącą!"
+  },
+  "RNPC.Karish.OL.Spring6": {
+    "en": "13be46eb",
+    "pl": "Czujesz ten zapach w wodzie, XX? Meduzy wędrują, to na pewno wiosna!"
+  },
+  "RNPC.Karish.OL.Spring7": {
+    "en": "fc410a79",
+    "pl": "O tej porze roku woda jest zawsze taka świeża i czysta. Uwielbiam to!"
+  },
+  "RNPC.Karish.OL.Summer1": {
+    "en": "3451c89c",
+    "pl": "Letni upał czuć aż na dnie morza!"
+  },
+  "RNPC.Karish.OL.Summer2": {
+    "en": "628d7a5b",
+    "pl": "O tej porze roku woda robi się dla mnie za ciepła."
+  },
+  "RNPC.Karish.OL.Summer3": {
+    "en": "75de4c96",
+    "pl": "Sezon na tuńczyki! Łap harpun i chodźmy parę upolować!"
+  },
+  "RNPC.Karish.OL.Summer4": {
+    "en": "7aaef585",
+    "pl": "AUĆ. Ugryzłem się w język!"
+  },
+  "RNPC.Karish.OL.Summer5": {
+    "en": "f9b4a25f",
+    "pl": "Łatwo poznać, że na górze jest lato. Wszystkie małe krewetki wychodzą i zjadają plankton, który rośnie przy powierzchni!"
+  },
+  "RNPC.Karish.OL.Winter1": {
+    "en": "4e884034",
+    "pl": "Od zimowego chłodu zawsze chce mi się przyspieszyć! Krew musi krążyć, żeby było mi ciepło!"
+  },
+  "RNPC.Karish.OL.Winter2": {
+    "en": "519ba6b1",
+    "pl": "Myślałem, że widzę płatek śniegu, ale to była tylko rybia łuska."
+  },
+  "RNPC.Karish.OL.Winter3": {
+    "en": "746c317a",
+    "pl": "Dzieci uwielbiają o tej porze roku lepić piaskowe bałwany. Hę? Dzieci na lądzie lepią je ze \"śniegu\"? To najdziwniejsza rzecz, jaką słyszałem!"
+  },
+  "RNPC.Karish.OL.Winter4": {
+    "en": "dda0adfd",
+    "pl": "Zimą lewiatany zwykle zapadają w sen, ale budzą się, kiedy zgłodnieją!"
+  },
+  "RNPC.Karish.OL.Winter5": {
+    "en": "f0d2b14f",
+    "pl": "Nie przejmuj się mną, XX! Po prostu wypatruję niebezpieczeństw."
+  },
+  "RNPC.Karish.RejectGift.R1": {
+    "en": "40440ae5",
+    "pl": "To nie pora na prezenty, XX! Miej oczy szeroko otwarte!"
+  }
+}

@@ -1,0 +1,1530 @@
+{
+  "RNPC.Iris.AcceptProposal": {
+    "en": "ea9d3b56",
+    "pl": "Oświadczasz mi się?? Och... Przepraszam, po prostu zupełnie się tego nie spodziewałam.[]...Odpowiedź brzmi \"tak\", to oczywiste! Wiem, że wolisz ślub w Sun Haven, więc porozmawiam z waszą Arcymaginią, żeby wszystko przygotowała. Po prostu przyjdź tam jutro o 16:00. Ach, jakie to ekscytujące!"
+  },
+  "RNPC.Iris.Cycle00.D": {
+    "en": "24685024",
+    "pl": "O? Przepraszam, trochę się zdziwiłam. Nie mamy tu zbyt wielu nowych twarzy. Nazywam się Iris."
+  },
+  "RNPC.Iris.Cycle00.O1": {
+    "en": "4b73798e",
+    "pl": "Nie chcę cię straszyć. Jestem XX."
+  },
+  "RNPC.Iris.Cycle00.R1": {
+    "en": "2ccb14c0",
+    "pl": "XX, ciekawe imię. Jeśli nikt jeszcze tego nie powiedział, witaj w Nel'Vari."
+  },
+  "RNPC.Iris.Cycle01.D": {
+    "en": "fde4b780",
+    "pl": "Przypomnij mi, masz na imię XX? Nie chcę być niegrzeczna, po prostu mam wiele na głowie.[]Masz do mnie jakieś pytanie?"
+  },
+  "RNPC.Iris.Cycle01.O1a": {
+    "en": "fb53950b",
+    "pl": "Czemu chciałaś zostać zaklinaczką?"
+  },
+  "RNPC.Iris.Cycle01.O1b": {
+    "en": "cecad96f",
+    "pl": "Jak twoja magia ułatwia życie?"
+  },
+  "RNPC.Iris.Cycle01.O2": {
+    "en": "f234af9f",
+    "pl": "Masz błogosławieństwo Nivary?"
+  },
+  "RNPC.Iris.Cycle01.O2a": {
+    "en": "196b6ef3",
+    "pl": "Może warto ją zbadać."
+  },
+  "RNPC.Iris.Cycle01.O2b": {
+    "en": "e96c7b44",
+    "pl": "Twoja magia na pewno też jest potężna."
+  },
+  "RNPC.Iris.Cycle01.R1": {
+    "en": "e0652d75",
+    "pl": "Jestem zaklinaczką, więc używam magii, żeby ułatwiać życie. Przynajmniej taki jest zamysł... Heh, czasem moje eksperymenty dają niespodziewane wyniki."
+  },
+  "RNPC.Iris.Cycle01.R1a": {
+    "en": "23bd3d96",
+    "pl": "Ojej, to poważne pytanie. Natura i magia to takie ogromne dziedziny wiedzy, a tu szansa, żeby połączyć jedno z drugim... Kto by się temu oparł??"
+  },
+  "RNPC.Iris.Cycle01.R1b": {
+    "en": "74996c6a",
+    "pl": "Głównie wspieram ekosystem: dbam, żeby rośliny żyły przez cały rok, sprawiam, że drzewa wyrastają ze skał, tego typu rzeczy.[]No i teraz zawsze jest sezon na moje ulubione jagody!"
+  },
+  "RNPC.Iris.Cycle01.R2": {
+    "en": "d060fc35",
+    "pl": "Och, tak, to niezwykle fascynujące. Skoro już mowa o mocy, to jej magii nawet nie zaczynam rozumieć. Ale tego można się chyba spodziewać po mocy smoka."
+  },
+  "RNPC.Iris.Cycle01.R2a": {
+    "en": "45062952",
+    "pl": "Są granice, których nie powinni przekraczać nawet badacze. Jako zaklinaczka z zasadami odmawiam prowadzenia badań nad Nivarą. Jej magia nie jest dla nas."
+  },
+  "RNPC.Iris.Cycle01.R2b": {
+    "en": "a084eb04",
+    "pl": "Och, dzięki! Moje zaklęcia może nie dorównują zaklęciom Nivary, ale spełniają swoje zadanie."
+  },
+  "RNPC.Iris.Cycle02.D": {
+    "en": "a0def527",
+    "pl": "Dobrze cię znów widzieć, XX. Cieszę się, że masz czas akurat teraz, między moimi projektami. Zaklinanie to pracochłonne zajęcie, wiesz?"
+  },
+  "RNPC.Iris.Cycle02.O1a": {
+    "en": "7c646fff",
+    "pl": "To brzmi jak jeszcze więcej pracy."
+  },
+  "RNPC.Iris.Cycle02.O1b": {
+    "en": "75ede041",
+    "pl": "Co znaczy \"wielkie odkrycie\"? Brzmi ciekawie!"
+  },
+  "RNPC.Iris.Cycle02.O2": {
+    "en": "79870e33",
+    "pl": "Co robiłabyś, gdybyś nie była zaklinaczką?"
+  },
+  "RNPC.Iris.Cycle02.O2a": {
+    "en": "424cd625",
+    "pl": "To chyba nie było aż tak przewidywalne, jak myślisz."
+  },
+  "RNPC.Iris.Cycle02.O2b": {
+    "en": "d9f3f8c0",
+    "pl": "Oczywiście, to było zupełnie do przewidzenia!"
+  },
+  "RNPC.Iris.Cycle02.R1": {
+    "en": "40944c1b",
+    "pl": "Zawsze staram się uczyć, ile mogę, więc czytam mnóstwo książek. Czasem trafię na coś, co prowadzi do wielkiego odkrycia!"
+  },
+  "RNPC.Iris.Cycle02.R1a": {
+    "en": "d4f8efdd",
+    "pl": "Naprawdę? Moim zdaniem to świetna zabawa. Może i pracuję za dużo... iii już zdecydowałam, że nic mnie to nie obchodzi."
+  },
+  "RNPC.Iris.Cycle02.R1b": {
+    "en": "dd6e0598",
+    "pl": "Cóż, wymyśliłam, jak zrobić ognioodporne kwiaty. O, a w zeszłym roku udało mi się stworzyć ciekawe serum, które podwaja liczbę korzeni rośliny! To było coś.[]Czy ja się przechwalam? Mam wrażenie, że się przechwalam."
+  },
+  "RNPC.Iris.Cycle02.R2": {
+    "en": "3541ac08",
+    "pl": "To proste. Na pewno zajęłabym się obróbką drewna. Wiem, przewidywalna odpowiedź."
+  },
+  "RNPC.Iris.Cycle02.R2ab": {
+    "en": "d645f51c",
+    "pl": "Och, naprawdę? Wielu Elfów pracuje w drewnie. Dla mnie to po prostu kolejny sposób, żeby być blisko natury.[]Czuję z nią więź, kiedy zaklinam, ale przy drewnie jest inaczej. Czuć je pod palcami i razem z nim tworzyć coś pięknego... To po prostu co innego."
+  },
+  "RNPC.Iris.Cycle03.D": {
+    "en": "449b1afe",
+    "pl": "Hej, XX. Masz ochotę chwilę porozmawiać? Robię sobie przerwę od stołu zaklinania."
+  },
+  "RNPC.Iris.Cycle03.O1": {
+    "en": "2965dbc1",
+    "pl": "Tyle zaklinasz, kiedy znajdujesz czas na obróbkę drewna?"
+  },
+  "RNPC.Iris.Cycle03.O1a": {
+    "en": "2f3a9dfd",
+    "pl": "Twoje szczęście jest ważne, Iris. Jeśli cieszy cię rzeźbienie, to rzeźb!"
+  },
+  "RNPC.Iris.Cycle03.O1b": {
+    "en": "af9e30d9",
+    "pl": "Ważne, żeby stawiać potrzeby swoich ludzi ponad własnymi."
+  },
+  "RNPC.Iris.Cycle03.O2": {
+    "en": "7dbe7bd8",
+    "pl": "Czy twoja broszka też jest zaczarowana?"
+  },
+  "RNPC.Iris.Cycle03.O2a": {
+    "en": "f04eb98f",
+    "pl": "To piękna tradycja, a starszy świetnie wybrał!"
+  },
+  "RNPC.Iris.Cycle03.O2b": {
+    "en": "67486f18",
+    "pl": "Brzmi to bardzo oficjalnie. Czy to coś wielkiego?"
+  },
+  "RNPC.Iris.Cycle03.R1": {
+    "en": "7d70d6ba",
+    "pl": "Przyznaję, że to trudne. Nie ćwiczę rzeźbienia tyle, ile powinnam.[]Może dlatego, że jako zaklinaczka pracuję dla dobra wszystkich, a rzeźbię tylko dla siebie. "
+  },
+  "RNPC.Iris.Cycle03.R1a": {
+    "en": "40812556",
+    "pl": "To naprawdę daje mi szczęście. Może rzeczywiście powinnam poświęcać drewnu więcej czasu. Dzięki, XX, pomyślę o tym!"
+  },
+  "RNPC.Iris.Cycle03.R1b": {
+    "en": "ce1c29dc",
+    "pl": "Naprawdę tak myślisz? Hm. Możesz mieć rację. Może powinnam porozmawiać o tym ze starszym..."
+  },
+  "RNPC.Iris.Cycle03.R2": {
+    "en": "8c207fdf",
+    "pl": "To stare cacko? Heh, wcale nie. Dostałam ją od starszego Elfów.[]Większość Elfów dostaje od starszego coś takiego, gdy wybiera zawód. Noszę ją tylko dlatego, że jest ładna."
+  },
+  "RNPC.Iris.Cycle03.R2a": {
+    "en": "c8746702",
+    "pl": "Tak uważasz? Na początku nie byłam nią zachwycona, ale w końcu do mnie przyrosła. Dosłownie. Sprawiłam, że wrosła mi w ubranie, więc nie muszę się martwić, że się odepnie."
+  },
+  "RNPC.Iris.Cycle03.R2b": {
+    "en": "834e8c68",
+    "pl": "Chyba nie, ale ja też niezbyt ściśle trzymam się tradycji. To znaczy, nasza kultura jest ważna i w ogóle, ale nigdy nie odtrąciłabym kogoś za to, że nie nosi broszki."
+  },
+  "RNPC.Iris.Cycle04.D": {
+    "en": "b5194878",
+    "pl": "XX, witaj znowu. Piękny dzień w Nel'Vari, prawda?"
+  },
+  "RNPC.Iris.Cycle04.O1": {
+    "en": "69dc63e4",
+    "pl": "Tutaj chyba każdy dzień jest piękny."
+  },
+  "RNPC.Iris.Cycle04.O1a": {
+    "en": "62813bb2",
+    "pl": "Bo ja wiem. Rośliny wcale nie są dużo lepsze."
+  },
+  "RNPC.Iris.Cycle04.O1b": {
+    "en": "191f9f55",
+    "pl": "Życie bez roślin i zwierząt dookoła to nie dla mnie."
+  },
+  "RNPC.Iris.Cycle04.O2": {
+    "en": "a18d1dec",
+    "pl": "Lubisz mieszkać w Nel'Vari, Iris?"
+  },
+  "RNPC.Iris.Cycle04.O2a": {
+    "en": "0d20c79b",
+    "pl": "Czemu to idealne miejsce do twojej pracy?"
+  },
+  "RNPC.Iris.Cycle04.O2b": {
+    "en": "de33802d",
+    "pl": "Wygląda na to, że praca jest dla ciebie najważniejsza, co?"
+  },
+  "RNPC.Iris.Cycle04.R1": {
+    "en": "1fb44b31",
+    "pl": "Masz rację, mamy wielkie szczęście. Słyszałam o takich stronach świata, gdzie w ogóle nie ma roślin, tylko wielkie równiny pełne skał i piasku. Nigdy tego nie widziałam, ale brzmi strasznie!"
+  },
+  "RNPC.Iris.Cycle04.R1a": {
+    "en": "94528257",
+    "pl": "Co... ale... rośliny są O WIELE lepsze od kamieni! Dają nam jedzenie i powietrze, a kamienie dają nam tylko... jeszcze więcej kamieni.[]Uf, po tym muszę ochłonąć."
+  },
+  "RNPC.Iris.Cycle04.R1b": {
+    "en": "65b39601",
+    "pl": "Czuję dokładnie to samo. Gdy otaczasz się życiem, samo życie staje się słodsze. Tak mi powiedziała Nivara."
+  },
+  "RNPC.Iris.Cycle04.R2": {
+    "en": "b5456a45",
+    "pl": "Jasne, że tak. To idealne miejsce do mojej pracy."
+  },
+  "RNPC.Iris.Cycle04.R2a": {
+    "en": "f597bc51",
+    "pl": "Moje zaklinanie zaciera granicę między naturą a magią. Nel'Vari robi coś podobnego, tylko z Elfami. W pewnym sensie samo Nel'Vari jest jak jeden wielki naturalny eksperyment."
+  },
+  "RNPC.Iris.Cycle04.R2b": {
+    "en": "3e448cb7",
+    "pl": "Zaklinanie to całe moje życie. To praca skomplikowana i piękna... ale czasem tak się na niej skupiam, że zapominam o innych rzeczach. Na przykład dziś nie pamiętam, czy coś w ogóle jadłam![]Chętnie zjadłabym teraz makaron. Na placu jest sklep, który robi mój ulubiony ostry ramen.[]Jeśli idziesz na plac, to może weźmiesz mi miskę?? Z góry dzięki!"
+  },
+  "RNPC.Iris.Cycle05.D": {
+    "en": "8aea69e4",
+    "pl": "Nigdy ci tego nie mówiłam, ale bardzo mi imponuje, że udało ci się trafić do NelVari!"
+  },
+  "RNPC.Iris.Cycle05.O1": {
+    "en": "a77db1ab",
+    "pl": "Często bywasz poza Nel'Vari?"
+  },
+  "RNPC.Iris.Cycle05.O1a": {
+    "en": "3d579c3b",
+    "pl": "Świat jest wielki, to może przytłaczać."
+  },
+  "RNPC.Iris.Cycle05.O1b": {
+    "en": "6999b0f5",
+    "pl": "To niemądre, powinnaś zwiedzać świat."
+  },
+  "RNPC.Iris.Cycle05.O2": {
+    "en": "1525134e",
+    "pl": "Co myślisz o tym, że Nel'Vari jest takie tajemnicze?"
+  },
+  "RNPC.Iris.Cycle05.O2a": {
+    "en": "9fbeefa0",
+    "pl": "Boisz się, że to się powtórzy?"
+  },
+  "RNPC.Iris.Cycle05.O2b": {
+    "en": "d740c64a",
+    "pl": "W takim razie to ma sens, że się ukrywacie."
+  },
+  "RNPC.Iris.Cycle05.R1": {
+    "en": "0b91a2b7",
+    "pl": "Głównie po to, żeby zbierać różne rośliny. Ale nie lubię oddalać się zbyt daleko. Im dalej jestem od Nel'Vari, tym bardziej się niepokoję. Nie umiem tego dobrze wyjaśnić, ale czuję się jak na widelcu."
+  },
+  "RNPC.Iris.Cycle05.R1a": {
+    "en": "d35f85a4",
+    "pl": "Tak, coś w tym rodzaju. Miło, że to rozumiesz, nawet jeśli ja sama nie do końca to rozumiem."
+  },
+  "RNPC.Iris.Cycle05.R1b": {
+    "en": "5e596862",
+    "pl": "Moim zdaniem to wcale nie jest niemądre. Jestem tu szczęśliwa, więc po co mam stąd wyjeżdżać?"
+  },
+  "RNPC.Iris.Cycle05.R2": {
+    "en": "c24f7293",
+    "pl": "Szczerze mówiąc, uważam, że to trochę przesada. Ale starszy może ci opowiedzieć o dawnych intruzach. Nasza kultura była podobno kiedyś bliska zagłady.[]To przerażające rzeczy, więc rozumiem, czemu teraz jesteśmy ostrożni."
+  },
+  "RNPC.Iris.Cycle05.R2a": {
+    "en": "21263228",
+    "pl": "Nie, nie boję się. Brak zaklęcia ochronnego to <i>zbyt</i> duże ryzyko dla naszej społeczności."
+  },
+  "RNPC.Iris.Cycle05.R2b": {
+    "en": "1eaa312c",
+    "pl": "Doszłam do tego samego wniosku, gdy starszy opowiedział mi, co się stało.[]Naprawdę zaczynasz patrzeć na świat jak Elfy z Nel'Vari! Cieszę się, że starszy przyjął cię w naszym domu."
+  },
+  "RNPC.Iris.Cycle06.D": {
+    "en": "4d243213",
+    "pl": "Vaan mówi, że masz farmę. Czemu nie wspominasz, że też pracujesz z roślinami??"
+  },
+  "RNPC.Iris.Cycle06.O1": {
+    "en": "5572e668",
+    "pl": "Wiem, że zajmujesz się głównie roślinami, ale czy próbowałaś kiedyś swojej magii na zwierzętach?"
+  },
+  "RNPC.Iris.Cycle06.O1a": {
+    "en": "81cd58ac",
+    "pl": "To nie jest odpowiedź na pytanie."
+  },
+  "RNPC.Iris.Cycle06.O1b": {
+    "en": "8c7e377f",
+    "pl": "Chyba wiesz sporo o tym, jakie to trudne."
+  },
+  "RNPC.Iris.Cycle06.O2": {
+    "en": "b5ffda85",
+    "pl": "Lubisz ciągle pracować z roślinami?"
+  },
+  "RNPC.Iris.Cycle06.O2a": {
+    "en": "8ac0f8cb",
+    "pl": "Niezbyt obchodzą mnie rośliny."
+  },
+  "RNPC.Iris.Cycle06.O2b": {
+    "en": "8cff909b",
+    "pl": "Oczywiście, dzięki roślinom wszyscy żyjemy!"
+  },
+  "RNPC.Iris.Cycle06.R1": {
+    "en": "72d294e9",
+    "pl": "Zaklinanie zwierząt to wielki błąd. Zaklęcie musi być co do joty poprawne, bo nawet najmniejsza pomyłka może mieć ogromne skutki. Z drzewami i kamieniami jest bezpieczniej, wierz mi."
+  },
+  "RNPC.Iris.Cycle06.R1ab": {
+    "en": "533cd1af",
+    "pl": "...No dobrze, spróbowałam tylko raz, kiedy byłam naprawdę mała. Wzięłam wiadro robaków i próbowałam je wszystkie powiększyć. Zamiast tego powstała taka jakby... kula robaków. Nie był to ładny widok i nigdy więcej nie próbowałam."
+  },
+  "RNPC.Iris.Cycle06.R2": {
+    "en": "2561ea80",
+    "pl": "O tak, absolutnie uwielbiam rośliny! Oczywiście właśnie dlatego poświęciłam im swoją pracę. Są tak ważne dla naszego świata, nie sądzisz?"
+  },
+  "RNPC.Iris.Cycle06.R2a": {
+    "en": "9d327d9f",
+    "pl": "Jak możesz tak myśleć?"
+  },
+  "RNPC.Iris.Cycle06.R2b": {
+    "en": "4e9b0bde",
+    "pl": "Dokładnie tak, bez roślin nie przetrwalibyśmy nawet roku. Nic dziwnego, że udało ci się trafić do Nel'Vari, naprawdę myślisz jak my!"
+  },
+  "RNPC.Iris.Cycle07.D": {
+    "en": "df51ef26",
+    "pl": "Och, XX. Widać po tobie zmęczenie, chyba ostatnio wyjątkowo ciężko pracujesz?"
+  },
+  "RNPC.Iris.Cycle07.O1": {
+    "en": "db37d21d",
+    "pl": "A ty? Masz ostatnio dużo pracy?"
+  },
+  "RNPC.Iris.Cycle07.O1a": {
+    "en": "95548fa0",
+    "pl": "Tylko nie zapominaj dbać o siebie."
+  },
+  "RNPC.Iris.Cycle07.O1b": {
+    "en": "645516fd",
+    "pl": "Dobrze, że masz chociaż coś, co cię cieszy."
+  },
+  "RNPC.Iris.Cycle07.O2": {
+    "en": "a1a36b1d",
+    "pl": "Tyle pracujesz, jak to robisz, że zawsze jesteś taka spokojna?"
+  },
+  "RNPC.Iris.Cycle07.O2a": {
+    "en": "33d89b4f",
+    "pl": "Powinnaś częściej dawać upust uczuciom."
+  },
+  "RNPC.Iris.Cycle07.O2b": {
+    "en": "0add76db",
+    "pl": "To wielka samokontrola."
+  },
+  "RNPC.Iris.Cycle07.R1": {
+    "en": "6fbb50a7",
+    "pl": "Nie więcej niż zwykle, więc... to chyba i tak znaczy \"tak\". Jeden z projektów nie daje mi spać po nocach. Ale kiedy skończę, nasiona, które same się sadzą, będą wielkim przebojem!"
+  },
+  "RNPC.Iris.Cycle07.R1a": {
+    "en": "6118d5e0",
+    "pl": "Wiem, że masz rację i powinnam lepiej o siebie dbać, ale tak mnie wciągają badania, że po prostu nie mam już siły się tym przejmować."
+  },
+  "RNPC.Iris.Cycle07.R1b": {
+    "en": "fc4e9c44",
+    "pl": "Dzięki, XX. Większość ludzi tylko prawi mi kazania o dbaniu o siebie. Niby mają rację, tylko po prostu nie mam teraz siły się tym przejmować."
+  },
+  "RNPC.Iris.Cycle07.R2": {
+    "en": "50c476de",
+    "pl": "Czy to źle? Po prostu nie lubię zbytnio hałasować. Kiedy jestem spokojna, łatwiej mi się skupić."
+  },
+  "RNPC.Iris.Cycle07.R2a": {
+    "en": "cc833328",
+    "pl": "Nie zakładaj, że tłumię uczucia tylko dlatego, że jestem spokojna. Nie przyszło ci do głowy, że może po prostu naprawdę jestem spokojna?"
+  },
+  "RNPC.Iris.Cycle07.R2b": {
+    "en": "e3540350",
+    "pl": "Nikt nigdy jeszcze nie powiedział tak o mnie. Zwykle słyszę coś przeciwnego..."
+  },
+  "RNPC.Iris.Cycle08.D": {
+    "en": "e5000dc2",
+    "pl": "Witaj, XX! Fajnie mieć cię w Nel'Vari.[]Przypomina mi to dzieciństwo. Wtedy przybywało tu więcej podróżnych. "
+  },
+  "RNPC.Iris.Cycle08.O1": {
+    "en": "57592687",
+    "pl": "Masz ulubione wspomnienie z dzieciństwa tutaj?"
+  },
+  "RNPC.Iris.Cycle08.O1a": {
+    "en": "5d5e5f8d",
+    "pl": "Och, czyli coś jak randka?"
+  },
+  "RNPC.Iris.Cycle08.O1b": {
+    "en": "26770c6a",
+    "pl": "Może, ale mam teraz trochę na głowie."
+  },
+  "RNPC.Iris.Cycle08.R1": {
+    "en": "04af2ebd",
+    "pl": "Niech pomyślę... na przykład wspinaczka z Angel d'Argy na sam szczyt Wielkiego Drzewa. I nie mówię o sali starszego, tylko o samiutkim czubku![]Tyle mam takich historii, hihi...[]Gdybyśmy mogli częściej być sam na sam, rozmawialibyśmy o najróżniejszych rzeczach."
+  },
+  "RNPC.Iris.Cycle08.R1a": {
+    "en": "ce42be97",
+    "pl": "Mm, cóż, chyba można to uznać za randkę.[]To jak, XX? Przyjdziesz do mnie jutro? O 12:00?"
+  },
+  "RNPC.Iris.Cycle08.R1b": {
+    "en": "7845e046",
+    "pl": "Szkoda, ale rozumiem. Jeśli coś się zmieni, to może przyjdziesz do mnie jutro? O 12:00?"
+  },
+  "RNPC.Iris.Cycle09.D": {
+    "en": "ca79a697",
+    "pl": "Nie ma to jak zapach wiecznie kwitnących kwiatów w powietrzu. Rano zdążyłam nawet trochę porzeźbić w drewnie! To niemal idealny dzień, XX."
+  },
+  "RNPC.Iris.Cycle09.O1": {
+    "en": "60b107cb",
+    "pl": "To dlatego jesteś taka rozpromieniona?"
+  },
+  "RNPC.Iris.Cycle09.O1b": {
+    "en": "2b9ba71d",
+    "pl": "Super, to kawałek drewna!"
+  },
+  "RNPC.Iris.Cycle09.R1": {
+    "en": "8a4ee4fc",
+    "pl": "Właściwie... chciałam ci coś podarować. Niespodzianka! Uznaj to za podziękowanie za taką dobrą przyjaźń. Ale... musisz obiecać, że będziesz tego strzec."
+  },
+  "RNPC.Iris.Cycle09.R1a": {
+    "en": "bb2c99c4",
+    "pl": "Dziękuję, XX. Tak się cieszę, że mogę ci zaufać. To zaczarowany totem. Wyrzeźbiłam go własnoręcznie. Kryje się w nim silne zaklęcie, które powinno ci pomóc panować nad magią. Proszę, noś go przy sobie. Bardzo się nad nim napracowałam."
+  },
+  "RNPC.Iris.Cycle09.R1b": {
+    "en": "6458c382",
+    "pl": "To nie jest zwykły kawałek drewna, głuptasie. To zaczarowany totem. Wyrzeźbiłam go własnoręcznie. Kryje się w nim silne zaklęcie, które powinno ci pomóc panować nad magią. Proszę, noś go przy sobie. Bardzo się nad nim napracowałam."
+  },
+  "RNPC.Iris.Cycle10.D": {
+    "en": "c0a8d614",
+    "pl": "Jesteś tu już od jakiegoś czasu. Podoba ci się w Nel'Vari, XX?[]Czasem chciałabym, żeby było tu inaczej, ale sama nie wiem jak."
+  },
+  "RNPC.Iris.Cycle10.O1": {
+    "en": "75a7f560",
+    "pl": "Gdybyś miała mieszkać gdzie indziej, to gdzie?"
+  },
+  "RNPC.Iris.Cycle10.O1a": {
+    "en": "3783e7c0",
+    "pl": "A dla czego BYŚ opuściła Nel'Vari?"
+  },
+  "RNPC.Iris.Cycle10.O1b": {
+    "en": "9bfb6570",
+    "pl": "Co byś tam robiła?"
+  },
+  "RNPC.Iris.Cycle10.O2": {
+    "en": "626588c9",
+    "pl": "Życie w Nel'Vari wydaje się takie spokojne. Nigdy się nie nudzisz?"
+  },
+  "RNPC.Iris.Cycle10.O2a": {
+    "en": "1c7af6fa",
+    "pl": "Jesteś niesamowicie oddana swojemu zawodowi, Iris."
+  },
+  "RNPC.Iris.Cycle10.O2b": {
+    "en": "57551813",
+    "pl": "Powinnaś być bardziej jak Vaan."
+  },
+  "RNPC.Iris.Cycle10.R1": {
+    "en": "207ed743",
+    "pl": "Słyszałam, że na Wyspach Południowych bujnie rosną egzotyczne rośliny, brzmi to cudownie. Chyba nie opuściłabym dla nich Nel'Vari, ale miło o tym pomarzyć."
+  },
+  "RNPC.Iris.Cycle10.R1a": {
+    "en": "c3cbebc0",
+    "pl": "Nie jestem pewna. Nigdy nie miałam powodu, żeby wyjeżdżać, więc nie wyjeżdżałam.[]Chyba po prostu potrzebuję dobrego powodu. Ale musiałby być naprawdę dobry!"
+  },
+  "RNPC.Iris.Cycle10.R1b": {
+    "en": "f75e5b7a",
+    "pl": "Pewnie to samo co tutaj. Zaklinanie, eksperymenty, trochę rzeźbienia. Ooo, moje eksperymenty wyglądałyby tam pewnie zupełnie inaczej!"
+  },
+  "RNPC.Iris.Cycle10.R2": {
+    "en": "a4bc3a4e",
+    "pl": "Ja się nie nudzę. Zajmuje mnie zaklinanie, a od czasu do czasu obróbka drewna.[]Ale wiem, że Vaan się nudzi. Mam wrażenie, że więcej czasu spędza poza Nel'Vari niż tutaj."
+  },
+  "RNPC.Iris.Cycle10.R2a": {
+    "en": "94fcac86",
+    "pl": "Jak to mówią Ludzie? \"Trening czyni mistrzem\"? Coś takiego.[]W każdym razie jestem dumna ze swoich umiejętności, więc dużo ćwiczę i to mnie cieszy."
+  },
+  "RNPC.Iris.Cycle10.R2b": {
+    "en": "4ef4f64c",
+    "pl": "Hm, chyba nie. On spędza dużo czasu wśród innych. Ja potrzebuję więcej czasu dla siebie."
+  },
+  "RNPC.Iris.Cycle11.D": {
+    "en": "002e1a9b",
+    "pl": "Za każdym razem, gdy cię widzę, masz coraz więcej siły, XX. To chyba od pracy na farmie, co?"
+  },
+  "RNPC.Iris.Cycle11.O1": {
+    "en": "a4850071",
+    "pl": "Mam nadzieję, że kiedyś zobaczysz moją farmę."
+  },
+  "RNPC.Iris.Cycle11.O1a": {
+    "en": "72f675d9",
+    "pl": "Czyli... coś jak randka?"
+  },
+  "RNPC.Iris.Cycle11.O1b": {
+    "en": "6975a102",
+    "pl": "Chcesz znowu spędzić razem czas?"
+  },
+  "RNPC.Iris.Cycle11.R1": {
+    "en": "19e78a0f",
+    "pl": "Bardzo bym chciała, XX. Po prostu potrzebuję trochę czasu. Mam nadzieję, że wystarczy ci cierpliwości.[]A na razie może razem zwiedzimy więcej Nel'Vari?"
+  },
+  "RNPC.Iris.Cycle11.R1a": {
+    "en": "a87a2024",
+    "pl": "Hihi, tak. Jak randka, XX. Spotkajmy się znowu u mnie, jutro o 17:00. Nie mogę się doczekać!"
+  },
+  "RNPC.Iris.Cycle11.R1b": {
+    "en": "0c0a59b0",
+    "pl": "Och, cóż, myślałam, że to może być bardziej <i>randka</i>. Może spotkamy się znowu u mnie, jutro o 17:00? To znaczy, jeśli chcesz."
+  },
+  "RNPC.Iris.Cycle12.D": {
+    "en": "60dba082",
+    "pl": "Od naszej randki ciągle o tobie myślę. XX, naprawdę się cieszę, że jesteśmy razem."
+  },
+  "RNPC.Iris.Cycle12.O1": {
+    "en": "4132d805",
+    "pl": "Czy to dziwne, chodzić z kimś spoza Nel'Vari?"
+  },
+  "RNPC.Iris.Cycle12.O1a": {
+    "en": "75aaebd4",
+    "pl": "Czujesz się z tym nieswojo?"
+  },
+  "RNPC.Iris.Cycle12.O1b": {
+    "en": "3beed7a6",
+    "pl": "Ale chociaż odrobinę ekscytujące?"
+  },
+  "RNPC.Iris.Cycle12.O2": {
+    "en": "6d648712",
+    "pl": "Byłaś już kiedyś w takim związku?"
+  },
+  "RNPC.Iris.Cycle12.O2a": {
+    "en": "52404636",
+    "pl": "Tyle się od siebie nauczymy, Iris!"
+  },
+  "RNPC.Iris.Cycle12.O2b": {
+    "en": "a3708aa8",
+    "pl": "Na pewno interesuję cię ja, a nie tylko moje pochodzenie?"
+  },
+  "RNPC.Iris.Cycle12.R1": {
+    "en": "c89d2c54",
+    "pl": "Cóż... tak, trochę. Zawsze sądziłam, że całe życie spędzę w Nel'Vari. Ale wiem, że poznawanie nowych stron świata nie może być niczym złym."
+  },
+  "RNPC.Iris.Cycle12.R1a": {
+    "en": "c7adcf29",
+    "pl": "Jasne, że tak, ale w dobrym sensie. Jak wtedy, gdy robię eksperyment i nie znam wyniku.[]Myśl o tym, żeby odwiedzić cię w Sun Haven, jest przerażająca. Nigdy nie byłam tak daleko od domu. Ale... czas na nowe doświadczenia! To znaczy, dopóki jesteś przy mnie."
+  },
+  "RNPC.Iris.Cycle12.R1b": {
+    "en": "4d63b440",
+    "pl": "O tak, XX! Nie myśl, że mnie to nie obchodzi. Jestem naprawdę przeszczęśliwa, że jesteśmy razem.[]Po prostu myśl o tym, żeby odwiedzić cię w Sun Haven, jest przerażająca. Nigdy nie byłam tak daleko od domu. Ale... czas na nowe doświadczenia! To znaczy, dopóki jesteś przy mnie."
+  },
+  "RNPC.Iris.Cycle12.R2": {
+    "en": "aa448529",
+    "pl": "Byłam na paru randkach z Elfami stąd, ale to nie to samo. Przecież pochodzisz z zupełnie innej części świata. Tyle możemy się od siebie nauczyć![]XX, od dawna nic mnie tak nie cieszyło."
+  },
+  "RNPC.Iris.Cycle12.R2a": {
+    "en": "9ac6b6c9",
+    "pl": "Może to dziwne, ale nigdy nie czułam do ciebie takiego pociągu jak teraz. Haha!"
+  },
+  "RNPC.Iris.Cycle12.R2b": {
+    "en": "9fb710eb",
+    "pl": "Hm, to chyba najgłupsza rzecz, jaką od ciebie słyszałam. To dobrze! Bałam się, że jesteś trochę zbyt wielkim ideałem."
+  },
+  "RNPC.Iris.Cycle13.D": {
+    "en": "ea523f16",
+    "pl": "Cześć, XX. Widziałam dziś pąk kwiatu, który przypominał mi ciebie. Właśnie zaczął się rozwijać!"
+  },
+  "RNPC.Iris.Cycle13.O1": {
+    "en": "0f5836f8",
+    "pl": "Bo jestem... jak ładny kwiatek?"
+  },
+  "RNPC.Iris.Cycle13.O1a": {
+    "en": "422519ae",
+    "pl": "Żaden ze mnie mięczak, tylko twarda sztuka."
+  },
+  "RNPC.Iris.Cycle13.O1b": {
+    "en": "46ce11be",
+    "pl": "Ten pąk kwiatu podoba mi się coraz bardziej."
+  },
+  "RNPC.Iris.Cycle13.O2": {
+    "en": "c1055d43",
+    "pl": "Jesteś taka urocza. Nie znam nikogo takiego jak ty, Iris."
+  },
+  "RNPC.Iris.Cycle13.O2a": {
+    "en": "6dfc93a5",
+    "pl": "Jesteś genialna i niesamowicie skupiona."
+  },
+  "RNPC.Iris.Cycle13.O2b": {
+    "en": "19b90526",
+    "pl": "Jesteś przepiękna i w pełni niezależna."
+  },
+  "RNPC.Iris.Cycle13.R1": {
+    "en": "0d2b8a4a",
+    "pl": "Może! A może dlatego, że masz w sobie delikatność i łagodność. Przynajmniej przy mnie. Poza tym zaskakująco ładnie pachniesz!"
+  },
+  "RNPC.Iris.Cycle13.R1a": {
+    "en": "4d0a58e7",
+    "pl": "No dobrze, spokojnie. Nikogo nie nabierzesz tą pozą."
+  },
+  "RNPC.Iris.Cycle13.R1b": {
+    "en": "e47850f9",
+    "pl": "Haha, ale z ciebie głuptas. Z tym zapachem mówię jednak serio. Na farmie można by pachnieć błotem i potem, a ty pachniesz po prostu... naprawdę ładnie!"
+  },
+  "RNPC.Iris.Cycle13.R2": {
+    "en": "f6131577",
+    "pl": "Takiego jak ja, hm? <i>Nie ma mowy</i>, żebym nie drążyła. Proszę, wyjaśnij!"
+  },
+  "RNPC.Iris.Cycle13.R2ab": {
+    "en": "cb65bc2e",
+    "pl": "Heh, dzięki, XX![]Jesteśmy już razem, a mam wrażenie, że znowu chcesz się ze mną umówić... Co ty knujesz?"
+  },
+  "RNPC.Iris.Cycle14.D": {
+    "en": "b977e0ea",
+    "pl": "Czuję się jak drzewo na wiosnę, wszystko jest świeże i nowe! Cieszę się na życie z tobą, XX."
+  },
+  "RNPC.Iris.Cycle14.O1": {
+    "en": "e8896daf",
+    "pl": "Wiesz, nigdy o tym nie wspominam, ale masz piękne tatuaże."
+  },
+  "RNPC.Iris.Cycle14.O1a": {
+    "en": "33a7b23f",
+    "pl": "Może to tylko światło, ale przysięgam, że promieniejesz!"
+  },
+  "RNPC.Iris.Cycle14.O1b": {
+    "en": "56fffc82",
+    "pl": "Mówię tylko, że te tatuaże dodają ci elegancji."
+  },
+  "RNPC.Iris.Cycle14.O2": {
+    "en": "da893a48",
+    "pl": "Co sobie wyobrażasz, gdy myślisz o naszej przyszłości?"
+  },
+  "RNPC.Iris.Cycle14.O2a": {
+    "en": "70164b02",
+    "pl": "Może jednak nie myślimy tak samo."
+  },
+  "RNPC.Iris.Cycle14.O2b": {
+    "en": "36ed6992",
+    "pl": "Uwielbiam to, że żyjesz chwilą."
+  },
+  "RNPC.Iris.Cycle14.R1": {
+    "en": "e566e1bc",
+    "pl": "Tyle czasu, a ty dopiero teraz je zauważasz? To znaczy, dziękuję i w ogóle, ale skąd to nagle?"
+  },
+  "RNPC.Iris.Cycle14.R1ab": {
+    "en": "c6bedaea",
+    "pl": "Dobrze, dziwaku! Haha, tylko żartuję, XX. No, prawie.[]Wiesz, dajemy naszym te tatuaże w bardzo młodym wieku. Mają przedstawiać naszego ducha. Przynajmniej tak mi się wydaje. Lepiej sprawdź to u starszego."
+  },
+  "RNPC.Iris.Cycle14.R2": {
+    "en": "a46b3fd4",
+    "pl": "Hm... Cóż, po pierwsze, widzę mnóstwo roślin! Wiesz, moje zaklinanie mogłoby naprawdę wznieść twoją farmę na wyższy poziom.[]Poza tym staram się nie rozmyślać zbyt dużo o naszym związku, XX. Lubię brać wszystko takie, jakie jest."
+  },
+  "RNPC.Iris.Cycle14.R2a": {
+    "en": "89d6734d",
+    "pl": "Przecież nie mogę ciągle wiedzieć, co myślisz, XX."
+  },
+  "RNPC.Iris.Cycle14.R2b": {
+    "en": "12380b92",
+    "pl": "To właściwie też nauka Nivary. \"Istnieje tylko teraz\" czy coś w tym rodzaju. Naprawdę wzięłam to sobie do serca."
+  },
+  "RNPC.Iris.Cycle15.D": {
+    "en": "f0f27c41",
+    "pl": "Tu jesteś, XX. Sądziłam, że mieszkanie z kimś będzie uciążliwe, ale z tobą jest zupełnie odwrotnie."
+  },
+  "RNPC.Iris.Cycle15.O1": {
+    "en": "5491aa12",
+    "pl": "Myślę właśnie o naszej wspólnej przyszłości."
+  },
+  "RNPC.Iris.Cycle15.O1a": {
+    "en": "d4dd7c99",
+    "pl": "<i>Bardzo</i> dobrze, Iris."
+  },
+  "RNPC.Iris.Cycle15.O1b": {
+    "en": "e8b60793",
+    "pl": "W naszej przyszłości widzę samo dobro."
+  },
+  "RNPC.Iris.Cycle15.O2": {
+    "en": "3ee5fed0",
+    "pl": "Jesteś szczęśliwa w naszym związku, Iris?"
+  },
+  "RNPC.Iris.Cycle15.O2a": {
+    "en": "fe6453e6",
+    "pl": "Czuję dokładnie to samo."
+  },
+  "RNPC.Iris.Cycle15.O2b": {
+    "en": "d4970fcf",
+    "pl": "Nasz związek nie jest chyba aż tak poważny."
+  },
+  "RNPC.Iris.Cycle15.R1": {
+    "en": "f972d0d9",
+    "pl": "Mam nadzieję, że dobrze?"
+  },
+  "RNPC.Iris.Cycle15.R1ab": {
+    "en": "5136a263",
+    "pl": "Dzięki niebiosom... Trochę się przestraszyłam, XX! Uważaj, kiedy robisz mi coś takiego."
+  },
+  "RNPC.Iris.Cycle15.R2": {
+    "en": "5a937924",
+    "pl": "Jeśli mam być szczera, nigdy nie sądziłam, że będę taka szczęśliwa. Nie chcę sobie wyobrażać przyszłości bez ciebie, XX."
+  },
+  "RNPC.Iris.Cycle15.R2a": {
+    "en": "eff1c5fe",
+    "pl": "Jeśli czujesz to samo, to nie widzę powodu, żeby nie pójść w naszym związku o krok dalej. Oczywiście jeśli naprawdę tego chcesz. Och, aż mi serce wali..."
+  },
+  "RNPC.Iris.Cycle15.R2b": {
+    "en": "f19a9f42",
+    "pl": "Sądziłam, że oboje myślimy o tym tak samo... Nie wiem, jak mogłam się tak pomylić."
+  },
+  "RNPC.Iris.Cycle16.D": {
+    "en": "b5f8d9e1",
+    "pl": "Masz już ślub za sobą, XX. Czujesz, że to wielka zmiana?"
+  },
+  "RNPC.Iris.Cycle16.O1": {
+    "en": "baa2d38c",
+    "pl": "Ty też masz!"
+  },
+  "RNPC.Iris.Cycle16.O1a": {
+    "en": "9091c6ca",
+    "pl": "Dla mnie to też naturalna zmiana."
+  },
+  "RNPC.Iris.Cycle16.O1b": {
+    "en": "01002f7a",
+    "pl": "Jak dla mnie brzmi to głupio."
+  },
+  "RNPC.Iris.Cycle16.O2": {
+    "en": "24acd481",
+    "pl": "Czy nasze małżeństwo przeszkodzi ci w pracy?"
+  },
+  "RNPC.Iris.Cycle16.O2a": {
+    "en": "64a2524b",
+    "pl": "Jeśli trzeba, zrezygnuję dla ciebie z farmy!"
+  },
+  "RNPC.Iris.Cycle16.O2b": {
+    "en": "356af294",
+    "pl": "Masz rację, moja praca jest dla mnie ważna."
+  },
+  "RNPC.Iris.Cycle16.R1": {
+    "en": "a9d424b1",
+    "pl": "A dla mnie to... dziwnie naturalne. Nie wiem, czy wierzę w przeznaczenie, ale czuję, że do siebie należymy. Jakby tak właśnie miało być."
+  },
+  "RNPC.Iris.Cycle16.R1a": {
+    "en": "6845dcf5",
+    "pl": "Widzisz? Wiedziałam, że ty też to czujesz. To aż trochę niesamowite, ale w dobrym sensie."
+  },
+  "RNPC.Iris.Cycle16.R1b": {
+    "en": "a43b2552",
+    "pl": "Tak myślisz? Naprawdę sądziłam, że poczujesz to samo, ale nie pierwszy raz się mylę."
+  },
+  "RNPC.Iris.Cycle16.R2": {
+    "en": "5c8caebb",
+    "pl": "Sądziłam, że do tej pory już wiesz, że nie ma się czym martwić. Jestem zaklinaczką, ale też twoją żoną. Nie byłoby tego ślubu, gdybym myślała, że się nie ułoży.[]Ty masz tak samo, prawda?"
+  },
+  "RNPC.Iris.Cycle16.R2a": {
+    "en": "3c49f7e1",
+    "pl": "Naprawdę?! Dla mnie? Nigdy nie sądziłam, że zrobisz coś takiego! Och, teraz mam lekkie wyrzuty sumienia. Nie masz mi tego za złe, prawda?"
+  },
+  "RNPC.Iris.Cycle16.R2b": {
+    "en": "cdf1b79a",
+    "pl": "Oboje mądrze wybraliśmy, XX. Po tym widać, że nasz związek jest trwały."
+  },
+  "RNPC.Iris.Cycle17.D": {
+    "en": "e26e201d",
+    "pl": "Zaklinanie z obrączką na palcu to nowe doświadczenie. Nivara mówi, że utrudni mi zaklinanie, ale nie chcę jej zdejmować!"
+  },
+  "RNPC.Iris.Cycle17.O1": {
+    "en": "3da04aa3",
+    "pl": "Czemu obrączka miałaby utrudniać zaklinanie?"
+  },
+  "RNPC.Iris.Cycle17.O1a": {
+    "en": "aaad1e9b",
+    "pl": "Czy twoja praca na tym nie ucierpi?"
+  },
+  "RNPC.Iris.Cycle17.O1b": {
+    "en": "84d7adb2",
+    "pl": "Nie mam nic przeciwko, jeśli musisz ją zdejmować do pracy."
+  },
+  "RNPC.Iris.Cycle17.O2": {
+    "en": "066775a0",
+    "pl": "Obrączka jest dla ciebie aż tak ważna?"
+  },
+  "RNPC.Iris.Cycle17.O2a": {
+    "en": "a7f3aecb",
+    "pl": "To takie słodkie, Iris."
+  },
+  "RNPC.Iris.Cycle17.O2b": {
+    "en": "ddec06d5",
+    "pl": "To tylko obrączka."
+  },
+  "RNPC.Iris.Cycle17.R1": {
+    "en": "f65ea32d",
+    "pl": "Kiedy zaklinam żywe istoty, martwy materiał obrączki trochę zakłóca przepływ magii przez palce.[]To naprawdę nic wielkiego, a poza tym uwielbiam ją nosić nawet w pracy."
+  },
+  "RNPC.Iris.Cycle17.R1ab": {
+    "en": "bf71ac6c",
+    "pl": "Więcej wiary w żonę, XX. Jedna mała obrączka to za mało, żeby przeszkodzić mi w zaklinaniu. Nawet jeśli ta \"jedna mała obrączka\" jest najważniejszą obrączką w moim życiu."
+  },
+  "RNPC.Iris.Cycle17.R2": {
+    "en": "88b09daa",
+    "pl": "Oczywiście, że tak, XX. To symbol naszej miłości i początku wspólnego życia. Zaklinanie w swojej istocie polega na łączeniu cech różnych rzeczy.[]Ta obrączka jest jak zaklęcie, połączenie ciebie i mnie."
+  },
+  "RNPC.Iris.Cycle17.R2a": {
+    "en": "20c15d31",
+    "pl": "Może i słodkie, ale też prawdziwe. Razem jesteśmy zaklęciem, a ta obrączka jest na to dowodem!"
+  },
+  "RNPC.Iris.Cycle17.R2b": {
+    "en": "e0139ee9",
+    "pl": "Może dla ciebie to tylko obrączka. Dla mnie znaczy jednak o wiele więcej."
+  },
+  "RNPC.Iris.Cycle18.D": {
+    "en": "6d3769bc",
+    "pl": "Starszy Elfów powiedział mi, że pochwala nasz związek. Może nie do końca rozumiesz, jak wiele to znaczy, ale to naprawdę niesamowite!"
+  },
+  "RNPC.Iris.Cycle18.O1": {
+    "en": "27f7440c",
+    "pl": "Co znaczy ta aprobata?"
+  },
+  "RNPC.Iris.Cycle18.O1a": {
+    "en": "41a730d7",
+    "pl": "Cieszę się, że Nel'Vari mnie przyjęło."
+  },
+  "RNPC.Iris.Cycle18.O1b": {
+    "en": "0b29a051",
+    "pl": "Nie potrzebuję starszego Elfów, żeby mi mówił, kim jestem."
+  },
+  "RNPC.Iris.Cycle18.O2": {
+    "en": "e1ab036c",
+    "pl": "Nie znasz nikogo spoza Nel'Vari?"
+  },
+  "RNPC.Iris.Cycle18.O2a": {
+    "en": "c697581c",
+    "pl": "Kiedyś pokażę ci Sun Haven!"
+  },
+  "RNPC.Iris.Cycle18.O2b": {
+    "en": "f503e822",
+    "pl": "Nie warto. Lasy są zbyt niebezpieczne."
+  },
+  "RNPC.Iris.Cycle18.R1": {
+    "en": "4966b067",
+    "pl": "To znaczy, że w pełni należysz już do Nel'Vari. Nie potrzebowałam aprobaty starszego, żeby wziąć z tobą ślub, ale dzięki niej masz w Nel'Vari honorowe miejsce.[]Czy to nie cudowne?"
+  },
+  "RNPC.Iris.Cycle18.R1a": {
+    "en": "9f57665d",
+    "pl": "Oj, wiedziałam, że w końcu tak będzie. Spędzasz tam tyle czasu, no i mamy za sobą ślub. Starszy po prostu musiał cię uznać."
+  },
+  "RNPC.Iris.Cycle18.R1b": {
+    "en": "9a0f4c33",
+    "pl": "Spokojnie, XX. To tylko stara tradycja. Nikt nie próbuje tobą rządzić."
+  },
+  "RNPC.Iris.Cycle18.R2": {
+    "en": "9a78f44d",
+    "pl": "Tylko paru podróżnych w lesie. Nikogo, kto wpadłby mi w oko.[]Chyba mogłabym częściej wychodzić. To znaczy, poza Nel'Vari."
+  },
+  "RNPC.Iris.Cycle18.R2a": {
+    "en": "a70c9478",
+    "pl": "Naprawdę? Do miasteczka Ludzi? Mogłabym się wiele nauczyć, spacerując po twoim miasteczku!"
+  },
+  "RNPC.Iris.Cycle18.R2b": {
+    "en": "40d3b22e",
+    "pl": "Świetnie daję sobie radę, XX. Jeszcze mogłabym cię tego i owego nauczyć."
+  },
+  "RNPC.Iris.Cycle19.D": {
+    "en": "455c4a18",
+    "pl": "XX, jak myślisz, skoro tak dobrze układa nam się w małżeństwie, to może czas pomyśleć o dziecku? Nie musisz niczego przede mną ukrywać. Powiedz, co naprawdę myślisz, dobrze?"
+  },
+  "RNPC.Iris.Cycle19.R1": {
+    "en": "db4581de",
+    "pl": "Chyba czuję to samo! Wiem, że oboje mamy dużo pracy, ale... Myślę, że jestem gotowa założyć rodzinę. Nie wyobrażam sobie, żebym kochała kogoś tak jak ciebie, i chyba chcę podzielić się tą miłością z rodziną."
+  },
+  "RNPC.Iris.Cycle19.R2": {
+    "en": "3672d4b6",
+    "pl": "Naprawdę? Myślałam, że może tego chcesz, dlatego pytam... Widocznie źle to odczytałam. Mam nadzieję, że nie czujesz się w obowiązku się zgodzić, XX. Jeśli będziemy mieć dziecko, to chcę, żeby to było twoje szczere pragnienie... a nie wynik poczucia winy."
+  },
+  "RNPC.Iris.CycleP10.D": {
+    "en": "f79e4a8e",
+    "pl": "Ostatnio zastanawiam się, jak wygląda życie poza Nel'Vari. W krainach i miastach za lasem."
+  },
+  "RNPC.Iris.CycleP10.O1": {
+    "en": "95eb9414",
+    "pl": "Skąd te myśli o świecie poza Nel'Vari?"
+  },
+  "RNPC.Iris.CycleP10.O1a": {
+    "en": "4ffd3b2c",
+    "pl": "Chętnie ci kiedyś o nim opowiem."
+  },
+  "RNPC.Iris.CycleP10.O1b": {
+    "en": "81c82fc7",
+    "pl": "Wyjdź kiedyś i zobacz na własne oczy!"
+  },
+  "RNPC.Iris.CycleP10.O2": {
+    "en": "cc2127e7",
+    "pl": "Bardzo różnie, zależy gdzie."
+  },
+  "RNPC.Iris.CycleP10.O2a": {
+    "en": "76555541",
+    "pl": "Zawsze i wszędzie byłabyś sobą."
+  },
+  "RNPC.Iris.CycleP10.O2b": {
+    "en": "67368e75",
+    "pl": "Gdybyś nie urodziła się w Nel'Vari, byłabyś zupełnie inną osobą."
+  },
+  "RNPC.Iris.CycleP10.R1": {
+    "en": "570a6888",
+    "pl": "Mieszkam w Nel'Vari od bardzo dawna. Wiem, jak tu wszystko działa. Jak ludzie spędzają dni i jakie siły napędzają naszą społeczność.[]Jestem zaklinaczką, ale wszystkiego tutaj choć trochę spróbowałam.[]A jak jest poza Nel'Vari? Jaka podstawowa siła porusza trybami w takich miejscach jak Sun Haven?"
+  },
+  "RNPC.Iris.CycleP10.R1a": {
+    "en": "318aa6e2",
+    "pl": "Byłoby niesamowicie ciekawie tego posłuchać. Dziękuję, że rozumiesz moją ciekawość, a jeszcze bardziej za to, że chcesz ją zaspokoić."
+  },
+  "RNPC.Iris.CycleP10.R1b": {
+    "en": "0d9afbe1",
+    "pl": "Nie, dziękuję, XX. Przecież wiesz, że wolę trzymać się blisko Nel'Vari. Chciałam ci tylko zadać pytanie, a nie spodziewałam się takich nacisków."
+  },
+  "RNPC.Iris.CycleP10.R2": {
+    "en": "f90c754d",
+    "pl": "Moc zaklinania tak głęboko zmieniła nasze życie i pracę w Nel'Vari, że dziwnie, ale i zabawnie jest czasem wyobrażać sobie, jak radzilibyśmy sobie bez niej.[]Nigdy nie chciałabym opuścić Nel'Vari, ale zastanawiam się... Czy byłabym tą samą Iris, gdybym urodziła się w Sun Haven?"
+  },
+  "RNPC.Iris.CycleP10.R2a": {
+    "en": "762d84f0",
+    "pl": "Hmm, naprawdę tak uważasz? To też ciekawa myśl! Człowiek Iris, która eksperymentuje na... krowach albo... kamieniach. Czy co tam u was macie."
+  },
+  "RNPC.Iris.CycleP10.R2b": {
+    "en": "85369233",
+    "pl": "Trudno mi o tym myśleć, nawet jeśli masz rację. <i>Nie chcę</i> nigdy być kimś innym. Chcę być Iris! Może powinnam przestać myśleć o świecie na zewnątrz."
+  },
+  "RNPC.Iris.CycleP11.D": {
+    "en": "289da236",
+    "pl": "Jeden z jubilerów skończył dziś rano szlifować olśniewająco piękny szafir. Jego świeże krawędzie tak fantastycznie chwytały światło słońca!"
+  },
+  "RNPC.Iris.CycleP11.O1": {
+    "en": "29d6fff4",
+    "pl": "Przecież twoją pasją jest zaklinanie."
+  },
+  "RNPC.Iris.CycleP11.O1a": {
+    "en": "fa1787fe",
+    "pl": "Kto by pomyślał, że tak cenisz kamienie."
+  },
+  "RNPC.Iris.CycleP11.O1b": {
+    "en": "b92eab5d",
+    "pl": "A może użyjesz kamieni szlachetnych w swojej pracy?"
+  },
+  "RNPC.Iris.CycleP11.O2": {
+    "en": "e5b18bbc",
+    "pl": "W Sun Haven też wielu ludzi kocha kamienie szlachetne."
+  },
+  "RNPC.Iris.CycleP11.O2a": {
+    "en": "877779c0",
+    "pl": "Wygląda na to, że ludzie nie różnią się aż tak bardzo."
+  },
+  "RNPC.Iris.CycleP11.O2b": {
+    "en": "2b6e343e",
+    "pl": "Nie sądzę, żeby wspólna miłość do kamieni szlachetnych miała duże znaczenie."
+  },
+  "RNPC.Iris.CycleP11.R1": {
+    "en": "a56f930b",
+    "pl": "Oczywiście kocham swoją pracę zaklinaczki, całe życie dążę w niej do mistrzostwa.[]Ale i tak nie umiem się oprzeć wielkiemu, pięknemu kamieniowi szlachetnemu. Nawet jeśli nie widzę w nich nic użytecznego, są po prostu takie ładne. To chyba samo w sobie jest coś warte."
+  },
+  "RNPC.Iris.CycleP11.R1a": {
+    "en": "c5b80690",
+    "pl": "Kamienie szlachetne to nie zwykłe kamienie! No dobrze, to kamienie. Ale są pięknym dziełem ziemi, czy to świeżo wyrąbane w kopalni, czy oszlifowane we wspaniały kształt."
+  },
+  "RNPC.Iris.CycleP11.R1b": {
+    "en": "aae37b31",
+    "pl": "To dwie zupełnie różne rzeczy, XX. Na kamienie szlachetne po prostu miło popatrzeć albo potrzymać je w dłoni. Nie czuję potrzeby, żeby używać ich w zaklinaniu."
+  },
+  "RNPC.Iris.CycleP11.R2": {
+    "en": "bff27633",
+    "pl": "Och, naprawdę? Czyli miłość do błyszczących kamieni szlachetnych nie jest wyjątkowa dla Nel'Vari. Zabawne, że różnych ludzi łączą chyba najprostsze rzeczy.[]Żadne wyszukane słowa ani tradycje... tylko błyszczące kamyki."
+  },
+  "RNPC.Iris.CycleP11.R2a": {
+    "en": "7521ef56",
+    "pl": "Chyba naprawdę nie. Ciekawe, co jeszcze łączy Nel'Vari z Sun Haven!"
+  },
+  "RNPC.Iris.CycleP11.R2b": {
+    "en": "6c5c891a",
+    "pl": "Spróbuj spojrzeć szerzej. Nie chodzi o same kamienie, tylko o to, że podobne zainteresowania łączą różnych ludzi. A zresztą, zapomnij o tym."
+  },
+  "RNPC.Iris.CycleP12.D": {
+    "en": "12232830",
+    "pl": "Właśnie rozgryzłam projekt, nad którym pracowałam od paru miesięcy. Samoprzycinająca się trawa!"
+  },
+  "RNPC.Iris.CycleP12.O1": {
+    "en": "3a6dad32",
+    "pl": "Ciekawi mnie, jak działa 'samoprzycinająca się' trawa."
+  },
+  "RNPC.Iris.CycleP12.O1a": {
+    "en": "ded57a55",
+    "pl": "Jak ci się to udało?"
+  },
+  "RNPC.Iris.CycleP12.O1b": {
+    "en": "c03f30b5",
+    "pl": "Nie umiem sobie nawet wyobrazić, jak to działa."
+  },
+  "RNPC.Iris.CycleP12.O2": {
+    "en": "8d391229",
+    "pl": "To chyba bardzo nowatorski wynalazek."
+  },
+  "RNPC.Iris.CycleP12.O2a": {
+    "en": "b5eafa3a",
+    "pl": "Zwykła trawa i tak jest nudna i niezaklęta."
+  },
+  "RNPC.Iris.CycleP12.O2b": {
+    "en": "a74e9b7a",
+    "pl": "Czyli obecnej trawy trzeba się pozbyć? To chyba trochę skrajne."
+  },
+  "RNPC.Iris.CycleP12.R1": {
+    "en": "07c2e165",
+    "pl": "No dobrze, nie jest naprawdę \"samoprzycinająca się\" w tym sensie, że sama się tnie. Ale rośnie tylko do określonej wysokości![]Ta pierwsza odmiana kończy na jakichś pięciu centymetrach, ale teraz mogę tworzyć kolejne, o różnej wysokości. Idealne do dbania o trawnik!"
+  },
+  "RNPC.Iris.CycleP12.R1a": {
+    "en": "4702bd43",
+    "pl": "Świetne pytanie! Cóż, wyjaśnię to w prosty sposób...[]Rośliny, jak wszystko, co żywe, mają w sobie pewne \"przełączniki\", które mówią im, jak duże mają urosnąć. Ja po prostu znalazłam sposób, żeby pokierować takimi przełącznikami w trawie."
+  },
+  "RNPC.Iris.CycleP12.R1b": {
+    "en": "8e29dcaf",
+    "pl": "Cóż, wyjaśnię to w prosty sposób...[]Rośliny, jak wszystko, co żywe, mają w sobie pewne \"przełączniki\", które mówią im, jak duże mają urosnąć. Ja po prostu znalazłam sposób, żeby pokierować takimi przełącznikami w trawie."
+  },
+  "RNPC.Iris.CycleP12.R2": {
+    "en": "47cc431a",
+    "pl": "Patrzę na życie jak na wyścig bez końca: zawsze da się coś poprawić i ulepszyć![]Najpierw pewnie zaniosę ją Nivarze i poproszę o zgodę. Lubi przynajmniej pierwsza zobaczyć wszystko, co stworzę. Potem pokażę ją starszemu Elfów.[]Jeśli mu się spodoba, a wierz mi, że zawsze mu się podoba, rozprowadzimy ją po całym Nel'Vari. Oczywiście najpierw trzeba będzie wymienić tutejszą trawę. Ale koniec z przycinaniem!"
+  },
+  "RNPC.Iris.CycleP12.R2a": {
+    "en": "6fb1fdb5",
+    "pl": "Nie uważam, żeby tutejsza trawa z Nel'Vari była zła, ale bardzo się cieszę, że rozumiesz ideę wiecznego postępu!"
+  },
+  "RNPC.Iris.CycleP12.R2b": {
+    "en": "b971b95f",
+    "pl": "Tak właśnie działa postęp, XX. Nad moją zaklętą trawą łatwiej zapanować i nigdy nie trzeba jej przycinać.[]Ale tego chyba nie bierzesz pod uwagę, co? "
+  },
+  "RNPC.Iris.CycleP13.D": {
+    "en": "343a4a8f",
+    "pl": "Słyszałam opowieści, że Withergate to miasto pogrążone w wiecznej ciemności. Jakie to musi być przygnębiające."
+  },
+  "RNPC.Iris.CycleP13.O1": {
+    "en": "9bf55a1b",
+    "pl": "Nie lubisz nocy?"
+  },
+  "RNPC.Iris.CycleP13.O1a": {
+    "en": "b8aa65ac",
+    "pl": "Dobrze, że jesteś w Nel'Vari!"
+  },
+  "RNPC.Iris.CycleP13.O1b": {
+    "en": "e6c4e170",
+    "pl": "Chyba nie pasujesz do Withergate."
+  },
+  "RNPC.Iris.CycleP13.O2": {
+    "en": "e34171b8",
+    "pl": "Mieszkańcy Withergate na pewno to uwielbiają."
+  },
+  "RNPC.Iris.CycleP13.O2a": {
+    "en": "9cb7ea6e",
+    "pl": "Pomyśl, jak życie musiało przystosować się do ciemności."
+  },
+  "RNPC.Iris.CycleP13.O2b": {
+    "en": "a1c8da7a",
+    "pl": "Trochę surowo to oceniasz."
+  },
+  "RNPC.Iris.CycleP13.R1": {
+    "en": "89064b07",
+    "pl": "Cóż, nie, to nie to. Właściwie całkiem lubię noc. Daje życiu szansę odpocząć. Pozwala też rozkwitnąć innym jego formom, w blasku gwiazd.[]Ale wieczna noc? Bez słońca? Zginęłoby tyle roślin i zwierząt. Mnie chyba też nie poszłoby lepiej."
+  },
+  "RNPC.Iris.CycleP13.R1a": {
+    "en": "d5afa661",
+    "pl": "Tak, najlepiej mi właśnie tutaj. Urodziłam się dla Nel'Vari. Niech Withergate zatrzyma sobie swoją wieczną noc!"
+  },
+  "RNPC.Iris.CycleP13.R1b": {
+    "en": "954088aa",
+    "pl": "Chyba się ze mnie nie nabijasz, XX? Uwielbiam mieszkać w Nel'Vari. Niech Withergate zatrzyma sobie swoją wieczną noc!"
+  },
+  "RNPC.Iris.CycleP13.R2": {
+    "en": "39b51ff1",
+    "pl": "Może i tak. Pewnie nie mnie to oceniać, ale i tak... na myśl o nocy bez końca przechodzi mnie dreszcz. Czy to prawda, że Demony nie znoszą światła słońca?[]Słońce daje energię i życie. Dziwnie sobie wyobrazić, że ktoś może bez niego żyć."
+  },
+  "RNPC.Iris.CycleP13.R2a": {
+    "en": "0f5f007e",
+    "pl": "Słuszna uwaga. W tym całym Withergate i wokół niego na pewno żyje mnóstwo roślin i zwierząt. Życie zwykle znajduje sposób, nawet w niekończącej się nocy."
+  },
+  "RNPC.Iris.CycleP13.R2b": {
+    "en": "d0b39e38",
+    "pl": "Naprawdę? Nie chcę nikogo oceniać, ale to dla mnie takie dziwne. Przepraszam, po prostu trudno mi to pojąć."
+  },
+  "RNPC.Iris.CycleP14.D": {
+    "en": "e5d52d3c",
+    "pl": "Nasiona, które rosną bez ziemi! Rośliny, które same się zbierają! ...Drzewa, na których zamiast owoców rosną klejnoty?[]Och! Ale mi napędzasz strachu, XX!"
+  },
+  "RNPC.Iris.CycleP14.O1a": {
+    "en": "f3c2e526",
+    "pl": "Nie musisz przepraszać, po prostu bądź sobą."
+  },
+  "RNPC.Iris.CycleP14.O1b": {
+    "en": "a9864d8a",
+    "pl": "Mimo wszystko zwracaj uwagę na innych."
+  },
+  "RNPC.Iris.CycleP14.O2": {
+    "en": "3863fed3",
+    "pl": "Masz chyba dość szalone pomysły."
+  },
+  "RNPC.Iris.CycleP14.O2a": {
+    "en": "2a7af78e",
+    "pl": "\"Wyplenię\", hah. Rozumiem. Jak rośliny."
+  },
+  "RNPC.Iris.CycleP14.O2b": {
+    "en": "21e662e1",
+    "pl": "Czyli to tu rodzą się wszystkie twoje wielkie pomysły."
+  },
+  "RNPC.Iris.CycleP14.R1": {
+    "en": "00bba269",
+    "pl": "Przepraszam. Chyba się po prostu zamyśliłam. Mam dziś wyjątkowo dużo natchnienia i wyobraźnia mnie ponosi![]Kiedy naprawdę zaczynam myśleć na wielką skalę, reszta świata jakby się rozmywa. Jakbym była w swoim własnym małym świecie. "
+  },
+  "RNPC.Iris.CycleP14.R1a": {
+    "en": "00455dc1",
+    "pl": "Większość ludzi chyba to irytuje. Starszy ciągle mnie beszta, że powinnam bardziej uważać na siebie i innych, ale ja po prostu chcę się skupić na swoich pomysłach."
+  },
+  "RNPC.Iris.CycleP14.R1b": {
+    "en": "034f0451",
+    "pl": "Sądziłam, że różnisz się od reszty Nel'Vari, ale teraz niestety brzmisz zupełnie jak oni."
+  },
+  "RNPC.Iris.CycleP14.R2": {
+    "en": "898c120e",
+    "pl": "Cóż, jestem po prostu na etapie burzy mózgów. Nie ma złych pomysłów! No, przynajmniej na razie. Puszczę wyobraźnię na żywioł, a złe pomysły wyplenię potem."
+  },
+  "RNPC.Iris.CycleP14.R2a": {
+    "en": "611d5197",
+    "pl": "To nie miała być gra słów, chyba wciąż myślę o swoich samopielących się chwastach... a właśnie... słoneczniki, na których naprawdę rosną małe słońca![]Jak lampa... Hmmm..."
+  },
+  "RNPC.Iris.CycleP14.R2b": {
+    "en": "385d4b32",
+    "pl": "Przynajmniej większość. Burza mózgów to proces bardzo burzliwy i zabawny. Nie przejmuj się tym, czy coś jest możliwe, po prostu wymyślaj, co ci przyjdzie do głowy.[]A właśnie... słoneczniki, na których naprawdę rosną małe słońca! Jak lampa... Hmmm..."
+  },
+  "RNPC.Iris.CycleP15.D": {
+    "en": "159ea0e2",
+    "pl": "Pamiętam, że kiedyś karmiłam ryby w sadzawkach Nivary, a ona powiedziała mi, że mam wielkie przeznaczenie. Do dziś nie wiem, co miała na myśli."
+  },
+  "RNPC.Iris.CycleP15.O1": {
+    "en": "60b7ce7a",
+    "pl": "A czy <i>ty</i> czujesz, że masz wielkie przeznaczenie?"
+  },
+  "RNPC.Iris.CycleP15.O1a": {
+    "en": "4e024c79",
+    "pl": "Na pewno odkryjesz to bez żadnego wysiłku."
+  },
+  "RNPC.Iris.CycleP15.O1b": {
+    "en": "2864f490",
+    "pl": "Skoro tak cię to dziwi, to może Nivara się pomyliła."
+  },
+  "RNPC.Iris.CycleP15.O2": {
+    "en": "6c914f1f",
+    "pl": "Nie możesz jej poprosić o wyjaśnienie?"
+  },
+  "RNPC.Iris.CycleP15.O2a": {
+    "en": "7ed290b8",
+    "pl": "To całkiem mądre."
+  },
+  "RNPC.Iris.CycleP15.O2b": {
+    "en": "261a4b0d",
+    "pl": "To chyba niezbyt pomocne."
+  },
+  "RNPC.Iris.CycleP15.R1": {
+    "en": "2acc4406",
+    "pl": "Szczerze mówiąc... nawet nie wiem, co to znaczy. Starszy ma przeznaczenie, ale on przewodzi nam od pokoleń.[]Ja jestem jeszcze taka młoda. Trudno zgadnąć, jakie ma być moje."
+  },
+  "RNPC.Iris.CycleP15.R1a": {
+    "en": "81cbd649",
+    "pl": "Naprawdę w to wierzysz? No to... kurczę, skoro ty umiesz, to czemu ja nie?[]Pierwszym krokiem będzie chyba nauczyć się wierzyć w siebie. Ech, już widzę, że to będzie zabawa..."
+  },
+  "RNPC.Iris.CycleP15.R1b": {
+    "en": "8ecaa9f0",
+    "pl": "To niemożliwe! Smoczyca Świata nigdy nie sprowadziła mnie na manowce, ani w zaklinaniu, ani w życiu. Jej mądrość jest absolutna, XX. Jestem... trochę wstrząśnięta, że w ogóle tak mówisz."
+  },
+  "RNPC.Iris.CycleP15.R2": {
+    "en": "a505ef19",
+    "pl": "\"Najważniejszych lekcji trzeba doświadczyć, a nie wysłuchać\".[]Tak, cała Nivara. Uwielbia, kiedy trzeba się napracować, żeby zdobyć mądrość..."
+  },
+  "RNPC.Iris.CycleP15.R2a": {
+    "en": "f847b571",
+    "pl": "Tak myślisz? Mnie to doprowadza do szału... Nie chcę wyjść na niewdzięczną, ale czasem chcę po prostu dostać jasną odpowiedź."
+  },
+  "RNPC.Iris.CycleP15.R2b": {
+    "en": "e2792857",
+    "pl": "Zgadzam się. Ale rozumiem też, o co jej chodzi. To trochę irytujące, że ona zawsze ma rację."
+  },
+  "RNPC.Iris.Dating.Accept": {
+    "en": "18d39491",
+    "pl": "Chcesz ze mną chodzić? Cóż, ja też chcę chodzić z tobą. To chyba załatwia sprawę? Jestem twoją dziewczyną, XX."
+  },
+  "RNPC.Iris.Dating.Decline": {
+    "en": "2f50622d",
+    "pl": "Przepraszam, ale nie znam cię wystarczająco dobrze. Może najpierw więcej porozmawiamy?[]<i>(Aby Iris zgodziła się z tobą chodzić, musisz mieć u niej 10 serc!)</i>"
+  },
+  "RNPC.Iris.GR.Birthday.00": {
+    "en": "acb2e19d",
+    "pl": "Och... Skoro to moje urodziny, liczyłam na trochę bardziej przemyślany prezent. Przepraszam, po prostu jestem trochę rozczarowana."
+  },
+  "RNPC.Iris.GR.Birthday.01": {
+    "en": "663dbbc3",
+    "pl": "Dziękuję za prezent urodzinowy, XX."
+  },
+  "RNPC.Iris.GR.Birthday.02": {
+    "en": "58787522",
+    "pl": "Och, jaki miły prezent na urodziny. Dziękuję, XX."
+  },
+  "RNPC.Iris.GR.Birthday.03": {
+    "en": "aaf8886d",
+    "pl": "Och, XX, nie trzeba było zadawać sobie tyle trudu, żeby dać mi coś tak ładnego. Ale dziękuję, to najlepszy prezent urodzinowy, jaki kiedykolwiek dostałam..."
+  },
+  "RNPC.Iris.GR.Dislike.00": {
+    "en": "a341922a",
+    "pl": "ITEM? Nie wyobrażam sobie, do czego miałoby mi się to przydać."
+  },
+  "RNPC.Iris.GR.Good.00": {
+    "en": "81ab7703",
+    "pl": "ITEM, dziękuję. Mam nadzieję, że to nie był dla ciebie kłopot?"
+  },
+  "RNPC.Iris.GR.Like.00": {
+    "en": "253c4ca7",
+    "pl": "Ooo, ITEM, dzięki, XX!"
+  },
+  "RNPC.Iris.GR.Love.00": {
+    "en": "6ba3c1ef",
+    "pl": "ITEM! Rany, sama nigdy bym sobie tego nie sprawiła. Idealny prezent, dzięki!"
+  },
+  "RNPC.Iris.GR.Unique.00": {
+    "en": "a62ce790",
+    "pl": "Och... to wyrosło w Sun Haven? Wygląda pysznie, dziękuję."
+  },
+  "RNPC.Iris.GR.Unique.01": {
+    "en": "6f42e2a4",
+    "pl": "Liść liściastego potwora? Zwykle nie pochwalam przemocy... ale na pewno przyda mi się do badań. Dziękuję."
+  },
+  "RNPC.Iris.GR.Unique.02": {
+    "en": "f5fcf5eb",
+    "pl": "Och, grzyb. Uwielbiam je zaklinać. Dziękuję, XX."
+  },
+  "RNPC.Iris.GR.Unique.03": {
+    "en": "83ac779e",
+    "pl": "To z twojej farmy? Bardzo miło, że się ze mną dzielisz, dziękuję."
+  },
+  "RNPC.Iris.GR.Unique.04": {
+    "en": "47d1f2ba",
+    "pl": "Hmm, Nel'Vari zawsze <i>przyda się</i> dodatkowe drzewo. Dziękuję, XX."
+  },
+  "RNPC.Iris.GR.Unique.05": {
+    "en": "f660c8ea",
+    "pl": "Na co mi taka broń...? W ogóle mnie nie znasz..."
+  },
+  "RNPC.Iris.GR.Unique.06": {
+    "en": "30a6a1df",
+    "pl": "Rel'Tar może sobie zatrzymać swoje kusze... Nie chcę mieć z nimi nic wspólnego."
+  },
+  "RNPC.Iris.GR.Unique.07": {
+    "en": "eb02f144",
+    "pl": "Och, jaki śliczny klejnot. Może potem poćwiczę na nim rzeźbienie. Dziękuję."
+  },
+  "RNPC.Iris.GR.Unique.08": {
+    "en": "7c64b140",
+    "pl": "Jaka dziwna ruda. W dotyku... niemal jak mana. Chętnie ją zbadam, XX. Wielkie dzięki."
+  },
+  "RNPC.Iris.GR.Unique.09": {
+    "en": "6ab7df4f",
+    "pl": "Nawóz zawsze mi się przyda... dzięki!"
+  },
+  "RNPC.Iris.GR.Unique.10": {
+    "en": "2a55c3c6",
+    "pl": "Och, dziękuję, XX. Naprawdę potrzebowałam kolejnych ksiąg many... ale jakoś nie mogłam się za to zabrać. Bardzo ci dziękuję."
+  },
+  "RNPC.Iris.GR.Unique.11": {
+    "en": "c7c1fc5c",
+    "pl": "Całe wieki nie jadłam dobrej kolczatkowej gruszki! Tak trudno mi je zdobyć. Dziękuję!"
+  },
+  "RNPC.Iris.GR.Unique.12": {
+    "en": "b2fc3020",
+    "pl": "Co to? Ramen? Och, mój ulubiony! Dziękuję, XX."
+  },
+  "RNPC.Iris.GR.Unique.13": {
+    "en": "336eea68",
+    "pl": "Jaki piękny kwiat. To z twojej uprawy? Uwielbiam go."
+  },
+  "RNPC.Iris.GR.Unique.14": {
+    "en": "0d28d1e1",
+    "pl": "Och, może nie lubisz takiej muzyki. Mogłam się domyślić..."
+  },
+  "RNPC.Iris.GR.Unique.15": {
+    "en": "d98aa70c",
+    "pl": "Ale... zrobiłam to dla ciebie, XX. Nie chcesz go?"
+  },
+  "RNPC.Iris.GR.Unique.16": {
+    "en": "fbddb045",
+    "pl": "Czemu mi to dajesz...? To ma zostać u ciebie, XX. Nie chcesz tego?"
+  },
+  "RNPC.Iris.GR.Unique.17": {
+    "en": "6234e35a",
+    "pl": "Czy to jakiś dziwny klejnot? Pokaż-... OOSH'A WIXLIASHA! O'AJ'LOZA, O'AJ'LOZA, <color=#880808>O'AJ'LOZZZAAAAAA</color>!!!! RAAAA!![]...Co to jest? Jest w tym coś złego i bardzo, bardzo mrocznego... ale... Nie, wszystko w porządku! O-odejdź ode mnie! Muszę tylko... to zatrzymać. Naprawdę, nic mi nie jest. Proszę, idź już!"
+  },
+  "RNPC.Iris.GR.Unique.18": {
+    "en": "cbd34a12",
+    "pl": "Eee, \"mniam\"... Jakie apetyczne... Dziękuję, XX..."
+  },
+  "RNPC.Iris.GR.Unique.19": {
+    "en": "343ac9ef",
+    "pl": "Ta mikstura wygląda na niesamowicie silną! Od razu podleję nią rośliny. Dziękuję, XX!"
+  },
+  "RNPC.Iris.GR.Unique.20": {
+    "en": "8916e8a3",
+    "pl": "Kto zajmował się tą biedną lilią? Zaraz zupełnie zwiędnie!"
+  },
+  "RNPC.Iris.GR.Unique.21": {
+    "en": "9f35b1dd",
+    "pl": "Zapierają dech w piersiach, XX! Dziękuję!"
+  },
+  "RNPC.Iris.Likes": {
+    "en": "7e367862",
+    "pl": "Ostry ramen, musująca kolczatkowa gruszka, kolczatkowa gruszka, winogronowy sok, gorzka woda gazowana, borówkowy koktajl, mała księga many, lotos, bukiet czerwonych róż i bukiet niebieskich róż"
+  },
+  "RNPC.Iris.MLP": {
+    "en": "14a0cb0a",
+    "pl": "Mikstura? Zwykle nie pijam mikstur, ale skoro jest od ciebie, XX, to spróbuję.[]<i>Iris wypija miksturę... i zapomina o całym waszym związku!</i>[]Ojej, co za dziwna mikstura. O czym to rozmawialiśmy? Jakoś nie mogę sobie przypomnieć... No cóż, to pewnie nic ważnego. Do zobaczenia, XX."
+  },
+  "RNPC.Iris.MLP.Married": {
+    "en": "60793a8d",
+    "pl": "Mikstura? Zwykle nie pijam mikstur, ale skoro jest od ciebie, XX, to spróbuję.[]<i>Iris wypija miksturę... i zapomina o całym waszym małżeństwie!</i>[]Hm, nie czuję żadnej różnicy. Czy po miksturach nie powinno się <i>czuć</i> jakoś inaczej? I skąd ta obrączka na moim palcu? Dziwne..."
+  },
+  "RNPC.Iris.OL.Dating1": {
+    "en": "2de074e1",
+    "pl": "Czy w Nel'Vari zrobiło się właśnie trochę cieplej? Och, to ty, XX!"
+  },
+  "RNPC.Iris.OL.Dating2": {
+    "en": "9508263c",
+    "pl": "Trudno jednocześnie myśleć o zaklinaniu i o tobie, XX, ale to zabawne małe wyzwanie."
+  },
+  "RNPC.Iris.OL.Dating3": {
+    "en": "2d916d58",
+    "pl": "Bez ciebie dzień nie jest prawdziwym dniem."
+  },
+  "RNPC.Iris.OL.Dating4": {
+    "en": "f8f49999",
+    "pl": "Nie martw się, że mi przeszkadzasz, praca nie ucieknie."
+  },
+  "RNPC.Iris.OL.Dating5": {
+    "en": "167caa70",
+    "pl": "Może kiedyś odwiedzę twoją farmę. Ciekawie byłoby połączyć twoje uprawy z moim zaklinaniem."
+  },
+  "RNPC.Iris.OL.Fall1": {
+    "en": "6fa93362",
+    "pl": "Czy to prawda, że w Sun Haven liście zmieniają jesienią kolor? Fascynujące!"
+  },
+  "RNPC.Iris.OL.Fall2": {
+    "en": "cef293f3",
+    "pl": "Powinnam dziś nabrać więcej wody ze źródła."
+  },
+  "RNPC.Iris.OL.Fall3": {
+    "en": "862636ea",
+    "pl": "Tyle zwierząt krząta się po okolicy. Mam nadzieję, że wszystkie zdążą przygotować się do zimy."
+  },
+  "RNPC.Iris.OL.Fall4": {
+    "en": "6da16bca",
+    "pl": "Zauważyłam twoją farmę tu, w Nel'Vari. Jest jak twój własny mały tajemniczy ogród."
+  },
+  "RNPC.Iris.OL.Fall5": {
+    "en": "e5059d40",
+    "pl": "Ciekawe, skąd się wzięło słowo 'listopad'? Och... jasne, bo <i>opadają</i> wtedy liście. Właściwie to dość oczywiste..."
+  },
+  "RNPC.Iris.OL.Intro1": {
+    "en": "13138338",
+    "pl": "To imponujące, że udało ci się trafić do Nel'Vari. Myślę, że wiele to o tobie mówi."
+  },
+  "RNPC.Iris.OL.Intro2": {
+    "en": "8e1c4c88",
+    "pl": "Myślisz, że rośliny wiedzą, kiedy o nich mówimy? To mógłby być ciekawy eksperyment..."
+  },
+  "RNPC.Iris.OL.MarriedFall1": {
+    "en": "1cf7b149",
+    "pl": "Nivara wie chyba prawie wszystko... Ciekawe, czy trudniej być szczęśliwym, kiedy się tyle wie."
+  },
+  "RNPC.Iris.OL.MarriedFall2": {
+    "en": "3c276848",
+    "pl": "Małe pieńki są takie słodkie. Sprawmy sobie parę, XX! Nasze pieńkowe maleństwa, hihi."
+  },
+  "RNPC.Iris.OL.MarriedFall3": {
+    "en": "0fba7f04",
+    "pl": "Przyniesiesz mi trochę opadłych liści? Będą mi cię przypominać, kiedy cię nie ma."
+  },
+  "RNPC.Iris.OL.MarriedFall4": {
+    "en": "c6ec25f5",
+    "pl": "Opadłam z sił z miłości do ciebie, XX. Jak liść. Ojej... co za okropny żart. Przepraszam."
+  },
+  "RNPC.Iris.OL.MarriedFall5": {
+    "en": "ecaa8add",
+    "pl": "Może kiedyś nauczysz się wyczuwać subtelne zmiany pór roku w Nel'Vari, XX."
+  },
+  "RNPC.Iris.OL.MarriedSpring1": {
+    "en": "07ee2ac2",
+    "pl": "Ty i ja jesteśmy w idealnej równowadze, XX."
+  },
+  "RNPC.Iris.OL.MarriedSpring2": {
+    "en": "3d9618e4",
+    "pl": "Nigdy nie wiedziałam, czego oczekiwać od małżeństwa, ale to jest cudowniejsze, niż mogłam sobie wyobrazić."
+  },
+  "RNPC.Iris.OL.MarriedSpring3": {
+    "en": "37c8e932",
+    "pl": "Pracuj dla mnie pilnie, dobrze? Ja na pewno będę pilnie pracować dla ciebie!"
+  },
+  "RNPC.Iris.OL.MarriedSpring4": {
+    "en": "d1ec7ab2",
+    "pl": "Masz za żonę Elfkę <i>i</i> zaklinaczkę w jednym, ale to ja mam szczęście, że mam ciebie, XX."
+  },
+  "RNPC.Iris.OL.MarriedSpring5": {
+    "en": "a0575b13",
+    "pl": "Pomyśleć, że w dniu, w którym się poznaliśmy, zaczęła się podróż zakończona ślubem. Cieszę się, że tak wyszło, XX."
+  },
+  "RNPC.Iris.OL.MarriedSpring6": {
+    "en": "84583cc9",
+    "pl": "Chodźmy potem zbierać wiosenne kwiaty, XX. Pójdziesz ze mną, prawda?"
+  },
+  "RNPC.Iris.OL.MarriedSpring7": {
+    "en": "68527d74",
+    "pl": "Wiosną powietrze robi się takie czyste. Od razu czuję się lżejsza."
+  },
+  "RNPC.Iris.OL.MarriedSummer1": {
+    "en": "8ec08c21",
+    "pl": "W Nel'Vari wszyscy wydają się tacy szczęśliwi! A może tylko tak mi się wydaje, bo sama jestem taka szczęśliwa?"
+  },
+  "RNPC.Iris.OL.MarriedSummer2": {
+    "en": "5f73dfe0",
+    "pl": "Jestem zaklinaczką Nel'Vari, ale to <i>ty</i> <i>rzucasz czar</i> na mnie. Hihi..."
+  },
+  "RNPC.Iris.OL.MarriedSummer3": {
+    "en": "2aea80f1",
+    "pl": "Starszy Gorwin wspomniał mi niedawno o tobie... Przyłapał mnie na tym, że się rumienię, i zaczął się śmiać..."
+  },
+  "RNPC.Iris.OL.MarriedSummer4": {
+    "en": "32bd0018",
+    "pl": "Wolisz tutaj, w Nel'Vari, czy w Sun Haven? Ciekawe, gdzie bardziej czujesz się jak w domu..."
+  },
+  "RNPC.Iris.OL.MarriedSummer5": {
+    "en": "bce763aa",
+    "pl": "Uwielbiam kolczatkowe gruszki. Kiedy trzeba omijać kolce, żeby dostać się do owocu, naprawdę docenia się smak!"
+  },
+  "RNPC.Iris.OL.MarriedWinter1": {
+    "en": "3c61e474",
+    "pl": "Czasem trudno mi z tobą rozmawiać... jakby serce na chwilę mi stawało..."
+  },
+  "RNPC.Iris.OL.MarriedWinter2": {
+    "en": "a2232f82",
+    "pl": "Obiecujesz, że ogrzejesz mnie, kiedy tylko będę tego potrzebować, XX?"
+  },
+  "RNPC.Iris.OL.MarriedWinter3": {
+    "en": "4b326e54",
+    "pl": "Przepraszam, jeśli bywam dla ciebie ciężarem, XX. Wiem, że życie z taką samotnicą może być trudne..."
+  },
+  "RNPC.Iris.OL.MarriedWinter4": {
+    "en": "1c9583cb",
+    "pl": "Ten gryf na twojej farmie to twój przyjaciel? To... naprawdę, naprawdę imponujące, XX."
+  },
+  "RNPC.Iris.OL.MarriedWinter5": {
+    "en": "4c53e037",
+    "pl": "Powinniśmy kiedyś zjeść razem kolację, XX. Ty i ja. Czy to nie byłoby miłe?"
+  },
+  "RNPC.Iris.OL.Platonic1": {
+    "en": "dedd7072",
+    "pl": "Witaj, XX. Kolejny piękny dzień w Nel'Vari, prawda?"
+  },
+  "RNPC.Iris.OL.Platonic2": {
+    "en": "1d2471b3",
+    "pl": "Żadna praca nie pochłania mnie tak, żebym nie miała czasu dla przyjaciół. Co u ciebie, XX?"
+  },
+  "RNPC.Iris.OL.Platonic3": {
+    "en": "49b047a2",
+    "pl": "Hej, XX! Dwa słowa: makaron. Z. Kory. No dobrze, to trzy słowa. Ale i tak będzie wielki przebój."
+  },
+  "RNPC.Iris.OL.Platonic4": {
+    "en": "f80be96a",
+    "pl": "Jak ci się podoba w Nel'Vari? Czy dom Elfów jest taki, jak sobie wyobrażasz?"
+  },
+  "RNPC.Iris.OL.Platonic5": {
+    "en": "02657b38",
+    "pl": "Wpadaj częściej. Przyjazna twarz świetnie rozjaśnia mi umysł."
+  },
+  "RNPC.Iris.OL.Spring1": {
+    "en": "44cfc752",
+    "pl": "Masz pytanie o moją pracę?"
+  },
+  "RNPC.Iris.OL.Spring2": {
+    "en": "a018c72f",
+    "pl": "Pracuję głównie z roślinami, ale zwierzęta są równie ważne dla środowiska."
+  },
+  "RNPC.Iris.OL.Spring3": {
+    "en": "1dc287af",
+    "pl": "Pomyśl: rośliny nie mogą żyć bez zwierząt, a zwierzęta bez roślin. Rozwiązanie? Równowaga."
+  },
+  "RNPC.Iris.OL.Spring4": {
+    "en": "d271e64e",
+    "pl": "Zjadłabym trochę makaronu..."
+  },
+  "RNPC.Iris.OL.Spring5": {
+    "en": "ac07b7f8",
+    "pl": "Czy tylko mi się wydaje, czy moje tatuaże są trochę ciemniejsze?"
+  },
+  "RNPC.Iris.OL.Spring6": {
+    "en": "210375b6",
+    "pl": "Liście są najgęstsze po zimie. To miłe... Mam wrażenie, że Nel'Vari jest wtedy lepiej ukryte."
+  },
+  "RNPC.Iris.OL.Spring7": {
+    "en": "39fca725",
+    "pl": "Czy w Sun Haven często pada? To tak blisko, a zastanawiam się, jak bardzo różni się tam pogoda."
+  },
+  "RNPC.Iris.OL.Summer1": {
+    "en": "3c0ad568",
+    "pl": "Jak jest latem w Sun Haven? Ciekawie byłoby zobaczyć rośliny, które tam rosną... To znaczy, gdybym mogła tam pójść."
+  },
+  "RNPC.Iris.OL.Summer2": {
+    "en": "832d3288",
+    "pl": "Pachnie tak, jakby świat był w kwiecie wieku. A przecież jesień i zima są już niedaleko."
+  },
+  "RNPC.Iris.OL.Summer3": {
+    "en": "61717280",
+    "pl": "Zmiany pór roku w Nel'Vari są subtelne, ale kiedy nauczysz się je dostrzegać, stają się bardziej oczywiste."
+  },
+  "RNPC.Iris.OL.Summer4": {
+    "en": "8cf209a3",
+    "pl": "Hmm. Chodzące krzaki? Nie, zbyt niepraktyczne. Zabawne, ale niepraktyczne."
+  },
+  "RNPC.Iris.OL.Summer5": {
+    "en": "09515f06",
+    "pl": "Wesley ponagla mnie, żebym pracowała szybciej. Nie może się doczekać, co stworzę, ale ta dodatkowa presja jest..."
+  },
+  "RNPC.Iris.OL.Winter1": {
+    "en": "ebab813e",
+    "pl": "Nie zrozum mnie źle, XX, ale śnieg to chyba okropny kłopot. Szczerze mówiąc, wolę nie mieć śniegu."
+  },
+  "RNPC.Iris.OL.Winter2": {
+    "en": "6dcb6b5a",
+    "pl": "Czuję, jak moje rośliny zwalniają, gdy ziemia stygnie. Żeby dalej kwitły, będą potrzebować więcej miłości i troski."
+  },
+  "RNPC.Iris.OL.Winter3": {
+    "en": "a41501f3",
+    "pl": "Chyba mam ochotę na coś pikantnego... może korzenny miodowar?"
+  },
+  "RNPC.Iris.OL.Winter4": {
+    "en": "f045fdb9",
+    "pl": "Mam nadzieję, że tej zimy porządnie zbadam, które rośliny najlepiej rosną w chłodzie."
+  },
+  "RNPC.Iris.OL.Winter5": {
+    "en": "24c496a2",
+    "pl": "Hę? Przepraszam, jestem trochę śpiąca. Wczoraj pracowałam do późna w nocy."
+  }
+}

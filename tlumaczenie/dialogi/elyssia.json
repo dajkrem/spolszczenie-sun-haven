@@ -1,0 +1,1698 @@
+{
+  "RNPC.Elyssia.AcceptProposal": {
+    "en": "83f0cca1",
+    "pl": "XX... Z radością za ciebie wyjdę! Już widzę nasz ślub, i to dosłownie, widzę go dzięki swojej magii! Muszę być z tobą szczera... Planuję nasz ślub już od WIELU DNI! Zadbam o każdy szczegół, nie martw się, kochanie.[]Jutro o 16:00 w Sun Haven. Razem przypieczętujemy nasz przyszły los."
+  },
+  "RNPC.Elyssia.Cycle01.D": {
+    "en": "3a866889",
+    "pl": "Och... Witaj, XX. Widzę, że na razie zostajesz w mieście."
+  },
+  "RNPC.Elyssia.Cycle01.O1": {
+    "en": "48a83e72",
+    "pl": "Czemu właściwie nie powiedziałaś mi prawdy wcześniej?"
+  },
+  "RNPC.Elyssia.Cycle01.O1a": {
+    "en": "9e618e1b",
+    "pl": "Wystarczyło poprosić, a dostałabyś moją pomoc."
+  },
+  "RNPC.Elyssia.Cycle01.O1b": {
+    "en": "de51f998",
+    "pl": "Szczerze mówiąc, wolę nie mieć z tobą więcej do czynienia."
+  },
+  "RNPC.Elyssia.Cycle01.O2": {
+    "en": "10772b79",
+    "pl": "Widziałaś moją przyszłość, prawda? Powinnaś wiedzieć, czy zostaję w mieście."
+  },
+  "RNPC.Elyssia.Cycle01.O2a": {
+    "en": "93800dfe",
+    "pl": "Zawstydzona?"
+  },
+  "RNPC.Elyssia.Cycle01.O2b": {
+    "en": "e69194b6",
+    "pl": "Jak wielka, kłamliwa małpa?"
+  },
+  "RNPC.Elyssia.Cycle01.R1": {
+    "en": "9e326dab",
+    "pl": "Chciałabym powiedzieć, że to wyłącznie dlatego, że przełożeni zabronili mi ci mówić. Takie informacje były tylko dla wtajemniczonych. Ale chyba zataiłabym prawdę, nawet gdyby mi nie kazali.[]Przede wszystkim potrzebowałam wtedy po swojej stronie kogoś tak zdolnego jak ty. Ceną było jednak czytanie twojej przyszłości bez twojej zgody."
+  },
+  "RNPC.Elyssia.Cycle01.R1a": {
+    "en": "994f921d",
+    "pl": "Zdążyłam to zrozumieć. Świetnie pomagasz ludziom rozwiązywać ich problemy. Świat jest z tobą jaśniejszy i lepszy! Sama staram się robić to samo i mam nadzieję, że to rozumiesz. Mimo wszystkich różnic ulepiono nas z jednej gliny."
+  },
+  "RNPC.Elyssia.Cycle01.R1b": {
+    "en": "d8e10afd",
+    "pl": "Wszystko, co kiedykolwiek zrobiłam, miało uczynić świat lepszym i jaśniejszym. Nie każdy widzi szerszy obraz tak jak ja, ale nie mogę mieć do ciebie żalu. Czujesz to, co czujesz, i masz do tego prawo."
+  },
+  "RNPC.Elyssia.Cycle01.R2": {
+    "en": "1b6679f9",
+    "pl": "Tak, zajrzałam w twoją przyszłość, kiedy się poznaliśmy... Ale tylko do chwili, gdy profesor Thorian przyznał się do winy. Nigdy nie patrzyłabym dalej, niż to konieczne. Mimo to czuję się taka..."
+  },
+  "RNPC.Elyssia.Cycle01.R2a": {
+    "en": "acd47786",
+    "pl": "Tak, wstyd mi, że cię oszukałam. Ale obstaję przy tym, co zrobiłam. Tylko ja mogłam tak szybko rozwikłać kradzieże Thoriana i zrobiłam tylko to, co konieczne, nawet jeśli nie zmazuje to mojej winy."
+  },
+  "RNPC.Elyssia.Cycle01.R2b": {
+    "en": "b19ee6ce",
+    "pl": "Tak, cóż, na pewno <i>można</i> to i tak ująć. Masz rację, ale obstaję przy tym, co zrobiłam. Tylko ja mogłam tak szybko rozwikłać kradzieże Thoriana i zrobiłam tylko to, co konieczne, nawet jeśli nie zmazuje to mojej winy."
+  },
+  "RNPC.Elyssia.Cycle02.D": {
+    "en": "4cdb5b92",
+    "pl": "Więc jednak ze mną rozmawiasz, XX? A może to zupełnie przypadkowe spotkanie?"
+  },
+  "RNPC.Elyssia.Cycle02.O1": {
+    "en": "e23528af",
+    "pl": "Chętnie pogadam."
+  },
+  "RNPC.Elyssia.Cycle02.O1a": {
+    "en": "549977c5",
+    "pl": "Obserwowanie ptaków?"
+  },
+  "RNPC.Elyssia.Cycle02.O1b": {
+    "en": "66b52feb",
+    "pl": "Naprawdę o tym chcesz rozmawiać?"
+  },
+  "RNPC.Elyssia.Cycle02.O2": {
+    "en": "efb55024",
+    "pl": "No więc... O tych twoich mocach magini."
+  },
+  "RNPC.Elyssia.Cycle02.O2a": {
+    "en": "2269040f",
+    "pl": "Przynajmniej dzięki tobie paru ludzi dostało pomoc."
+  },
+  "RNPC.Elyssia.Cycle02.O2b": {
+    "en": "8042b456",
+    "pl": "Czyli nawet ludzie, którzy potrzebowali pomocy, mieli tylko odwrócić moją uwagę?"
+  },
+  "RNPC.Elyssia.Cycle02.R1": {
+    "en": "218c1286",
+    "pl": "Miło cię widzieć. Mam dość mało spraw, odkąd... Cóż, powiedzmy, że miło nie martwić się złodziejem, który nocami grasuje po mieście...[]Właściwie przepraszam, że w ogóle o tym wspominam. Może zmienimy temat? Lubisz obserwować ptaki, XX?"
+  },
+  "RNPC.Elyssia.Cycle02.R1a": {
+    "en": "e7abf4bb",
+    "pl": "Cóż, nie mam zbyt wiele wolnego, więc miło czasem popatrzeć na ptaki. Latają tak daleko i tak swobodnie, bez żadnych trosk. Nie chcesz tak żyć, XX?"
+  },
+  "RNPC.Elyssia.Cycle02.R1b": {
+    "en": "e7abf4bb",
+    "pl": "Cóż, nie mam zbyt wiele wolnego, więc miło czasem popatrzeć na ptaki. Latają tak daleko i tak swobodnie, bez żadnych trosk. Nie chcesz tak żyć, XX?"
+  },
+  "RNPC.Elyssia.Cycle02.R2": {
+    "en": "98d33967",
+    "pl": "Ach, ciekawią cię moje moce? Kto jak kto, ale ty zasługujesz, żeby wiedzieć, jak działają.[]Mówiąc najprościej, umiem zajrzeć w przeszłość albo przyszłość osoby czy przedmiotu. Żeby zadziałała na nich moja magia, muszę mieć z nimi kontakt.[]Patrzenie w przeszłość jest całkiem proste, a mój wzrok sięga dość daleko. Z przyszłością jest trochę trudniej. Jeszcze się nie wydarzyła, więc trzeba czasu, żeby pojawiła się wyraźna wizja.[]To... Ekhem, właśnie dlatego musiałam trzymać cię przy sobie tak długo. Chciałam ujrzeć w przyszłości, jak Thorian przyznaje się przed tobą do winy. Wiedziałam, że twoja przyszłość zaprowadzi mnie do sprawcy, potrzebowałam tylko dość kontaktu z tobą, by obraz stał się wyraźny."
+  },
+  "RNPC.Elyssia.Cycle02.R2a": {
+    "en": "ea7f3cd2",
+    "pl": "Zgadza się. Już to mówiłam, ale pomagasz nam na wiele różnych sposobów. Głęboko wierzę, że twój przyjazd do miasta nie był przypadkiem."
+  },
+  "RNPC.Elyssia.Cycle02.R2b": {
+    "en": "419f29bc",
+    "pl": "Tak, kierowałam cię do nich po to, żeby zatrzymać cię w mieście dłużej i zyskać pełny obraz twojej najbliższej przyszłości. Ale... również dlatego, że naprawdę potrzebowali pomocy. Mam nadzieję, że mi wierzysz..."
+  },
+  "RNPC.Elyssia.Cycle03.D": {
+    "en": "2864cc8f",
+    "pl": "Och! Mało na ciebie nie wpadłam, XX! Coś zaprzątało mi myśli i prawie cię nie zauważyłam..."
+  },
+  "RNPC.Elyssia.Cycle03.O1": {
+    "en": "ba7cc52f",
+    "pl": "Bujałaś w obłokach?"
+  },
+  "RNPC.Elyssia.Cycle03.O1a": {
+    "en": "bfb2d2b5",
+    "pl": "Jak trafiłaś do tego zawodu?"
+  },
+  "RNPC.Elyssia.Cycle03.O1b": {
+    "en": "afc631a8",
+    "pl": "Nie używasz swoich mocy do niczego innego?"
+  },
+  "RNPC.Elyssia.Cycle03.O2": {
+    "en": "4080b9c9",
+    "pl": "Jesteś maginią. Znasz jakąś inną magię?"
+  },
+  "RNPC.Elyssia.Cycle03.O2a": {
+    "en": "961b77f7",
+    "pl": "Aż kipisz pewnością siebie."
+  },
+  "RNPC.Elyssia.Cycle03.O2b": {
+    "en": "911da62e",
+    "pl": "Nie da się znać przyszłości na pewno."
+  },
+  "RNPC.Elyssia.Cycle03.R1": {
+    "en": "073b4d55",
+    "pl": "Cóż, w Wielkim Mieście jesteśmy dość wysoko, hehe. Ale tak naprawdę myślałam o sprawie. Oczywiście nie o tej, nad którą pracowaliśmy razem, tylko o nowej zagadce."
+  },
+  "RNPC.Elyssia.Cycle03.R1a": {
+    "en": "27b3bfb6",
+    "pl": "Moje moce rozwinęły się zupełnie same. O ile wiadomo, nie da się nauczyć zaglądania w czas tak, jak ja to robię. Zawsze uważałam tę moc za swoje osobiste błogosławieństwo, heh.[]Najlepszy użytek, jaki znalazłam dla swojego \"błogosławieństwa\", to pomoc w utrzymaniu porządku w mieście."
+  },
+  "RNPC.Elyssia.Cycle03.R1b": {
+    "en": "27b3bfb6",
+    "pl": "Moje moce rozwinęły się zupełnie same. O ile wiadomo, nie da się nauczyć zaglądania w czas tak, jak ja to robię. Zawsze uważałam tę moc za swoje osobiste błogosławieństwo, heh.[]Najlepszy użytek, jaki znalazłam dla swojego \"błogosławieństwa\", to pomoc w utrzymaniu porządku w mieście."
+  },
+  "RNPC.Elyssia.Cycle03.R2": {
+    "en": "0da6055a",
+    "pl": "W szkołach magii żywiołów radzę sobie przyzwoicie. Kiedyś zostanę Arcymaginią, ale mimo mojej wyjątkowej magii czasu, żeby zasłużyć na ten tytuł, muszę opanować wszystkie cztery szkoły magii żywiołów."
+  },
+  "RNPC.Elyssia.Cycle03.R2a": {
+    "en": "adedf2fc",
+    "pl": "Czy to miał być komplement, hehe? Myślę jednak, że to, co mam, to więcej niż pewność siebie. To po prostu <i>pewność</i>. Przyszłość, gdy raz się ujawni, jest niewzruszona. Idę tylko tam, dokąd zaplanował zabrać mnie los."
+  },
+  "RNPC.Elyssia.Cycle03.R2b": {
+    "en": "c4bbdb68",
+    "pl": "Właściwie, XX... Przyszłość, gdy raz się ujawni, jest niewzruszona. Każdy z nas ma swój los, cokolwiek byśmy czuli."
+  },
+  "RNPC.Elyssia.Cycle04.D": {
+    "en": "d2637ac3",
+    "pl": "Wiedziałam, że wrócisz do miasta, XX. Taki twój los. I wiem, że dzięki tobie wszystkim nam jest tu lepiej."
+  },
+  "RNPC.Elyssia.Cycle04.O1": {
+    "en": "acacb4ef",
+    "pl": "To ma sens, że wierzysz w \"los\"."
+  },
+  "RNPC.Elyssia.Cycle04.O1a": {
+    "en": "5913317a",
+    "pl": "Chyba nikt nie wie tego lepiej niż ty."
+  },
+  "RNPC.Elyssia.Cycle04.O1b": {
+    "en": "dcca9197",
+    "pl": "To okropne. Los zawsze można zmienić."
+  },
+  "RNPC.Elyssia.Cycle04.O2": {
+    "en": "4a6cacd4",
+    "pl": "Jakie jest twoje ulubione miejsce w mieście?"
+  },
+  "RNPC.Elyssia.Cycle04.O2a": {
+    "en": "dd47d943",
+    "pl": "To piękna odpowiedź."
+  },
+  "RNPC.Elyssia.Cycle04.O2b": {
+    "en": "41b88e5a",
+    "pl": "Żeby zbudować piękne miasto, nie potrzeba mocy."
+  },
+  "RNPC.Elyssia.Cycle04.R1": {
+    "en": "6619178d",
+    "pl": "Oczywiście. Widziałam przeszłość i widziałam przyszłość. Czas to bardzo potężna rzecz i nigdy nie widziałam, żeby zmienił się po odsłonięciu. To właśnie los."
+  },
+  "RNPC.Elyssia.Cycle04.R1a": {
+    "en": "c28a5794",
+    "pl": "To prawda. Niektórym trudno pogodzić się z losem, zwłaszcza gdy nie jest taki, jak chcieli, ale ostatecznie ma on plan dla nas wszystkich. Widziałam to na własne oczy!"
+  },
+  "RNPC.Elyssia.Cycle04.R1b": {
+    "en": "41245a4e",
+    "pl": "Ojej. Nie chciałam cię zdenerwować, XX. Możesz wierzyć, w co chcesz, jeśli cię to uszczęśliwia."
+  },
+  "RNPC.Elyssia.Cycle04.R2": {
+    "en": "31dcb448",
+    "pl": "To łatwe pytanie. Powiedziałabym, że... całe miasto! Hehe. Wybacz, może to trochę nieuczciwa odpowiedź, ale prawdziwa. Kocham całe to miasto.[]Za każdym razem, gdy przemierzam jego niekończące się ulice albo spoglądam na dolne miasto, zdumiewa mnie postęp, który się za tym kryje. Wiele z niego zawdzięczamy mocy artefaktów."
+  },
+  "RNPC.Elyssia.Cycle04.R2a": {
+    "en": "cbb8eeee",
+    "pl": "Dziękuję. Bardzo się cieszę, że rozumiesz, co czuję. <i>Wiem</i>, że w każdym kamieniu tego miasta jest dobro i że czeka je wiecznie jasna przyszłość."
+  },
+  "RNPC.Elyssia.Cycle04.R2b": {
+    "en": "550a0b68",
+    "pl": "Nie mówię, że ich <i>potrzebujemy</i>. Ale spójrz, o ile szybszy i lepszy jest dzięki nim postęp. Na pewno z czasem to zrozumiesz."
+  },
+  "RNPC.Elyssia.Cycle05.D": {
+    "en": "0849bea7",
+    "pl": "Witaj! Zaczynam się już przyzwyczajać do tych częstych spotkań z tobą, XX."
+  },
+  "RNPC.Elyssia.Cycle05.O1": {
+    "en": "c76bf1d5",
+    "pl": "\"Przyzwyczajać\" się do mnie?"
+  },
+  "RNPC.Elyssia.Cycle05.O1a": {
+    "en": "e8121577",
+    "pl": "Co jest takiego zajmującego w moim towarzystwie?"
+  },
+  "RNPC.Elyssia.Cycle05.O1b": {
+    "en": "ca5e51be",
+    "pl": "Chyba nie da się ze mną nudzić."
+  },
+  "RNPC.Elyssia.Cycle05.O2": {
+    "en": "72ef1156",
+    "pl": "A co z twoją własną przeszłością i wspomnieniami?"
+  },
+  "RNPC.Elyssia.Cycle05.O2a": {
+    "en": "d3aa19b6",
+    "pl": "Nie miałaś mamy ani taty?"
+  },
+  "RNPC.Elyssia.Cycle05.O2b": {
+    "en": "aa439af2",
+    "pl": "To nie ironia, tylko te twoje moce są do niczego."
+  },
+  "RNPC.Elyssia.Cycle05.R1": {
+    "en": "21b8d35e",
+    "pl": "Po prostu tyle już razem rozmawialiśmy... Po tym, co się stało, nie spodziewałam się, że znów cię zobaczę, a co dopiero, że będziemy gawędzić.[]Ale cieszę się. Niezależnie od tego, czy na to zasługuję, twoje towarzystwo jest bardzo zajmujące."
+  },
+  "RNPC.Elyssia.Cycle05.R1a": {
+    "en": "4b24b79f",
+    "pl": "W mieście zajmuję się głównie rozwiązywaniem zagadek, a tych nie brakuje. Kiedy z kimś rozmawiam, to często tylko tyle, żeby omówić szczegóły sprawy, a potem czeka już następna twarz i następna zagadka.[]Lubię pomagać ludziom swoją mocą, ale bywa mi przy tym trochę samotnie. Jesteś pierwszą osobą, która nie tylko nie prosiła mnie o pomoc, ale wręcz pomogła <i>mnie</i>. Teraz rozprasza mnie nawet sama myśl o tobie.[]Och, mam nadzieję, że nie ośmieszyłam się, mówiąc to na głos![]<i>(Policzki Elyssii przybierają ciemniejszy odcień żółci, a jej opanowanie znika).</i>"
+  },
+  "RNPC.Elyssia.Cycle05.R1b": {
+    "en": "4b24b79f",
+    "pl": "W mieście zajmuję się głównie rozwiązywaniem zagadek, a tych nie brakuje. Kiedy z kimś rozmawiam, to często tylko tyle, żeby omówić szczegóły sprawy, a potem czeka już następna twarz i następna zagadka.[]Lubię pomagać ludziom swoją mocą, ale bywa mi przy tym trochę samotnie. Jesteś pierwszą osobą, która nie tylko nie prosiła mnie o pomoc, ale wręcz pomogła <i>mnie</i>. Teraz rozprasza mnie nawet sama myśl o tobie.[]Och, mam nadzieję, że nie ośmieszyłam się, mówiąc to na głos![]<i>(Policzki Elyssii przybierają ciemniejszy odcień żółci, a jej opanowanie znika).</i>"
+  },
+  "RNPC.Elyssia.Cycle05.R2": {
+    "en": "b0351b6d",
+    "pl": "Hehe... Może to trochę ironia losu, ale właściwie nie pamiętam zbyt dobrze własnej przeszłości. Zaglądanie w przeszłość czy przyszłość nie jest takie łatwe i w obie strony sięgam wzrokiem tylko na pewną odległość.[]Zwykle w przeszłość widzę o wiele dalej, ale z własnej najwcześniej widzę chwilę, gdy jako niemowlę trafiłam do Wieży Magów.[]A moja przyszłość... Cóż, jest dla mnie trochę zamglona. Wiem, że pisane mi jest szczęście. Zawsze rozumiałam to tak, że zostanę Arcymaginią i będę robić to samo, tylko na jeszcze większą skalę."
+  },
+  "RNPC.Elyssia.Cycle05.R2a": {
+    "en": "308a5190",
+    "pl": "Byłam sierotą. W Wielkim Mieście żyją miliony ludzi, więc wszystkiego mamy tu więcej. Niestety sierot też.[]Ale dobrze się mną zajęto i dzięki temu mogłam odkryć i rozwinąć swoją moc. Wiem na pewno, że moje dzieciństwo było bardzo szczęśliwe."
+  },
+  "RNPC.Elyssia.Cycle05.R2b": {
+    "en": "3b028652",
+    "pl": "...Dziękuję, XX. Nigdy nie patrzyłam na to z tej strony.[]<i>Powinnam</i> za to powiedzieć, że byłam sierotą. Jedną z wielu w tym mieście. Przy milionach mieszkańców sieroty to niestety nic rzadkiego.[]Ale dobrze się mną zajęto i dzięki temu mogłam odkryć i rozwinąć swoją moc. Wiem na pewno, że moje dzieciństwo było bardzo szczęśliwe."
+  },
+  "RNPC.Elyssia.Cycle06.D": {
+    "en": "5ba8b48e",
+    "pl": "Czyż to nie cudowny dzień, XX?"
+  },
+  "RNPC.Elyssia.Cycle06.O1": {
+    "en": "25921e1d",
+    "pl": "Opowiedz mi o jakiejś ciekawej sprawie, którą rozwiązałaś."
+  },
+  "RNPC.Elyssia.Cycle06.O1a": {
+    "en": "3534462f",
+    "pl": "No dobrze, zachowaj swoje tajemnice."
+  },
+  "RNPC.Elyssia.Cycle06.O1b": {
+    "en": "9b96a01b",
+    "pl": "No weź, puść farbę."
+  },
+  "RNPC.Elyssia.Cycle06.O2": {
+    "en": "6e230113",
+    "pl": "Jakie miejsce w mieście najlepiej nadaje się na randkę?"
+  },
+  "RNPC.Elyssia.Cycle06.O2a": {
+    "en": "f3519b2b",
+    "pl": "To może coś bardziej na osobności."
+  },
+  "RNPC.Elyssia.Cycle06.O2b": {
+    "en": "d972d5bc",
+    "pl": "Czyli nikt nigdy nie lubił cię na tyle, żeby zaprosić cię na kolację?"
+  },
+  "RNPC.Elyssia.Cycle06.R1": {
+    "en": "66836f33",
+    "pl": "Ojej, naprawdę nie mogłabym... Nie lubię się przechwalać, a do tego mogłabym zdradzić coś poufnego..."
+  },
+  "RNPC.Elyssia.Cycle06.R1a": {
+    "en": "8e6b0f09",
+    "pl": "Darujesz mi? Uff, co za ulga. Jeszcze chwila nacisku i mogłabym się wygadać, hehe..."
+  },
+  "RNPC.Elyssia.Cycle06.R1b": {
+    "en": "66b151a2",
+    "pl": "Och, nie powinnam się chwalić... Hmmm... Dobrze, dobrze! Niech będzie.[]Muszę przyznać, że jedną z moich najciekawszych spraw było bardzo głośne morderstwo...[]Koniec końców okazało się, że \"ofiara\" sfingowała własną śmierć, żeby uniknąć spłaty ogromnych długów. Niezły zwrot akcji.[]Musiałam rozwiązać wiele zagadek, no i użyć swojej mocy, a nauczyło mnie to, żeby nigdy nie ufać pozorom. Z perspektywy czasu trzeba było dopuścić myśl, że sprawcą od początku mogła być sama \"ofiara\"."
+  },
+  "RNPC.Elyssia.Cycle06.R2": {
+    "en": "de3b7639",
+    "pl": "Och... Cóż, to chyba byłaby jedna z licznych restauracji w Złotych Łanach. Przynajmniej taka jest standardowa odpowiedź. Ale powodzenia ze znalezieniem tam wolnego stolika. Podobno wszystko jest zarezerwowane na wiele miesięcy naprzód."
+  },
+  "RNPC.Elyssia.Cycle06.R2a": {
+    "en": "a22e0472",
+    "pl": "Ojej... Myślę, że coś takiego na pewno byłoby lepsze niż czekanie na stolik. C-czy masz może coś konkretnego na myśli? "
+  },
+  "RNPC.Elyssia.Cycle06.R2b": {
+    "en": "e61f9abb",
+    "pl": "...No, nie <i>romantycznie</i>, nie... Chcesz, żebym poczuła się trochę gorsza, XX? "
+  },
+  "RNPC.Elyssia.Cycle07.D": {
+    "en": "a810b19c",
+    "pl": "Kiedy myślę o swoim życiu i o tym, jak splata się mój los, dociera do mnie, że nigdy nie brałam pod uwagę prostej radości z tego, że mam u boku kogoś takiego jak ty."
+  },
+  "RNPC.Elyssia.Cycle07.O1": {
+    "en": "d5b83456",
+    "pl": "Jestem tylko \"prostą radością\"?"
+  },
+  "RNPC.Elyssia.Cycle07.O1a": {
+    "en": "2187523e",
+    "pl": "Mogę być wszystkim, czego ci kiedykolwiek będzie trzeba."
+  },
+  "RNPC.Elyssia.Cycle07.O1b": {
+    "en": "9d51beb3",
+    "pl": "Zawsze trudno ci było dostrzec drobiazgi."
+  },
+  "RNPC.Elyssia.Cycle07.O2": {
+    "en": "466fe182",
+    "pl": "Co myślisz o Wielkiej Radzie?"
+  },
+  "RNPC.Elyssia.Cycle07.O2a": {
+    "en": "4350a526",
+    "pl": "A jeśli czasem robią coś złego?"
+  },
+  "RNPC.Elyssia.Cycle07.O2b": {
+    "en": "0c85fac6",
+    "pl": "Czyli cel zawsze uświęca środki?"
+  },
+  "RNPC.Elyssia.Cycle07.R1": {
+    "en": "51e9aead",
+    "pl": "Nie, oczywiście nie \"prostą\" w sensie \"marną\". Świetnie zarabiam i mam zapewniony piękny dom w mieście, a jednak ze wszystkiego, co zdobyłam, i ze wszystkich wyróżnień to ty dajesz mi najwięcej spełnienia."
+  },
+  "RNPC.Elyssia.Cycle07.R1a": {
+    "en": "d3b15b09",
+    "pl": "Wiedziałam, że los mnie uszczęśliwi, ale sądziłam, że to szczęście będzie się wiązać z sukcesem w pracy albo może z majątkiem. Może szczęście bywa prostsze? Oczywiście \"proste\" w dobrym sensie!"
+  },
+  "RNPC.Elyssia.Cycle07.R1b": {
+    "en": "110c1a32",
+    "pl": "Masz rację. Ale rani mnie, kiedy mówisz to na głos, XX. Długo czekałam, żeby poczuć się naprawdę szczęśliwa, i nie spodziewałam się krytyki za to, że nie udało mi się to wcześniej."
+  },
+  "RNPC.Elyssia.Cycle07.R2": {
+    "en": "8f1ec5fa",
+    "pl": "Och, to poważne pytanie. Myślę, że \"Piątka\" spisuje się całkiem wspaniale. Każdy ma tam swoje miejsce i każdy ciężko pracuje na dalsze sukcesy Wielkiego Miasta.[]Nie mogę oceniać ich za każdą drobnostkę, bo ostatecznie dążą do czegoś bardzo szlachetnego: tworzą dobrobyt, który ich przeżyje i przysłuży się przyszłym pokoleniom."
+  },
+  "RNPC.Elyssia.Cycle07.R2a": {
+    "en": "4ab80fe0",
+    "pl": "Osobiście nie zgadzam się z każdą decyzją rady, ale nie wierzę, żeby kiedykolwiek zrobili coś <i>złego</i>. Jak podnoszenie wszystkim poziomu życia mogłoby być złe? To nie ma sensu."
+  },
+  "RNPC.Elyssia.Cycle07.R2b": {
+    "en": "59877423",
+    "pl": "Osobiście nie zgadzam się z każdą decyzją rady, ale jak podnoszenie wszystkim poziomu życia mogłoby być niesłuszne? To nie ma sensu."
+  },
+  "RNPC.Elyssia.Cycle08.D": {
+    "en": "867fe969",
+    "pl": "Widziałam niedawno osobliwego ptaka. Zwykle spotyka się tu drobne ptaki śpiewające albo mewy znad jeziora, ale ten był inny. Duży, majestatyczny. Nigdy nie widziałam takiego w mieście i dziwnie przypominał mi ciebie."
+  },
+  "RNPC.Elyssia.Cycle08.O1": {
+    "en": "7c61511d",
+    "pl": "Czemu właściwie ptak przypominał ci mnie?"
+  },
+  "RNPC.Elyssia.Cycle08.O1a": {
+    "en": "0a82bf38",
+    "pl": "Przypominała ci mnie jego wolność?"
+  },
+  "RNPC.Elyssia.Cycle08.O1b": {
+    "en": "d6148896",
+    "pl": "Doszukujesz się za wiele. To był tylko ptak."
+  },
+  "RNPC.Elyssia.Cycle08.O2": {
+    "en": "a1c4cad8",
+    "pl": "Wyjeżdżałaś kiedyś z miasta?"
+  },
+  "RNPC.Elyssia.Cycle08.O2a": {
+    "en": "1092c375",
+    "pl": "Wielkie Miasto jest duże, ale może zrobisz sobie wakacje?"
+  },
+  "RNPC.Elyssia.Cycle08.O2b": {
+    "en": "ac814f59",
+    "pl": "No tak, świat poszedł dalej bez ciebie."
+  },
+  "RNPC.Elyssia.Cycle08.R1": {
+    "en": "f42b0c1e",
+    "pl": "Leciał tak, jakby miał cel, ponad miastem i gdzieś ku nieznanemu horyzontowi. Wyglądał na wolnego i nieskrępowanego, niczym się nie przejmował. Po prostu ptak w drodze."
+  },
+  "RNPC.Elyssia.Cycle08.R1a": {
+    "en": "602eae6a",
+    "pl": "Tak! Właśnie. Wolność tego ptaka.[]Wiesz, że większość gatunków ptaków w Wielkim Mieście jest tu właściwie uwięziona? Małe ptaki śpiewające, które się tu wykluły, są za drobne, żeby sfrunąć z góry, a mewy w praktyce żyją tylko z wyrzuconych resztek.[]Ale inne ptaki, takie jak ten, którego widziałam, chyba nie są skazane na życie w mieście. Uznałam to za ciekawe spostrzeżenie."
+  },
+  "RNPC.Elyssia.Cycle08.R1b": {
+    "en": "f0fa0f73",
+    "pl": "Może pozwalam myślom błądzić wokół głupstw, ale i tak jest w tym coś ciekawego.[]Wiesz, że większość gatunków ptaków w Wielkim Mieście jest tu właściwie uwięziona? Małe ptaki śpiewające, które się tu wykluły, są za drobne, żeby sfrunąć z góry, a mewy w praktyce żyją tylko z wyrzuconych resztek.[]Ale inne ptaki, takie jak ten, którego widziałam, chyba nie są skazane na życie w mieście. Uznałam to za ciekawe spostrzeżenie."
+  },
+  "RNPC.Elyssia.Cycle08.R2": {
+    "en": "2719fb0d",
+    "pl": "Nie. Właściwie nie ma takiej potrzeby, skoro w mieście jest wszystko, czego trzeba. Ale czemu jego mury wydają mi się teraz o tyle mniejsze? Hmmm... Czy po prostu ciekawi mnie, co jest na zewnątrz, czy zaczynam wątpić we własny dom?"
+  },
+  "RNPC.Elyssia.Cycle08.R2a": {
+    "en": "eac5f2ea",
+    "pl": "Nikt nigdy nie proponował mi wakacji poza miastem. Jak się zastanowić, większość ludzi po prostu jedzie do innej jego części. Ale to wspaniały pomysł! Muszę go dobrze rozważyć."
+  },
+  "RNPC.Elyssia.Cycle08.R2b": {
+    "en": "ab1658ab",
+    "pl": "Racja, chyba tak. Jesteś osobą brutalnie szczerą, co doceniam... Ale i tak przykro mi to słyszeć. Sądziłam, że pisane mi jest coś więcej..."
+  },
+  "RNPC.Elyssia.Cycle09.D": {
+    "en": "3543cf70",
+    "pl": "XX!"
+  },
+  "RNPC.Elyssia.Cycle09.O1": {
+    "en": "39d46cac",
+    "pl": "Aaa!"
+  },
+  "RNPC.Elyssia.Cycle09.O1a": {
+    "en": "6bdb5c0e",
+    "pl": "Randka to wspaniały pomysł."
+  },
+  "RNPC.Elyssia.Cycle09.O1b": {
+    "en": "26a9052b",
+    "pl": "Nie wiem, czy mam na to ochotę."
+  },
+  "RNPC.Elyssia.Cycle09.R1": {
+    "en": "9cec3f22",
+    "pl": "Przepraszam, chyba cię nie wystraszyłam? Chciałam tylko zapytać... Pójdziesz ze mną na randkę? Wiem, że to bardzo śmiałe, ale tego właśnie chcę.[]Eee... Powinnam jednak wyznać, że próbowałam już zajrzeć w swoją przyszłość, żeby sprawdzić, co odpowiesz, hehe..."
+  },
+  "RNPC.Elyssia.Cycle09.R1a": {
+    "en": "656ba400",
+    "pl": "Wiedziałam, że powiesz \"tak\"! To znaczy, byłam dość pewna. Mam pomysł, który chyba świetnie nada się na randkę! Spotkamy się jutro o 17:00 przed kwaterami magów?"
+  },
+  "RNPC.Elyssia.Cycle09.R1b": {
+    "en": "a1a3acb9",
+    "pl": "Tak... Bałam się, że to powiesz, choć miałam nadzieję, że może... Może los będzie jakiś inny? Jeśli jest jeszcze nadzieja albo coś się zmieni, spotkamy się jutro o 17:00 przed kwaterami magów?"
+  },
+  "RNPC.Elyssia.Cycle10.D": {
+    "en": "7a8ac06f",
+    "pl": "Czuję się tak niezwykle lekko, jakby wszystko było możliwe. To dziwne uczucie i nie jestem pewna, co właściwie oznacza."
+  },
+  "RNPC.Elyssia.Cycle10.O1": {
+    "en": "77d3b605",
+    "pl": "Nie przywykłaś do takich uczuć?"
+  },
+  "RNPC.Elyssia.Cycle10.O1a": {
+    "en": "401d5bf0",
+    "pl": "Może ze wszystkim."
+  },
+  "RNPC.Elyssia.Cycle10.O1b": {
+    "en": "5346e15e",
+    "pl": "Na pewno się mylisz?"
+  },
+  "RNPC.Elyssia.Cycle10.O2": {
+    "en": "556880fb",
+    "pl": "Nie czujesz się już tak związana z losem?"
+  },
+  "RNPC.Elyssia.Cycle10.O2a": {
+    "en": "f8df17b6",
+    "pl": "Czy wpływam na twój los, Elyssio?"
+  },
+  "RNPC.Elyssia.Cycle10.O2b": {
+    "en": "fe3d3e4b",
+    "pl": "\"Wpływ\" to to samo co \"zmiana\"."
+  },
+  "RNPC.Elyssia.Cycle10.R1": {
+    "en": "70e50026",
+    "pl": "Nigdy! Moje moce rozwinęły się bardzo wcześnie i niedługo potem nauczyłam się nad nimi panować. Od dziecka przywykłam do tego, że wszystko mam jak na dłoni, a kolejne chwile po prostu czekają, by się wydarzyć. Oczywiście nigdy nie znałam pełnego obrazu przyszłości, ale do niedawna byłam pewna, że wiem, co zaplanował dla mnie los. A szczęście, które mnie czekało, to ty, XX. W czym jeszcze się myliłam?"
+  },
+  "RNPC.Elyssia.Cycle10.R1a": {
+    "en": "85e144d9",
+    "pl": "...Możliwe! Ale... To właściwie miłe. Choć to dziwne, kiedy się mylę, czuję się swobodniej. Bardziej... wyzwolona."
+  },
+  "RNPC.Elyssia.Cycle10.R1b": {
+    "en": "fbd484f8",
+    "pl": "Wierz mi, rzadko miałam poczucie, że się mylę... Tak! Mylę się! Jestem wielką, mylącą się gapą! Hehe. Ale... To właściwie miłe. Choć to dziwne, kiedy się mylę, czuję się swobodniej. Bardziej... wyzwolona."
+  },
+  "RNPC.Elyssia.Cycle10.R2": {
+    "en": "9faf9965",
+    "pl": "...Może? A może nie... To skomplikowane. Wyraźna wizja przeszłości czy przyszłości nigdy się nie myli, ale co, jeśli źle tłumaczyłam te mniej wyraźne? Albo... czy na los można w ogóle <i>wpłynąć</i>?"
+  },
+  "RNPC.Elyssia.Cycle10.R2a": {
+    "en": "4c6467af",
+    "pl": "Myślę, że tak, XX. Przy tobie rozważam rzeczy, nad którymi nigdy nie musiałam się zastanawiać, i cieszy mnie to wyzwanie. Sądziłam, że mniej więcej wszystko już rozgryzłam, ale może ludzie są bardziej skomplikowani.[]Może wszyscy jesteśmy jak Wielkie Miasto. Ciągle się zmieniamy i rośniemy, a podtrzymują nas fundamenty przeszłości. W jednej chwili wydaje ci się, że wszystko już wiesz, a potem dzieje się coś niespodziewanego, co całkowicie to zmienia.[]Trochę jak przy rozwiązywaniu zagadki, heh."
+  },
+  "RNPC.Elyssia.Cycle10.R2b": {
+    "en": "537f7a8b",
+    "pl": "Ciekawe, czy masz rację. Czyżbym tak długo była pewna czegoś tak błędnego? Może los jest o wiele bardziej skomplikowany, niż mi się zdawało.[]Może wszyscy jesteśmy jak Wielkie Miasto. Ciągle się zmieniamy i rośniemy, a podtrzymują nas fundamenty przeszłości. W jednej chwili wydaje ci się, że wszystko już wiesz, a potem dzieje się coś niespodziewanego, co całkowicie to zmienia.[]Trochę jak przy rozwiązywaniu zagadki, heh."
+  },
+  "RNPC.Elyssia.Cycle11.D": {
+    "en": "4b97567c",
+    "pl": "Tak dobrze się już znamy, a jednak dociera do mnie, że nigdy ci tego nie wynagrodziłam. No wiesz, tego, że cię okłamałam."
+  },
+  "RNPC.Elyssia.Cycle11.O1": {
+    "en": "33f705a8",
+    "pl": "Nadal chcesz mi to jakoś wynagrodzić?"
+  },
+  "RNPC.Elyssia.Cycle11.O1a": {
+    "en": "d4797e01",
+    "pl": "Skoro nalegasz..."
+  },
+  "RNPC.Elyssia.Cycle11.O1b": {
+    "en": "0ae089b2",
+    "pl": "Serio, zapomnij o tym wreszcie."
+  },
+  "RNPC.Elyssia.Cycle11.O2": {
+    "en": "fa62c707",
+    "pl": "Nigdy o to nie pytam, ale... Jak idzie pościg za Thorianem?"
+  },
+  "RNPC.Elyssia.Cycle11.O2a": {
+    "en": "f86b06f1",
+    "pl": "Nadal nienawidzisz Thoriana?"
+  },
+  "RNPC.Elyssia.Cycle11.O2b": {
+    "en": "4339c9ca",
+    "pl": "A jeśli wiem, gdzie się ukrywa?"
+  },
+  "RNPC.Elyssia.Cycle11.R1": {
+    "en": "3a7acf10",
+    "pl": "Obawiam się, że nie mogę tak po prostu puścić swojej nieuczciwości w niepamięć. Jesteś dla mnie zbyt ważną osobą, a jeśli mamy mieć jasną przyszłość, to solidny fundament muszę położyć <i>dziś</i>."
+  },
+  "RNPC.Elyssia.Cycle11.R1a": {
+    "en": "7702f75d",
+    "pl": "Nalegam! Mam już pewien pomysł, choć delikatnie mówiąc, jest trochę <i>na wyrost</i>. Potrzebuję czasu na przygotowania, ale myślę, że to docenisz. Robię to nie tylko dla ciebie, ale dla <i>nas</i>. "
+  },
+  "RNPC.Elyssia.Cycle11.R1b": {
+    "en": "d0d4bfd9",
+    "pl": "Och, ale XX, jak mam zapomnieć? To nie jest coś, co tylko chcę zrobić, ja <i>muszę</i> to zrobić. Potrzebuję czasu na przygotowania, ale myślę, że to docenisz. Robię to nie tylko dla ciebie, ale dla <i>nas</i>. "
+  },
+  "RNPC.Elyssia.Cycle11.R2": {
+    "en": "f05cb64e",
+    "pl": "Nie jestem do końca pewna. Wiem, że mimo wszelkich starań straż miejska nie zdołała go schwytać, więc niektórych z naszych najważniejszych artefaktów wciąż brakuje. To nie jest dobra sytuacja, ale wiem, że miasto i jego mieszkańcy przetrwają."
+  },
+  "RNPC.Elyssia.Cycle11.R2a": {
+    "en": "90c2a9e1",
+    "pl": "Nigdy go właściwie nie \"nienawidziłam\", ale owszem, gardzę tym, co zrobił. Powinien stanąć przed sądem i zwrócić wszystko, co skradł. Żałuję tylko, że nie zdołałam go złapać, gdy mieliśmy go w potrzasku.[]Ale to już nie leży w moich szponach. Chcę po prostu zapomnieć o całej tej przykrej sprawie i skupić się na naprawianiu własnych błędów."
+  },
+  "RNPC.Elyssia.Cycle11.R2b": {
+    "en": "8615e582",
+    "pl": "Och, straż miejska wie, gdzie się ukrywa. Wydaje się jednak wyjątkowo dobry w wymykaniu się pościgom i zawsze jest o krok przed nimi. Jest w tym nienaturalnie dobry, ale to ma sens, skoro potrafił to wszystko ukartować.[]Ale jego schwytanie nie leży już w moich szponach. Chcę po prostu zapomnieć o całej tej przykrej sprawie i skupić się na naprawianiu własnych błędów."
+  },
+  "RNPC.Elyssia.Cycle12.D": {
+    "en": "f21a37dc",
+    "pl": "Chcę cię gdzieś zabrać, XX."
+  },
+  "RNPC.Elyssia.Cycle12.O1": {
+    "en": "07407d23",
+    "pl": "Eee, dobrze. Dokąd właściwie?"
+  },
+  "RNPC.Elyssia.Cycle12.O1a": {
+    "en": "995c9035",
+    "pl": "Brzmi to raczej jak wakacje niż randka, ale chętnie!"
+  },
+  "RNPC.Elyssia.Cycle12.O1b": {
+    "en": "b8dd74e7",
+    "pl": "Dużo ode mnie wymagasz. Nie wiem, czy się uda."
+  },
+  "RNPC.Elyssia.Cycle12.R1": {
+    "en": "c9828a85",
+    "pl": "Do ciebie. Do Sun Haven! Właśnie na to się szykowałam.[]Zarezerwowałam bilety na pociąg. Chcę zobaczyć Smoka Strażnika, który obdarzył Ludzi Błogosławieństwem, który wykuł los tej krainy i miasta, które nad nią góruje.[]...I chcę pojechać tam z tobą, XX. Możesz dopilnować, żebym nie zgubiła się po drodze, hehe. Nazwij to randką, jeśli chcesz."
+  },
+  "RNPC.Elyssia.Cycle12.R1a": {
+    "en": "6cd166e3",
+    "pl": "Och, XX, tak się cieszę, że aż mogłabym zasyczeć! Spotkamy się jutro o 10:00 przed moim domem? Pójdziemy razem na dworzec."
+  },
+  "RNPC.Elyssia.Cycle12.R1b": {
+    "en": "e96a0ab9",
+    "pl": "Wiem, ile masz pewnie pracy, ale proszę, czy nie znajdziesz dla mnie czasu? Jeśli tylko go znajdziesz, to może spotkamy się jutro o 10:00 przed moim domem? Pójdziemy razem na dworzec. "
+  },
+  "RNPC.Elyssia.Cycle13.D": {
+    "en": "c2594683",
+    "pl": "Witaj, XX."
+  },
+  "RNPC.Elyssia.Cycle13.O1": {
+    "en": "8fff829b",
+    "pl": "Witaj, Elyssio. Dobrze się czujesz?"
+  },
+  "RNPC.Elyssia.Cycle13.O1a": {
+    "en": "bbff7b98",
+    "pl": "Co to takiego?"
+  },
+  "RNPC.Elyssia.Cycle13.O1b": {
+    "en": "2f8ba223",
+    "pl": "O, super. To... jakaś dziwna moneta."
+  },
+  "RNPC.Elyssia.Cycle13.R1": {
+    "en": "3d472407",
+    "pl": "...Hm? Och. Przepraszam, byłam myślami gdzie indziej. Nic mi nie jest, po prostu chciałam ci coś dać."
+  },
+  "RNPC.Elyssia.Cycle13.R1a": {
+    "en": "72b9168e",
+    "pl": "Kiedy byłam mała, powiedziano mi, że miałam przy sobie ten emblemat, gdy mnie znaleziono i przyniesiono do sierocińca w Dzielnicy Magów. Opiekunki przechowały go do dnia, w którym przeniosłam się z sierocińca do kwater magów, by zacząć życie adeptki.[]Próbowałam zajrzeć w swoją przeszłość i zrozumieć, czym jest ten emblemat i co oznacza. Wytarty, bez żadnych znaków ani insygniów? Skąd go miałam? Kto mi go dał? Co to wszystko znaczyło? To jedyna zagadka, której nigdy nie umiałam rozwiązać.[]...Ale, hihi, teraz wiem dokładnie, skąd pochodzi. To znak Eliosa, okruch jego mocy. Zagadka rozwiązana, a emblemat stał się tylko pamiątką przeszłości. Chcę więc, żeby był twój, XX.[]Od tego emblematu zaczęła się moja przeszłość... Ale teraz moja przyszłość zaczyna się od ciebie. Właśnie to ma oznaczać ten stary emblemat."
+  },
+  "RNPC.Elyssia.Cycle13.R1b": {
+    "en": "72b9168e",
+    "pl": "Kiedy byłam mała, powiedziano mi, że miałam przy sobie ten emblemat, gdy mnie znaleziono i przyniesiono do sierocińca w Dzielnicy Magów. Opiekunki przechowały go do dnia, w którym przeniosłam się z sierocińca do kwater magów, by zacząć życie adeptki.[]Próbowałam zajrzeć w swoją przeszłość i zrozumieć, czym jest ten emblemat i co oznacza. Wytarty, bez żadnych znaków ani insygniów? Skąd go miałam? Kto mi go dał? Co to wszystko znaczyło? To jedyna zagadka, której nigdy nie umiałam rozwiązać.[]...Ale, hihi, teraz wiem dokładnie, skąd pochodzi. To znak Eliosa, okruch jego mocy. Zagadka rozwiązana, a emblemat stał się tylko pamiątką przeszłości. Chcę więc, żeby był twój, XX.[]Od tego emblematu zaczęła się moja przeszłość... Ale teraz moja przyszłość zaczyna się od ciebie. Właśnie to ma oznaczać ten stary emblemat."
+  },
+  "RNPC.Elyssia.Cycle14.D": {
+    "en": "f9248710",
+    "pl": "Zmieniłam się, XX. Jestem związana z losem, ale o tym losie decyduję <i>ja</i>."
+  },
+  "RNPC.Elyssia.Cycle14.O1": {
+    "en": "1ea17768",
+    "pl": "Słowa Eliosa naprawdę aż tak cię zmieniły, co?"
+  },
+  "RNPC.Elyssia.Cycle14.O1a": {
+    "en": "34ec09ff",
+    "pl": "To dobrze. Skupmy się na przyszłości według naszego pomysłu."
+  },
+  "RNPC.Elyssia.Cycle14.O1b": {
+    "en": "a9d9700a",
+    "pl": "Czyli wreszcie przestaniesz gadać jak wariatka?"
+  },
+  "RNPC.Elyssia.Cycle14.O2": {
+    "en": "fa861d80",
+    "pl": "Na pewno nie martwi cię to, czego się dowiedziałaś?"
+  },
+  "RNPC.Elyssia.Cycle14.O2a": {
+    "en": "2e9f94c8",
+    "pl": "To bardzo mądre podejście."
+  },
+  "RNPC.Elyssia.Cycle14.O2b": {
+    "en": "aac6269b",
+    "pl": "Dopóki jesteś szczęśliwa..."
+  },
+  "RNPC.Elyssia.Cycle14.R1": {
+    "en": "f34be7dd",
+    "pl": "Oczywiście, że tak. Zrozumiałam wiele rzeczy. O sobie i o tobie. O losie. Urodziłam się dosłownie po to, żeby pomagać ludziom, i dalej będę to robić. Ale od teraz przywiązuję mniejszą wagę do <i>dosłownego</i> odczytywania przyszłości."
+  },
+  "RNPC.Elyssia.Cycle14.R1a": {
+    "en": "ae073bb3",
+    "pl": "Bardzo tego chcę, mój skarbie. Wczoraj wieczorem znów zajrzałam w swoją przyszłość i ujrzałam szczęście. Ale... Ja już jestem szczęśliwa. To chyba znaczy, że mam je zapewnione na całe życie, hehe."
+  },
+  "RNPC.Elyssia.Cycle14.R1b": {
+    "en": "bfdd721d",
+    "pl": "\"Wariatka\"? XX, jeśli tak odbierasz to, co mówię, to czemu traktujesz nasz związek tak poważnie? Chyba nie jestem dla ciebie żartem?"
+  },
+  "RNPC.Elyssia.Cycle14.R2": {
+    "en": "5a93ebf0",
+    "pl": "Martwi? Och, chodzi ci o to, że jestem dosłownym ucieleśnieniem surowej mocy, którą wydzielił Elios, i dlatego nie mam naturalnej matki ani ojca?[]Eee, nie. Właściwie to nie. Jeśli już, to wiele to o mnie wyjaśnia. Zawsze byłam taka inna, a teraz mam na to całkiem dobre wytłumaczenie![]Na początku bałam się, że przez okoliczności swoich narodzin poczuję się jeszcze bardziej obca, ale... Elios żyje w zgodzie z Sun Haven. A legenda mówi o Smoku Strażniku, który czuwa nad zaginioną wioską Elfów.[]Podobno Smoczyca jest jeszcze bliższa zwykłym ludziom niż Smok Słońca... Więc jest nadzieja i dla mnie! Żyjemy w ogromnym świecie. Każdy jest inny, prawda? Czemu więc i ja nie miałabym być inna?"
+  },
+  "RNPC.Elyssia.Cycle14.R2a": {
+    "en": "6e85e39f",
+    "pl": "Po prostu widzę to tak... Szukam prawdy, jakakolwiek by była. Gdybym nie chciała jej przyjąć, kiedy ją już znajdę... to dawno powinnam zmienić zawód."
+  },
+  "RNPC.Elyssia.Cycle14.R2b": {
+    "en": "fbee281a",
+    "pl": "Hehe, nie martw się, XX. Szukam prawdy, jakakolwiek by była. Gdybym nie chciała jej przyjąć, kiedy ją już znajdę... to dawno powinnam zmienić zawód."
+  },
+  "RNPC.Elyssia.Cycle15.D": {
+    "en": "b716c98a",
+    "pl": "Och, nie ruszaj się, XX. Chcę się na ciebie przez chwilę napatrzeć."
+  },
+  "RNPC.Elyssia.Cycle15.O1": {
+    "en": "a6193586",
+    "pl": "Wyjedziesz z Wielkiego Miasta?"
+  },
+  "RNPC.Elyssia.Cycle15.O1a": {
+    "en": "2abd719d",
+    "pl": "Na pewno chcesz tak często jeździć pociągiem?"
+  },
+  "RNPC.Elyssia.Cycle15.O1b": {
+    "en": "38f3d7cb",
+    "pl": "Ja też będę dla ciebie częściej zostawać w Wielkim Mieście."
+  },
+  "RNPC.Elyssia.Cycle15.O2": {
+    "en": "1df46f87",
+    "pl": "Elyssio, jesteś szczęśliwa w naszym związku?"
+  },
+  "RNPC.Elyssia.Cycle15.O2a": {
+    "en": "9eddf93d",
+    "pl": "\"Przeznaczenie\" to dobre słowo."
+  },
+  "RNPC.Elyssia.Cycle15.O2b": {
+    "en": "d115012d",
+    "pl": "Czuję dokładnie to samo."
+  },
+  "RNPC.Elyssia.Cycle15.R1": {
+    "en": "f0f104f1",
+    "pl": "Nie mogę po prostu opuścić miasta na dobre, ale pójdę tam, gdzie ty. Będę musiała zwyczajnie dojeżdżać, ale to nic wielkiego. W końcu mogę zajrzeć w przyszłość i sprawdzić, który pociąg będzie danego dnia najszybszy.[]A jeśli któryś się spóźni... Cóż, czas do następnego spędzę z tobą!"
+  },
+  "RNPC.Elyssia.Cycle15.R1a": {
+    "en": "e84df804",
+    "pl": "Zrobię wszystko, żeby wspólne życie dało nam szczęście. Wiem, że to nasze przeznaczenie!"
+  },
+  "RNPC.Elyssia.Cycle15.R1b": {
+    "en": "1ee1c6ee",
+    "pl": "Zrobisz to dla mnie? Och, XX... Zrobimy, co w naszej mocy, żeby się udało. Zrobię wszystko, żeby wspólne życie dało nam szczęście. Wiem, że to nasze przeznaczenie!"
+  },
+  "RNPC.Elyssia.Cycle15.R2": {
+    "en": "c3c5f06a",
+    "pl": "Nie tylko szczęśliwa. Czuję się naprawdę spełniona, XX. To na ciebie czekałam. To, co mamy teraz, widziałam w swojej przyszłości. Moje przeznaczenie to ty."
+  },
+  "RNPC.Elyssia.Cycle15.R2a": {
+    "en": "3e467b9f",
+    "pl": "To dobrze. Potrzebuję cię, XX. I wiem, że to się nigdy nie zmieni."
+  },
+  "RNPC.Elyssia.Cycle15.R2b": {
+    "en": "3e467b9f",
+    "pl": "To dobrze. Potrzebuję cię, XX. I wiem, że to się nigdy nie zmieni."
+  },
+  "RNPC.Elyssia.Cycle16.D": {
+    "en": "6ae473b6",
+    "pl": "Martwię się, że nasze małżeństwo może być kłopotliwe..."
+  },
+  "RNPC.Elyssia.Cycle16.O1": {
+    "en": "2c98a09e",
+    "pl": "Czemu nasze małżeństwo miałoby być kłopotliwe?"
+  },
+  "RNPC.Elyssia.Cycle16.O1a": {
+    "en": "53db0057",
+    "pl": "Spędzę z tobą tyle czasu, że będziesz mieć mnie dość."
+  },
+  "RNPC.Elyssia.Cycle16.O1b": {
+    "en": "41c44a79",
+    "pl": "Chyba lepiej się przyzwyczajaj."
+  },
+  "RNPC.Elyssia.Cycle16.O2": {
+    "en": "64db690b",
+    "pl": "Czy twoi przełożeni akceptują nasze małżeństwo?"
+  },
+  "RNPC.Elyssia.Cycle16.O2a": {
+    "en": "068fc523",
+    "pl": "Pomogę ci być jak najlepszą, dokądkolwiek zaprowadzi nas los."
+  },
+  "RNPC.Elyssia.Cycle16.O2b": {
+    "en": "fac47360",
+    "pl": "Nawet po ślubie tak bardzo skupiasz się na pracy?"
+  },
+  "RNPC.Elyssia.Cycle16.R1": {
+    "en": "00a5cb11",
+    "pl": "...Bo nie mogę myśleć o niczym poza tobą! Moja wydajność spada. Jak ja sobie poradzę, hehe?"
+  },
+  "RNPC.Elyssia.Cycle16.R1a": {
+    "en": "d5dbd03b",
+    "pl": "Wątpię, żeby ci się to udało! Ale próbuj śmiało, hehe."
+  },
+  "RNPC.Elyssia.Cycle16.R1b": {
+    "en": "014bcdd2",
+    "pl": "Och, na pewno się przyzwyczaję. Po prostu trudno zajmować się pracą, kiedy serce tak trzepocze."
+  },
+  "RNPC.Elyssia.Cycle16.R2": {
+    "en": "5a627853",
+    "pl": "Nie mają nic przeciwko. Jeśli już, to dzięki tobie jestem w swojej pracy jeszcze lepsza, więc nikt się nie martwi o moją skuteczność."
+  },
+  "RNPC.Elyssia.Cycle16.R2a": {
+    "en": "590dcc23",
+    "pl": "Dziękuję, kochanie. Zawsze możesz liczyć na to samo z mojej strony. Czy to nie miłe uczucie, wiedzieć, że przyszłość jest pewna jak skała?"
+  },
+  "RNPC.Elyssia.Cycle16.R2b": {
+    "en": "97eb36d7",
+    "pl": "XX, myślisz, że mogłoby być inaczej? Mam zadanie do wykonania i nie zmieni się to tylko dlatego, że jesteśmy po ślubie. Jesteś najjaśniejszym światłem mojego życia i nic nigdy nie będzie <i>ważniejsze</i> od ciebie, jeśli o to się martwisz."
+  },
+  "RNPC.Elyssia.Cycle17.D": {
+    "en": "56db52be",
+    "pl": "Och, XX, właśnie opowiadałam o tobie nowej znajomej osobie. Minęliście się o chwilę!"
+  },
+  "RNPC.Elyssia.Cycle17.O1": {
+    "en": "dacab4a0",
+    "pl": "Masz nową znajomość?"
+  },
+  "RNPC.Elyssia.Cycle17.O1a": {
+    "en": "0908af64",
+    "pl": "Podoba mi się ta nowa ty, Elyssio."
+  },
+  "RNPC.Elyssia.Cycle17.O1b": {
+    "en": "ced8352a",
+    "pl": "Aż tyle ci zajęło, żeby to zrozumieć?"
+  },
+  "RNPC.Elyssia.Cycle17.O2": {
+    "en": "4d2d99ec",
+    "pl": "Gdybyś miała zmienić pracę, do czego użyłabyś swoich mocy?"
+  },
+  "RNPC.Elyssia.Cycle17.O2a": {
+    "en": "d3d9a6b2",
+    "pl": "Czyli... jako zegar?"
+  },
+  "RNPC.Elyssia.Cycle17.O2b": {
+    "en": "021936e9",
+    "pl": "Po co przewidywać pociągi, możesz jednym kierować!"
+  },
+  "RNPC.Elyssia.Cycle17.R1": {
+    "en": "d26013d2",
+    "pl": "Właściwie tak. Odkąd jesteś w moim życiu, widzę wszystko inaczej. Szerszy obraz jest ważny, ale te małe są równie istotne. Chyba jestem dzięki temu milsza dla ludzi."
+  },
+  "RNPC.Elyssia.Cycle17.R1a": {
+    "en": "a99a057b",
+    "pl": "Mnie też się podoba. Mam wrażenie, że wcześniej tylko rosłam... A teraz naprawdę <i>rozkwitam</i>. To twój wpływ, XX."
+  },
+  "RNPC.Elyssia.Cycle17.R1b": {
+    "en": "414943bf",
+    "pl": "Kiedy tak to ujmujesz, brzmi to źle, XX. Sądziłam, że ucieszy cię, jak daleko zaszłam. "
+  },
+  "RNPC.Elyssia.Cycle17.R2": {
+    "en": "f9481207",
+    "pl": "Zawsze miałam słabość do pociągów... Może zostałabym konduktorką? Wciąż nie odzyskaliśmy Wielkiego Czasomierza... Mogłabym zapowiadać wszystkim, kiedy przyjadą następne pociągi!"
+  },
+  "RNPC.Elyssia.Cycle17.R2a": {
+    "en": "5c2c5f75",
+    "pl": "Hehe, tak, to pewnie nie byłby najbardziej ekscytujący sposób zarabiania na życie. Może po prostu zostanę przy tym, co robię."
+  },
+  "RNPC.Elyssia.Cycle17.R2b": {
+    "en": "ed5ac223",
+    "pl": "Mają już od tego smoka, i to o <i>wiele</i> większego ode mnie, hehe. Chyba nigdy nie dostałabym tej pracy!"
+  },
+  "RNPC.Elyssia.Cycle18.D": {
+    "en": "275d010a",
+    "pl": "Wiesz, XX, gdyby kiedyś znudziło ci się życie na farmie, tytuł Arcymaga możesz pewnie zdobyć w rekordowym czasie!"
+  },
+  "RNPC.Elyssia.Cycle18.O1": {
+    "en": "bb275b52",
+    "pl": "Nie planujesz już zostać Arcymaginią?"
+  },
+  "RNPC.Elyssia.Cycle18.O1a": {
+    "en": "29e3169b",
+    "pl": "Czyli nie zostaniesz Arcymaginią?"
+  },
+  "RNPC.Elyssia.Cycle18.O1b": {
+    "en": "732bd2e4",
+    "pl": "I tak nie musisz być Arcymaginią."
+  },
+  "RNPC.Elyssia.Cycle18.O2": {
+    "en": "67cf4fe3",
+    "pl": "Hmm, Sun Haven ma już jednak Arcymaginię..."
+  },
+  "RNPC.Elyssia.Cycle18.O2a": {
+    "en": "ac07c16f",
+    "pl": "Chyba ciekawie jest mieć taką możliwość."
+  },
+  "RNPC.Elyssia.Cycle18.O2b": {
+    "en": "01d47f83",
+    "pl": "Nie chcę mieć nic wspólnego z Arcyradą."
+  },
+  "RNPC.Elyssia.Cycle18.R1": {
+    "en": "a6549248",
+    "pl": "Wiesz, nigdy tego właściwie nie \"planowałam\". Po prostu czułam, że to oczywista droga mojego życia. Chyba przez znajomość przyszłości zbyt łatwo godziłam się ze wszystkim... Ale teraz widzę, że mogę robić coś więcej, niż tylko czekać na nieuniknione."
+  },
+  "RNPC.Elyssia.Cycle18.R1a": {
+    "en": "05af2ae0",
+    "pl": "Jeśli Arcyrada mnie zechce, to pewnie będę służyć. Jeśli nie, to i tak jestem więcej niż zadowolona ze swojego obecnego życia. Nie potrzebuję nic więcej, bo mam ciebie."
+  },
+  "RNPC.Elyssia.Cycle18.R1b": {
+    "en": "05af2ae0",
+    "pl": "Jeśli Arcyrada mnie zechce, to pewnie będę służyć. Jeśli nie, to i tak jestem więcej niż zadowolona ze swojego obecnego życia. Nie potrzebuję nic więcej, bo mam ciebie."
+  },
+  "RNPC.Elyssia.Cycle18.R2": {
+    "en": "44645baf",
+    "pl": "Racja. To stanowisko jest u was chyba zajęte, hehe. Ale Wielkie Miasto ma wielu Arcymagów. Na pewno masz dość umiejętności, wystarczy chcieć!"
+  },
+  "RNPC.Elyssia.Cycle18.R2a": {
+    "en": "b3b3b12a",
+    "pl": "Cokolwiek zrobisz, XX, wiem, że pójdzie ci znakomicie. Nie muszę czytać twojej przyszłości, żeby to wiedzieć."
+  },
+  "RNPC.Elyssia.Cycle18.R2b": {
+    "en": "71f7752c",
+    "pl": "Czemu mówisz to z taką pogardą? To podstawa działania Wielkiego Miasta i to właśnie ona bezpośrednio mnie zatrudnia. Nie sądziłam, że masz tak złe zdanie o radzie... "
+  },
+  "RNPC.Elyssia.Cycle19.D": {
+    "en": "eb43ac15",
+    "pl": "Uważałam się za szczęśliwą, ale dopóki cię nie poznałam, nigdy nie czułam, żeby przyszłość aż tak... aż tak <i>uderzała mi do głowy</i>."
+  },
+  "RNPC.Elyssia.Cycle19.O1": {
+    "en": "7f5e3ce1",
+    "pl": "Patrzysz teraz na los inaczej?"
+  },
+  "RNPC.Elyssia.Cycle19.O1a": {
+    "en": "2b1c4f47",
+    "pl": "Razem wyjdziemy losowi naprzeciw."
+  },
+  "RNPC.Elyssia.Cycle19.O1b": {
+    "en": "6b250ab6",
+    "pl": "Ale nuda. Po prostu sprawdź, co będzie dalej."
+  },
+  "RNPC.Elyssia.Cycle19.O2": {
+    "en": "26c02ab4",
+    "pl": "Nigdy nie boisz się przyszłości?"
+  },
+  "RNPC.Elyssia.Cycle19.O2a": {
+    "en": "23d0f517",
+    "pl": "Właśnie. Nie pozwolę, żeby stało się coś złego."
+  },
+  "RNPC.Elyssia.Cycle19.O2b": {
+    "en": "8e78db9f",
+    "pl": "Jesteśmy idealnym zespołem, Elyssio."
+  },
+  "RNPC.Elyssia.Cycle19.R1": {
+    "en": "ab3db4f8",
+    "pl": "Którejś nocy kusiło mnie, żeby zajrzeć w przyszłość i sprawdzić, dokąd zaprowadzi nas małżeństwo. Ale... dotarło do mnie, że <i>nie chcę</i> wiedzieć. Chcę to z tobą <i>przeżyć</i>, naprawdę. Nie chcę sobie niczego psuć."
+  },
+  "RNPC.Elyssia.Cycle19.R1a": {
+    "en": "645f49cd",
+    "pl": "Chcę trzymać cię szponem za rękę, kiedy będziemy czekać, co przyniesie jutro. I pojutrze, i popojutrze! Choć raz w życiu naprawdę cieszę się na to, co będzie, zamiast tylko się tego spodziewać!"
+  },
+  "RNPC.Elyssia.Cycle19.R1b": {
+    "en": "7841639d",
+    "pl": "Nie, XX. Nie rozumiesz. Na tym etapie życia <i>nie chcę</i> sobie niczego psuć. Chyba to rozumiesz? Prawda? "
+  },
+  "RNPC.Elyssia.Cycle19.R2": {
+    "en": "8a50dbbe",
+    "pl": "Przyszłość czeka nas wszystkich, XX. Nigdy nie przyszło mi do głowy bać się czegoś, czemu nie mogę zapobiec... Ale wtedy martwiłam się tylko o siebie.[]A przy tobie, XX, wiem, że nie muszę się martwić. Cokolwiek szykuje dla nas los, wiem, że razem mamy dość sił, żeby sobie z tym poradzić."
+  },
+  "RNPC.Elyssia.Cycle19.R2a": {
+    "en": "772cc117",
+    "pl": "<i>Elyssia chichocze, a jej łuski czerwienieją od rumieńca.</i> "
+  },
+  "RNPC.Elyssia.Cycle19.R2b": {
+    "en": "772cc117",
+    "pl": "<i>Elyssia chichocze, a jej łuski czerwienieją od rumieńca.</i> "
+  },
+  "RNPC.Elyssia.Cycle20.D": {
+    "en": "7f3c487a",
+    "pl": "Mamy razem takie wspaniałe życie, XX... Ale zastanawiam się, czy los nie zaplanował dla nas czegoś więcej."
+  },
+  "RNPC.Elyssia.Cycle20.O1": {
+    "en": "3dde32d2",
+    "pl": "Więcej... na przykład dziecko? Myślę, że tak."
+  },
+  "RNPC.Elyssia.Cycle20.O2a": {
+    "en": "4ad5ee5a",
+    "pl": "Naprawdę, XX? Bardzo mi to odpowiada i dobrze wiedzieć, co czujesz. Teraz mogę się skupić na tym, co naprawdę ważne, czyli na rozwiązywaniu zagadek i na tobie! "
+  },
+  "RNPC.Elyssia.Cycle20.R1": {
+    "en": "2d4d1ffa",
+    "pl": "Naprawdę, XX? Los szykuje dla nas rodzinę?! Ja... Myślę, że jestem na to gotowa, jeśli ty też tego chcesz. Ale nie spiesz się z decyzją. Mamy czas...![]<i>Elyssia szybko się odwraca, a twarz ma czerwoną jak włosy. Zupełnie nie umie ukryć ekscytacji.</i>"
+  },
+  "RNPC.Elyssia.Cycle20.R2": {
+    "en": "196898c4",
+    "pl": "Nie, wystarczymy sobie we dwoje."
+  },
+  "RNPC.Elyssia.CycleP6.D": {
+    "en": "69a12b96",
+    "pl": "Chcę cię o coś zapytać, XX."
+  },
+  "RNPC.Elyssia.CycleP6.O1": {
+    "en": "ee9fe58b",
+    "pl": "O co chcesz mnie zapytać?"
+  },
+  "RNPC.Elyssia.CycleP6.O1a": {
+    "en": "c47ab603",
+    "pl": "W Wielkim Mieście brakowało mi szczęścia i czegoś innego."
+  },
+  "RNPC.Elyssia.CycleP6.O1b": {
+    "en": "816f17a7",
+    "pl": "Coś mi mówiło, że w Sun Haven czeka mnie coś większego."
+  },
+  "RNPC.Elyssia.CycleP6.O2": {
+    "en": "038dca62",
+    "pl": "Chyba nie prowadzisz przeciwko mnie śledztwa?"
+  },
+  "RNPC.Elyssia.CycleP6.O2a": {
+    "en": "aa288036",
+    "pl": "Ja też chętnie dowiem się o tobie więcej."
+  },
+  "RNPC.Elyssia.CycleP6.O2b": {
+    "en": "d74c7b5e",
+    "pl": "Tak? To może znów zajrzysz w moją przyszłość?"
+  },
+  "RNPC.Elyssia.CycleP6.R1": {
+    "en": "7f909036",
+    "pl": "Wolisz Sun Haven od Wielkiego Miasta. Oczywiście wiem, że Sun Haven to miejsce magiczne i ważne, każdy to wie. Ale czemu właśnie tam? Z takiego miasta do małej wioski..."
+  },
+  "RNPC.Elyssia.CycleP6.R1a": {
+    "en": "f6fef308",
+    "pl": "Innego? Nigdy nie sądziłam, że ktoś może chcieć czegoś innego niż Wielkie Miasto. Mamy tu wszystko! A może jednak nie, skoro wolisz Sun Haven. Ciekawe, czy w Sun Haven kryje się więcej, niż widać na pierwszy rzut oka?"
+  },
+  "RNPC.Elyssia.CycleP6.R1b": {
+    "en": "70546122",
+    "pl": "Mówi się, że wielu zagubionych odnajduje się właśnie w Sun Haven, a ty chyba masz pewność, że twój los jest w tym miasteczku. Może w Sun Haven kryje się więcej, niż widać na pierwszy rzut oka, coś większego, czego nie wzięłam pod uwagę."
+  },
+  "RNPC.Elyssia.CycleP6.R2": {
+    "en": "81299986",
+    "pl": "Oficjalnie nie, hehe. Po prostu chcę lepiej cię poznać. Wyłącznie z osobistych powodów. Nigdy nie spotkałam nikogo, kto by mnie tak zaintrygował. Chcę cię poznać po prostu dla samego poznania."
+  },
+  "RNPC.Elyssia.CycleP6.R2a": {
+    "en": "add74d13",
+    "pl": "Naprawdę? Los nie połączył nas przypadkiem i zaczynam myśleć, że chodziło o coś więcej niż rozwiązanie zagadki."
+  },
+  "RNPC.Elyssia.CycleP6.R2b": {
+    "en": "6816ae7c",
+    "pl": "...Miałam nadzieję, że już mi to wybaczysz. Czy los chce, żebyśmy nigdy nie odbudowali tego spalonego mostu?"
+  },
+  "RNPC.Elyssia.CycleP7.D": {
+    "en": "d4a3ce59",
+    "pl": "Znasz Smoka Słońca, prawda? Eliosa, z Sun Haven."
+  },
+  "RNPC.Elyssia.CycleP7.O1": {
+    "en": "d58607ca",
+    "pl": "Mam nawet Błogosławieństwo od Eliosa."
+  },
+  "RNPC.Elyssia.CycleP7.O1a": {
+    "en": "9479fb3d",
+    "pl": "Czemu tak myślą?"
+  },
+  "RNPC.Elyssia.CycleP7.O1b": {
+    "en": "a35266b9",
+    "pl": "Tak... Jakoś nie widać tu miłości do Eliosa."
+  },
+  "RNPC.Elyssia.CycleP7.O2": {
+    "en": "d99350a2",
+    "pl": "Większość mieszkańców Sun Haven wyrusza kiedyś na Smoczy Szczyt."
+  },
+  "RNPC.Elyssia.CycleP7.O2a": {
+    "en": "b77e6ecb",
+    "pl": "Elios naprawdę troszczy się o mieszkańców swojego miasteczka, w przeciwieństwie do Wielkiej Rady."
+  },
+  "RNPC.Elyssia.CycleP7.O2b": {
+    "en": "7539d6ac",
+    "pl": "Elios dostrzega wartość we wszystkim i we wszystkich."
+  },
+  "RNPC.Elyssia.CycleP7.R1": {
+    "en": "7b224887",
+    "pl": "Och! Ty? Z Błogosławieństwem od Smoka Słońca? To niesamowite! Słyszałam o jego Błogosławieństwie. Choć jest tak potężne, większość w mieście uważa je za odległą ciekawostkę, niewartą podróży."
+  },
+  "RNPC.Elyssia.CycleP7.R1a": {
+    "en": "1c3cfaef",
+    "pl": "Miasto samo w sobie jest cudem, więc większość mieszkańców zachwyca się tym, co ma pod stopami. Zawsze uważałam, że to trochę smutne, że Smok Słońca nie jest tu bardziej ceniony.[]Elios to ważna część naszej historii, <i>zwłaszcza</i> historii Ludzi."
+  },
+  "RNPC.Elyssia.CycleP7.R1b": {
+    "en": "1c3cfaef",
+    "pl": "Miasto samo w sobie jest cudem, więc większość mieszkańców zachwyca się tym, co ma pod stopami. Zawsze uważałam, że to trochę smutne, że Smok Słońca nie jest tu bardziej ceniony.[]Elios to ważna część naszej historii, <i>zwłaszcza</i> historii Ludzi."
+  },
+  "RNPC.Elyssia.CycleP7.R2": {
+    "en": "f4550801",
+    "pl": "Przepraszam, \"Smoczy Szczypt\"...?[]...Och! \"Szczyt\"! Hehe, to ma o wiele więcej sensu. Czyli mieszkańcy Sun Haven dobrze znają Eliosa? Ale... czy nie jest zwykle zbyt zajęty, by ich przyjmować?"
+  },
+  "RNPC.Elyssia.CycleP7.R2a": {
+    "en": "6d301fe4",
+    "pl": "To niesprawiedliwe, XX. Wielka Rada nie zaniedbuje swoich obowiązków... Ale zastanawiam się, czy Elios nie robi tego lepiej. Musi mierzyć się z niezwykłymi problemami, które wymagają całej jego uwagi i mądrości, a mimo to dla każdego znajduje czas?[]Tak samo ceni sprawy wielkie i małe... Jego mądrość naprawdę musi być legendarna."
+  },
+  "RNPC.Elyssia.CycleP7.R2b": {
+    "en": "b634829e",
+    "pl": "Elios musi mierzyć się z niezwykłymi problemami, które wymagają całej jego uwagi i mądrości, a mimo to dla każdego znajduje czas?[]Tak samo ceni sprawy wielkie i małe... Jego mądrość naprawdę musi być legendarna."
+  },
+  "RNPC.Elyssia.CycleP8.D": {
+    "en": "372caf2c",
+    "pl": "Tak dobrze się poznajemy, XX. Nie chcesz się o mnie czegoś dowiedzieć? To znaczy, jakichś głębszych tajemnic."
+  },
+  "RNPC.Elyssia.CycleP8.O1": {
+    "en": "7a69fc37",
+    "pl": "Czemu zachęcasz mnie do takich osobistych pytań?"
+  },
+  "RNPC.Elyssia.CycleP8.O1a": {
+    "en": "76c9e5d7",
+    "pl": "Czy okłamywałaś innych w sprawie swoich mocy?"
+  },
+  "RNPC.Elyssia.CycleP8.O1b": {
+    "en": "94a17495",
+    "pl": "Czy twoje moce pomogą mi zbić kupę szmalu?"
+  },
+  "RNPC.Elyssia.CycleP8.O2": {
+    "en": "f96d12e5",
+    "pl": "Kto cię wychował, skoro byłaś sierotą?"
+  },
+  "RNPC.Elyssia.CycleP8.O2a": {
+    "en": "3d7db1f9",
+    "pl": "Chyba bardzo lubisz wspominać dzieciństwo."
+  },
+  "RNPC.Elyssia.CycleP8.O2b": {
+    "en": "0b2b1d56",
+    "pl": "Nikt nie był dla ciebie jak rodzic? To bardzo smutne."
+  },
+  "RNPC.Elyssia.CycleP8.R1": {
+    "en": "d309a415",
+    "pl": "Bardzo cenię naszą przyjaźń. Nadal ze mną rozmawiasz, choć byłam wobec ciebie nieuczciwa. Myślę, że masz prawo trochę powęszyć w moich tajemnicach, skoro ja tak bezceremonialnie grzebałam w twoich."
+  },
+  "RNPC.Elyssia.CycleP8.R1a": {
+    "en": "8d9fb4c1",
+    "pl": "Szczerze mówiąc, nie. Sprawa skradzionych artefaktów była wyjątkowa. Nie mieliśmy żadnych pewnych tropów, a artefakty wciąż ginęły i nie umieliśmy temu zapobiec.[]Ze względu na skalę tych przestępstw i na to, co działo się z miastem, sama Arcymistrzyni wydała mi specjalny rozkaz, żebym wyjawiła ci tylko absolutne minimum.[]To znaczy już po tym, jak zajrzałam w przyszłość i zobaczyłam, że zaprowadzisz mnie do sprawcy..."
+  },
+  "RNPC.Elyssia.CycleP8.R1b": {
+    "en": "f9b4155c",
+    "pl": "Eee, cóż... Po pierwsze, moje moce niczego nie <i>zmieniają</i>, pokazują tylko, co się wydarzy albo co już się wydarzyło. Jeśli pisane ci jest \"zbić kupę szmalu\", jak to ujmujesz, to moje moce mogłyby tylko to zobaczyć.[]A co ważniejsze, przykro mi, ale nigdy nie użyłabym swoich mocy do czegoś tak błahego. "
+  },
+  "RNPC.Elyssia.CycleP8.R2": {
+    "en": "2ed66530",
+    "pl": "Przez jakiś czas mieszkałam w sierocińcu, ale gdy moja magia zaczęła się rozwijać, szybko trafiłam do Zakonu Magów. Karmili mnie, dali mi dach nad głową i wychowali, a ja uczyłam się panować nad rosnącymi zdolnościami.[]Od sieroty do członkini Zakonu Magów, to dopiero błyskotliwa droga!"
+  },
+  "RNPC.Elyssia.CycleP8.R2a": {
+    "en": "015de908",
+    "pl": "Moje dzieciństwo na pewno było bardzo nietypowe, ale bardzo wcześnie pojęłam wagę swojego powołania. Miałam stać się cennym wsparciem dla Wielkiego Miasta. Nikt inny nie potrafi tego co ja, a \"normalne\" dzieciństwo chyba tylko by mnie spowolniło."
+  },
+  "RNPC.Elyssia.CycleP8.R2b": {
+    "en": "dd5fa030",
+    "pl": "Dostałam wszystko, czego potrzebowałam, XX. Pomyśl o szerszym obrazie. Dzięki temu, co dał mi zakon, jestem dziś tym, kim jestem: bezcenną częścią Wielkiego Miasta. "
+  },
+  "RNPC.Elyssia.CycleP9.D": {
+    "en": "17591ca8",
+    "pl": "Chcesz spędzić ze mną kolejną chwilę, XX? Nie mam nic przeciwko!"
+  },
+  "RNPC.Elyssia.CycleP9.O1": {
+    "en": "74d0c1f0",
+    "pl": "Znasz maginię o imieniu Lucia?"
+  },
+  "RNPC.Elyssia.CycleP9.O1a": {
+    "en": "6697347e",
+    "pl": "Właściwie to ona rządzi Sun Haven."
+  },
+  "RNPC.Elyssia.CycleP9.O1b": {
+    "en": "c1689180",
+    "pl": "Jej dziadek mieszkał w Sun Haven."
+  },
+  "RNPC.Elyssia.CycleP9.O2": {
+    "en": "97c0afe8",
+    "pl": "Dużo się przy mnie uśmiechasz."
+  },
+  "RNPC.Elyssia.CycleP9.O2a": {
+    "en": "50d07da1",
+    "pl": "Muszę cię częściej rozśmieszać."
+  },
+  "RNPC.Elyssia.CycleP9.O2b": {
+    "en": "f61d2b7d",
+    "pl": "To pomyłka, ja nie lubię żartów."
+  },
+  "RNPC.Elyssia.CycleP9.R1": {
+    "en": "e5de4368",
+    "pl": "Chodzi ci o <i>tę</i> Lucię? Uczyłyśmy się nawet w tym samym czasie. Nie rozmawiałyśmy zbyt wiele, bo chodziłyśmy na zupełnie inne zajęcia, ale była jedną z nielicznych osób, które miały lepsze oceny niż ja![]Potem została najmłodszą Arcymaginią na świecie, ale postanowiła dalej mieszkać w rodzinnym Sun Haven. To na pewno piękne miejsce, ale nigdy nie rozumiałam jej wyboru... Bez urazy."
+  },
+  "RNPC.Elyssia.CycleP9.R1a": {
+    "en": "ee60bf78",
+    "pl": "Wcale mnie to nie dziwi. Kiedy byłyśmy w Wielkiej Akademii, mówiono, że to urodzona przywódczyni, bardzo zorganizowana i zawsze dążąca do celu. Może ma nadzieję, że to ona odmieni los Sun Haven."
+  },
+  "RNPC.Elyssia.CycleP9.R1b": {
+    "en": "42e0282f",
+    "pl": "Tak, jej rodzina wywodzi się z Sun Haven. Każdemu pewnie trudno uciec od korzeni. Ma jednak tyle talentu, że zabłyśnie wszędzie, dokądkolwiek pójdzie, tego jestem pewna."
+  },
+  "RNPC.Elyssia.CycleP9.R2": {
+    "en": "40f52180",
+    "pl": "Ojej, aż tak to widać...?[]Po prostu... Masz w sobie dużo uroku, XX. Moja praca wymaga powagi i zimnej krwi, a ty chyba lubisz się czasem pośmiać. To bardzo odświeżające."
+  },
+  "RNPC.Elyssia.CycleP9.R2a": {
+    "en": "a0492b26",
+    "pl": "Bardzo bym się cieszyła, XX. Jesteś teraz takim jasnym punktem moich dni. Dobrze wiedzieć, że chcesz mnie zabawiać, hehe. "
+  },
+  "RNPC.Elyssia.CycleP9.R2b": {
+    "en": "32c5e65b",
+    "pl": "Ojej, czyżbym źle cię odczytała? Ja... nie wiem, co powiedzieć... Dałabym głowę, że kochasz dobre żarty."
+  },
+  "RNPC.Elyssia.CycleP10.D": {
+    "en": "b3ad9585",
+    "pl": "O, tu jesteś. Chcę poznać twoje zdanie o sprawie, nad którą pracuję... Jeśli masz ochotę. Ktoś podrabia hot dogi i robi się z tego bardzo poważna sytuacja."
+  },
+  "RNPC.Elyssia.CycleP10.O1": {
+    "en": "ec3d5480",
+    "pl": "Przepraszam... Jak się \"podrabia\" hot dogi?"
+  },
+  "RNPC.Elyssia.CycleP10.O1a": {
+    "en": "c7ccb793",
+    "pl": "Tutaj nawet hot dogi są polityczne?"
+  },
+  "RNPC.Elyssia.CycleP10.O1b": {
+    "en": "700075fb",
+    "pl": "Ale ktoś narobił bigosu, co?"
+  },
+  "RNPC.Elyssia.CycleP10.O2": {
+    "en": "a7c86ffb",
+    "pl": "Jakie są szczegóły sprawy?"
+  },
+  "RNPC.Elyssia.CycleP10.O2a": {
+    "en": "2884dccd",
+    "pl": "Zajrzyj w przeszłość paru mew, zaprowadzą cię tam, gdzie znalazły jedzenie."
+  },
+  "RNPC.Elyssia.CycleP10.O2b": {
+    "en": "e50eb6b9",
+    "pl": "Skoro nikt od tego nie choruje, to może zostaw te hot dogi w spokoju?"
+  },
+  "RNPC.Elyssia.CycleP10.R1": {
+    "en": "2b09a887",
+    "pl": "Przepisy Wielkiego Miasta określają, jakich składników i sposobów gotowania można używać. Ktoś robi i rozprowadza hot dogi, których nie zatwierdziły odpowiednie urzędy!"
+  },
+  "RNPC.Elyssia.CycleP10.R1a": {
+    "en": "ec161f18",
+    "pl": "Oczywiście, w Wielkim Mieście wszystko podlega przepisom. To bardzo poważna sprawa, zdrowie mieszkańców może być zagrożone!"
+  },
+  "RNPC.Elyssia.CycleP10.R1b": {
+    "en": "06c37907",
+    "pl": "Eee, nie. Nie bigosu, tylko hot dogów. To bardzo poważna sprawa, zdrowie mieszkańców może być zagrożone!"
+  },
+  "RNPC.Elyssia.CycleP10.R2": {
+    "en": "36dc20da",
+    "pl": "Nielegalny sprzedawca handluje hot dogami bez żadnego nadzoru. Bez licencji, bez wpisu do rejestru. Może dodawać do nich COKOLWIEK, a odpowiednie służby nie mają jak się o tym dowiedzieć."
+  },
+  "RNPC.Elyssia.CycleP10.R2a": {
+    "en": "2d1813cc",
+    "pl": "XX, to genialne!! Po prostu będę chodzić po mieście i brać w ręce mewy, aż trafię na taką, która zaprowadzi mnie do naszego handlarza hot dogami. Będzie to wyglądać dość głupio, ale na pewno doprowadzi do przełomu w sprawie! Dziękuję twojemu mózgowi."
+  },
+  "RNPC.Elyssia.CycleP10.R2b": {
+    "en": "8c3ac472",
+    "pl": "Bo jeśli jednej osobie ujdzie to na sucho, to znaczy, że innym też może. Dziś to niewinne hot dogi, ale jutro mogą to być... Bo ja wiem... Sałatki o złych zamiarach! Porządek jest ważny, XX. Szkoda, że tego nie rozumiesz."
+  },
+  "RNPC.Elyssia.Dating.Accept": {
+    "en": "67492e09",
+    "pl": "...Chodzić ze sobą? Nie sądziłam, że lubisz mnie właśnie tak. Przepraszam, serce nagle bije mi bardzo szybko... To po prostu takie niespodziewane pytanie... Moje wizje... Ojej...[]Czekaj, to znaczy: tak! Ja też chcę z tobą chodzić, XX! Uznaj to za załatwione... A teraz wybacz, muszę na chwilę ochłonąć..."
+  },
+  "RNPC.Elyssia.Dating.Decline": {
+    "en": "867ade72",
+    "pl": "To dla mnie ogromny komplement, że chcesz ze mną chodzić, XX. Myślę jednak, że trochę za bardzo popędzasz los. Nie spieszmy się, dobrze?[]<i>(Aby Elyssia zgodziła się z tobą chodzić, musisz mieć u niej 10 serc!)</i>"
+  },
+  "RNPC.Elyssia.DeclineProposal.00": {
+    "en": "2a40ecbc",
+    "pl": "Och... Doceniam, że mnie lubisz, ale nie do końca czuję to samo. Może najpierw poświęć trochę czasu, żeby lepiej mnie poznać?"
+  },
+  "RNPC.Elyssia.DeclineProposal.01": {
+    "en": "c6dbf8e7",
+    "pl": "Jesteśmy już po ślubie, a ty znów się oświadczasz? O nie! Chyba nie tkwisz w pętli czasu, XX? Raz już coś takiego widziałam... Szybko, najpierw potrzebujemy kołnierza do regulacji czasu i kilograma ziemniaków...[]Och, zaraz, ty tylko żartujesz, prawda? Nie strasz mnie tak!"
+  },
+  "RNPC.Elyssia.DeclineProposal.02": {
+    "en": "15ec35a5",
+    "pl": "Nie trzeba detektywa, żeby zobaczyć, że masz już ślub z kimś innym. O co tu chodzi?"
+  },
+  "RNPC.Elyssia.GR.Birthday.00": {
+    "en": "c8a2c33d",
+    "pl": "Sam gest jest całkiem... miły. Przynajmniej pamiętasz o moich urodzinach."
+  },
+  "RNPC.Elyssia.GR.Birthday.01": {
+    "en": "787c3569",
+    "pl": "Dla mnie? Nawet nie wiedziałam, że wiesz, kiedy mam urodziny. Dziękuję!"
+  },
+  "RNPC.Elyssia.GR.Birthday.02": {
+    "en": "1859e480",
+    "pl": "To taki przemyślany prezent, i to w tak ważnym dla mnie dniu. Bardzo, bardzo ci dziękuję."
+  },
+  "RNPC.Elyssia.GR.Birthday.03": {
+    "en": "1ecf2331",
+    "pl": "Nikt nigdy nie dał mi tak wspaniałego prezentu na urodziny! To błogosławieństwo mieć w życiu kogoś takiego jak ty."
+  },
+  "RNPC.Elyssia.GR.Dislike.00": {
+    "en": "d5a23ce5",
+    "pl": "ITEM? Przepraszam, ale... absolutnie tego nie cierpię."
+  },
+  "RNPC.Elyssia.GR.Good.00": {
+    "en": "7b353fbd",
+    "pl": "ITEM? Hmm, na pewno komuś z moich znajomych się to przyda."
+  },
+  "RNPC.Elyssia.GR.Like.00": {
+    "en": "661fb6e0",
+    "pl": "ITEM? Ojej, jak cudownie. Dziękuję!"
+  },
+  "RNPC.Elyssia.GR.Love.00": {
+    "en": "762529c7",
+    "pl": "ITEM? To dla mnie? Nie wiem, czym sobie zasłużyłam na taką hojność, ale dziękuję z głębi serca."
+  },
+  "RNPC.Elyssia.GR.Unique.00": {
+    "en": "a1770791",
+    "pl": "Jak cudownie pachnie ta zupa! Uwielbiam ją, XX!"
+  },
+  "RNPC.Elyssia.GR.Unique.01": {
+    "en": "7fdb2f12",
+    "pl": "Sok z czarojagód to jeden z moich ulubionych! Dziękuję, XX!"
+  },
+  "RNPC.Elyssia.GR.Unique.02": {
+    "en": "52c7a08f",
+    "pl": "Ach, akurat zaczynało mi już porządnie zasychać w gardle! Dziękuję, XX!"
+  },
+  "RNPC.Elyssia.GR.Unique.03": {
+    "en": "50da8e62",
+    "pl": "Jaki piękny zegar. Naprawdę dajesz go mnie, XX? Uwielbiam go!"
+  },
+  "RNPC.Elyssia.GR.Unique.04": {
+    "en": "79982645",
+    "pl": "Filiżanka herbaty naprawdę rozjaśni mi teraz w głowie. Dziękuję, XX! To taki miły gest."
+  },
+  "RNPC.Elyssia.GR.Unique.05": {
+    "en": "2027c359",
+    "pl": "Ale się trzęsie... Uwielbiam!"
+  },
+  "RNPC.Elyssia.GR.Unique.06": {
+    "en": "e85dad37",
+    "pl": "Ciągle to jadłam jako studentka! Takie proste, a ile wspomnień... Uwielbiam podróże w przeszłość, a ty?"
+  },
+  "RNPC.Elyssia.GR.Unique.07": {
+    "en": "eccc3c42",
+    "pl": "Czyli ten ryż smażono na farmie?"
+  },
+  "RNPC.Elyssia.GR.Unique.08": {
+    "en": "5c78aa8f",
+    "pl": "TO. JEST. TAKIE. SŁODKIE!! Uwielbiam, uwielbiam!! Dziękuję, XX!"
+  },
+  "RNPC.Elyssia.GR.Unique.09": {
+    "en": "c4687f68",
+    "pl": "Cały placek, i to dla mnie?! Cóż, chyba wypada się nim nacieszyć, hihi. Dziękuję!"
+  },
+  "RNPC.Elyssia.GR.Unique.10": {
+    "en": "25b72f28",
+    "pl": "...Kiedy dorastałam w Akademii, inni uczniowie ciągle dostawali od rodziców paczki z domowymi ciasteczkami.[]...Teraz już wiem, jak to jest, gdy ktoś przynosi mi ciasteczka. Hihi, dziękuję, XX. To uroczy prezent."
+  },
+  "RNPC.Elyssia.GR.Unique.11": {
+    "en": "1ca4eccf",
+    "pl": "Och, uwielbiam dobre tarty. Dziękuję!"
+  },
+  "RNPC.Elyssia.GR.Unique.12": {
+    "en": "477b9be3",
+    "pl": "Och, hihi... Dziękuję, XX. Nie jadłam dziś śniadania. Dobrze, że mam ciebie i że o mnie dbasz."
+  },
+  "RNPC.Elyssia.GR.Unique.13": {
+    "en": "83d287a9",
+    "pl": "Ziemniaki można dodać do sałatki?! Fascynujące! Chętnie zbadam ten mariaż smaków."
+  },
+  "RNPC.Elyssia.GR.Unique.14": {
+    "en": "cd0a1ede",
+    "pl": "Nie umiem powiedzieć \"nie\" niczemu, co ma w sobie jabłka! Nie wiem czemu... Może dlatego, że są czerwone jak moje włosy? Hihi."
+  },
+  "RNPC.Elyssia.GR.Unique.15": {
+    "en": "648efd6a",
+    "pl": "Idealnie dojrzały kryształowy owoc! Dziękuję!"
+  },
+  "RNPC.Elyssia.GR.Unique.16": {
+    "en": "f49522ab",
+    "pl": "Ach, XX! Może nie wiesz, że w mieście bardzo trudno o kryształy żywiołów... Dziękuję, że się nim ze mną dzielisz."
+  },
+  "RNPC.Elyssia.GR.Unique.17": {
+    "en": "96881191",
+    "pl": "Chętnie napiję się herbaty, dziękuję!"
+  },
+  "RNPC.Elyssia.GR.Unique.18": {
+    "en": "61719063",
+    "pl": "XX... Skąd wiesz, że właśnie takie jajka lubię?! Niesamowite!"
+  },
+  "RNPC.Elyssia.GR.Unique.19": {
+    "en": "10a649e4",
+    "pl": "Och, cóż za ciekawy okaz natury. Chętnie go zbadam, dziękuję."
+  },
+  "RNPC.Elyssia.GR.Unique.20": {
+    "en": "b2b01c4c",
+    "pl": "O, to się przyda Zakonowi Inżynierów! Powiem im, że to od ciebie, XX!"
+  },
+  "RNPC.Elyssia.GR.Unique.21": {
+    "en": "95c69174",
+    "pl": "Te liście herbaty wyglądają prześlicznie! Wieczorem zaparzę z nich w domu kojącą filiżankę, XX. Obiecuję."
+  },
+  "RNPC.Elyssia.GR.Unique.22": {
+    "en": "bca0c6c0",
+    "pl": "Wiem, co znaczy \"piaskowy\"... Ale co to jest \"dolar\"? Muszę to zbadać!"
+  },
+  "RNPC.Elyssia.GR.Unique.23": {
+    "en": "1e921b40",
+    "pl": "To doda mi sił na cały dzień, XX. Dziękuję, że o mnie myślisz!"
+  },
+  "RNPC.Elyssia.GR.Unique.24": {
+    "en": "fb17d100",
+    "pl": "Chętnie zjem czarojagodę, dziękuję!"
+  },
+  "RNPC.Elyssia.GR.Unique.25": {
+    "en": "17819119",
+    "pl": "Chętnie zjem heksowoc, dziękuję!"
+  },
+  "RNPC.Elyssia.GR.Unique.26": {
+    "en": "68a080d0",
+    "pl": "Prawdziwa smocza łuska? Fascynujące... Dziękuję!"
+  },
+  "RNPC.Elyssia.GR.Unique.27": {
+    "en": "19303e25",
+    "pl": "...Uwierz mi, XX. To złom."
+  },
+  "RNPC.Elyssia.GR.Unique.28": {
+    "en": "89039828",
+    "pl": "Eee... Następnym razem wolę pierścionki, które nie nadają się do śmieci."
+  },
+  "RNPC.Elyssia.GR.Unique.29": {
+    "en": "04c42724",
+    "pl": "Eee, to nie jest <i>mój</i> pierścionek, XX. Czy zanim mi go wręczysz, robisz jakieś śledztwo w tej sprawie?"
+  },
+  "RNPC.Elyssia.GR.Unique.30": {
+    "en": "e3ef73a9",
+    "pl": "Nie jestem wybredna, ale czy możesz mi dać coś lepszego niż śmieci, XX?"
+  },
+  "RNPC.Elyssia.GR.Unique.31": {
+    "en": "915e398f",
+    "pl": "Eee... Nie, dziękuję."
+  },
+  "RNPC.Elyssia.GR.Unique.32": {
+    "en": "d985cf35",
+    "pl": "Pająki...? Ohyda...! Fuj, zabierz je ode mnie, XX! To nie jest śmieszne! Ajj!"
+  },
+  "RNPC.Elyssia.GR.Unique.33": {
+    "en": "6a40f058",
+    "pl": "To, ekhem, niezbyt w moim stylu. Przepraszam."
+  },
+  "RNPC.Elyssia.GR.Unique.34": {
+    "en": "1b066e28",
+    "pl": "Chyba nie zrobił tego pająk, co? Och... Ohyda..."
+  },
+  "RNPC.Elyssia.GR.Unique.35": {
+    "en": "d4d67394",
+    "pl": "To jest <b>KOMPLETNIE OHYDNE</b>. Nie, nie, nie!"
+  },
+  "RNPC.Elyssia.GR.Unique.36": {
+    "en": "e2e78d36",
+    "pl": "Taa... Tego nie zjem. Fuj..."
+  },
+  "RNPC.Elyssia.GR.Unique.37": {
+    "en": "9d681dc5",
+    "pl": "Ale... moje wizje... To miało być twoje, XX, takie było przeznaczenie. Czyżbym się myliła... A może... Może... Ojej..."
+  },
+  "RNPC.Elyssia.GR.Unique.38": {
+    "en": "371ad723",
+    "pl": "Hm? Jaki dziwny mały emblemat. Oj! Czemu mrowi, gdy go trzymam? Chwileczkę... Czuję magię bijącą z wnętrza kamienia. I te wyryte na nim słowa? Jakie... złowieszcze. Na pewno któryś z Arcymagów od razu zechce to zobaczyć.[]A tak przy okazji, XX, nie noś przy sobie tak dziwnych rzeczy! To mogło być niebezpieczne."
+  },
+  "RNPC.Elyssia.GR.Unique.39": {
+    "en": "6a8c5cb6",
+    "pl": "O! Dziękuję, XX. Jedno jabłko dziennie, prawda?"
+  },
+  "RNPC.Elyssia.GR.Unique.40": {
+    "en": "69c6e902",
+    "pl": "Och, to wyrosło w Sun Haven? Jak cudownie! Z radością to wezmę."
+  },
+  "RNPC.Elyssia.GR.Unique.41": {
+    "en": "f7358fc7",
+    "pl": "Ach, więc tak wygląda węgiel? Bardzo ciekawe..."
+  },
+  "RNPC.Elyssia.GR.Unique.42": {
+    "en": "be7a726f",
+    "pl": "Wygląda na dość ostre! Chyba nie było narzędziem zbrodni?"
+  },
+  "RNPC.Elyssia.GR.Unique.43": {
+    "en": "aa52ac3d",
+    "pl": "Kłoda. Jak... miło?"
+  },
+  "RNPC.Elyssia.GR.Unique.44": {
+    "en": "9ee9daf2",
+    "pl": "Grzyb! Jaki słodki! Chodziłam na zajęcia z Zaklinaczem, który twierdził, że umie wyhodować takie duże grzyby, że da się na nich <i>skakać</i>. Co za głuptas!"
+  },
+  "RNPC.Elyssia.GR.Unique.45": {
+    "en": "6ef029e4",
+    "pl": "Eee, ten kamień chyba wygląda ciekawie... Dzięki."
+  },
+  "RNPC.Elyssia.GR.Unique.46": {
+    "en": "34b74e2a",
+    "pl": "Nie jestem pewna, co zrobię z drewnianą deską, ale dziękuję, że się dzielisz!"
+  },
+  "RNPC.Elyssia.GR.Unique.47": {
+    "en": "35ecb688",
+    "pl": "Rany, to z twojej farmy? Nie wiem, co z tym zrobić, ale dziękuję!"
+  },
+  "RNPC.Elyssia.GR.Unique.48": {
+    "en": "383431fa",
+    "pl": "Przepraszam, doceniam prezent, ale może zatrzymaj nasiona dla siebie? W końcu to ty masz farmę."
+  },
+  "RNPC.Elyssia.GR.Unique.49": {
+    "en": "d05f1f58",
+    "pl": "Ciekawe małe ziółko. Jestem na tyle otwarta, żeby go spróbować, dziękuję!"
+  },
+  "RNPC.Elyssia.GR.Unique.50": {
+    "en": "70db8441",
+    "pl": "Patrz, jaki malutki, och, smocze maluchy są takie urocze."
+  },
+  "RNPC.Elyssia.GR.Unique.51": {
+    "en": "476a568f",
+    "pl": "Och... Mam nadzieję, że to nie z <i>prawdziwego</i> smoka. To musiałoby strasznie boleć."
+  },
+  "RNPC.Elyssia.GR.Unique.52": {
+    "en": "62935c36",
+    "pl": "Czy to z Wielkiego Butiku? Są po prostu boskie, dziękuję, XX!"
+  },
+  "RNPC.Elyssia.GR.Unique.53": {
+    "en": "a371a054",
+    "pl": "Nigdy nie widziałam przyszłości, w której mi to oddajesz, XX... Czuję się strasznie głupio..."
+  },
+  "RNPC.Elyssia.GR.Unique.54": {
+    "en": "c5423112",
+    "pl": "O rety, naprawdę sądziłam, że pokochasz tę płytę. To moja ulubiona i może po prostu miałam nadzieję, że tobie też się spodoba."
+  },
+  "RNPC.Elyssia.GR.Unique.55": {
+    "en": "0fd6fb44",
+    "pl": "Och, dzięki Eliosowi, sprawa moich zaginionych rzeczy rozwiązana, XX! Mam nadzieję, że znasz nazwisko, bo zamierzam postawić temu komuś wszystkie możliwe zarzuty!"
+  },
+  "RNPC.Elyssia.Likes": {
+    "en": "17a073f8",
+    "pl": "Zupa z cukrowego jabłka, sok z czarojagód, sok z cukrowego jabłka, zegar stojący, zegar z kukułką, herbata z dzwonków wietrznych, flan, grillowany ser, smażony ryż, pluszak triceratopsa, pluszak żółwia, jabłkowy placek, ciasteczka, owocowa tarta, omlet, ziemniaczana sałatka, lody z cukrowego jabłka, tarteletki z czarojagodami, cukrowe jabłko, kryształowy owoc, okrągły ścienny zegar, kominkowy zegar, kryształ ziemi, herbata, jajecznica, poroże, oczyszczony metal, oczyszczone szkło, liście herbaty, runa ziemi, piaskowy dolar, mała księga many, czarojagoda, heksowoc i smocza łuska"
+  },
+  "RNPC.Elyssia.MLP": {
+    "en": "9f7a43f0",
+    "pl": "O, mikstura? Ciekawe. Widziałam w przyszłości, jak piję miksturę, która na zawsze odmieni mój los... Ale to na pewno nie <i>ta</i>, prawda? Zobaczmy, co masz dla mnie![]<i>Elyssia wypija miksturę... i zapomina o całym waszym związku!</i>[]...Hmm, chyba nie robi nic szczególnie ciekawego. Czy to przypadkiem nie jakaś wadliwa mikstura?"
+  },
+  "RNPC.Elyssia.MLP.Married": {
+    "en": "f0b1d0b6",
+    "pl": "O, mikstura? Ciekawe. Widziałam w przyszłości, jak piję miksturę, która na zawsze odmieni mój los... Ale to na pewno nie <i>ta</i>, prawda? Zobaczmy, co masz dla mnie![]<i>Elyssia wypija miksturę... i zapomina o całym waszym małżeństwie!</i>[]...Hmm, chyba nie robi nic szczególnie ciekawego. Czy to przypadkiem nie jakaś wadliwa mikstura? O, i czemu noszę tę obrączkę?"
+  },
+  "RNPC.Elyssia.OL.Dating1": {
+    "en": "ac29ab94",
+    "pl": "Och, XX, jak cudownie na ciebie wpaść!"
+  },
+  "RNPC.Elyssia.OL.Dating2": {
+    "en": "4eded76d",
+    "pl": "Odkąd cię znam, XX, \"jutro\" nigdy nie wydawało mi się tak jasne."
+  },
+  "RNPC.Elyssia.OL.Dating3": {
+    "en": "caac577e",
+    "pl": "Gdybyśmy tylko mogli spędzić razem cały dzień. Mam wrażenie, że zawsze brakuje czasu..."
+  },
+  "RNPC.Elyssia.OL.Dating4": {
+    "en": "895cd937",
+    "pl": "Może mogę coś dla ciebie zrobić, XX?"
+  },
+  "RNPC.Elyssia.OL.Dating5": {
+    "en": "f018099c",
+    "pl": "Wypatrujesz Thoriana, prawda, skarbie?"
+  },
+  "RNPC.Elyssia.OL.Fall1": {
+    "en": "5f1c7305",
+    "pl": "Paru moich kolegów pojechało na wakacje do Wschodniego Regionu, oglądać jesienne liście. Mam nadzieję, że dobrze się bawią."
+  },
+  "RNPC.Elyssia.OL.Fall2": {
+    "en": "2b0460b1",
+    "pl": "THORIAN?! O nie. To tylko ty, XX. Co mogę dla ciebie zrobić?"
+  },
+  "RNPC.Elyssia.OL.Fall3": {
+    "en": "a1a51add",
+    "pl": "Nie daj się spowolnić chłodowi. W Wielkim Mieście czas szybko płynie!"
+  },
+  "RNPC.Elyssia.OL.Fall4": {
+    "en": "4f4d95c2",
+    "pl": "O, potrzebujesz czegoś, XX? Parę myśli zaprzątało mi głowę..."
+  },
+  "RNPC.Elyssia.OL.Fall5": {
+    "en": "663d1f8e",
+    "pl": "Sądziłam, że zapodziałam swoją najlepszą lunetę, ale po prostu zajrzałam w przeszłość i okazało się, że została w domu, heh..."
+  },
+  "RNPC.Elyssia.OL.MarriedFall1": {
+    "en": "89faebba",
+    "pl": "Odkąd jesteś w moim życiu, XX, ulice miasta zdają się jaśniej świecić."
+  },
+  "RNPC.Elyssia.OL.MarriedFall2": {
+    "en": "cc121b8b",
+    "pl": "Nikt nie dopełnia mnie tak jak ty, XX."
+  },
+  "RNPC.Elyssia.OL.MarriedFall3": {
+    "en": "06ebf039",
+    "pl": "Wielkie Miasto zostało za tobą, a ja cały czas czekałam tu na ciebie! Czy to nie zabawne?"
+  },
+  "RNPC.Elyssia.OL.MarriedFall4": {
+    "en": "e1ef4617",
+    "pl": "Potrzebujesz czegoś ode mnie, skarbie?"
+  },
+  "RNPC.Elyssia.OL.MarriedFall5": {
+    "en": "a815e987",
+    "pl": "Dobrze, że na ciebie wpadłam, XX! Dzięki tobie mój dzień jest weselszy."
+  },
+  "RNPC.Elyssia.OL.MarriedSpring1": {
+    "en": "5348ffb4",
+    "pl": "Nigdy nie zapomnę naszego ślubu w Sun Haven. Nic nie mogłoby być piękniejsze."
+  },
+  "RNPC.Elyssia.OL.MarriedSpring2": {
+    "en": "1e2bb8b0",
+    "pl": "Mogę ci się przyznać do czegoś głupiego...? Używam magii, żeby oglądać nasz ślub od nowa, hehe..."
+  },
+  "RNPC.Elyssia.OL.MarriedSpring3": {
+    "en": "1b442628",
+    "pl": "Miasto nigdy nie wydawało mi się jaśniejsze. Moja przyszłość też nie."
+  },
+  "RNPC.Elyssia.OL.MarriedSpring4": {
+    "en": "8c709307",
+    "pl": "\"Na wszystko, co dobre, przyjdzie czas\", mawiałam. Wiedziałam, że w tych słowach jest prawdziwa mądrość."
+  },
+  "RNPC.Elyssia.OL.MarriedSpring5": {
+    "en": "176472e9",
+    "pl": "Masz ochotę na wieczorne wyjście, XX?"
+  },
+  "RNPC.Elyssia.OL.MarriedSummer1": {
+    "en": "e2e6a42d",
+    "pl": "Czy mam rumieńce na policzkach, XX? Za każdym razem, gdy ze mną rozmawiasz, czuję, że się czerwienię..."
+  },
+  "RNPC.Elyssia.OL.MarriedSummer2": {
+    "en": "6a24b009",
+    "pl": "Pomyśleć, że los doprowadził nas do ślubu..."
+  },
+  "RNPC.Elyssia.OL.MarriedSummer3": {
+    "en": "39535019",
+    "pl": "Tak, skarbie?"
+  },
+  "RNPC.Elyssia.OL.MarriedSummer4": {
+    "en": "7625a71c",
+    "pl": "Gorąco ci? Moja kwatera ma taką nową, magiczną technologię zwaną \"klimatyzacją\"..."
+  },
+  "RNPC.Elyssia.OL.MarriedSummer5": {
+    "en": "8e965b00",
+    "pl": "Dla ciebie zawsze mam czas, kochanie."
+  },
+  "RNPC.Elyssia.OL.MarriedWinter1": {
+    "en": "9298252c",
+    "pl": "Zimą Sun Haven może i jest piękne, ale śnieg wysusza mój biedny nos..."
+  },
+  "RNPC.Elyssia.OL.MarriedWinter2": {
+    "en": "443d2431",
+    "pl": "Gdybym tylko umiała ziać ogniem. Wtedy byłoby mi ciepło bez względu na to, ile napada śniegu."
+  },
+  "RNPC.Elyssia.OL.MarriedWinter3": {
+    "en": "69330f9e",
+    "pl": "Zostaniesz ze mną na chwilę, XX?"
+  },
+  "RNPC.Elyssia.OL.MarriedWinter4": {
+    "en": "d1b02ac0",
+    "pl": "Ale dziś zimno. Może po prostu dotrzymamy sobie towarzystwa? Ach, ale przecież mamy co robić, prawda? Biedni my, wiecznie na służbie, hehe."
+  },
+  "RNPC.Elyssia.OL.MarriedWinter5": {
+    "en": "36119914",
+    "pl": "Kiedy szczypie mnie mróz, po prostu myślę o tobie. Nie robi mi się cieplej, ale wystarcza, żebym była szczęśliwa!"
+  },
+  "RNPC.Elyssia.OL.Platonic1": {
+    "en": "9e7de038",
+    "pl": "Rozumiem siebie lepiej niż kiedykolwiek wcześniej. Chyba wiem, co muszę teraz zrobić."
+  },
+  "RNPC.Elyssia.OL.Platonic2": {
+    "en": "303c7ead",
+    "pl": "Nawet jeśli los jest już przesądzony, przyszłość wciąż pozostaje do napisania. Często ostatnio o tym myślę."
+  },
+  "RNPC.Elyssia.OL.Platonic3": {
+    "en": "2d9095c4",
+    "pl": "Może nie powinniśmy tak bardzo polegać na losie."
+  },
+  "RNPC.Elyssia.OL.Platonic4": {
+    "en": "68db56ae",
+    "pl": "Ulice Wielkiego Miasta zawsze były moim domem, ale coraz częściej myślę o Sun Haven."
+  },
+  "RNPC.Elyssia.OL.Platonic5": {
+    "en": "59ddbc20",
+    "pl": "Liczy na mnie całe miasto. Nie mogę teraz zwolnić."
+  },
+  "RNPC.Elyssia.OL.Spring1": {
+    "en": "8d50b5f2",
+    "pl": "Czas zawsze jest po naszej stronie, XX."
+  },
+  "RNPC.Elyssia.OL.Spring2": {
+    "en": "73e1f72e",
+    "pl": "Hm?! Ojej, myślałam o sprawie. Przepraszam, że tak niegrzecznie na ciebie wpadłam."
+  },
+  "RNPC.Elyssia.OL.Spring3": {
+    "en": "453a81df",
+    "pl": "Nigdy nie zapomnę długu, który mam wobec ciebie, ani tego, jak niegodna byłam twojej pomocy."
+  },
+  "RNPC.Elyssia.OL.Spring4": {
+    "en": "9d1d1c9a",
+    "pl": "Niedawno jadłam na obiad hot doga, kiedy okropna mała mewa wyrwała mi go prosto z ręki! Miasto naprawdę musi coś zrobić z tymi uciążliwymi ptaszyskami."
+  },
+  "RNPC.Elyssia.OL.Spring5": {
+    "en": "ac57538a",
+    "pl": "Jak to jest znów spacerować po ulicach rodzinnego miasta, XX?"
+  },
+  "RNPC.Elyssia.OL.Spring6": {
+    "en": "dd82cb66",
+    "pl": "Arcymistrzyni Luvivius chce się ze mną widzieć. Mam nadzieję, że nie zrobiłam nic złego."
+  },
+  "RNPC.Elyssia.OL.Spring7": {
+    "en": "1d709ccd",
+    "pl": "Mam nadzieję, że nie przeszkadzam ci, XX. Tylko przechodzę."
+  },
+  "RNPC.Elyssia.OL.Summer1": {
+    "en": "5215ba33",
+    "pl": "Dzięki wysokości i magii w Wielkim Mieście jest dość stała temperatura, choć latem bywa trochę goręcej!"
+  },
+  "RNPC.Elyssia.OL.Summer2": {
+    "en": "a1896036",
+    "pl": "Śmigasz po mieście w ten upał, XX?"
+  },
+  "RNPC.Elyssia.OL.Summer3": {
+    "en": "7666edcd",
+    "pl": "Niektórzy ochładzają się, pływając w Zdroju... Moim zdaniem to odrobinę szalone."
+  },
+  "RNPC.Elyssia.OL.Summer4": {
+    "en": "2a7a3fa6",
+    "pl": "Ach, kolejny jasny i idealny dzień w mieście."
+  },
+  "RNPC.Elyssia.OL.Summer5": {
+    "en": "b9d80171",
+    "pl": "Wciąż tyle pracy, upał czy nie upał!"
+  },
+  "RNPC.Elyssia.OL.Winter1": {
+    "en": "e0099897",
+    "pl": "Mewom jest chyba strasznie zimno o tej porze roku. Biedne małe szkodniki."
+  },
+  "RNPC.Elyssia.OL.Winter2": {
+    "en": "df1cdb34",
+    "pl": "Kiedy sprzedawcy hot dogów wkładają płaszcze, to znak, że robi się zimno!"
+  },
+  "RNPC.Elyssia.OL.Winter3": {
+    "en": "8744ac6e",
+    "pl": "W Wielkim Mieście nigdy nie pada śnieg i całe szczęście. Odśnieżanie kosztowałoby miasto miliony!"
+  },
+  "RNPC.Elyssia.OL.Winter4": {
+    "en": "46864164",
+    "pl": "Spacer ulicami miasta to najlepszy sposób, żeby się rozgrzać!"
+  },
+  "RNPC.Elyssia.OL.Winter5": {
+    "en": "7dfb5076",
+    "pl": "Jestem na służbie, ale tyle ci zawdzięczam, że znajdę chwilę."
+  }
+}
