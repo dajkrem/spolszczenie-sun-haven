@@ -1,6 +1,6 @@
 # Jak testować dalsze etapy gry
 
-Gra ma wbudowaną konsolę twórców. Można nią przeskoczyć do wybranego miejsca fabuły, bez modów i bez przechodzenia gry od początku. Poniższe informacje pochodzą z kodu gry 3.1.3b, nie były jeszcze sprawdzone w praktyce.
+Gra ma wbudowaną konsolę twórców. Można nią przeskoczyć do wybranego miejsca fabuły, bez modów i bez przechodzenia gry od początku. Opis pochodzi z kodu gry 3.1.3b. Część komend sprawdził tester w [#31](https://github.com/dajkrem/spolszczenie-sun-haven/issues/31), a różnice opisuje sekcja [Co wyszło w praktyce](#co-wyszło-w-praktyce).
 
 ## Zanim zaczniesz
 
@@ -26,7 +26,7 @@ Liczba wybiera zadanie, które się zacznie. Po skoku gra uznaje wcześniejsze s
 |---|---|
 | `/skipintro` | pomija wstęp, od razu gra na farmie |
 | `/skiptoworldquest 1` do `8` | zadania Eliosa: Smoczy Szczyt, glorit, ochrona Sun Haven |
-| `/skiptoworldquestnelvari 6` | początek drogi do Nel'Vari i do Withergate |
+| `/skiptoworldquestnelvari 6` | **nie używać**: czyści listę zadań i włącza stare, nieużywane zadania po angielsku |
 | `/skiptoworldquestnelvari 7` i `8` | kolejne zadania na drodze do Nel'Vari |
 | `/skiptoworldquestwithergate 7` | potwór na drodze na północ |
 | `/skiptoworldquestwithergate 8` do `13` | droga do Withergate |
@@ -41,10 +41,30 @@ Liczba wybiera zadanie, które się zacznie. Po skoku gra uznaje wcześniejsze s
 | `/skiptonpccycle Lynn 5` | ustawia rozmowy z postacią na podany etap |
 | `/setrelationship Lynn 50` | zmienia poziom relacji, potrzebny do części rozmów i randek |
 | `/setnpcquest Lynn` | losuje zadanie od postaci |
-| `/teleport throneroom` | przenosi do miejsca, np. `town`, `forest`, `nelvari6`, `throneroom`, `withergaterooftopfarm` |
+| `/teleport ThroneRoom` | przenosi do miejsca; potrzebna jest dokładna nazwa sceny (lista niżej) |
 | `/skipday`, `/settime 17`, `/setseason Fall` | zmieniają dzień, godzinę i porę roku, np. przed festiwalem |
 | `/additem "Nazwa" 5` | dodaje przedmiot (nazwa angielska) |
 | `/godmode true`, `/noclip true` | bez obrażeń, przechodzenie przez ściany |
+
+## Co wyszło w praktyce
+
+Sprawdzone w grze 3.1.3b (#31):
+
+- Skrót włączający konsolę trzeba wcisnąć ręcznie. Gra niczego wtedy nie pokazuje. Żeby sprawdzić, czy działa, naciśnij Enter i wpisz `/`.
+- `/teleport` rozróżnia wielkość liter. Działają: `Town10`, `Library`, `Tavern`, `Townhall`, `NelvariFarm`, `Nivara`, `ThroneRoom`, `WithergateOutskirts`, `2playerfarm`, `Tier1House0` oraz `nelvari6`. Nazwy `town`, `town1`, `town2` i `town5` nic nie robią, a `GrandTreeInteriorTopLevel` stawia postać poza mapą.
+- `/startquest` wymaga pełnej nazwy z końcówką `Quest`, np. `PathToNelvari4Quest`. Przy złej nazwie nie ma komunikatu.
+- `/godmode` i `/noclip` wymagają `true` albo `false`. `/additem` przyjmuje nazwę małymi literami.
+- `/forceovernightcutscee` (z literówką) tylko zwiększa szansę na nocne zdarzenie.
+
+Część scen rusza dopiero po oznaczeniu poprzedniej komendą `/setcharacterprogress`:
+
+| Scena | `/setcharacterprogress` | `/startquest` |
+|---|---|---|
+| Gryf | `ANewHomeCutscene3` | `ANewHome5Quest` |
+| Nivara | `TheWorldDragonCutscene4` | `TheWorldDragon8Quest` |
+| Charon | `EpilogueSpawnLucia` | `PeaceWithWithergate4Quest` |
+
+Finał: `/startquest AHerosHarvest5Quest`, `/teleport Townhall`, a potem rozmowa z urzędnikiem.
 
 ## Zapisy etapowe
 
@@ -53,5 +73,7 @@ Liczba wybiera zadanie, które się zacznie. Po skoku gra uznaje wcześniejsze s
 1. Zapisz grę snem i zamknij ją.
 2. Skopiuj plik postaci testowej z folderu zapisów do osobnego folderu, np. `Zapisy testowe`, i nazwij go po etapie: `nelvari-poczatek`, `withergate-sala-tronowa`, `epilog`.
 3. W zgłoszeniu z wynikami napisz, jakie etapy są gotowe.
+
+Gotowe (#31): `nelvari-poczatek`, `withergate-sala-tronowa`, `epilog`. Dwa ostatnie powstały już po obejrzeniu ceremonii.
 
 Zapisy zostają na laptopie. Nie dodawaj ich do repo.

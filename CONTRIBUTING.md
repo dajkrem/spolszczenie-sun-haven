@@ -12,7 +12,7 @@ node narzedzia/zakresy.mjs RNPC.Lynn.Cycle01
 node narzedzia/zakresy.mjs --pr 4
 ```
 
-Pierwsze polecenie pokazuje bieżący stan repozytorium. Drugie wyszukuje fragment klucza. Ostatnie sprawdza kolizje wybranego otwartego PR-a. Numer 4 to przykład. Narzędzie odczytuje publiczne API i pobiera obiekty Git do lokalnego repozytorium. Nie przełącza gałęzi i nie zmienia plików roboczych.
+Pierwsze polecenie pokazuje bieżący stan repozytorium. Drugie wyszukuje fragment klucza. Ostatnie sprawdza kolizje wybranego otwartego PR-a. Numer 4 to przykład. Błąd API 403 oznacza zwykle wyczerpany limit zapytań bez logowania (60 na godzinę z jednego adresu IP): spróbuj później. W środowisku z serwerem proxy ustaw `NODE_USE_ENV_PROXY=1`. Narzędzie odczytuje publiczne API i pobiera obiekty Git do lokalnego repozytorium. Nie przełącza gałęzi i nie zmienia plików roboczych.
 
 | Kod wyjścia | Znaczenie |
 |---|---|
