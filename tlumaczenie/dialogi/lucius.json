@@ -1,0 +1,1550 @@
+{
+  "RNPC.Lucius.AcceptProposal": {
+    "en": "b45a01da",
+    "pl": "Ślub? Oczywiście, XX! To ma sens. Ostatnio dużo o tym myślałem, więc może pozwolisz mi zająć się szczegółami? Ty tylko przyjdź jutro o 16:00, dobrze? Zaufaj mi!"
+  },
+  "RNPC.Lucius.Cycle00.D": {
+    "en": "0e42396d",
+    "pl": "No proszę, to zdecydowanie nowa twarz. Najwyższy czas, żeby ktoś nowy tu zajrzał."
+  },
+  "RNPC.Lucius.Cycle00.O1": {
+    "en": "f354855f",
+    "pl": "Cześć, jestem XX. Z Sun Haven."
+  },
+  "RNPC.Lucius.Cycle00.R1": {
+    "en": "359cc6c4",
+    "pl": "XX, tak? Mów mi Lucius. Dobrej nocy albo dobrego dnia. Co wolisz."
+  },
+  "RNPC.Lucius.Cycle01.D": {
+    "en": "39b5ed1e",
+    "pl": "Znasz to uczucie, gdy pławisz się w blasku księżyca, XX?"
+  },
+  "RNPC.Lucius.Cycle01.O1": {
+    "en": "3023aed4",
+    "pl": "Czemu tak lubisz księżyc?"
+  },
+  "RNPC.Lucius.Cycle01.O1a": {
+    "en": "6c1f7342",
+    "pl": "Księżyc jest piękny. Ludzie powinni częściej to doceniać."
+  },
+  "RNPC.Lucius.Cycle01.O1b": {
+    "en": "939e4c13",
+    "pl": "Ale słońce jest o wiele ważniejsze niż księżyc."
+  },
+  "RNPC.Lucius.Cycle01.O2": {
+    "en": "52b2be9c",
+    "pl": "Czym się tu zajmujesz, w Nel'Vari?"
+  },
+  "RNPC.Lucius.Cycle01.O2a": {
+    "en": "4efb49e4",
+    "pl": "Czyli jesteś z nocnej zmiany?"
+  },
+  "RNPC.Lucius.Cycle01.O2b": {
+    "en": "e9a1a821",
+    "pl": "Nel'Vari wymaga aż tyle opieki, nawet w nocy?"
+  },
+  "RNPC.Lucius.Cycle01.R1": {
+    "en": "ae5b2325",
+    "pl": "W naturze panuje równowaga. Ogień i woda, roślina i zwierzę, słońce i księżyc. Większość mieszkańców Nel'Vari wybiera słońce. Elfy takie jak ja to druga strona tej równowagi."
+  },
+  "RNPC.Lucius.Cycle01.R1a": {
+    "en": "92f49f2b",
+    "pl": "Naprawdę szanujesz dwoistość natury. Może jesteś tu bardziej u siebie, niż myślisz, XX."
+  },
+  "RNPC.Lucius.Cycle01.R1b": {
+    "en": "d5350419",
+    "pl": "To prymitywny sposób myślenia. Każda cząstka natury jest ważna, XX, i żadna nie jest warta więcej od innej."
+  },
+  "RNPC.Lucius.Cycle01.R2": {
+    "en": "50c53117",
+    "pl": "Jestem sługą Księżyca. Opiekujemy się Nel'Vari nocą, gdy inni odpoczywają. Traktuję to zadanie poważnie, choć tak naprawdę po prostu uwielbiam pracować w blasku księżyca."
+  },
+  "RNPC.Lucius.Cycle01.R2a": {
+    "en": "63e0387b",
+    "pl": "Dziwnie powiedziane, ale tak.[]Natura nie śpi tak jak ty czy ja. Nawet nocą jest mnóstwo do zrobienia i zajmują się tym właśnie słudzy Księżyca."
+  },
+  "RNPC.Lucius.Cycle01.R2b": {
+    "en": "22d9b2ca",
+    "pl": "Zgadza się, XX. Żyjemy w delikatnym ekosystemie.[]Natura nie śpi tak jak ty czy ja. Nawet nocą jest mnóstwo do zrobienia i zajmują się tym właśnie słudzy Księżyca."
+  },
+  "RNPC.Lucius.Cycle02.D": {
+    "en": "ba46c680",
+    "pl": "Witaj, XX, to znowu ty! Przez chwilę cię nie zauważyłem."
+  },
+  "RNPC.Lucius.Cycle02.O1": {
+    "en": "cbf5cb9b",
+    "pl": "Chyba mocno się nad czymś zastanawiasz."
+  },
+  "RNPC.Lucius.Cycle02.O1a": {
+    "en": "9f679f88",
+    "pl": "Czemu jesteś do tego przyzwyczajony?"
+  },
+  "RNPC.Lucius.Cycle02.O1b": {
+    "en": "045158da",
+    "pl": "To nie było niegrzeczne. Po prostu... głęboko myślisz."
+  },
+  "RNPC.Lucius.Cycle02.O2": {
+    "en": "321eb9f5",
+    "pl": "Czyli... pracujecie razem z Opal?"
+  },
+  "RNPC.Lucius.Cycle02.O2a": {
+    "en": "15d4452e",
+    "pl": "Praca w ciszy brzmi kojąco."
+  },
+  "RNPC.Lucius.Cycle02.O2b": {
+    "en": "b1c6bd30",
+    "pl": "Praca w zupełnej ciszy brzmi nudno."
+  },
+  "RNPC.Lucius.Cycle02.R1": {
+    "en": "c259d308",
+    "pl": "Zgadza się, XX. Rozmyślałem o kilku sprawach. Przywykłem do tego, że mogę długo myśleć i nikt mi nie przeszkadza. Przepraszam, jeśli wyglądało to tak, jakbym cię ignorował."
+  },
+  "RNPC.Lucius.Cycle02.R1ab": {
+    "en": "943d97ea",
+    "pl": "No cóż, jak już mówiłem, jestem sługą Księżyca. Działam więc głównie nocą, gdy wszyscy inni śpią. To kojące, ale i trochę samotne. Za to mam mnóstwo czasu na myślenie![]Zresztą nawet za dnia mało kto do mnie podchodzi. Mieszkamy w tym samym Nel'Vari, ale czasem czuję się tak, jakby inni traktowali mnie jak przybysza z innego świata..."
+  },
+  "RNPC.Lucius.Cycle02.R2": {
+    "en": "a0eecdd0",
+    "pl": "Ach, tak. Opal też jest służką Księżyca. Pracujemy razem, ale zwykle w milczeniu. Rozmawiałem z nią chyba... hm, może trzy razy? To miła dziewczyna. Uwielbiam nasze pogawędki."
+  },
+  "RNPC.Lucius.Cycle02.R2a": {
+    "en": "7fa0c50a",
+    "pl": "O tak. Bardzo. Mam dzięki temu dużo czasu na własne myśli. Wgląd w siebie jest piękny i ważny. A poza tym mogę wymyślać kłótnie sam ze sobą, co też jest zawsze zabawne."
+  },
+  "RNPC.Lucius.Cycle02.R2b": {
+    "en": "1cc1391c",
+    "pl": "Pamiętaj, że nie mówiłem o zupełnej ciszy. W nelvariańskiej nocy jest tyle do usłyszenia i zobaczenia. Liczyłem na to, że to zrozumiesz, XX."
+  },
+  "RNPC.Lucius.Cycle03.D": {
+    "en": "318808a0",
+    "pl": "Witaj, XX! Znowu w wirze pracy?"
+  },
+  "RNPC.Lucius.Cycle03.O1": {
+    "en": "5beaa1bb",
+    "pl": "Co teraz porabiasz, Luciusie?"
+  },
+  "RNPC.Lucius.Cycle03.O1a": {
+    "en": "ea97fa6c",
+    "pl": "Natura wydaje się bardzo złożona."
+  },
+  "RNPC.Lucius.Cycle03.O1b": {
+    "en": "5a837cdf",
+    "pl": "A może pomyśl o biednych ofiarach?"
+  },
+  "RNPC.Lucius.Cycle03.O2": {
+    "en": "0dc36918",
+    "pl": "Co lubisz robić dla zabawy?"
+  },
+  "RNPC.Lucius.Cycle03.O2a": {
+    "en": "5b5013a3",
+    "pl": "A co z lataniem na gryfie?"
+  },
+  "RNPC.Lucius.Cycle03.O2b": {
+    "en": "baa7e417",
+    "pl": "A może malowanie albo odkrywanie nowych miejsc?"
+  },
+  "RNPC.Lucius.Cycle03.R1": {
+    "en": "e72d0a59",
+    "pl": "Myślę o swoich ulubionych sowach. Sowy z Nel'Vari to znakomici łowcy, lecą przez nocne niebo zupełnie bezszelestnie.[]Ostatnio jednak chyba słabo im idą polowania. Skoro łapią mniej zdobyczy, to znaczy, że jest jej mniej. Mam nadzieję, że to się wkrótce poprawi."
+  },
+  "RNPC.Lucius.Cycle03.R1a": {
+    "en": "17b90b19",
+    "pl": "Bo jest! Bardzo złożona i delikatna. Nivara tłumaczyła mi kiedyś, że natura jest jak łańcuch. Każde jego ogniwo zależy od tego powyżej i tego poniżej.[]Gdy pęknie choć jedno, pęka cały łańcuch. Nie przypuszczałem, że Nivara lubi porównania do łańcuchów, ale na pewno zadziałało na wyobraźnię."
+  },
+  "RNPC.Lucius.Cycle03.R1b": {
+    "en": "eba75e5c",
+    "pl": "Ależ myślę. Natura to delikatna równowaga i trzeba dbać o każdy jej szczebel. Jeśli coś jest nie tak ze zwierzętami, na które polują sowy, to chcę się dowiedzieć, co to jest, i pomóc.[]Może zbyt wiele oczekiwałem, sądząc, że od razu to zrozumiesz."
+  },
+  "RNPC.Lucius.Cycle03.R2": {
+    "en": "b175ca9c",
+    "pl": "Och, no cóż, gdy nie mogę patrzeć na księżyc, lubię dobrą muzykę. A w Nel'Vari jej nie brakuje![]Naturalne hymny nocy, cykanie owadów i swobodny szum rzeki... są piękne. Ale gorąca miska klusek i grzybowi bardowie też są całkiem w porządku."
+  },
+  "RNPC.Lucius.Cycle03.R2a": {
+    "en": "49025f0c",
+    "pl": "Hmm, nigdy nie byłem żądny przygód... ale nie dowiem się, póki nie spróbuję, prawda? Hej, myślisz, że można latać na gryfie NOCĄ? To DOPIERO byłoby NIESAMOWITE."
+  },
+  "RNPC.Lucius.Cycle03.R2b": {
+    "en": "2b48b874",
+    "pl": "Raz nawet próbowałem malować. Ale nocą trudno się to robi. Spróbowałem więc za dnia i okazało się, że jestem w tym okropny. Myślisz, że byłby ze mnie dobry malarz? Może spróbuję jeszcze raz."
+  },
+  "RNPC.Lucius.Cycle04.D": {
+    "en": "9599c9fa",
+    "pl": "Witaj! Miło znowu cię widzieć, XX."
+  },
+  "RNPC.Lucius.Cycle04.O1": {
+    "en": "c2466f39",
+    "pl": "A właściwie jak się zostaje sługą Księżyca?"
+  },
+  "RNPC.Lucius.Cycle04.O1a": {
+    "en": "0bb2a574",
+    "pl": "Według mnie masz niesamowity kolor skóry!"
+  },
+  "RNPC.Lucius.Cycle04.O1b": {
+    "en": "9aeb64ab",
+    "pl": "Trzeba było zostawić to komuś innemu."
+  },
+  "RNPC.Lucius.Cycle04.O2": {
+    "en": "ca9dc1bc",
+    "pl": "Czy ja też mogę zostać sługą Księżyca?"
+  },
+  "RNPC.Lucius.Cycle04.O2a": {
+    "en": "ee5d239a",
+    "pl": "89 lat?!"
+  },
+  "RNPC.Lucius.Cycle04.O2b": {
+    "en": "16ec798c",
+    "pl": "Czyli jesteś sługą od 11 lat?"
+  },
+  "RNPC.Lucius.Cycle04.R1": {
+    "en": "71fa57d2",
+    "pl": "Och, tak, no więc... Byłem sobie zwykłym Elfem, tak? Mieszkałem w grzybie i robiłem swoje. Aż tu Starszy ogłasza, że słudzy Księżyca szukają chętnych.[]Uznałem, że to ciekawe, więc poszedłem na spotkanie, na którym Starszy i Nivara opowiadali o tej pracy. Zrozumiałem na nim dwie rzeczy: że słudzy są dla Nel'Vari bardzo ważni...[]...I że nikt nie chce się do nich przyłączyć. Co ma sens. Nie śpisz całą noc, skóra zmienia ci się w dziwne kolory i nikt nie chce się z tobą zadawać. Niewdzięczna robota, więc mało kto się zgłasza."
+  },
+  "RNPC.Lucius.Cycle04.R1a": {
+    "en": "85c62038",
+    "pl": "Naprawdę? No wiem, że to rzucający się w oczy kolor. Tak to chyba jest, gdy wchłonie się dość energii księżyca. Wszyscy ciągle mówią, jak bardzo podobają im się białe włosy, moje i Opal."
+  },
+  "RNPC.Lucius.Cycle04.R1b": {
+    "en": "1af18545",
+    "pl": "Jakże bym mógł? Między nocą a dniem w Nel'Vari panował ogromny brak równowagi. Miałem obowiązek wystąpić i pomóc ją przywrócić. Nikt mnie nie przekona, że jest inaczej. Nigdy."
+  },
+  "RNPC.Lucius.Cycle04.R2": {
+    "en": "2c204030",
+    "pl": "Cóż... Nie widzę powodu, czemu nie.[]Ale <i>jest</i> pewien drobny kłopot z naborem. Widzisz, zgodnie z tradycją słudzy Księżyca szukają chętnych tylko raz na 100 lat...[]Ale hej, do następnego naboru zostało tylko 89 lat! Choć wtedy Starszym będzie już pewnie Wesley... Oj, będzie wesoło."
+  },
+  "RNPC.Lucius.Cycle04.R2a": {
+    "en": "e4834c72",
+    "pl": "Aha! Czyli jestem sługą już od... Ile to będzie? 11 lat? Rety! Jak ten czas leci, gdy człowiek dobrze się bawi. W lesie. Nocą. Przez 11 lat."
+  },
+  "RNPC.Lucius.Cycle04.R2b": {
+    "en": "e13ae120",
+    "pl": "To będzie 11? ...Tak, 11. Zgadza się. Rety! Jak ten czas leci, gdy człowiek dobrze się bawi. W lesie. Nocą. Przez 11 lat."
+  },
+  "RNPC.Lucius.Cycle05.D": {
+    "en": "c398bcfe",
+    "pl": "Wciąż w Nel'Vari? Nie wiem, czy ktokolwiek przypuszczał, że zostaniesz tu aż tak długo."
+  },
+  "RNPC.Lucius.Cycle05.O1a": {
+    "en": "18b7bdfc",
+    "pl": "Właściwie to chyba zostanę w Nel'Vari."
+  },
+  "RNPC.Lucius.Cycle05.O1b": {
+    "en": "4d125587",
+    "pl": "Jak na mój gust za mało się tu dzieje. Elfickie klimaty to nie moja bajka..."
+  },
+  "RNPC.Lucius.Cycle05.O2": {
+    "en": "70b5a575",
+    "pl": "Kim są twoi przyjaciele w Nel'Vari?"
+  },
+  "RNPC.Lucius.Cycle05.O2b": {
+    "en": "c0571e85",
+    "pl": "Niewiele osób z tobą rozmawia, co?"
+  },
+  "RNPC.Lucius.Cycle05.R1": {
+    "en": "17a96ddc",
+    "pl": "<i>Ja</i> akurat nie. Szczerze mówiąc, nie wiedziałem, czego się spodziewać, heh. Większość osób, z którymi rozmawiam, a trzeba przyznać, że nie ma ich wiele, chyba sądziła, że wyjedziesz, gdy załatwisz swoje sprawy. To znaczy, gdy skończysz naukę u Nivary."
+  },
+  "RNPC.Lucius.Cycle05.R1a": {
+    "en": "a9b99f2f",
+    "pl": "Doprawdy? Przyznam, że już przywykłem do twojego widoku. Jesteś prawie częścią mojego rozkładu dnia, heh. Cieszę się, że dalej będziesz w wiosce."
+  },
+  "RNPC.Lucius.Cycle05.R1b": {
+    "en": "2f91ffcd",
+    "pl": "Nie może być? No cóż, drzewa i kwiaty nie są dla każdego. Przywykłem, że inni nie podzielają moich zainteresowań, ale i tak szkoda, że tak czujesz się w Nel'Vari. Czyli chyba nieczęsto będę cię już widywał?"
+  },
+  "RNPC.Lucius.Cycle05.R2": {
+    "en": "5f1c832a",
+    "pl": "Ach, mam wielu przyjaciół. Co noc witam się ze świetlikami, potem są nocne gołębie... och, i żuki, które wychodzą na manową rosę. I szopy! Haha, tak rozkosznie na mnie syczą i mnie drapią... Cóż za szlachetne stworzenia.[]Och, chodzi ci o \"przyjaciół\" typu <i>\"ludzie\"</i>. Yyy, no tak. Cóż... Slate odzywa się do mnie, gdy kupuję miodowar. Ale to się chyba nie liczy, prawda? Są jeszcze inni słudzy, ale chyba rzadko z nimi rozmawiam..."
+  },
+  "RNPC.Lucius.Cycle05.R2a": {
+    "en": "b3d0e560",
+    "pl": "No, chyba można powiedzieć, że jest i nasza przyjaźń. Mam tylko nadzieję, że nie rzucamy się na głęboką wodę... i to w taką niezobowiązującą przyjaźń!"
+  },
+  "RNPC.Lucius.Cycle05.R2b": {
+    "en": "2cc3d141",
+    "pl": "Chyba nie. Ale to nic. W Nel'Vari wszyscy są bardzo zajęci, po prostu nie mają czasu na przyjacielskie pogaduszki!"
+  },
+  "RNPC.Lucius.Cycle06.D": {
+    "en": "ebd9fb26",
+    "pl": "Odkąd ze sobą chodzimy, XX, noce mijają mi jakoś wolniej. Po prostu nie mogę się doczekać dnia, żeby znowu cię zobaczyć!"
+  },
+  "RNPC.Lucius.Cycle06.O1": {
+    "en": "1c11dce9",
+    "pl": "Tęsknisz za mną w nocy?"
+  },
+  "RNPC.Lucius.Cycle06.O1a": {
+    "en": "c83e087f",
+    "pl": "Ale ja muszę spać..."
+  },
+  "RNPC.Lucius.Cycle06.O1b": {
+    "en": "84ddb293",
+    "pl": "Przykro mi, ale po północy dosłownie padam z nóg."
+  },
+  "RNPC.Lucius.Cycle06.O2": {
+    "en": "318b906d",
+    "pl": "Szkoda, że nocą nie da się uprawiać roli."
+  },
+  "RNPC.Lucius.Cycle06.O2a": {
+    "en": "ece4b4a5",
+    "pl": "Naprawdę chcesz, żeby nam się udało, co?"
+  },
+  "RNPC.Lucius.Cycle06.O2b": {
+    "en": "e4cc8d3e",
+    "pl": "To brzmi trochę desperacko."
+  },
+  "RNPC.Lucius.Cycle06.R1": {
+    "en": "1b55064a",
+    "pl": "No cóż, mam wiele zajęć, ale im bliżej siebie jesteśmy, tym bardziej za tobą tęsknię. Gdyby tylko można było spędzać te noce z tobą, same gwiazdy zbladłyby przy twoim blasku, tak... blaskliwym."
+  },
+  "RNPC.Lucius.Cycle06.R1a": {
+    "en": "3cc41caa",
+    "pl": "Tak, ty śpisz nocą, a ja za dnia. To wyjątkowe wyzwanie, ale zrobię, co się da, żeby nam się udało."
+  },
+  "RNPC.Lucius.Cycle06.R1b": {
+    "en": "07f18e8e",
+    "pl": "Naprawdę? To ciekawe, bo <i>ja</i> z kolei padam z nóg po południu. To wyjątkowe wyzwanie, ale zrobię, co się da, żeby nam się udało."
+  },
+  "RNPC.Lucius.Cycle06.R2": {
+    "en": "cfae6a7a",
+    "pl": "Tego bym nie powiedział. Są rośliny, które rosną w ciemności! Można prowadzić nocną farmę z nocnymi plonami. To tak jak zwykła farma, tylko nocą."
+  },
+  "RNPC.Lucius.Cycle06.R2a": {
+    "en": "c4ba9c21",
+    "pl": "No, tylko podsuwam pomysły, ale skoro pytasz... Tak, chciałbym, by nasz kiełkujący związek rozkwitł w coś większego i lepszego! Czujesz to samo?"
+  },
+  "RNPC.Lucius.Cycle06.R2b": {
+    "en": "961e102c",
+    "pl": "Czy to źle? Może wygląda na to, że nie umiem być samodzielny. Trzeba było pomyśleć, zanim się odezwałem."
+  },
+  "RNPC.Lucius.Cycle07.D": {
+    "en": "2f2b0111",
+    "pl": "Ach, witaj, XX. Przepraszam, jeśli jestem dziś jakiś nieswój. Myślę o czymś bardzo niepokojącym."
+  },
+  "RNPC.Lucius.Cycle07.O1": {
+    "en": "3be5a71d",
+    "pl": "Co cię niepokoi?"
+  },
+  "RNPC.Lucius.Cycle07.O1a": {
+    "en": "f52a3703",
+    "pl": "Nie martw się, Luciusie. Jesteś dla mnie bardzo ważny i nie mogę się doczekać, aż poznam cię jeszcze lepiej."
+  },
+  "RNPC.Lucius.Cycle07.O1b": {
+    "en": "aaf7aa81",
+    "pl": "Przestań się ciągle zamartwiać."
+  },
+  "RNPC.Lucius.Cycle07.O2": {
+    "en": "d82971b6",
+    "pl": "A te twoje tatuaże...?"
+  },
+  "RNPC.Lucius.Cycle07.O2a": {
+    "en": "efbc4e86",
+    "pl": "\"Prawdy\"...?"
+  },
+  "RNPC.Lucius.Cycle07.O2b": {
+    "en": "b2cd0bb3",
+    "pl": "Chcesz powiedzieć, że nie powinniśmy ze sobą chodzić?"
+  },
+  "RNPC.Lucius.Cycle07.R1": {
+    "en": "0eda24c3",
+    "pl": "Zastanawiam się tylko... Na pewno mnie lubisz? Jasne, mam mocarny podbródek i niesamowite włosy... ale czy to wystarczy? Żyjemy o różnych porach, nic nie wiem o twoim Sun Haven... Czy jestem dla ciebie dość dobry, XX?"
+  },
+  "RNPC.Lucius.Cycle07.R1a": {
+    "en": "4720374f",
+    "pl": "Uch! Co właśnie zrobiło moje serce? Albo ukłułem się dziś tym pnączem, które zatrzymuje serce, albo to przez twoje słowa... A może i to, i to! ...W takim razie muszę natychmiast wziąć odtrutkę.[]Ale dziękuję za te słowa! Od teraz będę o nich pamiętać."
+  },
+  "RNPC.Lucius.Cycle07.R1b": {
+    "en": "c716ddd6",
+    "pl": "Ach, ale teraz martwię się jeszcze bardziej. Czy to tak jest, gdy naprawdę nam na kimś zależy? Zmartwienia się mnożą? Ech..."
+  },
+  "RNPC.Lucius.Cycle07.R2": {
+    "en": "375ba840",
+    "pl": "Masz na myśli moje znaki? Ach, no tak, pewnie myślisz, że to takie same tatuaże jak u innych Elfów... Widzę, że wielu rzeczy o mnie nie wiesz. Może to nie w porządku, że chodzimy ze sobą, a nie mówię ci prawdy..."
+  },
+  "RNPC.Lucius.Cycle07.R2a": {
+    "en": "ff338485",
+    "pl": "Och, przepraszam. Nie chciałem, żeby zabrzmiało to tak złowieszczo. Po prostu nagle mam dużo do przemyślenia, XX. Nie martw się, to nic złego. Potrzebuję tylko czasu, żeby... to zaplanować."
+  },
+  "RNPC.Lucius.Cycle07.R2b": {
+    "en": "d041938b",
+    "pl": "Nie, nie! Nic z <i>tych</i> rzeczy, XX... Po prostu nagle mam dużo do przemyślenia. Nie martw się, to nic złego. Potrzebuję tylko czasu, żeby... to zaplanować."
+  },
+  "RNPC.Lucius.Cycle08.D": {
+    "en": "c712ea38",
+    "pl": "...Witaj, XX. Co u ciebie?"
+  },
+  "RNPC.Lucius.Cycle08.O1": {
+    "en": "55627032",
+    "pl": "Czemu... uciekłeś przede mną?"
+  },
+  "RNPC.Lucius.Cycle08.O1a": {
+    "en": "ee7e5f72",
+    "pl": "Na pewno masz swoje powody. Po prostu mi o nich powiedz."
+  },
+  "RNPC.Lucius.Cycle08.O1b": {
+    "en": "009b5b21",
+    "pl": "No jasne. Więc gadaj."
+  },
+  "RNPC.Lucius.Cycle08.O2": {
+    "en": "0002d48a",
+    "pl": "Te dziewczyny mówiły coś o twojej ręce..."
+  },
+  "RNPC.Lucius.Cycle08.O2a": {
+    "en": "0d3c505f",
+    "pl": "Ręka wciąż cię boli?"
+  },
+  "RNPC.Lucius.Cycle08.O2b": {
+    "en": "57daa9d8",
+    "pl": "Co ci się stało w rękę?"
+  },
+  "RNPC.Lucius.Cycle08.R1": {
+    "en": "d7936c77",
+    "pl": "No tak, w tej sprawie. Przepraszam. Było mi trochę wstyd i poczułem się przyparty do muru. Padły pytania, na które nie umiałem odpowiedzieć, i chyba mnie zamurowało.[]Ale to marna wymówka, prawda? Chyba winien ci jestem prawdziwe wyjaśnienie. Kto jak kto, ale ty na nie zasługujesz."
+  },
+  "RNPC.Lucius.Cycle08.R1a": {
+    "en": "97c10c91",
+    "pl": "Jesteś zbyt dobrą osobą, XX. Masz pełne prawo się na mnie gniewać, a zamiast tego prosisz tylko, żebym coś powiedział. Obiecuję, że niedługo porozmawiamy, dobrze? Ale czy dasz mi trochę czasu, żebym... zebrał myśli? Odrobinę, więcej mi nie trzeba! Obiecuję."
+  },
+  "RNPC.Lucius.Cycle08.R1b": {
+    "en": "238dbfab",
+    "pl": "Masz pełne prawo się na mnie gniewać, XX. Rozumiem. Obiecuję, że niedługo porozmawiamy, dobrze? Ale czy dasz mi chociaż trochę czasu, żebym... zebrał myśli? Odrobinę, więcej mi nie trzeba! Obiecuję."
+  },
+  "RNPC.Lucius.Cycle08.R2": {
+    "en": "5f0aff4f",
+    "pl": "Och. Moja ręka. No tak. Oczywiście chodzi o tę fioletową. To <i>nic</i>. Po prostu... kiedyś mnie bolała. One się tylko o mnie troszczyły. Starszy świątyni pilnuje, żebym nie miał zaległości w pracy."
+  },
+  "RNPC.Lucius.Cycle08.R2a": {
+    "en": "9818b86e",
+    "pl": "Och nie, teraz już wszystko dobrze. To była tylko przejściowa rana. Naprawdę nie masz się czym martwić...[]<i>Lucius niezręcznie wpatruje się w ziemię. Cokolwiek wie, nie chce tego jeszcze zdradzić.</i>"
+  },
+  "RNPC.Lucius.Cycle08.R2b": {
+    "en": "27c4bd1b",
+    "pl": "To nic, po prostu w młodości bywałem nieostrożny. To była tylko przejściowa rana. Naprawdę nie masz się czym martwić...[]<i>Lucius niezręcznie wpatruje się w ziemię. Cokolwiek wie, nie chce tego jeszcze zdradzić.</i>"
+  },
+  "RNPC.Lucius.Cycle09.D": {
+    "en": "6ed5ed9a",
+    "pl": "XX, tu jesteś."
+  },
+  "RNPC.Lucius.Cycle09.O1": {
+    "en": "cf2506d4",
+    "pl": "Wyglądasz, jakbyś chciał coś powiedzieć."
+  },
+  "RNPC.Lucius.Cycle09.O1a": {
+    "en": "b81e7696",
+    "pl": "Oczywiście, Luciusie."
+  },
+  "RNPC.Lucius.Cycle09.O1b": {
+    "en": "21140830",
+    "pl": "Brzmi kusząco, ale mam teraz trochę pracy."
+  },
+  "RNPC.Lucius.Cycle09.R1": {
+    "en": "0c0efbd5",
+    "pl": "Chyba oboje wiemy, że wielu rzeczy o mnie nie wiesz, XX. Rzeczy, których ci nie powiedziałem... i takie, co do których nie byłem z tobą do końca <i>szczery</i>. Chcę, żeby to był silny związek, a od ignorowania problemów przecież one nie znikają...[]Chcę zapytać: spotkasz się ze mną na osobności? Chcę ci wszystko wyznać i pokazać, jaki jestem naprawdę."
+  },
+  "RNPC.Lucius.Cycle09.R1a": {
+    "en": "fd4bb8d7",
+    "pl": "Spotkamy się jutro przed Świątynią Księżyca? Wcześnie, gdy innych nie będzie. Może być o 20:00?"
+  },
+  "RNPC.Lucius.Cycle09.R1b": {
+    "en": "12379eb6",
+    "pl": "Och? No tak, to ma sens. Zwykle masz mnóstwo pracy. Yyy, no, jeśli znajdziesz wolną chwilę, spotkasz się ze mną jutro przed Świątynią Księżyca? Późno, gdy innych nie będzie. Może być o 20:00?"
+  },
+  "RNPC.Lucius.Cycle10.D": {
+    "en": "03b7efe8",
+    "pl": "Witaj znowu, moje Gwiezdne Światełko."
+  },
+  "RNPC.Lucius.Cycle10.O1": {
+    "en": "513d3a4d",
+    "pl": "\"Gwiezdne Światełko\"?"
+  },
+  "RNPC.Lucius.Cycle10.O1a": {
+    "en": "4e5abcd0",
+    "pl": "\"Gwiezdne Światełko\". Uroczo."
+  },
+  "RNPC.Lucius.Cycle10.O1b": {
+    "en": "539286c7",
+    "pl": "Wolę jednak XX, jeśli można."
+  },
+  "RNPC.Lucius.Cycle10.O2": {
+    "en": "abddbe81",
+    "pl": "Jak ci się mieszka w świątyni?"
+  },
+  "RNPC.Lucius.Cycle10.O2a": {
+    "en": "88009bd3",
+    "pl": "Ile lat ma ta świątynia?"
+  },
+  "RNPC.Lucius.Cycle10.O2b": {
+    "en": "5e81790a",
+    "pl": "Skąd się wzięła ta świątynia?"
+  },
+  "RNPC.Lucius.Cycle10.R1": {
+    "en": "de063828",
+    "pl": "No cóż, na pewno rozświetlasz mi życie. Jeśli Księżyc i gwiazdy są światłem dla moich oczu, to ty jesteś światłem dla mojego serca. Albo duszy. Hm, zależy, co brzmi bardziej romantycznie."
+  },
+  "RNPC.Lucius.Cycle10.R1a": {
+    "en": "21ed3720",
+    "pl": "Tak właśnie o tobie myślę! Więc jest nie tylko uroczo, ale i trafnie. Wieczność może sobie mieć Księżyc, ale ja mam <i>ciebie</i>, moje Gwiezdne Światełko."
+  },
+  "RNPC.Lucius.Cycle10.R1b": {
+    "en": "ead3595a",
+    "pl": "Rozumiem. Strzeliłem... i spudłowałem. Mam tylko nadzieję, że wstyd teraz tylko mnie, a nie tobie."
+  },
+  "RNPC.Lucius.Cycle10.R2": {
+    "en": "cfa6ae83",
+    "pl": "Och, miło. Jak pewnie widać, świątynię specjalnie zbudowano w części lasu, która przyciąga dużo księżycowej energii. Według mnie jest tam pięknie."
+  },
+  "RNPC.Lucius.Cycle10.R2a": {
+    "en": "9fcc692d",
+    "pl": "Musi być bardzo stara. Choć wiem, że nie tak stara jak Wielkie Drzewo. Zbudowali ją pierwsi słudzy, a przynajmniej tak nas uczą."
+  },
+  "RNPC.Lucius.Cycle10.R2b": {
+    "en": "8db2adbd",
+    "pl": "Nie jestem do końca pewien. Wiem, że zbudowali ją pierwsi słudzy. A przynajmniej tak nas uczą. Więc chyba \"wzięła się\" od nich?"
+  },
+  "RNPC.Lucius.Cycle11.D": {
+    "en": "4f47bc8f",
+    "pl": "Wiesz, XX, chciałem cię o coś zapytać..."
+  },
+  "RNPC.Lucius.Cycle11.O1": {
+    "en": "784b0b9e",
+    "pl": "Pytaj, mój drogi."
+  },
+  "RNPC.Lucius.Cycle11.O1a": {
+    "en": "c6d69b13",
+    "pl": "Farma ma się cudownie."
+  },
+  "RNPC.Lucius.Cycle11.O1b": {
+    "en": "6dc8540a",
+    "pl": "Ech, rzadko pracuję w polu, chyba że muszę."
+  },
+  "RNPC.Lucius.Cycle11.O2": {
+    "en": "fddf874a",
+    "pl": "Opowiedz mi więcej o byciu Naznaczonym Księżycem."
+  },
+  "RNPC.Lucius.Cycle11.O2a": {
+    "en": "99d870af",
+    "pl": "Chcę wiedzieć o tobie wszystko, głuptasie."
+  },
+  "RNPC.Lucius.Cycle11.O2b": {
+    "en": "679994f3",
+    "pl": "Nie, jeśli masz tak kręcić."
+  },
+  "RNPC.Lucius.Cycle11.R1": {
+    "en": "87698b52",
+    "pl": "\"Mój drogi\", hehe. Podoba mi się![]Ale wczoraj w nocy coś do mnie dotarło... Ciągle pytasz mnie o <i>tyle</i> rzeczy, a ja prawie o nic ciebie nie zapytałem. Nie do wiary, jaki byłem samolubny.[]Chciałem ci to wynagrodzić, więc... pytam. Opowiedz mi o swojej farmie!"
+  },
+  "RNPC.Lucius.Cycle11.R1a": {
+    "en": "d05706ec",
+    "pl": "Doprawdy, moje Gwiezdne Światełko? Domyślałem się, że farma dobrze sobie radzi, ale nie miałem pojęcia. Nie wiem, jak wygląda dobra farma, a jak zła! Koniecznie muszę cię odwiedzić, nauczysz mnie wszystkiego, co trzeba wiedzieć. Albo przynajmniej wszystkiego, co dam radę zapamiętać..."
+  },
+  "RNPC.Lucius.Cycle11.R1b": {
+    "en": "67234725",
+    "pl": "Doprawdy, moje Gwiezdne Światełko? To musisz mieć mnóstwo innych zajęć. Na przykład... łowienie ryb albo tłuczenie skał, żeby zrobić z nich mniejsze skały. Och, okropny ze mnie partner, prawda? Koniecznie muszę być bardziej na bieżąco z tym, co robisz!"
+  },
+  "RNPC.Lucius.Cycle11.R2": {
+    "en": "cca8f030",
+    "pl": "Hm. Co tu mówić? Urodziłem się ze znamieniem, w dzieciństwie nie miałem wielu przyjaciół i dorastałem w świątyni. To nic porywającego, ale żyło mi się dość szczęśliwie. Rodzice nie byli zachwyceni moim znamieniem, ale dawno z nimi nie rozmawiałem.[]Naprawdę chcesz wiedzieć więcej o Znamieniu Księżyca?"
+  },
+  "RNPC.Lucius.Cycle11.R2a": {
+    "en": "b772d01d",
+    "pl": "Chcę ci powiedzieć wszystko! Absolutnie wszystko! Cokolwiek chcesz wiedzieć. Tylko... przepraszam, że tak kiepsko mi to idzie. Może da się to zrobić lepiej. Tak, żeby było mi łatwiej..."
+  },
+  "RNPC.Lucius.Cycle11.R2b": {
+    "en": "ac5d0a69",
+    "pl": "Nie próbuję kręcić... Po prostu trudno to wyjaśnić. Może da się to zrobić lepiej. Tak, żeby było mi łatwiej..."
+  },
+  "RNPC.Lucius.Cycle12.D": {
+    "en": "85becb4c",
+    "pl": "Tu jesteś, XX! Chcę ci coś dać."
+  },
+  "RNPC.Lucius.Cycle12.O1a": {
+    "en": "3f39dec6",
+    "pl": "Koraliki?"
+  },
+  "RNPC.Lucius.Cycle12.O1b": {
+    "en": "c09e34ab",
+    "pl": "Czemu są takie... zimne?"
+  },
+  "RNPC.Lucius.Cycle12.R1": {
+    "en": "6deb38da",
+    "pl": "Chcesz wiedzieć o mnie więcej, a ja okropnie mówię o sobie. Nie wiem czemu. Właściwie w ogóle kiepsko mówię. Ale to nie może być wymówka, żeby nic ci nie mówić. Więc... zrobiłem ci to.[]Może w jakiś dziwny sposób przypomną ci, że zawsze zrobię wszystko, żeby było ci ze mną dobrze. Nawet jeśli czasem marnie mi to idzie."
+  },
+  "RNPC.Lucius.Cycle12.R1ab": {
+    "en": "baf5d91e",
+    "pl": "To Księżycowe Koraliki, wyrzeźbione ze skał, które spadły z Wieczności. Zbieramy je w świątyni. Podobno są święte, ale... no, mamy ich <i>cały stos</i>. Nikt nie zauważył, że wyrzeźbiłem z kilku koraliki, heh.[]Gdy trzymasz je w dłoni, to tak, jakby była w niej cząstka mnie. Formalnie to cząstka Księżyca, ale mówię w przenośni. Mam nadzieję, że zawsze będziesz mieć je przy sobie, żebym mógł być z tobą, dokądkolwiek pójdziesz."
+  },
+  "RNPC.Lucius.Cycle13.D": {
+    "en": "a1414507",
+    "pl": "XX, XX! Tu jesteś! Cały wieczór cię szukam, moje Gwiezdne Światełko!"
+  },
+  "RNPC.Lucius.Cycle13.O1a": {
+    "en": "441f38c1",
+    "pl": "Wchodzę w to!"
+  },
+  "RNPC.Lucius.Cycle13.O1b": {
+    "en": "8b6c0f03",
+    "pl": "Mam trochę za dużo pracy na takie rzeczy."
+  },
+  "RNPC.Lucius.Cycle13.R1": {
+    "en": "eb1c0319",
+    "pl": "Chciałem zapytać, czy pójdziesz ze mną! Na randkę! Ze <i>mną</i>! Tak sobie myślałem: zrobić koraliki, żeby <i>pokazać</i> ci swoje uczucia, było naprawdę łatwo. O wiele łatwiej niż o nich <i>mówić</i>! I to mi podsunęło pomysł...[]Zamiast ci o czymś <i>mówić</i>, chcę ci to <i>pokazać</i>.[]Może tak łatwiej będzie mi wyjaśnić, czemu jestem, jaki jestem, heh. Jest parę rzeczy, które <i>bardzo</i> chciałbym ci pokazać, jeśli tylko masz ochotę i czas..."
+  },
+  "RNPC.Lucius.Cycle13.R1a": {
+    "en": "56c91770",
+    "pl": "Och, XX, moje Gwiezdne Światełko. Nawet gwiazdy Wieczności będą jak blade kropki na niebie przy tobie i tej twojej... lśniącej, błyszczącej, gwiezdnej... gwiezdności...[]Yyy, w każdym razie, spotkasz się ze mną jutro o 20:00 przed Świątynią Księżyca? Będę czekać, bez obaw!"
+  },
+  "RNPC.Lucius.Cycle13.R1b": {
+    "en": "b0bf3f00",
+    "pl": "Doprawdy, XX? Szkoda... Byłem pewien, że się zgodzisz, ale chyba nie da się zawsze mieć racji, prawda?[]Będzie mi ciebie brakowało, bo nawet gwiazdy Wieczności są jak blade kropki na niebie przy tobie i tej twojej... lśniącej, błyszczącej, gwiezdnej... gwiezdności...[]Gdyby udało ci się znaleźć czas, spotkasz się ze mną jutro o 20:00 przed Świątynią Księżyca? Będę czekać, bez obaw!"
+  },
+  "RNPC.Lucius.Cycle14.D": {
+    "en": "5c0c7548",
+    "pl": "Witaj, moje Gwiezdne Światełko! Dobrze znów widzieć twój blask. Oczywiście nie mówię, że kiedykolwiek jest <i>niedobrze</i> go widzieć. Zawsze jest dobrze."
+  },
+  "RNPC.Lucius.Cycle14.O1": {
+    "en": "1425239f",
+    "pl": "Myślisz, że inni w Nel'Vari kiedyś zrozumieją sługi Księżyca?"
+  },
+  "RNPC.Lucius.Cycle14.O1a": {
+    "en": "7e287f45",
+    "pl": "Masz rację."
+  },
+  "RNPC.Lucius.Cycle14.O1b": {
+    "en": "ac34e628",
+    "pl": "Czyli przyszłość sług się nie liczy?"
+  },
+  "RNPC.Lucius.Cycle14.O2": {
+    "en": "01624a6c",
+    "pl": "Masz dziś więcej energii niż zwykle."
+  },
+  "RNPC.Lucius.Cycle14.O2a": {
+    "en": "8c805e98",
+    "pl": "Podobasz mi się taki!"
+  },
+  "RNPC.Lucius.Cycle14.O2b": {
+    "en": "3a6c919c",
+    "pl": "Chyba pierwszy raz mówisz tak śmiało."
+  },
+  "RNPC.Lucius.Cycle14.R1": {
+    "en": "960409d9",
+    "pl": "To dopiero głęboka myśl, XX. Nie wiem. Nel'Vari zawsze miało trudności ze zmianami. Może nie zrozumieją, może zawsze będzie tak jak teraz.[]Ale co z tego? Mam ciebie i jestem szczęśliwy. Nieważne, co myślą inni, prawda?"
+  },
+  "RNPC.Lucius.Cycle14.R1a": {
+    "en": "0e0c6e1f",
+    "pl": "Cieszę się, że to mówisz, XX. Cokolwiek się stanie... Nawet gdyby Nel'Vari obróciło się w pył, a Księżyc i gwiazdy zgasły, zawsze będziemy mieć siebie."
+  },
+  "RNPC.Lucius.Cycle14.R1b": {
+    "en": "0e564c1b",
+    "pl": "Hm, nie... Masz rację. Znowu byłem samolubny, prawda? Bardzo przepraszam. Za bardzo skupiam się na sobie. Powinienem był pomyśleć o dobru wszystkich sług, a nie tylko własnym."
+  },
+  "RNPC.Lucius.Cycle14.R2": {
+    "en": "84ea2fc9",
+    "pl": "Chyba tak! Rozpiera mnie nowa energia. Jestem jak iskrożuk po świeżej burzy albo rogowąż po świeżym... czymś z rogami. Nie wiem, co lubią rogowęże.[]Dawno nie myślałem o przyszłości, XX, a teraz myślę o niej ciągle. O ile wspanialsze może być moje życie? Czuję się szczęśliwy i pełen zapału! I wiem, że to dzięki tobie."
+  },
+  "RNPC.Lucius.Cycle14.R2ab": {
+    "en": "d919eeae",
+    "pl": "Mam wrażenie, że patrzę na świat zupełnie nowymi oczami. Z nowej perspektywy, można powiedzieć. Lśnisz tak wspaniałym blaskiem, XX, ale on mnie prowadzi, a nie oślepia."
+  },
+  "RNPC.Lucius.Cycle15.D": {
+    "en": "f18cd23c",
+    "pl": "Zupełnie jakby to było wczoraj: stałem sobie, aż tu nagle podchodzi do mnie ktoś piękny i nieznajomy i zaczyna zadawać mi pytania! Mówię o tobie, XX. Gdyby nie było to jasne."
+  },
+  "RNPC.Lucius.Cycle15.O1": {
+    "en": "cfce097e",
+    "pl": "Też pamiętam nasze pierwsze spotkanie."
+  },
+  "RNPC.Lucius.Cycle15.O1a": {
+    "en": "ede980fd",
+    "pl": "To nie był przypadek, po prostu mi się podobasz!"
+  },
+  "RNPC.Lucius.Cycle15.O1b": {
+    "en": "5fa16da5",
+    "pl": "Rozmawiam z mnóstwem osób, Luciusie."
+  },
+  "RNPC.Lucius.Cycle15.O2a": {
+    "en": "9979e19f",
+    "pl": "A co byś powiedział na... ślub?"
+  },
+  "RNPC.Lucius.Cycle15.O2b": {
+    "en": "ff13a17a",
+    "pl": "Hmm... Ciekawe..."
+  },
+  "RNPC.Lucius.Cycle15.R1": {
+    "en": "21cd2a91",
+    "pl": "Miło mi to słyszeć, moje Gwiezdne Światełko! Odtwarzam w głowie tamtą chwilę, gdy tylko jest mi smutno. Mam niewypowiedziane szczęście, że ze wszystkich osób wybór padł właśnie na mnie."
+  },
+  "RNPC.Lucius.Cycle15.R1a": {
+    "en": "2f81c4c5",
+    "pl": "No, ty mi się też podobasz! To znaczy, nie od początku. Ale potem rozmawialiśmy coraz więcej! I wtedy coś we mnie zaiskrzyło. Nie miej żalu, po prostu nie miałem pojęcia, że aż tak mnie lubisz!"
+  },
+  "RNPC.Lucius.Cycle15.R1b": {
+    "en": "364d8136",
+    "pl": "Yyy, no tak. Miałem na myśli nasze rozmowy o rzeczach romantycznych. Wiem, że z innymi rozmawiasz o czym innym. Szczerze mówiąc, sądziłem, że ulegniesz słodkim słówkom Vaana... Albo może surowej urodzie Grena."
+  },
+  "RNPC.Lucius.Cycle15.R2": {
+    "en": "4e9cea56",
+    "pl": "Szczęśliwy? Oczywiście, że tak! Jestem tak szczęśliwy, że mógłbym to wyśpiewać ze szczytu Wielkiego Drzewa! Tylko że kiepsko śpiewam i nie mam pojęcia, jak się tam dostać. Więc powiem to tutaj, na ziemi. Nie wyobrażam sobie, że można być jeszcze szczęśliwszym."
+  },
+  "RNPC.Lucius.Cycle15.R2a": {
+    "en": "e31eff41",
+    "pl": "Ś-ślub?! Ja? To chyba NAPRAWDĘ uczyniłoby mnie jeszcze szczęśliwszym! Ale wyobrażasz sobie mnie na ślubnym kobiercu? Bo ja nigdy! Ale może... kiedyś musi być ten pierwszy raz? Och, aż cały się trzęsę z przejęcia!"
+  },
+  "RNPC.Lucius.Cycle15.R2b": {
+    "en": "500acc7c",
+    "pl": "Co jest ciekawe, XX? No weź! Powiedz mi! Kiepsko zgaduję. Ale cokolwiek to jest, aż cały się trzęsę z przejęcia!"
+  },
+  "RNPC.Lucius.Cycle16.D": {
+    "en": "4b1b673d",
+    "pl": "Witaj, najdroższe Gwiezdne Światełko! Czy tak właśnie wygląda małżeństwo? To tak... jakby chodzić po chmurze albo po czymś równie miękkim i mięciutkim. Hehe, całkiem mi się podoba!"
+  },
+  "RNPC.Lucius.Cycle16.O1": {
+    "en": "47edf17e",
+    "pl": "Co inni słudzy sądzą o naszym małżeństwie?"
+  },
+  "RNPC.Lucius.Cycle16.O1a": {
+    "en": "6db2d54d",
+    "pl": "Wiem, że to dobra zmiana."
+  },
+  "RNPC.Lucius.Cycle16.O1b": {
+    "en": "e3851cb0",
+    "pl": "Czyli mówisz, że Opal szuka kogoś na randki?"
+  },
+  "RNPC.Lucius.Cycle16.O2": {
+    "en": "b1a5fddd",
+    "pl": "Jesteś naprawdę zadowolony ze ślubu, co?"
+  },
+  "RNPC.Lucius.Cycle16.O2a": {
+    "en": "b46bd3ac",
+    "pl": "Masz dowód, że wszyscy się mylili, kochany!"
+  },
+  "RNPC.Lucius.Cycle16.O2b": {
+    "en": "c3cc4530",
+    "pl": "Najważniejsze jest dla ciebie to, że się mylili?"
+  },
+  "RNPC.Lucius.Cycle16.R1": {
+    "en": "69ea7f51",
+    "pl": "Właściwie wszyscy mi pogratulowali. Z niektórymi rozmawiałem pierwszy raz w życiu. Nie wiem <i>czemu</i>, ale nasz ślub chyba wszystkich poruszył. Słudzy trzymali się dotąd na uboczu z przyzwyczajenia i tradycji...[]A teraz w świątyni czuć jakby nową energię. Chęć zmiany. Chyba to ja ją zacząłem... Mam nadzieję, że to dobrze, bo nie chciałbym odpowiadać za coś złego."
+  },
+  "RNPC.Lucius.Cycle16.R1a": {
+    "en": "cac2fca1",
+    "pl": "Gdy to mówisz, od razu się uspokajam, XX. Nigdy bym nie pomyślał, że akurat ja będę na tyle ważny, by zapoczątkować zmiany. A skoro <i>już</i> tak jest, to boję się, że coś zepsuję. Staram się tylko nie pęknąć pod naciskiem jak jajko."
+  },
+  "RNPC.Lucius.Cycle16.R1b": {
+    "en": "fadc6191",
+    "pl": "Tak, należała do tych, które mówiły o randkach. ...Hej, zaraz! Chyba nie rzucisz mnie dla Opal?! ...Och, tylko żartujesz? Uff! Przecież Opal tak pięknie zaplata włosy! Z <i>tym</i> nie mam szans!"
+  },
+  "RNPC.Lucius.Cycle16.R2": {
+    "en": "148e85c2",
+    "pl": "Oczywiście! A ty nie? Czuję się, jakbym płynął łagodną rzeką i dał się nieść prądowi, bez troski o to dokąd. I w przeciwieństwie do <i>dosłownego</i> płynięcia rzeką, nie trzeba się bać wodospadów![]Nikt nie może uwierzyć, że to właśnie ja mam ślub z tajemniczą osobą z farmy w Sun Haven! Chyba jestem ciekawszy, niż myśleli!"
+  },
+  "RNPC.Lucius.Cycle16.R2a": {
+    "en": "dfb68718",
+    "pl": "Och, ale przecież nie chodzi o to, żeby komuś coś udowodnić, prawda? Niech sobie myślą, co chcą! Po prostu cieszę się, że mogę dzielić życie z kimś tak wyjątkowym!"
+  },
+  "RNPC.Lucius.Cycle16.R2b": {
+    "en": "d3ab218e",
+    "pl": "Nie, moje Gwiezdne Światełko. Ani trochę. Nie chciałem, żeby tak to zabrzmiało. W naszym ślubie nie chodziło o to, żeby komuś coś udowodnić. Niech sobie myślą, co chcą. Po prostu cieszę się, że mogę dzielić życie z kimś tak wyjątkowym."
+  },
+  "RNPC.Lucius.Cycle17.D": {
+    "en": "4a56e17f",
+    "pl": "XX, moja gwiazdo gwiazd! Moje światło świateł! Moja... osobo, którą bardzo kocham! Nie uwierzysz, co się stało!"
+  },
+  "RNPC.Lucius.Cycle17.O1": {
+    "en": "c4dc542b",
+    "pl": "Co się stało?"
+  },
+  "RNPC.Lucius.Cycle17.O1a": {
+    "en": "c1061dba",
+    "pl": "Nie trzeba mi gwiazd, by wiedzieć, że czeka nas jasna przyszłość."
+  },
+  "RNPC.Lucius.Cycle17.O1b": {
+    "en": "243ad53b",
+    "pl": "Skoro tak mówią gwiazdy, to musi być prawda."
+  },
+  "RNPC.Lucius.Cycle17.O2": {
+    "en": "1c81a7aa",
+    "pl": "Myślisz, że będzie nam trudno, skoro śpimy o różnych porach?"
+  },
+  "RNPC.Lucius.Cycle17.O2a": {
+    "en": "b24defbb",
+    "pl": "Nie przepracowuj się. Znajdziemy inny sposób, żeby nam się układało."
+  },
+  "RNPC.Lucius.Cycle17.O2b": {
+    "en": "67024b5d",
+    "pl": "Może ten ślub to był błąd..."
+  },
+  "RNPC.Lucius.Cycle17.R1": {
+    "en": "59f6b007",
+    "pl": "Czytałem wczoraj w nocy z gwiazd i trafiłem na niezwykle rzadki układ, którego nigdy wcześniej nie widziałem. Nazywa się <i>Pochodnia</i> i oznacza jasną, klarowną przyszłość.[]Wiem, że dla ciebie to może niewiele znaczyć, ale ja widzę w tym znak naszej rodzącej się przyszłości. Będzie jasna, to pewne. Gwiazdy nigdy nie kłamią... Głównie dlatego, że można je odczytać, jak się chce. Ale i tak!"
+  },
+  "RNPC.Lucius.Cycle17.R1a": {
+    "en": "a067b7e0",
+    "pl": "Hehe, może i nie. Ale aprobata gwiazd chyba nie zaszkodzi, prawda? To po prostu jeszcze jedna warstwa w torcie naszej miłości. Och, zjadłbym teraz kawałek tortu..."
+  },
+  "RNPC.Lucius.Cycle17.R1b": {
+    "en": "d468a528",
+    "pl": "Ach, widzisz? Skoro nawet <i>ty</i> uważasz, że gwiazdy mówią prawdę, to musi coś w tym być. Czuję, że nasza więź może być już tylko silniejsza, XX."
+  },
+  "RNPC.Lucius.Cycle17.R2": {
+    "en": "297f4ac7",
+    "pl": "Chodzi ci o to, że ty nocą śpisz, a ja <i>nie</i>? Yyy, no, to świetne pytanie! Mam nadzieję, że nie. Może trzeba było pomyśleć o tym przed ślubem, co...?[]Ale nie martw się, XX! W razie czego będę częściej czuwał za dnia! Po prostu nocą będę musiał pracować wyjątkowo szybko!"
+  },
+  "RNPC.Lucius.Cycle17.R2a": {
+    "en": "d371ce6b",
+    "pl": "Wiem, że nam się uda! Przy tobie czuję, że mogę wszystko i pokonam każdą przeszkodę. Oczywiście w granicach rozsądku. Ale i tak to niesamowite uczucie, które dodaje sił! Nikt nas nie powstrzyma, XX! W granicach rozsądku!"
+  },
+  "RNPC.Lucius.Cycle17.R2b": {
+    "en": "2107f27a",
+    "pl": "No weź, XX. Za wcześnie na takie wątpliwości. Daj mi szansę! Zobaczysz, że zrobię wszystko, żeby nasze małżeństwo działało, jak trzeba, a nie runęło i spłonęło w piekle porażki!"
+  },
+  "RNPC.Lucius.Cycle18.D": {
+    "en": "0fdc49a8",
+    "pl": "Żaden dzień ani żadna noc nie byłyby pełne bez ciebie, XX. Jak ja sobie w ogóle radziłem bez twojego ciągłego natchnienia?"
+  },
+  "RNPC.Lucius.Cycle18.O1": {
+    "en": "8bedc3c1",
+    "pl": "To ty dajesz mi natchnienie, Luciusie."
+  },
+  "RNPC.Lucius.Cycle18.O1a": {
+    "en": "01cf6928",
+    "pl": "Ty? Moją małą roślinką? Przeuroczo."
+  },
+  "RNPC.Lucius.Cycle18.O1b": {
+    "en": "e1f94c83",
+    "pl": "No... Z perspektywy czasu byłeś trochę nudny."
+  },
+  "RNPC.Lucius.Cycle18.O2": {
+    "en": "03fb4db8",
+    "pl": "Cieszę się, że daję ci natchnienie."
+  },
+  "RNPC.Lucius.Cycle18.O2a": {
+    "en": "c33bd31a",
+    "pl": "Yyy, to ja jestem mchem czy drzewem?"
+  },
+  "RNPC.Lucius.Cycle18.O2b": {
+    "en": "29e6343a",
+    "pl": "Zawsze chętnie na tobie porosnę, Luciusie."
+  },
+  "RNPC.Lucius.Cycle18.R1": {
+    "en": "c52e9548",
+    "pl": "Nie mów tak! Nie zrobiłem nic godnego natchnienia! Po prostu stałem i słuchałem od ciebie miłych rzeczy. Jakbym był jedną z twoich małych roślinek, podlewaną z konewki twojej nieustającej, niezmordowanej miłości."
+  },
+  "RNPC.Lucius.Cycle18.R1a": {
+    "en": "f8bee53c",
+    "pl": "No, wolę być Elfem niż roślinką, ale to chyba dość urocze, prawda?"
+  },
+  "RNPC.Lucius.Cycle18.R1b": {
+    "en": "c8b91258",
+    "pl": "O nie. Czyżby wreszcie wyszło na jaw, jaki jestem nudny? Wiedziałem, że kiedyś to nastąpi. No cóż... Zanim wszystko się wydało, zdążyłem przynajmniej zaznać małżeństwa."
+  },
+  "RNPC.Lucius.Cycle18.R2": {
+    "en": "f9dad965",
+    "pl": "Ja się cieszę, że dajesz mi natchnienie, a ty się cieszysz, że mi je dajesz! Całkiem zgrabnie wychodzi, co? Przypomina mi to szlachetny mech stawowy, który rośnie na korze wierzb.[]Mech chroni drzewo przed pasożytami, a drzewo daje mchowi dom. To układ, w którym każda strona daje i każda jest zadowolona. Zupełnie jak my!"
+  },
+  "RNPC.Lucius.Cycle18.R2a": {
+    "en": "7fa40ba5",
+    "pl": "Nie wiem! Może to było okropne porównanie, ale chodzi o to, że dobrze nam ze sobą. Doskonała równowaga, taka, jakiej chce natura."
+  },
+  "RNPC.Lucius.Cycle18.R2b": {
+    "en": "ffa197f9",
+    "pl": "Och, ale nie możesz, bo nie jesteś mchem, a ja nie jestem drzewem... <i>Ooch</i>, to taki flirt, prawda? No to porastaj, XX! Porastaj mnie! ...Dobrze flirtuję?"
+  },
+  "RNPC.Lucius.Cycle19.D": {
+    "en": "45c7fa9d",
+    "pl": "Och, tu jesteś, moje Gwiezdne Światełko. Wczoraj późno w nocy patrzyłem w gwiazdy i chyba miałem coś w rodzaju wizji. Wiem, że to może zabrzmieć trochę śmiesznie, ale chyba widziałem... Nas dwoje z własnym dzieckiem! Czy to brzmi zbyt niedorzecznie, kochanie?"
+  },
+  "RNPC.Lucius.Cycle19.R1": {
+    "en": "7bccd50e",
+    "pl": "Czyli gwiazdy znów prowadzą mnie dobrą drogą! Widać przeznaczono nam założyć rodzinę, moje Gwiezdne Światełko!"
+  },
+  "RNPC.Lucius.Cycle19.R2": {
+    "en": "f7641551",
+    "pl": "Rozumiem... Nie oczekuję, że będziesz traktować niebiańskie wizje z taką czcią jak ja. Yyy, może... Może po prostu zapomnijmy o tej rozmowie?"
+  },
+  "RNPC.Lucius.CycleP06.D": {
+    "en": "f9c90433",
+    "pl": "Ach, Księżyc. Wiem, że jest tak daleko, w Wieczności, ale czasem <i>czuję</i>, jakby był tak... blisko. To poetyckie czy po prostu mam urojenia?"
+  },
+  "RNPC.Lucius.CycleP06.O1": {
+    "en": "49ac6eab",
+    "pl": "Co jest takiego wspaniałego w księżycu?"
+  },
+  "RNPC.Lucius.CycleP06.O1a": {
+    "en": "5efb63cc",
+    "pl": "Jest dla ciebie ważniejszy niż Nivara?"
+  },
+  "RNPC.Lucius.CycleP06.O1b": {
+    "en": "10b9ddf2",
+    "pl": "Księżyc jest dla ciebie aż tak ważny, co?"
+  },
+  "RNPC.Lucius.CycleP06.O2": {
+    "en": "9557849c",
+    "pl": "Mieszkasz w Świątyni Księżyca, prawda?"
+  },
+  "RNPC.Lucius.CycleP06.O2a": {
+    "en": "574f0324",
+    "pl": "To bardzo piękna świątynia!"
+  },
+  "RNPC.Lucius.CycleP06.O2b": {
+    "en": "db5425e3",
+    "pl": "Jest trochę brzydka."
+  },
+  "RNPC.Lucius.CycleP06.R1": {
+    "en": "8ba24ecf",
+    "pl": "Heh, gdy spędzi się z Księżycem tyle czasu co ja, to trochę się nim przesiąka. Może myślę o Księżycu tak, jak ty o swoim Smoku Słońca? Albo jak inne Elfy z Nel'Vari o Nivarze."
+  },
+  "RNPC.Lucius.CycleP06.R1a": {
+    "en": "e533f291",
+    "pl": "Och nie, skądże. Może to nie był najlepszy przykład...? Niewiele rzeczy w życiu jest pewnych, ale na Księżyc zawsze mogę liczyć. Nigdzie się nie wybiera i gdy tylko spojrzę w górę... on tam jest."
+  },
+  "RNPC.Lucius.CycleP06.R1b": {
+    "en": "a1180561",
+    "pl": "No cóż, prawie cały czas pracuję w jego blasku. Niewiele rzeczy w życiu jest pewnych, ale na Księżyc zawsze mogę liczyć. Nigdzie się nie wybiera i gdy tylko spojrzę w górę... on tam jest."
+  },
+  "RNPC.Lucius.CycleP06.R2": {
+    "en": "c582a700",
+    "pl": "Zgadza się. Może już mnie tam widujesz. To wspólna świątynia, w której słudzy mieszkają i szykują się do pracy. Inni oddają w niej cześć Księżycowi.[]Bardzo różni się od reszty budowli w Nel'Vari, więc ciekawi mnie, co sądzi o niej ktoś z zewnątrz. To znaczy, jak ty ją widzisz."
+  },
+  "RNPC.Lucius.CycleP06.R2a": {
+    "en": "71a807fd",
+    "pl": "Też tak uważasz? Mało kto się przyzna, ale wielu w Nel'Vari nie podoba się nasza Świątynia. Chyba jest dla nich za mało... drzewiasta.[]Ale Świątynię zbudowano z potrzeby, więc budowniczowie musieli wziąć to, co mieli pod ręką, czyli kamień i żelazo. Miło, że doceniasz ich pracę!"
+  },
+  "RNPC.Lucius.CycleP06.R2b": {
+    "en": "d42c7dfa",
+    "pl": "Czyli myślisz tak jak inni? Nie wszystko w Nel'Vari musi wyrastać z ziemi. Ci, którzy budowali Świątynię, użyli tego, co mieli pod ręką, czyli kamienia i żelaza. Mam nadzieję, że umiesz zmienić zdanie, XX."
+  },
+  "RNPC.Lucius.CycleP07.D": {
+    "en": "71bb744b",
+    "pl": "Miło znowu cię widzieć, XX!"
+  },
+  "RNPC.Lucius.CycleP07.O1": {
+    "en": "63c16964",
+    "pl": "Jak ci mija nocne życie?"
+  },
+  "RNPC.Lucius.CycleP07.O1a": {
+    "en": "bb0eacda",
+    "pl": "Jakich przykrych uczuć? Możesz mi powiedzieć."
+  },
+  "RNPC.Lucius.CycleP07.O1b": {
+    "en": "8545a979",
+    "pl": "No, to chyba fajnie."
+  },
+  "RNPC.Lucius.CycleP07.O2": {
+    "en": "9eeda641",
+    "pl": "Masz jakieś ulubione jedzenie?"
+  },
+  "RNPC.Lucius.CycleP07.O2a": {
+    "en": "593a0d51",
+    "pl": "Borówki, co? Zapamiętam to sobie."
+  },
+  "RNPC.Lucius.CycleP07.O2b": {
+    "en": "565bf05e",
+    "pl": "Naprawdę? Po prostu... borówki?"
+  },
+  "RNPC.Lucius.CycleP07.R1": {
+    "en": "fd8381ff",
+    "pl": "Wszystko idzie jak po maśle. Właściwie odkąd ze sobą rozmawiamy, idzie <i>lepiej</i> niż zwykle. Mam więcej energii i mniej ciążą mi przykre uczucia..."
+  },
+  "RNPC.Lucius.CycleP07.R1a": {
+    "en": "8f4e2354",
+    "pl": "Hah, mogłem się spodziewać, że się przejmiesz. Chodzi mi głównie o... samotność. Uwielbiam to, co robię, ale przyznam, że czasem trochę za mało przy tym towarzystwa. Trzeba mi było kogoś bliskiego, żeby nie dać się samotności. Dziękuję ci za to, XX."
+  },
+  "RNPC.Lucius.CycleP07.R1b": {
+    "en": "5e868d18",
+    "pl": "Och, tak naprawdę nie chcesz słuchać o moich uczuciach, prawda? Ach, aż tak nie różnisz się od innych. Oczywiście nie mam o to żalu, ale samotność, z którą się zmagam, tylko się przez to pogłębia."
+  },
+  "RNPC.Lucius.CycleP07.R2": {
+    "en": "00db9b5d",
+    "pl": "Ooch, wiesz, co z jedzenia lubię najbardziej? Borówki! Nie wiem, co takiego w sobie mają, ale są takie mięciutkie i soczyste. I do tego trochę wyglądają jak małe księżyce! Zupełnie jakbym jadł Księżyc!"
+  },
+  "RNPC.Lucius.CycleP07.R2a": {
+    "en": "cb8bbc79",
+    "pl": "Ach, co masz na myśli, XX? Chyba nie chcesz przynieść mi borówek, co? Od razu nabrałem apetytu!"
+  },
+  "RNPC.Lucius.CycleP07.R2b": {
+    "en": "271dc5eb",
+    "pl": "Chyba tak! Może to nic porywającego, ale mnie w zupełności wystarcza. Och, słodkie borówki... Właściwie chętnie zjadłbym teraz kilka."
+  },
+  "RNPC.Lucius.CycleP08.D": {
+    "en": "dc5d03b3",
+    "pl": "Ojej, XX, mam pewien kłopot... Znasz Opal, prawda? Tę drugą służkę? Zbliża się jej noc urodzin, a ja zapomniałem coś dla niej przygotować..."
+  },
+  "RNPC.Lucius.CycleP08.O1": {
+    "en": "cc971040",
+    "pl": "Yyy, chyba DZIEŃ urodzin?"
+  },
+  "RNPC.Lucius.CycleP08.O1a": {
+    "en": "e41ded3f",
+    "pl": "Kup jej coś drogiego."
+  },
+  "RNPC.Lucius.CycleP08.O1b": {
+    "en": "d5280a7c",
+    "pl": "Zrób jej coś ładnego własnymi rękami."
+  },
+  "RNPC.Lucius.CycleP08.O2": {
+    "en": "905bc23b",
+    "pl": "Co zrobisz, gdy już nie będziesz sługą Księżyca?"
+  },
+  "RNPC.Lucius.CycleP08.O2a": {
+    "en": "941cd8db",
+    "pl": "To dopiero oddanie, Luciusie."
+  },
+  "RNPC.Lucius.CycleP08.O2b": {
+    "en": "d16fa958",
+    "pl": "Nigdy nie zajmiesz się niczym innym? Brzmi nudno."
+  },
+  "RNPC.Lucius.CycleP08.R1": {
+    "en": "3008bee6",
+    "pl": "Och... a nie! Widzisz, dzień urodzin to dzień, w którym przychodzimy na świat, prawda? A <i>noc</i> urodzin to noc, w której ktoś wstąpił do świątyni jako sługa! To początek nowego życia i nowego siebie.[]...Ale w praktyce tak. To takie drugie urodziny. Słudzy mają zwyczaj co roku obdarowywać się z tej okazji. Tylko że w tym roku zupełnie zapomniałem o Opal! Jak myślisz, co się nada na prezent na ostatnią chwilę?"
+  },
+  "RNPC.Lucius.CycleP08.R1a": {
+    "en": "b21d613b",
+    "pl": "Drogiego? Cóż, mam trochę zbędnych kul many. Może ucieszyłaby się z pupila? Albo z wielkiej ćmy? To doskonałe pomysły, XX! Opal zawsze zapomina o <i>mojej</i> nocy urodzin, ale po tak niesamowitym prezencie na pewno zacznie pamiętać!"
+  },
+  "RNPC.Lucius.CycleP08.R1b": {
+    "en": "ba9b0584",
+    "pl": "Własnymi rękami? Umiem zrobić z rzecznej gliny świetny model Księżyca. Och, ona ciągle czesze włosy... Może grzebień z... rzecznej gliny? Albo gliniana figurka, <i>z rzecznej gliny</i>! To doskonałe pomysły, XX![]Opal zawsze zapomina o <i>mojej</i> nocy urodzin, ale po tak niesamowitym prezencie na pewno zacznie pamiętać, jestem tego pewien!"
+  },
+  "RNPC.Lucius.CycleP08.R2": {
+    "en": "6c83f508",
+    "pl": "Sługą jest się przez całe życie, więc... Nic. Tak jak w słowach świątyni: \"<i>Ve O'aj, Celor O'aj</i>\". To znaczy, to słowa w starym języku Nelvarian. W przekładzie znaczą: \"<i>Dany Księżycowi, strzeżony przez Księżyc</i>\".[]Krótko mówiąc, to stanowisko dożywotnie."
+  },
+  "RNPC.Lucius.CycleP08.R2a": {
+    "en": "3ed1eda8",
+    "pl": "Cóż, natura liczy na moje oddanie. Oczywiście są też <i>inne</i> powody. Natura jest po prostu najważniejsza. Muszę robić swoje, jak wszyscy w Nel'Vari."
+  },
+  "RNPC.Lucius.CycleP08.R2b": {
+    "en": "bafc5d8d",
+    "pl": "Tak, wszyscy to mówią. Chciałbym, żeby było jasne, że natura liczy na moje oddanie. Oczywiście są też <i>inne</i> powody. Natura jest po prostu najważniejsza. Muszę robić swoje, jak wszyscy w Nel'Vari."
+  },
+  "RNPC.Lucius.CycleP09.D": {
+    "en": "5d52f23f",
+    "pl": "Witaj, bratnia duszo! Och, <i>mogę</i> tak do ciebie mówić, prawda?"
+  },
+  "RNPC.Lucius.CycleP09.O1": {
+    "en": "4ad3a768",
+    "pl": "Chodzisz z kimś?"
+  },
+  "RNPC.Lucius.CycleP09.O1a": {
+    "en": "8ba8667a",
+    "pl": "A jest ktoś, z kim chcesz chodzić?"
+  },
+  "RNPC.Lucius.CycleP09.O1b": {
+    "en": "cdd1daa6",
+    "pl": "Czyli NIGDY z nikim nie byłeś?"
+  },
+  "RNPC.Lucius.CycleP09.O2": {
+    "en": "54bfc70e",
+    "pl": "Myślisz, że to już przyjaźń?"
+  },
+  "RNPC.Lucius.CycleP09.O2a": {
+    "en": "735cda8e",
+    "pl": "Jesteś moim dobrym przyjacielem, Luciusie."
+  },
+  "RNPC.Lucius.CycleP09.O2b": {
+    "en": "22804eb9",
+    "pl": "\"Dobra\" przyjaźń to chyba za dużo powiedziane."
+  },
+  "RNPC.Lucius.CycleP09.R1": {
+    "en": "13b85dd7",
+    "pl": "No, nie. I chyba nie widzę w tym sensu. Nie wiedziałbym, co robić, i nie chciałbym zepsuć swojego pierwszego w życiu związku... To by dopiero był wstyd!"
+  },
+  "RNPC.Lucius.CycleP09.R1a": {
+    "en": "14a901ec",
+    "pl": "Gdybym chciał z kimś chodzić, to... Ta osoba też musiałaby chcieć chodzić ze mną. Jestem zbyt niedomyślny. Gdyby ktoś próbował dawać mi jakieś romantyczne znaki, na pewno nic bym nie zauważył."
+  },
+  "RNPC.Lucius.CycleP09.R1b": {
+    "en": "dfc833a2",
+    "pl": "Nigdy nawet nie byłem blisko, heh. Jestem zbyt niedomyślny. Gdyby ktoś próbował dawać mi jakieś romantyczne znaki, na pewno nic bym nie zauważył."
+  },
+  "RNPC.Lucius.CycleP09.R2": {
+    "en": "309277da",
+    "pl": "Tak. Właściwie uważam, że to bardzo dobra przyjaźń. Może i rozmawiam z niewieloma osobami, ale wiem, czym jest przyjaźń! Mam szczerą nadzieję, że też tak o mnie myślisz, bo inaczej poczułbym się dość głupio, heh..."
+  },
+  "RNPC.Lucius.CycleP09.R2a": {
+    "en": "cd412183",
+    "pl": "Widzisz? Wiedziałem, że mam rację... Ale ach, gdy to słyszę, i tak robi mi się wstyd!"
+  },
+  "RNPC.Lucius.CycleP09.R2b": {
+    "en": "d228d492",
+    "pl": "Ach, mogłem się domyślić, że nie jestem dla ciebie nikim szczególnym. Lepiej rozumiem nocne zwyczaje ciem owocowych niż zasady przyjaźni. Może powinienem siedzieć cicho i nie wyciągać pochopnych wniosków."
+  },
+  "RNPC.Lucius.CycleP10.D": {
+    "en": "0dbda89a",
+    "pl": "Obserwuję, jak zmieniają się gwiazdy w Wieczności. Kiepsko z nich czytam, ale chyba wróżą Nel'Vari dobre zmiany."
+  },
+  "RNPC.Lucius.CycleP10.O1": {
+    "en": "620865a5",
+    "pl": "Co mówią gwiazdy?"
+  },
+  "RNPC.Lucius.CycleP10.O1a": {
+    "en": "53c94abe",
+    "pl": "Nadzieja nigdy nie jest głupia."
+  },
+  "RNPC.Lucius.CycleP10.O1b": {
+    "en": "f57e6d73",
+    "pl": "Lepiej wierz w coś pewniejszego niż gwiazdy."
+  },
+  "RNPC.Lucius.CycleP10.O2": {
+    "en": "3ded9177",
+    "pl": "Dość o niebie, a co słychać na ziemi?"
+  },
+  "RNPC.Lucius.CycleP10.O2a": {
+    "en": "367ce151",
+    "pl": "W czym moja obecność miałaby pomagać?"
+  },
+  "RNPC.Lucius.CycleP10.O2b": {
+    "en": "eb4f7fa9",
+    "pl": "Oj tam, to nic takiego..."
+  },
+  "RNPC.Lucius.CycleP10.R1": {
+    "en": "3a8ebd49",
+    "pl": "Nie chodzi o to, co <i>mówią</i>, tylko co sugerują. Czytanie z gwiazd wymaga od czytającego odrobiny interpretacji. Znak dobra i dostatku może się okazać zwiastunem zagłady, by podać skrajny przykład...[]Ale ja postanawiam odczytywać ostatnie znaki jako dobre. Może jestem po prostu głupcem pełnym nadziei, ale często wybieram tę dobrą interpretację."
+  },
+  "RNPC.Lucius.CycleP10.R1a": {
+    "en": "c9d47108",
+    "pl": "Co za krzepiące słowa, XX. Przypomnę je sobie, gdy następnym razem będzie mi źle."
+  },
+  "RNPC.Lucius.CycleP10.R1b": {
+    "en": "e976ac93",
+    "pl": "Ależ XX, gwiazdy <i>są</i> pewne. Może nawet nie ma nic pewniejszego! <i>Niepewne</i> są za to moje marne interpretacje tego, co widzę. Jeśli już komuś nie ufać, to mnie. Gwiazdy oszczędź."
+  },
+  "RNPC.Lucius.CycleP10.R2": {
+    "en": "08fcc672",
+    "pl": "Wszystko idzie cudownie! Nawet lepiej niż zwykle. Lasy aż kipią od many, a to służy każdej żywej istocie. Myślę, że ma to coś wspólnego z twoją obecnością w Nel'Vari, XX."
+  },
+  "RNPC.Lucius.CycleP10.R2a": {
+    "en": "54d541a4",
+    "pl": "No cóż, ostatnio w lasach było mało energii many. Nikt nie wiedział czemu ani kiedy wszystko wróci do normy. Ale odkąd tu jesteś, jest coraz lepiej. Cokolwiek robisz, chyba działa."
+  },
+  "RNPC.Lucius.CycleP10.R2b": {
+    "en": "cd7af353",
+    "pl": "To niesamowite, że w pojedynkę rozwiązujesz problem, z którym nikt inny nie umiał sobie poradzić. A jeszcze bardziej niesamowite, że najwyraźniej przychodzi ci to tak łatwo! Całe Nel'Vari ma wobec ciebie dług, XX."
+  },
+  "RNPC.Lucius.Dating.Accept": {
+    "en": "633c2007",
+    "pl": "<i>Ty</i> chcesz chodzić ze <i>mną</i>? Och, zaraz, rozumiem! To żart, tak? Vaan cię na mnie nasłał. Haha! Całkiem nieźle, XX. ...Czekaj, to <i>nie jest</i> żart? Yyy... No... W takim razie... Dobrze! Zacznijmy ze sobą chodzić, XX!"
+  },
+  "RNPC.Lucius.Dating.Decline": {
+    "en": "16c73a47",
+    "pl": "Och, to nie tak, że twoja propozycja mi nie pochlebia, bo naprawdę pochlebia, ale chyba dwoje ludzi zwykle musi się trochę lepiej poznać, zanim zacznie ze sobą chodzić, prawda? Tak to działa? Hmm...[]<i>(Lucius zgodzi się z tobą chodzić, gdy zdobędziesz u niego 10 serc!)</i>"
+  },
+  "RNPC.Lucius.DeclineProposal.00": {
+    "en": "87ae9b34",
+    "pl": "Przepraszam, lubię cię, XX, ale chyba nie znam cię jeszcze na tyle dobrze. Yyy, może gdybyśmy się trochę lepiej poznali?"
+  },
+  "RNPC.Lucius.DeclineProposal.01": {
+    "en": "3ba8ae0f",
+    "pl": "O nie, chyba moja księżycowa mana nie uderzyła ci do głowy, co, XX? Przecież mamy już ślub!"
+  },
+  "RNPC.Lucius.DeclineProposal.02": {
+    "en": "545996b1",
+    "pl": "Jeśli się nie mylę, a chyba się nie mylę, to... masz już z kimś ślub, prawda?"
+  },
+  "RNPC.Lucius.GR.Birthday.00": {
+    "en": "fe8e6b56",
+    "pl": "To dla mnie? Na moją noc urodzin? No, to i tak więcej, niż zwykle dostaję..."
+  },
+  "RNPC.Lucius.GR.Birthday.01": {
+    "en": "919dd2e3",
+    "pl": "O, prezent na moją noc urodzin? Aż dziw, że ktoś pamiętał! Dziękuję."
+  },
+  "RNPC.Lucius.GR.Birthday.02": {
+    "en": "64589871",
+    "pl": "Och, to dziś moja noc urodzin, prawda? Cudowny prezent na tę okazję, dziękuję!"
+  },
+  "RNPC.Lucius.GR.Birthday.03": {
+    "en": "e60c72ed",
+    "pl": "Nigdy nie dostawałem wielu prezentów na noc urodzin, ale to... To na pewno najlepszy prezent, jaki ktokolwiek dostał! Bardzo ci dziękuję!"
+  },
+  "RNPC.Lucius.GR.Dislike.00": {
+    "en": "205bdec7",
+    "pl": "ITEM? Och, ekhem, dziękuję..."
+  },
+  "RNPC.Lucius.GR.Good.00": {
+    "en": "bf56cafe",
+    "pl": "ITEM. Dziękuję. Na pewno komuś w Świątyni się przyda."
+  },
+  "RNPC.Lucius.GR.Like.00": {
+    "en": "50c45d88",
+    "pl": "ITEM! Dziękuję, XX!"
+  },
+  "RNPC.Lucius.GR.Love.00": {
+    "en": "883642e0",
+    "pl": "ITEM! Dziękuję! Kto ci powiedział, że uwielbiam takie rzeczy, XX?"
+  },
+  "RNPC.Lucius.GR.Unique.00": {
+    "en": "322b6617",
+    "pl": "Och, to ma nawet Księżyc w nazwie! I do tego wygląda przepysznie. Dziękuję!"
+  },
+  "RNPC.Lucius.GR.Unique.01": {
+    "en": "66b8dd29",
+    "pl": "Hmm, Księżyc, który można <i>wypić</i>? Muszę spróbować! Dziękuję, XX."
+  },
+  "RNPC.Lucius.GR.Unique.02": {
+    "en": "5f7b16b2",
+    "pl": "Księżycowa ryba... dla księżycowego Elfa. Hehe. Podoba mi się!"
+  },
+  "RNPC.Lucius.GR.Unique.03": {
+    "en": "1112ae13",
+    "pl": "Nigdy nie odmówię jedzenia z Księżycem w nazwie! Zwłaszcza gdy wygląda tak smakowicie!"
+  },
+  "RNPC.Lucius.GR.Unique.04": {
+    "en": "c2bdb88c",
+    "pl": "Placek? Księżyc? Krem? To trzy z moich ulubionych rzeczy! Dziękuję!"
+  },
+  "RNPC.Lucius.GR.Unique.05": {
+    "en": "16b53fe4",
+    "pl": "Ciasto dla Księżyca? I wygląda tak odświętnie! Dzięki!"
+  },
+  "RNPC.Lucius.GR.Unique.06": {
+    "en": "968aa73e",
+    "pl": "Och, świątyni na pewno przyda się jeszcze jedna skrzynka na listy. Dziękuję!"
+  },
+  "RNPC.Lucius.GR.Unique.07": {
+    "en": "77e266da",
+    "pl": "Ta ryba wygląda, jakby pływała w wodach przy świątyni. Ciekawe, prawda?"
+  },
+  "RNPC.Lucius.GR.Unique.08": {
+    "en": "7ddd740c",
+    "pl": "Zupełnie jak gwiazdy na niebie! Tylko że to owoc, a nie kula płonących gazów miliony kilometrów stąd. Mniam!"
+  },
+  "RNPC.Lucius.GR.Unique.09": {
+    "en": "1d51f2f6",
+    "pl": "Podniebna płaszczka to jedno z moich ulubionych dań, które robiła mama. Oczywiście zanim wstąpiłem do świątyni. Dziękuję, XX. Zjem ją na kolację z myślą o niej!"
+  },
+  "RNPC.Lucius.GR.Unique.10": {
+    "en": "eb1914d9",
+    "pl": "O, więcej żelaza. Starszy Plato mówi, że zawsze go potrzebujemy. Nie wiem jednak czemu. Dziękuję!"
+  },
+  "RNPC.Lucius.GR.Unique.11": {
+    "en": "76268303",
+    "pl": "W świątyni zawsze brakuje słoików ze świetlikami! Nie, serio. Zawsze. Dziękuję!"
+  },
+  "RNPC.Lucius.GR.Unique.12": {
+    "en": "01aa780d",
+    "pl": "Hmm. Czy to... jakaś starożytna księżycowa skała? Niesamowite! Dziękuję, XX."
+  },
+  "RNPC.Lucius.GR.Unique.13": {
+    "en": "262562a6",
+    "pl": "Ostrożnie, ten liść jest strasznie ostry! Daj, wezmę go od ciebie."
+  },
+  "RNPC.Lucius.GR.Unique.14": {
+    "en": "66afa55b",
+    "pl": "Kłoda z Sun Haven? Jest taka sucha i wygłodzona z many. Jakie to smutne..."
+  },
+  "RNPC.Lucius.GR.Unique.15": {
+    "en": "15baba90",
+    "pl": "To rośnie w mrocznych lasach? Niesamowite, że tak piękna roślina może rosnąć w tak przeklętym miejscu..."
+  },
+  "RNPC.Lucius.GR.Unique.16": {
+    "en": "98759fd4",
+    "pl": "Och, jaki piękny obraz! Powieszę go w pokoju Starszego Plato, gdy nie będzie patrzył. Taka niespodzianka!"
+  },
+  "RNPC.Lucius.GR.Unique.17": {
+    "en": "22e52ae5",
+    "pl": "O, nasiona! Postaram się je wyhodować, zwłaszcza że podobno dobrze rosną w słabym świetle!"
+  },
+  "RNPC.Lucius.GR.Unique.18": {
+    "en": "4dd483e8",
+    "pl": "O, latarnia. Dla mnie? Dziękuję! Może postawię ją przy ścieżce do świątyni? Może ktoś z Nel'Vari dzięki temu do nas zajrzy."
+  },
+  "RNPC.Lucius.GR.Unique.19": {
+    "en": "cdd9b067",
+    "pl": "Ooo... jakie błyszczące. Mógłbym patrzeć na błyskawicę iskrożuka całą noc! Dziękuję!"
+  },
+  "RNPC.Lucius.GR.Unique.20": {
+    "en": "8d3e8c9b",
+    "pl": "Jaka smakowita borówka! Zjem ją i pomyślę o tobie, XX."
+  },
+  "RNPC.Lucius.GR.Unique.21": {
+    "en": "d17be211",
+    "pl": "Och, to nie borówka, ale też się nada! Dziękuję!"
+  },
+  "RNPC.Lucius.GR.Unique.22": {
+    "en": "9c225d4f",
+    "pl": "Hm, Starszy Plato nie przepada za stalą. Zawsze mówi, że \"to musi być żelazo\". Ale na pewno i tak doceni twój dar! Dzięki!"
+  },
+  "RNPC.Lucius.GR.Unique.23": {
+    "en": "ed9b3e75",
+    "pl": "Właściwie świetnie widzę w ciemności, ale bardzo doceniam twoją troskę, XX. Dziękuję!"
+  },
+  "RNPC.Lucius.GR.Unique.24": {
+    "en": "636ed8b1",
+    "pl": "Słonecznik? Chyba nie miałby się w świątyni zbyt dobrze..."
+  },
+  "RNPC.Lucius.GR.Unique.25": {
+    "en": "583bac58",
+    "pl": "Uch, przykro mi, XX. Ten obraz chyba nie bardzo pasuje do stylu świątyni..."
+  },
+  "RNPC.Lucius.GR.Unique.26": {
+    "en": "f6258f46",
+    "pl": "Ten maluch chyba nie czułby się zbyt dobrze w wodach świątyni, XX."
+  },
+  "RNPC.Lucius.GR.Unique.27": {
+    "en": "5e63ac33",
+    "pl": "Och, nie przepadam za pomarańczami, ale dziękuję."
+  },
+  "RNPC.Lucius.GR.Unique.28": {
+    "en": "fc5460b2",
+    "pl": "Starszy Plato chyba nie byłby zadowolony, gdyby zobaczył to w świątyni..."
+  },
+  "RNPC.Lucius.GR.Unique.29": {
+    "en": "ba6c85e9",
+    "pl": "Cytrusy właściwie mi nie służą..."
+  },
+  "RNPC.Lucius.GR.Unique.30": {
+    "en": "a6c22d27",
+    "pl": "O, co to? Mały kamyk? Mogę zobaczyć?...[]...Dziwne... Ciągle o czymś szepcze? O...aj...loza? \"O'aj'loza\"? To trochę przypomina starożytne nelvariańskie słowo na Księżyc... Hm, bardzo dziwne! Starszy Plato na pewno wie o tym więcej. Dziękuję, że mi pokazujesz, XX!"
+  },
+  "RNPC.Lucius.GR.Unique.31": {
+    "en": "0fd8b8e2",
+    "pl": "Zaraz, oddajesz mi to, XX? Ale... Ale czemu?"
+  },
+  "RNPC.Lucius.GR.Unique.32": {
+    "en": "b4b080eb",
+    "pl": "Och, nie podoba ci się płyta? Może to nie twój styl..."
+  },
+  "RNPC.Lucius.GR.Unique.33": {
+    "en": "54e2f29e",
+    "pl": "Och, to koraliki dla MNIE, w zamian za te, które masz ode mnie? To takie miłe, moje Gwiezdne Światełko! Niesamowite, mają nawet te same pęknięcia, w tych samych miejscach co moje!"
+  },
+  "RNPC.Lucius.GR.Unique.34": {
+    "en": "c7111047",
+    "pl": "Och! Ten maluch wygląda znajomo. Widziałem go na rycinach w książkach Starszego Plato. Było tam coś o \"Smoku Uzurpatorze\" i \"Fałszywej Ciemności\"? Ale jako pluszak jest naprawdę uroczy!"
+  },
+  "RNPC.Lucius.GR.Unique.35": {
+    "en": "f108dd56",
+    "pl": "Jedno jabłko co noc i nie ugryzie cię smokoszop! Serio, te małe paskudy są wredne..."
+  },
+  "RNPC.Lucius.GR.Unique.36": {
+    "en": "f4671dcf",
+    "pl": "O, kluski? Chętnie! Dziękuję, XX."
+  },
+  "RNPC.Lucius.IntroOL1": {
+    "en": "51f6510a",
+    "pl": "Ciekawe, czy w twoim Sun Haven księżyc świeci tak jasno jak tutaj."
+  },
+  "RNPC.Lucius.Likes": {
+    "en": "e78c85e6",
+    "pl": "Owoc niebieskiego księżyca, cola z księżycowej rośliny, księżycowa ryba, księżycowy krem, księżycowe ciasto z kremem, księżycowe ciasto, księżycowa skrzynka pocztowa, mroczny tuńczyk, gwiezdny owoc, magicznie pyszny napój, magmowa gwiazda, rozgwiazda, podniebna płaszczka, zaczarowana żelazna sztabka, słoik świetlików, kandelabr, borówkowy koktajl, borówkowe ciasto, placek borówkowy, jagodowe ciasto, jagodowy placek, bukiet czerwonych róż i bukiet niebieskich róż"
+  },
+  "RNPC.Lucius.MLP": {
+    "en": "97497666",
+    "pl": "Hej, co tam masz, XX? Miksturę? Hej, to zabawne! Wygląda zupełnie jak te, które dajemy sługom, gdy chcą zapomnieć o życiu sprzed wstąpienia do świątyni![]...<i>Och</i>. Naprawdę chcesz, żebym to wypił i wszystko zapomniał, XX? Cóż, jeśli tego ci trzeba do szczęścia... to dobrze. Yyy, no to... Do dna...?[]<i>Lucius wypija miksturę... i zapomina o wszystkim, co was łączyło!</i>[]...Yyy. Och! Witaj, XX. Tak sobie tu... stałem? Już schodzę ci z drogi! Nie wiem, czemu przed tobą stoję, ale zawsze miło spotkać kogoś znajomego!"
+  },
+  "RNPC.Lucius.MLP.Married": {
+    "en": "6f1cb942",
+    "pl": "Hej, co tam masz, XX? Miksturę? Hej, to zabawne! Wygląda zupełnie jak te, które dajemy sługom, gdy chcą zapomnieć o życiu sprzed wstąpienia do świątyni![]...<i>Och</i>. Naprawdę chcesz, żebym to wypił i wszystko zapomniał, XX? Cóż, jeśli tego ci trzeba do szczęścia... to dobrze. Yyy, no to... Do dna...?[]<i>Lucius wypija miksturę... i zapomina o całym waszym małżeństwie!</i>[]...Yyy. Och! Witaj, XX. Tak sobie tu... stałem? Już schodzę ci z drogi! O, a co to za pierścionek mam na palcu? Ciekawe, skąd się tu wziął!"
+  },
+  "RNPC.Lucius.OL.Dating1": {
+    "en": "6d902874",
+    "pl": "Nawet gwiazdy nie mogą się równać z pięknym blaskiem, który cię otacza. Hę? No co, to prawda!"
+  },
+  "RNPC.Lucius.OL.Dating2": {
+    "en": "85661b25",
+    "pl": "Nigdy wcześniej z nikim nie chodziłem. Mam nadzieję, że wszystko robię dobrze. Powiesz mi, jeśli nie, prawda?"
+  },
+  "RNPC.Lucius.OL.Dating3": {
+    "en": "d84594f6",
+    "pl": "Gdy o tobie myślę, czas ucieka mi tak, że nawet tego nie zauważam. Świetny sposób na zabicie czasu!"
+  },
+  "RNPC.Lucius.OL.Dating4": {
+    "en": "537d574b",
+    "pl": "Oto i moje Gwiezdne Światełko. Nie zrobiłem nic złego, prawda? Nie? Och, to dobrze! Tylko sprawdzam."
+  },
+  "RNPC.Lucius.OL.Dating5": {
+    "en": "da32602e",
+    "pl": "Swojego ulubionego szopa nazwałem na twoją cześć \"XX\"!"
+  },
+  "RNPC.Lucius.OL.Fall1": {
+    "en": "87bed742",
+    "pl": "Liście? Spadają z drzew? Przecież to okropne!"
+  },
+  "RNPC.Lucius.OL.Fall2": {
+    "en": "7fbab261",
+    "pl": "Leśne pnącza usychają. To chyba znaczy, że przyszła jesień."
+  },
+  "RNPC.Lucius.OL.Fall3": {
+    "en": "b31ccf0b",
+    "pl": "O tej porze roku miodowar jest najsłodszy. Zawsze warto zajrzeć do karczmy na kubek!"
+  },
+  "RNPC.Lucius.OL.Fall4": {
+    "en": "ff8a4f66",
+    "pl": "Czy to już noc? <i>Ech</i>. To czekam dalej..."
+  },
+  "RNPC.Lucius.OL.Fall5": {
+    "en": "3734e908",
+    "pl": "Ani się obejrzymy, a nadejdzie Żniwny Księżyc. Trzeba zobaczyć manę pomarańczowego księżyca o tej porze roku!"
+  },
+  "RNPC.Lucius.OL.MarriedFall1": {
+    "en": "70b18ae7",
+    "pl": "Nie mogę się doczekać, aż będziemy razem patrzeć, jak zmieniają się liście, kochanie."
+  },
+  "RNPC.Lucius.OL.MarriedFall2": {
+    "en": "17f6ec1c",
+    "pl": "Chcesz posiedzieć ze mną do późna i popatrzeć na Żniwny Księżyc?"
+  },
+  "RNPC.Lucius.OL.MarriedFall3": {
+    "en": "663ecc00",
+    "pl": "Świat zmienia się jak Księżyc, a my trwamy niezmiennie. Czy to nie piękne?"
+  },
+  "RNPC.Lucius.OL.MarriedFall4": {
+    "en": "bacd427e",
+    "pl": "Nie będzie ci przeszkadzać, jeśli posiedzę do późna i popatrzę na noc, moje Gwiezdne Światełko?"
+  },
+  "RNPC.Lucius.OL.MarriedFall5": {
+    "en": "db1bdbe2",
+    "pl": "Ciekawe, czy powinienem nauczyć się malować... Chcę namalować cię wśród gwiazd, XX."
+  },
+  "RNPC.Lucius.OL.MarriedSpring1": {
+    "en": "a3732e97",
+    "pl": "Nic nie może się z tobą równać, kochanie! Nawet księżyc! ...No, <i>może</i> księżyc."
+  },
+  "RNPC.Lucius.OL.MarriedSpring2": {
+    "en": "10f16335",
+    "pl": "Nivara mówi, że równowaga jest ważna. Ty wstajesz wcześnie na farmę i śpisz przed północą, a ja pracuję całą noc i śpię w dzień! Idealna równowaga!"
+  },
+  "RNPC.Lucius.OL.MarriedSpring3": {
+    "en": "f336665d",
+    "pl": "Nigdy w życiu nie byłem szczęśliwszy niż teraz. Oczywiście dzięki tobie."
+  },
+  "RNPC.Lucius.OL.MarriedSpring4": {
+    "en": "8a4eea33",
+    "pl": "Och, XX, mam wrażenie, że wszędzie widzę twoją twarz... Och, zaraz. Przecież patrzę na twoją <i>prawdziwą</i> twarz. Cześć!"
+  },
+  "RNPC.Lucius.OL.MarriedSpring5": {
+    "en": "b8feabda",
+    "pl": "Nie sądziłem, że kiedykolwiek wezmę ślub, a proszę... Uszczypnij mnie, chyba śnię! ...Auć! Hej, patrz, jednak nie śnię! Haha!"
+  },
+  "RNPC.Lucius.OL.MarriedSummer1": {
+    "en": "a6028825",
+    "pl": "W ciszy letniej nocy mam dużo czasu na myślenie o tym, co dla mnie ważne... na przykład o tobie, XX!"
+  },
+  "RNPC.Lucius.OL.MarriedSummer2": {
+    "en": "b437d472",
+    "pl": "Moja gwiazdo gwiazd! Mogę coś dla ciebie zrobić?"
+  },
+  "RNPC.Lucius.OL.MarriedSummer3": {
+    "en": "66545206",
+    "pl": "Gdy patrzę w bezkresne nocne niebo, zawsze widzę twoją twarz. W myślach, oczywiście. Tak naprawdę nie ma jej na niebie."
+  },
+  "RNPC.Lucius.OL.MarriedSummer4": {
+    "en": "a9deee37",
+    "pl": "Letnie dni są takie gorące, ale noce są chłodne. Wybierz się kiedyś ze mną i przekonaj się!"
+  },
+  "RNPC.Lucius.OL.MarriedSummer5": {
+    "en": "cee385c2",
+    "pl": "Liście drżą na gorącym letnim wietrze. Świetlne duszki bardzo tego nie lubią."
+  },
+  "RNPC.Lucius.OL.MarriedWinter1": {
+    "en": "bdcc4f67",
+    "pl": "Jeśli kiedyś będzie ci za zimno, pożyczę ci szalik. Nie chcę, żeby moja jedyna miłość zamieniła się w sopel!"
+  },
+  "RNPC.Lucius.OL.MarriedWinter2": {
+    "en": "11490b7e",
+    "pl": "Widzę, że niektórzy w karczmie piją grzany miodowar. Nigdy nie próbowałem, ale w zimowym chłodzie rozumiem, co w tym widzą..."
+  },
+  "RNPC.Lucius.OL.MarriedWinter3": {
+    "en": "c7fa80f2",
+    "pl": "Na gwiazdy! Masz takie rumiane policzki, nie jest ci zimno?"
+  },
+  "RNPC.Lucius.OL.MarriedWinter4": {
+    "en": "91867e21",
+    "pl": "Zimowy chłód dziwnie przypomina mi dzieciństwo. A tobie coś przypomina, XX?"
+  },
+  "RNPC.Lucius.OL.MarriedWinter5": {
+    "en": "7ebe0334",
+    "pl": "Miałem rację! Śnieg migocze jak gwiazdy albo jak twoje oczy."
+  },
+  "RNPC.Lucius.OL.Platonic1": {
+    "en": "14a81322",
+    "pl": "Witaj, XX! Mogę coś dla ciebie zrobić?"
+  },
+  "RNPC.Lucius.OL.Platonic2": {
+    "en": "109182c8",
+    "pl": "Szmer rzeki w nocnej ciszy jest jak serenada... rzecznego szmeru."
+  },
+  "RNPC.Lucius.OL.Platonic3": {
+    "en": "a6728492",
+    "pl": "Iskrożuki strasznie bałaganią. Wczoraj sprzątałem po nich całą noc."
+  },
+  "RNPC.Lucius.OL.Platonic4": {
+    "en": "4fce2da3",
+    "pl": "Szkoda, że nie znasz spokoju nelvariańskiej nocy. Nikt nie powinien tego przegapić!"
+  },
+  "RNPC.Lucius.OL.Platonic5": {
+    "en": "22692655",
+    "pl": "Hę? Już się biorę do pracy! Och... Myślałem, że to Wesley, uff."
+  },
+  "RNPC.Lucius.OL.Spring1": {
+    "en": "86026a1b",
+    "pl": "Niech świeci ci księżyc, XX. Tak, tak, wiem, księżyc tak naprawdę nie świeci, tylko odbija światło słońca."
+  },
+  "RNPC.Lucius.OL.Spring2": {
+    "en": "d0e00ae3",
+    "pl": "Spędź kiedyś noc w lesie. Takiego spokoju i ciszy nie ma nigdzie indziej."
+  },
+  "RNPC.Lucius.OL.Spring3": {
+    "en": "c020965b",
+    "pl": "Przepraszam, jestem teraz trochę zmęczony. Nie spałem cały dzień."
+  },
+  "RNPC.Lucius.OL.Spring4": {
+    "en": "985ee124",
+    "pl": "Wiesz, na świecie jest wielu takich, co wolą ciemność od słońca."
+  },
+  "RNPC.Lucius.OL.Spring5": {
+    "en": "63597440",
+    "pl": "O zmierzchu pewnie chce ci się już spać. A ja dopiero się budzę."
+  },
+  "RNPC.Lucius.OL.Summer1": {
+    "en": "8a2e6646",
+    "pl": "W porannym świetle rosa migocze jak małe gwiazdki. To piękne, ale i smutne, bo noc się skończyła!"
+  },
+  "RNPC.Lucius.OL.Summer2": {
+    "en": "53fbb314",
+    "pl": "Chciałbym, żeby lato trwało wiecznie. Ciepłe noce są takie odprężające."
+  },
+  "RNPC.Lucius.OL.Summer3": {
+    "en": "fc56c414",
+    "pl": "Napiłbym się czegoś orzeźwiającego! Może czystej źródlanej wody z sokiem z jagód. Albo miodowaru!"
+  },
+  "RNPC.Lucius.OL.Summer4": {
+    "en": "4e78df3d",
+    "pl": "Latem nocne życie Nel'Vari naprawdę nabiera tempa!"
+  },
+  "RNPC.Lucius.OL.Summer5": {
+    "en": "200de67d",
+    "pl": "Upał wysusza mi włosy. Czasem myślę, że Morgan ma rację z tą łysiną..."
+  },
+  "RNPC.Lucius.OL.Winter1": {
+    "en": "479ebe83",
+    "pl": "Podobno płatki śniegu i gwiazdy są takie same, bo jedne i drugie migoczą. Może kiedyś je zobaczę."
+  },
+  "RNPC.Lucius.OL.Winter2": {
+    "en": "35c01df9",
+    "pl": "Jeśli chcę dobrze widzieć dziś Księżyc, będę musiał poprosić Vaana, żeby rozgonił chmury."
+  },
+  "RNPC.Lucius.OL.Winter3": {
+    "en": "723cce05",
+    "pl": "Tej zimy jest dość mroźno. Cieszę się, że włożyłem płaszcz."
+  },
+  "RNPC.Lucius.OL.Winter4": {
+    "en": "50d53352",
+    "pl": "Pory roku są jak fazy Księżyca, prawda?"
+  },
+  "RNPC.Lucius.OL.Winter5": {
+    "en": "c69c0e63",
+    "pl": "Chyba wezmę dziś kubek kakao. Oby tylko nie zasnąć na służbie..."
+  },
+  "RNPC.Lucius.GR.Unique.37": {
+    "en": "8a586cf5",
+    "pl": "O nie! Ktoś zamienił tego biednego, bezbronnego misia w chleb! Co za okropność...!"
+  },
+  "RNPC.Lucius.GR.Unique.38": {
+    "en": "21c85e9b",
+    "pl": "Nigdy nie widziałem tak pięknych kwiatów, nawet na najdalszych leśnych ścieżkach! Będą cudownie wyglądać w moim pokoju w Świątyni, dziękuję!"
+  },
+  "RNPC.Lucius.GR.Unique.39": {
+    "en": "381750dc",
+    "pl": "Ach, ten kwiat aż pęka od many! Niech nocą nasyci się księżycową maną. Dzięki!"
+  }
+}

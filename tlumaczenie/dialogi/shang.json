@@ -1,0 +1,1566 @@
+{
+  "RNPC.Shang.AcceptProposal": {
+    "en": "3465b7b2",
+    "pl": "Ślub? ...Heh, znowu nie umiem ci odmówić. Dobrze więc, weźmy ślub! Dopilnuję przygotowań. Bądź jutro o 16:00, a nasze losy zostaną złączone."
+  },
+  "RNPC.Shang.Cycle00.D": {
+    "en": "092ed8af",
+    "pl": "Hm. Witam, kimkolwiek jesteś. Proszę nie wchodzić mi w drogę."
+  },
+  "RNPC.Shang.Cycle00.O1": {
+    "en": "82dcfc4e",
+    "pl": "Yyy, cześć. Widzieliśmy się w porcie, pamiętasz? Jestem XX, mam farmę w Sun Haven. A ty kim jesteś?"
+  },
+  "RNPC.Shang.Cycle00.R1": {
+    "en": "e13c9438",
+    "pl": "Pozdrawiam. Ale nie mam czasu na te bezcelowe uprzejmości. Proszę nie wchodzić mi w drogę."
+  },
+  "RNPC.Shang.Cycle01.D": {
+    "en": "45c4c874",
+    "pl": "To znowu ty? Czy nie powiedziałem jasno, że jestem zajęty?"
+  },
+  "RNPC.Shang.Cycle01.O1a": {
+    "en": "2f856194",
+    "pl": "Kto by pomyślał, że masz tak poważne zadanie."
+  },
+  "RNPC.Shang.Cycle01.O1b": {
+    "en": "b3b12d03",
+    "pl": "To nie jest dobra wymówka dla niegrzeczności."
+  },
+  "RNPC.Shang.Cycle01.O2": {
+    "en": "622056f4",
+    "pl": "A... jak masz na imię?"
+  },
+  "RNPC.Shang.Cycle01.O2a": {
+    "en": "c79bccfe",
+    "pl": "Bardzo niezwykłe imię."
+  },
+  "RNPC.Shang.Cycle01.O2b": {
+    "en": "df497aa3",
+    "pl": "Nie jesteś stąd, prawda?"
+  },
+  "RNPC.Shang.Cycle01.R1": {
+    "en": "27f2a79f",
+    "pl": "Hm. Niegrzeczności?[]Racja. Pozwól, że przeproszę. Nie chcę być niegrzeczny, po prostu mam bardzo ważną sprawę. Nie mogę tracić czasu na błahe rozmowy. Nie bierz tego do siebie."
+  },
+  "RNPC.Shang.Cycle01.R1a": {
+    "en": "33d1a01a",
+    "pl": "Wybaczam ci. Mam osobistą misję. Tylko tyle ci powiem, więc proszę... Pozwól mi zająć się swoimi sprawami."
+  },
+  "RNPC.Shang.Cycle01.R1b": {
+    "en": "206bf76a",
+    "pl": "To osobista misja. Tylko tyle ci powiem, więc proszę... Pozwól mi zająć się swoimi sprawami."
+  },
+  "RNPC.Shang.Cycle01.R2": {
+    "en": "e8c440af",
+    "pl": "<i>*Ech*</i>. Nie odpuszczasz, co?[]No dobrze. Nazywam się Shang."
+  },
+  "RNPC.Shang.Cycle01.R2a": {
+    "en": "06f05b07",
+    "pl": "Na pewno brzmi zupełnie inaczej niż imiona w tych stronach. Pochodzę z królestwa zza Morza Wschodniego. Tamtejsza kultura bardzo różni się od tutejszej."
+  },
+  "RNPC.Shang.Cycle01.R2b": {
+    "en": "77b30a2b",
+    "pl": "Bystre spostrzeżenie. Tak, pochodzę z królestwa zza Morza Wschodniego. Tamtejsza kultura bardzo różni się od tutejszej."
+  },
+  "RNPC.Shang.Cycle02.O1": {
+    "en": "b20f8357",
+    "pl": "I jak idzie ta twoja sprawa?"
+  },
+  "RNPC.Shang.Cycle02.O1a": {
+    "en": "31df435a",
+    "pl": "Nietrudno go znaleźć. Nie prosiłeś nikogo o pomoc?"
+  },
+  "RNPC.Shang.Cycle02.O1b": {
+    "en": "c2a4f5fc",
+    "pl": "Nie możesz znaleźć wielkiego smoka...?"
+  },
+  "RNPC.Shang.Cycle02.O2": {
+    "en": "17cf2faf",
+    "pl": "Masz już w Sun Haven jakichś przyjaciół?"
+  },
+  "RNPC.Shang.Cycle02.O2a": {
+    "en": "a03d917e",
+    "pl": "Widzisz? Warto mieć przyjaciół."
+  },
+  "RNPC.Shang.Cycle02.O2b": {
+    "en": "53d6ff31",
+    "pl": "Brzmi, jakbyś chciał mieć przyjaciół tylko dla własnej korzyści."
+  },
+  "RNPC.Shang.Cycle02.R1": {
+    "en": "5aef22e6",
+    "pl": "Nie poddajesz się, co? No cóż, mam pewne trudności. Może zdołasz mi pomóc. Muszę znaleźć Eliosa, Smoka Słońca. Podobno to wielki smok, więc nie sądziłem, że sam będę miał kłopot z odnalezieniem go."
+  },
+  "RNPC.Shang.Cycle02.R1a": {
+    "en": "6c57729a",
+    "pl": "Jak mówiłem, nie spodziewałem się kłopotów. Podobno jest dość legendarny. Więc... Nie. Nie prosiłem o pomoc. Hm, zapomnij o tym pytaniu. Sam sobie poradzę."
+  },
+  "RNPC.Shang.Cycle02.R1b": {
+    "en": "19dda2c9",
+    "pl": "Jak mówiłem, nie spodziewałem się kłopotów. Podobno jest dość legendarny. Hm, zapomnij o tym pytaniu. Sam sobie poradzę."
+  },
+  "RNPC.Shang.Cycle02.R2": {
+    "en": "35a67d3d",
+    "pl": "Przyjaciół? Nie, nie mam tu przyjaciół. Ale... Skoro o tym mowa, sojusze w tej krainie mogłyby się przydać. Mogłyby to być choćby informacje od ciebie o tym dziwnym i obcym miejscu."
+  },
+  "RNPC.Shang.Cycle02.R2a": {
+    "en": "54eb7c32",
+    "pl": "Racja. Trochę się zagalopowałem, gdy myślałem, że zrobię wszystko zupełnie sam. Łatwiej byłoby polegać tylko na sobie, ale świat tak nie działa, prawda?"
+  },
+  "RNPC.Shang.Cycle02.R2b": {
+    "en": "16977732",
+    "pl": "W przyjaźni chodzi o wzajemną korzyść. Jeśli chcesz mi pomóc, pokaż, ile warta jest twoja pomoc. Jeśli nie, przestań marnować mój czas."
+  },
+  "RNPC.Shang.Cycle03.D": {
+    "en": "190746a2",
+    "pl": "Witaj. XX, tak? Mam do ciebie pytanie."
+  },
+  "RNPC.Shang.Cycle03.O1": {
+    "en": "ee9fe58b",
+    "pl": "O co chcesz zapytać?"
+  },
+  "RNPC.Shang.Cycle03.O1a": {
+    "en": "c2bb0d60",
+    "pl": "Chyba nie daje błogosławieństwa każdemu."
+  },
+  "RNPC.Shang.Cycle03.O1b": {
+    "en": "b245e753",
+    "pl": "Nie wiem. Po prostu... tak jakoś mi je dał."
+  },
+  "RNPC.Shang.Cycle03.O2": {
+    "en": "9225afa7",
+    "pl": "Opowiesz mi więcej o swoich stronach?"
+  },
+  "RNPC.Shang.Cycle03.O2a": {
+    "en": "24a000d8",
+    "pl": "To brzmi... naprawdę poważnie. Daj mi znać, jeśli mogę jakoś pomóc."
+  },
+  "RNPC.Shang.Cycle03.O2b": {
+    "en": "b5131a3f",
+    "pl": "Chcesz po prostu władzy?"
+  },
+  "RNPC.Shang.Cycle03.R1": {
+    "en": "f016e3e7",
+    "pl": "Rozmawiałem z przywódczynią miasteczka, Arcymaginią. Powiedziała mi, że jest jedną z osób, które dostały Błogosławieństwo Smoka Słońca. Powiedziała też, że masz je także <i>ty</i>. Powiedz, jak się je zdobywa?"
+  },
+  "RNPC.Shang.Cycle03.R1ab": {
+    "en": "5c481115",
+    "pl": "Hm. Niewiele mi to pomaga. Muszę dowiedzieć się więcej: komu smok daje Błogosławieństwo i dlaczego."
+  },
+  "RNPC.Shang.Cycle03.R2": {
+    "en": "6b506881",
+    "pl": "Skoro nalegasz, zaspokoję twoją ciekawość. Pochodzę z Jadeitowego Cesarstwa, zza Morza Wschodniego. Przybyłem do tego miasteczka w poszukiwaniu mocy.[]Moją ojczyznę dotknęła dziwna i potężna klęska. Z ziemi ucieka mana. A co o wiele gorsze, ludzie w tajemniczy sposób zmieniają się w kamień, zupełnie pozbawieni many.[]...[]Przepraszam, nie chciałem obarczać cię osobistymi zmartwieniami. Wybacz, że tyle mówię."
+  },
+  "RNPC.Shang.Cycle03.R2a": {
+    "en": "80a81380",
+    "pl": "Doceniam twoją pomoc i może okazać się potrzebna. Dziękuję, że ją proponujesz."
+  },
+  "RNPC.Shang.Cycle03.R2b": {
+    "en": "1663aeb7",
+    "pl": "Nie myśl, że znasz moją historię. Potrzebuję tego, czego potrzebuję, z własnych powodów i nie tobie je osądzać."
+  },
+  "RNPC.Shang.Cycle04.D": {
+    "en": "60085b40",
+    "pl": "Dzień dobry, XX. Czy los ci sprzyja?"
+  },
+  "RNPC.Shang.Cycle04.O1": {
+    "en": "ed194a98",
+    "pl": "Opowiesz mi więcej o sobie?"
+  },
+  "RNPC.Shang.Cycle04.O1a": {
+    "en": "3591da7a",
+    "pl": "To wszystko? Nie powiesz nic więcej?"
+  },
+  "RNPC.Shang.Cycle04.O1b": {
+    "en": "a1a7b92c",
+    "pl": "Nie będę naciskać, jeśli nie chcesz o tym mówić."
+  },
+  "RNPC.Shang.Cycle04.O2": {
+    "en": "27a78c3d",
+    "pl": "Co porabiasz w Sun Haven?"
+  },
+  "RNPC.Shang.Cycle04.O2a": {
+    "en": "dbaf6e48",
+    "pl": "Ćwiczysz walkę mieczem?"
+  },
+  "RNPC.Shang.Cycle04.O2b": {
+    "en": "3d374f57",
+    "pl": "Zajrzyj kiedyś do karczmy, jest miło."
+  },
+  "RNPC.Shang.Cycle04.R1": {
+    "en": "d64111a7",
+    "pl": "Mieszkańcy tej wioski niestrudzenie próbują mnie zagadywać. A ty najbardziej ze wszystkich, XX.[]No dobrze, powiem ci coś o sobie. Jestem głową rodu Fang, starożytnego i szanowanego rodu z Jadeitowego Cesarstwa, mojej ojczyzny. Mój ród kwitł przez pokolenia... Ale teraz... To tylko <i>cień</i> <i>dawnej świetności</i>...[]Dość już o tym na razie powiedziałem... Odżyły złe wspomnienia."
+  },
+  "RNPC.Shang.Cycle04.R1a": {
+    "en": "723be608",
+    "pl": "Mam dziś dobry nastrój. Nie zamierzam go psuć ponurymi myślami, zwłaszcza przy kimś, kto nie szanuje moich życzeń."
+  },
+  "RNPC.Shang.Cycle04.R1b": {
+    "en": "5fe9901d",
+    "pl": "Dziękuję. Mam dziś dobry nastrój i nie chcę go psuć takimi ponurymi myślami."
+  },
+  "RNPC.Shang.Cycle04.R2": {
+    "en": "09b885bc",
+    "pl": "Przede wszystkim zabiegam o spotkanie ze Smokiem Słońca. Powiedziano mi, że tamta ziemia jest święta, więc pójdę tam dopiero, gdy pozwoli mi wasza przywódczyni. Do tego czasu szukam informacji, które mogłyby mi pomóc, i ćwiczę."
+  },
+  "RNPC.Shang.Cycle04.R2a": {
+    "en": "ddb52a42",
+    "pl": "Tak. Moja misja wymaga, bym był tak silny, jak to możliwe, więc muszę utrzymywać umiejętności, ciało i umysł w doskonałej formie. To wymaga wielu ćwiczeń i medytacji."
+  },
+  "RNPC.Shang.Cycle04.R2b": {
+    "en": "8352e64c",
+    "pl": "Eee... nie mam czasu na karczmy. Moja misja wymaga, bym był tak silny, jak to możliwe, więc muszę utrzymywać umiejętności, ciało i umysł w doskonałej formie. To wymaga wielu ćwiczeń i medytacji."
+  },
+  "RNPC.Shang.Cycle05.D": {
+    "en": "1b30d029",
+    "pl": "Stajesz się dla mnie znajomą twarzą w nieznajomej krainie, XX."
+  },
+  "RNPC.Shang.Cycle05.O1": {
+    "en": "7d5338d6",
+    "pl": "Jak to jest mieszkać na statku?"
+  },
+  "RNPC.Shang.Cycle05.O1a": {
+    "en": "d3aa6dec",
+    "pl": "Pierwszy raz słyszę, jak się śmiejesz!"
+  },
+  "RNPC.Shang.Cycle05.O1b": {
+    "en": "2951ff7b",
+    "pl": "Czy to był ŻART?"
+  },
+  "RNPC.Shang.Cycle05.O2": {
+    "en": "bd28b0d2",
+    "pl": "To już chyba przyjaźń, co?"
+  },
+  "RNPC.Shang.Cycle05.O2a": {
+    "en": "738b46a7",
+    "pl": "Też myślę, że to przyjaźń."
+  },
+  "RNPC.Shang.Cycle05.O2b": {
+    "en": "d3c26317",
+    "pl": "Rezygnujesz ze swojej misji?"
+  },
+  "RNPC.Shang.Cycle05.R1": {
+    "en": "818a48e9",
+    "pl": "Masz na myśli mój okręt? Nie jest niewygodnie, choć to tylko dom na czas podróży. Mam tam własną kajutę, więc przynajmniej nie brakuje mi spokoju.[]Poza tym mieszkanie na statku ma jedną zaletę: jeśli nie lubisz sąsiadów... po prostu odpływasz, heh."
+  },
+  "RNPC.Shang.Cycle05.R1ab": {
+    "en": "b68682fa",
+    "pl": "Nie wiem czemu, ale ostatnio jestem w dobrym nastroju. Ciężar misji wciąż wisi mi nad głową, a mimo to czuję spokój... Spokój, jakiego nie czułem od lat."
+  },
+  "RNPC.Shang.Cycle05.R2": {
+    "en": "ec6e49cf",
+    "pl": "Nie przybyłem tu po przyjaciół... Ale może pewne rzeczy dzieją się niezależnie od naszej woli. Powiedziałbym, że tak, XX, to przyjaźń. Coś w tym Sun Haven sprawia, że trudno mi w pełni skupić się na misji."
+  },
+  "RNPC.Shang.Cycle05.R2a": {
+    "en": "9aeefcc7",
+    "pl": "Więc może faktycznie łączy nas przyjaźń. Okazujesz mi życzliwość i często ze mną rozmawiasz. Twojej przyjaźni chyba każdemu trudno byłoby się oprzeć, heh."
+  },
+  "RNPC.Shang.Cycle05.R2b": {
+    "en": "bdf7dbbb",
+    "pl": "Nie myśl, że straciłem z oczu to, po co tu przybyłem, XX. <i>Nic</i> mi tego nie przesłoni. Ani ty, ani nic innego."
+  },
+  "RNPC.Shang.Cycle06.D": {
+    "en": "8f20bba6",
+    "pl": "Nie umiem powiedzieć czemu, XX, ale twoja obecność dodaje mi otuchy. Sama myśl, że stoisz u mego boku, napełnia mnie pewnością, jakiej nigdy wcześniej nie znałem."
+  },
+  "RNPC.Shang.Cycle06.O1": {
+    "en": "17c706f1",
+    "pl": "Naprawdę aż tyle dla ciebie znaczę?"
+  },
+  "RNPC.Shang.Cycle06.O1a": {
+    "en": "d4cf7939",
+    "pl": "Ty dla mnie znaczysz tyle samo, Shangu."
+  },
+  "RNPC.Shang.Cycle06.O1b": {
+    "en": "6f1bfa03",
+    "pl": "Aż tak mocno to czujesz? Nie wiem..."
+  },
+  "RNPC.Shang.Cycle06.O2": {
+    "en": "a2b53ed9",
+    "pl": "Opowiesz mi o swoim mieczu? Chyba wszędzie go ze sobą nosisz."
+  },
+  "RNPC.Shang.Cycle06.O2a": {
+    "en": "5dfaeba2",
+    "pl": "Hm, CHYBA tak..."
+  },
+  "RNPC.Shang.Cycle06.O2b": {
+    "en": "5784a584",
+    "pl": "O nie, chcę wiedzieć więcej!"
+  },
+  "RNPC.Shang.Cycle06.R1": {
+    "en": "83d1da28",
+    "pl": "Oczywiście, że tak, XX. Jesteś dobrą wróżbą, znakiem, że warto było tu przybyć. Dotarłem do tych brzegów jako wygnany pan, w ponurym nastroju...[]Gdy wrócę, by odzyskać należne mi miejsce, będę miał w sobie nowy zapał i jasność spojrzenia. Dzięki tobie czuję się jak nowy człowiek, XX."
+  },
+  "RNPC.Shang.Cycle06.R1a": {
+    "en": "ef813f2f",
+    "pl": "W takim razie w życiu nas obojga zaczyna się nowa epoka. Cieszmy się nią, ramię w ramię... <i>razem</i>."
+  },
+  "RNPC.Shang.Cycle06.R1b": {
+    "en": "3c7098d0",
+    "pl": "Czy moje słowa brzmią dla ciebie pusto? Może więc nie dowiodłem ich czynami."
+  },
+  "RNPC.Shang.Cycle06.R2": {
+    "en": "c4a75e36",
+    "pl": "Hm. Skoro jesteśmy sobie bliscy, o wiele mniej tu miejsca na tajemnice, prawda? Noszę ten miecz, bo jest... dla mnie niezwykle ważny. Mam go od dziecka i uważam za przedłużenie własnego ciała, własnej <i>woli</i>.[]Czy to zaspokaja twoją ciekawość, XX?"
+  },
+  "RNPC.Shang.Cycle06.R2ab": {
+    "en": "32c71f45",
+    "pl": "Pozwól mi zachować moje tajemnice jeszcze przez jakiś czas, dobrze? Wyjawię ci wszystko... gdy nadejdzie pora. Wiele dla mnie znaczysz, XX. Nie mogę wiecznie ukrywać przed tobą prawdy, heh."
+  },
+  "RNPC.Shang.Cycle07.D": {
+    "en": "7e9a254d",
+    "pl": "Gdy tylko cię widzę, XX, to jakby serce ogrzewało mi jasne światło."
+  },
+  "RNPC.Shang.Cycle07.O1a": {
+    "en": "ce6e7af1",
+    "pl": "Mówisz o Błogosławieństwie Eliosa?"
+  },
+  "RNPC.Shang.Cycle07.O1b": {
+    "en": "9e11bb97",
+    "pl": "A jeśli Elios ci go nie da?"
+  },
+  "RNPC.Shang.Cycle07.O2": {
+    "en": "1d1323f5",
+    "pl": "Skąd masz... tę bliznę?"
+  },
+  "RNPC.Shang.Cycle07.O2a": {
+    "en": "613150cc",
+    "pl": "Mam nadzieję, że teraz bardziej uważasz!"
+  },
+  "RNPC.Shang.Cycle07.O2b": {
+    "en": "48e607be",
+    "pl": "Skończyłeś naukę w wieku 12 lat?!"
+  },
+  "RNPC.Shang.Cycle07.R1": {
+    "en": "83c70e4d",
+    "pl": "Chyba nadszedł czas, bym wyszedł naprzeciw przeznaczeniu, XX. Dość już trwałem tu bezczynnie. Z tobą u boku czas sięgnąć po to, po co tu przybyłem."
+  },
+  "RNPC.Shang.Cycle07.R1a": {
+    "en": "5eb051c2",
+    "pl": "Zgadza się, XX. Chyba zasłużyłem już na to, by udać się na świętą ziemię smoka. Czas przygotować się do drogi."
+  },
+  "RNPC.Shang.Cycle07.R1b": {
+    "en": "4ffa85fd",
+    "pl": "Hm, pozwolę smokowi zajrzeć w moją duszę. Jeśli to nie dowiedzie, że jestem godny Błogosławieństwa, to znaczy, że naprawdę nie jestem go wart. Czas przygotować się do drogi."
+  },
+  "RNPC.Shang.Cycle07.R2": {
+    "en": "88a43ce6",
+    "pl": "Wiesz, większość znacznie szybciej pyta mnie o tę bliznę. Chciałbym móc powiedzieć, że to pamiątka po starciu z armią potężnych wrogów...[]Prawda jest taka, że sam ją sobie zrobiłem. Były moje 12. urodziny i właśnie skończyłem naukę walki mieczem. Chciałem się popisać i lekkomyślnie pokazałem ojcu jedną z technik...[]Wykonałem ją jednak źle. Ojciec zdążył mnie powstrzymać, inaczej nie skończyłoby się na bliźnie przez twarz. Nauczyło mnie to, że choć opanowałem umiejętności, wciąż muszę się wiele nauczyć."
+  },
+  "RNPC.Shang.Cycle07.R2a": {
+    "en": "0a897386",
+    "pl": "Heh, nie martw się, XX. Dostałem tego dnia najtrudniejszą lekcję w życiu i nigdy jej nie zapomniałem ani nie zapomnę. Moje umiejętności to nie błazeńskie sztuczki dla zabawiania innych."
+  },
+  "RNPC.Shang.Cycle07.R2b": {
+    "en": "839fb73e",
+    "pl": "Może i opanowałem sztukę miecza, ale wielu rzeczy musiałem się jeszcze nauczyć... Na przykład tego, że moje umiejętności to nie błazeńskie sztuczki dla zabawiania innych."
+  },
+  "RNPC.Shang.Cycle08.D": {
+    "en": "70b9fef6",
+    "pl": "XX, mam do ciebie prośbę. Wysłuchasz mnie?"
+  },
+  "RNPC.Shang.Cycle08.O1": {
+    "en": "46ac1a9f",
+    "pl": "O co chodzi, Shangu?"
+  },
+  "RNPC.Shang.Cycle08.O1a": {
+    "en": "294fae3d",
+    "pl": "Oczywiście, Shangu. Zaprowadzę cię do Eliosa."
+  },
+  "RNPC.Shang.Cycle08.O1b": {
+    "en": "fcb3ed14",
+    "pl": "Mam teraz trochę pracy..."
+  },
+  "RNPC.Shang.Cycle08.R1": {
+    "en": "5537c5b5",
+    "pl": "Zamierzam odszukać Smoka Słońca. Podobno najlepiej iść tam z przewodnikiem. Przejdziesz tę drogę ze mną, XX? Poprowadzisz mnie do smoka? Nikomu w tej krainie nie ufam bardziej niż tobie."
+  },
+  "RNPC.Shang.Cycle08.R1a": {
+    "en": "46f8da7f",
+    "pl": "Wspaniale! Pozwól, że skończę przygotowania do podróży. Spotkajmy się jutro o 10:00 przy fontannie na rynku. Będę czekać, XX."
+  },
+  "RNPC.Shang.Cycle08.R1b": {
+    "en": "e3d068f5",
+    "pl": "Hm, doprawdy? Liczyłem, że gdy będę wspinał się na górę do smoka, będziesz u mego boku. Jeśli znajdziesz czas, by mi pomóc, przyjdź jutro o 10:00 do fontanny na rynku. Będę czekać, XX."
+  },
+  "RNPC.Shang.Cycle09.O1a": {
+    "en": "6ad1d33e",
+    "pl": "Ale Shangu..."
+  },
+  "RNPC.Shang.Cycle09.O1b": {
+    "en": "9b51fbd8",
+    "pl": "To niedorzeczne, Shangu. Zostań tu ze mną."
+  },
+  "RNPC.Shang.Cycle09.R1": {
+    "en": "dba318c0",
+    "pl": "Nie jestem ranny, jeśli o to pytasz. Ale mój pobyt w Sun Haven był błędem. Przepraszam, XX. Zawsze będę pamiętał nasz wspólny czas, ale muszę wracać. Stanę przed Jadeitową Cesarzową <i>bez</i> Błogosławieństwa Smoka."
+  },
+  "RNPC.Shang.Cycle09.R1a": {
+    "en": "325c9d10",
+    "pl": "Przepraszam, XX. Pozwoliłem, by serce przesłoniło mi cel. Cierpisz przeze mnie, a to było złe. Ale proszę, zejdź mi z drogi."
+  },
+  "RNPC.Shang.Cycle09.R1b": {
+    "en": "e235cca4",
+    "pl": "Rozumiem, że to moja wina. Pozwoliłem, by serce przesłoniło mi cel. Cierpisz przeze mnie, a to było złe. Ale teraz musisz <i>zejść mi z drogi</i>."
+  },
+  "RNPC.Shang.Cycle10.O1": {
+    "en": "0a90ef19",
+    "pl": "Witaj, Shangu..."
+  },
+  "RNPC.Shang.Cycle10.O1a": {
+    "en": "737d89dc",
+    "pl": "No dobrze..."
+  },
+  "RNPC.Shang.Cycle10.O1b": {
+    "en": "0b2b6390",
+    "pl": "Nie wiem, czy chcę się jeszcze z tobą spotykać."
+  },
+  "RNPC.Shang.Cycle10.R1": {
+    "en": "cfebc878",
+    "pl": "Ja... Mam ci wiele do powiedzenia. Proszę, spotkasz się ze mną jeszcze raz? Potrzebuję trochę czasu, by przemyśleć, co czuję. Proszę, przyjdź jutro o 19:00 do portu w Sun Haven."
+  },
+  "RNPC.Shang.Cycle10.R1a": {
+    "en": "b2e81935",
+    "pl": "Dziękuję. Wiedz tylko, że mam wiele do powiedzenia. Zasługujesz na to, by to usłyszeć. Będę jutro na ciebie czekać."
+  },
+  "RNPC.Shang.Cycle10.R1b": {
+    "en": "77b2dba6",
+    "pl": "...Rozumiem. Wiedz tylko, że mam wiele do powiedzenia. Zasługujesz na to, by to usłyszeć. Gdyby zmieniło ci się zdanie, będę jutro na ciebie czekać."
+  },
+  "RNPC.Shang.Cycle11.D": {
+    "en": "c2fc68ca",
+    "pl": "XX, tu jesteś. Muszę ci coś dać. ...Proszę, weź."
+  },
+  "RNPC.Shang.Cycle11.O1": {
+    "en": "2f67920c",
+    "pl": "Czy to... twój miecz? Przecież się złamał."
+  },
+  "RNPC.Shang.Cycle11.O1a": {
+    "en": "5cc19a9e",
+    "pl": "Na pewno chcesz mi go dać?"
+  },
+  "RNPC.Shang.Cycle11.O1b": {
+    "en": "0c23fe33",
+    "pl": "E tam, na co komu miecz, który nie tnie?"
+  },
+  "RNPC.Shang.Cycle11.R1": {
+    "en": "f90174f5",
+    "pl": "Tak. Gdy podarowano mi to strzaskane ostrze, mówiono, że jest przeklęte. Że zawiedzie, gdy najbardziej będę go potrzebował. Ale teraz rozumiem... to nie była <i>klątwa</i>, lecz <i>błogosławieństwo</i>.[]Wtedy w porcie, mimo że droga była zagrodzona... nie umiałem nawet podnieść na ciebie miecza. Czy to spełniła się klątwa? Heh, nie wiem. I nigdy się nie dowiem. Daję ci to zniszczone ostrze na pamiątkę.[]To dowód mojej obietnicy wobec Sun Haven. Przywiązałem miecz do pochwy i nikt go już nie dobędzie. Jego klątwa i cel są na zawsze zapieczętowane i złamane."
+  },
+  "RNPC.Shang.Cycle11.R1a": {
+    "en": "9cc5d7c6",
+    "pl": "Całkowicie. Weź go i uwolnij mnie od Demonów przeszłości. Oddaję je komuś, komu mogę je powierzyć. Teraz możemy skupić się na naszej przyszłości."
+  },
+  "RNPC.Shang.Cycle11.R1b": {
+    "en": "04e0f023",
+    "pl": "Hm. Nie chodzi o to, że nie może ciąć, lecz o to, że już nigdy nie będzie. Uwolnij mnie od Demonów przeszłości... Oddaję je komuś, komu mogę je powierzyć. Teraz możemy skupić się na naszej przyszłości."
+  },
+  "RNPC.Shang.Cycle12.D": {
+    "en": "22e780eb",
+    "pl": "Witaj, XX! Hm? Tak, mam dziś wyjątkowo dobry nastrój. Chyba wreszcie przyzwyczajam się do spania w porcie."
+  },
+  "RNPC.Shang.Cycle12.O1": {
+    "en": "c74c8ede",
+    "pl": "A jak długo właściwie byłeś na morzu?"
+  },
+  "RNPC.Shang.Cycle12.O1a": {
+    "en": "4f2e5401",
+    "pl": "No, ten statek nie wygląda na zbyt szybki."
+  },
+  "RNPC.Shang.Cycle12.O1b": {
+    "en": "b6c32052",
+    "pl": "A czemu nie szybszym statkiem?"
+  },
+  "RNPC.Shang.Cycle12.O2": {
+    "en": "e32515b4",
+    "pl": "Nie chcesz mieszkać w prawdziwym domu?"
+  },
+  "RNPC.Shang.Cycle12.O2a": {
+    "en": "76785ae8",
+    "pl": "Ale... Może jeszcze jeden dom? Tutaj, w Sun Haven?"
+  },
+  "RNPC.Shang.Cycle12.O2b": {
+    "en": "0da8ad0c",
+    "pl": "Nie potrzebujesz tamtego starego domu, Shangu. Teraz mieszkasz w Sun Haven!"
+  },
+  "RNPC.Shang.Cycle12.R1": {
+    "en": "f1aa5b69",
+    "pl": "Chyba... miesiące. Mój okręt, <i>Laohu Yu</i>, jest potężny... Ale bardzo powolny. Wytyczanie drogi przez ocean nie było ani łatwe, ani szybkie. Byłem gotów znieść każdą niedolę...[]Ale po tak długim czasie widok lądu przyniósł mi wielką ulgę."
+  },
+  "RNPC.Shang.Cycle12.R1a": {
+    "en": "0d60dd6a",
+    "pl": "W końcu to okręt wojenny. Zbudowano go do walki z wrogimi statkami, a nie do szybkich podróży przez ocean. Choć był powolny, dobrze było płynąć czymś, co w razie potrzeby... umie się obronić."
+  },
+  "RNPC.Shang.Cycle12.R1b": {
+    "en": "e7d6c742",
+    "pl": "Tak byłoby najlepiej, ale nie mieliśmy wtedy czasu, by to załatwić. Uciekaliśmy z Jadeitowego Cesarstwa w dużym pośpiechu. Brakowało czasu na porządne przygotowania."
+  },
+  "RNPC.Shang.Cycle12.R2": {
+    "en": "0035a5df",
+    "pl": "Mam prawdziwy dom. Został w Jadeitowym Cesarstwie. To twierdza moich przodków. Ale... Może czas pomyśleć o <i>nowym</i> domu."
+  },
+  "RNPC.Shang.Cycle12.R2a": {
+    "en": "09c89595",
+    "pl": "Może masz rację, XX. Dobrze byłoby mieć porządny dom. Może kiedyś mi coś doradzisz?"
+  },
+  "RNPC.Shang.Cycle12.R2b": {
+    "en": "3577b467",
+    "pl": "Jesteś dla mnie kimś bardzo cennym, XX, a Sun Haven to mój nowy dom, ale wciąż wysoko cenię stary. Uszanuj to, proszę.[]...Ale przyznam, że możesz mieć rację. Dobrze byłoby mieć porządny dom. Może kiedyś mi coś doradzisz?"
+  },
+  "RNPC.Shang.Cycle13.D": {
+    "en": "587f2606",
+    "pl": "Moi ludzie dobrze się czują w Sun Haven. Chyba przyzwyczajają się do tutejszych."
+  },
+  "RNPC.Shang.Cycle13.O1": {
+    "en": "17aebc0b",
+    "pl": "Twoi ludzie tęsknią za domem?"
+  },
+  "RNPC.Shang.Cycle13.O1a": {
+    "en": "32b2c838",
+    "pl": "Dobrze dbasz o tych, którzy są ci wierni, co?"
+  },
+  "RNPC.Shang.Cycle13.O1b": {
+    "en": "519ffe96",
+    "pl": "Po co się nimi przejmować? I tak muszą ci służyć, prawda?"
+  },
+  "RNPC.Shang.Cycle13.O2": {
+    "en": "7fd4d58b",
+    "pl": "Twoja załoga powinna zajrzeć do karczmy."
+  },
+  "RNPC.Shang.Cycle13.O2a": {
+    "en": "62e95186",
+    "pl": "O, a może do biblioteki?"
+  },
+  "RNPC.Shang.Cycle13.O2b": {
+    "en": "6d7e850f",
+    "pl": "Do kuźni też niech zajrzą."
+  },
+  "RNPC.Shang.Cycle13.R1": {
+    "en": "7fd8a583",
+    "pl": "Wszyscy tęsknimy za domem, ale moi ludzie pójdą za mną na koniec świata. Nigdy nie spłacę długu za ich wierność. Zabrać ich do krainy, gdzie mogą wygodnie żyć, to najmniejsze, co mogę zrobić."
+  },
+  "RNPC.Shang.Cycle13.R1a": {
+    "en": "cf6ee7cc",
+    "pl": "Oczywiście. W końcu to mój obowiązek. Tobie też to na pewno okażę, XX, kochanie."
+  },
+  "RNPC.Shang.Cycle13.R1b": {
+    "en": "dea6dd94",
+    "pl": "Hm, nie. Nie wiąże ich żadne prawo ani zasada, służą mi z własnej woli. W zamian za wierność dbam o nich i uczciwie im płacę. Naprawdę masz mnie za bezdusznego dowódcę, XX?"
+  },
+  "RNPC.Shang.Cycle13.R2": {
+    "en": "b658d477",
+    "pl": "Zwiedzą miasteczko we własnym tempie. Na statku mają mnóstwo pracy, ale karczma na pewno byłaby dla nich świetnym miejscem na odpoczynek. Dziękuję za pomysł, XX."
+  },
+  "RNPC.Shang.Cycle13.R2a": {
+    "en": "74590094",
+    "pl": "Do biblioteki? Nie wiem, czy którykolwiek z nich biegle czyta, ale może czas to zmienić. Opiekunowi waszej biblioteki chyba nie będzie przeszkadzać banda niesfornych marynarzy Amari, prawda? ...Prawda?"
+  },
+  "RNPC.Shang.Cycle13.R2b": {
+    "en": "8e77838d",
+    "pl": "Słyszałem wiele dobrego o waszym kowalu. Podobno to legenda, sławna we wszystkich waszych krainach. Spodziewałem się jednak kogoś mniej nieśmiałego niż ta dziewczyna. Imię \"Solon\" nie bardzo do niej pasuje..."
+  },
+  "RNPC.Shang.Cycle14.D": {
+    "en": "6e702850",
+    "pl": "Znalazłem w Sun Haven więcej, niż się spodziewałem. Ty i ja będziemy potężną siłą, XX. Przysięgam to światu."
+  },
+  "RNPC.Shang.Cycle14.O1": {
+    "en": "561a834d",
+    "pl": "Jak ty to robisz, że masz takie jedwabiste włosy?"
+  },
+  "RNPC.Shang.Cycle14.O1a": {
+    "en": "20fdbdf6",
+    "pl": "To urocze wspomnienie."
+  },
+  "RNPC.Shang.Cycle14.O1b": {
+    "en": "16155e13",
+    "pl": "Kto by pomyślał, że taki z ciebie synuś mamusi."
+  },
+  "RNPC.Shang.Cycle14.O2": {
+    "en": "d1198d3f",
+    "pl": "Co najbardziej we mnie lubisz?"
+  },
+  "RNPC.Shang.Cycle14.O2a": {
+    "en": "0ca46f60",
+    "pl": "Jestem czymś więcej niż tylko siłą!"
+  },
+  "RNPC.Shang.Cycle14.O2b": {
+    "en": "6b1ff38b",
+    "pl": "Przydaję ci się tylko dlatego, że mam siłę?"
+  },
+  "RNPC.Shang.Cycle14.R1": {
+    "en": "5b144e1a",
+    "pl": "Heh, słuszne pytanie. Przede wszystkim trzeba je codziennie czesać. Gdy byłem chłopcem, mama codziennie szczotkowała mi włosy, by były zdrowe. Kiedyś tego nie znosiłem, ale z czasem polubiłem. Łatwiej dzięki temu nad nimi zapanować."
+  },
+  "RNPC.Shang.Cycle14.R1a": {
+    "en": "425173f6",
+    "pl": "Rodzina jest ważna, XX. Mam nadzieję, że kiedyś założę własną, a moje dzieci będą mieć równie ciepłe wspomnienia z dzieciństwa."
+  },
+  "RNPC.Shang.Cycle14.R1b": {
+    "en": "9a945cec",
+    "pl": "Nie ma nic złego we wspominaniu matki, XX. Te wspomnienia są dla mnie tak ważne jak ty, a może nawet ważniejsze."
+  },
+  "RNPC.Shang.Cycle14.R2": {
+    "en": "e8f2d039",
+    "pl": "Odkąd cię znam, na wiele sposobów pokazujesz, co potrafisz. Spotkałem w życiu wielu potężnych ludzi, ale wierzę, że prześcigniesz ich wszystkich."
+  },
+  "RNPC.Shang.Cycle14.R2a": {
+    "en": "bf2d2e26",
+    "pl": "Tak, ale nie myśl, że cenię <i>tylko</i> twoją siłę. Jak płatki złożonego lotosu, twoje piękno ma wiele warstw. Zobaczą je tylko ci, którzy zajrzą do środka, tak jak ja."
+  },
+  "RNPC.Shang.Cycle14.R2b": {
+    "en": "68f6409c",
+    "pl": "Nie, nie rozumiej tego w ten sposób, XX. Wiele w tobie cenię. Postaram się lepiej ci to okazywać, obiecuję."
+  },
+  "RNPC.Shang.Cycle15.D": {
+    "en": "ed768aaa",
+    "pl": "To wciąż to samo Sun Haven i wciąż ta sama twoja twarz. A mimo to widzę wszystko na nowo, jakby spadł mi z serca wielki ciężar."
+  },
+  "RNPC.Shang.Cycle15.O1": {
+    "en": "220adfb8",
+    "pl": "Masz dziś w sobie dużo optymizmu, kochany."
+  },
+  "RNPC.Shang.Cycle15.O1a": {
+    "en": "c04c1f13",
+    "pl": "To nowy, jasny rozdział w twoim życiu."
+  },
+  "RNPC.Shang.Cycle15.O1b": {
+    "en": "9f319b1e",
+    "pl": "Jeju, długo ci zajęło, zanim przestałeś tak dramatyzować."
+  },
+  "RNPC.Shang.Cycle15.O2a": {
+    "en": "02ede930",
+    "pl": "Ale z ciebie teraz aż bucha!"
+  },
+  "RNPC.Shang.Cycle15.O2b": {
+    "en": "93d4d6f8",
+    "pl": "Może trochę zwolnijmy..."
+  },
+  "RNPC.Shang.Cycle15.R1": {
+    "en": "0f1088bc",
+    "pl": "Optymizmu, tak. To dobre słowo. Kiedyś myślałem o przyszłości z gniewem i smutkiem. Jak o obowiązku, przed którym nie ma ucieczki. A teraz myślę o niej i czuję... szczęście."
+  },
+  "RNPC.Shang.Cycle15.R1a": {
+    "en": "1600079d",
+    "pl": "To prawda. Nie mogę się doczekać, aż przeżyję go razem z tobą. W naszym domu."
+  },
+  "RNPC.Shang.Cycle15.R1b": {
+    "en": "9692e3e1",
+    "pl": "Hm. Uważasz, że dramatyzowałem, XX? Moje emocje zawsze są prawdziwe."
+  },
+  "RNPC.Shang.Cycle15.R2": {
+    "en": "eaba5894",
+    "pl": "Dawno nie byłem tak szczęśliwy. Mam już dość bezczynnego czekania. Chcę sięgnąć po przyszłość razem z tobą, XX. Od razu."
+  },
+  "RNPC.Shang.Cycle15.R2a": {
+    "en": "297b7515",
+    "pl": "A czemu miałoby nie? Czuję się silny i pełen życia. Mam ciebie, XX. Czuję, że niczego mi nie brak. Tą pełnią jesteś ty, XX."
+  },
+  "RNPC.Shang.Cycle15.R2b": {
+    "en": "7ecbc74b",
+    "pl": "Och. Wybacz mi, XX. Po prostu czuję się... silny i pełen życia. Mam ciebie, XX. Czuję, że niczego mi nie brak. Tą pełnią jesteś ty, XX."
+  },
+  "RNPC.Shang.Cycle16.D": {
+    "en": "0c77275b",
+    "pl": "Widziałem dziś kwiaty na zboczu góry. Były piękne i przypominały mi ciebie. Prawie wspiąłem się, żeby je zerwać."
+  },
+  "RNPC.Shang.Cycle16.O1": {
+    "en": "3325b07f",
+    "pl": "Na urwisko? Przecież mogło ci się coś stać."
+  },
+  "RNPC.Shang.Cycle16.O1a": {
+    "en": "cce2bce3",
+    "pl": "Nie chcę, żeby mój nowy mąż tak szybko się połamał!"
+  },
+  "RNPC.Shang.Cycle16.O1b": {
+    "en": "8cc86409",
+    "pl": "Nie powinieneś być taki lekkomyślny."
+  },
+  "RNPC.Shang.Cycle16.O2": {
+    "en": "9b72e0e2",
+    "pl": "Skoro ty masz tytuł, to czy ja też..."
+  },
+  "RNPC.Shang.Cycle16.O2a": {
+    "en": "ec8e8192",
+    "pl": "Okręt masz naprawdę imponujący."
+  },
+  "RNPC.Shang.Cycle16.O2b": {
+    "en": "8c0cae92",
+    "pl": "A kogo to obchodzi? Mam ciebie."
+  },
+  "RNPC.Shang.Cycle16.R1": {
+    "en": "44698b72",
+    "pl": "Hm, trochę więcej wiary we mnie, kochanie. W końcu jestem tygrysim Amari. Świetnie się wspinamy."
+  },
+  "RNPC.Shang.Cycle16.R1a": {
+    "en": "4a685fbe",
+    "pl": "Hehe. Za bardzo się o mnie martwisz, XX. Szczerze mówiąc, właśnie dlatego tak dobrze mi z tobą. Ktoś musi się o mnie martwić, bo sam jestem na to zbyt nierozsądny."
+  },
+  "RNPC.Shang.Cycle16.R1b": {
+    "en": "1ded7f10",
+    "pl": "Nie musisz się tak o mnie martwić, XX. Nigdy nie zrobiłbym nic, co niepotrzebnie zagroziłoby naszemu małżeństwu."
+  },
+  "RNPC.Shang.Cycle16.R2": {
+    "en": "3eee0ebc",
+    "pl": "Tak, przez ślub ze mną. Choć to tylko tytuł, stoisz teraz na czele rodu Fang, pierwszego wśród wasali Jadeitowego Cesarstwa. Skoro jestem twoim mężem, dziedziczysz też wszystko, co posiadam. ...Czyli na razie niewiele."
+  },
+  "RNPC.Shang.Cycle16.R2a": {
+    "en": "b11a516c",
+    "pl": "Hehe. Tak, mam imponujący okręt wojenny. Więc przynajmniej <i>coś</i> mam, prawda?"
+  },
+  "RNPC.Shang.Cycle16.R2b": {
+    "en": "922d3bf0",
+    "pl": "Dobrze. W sprawie mojego utraconego majątku zupełnie się zgadzamy. Oczywiście nie żebym o tym nie wiedział."
+  },
+  "RNPC.Shang.Cycle17.D": {
+    "en": "1ba89546",
+    "pl": "Każdy dzień jest tak słodki jak poprzedni. Naprawdę chce mi się śpiewać."
+  },
+  "RNPC.Shang.Cycle17.O1": {
+    "en": "87154f8f",
+    "pl": "Ty... śpiewasz?"
+  },
+  "RNPC.Shang.Cycle17.O1a": {
+    "en": "723cee94",
+    "pl": "To... zaśpiewasz mi coś?"
+  },
+  "RNPC.Shang.Cycle17.O1b": {
+    "en": "b173db33",
+    "pl": "Zaśpiewaj mi piosenkę!"
+  },
+  "RNPC.Shang.Cycle17.O2": {
+    "en": "6a6f6f67",
+    "pl": "Na czym mijają ci dni?"
+  },
+  "RNPC.Shang.Cycle17.O2a": {
+    "en": "97c1fa1b",
+    "pl": "Ćwiczysz umysł, co?"
+  },
+  "RNPC.Shang.Cycle17.O2b": {
+    "en": "6207af3a",
+    "pl": "Brzmi jak strata czasu."
+  },
+  "RNPC.Shang.Cycle17.R1": {
+    "en": "fe79466f",
+    "pl": "Tak. W dzieciństwie matka nalegała. Wynajęła nauczyciela i... nauczono mnie śpiewać. To kolejna rzecz, której wtedy nie lubiłem, a z wiekiem dziwnie zacząłem ją doceniać."
+  },
+  "RNPC.Shang.Cycle17.R1ab": {
+    "en": "67f3943e",
+    "pl": "Heh, może i mamy ślub, ale nawet nasz związek ma swoje granice. Dość się już w życiu naśpiewałem dla innych. Mam nadzieję, że uszanujesz moje prawo do uniknięcia dalszego wstydu."
+  },
+  "RNPC.Shang.Cycle17.R2": {
+    "en": "e7953a47",
+    "pl": "Poznałem grę z tej części świata. Nazywa się <i>szachy</i>. W Jadeitowym Cesarstwie też mamy gry na rozum, ale te \"szachy\" są o wiele bardziej złożone niż gry z mojej młodości.[]Grać nauczył mnie Bernard, ten starszy pan z ratusza. Mam nadzieję, że wkrótce będę dość dobry, by go pokonać."
+  },
+  "RNPC.Shang.Cycle17.R2a": {
+    "en": "6c8b2a36",
+    "pl": "Otóż to. Na co silne ciało i wyćwiczona technika, jeśli nie umiesz używać głowy? Poza tym gry są zabawne, hehe."
+  },
+  "RNPC.Shang.Cycle17.R2b": {
+    "en": "edd0dde1",
+    "pl": "Na co silne ciało i wyćwiczona technika, jeśli nie umiesz używać głowy? Ją też trzeba ćwiczyć. A przede wszystkim gry są całkiem zabawne."
+  },
+  "RNPC.Shang.Cycle18.D": {
+    "en": "163a18be",
+    "pl": "Ćwiczenia z mieczami, których używa się w tych stronach, są... dziwne. To takie szerokie i nieporęczne miecze, ale na pewno potężne. Ciekawe, czy kiedyś opanuję je tak dobrze jak moją Masatanę..."
+  },
+  "RNPC.Shang.Cycle18.O1": {
+    "en": "e22852c8",
+    "pl": "Ćwiczysz walkę mieczem?"
+  },
+  "RNPC.Shang.Cycle18.O1a": {
+    "en": "ff342783",
+    "pl": "Raz-dwa opanujesz to do perfekcji, kochany."
+  },
+  "RNPC.Shang.Cycle18.O1b": {
+    "en": "c01ee113",
+    "pl": "A może... kusza?"
+  },
+  "RNPC.Shang.Cycle18.O2": {
+    "en": "56110b23",
+    "pl": "Może trochę zwolnisz? Mamy teraz spokój."
+  },
+  "RNPC.Shang.Cycle18.O2a": {
+    "en": "5b83659e",
+    "pl": "Można się było domyślić, heh."
+  },
+  "RNPC.Shang.Cycle18.O2b": {
+    "en": "f1d173ad",
+    "pl": "Masz rodzinę. Czas się ustatkować."
+  },
+  "RNPC.Shang.Cycle18.R1": {
+    "en": "3952c833",
+    "pl": "Tak. Bez broni byłby ze mnie kiepski obrońca, prawda? Uczy mnie Roza, wojowniczka z koszar. Mówi, że mam duży talent, ale czuję się, jakbym od nowa uczył się chodzić.[]Jest znakomitą nauczycielką, tylko gdy nie robię postępów tak szybko, jak by chciała, bywa trochę... <i>straszna</i>."
+  },
+  "RNPC.Shang.Cycle18.R1a": {
+    "en": "1c60c1cb",
+    "pl": "Naprawdę mogę na ciebie liczyć we wszystkim, prawda? Gdy jesteś u mego boku, czuję, że nie ma rzeczy niemożliwych."
+  },
+  "RNPC.Shang.Cycle18.R1b": {
+    "en": "cf8d6485",
+    "pl": "Hm, coś do strzelania? W Jadeitowym Cesarstwie łucznicy cieszą się wielkim szacunkiem, a na polu bitwy są potężną siłą. Może nauczyłbym się strzelać. Choć <i>brakowałoby</i> mi dotyku stali w dłoniach."
+  },
+  "RNPC.Shang.Cycle18.R2": {
+    "en": "31dccb87",
+    "pl": "Na odpoczynek będzie jeszcze mnóstwo czasu, kochanie. Ale mimo wszystkiego, co się stało, wciąż jestem wojownikiem. Tygrys we mnie musi się najeść."
+  },
+  "RNPC.Shang.Cycle18.R2a": {
+    "en": "dbcc2293",
+    "pl": "Nie martw się. Chcę tylko ćwiczyć i nie wyjść z wprawy. Nie popędzę na wojnę ze złymi królami ani... jadeitowymi cesarzowymi."
+  },
+  "RNPC.Shang.Cycle18.R2b": {
+    "en": "252b3b48",
+    "pl": "Proszę, XX. Zaufaj mi, gdy mówię, że chcę tylko ćwiczyć i nie wyjść z wprawy. Nie popędzę na wojnę ze złymi królami ani... jadeitowymi cesarzowymi."
+  },
+  "RNPC.Shang.Cycle19.D": {
+    "en": "bb4ddcd8",
+    "pl": "Życie w Sun Haven i miłość do ciebie. Byłem głupcem, że nie widziałem tego wcześniej. Jestem gotów porzucić linię mojego rodu, ale zastanawiam się, czy tu, w Sun Haven, nie mogłaby zacząć się nowa. Mam na myśli naszą własną rodzinę."
+  },
+  "RNPC.Shang.Cycle19.R1": {
+    "en": "6a344931",
+    "pl": "Heh, myślimy więc tak samo, moje serce. Nauczyłbym nasze dziecko siły, by było dzielne i śmiałe... Ale też mądrości, by umiało panować nad emocjami."
+  },
+  "RNPC.Shang.Cycle19.R2": {
+    "en": "4b376558",
+    "pl": "Doprawdy? Hm, rozumiem, jeśli nie chcesz mieć dzieci. Szanuję twoje życzenie i kocham cię tak samo. Chciałem tylko zapytać, jakakolwiek miałaby być odpowiedź."
+  },
+  "RNPC.Shang.CycleP06.D": {
+    "en": "c2935cee",
+    "pl": "Hm? O co chodzi, XX? Czy ty... patrzysz na moje uszy?"
+  },
+  "RNPC.Shang.CycleP06.O1": {
+    "en": "594bdb11",
+    "pl": "Masz bardzo wyraziste uszy!"
+  },
+  "RNPC.Shang.CycleP06.O1a": {
+    "en": "4893908a",
+    "pl": "Czemu tak na ciebie mówili?"
+  },
+  "RNPC.Shang.CycleP06.O1b": {
+    "en": "1c26ca2f",
+    "pl": "Tu mówią na mnie po prostu \"farma\"."
+  },
+  "RNPC.Shang.CycleP06.O2": {
+    "en": "665129db",
+    "pl": "Opowiedz mi więcej o swojej ojczyźnie."
+  },
+  "RNPC.Shang.CycleP06.O2a": {
+    "en": "4f2c5169",
+    "pl": "Nic nie szkodzi, masz powód do gniewu."
+  },
+  "RNPC.Shang.CycleP06.O2b": {
+    "en": "23a23ee7",
+    "pl": "Nie możesz wybaczyć i zapomnieć?"
+  },
+  "RNPC.Shang.CycleP06.R1": {
+    "en": "22882ff7",
+    "pl": "Heh. No cóż, przecież <i>jestem</i> tygrysem, prawda? Mówi się, że tygrysi Amari są śmiali, nigdy nie zwalniają i żyją pełnią życia. Potwierdzam, że to prawda. W ojczyźnie zyskałem niemałą sławę. Nazywali mnie \"Czarnym Tygrysem\"."
+  },
+  "RNPC.Shang.CycleP06.R1a": {
+    "en": "33bfda69",
+    "pl": "Mówiono mi, że w walce poruszam się tak szybko, że widać tylko smugę. Ktoś powiedział, że wyglądam jak cień... I od tego się zaczęło."
+  },
+  "RNPC.Shang.CycleP06.R1b": {
+    "en": "3fc0a81a",
+    "pl": "Bo masz... farmę, tak? A co do mnie, mówiono mi, że w walce poruszam się tak szybko, że widać tylko smugę. Ktoś powiedział, że wyglądam jak cień... I od tego się zaczęło."
+  },
+  "RNPC.Shang.CycleP06.R2": {
+    "en": "4bab98af",
+    "pl": "To piękna kraina za mglistym Morzem Wschodnim. Byłem głową rodu Fang, po tym jak przekazał mi to miejsce ojciec. Służyłem Jadeitowej Cesarzowej.[]Żyłem i służyłem wiernie, tak jak inni panowie... Aż do władzy doszła nowa Jadeitowa Cesarzowa. Z nową cesarzową przyszedł nowy porządek. By umocnić swoją władzę, rozbiła mój ród i wszystkie pozostałe. Odebrano mi ziemie, a na <i>pokolenia</i> służby mojej rodziny napluto.[]...Hm. Przepraszam. Gdy o tym mówię, budzi się we mnie wiele gniewu."
+  },
+  "RNPC.Shang.CycleP06.R2a": {
+    "en": "d0276f64",
+    "pl": "Spoczywa na mnie ciężar honoru rodziny. To brzemię, ale muszę je nieść. Gdy wrócę do cesarstwa, będę miał moc, by przywrócić mojemu rodowi należne mu miejsce."
+  },
+  "RNPC.Shang.CycleP06.R2b": {
+    "en": "4f2a1247",
+    "pl": "W żadnym wypadku. Mam obowiązek wobec honoru rodziny. Muszę wrócić do cesarstwa z mocą, która przywróci mojemu rodowi należne mu miejsce."
+  },
+  "RNPC.Shang.CycleP07.D": {
+    "en": "762786f3",
+    "pl": "Witaj, XX. Ćwiczysz dzisiaj? A może masz inne sprawy na głowie?"
+  },
+  "RNPC.Shang.CycleP07.O1": {
+    "en": "c1e7de7f",
+    "pl": "Masz jakieś ulubione jedzenie?"
+  },
+  "RNPC.Shang.CycleP07.O1a": {
+    "en": "837e01f4",
+    "pl": "W oceanie pełno jest darmowego jedzenia, co?"
+  },
+  "RNPC.Shang.CycleP07.O1b": {
+    "en": "a2e9e931",
+    "pl": "Lubisz łowić ryby?"
+  },
+  "RNPC.Shang.CycleP07.O2": {
+    "en": "deac2ce5",
+    "pl": "Opowiedz mi o swojej załodze."
+  },
+  "RNPC.Shang.CycleP07.O2a": {
+    "en": "07c9b1de",
+    "pl": "Nie są dla ciebie ciężarem?"
+  },
+  "RNPC.Shang.CycleP07.O2b": {
+    "en": "4268eecf",
+    "pl": "Przysięgałeś ich chronić?"
+  },
+  "RNPC.Shang.CycleP07.R1": {
+    "en": "e34cb50f",
+    "pl": "Ryby! Ekhem, wybacz. To znaczy, moim ulubionym jedzeniem są <i>ryby</i>. Życie na oceanie miało dzięki temu szczególny urok. Pod dostatkiem świeżych, soczystych ryb. A poza rybami chętnie zjem każde mięso."
+  },
+  "RNPC.Shang.CycleP07.R1a": {
+    "en": "4d772905",
+    "pl": "Hm, to prawda. O ile umie się łowić. Na szczęście wszyscy moi ludzie to doświadczeni wędkarze, a na mój statek wejdą ogromne sieci."
+  },
+  "RNPC.Shang.CycleP07.R1b": {
+    "en": "52ce231c",
+    "pl": "Sam nigdy nie miałem czasu się tego nauczyć, ale na szczęście wszyscy moi ludzie to doświadczeni wędkarze. A na mój statek wejdą ogromne sieci."
+  },
+  "RNPC.Shang.CycleP07.R2": {
+    "en": "9edc0037",
+    "pl": "To moi wierni wasale i wszyscy razem dorastaliśmy. Nie mieli wielkiego doświadczenia w walce, więc gdy opuszczałem cesarstwo, zabrałem ich ze sobą jako marynarzy. Dzięki temu mogłem mieć na nich oko i pilnować, by nie wpadli w tarapaty."
+  },
+  "RNPC.Shang.CycleP07.R2a": {
+    "en": "3073cb77",
+    "pl": "Tak to widzisz, XX? Nie są \"ciężarem\", to moi przyjaciele. Chronię to, co dla mnie ważne, a więc także ich."
+  },
+  "RNPC.Shang.CycleP07.R2b": {
+    "en": "1a1c3420",
+    "pl": "Zgadza się. To moi przyjaciele, a ja chronię to, co dla mnie ważne. Właśnie dlatego potrzebna jest moc: im jestem silniejszy, tym lepiej mogę chronić."
+  },
+  "RNPC.Shang.CycleP08.D": {
+    "en": "6c94cc3c",
+    "pl": "Miło znowu cię widzieć, XX."
+  },
+  "RNPC.Shang.CycleP08.O1": {
+    "en": "8cc344ee",
+    "pl": "Jesteś szermierzem?"
+  },
+  "RNPC.Shang.CycleP08.O1a": {
+    "en": "ff14659c",
+    "pl": "Bardzo się temu poświęcasz."
+  },
+  "RNPC.Shang.CycleP08.O1b": {
+    "en": "656059c6",
+    "pl": "Nie było lepszych sposobów na spędzanie czasu?"
+  },
+  "RNPC.Shang.CycleP08.O2": {
+    "en": "a8ecb47e",
+    "pl": "Wyglądasz na człowieka wielu talentów. Co jeszcze umiesz?"
+  },
+  "RNPC.Shang.CycleP08.O2a": {
+    "en": "3df638ce",
+    "pl": "Do czego coś takiego się przydaje?"
+  },
+  "RNPC.Shang.CycleP08.O2b": {
+    "en": "10648669",
+    "pl": "Dziwna umiejętność jak na kogoś takiego jak ty..."
+  },
+  "RNPC.Shang.CycleP08.R1": {
+    "en": "ab01f222",
+    "pl": "Tak, uczyłem się sztuki miecza i opanowałem ją już w młodym wieku. Wymagało to wielu poświęceń i oddania, ale nigdy nie zboczyłem z drogi. To, co umiem dzisiaj, jest owocem tej pracy i przez całe życie było mi bezcenną pomocą."
+  },
+  "RNPC.Shang.CycleP08.R1a": {
+    "en": "cb24b47b",
+    "pl": "Dziękuję za komplement. Z całych sił oddaję się temu, na czym mi zależy. Bo jeśli się czemuś nie poświęcasz, to czy naprawdę jest dla ciebie ważne?"
+  },
+  "RNPC.Shang.CycleP08.R1b": {
+    "en": "3f926278",
+    "pl": "Kim jesteś, by mnie osądzać? Z całych sił oddaję się temu, na czym mi zależy. Bo jeśli się czemuś nie poświęcasz, to czy naprawdę jest dla ciebie ważne?"
+  },
+  "RNPC.Shang.CycleP08.R2": {
+    "en": "24bf924a",
+    "pl": "Czy znasz sztukę nasycania maną? Uczono mnie jej od dziecka, jak wielu w mojej ojczyźnie. Nie umiem rzucać zaklęć ani przywoływać magii, ale nasycanie maną było kluczem do wielu spraw życia codziennego."
+  },
+  "RNPC.Shang.CycleP08.R2ab": {
+    "en": "f2bf6757",
+    "pl": "W cesarstwie często używaliśmy magicznej rudy zwanej jadeitem. Jej moc podtrzymywała nasze społeczeństwo i zasilała narzędzia, od ulicznych lamp po cesarskie twierdze. Bez władania maną nie dało się z nią pracować."
+  },
+  "RNPC.Shang.CycleP09.D": {
+    "en": "9d9b97f1",
+    "pl": "Niewiele statków zawija do portu w Sun Haven. Słyszałem, że to miasteczko jest ośrodkiem handlu, a od strony morza prawie nie ma tu ruchu."
+  },
+  "RNPC.Shang.CycleP09.O1": {
+    "en": "1df068ab",
+    "pl": "Twój statek to chyba pierwszy ze wschodu."
+  },
+  "RNPC.Shang.CycleP09.O1a": {
+    "en": "d912284e",
+    "pl": "Czemu miałaby zamykać cały kontynent?"
+  },
+  "RNPC.Shang.CycleP09.O1b": {
+    "en": "3eedd651",
+    "pl": "To musiała być śmiała ucieczka."
+  },
+  "RNPC.Shang.CycleP09.O2": {
+    "en": "8c9c2594",
+    "pl": "A kim w ogóle jest ta \"Jadeitowa Cesarzowa\"?"
+  },
+  "RNPC.Shang.CycleP09.O2a": {
+    "en": "c7d1a081",
+    "pl": "Brzmi, jakby nowa cesarzowa była zepsuta."
+  },
+  "RNPC.Shang.CycleP09.O2b": {
+    "en": "235dca08",
+    "pl": "Musi mieć jakiś dobry powód, by tak robić."
+  },
+  "RNPC.Shang.CycleP09.R1": {
+    "en": "ea02bbe7",
+    "pl": "Dawniej statki zza Morza Wschodniego nieraz zawijały do tych brzegów. Ale Jadeitowa Cesarzowa, ta, która zastąpiła poprzednią, zamknęła granice cesarstwa i trudno teraz wjechać na kontynent czy go opuścić.[]Mojemu statkowi udało się uciec na morze dzięki szybkiemu działaniu moich ludzi i... naprawdę dużym płachtom."
+  },
+  "RNPC.Shang.CycleP09.R1a": {
+    "en": "b396725e",
+    "pl": "Nikt nie wie. Odkąd panuje ostatnia cesarzowa, wiele się w cesarstwie zmieniło. I według mnie nic na lepsze. Nie ufam władcy, który kieruje się własnym dobrem, a nie dobrem wszystkich."
+  },
+  "RNPC.Shang.CycleP09.R1b": {
+    "en": "684a6c34",
+    "pl": "Właściwie obyło się bez przygód. Szczerze mówiąc, zastanawiam się, czy nam na tę \"ucieczkę\" po prostu nie <i>pozwolono</i>. Może cesarzowa chciała się nas pozbyć. Odkąd odebrała władzę poprzedniczce, wiele się w cesarstwie zmieniło, a ja nie ufam władcy, który myśli tylko o sobie."
+  },
+  "RNPC.Shang.CycleP09.R2": {
+    "en": "d3110ad1",
+    "pl": "Jak wskazuje nazwa, Jadeitowa Cesarzowa włada Jadeitowym Cesarstwem. To tylko jedna osoba, ale na tym miejscu ma niemal pełną władzę nad ziemiami cesarstwa.[]Niewielu kiedykolwiek ją widzi. Gdy jednak po całym życiu panowania jedna ustępuje, jej miejsce zajmuje następna. I tak od zawsze istnieje Jadeitowa Cesarzowa."
+  },
+  "RNPC.Shang.CycleP09.R2a": {
+    "en": "4d91985c",
+    "pl": "Widzisz? Nawet ktoś z drugiej strony oceanu to dostrzega. Nie wątpiłem, że wystarczy ci rozumu, by to pojąć."
+  },
+  "RNPC.Shang.CycleP09.R2b": {
+    "en": "27aac3a9",
+    "pl": "Przemawia przez ciebie niewiedza. Nawet nie pochodzisz z cesarstwa, więc odtąd zachowuj takie myśli dla siebie."
+  },
+  "RNPC.Shang.CycleP10.D": {
+    "en": "b235047e",
+    "pl": "Twarz masz dziś czerwoną, XX. Ostatnio dajesz z siebie wszystko?"
+  },
+  "RNPC.Shang.CycleP10.O1": {
+    "en": "3d72cde8",
+    "pl": "Masz trochę ubłocone buty, Shangu."
+  },
+  "RNPC.Shang.CycleP10.O1a": {
+    "en": "7fac2870",
+    "pl": "Co robiłeś w koszarach?"
+  },
+  "RNPC.Shang.CycleP10.O1b": {
+    "en": "65e61fc6",
+    "pl": "Czyżbyś... ćwiczył w koszarach?"
+  },
+  "RNPC.Shang.CycleP10.O2": {
+    "en": "b50b0b51",
+    "pl": "Zwiedzasz ostatnio okolicę?"
+  },
+  "RNPC.Shang.CycleP10.O2a": {
+    "en": "b7ccd148",
+    "pl": "Broniłbyś Sun Haven?"
+  },
+  "RNPC.Shang.CycleP10.O2b": {
+    "en": "5044df5d",
+    "pl": "Mówisz, jakby cieszyło cię, że Sun Haven coś grozi."
+  },
+  "RNPC.Shang.CycleP10.R1": {
+    "en": "2a64525b",
+    "pl": "Hm? Ach, faktycznie. Plac przy koszarach bywa błotnisty, bo ciągle ktoś tam ćwiczy. Pewnie dziś trochę tego zebrałem."
+  },
+  "RNPC.Shang.CycleP10.R1a": {
+    "en": "4c311cc8",
+    "pl": "Zacząłem codziennie odwiedzać koszary. Cenię dobrą wojskową dyscyplinę. Wkrótce kapitan, silny wojownik imieniem Nathaniel, zaprosił mnie na ćwiczenia. To dobry żołnierz, świetnie włada mieczem. Znakomity partner do pojedynków."
+  },
+  "RNPC.Shang.CycleP10.R1b": {
+    "en": "c4e326c8",
+    "pl": "Zacząłem codziennie odwiedzać koszary. Cenię dobrą wojskową dyscyplinę. Wkrótce kapitan zaprosił mnie na ćwiczenia. To dobry żołnierz o silnej ręce. Znakomity partner do pojedynków."
+  },
+  "RNPC.Shang.CycleP10.R2": {
+    "en": "fe5526e9",
+    "pl": "Masz bystre oko, XX. Tak, zwiedzam lasy wokół Sun Haven. Słyszałem o mieście potworów i Demonów i na pewno się nie zawiodłem. Demony są silne. Zmierzyć się z nimi to byłoby coś."
+  },
+  "RNPC.Shang.CycleP10.R2a": {
+    "en": "47cc4f7e",
+    "pl": "A czemu nie? Gdyby Sun Haven kiedyś potrzebowało obrony, nie stałbym z boku, gdy inni walczą za mnie. W końcu wiem, jak to jest stracić dom."
+  },
+  "RNPC.Shang.CycleP10.R2b": {
+    "en": "497d42f7",
+    "pl": "Hm, tak to zabrzmiało? Przepraszam, XX. Nieszczęście Sun Haven wcale by mnie nie cieszyło. Chodzi o to, że gdyby Sun Haven kiedyś potrzebowało obrony, nie stałbym z boku, gdy inni walczą za mnie. To wbrew mojej naturze."
+  },
+  "RNPC.Shang.CycleP11.D": {
+    "en": "c568aceb",
+    "pl": "To miasteczko jest małe, ale ma w sobie skromność. I coś dziwnego, mistycznego, czego nie da się wyjaśnić."
+  },
+  "RNPC.Shang.CycleP11.O1": {
+    "en": "df7bf2df",
+    "pl": "Czyżbyś zamierzał zostać w Sun Haven?"
+  },
+  "RNPC.Shang.CycleP11.O1a": {
+    "en": "ee2e1e9e",
+    "pl": "Yyy... I żyli długo i szczęśliwie?"
+  },
+  "RNPC.Shang.CycleP11.O1b": {
+    "en": "322ec57b",
+    "pl": "To chyba byli głupi bracia."
+  },
+  "RNPC.Shang.CycleP11.O2": {
+    "en": "2080ddfb",
+    "pl": "Sun Haven przyciąga bardzo różnych ludzi."
+  },
+  "RNPC.Shang.CycleP11.O2a": {
+    "en": "7afea7be",
+    "pl": "Siła bierze się z ludzi. To razem tworzymy silną społeczność."
+  },
+  "RNPC.Shang.CycleP11.O2b": {
+    "en": "edff71fe",
+    "pl": "Sun Haven nie istnieje po to, by służyć twoim planom."
+  },
+  "RNPC.Shang.CycleP11.R1": {
+    "en": "dcdf413b",
+    "pl": "Hm. XX, odpowiem ci opowieścią. Wiele wieków temu żyło trzech braci, których ojciec wygnał za upór. Każdy z nich był potężnym wojownikiem. Pokonali wielu wrogów i stworzyli wielkie królestwa... aż te zaczęły ze sobą graniczyć.[]Walczyli ze sobą przez wiele lat, ale żaden nie zwyciężył.[] Legenda mówi, że ich królestwa stały obok siebie przez tysiące lat, jak pasmo górskie.[]Heh, dlatego w języku mojej ojczyzny znak oznaczający \"górę\" wygląda jak góra o trzech szczytach."
+  },
+  "RNPC.Shang.CycleP11.R1a": {
+    "en": "a12159a6",
+    "pl": "Nie. Walczyli aż do ostatniego tchu, który, jak to poetycko ujmują, wydali jednocześnie. Sens tej opowieści jest taki, że sprawdzianem nie są same trudności, lecz to, czy umiemy się przed nimi nie cofnąć.[]Bracia wyznaczyli sobie zadanie i dochowali mu wierności, bez względu na cenę. Hm. Wiesz, czemu ci to opowiadam, XX? Znam swoją przyszłość i swój los. Nie ma ich w Sun Haven."
+  },
+  "RNPC.Shang.CycleP11.R1b": {
+    "en": "c303b9d9",
+    "pl": "Możesz do woli potępiać ich wojny, ale prawdziwy sens tej opowieści jest taki, że sprawdzianem nie są same trudności, lecz to, czy umiemy się przed nimi nie cofnąć.[]Bracia wyznaczyli sobie zadanie i dochowali mu wierności, bez względu na cenę. Hm. Wiesz, czemu ci to opowiadam, XX? Znam swoją przyszłość i swój los. Nie ma ich w Sun Haven."
+  },
+  "RNPC.Shang.CycleP11.R2": {
+    "en": "bcbb601e",
+    "pl": "Owszem, i chciałbym zrozumieć dlaczego. Jaką moc ma to miejsce? Taka wiedza bardzo przydałaby się moim celom."
+  },
+  "RNPC.Shang.CycleP11.R2a": {
+    "en": "529b9a19",
+    "pl": "Bez wątpienia w jedności jest wielka siła. Mądrze powiedziane, jak na \"spokojne\" życie na farmie. Muszę zbadać, co czyni z Sun Haven tak zgraną społeczność."
+  },
+  "RNPC.Shang.CycleP11.R2b": {
+    "en": "9c23a59b",
+    "pl": "Hm. Rozumiem, że dla innych ta kraina to dom. Nigdy nie wykorzystałbym tego dla własnych celów. Chcę ją tylko poznać, dla własnej wiedzy. Po wszystkim, co straciłem, myślisz, że potraktowałbym tak bezdusznie czyjąś ojczyznę?"
+  },
+  "RNPC.Shang.Dating.Accept": {
+    "en": "ff07f5a2",
+    "pl": "Hm. Ciekawa propozycja. Wiem, że powinienem skupić się na czym innym, a jednak... nie umiem ci odmówić. Zgadzam się. To może się skończyć klęską, ale chyba nie boję się tego ryzyka."
+  },
+  "RNPC.Shang.Dating.Decline": {
+    "en": "f5f4b334",
+    "pl": "Nie sądzę. Mam o wiele ważniejsze sprawy niż błahe romanse.[]<i>(Shang zgodzi się z tobą chodzić, gdy zdobędziesz u niego 10 serc!)</i>"
+  },
+  "RNPC.Shang.DeclineProposal.00": {
+    "en": "cda09fec",
+    "pl": "Nie interesuje mnie coś takiego."
+  },
+  "RNPC.Shang.DeclineProposal.01": {
+    "en": "ce7b0618",
+    "pl": "Przecież... mamy już ślub, XX. Dobrze się czujesz? Odprowadzę cię do domu, chyba przyda ci się odpoczynek."
+  },
+  "RNPC.Shang.DeclineProposal.02": {
+    "en": "1c197fb0",
+    "pl": "Czy nie masz już z kimś ślubu? Ta osoba wie, że oświadczasz się innym?"
+  },
+  "RNPC.Shang.GR.Birthday.00": {
+    "en": "31f22ad6",
+    "pl": "Nie oczekuję zbyt wiele na urodziny, ale to okropny prezent, nawet jak na brak jakichkolwiek oczekiwań!"
+  },
+  "RNPC.Shang.GR.Birthday.01": {
+    "en": "d5b79aa4",
+    "pl": "Hm. Dziękuję za prezent urodzinowy."
+  },
+  "RNPC.Shang.GR.Birthday.02": {
+    "en": "378197d2",
+    "pl": "To dla mnie? Na urodziny? Dawno nie dostałem tak miłego prezentu urodzinowego... Doceniam to, XX."
+  },
+  "RNPC.Shang.GR.Birthday.03": {
+    "en": "9451374c",
+    "pl": "To dla mnie? Na urodziny? <i>Mrrr...</i>[]Hę? Och, yyy, coś mi... utknęło w gardle. Dziękuję, XX. Zawsze będę cenił ten prezent."
+  },
+  "RNPC.Shang.GR.Dislike.00": {
+    "en": "28172c27",
+    "pl": "ITEM? Hm. Marny dar, nie będę kłamał."
+  },
+  "RNPC.Shang.GR.Like.00": {
+    "en": "6957792f",
+    "pl": "ITEM. Godny dar. Dziękuję."
+  },
+  "RNPC.Shang.GR.Love.00": {
+    "en": "edf5877b",
+    "pl": "Hm, ITEM? Prawdziwie godny prezent. Dziękuję, XX."
+  },
+  "RNPC.Shang.GR.Unique.00": {
+    "en": "09ba5ddc",
+    "pl": "Hm, to ostrze wydaje się wierne. Sprawdzenie jego możliwości będzie dobrym ćwiczeniem. Dziękuję."
+  },
+  "RNPC.Shang.GR.Unique.01": {
+    "en": "9535f01b",
+    "pl": "To ostrze... Widziałem podobną broń, ale tylko... Nie. Niemożliwe... Hm. Dziękuję ci za ten miecz, XX. Rozumiem jego wartość i będę traktować go z należną mu czcią."
+  },
+  "RNPC.Shang.GR.Unique.02": {
+    "en": "b04775fe",
+    "pl": "Czy to... Placek? Pachnie... Tak, przepysznie. Muszę go mieć! Dziękuję, XX!"
+  },
+  "RNPC.Shang.GR.Unique.03": {
+    "en": "961dfd6d",
+    "pl": "Mikstura na lepszą walkę? Bardzo się przyda. Wielkie dzięki."
+  },
+  "RNPC.Shang.GR.Unique.04": {
+    "en": "edd4e7d1",
+    "pl": "Piękno tego pierścienia kryje się nie w wykonaniu, lecz w niezwykłej trwałości, którą w nim czuję. Dziękuję."
+  },
+  "RNPC.Shang.GR.Unique.05": {
+    "en": "d2452660",
+    "pl": "Hm. Dziwny, ale przydatny prezent. Dziękuję."
+  },
+  "RNPC.Shang.GR.Unique.06": {
+    "en": "ea5e08f9",
+    "pl": "Herbata? Chętnie. Dziękuję."
+  },
+  "RNPC.Shang.GR.Unique.07": {
+    "en": "46f1ae58",
+    "pl": "Miecznik?! Miau! T-to znaczy. Tak. Wygląda bardzo dobrze, bardzo dziękuję. Dziękuję. Żegnam."
+  },
+  "RNPC.Shang.GR.Unique.08": {
+    "en": "4ed4bf3f",
+    "pl": "Mleko? Ależ tak! Tak, miau! Bardzo chętnie![]...Ekhem. Dziękuję."
+  },
+  "RNPC.Shang.GR.Unique.09": {
+    "en": "556b783b",
+    "pl": "Wygląda tak delikatnie, a jest twardy jak metal. Co za... godny kwiat. Dziękuję, XX."
+  },
+  "RNPC.Shang.GR.Unique.10": {
+    "en": "8029a38a",
+    "pl": "Hm, dziwnie pachnie... Ale podobno jest bardzo zdrowy? W takim razie chętnie wezmę, dziękuję."
+  },
+  "RNPC.Shang.GR.Unique.11": {
+    "en": "2b6b4dfa",
+    "pl": "Czy ja czuję suszone liście herbaty? Ach, tak myślałem. Bardzo dziękuję."
+  },
+  "RNPC.Shang.GR.Unique.12": {
+    "en": "b8947182",
+    "pl": "Własna uprawa? Nigdy nie widziałem tak zdrowej pszenicy..."
+  },
+  "RNPC.Shang.GR.Unique.13": {
+    "en": "7a4025d5",
+    "pl": "Nie potrzebuję takich dziecinnych zabawek."
+  },
+  "RNPC.Shang.GR.Unique.14": {
+    "en": "69d25241",
+    "pl": "Hm. <i>Kszsz!</i> Co to jest? Zabierz to ode mnie!"
+  },
+  "RNPC.Shang.GR.Unique.15": {
+    "en": "cc9d8bed",
+    "pl": "Co to? Fuj! Co za okropny napój! Zabierz to ode mnie, natychmiast!"
+  },
+  "RNPC.Shang.GR.Unique.16": {
+    "en": "55a51da2",
+    "pl": "Czy wyglądam ci na chłopca? Nie potrzebuję takich bzdur."
+  },
+  "RNPC.Shang.GR.Unique.17": {
+    "en": "c590ed2b",
+    "pl": "Co to za obrzydliwa roślina? Nie chcę mieć z nią nic wspólnego."
+  },
+  "RNPC.Shang.GR.Unique.18": {
+    "en": "56d87633",
+    "pl": "...Udam, że nie próbujesz mi dać worka karmy dla zwierząt. Odsuń się."
+  },
+  "RNPC.Shang.GR.Unique.19": {
+    "en": "815cf7ee",
+    "pl": "Hm. Czyżby moja płyta nie była godna? Mój honor płacze..."
+  },
+  "RNPC.Shang.GR.Unique.20": {
+    "en": "5a9b0b68",
+    "pl": "XX? Dałem ci tę obrączkę... by przypieczętować nasze małżeństwo. Czy się pomyliłem? Czy twoja więź ze mną... nie jest tak silna jak moja z tobą?"
+  },
+  "RNPC.Shang.GR.Unique.21": {
+    "en": "457c09af",
+    "pl": "Ostrze... Rozumiem. Ciężar nawet złamanej klątwy to dla ciebie zbyt wiele. To moja wina, XX. To ja ci go narzuciłem..."
+  },
+  "RNPC.Shang.GR.Unique.22": {
+    "en": "71ebf40d",
+    "pl": "Co mi przynosisz? To... <i>KSZSZSZ!</i> Czy wiesz, co trzymasz, XX? Byłem w jałowych, wyzutych z życia krainach, pełnych ruin z tym właśnie znakiem...[]Precz z nim i z jego mroczną mocą. <i>Shang wyciąga z zanadrza ostry sztylet i błyskawicznym ruchem przecina emblemat na pół... Ze zniszczonego emblematu dobywa się słaby szept, a jego kawałki spadają na ziemię i milkną na zawsze.</i>"
+  },
+  "RNPC.Shang.GR.Unique.23": {
+    "en": "248ccd1f",
+    "pl": "Hm? Skąd masz taki naszyjnik? Widnieje na nim znak okrutnego cesarza. Byłem w jego krainie. Jest równie nieżyczliwa jak jej mieszkańcy i nie wita obcych."
+  },
+  "RNPC.Shang.GR.Unique.24": {
+    "en": "a44ba5d7",
+    "pl": "Jaka wyjątkowo soczysta ryba. Przyjęcie jej w prezencie to dla mnie zaszczyt."
+  },
+  "RNPC.Shang.GR.Unique.25": {
+    "en": "f8a45102",
+    "pl": "Ach, w mojej ojczyźnie też mamy takie pomarańcze. Dziękuję, że przypominasz mi dom."
+  },
+  "RNPC.Shang.GR.Unique.26": {
+    "en": "abe08be9",
+    "pl": "Czy to jabłko z tych stron? Jest takie soczyste i czerwone... Hm."
+  },
+  "RNPC.Shang.GR.Unique.27": {
+    "en": "d51df014",
+    "pl": "Jagoda? Zupełnie nie wygląda na zasuszoną. Takie owoce rodzą te ziemie?"
+  },
+  "RNPC.Shang.GR.Unique.28": {
+    "en": "db13e108",
+    "pl": "Węgiel rzadko mi się przydaje. Mój statek niesie wiatr, ale na pewno coś z nim zrobię. Dziękuję."
+  },
+  "RNPC.Shang.GR.Unique.29": {
+    "en": "cbb03eba",
+    "pl": "Małe trofeum z małego wroga. Następnym razem oczekuję czegoś większego."
+  },
+  "RNPC.Shang.GR.Unique.30": {
+    "en": "8a8c3c41",
+    "pl": "Kończyły nam się zapasy drewna na opał. Dziękuję za pomoc."
+  },
+  "RNPC.Shang.GR.Unique.31": {
+    "en": "f42fb761",
+    "pl": "Grzyby? Hm, jeden z moich ludzi chyba je lubi. Dziękuję."
+  },
+  "RNPC.Shang.GR.Unique.32": {
+    "en": "dfac5942",
+    "pl": "Dajesz mi kamień? To naprawdę najlepszy prezent, na jaki cię stać?"
+  },
+  "RNPC.Shang.GR.Unique.33": {
+    "en": "35904c14",
+    "pl": "Mój statek ciągle wymaga napraw. To się przyda. Dziękuję."
+  },
+  "RNPC.Shang.GR.Unique.34": {
+    "en": "4efc51e9",
+    "pl": "Na drewnianym okręcie niewiele da się wyhodować, ale może odeślę je do ojczyzny. Dziękuję."
+  },
+  "RNPC.Shang.GR.Unique.35": {
+    "en": "75408c59",
+    "pl": "Co to? Hm, pachnie ostro. Wezmę. Dziękuję."
+  },
+  "RNPC.Shang.GR.Unique.36": {
+    "en": "04e2da48",
+    "pl": "Mam hodować drzewo na statku?"
+  },
+  "RNPC.Shang.IntroOL1": {
+    "en": "6d7e38ea",
+    "pl": "Czy w tej krainie <i>wszyscy</i> są tacy irytujący? Proszę mnie zostawić."
+  },
+  "RNPC.Shang.Likes": {
+    "en": "08a45706",
+    "pl": "Adamantowy miecz, mithrilowy miecz, sunitowy miecz, gloritowy miecz, placek krzepkiej zbroi, zaawansowana mikstura ataku, zaawansowana mikstura obrony, niesamowita mikstura ataku, niesamowita mikstura obrony, adamantowy pierścień, adamantowy klucz, herbata, pożywny placek, sashimi z miecznika, stępiony miecznik, herbata wodnego smoka, herbata ognistego smoka, herbata ziemnego smoka, herbata z indiglowu, herbata z dzwonków wietrznych, herbata z brzytwołodygi, bukiet czerwonych róż i bukiet niebieskich róż"
+  },
+  "RNPC.Shang.MLP": {
+    "en": "0fefedf1",
+    "pl": "Chcesz, żebym to wypił, XX? Co to jest? Coś wydaje mi się w tym... <i>nie tak</i>. Na pewno mi to pomoże? Cóż... Skoro tak mówisz, zaufam ci.[]<i>Shang wypija miksturę... i zapomina o wszystkim, co was łączyło</i>[]Hm. Rozmawialiśmy o czymś? Co to za butelka? Cokolwiek się stało, chyba była to zupełna strata czasu..."
+  },
+  "RNPC.Shang.MLP.Married": {
+    "en": "61517861",
+    "pl": "Chcesz, żebym to wypił, XX? Co to jest? Coś wydaje mi się w tym... <i>nie tak</i>. Na pewno mi to pomoże? Cóż... Skoro tak mówisz, zaufam ci.[]<i>Shang wypija miksturę... i zapomina o całym waszym małżeństwie!</i>[]Hm. Rozmawialiśmy o czymś? Co to za butelka? I czemu mam na palcu tę obrączkę? Cokolwiek się stało, chyba była to zupełna strata czasu..."
+  },
+  "RNPC.Shang.OL.Dating1": {
+    "en": "67647b41",
+    "pl": "Ten człowiek z domu w kształcie kraba, Peter. Świetnie łowi ryby. Może nauczyłby moich ludzi lepiej wędkować."
+  },
+  "RNPC.Shang.OL.Dating2": {
+    "en": "30be4013",
+    "pl": "Czas z tobą nigdy nie jest stracony, XX."
+  },
+  "RNPC.Shang.OL.Dating3": {
+    "en": "cc28527a",
+    "pl": "Wiedziałem, że to ty nadchodzisz. Hm? Oczywiście, że znam na pamięć odgłos twoich kroków."
+  },
+  "RNPC.Shang.OL.Dating4": {
+    "en": "eafde2b4",
+    "pl": "Myślisz, że powinienem przenieść statek na twoją farmę? Hm, może nie. Byłoby dość ciasno."
+  },
+  "RNPC.Shang.OL.Dating5": {
+    "en": "a681b41f",
+    "pl": "Zawsze miło cię widzieć, kochanie."
+  },
+  "RNPC.Shang.OL.Fall1": {
+    "en": "324e0af9",
+    "pl": "Hm. Życzę ci obfitych jesiennych zbiorów."
+  },
+  "RNPC.Shang.OL.Fall2": {
+    "en": "63618841",
+    "pl": "W tej krainie liście mają jesienią niesamowite barwy."
+  },
+  "RNPC.Shang.OL.Fall3": {
+    "en": "f6e8c43b",
+    "pl": "Ćwiczenie cięć na spadających liściach to nie tylko świetny trening, ale też... dziwnie przyjemna rzecz."
+  },
+  "RNPC.Shang.OL.Fall4": {
+    "en": "5bc4d57c",
+    "pl": "Podobno w tutejszych lasach jesienią świetnie się poluje. Może czas się o tym przekonać."
+  },
+  "RNPC.Shang.OL.Fall5": {
+    "en": "8add318c",
+    "pl": "Nie, wcale nie mam ochoty wskakiwać w sterty liści. Eee, jak to nikt nie pytał? Myślałem na głos? Grr!"
+  },
+  "RNPC.Shang.OL.MarriedFall1": {
+    "en": "a0467137",
+    "pl": "Kadłub Laohu Yu obrasta pąklami. Chyba już dość długo stoimy w porcie Sun Haven..."
+  },
+  "RNPC.Shang.OL.MarriedFall2": {
+    "en": "b1114a9d",
+    "pl": "Wyglądasz dziś olśniewająco jak zawsze, kochanie. Hm, nie. Może nawet <i>bardziej</i>."
+  },
+  "RNPC.Shang.OL.MarriedFall3": {
+    "en": "34f6a54d",
+    "pl": "Nathaniel mówi, że coraz lepiej walczę szerokim mieczem. Hm. Mam nadzieję, że nie próbuje mnie tylko pocieszyć."
+  },
+  "RNPC.Shang.OL.MarriedFall4": {
+    "en": "ed45ae85",
+    "pl": "Spadające liście zawsze budzą we mnie dziwną tęsknotę, ale nigdy nie umiem powiedzieć, za czym..."
+  },
+  "RNPC.Shang.OL.MarriedFall5": {
+    "en": "deb4b502",
+    "pl": "Nie zatrzymuję cię, prawda, XX? Uwielbiam cię widywać, ale nie chcę przeszkadzać ci w pracy."
+  },
+  "RNPC.Shang.OL.MarriedSpring1": {
+    "en": "87647ae0",
+    "pl": "Trzeba ci czegoś?"
+  },
+  "RNPC.Shang.OL.MarriedSpring2": {
+    "en": "58a63cb1",
+    "pl": "Koniec końców znalazłem Błogosławieństwo, XX. Jesteś nim <i>ty</i>."
+  },
+  "RNPC.Shang.OL.MarriedSpring3": {
+    "en": "cd265521",
+    "pl": "Chodźmy na spacer po lesie, kochanie."
+  },
+  "RNPC.Shang.OL.MarriedSpring4": {
+    "en": "4935f6a7",
+    "pl": "Za każdym razem, gdy cię widzę, czuję się jak nowy człowiek. Mam nadzieję, że to nigdy nie minie."
+  },
+  "RNPC.Shang.OL.MarriedSpring5": {
+    "en": "dd1c33e1",
+    "pl": "Dużo masz dziś pracy, moje serce?"
+  },
+  "RNPC.Shang.OL.MarriedSpring6": {
+    "en": "79673a31",
+    "pl": "Jeśli czegoś ci trzeba, zawsze wystarczy poprosić."
+  },
+  "RNPC.Shang.OL.MarriedSummer1": {
+    "en": "7161b05e",
+    "pl": "Letni żar kiedyś minie, ale nasza miłość nigdy."
+  },
+  "RNPC.Shang.OL.MarriedSummer2": {
+    "en": "0e9a9f73",
+    "pl": "Nie przegrzej się, XX. Nic w naszym życiu nie jest warte przepracowania."
+  },
+  "RNPC.Shang.OL.MarriedSummer3": {
+    "en": "95125be7",
+    "pl": "Skoro mam zostać w Sun Haven do końca życia, to przynajmniej nacieszę się jego pięknym latem. Oczywiście z tobą, XX."
+  },
+  "RNPC.Shang.OL.MarriedSummer4": {
+    "en": "d18f45f1",
+    "pl": "Ty chyba nigdy nie zwalniasz, nawet w najgorętsze dni. Trudno za tobą nadążyć, kochanie."
+  },
+  "RNPC.Shang.OL.MarriedSummer5": {
+    "en": "f108c0fb",
+    "pl": "Żaden mój dzień nie jest pełny, póki cię nie zobaczę, XX."
+  },
+  "RNPC.Shang.OL.MarriedWinter1": {
+    "en": "5abb34b6",
+    "pl": "Zimno ci, kochanie? Podejdź bliżej, ogrzeję cię."
+  },
+  "RNPC.Shang.OL.MarriedWinter2": {
+    "en": "765cdf08",
+    "pl": "Od mrozu wysycha mi nos i tracę węch. Hm. Co za kłopot."
+  },
+  "RNPC.Shang.OL.MarriedWinter3": {
+    "en": "bc377c2f",
+    "pl": "Zimą można tu złowić tyle dziwnych ryb. Muszę spróbować wszystkich. Powinniśmy kiedyś powędkować razem, kochanie."
+  },
+  "RNPC.Shang.OL.MarriedWinter4": {
+    "en": "9f849ee6",
+    "pl": "Nawet tysiąc zim nie zachwieje moim oddaniem dla ciebie, XX."
+  },
+  "RNPC.Shang.OL.MarriedWinter5": {
+    "en": "2d693c47",
+    "pl": "Czuję w powietrzu nutę wiosny, ale wciąż słabą i odległą. Hm. Czyli jeszcze trochę zimy."
+  },
+  "RNPC.Shang.OL.Platonic1": {
+    "en": "dab0dd59",
+    "pl": "Wiosna rozkwita. Czuję na wietrze zapach zmian."
+  },
+  "RNPC.Shang.OL.Platonic2": {
+    "en": "a22b1eb3",
+    "pl": "Dzień dobry, XX.."
+  },
+  "RNPC.Shang.OL.Platonic3": {
+    "en": "2dd185cc",
+    "pl": "Mogę coś dla ciebie zrobić?"
+  },
+  "RNPC.Shang.OL.Platonic4": {
+    "en": "5db3322a",
+    "pl": "W tutejszych koszarach jest mnóstwo manekinów do ćwiczeń, choć bardzo szybko je tnę na kawałki."
+  },
+  "RNPC.Shang.OL.Platonic5": {
+    "en": "430cb26d",
+    "pl": "Jak ci idzie walka mieczem, XX? Może kiedyś się zmierzymy."
+  },
+  "RNPC.Shang.OL.Spring1": {
+    "en": "43a550d5",
+    "pl": "Hm, witam. Mogę w czymś pomóc czy może...?"
+  },
+  "RNPC.Shang.OL.Spring2": {
+    "en": "e7ecee17",
+    "pl": "Świerzbi mnie dłoń do miecza. Chyba niedługo muszę poćwiczyć."
+  },
+  "RNPC.Shang.OL.Spring3": {
+    "en": "54f2b90d",
+    "pl": "Kończą nam się zapasy solonego mięsa. Wyślę dziś wieczorem ludzi na polowanie."
+  },
+  "RNPC.Shang.OL.Spring4": {
+    "en": "fa8fe518",
+    "pl": "W tym miasteczku jest dość wygodnie. Jak na razie."
+  },
+  "RNPC.Shang.OL.Spring5": {
+    "en": "478be575",
+    "pl": "Stoisz mi na drodze, jeśli łaska."
+  },
+  "RNPC.Shang.OL.Spring6": {
+    "en": "b8b7cfdf",
+    "pl": "Tak?"
+  },
+  "RNPC.Shang.OL.Summer1": {
+    "en": "55712906",
+    "pl": "Letnie słońce w tej części świata jest gorące. Podoba mi się."
+  },
+  "RNPC.Shang.OL.Summer2": {
+    "en": "e8608b9d",
+    "pl": "Jak to \"czy trudno mieszkać na statku w środku lata\"? A czy trudno mieszkać na <i>farmie</i> w środku lata?"
+  },
+  "RNPC.Shang.OL.Summer3": {
+    "en": "d2c2e07c",
+    "pl": "Trening w palącym słońcu bardzo krzepi ciało i duszę."
+  },
+  "RNPC.Shang.OL.Summer4": {
+    "en": "a79658f1",
+    "pl": "Może dziś wieczorem sam usmażę sobie rybę."
+  },
+  "RNPC.Shang.OL.Summer5": {
+    "en": "46dd2911",
+    "pl": "Nie masz na farmie żadnych letnich prac?"
+  },
+  "RNPC.Shang.OL.Winter1": {
+    "en": "59a6e378",
+    "pl": "Zimą leży tu głęboki śnieg. Wszystko robi się przez niego ciche i spokojne."
+  },
+  "RNPC.Shang.OL.Winter2": {
+    "en": "5a94cf30",
+    "pl": "Na statku potrzeba więcej opału. Jutro wyślę Duizhanga z siekierą."
+  },
+  "RNPC.Shang.OL.Winter3": {
+    "en": "aad22697",
+    "pl": "Ten zimowy bezruch, jakby wszystko zamarzło w miejscu. Nie mogę tego znieść."
+  },
+  "RNPC.Shang.OL.Winter4": {
+    "en": "0efda6b5",
+    "pl": "Zima gryzie groźniej niż niejedna bestia. Ubierz się tak, by wytrzymać jej kły."
+  },
+  "RNPC.Shang.OL.Winter5": {
+    "en": "988b1777",
+    "pl": "Ta różowa kocia Amari robiła niedawno aniołki na śniegu. Hm. Jakie to... dziecinne."
+  },
+  "RNPC.Shang.GR.Unique.37": {
+    "en": "fdc97b19",
+    "pl": "Cóż za niespodziewany prezent! Pokornie przyjmuję te kwiaty, XX."
+  },
+  "RNPC.Shang.GR.Unique.38": {
+    "en": "c35810c9",
+    "pl": "Moja załoga lubi takie nakrycia głowy. Podzielę się z nimi dziś wieczorem, dziękuję."
+  },
+  "RNPC.Shang.GR.Unique.39": {
+    "en": "a88bdd1a",
+    "pl": "O wiele za duży i zbyt nieporęczny, by mi się przydał, ale moi ludzie na pewno znajdą dla niego zastosowanie. Dziękuję."
+  }
+}

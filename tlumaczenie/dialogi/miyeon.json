@@ -1,0 +1,1578 @@
+{
+  "RNPC.Miyeon.AcceptProposal": {
+    "en": "55d8d205",
+    "pl": "Ś-ślub? Oczywiście, że wezmę z tobą ślub, XX! Jestem taka, taka szczęśliwa, że pytasz. Chcę zorganizować wszystko IDEALNIE! Tak, idealnie! Nasz ślub może być idealny! Zajmę się szczegółami, a ty po prostu bądź jutro o 16:00, dobrze?"
+  },
+  "RNPC.Miyeon.Cycle00.D": {
+    "en": "d9a8f3a0",
+    "pl": "Och! T-to ty..."
+  },
+  "RNPC.Miyeon.Cycle00.O1": {
+    "en": "78a332b5",
+    "pl": "Cześć. Jestem XX, tak w ogóle. A ty masz na imię... Miyeon, prawda?"
+  },
+  "RNPC.Miyeon.Cycle00.R1": {
+    "en": "92abe300",
+    "pl": "O-och, p-przepraszam, to... No, ja... Przepraszam![]<i>Anielica robi się czerwona jak burak i z całych sił próbuje coś wykrztusić... A właściwie próbuje i nic z tego nie wychodzi.</i>"
+  },
+  "RNPC.Miyeon.Cycle01.D": {
+    "en": "0348ad1f",
+    "pl": "...O-och, c-cześć..."
+  },
+  "RNPC.Miyeon.Cycle01.O1": {
+    "en": "f74a07a8",
+    "pl": "Co cię gryzie?"
+  },
+  "RNPC.Miyeon.Cycle01.O1a": {
+    "en": "bc503dd2",
+    "pl": "Idealnie? Czemu idealnie?"
+  },
+  "RNPC.Miyeon.Cycle01.O1b": {
+    "en": "4e9ca8d8",
+    "pl": "Nie musisz być idealna."
+  },
+  "RNPC.Miyeon.Cycle01.O2a": {
+    "en": "9ad89000",
+    "pl": "Nie daj się presji, poradzisz sobie."
+  },
+  "RNPC.Miyeon.Cycle01.O2b": {
+    "en": "4d8028f2",
+    "pl": "Jesteś zbyt spięta. Naucz się trochę wyluzować."
+  },
+  "RNPC.Miyeon.Cycle01.R1": {
+    "en": "0f78449e",
+    "pl": "Przepraszam. Aż tak to widać? Na pewno tak, prawda? Ojej...[]Po prostu... przyniosłam rodzicom wstyd, bo spóźniłam się na spotkanie z Arcymaginią. A potem jeszcze potknęłam się przy lądowaniu. <i>Miało</i> być idealnie, a ja wszystko zepsułam..."
+  },
+  "RNPC.Miyeon.Cycle01.R1a": {
+    "en": "718a3bc5",
+    "pl": "Bo tego się po mnie spodziewają... Wszystko <i>musi</i> być idealne... Wszystko inne to zmarnowany wysiłek...."
+  },
+  "RNPC.Miyeon.Cycle01.R1b": {
+    "en": "ccefbf86",
+    "pl": "N-nie, to nieprawda! Wszystko <i>musi</i> być idealne... Wszystko inne to zmarnowany wysiłek...."
+  },
+  "RNPC.Miyeon.Cycle01.R2": {
+    "en": "00119b81",
+    "pl": "Dziękuję... Wszyscy bardzo miło mnie przyjęli. Chcę tylko być warta czasu, który mi poświęcają. Ale na razie chyba kiepsko mi idzie..."
+  },
+  "RNPC.Miyeon.Cycle01.R2a": {
+    "en": "89fd8942",
+    "pl": "Naprawdę? Mówisz poważnie? Lucia powiedziała mi coś podobnego, ale... gdy ty to mówisz, czuję się inaczej. D-dziękuję."
+  },
+  "RNPC.Miyeon.Cycle01.R2b": {
+    "en": "f16b8f0a",
+    "pl": "Ale... nie umiem. N-nie lekceważ tego, co myślę..."
+  },
+  "RNPC.Miyeon.Cycle02.D": {
+    "en": "6657a88a",
+    "pl": "Sun Haven to miasteczko silnych i tajemniczych energii. To bardzo ciekawe... i trochę mnie przeraża."
+  },
+  "RNPC.Miyeon.Cycle02.O1": {
+    "en": "d7380f78",
+    "pl": "Skąd ta obsesja, żeby być idealną?"
+  },
+  "RNPC.Miyeon.Cycle02.O1a": {
+    "en": "979d8680",
+    "pl": "Daj mi znać, jeśli mogę ci jakoś pomóc."
+  },
+  "RNPC.Miyeon.Cycle02.O1b": {
+    "en": "35491448",
+    "pl": "A kogo obchodzi, czego chcą rodzice?"
+  },
+  "RNPC.Miyeon.Cycle02.O2": {
+    "en": "6768c69e",
+    "pl": "Jak to tajemnicze energie? W Sun Haven?"
+  },
+  "RNPC.Miyeon.Cycle02.O2a": {
+    "en": "c1063538",
+    "pl": "Sun Haven jest o wiele skromniejsze, niż myślisz."
+  },
+  "RNPC.Miyeon.Cycle02.O2b": {
+    "en": "c5b885d0",
+    "pl": "Nie wygłupiaj się. Świetnie tu pasujesz."
+  },
+  "RNPC.Miyeon.Cycle02.R1": {
+    "en": "12f3e280",
+    "pl": "O-obsesja? Mam jakąś \"obsesję\"? P-przepraszam. Po prostu... Rodzice dużo ode mnie oczekują, a ja tylko ich zawodzę. Muszę pracować ciężej. <i>Muszę</i>."
+  },
+  "RNPC.Miyeon.Cycle02.R1a": {
+    "en": "6dffcef4",
+    "pl": "Naprawdę? Mówisz poważnie? Może... może z twoją pomocą... mogłabym...."
+  },
+  "RNPC.Miyeon.Cycle02.R1b": {
+    "en": "0114810d",
+    "pl": "...Mnie..."
+  },
+  "RNPC.Miyeon.Cycle02.R2": {
+    "en": "b43ca5a4",
+    "pl": "Mam talent do wykrywania pól magicznych. Sun Haven zupełnie mnie przytłacza... A do tego mieszka tu tylu imponujących ludzi. Nie wiem, czy ktoś taki jak ja naprawdę tu pasuje...[]Lucia jest Arcymaginią <i>i</i> przywódczynią Sun Haven, legendarnego miasteczka. Ty masz własną farmę... Każdy coś tu osiągnął albo wie, co chce robić. To naprawdę niesamowite..."
+  },
+  "RNPC.Miyeon.Cycle02.R2a": {
+    "en": "fb4b407d",
+    "pl": "Naprawdę? Poważnie?? Może nie muszę się aż tak martwić..."
+  },
+  "RNPC.Miyeon.Cycle02.R2b": {
+    "en": "2e7aa20f",
+    "pl": "O-och, naprawdę? A nie mówisz tego przypadkiem z grzeczności...?"
+  },
+  "RNPC.Miyeon.Cycle03.D": {
+    "en": "42bced14",
+    "pl": "Cześć, XX, to znowu ja. Przepraszam. Nie masz nic przeciwko rozmowie, prawda?"
+  },
+  "RNPC.Miyeon.Cycle03.O1": {
+    "en": "9a356ec0",
+    "pl": "Strasznie dużo przepraszasz."
+  },
+  "RNPC.Miyeon.Cycle03.O1a": {
+    "en": "72cc4959",
+    "pl": "Nie przeszkadzasz mi."
+  },
+  "RNPC.Miyeon.Cycle03.O1b": {
+    "en": "6cb5164f",
+    "pl": "Przeszkadza mi to twoje podejście."
+  },
+  "RNPC.Miyeon.Cycle03.O2": {
+    "en": "f72b3903",
+    "pl": "A co właściwie robisz w Sun Haven?"
+  },
+  "RNPC.Miyeon.Cycle03.O2a": {
+    "en": "a5590616",
+    "pl": "To musi być piękne miejsce."
+  },
+  "RNPC.Miyeon.Cycle03.O2b": {
+    "en": "98e34fa6",
+    "pl": "Gwiazdy? Nuda."
+  },
+  "RNPC.Miyeon.Cycle03.R1": {
+    "en": "849baf3a",
+    "pl": "P-p-przepraszam. Nie robię tego specjalnie. Po prostu... nie chcę nikomu przeszkadzać. Czasem się zastanawiam, czy nie zawracam innym głowy, gdy z nimi rozmawiam. Zawsze mają takie ważne sprawy."
+  },
+  "RNPC.Miyeon.Cycle03.R1a": {
+    "en": "e8d6f53f",
+    "pl": "Naprawdę nie? To znaczy... <i>lubisz</i> ze mną rozmawiać? To... bardzo mnie cieszy."
+  },
+  "RNPC.Miyeon.Cycle03.R1b": {
+    "en": "e8cb587d",
+    "pl": "Moje podejście...? Rozumiem... Przepraszam."
+  },
+  "RNPC.Miyeon.Cycle03.R2": {
+    "en": "38de630d",
+    "pl": "No, wiesz już, że jest tu mój ojciec. Bada magię i to praca go tu sprowadziła. Przez nią dużo podróżujemy, ale to nic. W końcu nasz dom stoi na chmurze, więc leci wszędzie tam, gdzie trzeba.[]Ale czasem tęsknię za Niebiosami, ojczyzną Aniołów. Dorastałam tam, zanim ojciec zaczął przenosić się z nami z miejsca na miejsce. W Niebiosach Anioły żyją pod bezkresnymi gwiazdami Wieczności."
+  },
+  "RNPC.Miyeon.Cycle03.R2a": {
+    "en": "32680dc5",
+    "pl": "Bo jest. Ale Sun Haven też jest cudowne! Jest jak lśniąca gwiazda, choć leży na ziemi! Och, to znaczy, nie żeby leżeć na ziemi to było coś <i>złego</i>..."
+  },
+  "RNPC.Miyeon.Cycle03.R2b": {
+    "en": "86db6ab7",
+    "pl": "Nie podobają ci się gwiazdy, XX? Przepraszam, jeśli moja ojczyzna nie spełnia twoich oczekiwań."
+  },
+  "RNPC.Miyeon.Cycle04.D": {
+    "en": "071e6d6b",
+    "pl": "Dość często na siebie wpadamy, XX. Co u ciebie dzisiaj?"
+  },
+  "RNPC.Miyeon.Cycle04.O1": {
+    "en": "d82aba19",
+    "pl": "Dobrze się bawisz w Sun Haven?"
+  },
+  "RNPC.Miyeon.Cycle04.O1a": {
+    "en": "71cdc8dc",
+    "pl": "Na pewno chce, żebyś miała tu też trochę radości."
+  },
+  "RNPC.Miyeon.Cycle04.O1b": {
+    "en": "28829df2",
+    "pl": "Nie słuchaj go. Zabaw się trochę!"
+  },
+  "RNPC.Miyeon.Cycle04.O2a": {
+    "en": "6c3b901c",
+    "pl": "W Sun Haven pełno jest osób, które chętnie nauczą cię, czego tylko chcesz."
+  },
+  "RNPC.Miyeon.Cycle04.O2b": {
+    "en": "c7cf432a",
+    "pl": "Można coś robić kiepsko. Z czasem i tak będzie ci szło lepiej."
+  },
+  "RNPC.Miyeon.Cycle04.R1": {
+    "en": "6aa247a7",
+    "pl": "W Sun Haven wszyscy są mili, ale nie miałam jeszcze zbyt wielu okazji, by robić coś dla <i>zabawy</i>. Ojciec chce, żebym... znalazła tu pracę."
+  },
+  "RNPC.Miyeon.Cycle04.R1a": {
+    "en": "8b289967",
+    "pl": "Rozumiem, czemu tak myślisz, ale... <i>nie znasz</i> mojego ojca, XX..."
+  },
+  "RNPC.Miyeon.Cycle04.R1b": {
+    "en": "feacf9a8",
+    "pl": "N-nie. To tak nie działa, XX. Gdybym po prostu zlekceważyła to, czego chce ojciec... No, przede wszystkim miałabym wielkie kłopoty..."
+  },
+  "RNPC.Miyeon.Cycle04.R2": {
+    "en": "8091763c",
+    "pl": "Rodzice nie dają mi dużo czasu na hobby, ale jest parę rzeczy, które lubię. Chyba można je tak nazwać...[]Lubię układać kwiaty. Mama nauczyła mnie kierować się znaczeniem każdego z nich, by wyszło z tego coś uporządkowanego i \"czytelnego\". Lubię też malować, ale... No, kiepsko maluję, więc rzadko to robię."
+  },
+  "RNPC.Miyeon.Cycle04.R2a": {
+    "en": "bafac012",
+    "pl": "Ludzie są tu naprawdę aż tak pomocni? Oczywiście wszyscy tak mówią... Ale najbardziej przekonuje mnie to od kogoś takiego jak ty!"
+  },
+  "RNPC.Miyeon.Cycle04.R2b": {
+    "en": "71ff1809",
+    "pl": "<i>Wiem</i>, że to prawda, ale skoro we mnie wierzysz, to może faktycznie muszę spróbować. Dziękuję, XX."
+  },
+  "RNPC.Miyeon.Cycle05.D": {
+    "en": "30fe8e29",
+    "pl": "Próbuję wybrać kwiaty, które posadzę w domu. Oczywiście najrozsądniejsze wydają się słoneczniki. Słoneczniki, Sun Haven, słońce. To takie poetyckie.... Choć myślę też o tulipanach, bo dowiedziono, że ich barwy lepiej pasują do Sun Haven..."
+  },
+  "RNPC.Miyeon.Cycle05.O1": {
+    "en": "58b8ecf7",
+    "pl": "Posadź to, co cię ucieszy."
+  },
+  "RNPC.Miyeon.Cycle05.O1a": {
+    "en": "5766b075",
+    "pl": "Jeśli cię cieszy, to jest idealnie."
+  },
+  "RNPC.Miyeon.Cycle05.O1b": {
+    "en": "7a581e7f",
+    "pl": "Za bardzo przejmujesz się tym, żeby było idealnie."
+  },
+  "RNPC.Miyeon.Cycle05.O2": {
+    "en": "569d0d1f",
+    "pl": "Chyba masz dobry humor."
+  },
+  "RNPC.Miyeon.Cycle05.O2a": {
+    "en": "4cf40ff2",
+    "pl": "No, tak właśnie działa Sun Haven."
+  },
+  "RNPC.Miyeon.Cycle05.O2b": {
+    "en": "fa05057e",
+    "pl": "Po co było wątpić w Sun Haven?"
+  },
+  "RNPC.Miyeon.Cycle05.R1": {
+    "en": "d34d671a",
+    "pl": "No... przecież najbardziej ucieszyłyby mnie idealne kwiaty. Czemu miałabym chcieć czegoś innego?"
+  },
+  "RNPC.Miyeon.Cycle05.R1a": {
+    "en": "89dd8af9",
+    "pl": "Nigdy... nigdy tak o tym nie myślałam. To bardzo ciekawe podejście, XX. Dziękuję za tę uwagę."
+  },
+  "RNPC.Miyeon.Cycle05.R1b": {
+    "en": "c5bad3bf",
+    "pl": "Nie zgadzam się... i... nie o to pytałam."
+  },
+  "RNPC.Miyeon.Cycle05.R2": {
+    "en": "516e1a98",
+    "pl": "O-och, to widać? T-to znaczy... Chyba dlatego, że w Sun Haven zaczynam czuć się <i>trochę</i> lepiej.[]<i>Nigdy</i> nie czułam, że gdzieś naprawdę pasuję, dokądkolwiek jeździła moja rodzina. Myślałam, że w Sun Haven będzie najgorzej... a zabawne, czuję, że mogłabym tu być <i>szczęśliwa</i>."
+  },
+  "RNPC.Miyeon.Cycle05.R2ab": {
+    "en": "a07c54b7",
+    "pl": "<i>Teraz</i> to wiem. Szkoda, że nie mogę cofnąć czasu i powiedzieć sobie, żeby się tak nie martwić... Na pewno wszystkich tym denerwowałam..."
+  },
+  "RNPC.Miyeon.Cycle06.D": {
+    "en": "b69f4a39",
+    "pl": "Cześć, XX! Ooch, czy ja się cała trzęsę?"
+  },
+  "RNPC.Miyeon.Cycle06.O1": {
+    "en": "0c31648a",
+    "pl": "Czemu miałabyś się trząść, Miyeon?"
+  },
+  "RNPC.Miyeon.Cycle06.O1a": {
+    "en": "2f98178b",
+    "pl": "Na pewno warto naginać dla mnie zasady?"
+  },
+  "RNPC.Miyeon.Cycle06.O1b": {
+    "en": "96c4e9d1",
+    "pl": "Chodzisz ze mną tylko dla dreszczyku emocji?"
+  },
+  "RNPC.Miyeon.Cycle06.O2": {
+    "en": "a1733362",
+    "pl": "Jak tam ostatnio w domu?"
+  },
+  "RNPC.Miyeon.Cycle06.O2a": {
+    "en": "ecf7a78e",
+    "pl": "Możemy trzymać to w tajemnicy... Na zawsze!"
+  },
+  "RNPC.Miyeon.Cycle06.O2b": {
+    "en": "c9fcdd25",
+    "pl": "Będziemy się tym martwić, gdy przyjdzie pora."
+  },
+  "RNPC.Miyeon.Cycle06.R1": {
+    "en": "680ee571",
+    "pl": "Po prostu... rodzice raczej się nie spodziewali, że będę tu z kimś chodzić. <i>Formalnie</i> nie działam wbrew ich woli, ale mam wrażenie, że naginam zasady."
+  },
+  "RNPC.Miyeon.Cycle06.R1a": {
+    "en": "0181a489",
+    "pl": "Hehe. Tak, chyba tak. Jesteś kimś naprawdę kochanym, XX. I chyba szczerze chcesz mnie poznać. Po prostu.... czuję, że tak jest dobrze."
+  },
+  "RNPC.Miyeon.Cycle06.R1b": {
+    "en": "273e63bd",
+    "pl": "Nie, XX... Nie wykorzystałabym cię w ten sposób. Przepraszam... Zrobiłam coś, przez co tak się czujesz? Powiesz mi co, proszę?"
+  },
+  "RNPC.Miyeon.Cycle06.R2": {
+    "en": "7729ab10",
+    "pl": "Yyy, no... <i>W porządku</i>. Ojciec dalej cię nie lubi i pewnie byłby bardzo zły, gdyby wiedział, że... ze sobą chodzimy..."
+  },
+  "RNPC.Miyeon.Cycle06.R2a": {
+    "en": "93e0c5c7",
+    "pl": "Nie jestem pewna, XX. Na zawsze to bardzo długo... A zresztą jeśli mamy być razem, to ojciec w końcu będzie musiał się dowiedzieć. I on, i ty musicie być w moim życiu. To nie brzmi jak coś łatwego, ale tak <i>musi</i> być..."
+  },
+  "RNPC.Miyeon.Cycle06.R2b": {
+    "en": "826bc3ec",
+    "pl": "Mówisz, jakby to było takie proste, XX. Wiem, że mogę ci ufać, ale wciąż trochę się boję... Dopilnujesz, żeby wszystko się udało, prawda?"
+  },
+  "RNPC.Miyeon.Cycle07.D": {
+    "en": "47e444c1",
+    "pl": "Och, tu jesteś, XX. Szukałam cię..."
+  },
+  "RNPC.Miyeon.Cycle07.O1": {
+    "en": "04a3b4d5",
+    "pl": "Czemu mnie szukałaś?"
+  },
+  "RNPC.Miyeon.Cycle07.O1a": {
+    "en": "8aedf139",
+    "pl": "Obserwowałaś mnie? Czemu?"
+  },
+  "RNPC.Miyeon.Cycle07.O1b": {
+    "en": "8b1ad1ee",
+    "pl": "Jest we mnie coś szczególnego czy jak?"
+  },
+  "RNPC.Miyeon.Cycle07.O2": {
+    "en": "92899eac",
+    "pl": "Ciągle się czymś martwisz, Miyeon. Podejdź do tego na większym luzie."
+  },
+  "RNPC.Miyeon.Cycle07.O2a": {
+    "en": "3a8cf52d",
+    "pl": "Nigdy nie musisz się bać, że cię nie polubię."
+  },
+  "RNPC.Miyeon.Cycle07.O2b": {
+    "en": "80809ec2",
+    "pl": "Za dużo się martwisz. To męczące."
+  },
+  "RNPC.Miyeon.Cycle07.R1": {
+    "en": "908adfcb",
+    "pl": "Bo... muszę ci coś wyznać.[]...Widzisz, XX, ja... ja...[]<i>Miyeon wyraźnie się waha, czy wyznać to, co chce ci powiedzieć, ale w końcu się przemaga.</i>[]Bo ja... <i>ja cię obserwowałam</i>. Przez cały czas, odkąd mieszkam w Sun Haven. Obserwowałam cię na farmie... Obserwowałam, jak pracujesz w miasteczku... <i>Dużo</i> cię obserwowałam..."
+  },
+  "RNPC.Miyeon.Cycle07.R1ab": {
+    "en": "c97f5cb4",
+    "pl": "N-no, obserwowałam wszystkich. Bo to, yyy... Z tego trochę słyną Anioły... prawda? Hehe... Yyy...[]Przepraszam. Czuję się, jakbym szpiegowała, ale ojciec chciał, żebym popatrzyła na pracę osób, którym w Sun Haven się powiodło, takich jak ty. Że może to mnie zachęci do ciężkiej pracy. Ale musiałam ci to wyznać... Nie mogę już tego dłużej ukrywać.[]Ty, yyy... Chyba mnie teraz nie znienawidzisz, prawda?"
+  },
+  "RNPC.Miyeon.Cycle07.R2": {
+    "en": "975fef79",
+    "pl": "Przepraszam. Ale... mogę wyznać ci coś jeszcze? Ja... tak jakby <i>nigdy</i> z nikim nie byłam. Nie wiem, czy cokolwiek robię dobrze, a potem się martwię, że robię coś źle, a potem... martwię się, że przestaniesz mnie lubić."
+  },
+  "RNPC.Miyeon.Cycle07.R2a": {
+    "en": "77b87f51",
+    "pl": "M-mam takie szczęście, że cię znam, XX. Zawsze będę to doceniać, obiecuję."
+  },
+  "RNPC.Miyeon.Cycle07.R2b": {
+    "en": "3f9c66f3",
+    "pl": "Przepraszam... Wiem, że na pewno trudno ze mną wytrzymać. Postaram się... poprawić."
+  },
+  "RNPC.Miyeon.Cycle08.D": {
+    "en": "fd26c87b",
+    "pl": "Tak sobie myślałam, XX..."
+  },
+  "RNPC.Miyeon.Cycle08.O1": {
+    "en": "92c83ec8",
+    "pl": "O czym, Miyeon?"
+  },
+  "RNPC.Miyeon.Cycle08.O1a": {
+    "en": "1272c7f8",
+    "pl": "Brzmi cudownie, Miyeon."
+  },
+  "RNPC.Miyeon.Cycle08.O1b": {
+    "en": "5c4e7b32",
+    "pl": "Mam akurat trochę pracy."
+  },
+  "RNPC.Miyeon.Cycle08.R1": {
+    "en": "043b3e38",
+    "pl": "S-skoro ze sobą chodzimy, to powinniśmy pójść na randkę...! Chciałam zapytać, czy może spotkasz się ze mną pod moim domem? Tylko my. Spędzimy razem trochę czasu. Czy to nie brzmi miło, XX?"
+  },
+  "RNPC.Miyeon.Cycle08.R1a": {
+    "en": "5ff45b69",
+    "pl": "Tak się cieszę, że tak myślisz, XX! Będzie IDEALNIE, zaufaj mi! Spotkajmy się jutro o 17:00 przed moim domem, dobrze? Nie spóźnij się!"
+  },
+  "RNPC.Miyeon.Cycle08.R1b": {
+    "en": "902ba7aa",
+    "pl": "O-och... Naprawdę? Może jeśli znajdziesz czas, przyjdziesz jutro o 17:00 pod mój dom? Zrozumiem, jeśli nie dasz rady. Ty masz dużo pracy, a ja nie..."
+  },
+  "RNPC.Miyeon.Cycle09.D": {
+    "en": "ab13b4f4",
+    "pl": "Cześć, XX. Miło cię widzieć... Kochanie!"
+  },
+  "RNPC.Miyeon.Cycle09.O1": {
+    "en": "c3ecb690",
+    "pl": "Masz dziś w sobie trochę więcej pewności."
+  },
+  "RNPC.Miyeon.Cycle09.O1a": {
+    "en": "7871c1ef",
+    "pl": "Musi się nauczyć, że masz prawo być sobą."
+  },
+  "RNPC.Miyeon.Cycle09.O1b": {
+    "en": "b4accb7d",
+    "pl": "E tam, przejdzie mu."
+  },
+  "RNPC.Miyeon.Cycle09.O2": {
+    "en": "a5e5dce1",
+    "pl": "Robisz dziś coś szczególnego?"
+  },
+  "RNPC.Miyeon.Cycle09.O2a": {
+    "en": "619acae5",
+    "pl": "Można czasem zwolnić."
+  },
+  "RNPC.Miyeon.Cycle09.O2b": {
+    "en": "fcbc324e",
+    "pl": "Nie boisz się, że wyjdziesz na lenia?"
+  },
+  "RNPC.Miyeon.Cycle09.R1": {
+    "en": "1b947550",
+    "pl": "No... powiedziałam ojcu o wszystkim. Co chcę robić, co do ciebie czuję... A on, yyy... Nie przyjął tego zbyt dobrze...[]Szczerze mówiąc, nigdy nie widziałam, żeby zrobił się tak <i>czerwony</i>. Ja... myślałam, że wybuchnie... Ale potem zupełnie ucichł i powiedział, że w porządku. Teraz się boję, że <i>naprawdę</i> ma do mnie żal."
+  },
+  "RNPC.Miyeon.Cycle09.R1ab": {
+    "en": "6a0a3c8d",
+    "pl": "Zanim cię poznałam, nawet nie wiedziałam, co to znaczy \"być sobą\". Ja... ja nie chcę tylko być <i>z</i> tobą, XX. Chcę też być <i>taka jak</i> ty. Myślisz, że mogę mieć jedno i drugie? To znaczy i rodzinę, <i>i</i> ciebie?"
+  },
+  "RNPC.Miyeon.Cycle09.R2": {
+    "en": "fb4b1625",
+    "pl": "Nie wiem... Chyba pobędę dziś trochę sama ze sobą. W Sun Haven jest cicho i spokojnie.. Mam wrażenie, że te wszystkie uczucia i zmartwienia, które zasnuły mi głowę, odpływają... Jakbym widziała wyraźniej."
+  },
+  "RNPC.Miyeon.Cycle09.R2a": {
+    "en": "e75e32b2",
+    "pl": "Dziękuję. Wiem to od ciebie już od dawna, ale dopiero niedawno naprawdę wzięłam to sobie do serca."
+  },
+  "RNPC.Miyeon.Cycle09.R2b": {
+    "en": "00548c65",
+    "pl": "Chyba nie... Po prostu chcę cieszyć się życiem i robić to, co daje mi szczęście. To chyba dobrze, XX?"
+  },
+  "RNPC.Miyeon.Cycle10.D": {
+    "en": "ce6971ee",
+    "pl": "Poleciałam dziś rano na krótki lot. Naszła mnie dziwna ochota, żeby wstać i polecieć, nie wiem czemu. Z góry zobaczyłam, jak Jun rozmawia z lekarzem z miasteczka. Cokolwiek powiedział, lekarz chyba naprawdę poczuł się lepiej.[]Wiem, że nie powinnam była podglądać... ale to chyba pasuje do mojej rodziny. To znaczy, mój ojciec był Obserwatorem."
+  },
+  "RNPC.Miyeon.Cycle10.O1": {
+    "en": "2160f5aa",
+    "pl": "Jun pomaga wielu osobom."
+  },
+  "RNPC.Miyeon.Cycle10.O1a": {
+    "en": "f3e87f2c",
+    "pl": "W terapii nie ma nic złego."
+  },
+  "RNPC.Miyeon.Cycle10.O1b": {
+    "en": "44a1af4c",
+    "pl": "Nie jesteś na terapię zbyt idealna, Miyeon."
+  },
+  "RNPC.Miyeon.Cycle10.O2": {
+    "en": "669842a2",
+    "pl": "Twój ojciec jest Obserwatorem?"
+  },
+  "RNPC.Miyeon.Cycle10.O2a": {
+    "en": "bae42284",
+    "pl": "Ma za sobą życie pełne przygód."
+  },
+  "RNPC.Miyeon.Cycle10.O2b": {
+    "en": "49c39493",
+    "pl": "Ale nudziarz."
+  },
+  "RNPC.Miyeon.Cycle10.R1": {
+    "en": "0944828c",
+    "pl": "Zawsze mi powtarzano, że jestem na to za dobra, żeby mieć problemy, które wymagałyby terapii. Przykro mi to mówić, ale jakaś część mnie zawsze widziała w terapii... coś złego. <i>Ja</i> nie powinnam jej potrzebować."
+  },
+  "RNPC.Miyeon.Cycle10.R1a": {
+    "en": "07a1f68a",
+    "pl": "Och, naprawdę? Może masz rację. Czego tu się właściwie wstydzić, XX? Muszę przemyśleć to, co dotąd sądziłam. Ostatnio często to robię, dzięki tobie..."
+  },
+  "RNPC.Miyeon.Cycle10.R1b": {
+    "en": "1ef2479f",
+    "pl": "Och, naprawdę? Czego tu się właściwie wstydzić, XX? Muszę przemyśleć to, co dotąd sądziłam. Ostatnio często to robię, dzięki tobie..."
+  },
+  "RNPC.Miyeon.Cycle10.R2": {
+    "en": "5a2748c6",
+    "pl": "Wiesz, kim są Obserwatorzy, prawda? To anielscy skrybowie, którzy patrzą na świat i go opisują.[]No, mój ojciec <i>był</i> jednym z nich. Chciał, żebym <i>ja</i> też została Obserwatorką. Ale potem przyjął posadę profesora Wielkiej Akademii w Wielkim Mieście."
+  },
+  "RNPC.Miyeon.Cycle10.R2a": {
+    "en": "3b7206eb",
+    "pl": "Tak... Ma. Gdy byłam małą dziewczynką, był dla mnie ogromnym wzorem. Potem podrosłam, a on zaczął <i>wymagać</i> ode mnie sukcesów..."
+  },
+  "RNPC.Miyeon.Cycle10.R2b": {
+    "en": "bf867ec1",
+    "pl": "Można o moim ojcu mówić różne rzeczy, ale na pewno nie jest \"nudny\". To było bardzo niegrzeczne, XX..."
+  },
+  "RNPC.Miyeon.Cycle11.O1": {
+    "en": "bcf6d31d",
+    "pl": "Hej, Miyeon. Co słychać?"
+  },
+  "RNPC.Miyeon.Cycle11.O1a": {
+    "en": "2ba18ae9",
+    "pl": "Oczywiście. Powiedz tylko gdzie i kiedy."
+  },
+  "RNPC.Miyeon.Cycle11.O1b": {
+    "en": "3163df66",
+    "pl": "No... jeśli nie będę mieć nic innego do roboty, to może."
+  },
+  "RNPC.Miyeon.Cycle11.R1": {
+    "en": "3f24fc21",
+    "pl": "Ostatnio <i>dużo</i> myślę. O tobie i o mnie. O mojej przyszłości... Chcę o tym z tobą porozmawiać, tylko nie tu i nie teraz. Pójdziesz ze mną na randkę, XX? Tam lepiej wyjaśnię, co mi chodzi po głowie.[]...Może nie <i>idealnie</i>, ale lepiej. To... co ty na to?"
+  },
+  "RNPC.Miyeon.Cycle11.R1a": {
+    "en": "e5b4e45d",
+    "pl": "Świetnie! Tak się cieszę, XX! Spotkajmy się jutro o 20:00 przed moim domem. Będę czekać!"
+  },
+  "RNPC.Miyeon.Cycle11.R1b": {
+    "en": "e0e172b5",
+    "pl": "Och. Dobrze... Przykro mi, że masz tyle pracy. Może gdyby coś się zmieniło, przyjdziesz pod mój dom, jutro o 20:00? Będę czekać, ale zrozumiem, jeśli nie dasz rady."
+  },
+  "RNPC.Miyeon.Cycle12.D": {
+    "en": "188b1a2b",
+    "pl": "XX! Właśnie miałam cię szukać! Chcę ci coś dać."
+  },
+  "RNPC.Miyeon.Cycle12.O1": {
+    "en": "0b12ba39",
+    "pl": "Co to jest?"
+  },
+  "RNPC.Miyeon.Cycle12.O1a": {
+    "en": "aacc4b43",
+    "pl": "Ale to wygląda na... cenne."
+  },
+  "RNPC.Miyeon.Cycle12.O1b": {
+    "en": "8c042996",
+    "pl": "Zaparzę w tym taką herbatę, że hej."
+  },
+  "RNPC.Miyeon.Cycle12.R1": {
+    "en": "4979e34c",
+    "pl": "To mój imbryk! Jest z gwiezdnego kryształu, więc jest bardzo wyjątkowy. Parzę w nim herbatę z moroszki, a ta, jak może wiesz, parzy się <i>bardzo</i> długo. Ale to nic! Już go nie potrzebuję, bo skończyłam z parzeniem herbaty z moroszki.[]Naprawdę nic nie szkodzi. Parzenie tej herbaty to zbyt dużo pracy i trudno zrobić ją dobrze. A poza tym... nie powinnam liczyć na to, że jakaś herbata naprawi stosunki między tobą a rodzicami. To było bardzo niedojrzałe, prawda?[]Chcę, żeby był twój, XX. Powinien trafić do kogoś, kto umie dbać o kruche rzeczy."
+  },
+  "RNPC.Miyeon.Cycle12.R1a": {
+    "en": "f76cbece",
+    "pl": "N-no, bo jest! Ale znam cię. Ufam, że będzie u ciebie bezpieczny. Chyba nikomu nie ufam teraz bardziej niż tobie, XX."
+  },
+  "RNPC.Miyeon.Cycle12.R1b": {
+    "en": "2d569daf",
+    "pl": "O nie, nie rób tego! Trzeba dokładnie wiedzieć, jak go podgrzewać, bo inaczej... tak jakby <i>wybuchnie</i>. I zostanie z niego gwiezdny pył. Nie oczekuję, że kiedykolwiek zaparzysz w nim herbatę, ale ufam, że będzie u ciebie bezpieczny. Chyba nikomu nie ufam teraz bardziej niż tobie, XX."
+  },
+  "RNPC.Miyeon.Cycle13.D": {
+    "en": "c11945df",
+    "pl": "<i>*Ech*</i>."
+  },
+  "RNPC.Miyeon.Cycle13.O1a": {
+    "en": "05e5514f",
+    "pl": "Od początku czuję, że jest w tobie więcej, niż widać."
+  },
+  "RNPC.Miyeon.Cycle13.O1b": {
+    "en": "490269b5",
+    "pl": "Hej, jesteś uroczą Anielicą. Jak tu się oprzeć?"
+  },
+  "RNPC.Miyeon.Cycle13.O2": {
+    "en": "e983865b",
+    "pl": "Twoja aureola strasznie dziś... lśni."
+  },
+  "RNPC.Miyeon.Cycle13.O2a": {
+    "en": "5cf491cf",
+    "pl": "Chcę, żeby twoja aureola lśniła jak słońce."
+  },
+  "RNPC.Miyeon.Cycle13.O2b": {
+    "en": "07adbf4c",
+    "pl": "Czyli każdy widzi, jak się czujesz? To wkurzające."
+  },
+  "RNPC.Miyeon.Cycle13.R1": {
+    "en": "68cfeb4a",
+    "pl": "Och, to tylko... No...[]Po prostu myślałam o dniu naszego pierwszego spotkania. Byłam pewna, że zrobiłam z siebie straszną idiotkę, a mimo to mogłam z tobą porozmawiać... Nigdy nie przypuszczałam, że będę tyle dla ciebie znaczyć, XX."
+  },
+  "RNPC.Miyeon.Cycle13.R1a": {
+    "en": "b35d5091",
+    "pl": "Cieszę się, że to widzisz. Mnie było trudno to dostrzec, więc teraz mam u ciebie dług... Na całe życie, XX."
+  },
+  "RNPC.Miyeon.Cycle13.R1b": {
+    "en": "58d3ffcf",
+    "pl": "Och, serio?! Nie, nie mów tak! C-czy to, jak się potknęłam i wywaliłam, <i>naprawdę</i> było takie urocze, XX? Mam szczęście, że masz mnie za uroczą..."
+  },
+  "RNPC.Miyeon.Cycle13.R2": {
+    "en": "ef43a30e",
+    "pl": "Aż tak to widać? To dlatego, że od... wielu lat nie czułam się tak dobrze...[]Yyy, już wyjaśniam. No więc Anioły mają aureole, tak? Gdy Anioł źle się czuje albo jest smutny, jego aureola świeci słabiej. ...A gdy czuje się dobrze, świeci mocniej."
+  },
+  "RNPC.Miyeon.Cycle13.R2a": {
+    "en": "cb0e8396",
+    "pl": "Ch-chyba tak będzie, jeśli ze mną zostaniesz, XX. Och! C-czy właśnie trochę pojaśniała?"
+  },
+  "RNPC.Miyeon.Cycle13.R2b": {
+    "en": "d8fca140",
+    "pl": "Nie sądzę, żeby to było wkurzające... To właściwie przydatne. Nie spodziewałam się, że tak myślisz o aureolach..."
+  },
+  "RNPC.Miyeon.Cycle14.D": {
+    "en": "b47aa5ad",
+    "pl": "Chciałam zapytać cię o coś jeszcze, XX. Jeśli masz chwilę..."
+  },
+  "RNPC.Miyeon.Cycle14.O1": {
+    "en": "b74dfa96",
+    "pl": "O co chodzi, Miyeon?"
+  },
+  "RNPC.Miyeon.Cycle14.O1a": {
+    "en": "b89be208",
+    "pl": "Przecież wiesz, że mi to nie przeszkadza."
+  },
+  "RNPC.Miyeon.Cycle14.O1b": {
+    "en": "6742b4a1",
+    "pl": "Zamierzasz już zawsze być bezrobotnym obibokiem?"
+  },
+  "RNPC.Miyeon.Cycle14.O2": {
+    "en": "04534c3b",
+    "pl": "Czy masz na szacie... ziemię?"
+  },
+  "RNPC.Miyeon.Cycle14.O2a": {
+    "en": "e8663fbc",
+    "pl": "A co z tą ziemią na szacie?"
+  },
+  "RNPC.Miyeon.Cycle14.O2b": {
+    "en": "cea62b24",
+    "pl": "I nie przeszkadza ci, że się ubrudziłaś?"
+  },
+  "RNPC.Miyeon.Cycle14.R1": {
+    "en": "95ce6721",
+    "pl": "Dalej nie wiem, co chcę robić. To znaczy, w <i>p-pracy</i>. Wiem, że dajesz mi tyle czasu, ile potrzebuję, ale co będzie, jeśli niczego nie wybiorę? Jeśli nie osiągnę sukcesu i nie będę mieć własnej piekarni... ani szpitala, ani sklepu ogrodniczego?"
+  },
+  "RNPC.Miyeon.Cycle14.R1a": {
+    "en": "8d0ce504",
+    "pl": "W-wiem. Po prostu trochę się martwiłam. Dziękuję, że dajesz mi tyle czasu. Ja po prostu... nigdy nie znałam miłości, która byłaby tak... <i>bezwarunkowa</i>."
+  },
+  "RNPC.Miyeon.Cycle14.R1b": {
+    "en": "0a46f04d",
+    "pl": "N-nie... chyba nie? Ale gdybym nie znalazła pracy, byłabym dla ciebie \"obibokiem\"? Przepraszam..."
+  },
+  "RNPC.Miyeon.Cycle14.R2": {
+    "en": "30149ddd",
+    "pl": "Och... Yyy, tak. No, rozmawiałam niedawno z Catherine. Ona... pozwoliła mi zerwać trochę kwiatów z jej ogrodu, do kompozycji. Nigdy wcześniej nie zauważyłam, ale ma bardzo, bardzo dobrą energię. I zebrałam cudowne kwiaty."
+  },
+  "RNPC.Miyeon.Cycle14.R2a": {
+    "en": "3ff4379e",
+    "pl": "Yyy... Nie wiem? Ch-chyba uznałam, że moje szczęście jest ważniejsze niż idealnie czysta szata?"
+  },
+  "RNPC.Miyeon.Cycle14.R2b": {
+    "en": "a26b5ab0",
+    "pl": "Yyy... No, chyba nie, co? Ch-chyba uznałam, że moje szczęście jest ważniejsze niż idealnie czysta szata?"
+  },
+  "RNPC.Miyeon.Cycle15.D": {
+    "en": "0e51a3d1",
+    "pl": "Nie do wiary, jak dobrze się ostatnio czuję. Przestałam się martwić o to, co będzie, a mimo to mam wrażenie, że wszystko się układa."
+  },
+  "RNPC.Miyeon.Cycle15.O1": {
+    "en": "f9139ba8",
+    "pl": "Mówisz tak, jakbyś czuła się wolna."
+  },
+  "RNPC.Miyeon.Cycle15.O1a": {
+    "en": "0fbdab2a",
+    "pl": "Cieszy mnie twoje szczęście."
+  },
+  "RNPC.Miyeon.Cycle15.O1b": {
+    "en": "05e14c2a",
+    "pl": "Czyli wreszcie koniec z tym wariactwem?"
+  },
+  "RNPC.Miyeon.Cycle15.O2": {
+    "en": "bcaf178d",
+    "pl": "Jesteś ze mną szczęśliwa, Miyeon?"
+  },
+  "RNPC.Miyeon.Cycle15.O2a": {
+    "en": "14788a26",
+    "pl": "Nigdy nie musisz przestawać, Miyeon."
+  },
+  "RNPC.Miyeon.Cycle15.O2b": {
+    "en": "9716ba9e",
+    "pl": "No, jest na to pewien sposób..."
+  },
+  "RNPC.Miyeon.Cycle15.R1": {
+    "en": "82642e3a",
+    "pl": "To dobre słowo, tak. Dużo o wszystkim myślałam. Może i nie robię tego, czego chce ojciec, ale jestem... szczęśliwa. Odkrywam, co w życiu ważne, i że to nie koniec świata.[]Ojciec... on naprawdę się <i>cieszy</i> moim szczęściem. Mama też. Powiedział, że nie widział mnie takiej, odkąd byłam małą dziewczynką. Myślałam, że zależy im tylko na moich sukcesach... Cieszę się, że się myliłam."
+  },
+  "RNPC.Miyeon.Cycle15.R1a": {
+    "en": "cbc57c35",
+    "pl": "Czyli szczęścia mamy pod dostatkiem! I od tego jestem jeszcze szczęśliwsza! Chyba jestem jak lustro..?"
+  },
+  "RNPC.Miyeon.Cycle15.R1b": {
+    "en": "54ecab77",
+    "pl": "Nie byłam \"wariatką\", XX. To było... naprawdę bardzo niemiłe."
+  },
+  "RNPC.Miyeon.Cycle15.R2": {
+    "en": "dbae4fed",
+    "pl": "Tak. Jestem z tobą szczęśliwsza niż kiedykolwiek i gdziekolwiek. Ja... szczerze mówiąc, nie chcę, żeby to uczucie kiedykolwiek <i>minęło</i>."
+  },
+  "RNPC.Miyeon.Cycle15.R2a": {
+    "en": "850ce1cb",
+    "pl": "Co masz na myśli, XX? Mówisz o ślubie? ...Z tobą mogłabym być na to gotowa. To znaczy, jeśli i ty tego chcesz. A chcesz? Ooch, nie, nie mów mi! Zaraz się zarumienię! C-czy to się dzieje naprawdę?!"
+  },
+  "RNPC.Miyeon.Cycle15.R2b": {
+    "en": "e99734b0",
+    "pl": "Co masz na myśli, XX? M-mówisz o ślubie? ...Z tobą mogłabym być na to gotowa. To znaczy, jeśli i ty tego chcesz. A chcesz? Ooch, nie, nie mów mi! Zaraz się zarumienię! C-czy to się dzieje naprawdę?!"
+  },
+  "RNPC.Miyeon.Cycle16.D": {
+    "en": "04fb298d",
+    "pl": "Witaj, moja miłości! Uwielbiam to mówić. Jesteś moją miłością, moja miłości! Kocham cię. Hihi, małżeństwo jest fajne."
+  },
+  "RNPC.Miyeon.Cycle16.O1": {
+    "en": "17168b16",
+    "pl": "Ja ciebie też kocham, moja miłości."
+  },
+  "RNPC.Miyeon.Cycle16.O1a": {
+    "en": "002cba15",
+    "pl": "No, trzeba było!"
+  },
+  "RNPC.Miyeon.Cycle16.O1b": {
+    "en": "bc2baf7b",
+    "pl": "Lata temu nawet mnie nie znałaś..."
+  },
+  "RNPC.Miyeon.Cycle16.O2": {
+    "en": "05620cdf",
+    "pl": "Czy małżeństwo jest tak idealne, jak myślałaś?"
+  },
+  "RNPC.Miyeon.Cycle16.O2a": {
+    "en": "fc894b04",
+    "pl": "Naprawdę? A gdzie ten ktoś jest?"
+  },
+  "RNPC.Miyeon.Cycle16.O2b": {
+    "en": "19eb57f3",
+    "pl": "A ja mam to samo z tobą."
+  },
+  "RNPC.Miyeon.Cycle16.R1": {
+    "en": "7b2f1c3c",
+    "pl": "Widzisz! Fajne, prawda? Czuję w sobie tyle życia i energii, że chcę, by każdy wiedział, co do ciebie czuję. Trzeba było wziąć ten ślub lata temu!"
+  },
+  "RNPC.Miyeon.Cycle16.R1a": {
+    "en": "8232c9d9",
+    "pl": "No, wtedy nawet cię nie znałam! Ale to nic. Musimy po prostu nadrobić stracony czas, prawda?"
+  },
+  "RNPC.Miyeon.Cycle16.R1b": {
+    "en": "eba20ad1",
+    "pl": "O-och, tylko żartowałam. Przepraszam, jeśli to było niejasne..."
+  },
+  "RNPC.Miyeon.Cycle16.R2": {
+    "en": "39838f01",
+    "pl": "No, nic nie jest <i>idealne</i>, ale... chyba bliżej ideału już się nie da! Hehe. Wreszcie znalazłam kogoś wyjątkowego, przy kim jestem szczęśliwa."
+  },
+  "RNPC.Miyeon.Cycle16.R2a": {
+    "en": "14d6b486",
+    "pl": "Stoi tuż przede mną. Możesz tę osobę znać, bo to <i>ty</i>, hehehe!"
+  },
+  "RNPC.Miyeon.Cycle16.R2b": {
+    "en": "cfa06344",
+    "pl": "Obiecuję, że zawsze będzie ci ze mną dobrze, XX. P-postaram się, jak tylko umiem, zasłużyć na szczęście, które mi dajesz! Obiecuję!"
+  },
+  "RNPC.Miyeon.Cycle17.D": {
+    "en": "d8ef261d",
+    "pl": "Może będę tęsknić za podróżami z rodziną, ale nie będę żałować, że zostałam w Sun Haven."
+  },
+  "RNPC.Miyeon.Cycle17.O1": {
+    "en": "016b05a2",
+    "pl": "Kiedy twoja rodzina wyjeżdża?"
+  },
+  "RNPC.Miyeon.Cycle17.O1a": {
+    "en": "8a7127b3",
+    "pl": "Wizyta u teściów... Nie mogę się doczekać!"
+  },
+  "RNPC.Miyeon.Cycle17.O1b": {
+    "en": "e126fdcd",
+    "pl": "Wizyta u teściów? Brzmi okropnie."
+  },
+  "RNPC.Miyeon.Cycle17.O2": {
+    "en": "4799c8c9",
+    "pl": "W samym Sun Haven jest mnóstwo do odkrycia."
+  },
+  "RNPC.Miyeon.Cycle17.O2a": {
+    "en": "94343d24",
+    "pl": "Oczywiście, kochanie. Oprowadzę cię osobiście!"
+  },
+  "RNPC.Miyeon.Cycle17.O2b": {
+    "en": "88f3bedb",
+    "pl": "To może kopalnia?"
+  },
+  "RNPC.Miyeon.Cycle17.R1": {
+    "en": "516aa47a",
+    "pl": "Gdy ojciec skończy tu swoje badania. Ale to może jeszcze długo potrwać, więc na razie nie boję się, że zatęsknię. Nacieszę się czasem z nimi, a gdy wyjadą, zawsze możemy ich odwiedzić, prawda?"
+  },
+  "RNPC.Miyeon.Cycle17.R1a": {
+    "en": "c9fd5983",
+    "pl": "Naprawdę tak myślisz, XX? Tak się cieszę, że po naszym ślubie dogadujesz się z moimi rodzicami! Jestem przez to taka szczęśliwa! Hej, czemu się tak uśmiechasz? To <i>nie była</i> ironia, prawda? ...Prawda?!"
+  },
+  "RNPC.Miyeon.Cycle17.R1b": {
+    "en": "9a58c1de",
+    "pl": "Nie ma powodu, żeby mówić tak niegrzecznie, XX. Mama i ojciec naprawdę się do ciebie przekonali. Bądź milej, proszę?"
+  },
+  "RNPC.Miyeon.Cycle17.R2": {
+    "en": "54ba8cf1",
+    "pl": "To prawda. Sun Haven jest takie małe, a ja ledwo zaczęłam poznawać wszystko, co można tu robić. Pokażesz mi kiedyś te niesamowite miejsca, XX? Byłoby mi lżej, gdybym mogła... trzymać cię za rękę."
+  },
+  "RNPC.Miyeon.Cycle17.R2a": {
+    "en": "1db0a230",
+    "pl": "Nigdy nie zapomnę, jakie mam szczęście, że cię mam, XX. Z tobą jako przewodnikiem świat będzie o wiele bardziej magiczny."
+  },
+  "RNPC.Miyeon.Cycle17.R2b": {
+    "en": "95440dda",
+    "pl": "Och, yyy... Może coś mniej strasznego? Na przykład... M-może najpierw poznajmy lepiej plażę? Może spróbowałabym nauczyć się łowić ryby?"
+  },
+  "RNPC.Miyeon.Cycle18.D": {
+    "en": "86d8f85f",
+    "pl": "Ostatnio częściej rozmawiam z ludźmi w Sun Haven. Miło poznawać mieszkańców, zwłaszcza odkąd nie muszę się martwić, czy wydaję się idealna.."
+  },
+  "RNPC.Miyeon.Cycle18.O1": {
+    "en": "7527f312",
+    "pl": "Kogo już tu poznałaś?"
+  },
+  "RNPC.Miyeon.Cycle18.O1a": {
+    "en": "88cd94c3",
+    "pl": "Niech zgadnę, Poda i Karę?"
+  },
+  "RNPC.Miyeon.Cycle18.O1b": {
+    "en": "40cce6b8",
+    "pl": "Idealnie wpasujesz się w Sun Haven."
+  },
+  "RNPC.Miyeon.Cycle18.O2": {
+    "en": "3724bc30",
+    "pl": "Myślisz o spotkaniu z Eliosem?"
+  },
+  "RNPC.Miyeon.Cycle18.O2a": {
+    "en": "d75d28ba",
+    "pl": "Masz na to tyle czasu, ile zechcesz, Miyeon."
+  },
+  "RNPC.Miyeon.Cycle18.O2b": {
+    "en": "b1baf35f",
+    "pl": "Nie każe się czekać wielkim gadającym smokom."
+  },
+  "RNPC.Miyeon.Cycle18.R1": {
+    "en": "0c405abf",
+    "pl": "Taką cudowną kobietę i jej uroczego synka. Zrobiłam dla nich cud, byli tacy kochani! Chłopiec próbował mi nawet zapłacić liśćmi."
+  },
+  "RNPC.Miyeon.Cycle18.R1a": {
+    "en": "c02c954a",
+    "pl": "Tak, tak mieli na imię! Chyba znasz w Sun Haven mnóstwo osób... a może i całe miasteczko. Kara powiedziała mi, że jestem dla ciebie idealną żoną. Więc zaczęłam się rumienić. A ją to rozśmieszyło... i wtedy zarumieniłam się jeszcze bardziej."
+  },
+  "RNPC.Miyeon.Cycle18.R1b": {
+    "en": "037a4461",
+    "pl": "Zabawne, że to mówisz. Kara, mama chłopca, powiedziała mi, że jestem dla ciebie idealną żoną. Więc zaczęłam się rumienić. A ją to rozśmieszyło... i wtedy zarumieniłam się jeszcze bardziej."
+  },
+  "RNPC.Miyeon.Cycle18.R2": {
+    "en": "014b6480",
+    "pl": "Lucia powiedziała mi, że jeśli mam zostać w Sun Haven, powinnam spotkać się ze Smokiem Słońca. Dużo czytałam o Eliosie i jego historii, więc wiem, jaki jest wspaniały i ważny. Ale... chyba trochę poczekam. Po co się spieszyć?"
+  },
+  "RNPC.Miyeon.Cycle18.R2a": {
+    "en": "e2e75633",
+    "pl": "...Dziękuję, XX. Żyć we własnym tempie to... naprawdę niesamowite uczucie. Któregoś dnia pójdę do Eliosa, ale dopiero gdy będę gotowa. Wiem, że do tego czasu wszyscy będziecie cierpliwi: ty, Lucia, <i>i</i> Elios na pewno też."
+  },
+  "RNPC.Miyeon.Cycle18.R2b": {
+    "en": "7f68dd01",
+    "pl": "Dopiero zaczęłam żyć we własnym tempie, XX. Myślałam, że też tego chcesz? Czemu teraz mnie popędzasz?"
+  },
+  "RNPC.Miyeon.Cycle19.D": {
+    "en": "320720f4",
+    "pl": "XX... Odkąd mamy ślub za sobą, moje życie jest takie idealne. I myślę sobie, że może... Może otworzylibyśmy je na własne dziecko? Wiem, że <i>ty</i> dasz sobie radę z dzieckiem.. ale ciekawe, czy ja też?"
+  },
+  "RNPC.Miyeon.Cycle19.R1": {
+    "en": "38502261",
+    "pl": "No, skoro mam twoje wsparcie, to mogę wszystko, prawda? Będziemy idealnymi rodzicami!"
+  },
+  "RNPC.Miyeon.Cycle19.R2": {
+    "en": "1b2cc248",
+    "pl": "N-nic nie szkodzi, XX. Nie zrobiłam ci przykrości tym pytaniem, prawda? Kocham cię ponad wszystko i nic się nie stanie, jeśli nie chcesz dzieci. Po prostu chciałam zapytać..."
+  },
+  "RNPC.Miyeon.CycleP06.D": {
+    "en": "7beb4dbe",
+    "pl": "...Cześć, XX... Hm? N-nie, nie martw się o mnie. Nic mi nie jest, naprawdę..."
+  },
+  "RNPC.Miyeon.CycleP06.O1": {
+    "en": "a742290c",
+    "pl": "Nie wyglądasz, jakby nic ci nie było."
+  },
+  "RNPC.Miyeon.CycleP06.O1a": {
+    "en": "6b557e7e",
+    "pl": "Naprawdę się z nimi zgadzasz?"
+  },
+  "RNPC.Miyeon.CycleP06.O1b": {
+    "en": "2ef4e1f4",
+    "pl": "Czyli nie będziesz już ze mną rozmawiać?"
+  },
+  "RNPC.Miyeon.CycleP06.O2": {
+    "en": "c673c60e",
+    "pl": "A co do twojego taty..."
+  },
+  "RNPC.Miyeon.CycleP06.O2a": {
+    "en": "2fc40d69",
+    "pl": "Tata powinien cię doceniać taką, jaka jesteś."
+  },
+  "RNPC.Miyeon.CycleP06.O2b": {
+    "en": "c4d13847",
+    "pl": "Twój tata to straszny burak."
+  },
+  "RNPC.Miyeon.CycleP06.R1": {
+    "en": "3d4472e3",
+    "pl": "Nie, naprawdę wszystko w porządku. Ojciec jest dla mnie ostatnio trochę surowy, ale tylko dlatego, że on i mama chcą mojego sukcesu. Mają rację, za dużo czasu marnuję na błahostki...[]Powiedział, że nie powinnam już z tobą rozmawiać, ale... lubię cię, XX..."
+  },
+  "RNPC.Miyeon.CycleP06.R1ab": {
+    "en": "97b6c3d4",
+    "pl": "Opiekują się mną całe życie... To moja mama i mój ojciec. Jak mam się z nimi kłócić? Ale... nie chcę przestać z tobą rozmawiać. Może... Może nie muszą wiedzieć, że dalej rozmawiamy? O nie... Teraz jestem nieposłuszna wobec rodziców!"
+  },
+  "RNPC.Miyeon.CycleP06.R2": {
+    "en": "a41cb043",
+    "pl": "...On nie jest złym ojcem, XX. Jest bardzo surowy, ale to <i>moja</i> wina, że ciągle mi się nie udaje. Próbował znaleźć mi pracę, ale do niczego się nie nadaję. A do tego jestem ich najstarszym dzieckiem..."
+  },
+  "RNPC.Miyeon.CycleP06.R2a": {
+    "en": "0e6cbcb6",
+    "pl": "Myślisz, że kiedyś może tak <i>być</i>? Byłabym... bardzo szczęśliwa."
+  },
+  "RNPC.Miyeon.CycleP06.R2b": {
+    "en": "e1cf0377",
+    "pl": "Wiem, co pewnie o nim myślisz, ale proszę... nie obrażaj mojego ojca."
+  },
+  "RNPC.Miyeon.CycleP07.D": {
+    "en": "41396e1d",
+    "pl": "Widziałam dziś, jak Jun maluje. Robił mnóstwo błędów, ale ani razu nie przerwał. Szczerze mówiąc, nie rozumiem."
+  },
+  "RNPC.Miyeon.CycleP07.O1": {
+    "en": "b701dbc6",
+    "pl": "Czemu obraz Juna miałby być idealny?"
+  },
+  "RNPC.Miyeon.CycleP07.O1a": {
+    "en": "6db9e30f",
+    "pl": "Jun wie, co robi."
+  },
+  "RNPC.Miyeon.CycleP07.O1b": {
+    "en": "61610725",
+    "pl": "Malowanie jest trudniejsze, niż się zdaje."
+  },
+  "RNPC.Miyeon.CycleP07.O2": {
+    "en": "f1b45a65",
+    "pl": "Czyli masz młodszego brata?"
+  },
+  "RNPC.Miyeon.CycleP07.O2a": {
+    "en": "ab281fe3",
+    "pl": "To chyba zabawny dzieciak."
+  },
+  "RNPC.Miyeon.CycleP07.O2b": {
+    "en": "30fc54ea",
+    "pl": "Widać, że bardzo ci na nim zależy."
+  },
+  "RNPC.Miyeon.CycleP07.R1": {
+    "en": "c0b1bc5e",
+    "pl": "Po co malować obraz, jeśli robi się błędy? Nie opowie wtedy właściwej historii i nie będzie wiadomo, co chciało się przekazać. To po prostu nie ma sensu."
+  },
+  "RNPC.Miyeon.CycleP07.R1a": {
+    "en": "fd1747e4",
+    "pl": "To znaczy, że umie wykorzystać te błędy? Nie wiedziałam, że tak można... Dziękuję za tę uwagę, XX."
+  },
+  "RNPC.Miyeon.CycleP07.R1b": {
+    "en": "d10fdeed",
+    "pl": "Nie powiedziałam, że to łatwe. Wręcz przeciwnie. Proszę, nie przekręcaj moich słów."
+  },
+  "RNPC.Miyeon.CycleP07.R2": {
+    "en": "0b8f693c",
+    "pl": "Ach, tak. To Shin! Na szczęście rodzice nie są dla niego tak surowi, jak byli dla mnie w jego wieku. Chcę, żeby w dzieciństwie dobrze się bawił i cieszył życiem... Jest zbyt kochany, by martwić się czymkolwiek innym."
+  },
+  "RNPC.Miyeon.CycleP07.R2a": {
+    "en": "396f67d0",
+    "pl": "Czasem bywa trochę lekkomyślny, ale to wciąż mój młodszy brat. Nie zawsze zgadzam się z rodziną, ale bardzo ich wszystkich kocham. Są dla mnie wszystkim."
+  },
+  "RNPC.Miyeon.CycleP07.R2b": {
+    "en": "11357a38",
+    "pl": "O-oczywiście, że tak. To mój młodszy brat. Nie zawsze zgadzam się z rodziną, ale bardzo ich wszystkich kocham. Są dla mnie wszystkim."
+  },
+  "RNPC.Miyeon.CycleP08.D": {
+    "en": "1e7990a5",
+    "pl": "Widziałam dziś podwójną tęczę. Nie wiem czemu, ale z ziemi są o wiele ładniejsze."
+  },
+  "RNPC.Miyeon.CycleP08.O1": {
+    "en": "c34a0481",
+    "pl": "Czemu lubisz tęcze?"
+  },
+  "RNPC.Miyeon.CycleP08.O1a": {
+    "en": "5875f853",
+    "pl": "To piękne wspomnienie."
+  },
+  "RNPC.Miyeon.CycleP08.O1b": {
+    "en": "7e9be99a",
+    "pl": "TĘCZA poprawiła ci humor, serio?"
+  },
+  "RNPC.Miyeon.CycleP08.O2": {
+    "en": "eda5ce5e",
+    "pl": "A masz jakieś ulubione jedzenie?"
+  },
+  "RNPC.Miyeon.CycleP08.O2a": {
+    "en": "d539ce44",
+    "pl": "Lubisz słodycze... zapamiętane."
+  },
+  "RNPC.Miyeon.CycleP08.O2b": {
+    "en": "dc920576",
+    "pl": "Ja też lubię słodycze!"
+  },
+  "RNPC.Miyeon.CycleP08.R1": {
+    "en": "b2d2d1fd",
+    "pl": "Są po prostu takie jasne i ładne! Wciąż pamiętam, jak zobaczyłam pierwszą. Byłam małą dziewczynką, a moja rodzina właśnie wyprowadziła się z Niebios. Bardzo się bałam... Nigdy wcześniej stamtąd nie wyjeżdżałam.[]I wtedy zobaczyłam tęcze. Pomyślałam, że skoro w Krainie Ziemskiej jest coś tak pięknego, to nie może tu być <i>aż tak</i> źle."
+  },
+  "RNPC.Miyeon.CycleP08.R1a": {
+    "en": "af2023d3",
+    "pl": "Dziękuję! Nawet gdy jest mi bardzo źle, na widok tęczy robi mi się... przynajmniej <i>trochę</i> lepiej."
+  },
+  "RNPC.Miyeon.CycleP08.R1b": {
+    "en": "e9c9eff1",
+    "pl": "T-tak... Czemu mówisz, jakby to było coś złego? Chyba nie wychodzę na głupią? P-przepraszam."
+  },
+  "RNPC.Miyeon.CycleP08.R2": {
+    "en": "00992677",
+    "pl": "... Tylko dlatego, że <i>ty</i> pytasz... <i>Uwielbiam</i> słodycze. Ale rzadko mogę je jeść."
+  },
+  "RNPC.Miyeon.CycleP08.R2a": {
+    "en": "0660ae51",
+    "pl": "C-co masz na myśli, XX? XX? Powiedz mi!!"
+  },
+  "RNPC.Miyeon.CycleP08.R2b": {
+    "en": "e747d3ac",
+    "pl": "A najbardziej, najbardziej lubię ciasta. Ciasto jest IDEALNE! Nie mogę wytrzymać w pobliżu piekarni... Tam <i>zawsze</i> pachnie ciastem. Jestem tylko Aniołem! Nic na to nie poradzę!"
+  },
+  "RNPC.Miyeon.CycleP09.D": {
+    "en": "254d7c8f",
+    "pl": "Och... Cześć, XX..."
+  },
+  "RNPC.Miyeon.CycleP09.O1": {
+    "en": "d7c63689",
+    "pl": "Jesteś dziś jakaś nieśmiała. No, bardziej nieśmiała niż zwykle."
+  },
+  "RNPC.Miyeon.CycleP09.O1a": {
+    "en": "49431646",
+    "pl": "Należała ci się przerwa na piekarnię."
+  },
+  "RNPC.Miyeon.CycleP09.O1b": {
+    "en": "074e6ba1",
+    "pl": "To było nieodpowiedzialne."
+  },
+  "RNPC.Miyeon.CycleP09.O2": {
+    "en": "a9e6c90a",
+    "pl": "Masz na brodzie okruszek..."
+  },
+  "RNPC.Miyeon.CycleP09.O2a": {
+    "en": "df65cd90",
+    "pl": "To był tylko jeden mały okruszek."
+  },
+  "RNPC.Miyeon.CycleP09.O2b": {
+    "en": "baa717a5",
+    "pl": "Nawet z okruszkami na twarzy jesteś ładna."
+  },
+  "RNPC.Miyeon.CycleP09.R1": {
+    "en": "4e3bec5e",
+    "pl": "Och, to... nic...[]...[]...Och!! <i>Nie umiem</i> cię okłamywać! ...<i>Miałam</i> coś załatwić, ale zboczyłam z drogi i.... poszłam do piekarni. Nie mogłam się powstrzymać! Tak <i>pysznie</i> dziś pachniało."
+  },
+  "RNPC.Miyeon.CycleP09.R1a": {
+    "en": "f620e376",
+    "pl": "A-ale na pewno?? No... skoro mówisz, że należała mi się przerwa, to może naprawdę tak było!"
+  },
+  "RNPC.Miyeon.CycleP09.R1b": {
+    "en": "e6080eda",
+    "pl": "...Wiem. Powinnam się wstydzić. A-ale wszystko w porządku! Bo <i>wstydzę</i> się. To chyba trochę lepiej, prawda...? ...<i>Prawda</i>?"
+  },
+  "RNPC.Miyeon.CycleP09.R2": {
+    "en": "e148401d",
+    "pl": "O-och! G-gdzie? Już go nie ma? Ojej, przepraszam. Jadłam dziś ciasto i pewnie zjadłam je za szybko. Było <i>bardzo</i> dobre, ale to nie powód, żeby tak się umorusać."
+  },
+  "RNPC.Miyeon.CycleP09.R2a": {
+    "en": "92ad61de",
+    "pl": "Ale to <i>nie może</i> być wymówka, żeby się brudzić. Powinnam była uważać... Całe szczęście, że ty to widzisz, a nie moi rodzice."
+  },
+  "RNPC.Miyeon.CycleP09.R2b": {
+    "en": "d93d18fc",
+    "pl": "J-j-ja...[]<i>Miyeon robi się cała czerwona i chyba nie jest w stanie nic więcej powiedzieć... Oby tylko nie przegrzał jej się mózg!</i>"
+  },
+  "RNPC.Miyeon.CycleP10.D": {
+    "en": "1e41e1ac",
+    "pl": "W Sun Haven jest sad, który prowadzi rodzina Amari. Ich sad jest <i>taki wielki</i>, a oni pracują w nim wszyscy razem, jak rodzina. To takie miłe..."
+  },
+  "RNPC.Miyeon.CycleP10.O1": {
+    "en": "65929db4",
+    "pl": "Co w tym takiego miłego?"
+  },
+  "RNPC.Miyeon.CycleP10.O1a": {
+    "en": "9fc3af99",
+    "pl": "Rozumiem, o co ci chodzi."
+  },
+  "RNPC.Miyeon.CycleP10.O1b": {
+    "en": "9982c65c",
+    "pl": "No, teraz to mówisz zupełnie bez sensu!"
+  },
+  "RNPC.Miyeon.CycleP10.O2": {
+    "en": "0e0a3b5f",
+    "pl": "Szpiegujesz ten sad?"
+  },
+  "RNPC.Miyeon.CycleP10.O2a": {
+    "en": "2590bde8",
+    "pl": "Zdecydowanie szpiegujesz i jest to zdecydowanie dziwne."
+  },
+  "RNPC.Miyeon.CycleP10.O2b": {
+    "en": "8e1e825c",
+    "pl": "Tylko się z tobą droczę."
+  },
+  "RNPC.Miyeon.CycleP10.R1": {
+    "en": "eeb34a47",
+    "pl": "Po... po prostu...[]...Wszyscy pracują razem i wydają się szczęśliwi. Przepraszam. Może mówię bez sensu..."
+  },
+  "RNPC.Miyeon.CycleP10.R1a": {
+    "en": "9e7b1933",
+    "pl": "Czemu moja rodzina nie może być taka? Hodować owoce i robić z nich urocze dżemy... Całe dnie śmiać się i sobie pomagać. Och, przepraszam. Plotę głupoty, prawda? Już przestaję...[]<i>Miyeon wzdycha, a jej wzrok zaczyna błądzić. Masz wrażenie, że o czymś myśli, może śni na jawie?</i>"
+  },
+  "RNPC.Miyeon.CycleP10.R1b": {
+    "en": "21acedb5",
+    "pl": "Bo ja... Czemu moja rodzina nie może być taka? Hodować owoce i robić z nich urocze dżemy... Całe dnie śmiać się i sobie pomagać. Och, przepraszam. Plotę głupoty, prawda? Już przestaję...[]<i>Miyeon wzdycha, a jej wzrok zaczyna błądzić. Masz wrażenie, że o czymś myśli, może śni na jawie?</i>"
+  },
+  "RNPC.Miyeon.CycleP10.R2": {
+    "en": "180d4238",
+    "pl": "S-szpieguję?! N-nie!! Nie... Nie <i>do końca</i>. Po prostu widzę go z mojej chmury... więc trochę patrzę... To chyba nie jest szpiegowanie?"
+  },
+  "RNPC.Miyeon.CycleP10.R2a": {
+    "en": "ca2bd4ba",
+    "pl": "Och... Rozumiem. <i>Przepraszam</i>. Ale ten sad to bardzo miłe miejsce. Naprawdę lubię patrzeć, jak pracują..."
+  },
+  "RNPC.Miyeon.CycleP10.R2b": {
+    "en": "aa2ef876",
+    "pl": "O-och! Dzięki niebiosom. Myślałam, że weźmiesz mnie za kogoś złego czy coś. Ja nie <i>szpieguję</i> ludzi! Naprawdę! Po prostu ten sad jest bardzo piękny. Naprawdę lubię patrzeć, jak pracują..."
+  },
+  "RNPC.Miyeon.Dating.Accept": {
+    "en": "5b919ef6",
+    "pl": "C-chętnie będę z tobą c-chodzić. Na... Na pewno chcesz chodzić ze <i>mną</i>? To znaczy... jeśli tak, to zróbmy to, XX! Z-zacznijmy ze sobą chodzić...!"
+  },
+  "RNPC.Miyeon.Dating.Decline": {
+    "en": "0c3cdf9e",
+    "pl": "C-chodzić? Ze <i>mną</i>? XX, przepraszam, ale... chyba nie jestem jeszcze gotowa na kogoś takiego jak ty. Byłabym tylko kulą u nogi. Proszę, wybacz mi...[]<i>(Miyeon zgodzi się z tobą chodzić, gdy zdobędziesz u niej 10 serc!)</i>"
+  },
+  "RNPC.Miyeon.DeclineProposal.00": {
+    "en": "41a6b7ae",
+    "pl": "N-nie jestem pewna, czy znamy się już na tyle dobrze, żeby brać ślub..."
+  },
+  "RNPC.Miyeon.DeclineProposal.01": {
+    "en": "1e9efe25",
+    "pl": "Och, naprawdę?! Przecież mamy już ślub, XX! Wypadło ci to z głowy czy po prostu chcesz podwójnego ślubu? To takie słodkie!!"
+  },
+  "RNPC.Miyeon.DeclineProposal.02": {
+    "en": "2a16206d",
+    "pl": "Yyy... nie masz już przypadkiem z kimś ślubu? Czemu chcesz go brać ze mną?"
+  },
+  "RNPC.Miyeon.GR.Birthday.00": {
+    "en": "5eb07d76",
+    "pl": "Och. Yyy... No... P-przynajmniej liczą się <i>chęci</i>... Moje urodziny i tak nie są ważne... To nic takiego..."
+  },
+  "RNPC.Miyeon.GR.Birthday.01": {
+    "en": "142c8659",
+    "pl": "Och, dziękuję. To miły prezent na urodziny."
+  },
+  "RNPC.Miyeon.GR.Birthday.02": {
+    "en": "ca1c9666",
+    "pl": "D-dla mnie? To dla mnie? Dziękuję, XX. Wiesz, że mam dziś urodziny?"
+  },
+  "RNPC.Miyeon.GR.Birthday.03": {
+    "en": "c24af54c",
+    "pl": "To znaczy... Pamiętasz o moich urodzinach? Czy ja... naprawdę jestem aż tak ważna? B-bardzo ci dziękuję, XX. Jest cudowny. Naprawdę!"
+  },
+  "RNPC.Miyeon.GR.Dislike.00": {
+    "en": "18881ef0",
+    "pl": "Och, yyy. ITEM... D-dziękuję... bardzo... Naprawdę..."
+  },
+  "RNPC.Miyeon.GR.Good.00": {
+    "en": "527c16dd",
+    "pl": "ITEM? Och, bardzo dziękuję."
+  },
+  "RNPC.Miyeon.GR.Like.00": {
+    "en": "547ce276",
+    "pl": "ITEM! Bardzo ci dziękuję, XX."
+  },
+  "RNPC.Miyeon.GR.Love.00": {
+    "en": "1066273e",
+    "pl": "ITEM? D-dla mnie? Uwielbiam to, XX. Dziękuję..."
+  },
+  "RNPC.Miyeon.GR.Unique.00": {
+    "en": "c25dfe81",
+    "pl": "Jaki piękny kwiat. Czy... Czy to naprawdę dla mnie? Bardzo dziękuję, jest cudowny."
+  },
+  "RNPC.Miyeon.GR.Unique.01": {
+    "en": "661d969b",
+    "pl": "Herbata? Och, mam nadzieję, że świeżo zaparzona! Bardzo dziękuję."
+  },
+  "RNPC.Miyeon.GR.Unique.02": {
+    "en": "5289f964",
+    "pl": "Co to? Jakaś herbata? Jest... Jest bardzo smaczna. M-masz może więcej?"
+  },
+  "RNPC.Miyeon.GR.Unique.03": {
+    "en": "67917158",
+    "pl": "Jakie piękne ciasto! I wygląda przepysznie. Nie wiem, czym zasłużyłam na coś tak miłego... Bardzo dziękuję..."
+  },
+  "RNPC.Miyeon.GR.Unique.04": {
+    "en": "0708285f",
+    "pl": "Jaka dziwna ryba, ale taka ładna... Dziękuję!"
+  },
+  "RNPC.Miyeon.GR.Unique.05": {
+    "en": "245afd33",
+    "pl": "Och, mama ucieszy się z kolejnego krzaczka do ogrodu. Dziękuję za pamięć."
+  },
+  "RNPC.Miyeon.GR.Unique.06": {
+    "en": "f9ce0657",
+    "pl": "T-to najładniejsza babeczka, jaką w życiu widziałam... Bardzo ci dziękuję!"
+  },
+  "RNPC.Miyeon.GR.Unique.07": {
+    "en": "885022f1",
+    "pl": "Ojej! Jakie urocze! Bardzo ci za to dziękuję, XX!"
+  },
+  "RNPC.Miyeon.GR.Unique.08": {
+    "en": "7c486215",
+    "pl": "C-czy to przypadkiem nie <i>ciasto</i>? Ch-chyba mogłabym zjeść kawałek. Albo... dwa. Bardzo dziękuję."
+  },
+  "RNPC.Miyeon.GR.Unique.09": {
+    "en": "a9289a81",
+    "pl": "Liść herbaty? Jaki miły prezent. Dziękuję."
+  },
+  "RNPC.Miyeon.GR.Unique.10": {
+    "en": "4958aae3",
+    "pl": "Och, mały aniołek, zupełnie jak ja! Jaki uroczy..."
+  },
+  "RNPC.Miyeon.GR.Unique.11": {
+    "en": "1c3084e3",
+    "pl": "Mm, to mleko z żołędzi? Jest przepyszne!"
+  },
+  "RNPC.Miyeon.GR.Unique.12": {
+    "en": "d30783be",
+    "pl": "Właściwie chętnie napiję się chłodnej wody. Dziękuję."
+  },
+  "RNPC.Miyeon.GR.Unique.13": {
+    "en": "107e6e3d",
+    "pl": "Och, babeczka z owocami! Wygląda niesamowicie, XX! Dziękuję, że się dzielisz."
+  },
+  "RNPC.Miyeon.GR.Unique.14": {
+    "en": "0ecf2b48",
+    "pl": "To jak takie malutkie ciasto...? N-niesamowite. Dziękuję, że się dzielisz!"
+  },
+  "RNPC.Miyeon.GR.Unique.15": {
+    "en": "66d5e4c0",
+    "pl": "Hmm, flan to takie... trzęsące się, mięciutkie ciasto. Podoba mi się!"
+  },
+  "RNPC.Miyeon.GR.Unique.16": {
+    "en": "8b52d97d",
+    "pl": "Ciasteczka nie są tak dobre jak ciasto, ale nie odmówię, hehe."
+  },
+  "RNPC.Miyeon.GR.Unique.17": {
+    "en": "a4581e3b",
+    "pl": "Mleko truskawkowe? ...Jest niesamowite. Masz więcej?"
+  },
+  "RNPC.Miyeon.GR.Unique.18": {
+    "en": "cd0410a5",
+    "pl": "Och, to jabłko jest dla mnie? Ojej, dziękuję..."
+  },
+  "RNPC.Miyeon.GR.Unique.19": {
+    "en": "924e3749",
+    "pl": "Jagoda? Mogę zaparzyć ją w herbacie, dziękuję."
+  },
+  "RNPC.Miyeon.GR.Unique.20": {
+    "en": "dc8af197",
+    "pl": "Och. Yyy, dziękuję za tę bryłkę węgla..."
+  },
+  "RNPC.Miyeon.GR.Unique.21": {
+    "en": "2f38f8c2",
+    "pl": "To z listka? Ale umiesz walczyć, XX..."
+  },
+  "RNPC.Miyeon.GR.Unique.22": {
+    "en": "6057a04c",
+    "pl": "Yyy.... Bardzo dziękuję, to naprawdę cudowna kłoda."
+  },
+  "RNPC.Miyeon.GR.Unique.23": {
+    "en": "1f4942de",
+    "pl": "Mama uwielbia zupę grzybową. Dziękuję, XX!"
+  },
+  "RNPC.Miyeon.GR.Unique.24": {
+    "en": "580c32b3",
+    "pl": "C-czy to jakaś rzadka ruda? ...To zwykły kamień? Och. Yyy, dziękuję."
+  },
+  "RNPC.Miyeon.GR.Unique.25": {
+    "en": "10aaa3d7",
+    "pl": "Może ojciec znajdzie dla tego jakieś zastosowanie. Dziękuję, XX."
+  },
+  "RNPC.Miyeon.GR.Unique.26": {
+    "en": "ba7848da",
+    "pl": "Ta pszenica jest z twojej farmy, XX? Masz taki talent..."
+  },
+  "RNPC.Miyeon.GR.Unique.27": {
+    "en": "21c37ba5",
+    "pl": "Yyy, umiem hodować tylko kwiaty, ale... spróbuję."
+  },
+  "RNPC.Miyeon.GR.Unique.28": {
+    "en": "186e1482",
+    "pl": "Zielony korzeń świetnie pasuje do herbaty! Dziękuję, XX."
+  },
+  "RNPC.Miyeon.GR.Unique.29": {
+    "en": "1c5b2a0f",
+    "pl": "Och... N-nie... podoba ci się moja płyta, XX...?"
+  },
+  "RNPC.Miyeon.GR.Unique.30": {
+    "en": "f646f171",
+    "pl": "Ale... Ale... XX... To... Czemu? Ja..."
+  },
+  "RNPC.Miyeon.GR.Unique.31": {
+    "en": "4ba7a83e",
+    "pl": "O nie, chyba imbryk się nie stłukł? Daj, zobaczę... Zaraz, nic mu nie jest... C-czy ty... mi go oddajesz? N-nie podoba ci się mój prezent, XX?"
+  },
+  "RNPC.Miyeon.GR.Unique.32": {
+    "en": "8e2fbe67",
+    "pl": "Och, co to jest, XX? Wygląda bardzo dziwnie, ciekawe, czy ojciec wie... OOSH'A WIXLIASHA! O'AJ'LOZA, O'AJ'LOZA, <color=#880808>O'AJ'LOZZZAAAAAA</color>!!!! RAAAA!![]...C-co... Co... Co... Co s-się stało? Nic mi nie jest? A t-tobie, XX? Ja... Yyy, z-zapytam po prostu ojca, czy wie coś o tym kamieniu. T-tak... Zaraz mu go zaniosę. Do widzenia, XX..."
+  },
+  "RNPC.Miyeon.GR.Unique.33": {
+    "en": "804f8ae4",
+    "pl": "Kawa? Och... Nie, dziękuję."
+  },
+  "RNPC.Miyeon.GR.Unique.34": {
+    "en": "1bec69a2",
+    "pl": "Nie lubię kawy, przepraszam..."
+  },
+  "RNPC.Miyeon.GR.Unique.35": {
+    "en": "1fefc956",
+    "pl": "Nie piję takich rzeczy, przepraszam, XX..."
+  },
+  "RNPC.Miyeon.GR.Unique.36": {
+    "en": "11d59417",
+    "pl": "Uch, za ostre... Przepraszam..."
+  },
+  "RNPC.Miyeon.GR.Unique.37": {
+    "en": "02e0224f",
+    "pl": "Ooch, za ostre... Przepraszam..."
+  },
+  "RNPC.Miyeon.GR.Unique.38": {
+    "en": "afb744f2",
+    "pl": "Nie przepadam za samą czekoladą, XX... Przepraszam..."
+  },
+  "RNPC.Miyeon.GR.Unique.39": {
+    "en": "540ca638",
+    "pl": "Glorit? Nie... nie powinnam tego dotykać. Narobiłabym bałaganu..."
+  },
+  "RNPC.Miyeon.GR.Unique.40": {
+    "en": "b22a2e19",
+    "pl": "Ja... O-och. O nie. T-ty... Ty to <i>masz</i>?? N-nie, XX, ja... Yyy, dziękuję... Że mi to oddajesz... Yyy, tylko... Odłożę to w bezpieczne miejsce...[]<i>(...Może do kosza...?)</i>[]Hm?! O-och, nic nie mówiłam, XX! D-dziękuję, że przynosisz mi z powrotem mój obraz..."
+  },
+  "RNPC.Miyeon.IntroOL1": {
+    "en": "10069c10",
+    "pl": "...!"
+  },
+  "RNPC.Miyeon.IntroOL2": {
+    "en": "70fa95d9",
+    "pl": "C-cześć... Jestem... Och!..."
+  },
+  "RNPC.Miyeon.Likes": {
+    "en": "b3ddf69f",
+    "pl": "Wiciokrzew, herbata, herbata z indiglowu, herbata z dzwonków wietrznych, herbata bąbelkowa, sok kłapiącej rośliny, ciasto z niebieskiej róży, kwietna flądra, mały krzew w doniczce, babeczka z hortensją, anielskopłetwa, kruche ciastko z truskawkami, cukrowe ciasto, ciasto cytrynowe, ciasto z plastra miodu, ciasto truskawkowe, borówkowe ciasto, ciasto z kremem pomarańczowym, jagodowe ciasto, bukiet czerwonych róż i bukiet niebieskich róż"
+  },
+  "RNPC.Miyeon.MLP": {
+    "en": "aa052a8f",
+    "pl": "Co tam masz, XX? Jakiś napój? Czy... miksturę? Mam to wypić? Yyy, no, wygląda trochę dziwnie, ale wypiję, skoro mówisz...[]<i>Miyeon wypija miksturę... i zapomina o wszystkim, co was łączyło!</i>[]...Co się stało? Mam jakąś mgłę w głowie... Och! XX, to ty... C-cześć. Przepraszam, chyba właśnie... Ja tylko... Ja... O nie, nie pamiętam... Przepraszam..."
+  },
+  "RNPC.Miyeon.MLP.Married": {
+    "en": "6701f783",
+    "pl": "Co tam masz, XX? Jakiś napój? Czy... miksturę? Mam to wypić? Yyy, no, wygląda trochę dziwnie, ale wypiję, skoro mówisz...[]<i>Miyeon wypija miksturę... i zapomina o całym waszym małżeństwie!</i>[]...Co się stało? Mam jakąś mgłę w głowie... I czemu mam na palcu ten pierścionek? Jest taki ładny... ale po co on? O nie, chyba go komuś nie <i>zabrałam</i>? Muszę... Muszę znaleźć właściciela..."
+  },
+  "RNPC.Miyeon.OL.Dating1": {
+    "en": "a6456cb6",
+    "pl": "Cześć, XX, to znowu ty. Z-zaraz, czy ty wpadasz na mnie <i>specjalnie</i>?"
+  },
+  "RNPC.Miyeon.OL.Dating2": {
+    "en": "6109e902",
+    "pl": "Coś mnie martwiło, ale gdy cię zobaczyłam, zapomniałam, co to było..."
+  },
+  "RNPC.Miyeon.OL.Dating3": {
+    "en": "54ff4318",
+    "pl": "Mój dzień od razu jest jaśniejszy, gdy cię widzę, XX."
+  },
+  "RNPC.Miyeon.OL.Dating4": {
+    "en": "7fbaeb03",
+    "pl": "Gdy o tobie myślę, to jakbym chodziła po chmurach. I n-nie tylko dlatego, że <i>dosłownie</i> chodzę po chmurach..."
+  },
+  "RNPC.Miyeon.OL.Dating5": {
+    "en": "0ddc7a5a",
+    "pl": "Z początku Sun Haven mnie przerażało... Ale teraz chyba naprawdę czuję się tu jak w domu."
+  },
+  "RNPC.Miyeon.OL.Fall1": {
+    "en": "c638f9be",
+    "pl": "Przepraszam, nie zwracaj na mnie uwagi..."
+  },
+  "RNPC.Miyeon.OL.Fall2": {
+    "en": "ae4aadf0",
+    "pl": "Liście są takie ładne, prawda?"
+  },
+  "RNPC.Miyeon.OL.Fall3": {
+    "en": "0767085a",
+    "pl": "Ciekawe, jakie kwiaty rosną jesienią..."
+  },
+  "RNPC.Miyeon.OL.Fall4": {
+    "en": "6b2e269a",
+    "pl": "J-jeśli stoję ci na drodze, możesz kazać mi się przesunąć..."
+  },
+  "RNPC.Miyeon.OL.Fall5": {
+    "en": "6018e815",
+    "pl": "Tu na dole wszyscy muszą grabić liście... Mam szczęście, że mieszkam na chmurze."
+  },
+  "RNPC.Miyeon.OL.MarriedFall1": {
+    "en": "dc3f8b8d",
+    "pl": "Z ziemi drzewa są piękne, ale czy znasz widok jesiennych liści z wysokości chmury?"
+  },
+  "RNPC.Miyeon.OL.MarriedFall2": {
+    "en": "e8684223",
+    "pl": "Jesień jest jak... jak... piękny obraz pełen różnych barw. C-co? Naprawdę!"
+  },
+  "RNPC.Miyeon.OL.MarriedFall3": {
+    "en": "8a279be1",
+    "pl": "Dni robią się coraz chłodniejsze. Przejdziesz się ze mną, kochanie?"
+  },
+  "RNPC.Miyeon.OL.MarriedFall4": {
+    "en": "2489daf7",
+    "pl": "Moi rodzice brali ślub jesienią. O tej porze zawsze są szczęśliwsi."
+  },
+  "RNPC.Miyeon.OL.MarriedFall5": {
+    "en": "fd448fe9",
+    "pl": "Jesień to idealna pora na herbatę! No, na herbatę każda pora jest idealna. Ale... jesień jest <i>najidealniejsza</i>."
+  },
+  "RNPC.Miyeon.OL.MarriedSpring1": {
+    "en": "278a2d4d",
+    "pl": "Zerwałam trochę kwiatów, które przypominają mi ciebie, XX. Później zrobię z nich kompozycję!"
+  },
+  "RNPC.Miyeon.OL.MarriedSpring2": {
+    "en": "e292dadc",
+    "pl": "Wiosna jest taka spokojna. Jakby cały świat budził się z długiego snu."
+  },
+  "RNPC.Miyeon.OL.MarriedSpring3": {
+    "en": "0d2ee085",
+    "pl": "Yyy, mam ziemię na szacie? Ja... zbierałam kwiaty."
+  },
+  "RNPC.Miyeon.OL.MarriedSpring4": {
+    "en": "2674eb79",
+    "pl": "W karczmie jest głośno i tłoczno, ale ciekawe, czy miło byłoby wybrać się tam z tobą."
+  },
+  "RNPC.Miyeon.OL.MarriedSpring5": {
+    "en": "9aa3b3bb",
+    "pl": "Widziałam niedawno promień światła. Myślałam, że wskaże mi jakiś piękny kwiat... Yyy, ale prowadził tylko do kałuży błota..."
+  },
+  "RNPC.Miyeon.OL.MarriedSpring6": {
+    "en": "256b9d79",
+    "pl": "Żaden wiosenny wietrzyk nie może się z tobą równać, XX."
+  },
+  "RNPC.Miyeon.OL.MarriedSummer1": {
+    "en": "728e2ee7",
+    "pl": "Żaden letni upał mnie od ciebie nie odciągnie, XX. Obiecuję!"
+  },
+  "RNPC.Miyeon.OL.MarriedSummer2": {
+    "en": "7895af5a",
+    "pl": "Niedawno kilka moich kwiatów zwiędło od słońca. Muszę posadzić nowe..."
+  },
+  "RNPC.Miyeon.OL.MarriedSummer3": {
+    "en": "396827a1",
+    "pl": "Powinniśmy kiedyś wypić razem filiżankę herbaty. Tylko ty i ja... Nie, obiecuję, że rodziców nie będzie!"
+  },
+  "RNPC.Miyeon.OL.MarriedSummer4": {
+    "en": "38e45069",
+    "pl": "Wszyscy zajmują się swoimi sprawami jak zwykle... Jak oni wytrzymują to letnie słońce?"
+  },
+  "RNPC.Miyeon.OL.MarriedSummer5": {
+    "en": "78a37720",
+    "pl": "Ale gorąco. Może powinnam dziś schować się w chmurze."
+  },
+  "RNPC.Miyeon.OL.MarriedWinter1": {
+    "en": "949013a9",
+    "pl": "Zima jest cieplejsza, gdy spędza się ją z kimś, kogo się kocha."
+  },
+  "RNPC.Miyeon.OL.MarriedWinter2": {
+    "en": "4cb24c7e",
+    "pl": "Chyba trzeba mi dobrej, gorącej herbaty..."
+  },
+  "RNPC.Miyeon.OL.MarriedWinter3": {
+    "en": "25566ac5",
+    "pl": "N-nie rzucisz we mnie śnieżką, prawda, XX?"
+  },
+  "RNPC.Miyeon.OL.MarriedWinter4": {
+    "en": "c2e492be",
+    "pl": "Płatki śniegu spadają tak, jakby o nic się nie martwiły. To musi być bardzo miłe."
+  },
+  "RNPC.Miyeon.OL.MarriedWinter5": {
+    "en": "a93248e0",
+    "pl": "Marzną mi skrzydła... M-może ogrzałby je uścisk?"
+  },
+  "RNPC.Miyeon.OL.Platonic1": {
+    "en": "c172d00d",
+    "pl": "Yyy, cześć, XX, to znowu ja. Co u ciebie?"
+  },
+  "RNPC.Miyeon.OL.Platonic2": {
+    "en": "eae0b081",
+    "pl": "Chcę iść zbierać kwiaty, ale ojciec dziś na mnie czeka..."
+  },
+  "RNPC.Miyeon.OL.Platonic3": {
+    "en": "b983b9a6",
+    "pl": "Dziewczynki z piekarni poprosiły, żebym zrobiła dla nich cud. Były zbyt urocze, więc nie umiałam odmówić... Choć... cuda nie bardzo mi wychodzą...."
+  },
+  "RNPC.Miyeon.OL.Platonic4": {
+    "en": "e3045f48",
+    "pl": "Wszyscy tak dobrze pasują do Sun Haven. Ciekawe... Czy ja też kiedyś będę?"
+  },
+  "RNPC.Miyeon.OL.Platonic5": {
+    "en": "9bdb8395",
+    "pl": "Cześć, XX. Masz... ostatnio jakieś ładne kwiaty?"
+  },
+  "RNPC.Miyeon.OL.Spring1": {
+    "en": "05423a93",
+    "pl": "Och... stoję ci na drodze? Przepraszam."
+  },
+  "RNPC.Miyeon.OL.Spring2": {
+    "en": "cf7e1cc3",
+    "pl": "Wiosną Sun Haven jest takie świeże. Kwiaty wręcz lśnią..."
+  },
+  "RNPC.Miyeon.OL.Spring3": {
+    "en": "83146a19",
+    "pl": "O-och, cześć, XX..."
+  },
+  "RNPC.Miyeon.OL.Spring4": {
+    "en": "34e2ad0d",
+    "pl": "C-cześć. Yyy, ładny dziś dzień, prawda?"
+  },
+  "RNPC.Miyeon.OL.Spring5": {
+    "en": "32d33eb5",
+    "pl": "Powinnam dziś posadzić więcej kwiatów. Och, przepraszam, myślałam na głos..."
+  },
+  "RNPC.Miyeon.OL.Spring6": {
+    "en": "b1b1db9b",
+    "pl": "Wiosenny wietrzyk tak miło koi moje skrzydła."
+  },
+  "RNPC.Miyeon.OL.Summer1": {
+    "en": "8ffd2e43",
+    "pl": "Latem robię mrożoną herbatę... Trochę mnie chłodzi."
+  },
+  "RNPC.Miyeon.OL.Summer2": {
+    "en": "4e74edb4",
+    "pl": "Jak Arcymagini może ćwiczyć magię ognia w taki upał? Jest niesamowita!"
+  },
+  "RNPC.Miyeon.OL.Summer3": {
+    "en": "82292c38",
+    "pl": "W ciepłym letnim powietrzu łatwiej się szybuje... Ale nigdy nie mam okazji polatać."
+  },
+  "RNPC.Miyeon.OL.Summer4": {
+    "en": "6c0390ad",
+    "pl": "P-potrzebujesz czegoś ode mnie?"
+  },
+  "RNPC.Miyeon.OL.Summer5": {
+    "en": "9469aaec",
+    "pl": "Ocean jest latem piękny, ale piasek jest... taki gorący..."
+  },
+  "RNPC.Miyeon.OL.Winter1": {
+    "en": "c549ff91",
+    "pl": "Mimo mrozu wszyscy wydają się tacy ciepli i przytulni..."
+  },
+  "RNPC.Miyeon.OL.Winter2": {
+    "en": "82793c20",
+    "pl": "N-na twojej farmie coś rośnie nawet zimą?"
+  },
+  "RNPC.Miyeon.OL.Winter3": {
+    "en": "b8e028cb",
+    "pl": "Yyy, cześć, XX... Nie jest ci zimno?"
+  },
+  "RNPC.Miyeon.OL.Winter4": {
+    "en": "698d807a",
+    "pl": "Śnieg migocze zupełnie jak gwiazdy... Jest bardzo piękny."
+  },
+  "RNPC.Miyeon.OL.Winter5": {
+    "en": "b5c20150",
+    "pl": "Myślisz, że umiałabym zrobić aniołka na śniegu... Wystarczy się położyć?"
+  },
+  "RNPC.Miyeon.GR.Unique.41": {
+    "en": "f4185ae6",
+    "pl": "O rany, jaki piękny... N-nie mogę uwierzyć, że ten bukiet jest dla mnie, XX! Nie wiem, co powiedzieć! ...Dziękuję!"
+  },
+  "RNPC.Miyeon.GR.Unique.42": {
+    "en": "e01ae262",
+    "pl": "Mój młodszy brat będzie zachwycony tą piłką! Dziękuję."
+  },
+  "RNPC.Miyeon.GR.Unique.43": {
+    "en": "46f5acd8",
+    "pl": "Ale urocze!! Chyba nie miałabym serca tego zjeść, hehe!"
+  }
+}

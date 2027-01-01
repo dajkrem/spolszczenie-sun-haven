@@ -1,0 +1,1582 @@
+{
+  "RNPC.Vivi.AcceptProposal": {
+    "en": "20c8b62a",
+    "pl": "Ślub? Tacy jak ty tak nazywają Więź Życia, co? No dobra, to dla mnie zaszczyt, biorę z tobą ten \"ślub\"! Tylko bądź jutro o 16:00!"
+  },
+  "RNPC.Vivi.Cycle01.D": {
+    "en": "005bea1c",
+    "pl": "No, no, no, kogo my tu mamy, czyżby ktoś z sąsiedztwa? Kogo NIGDY wcześniej nie spotkałam!"
+  },
+  "RNPC.Vivi.Cycle01.O1": {
+    "en": "78acfcb9",
+    "pl": "Przecież znamy się z lasu."
+  },
+  "RNPC.Vivi.Cycle01.O1a": {
+    "en": "0c4a4e47",
+    "pl": "Przygniótł cię snaccoon."
+  },
+  "RNPC.Vivi.Cycle01.O1b": {
+    "en": "fdfcd2b8",
+    "pl": "Próbowałaś mnie \"zamordować\"."
+  },
+  "RNPC.Vivi.Cycle01.O2": {
+    "en": "3c688c22",
+    "pl": "Czyli mieszkasz teraz w Sun Haven?"
+  },
+  "RNPC.Vivi.Cycle01.O2b": {
+    "en": "33c1f503",
+    "pl": "Tylko nie rób tu żadnych kłopotów."
+  },
+  "RNPC.Vivi.Cycle01.R1": {
+    "en": "23ae99cf",
+    "pl": "Nie mam pojęcia, o czym mówisz! To nasze pierwsze spotkanie i wcale się nie znamy!"
+  },
+  "RNPC.Vivi.Cycle01.R1ab": {
+    "en": "7bd522b8",
+    "pl": "Nie, chyba siejesz o jedno ziarno pszenicy za dużo. Cały <i>mózg</i> ci zarasta pszenicą. Widzę cię pierwszy raz w życiu, a ja jestem normalną, zwyczajną nową sąsiadką. Która na pewno. Cię. Nie. Obserwuje.[]<i>Vivi mruży oczy, a dłonie trzyma na rękojeściach dwóch kiepsko ukrytych sztyletów.</i>"
+  },
+  "RNPC.Vivi.Cycle01.R2": {
+    "en": "8d084d90",
+    "pl": "Zgadza się! Rozbiłam namiot, a wasza Arcymagini już mnie powitała w miasteczku! Jestem teraz pełnoprawną mieszkanką Sun Haven.[]Nie biorą nawet takiego paskudnego czynszu jak w Withergate. Hah! Co za banda poczciwych frajerów."
+  },
+  "RNPC.Vivi.Cycle01.R2a": {
+    "en": "516f2753",
+    "pl": "Tak, zwyczajną mnie! W Sun Haven wita mnie ktoś, kogo na pewno nigdy w życiu nie spotkałam!"
+  },
+  "RNPC.Vivi.Cycle01.R2b": {
+    "en": "0d975642",
+    "pl": "Kłopotów?! Chcę tu tylko spokojnie mieszkać, jeju. Nie bądź takim podejrzliwcem wobec kogoś, kogo nawet nie znasz."
+  },
+  "RNPC.Vivi.Cycle02.D": {
+    "en": "cbeaaa03",
+    "pl": "Siema, sąsiedztwo. Hej, zabawne pytanie: są w okolicy jakieś trujące stworzenia?"
+  },
+  "RNPC.Vivi.Cycle02.O1": {
+    "en": "eb4b9606",
+    "pl": "Znajdź sobie jakieś hobby."
+  },
+  "RNPC.Vivi.Cycle02.O1a": {
+    "en": "97509907",
+    "pl": "Faktycznie masz ich mnóstwo."
+  },
+  "RNPC.Vivi.Cycle02.O1b": {
+    "en": "bcdf490b",
+    "pl": "Super, więc zajmij się KTÓRYMKOLWIEK i daj mi spokój."
+  },
+  "RNPC.Vivi.Cycle02.O2": {
+    "en": "9d632578",
+    "pl": "Do czego ci trucizny?"
+  },
+  "RNPC.Vivi.Cycle02.O2a": {
+    "en": "c888c777",
+    "pl": "A gdzie jest ten twój \"sklep\"?"
+  },
+  "RNPC.Vivi.Cycle02.O2b": {
+    "en": "354eac47",
+    "pl": "...Jasne. A jak się ten sklep nazywa?"
+  },
+  "RNPC.Vivi.Cycle02.R1": {
+    "en": "06bc66e0",
+    "pl": "Hobby? Mam ich MNÓSTWO! Lubię zbierać noże, lubię zbierać dary lasu, lubię spać w namiocie, lubię walczyć z potworami, lubię tropić, lubię jeść ciasto z żołędzi... Raz próbowałam łowić ryby, ale to było okropne. Ryby są obrzydliwe."
+  },
+  "RNPC.Vivi.Cycle02.R1a": {
+    "en": "ce71f666",
+    "pl": "Dzięki! Widzę, że ty też robisz dużo takich rzeczy. Całkiem nieźle ci idą, czyli trafił mi się groźny przeciwnik.[]Ale któregoś dnia przyłapię cię na chwili nieuwagi... i BUM! Pora na zamach, skarbie! Zaraz, tego wcale nie mówiłam."
+  },
+  "RNPC.Vivi.Cycle02.R1b": {
+    "en": "20b6c6e8",
+    "pl": "Nie mów innym, co mają robić! To trochę <i>niegrzeczne</i>. Jak to \"zamachy są jeszcze bardziej niegrzeczne\"? Grr... a kłócenie się z ludźmi jest <i>superhiper</i> jeszcze bardziej niegrzeczne!"
+  },
+  "RNPC.Vivi.Cycle02.R2": {
+    "en": "fee4fa92",
+    "pl": "Och, no wiesz... yyy...[]Bo...[]...Jestem zwyczajną... sprzedawczynią trucizn... która ma sklep. Sklep z truciznami.[]No weź! Przecież nie próbuję cię zamordować ani nic! Czemu KIEDYKOLWIEK miałabym chcieć zamordować tak paskudną, podłą i łatwą do zamordowania ofermę jak ty?"
+  },
+  "RNPC.Vivi.Cycle02.R2a": {
+    "en": "88af8169",
+    "pl": "Yyy... no tak, jasne! Jest... oczywiście <i>gdzieś</i> na świecie! A gdybym powiedziała, że w Północnym Regionie? Właśnie tak! W Północnym Regionie, daleeeko na górze. Tak superpółnocno. Na pewno o nim nie słychać."
+  },
+  "RNPC.Vivi.Cycle02.R2b": {
+    "en": "0d75da3a",
+    "pl": "Nazywa się, yyy... \"Wyjątkowy Sklep Vivi z Truciznami... i Kwiaciarnia\"? Na pewno nic ci to nie mówi! Jest w Północnym Regionie. Tak, właśnie!"
+  },
+  "RNPC.Vivi.Cycle03.D": {
+    "en": "3b66406e",
+    "pl": "<i>*Niuch, niuch*</i>. Pachniesz ziemią i zwierzętami. Całkiem nieźle."
+  },
+  "RNPC.Vivi.Cycle03.O1": {
+    "en": "47b270c5",
+    "pl": "Jak się czujesz w Sun Haven?"
+  },
+  "RNPC.Vivi.Cycle03.O1a": {
+    "en": "7d24d40f",
+    "pl": "A co jest nie tak z Sun Haven?"
+  },
+  "RNPC.Vivi.Cycle03.O1b": {
+    "en": "6a4deed3",
+    "pl": "Może z kimś się zaprzyjaźnij."
+  },
+  "RNPC.Vivi.Cycle03.O2": {
+    "en": "215de270",
+    "pl": "A od jak dawna mnie \"obserwujesz\"?"
+  },
+  "RNPC.Vivi.Cycle03.O2a": {
+    "en": "8a0a6d78",
+    "pl": "Ja też już co nieco o tobie wiem."
+  },
+  "RNPC.Vivi.Cycle03.O2b": {
+    "en": "d532f030",
+    "pl": "W ogóle mnie nie OBCHODZISZ."
+  },
+  "RNPC.Vivi.Cycle03.R1": {
+    "en": "65dd8215",
+    "pl": "Ble. Jak można mieszkać w takich miejscach? Tyle budynków, dróg i <i>zasad</i>. I jeszcze kocia Amari, która <i>sprzedaje</i> zwierzęta? Istne szaleństwo! Nie mogę się doczekać, aż się stąd wyniosę."
+  },
+  "RNPC.Vivi.Cycle03.R1a": {
+    "en": "cf20e2c9",
+    "pl": "Przecież mówię?! Masz KUKURYDZĘ w uszach? Siejesz jej tyle, że już ci w USZACH rośnie? Sun Haven jest DO KITU! Zawsze wolę noc w dziczy niż taką dziurę."
+  },
+  "RNPC.Vivi.Cycle03.R1b": {
+    "en": "046d3c8b",
+    "pl": "A z kim niby miałabym się tu przyjaźnić? Z Arcymaginią? Jest <i>nuuudna</i>. Z tą różową kocią Amari? To, że świetnie się ubiera, jeszcze nie znaczy, że ją polubię! Och, zaraz, CHYBA nie chodzi ci o siebie, co?"
+  },
+  "RNPC.Vivi.Cycle03.R2": {
+    "en": "bff23f50",
+    "pl": "Ja wiem, a ty nie musisz. Może gdyby nie to ciągłe zgrywanie bohatera, łatwiej byłoby mnie zauważyć. Hah! Teraz ja wiem o tobie WSZYSTKO, a ty o mnie NIC!"
+  },
+  "RNPC.Vivi.Cycle03.R2a": {
+    "en": "a8f060d0",
+    "pl": "O-o, tak? Czyli umiesz też DOBRZE SŁUCHAĆ! Dobrze wiedzieć! Bo teraz będę wyjątkowo cicho, gdy zaatakuję!"
+  },
+  "RNPC.Vivi.Cycle03.R2b": {
+    "en": "835435b5",
+    "pl": "Grrr! A powinnam!! Bo ta śliczna mała buźka to ostatnie, co zobaczysz, zanim na dobre powiesz dobranoc!"
+  },
+  "RNPC.Vivi.Cycle04.D": {
+    "en": "1cd9a88a",
+    "pl": "Za dużo tu strażników. Jak wy tu robicie cokolwiek FAJNEGO?"
+  },
+  "RNPC.Vivi.Cycle04.O1": {
+    "en": "f3ddb2d2",
+    "pl": "Strażnicy pilnują, żeby wszyscy trzymali się zasad."
+  },
+  "RNPC.Vivi.Cycle04.O1a": {
+    "en": "70ad2a73",
+    "pl": "A czego chcieć więcej?"
+  },
+  "RNPC.Vivi.Cycle04.O1b": {
+    "en": "d90241f1",
+    "pl": "W dziczy jest mnóstwo zabawy."
+  },
+  "RNPC.Vivi.Cycle04.O2": {
+    "en": "109f107c",
+    "pl": "A skąd właściwie jesteś?"
+  },
+  "RNPC.Vivi.Cycle04.O2a": {
+    "en": "2081c17d",
+    "pl": "Tak, tak. Bardzo zabawne."
+  },
+  "RNPC.Vivi.Cycle04.R1": {
+    "en": "00b52ebb",
+    "pl": "No, trochę to widać. Nic ciekawego się tu nie dzieje. Dobra, święta są w porządku. I to, co czuję z karczmy, pachnie dobrze. Wszyscy są też całkiem mili. Aha, i ten Jun robi świetne obrazy. A poza tym nuda."
+  },
+  "RNPC.Vivi.Cycle04.R1a": {
+    "en": "38706e2e",
+    "pl": "Pfff, a bo ja wiem?! Czemu nikt się tu nie bije? Wszędzie tęcze i uściski. Nawet ten wielki kapitan straży z głupią fryzurą tylko się uśmiecha i życzy mi miłego dnia."
+  },
+  "RNPC.Vivi.Cycle04.R1b": {
+    "en": "e05cceab",
+    "pl": "No właśnie! Wreszcie ktoś to rozumie. Na wolności nikt nie wymyśla zasad i nie mówi ci, jak żyć! Jest super! Chyba nawet będę za tobą tęsknić, gdy skończę tu robotę."
+  },
+  "RNPC.Vivi.Cycle04.R2": {
+    "en": "9b0135f8",
+    "pl": "Przybyłam z cieni!! A dokładniej z egzotycznej krainy Nietw'oja'spr'awa. Hehe, łapiesz?"
+  },
+  "RNPC.Vivi.Cycle04.R2a": {
+    "en": "12d3be5f",
+    "pl": "Hehe, dzięki. Wymyśliłam to już dawno i tylko czekałam, aż o to zapytasz. Ale zaraz, niech zgadnę, łamię zasadę Sun Haven \"zakaz żartów\", co?"
+  },
+  "RNPC.Vivi.Cycle04.R2b": {
+    "en": "0df8024b",
+    "pl": "No weź! Mam ci to przeliterować? Nie. Twoja. Sprawa. To nie twoja sprawa! Nie jesteś najbystrzejszym żołędziem na drzewie, co? Och, zaraz, niech zgadnę, złamałam zasadę \"nie śmiej się z głupiej farmy\", co?"
+  },
+  "RNPC.Vivi.Cycle05.D": {
+    "en": "738c54bc",
+    "pl": "Hej! Czemu nikt mi nie powiedział, że w Sun Haven jest piekarnia?!"
+  },
+  "RNPC.Vivi.Cycle05.O1": {
+    "en": "1e5a67ae",
+    "pl": "Przecież nie pytałaś, czy w Sun Haven jest piekarnia."
+  },
+  "RNPC.Vivi.Cycle05.O1a": {
+    "en": "d2b2dd06",
+    "pl": "Podoba ci się piekarnia?"
+  },
+  "RNPC.Vivi.Cycle05.O1b": {
+    "en": "50457063",
+    "pl": "Byłaś w piekarni?"
+  },
+  "RNPC.Vivi.Cycle05.O2": {
+    "en": "e296c6f2",
+    "pl": "Chyba zaczyna ci się podobać w Sun Haven."
+  },
+  "RNPC.Vivi.Cycle05.O2a": {
+    "en": "5b23c5a8",
+    "pl": "Szkoda, bo naprawdę tu pasujesz."
+  },
+  "RNPC.Vivi.Cycle05.O2b": {
+    "en": "abf9078e",
+    "pl": "Idź już stąd wreszcie."
+  },
+  "RNPC.Vivi.Cycle05.R1": {
+    "en": "fa9aaf26",
+    "pl": "No tak, ale...[]Dobra, niech będzie! Racja! Chyba nie pytałam! Ale NIE CHCIAŁAM pytać! I tak trzeba było mi powiedzieć!"
+  },
+  "RNPC.Vivi.Cycle05.R1a": {
+    "en": "009407a1",
+    "pl": "No, pieką tam świetne rzeczy. Gdy piekarz nie patrzył, jego dwie siostrzyczki dały mi trochę chleba. Kto by pomyślał, że dwoje ludzi może tak szaleć? Bo ja nie!! Może jest jednak dla tego miasteczka cień nadziei."
+  },
+  "RNPC.Vivi.Cycle05.R1b": {
+    "en": "11787c4d",
+    "pl": "Sprawdziłam. Gdy piekarz nie patrzył, jego dwie siostrzyczki dały mi trochę chleba. Kto by pomyślał, że dwoje ludzi może tak szaleć? Bo ja nie!! Może jest jednak dla tego miasteczka cień nadziei."
+  },
+  "RNPC.Vivi.Cycle05.R2": {
+    "en": "e5851495",
+    "pl": "No bez jaj. \"Podoba\" to takie mocne słowo. Sun Haven jest znośne jako baza, gdy pracuję nad swoim PRAWDZIWYM celem."
+  },
+  "RNPC.Vivi.Cycle05.R2a": {
+    "en": "4a6c0197",
+    "pl": "Zaraz, naprawdę tak myślisz? A zresztą nieważne! Przestań mnie rozpraszać, grr..."
+  },
+  "RNPC.Vivi.Cycle05.R2b": {
+    "en": "bf2960ed",
+    "pl": "Hah! Już to widzę! Ale masz pecha! Zostaję dokładnie tu, gdzie jestem, dopóki nie rozprawię się z pewną upierdliwą osobą z farmy o imieniu XX! A tak przy okazji: to TY masz farmę i na imię XX... więc uważaj!"
+  },
+  "RNPC.Vivi.Cycle06.D": {
+    "en": "3a047955",
+    "pl": "Och, witaj, kochanie! Skarbie! Pysiu! Miłości mojego życia!"
+  },
+  "RNPC.Vivi.Cycle06.O1": {
+    "en": "f5d3fb75",
+    "pl": "Jesteś dziś strasznie romantyczna, Vivi."
+  },
+  "RNPC.Vivi.Cycle06.O1a": {
+    "en": "383cc48c",
+    "pl": "Odłóż ten sztylet, kochanie."
+  },
+  "RNPC.Vivi.Cycle06.O1b": {
+    "en": "8f86d5cb",
+    "pl": "Musisz się bardziej postarać."
+  },
+  "RNPC.Vivi.Cycle06.O2": {
+    "en": "02d764a9",
+    "pl": "A macie jakieś święta tam, skąd pochodzisz?"
+  },
+  "RNPC.Vivi.Cycle06.O2a": {
+    "en": "7949a70a",
+    "pl": "Jak dla mnie brzmi jak święto."
+  },
+  "RNPC.Vivi.Cycle06.O2b": {
+    "en": "42e6b15c",
+    "pl": "Fuj, polowanie? Nie, dzięki."
+  },
+  "RNPC.Vivi.Cycle06.R1": {
+    "en": "bc6ff84a",
+    "pl": "Jasne, że jestem \"romantyczna\", głuptasie. W końcu przyszedł ktoś suuupergorący z farmy, z kim chodzę. Cześć, mój supergorący skarbie! Może podejdziesz... tylko... odrobinkę... bliżej..."
+  },
+  "RNPC.Vivi.Cycle06.R1ab": {
+    "en": "8190b4d2",
+    "pl": "Buu. Myślałam, że jak zaczniemy ze sobą chodzić, to stracisz czujność. Nie możesz choć trochę ułatwić sprawy, co?!"
+  },
+  "RNPC.Vivi.Cycle06.R2": {
+    "en": "113225c0",
+    "pl": "Co roku są Łowy, jeśli o to ci chodzi. Ale to nie do końca święto. To raczej... polowanie. Wielkie. Bierze w nim udział mnóstwo z nas, nawet ci Amari, którzy zwykle nie polują."
+  },
+  "RNPC.Vivi.Cycle06.R2a": {
+    "en": "9f347a5c",
+    "pl": "O, tak? Tak lubisz się bawić? Może nawet pasujesz do mojego plemienia! Chociaż może tylko by cię przeżuli i wypluli!"
+  },
+  "RNPC.Vivi.Cycle06.R2b": {
+    "en": "61e097df",
+    "pl": "Tak myślałam, że masz na to za słaby żołądek. Jeśli jest u nas coś, czego się nie toleruje, to właśnie słabość."
+  },
+  "RNPC.Vivi.Cycle07.D": {
+    "en": "11249721",
+    "pl": "O co chodzi z tą biblioteką? Komu potrzebny taki wielki budynek na jakieś głupie książki? I ta babka, co ich pilnuje, jest taaaka upierdliwa."
+  },
+  "RNPC.Vivi.Cycle07.O1": {
+    "en": "805d5a0a",
+    "pl": "Wiesz co, jesteś zupełnie inna niż Amari, których znam."
+  },
+  "RNPC.Vivi.Cycle07.O1a": {
+    "en": "05731561",
+    "pl": "Wyglądasz na kogoś, kto radzi sobie w dziczy."
+  },
+  "RNPC.Vivi.Cycle07.O1b": {
+    "en": "86af6cd7",
+    "pl": "W Sun Haven też jest miło, prawda?"
+  },
+  "RNPC.Vivi.Cycle07.O2": {
+    "en": "7b086eb1",
+    "pl": "Czyli książek nie lubisz?"
+  },
+  "RNPC.Vivi.Cycle07.O2a": {
+    "en": "9af7792e",
+    "pl": "Książki są ważne, bo zapisuje się w nich historie i dzieje."
+  },
+  "RNPC.Vivi.Cycle07.O2b": {
+    "en": "0009d55a",
+    "pl": "Życie w dziczy brzmi ciężko."
+  },
+  "RNPC.Vivi.Cycle07.R1": {
+    "en": "2c1d69fa",
+    "pl": "Hah! Bo znasz tylko Amari, którzy zapomnieli, jak to jest być dzikim! Amari ukształtowała dzicz. Wcale <i>nie powinni</i> pasować do tej waszej \"cywilizacji\"."
+  },
+  "RNPC.Vivi.Cycle07.R1a": {
+    "en": "7be5ce5b",
+    "pl": "No pewnie! Życie w dziczy nie jest dla słabych. Jest twarde! Jak czegoś chcesz, musisz to upolować!"
+  },
+  "RNPC.Vivi.Cycle07.R1b": {
+    "en": "d1643613",
+    "pl": "O nie. Zawsze wolę dziki las albo bezkresny step niż takie miejsce."
+  },
+  "RNPC.Vivi.Cycle07.R2": {
+    "en": "94f8a3c9",
+    "pl": "A komu w ogóle <i>potrzebne</i> są książki? Najważniejsze rzeczy przekazuje się głosem i trzyma w sercu. Cała reszta nie ma sensu. W dziczy nie ma czasu na książki."
+  },
+  "RNPC.Vivi.Cycle07.R2a": {
+    "en": "3127c71f",
+    "pl": "Hm, zabawne, bo nikt, kogo znam, nigdy nie potrzebował do tego książki. Robisz <i>wszystko<i>, co wyczytasz z papieru? Haha, do tego wszystkiego jeszcze straszny z ciebie KUJON!"
+  },
+  "RNPC.Vivi.Cycle07.R2b": {
+    "en": "6be92a1a",
+    "pl": "Ooj, mały dzidziuś z Sun Haven chce książeczkę? Swoją wielką, śmierdzącą książeczkę? W dziczy może nie jest łatwo, ale sto razy wolę wszystkie jej problemy niż życie w takim miejscu."
+  },
+  "RNPC.Vivi.Cycle08.D": {
+    "en": "231234e1",
+    "pl": "Och, XX, tu jesteś!"
+  },
+  "RNPC.Vivi.Cycle08.O1": {
+    "en": "0e65d561",
+    "pl": "Szukasz mnie?"
+  },
+  "RNPC.Vivi.Cycle08.O1a": {
+    "en": "5ef1f64b",
+    "pl": "Randka? Czemu nie."
+  },
+  "RNPC.Vivi.Cycle08.O1b": {
+    "en": "019c298d",
+    "pl": "Mam za dużo pracy."
+  },
+  "RNPC.Vivi.Cycle08.R1": {
+    "en": "dd692fcb",
+    "pl": "Mam NIESAMOWITY pomysł, jak dorwać cię sam na sam! Eee, to znaczy, jak pobyć razem sam na sam!! Chodźmy na RANDKĘ! Co ty na to?"
+  },
+  "RNPC.Vivi.Cycle08.R1a": {
+    "en": "4fb9605c",
+    "pl": "Hehe. Cieszę się, że tak myślisz! Przyjdź jutro o 12:00 pod mój dom. Zaufaj mi, ta randka będzie tak romantyczna, że padniesz... <i>trupem</i>!"
+  },
+  "RNPC.Vivi.Cycle08.R1b": {
+    "en": "e82fd5d8",
+    "pl": "No weź! Nie daj się prosić! Zmień zdanie i przyjdź jutro o 12:00 pod mój dom. Zaufaj mi, ta randka będzie tak romantyczna, że padniesz... <i>trupem</i>!"
+  },
+  "RNPC.Vivi.Cycle09.D": {
+    "en": "52f54279",
+    "pl": "Grr..."
+  },
+  "RNPC.Vivi.Cycle09.O1": {
+    "en": "7f65d11e",
+    "pl": "Wszystko w porządku, Vivi?"
+  },
+  "RNPC.Vivi.Cycle09.O1a": {
+    "en": "109a1911",
+    "pl": "Jeśli musisz zarobić, mogę cię nauczyć, jak..."
+  },
+  "RNPC.Vivi.Cycle09.O1b": {
+    "en": "cce5c726",
+    "pl": "Jeśli nauczę cię zarabiać, oszczędzisz mnie?"
+  },
+  "RNPC.Vivi.Cycle09.R1": {
+    "en": "2cd2a5a0",
+    "pl": "Poddaję się! Za trudno cię zamordować![]...Kogo ja oszukuję? Nawet nie jestem prawdziwą \"zabójczynią\". Mówiłam tak, bo myślałam, że wtedy łatwiej cię pokonam...[]No dobra, wygrywasz! Zadowala cię to? Liczyłam na nagrodę za twoją głowę tylko po to, żeby kupić leki dla chorych z mojego plemienia![]Chyba po prostu zamorduję kogoś innego! Może Arcymaga albo smoka, albo smoka Arcymaga... albo kogoś łatwiejszego niż TY, upierdliwcu jeden!"
+  },
+  "RNPC.Vivi.Cycle09.R1a": {
+    "en": "755856bd",
+    "pl": "Hę?? To jakaś sztuczka, XX? Tylko mnie nie oszukuj! Bo ugryzę!![]...Dobra. Możesz spróbować nauczyć mnie zarabiać. Ale lepiej, żeby to było coś dobrego! I żadnego łowienia ryb, bo łowienie jest do kitu! Przyjdź jutro o 17:00 pod mój dom!"
+  },
+  "RNPC.Vivi.Cycle09.R1b": {
+    "en": "536df752",
+    "pl": "Hę?? Jak nauczysz mnie zarabiać, to już nigdy nie będę musiała z tobą gadać! Ale to musi być <i>dobry</i> sposób na forsę! Żadnego łowienia ryb, bo łowienie jest do kitu! Przyjdź jutro o 17:00 pod mój dom!"
+  },
+  "RNPC.Vivi.Cycle10.O1a": {
+    "en": "9f2d1fc6",
+    "pl": "Naprawdę zajęłaś się uprawą?"
+  },
+  "RNPC.Vivi.Cycle10.O1b": {
+    "en": "ef3b659d",
+    "pl": "Poważnie myślisz o uprawie roli?"
+  },
+  "RNPC.Vivi.Cycle10.O2": {
+    "en": "a0570df0",
+    "pl": "Co u ciebie dzisiaj, Vivi?"
+  },
+  "RNPC.Vivi.Cycle10.O2a": {
+    "en": "f321e405",
+    "pl": "Przyznaj, że Sun Haven jest przyjazne."
+  },
+  "RNPC.Vivi.Cycle10.O2b": {
+    "en": "60f8e55f",
+    "pl": "Zaczynasz mięknąć, Vivi."
+  },
+  "RNPC.Vivi.Cycle10.R1": {
+    "en": "5ed2b593",
+    "pl": "Hę? No tak. Bo <i>zajęłam</i>. Myślę, co by tu jeszcze posadzić."
+  },
+  "RNPC.Vivi.Cycle10.R1ab": {
+    "en": "43e22931",
+    "pl": "No! A czemu nie? Skoro wystarczy wsadzić nasiona w ziemię i poczekać, aż urosną, to nie rozumiem, czemu nie robią tego wszyscy. To właściwie darmowa forsa. Czemu <i>ja</i> na to wcześniej nie wpadłam?!"
+  },
+  "RNPC.Vivi.Cycle10.R2": {
+    "en": "dcd0a82b",
+    "pl": "Gadałam z tą króliczą Amari. Jak jej tam? Catherine? Tłumaczyła mi, jak sadzić nowe rzeczy, miło z jej strony. Jak na Amari, która mieszka w domu, jest niezła. Chyba."
+  },
+  "RNPC.Vivi.Cycle10.R2a": {
+    "en": "da3c32a1",
+    "pl": "Przyjazne, jasne. I naprawdę dobrze tu wszystko rośnie. Ale i tak nie wiem, czemu jakikolwiek Amari miałby chcieć tu MIESZKAĆ..."
+  },
+  "RNPC.Vivi.Cycle10.R2b": {
+    "en": "903c1c29",
+    "pl": "Grr!! Zobaczymy, kto tu mięknie, gdy zakopię cię jak żołędzia!"
+  },
+  "RNPC.Vivi.Cycle11.D": {
+    "en": "9dcc8fe9",
+    "pl": "<i>*nuci*</i>. Hę? O, hej, XX."
+  },
+  "RNPC.Vivi.Cycle11.O1": {
+    "en": "6fb9a14a",
+    "pl": "Masz dziś dobry humor."
+  },
+  "RNPC.Vivi.Cycle11.O1a": {
+    "en": "7db73495",
+    "pl": "Cieszę się, że u wszystkich w porządku."
+  },
+  "RNPC.Vivi.Cycle11.O1b": {
+    "en": "e44f327f",
+    "pl": "O wiele milej, gdy się wyśpisz..."
+  },
+  "RNPC.Vivi.Cycle11.O2": {
+    "en": "e86bca05",
+    "pl": "Zostaniesz w Sun Haven?"
+  },
+  "RNPC.Vivi.Cycle11.O2a": {
+    "en": "ccf581b4",
+    "pl": "To dobre, że bliscy są u ciebie na pierwszym miejscu."
+  },
+  "RNPC.Vivi.Cycle11.O2b": {
+    "en": "6711433a",
+    "pl": "Nigdy nie będziesz tak silna jak ja!"
+  },
+  "RNPC.Vivi.Cycle11.R1": {
+    "en": "2df86561",
+    "pl": "No, ostatnio lepiej sypiam.[]...Może nawet lepiej niż kiedykolwiek. Stać mnie było na leki dla plemienia i wszyscy czują się już dobrze. Skoro to załatwione, nie mam się czym za bardzo martwić."
+  },
+  "RNPC.Vivi.Cycle11.R1a": {
+    "en": "952340e6",
+    "pl": "Moje plemię da sobie radę. Nie martw się o nich. Ale jestem ci coś winna. Gdybym nie przyszła za tobą aż do Sun Haven, nie nauczyłabym się uprawiać roli. A teraz mogę zadbać o wszystkich."
+  },
+  "RNPC.Vivi.Cycle11.R1b": {
+    "en": "131be64b",
+    "pl": "No... jestem chyba o wiele mniej marudna. Miło też nie martwić się o kasę na pomoc dla plemienia. A do tego nie muszę już cię mordować! Same plusy."
+  },
+  "RNPC.Vivi.Cycle11.R2": {
+    "en": "7755e808",
+    "pl": "Chyba muszę. Wszystko, co tu sadzę, rośnie jak zaczarowane, a plemię dalej potrzebuje pomocy. Poza tym jeśli zostanę, to może w końcu mnie nauczysz, skąd masz tyle siły."
+  },
+  "RNPC.Vivi.Cycle11.R2a": {
+    "en": "2afacaaa",
+    "pl": "To nie jest \"dobre\", to oczywiste. W plemionach dzikorodnych trzeba być silnym. Ale to też znaczy, że silni pomagają słabym. Ale dzięki, że tak mówisz."
+  },
+  "RNPC.Vivi.Cycle11.R2b": {
+    "en": "694b9439",
+    "pl": "Nie wiesz, na co mnie stać! W plemionach dzikorodnych silni pomagają słabym. To, że teraz masz więcej siły, nie znaczy, że zawsze tak będzie!"
+  },
+  "RNPC.Vivi.Cycle12.D": {
+    "en": "7ccc05b9",
+    "pl": "Postanowiłam, że opowiesz mi historię, XX!"
+  },
+  "RNPC.Vivi.Cycle12.O1": {
+    "en": "152ee7dd",
+    "pl": "Czemu mam ci opowiedzieć historię?"
+  },
+  "RNPC.Vivi.Cycle12.O1a": {
+    "en": "2b058839",
+    "pl": "Czyli przyznajesz, że możesz się ode mnie wiele nauczyć?"
+  },
+  "RNPC.Vivi.Cycle12.O1b": {
+    "en": "4d7c7241",
+    "pl": "Chyba faktycznie mogę cię wielu rzeczy nauczyć."
+  },
+  "RNPC.Vivi.Cycle12.O2": {
+    "en": "1e58451a",
+    "pl": "Może o skradaniu się do Withergate, miasta Demonów?"
+  },
+  "RNPC.Vivi.Cycle12.O2a": {
+    "en": "b5abe3e5",
+    "pl": "Widzisz? Mam siłę, co?"
+  },
+  "RNPC.Vivi.Cycle12.O2b": {
+    "en": "32bdf49a",
+    "pl": "To nic takiego. Nawet dziecko dałoby radę."
+  },
+  "RNPC.Vivi.Cycle12.R1": {
+    "en": "d02f539a",
+    "pl": "W plemionach dzikorodnych opowiedzieć komuś historię o sobie to jak podzielić się z nim swoim życiem. To uznanie, że słuchacz może się wiele nauczyć od tego, kto opowiada."
+  },
+  "RNPC.Vivi.Cycle12.R1a": {
+    "en": "5da8ad59",
+    "pl": "No tak! Masz z tym jakiś problem??"
+  },
+  "RNPC.Vivi.Cycle12.R1b": {
+    "en": "df220bc2",
+    "pl": "Przyznam, że masz więcej rozumu i siły, niż widać i czuć. Możesz mnie nauczyć być tak potężną jak ty!"
+  },
+  "RNPC.Vivi.Cycle12.R2": {
+    "en": "1c0aa454",
+    "pl": "...TY serio masz na koncie <i>żarożmiję</i>? Nie ma mowy![]...I KANAŁY?[]Mroczny las to przeklęte miejsce, niewielu dzikorodnych lubi się tam włóczyć. A ty w ogóle się tam nie boisz? Hm..."
+  },
+  "RNPC.Vivi.Cycle12.R2a": {
+    "en": "8fcead9f",
+    "pl": "Wiedziałam, że musisz mieć sporo siły, skoro król Demonów wyznaczył za ciebie tak wielką nagrodę... ale nie miałam pojęcia, że AŻ TYLE. Chyba naprawdę porwałam się z motyką na słońce, gdy chciałam tę nagrodę zgarnąć, co?"
+  },
+  "RNPC.Vivi.Cycle12.R2b": {
+    "en": "0aaaefff",
+    "pl": "S-serio?? Myślisz, że dziecko dałoby radę zrobić to wszystko? To chyba jestem <i>naprawdę</i> słaba..."
+  },
+  "RNPC.Vivi.Cycle13.D": {
+    "en": "4a799d67",
+    "pl": "Chodź tu, XX! Mam coś dla ciebie! Co? Nie, to nie podstęp!"
+  },
+  "RNPC.Vivi.Cycle13.O1": {
+    "en": "106e31a1",
+    "pl": "...Czy to kość?"
+  },
+  "RNPC.Vivi.Cycle13.O1a": {
+    "en": "7a025c93",
+    "pl": "Zrobię, co w mojej mocy, Vivi."
+  },
+  "RNPC.Vivi.Cycle13.O1b": {
+    "en": "024d33f7",
+    "pl": "No, wygląda całkiem fajnie."
+  },
+  "RNPC.Vivi.Cycle13.R1": {
+    "en": "391bccdb",
+    "pl": "To <i>sztylet</i>. Znaczy, stary sztylet. Należał do mojej mamy, a wcześniej do jej mamy. A zanim należał do <i>jej</i> mamy, to chyba był czyimś żebrem. Ale tak, jest z kości.[]Nie służy do walki, tylko oznacza, że masz dość siły, by mnie chronić. Widzisz? Dzikorodni Amari nie potrzebują głupich książek, żeby powiedzieć, co do czego służy. Od tego mamy <i>sztylety</i>.[]Ufam ci, więc lepiej mnie nie zawiedź! To teraz twój obowiązek."
+  },
+  "RNPC.Vivi.Cycle13.R1a": {
+    "en": "f1b66153",
+    "pl": "N-no! No i dobrze!!"
+  },
+  "RNPC.Vivi.Cycle13.R1b": {
+    "en": "74f9639a",
+    "pl": "Pióra na rękojeści są od wielkiej kuroliszki, którą kiedyś zjadłam, hehe!"
+  },
+  "RNPC.Vivi.Cycle14.D": {
+    "en": "acbc8381",
+    "pl": "Czemu chcesz się zajmować tylko farmą? Z twoją siłą można by rządzić całym królestwem! Albo cesarstwem! Albo chociaż mieszkać w wielkim pałacu czy coś."
+  },
+  "RNPC.Vivi.Cycle14.O1": {
+    "en": "2586e505",
+    "pl": "Mam teraz co innego na głowie."
+  },
+  "RNPC.Vivi.Cycle14.O1a": {
+    "en": "ad055075",
+    "pl": "Zrobię ze swoim życiem, co zechcę, nie martw się."
+  },
+  "RNPC.Vivi.Cycle14.O1b": {
+    "en": "dfb0fb42",
+    "pl": "Nie mów mi, jak mam używać swojej siły."
+  },
+  "RNPC.Vivi.Cycle14.O2": {
+    "en": "78cb7cf8",
+    "pl": "Jak tam twoja uprawa?"
+  },
+  "RNPC.Vivi.Cycle14.O2a": {
+    "en": "e575e40c",
+    "pl": "Nic mnie nie powstrzyma."
+  },
+  "RNPC.Vivi.Cycle14.O2b": {
+    "en": "6e34dbb4",
+    "pl": "Bez energii? Ciekawe, nigdy tak o tym nie myślę..."
+  },
+  "RNPC.Vivi.Cycle14.R1": {
+    "en": "b2f3fce1",
+    "pl": "No, <i>faktycznie</i> ciągle coś robisz. Może w końcu znajdziesz czas na własne królestwo."
+  },
+  "RNPC.Vivi.Cycle14.R1a": {
+    "en": "b158c2bf",
+    "pl": "A kto ma cię powstrzymać? To chyba najlepsze w tym, gdy ma się tyle siły. Możesz robić WSZYSTKO! Nie ma nic lepszego.[]...Ani bardziej pociągającego, <i>*ekhem*</i>."
+  },
+  "RNPC.Vivi.Cycle14.R1b": {
+    "en": "a9b11cd4",
+    "pl": "A po co komu supersiła, jeśli nic się z nią nie robi? Myślałam, że z tobą jest ciekawiej!"
+  },
+  "RNPC.Vivi.Cycle14.R2": {
+    "en": "d2456742",
+    "pl": "W porządku. Nie umiem uprawiać zbyt dużo naraz, ale starcza. Nie wiem, skąd masz energię na to wszystko, co robisz... Zupełnie jakby w ogóle nie była ci <i>potrzebna</i>! Napędza cię coś innego, na przykład... zawziętość albo czysta furia."
+  },
+  "RNPC.Vivi.Cycle14.R2a": {
+    "en": "53fb1672",
+    "pl": "Nie musisz mi tego mówić! Parę razy udało ci się przeżyć moje ataki! Nawet wybuchającą krowę! No, wybuchająca krowa w końcu nie wybuchła, ale i tak. Udało się![]I właśnie dlatego ktoś z taką siłą musi coś z nią <i>zrobić</i>!"
+  },
+  "RNPC.Vivi.Cycle14.R2b": {
+    "en": "b52a3f0f",
+    "pl": "Dawno temu, daleko stąd, trafiłam na inną farmę. Temu, kto na niej pracował, cięęęgle kończyła się energia. Musisz mieć w sobie coś superwyjątkowego, skoro ciebie to nie dotyczy, i właśnie dlatego musisz coś <i>zrobić</i> ze swoją siłą!"
+  },
+  "RNPC.Vivi.Cycle15.D": {
+    "en": "e23f09b2",
+    "pl": "Na pewno nigdy nie wyjedziesz z Sun Haven, XX? Świetnie nadajesz się na przywódcę plemienia."
+  },
+  "RNPC.Vivi.Cycle15.O1": {
+    "en": "fadc6579",
+    "pl": "Na przywódcę plemienia?"
+  },
+  "RNPC.Vivi.Cycle15.O1a": {
+    "en": "50b0e2f8",
+    "pl": "Naprawdę myślisz, że nadaję się na przywódcę?"
+  },
+  "RNPC.Vivi.Cycle15.O1b": {
+    "en": "58493503",
+    "pl": "Mylisz się, takie rzeczy to nie dla mnie."
+  },
+  "RNPC.Vivi.Cycle15.O2": {
+    "en": "c2db90fc",
+    "pl": "Jesteś w Sun Haven już jakiś czas. Jakie miejsce lubisz najbardziej?"
+  },
+  "RNPC.Vivi.Cycle15.O2a": {
+    "en": "c4c21ae7",
+    "pl": "Dołączysz do nich?"
+  },
+  "RNPC.Vivi.Cycle15.O2b": {
+    "en": "48875968",
+    "pl": "Kariera w Wielkiej Armii to niezły pomysł."
+  },
+  "RNPC.Vivi.Cycle15.R1": {
+    "en": "20f0122f",
+    "pl": "No! Każde plemię musi kogoś mieć, to jasne. Nawet Sun Haven ma Lucię. Jest silna, ale za ładnie pachnie. Nie to co ty! Ty pachniesz walką, ziemią i wodą. Plemię dzikorodnych poszłoby za tobą wszędzie!"
+  },
+  "RNPC.Vivi.Cycle15.R1a": {
+    "en": "3fa78fbf",
+    "pl": "No jasne! Inaczej bym tego nie mówiła! No dalej, pomyśl! Możemy razem wyjechać z Sun Haven i rządzić całym plemieniem!"
+  },
+  "RNPC.Vivi.Cycle15.R1b": {
+    "en": "58f9b3de",
+    "pl": "Grr, czy ty mówisz, że kłamię, XX? Lepiej nie!!"
+  },
+  "RNPC.Vivi.Cycle15.R2": {
+    "en": "d3e1b116",
+    "pl": "To... jak to się nazywało? Kochary? No, tam, gdzie mieszka Nathaniel. Nie mają nic przeciwko, gdy ćwiczę z nimi walkę. Roza zapytała mnie nawet, czy nie chcę dołączyć do ich wojennego plemienia... czy tam \"armii\", jak to nazwała."
+  },
+  "RNPC.Vivi.Cycle15.R2ab": {
+    "en": "73da1029",
+    "pl": "Co? Nie ma mowy! Miło, że pytali, ale nie mogłabym łazić cały dzień w jakiejś ciężkiej metalowej zbroi. Wolę siedzieć na kamiennym tronie, jak prawdziwy przywódca plemienia. Taki, na jakiego <i>ty</i> się nadajesz, XX!"
+  },
+  "RNPC.Vivi.Cycle16.D": {
+    "en": "47608b22",
+    "pl": "Masz dziś w sobie jeszcze więcej siły niż zwykle, XX!"
+  },
+  "RNPC.Vivi.Cycle16.O1": {
+    "en": "37f0dd3b",
+    "pl": "A właściwie... czemu zaczęłaś polować dla nagród?"
+  },
+  "RNPC.Vivi.Cycle16.O1a": {
+    "en": "5ead1e42",
+    "pl": "I proszę, jak na tym wyszłaś!"
+  },
+  "RNPC.Vivi.Cycle16.O1b": {
+    "en": "a11c12bb",
+    "pl": "To był fatalny plan."
+  },
+  "RNPC.Vivi.Cycle16.O2": {
+    "en": "534fd768",
+    "pl": "Vivi, dobrze ci ze mną?"
+  },
+  "RNPC.Vivi.Cycle16.O2a": {
+    "en": "e5825325",
+    "pl": "Cieszę się, że robię na tobie takie wrażenie."
+  },
+  "RNPC.Vivi.Cycle16.O2b": {
+    "en": "9ad785f6",
+    "pl": "Naprawdę mnie lubisz, co?"
+  },
+  "RNPC.Vivi.Cycle16.R1": {
+    "en": "a05bc832",
+    "pl": "Hm, no, jestem najlepszą tropicielką w plemieniu. Znajdę WSZYSTKO! Gdy paru naszych robiło interesy z Potworzyńcami, usłyszeli o oooogromnej nagrodzie, którą król wyznaczył za twoją głowę.[]Te pieniądze rozwiązałyby wszystkie nasze problemy. A że umiałam cię wytropić, ustaliliśmy, że pójdę i przyniosę twoją głowę."
+  },
+  "RNPC.Vivi.Cycle16.R1a": {
+    "en": "2daff604",
+    "pl": "Dobra, dobra!! Nie spodziewałam się kogoś z taką SIŁĄ!! Ale to nic, bo w końcu dobrze się skończyło."
+  },
+  "RNPC.Vivi.Cycle16.R1b": {
+    "en": "fe8b14d7",
+    "pl": "No... to był MÓJ plan, żeby było jasne."
+  },
+  "RNPC.Vivi.Cycle16.R2": {
+    "en": "53dee3ce",
+    "pl": "Hę?? Z tobą? No, masz supersiłę i dziwnie miło mnie traktujesz, choć próbowałam cię zamordować. Do tego naaaprawdę ładnie pachniesz. Pójdę za tobą wszędzie, XX! ...Chyba że daleko od mojego ogródka, bo muszę go podlewać!"
+  },
+  "RNPC.Vivi.Cycle16.R2a": {
+    "en": "f088a216",
+    "pl": "O, TAK? No to JA się cieszę, że robisz takie wrażenie! Nigdy nie będzie w tobie tyle pasji co w dzikorodnej!!"
+  },
+  "RNPC.Vivi.Cycle16.R2b": {
+    "en": "64b29aeb",
+    "pl": "N-nie powiedziałam tego! Nie powiedziałam też, że <i>nie</i>, a-ale i tak...!"
+  },
+  "RNPC.Vivi.Cycle17.D": {
+    "en": "df2d2bc1",
+    "pl": "Wracaj tu, XX! Chcę jeszcze tulanek!"
+  },
+  "RNPC.Vivi.Cycle17.O1": {
+    "en": "88b63711",
+    "pl": "Nie dość już tych tulanek...?"
+  },
+  "RNPC.Vivi.Cycle17.O1a": {
+    "en": "87d55797",
+    "pl": "No dobrze, tul, ile chcesz..."
+  },
+  "RNPC.Vivi.Cycle17.O1b": {
+    "en": "6ee62290",
+    "pl": "Spokój, mała. Koniec tulanek!"
+  },
+  "RNPC.Vivi.Cycle17.O2": {
+    "en": "04cd8831",
+    "pl": "Jak ci się podobał ślub?"
+  },
+  "RNPC.Vivi.Cycle17.O2a": {
+    "en": "10144799",
+    "pl": "Pięknie ci w tej sukni."
+  },
+  "RNPC.Vivi.Cycle17.O2b": {
+    "en": "9be8dc0c",
+    "pl": "Cieszę się, że ci się podobał."
+  },
+  "RNPC.Vivi.Cycle17.R1": {
+    "en": "f07de221",
+    "pl": "Grr, nie ma mowy! Łączy nas teraz więź. Albo ślub, jak tam wolisz to nazywać. Wszystko jedno. Teraz mogę się tulić, KIEDY chcę i jak DŁUGO chcę!!"
+  },
+  "RNPC.Vivi.Cycle17.R1a": {
+    "en": "ccd94359",
+    "pl": "Tak!!! Tulanki!!! TAAAAK!!! Muahaha!!!"
+  },
+  "RNPC.Vivi.Cycle17.R1b": {
+    "en": "6aee4a4b",
+    "pl": "Grr!! To, że łączy nas więź, nie znaczy, że cię nie UGRYZĘ!"
+  },
+  "RNPC.Vivi.Cycle17.R2": {
+    "en": "67a354ef",
+    "pl": "Był w porządku. Trochę nudny, ale przywykłam już, jak tu potrafi być nudno. U dzikorodnych taka ceremonia to święto, zabawa <i>i</i> bójka naraz![]Ale Kitty pomogła mi uszyć suknię... Myślałam, że o wiele bardziej będę jej nie znosić. Aha, i tort był dobry. Tylko za mało."
+  },
+  "RNPC.Vivi.Cycle17.R2a": {
+    "en": "7445c4bf",
+    "pl": "Taaak, taaak!! Mam nadzieję, że masz zdjęcie, bo już nigdy nie zobaczysz mnie przebranej za śliczną pannę młodą! Może kiedyś odwiedzimy moje plemię i urządzimy <i>porządną</i> ceremonię dzikorodnych."
+  },
+  "RNPC.Vivi.Cycle17.R2b": {
+    "en": "610a7ed2",
+    "pl": "To były twoje oświadczyny, więc i ceremonia powinna być po twojemu, ale... było fajnie. Może kiedyś odwiedzimy moje plemię i urządzimy <i>porządną</i> ceremonię dzikorodnych."
+  },
+  "RNPC.Vivi.Cycle18.D": {
+    "en": "a06e07ea",
+    "pl": "Hmm, zjedzmy razem kolację. Może jakieś dobre żołędzie z ogniska?"
+  },
+  "RNPC.Vivi.Cycle18.O1": {
+    "en": "e0cac394",
+    "pl": "Twoje plemię wie o naszym ślubie?"
+  },
+  "RNPC.Vivi.Cycle18.O1a": {
+    "en": "265e116a",
+    "pl": "Brzmią jak banda barbarzyńców."
+  },
+  "RNPC.Vivi.Cycle18.O1b": {
+    "en": "891340be",
+    "pl": "Na pewno Lucia nie miałaby nic przeciwko... zdemolowaniu całego miasteczka..."
+  },
+  "RNPC.Vivi.Cycle18.O2": {
+    "en": "903e5985",
+    "pl": "A może dobry posiłek w karczmie?"
+  },
+  "RNPC.Vivi.Cycle18.O2a": {
+    "en": "f4914b08",
+    "pl": "Brzmi, jakbyś chciała zwabić mnie w pułapkę..."
+  },
+  "RNPC.Vivi.Cycle18.O2b": {
+    "en": "b1816da7",
+    "pl": "Faktycznie brzmi całkiem miło."
+  },
+  "RNPC.Vivi.Cycle18.R1": {
+    "en": "35459ec7",
+    "pl": "Jasne. Wysłałam im wiadomość w dniu, gdy połączyła nas więź. Chętnie by wpadli, ale powiedziałam, żeby nie przychodzili. Miło byłoby ich wszystkich zobaczyć, ale zdemolowaliby całe miasteczko."
+  },
+  "RNPC.Vivi.Cycle18.R1a": {
+    "en": "6252e48a",
+    "pl": "Może dlatego, że <i>są</i> bandą barbarzyńców? Uważaj, jak o nich mówisz, bo formalnie to teraz też <i>twoje</i> plemię."
+  },
+  "RNPC.Vivi.Cycle18.R1b": {
+    "en": "476c307e",
+    "pl": "Ojej, ale z ciebie słodki kłamczuch. Naprawdę nie trzeba. Wy, mieszkańcy Sun Haven, nigdy nie dalibyście rady plemieniu dzikorodnych! Sprzątalibyście po nich <i>tygodniami</i>."
+  },
+  "RNPC.Vivi.Cycle18.R2": {
+    "en": "7589da87",
+    "pl": "Karczma jest w porządku. Chcę po prostu być z tobą sam na sam, w ciemnej dziczy. Czy to nie brzmi miło?"
+  },
+  "RNPC.Vivi.Cycle18.R2a": {
+    "en": "d9f6f722",
+    "pl": "No weź! Skąd ci to w ogóle przyszło do głowy..."
+  },
+  "RNPC.Vivi.Cycle18.R2b": {
+    "en": "3a68b01f",
+    "pl": "Właśnie! Widzisz? W końcu się nauczysz, że po mojemu jest NAJLEPIEJ!"
+  },
+  "RNPC.Vivi.Cycle19.D": {
+    "en": "42c2a1fd",
+    "pl": "Czy ja czuję niebezpieczeństwo?! ...Nie, to tylko piekarnia. Liam coś przypalił."
+  },
+  "RNPC.Vivi.Cycle19.O1": {
+    "en": "3123d01c",
+    "pl": "Nie znudzi ci się, że w Sun Haven jest tak bezpiecznie?"
+  },
+  "RNPC.Vivi.Cycle19.O1a": {
+    "en": "61e5b30c",
+    "pl": "Dzieci?!"
+  },
+  "RNPC.Vivi.Cycle19.O1b": {
+    "en": "706ff8a1",
+    "pl": "Czyli chcesz mieć dzieci?"
+  },
+  "RNPC.Vivi.Cycle19.O2": {
+    "en": "8c5dc4b5",
+    "pl": "Chyba wreszcie nadszedł czas, żeby Vivi się ustatkowała."
+  },
+  "RNPC.Vivi.Cycle19.O2b": {
+    "en": "d0628e2b",
+    "pl": "Zapomnij. Mam swoje sprawy."
+  },
+  "RNPC.Vivi.Cycle19.R1": {
+    "en": "ef182d8c",
+    "pl": "Przecież wiesz, że Sun Haven nie jest dla mnie porywające! Ale może nie jest też <i>nudne</i>. Bezpieczne miejsce ma swoje zalety, zwłaszcza gdy będziemy mieć dzieci!"
+  },
+  "RNPC.Vivi.Cycle19.R1a": {
+    "en": "a69d486d",
+    "pl": "Plemię potrzebuje nowych członków! A jak myślisz, skąd się biorą, głuptasie?"
+  },
+  "RNPC.Vivi.Cycle19.R1b": {
+    "en": "6af5ef94",
+    "pl": "No jasne! Przecież to cała druga połowa tej więzi!"
+  },
+  "RNPC.Vivi.Cycle19.R2": {
+    "en": "81ea85c3",
+    "pl": "Hę? Ustatkowała, może i tak. Ale wciąż mam robotę! A teraz mam do pomocy ciebie, muahaha!!"
+  },
+  "RNPC.Vivi.Cycle19.R2a": {
+    "en": "2962f067",
+    "pl": "Mądry szaman dzikorodnych powiedział kiedyś: \"Jeśli nie możesz pokonać kogoś supersilnego z farmy, weź z nim ślub\". Czy jakoś tak."
+  },
+  "RNPC.Vivi.Cycle19.R2b": {
+    "en": "a76f3468",
+    "pl": "Hej!! Nie rozleniwiaj się tylko dlatego, że masz taką P-I-Ę-K-N-Ą żonę jak ja!!"
+  },
+  "RNPC.Vivi.Cycle20.D": {
+    "en": "2835fe8a",
+    "pl": "Wiesz co? Czas potraktować to małżeństwo poważnie! Kiedy zamierzasz mnie zapytać o dziecko, XX? Już mi się znudziło czekanie!"
+  },
+  "RNPC.Vivi.Cycle20.R1": {
+    "en": "28e39be1",
+    "pl": "Ja też! Niedługo będziemy mieć RODZINNE TULANKI. Pomyśl tylko, jak będzie super! Muszę dać znać wiosce o tych wielkich planach."
+  },
+  "RNPC.Vivi.Cycle20.R2": {
+    "en": "9a6b11de",
+    "pl": "Eee? Serio? No, chyba nie zmuszę cię, żeby chcieć dziecka. Z tobą i tak jest mi dobrze. Komu potrzebny nadpobudliwy dzieciak, który zepsuje nam romans?"
+  },
+  "RNPC.Vivi.CycleP06.D": {
+    "en": "fb9abd95",
+    "pl": "Mam oko na tę czarownicę Catherine. Amari nie powinni zadawać się z czarami! To coś złego!"
+  },
+  "RNPC.Vivi.CycleP06.O1": {
+    "en": "1ed8c32e",
+    "pl": "Catherine to dobra czarownica."
+  },
+  "RNPC.Vivi.CycleP06.O1a": {
+    "en": "0dc5f78b",
+    "pl": "Mroczni czarodzieje to czarownice?"
+  },
+  "RNPC.Vivi.CycleP06.O1b": {
+    "en": "bbb32336",
+    "pl": "Catherine chyba nigdy nie zrobiła nic złego."
+  },
+  "RNPC.Vivi.CycleP06.O2": {
+    "en": "d236378b",
+    "pl": "A znasz jakąś inną czarownicę?"
+  },
+  "RNPC.Vivi.CycleP06.O2a": {
+    "en": "2bc6dd13",
+    "pl": "Nie oceniaj tak wszystkich czarownic."
+  },
+  "RNPC.Vivi.CycleP06.O2b": {
+    "en": "a63a7519",
+    "pl": "Daj Catherine szansę."
+  },
+  "RNPC.Vivi.CycleP06.R1": {
+    "en": "8355d7bf",
+    "pl": "\"Dobra\" czarownica? <i>Dobry</i> żart! Prawie zapomniałam się zaśmiać. Widziałam czarownice w mrocznych lasach. Wiem, jakie upiorne rzeczy robią. Słyszałam, że niektórzy mówią na nie \"Mroczni Czarodzieje\", ale to i tak czarownice!"
+  },
+  "RNPC.Vivi.CycleP06.R1a": {
+    "en": "30967dcb",
+    "pl": "Yyyy, no tak? Masz tyle samo rozumu co uroku? Nie odpowiadaj. Czarownice bawią się różną mroczną magią. Catherine może sobie MÓWIĆ, że miesza zioła i jagódki, ale ja jej nie ufam!!"
+  },
+  "RNPC.Vivi.CycleP06.R1b": {
+    "en": "7243fe05",
+    "pl": "Masz tyle samo rozumu co uroku? Nie odpowiadaj. Czarownice bawią się różną mroczną magią. Catherine może sobie MÓWIĆ, że miesza zioła i jagódki, ale ja jej nie ufam!!"
+  },
+  "RNPC.Vivi.CycleP06.R2": {
+    "en": "6e5c32de",
+    "pl": "Niestety tak! Raz z kumplem zwiedzaliśmy mroczne lasy. Trafiliśmy na cały sabat Mrocznych Czarodziejów. Zamienili mojego kumpla w ŻABĘ!!! Nic się nie stało, bo on <i>już</i> był żabą.[]Ale wyobraź sobie, co by było, gdyby w żabę zamienili MNIE?! Albo lepiej nie. Fuj. Mój kumpel poszedł do tej elfickiej wioski na końcu świata, byle dalej od Mrocznych Czarodziejów. Od tamtej pory go nie widziałam."
+  },
+  "RNPC.Vivi.CycleP06.R2a": {
+    "en": "04ca9f55",
+    "pl": "Och, serio, mam nie oceniać?...[]A właśnie że będę!!"
+  },
+  "RNPC.Vivi.CycleP06.R2b": {
+    "en": "32244bcd",
+    "pl": "HmmmMmmMmm... niech się zastaaanowię...[]Nie!!"
+  },
+  "RNPC.Vivi.CycleP07.D": {
+    "en": "cd92c780",
+    "pl": "Grałam dziś w klasy z dwiema ludzkimi dziewczynkami. Nie dawały mi rady, hahah!"
+  },
+  "RNPC.Vivi.CycleP07.O1": {
+    "en": "6a748147",
+    "pl": "To tylko dzieci. To nie fair."
+  },
+  "RNPC.Vivi.CycleP07.O1a": {
+    "en": "fce560c0",
+    "pl": "Za poważnie traktujesz grę w klasy."
+  },
+  "RNPC.Vivi.CycleP07.O1b": {
+    "en": "871f726a",
+    "pl": "Silna w... klasach?"
+  },
+  "RNPC.Vivi.CycleP07.O2": {
+    "en": "68c2408d",
+    "pl": "Może znajdź sobie kogoś swojego wzrostu?"
+  },
+  "RNPC.Vivi.CycleP07.O2a": {
+    "en": "ed561e75",
+    "pl": "Kitty pewnie po prostu dobrze się bawiła."
+  },
+  "RNPC.Vivi.CycleP07.O2b": {
+    "en": "e02a085b",
+    "pl": "Kitty bardzo się starała."
+  },
+  "RNPC.Vivi.CycleP07.R1": {
+    "en": "1844543c",
+    "pl": "No i co z tego? Tam, skąd pochodzę, słabość to żadna wymówka. Jak chcą być w klasach <i>dobre</i>, to muszą zmierzyć się z kimś takim jak ja! Nie dam im forów. Dzięki temu wyrosną na silne!"
+  },
+  "RNPC.Vivi.CycleP07.R1a": {
+    "en": "ef3e0ee1",
+    "pl": "Nic nie wiesz! Każda rzecz, której się uczysz, dodaje ci siły!"
+  },
+  "RNPC.Vivi.CycleP07.R1b": {
+    "en": "db57faee",
+    "pl": "No właśnie! Nawet głupie zabawy takie jak klasy dają siłę. A jak myślisz, skąd ja jestem taka potężna?![]Hej!! <i>Właśnie że</i> jestem potężna!!"
+  },
+  "RNPC.Vivi.CycleP07.R2": {
+    "en": "e5148ab5",
+    "pl": "Phi. Znalazłam! Ta różowa kocia Amari przyszła z nami pograć. Jest szybka i silna, ale całe dnie siedzi, karmi zwierzaki i szyje sukienki. Zaczęłam grać <i>superszybko</i> i w końcu klapnęła prosto na swój głupi różowy tyłek, hahaha!!"
+  },
+  "RNPC.Vivi.CycleP07.R2a": {
+    "en": "58672b04",
+    "pl": "No, grrr!! A gdy wygrałam, ona się po prostu ŚMIAŁA! Jak się przegrywa, to trzeba się WŚCIEKAĆ, a ona powiedziała, że dobrze się bawiła. O co jej chodzi?! Kocie Amari są <i>dziiiwne</i>. Pewnie zjadła o jedną złotą rybkę za dużo."
+  },
+  "RNPC.Vivi.CycleP07.R2b": {
+    "en": "31b80f4e",
+    "pl": "No, a gdy wygrałam, ona się po prostu ŚMIAŁA! Jak się przegrywa, to trzeba się WŚCIEKAĆ, a ona powiedziała, że dobrze się bawiła. O co jej chodzi?! Kocie Amari są <i>dziiiwne</i>. Pewnie zjadła o jedną złotą rybkę za dużo."
+  },
+  "RNPC.Vivi.CycleP08.D": {
+    "en": "4afcedb8",
+    "pl": "O co chodzi z tutejszym bankiem?! Nie było w nim nic poza stertą głupich papierów!"
+  },
+  "RNPC.Vivi.CycleP08.O1": {
+    "en": "d28eafc9",
+    "pl": "W Sun Haven nie ma banku..."
+  },
+  "RNPC.Vivi.CycleP08.O1a": {
+    "en": "0b1c232f",
+    "pl": "To ratusz."
+  },
+  "RNPC.Vivi.CycleP08.O1b": {
+    "en": "386ee64c",
+    "pl": "Nie... to nie jest bank..."
+  },
+  "RNPC.Vivi.CycleP08.O2": {
+    "en": "dc019eca",
+    "pl": "Po co ci bank?"
+  },
+  "RNPC.Vivi.CycleP08.O2a": {
+    "en": "ec25e100",
+    "pl": "I tak nie chcę wiedzieć, na co ci to."
+  },
+  "RNPC.Vivi.CycleP08.O2b": {
+    "en": "959dc8fb",
+    "pl": "Potrzebujesz pieniędzy na... żołędzie?"
+  },
+  "RNPC.Vivi.CycleP08.R1": {
+    "en": "85d502dd",
+    "pl": "Hę?? To do czego ja się, do licha, włamałam?! Chcesz powiedzieć, że ten wielki kamienny budynek, w którym pracuje Arcymagini i ten stary gość, to nie bank?!"
+  },
+  "RNPC.Vivi.CycleP08.R1a": {
+    "en": "4cf1d4f3",
+    "pl": "...Ratusz? Nikogo tam nie ratowali! Myślałam, że będzie pełen MONET. A były tam tylko papiery z głupimi cyferkami i imionami. Kto coś takiego zbiera?"
+  },
+  "RNPC.Vivi.CycleP08.R1b": {
+    "en": "19de8888",
+    "pl": "Czyli włamałam się tam PO NIC?! I w Sun Haven nawet NIE MA BANKU?? Grrr!!! Wielkie dzięki, że mówisz mi <i>teraz</i>!"
+  },
+  "RNPC.Vivi.CycleP08.R2": {
+    "en": "94fa41c4",
+    "pl": "Ech, no weź, pomyyyśl. Bo chcę <i>ukraść</i> całe <i>złoto</i> i mieć <i>mnóstwo kasy</i>. A na co mi ona, to nie twoja sprawa!"
+  },
+  "RNPC.Vivi.CycleP08.R2a": {
+    "en": "09decc5f",
+    "pl": "I dobrze! Bo i tak bym ci nie powiedziała!"
+  },
+  "RNPC.Vivi.CycleP08.R2b": {
+    "en": "b67a955b",
+    "pl": "Nie!! No, może \"tak\", ale też <i>nie</i>! To nie twoja sprawa, na co mi ona, bo i tak ci nie powiem!"
+  },
+  "RNPC.Vivi.CycleP09.D": {
+    "en": "bf59f4cf",
+    "pl": "Ciii! Nie zdradź mnie!"
+  },
+  "RNPC.Vivi.CycleP09.O1": {
+    "en": "8421f2f4",
+    "pl": "...A co ty robisz?"
+  },
+  "RNPC.Vivi.CycleP09.O1a": {
+    "en": "bff60a59",
+    "pl": "A za kogo ta nagroda?"
+  },
+  "RNPC.Vivi.CycleP09.O1b": {
+    "en": "95c182f2",
+    "pl": "A nie chodziło o nagrodę za MNIE?"
+  },
+  "RNPC.Vivi.CycleP09.O2": {
+    "en": "754b7575",
+    "pl": "To... ile nagród już zgarnęłaś?"
+  },
+  "RNPC.Vivi.CycleP09.O2a": {
+    "en": "2c14ec81",
+    "pl": "To niezbyt miły sposób na zarobek."
+  },
+  "RNPC.Vivi.CycleP09.O2b": {
+    "en": "a6976f79",
+    "pl": "Może znajdź sobie prawdziwą pracę?"
+  },
+  "RNPC.Vivi.CycleP09.R1": {
+    "en": "128fdb60",
+    "pl": "UKRYWAM się! Poluję właśnie dla nagrody, skoro musisz być takim wścibskim nosem."
+  },
+  "RNPC.Vivi.CycleP09.R1a": {
+    "en": "95a06cc6",
+    "pl": "Za takiego starego gościa, nazywa się Albin czy Alojzy, czy jakoś tak. Demony wyznaczyły za niego wielką nagrodę! W młodości był podobno jakimś \"rycerzem w lśniącej zbroi\" i spuścił łomot całej kupie Demonów.[]Tak się wściekły, że wyznaczyły za niego nagrodę. Uwierzysz, że przez te wszystkie lata nikt jej nie zgarnął? Jest MOJA!... Jak to \"<i>Albertowi nic nie grozi, jeśli to tylko ja</i>\"? Lepiej to odszczekaj, grrr...!"
+  },
+  "RNPC.Vivi.CycleP09.R1b": {
+    "en": "218479c7",
+    "pl": "Och, spokojnie! Jeszcze się do ciebie dobiorę. Ale na razie poluję na tego starego gościa.[]Nazywa się Albin czy Alojzy, czy jakoś tak. Demony wyznaczyły za niego wielką nagrodę! W młodości był podobno jakimś \"rycerzem w lśniącej zbroi\" i spuścił łomot całej kupie Demonów.[]Tak się wściekły, że wyznaczyły za niego nagrodę. Uwierzysz, że przez te wszystkie lata nikt jej nie zgarnął? Jest MOJA!... Jak to \"<i>Albertowi nic nie grozi, jeśli to tylko ja</i>\"? Lepiej to odszczekaj, grrr...!"
+  },
+  "RNPC.Vivi.CycleP09.R2": {
+    "en": "81977c4d",
+    "pl": "Hę? A co? Boisz się, że mam oko na kogoś innego? Hah! Skoro MUSISZ wiedzieć, to ja... właściwie... jeszcze żadnej nie... zgarnęłam. Ale to się zaraz zmieni! Zaraz będę siedzieć w kasie po sam ogon!"
+  },
+  "RNPC.Vivi.CycleP09.R2a": {
+    "en": "630b1012",
+    "pl": "Pfff. Jakby obchodziło mnie, co według ciebie jest \"miłe\"! Mam ludzi, o których muszę zadbać. Martwię się o <i>nich</i>, a nie o <i>ciebie</i>."
+  },
+  "RNPC.Vivi.CycleP09.R2b": {
+    "en": "735ac653",
+    "pl": "Pfff. Jakby obchodziło mnie, co według ciebie jest \"prawdziwą pracą\"! Widzę, jak całe dnie grzebiesz w ziemi i sadzisz nasiona. Też mi \"prawdziwa praca\"! Mam ludzi, o których muszę zadbać. Martwię się o <i>nich</i>, a nie o <i>ciebie</i>."
+  },
+  "RNPC.Vivi.CycleP10.D": {
+    "en": "847cc47b",
+    "pl": "Za dużo tu osób łowi ryby! Nawet na plażę nie mogę iść, bo zawsze cuchnie RYBĄ! Fuj!"
+  },
+  "RNPC.Vivi.CycleP10.O1": {
+    "en": "cf7e841d",
+    "pl": "Czemu tak nie znosisz ryb?"
+  },
+  "RNPC.Vivi.CycleP10.O1a": {
+    "en": "8d987f0e",
+    "pl": "Peter musiał się wściec."
+  },
+  "RNPC.Vivi.CycleP10.O1b": {
+    "en": "86dc7899",
+    "pl": "To chyba lekka przesada."
+  },
+  "RNPC.Vivi.CycleP10.O2": {
+    "en": "6e91f252",
+    "pl": "Lubisz plażę?"
+  },
+  "RNPC.Vivi.CycleP10.O2a": {
+    "en": "f399eed7",
+    "pl": "Dużo czasu spędzasz w lesie?"
+  },
+  "RNPC.Vivi.CycleP10.O2b": {
+    "en": "012b2141",
+    "pl": "A co robisz w lesie?"
+  },
+  "RNPC.Vivi.CycleP10.R1": {
+    "en": "7a1fdce6",
+    "pl": "Bo tak! Masz z tym jakiś problem?! Ten cały Peter ma. Niedawno na plaży rzucił mi złapaną rybą prosto w TWARZ! No to przecięłam tę jego głupią wędkę na pół!"
+  },
+  "RNPC.Vivi.CycleP10.R1a": {
+    "en": "3219c9ed",
+    "pl": "Grrr, gdyby tylko. Zaśmiał się i wyjął z kieszeni drugą. Ale już nigdy nie rzucił mi rybą w twarz! Czyli chyba się nauczył."
+  },
+  "RNPC.Vivi.CycleP10.R1b": {
+    "en": "5074493d",
+    "pl": "Przesada? Trzeba było zrobić jeszcze WIĘCEJ! Bo zaśmiał się i wyjął z kieszeni drugą. Ale już nigdy nie rzucił mi rybą w twarz! Czyli chyba się nauczył."
+  },
+  "RNPC.Vivi.CycleP10.R2": {
+    "en": "f0d012fa",
+    "pl": "Jest fajna. Woda jest miła, ale piasek włazi mi w ogon i potem przez caaały dzień muszę go czyścić. Ale dobrze się tam siedzi, gdy znudzi mi się las."
+  },
+  "RNPC.Vivi.CycleP10.R2a": {
+    "en": "a1b9e0b1",
+    "pl": "No! Właśnie tam jest MIEJSCE takiej Amari jak ja. Tylko że mieszka tu pełno tych fioletowych, śpiąco-jedzących bestii. Są taaakie głośne i upierdliwe i nigdy nie słuchają, gdy się na nie wrzeszczy."
+  },
+  "RNPC.Vivi.CycleP10.R2b": {
+    "en": "df265f43",
+    "pl": "Zbieram dary lasu i zwiedzam. Tylko że mieszka tu pełno tych fioletowych, śpiąco-jedzących bestii. Są taaakie głośne i upierdliwe i nigdy nie słuchają, gdy się na nie wrzeszczy."
+  },
+  "RNPC.Vivi.Dating.Accept": {
+    "en": "1e258f7c",
+    "pl": "Hę? Ty i ja? \"Chodzić ze sobą\"? Hm... dobra, czemu nie. Ale lepiej, żebym nie marnowała czasu!"
+  },
+  "RNPC.Vivi.Dating.Decline": {
+    "en": "5b89498d",
+    "pl": "Ech, każdy ciąąągle chce się ze mną umówić. Pewnie dlatego, że jestem taka prze-pię-kna. Ale nie znam cię na tyle dobrze![]<i>(Vivi zgodzi się z tobą chodzić, gdy zdobędziesz u niej 10 serc!)</i>"
+  },
+  "RNPC.Vivi.DeclineProposal.00": {
+    "en": "cee4cab0",
+    "pl": "Nie chcę głupiego pierścionka! Co ja mam z tym zrobić? Idź sobie!"
+  },
+  "RNPC.Vivi.DeclineProposal.01": {
+    "en": "76f5ef3c",
+    "pl": "Przecież już jesteśmy parą na całe życie! Czyżby zaszkodził ci jakiś grzyb? Mój tata raz zjadł i zapomniał <i>mnóstwo</i> rzeczy."
+  },
+  "RNPC.Vivi.DeclineProposal.02": {
+    "en": "83373449",
+    "pl": "Hę? Przecież masz już kogoś na całe życie! Ja się nie dzielę."
+  },
+  "RNPC.Vivi.GR.Birthday.00": {
+    "en": "25d71822",
+    "pl": "Co za kompletnie beznadziejny prezent na urodziny! Dzięki za nic."
+  },
+  "RNPC.Vivi.GR.Birthday.01": {
+    "en": "3175ca97",
+    "pl": "Nie wiesz, że mam dziś URODZINY?? I to jest prezent? Słabizna."
+  },
+  "RNPC.Vivi.GR.Birthday.02": {
+    "en": "fab2bd6e",
+    "pl": "Hę, to dla mnie? Na urodziny? Dzięki!"
+  },
+  "RNPC.Vivi.GR.Birthday.03": {
+    "en": "d14cad1e",
+    "pl": "Skąd wiesz, że właśnie to chciałam na urodziny?! Dzięki!!"
+  },
+  "RNPC.Vivi.GR.Dislike.00": {
+    "en": "135f2d63",
+    "pl": "ITEM? Po co mi takie badziewie?"
+  },
+  "RNPC.Vivi.GR.Good.00": {
+    "en": "55f468bd",
+    "pl": "ITEM? No, chyba ładne."
+  },
+  "RNPC.Vivi.GR.Like.00": {
+    "en": "74f0e364",
+    "pl": "ITEM? ...Dzięki!"
+  },
+  "RNPC.Vivi.GR.Love.00": {
+    "en": "ed8b76e9",
+    "pl": "Hej, suuuper!! Dzięki!"
+  },
+  "RNPC.Vivi.GR.Unique.00": {
+    "en": "cc22b440",
+    "pl": "Łaaał! WIELKI sztylet! Wielkie dzięki!"
+  },
+  "RNPC.Vivi.GR.Unique.01": {
+    "en": "6300feea",
+    "pl": "Hej, to zupełnie jak to, co ciągle zbierają Demony. No wiesz, ten błyszczący kamień? Jak oni go tam nazywają, globrit czy coś? No, to coś podobnego, tylko trochę inne. W każdym razie dzięki za wielki sztylet!"
+  },
+  "RNPC.Vivi.GR.Unique.02": {
+    "en": "705c4858",
+    "pl": "Hę? To chyba nie z tego dziwnego błyszczącego kamienia, który ciągle zbierają Demony? Jakby nic nie ważył... a czuć w nim moc. Nic dziwnego, że Demony tak go uwielbiają!"
+  },
+  "RNPC.Vivi.GR.Unique.03": {
+    "en": "31cc20cf",
+    "pl": "M-m-mleko z <i>żołędzi</i>...? Jasne, spróbuję!!"
+  },
+  "RNPC.Vivi.GR.Unique.04": {
+    "en": "cfd01ac3",
+    "pl": "Ryba... ale żołędziowa? To musi być dobra... Dobra, spróbuję. Dzięki!"
+  },
+  "RNPC.Vivi.GR.Unique.05": {
+    "en": "1d591d74",
+    "pl": "Co TO jest?! Najbardziej BRUTALNA kusza, jaką w życiu WIDZIAŁAM?! I to dla mnie? Och... dzięki, XX!"
+  },
+  "RNPC.Vivi.GR.Unique.06": {
+    "en": "0e1ce16e",
+    "pl": "Jakie puchate... jak mój ogon! Dzięki!"
+  },
+  "RNPC.Vivi.GR.Unique.07": {
+    "en": "48fa9640",
+    "pl": "Czy ja czuję PLACEK?! Z owocami, mniam... D-dzięki!"
+  },
+  "RNPC.Vivi.GR.Unique.08": {
+    "en": "0a68b657",
+    "pl": "Hej, beczka pełna wielkich sztyletów! Hurra!!! Dzięki!"
+  },
+  "RNPC.Vivi.GR.Unique.09": {
+    "en": "0892cd3f",
+    "pl": "Hmm, wygląda zabójczo i świetnie smakuje. Dzięki!"
+  },
+  "RNPC.Vivi.GR.Unique.10": {
+    "en": "6c2fd92d",
+    "pl": "Grzyb? Dla mnie? A skąd u ciebie tyle dobroci, co? Biorę."
+  },
+  "RNPC.Vivi.GR.Unique.11": {
+    "en": "2885517e",
+    "pl": "Czy to zupa grzybowa? Dawaj, dawaj!!"
+  },
+  "RNPC.Vivi.GR.Unique.12": {
+    "en": "77c3e081",
+    "pl": "Co to? Są w tym grzyby? Daj spróbować!!"
+  },
+  "RNPC.Vivi.GR.Unique.13": {
+    "en": "0f4e10d7",
+    "pl": "GRZYBY MOŻNA DODAĆ DO PLACKA?! To zmienia wszystko... Dziękuję..."
+  },
+  "RNPC.Vivi.GR.Unique.14": {
+    "en": "16b88be2",
+    "pl": "<i>*Niuch, niuch*</i>... Owoc? Dzięki!"
+  },
+  "RNPC.Vivi.GR.Unique.15": {
+    "en": "45be1267",
+    "pl": "Taaakie błyszczące... dzięki... za błyskotkę..."
+  },
+  "RNPC.Vivi.GR.Unique.16": {
+    "en": "4b3eee97",
+    "pl": "Nie potrzebuję twoich pieniędzy, grr! Ale mojemu plemieniu mogą się przydać... więc im je wyślę!"
+  },
+  "RNPC.Vivi.GR.Unique.17": {
+    "en": "453c9a6e",
+    "pl": "Hę? Strzela jajkami? Jest z jajek? SMAKUJE jak jajka? Co za dziwna kusza..."
+  },
+  "RNPC.Vivi.GR.Unique.18": {
+    "en": "81684fb8",
+    "pl": "Hę? Jagoda? Dzięki."
+  },
+  "RNPC.Vivi.GR.Unique.19": {
+    "en": "8ab9f366",
+    "pl": "Hej, tego mi było trzeba! Z... pewnego powodu. Dzięki!"
+  },
+  "RNPC.Vivi.GR.Unique.20": {
+    "en": "dca2f47c",
+    "pl": "Fuuuj! Co to jest?! Śmierdzi OKROPNIE! ZABIERZ to!"
+  },
+  "RNPC.Vivi.GR.Unique.21": {
+    "en": "c8bbd50f",
+    "pl": "Fuj, co to za potworne świństwo? Nie wypiłabym tego, choćby to była ostatnia kropla na pustyni!"
+  },
+  "RNPC.Vivi.GR.Unique.22": {
+    "en": "9bebe98d",
+    "pl": "Fuj, za ostre. Nie, dzięki."
+  },
+  "RNPC.Vivi.GR.Unique.23": {
+    "en": "fbda4330",
+    "pl": "Ktoś to PIJE?! Fuj!"
+  },
+  "RNPC.Vivi.GR.Unique.24": {
+    "en": "7ef29eb7",
+    "pl": "Fuj, niech Demony zatrzymają sobie tę paskudną czarną wodę. Nie, dzięki!"
+  },
+  "RNPC.Vivi.GR.Unique.25": {
+    "en": "0139b962",
+    "pl": "Hę? Nie chcę bić czegoś, co nie oddaje!"
+  },
+  "RNPC.Vivi.GR.Unique.26": {
+    "en": "2c225da1",
+    "pl": "Zaraz, ten głupi pierścionek masz zatrzymać, tak jak ja swój. Czemu mi go oddajesz? Nie podoba ci się?"
+  },
+  "RNPC.Vivi.GR.Unique.27": {
+    "en": "b81dc331",
+    "pl": "C-co? Czemu mi to oddajesz?! To miało być twoje! Grr, ale z ciebie GŁUPEK!"
+  },
+  "RNPC.Vivi.GR.Unique.28": {
+    "en": "9714ca73",
+    "pl": "Żołądź?! Tak, poproszę!! Dzięki!"
+  },
+  "RNPC.Vivi.GR.Unique.29": {
+    "en": "52753ad3",
+    "pl": "Hę? Kwiaty? Naprawdę ładnie pachną... Nikt nigdy nie dał mi kwiatów!"
+  },
+  "RNPC.Vivi.GR.Unique.30": {
+    "en": "f93bb8d4",
+    "pl": "Hej, ofermo! Ta płyta jest dla ciebie nie bez powodu!! Nie oddaje się prezentów!! Grrrr..."
+  },
+  "RNPC.Vivi.GR.Unique.31": {
+    "en": "8d13a451",
+    "pl": "Mieszanka studencka?! No, no, dawaj trooochę!!"
+  },
+  "RNPC.Vivi.GR.Unique.32": {
+    "en": "cb42ff90",
+    "pl": "Hej! Co to za fajny kamień? Daj zobaczyć!... OOSH'A WIXLIASHA! O'AJ'LOZA, O'AJ'LOZA, <color=#880808>O'AJ'LOZZZAAAAAA</color>!!!! RAAAA!![]...Co?!?! Co?! ...Co?! Ja... Łaaaaał... Te wizje były ODLOTOWE!! Tyyyle czerwieni!! Ten kamień jest SUPER, XX! Dzięki, że mi go dajesz! Hę? Nie ma mowy, nie oddam! Jest mój! MÓJ!"
+  },
+  "RNPC.Vivi.Likes": {
+    "en": "4de86f9b",
+    "pl": "Kusza, ciężka kusza, elficka kusza, mithrilowa kusza, sunitowy miecz, mleko żołędziowe, żołędziowe anchois, mieszanka studencka, złota sztabka, owocowe przekąski, obsmażone żołędziowe anchois, grzybowy placek, pleciony szalik zdrowia, dowolne rękawiczki, znak Rel'Tara, bukiet czerwonych róż i bukiet niebieskich róż"
+  },
+  "RNPC.Vivi.MLP": {
+    "en": "57bcc903",
+    "pl": "Hę? Co to? Mam to wypić? Wygląda... dziwnie. Na pewno powinnam? Trochę straszne, ale ci ufam...[]<i>Vivi wypija miksturę... i zapomina o wszystkim, co was łączyło!</i>[]...Hę? Nie robiłam przypadkiem czegoś? Grr, nie znoszę, gdy czegoś zapominam!"
+  },
+  "RNPC.Vivi.MLP.Married": {
+    "en": "fbfeeb25",
+    "pl": "Hę? Co to? Mam to wypić? Wygląda... dziwnie. Na pewno powinnam? Trochę straszne, ale ci ufam...[]<i>Vivi wypija miksturę... i zapomina o całym waszym małżeństwie!</i>[]...Hę? Co to za pierścionek mam na palcu? Nie robiłam przypadkiem czegoś? Grr, nie znoszę, gdy czegoś zapominam!"
+  },
+  "RNPC.Vivi.OL.Dating1": {
+    "en": "4b369cc0",
+    "pl": "O, oto i mój cel! Eee, to znaczy: o, oto i moja ulubiona osoba!"
+  },
+  "RNPC.Vivi.OL.Dating2": {
+    "en": "2f76e049",
+    "pl": "Hę? Wcale cię nie śledzę! To ty śledzisz mnie! ...Dobra, masz mnie, śledzę cię."
+  },
+  "RNPC.Vivi.OL.Dating3": {
+    "en": "2d220c51",
+    "pl": "<i>Tak myślałam</i>, że cię czuję, XX! Nie ukryjesz się przede mną!"
+  },
+  "RNPC.Vivi.OL.Dating4": {
+    "en": "e729a6cd",
+    "pl": "Masz dla mnie jakiś prezent, co?"
+  },
+  "RNPC.Vivi.OL.Dating5": {
+    "en": "dd76cea6",
+    "pl": "Uważaj na siebie! Nie, to znaczy, patrz pod nogi. Mało brakowało, a byłaby z tego kąpiel w błocie!"
+  },
+  "RNPC.Vivi.OL.Fall1": {
+    "en": "39a15363",
+    "pl": "Najpierw zgarnę nagrodę za twoją głowę! A potem idę zbierać żołędzie!!"
+  },
+  "RNPC.Vivi.OL.Fall2": {
+    "en": "11e2430b",
+    "pl": "Ostrzegam, XX: świetnie chowam się wśród jesiennych liści!"
+  },
+  "RNPC.Vivi.OL.Fall3": {
+    "en": "10c40d03",
+    "pl": "<i>*niuch, niuch*</i>. Czuję żołędzia. Gdzie on jest??"
+  },
+  "RNPC.Vivi.OL.Fall4": {
+    "en": "0ff87ce0",
+    "pl": "Jesień zawsze trwa za krótko, grr..."
+  },
+  "RNPC.Vivi.OL.Fall5": {
+    "en": "05a76e6b",
+    "pl": "Mam dziś za dużo roboty, żeby cię mordować, XX. Musisz poczekać!"
+  },
+  "RNPC.Vivi.OL.MarriedFall1": {
+    "en": "b75669d7",
+    "pl": "Chodźmy później razem zbierać żołędzie! No chodź, prooooszę?"
+  },
+  "RNPC.Vivi.OL.MarriedFall2": {
+    "en": "18031dd9",
+    "pl": "Gdy spadają liście, o wiele łatwiej skacze się z gałęzi na gałąź. A do tego mam świetny widok na twoją farmę, muahaha!"
+  },
+  "RNPC.Vivi.OL.MarriedFall3": {
+    "en": "86480cb4",
+    "pl": "Myślę o gulaszu z dyni. Z mnóstwem żołędzi!"
+  },
+  "RNPC.Vivi.OL.MarriedFall4": {
+    "en": "a995cb73",
+    "pl": "Idzie zima. Lepiej szykuj się, że spędzisz ją ze mną, XX!"
+  },
+  "RNPC.Vivi.OL.MarriedFall5": {
+    "en": "a64b5648",
+    "pl": "Niedawno znalazłam jesienne grzyby. Miałam ci trochę przynieść, ale w końcu sama wszystkie zjadłam... i rozbolał mnie brzuszek."
+  },
+  "RNPC.Vivi.OL.MarriedSpring1": {
+    "en": "9f044546",
+    "pl": "Wiosenne tulanki!! WRACAJ TU!!"
+  },
+  "RNPC.Vivi.OL.MarriedSpring2": {
+    "en": "31a2b7ac",
+    "pl": "Do wiosny w Sun Haven mogę się przyzwyczaić. Jeśli muszę."
+  },
+  "RNPC.Vivi.OL.MarriedSpring3": {
+    "en": "ba3b3f0f",
+    "pl": "Wiosna to dobry czas na sadzenie. Jestem w ziemi po łokcie. Jest super!"
+  },
+  "RNPC.Vivi.OL.MarriedSpring4": {
+    "en": "2438f53e",
+    "pl": "W tym roku ukryję żołędzie NA CAŁEJ twojej farmie, muahaha!!"
+  },
+  "RNPC.Vivi.OL.MarriedSpring5": {
+    "en": "03f20d61",
+    "pl": "Hej, XX! Chodź, chcę ci coś pokazać... Nie, to nie ukryty sztylet!! Tylko wiosenna stokrotka, jeju."
+  },
+  "RNPC.Vivi.OL.MarriedSpring6": {
+    "en": "0efa0add",
+    "pl": "Masz w kieszeni żołędzia?! Och, nie... Po prostu cieszysz się na mój widok. Buu."
+  },
+  "RNPC.Vivi.OL.MarriedSummer1": {
+    "en": "67b9689b",
+    "pl": "Idziemy później z Kitty na plażę. Jest niezła, jak na kocią Amari."
+  },
+  "RNPC.Vivi.OL.MarriedSummer2": {
+    "en": "add55e61",
+    "pl": "Znalazłam w lesie strumyk. Chodź tam ze mną, to się ochłodzimy!"
+  },
+  "RNPC.Vivi.OL.MarriedSummer3": {
+    "en": "afe10e9d",
+    "pl": "Czy mój nos jest suchy, XX? Mam wrażenie, że jest suchy..."
+  },
+  "RNPC.Vivi.OL.MarriedSummer4": {
+    "en": "736e5b72",
+    "pl": "Lato świetnie nadaje się do siedzenia w domu. To co, XX, u ciebie czy u mnie?"
+  },
+  "RNPC.Vivi.OL.MarriedSummer5": {
+    "en": "8f105561",
+    "pl": "Peter powiedział, że lato to świetny czas na ryby. Kazałam mu spadać, ale tylko się zaśmiał."
+  },
+  "RNPC.Vivi.OL.MarriedWinter1": {
+    "en": "23a16b8e",
+    "pl": "Ty, ja, ciepły ogień i trzy tygodnie nieustannych przytulanek. No chodź!"
+  },
+  "RNPC.Vivi.OL.MarriedWinter2": {
+    "en": "15d1f175",
+    "pl": "Nie znoszę zimy, ale zacisnę zęby i wytrzymam, byle zostać z tobą."
+  },
+  "RNPC.Vivi.OL.MarriedWinter3": {
+    "en": "d5c3b5f3",
+    "pl": "Ukryłam w tym roku dla nas MNÓSTWO żołędzi, XX! Za rok będziemy mieć TYLE placka z żołędzi... jeśli przypomnę sobie, gdzie je ukryłam."
+  },
+  "RNPC.Vivi.OL.MarriedWinter4": {
+    "en": "d4ea3292",
+    "pl": "Grr, po co w ogóle jest zima? Nie ma czego zbierać."
+  },
+  "RNPC.Vivi.OL.MarriedWinter5": {
+    "en": "c42602d0",
+    "pl": "Śnieg jest zbyt papkowaty, trudno się po nim cicho chodzi."
+  },
+  "RNPC.Vivi.OL.Platonic1": {
+    "en": "6198a474",
+    "pl": "Nie mogę gadać! Mam robotę!"
+  },
+  "RNPC.Vivi.OL.Platonic2": {
+    "en": "594b78ea",
+    "pl": "Żołędzie do ukrycia, sztylety do naostrzenia. Grr, kiedy ja to wszystko zrobię?"
+  },
+  "RNPC.Vivi.OL.Platonic3": {
+    "en": "4db24df0",
+    "pl": "Masz za głowę całkiem niezłą nagrodę, wiesz? 2 miliony monet! Co?! Jak to \"<i>TYLKO</i> 2 miliony monet\"?!"
+  },
+  "RNPC.Vivi.OL.Platonic4": {
+    "en": "ef733c41",
+    "pl": "Umiesz wytapiać metal, nie? Zrób mi kiedyś nowe sztylety!"
+  },
+  "RNPC.Vivi.OL.Platonic5": {
+    "en": "1ec91fce",
+    "pl": "Fuj, chyba nie masz teraz przy sobie ryb, co? A może... zawsze tak cuchniesz?"
+  },
+  "RNPC.Vivi.OL.Spring1": {
+    "en": "15f970b5",
+    "pl": "Hę?! Grozisz mi?!"
+  },
+  "RNPC.Vivi.OL.Spring2": {
+    "en": "8adb2539",
+    "pl": "Wiosną powietrze jest tak czyste, że czuję cię na kilometr! A, i ktoś piecze placek. Może z wiśniami?"
+  },
+  "RNPC.Vivi.OL.Spring3": {
+    "en": "9e0807b0",
+    "pl": "Chyba powinnam urządzić wiosenne porządki w kolekcji sztyletów..."
+  },
+  "RNPC.Vivi.OL.Spring4": {
+    "en": "6a2bc232",
+    "pl": "Dwa dzieciaki ciągle ciągną mnie za ogon i nigdy nie mogę ich złapać! Jakim cudem mali ludzcy chłopcy są tacy szybcy?"
+  },
+  "RNPC.Vivi.OL.Spring5": {
+    "en": "9b5f835a",
+    "pl": "Wiem, że gdzieś tu ukryłam parę żołędzi... Grr, nie znoszę, gdy nie mogę ich znaleźć!"
+  },
+  "RNPC.Vivi.OL.Spring6": {
+    "en": "a68021e6",
+    "pl": "Wiosna jest do kitu. W strumieniach płynie czysta woda, ale dobrych żołędzi jeszcze nie ma."
+  },
+  "RNPC.Vivi.OL.Spring7": {
+    "en": "e5ffaa0f",
+    "pl": "Masz szczęście, że skończył mi się piasek w kieszeni! Inaczej byłby już w twoich oczach!"
+  },
+  "RNPC.Vivi.OL.Summer1": {
+    "en": "10193bce",
+    "pl": "Szkoda, że nie masz takiego wielkiego, puszystego ogona jak ja, żeby się pod nim chłodzić. Masz pecha, muahaha!"
+  },
+  "RNPC.Vivi.OL.Summer2": {
+    "en": "ffab78d2",
+    "pl": "Tu jesteś!! Szykuj się do WALKI! ...Auć! Sztylety... za gorące, żeby dotknąć..."
+  },
+  "RNPC.Vivi.OL.Summer3": {
+    "en": "d1cdd4ea",
+    "pl": "Grr, za rok na lato wynoszę się do Północnego Regionu."
+  },
+  "RNPC.Vivi.OL.Summer4": {
+    "en": "5c1bc6c8",
+    "pl": "Myślę o letnim kapeluszu. Co ty na to? Zaraz! Czemu ja pytam CIEBIE?!"
+  },
+  "RNPC.Vivi.OL.Summer5": {
+    "en": "acbd2a3e",
+    "pl": "Nie wiedziałam, że w Sun Haven jest PLAŻA! Nie mogę się doczekać, aż tam odpocznę, gdy już zgarnę nagrodę za twoją głowę!"
+  },
+  "RNPC.Vivi.OL.Winter1": {
+    "en": "8206641a",
+    "pl": "Grr... Nie znoszę śniegu!"
+  },
+  "RNPC.Vivi.OL.Winter2": {
+    "en": "00f19d13",
+    "pl": "Odłóżmy naszą \"wyjątkową chwilę\" do czasu, aż się ociepli, dobra?"
+  },
+  "RNPC.Vivi.OL.Winter3": {
+    "en": "e7c5e240",
+    "pl": "Arcymagini powiedziała mi, że nie ma dwóch takich samych płatków śniegu. Czy ona WIDZI, ile ich jest?! Na pewno się myli."
+  },
+  "RNPC.Vivi.OL.Winter4": {
+    "en": "bf990de3",
+    "pl": "<i>*Zieeew*</i> jak można nie spać przez CAŁĄ zimę?"
+  },
+  "RNPC.Vivi.OL.Winter5": {
+    "en": "bc8fd1f9",
+    "pl": "Nie przeszkadzaj mi teraz, próbuję sobie przypomnieć, gdzie ukryłam tegoroczne żołędzie... iii wszystko zapomniałam. Wielkie dzięki."
+  },
+  "RNPC.Vivi.GR.Unique.33": {
+    "en": "18dfb5a0",
+    "pl": "ŁAŁ! Czyli da się zrobić ciasto z musu?! Poproszę kawałek, dzięki!"
+  },
+  "RNPC.Vivi.GR.Unique.34": {
+    "en": "2c5a9b5b",
+    "pl": "No pewnie! I o to chodzi! Mogę tym pociąć mnóstwo ludzi! Eee... to znaczy, mnóstwo <i>rzeczy</i>."
+  },
+  "RNPC.Vivi.GR.Unique.35": {
+    "en": "1a7be36b",
+    "pl": "Nie, takie rzeczy są dla mnie za ciężkie... Ale znam kogoś, komu się spodoba. Dzięki, XX."
+  },
+  "RNPC.Vivi.GR.Unique.36": {
+    "en": "68f5d32b",
+    "pl": "Co za głupi prezent, nawet nie są trujące! Będę o nie dbać. Głuptasie, XX."
+  }
+}
