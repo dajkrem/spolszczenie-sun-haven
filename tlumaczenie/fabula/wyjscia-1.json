@@ -1,0 +1,3154 @@
+{
+  "HO1.Anne.Block01.O1": {
+    "en": "c0d0794c",
+    "pl": "Cieszę się, że się zgadzasz."
+  },
+  "HO1.Anne.Block01.Opener": {
+    "en": "8ba78355",
+    "pl": "Muszę przyznać, że nie spodziewałam się zaproszenia. Większość ludzi o tym myśli, ale nigdy tego nie robi! A przynajmniej zakładam, że myślą."
+  },
+  "HO1.Anne.Block02.O1": {
+    "en": "38626271",
+    "pl": "Od początku wiem, że się zgodzisz."
+  },
+  "HO1.Anne.Block02.O2": {
+    "en": "4a042858",
+    "pl": "Aż trudno mi uwierzyć, że się zgadzasz."
+  },
+  "HO1.Anne.Block02.Opener": {
+    "en": "bbad940b",
+    "pl": "Hej, nie jestem taka niedostępna, jak niektórzy myślą. Cieszę się, że starczyło ci odwagi, żeby zapytać!"
+  },
+  "HO1.Anne.Block02.R1": {
+    "en": "7032bdf4",
+    "pl": "Czyli skalkulowane ryzyko? Dobre posunięcie! I chyba się opłaca."
+  },
+  "HO1.Anne.Block02.R2": {
+    "en": "31f301ca",
+    "pl": "Co, a może wcale tego nie chcesz? Trudno, teraz już się mnie nie pozbędziesz, nawet jeśli to tylko jedna randka."
+  },
+  "HO1.Anne.Block03.O1": {
+    "en": "e375ac0c",
+    "pl": "Anne, czy zależy ci na czymś tak bardzo jak na interesach?"
+  },
+  "HO1.Anne.Block03.Opener": {
+    "en": "ce989bc1",
+    "pl": "Wiesz, robiło się już całkiem nudno. Tu, w Sun Haven. Twoja przeprowadzka w samą porę ratuje mnie przed śmiercią z nudów.[]Cieszę się, że tę farmę przejmujesz ty, a nie ktoś zupełnie nijaki.[]A więc, XX, nie daj mi się nudzić! Zapytaj mnie o coś."
+  },
+  "HO1.Anne.Block04.O1": {
+    "en": "2c471204",
+    "pl": "To chyba nie ma większego znaczenia."
+  },
+  "HO1.Anne.Block04.O2": {
+    "en": "70df5273",
+    "pl": "To powinno mieć znaczenie."
+  },
+  "HO1.Anne.Block04.Opener": {
+    "en": "0c7935ec",
+    "pl": "No pewnie. To znaczy... chyba? Właściwie nie wiem, czy kiedykolwiek się nad tym zastanawiałam. Nigdy dotąd nie miało to znaczenia!"
+  },
+  "HO1.Anne.Block04.R1": {
+    "en": "ffe97e9d",
+    "pl": "A czemu by miało? Interesy są dla mnie najważniejsze, przecież wiesz, XX. Ale czasy się zmieniają, ludzie się zmieniają, a ja nie jestem wróżką. Kto wie, co mnie czeka!"
+  },
+  "HO1.Anne.Block04.R2": {
+    "en": "89f77261",
+    "pl": "A czemu by miało? Interesy są dla mnie najważniejsze, przecież wiesz, XX."
+  },
+  "HO1.Anne.Block05.O1": {
+    "en": "74ebffb3",
+    "pl": "Jasne! To dokładnie takie życie, jakiego chcę."
+  },
+  "HO1.Anne.Block05.O2": {
+    "en": "6f5327ee",
+    "pl": "Jest trochę inaczej, niż to sobie wyobrażam."
+  },
+  "HO1.Anne.Block05.Opener": {
+    "en": "0dcc780e",
+    "pl": "No dobrze, teraz moja kolej na pytanie. Pasuje ci to nowe życie na farmie? To znaczy, podoba ci się?"
+  },
+  "HO1.Anne.Block06.O1": {
+    "en": "341a5f0d",
+    "pl": "Po prostu chcę, żebyś znała mnie naprawdę."
+  },
+  "HO1.Anne.Block06.O2": {
+    "en": "e1a8a002",
+    "pl": "Ani razu w życiu nie zdarzyło mi się skłamać."
+  },
+  "HO1.Anne.Block06.Opener": {
+    "en": "e6f33035",
+    "pl": "Wiesz, co jest w tobie zabawne, XX? Nigdy się nie zastanawiam, czy mówisz prawdę. W podróżach spotkałam wielu podejrzanych typów, ale ty masz w sobie więcej szczerości niż większość z nich."
+  },
+  "HO1.Anne.Block06.R1": {
+    "en": "8a6d5d9d",
+    "pl": "Nie będę kłamać, XX, strasznie to ckliwe! Ale mi to nie przeszkadza. To miła odmiana po ludziach, których dotąd spotykałam."
+  },
+  "HO1.Anne.Block06.R2": {
+    "en": "26067b15",
+    "pl": "No, TERAZ to brzmi jak kłamstwo..."
+  },
+  "HO1.Anne.Block07.O1": {
+    "en": "bddcb3a6",
+    "pl": "Jasne. Zapłacisz rachunek?"
+  },
+  "HO1.Anne.Block07.O2": {
+    "en": "c531c0cb",
+    "pl": "Zapłacę za nas oboje."
+  },
+  "HO1.Anne.Block07.Opener": {
+    "en": "3867fc9e",
+    "pl": "Nie chcę psuć zabawy, ale robi się późno, a ja muszę jeszcze podliczyć dzisiejszy zysk. To co, kończymy na dziś?"
+  },
+  "HO1.Anne.Block07.R1": {
+    "en": "a8f9aa4a",
+    "pl": "Typowe. Czego innego spodziewać się po kimś z farmy? Zero klasy."
+  },
+  "HO1.Anne.Block07.R2": {
+    "en": "e307f1f3",
+    "pl": "Masz klasę! Właściwie ja też dobrze się bawiłam.[]Dzięki za fajną randkę, XX. Do zobaczenia!"
+  },
+  "HO1.Anne.Spawn": {
+    "en": "51bf59db",
+    "pl": "Hej, naprawdę jesteś na czas! Ja pewnie bym się trochę spóźniła, ale tylko dlatego, że to modne. Pomyślałam, że pójdziemy do karczmy. Idziemy?"
+  },
+  "HO1.Catherine.Block01.O1": {
+    "en": "32b9220a",
+    "pl": "Nie dziwi mnie, że wybierasz miejsce pełne roślin!"
+  },
+  "HO1.Catherine.Block01.Opener": {
+    "en": "0967cd5e",
+    "pl": "Mam nadzieję, że to miejsce ci odpowiada, choć nie jest zbyt daleko od domu. Te kwiaty i lekki wietrzyk tak mnie uspokajają."
+  },
+  "HO1.Catherine.Block02.O1": {
+    "en": "82cbab10",
+    "pl": "Nie mam nic przeciwko przewidywalności."
+  },
+  "HO1.Catherine.Block02.O2": {
+    "en": "1ea6d915",
+    "pl": "Przewidywalność jest nudna."
+  },
+  "HO1.Catherine.Block02.Opener": {
+    "en": "3278d6d3",
+    "pl": "Jestem aż taka przewidywalna? No cóż, bywają chyba gorsze rzeczy."
+  },
+  "HO1.Catherine.Block02.R1": {
+    "en": "01ea6328",
+    "pl": "Czyli mam szczęście. Obiecuję, że umiem też działać spontanicznie!"
+  },
+  "HO1.Catherine.Block02.R2": {
+    "en": "1eb16b9a",
+    "pl": "Chyba... dobrze wiedzieć."
+  },
+  "HO1.Catherine.Block03.O1": {
+    "en": "59817b7c",
+    "pl": "Ty też możesz mnie pytać, o co chcesz."
+  },
+  "HO1.Catherine.Block03.Opener": {
+    "en": "4a86a09c",
+    "pl": "Chyba jeszcze nikogo w miasteczku nie poznałam tak szybko jak ciebie, XX. Czuję, że mogę być z tobą szczera.[]Nie ma chyba już nic, czego bym ci o sobie nie powiedziała. Wiesz, o co mi chodzi?"
+  },
+  "HO1.Catherine.Block04.O1": {
+    "en": "be73a92f",
+    "pl": "Na pewno, i to na lepsze."
+  },
+  "HO1.Catherine.Block04.O2": {
+    "en": "3ca9c9c5",
+    "pl": "To znaczy?"
+  },
+  "HO1.Catherine.Block04.Opener": {
+    "en": "a55a249c",
+    "pl": "No dobrze, to czy uważasz, że życie tutaj cię zmienia?"
+  },
+  "HO1.Catherine.Block04.R1": {
+    "en": "9e638b72",
+    "pl": "Tak? Widziałam, jak zmieniało w ten sposób wiele osób. Cieszę się, że Sun Haven ci służy. Może zostaniesz na dłużej."
+  },
+  "HO1.Catherine.Block04.R2": {
+    "en": "adaba155",
+    "pl": "Ach, czyli chyba jeszcze to do ciebie nie dotarło."
+  },
+  "HO1.Catherine.Block05.O1": {
+    "en": "30e44dfb",
+    "pl": "Magia to delikatna relacja."
+  },
+  "HO1.Catherine.Block05.O2": {
+    "en": "da2537c2",
+    "pl": "Magia to potężna odpowiedzialność."
+  },
+  "HO1.Catherine.Block05.Opener": {
+    "en": "20dc232c",
+    "pl": "Wiem, że masz Błogosławieństwo, więc ciekawi mnie... Czym jest dla ciebie magia, XX?"
+  },
+  "HO1.Catherine.Block06.O1": {
+    "en": "ed150871",
+    "pl": "Nie rozumiem."
+  },
+  "HO1.Catherine.Block06.O2": {
+    "en": "90907ee7",
+    "pl": "To piękne, Catherine."
+  },
+  "HO1.Catherine.Block06.Opener": {
+    "en": "44351ccd",
+    "pl": "Tak myślisz? Ja zawsze uważałam ją za naturalną część świata, taką jak rzeka i kwiaty."
+  },
+  "HO1.Catherine.Block06.R1": {
+    "en": "49a40c61",
+    "pl": "Hm, dobrze. To chyba wyjaśnię. Magia to po prostu część natury, ale jest wszędzie. Jakby otaczał cię ocean. Dziwi mnie, że tego nie czujesz."
+  },
+  "HO1.Catherine.Block06.R2": {
+    "en": "db71419d",
+    "pl": "Dzięki! Twoje podejście też mi się podoba. Każdy prędzej czy później odkrywa, czym jest dla niego magia, ale niewielu uczy się jej używać.[]XX, cieszę się, że oboje mamy z nią więź."
+  },
+  "HO1.Catherine.Block07.O1": {
+    "en": "551a2ab0",
+    "pl": "Dobrze, ale tylko po to, żeby nie wybuchł ci dom."
+  },
+  "HO1.Catherine.Block07.Opener": {
+    "en": "70d21053",
+    "pl": "No cóż, od tej ławki wszystko mnie boli. A na ogniu stoi kocioł, który trzeba zamieszać, bo inaczej może... no, wybuchnąć. Idziemy?"
+  },
+  "HO1.Catherine.Block07.R1": {
+    "en": "b3fc99c1",
+    "pl": "Haha, jak miło, że o tym myślisz![]Świetnie się bawiłam, XX. Dzięki za zaproszenie!"
+  },
+  "HO1.Catherine.Block07.R2": {
+    "en": "d91af970",
+    "pl": "Świetnie się bawiłam, XX. Dzięki za zaproszenie!"
+  },
+  "HO1.Catherine.Spawn": {
+    "en": "0cd0cd43",
+    "pl": "XX! Tak się cieszę, dawno już nigdzie tak nie wychodziłam. To co, ruszamy?"
+  },
+  "HO1.Claude.Block01.O1": {
+    "en": "ee8f1922",
+    "pl": "Jak się tak rozglądam, to muszę zapytać. Skąd masz tyle pieniędzy?"
+  },
+  "HO1.Claude.Block01.Opener": {
+    "en": "0de37732",
+    "pl": "Trochę mi dziwnie, gdy w moim domu jest ktoś jeszcze. Co o nim myślisz?"
+  },
+  "HO1.Claude.Block02.O1": {
+    "en": "96bc72bf",
+    "pl": "To wyjaśnia, czemu masz tyle klasy."
+  },
+  "HO1.Claude.Block02.O2": {
+    "en": "7f3c2f02",
+    "pl": "Czyli nie zapracowałeś na ten majątek?"
+  },
+  "HO1.Claude.Block02.Opener": {
+    "en": "e44dfc06",
+    "pl": "Zwykle uznałbym to chyba za niegrzeczne pytanie. Ale szczerze mówiąc, jest mi wszystko jedno.[]Odziedziczyłem po dziadkach mnóstwo pieniędzy. Moja rodzina jest bogata od pokoleń."
+  },
+  "HO1.Claude.Block02.R1": {
+    "en": "6b8553ec",
+    "pl": "Nie powiedziałbym, że mam klasę. Ale i tak dzięki."
+  },
+  "HO1.Claude.Block02.R2": {
+    "en": "95aa40ca",
+    "pl": "Mam nadzieję, że ci to nie przeszkadza. Zresztą wcale nie prosiłem o spadek."
+  },
+  "HO1.Claude.Block03.O1": {
+    "en": "648b237b",
+    "pl": "Skąd takie pytanie?"
+  },
+  "HO1.Claude.Block03.Opener": {
+    "en": "1ce9e662",
+    "pl": "XX, oprócz rodziny tylko ty znasz tę część mojego życia. Od jakiegoś czasu dręczy mnie pewne pytanie i tylko tobie mogę je zadać.[]Te wszystkie rzeczy... rezydencja, meble... Czy chcesz czegoś takiego? Dla siebie?"
+  },
+  "HO1.Claude.Block04.O1": {
+    "en": "5bad8bf1",
+    "pl": "Jedyne, co robi tu na mnie wrażenie, to ty."
+  },
+  "HO1.Claude.Block04.O2": {
+    "en": "236d7a16",
+    "pl": "Możliwe, że nie doceniasz tego, co masz, Claude."
+  },
+  "HO1.Claude.Block04.Opener": {
+    "en": "3b0f3021",
+    "pl": "Dorastałem tu, więc jest mi wygodnie, ale do wszystkiego przywykłem. Nic już nie robi na mnie wrażenia. Zastanawiam się, czy inni widzą w tym jakąś wartość, której ja nie widzę."
+  },
+  "HO1.Claude.Block04.R1": {
+    "en": "91f5c7dc",
+    "pl": "Och, rety... XX, nikt nie jest dla mnie tak miły jak ty!"
+  },
+  "HO1.Claude.Block04.R2": {
+    "en": "692ff5ef",
+    "pl": "Ach, czyli tak myślą ludzie... Chyba dobrze znać prawdę."
+  },
+  "HO1.Claude.Block05.O1": {
+    "en": "2aa33a10",
+    "pl": "Twoje pytania nie są głupie, Claude."
+  },
+  "HO1.Claude.Block05.O2": {
+    "en": "677fd06f",
+    "pl": "Możesz mnie pytać o wszystko, kiedy tylko chcesz."
+  },
+  "HO1.Claude.Block05.Opener": {
+    "en": "4a775156",
+    "pl": "Dziękuję za cierpliwość do moich głupich pytań, XX. Rzadko mam okazję je zadawać.[]Obiecuję, że więcej głupich pytań nie będzie."
+  },
+  "HO1.Claude.Block06.O1": {
+    "en": "977bbcf8",
+    "pl": "Może mocniej stąpałbyś po ziemi."
+  },
+  "HO1.Claude.Block06.O2": {
+    "en": "3dacea22",
+    "pl": "Na pewno byłbyś tak samo genialny."
+  },
+  "HO1.Claude.Block06.Opener": {
+    "en": "819015d6",
+    "pl": "No proszę, znowu miłe słowa. Czasem zastanawiam się, jaki bym był, gdybym miał takie życie jak ty, XX."
+  },
+  "HO1.Claude.Block06.R1": {
+    "en": "3eadb818",
+    "pl": "Czyli bujam w obłokach? Dopiszę to do listy swoich wad, dzięki."
+  },
+  "HO1.Claude.Block06.R2": {
+    "en": "104f20db",
+    "pl": "Heh, też chciałbym tak myśleć."
+  },
+  "HO1.Claude.Block07.O1": {
+    "en": "460c7267",
+    "pl": "Do zobaczenia, Claude."
+  },
+  "HO1.Claude.Block07.O2": {
+    "en": "1f5fa0d1",
+    "pl": "Obiecuję, że to powtórzymy!"
+  },
+  "HO1.Claude.Block07.Opener": {
+    "en": "94b79bed",
+    "pl": "No cóż, robi się późno, a ja mam pracę.[]Nie było źle, XX. Może nawet kiedyś to powtórzymy."
+  },
+  "HO1.Claude.Block07.R1": {
+    "en": "c6bd4173",
+    "pl": "Dobrze. Do widzenia, XX."
+  },
+  "HO1.Claude.Block07.R2": {
+    "en": "6f21458a",
+    "pl": "To mi odpowiada. Do widzenia, XX."
+  },
+  "HO1.Claude.Spawn": {
+    "en": "1dbc2be7",
+    "pl": "Jesteś! To znaczy, nie byłem do końca pewien, czy nadal masz ochotę. Ale cieszę się, że cię widzę. Wejdziemy do środka?"
+  },
+  "HO1.Darius.Block01.O1": {
+    "en": "d7518fad",
+    "pl": "To ja mam szczęście, mój książę. Być twoim gościem to dla mnie zaszczyt."
+  },
+  "HO1.Darius.Block01.Opener": {
+    "en": "5e2a8aca",
+    "pl": "XX, muszę przyznać, że to dla mnie niecodzienna sytuacja. Wierz mi lub nie, ale bywałem dotąd na bardzo niewielu romantycznych randkach. Po prostu mało kto może się ze mną równać.[]Uważam się za szczęściarza, że znalazłem kogoś tak wartościowego jak ty, z kim mogę spędzać czas."
+  },
+  "HO1.Darius.Block02.O1": {
+    "en": "bae8a298",
+    "pl": "Tutaj właściwie jesteś niepokonany."
+  },
+  "HO1.Darius.Block02.O2": {
+    "en": "fa4f6cb2",
+    "pl": "Nikt nie jest niepokonany, nawet ty."
+  },
+  "HO1.Darius.Block02.Opener": {
+    "en": "0ab14109",
+    "pl": "Jesteś dla mnie kimś więcej niż gościem, XX. Dotrzymujesz mi towarzystwa. Gdy stoisz ze mną na szczycie zamku, a przed nami rozciąga się całe Withergate... czuję się niepokonany."
+  },
+  "HO1.Darius.Block02.R1": {
+    "en": "071a9e43",
+    "pl": "To uczucie mnie upaja. Nigdy nie sądziłem, że Withergate aż tak się rozrośnie... Nie sądziłem też, że ktoś zobaczy mnie na randce z kimś z farmy."
+  },
+  "HO1.Darius.Block02.R2": {
+    "en": "02d6361f",
+    "pl": "Oczywiście, że to wiem. Naprawdę masz mnie za głupca?"
+  },
+  "HO1.Darius.Block03.O1": {
+    "en": "9ee48a7b",
+    "pl": "Co tak szczerze czujesz do ojca?"
+  },
+  "HO1.Darius.Block03.Opener": {
+    "en": "d8a9d3a4",
+    "pl": "No cóż, XX, masz mnie tu tylko dla siebie. Mało kto może się tym pochwalić. Nie chcesz się czegoś dowiedzieć?"
+  },
+  "HO1.Darius.Block04.O1": {
+    "en": "af288bd0",
+    "pl": "Czy mówienie o zastąpieniu ojca to nie brak szacunku?"
+  },
+  "HO1.Darius.Block04.O2": {
+    "en": "24c0f060",
+    "pl": "Ta ambicja zaprowadzi cię do sukcesu."
+  },
+  "HO1.Darius.Block04.Opener": {
+    "en": "fd27c418",
+    "pl": "Ach... Mogłem się domyślić, że nie będziesz owijać w bawełnę. Cenię to w tobie.[]Moje stosunki z ojcem są... złożone. Wykonał wspaniałą pracę, żeby postawić Withergate na nogi. Jednak... nie wydaje się już potrzebny.[]Ojciec lubi to miasto, ale nie myśli o tym, żeby je powiększyć. Moim zdaniem czas na zmianę władcy, żeby Withergate mogło się jeszcze bardziej rozrosnąć."
+  },
+  "HO1.Darius.Block04.R1": {
+    "en": "8460d4ff",
+    "pl": "Prosisz mnie o szczerość, a potem śmiesz mnie za nią ganić? Nie do ciebie należy poprawianie mnie ani doradzanie, co mam czuć, XX."
+  },
+  "HO1.Darius.Block04.R2": {
+    "en": "a6067e11",
+    "pl": "Zawsze mi mówiono, że ambicja to moja największa zaleta. Już widzę Withergate i jego światła, które ciągną się aż po ciemny horyzont..."
+  },
+  "HO1.Darius.Block05.O1": {
+    "en": "d88eabdb",
+    "pl": "Myślę o tobie tak samo, Darius."
+  },
+  "HO1.Darius.Block05.O2": {
+    "en": "3567385f",
+    "pl": "Nie zasługuję na takie pochwały, mój książę."
+  },
+  "HO1.Darius.Block05.Opener": {
+    "en": "381bbb25",
+    "pl": "Cokolwiek się stanie z Withergate albo ze mną, chcę wierzyć, że będę miał u boku ludzi, którym mogę ufać. Takich jak Xyla i Cordelia, ale przede wszystkim ciebie, XX."
+  },
+  "HO1.Darius.Block06.O1": {
+    "en": "525a4270",
+    "pl": "Dzielić z tobą przyszłość to byłoby szczęście."
+  },
+  "HO1.Darius.Block06.O2": {
+    "en": "d8e11d43",
+    "pl": "Tak naprawdę nie zależy mi na władzy."
+  },
+  "HO1.Darius.Block06.Opener": {
+    "en": "ab6b6728",
+    "pl": "Moja rodzina widziała wzlot i upadek wielu władców. Anioły, Elfy, Ludzie... W historii pełno jest tych, którzy zdobyli władzę tylko po to, by ją stracić.[]XX, widzę przed nami obiecującą przyszłość. Jeśli dopisze nam szczęście, dzisiejszy wieczór będzie pierwszym krokiem na drodze do potężnego sojuszu."
+  },
+  "HO1.Darius.Block06.R1": {
+    "en": "84b61157",
+    "pl": "Szczęście nie ma z tym nic wspólnego. Gdy jest się królewskiej krwi, los bierze się we własne ręce."
+  },
+  "HO1.Darius.Block06.R2": {
+    "en": "a79b0616",
+    "pl": "W takim razie jest w tobie więcej głupoty, niż sądziłem. Władza to wszystko, co istnieje, XX. Bez niej niczym nie różnimy się od szczurów w kanałach."
+  },
+  "HO1.Darius.Block07.O2": {
+    "en": "795a3fd5",
+    "pl": "Do następnego razu!"
+  },
+  "HO1.Darius.Block07.Opener": {
+    "en": "24dff3af",
+    "pl": "Niestety muszę już zakończyć nasze spotkanie, bo mam inne zobowiązania.[]Dziękuję, XX. Od dawna tak dobrze się nie bawiłem."
+  },
+  "HO1.Darius.Block07.R2": {
+    "en": "9e3da0bf",
+    "pl": "Tak, hehe... Do następnego razu!"
+  },
+  "HO1.Darius.Spawn": {
+    "en": "3875417b",
+    "pl": "Doskonale, jesteś. Chodź ze mną."
+  },
+  "HO1.Donovan.Block01.O1": {
+    "en": "f73d87c8",
+    "pl": "To jakie jest najfajniejsze miejsce w mieście?"
+  },
+  "HO1.Donovan.Block01.Opener": {
+    "en": "67ec1fec",
+    "pl": "Może to nie najfajniejsze miejsce w Withergate, ale jedno z moich ulubionych. Tu naprawdę <i>czuć</i> miasto, wiesz, o co mi chodzi?"
+  },
+  "HO1.Donovan.Block02.O1": {
+    "en": "b5445ea9",
+    "pl": "Nie lubię chodzić do klubów."
+  },
+  "HO1.Donovan.Block02.O2": {
+    "en": "62d42e8f",
+    "pl": "Nie potrzebuję klubu, żeby dobrze się bawić."
+  },
+  "HO1.Donovan.Block02.Opener": {
+    "en": "7fb11d59",
+    "pl": "Moim zdaniem klub. Tylko strasznie trudno się tam dostać. Widziałem go od środka tylko raz, kiedy postanowiłem się zakraść."
+  },
+  "HO1.Donovan.Block02.R1": {
+    "en": "e262f9c1",
+    "pl": "No, to bez sensu. Są tam ludzie, muzyka i jedzenie. Wszystko, czego trzeba do dobrej zabawy!"
+  },
+  "HO1.Donovan.Block02.R2": {
+    "en": "e8da49b6",
+    "pl": "I o to chodzi, XX. Popatrz na nas, po prostu sobie siedzimy. I nie wiem jak ty, ale ja już świetnie się bawię!"
+  },
+  "HO1.Donovan.Block03.O1": {
+    "en": "9bf4042c",
+    "pl": "Sun Haven bardzo różni się od Withergate, ale jest tam miło."
+  },
+  "HO1.Donovan.Block03.Opener": {
+    "en": "f0852ddf",
+    "pl": "Powiedz mi, XX, bo muszę wiedzieć: nie nudzi ci się w tym miasteczku Ludzi?"
+  },
+  "HO1.Donovan.Block04.O2": {
+    "en": "7d41c52d",
+    "pl": "To by się chyba nie spodobało moim sąsiadom."
+  },
+  "HO1.Donovan.Block04.Opener": {
+    "en": "52444a45",
+    "pl": "Z tego, co widziałem, to zupełne przeciwieństwo Withergate.[]Hej, to prawda, że macie plażę? Powinniśmy urządzić potworną imprezę na plaży!"
+  },
+  "HO1.Donovan.Block04.R1": {
+    "en": "b426abae",
+    "pl": "Dawno nie widziałem plaży, na której świeci słońce. Jako szczeniak uwielbiałem biegać i kopać w piasku!"
+  },
+  "HO1.Donovan.Block04.R2": {
+    "en": "a5f52f4b",
+    "pl": "A, racja, zapomniałem, że Ludzie winią Withergate za wszystkie swoje problemy. Może kiedyś Potworzyńcy będą mogli chodzić po Sun Haven.[]A do tego czasu raczej niewiele tracimy!"
+  },
+  "HO1.Donovan.Block05.O1": {
+    "en": "0abdb3be",
+    "pl": "Czyli... nie znasz nikogo fajniejszego niż ja?"
+  },
+  "HO1.Donovan.Block05.O2": {
+    "en": "86b851bd",
+    "pl": "Och, mam w sobie coś wyjątkowego??"
+  },
+  "HO1.Donovan.Block05.Opener": {
+    "en": "3f83388e",
+    "pl": "Dziwnie łatwo mi się z tobą gada, XX. Wiesz, rzadko tak po prostu siedzę i rozmawiam. Zwykle szybko się nudzę.[]Musisz mieć w sobie coś wyjątkowego!"
+  },
+  "HO1.Donovan.Block06.O1": {
+    "en": "c68f8176",
+    "pl": "Chyba stawiasz niemożliwe wymagania."
+  },
+  "HO1.Donovan.Block06.O2": {
+    "en": "172d9f5d",
+    "pl": "Może mniej chodzi o miejsce, a bardziej o ludzi."
+  },
+  "HO1.Donovan.Block06.Opener": {
+    "en": "7be7c6de",
+    "pl": "No, z tobą na pewno bawię się najlepiej ze wszystkich, których tu poznałem. I dobrze, bo robiło się tu już trochę nudno."
+  },
+  "HO1.Donovan.Block06.R1": {
+    "en": "30085394",
+    "pl": "Wolę duże wymagania niż przeciętne życie, XX."
+  },
+  "HO1.Donovan.Block06.R2": {
+    "en": "4a997c63",
+    "pl": "Trafna uwaga. Nigdy nie zauważyłem, ile masz oleju w głowie, XX.[]Yyy, to miał być komplement."
+  },
+  "HO1.Donovan.Block07.O1": {
+    "en": "98511770",
+    "pl": "Och, czyli to była prawdziwa randka?"
+  },
+  "HO1.Donovan.Block07.O2": {
+    "en": "a4c4d714",
+    "pl": "No dobra, to do zobaczenia!"
+  },
+  "HO1.Donovan.Block07.Opener": {
+    "en": "7487e663",
+    "pl": "O kurczę, nie zauważyłem, ile czasu minęło. Przepraszam, XX, ale muszę skrócić naszą randkę. Mam spotkanie z jednym z szefów zakładu kapeluszniczego. Lepiej już polecę!"
+  },
+  "HO1.Donovan.Block07.R1": {
+    "en": "5959ed7b",
+    "pl": "Hę? O rany, powiedziałem \"randka\"? Miałem nadzieję, że usłyszę to najpierw od ciebie.[]A co tam. Nie przeszkadza mi to. Dzięki za fajną randkę, XX! Na razie."
+  },
+  "HO1.Donovan.Block07.R2": {
+    "en": "ad770f15",
+    "pl": "Dzięki za fajną randkę, XX! Na razie."
+  },
+  "HO1.Donovan.Spawn": {
+    "en": "d98d23d6",
+    "pl": "No i super, jesteś! Idziemy?"
+  },
+  "HO2.Anne.Block01.O1": {
+    "en": "d40881c1",
+    "pl": "Tak mi się przyglądasz. Coś ci chodzi po głowie?"
+  },
+  "HO2.Anne.Block01.Opener": {
+    "en": "014b5591",
+    "pl": "Cieszę się, że starczyło ci odwagi, żeby zaprosić mnie na drugą randkę, XX. Okazuje się, że naprawdę dobrze się z tobą bawię!"
+  },
+  "HO2.Anne.Block02.O1": {
+    "en": "bf17ff46",
+    "pl": "Jeśli chcesz, to powiedz. Wiem już, że lepiej nie wypytywać."
+  },
+  "HO2.Anne.Block02.O2": {
+    "en": "00b4d5ab",
+    "pl": "Powiedz, powiedz!"
+  },
+  "HO2.Anne.Block02.Opener": {
+    "en": "6c931c65",
+    "pl": "Hę? Rany, naprawdę coraz lepiej mnie znasz, XX. Tak, coś chodzi mi po głowie od tygodnia."
+  },
+  "HO2.Anne.Block02.R1": {
+    "en": "03c8b6b1",
+    "pl": "Właściwie, XX, chyba już mi nie przeszkadza, że się wtrącasz. Jesteśmy sobie na to dość bliscy."
+  },
+  "HO2.Anne.Block02.R2": {
+    "en": "1bb5e455",
+    "pl": "Uch... No dobrze, ale najpierw się uspokój."
+  },
+  "HO2.Anne.Block03.O1": {
+    "en": "7cfb1fec",
+    "pl": "Skąd te myśli?"
+  },
+  "HO2.Anne.Block03.Opener": {
+    "en": "84b1bc3e",
+    "pl": "Myślę o czymś, co w dzieciństwie powiedział mi mój mentor. To była jego pierwsza lekcja. \"Nie licz na nikogo oprócz siebie\".[]Kiedyś brałam to sobie do serca, ale ostatnio zaczynam w to wątpić."
+  },
+  "HO2.Anne.Block04.O1": {
+    "en": "ad16c677",
+    "pl": "Chwila, nawet przeze mnie?"
+  },
+  "HO2.Anne.Block04.O2": {
+    "en": "d5358ef1",
+    "pl": "I do jakich wniosków doszłaś?"
+  },
+  "HO2.Anne.Block04.Opener": {
+    "en": "40ce20bb",
+    "pl": "Trudno powiedzieć. Może przez interesy, przez ludzi z miasteczka, a nawet przez ciebie.[]Od twojej przeprowadzki dużo się wydarzyło. Trudno patrzeć na te wszystkie zmiany w Sun Haven i nie myśleć o własnym życiu."
+  },
+  "HO2.Anne.Block04.R1": {
+    "en": "b6796aa0",
+    "pl": "Daj spokój, XX. To oczywiste, że coś nas łączy. Nie mów, że nadal udajesz, że nic nie rozumiesz! Flirt mamy już dawno za sobą."
+  },
+  "HO2.Anne.Block04.R2": {
+    "en": "e4798923",
+    "pl": "Na przykład, że mój dawny mentor był chyba zgorzkniałym, samotnym człowiekiem. Ale wtedy tak tego nie widziałam. Myślałam, że umie przetrwać, tak jak ja. Że gramy w jednej drużynie, wiesz?"
+  },
+  "HO2.Anne.Block05.O1": {
+    "en": "4e170b7c",
+    "pl": "Nie wierzę, że ktoś mógł zrobić coś takiego dziecku."
+  },
+  "HO2.Anne.Block05.O2": {
+    "en": "7780d533",
+    "pl": "Masz szczęście, że uwolniłaś się od tego typa."
+  },
+  "HO2.Anne.Block05.Opener": {
+    "en": "17021aad",
+    "pl": "To chyba kwestia starych przyzwyczajeń. Jako dziecko mieszkałam sama na ulicy, dopóki nie spotkałam pewnego kanciarza, mojego dawnego mentora. Tak, był oszustem. Ale mi pomógł.[]Dawał mi jedzenie i ubrania. Nauczył mnie nawet zarabiać na siebie. Dzięki jego radom przeżyłam. Kurczę, do dziś w sklepie codziennie korzystam z tego, czego mnie nauczył.[]W końcu zabrał wszystkie pieniądze, które razem zarobiliśmy, i zniknął. Nawet nie powiedział, jak ma na imię.[]Poradziłam sobie, ale od tamtej pory zawsze pracowałam sama."
+  },
+  "HO2.Anne.Block06.O1": {
+    "en": "740f52bb",
+    "pl": "Umiesz przetrwać wszystko, Anne."
+  },
+  "HO2.Anne.Block06.O2": {
+    "en": "1981dd14",
+    "pl": "To wiele o tobie wyjaśnia."
+  },
+  "HO2.Anne.Block06.Opener": {
+    "en": "f94766c6",
+    "pl": "Cóż, nauczył mnie tego, co trzeba, żeby zarobić na życie. Handlowych sztuczek, tego, jak wyjść na zysk i jak zdobywać kontakty. Nauczyłam się nawet paru kantów, ale już się w to nie bawię.[]Naprawdę jestem mu wdzięczna, że wziął mnie pod swoje brudne skrzydła. Popatrz na mnie teraz!"
+  },
+  "HO2.Anne.Block06.R1": {
+    "en": "2f134456",
+    "pl": "No, wiem. To znaczy, dzięki, XX, ale ja już wiem, że jestem uosobieniem sukcesu. Chyba chciałam, żeby dotarło to też do ciebie."
+  },
+  "HO2.Anne.Block06.R2": {
+    "en": "84db8158",
+    "pl": "Co to ma znaczyć? Że wyglądam na ulicznika albo na oszustkę? Wiesz co, nie musisz wyjaśniać."
+  },
+  "HO2.Anne.Block07.O1": {
+    "en": "6a34ff95",
+    "pl": "Chyba tak..."
+  },
+  "HO2.Anne.Block07.O2": {
+    "en": "681a4561",
+    "pl": "Doskonale rozumiem."
+  },
+  "HO2.Anne.Block07.Opener": {
+    "en": "f6323fe0",
+    "pl": "Słuchaj, nigdy nikomu o tym nie opowiadałam. Rozumiesz? XX, próbuję ci powiedzieć, że ci ufam. Mam nadzieję, że wiesz, że takie zaufanie nie jest tanie."
+  },
+  "HO2.Anne.Block07.R1": {
+    "en": "fc308fe1",
+    "pl": "Ze mną dostajesz cały pakiet, XX. Jeśli nie umiesz docenić moich potrzeb, to chyba na tym kończymy. Na razie, XX."
+  },
+  "HO2.Anne.Block07.R2": {
+    "en": "de574389",
+    "pl": "Wiedziałam, że powiesz \"tak\"! No bo jak tu odmówić?[]Och, kurczę, ale późno! Przepraszam, XX, ale muszę się przygotować na jutro. Hej, naprawdę się cieszę, że to zrobiliśmy. Do zobaczenia, XX!"
+  },
+  "HO2.Anne.Spawn": {
+    "en": "141aad4a",
+    "pl": "Co, żadnych kwiatów?[]Eee, i tak nie przepadam za kwiatami. Wchodzimy, XX?"
+  },
+  "HO2.Catherine.Block01.O1": {
+    "en": "b55359d6",
+    "pl": "Masz piękny dom, Catherine."
+  },
+  "HO2.Catherine.Block01.Opener": {
+    "en": "216f21d0",
+    "pl": "Mam nadzieję, że nie przeszkadza ci tyle roślin. Uwielbiam dzielić dom z tymi pięknymi liśćmi!"
+  },
+  "HO2.Catherine.Block02.O1": {
+    "en": "4cfa6da0",
+    "pl": "Widać, że się postarałaś."
+  },
+  "HO2.Catherine.Block02.O2": {
+    "en": "ab8fdfb5",
+    "pl": "Świetnie dbasz o to miejsce. Robi wrażenie!"
+  },
+  "HO2.Catherine.Block02.Opener": {
+    "en": "13c64172",
+    "pl": "Tak myślisz? Dzięki! Utrzymać tu czystość to mnóstwo pracy. Musiałam rzucić czar na każdą roślinę, żeby trzymały się z dala od nich robaki. A do tego jeszcze ziemia..."
+  },
+  "HO2.Catherine.Block02.R1": {
+    "en": "fa9564d8",
+    "pl": "Tak... A to za mało?"
+  },
+  "HO2.Catherine.Block02.R2": {
+    "en": "f3ca39fa",
+    "pl": "Och, dzięki, XX! Przyznam, że uwijałam się jak pszczoła, żeby przygotować wszystko na dziś. Cieszę się, że się udało."
+  },
+  "HO2.Catherine.Block03.O1": {
+    "en": "50cce877",
+    "pl": "Brakuje ci tamtych czasów? Dzieciństwa?"
+  },
+  "HO2.Catherine.Block03.Opener": {
+    "en": "b56ac4c4",
+    "pl": "Gdy sprzątałam dla ciebie, dużo myślałam o rodzinie.[]Skoro znowu mam dla kogo sprzątać, przypomnieli mi się tata i mama. Ledwo nadążali z domowymi obowiązkami, a my, dzieciaki, biegaliśmy po całym domu."
+  },
+  "HO2.Catherine.Block04.O1": {
+    "en": "bae16d56",
+    "pl": "Nie bardzo rozumiem."
+  },
+  "HO2.Catherine.Block04.O2": {
+    "en": "cea9b3fa",
+    "pl": "Doskonale wiem, o co ci chodzi. Mnie też tego brakuje."
+  },
+  "HO2.Catherine.Block04.Opener": {
+    "en": "bc537e73",
+    "pl": "Chyba brakuje mi nie tyle tamtych czasów, ile tamtego uczucia. Wiesz, tego poczucia, że dom jest pełny. Duża rodzina, wspólne posiłki przy stole... Takie rzeczy."
+  },
+  "HO2.Catherine.Block04.R1": {
+    "en": "c41ec5a9",
+    "pl": "Nie wiem, jak wyjaśnić tak odległe uczucie, jeśli go nie znasz."
+  },
+  "HO2.Catherine.Block04.R2": {
+    "en": "82935bcf",
+    "pl": "Cieszę się, że wiesz, o czym mówię. Naprawdę trudno opisać tak odległe uczucie!"
+  },
+  "HO2.Catherine.Block05.O1": {
+    "en": "8ae991fe",
+    "pl": "Rozumiem, chcę tego samego."
+  },
+  "HO2.Catherine.Block05.O2": {
+    "en": "6daec7ac",
+    "pl": "To naturalne, że tak się czujesz. Nie martw się tym zbytnio."
+  },
+  "HO2.Catherine.Block05.Opener": {
+    "en": "2fdf8e41",
+    "pl": "Tak zupełnie szczerze, czasem się martwię, że w moim domu nigdy nie będzie tak samo pełno. No wiesz, dla moich własnych dzieci.[]Chcę tylko idealnego domu dla swojej rodziny."
+  },
+  "HO2.Catherine.Block06.O1": {
+    "en": "4d90ac7b",
+    "pl": "Nie przeszkadza mi to! Uwielbiam cię słuchać."
+  },
+  "HO2.Catherine.Block06.O2": {
+    "en": "77906dc7",
+    "pl": "W tym akurat jesteś dobra!"
+  },
+  "HO2.Catherine.Block06.Opener": {
+    "en": "5808e932",
+    "pl": "O rety, gadam i gadam! Nie chciałam zupełnie zawłaszczyć rozmowy."
+  },
+  "HO2.Catherine.Block06.R1": {
+    "en": "c875f999",
+    "pl": "No to dobrze. Czasem straszna ze mnie gaduła. Może naprawdę do siebie pasujemy, XX."
+  },
+  "HO2.Catherine.Block06.R2": {
+    "en": "aa366597",
+    "pl": "Wiem, XX, właśnie za to przepraszam. W każdym razie dzięki, teraz czuję się z tym jeszcze gorzej."
+  },
+  "HO2.Catherine.Block07.O1": {
+    "en": "93a2cc27",
+    "pl": "Chyba tak..."
+  },
+  "HO2.Catherine.Block07.O2": {
+    "en": "550a42c2",
+    "pl": "Zdecydowanie!"
+  },
+  "HO2.Catherine.Block07.Opener": {
+    "en": "e3c511a9",
+    "pl": "To co, XX... jak myślisz? Ja świetnie się z tobą bawiłam. A ty ze mną?"
+  },
+  "HO2.Catherine.Block07.R1": {
+    "en": "db81dadd",
+    "pl": "Rety, aż bije od ciebie pewność. Robi się już trochę późno, XX. Kończmy na dziś."
+  },
+  "HO2.Catherine.Block07.R2": {
+    "en": "121f20bf",
+    "pl": "Hihi, wiedziałam, że się zgodzisz. Hej, robi się już trochę późno, a chcę skończyć w dobrym nastroju. Kończmy na dziś!"
+  },
+  "HO2.Catherine.Spawn": {
+    "en": "9e36b29f",
+    "pl": "Wszystko gotowe, możemy wchodzić!"
+  },
+  "HO2.Claude.Block01.O1": {
+    "en": "b0be454b",
+    "pl": "Wszystko w porządku?"
+  },
+  "HO2.Claude.Block01.Opener": {
+    "en": "71ee09e5",
+    "pl": "No więc... to moje miejsce na świeżym powietrzu. Przychodzę tu, gdy czuję, że muszę odetchnąć. Ale dawno mnie tu nie było. Ostatnio tak pochłania mnie praca. I..."
+  },
+  "HO2.Claude.Block02.O1": {
+    "en": "873a355c",
+    "pl": "To niesamowite, jesteś geniuszem!"
+  },
+  "HO2.Claude.Block02.O2": {
+    "en": "0b427497",
+    "pl": "Nie wiem, czemu kłamałeś w takiej sprawie."
+  },
+  "HO2.Claude.Block02.Opener": {
+    "en": "cba0847d",
+    "pl": "Chcę ci coś powiedzieć, XX. Na ostatniej randce cię okłamałem.[]Mój dom to nie spadek. To prawda, że moja rodzina jest bogata, ale za dom zapłaciłem sam.[]Sporo zarobiłem na swoim debiutanckim koncercie. Napisałem go jako nastolatek. To było arcydzieło."
+  },
+  "HO2.Claude.Block02.R1": {
+    "en": "d551087c",
+    "pl": "Byłem nim, tak. Ale nie wiem, czy to słowo nadal do mnie pasuje."
+  },
+  "HO2.Claude.Block02.R2": {
+    "en": "92a54bec",
+    "pl": "Nie powinienem był kłamać, zwłaszcza tobie. To... trudno wyjaśnić."
+  },
+  "HO2.Claude.Block03.O1": {
+    "en": "5fb2d374",
+    "pl": "Oceniasz się tylko ty sam, Claude."
+  },
+  "HO2.Claude.Block03.Opener": {
+    "en": "be1f78fa",
+    "pl": "Krótko mówiąc, od tamtego pierwszego koncertu nie napisałem niczego równie dobrego. To było moje najlepsze dzieło.[]Chyba skłamałem, bo łatwiej znieść, gdy ludzie oceniają mnie po pieniądzach. Nie chcę, żeby mieli mnie za artystę jednego przeboju."
+  },
+  "HO2.Claude.Block04.O1": {
+    "en": "df774afa",
+    "pl": "Chcą tylko lepiej cię poznać, tak jak ja."
+  },
+  "HO2.Claude.Block04.O2": {
+    "en": "735451bc",
+    "pl": "Nikogo nie obchodzi to na tyle, żeby cię tak oceniać."
+  },
+  "HO2.Claude.Block04.Opener": {
+    "en": "34676a26",
+    "pl": "Myślisz, że inni mnie nie oceniają? Ludzie patrzą na mnie, gdy wychodzę z domu. Widziałem."
+  },
+  "HO2.Claude.Block04.R1": {
+    "en": "682e7814",
+    "pl": "Czyli... myślisz, że to wszystko tylko w mojej głowie? To właściwie pewna ulga."
+  },
+  "HO2.Claude.Block04.R2": {
+    "en": "b496b72c",
+    "pl": "Hm, mogłem się domyślić, że po prostu nikogo nie obchodzę."
+  },
+  "HO2.Claude.Block05.O1": {
+    "en": "3205531f",
+    "pl": "Bo masz piękną duszę."
+  },
+  "HO2.Claude.Block05.O2": {
+    "en": "03e818ef",
+    "pl": "Bo masz genialny umysł."
+  },
+  "HO2.Claude.Block05.Opener": {
+    "en": "1a88da3d",
+    "pl": "XX... czemu mnie lubisz?"
+  },
+  "HO2.Claude.Block06.O2": {
+    "en": "c3e8c792",
+    "pl": "Oczywiście! Było cudownie, Claude."
+  },
+  "HO2.Claude.Block06.Opener": {
+    "en": "304ee3ce",
+    "pl": "Miałem nadzieję, że nie powiesz nic o mojej muzyce ani pieniądzach... i nic o nich nie mówisz. Widzisz we mnie coś więcej.[]To był jeden z najlepszych dni od lat. Wszystko dzięki tobie, XX. Chciałbym wrócić do pracy, ale chcę... nie, <i>muszę</i> ci powiedzieć, jak bardzo mnie zmieniasz. Oczywiście na lepsze.[]Cóż... powiedziałem to, co trzeba. XX, chciałbym skończyć tę randkę, zanim coś pójdzie nie tak. Dobrze?"
+  },
+  "HO2.Claude.Block06.R1": {
+    "en": "0bd93461",
+    "pl": "Dziękuję, XX. Do zobaczenia wkrótce."
+  },
+  "HO2.Claude.Block06.R2": {
+    "en": "d3d41d14",
+    "pl": "Z tobą było cudownie, XX. Do zobaczenia wkrótce."
+  },
+  "HO2.Claude.Spawn": {
+    "en": "138ed9ca",
+    "pl": "XX, co za ulga, że cię widzę. Przysiądziesz się do mnie?"
+  },
+  "HO2.Darius.Block01.O1": {
+    "en": "ee3a6494",
+    "pl": "Czemu twoja korona wisi na ścianie?"
+  },
+  "HO2.Darius.Block01.Opener": {
+    "en": "a762fb6c",
+    "pl": "Tu składa głowę książę Withergate. Co o tym myślisz?"
+  },
+  "HO2.Darius.Block02.O1": {
+    "en": "02f65b7f",
+    "pl": "Naprawdę <i>masz</i> piękne rogi od urodzenia."
+  },
+  "HO2.Darius.Block02.O2": {
+    "en": "4a96aa19",
+    "pl": "To głupie, przecież jesteś księciem!"
+  },
+  "HO2.Darius.Block02.Opener": {
+    "en": "9b580010",
+    "pl": "Och, to... Wolę jej nie nosić. Bliższa mi naturalna korona, z którą się urodziłem."
+  },
+  "HO2.Darius.Block02.R1": {
+    "en": "5210b6ff",
+    "pl": "Dziękuję, XX. Cieszę się, że mogę ci szczerze powierzać swoje myśli i nie bać się... drwin."
+  },
+  "HO2.Darius.Block02.R2": {
+    "en": "0e248a22",
+    "pl": "Myślisz, że nie wiem, kim jestem? Nie waż się mówić mi, co mam robić, XX."
+  },
+  "HO2.Darius.Block03.O1": {
+    "en": "c52c8329",
+    "pl": "Czy nie mówiłeś, że w Withergate czas na zmianę władcy?"
+  },
+  "HO2.Darius.Block03.Opener": {
+    "en": "23b5bff3",
+    "pl": "Prawda jest taka... a nie mówię tego łatwo... że nie jestem pewien, czy... zasługuję na koronę."
+  },
+  "HO2.Darius.Block04.O1": {
+    "en": "1e71a48d",
+    "pl": "Bzdura, jesteś takim samym władcą jak twój ojciec, a nawet lepszym."
+  },
+  "HO2.Darius.Block04.O2": {
+    "en": "402f01f6",
+    "pl": "Ale przecież jesteś Darius, demoniczny książę Withergate!"
+  },
+  "HO2.Darius.Block04.Opener": {
+    "en": "ca677c8a",
+    "pl": "Mówiłem i nadal w to wierzę. Tylko nie wiem, czy to ja powinienem objąć tron."
+  },
+  "HO2.Darius.Block04.R1": {
+    "en": "20fa5929",
+    "pl": "Z twoich ust to dla mnie wiele. Niczyjego zdania nie cenię bardziej niż twojego, XX."
+  },
+  "HO2.Darius.Block04.R2": {
+    "en": "44d5af96",
+    "pl": "Wiem, kim jestem. Nie trzeba powtarzać zbędnych szczegółów jak papuga."
+  },
+  "HO2.Darius.Block05.O1": {
+    "en": "45e44b8e",
+    "pl": "Daj sobie tyle czasu, ile trzeba."
+  },
+  "HO2.Darius.Block05.O2": {
+    "en": "2b488ca9",
+    "pl": "Gdy przyjdzie właściwa chwila, poczujesz to."
+  },
+  "HO2.Darius.Block05.Opener": {
+    "en": "9291ced1",
+    "pl": "Myślę, że to potrwa, ale na razie po prostu nie jestem gotów nosić korony."
+  },
+  "HO2.Darius.Block06.O1": {
+    "en": "ba9d62df",
+    "pl": "Ja też cię potrzebuję, Darius."
+  },
+  "HO2.Darius.Block06.O2": {
+    "en": "a03f128c",
+    "pl": "Nie powinieneś nikogo potrzebować."
+  },
+  "HO2.Darius.Block06.Opener": {
+    "en": "4aebc611",
+    "pl": "Dziękuję, XX. Chcę... nie, <i>potrzebuję</i> mieć cię u boku."
+  },
+  "HO2.Darius.Block06.R1": {
+    "en": "4886c14f",
+    "pl": "Oczywiście, że tak! XX, razem będziemy niepowstrzymani. Withergate zazna dobrobytu, jakiego nigdy dotąd nie znało!"
+  },
+  "HO2.Darius.Block06.R2": {
+    "en": "aa43f3db",
+    "pl": "To ja ci mówię, czego potrzebuję, i lepiej się ze mną nie spieraj."
+  },
+  "HO2.Darius.Block07.O2": {
+    "en": "bc5aea6b",
+    "pl": "Na zawsze zapamiętam ten wieczór."
+  },
+  "HO2.Darius.Block07.Opener": {
+    "en": "d6dd195e",
+    "pl": "Tak szybko zrobiło się tak późno. Muszę się z tobą pożegnać, XX. Jeszcze nigdy nie miałem takiego wieczoru."
+  },
+  "HO2.Darius.Spawn": {
+    "en": "90a62ece",
+    "pl": "Dziś wieczorem chcę ci pokazać swoją prywatną komnatę. Powiedz tylko kiedy, a cię zaprowadzę."
+  },
+  "HO2.Donovan.Block01.O1": {
+    "en": "a0b4b66a",
+    "pl": "Czy to... kanał?"
+  },
+  "HO2.Donovan.Block01.Opener": {
+    "en": "22d715ec",
+    "pl": "I jak ci się u mnie podoba? Wzór nowoczesnego mieszkania czy co?"
+  },
+  "HO2.Donovan.Block02.O1": {
+    "en": "1813c146",
+    "pl": "Jeśli tobie się podoba, to mnie też."
+  },
+  "HO2.Donovan.Block02.O2": {
+    "en": "2aa34473",
+    "pl": "To miejsce jest obrzydliwe."
+  },
+  "HO2.Donovan.Block02.Opener": {
+    "en": "4c036441",
+    "pl": "Co za spostrzegawczość![]Żartuję, to oczywiście kanał.[]Słuchaj, nie płacę czynszu i nikt mnie nie znajdzie, jeśli sam tego nie zechcę. Czyli mam wszystko, czego mi trzeba!"
+  },
+  "HO2.Donovan.Block02.R1": {
+    "en": "cf1b42cd",
+    "pl": "Łał, a już szykowałem się na całą debatę o zaletach mieszkania w kanale. Serio, miałem przygotowane argumenty i w ogóle!"
+  },
+  "HO2.Donovan.Block02.R2": {
+    "en": "ac3f1a27",
+    "pl": "Tak myślałem, że to powiesz. To <i>mój</i> dom, XX. Nie musi podobać się tobie, wystarczy, że podoba się mnie."
+  },
+  "HO2.Donovan.Block03.O1": {
+    "en": "746c2ac6",
+    "pl": "A co jest złego w ustatkowaniu się?"
+  },
+  "HO2.Donovan.Block03.Opener": {
+    "en": "495d2eec",
+    "pl": "Wiem, co myślisz: że kiedyś będę musiał się ustatkować w porządnym domu, bla, bla, bla. Jasne, ale zamierzam unikać tego dnia jak najdłużej."
+  },
+  "HO2.Donovan.Block04.O1": {
+    "en": "7de1db9b",
+    "pl": "Może przygody czekają tam, gdzie się ich nie spodziewasz!"
+  },
+  "HO2.Donovan.Block04.O2": {
+    "en": "bd7d8f89",
+    "pl": "Głupstwo, przejmujesz się byle czym."
+  },
+  "HO2.Donovan.Block04.Opener": {
+    "en": "b2cc2c95",
+    "pl": "Bo ja wiem, to takie... zwyczajne? Przecież nikt nie chce żyć zwyczajnie, no nie?[]Kiedy myślę o tym, że będę stary i zgrzybiały, wyobrażam sobie, jak wspominam dobre czasy i przygody.[]Chcę mieć pewność, że będzie co wspominać, kiedy posiwieje mi pysk."
+  },
+  "HO2.Donovan.Block04.R1": {
+    "en": "e70ae8a6",
+    "pl": "Tak? Może. Mam taką nadzieję, XX!"
+  },
+  "HO2.Donovan.Block04.R2": {
+    "en": "a36963b0",
+    "pl": "Dla mnie to nie jest byle co, XX."
+  },
+  "HO2.Donovan.Block05.O2": {
+    "en": "9fbfe7ed",
+    "pl": "Trochę jednak brzmi to jak twoja wina."
+  },
+  "HO2.Donovan.Block05.Opener": {
+    "en": "6e8b3cdc",
+    "pl": "No dobra, skoro już rozmawiamy... Muszę się do czegoś przyznać i oczyścić atmosferę. Czyli żadnych sekretów między nami![]Pamiętasz, jak mówiłem, że noszę nieśmiertelniki dla żartu, bo to śmieszne? No, śmieszne jest... ale to nie cała historia.[]Kiedy byłem dużo młodszy, prawie jeszcze dzieciak, mieszkałem w miasteczku Ludzi na północy. I jakby... przypadkiem podpaliłem to miasteczko.[]To był wypadek! I nawet nie do końca moja wina..."
+  },
+  "HO2.Donovan.Block06.O1": {
+    "en": "d583427f",
+    "pl": "Czyli zdezerterowałeś z wojska?"
+  },
+  "HO2.Donovan.Block06.O2": {
+    "en": "365682d1",
+    "pl": "Nie musiałeś tego przede mną ukrywać, Donovan."
+  },
+  "HO2.Donovan.Block06.Opener": {
+    "en": "08d44b83",
+    "pl": "Ja tylko spłoszyłem konia. A on kopnął latarnię i wybuchł wielki pożar. Obwinili mnie i wygnali z miasteczka. Głupi koń...[]No i nie miałem dokąd pójść. Ale wtedy na skraju drogi zatrzymali się żołnierze i dali mi jeść. Padał deszcz i w ogóle, strasznie smutne, buu.[]Zabrali mnie ze sobą i przez parę lat byłem szeregowcem, ale... Powiedzmy, że nie bardzo pasowałem do wojska.[]Zrozumiałem, że nie mam wolności i tylko wykonuję rozkazy. I wiesz co? Dałem nogę![]No i to w sumie tyle. Kiedyś byłem małym żołnierzykiem, co maszerował raz, dwa, trzy."
+  },
+  "HO2.Donovan.Block06.R1": {
+    "en": "84e8043b",
+    "pl": "Zupełnie nie łapiesz, o co chodzi, XX. I po co ja się tłumaczę."
+  },
+  "HO2.Donovan.Block06.R2": {
+    "en": "c37186b6",
+    "pl": "No, w końcu chyba do tego doszedłem. Po prostu nie podoba mi się, w jakim świetle mnie to stawia. Nie chcę, żeby ludzie mieli mnie za żołnierzyka. Albo za podpalacza."
+  },
+  "HO2.Donovan.Block07.O1": {
+    "en": "6c7fea5f",
+    "pl": "Sekrety bywają dobre."
+  },
+  "HO2.Donovan.Block07.O2": {
+    "en": "9702a60e",
+    "pl": "Ja też nie chcę żadnych sekretów."
+  },
+  "HO2.Donovan.Block07.Opener": {
+    "en": "224c7148",
+    "pl": "Trzymam te nieśmiertelniki tylko po to, żeby przypominały mi o wolności. Wiesz, mało komu się do tego przyznałem. Tak jak mówiłem, między nami nie chcę sekretów."
+  },
+  "HO2.Donovan.Block07.R1": {
+    "en": "73effc62",
+    "pl": "Może czasami. Ale między nami chcę prawdy, choćby nie wiem co. Hej, a może na dziś już skończymy? Na razie, XX."
+  },
+  "HO2.Donovan.Block07.R2": {
+    "en": "52509596",
+    "pl": "Wiedziałem, że się zgodzisz![]Nie będę kłamać, XX, za dużo dziś gadałem i strasznie mnie to zmęczyło... Kończymy na dziś, co? Ale niedługo się zobaczymy!"
+  },
+  "HO2.Donovan.Spawn": {
+    "en": "e9737312",
+    "pl": "O, jesteś! Wchodzimy do środka?"
+  },
+  "HO1.Iris.Block01.O1": {
+    "en": "30fa21fd",
+    "pl": "Skąd tym razem ochota na wyjście?"
+  },
+  "HO1.Iris.Block01.Opener": {
+    "en": "b2b2e0c1",
+    "pl": "To zabrzmi dziwnie, ale nie jestem przyzwyczajona do takich rzeczy. To znaczy do randek."
+  },
+  "HO1.Iris.Block02.O1": {
+    "en": "bb53e2b7",
+    "pl": "Zamykasz się w czterech ścianach i omija cię całe życie."
+  },
+  "HO1.Iris.Block02.O2": {
+    "en": "ff117444",
+    "pl": "Ty też jesteś dla mnie kimś wyjątkowym, Iris."
+  },
+  "HO1.Iris.Block02.Opener": {
+    "en": "11c82939",
+    "pl": "Pytasz, czemu akurat z tobą? Heh, sama nie do końca wiem.[]O rety, nie zrozum mnie źle. Chodzi mi tylko o to, że zwykle odmawiam, gdy ktoś mnie zaprasza. Ale masz w sobie coś orzeźwiającego. Jesteś jak poranna rosa.[]W każdym razie to dużo lepsze niż ciągłe zamykanie się z pracą."
+  },
+  "HO1.Iris.Block02.R1": {
+    "en": "8f3a7afc",
+    "pl": "Wręcz przeciwnie, przez cały dzień otacza mnie życie. Życie to podstawa mojej pracy, XX!"
+  },
+  "HO1.Iris.Block02.R2": {
+    "en": "b1ba9813",
+    "pl": "Nie boisz się mówić, co czujesz, XX. To kolejna orzeźwiająca rzecz w tobie!"
+  },
+  "HO1.Iris.Block03.O1": {
+    "en": "8e36f1b8",
+    "pl": "Czy to tylko dlatego, że nie pochodzę z Nel'Vari?"
+  },
+  "HO1.Iris.Block03.Opener": {
+    "en": "3c2bff49",
+    "pl": "Właściwie, XX, ta randka znaczy dla mnie więcej, niż daję po sobie poznać. W Nel'Vari wszystkich znam aż za dobrze. Mieszkam z nimi już prawie sto lat![]Chyba dlatego tak ekscytuje mnie wyjście z tobą. Tak bardzo różnisz się od wszystkich tutaj."
+  },
+  "HO1.Iris.Block04.O1": {
+    "en": "633b9aa2",
+    "pl": "Ja też dużo się od ciebie uczę."
+  },
+  "HO1.Iris.Block04.O2": {
+    "en": "891159b3",
+    "pl": "Poza Nel'Vari możesz nauczyć się jeszcze więcej."
+  },
+  "HO1.Iris.Block04.Opener": {
+    "en": "9f82018f",
+    "pl": "Nie, chodzi o coś więcej. Myślisz i mówisz inaczej niż wszyscy, których znam. Z każdej naszej rozmowy uczę się czegoś nowego, XX."
+  },
+  "HO1.Iris.Block04.R1": {
+    "en": "7044c5d4",
+    "pl": "Jeśli dalej będziesz się ze mną spotykać, to obawiam się, że tak zostanie. Taka już jest droga czarodziejki: ciągła nauka przez badania i eksperymenty. Lepiej zacznij się przyzwyczajać!"
+  },
+  "HO1.Iris.Block04.R2": {
+    "en": "e130577c",
+    "pl": "Wiem, że to prawda, ale nigdy nie mogę się na to zdobyć. Niezliczoną ilość razy widziałam, jak Vaan pędzi do miasteczka Ludzi, ale mnie coś powstrzymuje."
+  },
+  "HO1.Iris.Block05.O1": {
+    "en": "b0c857f5",
+    "pl": "To brzmi tak, jakbyś się bała."
+  },
+  "HO1.Iris.Block05.O2": {
+    "en": "309bfcf9",
+    "pl": "Chyba nie..."
+  },
+  "HO1.Iris.Block05.Opener": {
+    "en": "11bc6bd1",
+    "pl": "Choć wiem, że poszerzyłabym swoją wiedzę, na samą myśl o wyprawie w świat serce zaczyna mi walić. Czy to normalne?"
+  },
+  "HO1.Iris.Block06.O1": {
+    "en": "786bd8e5",
+    "pl": "Za dużo myślisz."
+  },
+  "HO1.Iris.Block06.O2": {
+    "en": "79ff69e3",
+    "pl": "Można się bać, Iris, to nic złego."
+  },
+  "HO1.Iris.Block06.Opener": {
+    "en": "374967b3",
+    "pl": "Hm... Może to rzeczywiście jakiś strach.[]Nigdy wcześniej o tym nie myślałam, nie miałam powodu. Praca tutaj w pełni mi wystarcza, ale teraz przez ciebie mój mózg próbuje to rozgryźć na pełnych obrotach!"
+  },
+  "HO1.Iris.Block06.R1": {
+    "en": "0e19c49d",
+    "pl": "Tak, i już taka jestem. Musisz się do tego przyzwyczaić, XX."
+  },
+  "HO1.Iris.Block06.R2": {
+    "en": "82710cc9",
+    "pl": "Ale ciekawi mnie, czemu się boję. To nie ma sensu![]Chyba że twoim zdaniem wcale nie musi mieć sensu? Ojej, teraz już naprawdę nie przestanę o tym myśleć..."
+  },
+  "HO1.Iris.Block07.O1": {
+    "en": "caaff92a",
+    "pl": "Dobrze, było miło."
+  },
+  "HO1.Iris.Block07.O2": {
+    "en": "d3717d0e",
+    "pl": "Tak dla jasności, Iris: według mnie jesteś bardzo odważna."
+  },
+  "HO1.Iris.Block07.Opener": {
+    "en": "67f8f783",
+    "pl": "No, dziś dzięki tobie mam o czym rozmyślać. Więcej mój mózg już chyba nie pomieści! Może skończymy na dziś?"
+  },
+  "HO1.Iris.Block07.R1": {
+    "en": "bba18d47",
+    "pl": "Dobrze się bawiłam, XX. Do zobaczenia!"
+  },
+  "HO1.Iris.Block07.R2": {
+    "en": "a3ac2ef8",
+    "pl": "Och, przestań tak słodzić. Świetnie się bawiłam! Do zobaczenia."
+  },
+  "HO1.Iris.Spawn": {
+    "en": "0ef9d34b",
+    "pl": "XX, jesteś! Idziemy?"
+  },
+  "HO1.Jun.Block01.Opener": {
+    "en": "dd0c3f96",
+    "pl": "Mam nadzieję, że nie przeszkadza ci, że nie idziemy w żadne szczególne miejsce."
+  },
+  "HO1.Jun.Block02.O1": {
+    "en": "56fed2e7",
+    "pl": "Może następnym razem pójdziemy do karczmy."
+  },
+  "HO1.Jun.Block02.O2": {
+    "en": "effa44d5",
+    "pl": "Jeśli to twoje ulubione miejsce, to jest szczególne."
+  },
+  "HO1.Jun.Block02.Opener": {
+    "en": "7c4e5543",
+    "pl": "Martwiłem się, że uznasz rozmowę przed moim domem za nudny pomysł na randkę. Ale to moje ulubione miejsce w miasteczku i chciałem spędzić tu z tobą czas."
+  },
+  "HO1.Jun.Block02.R1": {
+    "en": "492405d4",
+    "pl": "Czyli myślisz, że tam byłoby zabawniej? Przepraszam, mam nadzieję, że się ze mną nie nudzisz."
+  },
+  "HO1.Jun.Block02.R2": {
+    "en": "3f07fd01",
+    "pl": "Nie chcę się za bardzo narzucać, ale to dla mnie naprawdę wiele znaczy, XX!"
+  },
+  "HO1.Jun.Block03.O1": {
+    "en": "66ddb373",
+    "pl": "Co chcesz wiedzieć?"
+  },
+  "HO1.Jun.Block03.Opener": {
+    "en": "fecf809e",
+    "pl": "Skoro wreszcie mamy trochę czasu tylko dla siebie, chcę skorzystać z okazji i jeszcze lepiej cię poznać."
+  },
+  "HO1.Jun.Block04.O1": {
+    "en": "94c337e6",
+    "pl": "Z każdym dniem coraz bardziej czuję, że to moje miejsce."
+  },
+  "HO1.Jun.Block04.O2": {
+    "en": "919fd188",
+    "pl": "Właściwie nie wiem, czy gdziekolwiek czuję się u siebie."
+  },
+  "HO1.Jun.Block04.Opener": {
+    "en": "e430f9c0",
+    "pl": "Czy zaczynasz czuć, że Sun Haven to twoje miejsce?"
+  },
+  "HO1.Jun.Block04.R1": {
+    "en": "fe7e220b",
+    "pl": "Mam nadzieję, że zostaniesz, bo potrzebujemy tak cudownych osób jak ty. Nie mogę się doczekać, aż w pełni tu rozkwitniesz, XX."
+  },
+  "HO1.Jun.Block04.R2": {
+    "en": "61fba8d8",
+    "pl": "Ach, sądziłem chyba, że do tej pory poczujesz już więź z Sun Haven."
+  },
+  "HO1.Jun.Block05.O1": {
+    "en": "4b55e489",
+    "pl": "Nowych możliwości."
+  },
+  "HO1.Jun.Block05.O2": {
+    "en": "491eec58",
+    "pl": "Społeczności, którą mogę nazwać swoją."
+  },
+  "HO1.Jun.Block05.Opener": {
+    "en": "490a49be",
+    "pl": "Pozwól, że o coś zapytam, XX. Czego szukasz od czasu przeprowadzki tutaj?"
+  },
+  "HO1.Jun.Block06.O1": {
+    "en": "60449e64",
+    "pl": "Nie chcę, żeby wyglądało to na wykorzystywanie ciebie."
+  },
+  "HO1.Jun.Block06.O2": {
+    "en": "a465065c",
+    "pl": "Jeśli będę czegoś potrzebować, zgłoszę się najpierw do ciebie."
+  },
+  "HO1.Jun.Block06.Opener": {
+    "en": "57e3410b",
+    "pl": "Rozumiem, czyli Wielkie Miasto nie mogło ci tego dać? Właściwie mnie to nie dziwi. Duże miasta nie zawsze są gościnne.[]Jeśli będziesz tu potrzebować pomocy, XX, chętnie jej udzielę."
+  },
+  "HO1.Jun.Block06.R1": {
+    "en": "f6fea2bd",
+    "pl": "Rozumiem, ale to ja ci ją proponuję. Proszę, zgłoś się do mnie ze wszystkim, czego potrzebujesz."
+  },
+  "HO1.Jun.Block06.R2": {
+    "en": "b544cd4c",
+    "pl": "Och, to dobrze. Cieszę się, gdy mogę pomóc. Ludzie czasem mają wyrzuty sumienia, gdy przyjmują pomoc, ale warto umieć zdobyć się na pokorę wobec innych."
+  },
+  "HO1.Jun.Block07.O1": {
+    "en": "b138a738",
+    "pl": "Nie ma sprawy, było fajnie!"
+  },
+  "HO1.Jun.Block07.O2": {
+    "en": "f0ebcd27",
+    "pl": "Szkoda, że nie możemy zostać, ale rozumiem."
+  },
+  "HO1.Jun.Block07.Opener": {
+    "en": "ac19a269",
+    "pl": "O rety, naprawdę zrobiło się już tak późno? XX, przepraszam, ale muszę iść. Mam się przygotować do sesji z Liamem."
+  },
+  "HO1.Jun.Block07.R1R2": {
+    "en": "815150b1",
+    "pl": "Jestem ci bardzo wdzięczny za dzisiejszy dzień, XX. Dziękuję za cudownie spędzony czas! Mam nadzieję, że niedługo to powtórzymy."
+  },
+  "HO1.Jun.Spawn": {
+    "en": "a9c97b39",
+    "pl": "XX, jesteś! Tak się cieszę.[]Idziemy?"
+  },
+  "HO1.Kitty.Block01.O1": {
+    "en": "de3bbac0",
+    "pl": "Aż trudno mi uwierzyć, że to twoja pierwsza randka!"
+  },
+  "HO1.Kitty.Block01.Opener": {
+    "en": "ac653257",
+    "pl": "Ale fajnie! Chyba wiesz, że nigdy jeszcze nie byłam na prawdziwej, takiej prawdziwej randce. Cieszę się, że jestem na niej z tobą, XX!"
+  },
+  "HO1.Kitty.Block02.O1": {
+    "en": "3816fd3c",
+    "pl": "To nie brzmi jak dobra zabawa."
+  },
+  "HO1.Kitty.Block02.O2": {
+    "en": "92f2ff02",
+    "pl": "Na pewno i tak było fajnie!"
+  },
+  "HO1.Kitty.Block02.Opener": {
+    "en": "44e0dda9",
+    "pl": "Nooo, raz niechcący zamknęłam się z Liamem w sklepie z pupilami, ale to był wypadek i Lucia powiedziała, że to się nie liczy jako randka, miau."
+  },
+  "HO1.Kitty.Block02.R1": {
+    "en": "de63fdc4",
+    "pl": "A według mnie i tak było fajnie..."
+  },
+  "HO1.Kitty.Block02.R2": {
+    "en": "b66acf82",
+    "pl": "Było! Liam jest bardzo, bardzo zabawny. Ale jaki nieśmiały! Ja gadałam przez caaały czas, a on prawie nic nie mówił."
+  },
+  "HO1.Kitty.Block03.O1": {
+    "en": "0e10bb0f",
+    "pl": "Pracowałaś w wesołym miasteczku?"
+  },
+  "HO1.Kitty.Block03.Opener": {
+    "en": "34c02beb",
+    "pl": "Och! XX, powiedz, co myślisz o mojej sukience! Sama ją uszyłam, miau. Jest jak ta, którą nosiłam, kiedy pracowałam w wesołym miasteczku![]Szyć nauczyła mnie moja droga, droga przyjaciółka Arianella. To chyba najlepsza, najlepsza krawcowa na świecie!"
+  },
+  "HO1.Kitty.Block04.O1": {
+    "en": "886f8bd4",
+    "pl": "Zupełnie to sobie wyobrażam!"
+  },
+  "HO1.Kitty.Block04.O2": {
+    "en": "f20f3d3b",
+    "pl": "To musiał być mały występ, co?"
+  },
+  "HO1.Kitty.Block04.Opener": {
+    "en": "612edd6c",
+    "pl": "Tak, tak! Nie wiesz o tym? Chodziłam po linie bardzo, bardzo wysoko. To było łatwe! I zarabiałam dużo pieniędzy, miau. To za nie kupiłam sklep z pupilami.[]Uwierzysz, że Kitty była gwiazdą występów??"
+  },
+  "HO1.Kitty.Block04.R1": {
+    "en": "7e84d5c7",
+    "pl": "Ach, dziękuję, XX! I występ był wielki, wielki. Szkoda, że nie mogę już występować tak jak kiedyś, ale w Sun Haven nie ma wesołego miasteczka. Dlatego Kitty codziennie nosi strój z występów!"
+  },
+  "HO1.Kitty.Block04.R2": {
+    "en": "e54c285f",
+    "pl": "Co, XX nie wierzy, że Kitty może być wielką gwiazdą?[]To był wielki, wielki występ, dla twojej wiadomości! Jestem bardzo, bardzo dobrą artystką."
+  },
+  "HO1.Kitty.Block05.O1": {
+    "en": "d968e9b2",
+    "pl": "Nie gadasz z ludźmi w Sun Haven?"
+  },
+  "HO1.Kitty.Block05.O2": {
+    "en": "f781eec2",
+    "pl": "Kto był twoim ostatnim dobrym przyjacielem?"
+  },
+  "HO1.Kitty.Block05.Opener": {
+    "en": "17c7ebb1",
+    "pl": "Baaaaaardzo dawno nie miałam kogoś tak bliskiego jak ty, XX. Fajnie się z tobą gada!"
+  },
+  "HO1.Kitty.Block06.O1": {
+    "en": "81ec8707",
+    "pl": "Czasem musimy pozwolić przyjaciołom odejść."
+  },
+  "HO1.Kitty.Block06.O2": {
+    "en": "f360c1bc",
+    "pl": "No, ale teraz ja tu z tobą jestem."
+  },
+  "HO1.Kitty.Block06.Opener": {
+    "en": "764c3da9",
+    "pl": "Ostatnim razem miałam z kim tyle gadać, kiedy Kitty miała tylko dwanaście lat. Moja najlepsza przyjaciółka Mina była Aniołem. Z nikim nie przyjaźniłam się tak bardzo jak z nią.[]Kiedy zaczęły się plotki o Withergate i interesy szły tu coraz, coraz gorzej, jej rodzina przeprowadziła się daleko na zachód. Czasem piszemy do siebie listy, ale to nie to samo co przyjaciółka do zabawy na miejscu, w miasteczku, miau."
+  },
+  "HO1.Kitty.Block06.R1": {
+    "en": "aba28b46",
+    "pl": "Nie lubię tak myśleć, miau. Chcę trzymać się przyjaciół, nawet jeśli są na drugim końcu świata."
+  },
+  "HO1.Kitty.Block06.R2": {
+    "en": "758c52a6",
+    "pl": "To dopiero prawdziwa, prawdziwa przyjaźń. Prawie jakby Mina wróciła do domu!"
+  },
+  "HO1.Kitty.Block07.O1": {
+    "en": "27d7a425",
+    "pl": "Nie tak kochane jak ty, Kitty!"
+  },
+  "HO1.Kitty.Block07.O2": {
+    "en": "df111302",
+    "pl": "Do zobaczenia!"
+  },
+  "HO1.Kitty.Block07.Opener": {
+    "en": "02683421",
+    "pl": "Oj, oj, czas tak szybko leci. Muszę iść nakarmić zwierzęta, pora na ich obiad![]XX, jeszcze raz dziękuję, że zabierasz mnie na tę randkę. To było super, super kochane, miau!"
+  },
+  "HO1.Kitty.Block07.R1": {
+    "en": "7188d8c2",
+    "pl": "Ach!! To takie miłe! Jeszcze raz wielkie, wielkie dzięki. Do zobaczenia niedługo, miau!"
+  },
+  "HO1.Kitty.Block07.R2": {
+    "en": "06c3dc4b",
+    "pl": "Do zobaczenia niedługo, miau!"
+  },
+  "HO1.Kitty.Spawn": {
+    "en": "f943b280",
+    "pl": "To co, idziemy na randkę, XX?"
+  },
+  "HO1.Liam.Block01.O1": {
+    "en": "182ac635",
+    "pl": "Widujesz się z kimś poza piekarnią?"
+  },
+  "HO1.Liam.Block01.Opener": {
+    "en": "494cd27a",
+    "pl": "Nie wiem, kiedy ostatnio spędzałem czas z dala i od piekarni, i od dziewczynek. Mam nadzieję, że Jun nie ma z nimi zbyt wielu kłopotów.[]Ostatnio chyba cały czas pochłaniają mi obowiązki."
+  },
+  "HO1.Liam.Block02.O1": {
+    "en": "bea2e274",
+    "pl": "Najwyższy czas, żeby ktoś upiekł ciasteczka TOBIE!"
+  },
+  "HO1.Liam.Block02.O2": {
+    "en": "d9204a37",
+    "pl": "Ten Pod ma zły wpływ."
+  },
+  "HO1.Liam.Block02.Opener": {
+    "en": "e13c247c",
+    "pl": "Jasne, spotykam się z mamą Poda, Karą, kiedy dzieci bawią się razem. Moje siostry uwielbiają biegać po podwórku z małym Podem.[]Kara też jest super. Łatwo mi się z nią rozmawia, nawet jeśli nadal plączą mi się słowa. No i robi świetne ciasteczka!"
+  },
+  "HO1.Liam.Block02.R1": {
+    "en": "600575fb",
+    "pl": "Heh, chyba tak. Może są nawet na tyle dobre, że mógłbym je sprzedawać w swoim sklepie![]Ale najważniejsze, że Kara rozumie, jak to jest samotnie wychowywać dzieci. To nas chyba jakoś łączy."
+  },
+  "HO1.Liam.Block02.R2": {
+    "en": "87bc41a7",
+    "pl": "Och, co? Naprawdę tak myślisz? To znaczy, chyba widziałem już, jak płata figle, ale wydaje się dość niewinny.[]Może po prostu za mało go znasz, XX."
+  },
+  "HO1.Liam.Block03.O1": {
+    "en": "8c0d3010",
+    "pl": "A kiedy pieczesz sam?"
+  },
+  "HO1.Liam.Block03.Opener": {
+    "en": "936a7f90",
+    "pl": "Wiesz, co jest dziwne? A przynajmniej według mnie trochę dziwne?[]Kiedy inni coś mi pieką, strasznie się cieszę. To znaczy naprawdę, naprawdę strasznie. Tak jak kiedyś, kiedy dopiero zaczynałem piec."
+  },
+  "HO1.Liam.Block04.O1": {
+    "en": "d152e012",
+    "pl": "Przynajmniej nadal masz w sobie tę pasję, tak czy inaczej."
+  },
+  "HO1.Liam.Block04.O2": {
+    "en": "db68ebd7",
+    "pl": "Chyba nie lubisz już piec tak bardzo jak kiedyś."
+  },
+  "HO1.Liam.Block04.Opener": {
+    "en": "e8a53435",
+    "pl": "Eee... Chyba już tak bardzo mnie to nie cieszy. Uwielbiam próbować wypieków innych, ale swoje znam na pamięć. Może po prostu nudzi mnie, że codziennie piekę to samo."
+  },
+  "HO1.Liam.Block04.R1": {
+    "en": "eb02f1b0",
+    "pl": "Hm, właściwie można na to i tak spojrzeć. Chyba miło wiedzieć, że w ogóle jeszcze mi na tym zależy."
+  },
+  "HO1.Liam.Block04.R2": {
+    "en": "315fdd3f",
+    "pl": "Może to prawda... Myślisz, że kiedyś to znienawidzę? Och, oby nie."
+  },
+  "HO1.Liam.Block05.O1": {
+    "en": "5f8b4757",
+    "pl": "Twoja pasja zmieniła się w pracę."
+  },
+  "HO1.Liam.Block05.O2": {
+    "en": "85a61ccd",
+    "pl": "Życie zmusiło cię do zbyt ciężkiej pracy."
+  },
+  "HO1.Liam.Block05.Opener": {
+    "en": "4a07d83a",
+    "pl": "Wiesz, kiedy przeprowadziłem się tu z dziewczynkami i otworzyłem piekarnię, bardzo się cieszyłem, że mam własną. Tak naprawdę, naprawdę bardzo.[]Ciekawe, co się zmieniło..."
+  },
+  "HO1.Liam.Block06.O1": {
+    "en": "adde686a",
+    "pl": "Częściej piecz sam dla siebie."
+  },
+  "HO1.Liam.Block06.O2": {
+    "en": "4f1a7731",
+    "pl": "Może w ogóle przestań piec."
+  },
+  "HO1.Liam.Block06.Opener": {
+    "en": "6e3450ad",
+    "pl": "Hm. W sumie to łał. Tak. Rozumiem, o co ci chodzi. XX, gdybym nigdy nie otworzył piekarni, to pewnie nadal lubiłbym to tak samo jak kiedyś."
+  },
+  "HO1.Liam.Block06.R1": {
+    "en": "89325b01",
+    "pl": "Masz rację, XX. Może to mnie wyciągnie z tego dołka."
+  },
+  "HO1.Liam.Block06.R2": {
+    "en": "d07546cd",
+    "pl": "Ale wtedy bym zbankrutował. Bez urazy, XX, ale to naprawdę zła rada."
+  },
+  "HO1.Liam.Block07.O1": {
+    "en": "ab547921",
+    "pl": "Dobrze, do zobaczenia!"
+  },
+  "HO1.Liam.Block07.O2": {
+    "en": "c705ad6d",
+    "pl": "Nie mogę się doczekać następnego razu!"
+  },
+  "HO1.Liam.Block07.Opener": {
+    "en": "102614d1",
+    "pl": "Wiesz, ta rozmowa z tobą naprawdę mi pomogła. Dzięki, XX. Chyba nie mam w miasteczku nikogo bliższego niż ty.[]Muszę zdążyć do domu przed dziewczynkami. Ale było świetnie, XX!"
+  },
+  "HO1.Liam.Block07.R1": {
+    "en": "a3be5205",
+    "pl": "Dobrze... to pa!"
+  },
+  "HO1.Liam.Block07.R2": {
+    "en": "99c44ecb",
+    "pl": "Och! Tak, następnego razu![]Dobrze... to pa!"
+  },
+  "HO1.Liam.Spawn": {
+    "en": "4bdf2614",
+    "pl": "XX, cieszę się, że jesteś. Nie wiem, jak długo bym tu stał i czekał![]To co, idziemy na naszą randkę?"
+  },
+  "HO1.Lucia.Block01.O1": {
+    "en": "f2998880",
+    "pl": "Ważne, żeby czasem odpocząć."
+  },
+  "HO1.Lucia.Block01.Opener": {
+    "en": "d7231622",
+    "pl": "To był miły pomysł, XX. Dziękuję za propozycję. Często zapominam o czasie dla siebie, więc cieszę się, gdy ktoś mi o tym od czasu do czasu przypomina."
+  },
+  "HO1.Lucia.Block02.O1": {
+    "en": "d444476c",
+    "pl": "Chyba przydałby ci się urlop."
+  },
+  "HO1.Lucia.Block02.O2": {
+    "en": "0b959955",
+    "pl": "Trudno mieć ci za złe, że tak troszczysz się o miasteczko."
+  },
+  "HO1.Lucia.Block02.Opener": {
+    "en": "1d522e6b",
+    "pl": "Oczywiście, wiem o tym. Mimo to trudno mi to przed sobą usprawiedliwić, gdy w Sun Haven jest jeszcze tyle do zrobienia.[]Wiesz, jestem Arcymaginią dopiero od pięciu lat. Tak, zaczęłam w samym środku upadku Sun Haven. Można chyba powiedzieć, że w najgorszym momencie.[]Dlatego trudno mi choć na chwilę przestać myśleć o tym miasteczku. "
+  },
+  "HO1.Lucia.Block02.R1": {
+    "en": "d3bc6467",
+    "pl": "Urlop, w takiej chwili? Nie jestem pewna, czy żartujesz. Możesz jednak spać spokojnie, nigdzie się nie wybieram."
+  },
+  "HO1.Lucia.Block02.R2": {
+    "en": "ee3c43c5",
+    "pl": "Mam szczerą nadzieję, że nie masz! Robię tylko, co w mojej mocy."
+  },
+  "HO1.Lucia.Block03.O1": {
+    "en": "43540a8c",
+    "pl": "Żałujesz, że nie zrobiłaś czegoś inaczej?"
+  },
+  "HO1.Lucia.Block03.Opener": {
+    "en": "ccb0afdf",
+    "pl": "Czy wiesz, że miałam tylko dziewiętnaście lat, gdy wzięłam na siebie tę odpowiedzialność? Nie było nikogo innego, a ja nie zamierzałam stać z boku i patrzeć, jak moje miasteczko ginie. Musiałam szybko dorosnąć. I coś z tego chyba we mnie zostało."
+  },
+  "HO1.Lucia.Block04.O1": {
+    "en": "a3aaa819",
+    "pl": "Raczej nie."
+  },
+  "HO1.Lucia.Block04.O2": {
+    "en": "9b4fc8a3",
+    "pl": "Doskonale wiem, co czujesz."
+  },
+  "HO1.Lucia.Block04.Opener": {
+    "en": "d9b4ccc3",
+    "pl": "Za nic się nie obwiniam. Tak jak mówiłam, zrobiłam, co mogłam. Chciałabym tylko wrócić tam z wiedzą, którą mam teraz, i zrobić to jeszcze raz. Masz czasem takie uczucie?"
+  },
+  "HO1.Lucia.Block04.R1": {
+    "en": "0c88323a",
+    "pl": "Rozumiem. W takim razie może nie powinnam się na tym skupiać. Zresztą nie ma sensu zajmować się jałowymi myślami."
+  },
+  "HO1.Lucia.Block04.R2": {
+    "en": "a2d6450b",
+    "pl": "Och, to dobrze, czyli nie tylko ja tak mam!"
+  },
+  "HO1.Lucia.Block05.O1": {
+    "en": "25f4b5d7",
+    "pl": "To chyba dobrze, prawda?"
+  },
+  "HO1.Lucia.Block05.O2": {
+    "en": "868ebb19",
+    "pl": "Mam nadzieję, że cię nie rozpraszam."
+  },
+  "HO1.Lucia.Block05.Opener": {
+    "en": "a45a355b",
+    "pl": "To już prawdziwa podróż w głąb mojej głowy! Nigdy tyle o sobie nie rozmyślam. Potrafisz skierować moje myśli na inne tory, XX."
+  },
+  "HO1.Lucia.Block06.O1": {
+    "en": "d4b7f130",
+    "pl": "Mam nadzieję, że niedługo znowu będę mieć okazję tak ci pomóc!"
+  },
+  "HO1.Lucia.Block06.O2": {
+    "en": "182c8c43",
+    "pl": "Nie powinno się odciągać cię od obowiązków."
+  },
+  "HO1.Lucia.Block06.Opener": {
+    "en": "17009906",
+    "pl": "Spokojnie, uwielbiam pozwalać myślom błądzić, gdy tylko mogę. Chyba chcę powiedzieć, że cieszę się, że mam przy sobie kogoś takiego jak ty."
+  },
+  "HO1.Lucia.Block06.R1": {
+    "en": "2c91c737",
+    "pl": "Masz na myśli kolejną randkę? Wolę niczego nie obiecywać, ale myślę, że szanse są po twojej stronie!"
+  },
+  "HO1.Lucia.Block06.R2": {
+    "en": "95b6c483",
+    "pl": "XX, to jedyny przypadek, gdy wprost proszę, żeby odciągać mnie od obowiązków. Czy tak łatwo mi odmówisz?"
+  },
+  "HO1.Lucia.Block07.O1": {
+    "en": "dab2de32",
+    "pl": "Fajnie było zajrzeć ci do głowy."
+  },
+  "HO1.Lucia.Block07.O2": {
+    "en": "4a554d94",
+    "pl": "Zapomnij o tym, zostańmy razem."
+  },
+  "HO1.Lucia.Block07.Opener": {
+    "en": "280dc731",
+    "pl": "Wygląda na to, że wieczór dobiega końca, nie uważasz?[]To co, idziemy, XX?"
+  },
+  "HO1.Lucia.Block07.R1": {
+    "en": "10fc518d",
+    "pl": "Dziękuję za ten wieczór, XX. Podejrzewam, że już niedługo poznamy się jeszcze lepiej.[]Do zobaczenia wkrótce!"
+  },
+  "HO1.Lucia.Block07.R2": {
+    "en": "fcefd5e7",
+    "pl": "To była dla mnie miła odmiana, ale jutro rano muszę wrócić do pracy. Ty zresztą też, jeśli pamiętasz."
+  },
+  "HO1.Lucia.Spawn": {
+    "en": "7b403e23",
+    "pl": "Dobry wieczór, XX. Nie czekam długo, więc się tym nie przejmuj. Odpoczniemy przy ogniu?"
+  },
+  "HO2.Iris.Block01.O1": {
+    "en": "d3baedb2",
+    "pl": "Niesamowita robota!"
+  },
+  "HO2.Iris.Block01.Opener": {
+    "en": "a9ce491d",
+    "pl": "A więc to mój dom! Zrobiłam go z pomocą zaklęcia powiększającego, które sama opracowałam. Widzisz, że to dynia?[]Dynię też sama wyhodowałam!"
+  },
+  "HO2.Iris.Block02.O1": {
+    "en": "9d466203",
+    "pl": "Nivara dobrze wybrała, że dała ci Błogosławieństwo."
+  },
+  "HO2.Iris.Block02.O2": {
+    "en": "969d79ad",
+    "pl": "Czy na pewno nie ma lepszego sposobu, żeby pomóc twojemu ludowi?"
+  },
+  "HO2.Iris.Block02.Opener": {
+    "en": "c4800a1e",
+    "pl": "Cieszę się, że ci się podoba! Nie bez powodu Nivara obdarzyła mnie magią. Choć tyle mogę zrobić dla swojego ludu."
+  },
+  "HO2.Iris.Block02.R1": {
+    "en": "61fb44ce",
+    "pl": "Wtedy wcale tego nie chciałam. Uwierzysz? Czułam, że komuś innemu bardziej by się przydało. Ale teraz cieszę się, że wybrała mnie. Jak widać, zrobiłam z tej magii dobry użytek!"
+  },
+  "HO2.Iris.Block02.R2": {
+    "en": "a95e0942",
+    "pl": "Chyba nie. Ale jestem bardzo dobra w zaklinaniu i dzięki temu w miasteczku wiele się poprawiło."
+  },
+  "HO2.Iris.Block03.O1": {
+    "en": "7a032460",
+    "pl": "To musi być trochę samotne życie."
+  },
+  "HO2.Iris.Block03.Opener": {
+    "en": "98796cf7",
+    "pl": "W pewnym sensie ta magia odróżniła mnie od innych. To znaczy, jestem za nią wdzięczna. Nie oddałabym jej za nic w świecie![]Ale zawsze wyprzedzałam rówieśników. Z nikim się nie zaprzyjaźniłam, bo widziano we mnie rywalkę.[]Dlatego dużo czasu spędzałam w Sanktuarium Nivary, gdzie uczyłam się od niej i pogłębiałam swoją wiedzę. W końcu magia stała mi się bliższa niż sąsiedzi."
+  },
+  "HO2.Iris.Block04.O1": {
+    "en": "ca7658ec",
+    "pl": "Przestań dla nich pracować, dopóki cię nie docenią."
+  },
+  "HO2.Iris.Block04.O2": {
+    "en": "fe4ee445",
+    "pl": "Nie znam nikogo tak bezinteresownego jak ty, Iris."
+  },
+  "HO2.Iris.Block04.Opener": {
+    "en": "3a81f957",
+    "pl": "Trochę tak, ale cenię każdą chwilę spędzoną z Nivarą. No i przynajmniej mogę teraz swoimi umiejętnościami pomagać miasteczku. Nawet jeśli mało kto ze mną rozmawia, wiem, że robię coś ważnego."
+  },
+  "HO2.Iris.Block04.R1": {
+    "en": "c4aaacf6",
+    "pl": "Taka małostkowość przeczy wszystkiemu, czego nauczyła mnie Nivara. Przydałoby ci się spędzić z nią więcej czasu."
+  },
+  "HO2.Iris.Block04.R2": {
+    "en": "b46fb04c",
+    "pl": "Właściwie ja tego tak nie widzę. Mam dar pomagania, więc to mój obowiązek."
+  },
+  "HO2.Iris.Block05.O1": {
+    "en": "cc8a2f99",
+    "pl": "Zasługujesz na uznanie nie tylko we własnych oczach."
+  },
+  "HO2.Iris.Block05.O2": {
+    "en": "f576b7ee",
+    "pl": "To bardzo dojrzałe, że umiesz zostawić te uczucia za sobą."
+  },
+  "HO2.Iris.Block05.Opener": {
+    "en": "cde0997e",
+    "pl": "Bez towarzyskich rozrywek dokonałam wielu ważnych odkryć. Życie w Nel'Vari kwitnie w dużej mierze dzięki mojej pracy. Dlatego już dawno wyzbyłam się urazy."
+  },
+  "HO2.Iris.Block06.O1": {
+    "en": "6fde074e",
+    "pl": "To prawda, Iris."
+  },
+  "HO2.Iris.Block06.O2": {
+    "en": "99ef6d32",
+    "pl": "Nie jesteśmy sobie AŻ tak bliscy."
+  },
+  "HO2.Iris.Block06.Opener": {
+    "en": "405dc350",
+    "pl": "To zabawne... Może dlatego, że zawsze trzymałam się trochę z boku, prawie już nie zależy mi na tym, żeby inne Elfy mnie przyjęły.[]Ale gdy to mówisz, dociera do mnie, że dużo bardziej liczy się dla mnie twoje zdanie niż ich. XX, naprawdę się do siebie zbliżyliśmy, odkąd jesteś w Nel'Vari."
+  },
+  "HO2.Iris.Block06.R1": {
+    "en": "ad2f2202",
+    "pl": "Całe szczęście, że czujesz to samo! Trochę się bałam, że nie."
+  },
+  "HO2.Iris.Block06.R2": {
+    "en": "8835e28f",
+    "pl": "Naprawdę? Myślałam... No cóż, jeśli tak to czujesz, to szanuję."
+  },
+  "HO2.Iris.Block07.O1": {
+    "en": "6e68a302",
+    "pl": "Brzmi dobrze, do zobaczenia!"
+  },
+  "HO2.Iris.Block07.O2": {
+    "en": "708f2f6d",
+    "pl": "To był magiczny wieczór!"
+  },
+  "HO2.Iris.Block07.Opener": {
+    "en": "1c5779bf",
+    "pl": "Robi się dla mnie trochę późno. Wiesz, zawsze jest jeszcze coś do zrobienia. Może skończymy na dziś?"
+  },
+  "HO2.Iris.Block07.R1": {
+    "en": "38c9e465",
+    "pl": "No dobrze, XX, na razie."
+  },
+  "HO2.Iris.Block07.R2": {
+    "en": "d96c75d0",
+    "pl": "O tak. Dzięki, że jesteś przy mnie, XX!"
+  },
+  "HO2.Iris.Spawn": {
+    "en": "c69eb064",
+    "pl": "W środku może być jeszcze trochę bałaganu, ale jeśli chcesz, możemy wchodzić!"
+  },
+  "HO2.Jun.Block01.O1": {
+    "en": "e94bf0c1",
+    "pl": "Masz piękny dom!"
+  },
+  "HO2.Jun.Block01.Opener": {
+    "en": "48a2011d",
+    "pl": "Ciekawi mnie, co sądzisz o moim domu, XX. I jak ci się podoba?"
+  },
+  "HO2.Jun.Block02.O1": {
+    "en": "75cf8110",
+    "pl": "Uwielbiam to, jak dbasz o szczegóły."
+  },
+  "HO2.Jun.Block02.O2": {
+    "en": "e17cf275",
+    "pl": "Nie męczy cię ta drobiazgowość we wszystkim?"
+  },
+  "HO2.Jun.Block02.Opener": {
+    "en": "fd337292",
+    "pl": "Och, to dobrze, cieszę się, że ci się podoba! Myślę o domu jak o odbiciu samego siebie. Wszystko tutaj wybrałem bardzo świadomie."
+  },
+  "HO2.Jun.Block02.R1": {
+    "en": "bde48ba0",
+    "pl": "Muszę być uważny, zawsze. To część mojej pracy nauczyciela i doradcy. Ćwicząc uważność w domu, utrwalam ją w codziennym życiu."
+  },
+  "HO2.Jun.Block02.R2": {
+    "en": "f4644f50",
+    "pl": "Ani trochę. Każdy czyn ma swój cel, XX, nawet jeśli w danej chwili nie zdajemy sobie z tego sprawy. Ćwicząc uważność w domu, utrwalam ją w codziennym życiu."
+  },
+  "HO2.Jun.Block03.O1": {
+    "en": "6b8c44e6",
+    "pl": "Naprawdę myślisz, że jesteśmy tacy sami?"
+  },
+  "HO2.Jun.Block03.Opener": {
+    "en": "0dacbcc6",
+    "pl": "Widzę, że z całych sił starasz się pomagać. Ja też. Może właśnie dlatego tak mnie do ciebie ciągnie. Jesteśmy tacy sami, XX."
+  },
+  "HO2.Jun.Block04.O1": {
+    "en": "3427ec83",
+    "pl": "Robisz dla tego miasteczka więcej niż ja, Jun."
+  },
+  "HO2.Jun.Block04.O2": {
+    "en": "e9401431",
+    "pl": "Chyba rzeczywiście jestem niesamowitą osobą."
+  },
+  "HO2.Jun.Block04.Opener": {
+    "en": "284644b1",
+    "pl": "Wiem to. Zobacz, ile już udało ci się zrobić dla miasteczka. Mam wrażenie, że wszystko zaczęło się zmieniać już od pierwszego dnia, kiedy tu jesteś. Szczerze mówiąc, XX, podziwiam cię."
+  },
+  "HO2.Jun.Block04.R1": {
+    "en": "4d532ff0",
+    "pl": "Nie byłbym tego taki pewien! Ale dziękuję, XX, miło, gdy ktoś to czasem zauważy."
+  },
+  "HO2.Jun.Block04.R2": {
+    "en": "10ed913f",
+    "pl": "Chyba różni nas tylko jedno: skromność, heh."
+  },
+  "HO2.Jun.Block05.O1": {
+    "en": "d515cf45",
+    "pl": "Relacje z ludźmi."
+  },
+  "HO2.Jun.Block05.O2": {
+    "en": "34858333",
+    "pl": "Jak najlepsze życie dla siebie."
+  },
+  "HO2.Jun.Block05.Opener": {
+    "en": "1761c482",
+    "pl": "Wiesz, jako doradca nauczyłem się jednego: ludzie potrzebują w życiu pasji. XX, co jest twoją pasją?"
+  },
+  "HO2.Jun.Block06.O1": {
+    "en": "aadea583",
+    "pl": "W tej sprawie naprawdę nie możesz mi pomóc."
+  },
+  "HO2.Jun.Block06.O2": {
+    "en": "a4b41858",
+    "pl": "Jun, już mi pomagasz."
+  },
+  "HO2.Jun.Block06.Opener": {
+    "en": "669944b1",
+    "pl": "Ach, oczywiście. To ma sens, gdy myślę o tym, co o tobie wiem. Mam tylko nadzieję, że będę miał okazję jakoś ci pomóc."
+  },
+  "HO2.Jun.Block06.R1": {
+    "en": "132dd440",
+    "pl": "Rozumiem. Chcesz rozwijać się samodzielnie, bez pomocy. Chyba mogę to uszanować."
+  },
+  "HO2.Jun.Block06.R2": {
+    "en": "0fc14de5",
+    "pl": "Ty też pomogłeś mi się rozwinąć. Z tobą każdego dnia czuję się jak ktoś zupełnie nowy."
+  },
+  "HO2.Jun.Block07.O1": {
+    "en": "b638930e",
+    "pl": "To byłoby cudowne, Jun!"
+  },
+  "HO2.Jun.Block07.Opener": {
+    "en": "0834b3e4",
+    "pl": "XX, to był piękny wieczór. Nie mógł się udać lepiej. Ale robi się późno, a jutro wcześnie zaczynam. Zakończmy go w dobrym nastroju, dobrze?[]Dziękuję za dzisiejszy wieczór. Do zobaczenia wkrótce, XX! "
+  },
+  "HO2.Jun.Spawn": {
+    "en": "15c6c7b6",
+    "pl": "Dzięki, że jesteś, XX. Wejdziemy do środka?"
+  },
+  "HO2.Kitty.Block01.O1": {
+    "en": "0679d2b6",
+    "pl": "Czyli różowy to twój ulubiony kolor?"
+  },
+  "HO2.Kitty.Block01.Opener": {
+    "en": "614376ee",
+    "pl": "Mam nadzieję, że podoba ci się mój dom, XX! Niektórzy mówią, że jest zbyt różowy, ale według mnie nie ma czegoś takiego."
+  },
+  "HO2.Kitty.Block02.O1": {
+    "en": "da8eae38",
+    "pl": "To niedorzeczne! Kto tak powiedział?"
+  },
+  "HO2.Kitty.Block02.O2": {
+    "en": "9fe98bb7",
+    "pl": "Może jesteś trochę... energiczna."
+  },
+  "HO2.Kitty.Block02.Opener": {
+    "en": "ba87e082",
+    "pl": "Od kiedy byłam kociątkiem, tak, tak! Myślisz, że to dziecinne?[]Niektórzy mówią, że za bardzo przypominam małe dziecko."
+  },
+  "HO2.Kitty.Block02.R1": {
+    "en": "d035dfc4",
+    "pl": "Tak myślisz, miau? Całe szczęście![]Calvin mówi, że dziwnie się zachowuję. Ale według mnie Calvin jest nudny, więc za bardzo się nie przejmuję."
+  },
+  "HO2.Kitty.Block02.R2": {
+    "en": "706b67b3",
+    "pl": "Ale to przecież fajne! Czemu ludzie nie lubią się bawić??"
+  },
+  "HO2.Kitty.Block03.O1": {
+    "en": "b8420eeb",
+    "pl": "Ale nadal nie czujesz się tu u siebie?"
+  },
+  "HO2.Kitty.Block03.Opener": {
+    "en": "e2c1cd15",
+    "pl": "Tak szczerze, czasem Kitty czuje się inna niż wszyscy. Sun Haven to mój dom, ale chyba nikt już nie rozumie Kitty.[]Och, ale ludzie są też mili, miau! Nie chcę, żeby to brzmiało, jakby wszyscy byli dla mnie niedobrzy. Przy Lucii czuję się jak w domu, miau. A Jun daje Kitty rady."
+  },
+  "HO2.Kitty.Block04.O1": {
+    "en": "adc12cf4",
+    "pl": "Każdemu bywa smutno, ale to nic złego."
+  },
+  "HO2.Kitty.Block04.O2": {
+    "en": "93cd72da",
+    "pl": "Czasem jest ci smutno, takie jest życie."
+  },
+  "HO2.Kitty.Block04.Opener": {
+    "en": "c46b9fc5",
+    "pl": "To nie tak, nie tak. Wiem, że Kitty jest u siebie w Sun Haven. Ale ludzie nie zawsze słuchają Kitty i nie zawsze biorą ją na poważnie. Jakoś sobie z tym radzę, ale czasem mi smutno."
+  },
+  "HO2.Kitty.Block04.R1": {
+    "en": "7be75e8e",
+    "pl": "Wiem, że to prawda. Ale przy tobie jestem bardzo, bardzo szczęśliwa, XX!"
+  },
+  "HO2.Kitty.Block04.R2": {
+    "en": "877ff9e3",
+    "pl": "Szkoda, że takie jest... miau..."
+  },
+  "HO2.Kitty.Block05.O1": {
+    "en": "aa1e35b4",
+    "pl": "Ja też chcę spędzać z tobą więcej czasu."
+  },
+  "HO2.Kitty.Block05.O2": {
+    "en": "f5fd3ff9",
+    "pl": "Łatwo cię zrozumieć, Kitty."
+  },
+  "HO2.Kitty.Block05.Opener": {
+    "en": "51a6852b",
+    "pl": "Chcę spędzać z tobą dużo więcej czasu, XX. Byłabym wtedy bardzo, bardzo szczęśliwa. Rozumiesz Kitty jak nikt inny!"
+  },
+  "HO2.Kitty.Block06.O1": {
+    "en": "2d0d7214",
+    "pl": "Dobrze, do zobaczenia, Kitty."
+  },
+  "HO2.Kitty.Block06.O2": {
+    "en": "6a18dfbf",
+    "pl": "Ten wieczór wiele dla mnie znaczy, Kitty."
+  },
+  "HO2.Kitty.Block06.Opener": {
+    "en": "2bccffd6",
+    "pl": "XX, dziękuję, dziękuję, że mogę mieć w Sun Haven kogoś tak bliskiego jak ty. Taka zwykła rozmowa jest bardzo, bardzo miła![]Och, ale muszę niedługo wykąpać koty. Możemy na tym skończyć?"
+  },
+  "HO2.Kitty.Block06.R1": {
+    "en": "6ae4311d",
+    "pl": "Dobrze, XX, dobranoc!"
+  },
+  "HO2.Kitty.Block06.R2": {
+    "en": "32a48097",
+    "pl": "Dla mnie też, XX, baaaardzo wiele. Do zobaczenia bardzo, bardzo niedługo! Dobranoc!"
+  },
+  "HO2.Kitty.Spawn": {
+    "en": "ecfa64ee",
+    "pl": "Wchodzimy do środka! Och, to znaczy, jeśli chcesz."
+  },
+  "HO2.Liam.Block01.O1": {
+    "en": "8eb1e284",
+    "pl": "Dziwi mnie, że nie miewasz więcej gości."
+  },
+  "HO2.Liam.Block01.Opener": {
+    "en": "3bb2ec4e",
+    "pl": "Jeszcze nigdy nikogo nie gościłem, nawet w Północnym Regionie. Mam nadzieję, że ci się tu podoba.[]Dziewczynki chyba bawią się zabawkami. Więc nie martw się, że narobisz hałasu."
+  },
+  "HO2.Liam.Block02.O1": {
+    "en": "a486cd55",
+    "pl": "Naprawdę mi to nie przeszkadza."
+  },
+  "HO2.Liam.Block02.O2": {
+    "en": "111ace8e",
+    "pl": "Lepiej dbaj o porządek w domu na wypadek gości."
+  },
+  "HO2.Liam.Block02.Opener": {
+    "en": "98b98b2b",
+    "pl": "Po części dlatego, że w domu często jest bałagan. Dziewczynki zostawiają wszędzie zabawki... a i ja nie jestem zbyt uporządkowany."
+  },
+  "HO2.Liam.Block02.R1": {
+    "en": "24b64865",
+    "pl": "Dobrze to słyszeć. Wiesz, że przy tobie wszystko jest takie proste?"
+  },
+  "HO2.Liam.Block02.R2": {
+    "en": "bf19fbf4",
+    "pl": "Jasne, po prostu będzie to ważniejsze niż dziewczynki, piekarnia, pole pszenicy i ja sam..."
+  },
+  "HO2.Liam.Block03.O1": {
+    "en": "93897558",
+    "pl": "Czy to dlatego się tu przeniosłeś?"
+  },
+  "HO2.Liam.Block03.Opener": {
+    "en": "11949eb1",
+    "pl": "Szkoda, że na północy nie miałem kogoś takiego jak ty. Życie było tam dość samotne. Ludzie nie są zbyt przyjaźni. Nawet Emma i Elizabeth miały problem ze znalezieniem przyjaciół, a przecież są przeurocze!"
+  },
+  "HO2.Liam.Block04.O1": {
+    "en": "5f406371",
+    "pl": "Niczego nie obiecuję!"
+  },
+  "HO2.Liam.Block04.Opener": {
+    "en": "2dfaf31b",
+    "pl": "Och... no, nie. Chyba mogę ci opowiedzieć, co się stało, ale nie wspominaj o tym przy dziewczynkach, dobrze? Obiecujesz? Musisz mi obiecać, XX."
+  },
+  "HO2.Liam.Block04.R1": {
+    "en": "cb732be5",
+    "pl": "Twoje żarty nie zawsze są śmieszne, XX."
+  },
+  "HO2.Liam.Block04.R2": {
+    "en": "bbf95932",
+    "pl": "Dobrze, w porządku."
+  },
+  "HO2.Liam.Block05.O1": {
+    "en": "ce5a3e51",
+    "pl": "Przykro mi, Liam."
+  },
+  "HO2.Liam.Block05.O2": {
+    "en": "d3ded8c7",
+    "pl": "Jesteś niesamowicie dzielny."
+  },
+  "HO2.Liam.Block05.Opener": {
+    "en": "cdb6f702",
+    "pl": "Mieszkaliśmy z rodzicami w dużym domu na północy, ale strawił go pożar. To był jakiś wypadek, ale nigdy się nie dowiedziałem, od czego dokładnie się zaczął.[]Całe szczęście, bezpiecznie wyprowadziłem siostry. Ale... no cóż, potem mieliśmy już tylko siebie."
+  },
+  "HO2.Liam.Block06.O1": {
+    "en": "3d122813",
+    "pl": "To była słuszna decyzja."
+  },
+  "HO2.Liam.Block06.O2": {
+    "en": "d553e6bc",
+    "pl": "Podróż z siostrami była niebezpieczna."
+  },
+  "HO2.Liam.Block06.Opener": {
+    "en": "0b1e8900",
+    "pl": "Mogłem skupić się tylko na Emmie i Elizabeth. Ale po prostu nie mogliśmy tam zostać i nie mieliśmy żadnych bliskich przyjaciół, na których można by liczyć.[]Bałem się, że zimą zostaniemy bez dachu nad głową, więc zabrałem nas na południe, gdzie było cieplej. I wtedy trafiliśmy do Sun Haven.[]Zajęli się nami Lucia i Jun. Nikt obcy nigdy nie był dla nas tak dobry, więc postanowiliśmy zostać."
+  },
+  "HO2.Liam.Block06.R1": {
+    "en": "e65bfdf8",
+    "pl": "Dzięki, XX. Czasem myślę o tym, jakie to było niebezpieczne, taka daleka podróż z siostrami. Ale cieszę się, że to zrobiłem."
+  },
+  "HO2.Liam.Block06.R2": {
+    "en": "89532af5",
+    "pl": "Nie miałem innego wyjścia, XX. Chociaż tyle musisz zrozumieć."
+  },
+  "HO2.Liam.Block07.O1": {
+    "en": "e8c6cbf5",
+    "pl": "Cieszę się, że łączy nas taka przyjaźń, Liam."
+  },
+  "HO2.Liam.Block07.O2": {
+    "en": "4c3340c8",
+    "pl": "Ja też cię cenię, Liam."
+  },
+  "HO2.Liam.Block07.Opener": {
+    "en": "a438c111",
+    "pl": "Nie mówiłem o tym nikomu oprócz Lucii i Juna, kiedy nas przygarnęli. XX, jesteś... super. To znaczy, naprawdę cię cenię. I miło jest być z tobą.[]Yyy, próbuję powiedzieć, że... nie miałbym nic przeciwko, żeby być z tobą częściej."
+  },
+  "HO2.Liam.Block07.R1": {
+    "en": "cecb7787",
+    "pl": "No tak, przyjaźń. Przyjaźń jest dobra...[]Wiesz, robi się dość późno. Spróbuję położyć dziewczynki spać.[]To dużo dla mnie znaczyło, XX. Dzięki, że wpadasz. To do zobaczenia, co?"
+  },
+  "HO2.Liam.Block07.R2": {
+    "en": "4b9caced",
+    "pl": "Ten wieczór bardzo wiele dla mnie znaczył, XX. Dziękuję, że wpadasz i... że jesteś taką super osobą. Ale robi się późno i muszę położyć dziewczynki do łóżek. Do zobaczenia niedługo!"
+  },
+  "HO2.Liam.Spawn": {
+    "en": "a040a957",
+    "pl": "Cześć, XX. Wejdziemy do środka?"
+  },
+  "HO2.Lucia.Block01.O1": {
+    "en": "bc702836",
+    "pl": "Masz piękny dom!"
+  },
+  "HO2.Lucia.Block01.Opener": {
+    "en": "9fbc9211",
+    "pl": "Dziękuję, że jesteś w moim domu, XX. Odrobina prywatności to czasem przyjemny luksus. Mam nadzieję, że ci tu wygodnie?"
+  },
+  "HO2.Lucia.Block02.O1": {
+    "en": "501fa60a",
+    "pl": "Skądże, masz cudowny gust."
+  },
+  "HO2.Lucia.Block02.O2": {
+    "en": "ec7ed6b9",
+    "pl": "Trochę tu sztywno."
+  },
+  "HO2.Lucia.Block02.Opener": {
+    "en": "9a0701c6",
+    "pl": "Och, całe szczęście. Bałam się, że ci się nie spodoba."
+  },
+  "HO2.Lucia.Block02.R1": {
+    "en": "4dd59e20",
+    "pl": "Ach, dziękuję, XX. Rzeczywiście wkładam wiele pracy w wystrój domu. Niewiele osób widziało go od środka, więc cieszę się, że ci się podoba."
+  },
+  "HO2.Lucia.Block02.R2": {
+    "en": "1353a27b",
+    "pl": "Tego się obawiałam... Może tak to jest, gdy nie miewa się regularnie gości."
+  },
+  "HO2.Lucia.Block03.O1": {
+    "en": "5a3fe358",
+    "pl": "To dążenie do doskonałości musi być wyczerpujące."
+  },
+  "HO2.Lucia.Block03.Opener": {
+    "en": "63a79036",
+    "pl": "XX, zaprosiłam cię do siebie, bo jesteś jedną z niewielu osób w miasteczku, przy których mogę się odprężyć. To znaczy naprawdę odprężyć.[]Praca zmusza mnie do perfekcjonizmu i zawsze będę się trochę martwić, czy się sprawdzę. Ale przy tobie o niczym takim nie myślę. To orzeźwiające."
+  },
+  "HO2.Lucia.Block04.O1": {
+    "en": "328151fc",
+    "pl": "Możesz rozmawiać ze mną o wszystkim, Lucia."
+  },
+  "HO2.Lucia.Block04.O2": {
+    "en": "8cb3b7aa",
+    "pl": "Jeśli będziesz za dużo narzekać, ktoś może uznać to za słabość."
+  },
+  "HO2.Lucia.Block04.Opener": {
+    "en": "53cb4cbd",
+    "pl": "O tak, i to jak! Ale ani przez chwilę nie myśl, że kiedykolwiek przestanę ciężko pracować dla swoich ludzi.[]Nie chcę podważać twojego zaufania do mnie. Po prostu rzadko mam okazję do tak szczerych rozmów."
+  },
+  "HO2.Lucia.Block04.R1": {
+    "en": "6eaafd3f",
+    "pl": "Dziękuję, że mnie słuchasz, XX. W naszym świecie coraz rzadziej ktoś umie słuchać. Wszyscy są ciągle tacy zajęci, ja zresztą też."
+  },
+  "HO2.Lucia.Block04.R2": {
+    "en": "ba14e36f",
+    "pl": "To, że wydam się słaba, to najmniejsze z moich zmartwień. Kto jak kto, ale ty musisz o tym wiedzieć."
+  },
+  "HO2.Lucia.Block05.O1": {
+    "en": "2e21aa0b",
+    "pl": "W jakiej sprawie?"
+  },
+  "HO2.Lucia.Block05.O2": {
+    "en": "da0025d6",
+    "pl": "Nigdy nie musisz mnie o to pytać, Lucia!"
+  },
+  "HO2.Lucia.Block05.Opener": {
+    "en": "c0598e16",
+    "pl": "Jeśli pozwolisz, chciałabym jeszcze raz być z tobą zupełnie szczera..."
+  },
+  "HO2.Lucia.Block06.O1": {
+    "en": "a0b4f734",
+    "pl": "Nie ma sprawy, do zobaczenia!"
+  },
+  "HO2.Lucia.Block06.O2": {
+    "en": "da325e22",
+    "pl": "Ty też wiele dla mnie znaczysz, Lucia."
+  },
+  "HO2.Lucia.Block06.Opener": {
+    "en": "de740430",
+    "pl": "O kurczę, właśnie spojrzałam na zegar i już żałuję... Niestety robi się późno, XX. Muszę odesłać cię do domu.[]XX, zanim pójdziesz, chcę ci powiedzieć, jak wyjątkową osobą się dla mnie stajesz. Gdy o tobie myślę, uśmiecham się, nawet o tym nie wiedząc. Nikt jeszcze tak na mnie nie działał!"
+  },
+  "HO2.Lucia.Block06.R1": {
+    "en": "404a461c",
+    "pl": "Tak... Do widzenia, XX."
+  },
+  "HO2.Lucia.Block06.R2": {
+    "en": "7a17b9c8",
+    "pl": "Na pewno zobaczymy się jutro w miasteczku. Nie zmarznij dziś w nocy, XX. Mnie na pewno będzie ciepło!"
+  },
+  "HO2.Lucia.Spawn": {
+    "en": "8a9b1ddf",
+    "pl": "Dobry wieczór, XX. Proszę, wejdź do środka!"
+  },
+  "HO1.Lynn.Block01.O1": {
+    "en": "e0076887",
+    "pl": "Chwila, a co cię tak zaskoczyło?"
+  },
+  "HO1.Lynn.Block01.Opener": {
+    "en": "915336fb",
+    "pl": "Dzięki za zaproszenie, XX. Zaskoczyło mnie, ale miło czasem oderwać się myślami od kuźni."
+  },
+  "HO1.Lynn.Block02.O1": {
+    "en": "0961b4d9",
+    "pl": "Są świetni, ale to z tobą chcę spędzać czas, Lynn."
+  },
+  "HO1.Lynn.Block02.O2": {
+    "en": "b11f5074",
+    "pl": "Zapraszam cię tylko z nudów."
+  },
+  "HO1.Lynn.Block02.Opener": {
+    "en": "0923bfc7",
+    "pl": "Och, nie wiem. Chyba po prostu wydaje mi się, że z kimś innym czekałaby cię lepsza zabawa, na przykład z Lucią albo Nathanielem."
+  },
+  "HO1.Lynn.Block02.R1": {
+    "en": "cf2edd20",
+    "pl": "Och, naprawdę? Może po prostu za dużo o tym myślę.[]Ja też lubię spędzać z tobą czas, XX."
+  },
+  "HO1.Lynn.Block02.R2": {
+    "en": "f94d0f57",
+    "pl": "Och... To jedyny powód, dla którego mnie zapraszasz? Wiesz co, nieważne."
+  },
+  "HO1.Lynn.Block03.O1": {
+    "en": "1572b9ed",
+    "pl": "Ciężko pracuję na farmie."
+  },
+  "HO1.Lynn.Block03.Opener": {
+    "en": "5ea1da2c",
+    "pl": "Naprawdę się cieszę, że twoja przeprowadzka wypadła w tym samym czasie co moja. Dzięki temu mniej czuję się jak obca, która próbuje się dopasować.[]Prawie jakbyśmy byli w tym razem... Och, ale nie chodzi mi o takie \"razem\" razem! Nie w tym sensie![]Yyy, w każdym razie...[]No więc jak tam twoja farma?"
+  },
+  "HO1.Lynn.Block04.O1": {
+    "en": "c96f21d7",
+    "pl": "Dobrze jest ciężko pracować."
+  },
+  "HO1.Lynn.Block04.O2": {
+    "en": "676ad0a1",
+    "pl": "Ciągle czuję zmęczenie."
+  },
+  "HO1.Lynn.Block04.Opener": {
+    "en": "48c8400d",
+    "pl": "No pewnie! Ciągle widzę, jak biegasz po miasteczku. Masz chyba naprawdę dużo na głowie."
+  },
+  "HO1.Lynn.Block04.R1": {
+    "en": "b52439cb",
+    "pl": "Znam to uczucie. Od kowalstwa ciągle wszystko mnie boli, ale uwielbiam myśl, że cały czas staję się lepsza."
+  },
+  "HO1.Lynn.Block04.R2": {
+    "en": "457d144f",
+    "pl": "Rozumiem to uczucie, ale nie możesz mu się poddawać. Gdy stracisz zapał, ucierpi na tym praca. Tak kiedyś powiedział Solon."
+  },
+  "HO1.Lynn.Block05.O1": {
+    "en": "56824f6b",
+    "pl": "Śmiało."
+  },
+  "HO1.Lynn.Block05.Opener": {
+    "en": "49018415",
+    "pl": "Wiesz, tak łatwo się tu odnajdujesz. XX, mogę cię o coś zapytać? To dość poważne, więc proszę, nie żartuj ze mnie."
+  },
+  "HO1.Lynn.Block06.O1": {
+    "en": "2c335ed1",
+    "pl": "Skoro tu jest twoje miejsce, to skąd te wątpliwości?"
+  },
+  "HO1.Lynn.Block06.O2": {
+    "en": "9df6c2c7",
+    "pl": "Zasługujesz na to miejsce bardziej niż ktokolwiek inny."
+  },
+  "HO1.Lynn.Block06.Opener": {
+    "en": "dfb1cac2",
+    "pl": "Czy... czy myślisz, że dobrze zrobiłam, że przeprowadziłam się tu na naukę?[]Myślę, że jestem dobrą kowalką, ale zastanawiam się, co by było, gdyby Solon wybrał kogoś innego.[]Może ktoś inny radziłby sobie lepiej ode mnie. W końcu Solon to mistrz. Mógłby wziąć na naukę każdego na świecie.[]Po prostu nie czuję, że zasługuję na to miejsce. Za dużo o tym myślę, czy naprawdę popełniłam błąd?"
+  },
+  "HO1.Lynn.Block06.R1": {
+    "en": "fa9cb14f",
+    "pl": "Rety... Nigdy wcześniej o tym nie pomyślałam. Może masz rację. Muszę to sobie dobrze przemyśleć."
+  },
+  "HO1.Lynn.Block06.R2": {
+    "en": "9dc2d825",
+    "pl": "Mówisz to na poważnie i ze mnie nie żartujesz? Dobrze... Chyba naprawdę musiałam to usłyszeć.[]Dziękuję, XX, dobrze mieć taką przyjaźń jak nasza."
+  },
+  "HO1.Lynn.Block07.O1": {
+    "en": "4b3ebf58",
+    "pl": "Brzmi dobrze."
+  },
+  "HO1.Lynn.Block07.O2": {
+    "en": "28f403bc",
+    "pl": "Szkoda, że nie możemy zostać cały dzień."
+  },
+  "HO1.Lynn.Block07.Opener": {
+    "en": "29664ad7",
+    "pl": "Mam dziś jeszcze trochę pracy do skończenia, więc powinnam już wracać. Idziemy?"
+  },
+  "HO1.Lynn.Block07.R1": {
+    "en": "b927502e",
+    "pl": "Było fajnie, XX. Dzięki za zaproszenie!"
+  },
+  "HO1.Lynn.Block07.R2": {
+    "en": "53eca1b5",
+    "pl": "O rety, ja też żałuję![]Było fajnie, XX. Dzięki za zaproszenie. Do zobaczenia!"
+  },
+  "HO1.Lynn.Spawn": {
+    "en": "cfcf3f2d",
+    "pl": "Dz... Dzień dobry, XX! O rany, głos mi się trzęsie. Przepraszam, trochę się denerwuję. Ale jeśli chcesz, to możemy iść!"
+  },
+  "HO1.Nathaniel.Block01.O1": {
+    "en": "cb85c005",
+    "pl": "W porządku, nie przeszkadza mi to."
+  },
+  "HO1.Nathaniel.Block01.Opener": {
+    "en": "adbf11c6",
+    "pl": "Uwielbiam ten most. To naprawdę cud architektury. Bez niego Sun Haven byłoby zupełnie zgubione, bo kupcy nie mieliby jak wjechać do miasta.[]Przepraszam, za dużo gadam o moście?"
+  },
+  "HO1.Nathaniel.Block02.O1": {
+    "en": "55782ca8",
+    "pl": "Kusze... są super!"
+  },
+  "HO1.Nathaniel.Block02.O2": {
+    "en": "54b3bd2e",
+    "pl": "Kusze? Naprawdę?"
+  },
+  "HO1.Nathaniel.Block02.Opener": {
+    "en": "7834513b",
+    "pl": "Nie, nie chcę cię zanudzać. Porozmawiajmy o czymś ciekawym, na przykład... o kuszach?"
+  },
+  "HO1.Nathaniel.Block02.R1": {
+    "en": "d2923831",
+    "pl": "Och, mówisz tak tylko z uprzejmości! Możesz mi od razu powiedzieć, że psuję tę randkę. Zresztą nigdy nie przepadałem za kuszami."
+  },
+  "HO1.Nathaniel.Block02.R2": {
+    "en": "a37b09c2",
+    "pl": "Masz rację, kusze są do niczego. Przepraszam, XX. Już psuję tę randkę, co?"
+  },
+  "HO1.Nathaniel.Block03.O1": {
+    "en": "f50444a8",
+    "pl": "No dobrze, co byś zrobił, gdybyś znalazł w lesie stos złota?"
+  },
+  "HO1.Nathaniel.Block03.Opener": {
+    "en": "1b21f78e",
+    "pl": "Od wielu lat z nikim nie romansowałem, więc trochę wyszedłem z wprawy. Może ty pokierujesz rozmową?"
+  },
+  "HO1.Nathaniel.Block04.O1": {
+    "en": "ab43d409",
+    "pl": "Żeglowanie chyba do ciebie nie pasuje."
+  },
+  "HO1.Nathaniel.Block04.O2": {
+    "en": "e2b00313",
+    "pl": "Wiesz, zupełnie widzę cię jako żeglarza!"
+  },
+  "HO1.Nathaniel.Block04.Opener": {
+    "en": "2d6c7743",
+    "pl": "To proste, zabezpieczyłbym złoto i odnalazł prawowitego właściciela.[]Zaraz, to nudna odpowiedź, co? Niech pomyślę o czymś lepszym...[]Mam! Kupiłbym łódź. Żeglowanie po morzach to musi być prawdziwa przygoda, nawet nie umiem sobie wyobrazić, jak to jest."
+  },
+  "HO1.Nathaniel.Block04.R1": {
+    "en": "61f0885f",
+    "pl": "Tak? Jeśli pozwolisz, sam ocenię, co do mnie pasuje."
+  },
+  "HO1.Nathaniel.Block04.R2": {
+    "en": "72015c76",
+    "pl": "Naprawdę tak myślisz? Chciałem to robić jako mały chłopiec. Zanim najważniejsze stało się dla mnie wojsko."
+  },
+  "HO1.Nathaniel.Block05.O1": {
+    "en": "3e50c992",
+    "pl": "Porzuciłbyś wojsko, żeby zostać żeglarzem?"
+  },
+  "HO1.Nathaniel.Block05.O2": {
+    "en": "ae462bef",
+    "pl": "Żałujesz, że nie zostałeś żeglarzem, tylko wstąpiłeś do wojska?"
+  },
+  "HO1.Nathaniel.Block05.Opener": {
+    "en": "0020ffba",
+    "pl": "To zabawne, zupełnie o tym zapomniałem, aż do teraz. Od wielu lat nie myślałem o żeglowaniu. Może umiesz do mnie dotrzeć, XX."
+  },
+  "HO1.Nathaniel.Block06.O1": {
+    "en": "6898354e",
+    "pl": "Mało kto umie tak myśleć o innych, a nie o sobie."
+  },
+  "HO1.Nathaniel.Block06.O2": {
+    "en": "85b9ed50",
+    "pl": "Może twoje zasady cię ograniczają."
+  },
+  "HO1.Nathaniel.Block06.Opener": {
+    "en": "73efc303",
+    "pl": "Nie, chyba nie. Dobrze sobie radzę w tym życiu i robię coś ważnego. Pomagam ludziom. W ostatecznym rozrachunku to jest dla mnie najważniejsze. Zresztą żeglarzem mogę zostać po odejściu z wojska."
+  },
+  "HO1.Nathaniel.Block06.R1R2": {
+    "en": "419a162e",
+    "pl": "Może, ale ja tak o tym nie myślę. To mój obowiązek i tyle."
+  },
+  "HO1.Nathaniel.Block07.O1": {
+    "en": "31e80ffc",
+    "pl": "Dobrze, do widzenia, Nathaniel."
+  },
+  "HO1.Nathaniel.Block07.O2": {
+    "en": "5bc86a9d",
+    "pl": "Nie mogę się doczekać następnej!"
+  },
+  "HO1.Nathaniel.Block07.Opener": {
+    "en": "1c9e8dc2",
+    "pl": "O kurczę, czas zawsze ucieka, kiedy tego nie chcę. XX, muszę już iść. To była fajna randka!"
+  },
+  "HO1.Nathaniel.Block07.R1": {
+    "en": "57ab71dc",
+    "pl": "No to na razie!"
+  },
+  "HO1.Nathaniel.Block07.R2": {
+    "en": "31eee40f",
+    "pl": "Już snujesz plany? Ha, świetnie![]Do zobaczenia niedługo, XX. No to na razie!"
+  },
+  "HO1.Nathaniel.Spawn": {
+    "en": "82ef534d",
+    "pl": "Hej, XX, cieszę się, że jesteś! Ruszamy?"
+  },
+  "HO1.Vaan.Block01.O1": {
+    "en": "3963d042",
+    "pl": "Trudno ci znaleźć spokój gdzie indziej?"
+  },
+  "HO1.Vaan.Block01.Opener": {
+    "en": "9453f905",
+    "pl": "Cokolwiek się dzieje, to miejsce zawsze przynosi mi spokój. W cieniu Wielkiego Drzewa patrzę, jak beztrosko płyną skrzące się wody Nel'Vari...[]Łatwo się tu zatracić, wiesz, o co mi chodzi?"
+  },
+  "HO1.Vaan.Block02.O1": {
+    "en": "f23bee67",
+    "pl": "Samotność jest niezbędna dla spokoju ducha."
+  },
+  "HO1.Vaan.Block02.O2": {
+    "en": "558ee1fc",
+    "pl": "Wolę spędzać czas z ludźmi."
+  },
+  "HO1.Vaan.Block02.Opener": {
+    "en": "19b16517",
+    "pl": "Nel'Vari jest dość spokojne. Wystarczy się rozejrzeć.[]Chodzi mi chyba tylko o to, że to miłe, ustronne miejsce, w którym można się tym spokojem cieszyć."
+  },
+  "HO1.Vaan.Block02.R1": {
+    "en": "b81cea7b",
+    "pl": "W pełni się zgadzam. Właśnie dzięki chwilom sam na sam ze sobą opanowałem magię wiatru."
+  },
+  "HO1.Vaan.Block02.R2": {
+    "en": "47921a62",
+    "pl": "Ach, chyba nie mam ci tego za złe. Ale ja tak nie mam. Ludzie na ogół są w porządku, tylko mało z kim nawiązuję więź."
+  },
+  "HO1.Vaan.Block03.O1": {
+    "en": "255dda45",
+    "pl": "Ale przecież <i>jesteś</i> mistrzem?"
+  },
+  "HO1.Vaan.Block03.Opener": {
+    "en": "df4b551e",
+    "pl": "Dziwnie mi mówić, że \"opanowałem\" swoją magię. W pewnym sensie to nie jest coś, z czym kiedykolwiek się \"kończy\". Spodziewam się, że będę się jej uczył przez całe życie."
+  },
+  "HO1.Vaan.Block04.O1": {
+    "en": "88ed2240",
+    "pl": "Musisz mieć niesamowity talent."
+  },
+  "HO1.Vaan.Block04.O2": {
+    "en": "f916cb68",
+    "pl": "Czyli myślisz, że wiesz już więcej niż Nivara?"
+  },
+  "HO1.Vaan.Block04.Opener": {
+    "en": "e73d4cff",
+    "pl": "Uczyłem się bezpośrednio od Nivary. Ostatnia rzecz, jakiej mnie nauczyła, to jak rozsądnie podtrzymywać zaklęcia, żeby w środku lotu nie zabrakło mi many.[]Potem nie miała mnie już czego uczyć. Więc odpowiadając na twoje pytanie: tak, możesz mnie uważać za mistrza."
+  },
+  "HO1.Vaan.Block04.R1": {
+    "en": "fc5645c1",
+    "pl": "Dziękuję, XX. Schlebia mi już samo to, że tak uważnie słuchasz."
+  },
+  "HO1.Vaan.Block04.R2": {
+    "en": "4e30cf90",
+    "pl": "Zupełnie nie to miałem na myśli, XX. Nivara to źródło mądrości, jej nauki zawsze będą kierować moimi czynami.[]Dorównałem jej wiedzą tylko w magii wiatru, ale o życiu zawsze można dowiedzieć się czegoś więcej."
+  },
+  "HO1.Vaan.Block05.O1": {
+    "en": "37e04e7e",
+    "pl": "Ja też znajduję ją w magii."
+  },
+  "HO1.Vaan.Block05.O2": {
+    "en": "75765429",
+    "pl": "Znajduję ją w społeczności."
+  },
+  "HO1.Vaan.Block05.Opener": {
+    "en": "67731950",
+    "pl": "Ważne jest dla mnie, żeby moi bliscy rozumieli więź z czymś większym od nich samych, czy to z magią, czy z czymś innym.[]XX, gdzie ty znajdujesz taką więź?"
+  },
+  "HO1.Vaan.Block06.O1": {
+    "en": "dbb37d42",
+    "pl": "Myślę, że już nas to łączy."
+  },
+  "HO1.Vaan.Block06.O2": {
+    "en": "e361f8eb",
+    "pl": "Nie wiem, czy to coś, co możemy dzielić."
+  },
+  "HO1.Vaan.Block06.Opener": {
+    "en": "7fb3ba97",
+    "pl": "Ach, oczywiście. Można się było domyślić, że tak powiesz. Mam nadzieję, że kiedyś razem zgłębimy taką więź."
+  },
+  "HO1.Vaan.Block06.R1": {
+    "en": "880187c4",
+    "pl": "Och, XX, czasem mówisz dokładnie to, co myślę. Masz rację, na pewno już jesteśmy związani."
+  },
+  "HO1.Vaan.Block06.R2": {
+    "en": "ea22e757",
+    "pl": "Jeśli zamykasz się na możliwości, zanim je zbadasz, to już uznajesz je za niemożliwe."
+  },
+  "HO1.Vaan.Block07.O1": {
+    "en": "d9801963",
+    "pl": "Dobrze się bawię."
+  },
+  "HO1.Vaan.Block07.O2": {
+    "en": "b46d1a5a",
+    "pl": "Cieszę się, że mieliśmy okazję się do siebie zbliżyć."
+  },
+  "HO1.Vaan.Block07.Opener": {
+    "en": "87381b19",
+    "pl": "Przykro mi to mówić, ale niedługo muszę iść. Czas spędzony z tobą był cudowny, XX."
+  },
+  "HO1.Vaan.Block07.R1": {
+    "en": "04d34d8d",
+    "pl": "Do następnego razu, XX. Mam nadzieję, że niedługo się zobaczymy."
+  },
+  "HO1.Vaan.Block07.R2": {
+    "en": "238f9ab6",
+    "pl": "Tak, ja też! I to bardzo. Na razie, XX, do następnego razu."
+  },
+  "HO1.Vaan.Spawn": {
+    "en": "7904ff59",
+    "pl": "Czyli jednak naprawdę chcesz spędzić ze mną czas? No cóż, skoro tu jesteś, to chyba możemy iść."
+  },
+  "HO1.Wornhardt.Block01.O1": {
+    "en": "721bd77c",
+    "pl": "To piękne miejsce. Dziękuję, że mnie tu zabierasz, Wornhardt."
+  },
+  "HO1.Wornhardt.Block01.Opener": {
+    "en": "a77b5bcd",
+    "pl": "Jesteśmy. To moje ulubione miejsce w miasteczku. Morska bryza, wiatraki, na które można patrzeć, śpiew ptaków... Tak, to właśnie tu."
+  },
+  "HO1.Wornhardt.Block02.O1": {
+    "en": "8e87545c",
+    "pl": "Szczerze mówiąc, wolę miejsca bardziej na uboczu."
+  },
+  "HO1.Wornhardt.Block02.O2": {
+    "en": "9500411a",
+    "pl": "Nie boisz się poparzeń słonecznych?"
+  },
+  "HO1.Wornhardt.Block02.Opener": {
+    "en": "1f074e50",
+    "pl": "Cieszę się, że umiesz to docenić. Wiem, że nie jest to zbyt ustronne miejsce, ale zawsze dobrze się tu czuję. Nigdzie w miasteczku nie ma lepszego słońca!"
+  },
+  "HO1.Wornhardt.Block02.R1": {
+    "en": "9b6e0c65",
+    "pl": "Przepraszam, nie pomyślałem o tym. Chciałem tylko pokazać ci swoje ulubione miejsce."
+  },
+  "HO1.Wornhardt.Block02.R2": {
+    "en": "a4748329",
+    "pl": "Hej, słuszna uwaga! Posmarowałem się już kremem do opalania, który robi Catherine. Pewnie cię nie dziwi, że bardzo łatwo się spiekam.[]Daj znać, jeśli też chcesz trochę!"
+  },
+  "HO1.Wornhardt.Block03.Opener": {
+    "en": "3a7df4f1",
+    "pl": "Tak naprawdę lubię to miejsce, bo łatwo mi się tu skupić na własnych myślach. Jun wspomniał kiedyś, że to rodzaj medytacji. Chyba uważność.[]Nie znam się na zdrowiu psychicznym, ale wydaje mi się, że chodzi o to, żeby po prostu skupić się na tym, co tu i teraz."
+  },
+  "HO1.Wornhardt.Block04.O1": {
+    "en": "3162b17b",
+    "pl": "Cieszę się, że masz takie miejsce."
+  },
+  "HO1.Wornhardt.Block04.O2": {
+    "en": "7bc37bd2",
+    "pl": "Dużo zasług przypisujesz tym wiatrakom."
+  },
+  "HO1.Wornhardt.Block04.Opener": {
+    "en": "5dae17aa",
+    "pl": "Mało tego, chyba pomogło mi poukładać sobie parę spraw w głowie. Taki mały osobisty bagaż."
+  },
+  "HO1.Wornhardt.Block04.R1": {
+    "en": "84a5dc23",
+    "pl": "Tak, ja też. Dobrze mi robi, gdy czasem wyjdę ze szpitala. Wiesz, sama zmiana otoczenia naprawdę potrafi poprawić nastrój."
+  },
+  "HO1.Wornhardt.Block04.R2": {
+    "en": "2d866536",
+    "pl": "Może to ty przypisujesz im ich <i>za mało</i>!"
+  },
+  "HO1.Wornhardt.Block05.O1": {
+    "en": "f705c78a",
+    "pl": "Masz zupełną rację."
+  },
+  "HO1.Wornhardt.Block05.O2": {
+    "en": "e269f833",
+    "pl": "Na pewno kiedyś skorzystam z tego miejsca."
+  },
+  "HO1.Wornhardt.Block05.Opener": {
+    "en": "ebf386f6",
+    "pl": "Mam nadzieję, że pomyślisz o tym miejscu, jeśli kiedyś będzie ci ciężko. No wiesz, na duszy.[]Rozmowa z ludźmi jest świetna, ale czasem bardziej pomaga posiedzieć z własnymi myślami."
+  },
+  "HO1.Wornhardt.Block06.O1": {
+    "en": "757bf7d3",
+    "pl": "Jest mi za gorąco na tym słońcu."
+  },
+  "HO1.Wornhardt.Block06.O2": {
+    "en": "aff0b1c7",
+    "pl": "Czuję słony wiatr od morza."
+  },
+  "HO1.Wornhardt.Block06.Opener": {
+    "en": "5a18edeb",
+    "pl": "Skoro już trochę tu jesteśmy, powiedz mi coś: co czujesz w tej chwili?"
+  },
+  "HO1.Wornhardt.Block06.R1": {
+    "en": "cfc59449",
+    "pl": "Źle ci tutaj? Przepraszam, ja nigdy tak się tu nie czułem. Jeśli chcesz, możemy niedługo iść."
+  },
+  "HO1.Wornhardt.Block06.R2": {
+    "en": "dad29964",
+    "pl": "Brzmi, jakby udało ci się być tu i teraz! Gdy trzeba odpocząć, nic nie przebije słonej bryzy od morza."
+  },
+  "HO1.Wornhardt.Block07.O1": {
+    "en": "54ed2697",
+    "pl": "Było fajnie!"
+  },
+  "HO1.Wornhardt.Block07.O2": {
+    "en": "94ebde60",
+    "pl": "Dziękuję, że zabierasz mnie w miejsce, które coś dla ciebie znaczy, Wornhardt."
+  },
+  "HO1.Wornhardt.Block07.Opener": {
+    "en": "7760af20",
+    "pl": "Dziękuję, że jesteś tu ze mną. Lubię dzielić się swoimi spokojnymi miejscami z ludźmi, na których mi zależy, bez względu na to, czy czują to samo co ja.[]Och, chyba czas już iść. Mam w szpitalu trochę akt do przejrzenia. Było świetnie, XX."
+  },
+  "HO1.Wornhardt.Block07.R1": {
+    "en": "c1a55f4e",
+    "pl": "O tak. Nie mogę się doczekać, aż znowu cię zobaczę, XX. Na razie!"
+  },
+  "HO1.Wornhardt.Block07.R2": {
+    "en": "3fbc013c",
+    "pl": "Nie, nie, to ja dziękuję! Nie mogę się doczekać, aż znowu cię zobaczę, XX. Na razie!"
+  },
+  "HO1.Wornhardt.Spawn": {
+    "en": "d6f8376b",
+    "pl": "Ruszamy, XX?"
+  },
+  "HO1.Xyla.Block01.O1": {
+    "en": "443c504e",
+    "pl": "Niby czym?"
+  },
+  "HO1.Xyla.Block01.Opener": {
+    "en": "1addcea5",
+    "pl": "No to jesteśmy. Pamiętam, jak mówisz, że jest w tobie coś więcej, niż myślę. Chętnie się teraz przekonam. No dalej, zaskocz mnie!"
+  },
+  "HO1.Xyla.Block02.O1": {
+    "en": "07c01812",
+    "pl": "To dopiero wierzchołek góry lodowej!"
+  },
+  "HO1.Xyla.Block02.O2": {
+    "en": "a3b62eb6",
+    "pl": "Ja przynajmniej nie muszę cały czas udawać, że jestem nie do zdarcia."
+  },
+  "HO1.Xyla.Block02.Opener": {
+    "en": "cc5ef381",
+    "pl": "No nie wiem, kanałowy szczurze. Chcesz powiedzieć, że nic więcej w tobie nie ma? To, co widzę, to wszystko?"
+  },
+  "HO1.Xyla.Block02.R1": {
+    "en": "13506de7",
+    "pl": "Czyżby? W takim razie nie mogę się doczekać, aż zacznę kopać głębiej!"
+  },
+  "HO1.Xyla.Block02.R2": {
+    "en": "77a1bb20",
+    "pl": "Ja niczego nie udaję, obca duszo. Mów tak dalej, a się przekonasz na własnej skórze."
+  },
+  "HO1.Xyla.Block03.Opener": {
+    "en": "cae04c21",
+    "pl": "Mimo wszystko jako pierwsza obca osoba z Sun Haven docierasz do Withergate. Wiesz, to nadal mnie zadziwia.[]Kiedy zaczęły się plotki, dla własnego bezpieczeństwa zrobiliśmy wszystko, żeby z Sun Haven prawie nie dało się dostać do Withergate."
+  },
+  "HO1.Xyla.Block04.O1": {
+    "en": "a0e5acf7",
+    "pl": "Ale to była naprawdę sprytna zagadka."
+  },
+  "HO1.Xyla.Block04.O2": {
+    "en": "475acdb4",
+    "pl": "Macie słabą obronę."
+  },
+  "HO1.Xyla.Block04.Opener": {
+    "en": "008bc354",
+    "pl": "Och, nudno o tym opowiadać. Po prostu gdy Ludzie zaczęli rozsiewać plotki o Withergate, zrozumieliśmy, że Sun Haven to dla Potworzyńców niebezpieczne miejsce.[]Spowiliśmy las przeklętą mgłą i zostawiliśmy tego starego, wrednego psa, żeby pilnował łodzi. Nigdy nie sądziłam, że ktoś naprawdę poprosi psa o podwózkę!"
+  },
+  "HO1.Xyla.Block04.R1": {
+    "en": "004317ce",
+    "pl": "Nie mogła być aż tak sprytna, skoro udało ci się ją rozwiązać.[]Z drugiej strony widać, że nie jesteś zupełnie do niczego. Może jednak chcemy, żeby do Withergate trafiał ktoś taki jak ty."
+  },
+  "HO1.Xyla.Block04.R2": {
+    "en": "1241f1ec",
+    "pl": "Mamy doskonałą obronę. Nie rób z tego awantury, obca duszo."
+  },
+  "HO1.Xyla.Block05.O1": {
+    "en": "c9349642",
+    "pl": "Cieszę się, że mogę cię poznać."
+  },
+  "HO1.Xyla.Block05.O2": {
+    "en": "17087da9",
+    "pl": "No proszę, umiesz być miła!"
+  },
+  "HO1.Xyla.Block05.Opener": {
+    "en": "4583da27",
+    "pl": "W pewnym sensie chyba się cieszę, że udało ci się przebić przez naszą obronę. Przynajmniej fajnie się z ciebie nabijać![]I może nawet zaczynam cię lubić. Może."
+  },
+  "HO1.Xyla.Block06.O1": {
+    "en": "f921b36f",
+    "pl": "Randki to nie jest twoja mocna strona, co?"
+  },
+  "HO1.Xyla.Block06.O2": {
+    "en": "3a5d0f42",
+    "pl": "Spokojnie, kiedy tylko chcesz, możemy wrócić do obrzucania się obelgami."
+  },
+  "HO1.Xyla.Block06.Opener": {
+    "en": "0b4c3c73",
+    "pl": "Dobra, dość tych miłych słówek. Czy w Sun Haven wszyscy są tacy? Jak ty to znosisz!?"
+  },
+  "HO1.Xyla.Block06.R1": {
+    "en": "ec91e688",
+    "pl": "Mam z nimi pewien kłopot, ale tylko wtedy, gdy randka to kompletna klapa. Jak z tobą."
+  },
+  "HO1.Xyla.Block06.R2": {
+    "en": "542bc1ce",
+    "pl": "Całe szczęście... Ci wszyscy Ludzie w Sun Haven, nic dziwnego, że są tacy miękcy. Bycie miłą jest wyczerpujące."
+  },
+  "HO1.Xyla.Block07.O1": {
+    "en": "4a0e9d8c",
+    "pl": "\"Nie tak źle\" brzmi dla mnie jak wieczór idealny."
+  },
+  "HO1.Xyla.Block07.O2": {
+    "en": "f74393e0",
+    "pl": "Dobra, Xyla, było fajnie!"
+  },
+  "HO1.Xyla.Block07.Opener": {
+    "en": "b52a308a",
+    "pl": "No, kanałowy szczurze, robi się późno, a ja mam robotę. Jakimś cudem nie było wcale tak źle!"
+  },
+  "HO1.Xyla.Block07.R1": {
+    "en": "55d22ce6",
+    "pl": "Heh, zgadzam się. Dzięki za zabawę, kanałowy szczurze. Na razie!"
+  },
+  "HO1.Xyla.Block07.R2": {
+    "en": "a7bcfa78",
+    "pl": "Co ty, masz pięć lat? To nie była zabawa w piaskownicy, wiesz?[]No to do zobaczenia, kanałowy szczurze."
+  },
+  "HO1.Xyla.Spawn": {
+    "en": "71bb1d23",
+    "pl": "Hej, farmerska duszo.[]To miała być obelga. Było słychać?[]Zresztą nieważne, idziemy?"
+  },
+  "HO2.Lynn.Block01.O1": {
+    "en": "77d98033",
+    "pl": "Czyli naprawdę lubisz spędzać ze mną czas, co?"
+  },
+  "HO2.Lynn.Block01.Opener": {
+    "en": "7743e659",
+    "pl": "Nie śmiej się, ale myślę o drugiej randce, odkąd skończyła się pierwsza!"
+  },
+  "HO2.Lynn.Block02.O1": {
+    "en": "cca03ef0",
+    "pl": "Z tobą zawsze dobrze się bawię."
+  },
+  "HO2.Lynn.Block02.O2": {
+    "en": "9171ed21",
+    "pl": "Ha! Od początku to wiem."
+  },
+  "HO2.Lynn.Block02.Opener": {
+    "en": "496c6e43",
+    "pl": "Och, XX! Daj spokój, nie zaczynaj teraz ze mnie żartować.[]Ale masz rację. Żeby było jasne!"
+  },
+  "HO2.Lynn.Block02.R1": {
+    "en": "92a4ac40",
+    "pl": "Czuję, że gdybyśmy trzymali się razem, moglibyśmy bawić się tak zawsze.[]Och, przepraszam! Mam nadzieję, że to nie zabrzmiało dziwnie."
+  },
+  "HO2.Lynn.Block02.R2": {
+    "en": "4731fbd3",
+    "pl": "Dobra, dobra, nie musisz się tak puszyć, jakby to była wygrana w jakichś zawodach."
+  },
+  "HO2.Lynn.Block03.O1": {
+    "en": "cca027b7",
+    "pl": "A co to była za zabawa?"
+  },
+  "HO2.Lynn.Block03.Opener": {
+    "en": "8f4193ce",
+    "pl": "Kiedy ostatnio naprawdę się bawiłam, tak naprawdę dobrze? To było jeszcze przed wyjazdem z rodzinnej wioski. Mam wrażenie, że od tamtej pory minęło całe życie."
+  },
+  "HO2.Lynn.Block04.O2": {
+    "en": "629edeae",
+    "pl": "Niemożliwe, ktoś musiał ci pomagać."
+  },
+  "HO2.Lynn.Block04.Opener": {
+    "en": "eb80fb53",
+    "pl": "Och! Dla ciebie to może nie brzmi jak zabawa, bo nie pracujesz w kuźni, ale to było na zawodach podczas sezonowego festynu kowalskiego.[]To niezbyt poważne zawody, głównie dla zabawy i żeby pokazać, co się umie. Ale z dumą mówię, że wykułam pełną zbroję w jeden dzień!"
+  },
+  "HO2.Lynn.Block04.R1": {
+    "en": "a66052f9",
+    "pl": "No, nie była to może najładniejsza zbroja. Właściwie była bardzo toporna."
+  },
+  "HO2.Lynn.Block04.R2": {
+    "en": "55753723",
+    "pl": "Naprawdę myślisz, że kłamałabym w tak błahej sprawie? Więcej wiary, XX. Nie jestem kłamczuchą."
+  },
+  "HO2.Lynn.Block05.O1": {
+    "en": "05dbdaa0",
+    "pl": "Zaszłaś tak daleko, Lynn."
+  },
+  "HO2.Lynn.Block05.O2": {
+    "en": "1a99196f",
+    "pl": "Zasługujesz na cały swój sukces."
+  },
+  "HO2.Lynn.Block05.Opener": {
+    "en": "3cdbb234",
+    "pl": "Jak się teraz zastanowię, to właśnie te zawody mnie tu przywiodły. Pamiętam, że jakiś mężczyzna cały dzień stał i patrzył, jak pracuję. A trwało to naprawdę cały dzień.[]To był Solon! Po mojej wygranej podszedł do mnie i do mamy i się przedstawił. Oczywiście znałyśmy to imię.[]Potem powiedział, że chce mnie uczyć i... teraz tu jestem. To był chyba naprawdę najlepszy dzień w całym moim życiu."
+  },
+  "HO2.Lynn.Block06.O1": {
+    "en": "09349237",
+    "pl": "Żadne z nas tego nie chce!"
+  },
+  "HO2.Lynn.Block06.O2": {
+    "en": "15fad850",
+    "pl": "Nie da się tego zepsuć, na pewno nie tobie."
+  },
+  "HO2.Lynn.Block06.Opener": {
+    "en": "7e92f94e",
+    "pl": "Robi się trochę późno. Może skończmy, zanim palnę coś głupiego i wszystko zepsuję?"
+  },
+  "HO2.Lynn.Block06.R1": {
+    "en": "1db5ffaf",
+    "pl": "Och, ty po prostu uwielbiasz ze mnie żartować. W każdym razie dziękuję za cudowny wieczór, XX."
+  },
+  "HO2.Lynn.Block06.R2": {
+    "en": "339357cd",
+    "pl": "XX... Ten wieczór udał się lepiej, niż mogłam to sobie wyobrazić."
+  },
+  "HO2.Lynn.Spawn": {
+    "en": "50db3527",
+    "pl": "XX, jesteś! Nie wiem czemu, ale bałam się, że się nie pojawisz. Naprawdę się cieszę, że cię widzę. Wejdziemy do środka?"
+  },
+  "HO2.Nathaniel.Block01.O1": {
+    "en": "fa48cc5b",
+    "pl": "Mnie to pasuje, Nathaniel."
+  },
+  "HO2.Nathaniel.Block01.Opener": {
+    "en": "769617e3",
+    "pl": "Dzięki, że jesteś, XX. Chciałem, żeby dziś było po prostu zwyczajnie, więc mam nadzieję, że to ci odpowiada."
+  },
+  "HO2.Nathaniel.Block02.O1": {
+    "en": "0daedbe2",
+    "pl": "To urocze, że nadal słuchasz rad mamy."
+  },
+  "HO2.Nathaniel.Block02.O2": {
+    "en": "9e16dadd",
+    "pl": "Słuchać rad mamy w sprawie randek to nie najlepszy pomysł."
+  },
+  "HO2.Nathaniel.Block02.Opener": {
+    "en": "5099839e",
+    "pl": "No to świetnie. Mama zawsze mi mówiła, żeby na randkach robić wrażenie, ale ostatnio nie mam na to siły. To nie ma jednak nic wspólnego z tobą!"
+  },
+  "HO2.Nathaniel.Block02.R1": {
+    "en": "10f5f2ac",
+    "pl": "Heh, przepraszam, XX. Ostatnio dużo myślę o swojej przyszłości w wojsku, a to zawsze sprowadza moje myśli na mamę. Chyba już wspominałem, że jest pułkownikiem."
+  },
+  "HO2.Nathaniel.Block02.R2": {
+    "en": "f33c0ad6",
+    "pl": "Nie? No cóż, i tak niezbyt interesują mnie te całe randkowe \"gierki\". Chcę po prostu być sobą. Jeśli to problem, to może nic z tego nie będzie."
+  },
+  "HO2.Nathaniel.Block03.O1": {
+    "en": "ac5cd0e9",
+    "pl": "Czemu miałbyś jej to być winien?"
+  },
+  "HO2.Nathaniel.Block03.Opener": {
+    "en": "0bd38d59",
+    "pl": "W każdym razie zawsze myślałem, że pójdę dokładnie w jej ślady. Ale teraz zaczynam się zastanawiać, czy to właściwa droga dla mnie, czy tylko czuję, że jestem jej to winien."
+  },
+  "HO2.Nathaniel.Block04.O1": {
+    "en": "420c7f62",
+    "pl": "Przykro mi, że cię to spotkało."
+  },
+  "HO2.Nathaniel.Block04.O2": {
+    "en": "dfdbd069",
+    "pl": "Wygląda na to, że dobrze się to dla ciebie skończyło."
+  },
+  "HO2.Nathaniel.Block04.Opener": {
+    "en": "54736628",
+    "pl": "No tak, przecież jeszcze ci o tym nie mówiłem.[]XX, wiesz, że jestem dzieckiem wojska i że wychowała mnie sama mama. Ale nigdy ci nie mówiłem, że mnie adoptowała, gdy jako niemowlę zostałem podrzucony pod jej drzwi."
+  },
+  "HO2.Nathaniel.Block04.R1": {
+    "en": "5a9cb03b",
+    "pl": "Nic nie szkodzi, dzięki temu miałem bardzo dobre życie.[]... Ale to urocze, że tak się przejmujesz!"
+  },
+  "HO2.Nathaniel.Block04.R2": {
+    "en": "659d1ba1",
+    "pl": "Nie wiem, czy porzucenie kiedykolwiek może się \"dobrze skończyć\", XX."
+  },
+  "HO2.Nathaniel.Block05.O1": {
+    "en": "7b8d7703",
+    "pl": "Czyli zamierzasz zostać w wojsku?"
+  },
+  "HO2.Nathaniel.Block05.O2": {
+    "en": "3099546d",
+    "pl": "Ale teraz masz wątpliwości co do wojska?"
+  },
+  "HO2.Nathaniel.Block05.Opener": {
+    "en": "ad096f23",
+    "pl": "Czasem zastanawiam się, jak wyglądałoby moje życie, gdyby mnie nie porzucono. Ale gdy zaczynam tak myśleć, po prostu patrzę na to, gdzie jestem, i przestaję się martwić."
+  },
+  "HO2.Nathaniel.Block06.O1": {
+    "en": "9fdbe969",
+    "pl": "Rzuć wojsko i zacznij od nowa, tak jak ja."
+  },
+  "HO2.Nathaniel.Block06.O2": {
+    "en": "7f2a16b5",
+    "pl": "Wiem, że z czasem się dowiesz, co robić, Nathaniel."
+  },
+  "HO2.Nathaniel.Block06.Opener": {
+    "en": "f9b677e6",
+    "pl": "Rzecz w tym, że po prostu nie wiem. Myślę o tym już od jakiegoś czasu. A potem pojawiasz się w miasteczku i pokazujesz mi, co się dzieje, gdy ktoś zaczyna zupełnie od nowa.[]Muszę przyznać, że przy tobie wygląda to na dobre wyjście, XX"
+  },
+  "HO2.Nathaniel.Block06.R1": {
+    "en": "7c244d02",
+    "pl": "Chodzi właśnie o to, że muszę sam ustalić, czego <i>ja</i> chcę, XX. Nie trzeba mi już mówić, co mam robić."
+  },
+  "HO2.Nathaniel.Block06.R2": {
+    "en": "02887243",
+    "pl": "Chyba masz rację. Nawet jeśli zajmie mi to kolejne pięć lat, wiem, że to rozgryzę."
+  },
+  "HO2.Nathaniel.Block07.O1": {
+    "en": "bf36d0ae",
+    "pl": "Nie chcę tego, Nathaniel."
+  },
+  "HO2.Nathaniel.Block07.O2": {
+    "en": "6ef1c288",
+    "pl": "Właśnie tego chcę, Nathaniel!"
+  },
+  "HO2.Nathaniel.Block07.Opener": {
+    "en": "8e0a0c3c",
+    "pl": "Nikt nie słucha mnie tak jak ty. Ludzie myślą, że skoro jestem kapitanem, to wszystko mam już poukładane, ale przy tobie nie czuję tych oczekiwań.[]Kiedy już ustalę, którą drogę chcę wybrać, mam nadzieję, że będziesz przy mnie. XX."
+  },
+  "HO2.Nathaniel.Block07.R1": {
+    "en": "c799f069",
+    "pl": "Och. Rozumiem.[]No cóż, XX, robi się późno. Pora iść spać. Ale miło było. Dzięki, że wpadasz."
+  },
+  "HO2.Nathaniel.Block07.R2": {
+    "en": "5730fb64",
+    "pl": "XX, to był uroczy wieczór. Nigdy nie czułem się z nikim tak blisko. Ale robi się już trochę późno.[]Kończmy na dziś. Jeszcze raz dzięki, XX. Do zobaczenia niedługo!"
+  },
+  "HO2.Nathaniel.Spawn": {
+    "en": "6bdf2094",
+    "pl": "Możemy wchodzić, kiedy tylko chcesz."
+  },
+  "HO2.Vaan.Block01.O1": {
+    "en": "1541b240",
+    "pl": "Czemu postanowiłeś zamieszkać w drzewie?"
+  },
+  "HO2.Vaan.Block01.Opener": {
+    "en": "0aaca3e2",
+    "pl": "A więc to mój dom. Czuj się tu zupełnie swobodnie."
+  },
+  "HO2.Vaan.Block02.O1": {
+    "en": "87030de7",
+    "pl": "Czujesz się jak drzewo?"
+  },
+  "HO2.Vaan.Block02.O2": {
+    "en": "9c82be11",
+    "pl": "Ciekawi mnie to. Opowiesz coś więcej?"
+  },
+  "HO2.Vaan.Block02.Opener": {
+    "en": "a43a4096",
+    "pl": "Drzewa są cichą, stałą częścią naszego życia. Chyba czuję z nimi pewne pokrewieństwo, może nawet większe niż z innymi Elfami. Drzewa nad nami czuwają. Ostatnio mam wrażenie, że robię to samo."
+  },
+  "HO2.Vaan.Block02.R1": {
+    "en": "45dba618",
+    "pl": "Nie, nie. Oczywiście, że nie. Jak to wyjaśnić..."
+  },
+  "HO2.Vaan.Block02.R2": {
+    "en": "1cbbbed1",
+    "pl": "Oczywiście. Jak to wyjaśnić..."
+  },
+  "HO2.Vaan.Block03.O1": {
+    "en": "ca8feb80",
+    "pl": "Podoba ci się rola obserwatora?"
+  },
+  "HO2.Vaan.Block03.Opener": {
+    "en": "c87feedf",
+    "pl": "Gdy moja magia rozwinęła się na tyle, że mogłem latać, zacząłem inaczej patrzeć na świat. Oczywiście dosłownie z góry. Ale też bardziej ogólnie.[]Coraz częściej czuję się jak obserwator świata."
+  },
+  "HO2.Vaan.Block04.O1": {
+    "en": "d62a07f9",
+    "pl": "Masz rację, ale bywa też przyjemny."
+  },
+  "HO2.Vaan.Block04.O2": {
+    "en": "79b77ed6",
+    "pl": "Tylko gdy nie jest się na niego przygotowanym."
+  },
+  "HO2.Vaan.Block04.Opener": {
+    "en": "423c7920",
+    "pl": "Jasne, że tak. Ale czasem trudno to wszystko ogarnąć. Świat potrafi być pełen chaosu, XX."
+  },
+  "HO2.Vaan.Block04.R1": {
+    "en": "9f88a17d",
+    "pl": "Heh, ty też masz rację. Wszystko sprowadza się do stałości. Przynajmniej tak to ostatnio widzę."
+  },
+  "HO2.Vaan.Block04.R2": {
+    "en": "653632bf",
+    "pl": "Ludzie z takim podejściem prędzej czy później zmieniają zdanie."
+  },
+  "HO2.Vaan.Block05.O2": {
+    "en": "a35ff50f",
+    "pl": "Kto by pomyślał, że mam tyle wspólnego z drzewami."
+  },
+  "HO2.Vaan.Block05.Opener": {
+    "en": "3cd312b6",
+    "pl": "Światu po prostu brakuje stałości. Wszystko ciągle się zmienia, a to rodzi więcej problemów, niż rozwiązuje.[]Chyba dlatego lubię mieszkać w tym drzewie. I dlatego lubię też ciebie. Jesteś rzadkim punktem oparcia, XX. Od razu to wyczułem."
+  },
+  "HO2.Vaan.Block06.O1": {
+    "en": "ece4654c",
+    "pl": "Dobrze, Vaan, było fajnie."
+  },
+  "HO2.Vaan.Block06.O2": {
+    "en": "f7966a25",
+    "pl": "Chyba już za tobą tęsknię!"
+  },
+  "HO2.Vaan.Block06.Opener": {
+    "en": "c74a2755",
+    "pl": "Heh, jak to wyjaśnić... Czuję, że mogę na ciebie liczyć, i wiem, że jesteś sobą. Nie nosisz masek ani nie udajesz.[]To coraz rzadsza cecha, XX.[]A teraz pora, żebym życzył ci dobrej nocy. Cieszę się jednak z tego spotkania, znaczy dla mnie wszystko."
+  },
+  "HO2.Vaan.Block06.R1": {
+    "en": "f3e30dc6",
+    "pl": "Tak, to był uroczy wieczór. Cieszę się, że jesteś.[]Dobranoc, XX. Do zobaczenia wkrótce."
+  },
+  "HO2.Vaan.Block06.R2": {
+    "en": "fdee101a",
+    "pl": "No już, nie graj tak na moich uczuciach! Hehe, do zobaczenia wkrótce, XX."
+  },
+  "HO2.Vaan.Spawn": {
+    "en": "2de2fff3",
+    "pl": "Idziemy, XX? Wejdźmy do środka."
+  },
+  "HO2.Wornhardt.Block01.O1": {
+    "en": "0452c0f1",
+    "pl": "Jak poszło?"
+  },
+  "HO2.Wornhardt.Block01.Opener": {
+    "en": "382d9c2e",
+    "pl": "No więc chciałem ci powiedzieć, że wreszcie poszedłem do Eliosa."
+  },
+  "HO2.Wornhardt.Block02.O1": {
+    "en": "f4ac1035",
+    "pl": "Cieszę się, że dobrze poszło!"
+  },
+  "HO2.Wornhardt.Block02.O2": {
+    "en": "0c131528",
+    "pl": "Co z tego, skoro nie daje ci Błogosławieństwa?"
+  },
+  "HO2.Wornhardt.Block02.Opener": {
+    "en": "261c8b4d",
+    "pl": "Właściwie było bardzo miło![]Myślałem, że to będą same magiczne czary-mary, ale wszystko, co mi powiedział, naprawdę mi pomogło.[]Ale nie mam Błogosławieństwa, jeśli cię to ciekawi."
+  },
+  "HO2.Wornhardt.Block02.R1": {
+    "en": "7a6d7101",
+    "pl": "Ja też! Dzięki niemu spojrzałem z dystansem na wiele mieszanych uczuć co do swojej przeszłości."
+  },
+  "HO2.Wornhardt.Block02.R2": {
+    "en": "7412861b",
+    "pl": "Tak jak mówiłem, pomogły mi jego słowa. Wiesz chyba, że nie każda pomoc płynie z magii, prawda, XX?"
+  },
+  "HO2.Wornhardt.Block03.O1": {
+    "en": "8bc0925b",
+    "pl": "Możesz mi powiedzieć. O co chodzi?"
+  },
+  "HO2.Wornhardt.Block03.Opener": {
+    "en": "cd296608",
+    "pl": "To dziwne... Elios wiedział o mojej przeszłości rzeczy, o których prawie nikomu tu nie mówiłem. Nawet tobie, XX."
+  },
+  "HO2.Wornhardt.Block04.O1": {
+    "en": "82077bf3",
+    "pl": "Nie wiem, czy chcę wiedzieć."
+  },
+  "HO2.Wornhardt.Block04.O2": {
+    "en": "df033aa5",
+    "pl": "Słucham."
+  },
+  "HO2.Wornhardt.Block04.Opener": {
+    "en": "eb37397a",
+    "pl": "Zwykle staram się o tym nie mówić, ale myślę, że zasługujesz na to, by wiedzieć, co się stało... na mojej wyspie, zanim się tu przeprowadziłem."
+  },
+  "HO2.Wornhardt.Block04.R1": {
+    "en": "dbc95dde",
+    "pl": "Proszę, XX, naprawdę chcę z tobą o tym porozmawiać."
+  },
+  "HO2.Wornhardt.Block04.R2": {
+    "en": "535701f5",
+    "pl": "Dziękuję, że mi to ułatwiasz, XX."
+  },
+  "HO2.Wornhardt.Block05.O2": {
+    "en": "f797a894",
+    "pl": "Tak mi przykro, Wornhardt."
+  },
+  "HO2.Wornhardt.Block05.Opener": {
+    "en": "a13c6b6a",
+    "pl": "Przed wyjazdem miałem na wyspie pacjentkę, ostatnią na Wyspach Południowych. Była córką burmistrza, znała ją i kochała cała wyspa.[]Miała chorobę, którą leczyłem latami, ale nigdy nie umiałem jej rozgryźć.[]Z czasem było z nią tylko gorzej. Nigdy jednak mnie nie obwiniała. Dała mi nawet prezent na szczęście, łapacz snów. Mam go do dziś. Właściwie bardzo się zaprzyjaźniliśmy."
+  },
+  "HO2.Wornhardt.Block06.O1": {
+    "en": "1a1dfc82",
+    "pl": "Zrobiłeś to, co trzeba było zrobić."
+  },
+  "HO2.Wornhardt.Block06.O2": {
+    "en": "bdf234b1",
+    "pl": "Ucieczka to była zła decyzja."
+  },
+  "HO2.Wornhardt.Block06.Opener": {
+    "en": "e1168695",
+    "pl": "Moi koledzy przyjrzeli się temu przypadkowi i też nic nie ustalili. Aż pewnego dnia po prostu odeszła we śnie.[]Jej rodzice obwiniali mnie, i to rozumiem. Ale że jej ojciec był burmistrzem, odwróciła się ode mnie cała wyspa. Byłem wtedy dużo młodszy i nie mogłem tego znieść.[]Wyjechałem więc z wysp i w końcu trafiłem do Sun Haven. Ale to wszystko we mnie zostało. Zacząłem nawet myśleć, że może mieli rację i to była moja wina.[]Z czasem uczę się lepiej sobie z tym radzić. Pomagają mi wiatraki. I ty też, XX."
+  },
+  "HO2.Wornhardt.Block06.R1": {
+    "en": "fabdd356",
+    "pl": "Teraz to wiem. Tak jak mówiłem, Elios bardzo mi pomógł. Ale miło usłyszeć to też od ciebie."
+  },
+  "HO2.Wornhardt.Block06.R2": {
+    "en": "71dd0ceb",
+    "pl": "Wiem, że nie było to odważne, ale musiałem tak zrobić. Nie żałuję tego."
+  },
+  "HO2.Wornhardt.Block07.O1": {
+    "en": "ad292c16",
+    "pl": "Nie wiem, czy tego ci potrzeba, Wornhardt."
+  },
+  "HO2.Wornhardt.Block07.O2": {
+    "en": "124970d4",
+    "pl": "Chcę, żebyś był szczęśliwy!"
+  },
+  "HO2.Wornhardt.Block07.Opener": {
+    "en": "2b31a6cd",
+    "pl": "Z rozmowy z Eliosem zrozumiałem coś jeszcze. Nawet jeśli nie umiem jeszcze zostawić tego za sobą, nadal mogę być szczęśliwy. A dla mnie szczęście zaczyna się od ciebie, XX!"
+  },
+  "HO2.Wornhardt.Block07.R1": {
+    "en": "b27526e2",
+    "pl": "Och... Naprawdę? Myślałem, że tak dobrze się dogadujemy... Ale jeśli tak to czujesz, to muszę to uszanować.[]XX, pora już kończyć tę randkę. Jutro wcześnie wstaję. Dziękuję, że tyle mnie słuchasz.[]Naprawdę nie ma lepszej osoby niż ty. Dobranoc."
+  },
+  "HO2.Wornhardt.Block07.R2": {
+    "en": "50e733e4",
+    "pl": "Widzisz? To ty jesteś lekarstwem, którego mi trzeba, heh.[]XX, przepraszam, że tak kończę, ale jutro wcześnie wstaję. Poza tym chcę, żeby to miało dobre zakończenie.[]Dziękuję, że tyle mnie słuchasz. Naprawdę nie ma lepszej osoby niż ty! Dobranoc, XX, do zobaczenia wkrótce."
+  },
+  "HO2.Wornhardt.Spawn": {
+    "en": "1bb895aa",
+    "pl": "Wejdziemy do środka?"
+  },
+  "HO2.Xyla.Block01.O1": {
+    "en": "d63ab4b1",
+    "pl": "Jest naprawdę ładne."
+  },
+  "HO2.Xyla.Block01.Opener": {
+    "en": "691d3e42",
+    "pl": "No i? Nie pochwalisz mojego mieszkania?"
+  },
+  "HO2.Xyla.Block02.O1": {
+    "en": "d19f2711",
+    "pl": "Nie, serio, uwielbiam to, jak tu wygląda!"
+  },
+  "HO2.Xyla.Block02.O2": {
+    "en": "3c3a5409",
+    "pl": "No dobra, twoje mieszkanie jest do bani. I to bardzo."
+  },
+  "HO2.Xyla.Block02.Opener": {
+    "en": "af4f0391",
+    "pl": "Ha! Jasne, dobra. Wcale nie brzmi to jak wyuczone na pamięć!"
+  },
+  "HO2.Xyla.Block02.R1": {
+    "en": "6be5b77e",
+    "pl": "Teraz to już za bardzo się starasz, XX."
+  },
+  "HO2.Xyla.Block02.R2": {
+    "en": "5e6756aa",
+    "pl": "I to jest kanałowy szczur, którego znam! Dziękuję z głębi serca, naprawdę."
+  },
+  "HO2.Xyla.Block03.O1": {
+    "en": "c1f6430f",
+    "pl": "Chcesz mieszkać w zamku?"
+  },
+  "HO2.Xyla.Block03.Opener": {
+    "en": "8c54caa3",
+    "pl": "Wiesz, te mieszkania należą do najładniejszych w Withergate. Oczywiście poza zamkiem."
+  },
+  "HO2.Xyla.Block04.O1": {
+    "en": "e4736cce",
+    "pl": "I tak by ci to nie wychodziło."
+  },
+  "HO2.Xyla.Block04.O2": {
+    "en": "a6d9dea4",
+    "pl": "Jasne, wcale nie brzmi to tak, jakbyś już o tym myślała..."
+  },
+  "HO2.Xyla.Block04.Opener": {
+    "en": "7d675700",
+    "pl": "Co, tak jak królowa? Królowa Xyla? Xyla, Genialna Królowa Demonów? Yyy, nie, nie, nigdy nawet o tym nie myślałam."
+  },
+  "HO2.Xyla.Block04.R1": {
+    "en": "c4b07c86",
+    "pl": "Lepiej módl się, żebym nigdy nie została królową, bo trafisz prosto do lochu."
+  },
+  "HO2.Xyla.Block04.R2": {
+    "en": "b82f5c4d",
+    "pl": "No dobra, masz mnie. Czy czasem o tym marzę przed snem? Jasne. Czy mam już dokładny plan, jak obalić Króla Demonów i zająć jego tron? Oczywiście.[]... Zaraz, a jak brzmiało pytanie?"
+  },
+  "HO2.Xyla.Block05.O1": {
+    "en": "030d8a2e",
+    "pl": "Dziwi mnie, że tak myślisz."
+  },
+  "HO2.Xyla.Block05.O2": {
+    "en": "120536f7",
+    "pl": "Myślisz, że nie dałabyś rady?"
+  },
+  "HO2.Xyla.Block05.Opener": {
+    "en": "f5e84f9c",
+    "pl": "Byłabym fantastyczną królową Withergate... Królowa Xyla... Ale to jednak nie robota dla mnie. Władza strasznie kusi, ale sama praca to już nie moje klimaty."
+  },
+  "HO2.Xyla.Block06.O1": {
+    "en": "208420fd",
+    "pl": "Zgadzam się, nie muszę rządzić, żeby dać sobie szczęście."
+  },
+  "HO2.Xyla.Block06.O2": {
+    "en": "d2766861",
+    "pl": "To dość nisko zawieszona poprzeczka."
+  },
+  "HO2.Xyla.Block06.Opener": {
+    "en": "b12cc258",
+    "pl": "Nie chodzi o to, że byłabym w tym <i>kiepska</i>, ale codzienna praca jest właściwie dość nudna. Maaasa papierów.[]Zresztą uszczęśliwianie całego miasta nie brzmi jak zabawa dla mnie. Całe życie dobra jestem w jednym: w uszczęśliwianiu samej siebie."
+  },
+  "HO2.Xyla.Block06.R1": {
+    "en": "c38e778f",
+    "pl": "Moim zdaniem ten, kto do szczęścia potrzebuje władzy, ma nie po kolei w głowie...[]Nie zrozum mnie źle, władza to świetna zabawa! Ale co innego ją mieć, a co innego jej potrzebować.[]W każdym razie było fajnie, ale robi się późno. Zaproponowałabym ci nocleg, ale... nie. To do jutra, kanałowy szczurze."
+  },
+  "HO2.Xyla.Block06.R2": {
+    "en": "fd08ac76",
+    "pl": "Jeśli uszczęśliwianie siebie to według ciebie nisko zawieszona poprzeczka, to nie wiem, co ci powiedzieć, kanałowy szczurze. Chyba musisz z kimś pogadać.[]W każdym razie było fajnie, ale robi się późno. Zaproponowałabym ci nocleg, ale... nie. To do jutra, kanałowy szczurze."
+  },
+  "HO2.Xyla.Spawn": {
+    "en": "ffc33cce",
+    "pl": "O, jesteś, jak miło, że raczysz się pojawić! Wchodzimy?"
+  }
+}
