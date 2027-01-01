@@ -1,6 +1,25 @@
-# Jak Sun Haven wczytuje teksty
+# Jak zbudowana jest gra i jej teksty
 
 Ustalone na plikach wersji Steam na Windows z 1 stycznia 2027 (Unity 2022.3.62f2). Nie zostało to jeszcze sprawdzone w uruchomionej grze.
+
+## Budowa gry
+
+Sun Haven działa na silniku Unity. Kod jest w zwykłych bibliotekach .NET (Mono), a nie w IL2CPP, więc można go przejrzeć na przykład w ILSpy.
+
+| Plik lub folder | Zawartość |
+|---|---|
+| `Sun Haven_Data/data.unity3d` | sceny i zasoby podstawowe, w tym główny zasób `I2Languages` |
+| `Sun Haven_Data/Managed/SunHaven.Core.dll` | logika gry: dialogi, zadania, interfejs |
+| `Sun Haven_Data/Managed/I2Localization.dll` | wczytywanie języków i wyszukiwanie tekstów |
+| `Sun Haven_Data/StreamingAssets/aa/catalog.json` | katalog Addressables: która paczka zawiera który zasób |
+| `Sun Haven_Data/StreamingAssets/aa/StandaloneWindows64/` | około 22 tysięcy paczek: przedmioty, grafiki, czcionki i języki |
+
+Droga tekstu na ekran:
+
+1. Kod prosi o tekst kluczem, na przykład `RNPC.Lynn.Cycle01.D`.
+2. I2 Localization szuka klucza w tabelach wczytanego języka.
+3. Gra podmienia znaczniki, takie jak `XX`, i dzieli dialog na strony w miejscach `[]`.
+4. TextMeshPro wyświetla tekst z formatowaniem.
 
 ## Gdzie są teksty
 
