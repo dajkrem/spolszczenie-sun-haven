@@ -33,7 +33,7 @@
   },
   "BrinestoneDeepsTavern.Description": {
     "en": "871c8e25",
-    "pl": "Każde miasto potrzebuje miejsca, gdzie można się napić, i Brinestone nie jest wyjątkiem. Tawerna serwuje najbardziej słone i najmocniejsze trunki po obu stronach fal. To dobre miejsce, by powspominać przeszłość... albo, jak większość bywalców, na próżno próbować o niej zapomnieć."
+    "pl": "Każde miasto potrzebuje miejsca, gdzie można się napić, i Brinestone nie jest wyjątkiem. Karczma serwuje najbardziej słone i najmocniejsze trunki po obu stronach fal. To dobre miejsce, by powspominać przeszłość... albo, jak większość bywalców, na próżno próbować o niej zapomnieć."
   },
   "BrinestoneDeepsTavern.Map": {
     "en": "775568ab",
@@ -409,7 +409,7 @@
   },
   "GrandTree.Description": {
     "en": "679cd926",
-    "pl": "Tawerna, sala rzemiosła i sala rady!"
+    "pl": "Karczma, sala rzemiosła i sala rady!"
   },
   "HardwareStore": {
     "en": "e144be22",
@@ -661,7 +661,7 @@
   },
   "Tavern": {
     "en": "255a70fd",
-    "pl": "Tawerna"
+    "pl": "Karczma"
   },
   "Tavern.Description": {
     "en": "c1051ab9",
