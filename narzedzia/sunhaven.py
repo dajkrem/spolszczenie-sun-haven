@@ -44,7 +44,7 @@ ZAMIENIONE = {
     for kto in ("Elyssia", "Thorian") for a, b in ("YN", "NY")
 }
 
-# Gra pokazuje tu dosłowne "\\n\\n" z oryginału zamiast nowej linii (#31, A8).
+# Gra pokazuje tu dosłowne "\n\n" z oryginału zamiast nowej linii (#31, A8).
 # W polskim tekście zastępuje je spacja.
 DOSLOWNE_N = {"Tooltips.Armor.Text", "Tooltips.FishingNet.Text", "Food.BuffDescription.02"}
 
