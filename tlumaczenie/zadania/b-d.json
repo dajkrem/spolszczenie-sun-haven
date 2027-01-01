@@ -569,7 +569,7 @@
   },
   "Quest.CharityCall.EndText": {
     "en": "e2c89c56",
-    "pl": "Zaraz, <i>naprawdę</i>  dajesz całe 500 szt. złota? Widać na farmę zawsze można liczyć. Twój datek bardzo pomoże dzieciom."
+    "pl": "Zaraz, <i>naprawdę</i> dajesz całe 500 szt. złota? Widać na farmę zawsze można liczyć. Twój datek bardzo pomoże dzieciom."
   },
   "Quest.CharityCall.Name": {
     "en": "43495101",
@@ -589,11 +589,11 @@
   },
   "Quest.ChillOutMan.BBDescription": {
     "en": "9294b4e5",
-    "pl": "Lepię bałwana. Mam już cały śnieg, ale muszę jeszcze znaleźć nos i guziki! Czy ktoś pomoże mojemu bałwanowi i przyniesie mi <color=#39CCFF>1 marchewkę</color> i <color=#39CCFF>5 węgli</color>? Proszę!"
+    "pl": "Lepię bałwana. Mam już cały śnieg, ale muszę jeszcze znaleźć nos i guziki! Czy ktoś pomoże mojemu bałwanowi i przyniesie mi <color=#39CCFF>1 marchewkę</color> i <color=#39CCFF>5 brył węgla</color>? Proszę!"
   },
   "Quest.ChillOutMan.Description": {
     "en": "0407171f",
-    "pl": "Twoje dziecko chce ulepić bałwana. Przynieś mu <color=#39CCFF>1 marchewkę</color> i <color=#39CCFF>5 węgli</color>."
+    "pl": "Twoje dziecko chce ulepić bałwana. Przynieś mu <color=#39CCFF>1 marchewkę</color> i <color=#39CCFF>5 brył węgla</color>."
   },
   "Quest.ChillOutMan.EndText": {
     "en": "c61ff5db",
@@ -617,7 +617,7 @@
   },
   "Quest.ChocolateMilkStand.Name": {
     "en": "77357c65",
-    "pl": "Stoisko z mlekiem czekoladowym"
+    "pl": "Stoisko z mlekiem"
   },
   "Quest.CiderAndFishin.BBDescription": {
     "en": "06b8ae02",
@@ -953,7 +953,7 @@
   },
   "Quest.CouchingTigerHiddenDragon.Name": {
     "en": "a5470b7d",
-    "pl": "Przyczajona kanapa, ukryty smok"
+    "pl": "Przyczajona kanapa"
   },
   "Quest.CratestQuestEver.BBDescription": {
     "en": "05fda020",
@@ -1101,7 +1101,7 @@
   },
   "Quest.DariusWantsMoonPie.Name": {
     "en": "6bdc0cbf",
-    "pl": "Darius chce księżycowego ciasta!"
+    "pl": "Darius chce ciasta!"
   },
   "Quest.DariusWantsMoonPie.O1": {
     "en": "b8c58962",
@@ -1233,7 +1233,7 @@
   },
   "Quest.DelicateGloves.EndText": {
     "en": "d7835d3e",
-    "pl": "Wracasz po tę księgę z Nel'Vari? Lucia powiadomiła mnie o swojej wyraźnej zgodzie i niestety nie bardzo mogę się z nią kłócić. [] No dobrze, przyniosę księgę i możesz ją obejrzeć. A rękawiczki oddaj mi, gdy skończymy. Zostaną w bibliotece na wypadek, gdyby <i>niestety</i>  trzeba było znów zawracać mi głowę tą księgą."
+    "pl": "Wracasz po tę księgę z Nel'Vari? Lucia powiadomiła mnie o swojej wyraźnej zgodzie i niestety nie bardzo mogę się z nią kłócić. [] No dobrze, przyniosę księgę i możesz ją obejrzeć. A rękawiczki oddaj mi, gdy skończymy. Zostaną w bibliotece na wypadek, gdyby <i>niestety</i> trzeba było znów zawracać mi głowę tą księgą."
   },
   "Quest.DelicateGloves.ItemRequirements": {
     "en": "0dc2425f",
@@ -1249,7 +1249,7 @@
   },
   "Quest.DinnerOnRonald.EndText": {
     "en": "b8cc3c7a",
-    "pl": "Ach, więc dotarł do ciebie mój list? Zastanawiałem się, czy ktoś go w ogóle przeczyta, heh... Zaraz, nic nie mów. Chodzi o ten darmowy posiłek, prawda? []  Haha, trafiasz pod właściwy adres. Szczerze mówiąc, pisanie tego listu było całkiem fajne. Nie sądziłem, że coś z tego wyjdzie, ale samo dzielenie się myślami z kimś nieznajomym było wyzwalające. [] Nie trzeba podtrzymywać rozmowy, po prostu zapisuję, co myślę, żeby ktoś to przeczytał. Heh, może kiedyś zostanę pisarzem. [] No nic, resztę przemowy zostawię do następnej książki. Proszę, oto cheeseburger na koszt firmy."
+    "pl": "Ach, więc dotarł do ciebie mój list? Zastanawiałem się, czy ktoś go w ogóle przeczyta, heh... Zaraz, nic nie mów. Chodzi o ten darmowy posiłek, prawda? [] Haha, trafiasz pod właściwy adres. Szczerze mówiąc, pisanie tego listu było całkiem fajne. Nie sądziłem, że coś z tego wyjdzie, ale samo dzielenie się myślami z kimś nieznajomym było wyzwalające. [] Nie trzeba podtrzymywać rozmowy, po prostu zapisuję, co myślę, żeby ktoś to przeczytał. Heh, może kiedyś zostanę pisarzem. [] No nic, resztę przemowy zostawię do następnej książki. Proszę, oto cheeseburger na koszt firmy."
   },
   "Quest.DinnerOnRonald.Name": {
     "en": "9a01f3ac",
@@ -1265,7 +1265,7 @@
   },
   "Quest.Diplomacy.EndText": {
     "en": "0b70083e",
-    "pl": "O co chodzi? Jestem dziś zajęty, jeśli tego nie widać.[]... ... ...[]\"Dary pokoju\" z Sun Haven? Heh, no cóż, nie ma co zawracać głowy mojemu ojcu, gdy <i>tak ciężko</i>  pracuje nad królewskimi sprawami.[]Jestem gotów obejrzeć te twoje symbole  \"pokoju\". Spotkajmy się w holu zamku Withergate. Będę czekał."
+    "pl": "O co chodzi? Jestem dziś zajęty, jeśli tego nie widać.[]... ... ...[]\"Dary pokoju\" z Sun Haven? Heh, no cóż, nie ma co zawracać głowy mojemu ojcu, gdy <i>tak ciężko</i> pracuje nad królewskimi sprawami.[]Jestem gotów obejrzeć te twoje symbole \"pokoju\". Spotkajmy się w holu zamku Withergate. Będę czekał."
   },
   "Quest.Diplomacy.FarewellText.00": {
     "en": "a6c492cf",
