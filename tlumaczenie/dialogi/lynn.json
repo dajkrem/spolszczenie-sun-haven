@@ -1,4 +1,8 @@
 {
+  "RNPC.Lynn.AcceptProposal": {
+    "en": "3d1ab2ed",
+    "pl": "Och! Heh, w sumie nie powinnam się dziwić. Ale wiesz, co jest naprawdę zaskakujące? To... wcale nie jest zły pomysł. Jasne, zróbmy to, XX![]Może jutro o 16:00 przy ołtarzu! Zajmę się całą resztą, ty po prostu przyjdź!"
+  },
   "RNPC.Lynn.Cycle01.D": {
     "en": "448d0cc7",
     "pl": "O, cześć! To znowu ty. Dobrze... dobrze zobaczyć znajomą twarz. Zwłaszcza po tym, co się stało w pociągu..."
@@ -154,5 +158,1401 @@
   "RNPC.Lynn.Cycle03.R2b": {
     "en": "36e8b317",
     "pl": "Nieładnie, miało być bez żartów! Ale... no dobrze, coś w tym jest."
+  },
+  "RNPC.Lynn.Cycle04.D": {
+    "en": "3f8ad1a9",
+    "pl": "Tobie też trudno znaleźć w miasteczku przyjaciół?"
+  },
+  "RNPC.Lynn.Cycle04.O1": {
+    "en": "ca4c8491",
+    "pl": "Co, od przyjazdu nie masz tu jeszcze przyjaciół?"
+  },
+  "RNPC.Lynn.Cycle04.O1a": {
+    "en": "3bb0b4c9",
+    "pl": "Spokojnie, nikomu nie powiem."
+  },
+  "RNPC.Lynn.Cycle04.O1b": {
+    "en": "101fdece",
+    "pl": "Nic nie było słychać!"
+  },
+  "RNPC.Lynn.Cycle04.O2": {
+    "en": "ecb5f623",
+    "pl": "Znasz już Eliosa?"
+  },
+  "RNPC.Lynn.Cycle04.O2a": {
+    "en": "3adf4945",
+    "pl": "Nie możesz ciągle pozwalać, by inni mówili ci, co masz robić."
+  },
+  "RNPC.Lynn.Cycle04.O2b": {
+    "en": "d73293e4",
+    "pl": "Mądrze, że chcesz poczekać na właściwy moment."
+  },
+  "RNPC.Lynn.Cycle04.R1": {
+    "en": "4d033f08",
+    "pl": "No, bardzo lubię Lucię. Mówi z taką pewnością siebie. Rozumiem, czemu to ona tu rządzi.[]Och, i Nathaniela! Jest taki wysoki i silny... Ojej, nie wierzę, że to powiedziałam! Zapomnij, że cokolwiek mówiłam!"
+  },
+  "RNPC.Lynn.Cycle04.R1ab": {
+    "en": "b3c3f034",
+    "pl": "Uff, co za ulga. I bez plotek na swój temat mam tu dość trudno."
+  },
+  "RNPC.Lynn.Cycle04.R2": {
+    "en": "b9b8ee65",
+    "pl": "Lucia uważa, że powinnam poczekać i najpierw oswoić się z miasteczkiem. Mogę poczekać, bo ta podróż brzmi trochę strasznie."
+  },
+  "RNPC.Lynn.Cycle04.R2a": {
+    "en": "194a85b1",
+    "pl": "Tak myślisz? Nie sądziłam, że to coś wielkiego..."
+  },
+  "RNPC.Lynn.Cycle04.R2b": {
+    "en": "5b55bc01",
+    "pl": "Naprawdę? Bałam się, że po prostu tchórzę, ale skoro tak mówisz, to chyba dobrze wybrałam."
+  },
+  "RNPC.Lynn.Cycle05.D": {
+    "en": "bb5885d6",
+    "pl": "Cześć, XX, to znowu ty. Masz ochotę pogadać? Ostatnio staram się być bardziej towarzyska."
+  },
+  "RNPC.Lynn.Cycle05.O1": {
+    "en": "c1e12bdb",
+    "pl": "Jeśli szukasz towarzystwa, zajrzyj do karczmy."
+  },
+  "RNPC.Lynn.Cycle05.O1a": {
+    "en": "31ad23aa",
+    "pl": "Dziwne, że umiesz się wyłączyć w karczmie, przy takim hałasie."
+  },
+  "RNPC.Lynn.Cycle05.O1b": {
+    "en": "7a1a3dc2",
+    "pl": "Dziwne, że nie dołączasz do rozmowy."
+  },
+  "RNPC.Lynn.Cycle05.O2": {
+    "en": "97d99b11",
+    "pl": "Lynn... a masz kogoś w rodzinnych stronach?"
+  },
+  "RNPC.Lynn.Cycle05.O2a": {
+    "en": "e8e4921b",
+    "pl": "W Wielkim Mieście na pewno ciągle ktoś zapraszałby cię na randki."
+  },
+  "RNPC.Lynn.Cycle05.O2b": {
+    "en": "7da108f2",
+    "pl": "Tak mi się zdawało."
+  },
+  "RNPC.Lynn.Cycle05.R1": {
+    "en": "ac8dbe3d",
+    "pl": "Chodzę tam, po ciężkim dniu, gdy muszę się wyłączyć. Lubię usiąść w kącie i przez chwilę słuchać gwaru głosów. To dziwnie kojące!"
+  },
+  "RNPC.Lynn.Cycle05.R1ab": {
+    "en": "1d8a97c1",
+    "pl": "Pogawędki o niczym są dla mnie trudne, ale sala pełna głosów ma w sobie coś miłego. Czasem nawet zamykam oczy i słucham... i wtedy nie czuję się przy stoliku tak samotnie."
+  },
+  "RNPC.Lynn.Cycle05.R2": {
+    "en": "4c10b2f9",
+    "pl": "To znaczy... ukochanego? Przepraszam, zaskoczyło mnie to pytanie.[]Udawaj przez chwilę, że wcale się nie rumienię![]Odpowiedź brzmi: nie. Właściwie to... nigdy nie byłam nawet na randce.[]O rety, czemu ci to powiedziałam?? Udawaj, że o tym nie wiesz, dobrze?"
+  },
+  "RNPC.Lynn.Cycle05.R2a": {
+    "en": "2d2c5c23",
+    "pl": "Och, cicho bądź, bo zrobię się cała czerwona!!"
+  },
+  "RNPC.Lynn.Cycle05.R2b": {
+    "en": "6f472e31",
+    "pl": "O? To aż tak... mało zaskakujące? Chyba też nie powinnam się dziwić."
+  },
+  "RNPC.Lynn.Cycle06.D": {
+    "en": "0f693ae2",
+    "pl": "XX! Dobrze, że jesteś, przyda mi się przyjazna twarz. Ostatnio żyję w ciągłym stresie..."
+  },
+  "RNPC.Lynn.Cycle06.O1": {
+    "en": "20bdd86a",
+    "pl": "Może odpręży cię spacer po plaży."
+  },
+  "RNPC.Lynn.Cycle06.O1a": {
+    "en": "8e8f2848",
+    "pl": "Jesteśmy umówieni, Lynn."
+  },
+  "RNPC.Lynn.Cycle06.O1b": {
+    "en": "6646f562",
+    "pl": "Być może."
+  },
+  "RNPC.Lynn.Cycle06.R1": {
+    "en": "5102e656",
+    "pl": "Po plaży? Plaża jest śliczna, tylko nie byłam tam jeszcze zbyt często. Chyba po prostu wolę siedzieć w domu.[]Ale... spacer po plaży byłby cudowny. M-może kiedyś przejdziemy się tam razem?"
+  },
+  "RNPC.Lynn.Cycle06.R1a": {
+    "en": "88fa9bdf",
+    "pl": "Zaraz, naprawdę ze mną pójdziesz?[]Och... to znaczy, spotkajmy się jutro o 10:00 przed moim domem!"
+  },
+  "RNPC.Lynn.Cycle06.R1b": {
+    "en": "e3ca765b",
+    "pl": "No... jeśli zmienisz zdanie, przyjdź jutro o 10:00 pod mój dom. Jeśli chcesz, oczywiście..."
+  },
+  "RNPC.Lynn.Cycle07.D": {
+    "en": "646db187",
+    "pl": "Nareszcie ktoś, z kim mogę pogadać.[]Zgadnij, co się stało, XX... Spotkałam dzisiaj Eliosa!"
+  },
+  "RNPC.Lynn.Cycle07.O1": {
+    "en": "f682a631",
+    "pl": "I jak było??"
+  },
+  "RNPC.Lynn.Cycle07.O1a": {
+    "en": "224bf417",
+    "pl": "Przykro ci, że nie dostałaś błogosławieństwa?"
+  },
+  "RNPC.Lynn.Cycle07.O1b": {
+    "en": "44add255",
+    "pl": "Co takiego miłego?"
+  },
+  "RNPC.Lynn.Cycle07.O2": {
+    "en": "205262d3",
+    "pl": "Czujesz się już \"miejscowa\"?"
+  },
+  "RNPC.Lynn.Cycle07.O2a": {
+    "en": "ac0dd6db",
+    "pl": "Świetnie tu pasujesz!"
+  },
+  "RNPC.Lynn.Cycle07.O2b": {
+    "en": "ce5a4946",
+    "pl": "Było widać, że nie jest ci łatwo."
+  },
+  "RNPC.Lynn.Cycle07.R1": {
+    "en": "210de4be",
+    "pl": "Elios jest taki ogromny! Wiedziałam, że będzie duży, ale stanąć tuż przed nim to naprawdę przytłaczające.[]Oczywiście wszystko poszło dobrze. Nie dostałam błogosławieństwa, ale powiedział mi kilka bardzo miłych rzeczy."
+  },
+  "RNPC.Lynn.Cycle07.R1a": {
+    "en": "cd35c51f",
+    "pl": "Może trochę mi szkoda... ale szczerze mówiąc, nie wiem, czy teraz bym to udźwignęła. Już i tak robię wszystko, na co mnie stać.[]Gdybym nagle została Błogosławioną, zupełnie nie wiedziałabym, co robić!"
+  },
+  "RNPC.Lynn.Cycle07.R1b": {
+    "en": "0b0b3631",
+    "pl": "Mówił głównie o tym, jaka jestem silna. Wyobrażasz sobie? Smok powiedział mi, że jestem silna! To było niesamowite!"
+  },
+  "RNPC.Lynn.Cycle07.R2": {
+    "en": "8175ea3f",
+    "pl": "Znam już chyba Sun Haven całkiem nieźle, ale wciąż bardzo tęsknię za domem. I za rodziną. Szczerze mówiąc, nadal nie wiem, gdzie tu jest moje miejsce."
+  },
+  "RNPC.Lynn.Cycle07.R2a": {
+    "en": "1e66e4af",
+    "pl": "Och, naprawdę? Może znowu za dużo o tym myślę. Dziękuję, XX."
+  },
+  "RNPC.Lynn.Cycle07.R2b": {
+    "en": "d23d102e",
+    "pl": "Aż tak to widać? Może naprawdę jestem tu piątym kołem u wozu."
+  },
+  "RNPC.Lynn.Cycle08.D": {
+    "en": "02fd4445",
+    "pl": "Cześć, właśnie dziś o tobie myślałam, gdy waliłam młotem w zbroję.[]Ojej, mam nadzieję, że nie zabrzmiało to źle..."
+  },
+  "RNPC.Lynn.Cycle08.O1": {
+    "en": "5328bd31",
+    "pl": "Ten naramiennik też jest twojej roboty?"
+  },
+  "RNPC.Lynn.Cycle08.O1a": {
+    "en": "61269db2",
+    "pl": "Brzmi świetnie, Lynn."
+  },
+  "RNPC.Lynn.Cycle08.O1b": {
+    "en": "b0496438",
+    "pl": "Muszę się zastanowić."
+  },
+  "RNPC.Lynn.Cycle08.R1": {
+    "en": "37838488",
+    "pl": "Ten? To pożegnalny prezent od mamy. Dostałam go przed przeprowadzką. Zbroje od niej są zawsze odrooobinkę za duże... Och, chciałabym ją teraz przytulić![]Ojej, zawsze tak miło mi się z tobą gada, XX. Może... spotkamy się kiedyś po pracy?"
+  },
+  "RNPC.Lynn.Cycle08.R1a": {
+    "en": "8e136afd",
+    "pl": "Och... wiedziałam, że warto zaryzykować i cię zaprosić. Tak się cieszę, że wątpliwości nie wygrały, hehe...[]Spotkajmy się u mnie. Jutro o 17:00?"
+  },
+  "RNPC.Lynn.Cycle08.R1b": {
+    "en": "990e29ee",
+    "pl": "Tak myślałam, że możesz mieć dużo pracy... No, ale jeśli znajdziesz czas i naprawdę <i>chcesz</i> się spotkać, to przyjdź do mnie jutro o 17:00, dobrze?"
+  },
+  "RNPC.Lynn.Cycle09.D": {
+    "en": "63bdda5e",
+    "pl": "Oto i moje ulubione towarzystwo prosto z farmy! Masz dziś dobry humor? Bo ja tak!"
+  },
+  "RNPC.Lynn.Cycle09.O1": {
+    "en": "0d2ce209",
+    "pl": "Jesteś weselsza niż zwykle."
+  },
+  "RNPC.Lynn.Cycle09.O1b": {
+    "en": "51793e89",
+    "pl": "Och, Lynn, naprawdę nie trzeba było."
+  },
+  "RNPC.Lynn.Cycle09.R1": {
+    "en": "0a9fdf5c",
+    "pl": "Po prostu się cieszę. Cieszę się, bo mam dla ciebie coś wyjątkowego!"
+  },
+  "RNPC.Lynn.Cycle09.R1a": {
+    "en": "5a776fe9",
+    "pl": "Chciałam coś dla ciebie zrobić, ale potem pomyślałam, że może zasługujesz na coś jeszcze bardziej wyjątkowego.[]Więc... to moja tarcza. Jest na niej herb mojej rodziny, więc obchodź się z nią ostrożnie. Czyli absolutnie żadnej walki, proszę!"
+  },
+  "RNPC.Lynn.Cycle09.R1b": {
+    "en": "83a3b197",
+    "pl": "Nie, nie, wszystko w porządku... Chciałam coś dla ciebie zrobić, ale potem pomyślałam, że może zasługujesz na coś jeszcze bardziej wyjątkowego.[]Więc... to moja tarcza. Jest na niej herb mojej rodziny, więc obchodź się z nią ostrożnie. Czyli absolutnie żadnej walki, proszę!"
+  },
+  "RNPC.Lynn.Cycle10.D": {
+    "en": "666e789d",
+    "pl": "Cześć... skarbie! Miałam dziś trochę wolnego i siedziałam w bibliotece. Było tak miło i cicho."
+  },
+  "RNPC.Lynn.Cycle10.O1": {
+    "en": "951f22d0",
+    "pl": "O, czyli mówimy już do siebie \"skarbie\"?"
+  },
+  "RNPC.Lynn.Cycle10.O1a": {
+    "en": "1072d53d",
+    "pl": "Wolę jednak bez tego."
+  },
+  "RNPC.Lynn.Cycle10.O1b": {
+    "en": "ffd31420",
+    "pl": "To urocze... pysiu!"
+  },
+  "RNPC.Lynn.Cycle10.O2": {
+    "en": "fcb57d0a",
+    "pl": "Jakie książki lubisz?"
+  },
+  "RNPC.Lynn.Cycle10.O2a": {
+    "en": "4eaffe35",
+    "pl": "Czemu lubisz kryminały?"
+  },
+  "RNPC.Lynn.Cycle10.O2b": {
+    "en": "8913a12d",
+    "pl": "Kryminały są fajne. Uwielbiam te wielkie odkrycia na końcu."
+  },
+  "RNPC.Lynn.Cycle10.R1": {
+    "en": "247ec7c6",
+    "pl": "Nie musimy! Po prostu uważam, że to urocze. Przestanę, jeśli to według ciebie głupie."
+  },
+  "RNPC.Lynn.Cycle10.R1a": {
+    "en": "34f3ca63",
+    "pl": "Och, dobrze. To chyba zostanę przy XX."
+  },
+  "RNPC.Lynn.Cycle10.R1b": {
+    "en": "3b863fad",
+    "pl": "Och, to dobrze! Nie byłam pewna, co powiesz. Jak zwykle rozumiemy się bez słów. Z tobą wszystko jest proste, XX."
+  },
+  "RNPC.Lynn.Cycle10.R2": {
+    "en": "94ad7ef6",
+    "pl": "Ostatnio mam czas tylko na rozprawy o technikach metalurgicznych. Przepraszam, na książki o kowalstwie. Ale zanim zaczęłam się uczyć zawodu, potrafiłam przepaść w dobrym kryminale."
+  },
+  "RNPC.Lynn.Cycle10.R2ab": {
+    "en": "e5e549f2",
+    "pl": "Uwielbiam pomocników detektywa. Pomocnik zawsze w którymś momencie ratuje głównemu bohaterowi życie. Bez tych małych, dzielnych pomocników żadna zagadka nie zostałaby rozwiązana."
+  },
+  "RNPC.Lynn.Cycle11.D": {
+    "en": "78e60aa9",
+    "pl": "Nigdy nie zauważyłam, jak wyraziste masz rysy. Uwielbiam patrzeć na twoją twarz!"
+  },
+  "RNPC.Lynn.Cycle11.O1": {
+    "en": "39ecb126",
+    "pl": "Na pewno lepiej mi będzie w czymś twojej roboty."
+  },
+  "RNPC.Lynn.Cycle11.O1a": {
+    "en": "018a77a3",
+    "pl": "Możesz zdjąć ze mnie miarę tu i teraz!"
+  },
+  "RNPC.Lynn.Cycle11.O1b": {
+    "en": "7e711b58",
+    "pl": "Żartuję, nie chcę dokładać ci pracy."
+  },
+  "RNPC.Lynn.Cycle11.O2": {
+    "en": "88b479ab",
+    "pl": "Każdy dzień, w którym cię widzę, jest dobry, Lynn."
+  },
+  "RNPC.Lynn.Cycle11.O2a": {
+    "en": "13249554",
+    "pl": "Kto by pomyślał, że wciąż tak na ciebie działam."
+  },
+  "RNPC.Lynn.Cycle11.O2b": {
+    "en": "2b328de8",
+    "pl": "Nawet jeśli dalej się rumienisz, to naprawdę się otworzyłaś, odkąd się znamy."
+  },
+  "RNPC.Lynn.Cycle11.R1": {
+    "en": "a8416d6c",
+    "pl": "Na przykład w zbroi? Chyba dałabym radę, ale trzeba złożyć zamówienie u Solona, no i musiałabym znać twoje wymiary."
+  },
+  "RNPC.Lynn.Cycle11.R1a": {
+    "en": "7e6c54bd",
+    "pl": "Wiesz, mam teraz naprawdę dużo innej pracy, XX. Może innym razem."
+  },
+  "RNPC.Lynn.Cycle11.R1b": {
+    "en": "cb31bc6d",
+    "pl": "Och, XX, ty żartownisiu! Już ci prawie uwierzyłam.[]Oj, czy ja jestem zbyt naiwna?"
+  },
+  "RNPC.Lynn.Cycle11.R2": {
+    "en": "29882d92",
+    "pl": "No weź, XX, wiesz, że nie znoszę, gdy przez ciebie robię się czerwona!"
+  },
+  "RNPC.Lynn.Cycle11.R2a": {
+    "en": "6ac6f36b",
+    "pl": "Szczerze mówiąc, nie wiem, czy kiedykolwiek PRZESTANIESZ tak na mnie działać. Tylko miej dla mnie litość, dobrze?"
+  },
+  "RNPC.Lynn.Cycle11.R2b": {
+    "en": "28b961e0",
+    "pl": "Dziękuję, XX. Wiem, że przeszłam długą drogę, ale to trochę także twoja zasługa."
+  },
+  "RNPC.Lynn.Cycle12.D": {
+    "en": "e5194c59",
+    "pl": "Wiesz, naprawdę chciałabym przedstawić cię mojej rodzinie. Tata by cię pokochał."
+  },
+  "RNPC.Lynn.Cycle12.O1": {
+    "en": "d241549d",
+    "pl": "Może kiedyś ich poznam."
+  },
+  "RNPC.Lynn.Cycle12.O1a": {
+    "en": "5d17dd3a",
+    "pl": "Hola, powoli!"
+  },
+  "RNPC.Lynn.Cycle12.O1b": {
+    "en": "9c87911e",
+    "pl": "Chętnie zobaczę twoje rodzinne strony."
+  },
+  "RNPC.Lynn.Cycle12.O2": {
+    "en": "1d484d1f",
+    "pl": "Jesteś myślami gdzieś daleko. Co się dzieje?"
+  },
+  "RNPC.Lynn.Cycle12.O2a": {
+    "en": "c20963c7",
+    "pl": "I to pomaga?"
+  },
+  "RNPC.Lynn.Cycle12.O2b": {
+    "en": "ca502536",
+    "pl": "A co gotujesz?"
+  },
+  "RNPC.Lynn.Cycle12.R1": {
+    "en": "6de6b366",
+    "pl": "O rety, tylko myślałam na głos. Ale wizyta w domu razem z tobą brzmi tak wspaniale![]Pokazałabym ci wąwóz i przedstawiła wszystkim przyjaciołom, a przy odrobinie szczęścia trafilibyśmy nawet na święto kowali!"
+  },
+  "RNPC.Lynn.Cycle12.R1a": {
+    "en": "145e04d9",
+    "pl": "O? Nie zauważyłam, że tak mnie poniosło. Przepraszam, jeśli zrobiło ci się nieswojo."
+  },
+  "RNPC.Lynn.Cycle12.R1b": {
+    "en": "ac4ae3a2",
+    "pl": "Spróbujmy kiedyś tego dokonać. A potem pojadę z tobą do Wielkiego Miasta. Nigdy nie widziałam takiego miasta.[]Uwielbiam tak z tobą planować! Pomyśl tylko, ile nas czeka zabawy."
+  },
+  "RNPC.Lynn.Cycle12.R2": {
+    "en": "2c542e3d",
+    "pl": "W niektóre dni, takie jak dziś, trochę tęsknię za domem. Wtedy lubię ugotować sobie coś, co jadłabym w swojej wiosce."
+  },
+  "RNPC.Lynn.Cycle12.R2a": {
+    "en": "f7991ad8",
+    "pl": "O tak, zdecydowanie. Piszę też listy do rodziny.[]A właśnie, mam jeszcze kilka do wysłania. Jak dobrze, że w Sun Haven jest poczta."
+  },
+  "RNPC.Lynn.Cycle12.R2b": {
+    "en": "b73a5a64",
+    "pl": "Umiem zrobić wszystkie najlepsze wschodnie dania z mojej wioski! Najbardziej lubię sałatkę z marynowanych warzyw, ale czasem idę na całość i robię kremowy gulasz wołowy."
+  },
+  "RNPC.Lynn.Cycle13.D": {
+    "en": "b6793d2e",
+    "pl": "Czuję, że moje życie naprawdę się układa. I to w dużej mierze dzięki tobie, XX."
+  },
+  "RNPC.Lynn.Cycle13.O1": {
+    "en": "869f14f4",
+    "pl": "Lynn, kocham cię, ale..."
+  },
+  "RNPC.Lynn.Cycle13.O1a": {
+    "en": "e650bbc2",
+    "pl": "Gdy wracasz z kuźni, śmierdzisz. I to bardzo."
+  },
+  "RNPC.Lynn.Cycle13.O1b": {
+    "en": "7cac4b15",
+    "pl": "Czy po powrocie z kuźni możesz brać kąpiel?"
+  },
+  "RNPC.Lynn.Cycle13.O2": {
+    "en": "9c8353da",
+    "pl": "Wiesz, czasem myślę, czy nie lepiej było wybrać inny zawód."
+  },
+  "RNPC.Lynn.Cycle13.O2a": {
+    "en": "5e7d1887",
+    "pl": "To nie to samo. Kowalstwo to nie moja działka."
+  },
+  "RNPC.Lynn.Cycle13.O2b": {
+    "en": "ac993dde",
+    "pl": "Nie wiem, co by było bez ciebie, kruszynko."
+  },
+  "RNPC.Lynn.Cycle13.R1": {
+    "en": "3dd2bb5d",
+    "pl": "Ale co? Nie trzymaj mnie w niepewności, XX!"
+  },
+  "RNPC.Lynn.Cycle13.R1a": {
+    "en": "ff45a8ed",
+    "pl": "I bardzo dobrze, bo to znaczy, że ciężko pracowałam cały dzień. Cieszę się, że śmierdzę!"
+  },
+  "RNPC.Lynn.Cycle13.R1b": {
+    "en": "c1c36790",
+    "pl": "Ojej, po całym dniu pracy muszę pachnieć jak golem z potu! Dobrze, że mi mówisz, XX. Zawsze będę się myć po powrocie do domu."
+  },
+  "RNPC.Lynn.Cycle13.R2": {
+    "en": "6b3bcc66",
+    "pl": "Och, XX, skarbie. Gdy zaczynałam naukę, byłam przerażona! Pamiętasz, prawda? Bez przerwy wątpiłam, czy dobrze zrobiłam, że tu przyjechałam.[]A teraz prawie kończę naukę i umiem już niemal wszystko, czego Solon może mnie nauczyć. Chcę powiedzieć, że po prostu trzeba czasu, kochanie."
+  },
+  "RNPC.Lynn.Cycle13.R2a": {
+    "en": "476f8bcb",
+    "pl": "XX... wiem, że niedługo mnie zrozumiesz."
+  },
+  "RNPC.Lynn.Cycle13.R2b": {
+    "en": "86dbd1c8",
+    "pl": "Przestań, każde z nas poradziłoby sobie też w pojedynkę. W pewnym sensie to właśnie dlatego jesteśmy taką silną parą."
+  },
+  "RNPC.Lynn.Cycle14.D": {
+    "en": "c93b2c85",
+    "pl": "Jesteśmy ze sobą tak dużo, że moje ubrania zaczynają pachnieć tobą... Uwielbiam to!"
+  },
+  "RNPC.Lynn.Cycle14.O1": {
+    "en": "c97ecc3c",
+    "pl": "Co masz dziś w planach, kochanie?"
+  },
+  "RNPC.Lynn.Cycle14.O1a": {
+    "en": "c972a453",
+    "pl": "Zaraz, robisz teraz za niego?"
+  },
+  "RNPC.Lynn.Cycle14.O1b": {
+    "en": "f8236047",
+    "pl": "Nie do wiary, że odwalasz robotę za Solona!"
+  },
+  "RNPC.Lynn.Cycle14.O2": {
+    "en": "1b908175",
+    "pl": "Chcę ci niedługo ugotować wyjątkową kolację. Co najbardziej lubisz?"
+  },
+  "RNPC.Lynn.Cycle14.O2a": {
+    "en": "d445a3df",
+    "pl": "Kremowy gulasz wołowy?"
+  },
+  "RNPC.Lynn.Cycle14.O2b": {
+    "en": "dc95d462",
+    "pl": "Ostry ramen?"
+  },
+  "RNPC.Lynn.Cycle14.R1": {
+    "en": "8ec12e0c",
+    "pl": "Och, Solon znowu nie wyrabia się z kilkoma zamówieniami, więc znowu muszę go zastąpić. Kolejny zwykły dzień w kuźni."
+  },
+  "RNPC.Lynn.Cycle14.R1a": {
+    "en": "92ffe0c1",
+    "pl": "Tak, ale tylko wtedy, gdy się nie wyrabia. Nie mam nic przeciwko, bo daje mi za to premię. A poza tym...[]Ludzie naprawdę myślą, że to jego robota! Nie uwierzysz, ile z \"mistrzowskich dzieł\" Solona to tak naprawdę moje."
+  },
+  "RNPC.Lynn.Cycle14.R1b": {
+    "en": "7224a3b5",
+    "pl": "Tylko wtedy, gdy się nie wyrabia. Nie mam nic przeciwko, bo daje mi za to premię. A poza tym...[]Ludzie naprawdę myślą, że to jego robota! Nie uwierzysz, ile z \"mistrzowskich dzieł\" Solona to tak naprawdę moje."
+  },
+  "RNPC.Lynn.Cycle14.R2": {
+    "en": "d326c00b",
+    "pl": "Och, XX, przecież to wiesz!"
+  },
+  "RNPC.Lynn.Cycle14.R2a": {
+    "en": "a9df5738",
+    "pl": "Rety, naprawdę pamiętasz! Nie ma nikogo lepszego od ciebie, XX."
+  },
+  "RNPC.Lynn.Cycle14.R2b": {
+    "en": "a10036ec",
+    "pl": "Przykro mi, skarbie, to nie to. Ale nie martw się! Nie mam żalu, w końcu mówiłam ci tylko raz. Uwielbiam kremowy gulasz wołowy, pamiętasz?"
+  },
+  "RNPC.Lynn.Cycle15.D": {
+    "en": "4342c477",
+    "pl": "Hej, nie myślisz czasem, że to trochę szalone?[]No wiesz, że nasze spotkanie zaczęło się w pociągu, w drodze do nowego życia w Sun Haven. A teraz jesteśmy razem. Myślisz, że to przeznaczenie?"
+  },
+  "RNPC.Lynn.Cycle15.O1": {
+    "en": "bb4c161d",
+    "pl": "Przeznaczenie czy nie, cieszę się, że jesteś ze mną."
+  },
+  "RNPC.Lynn.Cycle15.O1a": {
+    "en": "0c047e4a",
+    "pl": "Może to naprawdę los posadził nas w tym samym pociągu."
+  },
+  "RNPC.Lynn.Cycle15.O1b": {
+    "en": "701d00f1",
+    "pl": "W każdym razie nigdy nie zapomnę tamtego pociągu."
+  },
+  "RNPC.Lynn.Cycle15.O2b": {
+    "en": "947326f6",
+    "pl": "Widzę to tak samo."
+  },
+  "RNPC.Lynn.Cycle15.R1": {
+    "en": "df50644f",
+    "pl": "Nie wiem, czy ja też wierzę w przeznaczenie, ale to bardzo romantyczne. Ty i ja, dwie nowe twarze w miasteczku. Niektórym naprawdę trudno się do czegoś takiego przyzwyczaić.[]A dla ciebie i dla mnie to był początek tego wszystkiego!"
+  },
+  "RNPC.Lynn.Cycle15.R1a": {
+    "en": "98496f7b",
+    "pl": "Hehe, przeznaczenie albo dobre wyczucie czasu! Może nigdy się nie dowiemy, ale to nic, XX. Teraz jesteśmy razem."
+  },
+  "RNPC.Lynn.Cycle15.R1b": {
+    "en": "9ae1f40a",
+    "pl": "Ja też nie. Tak się wtedy denerwowałam. Dzięki tobie zrobiło mi się o wiele lżej, więc może ta więź między nami to coś naturalnego. Ale to i tak romantyczne!"
+  },
+  "RNPC.Lynn.Cycle15.R2": {
+    "en": "bc21e18d",
+    "pl": "Jestem szczęśliwsza, niż kiedykolwiek myślałam, że będę. Z tobą, z Sun Haven, z moją pracą. Choć czasem bardzo tęsknię za domem, tak się cieszę, że tu jestem.[]Gdy przyjechałam do Sun Haven, nie wiedziałam, czy zostanę tu dłużej niż kilka lat. Teraz nawet nie chcę myśleć o wyjeździe. A zwłaszcza o rozstaniu z tobą, XX.[]...Gdy myślę o przyszłości, widzę ciebie na twojej farmie i siebie... jako twoją żonę, XX!"
+  },
+  "RNPC.Lynn.Cycle15.R2a": {
+    "en": "10a725c9",
+    "pl": "Może teraz czujesz inaczej? Nic nie szkodzi, XX. Poczekam, aż poczujesz to samo."
+  },
+  "RNPC.Lynn.Cycle15.R2b": {
+    "en": "97572a83",
+    "pl": "Och, XX, nawet nie wiem, co powiedzieć!! Nie będę cię poganiać... tylko spróbuj mnie zaskoczyć, dobrze?!"
+  },
+  "RNPC.Lynn.Cycle16.D": {
+    "en": "8d31537b",
+    "pl": "\"Lynn, pani na farmie\"... och, wciąż kręci mi się w głowie, gdy to mówię!"
+  },
+  "RNPC.Lynn.Cycle16.O1": {
+    "en": "5fde9980",
+    "pl": "Ta ładna kowalka została moją żoną."
+  },
+  "RNPC.Lynn.Cycle16.O1a": {
+    "en": "f74ea189",
+    "pl": "Naprawdę nie sądzę, że to przeznaczenie."
+  },
+  "RNPC.Lynn.Cycle16.O1b": {
+    "en": "83e526a2",
+    "pl": "Cokolwiek to było, przywiodło cię do mnie."
+  },
+  "RNPC.Lynn.Cycle16.O2": {
+    "en": "a9b9f568",
+    "pl": "Ktoś z farmy? Takiego ślubu się spodziewałaś?"
+  },
+  "RNPC.Lynn.Cycle16.O2a": {
+    "en": "6ac484c8",
+    "pl": "\"Potajemnie\" mnie wybrałaś? Jesteś przeurocza."
+  },
+  "RNPC.Lynn.Cycle16.O2b": {
+    "en": "6a527823",
+    "pl": "Trzeba było mi się oświadczyć!"
+  },
+  "RNPC.Lynn.Cycle16.R1": {
+    "en": "e95193f0",
+    "pl": "Farma i kuźnia naprawdę do siebie pasują, prawda? To rozstrzyga sprawę, połączył nas los, XX!"
+  },
+  "RNPC.Lynn.Cycle16.R1a": {
+    "en": "8cfcc451",
+    "pl": "...Tak, chyba głupio wierzyć w \"przeznaczenie\". Ale i tak się cieszę na myśl o tamtym pociągu."
+  },
+  "RNPC.Lynn.Cycle16.R1b": {
+    "en": "cc136fa5",
+    "pl": "A mnie do ciebie, XX. Och, znowu kręci mi się w głowie..."
+  },
+  "RNPC.Lynn.Cycle16.R2": {
+    "en": "0198e0a9",
+    "pl": "Szczerze mówiąc, nie wiedziałam, za kogo wyjdę. Nie sądziłam nawet, że wyjadę z domu. W mojej wiosce to kobiety wybierają mężów i się oświadczają.[]Nigdy nie myślałam, że starczy mi na coś takiego odwagi, ale zanim padły twoje oświadczyny, potajemnie cię wybrałam![]W każdym razie w myślach. Więc chyba trochę dochowałam tradycji?"
+  },
+  "RNPC.Lynn.Cycle16.R2a": {
+    "en": "95fcee21",
+    "pl": "Hej, przecież w końcu to ty się oświadczasz, prawda? I całe szczęście, bo gdybym ja spróbowała, na pewno narobiłabym bałaganu!"
+  },
+  "RNPC.Lynn.Cycle17.D": {
+    "en": "7a7c9f50",
+    "pl": "Solon bywa szorstki, ale to taki kochany człowiek. Od naszego ślubu wydaje się ze mnie jeszcze bardziej dumny."
+  },
+  "RNPC.Lynn.Cycle17.O1": {
+    "en": "6387843c",
+    "pl": "Solon słusznie jest z ciebie dumny."
+  },
+  "RNPC.Lynn.Cycle17.O1a": {
+    "en": "c98c7bb9",
+    "pl": "Myślisz, że kiedyś prześcigniesz mamę i babcię?"
+  },
+  "RNPC.Lynn.Cycle17.O1b": {
+    "en": "7230deaf",
+    "pl": "Myślisz, że kiedyś prześcigniesz Solona?"
+  },
+  "RNPC.Lynn.Cycle17.O2": {
+    "en": "e13eb854",
+    "pl": "Solon chyba widzi w tobie córkę."
+  },
+  "RNPC.Lynn.Cycle17.O2a": {
+    "en": "ce8b23e7",
+    "pl": "Cieszę się, że znalazłaś w Sun Haven szczęście."
+  },
+  "RNPC.Lynn.Cycle17.O2b": {
+    "en": "8076bf8d",
+    "pl": "Nie chcesz czasem czegoś więcej?"
+  },
+  "RNPC.Lynn.Cycle17.R1": {
+    "en": "b4239908",
+    "pl": "Tak myślisz, XX? Odkąd mieszkam w Sun Haven, naprawdę dużo się nauczyłam. Miło, że doceniają to dwie z najważniejszych dla mnie osób."
+  },
+  "RNPC.Lynn.Cycle17.R1a": {
+    "en": "8a6095ca",
+    "pl": "Ooo, o tym to wolę nie myśleć! Mama i babcia są w swojej pracy tak wspaniałe, że nie chcę nawet myśleć, jak daleko mi do nich![]Będę szła naprzód dzień po dniu i nie będę patrzeć, ile mi brakuje! Solon to świetny nauczyciel, wiem, że kiedyś tam dojdę."
+  },
+  "RNPC.Lynn.Cycle17.R1b": {
+    "en": "90aaf7a1",
+    "pl": "Ooo, o tym to wolę nie myśleć! Solon to chyba najzdolniejszy kowal, jakiego w życiu spotkałam! No ale to on mnie <i>uczy</i>.[]Może to nieuniknione, że kiedyś go prześcignę. Uczeń przerasta mistrza, prawda? Solon to świetny nauczyciel, więc wiem, że kiedyś tam dojdę."
+  },
+  "RNPC.Lynn.Cycle17.R2": {
+    "en": "432a9572",
+    "pl": "To takie urocze, ale też tak myślę! Gdy o tym myślę, to Solon bardzo pomógł mi się tu odnaleźć, kiedy przyjechałam do Sun Haven.[]Wtedy tego nie dostrzegałam, ale chyba naprawdę chciał mi pomóc. Mam takie szczęście, że trafiłam tu na tylu wspaniałych ludzi!"
+  },
+  "RNPC.Lynn.Cycle17.R2a": {
+    "en": "fc80a797",
+    "pl": "Znalazłam coś więcej niż szczęście. Znalazłam resztę swojego życia! Nigdy nie chciałam zbyt wiele, ale życie z tobą i praca z Solonem to i tak więcej, niż mi trzeba."
+  },
+  "RNPC.Lynn.Cycle17.R2b": {
+    "en": "e82503ff",
+    "pl": "Więcej? Przecież mam wszystko, czego chcę i czego mogłabym potrzebować, XX. A <i>ty</i> chcesz czasem czegoś więcej? Myślałam, że jest ci tak dobrze jak mnie, ale może się mylę...?"
+  },
+  "RNPC.Lynn.Cycle18.D": {
+    "en": "917bb56c",
+    "pl": "Dostałam niedawno list od mamy. Nie może uwierzyć, że mam ślub z kimś tak niesamowitym jak ty!"
+  },
+  "RNPC.Lynn.Cycle18.O1": {
+    "en": "e47d7e92",
+    "pl": "Co w naszym ślubie takiego niewiarygodnego?"
+  },
+  "RNPC.Lynn.Cycle18.O1a": {
+    "en": "bbe738e0",
+    "pl": "Cieszę się, że mam jej aprobatę."
+  },
+  "RNPC.Lynn.Cycle18.O1b": {
+    "en": "53dca47a",
+    "pl": "Twoja mama chyba lubi oceniać ludzi."
+  },
+  "RNPC.Lynn.Cycle18.O2": {
+    "en": "3a009b8a",
+    "pl": "A właściwie co słychać u ciebie w domu?"
+  },
+  "RNPC.Lynn.Cycle18.O2a": {
+    "en": "7472163d",
+    "pl": "Ile trwa podróż do twojej wioski?"
+  },
+  "RNPC.Lynn.Cycle18.O2b": {
+    "en": "e75a13b1",
+    "pl": "Warto by ich wszystkich odwiedzić."
+  },
+  "RNPC.Lynn.Cycle18.R1": {
+    "en": "25afc105",
+    "pl": "Nigdy ci o tym nie mówiłam, ale gdy zaczęło się między nami robić poważnie, napisałam o tobie do mamy. Na początku chyba nie była zachwycona.[]...Ale gdy usłyszała więcej o tych wszystkich niesamowitych rzeczach, które robisz, zupełnie zmieniła zdanie. Tak bym chciała, żebyście kiedyś się spotkali."
+  },
+  "RNPC.Lynn.Cycle18.R1a": {
+    "en": "311d808b",
+    "pl": "Bywa trochę staroświecka, ale zawsze chce dobrze. Wie, że praca na roli jest ważna i potrzebna, ale zawsze widziała mnie u boku kogoś \"godnego\".[]Zdaje się, że według niej jesteś aż nadto godną osobą, XX!"
+  },
+  "RNPC.Lynn.Cycle18.R1b": {
+    "en": "55a61c74",
+    "pl": "Tak, bywa... naprawdę staroświecka. Ale chce dobrze. Mam nadzieję, że nie masz jej za surową."
+  },
+  "RNPC.Lynn.Cycle18.R2": {
+    "en": "47d6dca0",
+    "pl": "Och, wszyscy świetnie sobie radzą! Każdy pisze, że za mną tęskni, ale to nic. W końcu nigdy nie są tak bardzo daleko."
+  },
+  "RNPC.Lynn.Cycle18.R2a": {
+    "en": "71c83383",
+    "pl": "Jakieś dwa dni pociągiem, ale tylko dlatego, że cały dzień idzie się ze Stacji Wschodniej na Stację Górską.[]Tych dwóch stacji nie łączą jeszcze tory, ale kiedyś połączą. Wtedy z Sun Haven do mojej wioski dojedzie się jednym pociągiem![]Będziemy mogli jeździć tam ciągle, a mama wreszcie zobaczy, czemu wybrałam właśnie ciebie, cokolwiek sobie myśli!"
+  },
+  "RNPC.Lynn.Cycle18.R2b": {
+    "en": "f8638866",
+    "pl": "Cudowny pomysł, ale nigdy nie pojechałabym tam bez ciebie! Tylko że teraz mamy na to trochę za dużo pracy.[]To zaledwie dwa dni drogi pociągiem, ale tory kończą się na Stacji Wschodniej i dalej trzeba iść pieszo na Stację Górską, a stamtąd do mojej wioski.[]Kiedyś jednak tory się połączą i z Sun Haven dojedzie się prosto do mojej wioski![]Będziemy mogli jeździć tam ciągle, a mama wreszcie zobaczy, czemu wybrałam właśnie ciebie, cokolwiek sobie myśli!"
+  },
+  "RNPC.Lynn.Cycle19.D": {
+    "en": "5f0ce9bc",
+    "pl": "XX, kochanie. Uwierzysz, o co zapytał mnie Solon? Zapytał, kiedy będziemy mieć <i>dziecko</i>! Nie wiedziałam, co powiedzieć, bo... nie wiem, co ty czujesz. Ja <i>chyba</i> jestem gotowa, ale nie chcę na ciebie naciskać..."
+  },
+  "RNPC.Lynn.Cycle19.R1": {
+    "en": "0174b795",
+    "pl": "Naprawdę tak myślisz, XX? No, jeśli tak, to jestem gotowa na ten krok razem z tobą. Myślę, że powinniśmy to zrobić!"
+  },
+  "RNPC.Lynn.Cycle19.R2": {
+    "en": "c5254d72",
+    "pl": "Nic nie szkodzi, XX. Nie dla dzieci wzięłam z tobą ślub. Cieszy mnie to, co cieszy ciebie, słowo."
+  },
+  "RNPC.Lynn.CycleP10.D": {
+    "en": "8a3508af",
+    "pl": "Solon kazał mi zrobić parę bardzo misternych pancernych rękawic! To precyzyjna robota, więc bardzo się staram niczego nie zepsuć."
+  },
+  "RNPC.Lynn.CycleP10.O1": {
+    "en": "6b4b53a7",
+    "pl": "\"Pancerne rękawice\" to te od zbroi, prawda?"
+  },
+  "RNPC.Lynn.CycleP10.O1a": {
+    "en": "3d3c0c4b",
+    "pl": "Na pewno świetnie sobie poradzisz."
+  },
+  "RNPC.Lynn.CycleP10.O1b": {
+    "en": "6faf19b1",
+    "pl": "Po prostu daj z siebie wszystko. Jak zepsujesz, to zepsujesz."
+  },
+  "RNPC.Lynn.CycleP10.O2": {
+    "en": "87e6422a",
+    "pl": "Czemu Solon dał ci tak trudne zadanie?"
+  },
+  "RNPC.Lynn.CycleP10.O2a": {
+    "en": "ec24efc2",
+    "pl": "Jeśli się nie uspokoisz, to ci się nie uda."
+  },
+  "RNPC.Lynn.CycleP10.O2b": {
+    "en": "0fbb8c1b",
+    "pl": "Powiedz Solonowi szczerze, że masz z tym kłopot."
+  },
+  "RNPC.Lynn.CycleP10.R1": {
+    "en": "aa712261",
+    "pl": "Zgadza się. Nosi się je na dłoniach, więc muszę zrobić wszystkie te małe kawałki na palce, a wymiary dłoni muszą być bardzo dokładne.[]Robię się nerwowa na samą myśl, ale chcę dać z siebie wszystko."
+  },
+  "RNPC.Lynn.CycleP10.R1a": {
+    "en": "32b04e9d",
+    "pl": "Dziękuję za wiarę we mnie, XX. Bardzo się boję, że Solonowi się nie spodoba, ale i tak naprawdę chcę spełnić jego oczekiwania.[]W pewnym sensie czuję przez to... dreszczyk emocji."
+  },
+  "RNPC.Lynn.CycleP10.R1b": {
+    "en": "cf6c35d6",
+    "pl": "Podoba mi się twoje podejście, XX. Bardzo się boję, że Solonowi się nie spodoba, ale i tak naprawdę chcę spełnić jego oczekiwania.[]W pewnym sensie czuję przez to... dreszczyk emocji."
+  },
+  "RNPC.Lynn.CycleP10.R2": {
+    "en": "3ef9e32e",
+    "pl": "Solon mówi, że widzi we mnie duży talent, i bardzo mnie to cieszy. Ale myślę też, że mnie sprawdza, a co, jeśli mi się nie uda?! Och, XX, aż boję się o tym myśleć!"
+  },
+  "RNPC.Lynn.CycleP10.R2a": {
+    "en": "29298b0b",
+    "pl": "Wiem! I właśnie przez to nie mogę się uspokoić! Powinnam po prostu powiedzieć Solonowi, że nie jestem na to gotowa. Pewnie się zawiedzie..."
+  },
+  "RNPC.Lynn.CycleP10.R2b": {
+    "en": "f3f3962f",
+    "pl": "N-naprawdę myślisz, że powinnam? W końcu to mój nauczyciel. Może zrozumie, a może nawet mi pomoże. Hmm, trochę się boję, ale chyba masz rację, XX![]A przynajmniej mam taką nadzieję..."
+  },
+  "RNPC.Lynn.CycleP11.D": {
+    "en": "bcc3d3e3",
+    "pl": "Hej, XX. Znasz już wszystko, co sprzedajemy w kuźni?"
+  },
+  "RNPC.Lynn.CycleP11.O1": {
+    "en": "e1c6484a",
+    "pl": "Czym życie w Sun Haven różni się od tego w twoich stronach?"
+  },
+  "RNPC.Lynn.CycleP11.O1a": {
+    "en": "d04a7527",
+    "pl": "To chyba bardzo zżyta społeczność."
+  },
+  "RNPC.Lynn.CycleP11.O1b": {
+    "en": "83ebabfb",
+    "pl": "Brzmi okropnie. Pewnie cieszysz się, że jesteś w Sun Haven."
+  },
+  "RNPC.Lynn.CycleP11.O2": {
+    "en": "5b7c6615",
+    "pl": "Chyba przyzwyczajasz się już do Sun Haven."
+  },
+  "RNPC.Lynn.CycleP11.O2a": {
+    "en": "f1b729d7",
+    "pl": "Sun Haven jest lepsze, odkąd tu jesteś."
+  },
+  "RNPC.Lynn.CycleP11.O2b": {
+    "en": "5efd7671",
+    "pl": "Świetnie sobie poradzisz, Lynn."
+  },
+  "RNPC.Lynn.CycleP11.R1": {
+    "en": "f7c4cef1",
+    "pl": "Och, to świetne pytanie. No więc na początek: dla ciebie Sun Haven to pewnie dość małe miasteczko, ale od mojej wioski jest o wiele większe![]Najdziwniejsze w Sun Haven jest to, że robię rzeczy, które potem sprzedajemy. Robimy ich tyle każdego dnia![]Nasza wioska jest tak mała, że kowale robią wszystko tylko na potrzeby mieszkańców."
+  },
+  "RNPC.Lynn.CycleP11.R1a": {
+    "en": "1dff3f6f",
+    "pl": "Chyba tak, co? Nasi kowale dorabiają sobie na naprawach i wymianie części, ale zwykle w naszej małej wiosce wszyscy dzielą się tym, co zrobią.[]To bardzo urokliwe, a Sun Haven jest zupełnie inne. Ale to nie znaczy, że mi się tu nie podoba! W Sun Haven jest tylu ludzi i tyle rzeczy, że to też jest na swój sposób miłe."
+  },
+  "RNPC.Lynn.CycleP11.R1b": {
+    "en": "eac7cf86",
+    "pl": "Myślisz, że mój dom brzmi okropnie? Przykro mi, że tak uważasz, ale chyba rozumiem, skąd to się bierze. W końcu to dwa zupełnie różne miejsca..."
+  },
+  "RNPC.Lynn.CycleP11.R2": {
+    "en": "ef9573d3",
+    "pl": "Och, naprawdę? Będę szczera: na początku wcale nie byłam pewna, czy kiedykolwiek mi się tu spodoba. Ale z każdym dniem coraz bardziej czuję, że tu pasuję!"
+  },
+  "RNPC.Lynn.CycleP11.R2a": {
+    "en": "a66fed5c",
+    "pl": "To znaczy, że nawet taka mała ja coś zmienia? To bardzo miłe z twojej strony, XX.[]Niczego nie pragnę bardziej, niż oddać cześć mojemu kowalskiemu dziedzictwu i opanować wszystkie trudne techniki, których może mnie nauczyć Solon!"
+  },
+  "RNPC.Lynn.CycleP11.R2b": {
+    "en": "1ba975e1",
+    "pl": "Dziękuję, XX. Naprawdę zaczynam w to wierzyć.[]Niczego nie pragnę bardziej, niż oddać cześć mojemu kowalskiemu dziedzictwu i opanować wszystkie trudne techniki, których może mnie nauczyć Solon!"
+  },
+  "RNPC.Lynn.CycleP12.D": {
+    "en": "3aeff14b",
+    "pl": "Rodzina przysłała mi paczkę domowych miodowników mojej mamy. Miałam się nimi ze wszystkimi podzielić, ale... jakoś tak zjadłam całe pudełko. Były po prostu takie dobre!"
+  },
+  "RNPC.Lynn.CycleP12.O1": {
+    "en": "846e3d5e",
+    "pl": "Całe pudełko ciast?!"
+  },
+  "RNPC.Lynn.CycleP12.O1a": {
+    "en": "dca72b48",
+    "pl": "Myślisz o powrocie do domu?"
+  },
+  "RNPC.Lynn.CycleP12.O1b": {
+    "en": "12bf9af8",
+    "pl": "U mamy wszystko smakuje lepiej."
+  },
+  "RNPC.Lynn.CycleP12.O2": {
+    "en": "e0c6f155",
+    "pl": "Czyli twoja mama jest piekarką? Nie kowalką?"
+  },
+  "RNPC.Lynn.CycleP12.O2a": {
+    "en": "9a4df293",
+    "pl": "Na pewno nie chce, by mu tak przeszkadzać."
+  },
+  "RNPC.Lynn.CycleP12.O2b": {
+    "en": "f1653e33",
+    "pl": "Jego mina będzie bezcenna!"
+  },
+  "RNPC.Lynn.CycleP12.R1": {
+    "en": "2e97d4b5",
+    "pl": "To nie było specjalnie!! Po prostu uświadomiłam sobie, jak bardzo tęsknię za rodziną. Nawet jeśli Liam piecze dwa razy lepiej niż moja mama, to w tych ciastkach czułam jej miłość."
+  },
+  "RNPC.Lynn.CycleP12.R1a": {
+    "en": "0edab442",
+    "pl": "Nie, czasem za nim tęsknię, ale na razie skupiam się na Sun Haven.[]Może kiedyś wrócę do domu, ale dopiero gdy zostanę mistrzynią kowalstwa!"
+  },
+  "RNPC.Lynn.CycleP12.R1b": {
+    "en": "bda18ca8",
+    "pl": "Prawda? Teraz strasznie żałuję, że zjadłam je wszystkie sama!! Obiecuję, że następnym razem spróbujesz ich przed wszystkimi innymi! No, w każdym razie zaraz po mnie!"
+  },
+  "RNPC.Lynn.CycleP12.R2": {
+    "en": "d01de18b",
+    "pl": "No, mama piecze. Ale nie jest \"piekarką\" jak Liam. Mam kuzyna, który całkiem nieźle piecze, ale przeprowadził się do większej wioski.[]Gdy zostanę mistrzynią kowalstwa, chcę tam pojechać i zrobić mu niespodziankę! Nigdy by się nie spodziewał, że mała, cicha Lynn zrobi coś takiego!"
+  },
+  "RNPC.Lynn.CycleP12.R2a": {
+    "en": "867c22c2",
+    "pl": "W dzieciństwie byliśmy naprawdę blisko. Wiem, że ucieszyłby się na mój widok, więc chyba nie wiesz, o czym mówisz!"
+  },
+  "RNPC.Lynn.CycleP12.R2b": {
+    "en": "e28042d1",
+    "pl": "I to jak! On chyba nawet nie wie, że wyjechałam z wioski. Wpaść do jego piekarni i popisać się mistrzowskim kowalstwem? Założę się, że zemdleje z wrażenia!"
+  },
+  "RNPC.Lynn.CycleP13.D": {
+    "en": "b5158d80",
+    "pl": "Catherine jest świetną sąsiadką i bardzo miło mieszkać tak blisko pracy. A twoja farma jest tak daleko, nie czujesz się tam czasem samotnie?"
+  },
+  "RNPC.Lynn.CycleP13.O1": {
+    "en": "9aba0753",
+    "pl": "Zwykle mam pełne ręce roboty."
+  },
+  "RNPC.Lynn.CycleP13.O1a": {
+    "en": "9f49782c",
+    "pl": "Ty też ciągle ciężko pracujesz."
+  },
+  "RNPC.Lynn.CycleP13.O1b": {
+    "en": "35ecc7df",
+    "pl": "Hej, to ja mam błogosławieństwo, a nie ty."
+  },
+  "RNPC.Lynn.CycleP13.O2": {
+    "en": "dc83d5c3",
+    "pl": "Przy tak dobrych przyjaciołach trudno o samotność."
+  },
+  "RNPC.Lynn.CycleP13.O2a": {
+    "en": "1924183f",
+    "pl": "Świetnie ci idzie, Lynn. Wszyscy się cieszą, że tu jesteś."
+  },
+  "RNPC.Lynn.CycleP13.O2b": {
+    "en": "4b9c3651",
+    "pl": "Wyjdź czasem trochę ze swojej skorupy."
+  },
+  "RNPC.Lynn.CycleP13.R1": {
+    "en": "b0563293",
+    "pl": "To prawda. Ciągle gdzieś biegasz. Nie wiem, skąd masz tyle energii!"
+  },
+  "RNPC.Lynn.CycleP13.R1a": {
+    "en": "d55d959e",
+    "pl": "Naprawdę to widzisz? Solon ciągle mi mówi, żebym zwolniła, ale moja mama goniła nas do roboty bez litości! Czasem po prostu nie umiem zwolnić!"
+  },
+  "RNPC.Lynn.CycleP13.R1b": {
+    "en": "9a35dcc9",
+    "pl": "Może i nie mam błogosławieństwa tak jak ty, ale to było chyba trochę niegrzeczne..."
+  },
+  "RNPC.Lynn.CycleP13.R2": {
+    "en": "eba83e45",
+    "pl": "To bardzo miłe, co mówisz. Pewnie znasz już w miasteczku prawie wszystkich. Ja wciąż jestem trochę nieśmiała, nawet po takim czasie."
+  },
+  "RNPC.Lynn.CycleP13.R2a": {
+    "en": "bbaa9898",
+    "pl": "Masz rację, XX. Powinnam częściej wychodzić ze swojej skorupy i między ludzi! Dziękuję, że dodajesz mi pewności siebie."
+  },
+  "RNPC.Lynn.CycleP13.R2b": {
+    "en": "d8147462",
+    "pl": "Tak, powinnam częściej wychodzić i zobaczyć, co jeszcze Sun Haven ma do zaoferowania. Kitty ciągle mnie prosi, żebym zajrzała do jej sklepu zoologicznego!"
+  },
+  "RNPC.Lynn.CycleP14.D": {
+    "en": "40456897",
+    "pl": "Gdy Solon ciężko pracuje, to <i>naprawdę</i> ciężko! Niedawno tak grzmocił w napierśnik, że kowadło prawie pękło mu na pół!"
+  },
+  "RNPC.Lynn.CycleP14.O1": {
+    "en": "208fdfb4",
+    "pl": "Pod koniec dnia musi ci dzwonić w uszach."
+  },
+  "RNPC.Lynn.CycleP14.O1a": {
+    "en": "eae680de",
+    "pl": "Spróbuj może jakichś zatyczek do uszu."
+  },
+  "RNPC.Lynn.CycleP14.O1b": {
+    "en": "813cac8e",
+    "pl": "Głowa boli od samego myślenia o tym."
+  },
+  "RNPC.Lynn.CycleP14.O2": {
+    "en": "30716e06",
+    "pl": "Nie masz czasem ochoty poszukać nowej pracy?"
+  },
+  "RNPC.Lynn.CycleP14.O2a": {
+    "en": "241d1ab9",
+    "pl": "Raz-dwa prześcigniesz Solona!"
+  },
+  "RNPC.Lynn.CycleP14.O2b": {
+    "en": "d7e38fc9",
+    "pl": "Uczeń nigdy nie prześcignie mistrza."
+  },
+  "RNPC.Lynn.CycleP14.R1": {
+    "en": "35d2ca4e",
+    "pl": "To prawda! Nikt jakoś nie myśli o tym, jak głośno jest w kuźni! Na szczęście Solon ma zwykle dość towaru, więc zajmuje się tylko sprzedażą.[]Ale gdy już stanie przy kowadle... w głowie dzwoni mi całymi dniami!"
+  },
+  "RNPC.Lynn.CycleP14.R1a": {
+    "en": "ad0df8a0",
+    "pl": "Hmm. Zatkać czymś uszy? To może nie jest zły pomysł, XX. Muszę się kiedyś za czymś rozejrzeć!"
+  },
+  "RNPC.Lynn.CycleP14.R1b": {
+    "en": "d5c40b5c",
+    "pl": "No to następnym razem, gdy będziesz padać z nóg po ciężkim dniu, podziękuj losowi, że nie musisz słuchać młota Solona!"
+  },
+  "RNPC.Lynn.CycleP14.R2": {
+    "en": "67a3c589",
+    "pl": "Jasne, że nie! Właściwie to Solon jest dla mnie ogromnym wzorem. Uderzyć w metal tak, że pęka kowadło! A to nie tylko kwestia siły, wiesz?[]Solon pracuje całe dnie, dzień w dzień, i wciąż się doskonali. Gdybym była choć w jednej dziesiątej taką kowalką jak on, byłabym z siebie bardzo dumna."
+  },
+  "RNPC.Lynn.CycleP14.R2a": {
+    "en": "1303c01d",
+    "pl": "Właśnie to chcę robić, bez względu na wszystko! Nieważne, ilu uderzeń młota muszę przy tym wysłuchać!"
+  },
+  "RNPC.Lynn.CycleP14.R2b": {
+    "en": "aa671c8c",
+    "pl": "Wybacz, XX, ale nigdy nie słyszałam czegoś równie niedorzecznego."
+  },
+  "RNPC.Lynn.CycleP15.D": {
+    "en": "5129916a",
+    "pl": "Tylko mi się zdaje, czy nasza wspólna podróż pociągiem była dopiero wczoraj? Nie mów, że tylko mi!"
+  },
+  "RNPC.Lynn.CycleP15.O1": {
+    "en": "a08913e7",
+    "pl": "Strasznie szybko minął ten czas."
+  },
+  "RNPC.Lynn.CycleP15.O1a": {
+    "en": "7d7320e2",
+    "pl": "Kiedyś stąd wyjadę."
+  },
+  "RNPC.Lynn.CycleP15.O1b": {
+    "en": "dce3c792",
+    "pl": "Nigdzie się nie wybieram."
+  },
+  "RNPC.Lynn.CycleP15.O2": {
+    "en": "f7af3e0c",
+    "pl": "Chyba sporo w nas dojrzało."
+  },
+  "RNPC.Lynn.CycleP15.O2a": {
+    "en": "79fd14fe",
+    "pl": "Od tamtej pory stałaś się silniejsza."
+  },
+  "RNPC.Lynn.CycleP15.O2b": {
+    "en": "8d136c8b",
+    "pl": "Od tamtej pory mam w sobie więcej siły."
+  },
+  "RNPC.Lynn.CycleP15.R1": {
+    "en": "fc2e6696",
+    "pl": "XX... myślisz, że jednak tu zostaniesz? A może jesteś tu tylko przejazdem, jak każdy podróżny?"
+  },
+  "RNPC.Lynn.CycleP15.R1a": {
+    "en": "03f11ffa",
+    "pl": "Och... no, to twój wybór. Myślałam, że będziemy się tu przyjaźnić trochę dłużej, ale rób to, co dla ciebie najlepsze."
+  },
+  "RNPC.Lynn.CycleP15.R1b": {
+    "en": "91e45b3e",
+    "pl": "Och, hura! Heh, może to głupie, ale nie znoszę myśli, że mogłoby cię tu nie być. Nasza przyjaźń to pierwsza, jaką tu zawarłam, i... no, jest dla mnie wyjątkowa."
+  },
+  "RNPC.Lynn.CycleP15.R2": {
+    "en": "3cf98ffe",
+    "pl": "Och, też tak uważam! XX, to była prawdziwa przygoda. Wiem, że już to mówiłam, ale naprawdę się cieszę, że zaczęła się dla nas razem!"
+  },
+  "RNPC.Lynn.CycleP15.R2a": {
+    "en": "aa617cb2",
+    "pl": "Dziękuję, że to mówisz, XX. Nie chcę się chwalić, ale masz rację! Praca z Solonem naprawdę ukształtowała mnie jako kowalkę.[]Szczerze mówiąc, tylko mu tego nie powtarzaj, na początku myślałam, że <i>znienawidzę</i> Solona za to, jak ostro uczy. A teraz dzięki niemu jestem już prawie u celu."
+  },
+  "RNPC.Lynn.CycleP15.R2b": {
+    "en": "3acdaa65",
+    "pl": "O tak, zdecydowanie! Nie chcę się chwalić, ale czuję, że ja też. Praca z Solonem naprawdę ukształtowała mnie jako kowalkę.[]Szczerze mówiąc, tylko mu tego nie powtarzaj, na początku myślałam, że <i>znienawidzę</i> Solona za to, jak ostro uczy. A teraz dzięki niemu jestem już prawie u celu."
+  },
+  "RNPC.Lynn.Dating.Accept": {
+    "en": "0c5084b2",
+    "pl": "N-naprawdę? My, na randki? Bardzo... bardzo bym chciała, XX. Będę twoją dziewczyną."
+  },
+  "RNPC.Lynn.Dating.Decline": {
+    "en": "d7003bae",
+    "pl": "O rany, nie za śmiałe to pytanie? Może najpierw lepiej się poznajmy?[]<i>(Lynn zgodzi się z tobą chodzić, gdy zdobędziesz u niej 10 serc!)</i>"
+  },
+  "RNPC.Lynn.DeclineProposal.00": {
+    "en": "f0514dda",
+    "pl": "Och... rety! Bardzo przepraszam, XX, ale chyba nie jestem jeszcze na to gotowa. Powinniśmy się najpierw lepiej poznać, prawda?"
+  },
+  "RNPC.Lynn.DeclineProposal.01": {
+    "en": "968ddacb",
+    "pl": "Hehe, chcesz wziąć ze mną ślub jeszcze raz?? To słodkie, kochanie, ale to chyba tak nie działa."
+  },
+  "RNPC.Lynn.DeclineProposal.02": {
+    "en": "7d1bf7dc",
+    "pl": "Czy to ma być żart? Mam nadzieję, bo przecież masz już z kimś ślub..."
+  },
+  "RNPC.Lynn.GR.Birthday.00": {
+    "en": "81c9d3f7",
+    "pl": "Och. To... nie jest to, na co dziś liczyłam. Przepraszam, XX. Po prostu mam urodziny i myślałam, że to będzie coś... bardziej wyjątkowego?"
+  },
+  "RNPC.Lynn.GR.Birthday.01": {
+    "en": "1a31ca71",
+    "pl": "Dziękuję, XX. Nie o takim prezencie marzyłam, ale cieszę się, że pamiętasz o moich urodzinach."
+  },
+  "RNPC.Lynn.GR.Birthday.02": {
+    "en": "e7661b2d",
+    "pl": "Rety, skąd wiesz, że mam dziś urodziny, XX? Właśnie tego chciałam!"
+  },
+  "RNPC.Lynn.GR.Birthday.03": {
+    "en": "5f6d293d",
+    "pl": "Och, na moje urodziny? XX, to takie cudowne. Mam wielkie szczęście, że jesteś dla mnie tak dobrą osobą... Ciekawe, czy naprawdę na to zasługuję? Bardzo ci dziękuję!"
+  },
+  "RNPC.Lynn.GR.Dislike.00": {
+    "en": "77d38758",
+    "pl": "Wybacz, jeśli to niegrzeczne, ale czemu akurat ITEM?"
+  },
+  "RNPC.Lynn.GR.Good.00": {
+    "en": "a7749288",
+    "pl": "Och, dziękuję za prezent. ITEM... Nie spodziewałam się tego. Dziękuję, XX."
+  },
+  "RNPC.Lynn.GR.Like.00": {
+    "en": "8bedb5f5",
+    "pl": "Rety, ITEM? Nie wierzę, że to dla mnie! Dziękuję, XX!"
+  },
+  "RNPC.Lynn.GR.Love.00": {
+    "en": "aa57ed3c",
+    "pl": "ITEM! Tak dobrze mnie znasz! Mam szczęście, że cię mam, XX."
+  },
+  "RNPC.Lynn.GR.Unique.00": {
+    "en": "38dc522f",
+    "pl": "Czy to... gulasz wołowy? Pachnie zupełnie jak u mamy... i to dla mnie? Bardzo ci dziękuję, XX. Mam nadzieję, że wiesz, jak bardzo go uwielbiam."
+  },
+  "RNPC.Lynn.GR.Unique.01": {
+    "en": "5e1272b8",
+    "pl": "Czy to... zupa grzybowa? Pachnie zupełnie jak u mamy... i to dla mnie? Bardzo ci dziękuję, XX. Mam nadzieję, że wiesz, jak bardzo ją uwielbiam."
+  },
+  "RNPC.Lynn.GR.Unique.02": {
+    "en": "9dc5b40a",
+    "pl": "N-nigdy nie widziałam czegoś tak pięknego, XX. Czy to sunit? Nie mogę się doczekać, aż spróbuję z nim popracować... dziękuję!"
+  },
+  "RNPC.Lynn.GR.Unique.03": {
+    "en": "a2da653b",
+    "pl": "Co to JEST, XX? To... to jest absolutnie piękne. ...Glorit? Muszę spróbować z nim popracować. Dziękuję, XX."
+  },
+  "RNPC.Lynn.GR.Unique.04": {
+    "en": "66f21379",
+    "pl": "Och, dziękuję. Przyda mi się do ćwiczeń!"
+  },
+  "RNPC.Lynn.GR.Unique.05": {
+    "en": "42e55c32",
+    "pl": "O? Jabłko? W domu, we Wschodnim Regionie, jadłam je bez przerwy... dziękuję, XX."
+  },
+  "RNPC.Lynn.GR.Unique.06": {
+    "en": "fb06d7db",
+    "pl": "Ta jagoda jest z lasu? Masz prawdziwy talent do zbierania, XX."
+  },
+  "RNPC.Lynn.GR.Unique.07": {
+    "en": "da5cf943",
+    "pl": "Dziękuję! Dobrze wykorzystam ten węgiel w kuźni, obiecuję."
+  },
+  "RNPC.Lynn.GR.Unique.08": {
+    "en": "6b9a88dd",
+    "pl": "Rety... to liść z pokonanego potwora, XX? Mam nadzieję, że na siebie uważasz."
+  },
+  "RNPC.Lynn.GR.Unique.09": {
+    "en": "e02ae2ab",
+    "pl": "Solon zwykle nie pali w piecu drewnem, ale na pewno nie odmówi. Dziękuję, XX."
+  },
+  "RNPC.Lynn.GR.Unique.10": {
+    "en": "4bf85aa5",
+    "pl": "Ten grzyb jest pewnie prosto z lasu, prawda? Dziękuję!"
+  },
+  "RNPC.Lynn.GR.Unique.11": {
+    "en": "bf4b6578",
+    "pl": "Och... kamień. W kamieniołomie mamy ich pełno, ale dziękuję za pamięć..."
+  },
+  "RNPC.Lynn.GR.Unique.12": {
+    "en": "02354086",
+    "pl": "Nie wiem, co mogłabym zrobić z deską, ale może coś wymyślę? Yyy... dziękuję."
+  },
+  "RNPC.Lynn.GR.Unique.13": {
+    "en": "5a96d8c5",
+    "pl": "Hej, to z twojej farmy? Dziękuję, że się ze mną dzielisz?"
+  },
+  "RNPC.Lynn.GR.Unique.14": {
+    "en": "39ca78cc",
+    "pl": "O, nasiona? Dziękuję, ale może lepiej je zachowaj? To w końcu ty masz farmę..."
+  },
+  "RNPC.Lynn.GR.Unique.15": {
+    "en": "855dd7d5",
+    "pl": "Mama ciągle dodawała zielony korzeń do swoich potraw. Może też powinnam spróbować? Hm, dziękuję, XX."
+  },
+  "RNPC.Lynn.GR.Unique.16": {
+    "en": "9f381eda",
+    "pl": "Ooch... yyy... Śmierdzący nawóz... raczej mi się nie przyda... ale dziękuję? Chyba?"
+  },
+  "RNPC.Lynn.GR.Unique.17": {
+    "en": "5fb18f2a",
+    "pl": "C-czy w Sun Haven jest taki zwyczaj, że zwraca się obrączkę? Coś mi mówi, że nie..."
+  },
+  "RNPC.Lynn.GR.Unique.18": {
+    "en": "2857dc25",
+    "pl": "Nie... to miało być dla ciebie, XX. Nie chcesz tego?"
+  },
+  "RNPC.Lynn.GR.Unique.19": {
+    "en": "b79ddb16",
+    "pl": "Och... nie podoba ci się moja płyta, prawda? Rozumiem..."
+  },
+  "RNPC.Lynn.GR.Unique.20": {
+    "en": "f7e2de35",
+    "pl": "Hm? Jaki dziwny kamień. Jest z kopal... OOSH'A WIXLIASHA! O'AJ'LOZA, O'AJ'LOZA, <color=#880808>O'AJ'LOZZZAAAAAA</color>!!!! RAAAA!![]...Nie! P-proszę!! Proszę, niech to się skończy! Proszę... Co? Nie! Nie, nic mi nie jest! Czekaj, tylko... pozwól mi zatrzymać ten kamień. Potrzebuję go, dobrze? Ja... ja MUSZĘ go mieć. Po prostu... zapomnij o tym. Wszystko w porządku!! Obiecuję!"
+  },
+  "RNPC.Lynn.GR.Unique.21": {
+    "en": "e0d9cbea",
+    "pl": "Babcia co niedzielę piekła cukrowe ciasto... Przepraszam, XX. Gdy na nie patrzę, od razu tęsknię za domem..."
+  },
+  "RNPC.Lynn.GR.Unique.22": {
+    "en": "7e41d24c",
+    "pl": "Ciasto czekoladowe to ulubiony wypiek mojego dziadka. O nie, teraz tęsknię za domem... Ale dziękuję za ciasto..."
+  },
+  "RNPC.Lynn.GR.Unique.23": {
+    "en": "9a900984",
+    "pl": "Czekoladowe babeczki to ulubiony wypiek mojego dziadka. O nie, teraz tęsknię za domem... Ale dziękuję za babeczkę..."
+  },
+  "RNPC.Lynn.GR.Unique.24": {
+    "en": "f4be3ca0",
+    "pl": "O-och. Co za niesamowite kowadło! Bardzo ci dziękuję, XX."
+  },
+  "RNPC.Lynn.GR.Unique.25": {
+    "en": "1f2f45d1",
+    "pl": "O, jeszcze jedno kowadło! Ich nigdy za wiele. Dziękuję."
+  },
+  "RNPC.Lynn.Likes": {
+    "en": "99d5b5d5",
+    "pl": "Kremowy wołowy gulasz, kremowa grzybowa zupa, śmietankowa woda gazowana, zapiekanka pod ciastem, gorąca czekolada, nadziewana zapiekanka, zapiekanka z jajkiem, bukiet czerwonych róż, bukiet niebieskich róż, sztabka mithrilu, sztabka sunitu, gloritowa sztabka i sałatka z marynowanych warzyw"
+  },
+  "RNPC.Lynn.MLP": {
+    "en": "0eab2fa8",
+    "pl": "Co robi ta mikstura? Chyba nie chcesz mi pomóc jakąś miksturą kowalstwa, co, XX? To takie słodkie![]<i>Lynn wypija miksturę... i zapomina o wszystkim, co was łączyło!</i>[]Hm, wcale nie czuję, żebym była lepszą kowalką. O nie, chyba nie zadziałała! No trudno, dziękuję za dobre chęci, XX. Zawsze o mnie dbasz... wspaniale mieć tak dobrą przyjaźń."
+  },
+  "RNPC.Lynn.MLP.Married": {
+    "en": "8f640573",
+    "pl": "Co robi ta mikstura? Chyba nie chcesz mi pomóc jakąś miksturą kowalstwa, co, XX? To takie słodkie![]<i>Lynn wypija miksturę... i zapomina o całym waszym małżeństwie!</i>[]Hm, wcale nie czuję, żebym była lepszą kowalką. Ta mikstura chyba nie zadziałała. A co to za pierścionek mam na palcu? O nie, chyba nie zabrałam go przez pomyłkę z kuźni?!"
+  },
+  "RNPC.Lynn.OL.Dating1": {
+    "en": "2668ec0d",
+    "pl": "W Sun Haven naprawdę zaczynam się czuć jak w domu."
+  },
+  "RNPC.Lynn.OL.Dating2": {
+    "en": "dcea3552",
+    "pl": "O wiele łatwiej się tu żyje, odkąd mam kogoś, na kim naprawdę mogę polegać... Och, oczywiście mówię o tobie!"
+  },
+  "RNPC.Lynn.OL.Dating3": {
+    "en": "9eaca78a",
+    "pl": "Nie spodziewałam się, że znajdę kogoś takiego jak ty, XX."
+  },
+  "RNPC.Lynn.OL.Dating4": {
+    "en": "b1e8ed98",
+    "pl": "Kurczę, ale masz w sobie urok... OCH, czy ja to powiedziałam na głos??"
+  },
+  "RNPC.Lynn.OL.Dating5": {
+    "en": "590e848d",
+    "pl": "W mojej wiosce nikt nigdy mi się nie podobał. Masz w sobie coś wyjątkowego, XX."
+  },
+  "RNPC.Lynn.OL.Fall1": {
+    "en": "b4c77806",
+    "pl": "Strasznie bolą mnie ręce! Nie wiem, jak Solon cały dzień macha tym ciężkim młotem..."
+  },
+  "RNPC.Lynn.OL.Fall2": {
+    "en": "912cefbf",
+    "pl": "Jesienią w mojej wiosce liście też zmieniają barwy... ale jesień w Sun Haven ma w sobie piękno, którego nie umiem opisać..."
+  },
+  "RNPC.Lynn.OL.Fall3": {
+    "en": "f8729573",
+    "pl": "Ciekawe, czy Elios wciąż patrzy na mnie z góry... Coś w nim sprawia, że robię się trochę nerwowa."
+  },
+  "RNPC.Lynn.OL.Fall4": {
+    "en": "d8fb66cb",
+    "pl": "Chrzęst liści trochę mi przypomina dźwięk kutego metalu! No, w każdym razie odrobinkę."
+  },
+  "RNPC.Lynn.OL.Fall5": {
+    "en": "b01ab4da",
+    "pl": "Iik! Och, przepraszam. Ale mnie przez ciebie strach obleciał, XX."
+  },
+  "RNPC.Lynn.OL.MarriedFall1": {
+    "en": "4804c95c",
+    "pl": "Jakie jest twoje ulubione danie, XX? Chcę cię kiedyś zaskoczyć!"
+  },
+  "RNPC.Lynn.OL.MarriedFall2": {
+    "en": "2017deb5",
+    "pl": "Niedawno w pracy bez przerwy o tobie myślałam. Mam... nadzieję, że Solon nic nie zauważył. O nie, jaki wstyd!!"
+  },
+  "RNPC.Lynn.OL.MarriedFall3": {
+    "en": "6f0913c8",
+    "pl": "Ostatnio mam w pracy natchnienie. To chyba dzięki tobie, XX!"
+  },
+  "RNPC.Lynn.OL.MarriedFall4": {
+    "en": "f71f45dc",
+    "pl": "Mama chyba cię lubi, XX. A przynajmniej mam nadzieję. Za to babcia... ona jest trochę trudna..."
+  },
+  "RNPC.Lynn.OL.MarriedFall5": {
+    "en": "e6ab5d35",
+    "pl": "Powinniśmy kiedyś odwiedzić moją wioskę, XX. To tylko kawałek pociągiem!"
+  },
+  "RNPC.Lynn.OL.MarriedSpring1": {
+    "en": "d5085ee4",
+    "pl": "Nie myślałam, że tak wcześnie wezmę z kimś ślub. Cieszę się, że tak wyszło!"
+  },
+  "RNPC.Lynn.OL.MarriedSpring2": {
+    "en": "686e460f",
+    "pl": "Kocham cię, skarbie!"
+  },
+  "RNPC.Lynn.OL.MarriedSpring3": {
+    "en": "9ac6d0b7",
+    "pl": "Co wieczór poleruję obrączkę. O dobry metal trzeba dbać."
+  },
+  "RNPC.Lynn.OL.MarriedSpring4": {
+    "en": "30b6ee37",
+    "pl": "Myślałam, że małżeństwo będzie straszne, ale wcale nie jest. Nie z tobą, XX."
+  },
+  "RNPC.Lynn.OL.MarriedSpring5": {
+    "en": "7d644af3",
+    "pl": "Wiosna przychodzi i odchodzi, ale my zawsze będziemy mieć siebie, prawda, XX?"
+  },
+  "RNPC.Lynn.OL.MarriedSpring6": {
+    "en": "e8dd0ffe",
+    "pl": "Od naszego ślubu Solon ciągle żartuje ze mnie, że mam \"wiosnę miłości\"... Nic nie poradzę, że się rumienię!"
+  },
+  "RNPC.Lynn.OL.MarriedSummer1": {
+    "en": "fde48fe3",
+    "pl": "Och, XX! Serce wciąż trochę mi trzepocze na twój widok. Czy to normalne?"
+  },
+  "RNPC.Lynn.OL.MarriedSummer2": {
+    "en": "07d87b7f",
+    "pl": "Odkąd jestem z tobą, XX, o wiele śmielej poznaję nowych ludzi!"
+  },
+  "RNPC.Lynn.OL.MarriedSummer3": {
+    "en": "964d4652",
+    "pl": "Nie myślałam, że kiedyś się zakocham, XX! A ty? Czasem czuję się trochę... jakbym tylko kogoś udawała!"
+  },
+  "RNPC.Lynn.OL.MarriedSummer4": {
+    "en": "44fcf53e",
+    "pl": "Hej, XX. M-może wybierzemy się kiedyś na plażę? Tylko my?"
+  },
+  "RNPC.Lynn.OL.MarriedSummer5": {
+    "en": "7263fc28",
+    "pl": "Chcę ci wykuć coś naprawdę wyjątkowego, XX, ale nie mogę wymyślić co."
+  },
+  "RNPC.Lynn.OL.MarriedWinter1": {
+    "en": "5b3d48fa",
+    "pl": "Zimą w Sun Haven wszystko jest takie piękne. A najpiękniej jest z tobą, XX... hehe."
+  },
+  "RNPC.Lynn.OL.MarriedWinter2": {
+    "en": "61975646",
+    "pl": "Widziałam, że w piekarni mają świąteczne pieczywo. Och, musimy kiedyś razem spróbować, XX!"
+  },
+  "RNPC.Lynn.OL.MarriedWinter3": {
+    "en": "381eb99d",
+    "pl": "Obiecuję, że nigdy nie zostawię cię na mrozie."
+  },
+  "RNPC.Lynn.OL.MarriedWinter4": {
+    "en": "885862b4",
+    "pl": "Może kiedyś... będziemy mieć wspólny dom. Wtedy udekorujemy go na zimę!"
+  },
+  "RNPC.Lynn.OL.MarriedWinter5": {
+    "en": "a6fbb814",
+    "pl": "Zimą wciąż tęsknię za domem, ale gdy jesteś przy mnie... ta tęsknota nie boli już tak bardzo."
+  },
+  "RNPC.Lynn.OL.Platonic1": {
+    "en": "2be59213",
+    "pl": "Bardzo się cieszę z naszego spotkania w tamtym pociągu, XX. Naprawdę miło od samego początku mieć tu kogoś bliskiego."
+  },
+  "RNPC.Lynn.OL.Platonic2": {
+    "en": "a15bcfba",
+    "pl": "Zdarza ci się samodzielnie coś wykuć? Jeśli nie, to spróbuj. Na pewno świetnie ci pójdzie!"
+  },
+  "RNPC.Lynn.OL.Platonic3": {
+    "en": "77dbc7ca",
+    "pl": "Solon kazał mi wczoraj pracować za dwoje. Ramiona wciąż mnie bolą..."
+  },
+  "RNPC.Lynn.OL.Platonic4": {
+    "en": "1db7cfa7",
+    "pl": "Masz dużo siły od pracy na farmie, ale mnie też przybyło w pracy mięśni. Ciekawe, kto z nas jest silniejszy... Och, ale to nie wyzwanie!"
+  },
+  "RNPC.Lynn.OL.Platonic5": {
+    "en": "41d412b6",
+    "pl": "Ciekawe, czy Solon ma jakieś plany co do kuźni, gdy już odejdzie na emeryturę..."
+  },
+  "RNPC.Lynn.OL.Spring1": {
+    "en": "21a78b54",
+    "pl": "Wyglądam na zmartwioną? To tylko dlatego, że znalazłam w kieszeni sztabkę i nie pamiętam, do czego miała być... Solon da mi za to popalić."
+  },
+  "RNPC.Lynn.OL.Spring2": {
+    "en": "977f77ab",
+    "pl": "XX, ja... zapomniałam, o co chciałam zapytać. Nieważne, nie słuchaj mnie!"
+  },
+  "RNPC.Lynn.OL.Spring3": {
+    "en": "8c52a860",
+    "pl": "Cześć, Nathaniel... OCH! Bardzo przepraszam, XX! Coś mi się na chwilę pomieszało w głowie."
+  },
+  "RNPC.Lynn.OL.Spring4": {
+    "en": "9e22c7b4",
+    "pl": "Cześć, XX, zrobiłam dziś naprawdę ładną zbroję! Szkoda, że jej nie zobaczysz, ale Solon już zapakował ją do wysyłki."
+  },
+  "RNPC.Lynn.OL.Spring5": {
+    "en": "9e66d263",
+    "pl": "Bolą mnie ręce, bolą plecy, bolą nogi, pieką oczy... Kowalstwo to trening całego ciała."
+  },
+  "RNPC.Lynn.OL.Spring6": {
+    "en": "211fd908",
+    "pl": "Wiosna w Sun Haven jest o wiele cieplejsza niż w mojej wiosce... Nie spodziewałam się tak pięknej pogody!"
+  },
+  "RNPC.Lynn.OL.Spring7": {
+    "en": "c9737d0e",
+    "pl": "Drzewa są tu takie piękne. Sun Haven musi być magicznym miejscem, nie sądzisz?"
+  },
+  "RNPC.Lynn.OL.Summer1": {
+    "en": "6c71d26b",
+    "pl": "Solon jest taki utalentowany. Mam wielkie szczęście, że uczę się u kogoś takiego."
+  },
+  "RNPC.Lynn.OL.Summer2": {
+    "en": "77b3b534",
+    "pl": "Jak ty to robisz, że ciągle tak ciężko pracujesz, XX? Ja w takim słońcu ledwo się do czegokolwiek zmuszam!"
+  },
+  "RNPC.Lynn.OL.Summer3": {
+    "en": "28d531bf",
+    "pl": "Solon każe mi pić dużo wody... To miło z jego strony, ale na ten nieznośny upał nawet woda niewiele pomaga..."
+  },
+  "RNPC.Lynn.OL.Summer4": {
+    "en": "ae3de580",
+    "pl": "Cześć, XX, to znowu ty. Czego ci trzeba?"
+  },
+  "RNPC.Lynn.OL.Summer5": {
+    "en": "3dd5101a",
+    "pl": "Muszę się skupić... Och... Na czym ja się miałam skupić? Ojej..."
+  },
+  "RNPC.Lynn.OL.Winter1": {
+    "en": "104523be",
+    "pl": "Catherine dała mi wspaniałą maść do rąk. Od kowalstwa i mrozu strasznie mi wysychają..."
+  },
+  "RNPC.Lynn.OL.Winter2": {
+    "en": "3e2e8eb1",
+    "pl": "Często zaglądasz do karczmy? Wygląda na bardzo przytulną, ale trochę się krępuję..."
+  },
+  "RNPC.Lynn.OL.Winter3": {
+    "en": "989319af",
+    "pl": "Zimą Sun Haven jest takie świąteczne! Trudno być daleko od domu, ale w Sun Haven naprawdę czuję się mile widziana."
+  },
+  "RNPC.Lynn.OL.Winter4": {
+    "en": "833d5b13",
+    "pl": "W Sun Haven naprawdę szaleją z ozdobami, co? Jest tak pięknie!"
+  },
+  "RNPC.Lynn.OL.Winter5": {
+    "en": "b921c7b3",
+    "pl": "Nie ma nic lepszego niż poczuć na twarzy zimne zimowe powietrze po długim dniu w kuźni."
+  },
+  "RNPC.Lynn.Tradition": {
+    "en": "d7ab2b6d",
+    "pl": "Ooch, wiem, w mojej wiosce to tradycja!! Tylko nigdy nie mów o tym mojej mamie, dobrze? Nie dałaby mi żyć!"
+  },
+  "RNPC.Lynn.GR.Unique.26": {
+    "en": "f0a55a62",
+    "pl": "...! Mam nadzieję, że to nie kosztowało zbyt dużo, XX! Są absolutnie prześliczne... Bardzo mi się podobają. Dziękuję!"
+  },
+  "RNPC.Lynn.GR.Unique.27": {
+    "en": "ca022f75",
+    "pl": "Yyy, to bardzo ładnie zrobiony młot, ale trochę za duży do kowalstwa."
   }
 }

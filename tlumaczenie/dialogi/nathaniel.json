@@ -1,0 +1,1530 @@
+{
+  "RNPC.Nathaniel.AcceptProposal": {
+    "en": "0c951a25",
+    "pl": "Ach! Heh, najwyższy czas![]Tak, XX, oczywiście, że wezmę z tobą ślub! Ceremonią zajmę się ja, a ty po prostu bądź jutro o 16:00 przy ołtarzu. Nie mogę się doczekać!"
+  },
+  "RNPC.Nathaniel.Cycle01.D": {
+    "en": "988e77f1",
+    "pl": "Hej, XX! Jeszcze raz przepraszam za to twarde lądowanie w Sun Haven. Rośnie ci już coś na polu?"
+  },
+  "RNPC.Nathaniel.Cycle01.O1": {
+    "en": "8cfb7ba7",
+    "pl": "Czyli dowodzisz wszystkimi żołnierzami w Sun Haven?"
+  },
+  "RNPC.Nathaniel.Cycle01.O1a": {
+    "en": "3cba1919",
+    "pl": "Co ich wyróżnia spośród innych żołnierzy?"
+  },
+  "RNPC.Nathaniel.Cycle01.O1b": {
+    "en": "9a8b8819",
+    "pl": "Bardzo ci na nich zależy."
+  },
+  "RNPC.Nathaniel.Cycle01.O2": {
+    "en": "f1c475bf",
+    "pl": "Czy po tym wszystkim, co się stało, Sun Haven coś grozi?"
+  },
+  "RNPC.Nathaniel.Cycle01.O2a": {
+    "en": "b1609af9",
+    "pl": "Dobrze, że tu jesteś. To krzepiące."
+  },
+  "RNPC.Nathaniel.Cycle01.O2b": {
+    "en": "306717c0",
+    "pl": "Jakoś po tych słowach czuję się mniej bezpiecznie."
+  },
+  "RNPC.Nathaniel.Cycle01.R1": {
+    "en": "fa9e0817",
+    "pl": "Zgadza się, jestem kapitanem straży. W Korpusie Sun Haven służą jedni z najlepszych żołnierzy, jakich widziałem! Prawdę mówiąc, to zaszczyt nimi dowodzić."
+  },
+  "RNPC.Nathaniel.Cycle01.R1a": {
+    "en": "47101c27",
+    "pl": "Nie znajdziesz żołnierzy, którzy mieliby więcej ducha niż moi. Nawet jeśli zwykle niewiele tu walki, nie tracą pogody ducha."
+  },
+  "RNPC.Nathaniel.Cycle01.R1b": {
+    "en": "aff4c9f1",
+    "pl": "Oczywiście! Podlegają mi, więc odpowiadam za to, by stali się najsilniejszymi żołnierzami, jak to możliwe. To odpowiedzialność, której nie traktuję lekko."
+  },
+  "RNPC.Nathaniel.Cycle01.R2": {
+    "en": "1ea45e16",
+    "pl": "W tej chwili? Nie, ani trochę. Wielka Armia założyła w Sun Haven posterunek właśnie na takie czasy. Jesteśmy tu, żeby mieć na wszystko oko i pilnować granic miasteczka."
+  },
+  "RNPC.Nathaniel.Cycle01.R2a": {
+    "en": "9d2684b0",
+    "pl": "Ja też się cieszę, że tu jesteśmy. Sun Haven to prawdziwa perełka. Mimo wszystkich zagrożeń chętnie go strzegę."
+  },
+  "RNPC.Nathaniel.Cycle01.R2b": {
+    "en": "03dbbef1",
+    "pl": "Co, naprawdę? Nie rozumiem czemu."
+  },
+  "RNPC.Nathaniel.Cycle02.D": {
+    "en": "8fedff01",
+    "pl": "Dzień dobry, obywatele i obywatelki! Heh, spokojnie, XX, pamiętam, jak masz na imię.[]Jestem tu już tak długo, że wszystkie imiona znam na pamięć."
+  },
+  "RNPC.Nathaniel.Cycle02.O1": {
+    "en": "81a2baf9",
+    "pl": "Masz dobry humor."
+  },
+  "RNPC.Nathaniel.Cycle02.O1a": {
+    "en": "89821b53",
+    "pl": "Nie boisz się, że nikt nie będzie cię traktował poważnie?"
+  },
+  "RNPC.Nathaniel.Cycle02.O1b": {
+    "en": "112c01d7",
+    "pl": "Uspokajać ludzi w trudnych czasach to bardzo troskliwe."
+  },
+  "RNPC.Nathaniel.Cycle02.O2": {
+    "en": "0543c061",
+    "pl": "A właściwie od jak dawna tu jesteś?"
+  },
+  "RNPC.Nathaniel.Cycle02.O2a": {
+    "en": "d988fd90",
+    "pl": "Sporo czasu."
+  },
+  "RNPC.Nathaniel.Cycle02.O2b": {
+    "en": "f8f237a8",
+    "pl": "Dziwne, że po takim czasie wciąż masz w sobie tyle radości."
+  },
+  "RNPC.Nathaniel.Cycle02.R1": {
+    "en": "091e17a5",
+    "pl": "Na służbie staram się podtrzymywać wszystkich na duchu. To uspokaja cywilów. Poza tym dobrze czasem założyć uśmiech zamiast wojskowej miny."
+  },
+  "RNPC.Nathaniel.Cycle02.R1a": {
+    "en": "48e29d82",
+    "pl": "Skądże. A przynajmniej nie bałem się, póki ktoś tego nie powiedział..."
+  },
+  "RNPC.Nathaniel.Cycle02.R1b": {
+    "en": "0a214eab",
+    "pl": "O, dziękuję, XX! Żołnierskie motto brzmi \"Obowiązek przez służbę\", ale to nie zawsze musi oznaczać walkę."
+  },
+  "RNPC.Nathaniel.Cycle02.R2": {
+    "en": "f022010a",
+    "pl": "Przysłali mnie tu jakieś... pięć lat temu?[]Rety, nigdy wcześniej nie liczyłem tych lat. Czas naprawdę leci. Ale chyba na tym właśnie polega oddanie się służbie."
+  },
+  "RNPC.Nathaniel.Cycle02.R2ab": {
+    "en": "ca3f55f7",
+    "pl": "Obowiązek przez służbę, prawda? Na szczęście Sun Haven to wspaniałe miejsce. Nawet jeśli mam dać z siebie kolejne pięć lat, to dobrze, że właśnie tu."
+  },
+  "RNPC.Nathaniel.Cycle03.D": {
+    "en": "4bcabcb9",
+    "pl": "Poznajesz już miasteczko? Szybko nauczysz się tu poruszać, tak jak ja, gdy byłem tu nowy."
+  },
+  "RNPC.Nathaniel.Cycle03.O1": {
+    "en": "b3a46cbb",
+    "pl": "A właściwie skąd pochodzisz?"
+  },
+  "RNPC.Nathaniel.Cycle03.O1a": {
+    "en": "6a44f724",
+    "pl": "To przez nią poszedłeś do wojska?"
+  },
+  "RNPC.Nathaniel.Cycle03.O1b": {
+    "en": "2e5c975f",
+    "pl": "To ma sens, że ty też jesteś żołnierzem."
+  },
+  "RNPC.Nathaniel.Cycle03.O2": {
+    "en": "b166eb53",
+    "pl": "Tęsknisz czasem za rodzinnym miastem?"
+  },
+  "RNPC.Nathaniel.Cycle03.O2a": {
+    "en": "efdde1b0",
+    "pl": "Świetny z ciebie żołnierz. Na pewno zaraz dostaniesz awans!"
+  },
+  "RNPC.Nathaniel.Cycle03.O2b": {
+    "en": "c4fd8859",
+    "pl": "Takie życie na rozkaz to zupełnie nie dla mnie."
+  },
+  "RNPC.Nathaniel.Cycle03.R1": {
+    "en": "94a0e09a",
+    "pl": "Wychowałem się w Wielkim Mieście jako dziecko wojska. Gdy mama mnie adoptowała, była kapitanem. Jak widać, poszedłem w jej ślady."
+  },
+  "RNPC.Nathaniel.Cycle03.R1a": {
+    "en": "98e43987",
+    "pl": "Nie wiem, czy tylko przez nią, ale na pewno między innymi. Dorastanie w wojskowym domu nie było lekkie, ale dało mi kręgosłup, dzięki któremu idę naprzód.[]Poza tym utrzymuje mnie w świetnej formie!"
+  },
+  "RNPC.Nathaniel.Cycle03.R1b": {
+    "en": "ba4d7022",
+    "pl": "Miło, że tak myślisz. Czasem się zastanawiam, czy nie zrobiłem tego tylko po to, żeby mama była dumna, ale potem przypominam sobie, jak bardzo lubię tę pracę, i przestaję o tym myśleć."
+  },
+  "RNPC.Nathaniel.Cycle03.R2": {
+    "en": "dbeb425b",
+    "pl": "Czasem, ale takie jest życie żołnierza. Na wygody przyjdzie czas, gdy będę stary i pomarszczony, a na razie robię swoje. Obowiązek przez służbę!"
+  },
+  "RNPC.Nathaniel.Cycle03.R2a": {
+    "en": "d6d14183",
+    "pl": "Dzięki! Wiem, że mama byłaby dumna, gdybym trochę awansował... Ale z drugiej strony sama najlepiej wie, że droga na szczyt jest długa."
+  },
+  "RNPC.Nathaniel.Cycle03.R2b": {
+    "en": "894f1abb",
+    "pl": "Nie musisz się z tym zgadzać, ale proszę o szacunek. Żołnierze Wielkiej Armii codziennie narażają się dla twojego bezpieczeństwa."
+  },
+  "RNPC.Nathaniel.Cycle04.D": {
+    "en": "0038489b",
+    "pl": "Gdy na ciebie patrzę, zastanawiam się, czy nie dołożyć żołnierzom do ćwiczeń pracy w polu!"
+  },
+  "RNPC.Nathaniel.Cycle04.O1": {
+    "en": "8946c222",
+    "pl": "A jak radzą sobie inni żołnierze?"
+  },
+  "RNPC.Nathaniel.Cycle04.O1a": {
+    "en": "39e13982",
+    "pl": "Wygląda na to, że Sophie daleko w wojsku zajdzie."
+  },
+  "RNPC.Nathaniel.Cycle04.O1b": {
+    "en": "82d0d987",
+    "pl": "Wygląda na to, że Pinto ma jeszcze dużo pracy..."
+  },
+  "RNPC.Nathaniel.Cycle04.O2": {
+    "en": "7c85af53",
+    "pl": "To kto w korpusie walczy najlepiej?"
+  },
+  "RNPC.Nathaniel.Cycle04.O2a": {
+    "en": "986cc3b8",
+    "pl": "Ale do ciebie na pewno żadna nie dorasta."
+  },
+  "RNPC.Nathaniel.Cycle04.O2b": {
+    "en": "3c212ecf",
+    "pl": "A jeśli powtórzę to Rozie?"
+  },
+  "RNPC.Nathaniel.Cycle04.R1": {
+    "en": "836ed9d1",
+    "pl": "Och, świetnie idą im ćwiczenia! Sophie to istny potwór, i to w dobrym sensie.[]Za to Pinto... no cóż, ma wielkie serce do walki!"
+  },
+  "RNPC.Nathaniel.Cycle04.R1a": {
+    "en": "eda3a092",
+    "pl": "Może, ale bycie dowódcą to więcej niż dobre władanie mieczem. Tego wciąż się uczy. Sądząc po uporze, kiedyś może być z niej świetny oficer."
+  },
+  "RNPC.Nathaniel.Cycle04.R1b": {
+    "en": "fd45f151",
+    "pl": "Może, ale bycie dowódcą to więcej niż dobre władanie mieczem. Sądząc po zapale, kiedyś może być z niego świetny oficer."
+  },
+  "RNPC.Nathaniel.Cycle04.R2": {
+    "en": "909a96c0",
+    "pl": "Rozy nie liczę, bo jest oficerem, więc właściwie zostaje Sophie. Powiedziałbym nawet, że depcze Rozie po piętach.[]Gdy te dwie się pojedynkują, to jakby oglądać epicką bitwę. Jeszcze rok i Sophie może odebrać Rozie tytuł!"
+  },
+  "RNPC.Nathaniel.Cycle04.R2a": {
+    "en": "1796976e",
+    "pl": "Miło z twojej strony, ale wcale nie jestem pewien. To, że jestem kapitanem, nie znaczy, że lepiej walczę. W takiej walce może nawet postawiłbym przeciwko sobie!"
+  },
+  "RNPC.Nathaniel.Cycle04.R2b": {
+    "en": "dcf137e3",
+    "pl": "Nie radzę. Źle znosi krytykę. Między innymi dlatego chce być najlepsza."
+  },
+  "RNPC.Nathaniel.Cycle05.D": {
+    "en": "61f44fa1",
+    "pl": "Wiele rzeczy lubię w tym miasteczku, a zwłaszcza ludzi. Sąsiedzi są tu wspaniali. Ty też, XX!"
+  },
+  "RNPC.Nathaniel.Cycle05.O1": {
+    "en": "8fa54aca",
+    "pl": "Z kim w Sun Haven spędzasz najwięcej czasu?"
+  },
+  "RNPC.Nathaniel.Cycle05.O1a": {
+    "en": "ca9bef1f",
+    "pl": "Jeśli ktoś umiałby zaprzyjaźnić się ze wszystkimi, to właśnie ty."
+  },
+  "RNPC.Nathaniel.Cycle05.O1b": {
+    "en": "e8e855c7",
+    "pl": "Nikt nie dogaduje się ze wszystkimi. Na pewno udajesz!"
+  },
+  "RNPC.Nathaniel.Cycle05.O2": {
+    "en": "e6db6eba",
+    "pl": "Co najbardziej lubisz w Sun Haven?"
+  },
+  "RNPC.Nathaniel.Cycle05.O2a": {
+    "en": "ed639ebd",
+    "pl": "Jakie było najgorsze miejsce, w którym służyłeś?"
+  },
+  "RNPC.Nathaniel.Cycle05.O2b": {
+    "en": "c64ae308",
+    "pl": "Gdybyś mógł zamieszkać gdziekolwiek, gdzie by to było?"
+  },
+  "RNPC.Nathaniel.Cycle05.R1": {
+    "en": "413b1c33",
+    "pl": "Pytasz, z kim się przyjaźnię? No, żołnierze to moja rodzina. Ale poza nimi...[]Doktor Wornhardt ma głowę na karku. Z Kitty zawsze jest ubaw. Lucia, oczywiście. Solon to chłop na schwał. Do tego Peter, Judith i Albert... Wiesz co, chyba dogaduję się tu po prostu ze wszystkimi!"
+  },
+  "RNPC.Nathaniel.Cycle05.R1a": {
+    "en": "99729ad1",
+    "pl": "Co tu mówić, zawsze łatwo zdobywałem przyjaciół. Wystarczy być dla ludzi miłym. Co w tym trudnego?"
+  },
+  "RNPC.Nathaniel.Cycle05.R1b": {
+    "en": "d4d5538c",
+    "pl": "Przykro mi, że nie wierzysz, że można być na tyle miłym, by mieć wielu przyjaciół... To dużo mi o tobie mówi, XX."
+  },
+  "RNPC.Nathaniel.Cycle05.R2": {
+    "en": "ac0001ae",
+    "pl": "Bez dwóch zdań pogodę. Służyłem już w okropnym klimacie, więc naprawdę cieszę się tutejszym słońcem."
+  },
+  "RNPC.Nathaniel.Cycle05.R2a": {
+    "en": "e2cebbc2",
+    "pl": "Na początku broniłem posterunku przed lodowymi upiorami, na lodowatej północy. Gdybym dostał rozkaz, bez mrugnięcia okiem wróciłbym do tej walki... ale bardzo się cieszę, że jestem tutaj!"
+  },
+  "RNPC.Nathaniel.Cycle05.R2b": {
+    "en": "ec542d20",
+    "pl": "Wiesz co, chyba nie mam odpowiedzi. Wojsko rzuca mnie po całym świecie, więc mieszkałem już niemal wszędzie.[]Chyba mniej mnie obchodzi, gdzie jestem, a bardziej z kim. Chętnie osiadłbym gdziekolwiek, gdybym miał przy sobie rodzinę. I może psa!"
+  },
+  "RNPC.Nathaniel.Cycle06.D": {
+    "en": "663554ff",
+    "pl": "Hej, XX, przerwa w pracy na farmie? Zdrowo jest mieć jakieś zajęcia poza pracą."
+  },
+  "RNPC.Nathaniel.Cycle06.O1": {
+    "en": "abf57e1c",
+    "pl": "Ciekawi mnie, kim byłbyś, gdybyś nie był żołnierzem."
+  },
+  "RNPC.Nathaniel.Cycle06.O1a": {
+    "en": "e425b34c",
+    "pl": "To zaskakujący wybór."
+  },
+  "RNPC.Nathaniel.Cycle06.O1b": {
+    "en": "afdf917e",
+    "pl": "To do ciebie idealnie pasuje!"
+  },
+  "RNPC.Nathaniel.Cycle06.O2": {
+    "en": "44555bb4",
+    "pl": "Masz jakieś hobby poza pracą?"
+  },
+  "RNPC.Nathaniel.Cycle06.O2a": {
+    "en": "7df866a3",
+    "pl": "Dla mnie to ma sens."
+  },
+  "RNPC.Nathaniel.Cycle06.O2b": {
+    "en": "cb1e9fd4",
+    "pl": "Brzmi trochę niemądrze."
+  },
+  "RNPC.Nathaniel.Cycle06.R1": {
+    "en": "a5d749b8",
+    "pl": "Dobre pytanie. Na pewno dalej chciałbym jakoś pomagać ludziom. Chyba lubiłbym budować domy."
+  },
+  "RNPC.Nathaniel.Cycle06.R1a": {
+    "en": "45d40adf",
+    "pl": "Tak myślisz? Jako dzieciak uwielbiałem budować w lesie szałasy. Przynajmniej wtedy, gdy w Wielkim Mieście był jeszcze kawałek lasu. Teraz są tam same drogi."
+  },
+  "RNPC.Nathaniel.Cycle06.R1b": {
+    "en": "1f7acda1",
+    "pl": "Tak myślisz? Jako dzieciak uwielbiałem budować w lesie szałasy.[]Teraz w Wielkim Mieście są same drogi, więc nie ma już gdzie ich stawiać."
+  },
+  "RNPC.Nathaniel.Cycle06.R2": {
+    "en": "505718fb",
+    "pl": "Nie wiem, czy to hobby, ale nieźle puszczam kaczki na jeziorze.[]Jest w tym coś hipnotyzującego. Kamień powinien utonąć, a on skacze. To jak mały cud![]Czy to ma jakiś sens, czy gadam bzdury?"
+  },
+  "RNPC.Nathaniel.Cycle06.R2a": {
+    "en": "fdcc933b",
+    "pl": "O, tak? No, żeby nie było, wiem, że chodzi o dobre oko i pewną rękę. Ale lubię myśleć, że kamień skacze, bo nie chce utonąć.[]Hej, nikomu tego jeszcze nie mówiłem!"
+  },
+  "RNPC.Nathaniel.Cycle06.R2b": {
+    "en": "bc1b3377",
+    "pl": "Tak, wiem. Chyba odrobina niemądrości czasem poprawia mi humor."
+  },
+  "RNPC.Nathaniel.Cycle07.D": {
+    "en": "7fd8ebeb",
+    "pl": "Głowa do góry, XX, to będzie dobry dzień."
+  },
+  "RNPC.Nathaniel.Cycle07.O1": {
+    "en": "65910e48",
+    "pl": "Ciągle masz tyle pracy?"
+  },
+  "RNPC.Nathaniel.Cycle07.O1a": {
+    "en": "93251aa8",
+    "pl": "Może się gdzieś wybierzemy?"
+  },
+  "RNPC.Nathaniel.Cycle07.O1b": {
+    "en": "c68c64cd",
+    "pl": "Tak tylko pytam."
+  },
+  "RNPC.Nathaniel.Cycle07.R1": {
+    "en": "d943f9b8",
+    "pl": "Mam pracę codziennie, ale dla kogoś bliskiego znajdę czas. A co, masz jakiś pomysł?"
+  },
+  "RNPC.Nathaniel.Cycle07.R1a": {
+    "en": "8c3c1b82",
+    "pl": "A co tam, czemu nie! Brzmi świetnie. Przyjdź jutro o 12:00 pod koszary, a dalej się zobaczy."
+  },
+  "RNPC.Nathaniel.Cycle07.R1b": {
+    "en": "a77a619c",
+    "pl": "No, jeśli masz ochotę spędzić trochę czasu razem, to ja chętnie. Przyjdź jutro o 12:00 pod koszary, a dalej się zobaczy."
+  },
+  "RNPC.Nathaniel.Cycle08.D": {
+    "en": "b5a17b5d",
+    "pl": "Tylko mi się zdaje, czy Sun Haven to inne miasteczko niż parę tygodni temu?[]Chyba nigdy nie wiadomo, co przyniesie przyszłość... na przykład teraz! NIESPODZIANKA!"
+  },
+  "RNPC.Nathaniel.Cycle08.O1": {
+    "en": "eed147d1",
+    "pl": "C-co to jest, Nathanielu?"
+  },
+  "RNPC.Nathaniel.Cycle08.O1a": {
+    "en": "71470484",
+    "pl": "Dziękuję! Będę go mieć przy sobie."
+  },
+  "RNPC.Nathaniel.Cycle08.O1b": {
+    "en": "ed726fb4",
+    "pl": "Yyyy... dzięki!"
+  },
+  "RNPC.Nathaniel.Cycle08.R1": {
+    "en": "92fb9429",
+    "pl": "To mój hełm! A właściwie teraz TWÓJ hełm. XX, ten hełm nieraz uratował mi głowę. Teraz chcę, żeby chronił ciebie. No dalej, bierz!"
+  },
+  "RNPC.Nathaniel.Cycle08.R1ab": {
+    "en": "b05c762f",
+    "pl": "I to rozumiem! Mnie nigdy nie zawiódł i wiem, że ciebie też nie zawiedzie."
+  },
+  "RNPC.Nathaniel.Cycle09.D": {
+    "en": "204b3017",
+    "pl": "XX, powiedz szczerze... Czy moja twarz jest dziś bardziej kwadratowa? Próbuję ćwiczyć szczękę."
+  },
+  "RNPC.Nathaniel.Cycle09.O1": {
+    "en": "0a271633",
+    "pl": "Co chcesz robić, gdy skończysz służbę?"
+  },
+  "RNPC.Nathaniel.Cycle09.O1a": {
+    "en": "673ad991",
+    "pl": "Brzmi fantastycznie!"
+  },
+  "RNPC.Nathaniel.Cycle09.O1b": {
+    "en": "b41e2a96",
+    "pl": "Ech..."
+  },
+  "RNPC.Nathaniel.Cycle09.R1": {
+    "en": "1a9ef826",
+    "pl": "To znaczy, po wojsku? Hm, sam nie wiem. Może spróbowałbym żeglować.[]Heh, nikt mnie nigdy <i>nie pytał</i>, co chcę robić poza służbą.[]Świetnie mi się z tobą gada, XX. Może spędzimy trochę czasu razem?"
+  },
+  "RNPC.Nathaniel.Cycle09.R1a": {
+    "en": "8a81cd57",
+    "pl": "Super! Zróbmy to! Spotkajmy się pod koszarami. Jutro o 17:00. Będę czekać z niecierpliwością!"
+  },
+  "RNPC.Nathaniel.Cycle09.R1b": {
+    "en": "5aae31fc",
+    "pl": "Hej, spokojnie się zastanów. Jeśli chcesz się spotkać, przyjdź jutro o 17:00 pod koszary."
+  },
+  "RNPC.Nathaniel.Cycle10.D": {
+    "en": "7736bb1a",
+    "pl": "Właśnie o tobie myślałem, XX![]Mam chwilę wolnego. Pogadamy?"
+  },
+  "RNPC.Nathaniel.Cycle10.O1": {
+    "en": "06958840",
+    "pl": "A jaką muzykę lubisz?"
+  },
+  "RNPC.Nathaniel.Cycle10.O1a": {
+    "en": "8b1fec15",
+    "pl": "Kiedy nauczyłeś się tańczyć?"
+  },
+  "RNPC.Nathaniel.Cycle10.O1b": {
+    "en": "7ee6b837",
+    "pl": "Masz jakąś dobrą historię o tańcu?"
+  },
+  "RNPC.Nathaniel.Cycle10.O2": {
+    "en": "e5135c8d",
+    "pl": "Lubisz zwierzaki, Nathanielu?"
+  },
+  "RNPC.Nathaniel.Cycle10.O2a": {
+    "en": "125bfd50",
+    "pl": "Ja też uwielbiam psy!"
+  },
+  "RNPC.Nathaniel.Cycle10.O2b": {
+    "en": "fabf5361",
+    "pl": "Psy to nie moja bajka."
+  },
+  "RNPC.Nathaniel.Cycle10.R1": {
+    "en": "8c96c94c",
+    "pl": "Nie jestem wybredny, lubię prawie wszystko, przy czym da się tańczyć.[]Skąd ta mina? Świetnie tańczę, zapytaj dowolnego żołnierza! Oprócz Calvina. On jest bardzo, bardzo sarkastyczny."
+  },
+  "RNPC.Nathaniel.Cycle10.R1ab": {
+    "en": "3d253635",
+    "pl": "To było na misji, na dalekim zachodzie. W karczmie grała wesoła kapela i pewna ładna kobieta po prostu wyciągnęła mnie na środek.[]Może i ukradła mi portfel, ale nawet się tym nie przejąłem, bo czułem się przy niej jak najlepszy tancerz na świecie!"
+  },
+  "RNPC.Nathaniel.Cycle10.R2": {
+    "en": "2e17e7cf",
+    "pl": "Dorastałem z psem o imieniu Naleśnik, ale w koszarach nie wolno trzymać zwierząt. Bardzo chciałbym jednak znowu mieć kiedyś psa!"
+  },
+  "RNPC.Nathaniel.Cycle10.R2a": {
+    "en": "f739a157",
+    "pl": "Wiedziałem! Psy są takie wierne, to idealni towarzysze. W wojsku też czasem szukamy z nimi zaginionych."
+  },
+  "RNPC.Nathaniel.Cycle10.R2b": {
+    "en": "39d87ce9",
+    "pl": "A to niespodzianka. Psy są takie kochane i wesołe! Jak można ich nie lubić?"
+  },
+  "RNPC.Nathaniel.Cycle11.D": {
+    "en": "d5fa0d2a",
+    "pl": "Oto i moje szczęście z farmy!"
+  },
+  "RNPC.Nathaniel.Cycle11.O1": {
+    "en": "7622d545",
+    "pl": "\"Moje\"? Czyli niby twoje?"
+  },
+  "RNPC.Nathaniel.Cycle11.O1a": {
+    "en": "e19dc777",
+    "pl": "Spokojnie, Nathanielu, żartuję!"
+  },
+  "RNPC.Nathaniel.Cycle11.O1b": {
+    "en": "7add8347",
+    "pl": "W porządku, Nathanielu, mogę być twoim szczęściem."
+  },
+  "RNPC.Nathaniel.Cycle11.O2": {
+    "en": "3443758f",
+    "pl": "A właściwie jakie są zasady chodzenia z cywilami?"
+  },
+  "RNPC.Nathaniel.Cycle11.O2a": {
+    "en": "111de04f",
+    "pl": "Szkoda, bo ja trochę lubię łamać zasady."
+  },
+  "RNPC.Nathaniel.Cycle11.O2b": {
+    "en": "8c53e8a9",
+    "pl": "To dobrze, nie chcę, żebyś miał przeze mnie kłopoty."
+  },
+  "RNPC.Nathaniel.Cycle11.R1": {
+    "en": "89e78210",
+    "pl": "Och, jasne, że nie! Wcale tak nie myślę. Chodziło mi tylko o to, że... no, zawsze się cieszę, gdy cię widzę."
+  },
+  "RNPC.Nathaniel.Cycle11.R1ab": {
+    "en": "4725340c",
+    "pl": "O rany, już się przestraszyłem. Ostatnie, czego chcę, to zrobić ci przykrość."
+  },
+  "RNPC.Nathaniel.Cycle11.R2": {
+    "en": "62fe777e",
+    "pl": "No, regulamin nic wyraźnie nie mówi... Chyba nie mamy się czym martwić, XX."
+  },
+  "RNPC.Nathaniel.Cycle11.R2a": {
+    "en": "598acdd1",
+    "pl": "Może ty tak, ale ja muszę jeszcze dbać o karierę."
+  },
+  "RNPC.Nathaniel.Cycle11.R2b": {
+    "en": "f959e73c",
+    "pl": "Za swoje kłopoty odpowiadam tylko ja, XX. Nie martw się. Wszystko się ułoży, wiem to!"
+  },
+  "RNPC.Nathaniel.Cycle12.D": {
+    "en": "fd75fabc",
+    "pl": "Mam nadzieję, że nie pakujesz się w kłopoty. Kiepsko by to wyglądało, gdybym chodził z kimś, kogo ściga prawo!"
+  },
+  "RNPC.Nathaniel.Cycle12.O1": {
+    "en": "d5ff6e3c",
+    "pl": "To znaczy, że byś mnie nie krył?"
+  },
+  "RNPC.Nathaniel.Cycle12.O1a": {
+    "en": "203aa152",
+    "pl": "Jaaasne..."
+  },
+  "RNPC.Nathaniel.Cycle12.O1b": {
+    "en": "e6e76de2",
+    "pl": "Jasne!"
+  },
+  "RNPC.Nathaniel.Cycle12.O2": {
+    "en": "49ed0a88",
+    "pl": "Miałeś kiedyś poważne kłopoty?"
+  },
+  "RNPC.Nathaniel.Cycle12.O2a": {
+    "en": "a165997e",
+    "pl": "Co się z tobą stało?"
+  },
+  "RNPC.Nathaniel.Cycle12.O2b": {
+    "en": "78b6cfae",
+    "pl": "Miałeś wyrzuty sumienia?"
+  },
+  "RNPC.Nathaniel.Cycle12.R1": {
+    "en": "65d2d778",
+    "pl": "Na szczęście do tego nie dojdzie, bo żyjesz uczciwie i nie popełniasz przestępstw. Prawda?"
+  },
+  "RNPC.Nathaniel.Cycle12.R1a": {
+    "en": "27b7746f",
+    "pl": "Mam nadzieję, że tylko żartujesz, bo naprawdę nie chcę cię wydawać. A żeby było jasne: gdybym musiał, tobym to zrobił."
+  },
+  "RNPC.Nathaniel.Cycle12.R1b": {
+    "en": "ad8f7a89",
+    "pl": "Tak myślałem! Naprawdę nie chcę cię za nic wydawać, XX."
+  },
+  "RNPC.Nathaniel.Cycle12.R2": {
+    "en": "f11fbf81",
+    "pl": "Największe miałem jako dzieciak. Ukradłem w sklepie procę i schowałem ją w spodniach.[]Złapali mnie, zanim w ogóle wyszedłem. Proca sterczała mi z tyłu ze spodni. Chyba nie nadaję się na przestępcę."
+  },
+  "RNPC.Nathaniel.Cycle12.R2ab": {
+    "en": "9abfd5ba",
+    "pl": "Gdy mnie złapali, czułem się okropnie. Mama wcale nie krzyczała, ale była mną zupełnie zawiedziona. W pewnym sensie było to o wiele gorsze niż krzyk.[]No i oczywiście dostałem szlaban na miesiąc."
+  },
+  "RNPC.Nathaniel.Cycle13.D": {
+    "en": "7fc1ad65",
+    "pl": "Czasem myślę, że takie życie jak twoje bardzo by mi się podobało. Praca na roli brzmi spokojnie."
+  },
+  "RNPC.Nathaniel.Cycle13.O1": {
+    "en": "07d3f94a",
+    "pl": "A w Sun Haven nie masz spokoju?"
+  },
+  "RNPC.Nathaniel.Cycle13.O1a": {
+    "en": "435d3a7c",
+    "pl": "A jak ty w ogóle odzyskujesz spokój ducha?"
+  },
+  "RNPC.Nathaniel.Cycle13.O1b": {
+    "en": "1a74f1fd",
+    "pl": "Aż dziwne, że wciąż jesteś w takiej gotowości."
+  },
+  "RNPC.Nathaniel.Cycle13.O2": {
+    "en": "6fd73684",
+    "pl": "Chyba dobrze szłaby ci praca na roli."
+  },
+  "RNPC.Nathaniel.Cycle13.O2a": {
+    "en": "87d48d8d",
+    "pl": "Ale pewnie za bardzo by ci się nudziło."
+  },
+  "RNPC.Nathaniel.Cycle13.O2b": {
+    "en": "e538bdad",
+    "pl": "Chętnie poprowadzę farmę razem z tobą!"
+  },
+  "RNPC.Nathaniel.Cycle13.R1": {
+    "en": "f3fd1761",
+    "pl": "Racja, nie jestem tu przecież na pierwszej linii frontu.[]Ale ta myśl zawsze siedzi mi w głowie. Muszę być gotowy na każdą ewentualność."
+  },
+  "RNPC.Nathaniel.Cycle13.R1a": {
+    "en": "3f03b17a",
+    "pl": "Zawsze odpływam myślami, gdy patrzę na ocean. Może gdzieś tam jest moja żaglówka i czeka, aż skończę służbę... To miła myśl."
+  },
+  "RNPC.Nathaniel.Cycle13.R1b": {
+    "en": "36f3f0ea",
+    "pl": "Muszę, XX. W końcu jestem kapitanem, prawda? Co to by był za wstyd, gdyby ktoś mnie tu zaskoczył!"
+  },
+  "RNPC.Nathaniel.Cycle13.R2": {
+    "en": "d9f1203d",
+    "pl": "Jasne, mogę to sobie wyobrazić. W prostym życiu i ciężkiej pracy jest honor. Tak, zdecydowanie by mi to pasowało."
+  },
+  "RNPC.Nathaniel.Cycle13.R2a": {
+    "en": "9c94e0d2",
+    "pl": "No bez przesady, XX. Nie potrzebuję wrażeń przez cały dzień, dzień w dzień. W końcu siedzę w Sun Haven od pięciu lat i nic wielkiego się nie działo."
+  },
+  "RNPC.Nathaniel.Cycle13.R2b": {
+    "en": "ad4246a3",
+    "pl": "Może kiedyś się nam to uda. Na razie muszę wypełnić obowiązek wobec armii i naszych ludzi."
+  },
+  "RNPC.Nathaniel.Cycle14.D": {
+    "en": "5f90a847",
+    "pl": "Odkąd ze sobą chodzimy, żołnierze ciągle szepczą i dziwnie na mnie patrzą. Nie rozumiem!"
+  },
+  "RNPC.Nathaniel.Cycle14.O1": {
+    "en": "0b87243e",
+    "pl": "Pewnie są nas ciekawi."
+  },
+  "RNPC.Nathaniel.Cycle14.O1a": {
+    "en": "7dce9d89",
+    "pl": "Powiedz szczerze, podoba ci się ta uwaga?"
+  },
+  "RNPC.Nathaniel.Cycle14.O1b": {
+    "en": "8a081a5d",
+    "pl": "Przeszkadza ci, że o nas gadają?"
+  },
+  "RNPC.Nathaniel.Cycle14.O2": {
+    "en": "df1bf2c1",
+    "pl": "Boisz się, że stracisz u nich autorytet?"
+  },
+  "RNPC.Nathaniel.Cycle14.O2a": {
+    "en": "b85ed997",
+    "pl": "To, jak utrzymujesz autorytet, zawsze robi wrażenie."
+  },
+  "RNPC.Nathaniel.Cycle14.O2b": {
+    "en": "e18b68f2",
+    "pl": "Dla mnie to wcale nie takie pewne."
+  },
+  "RNPC.Nathaniel.Cycle14.R1": {
+    "en": "d8e7ca54",
+    "pl": "Lester i Allison, może tak. Ale Calvin? Nie wyobrażam sobie, żeby go to choć trochę obchodziło."
+  },
+  "RNPC.Nathaniel.Cycle14.R1ab": {
+    "en": "67ec2117",
+    "pl": "Nigdy nie zależało mi na tym, żeby być w centrum uwagi, chyba że przemawiam do żołnierzy. Ale chyba jest w tym coś zabawnego!"
+  },
+  "RNPC.Nathaniel.Cycle14.R2": {
+    "en": "8b388fb8",
+    "pl": "O nie. Najwyżej pożartują sobie za moimi plecami i zapomną. Jestem ich kapitanem zbyt długo, by widzieli we mnie kogoś innego."
+  },
+  "RNPC.Nathaniel.Cycle14.R2a": {
+    "en": "83c6e433",
+    "pl": "Heh, tak myślisz? No to dzięki, XX.[]Jakimś cudem zawsze umiesz dodać mi skrzydeł, nawet gdy wydaje mi się, że ich nie potrzebuję."
+  },
+  "RNPC.Nathaniel.Cycle14.R2b": {
+    "en": "8581309e",
+    "pl": "Nie znasz ich tak jak ja, XX."
+  },
+  "RNPC.Nathaniel.Cycle15.D": {
+    "en": "9c6d0ce4",
+    "pl": "Jesteś myślami gdzieś daleko, XX. Chcesz o czymś porozmawiać?"
+  },
+  "RNPC.Nathaniel.Cycle15.O1": {
+    "en": "b7f91727",
+    "pl": "Myślę o naszej przyszłości."
+  },
+  "RNPC.Nathaniel.Cycle15.O1a": {
+    "en": "3ceb8910",
+    "pl": "Mam nadzieję, że to dla ciebie nie za szybko."
+  },
+  "RNPC.Nathaniel.Cycle15.O1b": {
+    "en": "329e8be9",
+    "pl": "To urocze, że wciąż się przyzwyczajasz."
+  },
+  "RNPC.Nathaniel.Cycle15.O2a": {
+    "en": "6f0b16d9",
+    "pl": "Chciałbyś tego?"
+  },
+  "RNPC.Nathaniel.Cycle15.O2b": {
+    "en": "ccd648b5",
+    "pl": "Nie wiem, czy umiem robić <i>cokolwiek</i> na zawsze."
+  },
+  "RNPC.Nathaniel.Cycle15.R1": {
+    "en": "96fce1ee",
+    "pl": "Heh, zabawnie słyszeć, jak mówisz o naszej wspólnej przyszłości. Chyba wciąż przyzwyczajam się do takiego związku."
+  },
+  "RNPC.Nathaniel.Cycle15.R1a": {
+    "en": "28b3be69",
+    "pl": "Skądże! Zaufaj mi, XX, dam ci znać, jeśli naprawdę zrobi mi się nieswojo."
+  },
+  "RNPC.Nathaniel.Cycle15.R1b": {
+    "en": "2475274d",
+    "pl": "Och, daj spokój! Nie rób mi wstydu przy ludziach, XX, bo pomyślą, że jestem za miękki."
+  },
+  "RNPC.Nathaniel.Cycle15.R2": {
+    "en": "38972288",
+    "pl": "Nie wiem, jak mógłbym być szczęśliwszy... Naprawdę się tym martwisz?[]XX, to niedorzeczne! Nie masz powodu się o mnie martwić. Zamierzam być z tobą długo. Kto wie, może na zawsze."
+  },
+  "RNPC.Nathaniel.Cycle15.R2a": {
+    "en": "47222716",
+    "pl": "Och! Heh, nie chciałem powiedzieć tego tak prosto z mostu, ale... Szczerze? Tak![]Nie chcę cię jednak popędzać. Po prostu wiedz, że gdy tylko to poczujesz, XX, ja też jestem gotowy."
+  },
+  "RNPC.Nathaniel.Cycle15.R2b": {
+    "en": "52551dea",
+    "pl": "Doprawdy? No, może wreszcie znaleźliśmy to, co nas różni. Ja jako żołnierz wiem, co to zobowiązanie."
+  },
+  "RNPC.Nathaniel.Cycle16.D": {
+    "en": "8316bc6b",
+    "pl": "Kto wie, jak długo armia potrzyma nas w Sun Haven? Szczerze mówiąc, mogą nas tu zostawić na zawsze."
+  },
+  "RNPC.Nathaniel.Cycle16.O1": {
+    "en": "2466d571",
+    "pl": "A co, jeśli wyślą cię gdzieś indziej?"
+  },
+  "RNPC.Nathaniel.Cycle16.O1a": {
+    "en": "e82560e2",
+    "pl": "Będę tu na ciebie czekać."
+  },
+  "RNPC.Nathaniel.Cycle16.O1b": {
+    "en": "1d499c67",
+    "pl": "Ułożę sobie życie na nowo."
+  },
+  "RNPC.Nathaniel.Cycle16.O2": {
+    "en": "15df5d43",
+    "pl": "Ale twoi żołnierze mogą myśleć inaczej."
+  },
+  "RNPC.Nathaniel.Cycle16.O2a": {
+    "en": "cd1e0990",
+    "pl": "Przenosiłeś się tak kiedyś?"
+  },
+  "RNPC.Nathaniel.Cycle16.O2b": {
+    "en": "fbad6fd1",
+    "pl": "A czemu w ogóle pozwalają żołnierzom się przenosić?"
+  },
+  "RNPC.Nathaniel.Cycle16.R1": {
+    "en": "ec128b53",
+    "pl": "Gdyby armia mnie dokądś wysłała, musiałbym jechać. Czy mi się to podoba, czy nie, na tym polega służba.[]A ty? Co zrobisz, jeśli będę musiał wyjechać?"
+  },
+  "RNPC.Nathaniel.Cycle16.R1a": {
+    "en": "eff2cec6",
+    "pl": "Naprawdę? To niesamowicie romantyczne, XX! Nie do wiary, jakie mam z tobą szczęście."
+  },
+  "RNPC.Nathaniel.Cycle16.R1b": {
+    "en": "8c42fa93",
+    "pl": "Auć. Tak po prostu, co? Może nie zależy nam na tym małżeństwie tak samo, XX."
+  },
+  "RNPC.Nathaniel.Cycle16.R2": {
+    "en": "6c74cc6b",
+    "pl": "Jeśli chcą wyjechać z Sun Haven, to mają nie po kolei w głowie.[]Zresztą każdy z nich może w dowolnej chwili złożyć wniosek o przeniesienie. Skoro żadnych nie dostaję, zakładam, że są zadowoleni."
+  },
+  "RNPC.Nathaniel.Cycle16.R2a": {
+    "en": "ff2bd1f5",
+    "pl": "Tylko raz. Przeniosłem się z Północnego Regionu do Wielkiego Miasta, gdy mama chorowała, żeby się nią opiekować.[]Martwiłem się o nią, ale z wielką radością zostawiłem za sobą starą, zimną północ."
+  },
+  "RNPC.Nathaniel.Cycle16.R2b": {
+    "en": "e5afb8ac",
+    "pl": "No, sam raz musiałem to zrobić. Przeniosłem się z Północnego Regionu do Wielkiego Miasta, gdy mama chorowała, żeby się nią opiekować.[]Martwiłem się o nią, ale z wielką radością zostawiłem za sobą starą, zimną północ."
+  },
+  "RNPC.Nathaniel.Cycle17.D": {
+    "en": "fb3e520c",
+    "pl": "Czasem patrzę na miecz Rozy i myślę, że przydałby mi się lepszy... Jak sądzisz, XX?"
+  },
+  "RNPC.Nathaniel.Cycle17.O1": {
+    "en": "e9c67a50",
+    "pl": "Nie powinieneś się porównywać."
+  },
+  "RNPC.Nathaniel.Cycle17.O1a": {
+    "en": "0c244bea",
+    "pl": "Twój miecz jest trochę mizerny."
+  },
+  "RNPC.Nathaniel.Cycle17.O1b": {
+    "en": "aa86a7ad",
+    "pl": "Wiesz, że to bez znaczenia."
+  },
+  "RNPC.Nathaniel.Cycle17.O2": {
+    "en": "8a9c9908",
+    "pl": "A czemu ona ma taki wielki miecz?"
+  },
+  "RNPC.Nathaniel.Cycle17.O2a": {
+    "en": "287e701e",
+    "pl": "Walczyłeś z nią kiedyś na niby?"
+  },
+  "RNPC.Nathaniel.Cycle17.O2b": {
+    "en": "a3a5918b",
+    "pl": "To niedorzeczna taktyka."
+  },
+  "RNPC.Nathaniel.Cycle17.R1": {
+    "en": "0e4c85b8",
+    "pl": "Heh, mówisz prawie jak moja mama. W każdym razie masz rację. Po prostu jej miecz jest taki <i>wielki</i>."
+  },
+  "RNPC.Nathaniel.Cycle17.R1a": {
+    "en": "25e8946c",
+    "pl": "Wiedziałem... Żołnierze na pewno cały czas się ze mnie śmieją."
+  },
+  "RNPC.Nathaniel.Cycle17.R1b": {
+    "en": "f8a068cd",
+    "pl": "Masz rację, masz rację. Miecz jest tylko tak ostry, jak żołnierz, który go trzyma."
+  },
+  "RNPC.Nathaniel.Cycle17.R2": {
+    "en": "eccebccb",
+    "pl": "W walce, gdy robi się gorąco, używa go jako tarczy. Widziałem to na własne oczy. Roza przechodzi z ataku do obrony w mgnieniu oka.[]Głównie dlatego jest moją zastępczynią. Nie tylko dlatego, że jest twarda, ale też dlatego, że jest mądra."
+  },
+  "RNPC.Nathaniel.Cycle17.R2a": {
+    "en": "4b588e75",
+    "pl": "Heh, właściwie to nie. I nie zamierzam! Nie ma sensu, żebym najadł się wstydu przed żołnierzami."
+  },
+  "RNPC.Nathaniel.Cycle17.R2b": {
+    "en": "5961202c",
+    "pl": "Tak mówisz, bo nie znasz jej z prawdziwej bitwy. Zaufaj mi, XX, ona wie, co robi."
+  },
+  "RNPC.Nathaniel.Cycle18.D": {
+    "en": "89a6e890",
+    "pl": "XX, kochanie, właśnie ciebie potrzebowałem teraz zobaczyć."
+  },
+  "RNPC.Nathaniel.Cycle18.O1": {
+    "en": "41c2a219",
+    "pl": "Ciężki dzień?"
+  },
+  "RNPC.Nathaniel.Cycle18.O1a": {
+    "en": "90b86501",
+    "pl": "Nie pozwól, żeby jakieś liczenie zepsuło ci dzień."
+  },
+  "RNPC.Nathaniel.Cycle18.O1b": {
+    "en": "071c7961",
+    "pl": "Nie przemęczaj się dzisiaj."
+  },
+  "RNPC.Nathaniel.Cycle18.O2a": {
+    "en": "c34793fd",
+    "pl": "No, masz dziś chyba ładne włosy."
+  },
+  "RNPC.Nathaniel.Cycle18.O2b": {
+    "en": "e3d13675",
+    "pl": "Jeśli mówię miłe rzeczy, to dlatego, że spędzam z tobą tyle czasu."
+  },
+  "RNPC.Nathaniel.Cycle18.R1": {
+    "en": "11ed31e2",
+    "pl": "Po prostu męczący. Czekamy na dostawę, więc musimy spisać wszystko, co jest w koszarach. To wykańczające."
+  },
+  "RNPC.Nathaniel.Cycle18.R1ab": {
+    "en": "d7395a7c",
+    "pl": "Wiem, i nie będę, ale czasem muszę robić dobrą minę przed żołnierzami. Dziś zdecydowanie jest taki dzień."
+  },
+  "RNPC.Nathaniel.Cycle18.R2": {
+    "en": "fac2f4e7",
+    "pl": "Przyda mi się coś na poprawę humoru. Ty zawsze powiesz coś miłego!"
+  },
+  "RNPC.Nathaniel.Cycle18.R2a": {
+    "en": "b12cf669",
+    "pl": "Nie do końca na coś takiego liczyłem, ale chyba biorę, co dają."
+  },
+  "RNPC.Nathaniel.Cycle18.R2b": {
+    "en": "eeb9e823",
+    "pl": "Widzisz? <i>Dokładnie</i> tego mi było trzeba. XX, dziękuję, że jesteś... sobą!"
+  },
+  "RNPC.Nathaniel.Cycle19.D": {
+    "en": "2c76a252",
+    "pl": "Hej, XX! Co u ciebie, kochanie? Słuchaj, yyy, to pewnie dziwne pytanie, ale tak sobie myślałem i postanowiłem zapytać... Co sądzisz o dziecku? Ty i ja jako rodzice. Wiesz, o co mi chodzi?"
+  },
+  "RNPC.Nathaniel.Cycle19.R1": {
+    "en": "233d766e",
+    "pl": "\"Fantastycznie\", mówisz? No to może najwyższy czas na własne! Moi \"prawdziwi\" rodzice mnie porzucili, więc to chyba moja szansa, żeby być dla jakiegoś dzieciaka kimś lepszym. Heh, już się cieszę!"
+  },
+  "RNPC.Nathaniel.Cycle19.R2": {
+    "en": "388f169c",
+    "pl": "Tak? No, skoro tak myślisz, to nie będę naciskać. Kocham cię za to, kim jesteś, XX. Nie martw się, poprę każdą twoją decyzję. Z dzieckiem czy bez!"
+  },
+  "RNPC.Nathaniel.CycleP10.D": {
+    "en": "e58fde49",
+    "pl": "O, hej. Właśnie planuję ćwiczenia na przyszły tydzień, ale mogę chwilę pogadać."
+  },
+  "RNPC.Nathaniel.CycleP10.O1": {
+    "en": "87ac0fa5",
+    "pl": "Planowanie ćwiczeń zawsze należy do ciebie?"
+  },
+  "RNPC.Nathaniel.CycleP10.O1a": {
+    "en": "83fa47a2",
+    "pl": "Czemu dowództwo tego nie robi?"
+  },
+  "RNPC.Nathaniel.CycleP10.O1b": {
+    "en": "3c3f0651",
+    "pl": "Martwi cię, że dowództwo zawodzi?"
+  },
+  "RNPC.Nathaniel.CycleP10.O2": {
+    "en": "0b92be21",
+    "pl": "Jakie ćwiczenia planujesz?"
+  },
+  "RNPC.Nathaniel.CycleP10.O2a": {
+    "en": "cd85a473",
+    "pl": "Masz ciężką pracę, musisz być w formie."
+  },
+  "RNPC.Nathaniel.CycleP10.O2b": {
+    "en": "2ebc4e38",
+    "pl": "Brzmi naprawdę nudno."
+  },
+  "RNPC.Nathaniel.CycleP10.R1": {
+    "en": "cb1da45f",
+    "pl": "Właściwie to nie. Plan zwykle przysyła nam dowództwo armii z Wielkiego Miasta.[]Ostatnio jednak nic nie przychodzi, więc układam ćwiczenia sam. To naprawdę nic wielkiego."
+  },
+  "RNPC.Nathaniel.CycleP10.R1a": {
+    "en": "b7cdec99",
+    "pl": "Chyba mają teraz po prostu o wiele więcej pracy niż zwykle. Przy tych wszystkich plotkach mogę wziąć na siebie trochę więcej. W końcu to moja praca."
+  },
+  "RNPC.Nathaniel.CycleP10.R1b": {
+    "en": "ae0365dd",
+    "pl": "Hm, raczej nie. Chyba mają teraz po prostu o wiele więcej pracy niż zwykle. Przy tych wszystkich plotkach mogę wziąć na siebie trochę więcej. W końcu to moja praca."
+  },
+  "RNPC.Nathaniel.CycleP10.R2": {
+    "en": "a46ffb68",
+    "pl": "Nic niezwykłego. Trochę biegania i ćwiczeń, żeby wszyscy byli w szczytowej formie, zwłaszcza w pełnym rynsztunku.[]Dobra kondycja to dla mnie nie tylko część pracy, ale w ogóle dobry styl życia."
+  },
+  "RNPC.Nathaniel.CycleP10.R2a": {
+    "en": "a11118bd",
+    "pl": "No proszę, i kto to mówi. Jeśli ktoś wie, jak w pracy być w ruchu i w formie, to właśnie ty."
+  },
+  "RNPC.Nathaniel.CycleP10.R2b": {
+    "en": "15683775",
+    "pl": "Przykro mi, że tak to widzisz. Myślałem, że przy pracy na farmie to rozumiesz, ale może nie."
+  },
+  "RNPC.Nathaniel.CycleP11.D": {
+    "en": "495e4904",
+    "pl": "Jak leci, XX? Masz coś do zameldowania?"
+  },
+  "RNPC.Nathaniel.CycleP11.O1": {
+    "en": "a539b1e8",
+    "pl": "Padnij i dwadzieścia pompek!"
+  },
+  "RNPC.Nathaniel.CycleP11.O1a": {
+    "en": "bac55e3a",
+    "pl": "Tylko się z tobą droczę."
+  },
+  "RNPC.Nathaniel.CycleP11.O1b": {
+    "en": "a7a3f466",
+    "pl": "Chyba pierwszy raz widzę, że cię zatkało."
+  },
+  "RNPC.Nathaniel.CycleP11.O2": {
+    "en": "87de6605",
+    "pl": "Ładny miecz. Dobrze nim władasz?"
+  },
+  "RNPC.Nathaniel.CycleP11.O2a": {
+    "en": "d9e24101",
+    "pl": "Kapitan straży nie powinien umieć walczyć każdą bronią?"
+  },
+  "RNPC.Nathaniel.CycleP11.O2b": {
+    "en": "7dd2d2c2",
+    "pl": "Hej, trzymaj się tego, w czym jesteś dobry, nie?"
+  },
+  "RNPC.Nathaniel.CycleP11.R1": {
+    "en": "41a8ab8c",
+    "pl": "Argh![]Jeju, XX. Na chwilę znowu byłem zielonym rekrutem... Prawie padłem na ziemię z nawyku! Uff, dobrze, że to tylko twoje żarty."
+  },
+  "RNPC.Nathaniel.CycleP11.R1a": {
+    "en": "8ce4d14f",
+    "pl": "Wiem, wiem. Ale na chwilę serce podeszło mi do gardła! Dzięki, że mnie chociaż obudziło, heh."
+  },
+  "RNPC.Nathaniel.CycleP11.R1b": {
+    "en": "7a6145c4",
+    "pl": "No tak, \"wielki, niewzruszony Nathaniel\" boi się wspomnień o jakimś instruktorze musztry. Ale na chwilę serce podeszło mi do gardła! Przynajmniej się obudziłem, heh."
+  },
+  "RNPC.Nathaniel.CycleP11.R2": {
+    "en": "0e9cb539",
+    "pl": "Przede wszystkim dzięki, że doceniasz miecz! To stary wojskowy miecz mojej mamy. Wojsko po pewnym czasie wycofuje broń, ale o ten mama świetnie dbała.[]A co do pytania, to całkiem nieźle walczę każdą bronią białą. Za to nie przepadam za kuszą. Nigdy nie lubiłem walczyć na odległość."
+  },
+  "RNPC.Nathaniel.CycleP11.R2a": {
+    "en": "8cf03eb2",
+    "pl": "No, dzięki za troskę, XX. Kuszą posługuję się zupełnie dobrze, po prostu wolę co innego. Mam nadzieję, że ci to nie przeszkadza."
+  },
+  "RNPC.Nathaniel.CycleP11.R2b": {
+    "en": "1346f641",
+    "pl": "Właściwie z kuszą radzę sobie znośnie, dzięki wielu \"pouczającym\" ćwiczeniom. Chyba po prostu wolę walczyć twarzą w twarz."
+  },
+  "RNPC.Nathaniel.CycleP12.D": {
+    "en": "1c632e6c",
+    "pl": "Raz, dwa, trzy, cztery, raz, dwa, trzy, cztery... Och! Hej, przez chwilę cię nie zauważyłem. Przepraszam, jestem teraz myślami gdzie indziej."
+  },
+  "RNPC.Nathaniel.CycleP12.O1": {
+    "en": "ffcdf3e2",
+    "pl": "Co to było to \"raz, dwa\"?"
+  },
+  "RNPC.Nathaniel.CycleP12.O1a": {
+    "en": "1282e12a",
+    "pl": "Byłeś na szkoleniu w Wielkim Mieście?"
+  },
+  "RNPC.Nathaniel.CycleP12.O1b": {
+    "en": "063a108d",
+    "pl": "Czyli masz na myśli Akademię Wojskową."
+  },
+  "RNPC.Nathaniel.CycleP12.O2": {
+    "en": "b41bdac4",
+    "pl": "O czym tak rozmyślasz?"
+  },
+  "RNPC.Nathaniel.CycleP12.O2a": {
+    "en": "af793b68",
+    "pl": "Jesteś tylko człowiekiem, każdemu może się zdarzyć."
+  },
+  "RNPC.Nathaniel.CycleP12.O2b": {
+    "en": "4db4d435",
+    "pl": "Zbytni z ciebie luzak jak na kapitana straży."
+  },
+  "RNPC.Nathaniel.CycleP12.R1": {
+    "en": "b5a29f29",
+    "pl": "Ooch, znowu mówiłem to na głos? Ach, Kitty raz mnie usłyszała i powtarzała to potem przez cały tydzień. Nie wiem, czy się wygłupiała, czy się ze mnie nabijała![]To rytm, do którego uczyliśmy się maszerować na szkoleniu w Wielkim Mieście. Wbili mi to do głowy. Nigdy... się od tego nie uwolnię."
+  },
+  "RNPC.Nathaniel.CycleP12.R1a": {
+    "en": "7d9068fc",
+    "pl": "Tak! Ty też jesteś z Wielkiego Miasta, prawda? Może kiedyś minęliśmy się na ulicy i nawet o tym nie wiemy. Niesamowite, co?[]Tamtejsza Akademia Wojskowa nie ma sobie równych. Miałem ogromne szczęście, że się dostałem, a to wszystko dzięki mamie. Było surowo, ale przeżyłem. I wyszło mi to na dobre."
+  },
+  "RNPC.Nathaniel.CycleP12.R1b": {
+    "en": "4149bb2c",
+    "pl": "No tak, przecież ty też jesteś z Wielkiego Miasta, prawda? Więc oczywiście słyszysz nie pierwszy raz o wspaniałej Akademii Wojskowej.[]Tamtejsza Akademia nie ma sobie równych. Miałem ogromne szczęście, że się dostałem, a to wszystko dzięki mamie. Było surowo, ale przeżyłem. I wyszło mi to na dobre."
+  },
+  "RNPC.Nathaniel.CycleP12.R2": {
+    "en": "b72e08b8",
+    "pl": "Kocham swoje życie i obowiązki, ale codzienna harówka bywa trochę nudna. Mam dzięki niej dużo czasu na myślenie, ale czasem kończy się na śnieniu na jawie.[]Heh, źle to brzmi? Śnienie na jawie podczas służby?"
+  },
+  "RNPC.Nathaniel.CycleP12.R2a": {
+    "en": "afac7432",
+    "pl": "Dzięki, że mnie za to nie ganisz, XX. Dla takich dobrych ludzi jak ty robię to, co robię! Nawet najnudniejsza harówka jest tego warta.[]A skoro o tym mowa, muszę wracać do pracy... Raz, dwa, trzy, cztery..."
+  },
+  "RNPC.Nathaniel.CycleP12.R2b": {
+    "en": "e6c320ad",
+    "pl": "Mówisz poważnie? To chyba daje do myślenia. Może faktycznie muszę się wziąć w garść i bardziej skupić."
+  },
+  "RNPC.Nathaniel.CycleP13.D": {
+    "en": "be14508f",
+    "pl": "Baczność, XX! Hah, tylko żartuję. Ostatnio nie ma po co stawać na baczność. Życie w Sun Haven jest teraz bardzo spokojne."
+  },
+  "RNPC.Nathaniel.CycleP13.O1": {
+    "en": "daae93dc",
+    "pl": "To co robisz cały dzień, skoro nic się nie dzieje?"
+  },
+  "RNPC.Nathaniel.CycleP13.O1a": {
+    "en": "01b4a74c",
+    "pl": "Skoro to nudne, to po co to robisz?"
+  },
+  "RNPC.Nathaniel.CycleP13.O1b": {
+    "en": "0807868c",
+    "pl": "Kto by pomyślał, że masz tyle na głowie."
+  },
+  "RNPC.Nathaniel.CycleP13.O2": {
+    "en": "96a05e1d",
+    "pl": "Za miasteczkiem jest mnóstwo potworów do bicia."
+  },
+  "RNPC.Nathaniel.CycleP13.O2a": {
+    "en": "22cf5f90",
+    "pl": "Zrób z tego ćwiczenia dla żołnierzy!"
+  },
+  "RNPC.Nathaniel.CycleP13.O2b": {
+    "en": "a9a567ca",
+    "pl": "To weź dzień wolny i się zabaw."
+  },
+  "RNPC.Nathaniel.CycleP13.R1": {
+    "en": "aec017ac",
+    "pl": "No, nawet w spokojnych czasach jest co robić. W każdej chwili może się pojawić zagrożenie. A przynajmniej teoretycznie.[]Ale i tak mam obchody, nadzór nad szkoleniem, układanie grafików... co tam jeszcze, co tydzień liczę sprzęt w zbrojowni, podpisuję zamówienia... Same nudy, naprawdę."
+  },
+  "RNPC.Nathaniel.CycleP13.R1a": {
+    "en": "98959bc4",
+    "pl": "To, że coś jest nudne, nie znaczy, że nie jest ważne. Myślałem, że przy pracy na farmie dobrze to widać."
+  },
+  "RNPC.Nathaniel.CycleP13.R1b": {
+    "en": "5ffb622f",
+    "pl": "No, roboty zwykle mi nie brakuje, tyle mogę powiedzieć. Ale to nic! To mój obowiązek, więc go wypełniam. Najpierw praca, potem pytania."
+  },
+  "RNPC.Nathaniel.CycleP13.R2": {
+    "en": "730905a5",
+    "pl": "Racja, ale przyznam, że nie szukam na siłę okazji do walki. Choć może fajnie byłoby zaszaleć i oczyścić lasy z paru tuzinów potworów."
+  },
+  "RNPC.Nathaniel.CycleP13.R2a": {
+    "en": "8bd57dab",
+    "pl": "To chyba nie najlepszy pomysł. Niektórym, takim jak Roza czy Sophie, zaufałbym bez wahania.[]Ale inni mogą nie być jeszcze gotowi na tak ostre szkolenie. Do tego czasu chyba po prostu będę robić swoje."
+  },
+  "RNPC.Nathaniel.CycleP13.R2b": {
+    "en": "54c8ba4a",
+    "pl": "Nie miałem prawdziwego \"dnia wolnego\", odkąd poszedłem do akademii, i na razie nie zamierzam go brać! Moi żołnierze nigdy nie mają wolnego, więc i ja nie mógłbym."
+  },
+  "RNPC.Nathaniel.CycleP14.D": {
+    "en": "86fda88b",
+    "pl": "Chyba mam na stopie pęcherz. Muszę się nim szybko zająć, zakażony pęcherz to nic dobrego."
+  },
+  "RNPC.Nathaniel.CycleP14.O1": {
+    "en": "793c8291",
+    "pl": "Kto leczy żołnierzy, gdy są ranni?"
+  },
+  "RNPC.Nathaniel.CycleP14.O1a": {
+    "en": "4bddd248",
+    "pl": "Cieszę się, że ktoś o was dba."
+  },
+  "RNPC.Nathaniel.CycleP14.O1b": {
+    "en": "d8cf023b",
+    "pl": "Korzystać z miejscowego lekarza? Wojsko idzie na łatwiznę."
+  },
+  "RNPC.Nathaniel.CycleP14.O2a": {
+    "en": "0035c299",
+    "pl": "Sun Haven jest chyba za małe na brukowane ulice."
+  },
+  "RNPC.Nathaniel.CycleP14.O2b": {
+    "en": "8fab95c0",
+    "pl": "Lucia nigdy nie zgodzi się wydać pieniędzy na bruk."
+  },
+  "RNPC.Nathaniel.CycleP14.R1": {
+    "en": "dabc0341",
+    "pl": "Och, na przykład tacy z pęcherzem na stopie? Heh. Całą pomoc medyczną zapewnia nam miejscowy szpital, doktor Wornhardt świetnie się nami zajmuje.[]Na szczęście zwykle nie potrzebujemy więcej, choć mamy też paru żołnierzy przeszkolonych na sanitariuszy. Tylko że sanitariusz polowy nie ma takiej wprawy jak lekarz."
+  },
+  "RNPC.Nathaniel.CycleP14.R1a": {
+    "en": "fdc5780e",
+    "pl": "Tak, wojsko jest pod tym względem bardzo hojne. To właściwie jedna z najlepszych rzeczy w życiu żołnierza. Nigdy nie muszę się martwić rachunkami za leczenie!"
+  },
+  "RNPC.Nathaniel.CycleP14.R1b": {
+    "en": "748fff77",
+    "pl": "Nie mam pojęcia, skąd ta opinia. Wornhardt to świetny lekarz, a do tego miejscowy. To dla wojska najrozsądniejsze rozwiązanie."
+  },
+  "RNPC.Nathaniel.CycleP14.R2": {
+    "en": "d1245908",
+    "pl": "Hm, to dość poważne pytanie. Pomyślmy...[]Uwielbiam małe, przytulne Sun Haven, ale jednego z Wielkiego Miasta mi brakuje: kamiennych ulic![]Kamień jest twardszy niż ziemia, ale o wiele gładszy. Od tych wszystkich wyboistych dróg robią mi się pęcherze!"
+  },
+  "RNPC.Nathaniel.CycleP14.R2ab": {
+    "en": "5779d170",
+    "pl": "Tak, już dawno straciłem na to nadzieję. No cóż, pęcherze to po prostu ryzyko zawodowe."
+  },
+  "RNPC.Nathaniel.CycleP15.D": {
+    "en": "77933a66",
+    "pl": "Naprawdę dużo znaczysz dla naszej społeczności, XX.[]Chciałem ci to po prostu powiedzieć, bo ludzie powinni wiedzieć, ile są warci. To dobrze robi na morale!"
+  },
+  "RNPC.Nathaniel.CycleP15.O1": {
+    "en": "dab0be26",
+    "pl": "Dzięki, Nathanielu, ale z moim morale wszystko w porządku."
+  },
+  "RNPC.Nathaniel.CycleP15.O1a": {
+    "en": "0261103a",
+    "pl": "Farma ma się całkiem dobrze, dzięki!"
+  },
+  "RNPC.Nathaniel.CycleP15.O1b": {
+    "en": "346355bf",
+    "pl": "Cieszę się, że moja farma pomaga."
+  },
+  "RNPC.Nathaniel.CycleP15.O2": {
+    "en": "0c45ed0a",
+    "pl": "Chyba dużo myślisz o morale."
+  },
+  "RNPC.Nathaniel.CycleP15.O2a": {
+    "en": "2ef4b3ad",
+    "pl": "Właśnie dlatego taki z ciebie dobry dowódca."
+  },
+  "RNPC.Nathaniel.CycleP15.O2b": {
+    "en": "ed9ae892",
+    "pl": "To dziecinne. Dobry humor nie zastąpi porządnego szkolenia."
+  },
+  "RNPC.Nathaniel.CycleP15.R1": {
+    "en": "b47c509f",
+    "pl": "Tak, widzę! Farma chyba dobrze ci idzie, co? Naprawdę mnie to cieszy.[]I mówiłem poważnie, XX. Bez ciebie Sun Haven nie byłoby takie samo."
+  },
+  "RNPC.Nathaniel.CycleP15.R1ab": {
+    "en": "e90cb7d6",
+    "pl": "Musi być miło pracować tak w spokoju, na własnej farmie. W koszarach bywa czasem trochę tłoczno. Dobrze byłoby mieć trochę prywatności...[]No cóż, kiedyś się doczekam. Na razie, jak zawsze, obowiązek przez służbę."
+  },
+  "RNPC.Nathaniel.CycleP15.R2": {
+    "en": "6d905e0a",
+    "pl": "Morale to nasza najlepsza broń, XX! Dzięki dobremu nastrojowi żołnierz jest skupiony i nie traci nadziei, gdy robi się gorąco.[]A jeśli nigdy nie dojdzie do walki, to przynajmniej ma za sobą miły dzień!"
+  },
+  "RNPC.Nathaniel.CycleP15.R2a": {
+    "en": "1f650a16",
+    "pl": "Heh, no, dzięki! Nie wszyscy w miasteczku doceniają mój sposób dowodzenia. Dziękuję za wsparcie, XX."
+  },
+  "RNPC.Nathaniel.CycleP15.R2b": {
+    "en": "d59958c7",
+    "pl": "Niemądrze myśleć, że z jakiegokolwiek powodu odpuściłbym moim żołnierzom szkolenie. Zaufaj mi, każdy żołnierz Korpusu Sun Haven umie walczyć."
+  },
+  "RNPC.Nathaniel.Dating.Accept": {
+    "en": "7f34ef98",
+    "pl": "Wreszcie pada to pytanie, co? Ciekawiło mnie, kiedy przestaniemy krążyć wokół tematu! Zróbmy to, XX! Będę twoim chłopakiem!"
+  },
+  "RNPC.Nathaniel.Dating.Decline": {
+    "en": "5abd63ee",
+    "pl": "Chodzić ze sobą? Nie znam cię na tyle dobrze, żeby powiedzieć \"tak\", ale <i>znam</i> cię na tyle, żeby powiedzieć \"nie\", więc... no, na razie muszę zostać przy \"nie\", przykro mi.[]<i>(Nathaniel zgodzi się z tobą chodzić, gdy zdobędziesz u niego 10 serc!)</i>"
+  },
+  "RNPC.Nathaniel.GR.Birthday.00": {
+    "en": "77636e3f",
+    "pl": "Hej, nie pamiętasz, że mam urodziny, czy co? Liczyłem na coś trochę lepszego!"
+  },
+  "RNPC.Nathaniel.GR.Birthday.01": {
+    "en": "70a33838",
+    "pl": "Hej, prezent na moje urodziny? Dzięki, XX! Miło, że pamiętasz."
+  },
+  "RNPC.Nathaniel.GR.Birthday.02": {
+    "en": "20b23dfa",
+    "pl": "No tak, mam dziś urodziny, prawda? A to naprawdę świetny prezent! Dziękuję, XX!!"
+  },
+  "RNPC.Nathaniel.GR.Birthday.03": {
+    "en": "32f491b9",
+    "pl": "Czyli w tym roku nie tylko Lucia pamiętała o moich urodzinach? I rety, co za prezent! To... chyba najlepszy, jaki w życiu dostałem. Dzięki, XX. Naprawdę! Dzięki!"
+  },
+  "RNPC.Nathaniel.GR.Dislike.00": {
+    "en": "79aefb72",
+    "pl": "ITEM. Och... Yyy, dzięki! No, tak. Dzięki."
+  },
+  "RNPC.Nathaniel.GR.Good.00": {
+    "en": "b549673a",
+    "pl": "No proszę! ITEM. Dzięki."
+  },
+  "RNPC.Nathaniel.GR.Like.00": {
+    "en": "5983d72e",
+    "pl": "No, no, ITEM! To jest coś! Wielkie dzięki, XX."
+  },
+  "RNPC.Nathaniel.GR.Love.00": {
+    "en": "ca69cafa",
+    "pl": "ITEM! Od dawna nie dostałem nic lepszego. Zatkało mnie, a to rzadko się zdarza!"
+  },
+  "RNPC.Nathaniel.GR.Unique.00": {
+    "en": "344a30d1",
+    "pl": "O, kusza. No, użyję jej... Do... czegoś. Właśnie."
+  },
+  "RNPC.Nathaniel.GR.Unique.01": {
+    "en": "3c555d28",
+    "pl": "Hej, hełm! Chyba powinienem dbać o tę swoją głowę, co? Dzięki, XX."
+  },
+  "RNPC.Nathaniel.GR.Unique.02": {
+    "en": "c4a3cf4f",
+    "pl": "Rety. Hełm z sunitu? Jeju, można się w nim przejrzeć jak w lustrze! Lustrze, w którym stoi bardzo przystojny żołnierz! Dzięki, XX. Zrobię z niego dobry użytek, zaufaj mi."
+  },
+  "RNPC.Nathaniel.GR.Unique.03": {
+    "en": "6b604208",
+    "pl": "Hej, jabłka to świetna przekąska! Wielkie dzięki, XX!"
+  },
+  "RNPC.Nathaniel.GR.Unique.04": {
+    "en": "10dfc707",
+    "pl": "Zbieractwo, co? Leśnych jagód nie jadłem od czasu szkolenia z przetrwania, dzięki!"
+  },
+  "RNPC.Nathaniel.GR.Unique.05": {
+    "en": "1db2cbc1",
+    "pl": "Hej, w koszarach zawsze potrzeba węgla. Dzięki za dar!"
+  },
+  "RNPC.Nathaniel.GR.Unique.06": {
+    "en": "dbb9f297",
+    "pl": "To z pokonanego listka, co? Dobrze wiedzieć, że umiesz sobie radzić w walce, ale nie porywaj się z motyką na słońce."
+  },
+  "RNPC.Nathaniel.GR.Unique.07": {
+    "en": "c655dde7",
+    "pl": "Ta kłoda to twoja robota? Robi wrażenie!"
+  },
+  "RNPC.Nathaniel.GR.Unique.08": {
+    "en": "14efa909",
+    "pl": "Hah, miecz! Mieczy nigdy za wiele! Przynajmniej <i>mnie</i>. Dzięki!"
+  },
+  "RNPC.Nathaniel.GR.Unique.09": {
+    "en": "a2474d65",
+    "pl": "Rety, XX. Co za piękne ostrze... Skąd je masz? Ach, nieważne! Cieszę się, że trafiło właśnie do mnie! Pokażę ci, jak bardzo to doceniam, gdy zrobię z niego dobry użytek!"
+  },
+  "RNPC.Nathaniel.GR.Unique.10": {
+    "en": "c61d5b22",
+    "pl": "Co to za miecz...? Zupełnie jakby nic nie ważył, a czuć w nim moc. Chodzenie z czymś takim po miasteczku może być trochę niebezpieczne, XX. Zajmę się nim, nie martw się."
+  },
+  "RNPC.Nathaniel.GR.Unique.11": {
+    "en": "38f04f60",
+    "pl": "Czy ja czuję zapiekankę pod ciastem? Tak!! Rety, to specjalnie dla mnie? Będzie świetna po jutrzejszych porannych ćwiczeniach! Wielkie dzięki, XX! Naprawdę!"
+  },
+  "RNPC.Nathaniel.GR.Unique.12": {
+    "en": "66fedf00",
+    "pl": "Własna robota? I to dla mnie? Chętnie wezmę! Nie martw się, znajdę na nie bezpieczne miejsce... w moim brzuchu!"
+  },
+  "RNPC.Nathaniel.GR.Unique.13": {
+    "en": "3bb80fca",
+    "pl": "Najlepsze grzyby rosną w Sun Haven. Każę Pintowi ugotować z nich gulasz!"
+  },
+  "RNPC.Nathaniel.GR.Unique.14": {
+    "en": "19cea22e",
+    "pl": "O, kamień. To... świetnie."
+  },
+  "RNPC.Nathaniel.GR.Unique.15": {
+    "en": "b6ed893b",
+    "pl": "W koszarach zawsze potrzeba desek, XX. Zaufaj mi. Dzięki za dar!"
+  },
+  "RNPC.Nathaniel.GR.Unique.16": {
+    "en": "b4162ee6",
+    "pl": "Hej, to pewnie prosto z twojej farmy, co? Dzięki, że się dzielisz!"
+  },
+  "RNPC.Nathaniel.GR.Unique.17": {
+    "en": "0db28cee",
+    "pl": "Yyy, wiesz, nie bardzo wiem, co robić z nasionami. Może lepiej je zatrzymaj? No wiesz, na farmę?"
+  },
+  "RNPC.Nathaniel.GR.Unique.18": {
+    "en": "b228f6ad",
+    "pl": "Świeży zielony korzeń? Hej, chętnie wezmę! Wielkie dzięki, XX!"
+  },
+  "RNPC.Nathaniel.GR.Unique.19": {
+    "en": "97f85d1b",
+    "pl": "Co? Nie lubisz takiej muzyki? Szkoda!"
+  },
+  "RNPC.Nathaniel.GR.Unique.20": {
+    "en": "95efc056",
+    "pl": "Yyy, nie wiem, czy wiesz, jak to jest z obrączkami, ale... no, nieważne."
+  },
+  "RNPC.Nathaniel.GR.Unique.21": {
+    "en": "962b4b32",
+    "pl": "Hej, dzięki za hełm! Wygląda jakoś znajomo... Hm."
+  },
+  "RNPC.Nathaniel.GR.Unique.22": {
+    "en": "e7891fe9",
+    "pl": "Co to? Hmm, chyba jakiś żołnierz zgubił nieśmiertelnik. \"H. Donovan, Północny Region\". Zaraz wyślę go do dowództwa Wielkiej Armii, dzięki![]...Zaraz. Donovan, Północny Region... czemu to brzmi tak znajomo? A, trudno! W dowództwie do tego dojdą."
+  },
+  "RNPC.Nathaniel.GR.Unique.23": {
+    "en": "fc2712e1",
+    "pl": "Hej! Ładny masz ten kamyk. Chyba coś na nim wyryto. Daj, zobac... OOSH'A WIXLIASHA! O'AJ'LOZA, O'AJ'LOZA, <color=#880808>O'AJ'LOZZZAAAAAA</color>!!!! RAAAA!![]...Co?! Gdzie ja jestem?! Kim jestem? Czy ja... Zaraz, co? Ja... Hm. Hej, dzięki, że mi to pokazujesz! Właściwie to go zatrzymam! Bo... fajnie się na niego patrzy. Hah! A teraz już idź!"
+  },
+  "RNPC.Nathaniel.Likes": {
+    "en": "f3796b8c",
+    "pl": "Miecze, zapiekanka pod ciastem, puree ziemniaczane z sosem, stek, śmietankowa woda gazowana, kremowa grzybowa zupa, lasagne, pożywny placek, bukiet czerwonych róż i bukiet niebieskich róż"
+  },
+  "RNPC.Nathaniel.MLP": {
+    "en": "0175c99b",
+    "pl": "Mikstura? A co tam, daj. Wszystkiego warto raz spróbować![]<i>Nathaniel wypija miksturę... i zapomina o wszystkim, co was łączyło!</i>[]Hm, trochę dziwna. Całkiem niezła. Chyba wypiłbym ją jeszcze raz. Gdybym musiał. Dzięki, XX! Dobry z ciebie kumpel. ...Hm, mam wrażenie, że o czymś zapomniałem. No trudno."
+  },
+  "RNPC.Nathaniel.MLP.Married": {
+    "en": "9efc86c2",
+    "pl": "Mikstura? A co tam, daj. Wszystkiego warto raz spróbować![]<i>Nathaniel wypija miksturę... i zapomina o całym waszym małżeństwie!</i>[]Przyznam, że smakowała trochę dziwnie. Auć, a co ja mam na palcu? Pierścień? Dostałem go z ostatnim awansem? Nie wiedziałem, że armia rozdaje pierścienie! Dziwny wybór, ale co ja tam wiem?"
+  },
+  "RNPC.Nathaniel.OL.Dating1": {
+    "en": "4b2ef4f2",
+    "pl": "Gdy widzę, jak biegasz po miasteczku, od razu mam lepszy dzień."
+  },
+  "RNPC.Nathaniel.OL.Dating2": {
+    "en": "2b39f7a7",
+    "pl": "Spędzalibyśmy razem więcej czasu, gdyby nie tyle pracy. Może wezmę trochę wolnego... może."
+  },
+  "RNPC.Nathaniel.OL.Dating3": {
+    "en": "bd0b714c",
+    "pl": "Na twój widok aż brak mi tchu.[]Och! Powiedziałem to na głos czy tylko w myślach? Heh, nieważne!"
+  },
+  "RNPC.Nathaniel.OL.Dating4": {
+    "en": "7e2be175",
+    "pl": "Zaloty nigdy nie były moją mocną stroną. Gdyby tylko bardziej przypominały walkę na miecze."
+  },
+  "RNPC.Nathaniel.OL.Dating5": {
+    "en": "63e027e9",
+    "pl": "Szczerze mówiąc, XX, bardzo się staram tego nie schrzanić."
+  },
+  "RNPC.Nathaniel.OL.Fall1": {
+    "en": "6dd92447",
+    "pl": "Praca na roli to dobry fach. Może w innym życiu też miałbym farmę."
+  },
+  "RNPC.Nathaniel.OL.Fall2": {
+    "en": "3b503b59",
+    "pl": "Ciekawe, jak Liam radzi sobie z tymi dwiema dziewczynkami. Chłopak musiał szybko dorosnąć."
+  },
+  "RNPC.Nathaniel.OL.Fall3": {
+    "en": "a74606d5",
+    "pl": "Uff, co najbardziej lubię w jesieni? Jest przyjemnie chłodno!"
+  },
+  "RNPC.Nathaniel.OL.Fall4": {
+    "en": "331dbf8c",
+    "pl": "Ciekawe, czy Solon naostrzyłby mi miecz. Pewnie zrobiłby to lepiej niż ja."
+  },
+  "RNPC.Nathaniel.OL.Fall5": {
+    "en": "6d659af7",
+    "pl": "Mam nadzieję, że w tym roku zaproszą mnie na mnóstwo dożynkowych kolacji. To dobry pretekst, żeby się najeść!"
+  },
+  "RNPC.Nathaniel.OL.MarriedFall1": {
+    "en": "874d35bf",
+    "pl": "XX, moja druga ulubiona osoba! A kto jest pierwszą? Też ty!"
+  },
+  "RNPC.Nathaniel.OL.MarriedFall2": {
+    "en": "a90ddd5d",
+    "pl": "Liście są ładne i w ogóle, ale wolę patrzeć na ciebie, XX. Przepraszam, zbyt ckliwe?"
+  },
+  "RNPC.Nathaniel.OL.MarriedFall3": {
+    "en": "41c0efe2",
+    "pl": "Przeszedłbym te ulice Sun Haven milion razy, byle tylko nic ci się nie stało, XX."
+  },
+  "RNPC.Nathaniel.OL.MarriedFall4": {
+    "en": "c3708ca4",
+    "pl": "Wyryłem na drzewie nasze imiona. Teraz każdy, kto przechodzi, dowie się o naszej miłości! No, o ile zna nasze inicjały."
+  },
+  "RNPC.Nathaniel.OL.MarriedFall5": {
+    "en": "62e11a2b",
+    "pl": "Powinniśmy później napić się razem cydru. Co ty na to?"
+  },
+  "RNPC.Nathaniel.OL.MarriedSpring1": {
+    "en": "d22b0c6d",
+    "pl": "Farma i wojsko, ty i ja... Brzmi prawie jak początek bajki."
+  },
+  "RNPC.Nathaniel.OL.MarriedSpring2": {
+    "en": "b1e95eae",
+    "pl": "Gdy cię poznałem, pomyślałem, że dobrze zrobisz przyszłości Sun Haven. Nie przypuszczałem, że moja też się odmieni!"
+  },
+  "RNPC.Nathaniel.OL.MarriedSpring3": {
+    "en": "e98c53ef",
+    "pl": "Kiedyś moglibyśmy razem wypłynąć w morze."
+  },
+  "RNPC.Nathaniel.OL.MarriedSpring4": {
+    "en": "ac42024e",
+    "pl": "Czasem wciąż nie mogę uwierzyć, że wybór padł na mnie!"
+  },
+  "RNPC.Nathaniel.OL.MarriedSpring5": {
+    "en": "96c42d7a",
+    "pl": "Masz o wiele więcej siły niż na początku. Dobrze wiedzieć, że w razie czego dasz sobie radę."
+  },
+  "RNPC.Nathaniel.OL.MarriedSpring6": {
+    "en": "9a3811d3",
+    "pl": "Hm. Myślisz, że trochę przytyłem przez zimę, XX? No cóż, na wszelki wypadek muszę więcej ćwiczyć!"
+  },
+  "RNPC.Nathaniel.OL.MarriedSpring7": {
+    "en": "4e57ff7a",
+    "pl": "Tyle dobrego czeka mnie w tym roku, a ty przez cały czas będziesz u mego boku!"
+  },
+  "RNPC.Nathaniel.OL.MarriedSummer1": {
+    "en": "bea7596a",
+    "pl": "Hej, mówiłem ci ostatnio, że cię kocham? No to mówię teraz!"
+  },
+  "RNPC.Nathaniel.OL.MarriedSummer2": {
+    "en": "47c26281",
+    "pl": "Dawno nie mieliśmy randki, XX, nie sądzisz?"
+  },
+  "RNPC.Nathaniel.OL.MarriedSummer3": {
+    "en": "8a307eea",
+    "pl": "Czasem Peter wypływa na ryby swoją łodzią. Właściwie trochę mu zazdroszczę. Hej! Miło mieć kogoś, komu mogę się do tego przyznać."
+  },
+  "RNPC.Nathaniel.OL.MarriedSummer4": {
+    "en": "30a14326",
+    "pl": "Jeśli ktoś będzie ci sprawiał kłopoty, XX, po prostu daj mi znać. Zajmę się nim!"
+  },
+  "RNPC.Nathaniel.OL.MarriedSummer5": {
+    "en": "24397be6",
+    "pl": "Tu jest tak gorąco czy to po prostu ty? Ha! Letni żart. Łapiesz?"
+  },
+  "RNPC.Nathaniel.OL.MarriedWinter1": {
+    "en": "e1fc8d71",
+    "pl": "Wiesz, noce mogą być zimne, ale myśl, że cię mam, mnie grzeje."
+  },
+  "RNPC.Nathaniel.OL.MarriedWinter2": {
+    "en": "3925ab6a",
+    "pl": "Hej... może gdy skończę służbę, przejdziemy się razem po śniegu? Będzie romantycznie!"
+  },
+  "RNPC.Nathaniel.OL.MarriedWinter3": {
+    "en": "5f6a4261",
+    "pl": "Jak to jest mieć osobistego strażnika do ochrony? Oczywiście mówię o sobie!"
+  },
+  "RNPC.Nathaniel.OL.MarriedWinter4": {
+    "en": "80c6ccdd",
+    "pl": "Hej, XX! Masz może coś do jedzenia dla swojego ukochanego?"
+  },
+  "RNPC.Nathaniel.OL.MarriedWinter5": {
+    "en": "0ff00b0d",
+    "pl": "Roza powiedziała, że mam myśleć o pracy i się nie rozpraszać... Ciekawe, czy chodziło jej o ciebie?"
+  },
+  "RNPC.Nathaniel.OL.Platonic1": {
+    "en": "920da0c6",
+    "pl": "Widzisz się w mojej zbroi? Polerowałem ją całą noc!"
+  },
+  "RNPC.Nathaniel.OL.Platonic2": {
+    "en": "fb035885",
+    "pl": "Powinniśmy kiedyś stoczyć pojedynek!"
+  },
+  "RNPC.Nathaniel.OL.Platonic3": {
+    "en": "0767914b",
+    "pl": "Właściwie jestem bardzo szybki, tylko ta zbroja jest naprawdę ciężka."
+  },
+  "RNPC.Nathaniel.OL.Platonic4": {
+    "en": "521a4082",
+    "pl": "Czasem mam wrażenie, że to bardziej praca w urzędzie niż w wojsku."
+  },
+  "RNPC.Nathaniel.OL.Platonic5": {
+    "en": "df85b771",
+    "pl": "Widzisz tam coś dziwnego? Może na wszelki wypadek to sprawdzę."
+  },
+  "RNPC.Nathaniel.OL.Spring1": {
+    "en": "23f4133c",
+    "pl": "Powiedz szczerze, czy moja zbroja bardziej dziś błyszczy? Próbuję nowego wosku, ale nie widzę różnicy."
+  },
+  "RNPC.Nathaniel.OL.Spring2": {
+    "en": "4c4046d4",
+    "pl": "Miłego dnia, XX!"
+  },
+  "RNPC.Nathaniel.OL.Spring3": {
+    "en": "24e761a0",
+    "pl": "Uważaj dziś na miejscowych złoczyńców. Mam na myśli głównie Topiego i Poda, ale nigdy nic nie wiadomo."
+  },
+  "RNPC.Nathaniel.OL.Spring4": {
+    "en": "a180ef25",
+    "pl": "Nie mogę się doczekać dnia, w którym dostaniemy armatę. Dawno temu nam ją obiecano, ale nigdy nie dotarła."
+  },
+  "RNPC.Nathaniel.OL.Spring5": {
+    "en": "744e0357",
+    "pl": "Jak ci się podobają koszary? Całkiem niezłe, co?"
+  },
+  "RNPC.Nathaniel.OL.Spring6": {
+    "en": "135e4d5a",
+    "pl": "Wiosna to najlepsza pora na dodatkowe ćwiczenia! Nie za gorąco, nie za zimno... no. Taka pogoda mogłaby być zawsze."
+  },
+  "RNPC.Nathaniel.OL.Spring7": {
+    "en": "84c9455a",
+    "pl": "Wiosną zawsze dostajemy świeżych rekrutów. Mają zapał, ale prawdę mówiąc, połowa z nich podda się do lata i wróci do domu."
+  },
+  "RNPC.Nathaniel.OL.Summer1": {
+    "en": "a4748ba8",
+    "pl": "Nie wiem, co my, strażnicy, zrobilibyśmy bez Wornhardta w pogotowiu."
+  },
+  "RNPC.Nathaniel.OL.Summer2": {
+    "en": "9c4c1ea5",
+    "pl": "Lato jest gorące, ale to dla nas, strażników, żadna wymówka. Po prostu pocimy się bardziej niż zwykle."
+  },
+  "RNPC.Nathaniel.OL.Summer3": {
+    "en": "b84a0bbb",
+    "pl": "Pij dużo wody, zrozumiano? Pinto niedawno o mało nie zemdlał z pragnienia!"
+  },
+  "RNPC.Nathaniel.OL.Summer4": {
+    "en": "09a44189",
+    "pl": "Bez obaw, XX. Wszystko w porządku."
+  },
+  "RNPC.Nathaniel.OL.Summer5": {
+    "en": "c07f947e",
+    "pl": "Paskudnie uderzyłem się w palec u nogi o bruk. Muszę zacząć bardziej uważać..."
+  },
+  "RNPC.Nathaniel.OL.Winter1": {
+    "en": "d3bd06de",
+    "pl": "Zimą zawsze trochę mnie nosi. Nie mogę się doczekać wiosny, aż rozpiera mnie energia."
+  },
+  "RNPC.Nathaniel.OL.Winter2": {
+    "en": "2f11b233",
+    "pl": "W tym tygodniu Pinto odśnieża. Biedny maluch."
+  },
+  "RNPC.Nathaniel.OL.Winter3": {
+    "en": "445b41de",
+    "pl": "Tyle śniegu... Zawsze mnie uczono, że prawdziwy dowódca umie wykorzystać każdy teren, ale chyba nigdy nie nauczę się radzić sobie ze śniegiem."
+  },
+  "RNPC.Nathaniel.OL.Winter4": {
+    "en": "03752aca",
+    "pl": "Znasz to uczucie, gdy robi się pompki w śniegu? To niełatwe, a do tego strasznie zimne!"
+  },
+  "RNPC.Nathaniel.OL.Winter5": {
+    "en": "636b67f0",
+    "pl": "Bezpiecznej zimy, XX. Uważaj na lód i odmrożenia, ubieraj się ciepło... no wiesz, wszystko to, co trzeba."
+  },
+  "RNPC.Nathaniel.GR.Unique.24": {
+    "en": "b1d1bb27",
+    "pl": "I TO jest miecz! O-ho-ho! Podoba mi się, XX! Dziękuję!"
+  },
+  "RNPC.Nathaniel.GR.Unique.25": {
+    "en": "96fd9a9b",
+    "pl": "Ja... chyba się zakochałem, XX... Jest IDEALNY. (<i>Nathaniel roni męską łzę...</i>)"
+  },
+  "RNPC.Nathaniel.GR.Unique.26": {
+    "en": "e9a064e6",
+    "pl": "Czymś takim na pewno da się narobić szkód! Chętnie się nim zamachnę..."
+  },
+  "RNPC.Nathaniel.GR.Unique.27": {
+    "en": "3cb1994e",
+    "pl": "O rety, to z Wielkiej Kuźni, prawda?! Zawsze chciałem kupić coś od nich, ale nigdy nie miałem pieniędzy... Ani urlopu. Cudowne, XX! Dziękuję!"
+  },
+  "RNPC.Nathaniel.GR.Unique.28": {
+    "en": "a0ed7f53",
+    "pl": "Kwiaty, aż z moich stron? Dziękuję, to dla mnie bardzo dużo znaczy, XX."
+  }
+}

@@ -1,0 +1,1522 @@
+{
+  "RNPC.Liam.AcceptProposal": {
+    "en": "afab956d",
+    "pl": "Ach, rety, to całkiem sporo naraz.[]Wiesz co... Chyba jestem na to gotowy! Tak, XX, weźmy ślub!! Zajmę się ceremonią. Ty po prostu przyjdź jutro do ołtarza. Powiedzmy o 16:00!"
+  },
+  "RNPC.Liam.Cycle00.D": {
+    "en": "cc30236d",
+    "pl": "Dzień dobry, to pewnie ty masz teraz tę starą farmę. Jestem Liam, miło cię poznać."
+  },
+  "RNPC.Liam.Cycle00.O1": {
+    "en": "80a3ba0c",
+    "pl": "Mnie też miło, Liam. Jestem XX."
+  },
+  "RNPC.Liam.Cycle00.R1": {
+    "en": "493a0730",
+    "pl": "Wzajemnie! Mam na imię Liam. Zaraz, to już mówiłem..."
+  },
+  "RNPC.Liam.Cycle01.D": {
+    "en": "ad105847",
+    "pl": "Znowu się widzimy. Przepraszam, XX, prawda? Dawno nikt nowy się tu nie wprowadził."
+  },
+  "RNPC.Liam.Cycle01.O1": {
+    "en": "cedae371",
+    "pl": "Bez urazy, Liam, ale chyba przyda ci się drzemka."
+  },
+  "RNPC.Liam.Cycle01.O1a": {
+    "en": "5c89db97",
+    "pl": "Dbaj o siebie trochę lepiej."
+  },
+  "RNPC.Liam.Cycle01.O1b": {
+    "en": "816ff9fe",
+    "pl": "Na pocieszenie powiem, że cudownie pachniesz."
+  },
+  "RNPC.Liam.Cycle01.O2": {
+    "en": "475610fb",
+    "pl": "Czym się zajmujesz, Liam?"
+  },
+  "RNPC.Liam.Cycle01.O2a": {
+    "en": "20fda0c8",
+    "pl": "Siostry pomagają ci w piekarni?"
+  },
+  "RNPC.Liam.Cycle01.O2b": {
+    "en": "236a5dd4",
+    "pl": "Ile lat mają twoje siostry?"
+  },
+  "RNPC.Liam.Cycle01.R1": {
+    "en": "13298b5d",
+    "pl": "Bo faktycznie by się przydała... Przepraszam, nie chcę narzekać. Po prostu ostatnio pracuję od świtu do nocy."
+  },
+  "RNPC.Liam.Cycle01.R1a": {
+    "en": "214406c4",
+    "pl": "Wiem o tym, dzięki."
+  },
+  "RNPC.Liam.Cycle01.R1b": {
+    "en": "bbd251ae",
+    "pl": "O? To pewnie piernik. Hej, nigdy nie pomyślałem, że pieczenie ma i taką zaletę. Dzięki!"
+  },
+  "RNPC.Liam.Cycle01.R2": {
+    "en": "53265f4e",
+    "pl": "Prowadzę piekarnię. To znaczy, jestem piekarzem. Opiekuję się też siostrami. Zwykle robię i to, i to jednocześnie."
+  },
+  "RNPC.Liam.Cycle01.R2ab": {
+    "en": "253a8176",
+    "pl": "Emma i Elizabeth to jeszcze dzieci. Raz próbowały pomóc mi w pieczeniu i wyszło... niezbyt dobrze.[]Calvin oddał ciasto, w którym był brokat. Nie mogłem przestać się śmiać, bo miał błyskotki między zębami. Był porządnie wkurzony..."
+  },
+  "RNPC.Liam.Cycle02.D": {
+    "en": "cbf7ec28",
+    "pl": "Cześć, farmo. Czy teraz wszyscy tak na ciebie mówią? Jeśli wolisz, mogę mówić po prostu XX.[]A więc... och, chcesz porozmawiać?"
+  },
+  "RNPC.Liam.Cycle02.O1": {
+    "en": "2a2bdfe0",
+    "pl": "Pochodzisz z Sun Haven, Liam?"
+  },
+  "RNPC.Liam.Cycle02.O1a": {
+    "en": "4f09b745",
+    "pl": "Dziewczynkom pewnie ciężko było się przeprowadzić."
+  },
+  "RNPC.Liam.Cycle02.O1b": {
+    "en": "1a623b84",
+    "pl": "Dobrze, że je tu zabrałeś."
+  },
+  "RNPC.Liam.Cycle02.O2": {
+    "en": "edca7871",
+    "pl": "Co sądzisz o plotkach o Withergate?"
+  },
+  "RNPC.Liam.Cycle02.O2a": {
+    "en": "239bbe45",
+    "pl": "Całe szczęście, że w Sun Haven jest wojsko."
+  },
+  "RNPC.Liam.Cycle02.O2b": {
+    "en": "91637db9",
+    "pl": "Cieszysz się, że jest tu wojsko?"
+  },
+  "RNPC.Liam.Cycle02.R1": {
+    "en": "f287f145",
+    "pl": "Nie, przeprowadziłem się tu z północy. Ze \"starej i zimnej północy\".[]To znaczy, yyy, tak tam o niej mówią. Na północy. Bo jest tam tak zimno.[]W każdym razie cieszę się, że już tam nie mieszkam. Dziewczynki i ja potrzebowaliśmy po prostu cieplejszego miejsca. I cieplejszych ludzi."
+  },
+  "RNPC.Liam.Cycle02.R1a": {
+    "en": "bbfbe4ee",
+    "pl": "Ciężko, ale nie było wyjścia. Mam nadzieję, że nie uważasz mnie przez to za złego brata."
+  },
+  "RNPC.Liam.Cycle02.R1b": {
+    "en": "31e7489d",
+    "pl": "Ciągle wątpię, czy dobrze zrobiłem, więc takie słowa naprawdę dużo mi dają... Dzięki, XX."
+  },
+  "RNPC.Liam.Cycle02.R2": {
+    "en": "f66f9136",
+    "pl": "Nie wiem, co o nich sądzić, więc staram się w ogóle o nich nie myśleć. Gdyby coś się działo, wojsko na pewno nad tym zapanuje. Chyba."
+  },
+  "RNPC.Liam.Cycle02.R2ab": {
+    "en": "44da036d",
+    "pl": "Jasne, robi wrażenie, jest bezpiecznie i w ogóle, ale z nimi trochę bardziej się boję, niż gdyby ich tu nie było."
+  },
+  "RNPC.Liam.Cycle03.D": {
+    "en": "3ab765d6",
+    "pl": "Hej, XX. Nie zwracaj na mnie uwagi, mam jeden z tych dni."
+  },
+  "RNPC.Liam.Cycle03.O1": {
+    "en": "bcb80f49",
+    "pl": "Co się dzieje?"
+  },
+  "RNPC.Liam.Cycle03.O1a": {
+    "en": "8a1e71d1",
+    "pl": "Najpierw zająłeś się siostrami. Jak dla mnie to słuszne."
+  },
+  "RNPC.Liam.Cycle03.O1b": {
+    "en": "4eba17e1",
+    "pl": "No to dałeś plamę."
+  },
+  "RNPC.Liam.Cycle03.O2": {
+    "en": "e6dbd6bd",
+    "pl": "Może pójdziesz dziś na miły spacer?"
+  },
+  "RNPC.Liam.Cycle03.O2a": {
+    "en": "21be123e",
+    "pl": "W pełni się zgadzam."
+  },
+  "RNPC.Liam.Cycle03.O2b": {
+    "en": "175e2e25",
+    "pl": "Jeśli na ciebie działa, to idź."
+  },
+  "RNPC.Liam.Cycle03.R1": {
+    "en": "1afc44c8",
+    "pl": "Zupełnie zapomniałem dziś o zamówieniu klienta. Przyszedł wczoraj wieczorem i zamówił na dziś rano, a ja chyba tego nie zapisałem czy coś.[]Robiłem dziewczynkom śniadanie, gdy wszedł. Wtedy wszystko mi się naraz przypomniało i aż mnie ścisnęło w środku."
+  },
+  "RNPC.Liam.Cycle03.R1a": {
+    "en": "252d4832",
+    "pl": "Chyba masz rację. Przynajmniej Emma i Elizabeth mają opiekę. Czasem trzeba mi przypomnieć, co jest ważne. Dzięki, XX."
+  },
+  "RNPC.Liam.Cycle03.R1b": {
+    "en": "1e052935",
+    "pl": "Wiem. Czasem mam już tyle na głowie, że coś musi z niej spaść."
+  },
+  "RNPC.Liam.Cycle03.R2": {
+    "en": "8da026a3",
+    "pl": "To może być dobry pomysł. Na spacerze oddycham. To znaczy, zawsze oddycham. Wszyscy oddychają. Ale na spacerze oddycha się inaczej niż zwykle. Wiesz, o co mi chodzi?"
+  },
+  "RNPC.Liam.Cycle03.R2a": {
+    "en": "eec683fa",
+    "pl": "Naprawdę? A myślałem, że plotę bzdury... Może faktycznie pójdę na ten spacer."
+  },
+  "RNPC.Liam.Cycle03.R2b": {
+    "en": "156cd9ad",
+    "pl": "Masz rację, XX. Chyba zaraz pójdę na ten spacer."
+  },
+  "RNPC.Liam.Cycle04.D": {
+    "en": "74cdb954",
+    "pl": "Jak ci się podoba piekarnia? Jeśli jej jeszcze nie znasz, koniecznie wpadnij."
+  },
+  "RNPC.Liam.Cycle04.O1": {
+    "en": "d77d2fca",
+    "pl": "A właściwie jak idzie interes?"
+  },
+  "RNPC.Liam.Cycle04.O1a": {
+    "en": "1a24a60f",
+    "pl": "Cieszę się, że dobrze. Nawet jeśli właśnie zapeszyłeś."
+  },
+  "RNPC.Liam.Cycle04.O1b": {
+    "en": "719ee9bc",
+    "pl": "Zmieniłeś coś?"
+  },
+  "RNPC.Liam.Cycle04.O2": {
+    "en": "fc5601a5",
+    "pl": "Liam, o jakim wypieku marzysz?"
+  },
+  "RNPC.Liam.Cycle04.O2a": {
+    "en": "811e09a3",
+    "pl": "Jak będę brać ślub, to tort robisz ty!"
+  },
+  "RNPC.Liam.Cycle04.O2b": {
+    "en": "54fc6b03",
+    "pl": "Naprawdę myślisz, że dasz radę zrobić coś takiego?"
+  },
+  "RNPC.Liam.Cycle04.R1": {
+    "en": "42fdffaf",
+    "pl": "Interes idzie właściwie naprawdę dobrze. O nie, a jeśli właśnie zapeszyłem? Cofam to!"
+  },
+  "RNPC.Liam.Cycle04.R1a": {
+    "en": "374fd4a5",
+    "pl": "Sama myśl, że mogę utrzymać siebie i dziewczynki, zdejmuje mi z serca kamień."
+  },
+  "RNPC.Liam.Cycle04.R1b": {
+    "en": "9ab9c537",
+    "pl": "No właśnie nie. Jakby samo miasteczko nabrało nowych sił. Nie rozumiem tego, ale nie zamierzam narzekać, skoro jest dobrze."
+  },
+  "RNPC.Liam.Cycle04.R2": {
+    "en": "eeb46fd7",
+    "pl": "Rety, nigdy się nad tym nie zastanawiałem... Ale chyba o torcie weselnym. Naprawdę, naprawdę wielkim."
+  },
+  "RNPC.Liam.Cycle04.R2a": {
+    "en": "27f65627",
+    "pl": "Naprawdę?? Super, już zaczynam planować![]Czekaj, nie, nieważne. Za wcześnie. Ale brzmi świetnie!"
+  },
+  "RNPC.Liam.Cycle04.R2b": {
+    "en": "5aab0950",
+    "pl": "Jak się tak zastanowię, to pewnie bym go schrzanił i zepsuł całe wesele."
+  },
+  "RNPC.Liam.Cycle05.D": {
+    "en": "4c5b2053",
+    "pl": "Posłuchałem twojej rady, chodzę częściej na spacery i to naprawdę pomaga. W domu jestem spokojniejszy, a to o wiele lepsze dla dziewczynek."
+  },
+  "RNPC.Liam.Cycle05.O1": {
+    "en": "907e96ce",
+    "pl": "Co słychać u twoich sióstr?"
+  },
+  "RNPC.Liam.Cycle05.O1a": {
+    "en": "3ba00a73",
+    "pl": "Na pewno poświęcasz im dość uwagi?"
+  },
+  "RNPC.Liam.Cycle05.O1b": {
+    "en": "5e330f39",
+    "pl": "Masz wspaniałe siostry."
+  },
+  "RNPC.Liam.Cycle05.O2": {
+    "en": "2c70ec7f",
+    "pl": "A gdzie jest reszta twojej rodziny?"
+  },
+  "RNPC.Liam.Cycle05.O2a": {
+    "en": "6e23448c",
+    "pl": "Możesz mi powiedzieć."
+  },
+  "RNPC.Liam.Cycle05.O2b": {
+    "en": "3e496208",
+    "pl": "Mogę poczekać, aż zechcesz o tym porozmawiać."
+  },
+  "RNPC.Liam.Cycle05.R1": {
+    "en": "9bd31b86",
+    "pl": "Wszystko w porządku, dzięki! Obie są odpowiedzialne jak na swój wiek, więc czasem mogę zostawić je same.[]Gdyby trzeba było ich ciągle pilnować, tak jak Poda, to nie wiem, jak mógłbym pracować."
+  },
+  "RNPC.Liam.Cycle05.R1a": {
+    "en": "e0db6f72",
+    "pl": "Hm, może czasem faktycznie trochę je zaniedbuję. Chyba nie myślisz, że jestem złym opiekunem? Ach, może powinienem z nimi pogadać."
+  },
+  "RNPC.Liam.Cycle05.R1b": {
+    "en": "11740f69",
+    "pl": "Wiem. Tak dobrze sobie radzą, że czasem zapominam, jakie są małe. Mógłbym się od nich sporo nauczyć."
+  },
+  "RNPC.Liam.Cycle05.R2": {
+    "en": "0bfe28d3",
+    "pl": "Ooch, przepraszam, XX, to... drażliwy temat. Yyy. Może kiedyś ci opowiem, ale teraz nie chcę w to wchodzić."
+  },
+  "RNPC.Liam.Cycle05.R2a": {
+    "en": "00720cd4",
+    "pl": "Przepraszam, XX. Może kiedyś."
+  },
+  "RNPC.Liam.Cycle05.R2b": {
+    "en": "45d4ff10",
+    "pl": "Dobrze mieć w tobie przyjaciela, XX. Cieszę się, że jesteś."
+  },
+  "RNPC.Liam.Cycle06.D": {
+    "en": "9a3a6856",
+    "pl": "Życie jest dziwne. Mam wrażenie, że dopiero co się tu przeprowadziliśmy, a minęły już całe lata."
+  },
+  "RNPC.Liam.Cycle06.O1": {
+    "en": "b7e9e982",
+    "pl": "Jakie masz plany na przyszłość?"
+  },
+  "RNPC.Liam.Cycle06.O1a": {
+    "en": "53581d1b",
+    "pl": "Nie sądzisz, że plan jest ważny ze względu na siostry?"
+  },
+  "RNPC.Liam.Cycle06.O1b": {
+    "en": "239961c9",
+    "pl": "Czasem trzeba brać życie takim, jakie jest, i to też jest w porządku!"
+  },
+  "RNPC.Liam.Cycle06.O2": {
+    "en": "f06c35ac",
+    "pl": "Myślisz, że przywiodło cię tu przeznaczenie?"
+  },
+  "RNPC.Liam.Cycle06.O2a": {
+    "en": "7fc29f5b",
+    "pl": "Wszystko to przypadek i nic nie dzieje się celowo."
+  },
+  "RNPC.Liam.Cycle06.O2b": {
+    "en": "04b43f4e",
+    "pl": "Myślę, że wszystko ma jakiś powód."
+  },
+  "RNPC.Liam.Cycle06.R1": {
+    "en": "811f1e58",
+    "pl": "Plany na przyszłość? Rety, ja mam kłopot z zaplanowaniem kolacji. Na razie robię wszystko krok po kroku. Gdybym miał ułożyć plan na całe życie, chyba bym zemdlał."
+  },
+  "RNPC.Liam.Cycle06.R1a": {
+    "en": "031472f6",
+    "pl": "Och. Może? Nie pomyślałem o tym.[]Może wziąłem na siebie za dużo, gdy postanowiłem je wychować. Czy jestem złym bratem?[]Ciekawe, czy Jun ma dziś wolny termin..."
+  },
+  "RNPC.Liam.Cycle06.R1b": {
+    "en": "07eee7dc",
+    "pl": "Rety, przez chwilę czułem się jak na wizycie u Juna. Z jakiegoś powodu naprawdę łatwo mi się z tobą rozmawia."
+  },
+  "RNPC.Liam.Cycle06.R2": {
+    "en": "ea1b5862",
+    "pl": "Przeznaczenie? Rety, poważne pytanie. Nie wiem, czy w ogóle w nie wierzę.[]Chociaż z drugiej strony trudno mi uwierzyć, że coś dzieje się bez żadnego powodu. Więc może jednak wierzę... A ty jak myślisz?"
+  },
+  "RNPC.Liam.Cycle06.R2a": {
+    "en": "0f787a18",
+    "pl": "Rety, XX. Ty to naprawdę, yyy, walisz prosto z mostu. Takiej pewności na pewno można pozazdrościć."
+  },
+  "RNPC.Liam.Cycle06.R2b": {
+    "en": "e1b1b69b",
+    "pl": "Tak, tak, właśnie. Nawet jeśli to nieprawda, to myśl jest krzepiąca."
+  },
+  "RNPC.Liam.Cycle07.D": {
+    "en": "19536850",
+    "pl": "XX! Zdrowo wyglądasz. To znaczy, dobrze wyglądasz. Tak zdrowo i dobrze."
+  },
+  "RNPC.Liam.Cycle07.O1": {
+    "en": "5a4276d2",
+    "pl": "Liam, co ty tam masz w rękach?"
+  },
+  "RNPC.Liam.Cycle07.O1a": {
+    "en": "00e181ca",
+    "pl": "Chyba dużo dla ciebie znaczą."
+  },
+  "RNPC.Liam.Cycle07.O1b": {
+    "en": "d46a17bd",
+    "pl": "Ale czemu są dla mnie?"
+  },
+  "RNPC.Liam.Cycle07.R1": {
+    "en": "5d2aef8d",
+    "pl": "Och, to! Tak, już tłumaczę, więc... no, to prezent. Yyy, dla ciebie.[]Wiem, że używane rękawice kuchenne to nie najlepszy prezent na świecie, ale mam je od lat.[]Były ze mną przez cały ten chaos: przeprowadzkę, opiekę nad siostrami i prowadzenie piekarni."
+  },
+  "RNPC.Liam.Cycle07.R1ab": {
+    "en": "cb0a0d3d",
+    "pl": "Są ze mną od bardzo dawna. Chcę ci je dać, bo jestem wdzięczny za naszą przyjaźń i... chyba chcę, żebyś ty też jeszcze długo ze mną... czy to ma jakiś sens?[]No dobrze... już nic nie mówię."
+  },
+  "RNPC.Liam.Cycle08.D": {
+    "en": "77afab10",
+    "pl": "Nie wiem czemu, ale myśli mi się dziś rozbiegają. Może za dużo pracuję."
+  },
+  "RNPC.Liam.Cycle08.O1": {
+    "en": "494cf98d",
+    "pl": "Robisz sobie czasem dzień wolny?"
+  },
+  "RNPC.Liam.Cycle08.O1a": {
+    "en": "c1b1792b",
+    "pl": "Brzmi świetnie. Zgoda!"
+  },
+  "RNPC.Liam.Cycle08.O1b": {
+    "en": "28ac2cc2",
+    "pl": "No, może."
+  },
+  "RNPC.Liam.Cycle08.R1": {
+    "en": "ff6398ca",
+    "pl": "Cały dzień wolny, dla siebie. A to dopiero. Chyba nie miałem takiego, odkąd... no, odkąd przeprowadziłem się tu z siostrami.[]Ale mam sporo czasu na odpoczynek. Tylko... nie cały dzień. A co? Może... chcesz spędzić trochę czasu razem? Może...?"
+  },
+  "RNPC.Liam.Cycle08.R1a": {
+    "en": "14abbf4a",
+    "pl": "Och! No... Tak. To znaczy, pewnie! Zaraz... to nie było twoje zaproszenie, tylko moje... ech...[]Przepraszam, nie przywykłem do takich rzeczy. To, yyy, może... spotkajmy się jutro o 17:00 przed piekarnią? Tak, to powinno zadziałać."
+  },
+  "RNPC.Liam.Cycle08.R1b": {
+    "en": "f3ec1991",
+    "pl": "Och, yyy, rozumiem. No, jeśli chcesz, to może... spotkajmy się jutro o 17:00 przed piekarnią? Tylko jeśli chcesz!"
+  },
+  "RNPC.Liam.Cycle09.D": {
+    "en": "d973810b",
+    "pl": "XX, miło cię widzieć. Niczego nie potrzebuję ani nic z tych rzeczy. To znaczy, po prostu miło cię widzieć, i tyle.[]Yyy, masz do mnie jakieś pytanie? Wyglądasz, jakby tak było."
+  },
+  "RNPC.Liam.Cycle09.O1": {
+    "en": "e3341d03",
+    "pl": "Ciekawi mnie, czy lubisz czytać."
+  },
+  "RNPC.Liam.Cycle09.O1b": {
+    "en": "c6f3369b",
+    "pl": "A może to będzie twój nowy cel?"
+  },
+  "RNPC.Liam.Cycle09.O2": {
+    "en": "ae0bf79d",
+    "pl": "Co jest dla ciebie ważniejsze: bogactwo czy szczęście?"
+  },
+  "RNPC.Liam.Cycle09.O2a": {
+    "en": "9aab58dd",
+    "pl": "Nie, masz rację. Dobrze jest mieć na życie."
+  },
+  "RNPC.Liam.Cycle09.O2b": {
+    "en": "5703b43b",
+    "pl": "Pieniądze szczęścia nie dają, Liam."
+  },
+  "RNPC.Liam.Cycle09.R1": {
+    "en": "25bea965",
+    "pl": "Jasne! A przynajmniej tak mi się zdaje. Już dawno nie skończyłem żadnej książki."
+  },
+  "RNPC.Liam.Cycle09.R1a": {
+    "en": "b3159248",
+    "pl": "Może dlatego, że mam dużo pracy. A może dlatego, że nie trafiłem na nic ciekawego? Trudno powiedzieć."
+  },
+  "RNPC.Liam.Cycle09.R1b": {
+    "en": "3f60cfd5",
+    "pl": "Pewnie, chyba naprawdę mogę teraz postawić sobie nowy cel. Wybierzesz mi książkę? Bardzo lubię powieści przygodowe!"
+  },
+  "RNPC.Liam.Cycle09.R2": {
+    "en": "6732c025",
+    "pl": "No, szczęście zawsze jest najważniejsze. Ale o wiele łatwiej być szczęśliwym, gdy ma się pieniądze... A przynajmniej łatwiej się żyje. Ach, czy to znaczy, że jestem złym człowiekiem?"
+  },
+  "RNPC.Liam.Cycle09.R2a": {
+    "en": "15b7cf43",
+    "pl": "Och, uff. Byłem pewien, że weźmiesz mnie za chciwca."
+  },
+  "RNPC.Liam.Cycle09.R2b": {
+    "en": "32eb465d",
+    "pl": "Może i nie, ale ich brak naprawdę potrafi utrudnić życie."
+  },
+  "RNPC.Liam.Cycle10.D": {
+    "en": "cb194c6a",
+    "pl": "XX, właśnie dotarło do mnie, że nigdy nie pytam o twoją farmę. Ale ze mnie burak! Mam nadzieję, że dobrze ci idzie."
+  },
+  "RNPC.Liam.Cycle10.O1": {
+    "en": "5e5b829f",
+    "pl": "Liam, byłeś kiedyś u Eliosa?"
+  },
+  "RNPC.Liam.Cycle10.O1a": {
+    "en": "2e18f7af",
+    "pl": "Randka? Zgoda!"
+  },
+  "RNPC.Liam.Cycle10.O1b": {
+    "en": "1f4e63c7",
+    "pl": "Hm, może."
+  },
+  "RNPC.Liam.Cycle10.R1": {
+    "en": "0113a5e1",
+    "pl": "Tak, niedługo po przeprowadzce. Roza zaprowadziła mnie na górę razem z Emmą i Elizabeth.[]Najpierw bałem się potworów, a potem zobaczyłem Rozę w akcji. Jest straszniejsza niż wszystkie tamtejsze potwory, mówię ci.[]Elios nie dał mi błogosławieństwa, ale powiedział, że widzi w dziewczynkach coś obiecującego. Mamy go znowu odwiedzić za pięć lat i zupełnie nie wiem, co o tym myśleć.[]Ojej, ale się rozgadałem. Po prostu tak łatwo mi się z tobą rozmawia, XX. Byłoby miło... czy ja wiem, może się spotkać?"
+  },
+  "RNPC.Liam.Cycle10.R1a": {
+    "en": "7e802a17",
+    "pl": "Naprawdę? Bardzo bym chciał. Ale przy dziewczynkach mam dużo roboty. Może być wieczór u mnie w domu? Jeśli ci to pasuje, przyjdź jutro o 17:00."
+  },
+  "RNPC.Liam.Cycle10.R1b": {
+    "en": "b73b3139",
+    "pl": "Och. To znaczy, tak. To... nic nie szkodzi. Szczerze mówiąc, przy dziewczynkach mam dużo roboty. Chyba że może być wieczór u mnie w domu? Jeśli ci to pasuje, przyjdź jutro o 17:00. ...To znaczy, tylko jeśli chcesz."
+  },
+  "RNPC.Liam.Cycle11.D": {
+    "en": "c5a3df25",
+    "pl": "Och, XX! Skoro już ze sobą chodzimy, myślałem o jakimś czułym słówku. Coś w stylu: mój ty mały... biszkopciku?[]Ech, może lepiej zostanę przy twoim prawdziwym imieniu."
+  },
+  "RNPC.Liam.Cycle11.O1": {
+    "en": "f109b8e3",
+    "pl": "Dla mnie i tak będziesz po prostu Liam."
+  },
+  "RNPC.Liam.Cycle11.O1a": {
+    "en": "fa7f27f2",
+    "pl": "Cierpliwości do czego?"
+  },
+  "RNPC.Liam.Cycle11.O2": {
+    "en": "7b48b253",
+    "pl": "Chyba się denerwujesz. Denerwujesz się?"
+  },
+  "RNPC.Liam.Cycle11.O2a": {
+    "en": "e7e7d808",
+    "pl": "Mnie też właśnie to w tobie urzekło."
+  },
+  "RNPC.Liam.Cycle11.O2b": {
+    "en": "d84567a9",
+    "pl": "Nie do wiary, że to było aż tak dawno."
+  },
+  "RNPC.Liam.Cycle11.R1": {
+    "en": "43035bcc",
+    "pl": "Heh, dobrze. Przynajmniej to mamy ustalone.[]Nigdy nie spotkałem nikogo, kto miałby do mnie tyle cierpliwości co ty, XX. No, może Jun, ale on ma taką pracę."
+  },
+  "RNPC.Liam.Cycle11.R1ab": {
+    "en": "cdddfe10",
+    "pl": "Wiesz, że czasem plączą mi się słowa. Nie jestem taki wygadany jak Lucia czy Nathaniel.[]Po prostu mam wielkie, naprawdę wielkie szczęście, że znalazłem kogoś takiego jak ty, XX."
+  },
+  "RNPC.Liam.Cycle11.R2": {
+    "en": "405174bc",
+    "pl": "Przepraszam, po prostu dawno z nikim nie byłem.[]Ostatni raz w szkole, jako dzieciak. Ktoś nazwał mnie swoim chłopakiem, ale na pewno tylko dlatego, że miałem w torbie ciasteczka."
+  },
+  "RNPC.Liam.Cycle11.R2a": {
+    "en": "70e81637",
+    "pl": "Och... żartujesz! Haha, widzisz? Nie zawsze się denerwuję. Od razu wiedziałem, że to żart. No jasne, że żart."
+  },
+  "RNPC.Liam.Cycle11.R2b": {
+    "en": "66337c48",
+    "pl": "Odkąd opiekuję się dziewczynkami, nie miałem zbyt wiele czasu na randki."
+  },
+  "RNPC.Liam.Cycle12.D": {
+    "en": "1ba5770f",
+    "pl": "Co u ciebie, XX? Świetnie wyglądasz!"
+  },
+  "RNPC.Liam.Cycle12.O1": {
+    "en": "850905d5",
+    "pl": "Ty też wyglądasz ostatnio na zadowolonego."
+  },
+  "RNPC.Liam.Cycle12.O1a": {
+    "en": "70207525",
+    "pl": "Wiem, co się zmieniło: ty!"
+  },
+  "RNPC.Liam.Cycle12.O1b": {
+    "en": "dae4b416",
+    "pl": "To pewnie zasługa Juna."
+  },
+  "RNPC.Liam.Cycle12.O2": {
+    "en": "24894f90",
+    "pl": "Tobie też przybyło mięśni."
+  },
+  "RNPC.Liam.Cycle12.O2a": {
+    "en": "02992f41",
+    "pl": "Dodam do ćwiczeń dźwiganie worków mąki."
+  },
+  "RNPC.Liam.Cycle12.O2b": {
+    "en": "c5dc18cb",
+    "pl": "Cieszę się, że interes idzie!"
+  },
+  "RNPC.Liam.Cycle12.R1": {
+    "en": "569256bd",
+    "pl": "Wiesz, może faktycznie żyje mi się teraz lżej. Szczerze mówiąc, nawet nie wiem, co się zmieniło."
+  },
+  "RNPC.Liam.Cycle12.R1a": {
+    "en": "dfab5851",
+    "pl": "No chyba tak, co? Albo, wiesz, to może być dzięki nowemu związkowi... Widać, że mówię o tobie? Bo mówię!"
+  },
+  "RNPC.Liam.Cycle12.R1b": {
+    "en": "2f7898bc",
+    "pl": "Rozumiem, o co ci chodzi, ale chciałbym mieć w tym też trochę zasługi."
+  },
+  "RNPC.Liam.Cycle12.R2": {
+    "en": "2eed1733",
+    "pl": "Naprawdę? Nie wiem, skąd by się wzięły... Chyba dźwigam więcej worków z mąką, odkąd interes trochę się rozkręcił."
+  },
+  "RNPC.Liam.Cycle12.R2a": {
+    "en": "5e1621d8",
+    "pl": "Akurat, jakby trzeba ci było pomocy! Przy farmie i przygodach twoje ćwiczenia i tak świetnie działają."
+  },
+  "RNPC.Liam.Cycle12.R2b": {
+    "en": "15cd99ae",
+    "pl": "A, no tak, nie mówiłem ci... Miałem najlepszy tydzień w życiu! Peter zamówił trzydzieści bochenków chleba. Nie chciałem pytać po co, żeby nie zapeszyć, ale... no właśnie, po co??"
+  },
+  "RNPC.Liam.Cycle13.D": {
+    "en": "1352ab78",
+    "pl": "Mam na twarzy lukier? Uczyłem dziś Elizabeth ozdabiać torty i zrobiło się trochę brudno."
+  },
+  "RNPC.Liam.Cycle13.O1": {
+    "en": "c3f8be76",
+    "pl": "Spokojnie, twarz masz idealną."
+  },
+  "RNPC.Liam.Cycle13.O1a": {
+    "en": "dbf42c06",
+    "pl": "A według mnie jesteś najsłodszym facetem w Sun Haven. I to dosłownie!"
+  },
+  "RNPC.Liam.Cycle13.O1b": {
+    "en": "b427c157",
+    "pl": "Nie bądź taki skromny, Liam. Jesteś najprzystojniejszy w całym Sun Haven!"
+  },
+  "RNPC.Liam.Cycle13.O2": {
+    "en": "2a8d22a5",
+    "pl": "Dziewczynki wiedzą, że ze sobą chodzimy?"
+  },
+  "RNPC.Liam.Cycle13.O2a": {
+    "en": "cd4e1702",
+    "pl": "I tak mnie nie obchodzi, co o nas myślą."
+  },
+  "RNPC.Liam.Cycle13.O2b": {
+    "en": "e94a4e57",
+    "pl": "Dobrze to rozegrałeś. Cieszę się, że wiedzą."
+  },
+  "RNPC.Liam.Cycle13.R1": {
+    "en": "b6351576",
+    "pl": "No, idealną to bym jej nie nazwał..."
+  },
+  "RNPC.Liam.Cycle13.R1ab": {
+    "en": "94c13c4c",
+    "pl": "O rety, a teraz chyba jestem najbardziej zawstydzonym facetem w Sun Haven. Wiesz, że komplementy mnie peszą!"
+  },
+  "RNPC.Liam.Cycle13.R2": {
+    "en": "86805bb3",
+    "pl": "Wczoraj wieczorem z nimi o tym pogadałem. Musiałem się baaaardzo natłumaczyć, ale już wiedzą.[]Były głównie ciekawe, ale cieszą się, że jestem \"najlepszym kumplem tej osoby z farmy\". Zwłaszcza Emma!"
+  },
+  "RNPC.Liam.Cycle13.R2a": {
+    "en": "d8773a41",
+    "pl": "Naprawdę? Dziwię się, że cię to nie obchodzi."
+  },
+  "RNPC.Liam.Cycle13.R2b": {
+    "en": "ac91ac32",
+    "pl": "Dzięki, najpierw się wahałem. Jak o tym teraz myślę, to nawet nie wiem czemu."
+  },
+  "RNPC.Liam.Cycle14.D": {
+    "en": "266deb30",
+    "pl": "Musisz wiedzieć, że dziewczynki są nami zachwycone. Właściwie to trochę <i>za</i> bardzo.[]Wczoraj prawie nie dało się ich zagonić do łóżek!"
+  },
+  "RNPC.Liam.Cycle14.O1": {
+    "en": "159cddfd",
+    "pl": "Gdy o tobie myślę, to czasem i ja nie mogę zasnąć."
+  },
+  "RNPC.Liam.Cycle14.O1a": {
+    "en": "9f1cff86",
+    "pl": "Jesteś przeuroczy, Liam."
+  },
+  "RNPC.Liam.Cycle14.O1b": {
+    "en": "117220d1",
+    "pl": "Im dłużej tłumaczysz, tym gorzej."
+  },
+  "RNPC.Liam.Cycle14.O2": {
+    "en": "22eda6fa",
+    "pl": "Twoje siostry są rozkoszne, Liam."
+  },
+  "RNPC.Liam.Cycle14.O2a": {
+    "en": "f192ee16",
+    "pl": "Chyba czas pokaże, co?"
+  },
+  "RNPC.Liam.Cycle14.O2b": {
+    "en": "1845a0bc",
+    "pl": "Przy takim opiekunie na pewno wyrosną na wspaniałe osoby."
+  },
+  "RNPC.Liam.Cycle14.R1": {
+    "en": "fea1624a",
+    "pl": "O, tak? Heh, ja raczej nie mam tego problemu.[]Nie żebym się nami nie ekscytował, bo ekscytuję się, i to bardzo! Chodzi mi tylko o to, że sen zwykle ścina mnie jak rozpędzony stonochrząszcz. Od razu padam.[]Chcę tylko powiedzieć, że bardzo się cieszę, że jesteśmy razem, ale im dłużej tłumaczę, tym chyba gorzej. Ach..."
+  },
+  "RNPC.Liam.Cycle14.R1a": {
+    "en": "fe82514b",
+    "pl": "Hę? Yyy, dobrze! Nie wiem, co zrobiłem, ale cieszę się, że to... podziałało?"
+  },
+  "RNPC.Liam.Cycle14.R1b": {
+    "en": "61b91209",
+    "pl": "Ech, wiem... Przepraszam."
+  },
+  "RNPC.Liam.Cycle14.R2": {
+    "en": "6327b2a8",
+    "pl": "Naprawdę tak myślisz? Miło to słyszeć. Czasem się martwię, że nie wychowuję ich tak, jak trzeba."
+  },
+  "RNPC.Liam.Cycle14.R2a": {
+    "en": "d9ab197e",
+    "pl": "Tak, wiem... Ale czasem chciałbym, żeby ten czas się pospieszył!"
+  },
+  "RNPC.Liam.Cycle14.R2b": {
+    "en": "4a8a0dba",
+    "pl": "Zawsze wiesz, co powiedzieć, XX. Jak ty to robisz? Serio, nauczysz mnie? Ja... wcale nie żartuję."
+  },
+  "RNPC.Liam.Cycle15.D": {
+    "en": "c4737063",
+    "pl": "Hej, dobrze się czujesz, XX? Wyglądasz trochę... czy ja wiem. Jakby coś cię gryzło?"
+  },
+  "RNPC.Liam.Cycle15.O1a": {
+    "en": "698719bc",
+    "pl": "Myślę, że długo będziemy razem, Liam."
+  },
+  "RNPC.Liam.Cycle15.O1b": {
+    "en": "9ec81311",
+    "pl": "Może zostanę w Sun Haven na długo."
+  },
+  "RNPC.Liam.Cycle15.O2b": {
+    "en": "223d0843",
+    "pl": "To może chcesz być tak szczęśliwy już zawsze?"
+  },
+  "RNPC.Liam.Cycle15.R1": {
+    "en": "d35f55f7",
+    "pl": "Ach, nasza przyszłość! Tak, zaplanujmy przyszłość. Tylko wybacz, jeśli zacznę się trochę wiercić. Gdy myślę zbyt daleko naprzód, robię się niespokojny, ale przecież to wiesz."
+  },
+  "RNPC.Liam.Cycle15.R1ab": {
+    "en": "89b99555",
+    "pl": "Och! No, dzięki niebiosom. Właściwie miło o tym pomyśleć, XX. Wiesz, rzadko lubię planować tak daleko."
+  },
+  "RNPC.Liam.Cycle15.R2": {
+    "en": "cbe82f5c",
+    "pl": "Czy jestem szczęśliwy? A wyglądam na smutnego? O rety, martwisz się o mnie czy coś? Przepraszam, XX, nie chcę dawać ci powodów do wątpliwości.[]Jestem z tobą <i>bardzo</i> szczęśliwy, XX. Właściwie szczęśliwszy niż kiedykolwiek."
+  },
+  "RNPC.Liam.Cycle15.R2a": {
+    "en": "6f7ee1fd",
+    "pl": "Och... rozumiem.[]Pomogę, jak tylko będę umiał. Tylko, yyy, nie bardzo wiem jak."
+  },
+  "RNPC.Liam.Cycle15.R2b": {
+    "en": "a2be5d61",
+    "pl": "Już zawsze... OCH. Rety. Przepraszam, XX, trochę mnie zatkało.[]Ale oczywiście podoba mi się myśl, że będę z tobą tak długo, jak się da. Jeśli to znaczy, że mam nosić na palcu obrączkę, to dawaj tę obrączkę![]Yyy, nie miałem na myśli, że teraz. Po prostu gdy poczujesz, że to już, XX."
+  },
+  "RNPC.Liam.Cycle16.D": {
+    "en": "11f23310",
+    "pl": "Siostry mówią już o tobie tak, jakby miały nowego rodzica. Mam nadzieję, że cię to nie krępuje."
+  },
+  "RNPC.Liam.Cycle16.O1": {
+    "en": "921f7e24",
+    "pl": "To urocze."
+  },
+  "RNPC.Liam.Cycle16.O1a": {
+    "en": "4b9ace9d",
+    "pl": "Nie mam nic przeciwko, o ile to ty się nimi zajmujesz."
+  },
+  "RNPC.Liam.Cycle16.O1b": {
+    "en": "7aa8f615",
+    "pl": "Tak się cieszę, że należę do twojej rodziny, Liam!"
+  },
+  "RNPC.Liam.Cycle16.O2": {
+    "en": "4dfea545",
+    "pl": "Nie mam doświadczenia w wychowywaniu dzieci."
+  },
+  "RNPC.Liam.Cycle16.O2a": {
+    "en": "e9f871f4",
+    "pl": "Chyba chodzi o coś więcej?"
+  },
+  "RNPC.Liam.Cycle16.O2b": {
+    "en": "891ba5b5",
+    "pl": "Nie sprawiają ci kłopotów?"
+  },
+  "RNPC.Liam.Cycle16.R1": {
+    "en": "99cd0bf0",
+    "pl": "Ach, jak dobrze, że cię mam, XX. Nie tylko do mnie idealnie pasujesz, ale chyba i do moich sióstr."
+  },
+  "RNPC.Liam.Cycle16.R1a": {
+    "en": "459350ec",
+    "pl": "Nie chcesz pomóc? Nawet odrobinkę? O rety... to możemy mieć kłopot, XX."
+  },
+  "RNPC.Liam.Cycle16.R1b": {
+    "en": "ef8cba0e",
+    "pl": "Szczerze mówiąc, to ulga, że ktoś pomaga mi to wszystko dźwigać. Chyba na ciebie nie zasługuję, XX."
+  },
+  "RNPC.Liam.Cycle16.R2": {
+    "en": "f8035da4",
+    "pl": "Spokojnie, ja też wciąż się uczę. Staram się głównie, żeby były czyste i najedzone. Na razie działa!"
+  },
+  "RNPC.Liam.Cycle16.R2ab": {
+    "en": "be2185c2",
+    "pl": "Szczerze mówiąc, dziewczynki są już dość duże, by same nie pakować się w tarapaty.[]Jasne, czasem muszę się nimi trochę pozajmować, ale są bardzo dojrzałe jak na swój wiek. Trafiły mi się z Emmą i Elizabeth prawdziwe skarby!"
+  },
+  "RNPC.Liam.Cycle17.D": {
+    "en": "0ebbdc44",
+    "pl": "Jordan naprawdę mnie dziś uratował. Zapomniałem wieczorem posmarować chleb jajkiem, a on przyszedł wcześniej i zrobił to za mnie."
+  },
+  "RNPC.Liam.Cycle17.O1": {
+    "en": "99f2a251",
+    "pl": "Bardzo ci pomaga, co?"
+  },
+  "RNPC.Liam.Cycle17.O1a": {
+    "en": "0c572a9b",
+    "pl": "Dobry z niego przyjaciel."
+  },
+  "RNPC.Liam.Cycle17.O1b": {
+    "en": "ae2a95ff",
+    "pl": "Naprawdę mógłbyś mu więcej płacić."
+  },
+  "RNPC.Liam.Cycle17.O2": {
+    "en": "49425d6f",
+    "pl": "Czyżby zajął twoje miejsce najlepszego piekarza w miasteczku?"
+  },
+  "RNPC.Liam.Cycle17.O2a": {
+    "en": "18b07df4",
+    "pl": "Ale to chyba konkurencja dla ciebie?"
+  },
+  "RNPC.Liam.Cycle17.O2b": {
+    "en": "b3cd8764",
+    "pl": "Cieszę się, że go wspierasz."
+  },
+  "RNPC.Liam.Cycle17.R1": {
+    "en": "e6a804f5",
+    "pl": "Jordan? Jasne! Chciałbym tylko móc mu więcej płacić... W każdym razie chyba naprawdę lubi pracę w piekarni."
+  },
+  "RNPC.Liam.Cycle17.R1a": {
+    "en": "be3f24d1",
+    "pl": "Tak, chyba jest moim przyjacielem![]Nie wiem czemu, ale zawsze myślałem o nim tylko jak o współpracowniku. A przecież pracujemy razem tak długo, że jak moglibyśmy się nie przyjaźnić?"
+  },
+  "RNPC.Liam.Cycle17.R1b": {
+    "en": "de0e3087",
+    "pl": "Płacę tyle, na ile mnie teraz stać, XX. Proszę, nie dobijaj mnie jeszcze bardziej."
+  },
+  "RNPC.Liam.Cycle17.R2": {
+    "en": "8e588c52",
+    "pl": "Heh, czy ja wiem. Ale Jordan to naprawdę zdolny piekarz. Nie zdziwię się, jeśli kiedyś otworzy własną piekarnię!"
+  },
+  "RNPC.Liam.Cycle17.R2a": {
+    "en": "a64cbeec",
+    "pl": "Och. No tak. Kurczę, a jeśli piecze lepszy chleb niż ja?[]Lepiej zacznę myśleć o jakichś specjałach... i przestanę zdradzać Jordanowi wszystkie przepisy."
+  },
+  "RNPC.Liam.Cycle17.R2b": {
+    "en": "fb6d18f3",
+    "pl": "Tak... zaraz, myślisz, że to zły pomysł? A jeśli będzie moją konkurencją? A jeśli piecze lepszy chleb niż ja?[]Lepiej zacznę myśleć o jakichś specjałach... i przestanę zdradzać Jordanowi wszystkie przepisy."
+  },
+  "RNPC.Liam.Cycle18.D": {
+    "en": "12c29ff5",
+    "pl": "Wiesz, powinniśmy pracować razem. Z twoich świeżych składników mógłbym piec pyszne smakołyki!"
+  },
+  "RNPC.Liam.Cycle18.O1": {
+    "en": "227b2e9f",
+    "pl": "Podobno nie miesza się interesów z życiem prywatnym."
+  },
+  "RNPC.Liam.Cycle18.O1a": {
+    "en": "f8b0dfb4",
+    "pl": "Tak się tylko mówi."
+  },
+  "RNPC.Liam.Cycle18.O1b": {
+    "en": "b327d6ee",
+    "pl": "I to prawda, wiesz?"
+  },
+  "RNPC.Liam.Cycle18.O2": {
+    "en": "0fd75132",
+    "pl": "Ale twoje jedzenie i tak jest już świeże!"
+  },
+  "RNPC.Liam.Cycle18.O2a": {
+    "en": "bfd18955",
+    "pl": "Dobrze, brzmi świetnie!"
+  },
+  "RNPC.Liam.Cycle18.O2b": {
+    "en": "da92f6f6",
+    "pl": "Wspólna praca to chyba nie jest dobry pomysł."
+  },
+  "RNPC.Liam.Cycle18.R1": {
+    "en": "5c956783",
+    "pl": "Kto tak mówi? Jest taka zasada? Nigdy o niej nie słyszałem, ale ja często nie mam o takich rzeczach pojęcia."
+  },
+  "RNPC.Liam.Cycle18.R1ab": {
+    "en": "f479d7a8",
+    "pl": "Jeśli nie wolno mi mieszać interesów z życiem prywatnym, to byłem bez szans od samego początku. Jak ktokolwiek mógłby wtedy prowadzić rodzinny interes?"
+  },
+  "RNPC.Liam.Cycle18.R2": {
+    "en": "5920bf1d",
+    "pl": "No tak, ale nie tak świeże jak twoje plony! Naprawdę ciekawi mnie, czy poczuję różnicę w smaku."
+  },
+  "RNPC.Liam.Cycle18.R2a": {
+    "en": "5a45c69b",
+    "pl": "Tak? Super! Nie mogę się doczekać, co razem upieczemy, XX!"
+  },
+  "RNPC.Liam.Cycle18.R2b": {
+    "en": "88c80ca0",
+    "pl": "Och... No dobrze, rozumiem. Zapomnij, że coś mówiłem."
+  },
+  "RNPC.Liam.Cycle19.D": {
+    "en": "e9857085",
+    "pl": "Yyy, XX... Tak sobie myślałem i... Nasze małżeństwo jest wspaniałe. Ale czy nie czas na \"następny krok\"? No wiesz, na <i>dziecko</i>? Wiem, z Emmą i Elizabeth i tak jest pełno roboty i może to jeszcze nie pora, ale..."
+  },
+  "RNPC.Liam.Cycle19.R1": {
+    "en": "001acae6",
+    "pl": "C-co, chcesz? Och, uff. Czyli martwiłem się bez powodu. Co za ulga! I spokojnie, gadałem już z dziewczynkami. Zgadzają się, żebyśmy mieli własne dziecko. Właściwie to <i>więcej</i> niż \"zgadzają\", bo na samą myśl... <i>oszalały z radości</i>, heh..."
+  },
+  "RNPC.Liam.Cycle19.R2": {
+    "en": "1b3d86e2",
+    "pl": "Jeśli martwisz się, co powiedzą dziewczynki, to już z nimi gadałem. Zgadzają się, żebyśmy mieli własne dziecko. Właściwie to <i>więcej</i> niż \"zgadzają\", bo na samą myśl... <i>oszalały z radości</i>, heh..."
+  },
+  "RNPC.Liam.CycleP10.D": {
+    "en": "ee8152b9",
+    "pl": "Emma dobrała się dziś rano do worka mąki. Ślady łapek na całej podłodze były naprawdę urocze, ale co za bałagan!"
+  },
+  "RNPC.Liam.CycleP10.O1": {
+    "en": "1c9c517c",
+    "pl": "Sprzątanie tego w pojedynkę to pewnie udręka."
+  },
+  "RNPC.Liam.CycleP10.O1a": {
+    "en": "c85cc48e",
+    "pl": "Trudno się gniewać na małą, uroczą Emmę."
+  },
+  "RNPC.Liam.CycleP10.O1b": {
+    "en": "4ecb2732",
+    "pl": "Nie powinna sprawiać takich kłopotów."
+  },
+  "RNPC.Liam.CycleP10.O2": {
+    "en": "4e127185",
+    "pl": "Czyli teraz w każdym twoim wypieku będą zarazki Emmy?!"
+  },
+  "RNPC.Liam.CycleP10.O2a": {
+    "en": "fddeabc8",
+    "pl": "Żartuję, przecież wiem, że nie użyjesz tej mąki."
+  },
+  "RNPC.Liam.CycleP10.O2b": {
+    "en": "88e7808e",
+    "pl": "Uff, co za ulga."
+  },
+  "RNPC.Liam.CycleP10.R1": {
+    "en": "0af5a3ec",
+    "pl": "Może i tak, ale nie było tego dużo. Poza tym Emma pomogła mi sprzątać! Nie umiem się na nią złościć, w końcu to tylko dziecko.[]Szczerze mówiąc, nie wiem, czy w ogóle umiałbym się rozgniewać na którąś z sióstr."
+  },
+  "RNPC.Liam.CycleP10.R1a": {
+    "en": "bf1a238d",
+    "pl": "Heh, tak. Porozmawialiśmy o tym, że mąki się nie rusza, i chyba będzie już grzeczna. To dobre dziecko i bardzo ją kocham."
+  },
+  "RNPC.Liam.CycleP10.R1b": {
+    "en": "0ea27391",
+    "pl": "To... prawda. Może powinienem być dla nich trochę surowszy, ale tak trudno się na nie złościć."
+  },
+  "RNPC.Liam.CycleP10.R2": {
+    "en": "deb92e0f",
+    "pl": "Spokojnie, XX, to był tylko jeden worek. Gdy posprzątaliśmy, wszystko wyrzuciłem.[]Kocham Emmę nad życie, ale nie każdy chce, by w mące na jego chleb grzebały brudne paluszki. Nawet tak urocze!"
+  },
+  "RNPC.Liam.CycleP10.R2a": {
+    "en": "af83e72d",
+    "pl": "Ach, och, no tak! Heh, czasem nie łapię takich żartów. Muszę trochę wyluzować, co?"
+  },
+  "RNPC.Liam.CycleP10.R2b": {
+    "en": "61a2f5d5",
+    "pl": "Spokojnie, w tej piekarni dbamy o czystość. Nasza mąka zawsze będzie wolna od Emmy!"
+  },
+  "RNPC.Liam.CycleP11.D": {
+    "en": "ef1d0c98",
+    "pl": "Od kilku dni bolą mnie plecy. Schylanie się to istna męka!"
+  },
+  "RNPC.Liam.CycleP11.O1": {
+    "en": "0969f44b",
+    "pl": "Zgłosiłeś się z tym do szpitala?"
+  },
+  "RNPC.Liam.CycleP11.O1a": {
+    "en": "01d74e0c",
+    "pl": "Idź do lekarza, Liam."
+  },
+  "RNPC.Liam.CycleP11.O1b": {
+    "en": "8cbc122d",
+    "pl": "Lekarze tacy jak Wornhardt są od tego, żeby pomagać. Daj się zbadać."
+  },
+  "RNPC.Liam.CycleP11.O2": {
+    "en": "a7227756",
+    "pl": "Nie przemęczaj się tak."
+  },
+  "RNPC.Liam.CycleP11.O2a": {
+    "en": "45155eff",
+    "pl": "To nic złego, że nie zawsze możesz wszystkim pomóc."
+  },
+  "RNPC.Liam.CycleP11.O2b": {
+    "en": "52cf778f",
+    "pl": "Musisz nauczyć się odmawiać."
+  },
+  "RNPC.Liam.CycleP11.R1": {
+    "en": "0a3739b3",
+    "pl": "Ech, nie chciałem nikomu zawracać głowy... Chyba nic mi nie jest, naprawdę. Trochę mi coś strzyka w plecach, i tyle."
+  },
+  "RNPC.Liam.CycleP11.R1ab": {
+    "en": "540b0d87",
+    "pl": "Po prostu nie chcę robić kłopotu... No dobrze, XX. Umówię się na wizytę..."
+  },
+  "RNPC.Liam.CycleP11.R2": {
+    "en": "aba14447",
+    "pl": "Tak, masz rację, XX. Powinienem, ale ostatnio mam tyle zamówień. Ludzie w Sun Haven naprawdę na mnie liczą, więc bardzo trudno mi komukolwiek powiedzieć \"nie\"."
+  },
+  "RNPC.Liam.CycleP11.R2a": {
+    "en": "bdd4607a",
+    "pl": "Wiem, XX. Po prostu okropnie się czuję, gdy kogoś zawodzę, zwłaszcza gdy czegoś ode mnie potrzebuje.[]Naprawdę próbuję nad tym pracować, więc dzięki za wsparcie."
+  },
+  "RNPC.Liam.CycleP11.R2b": {
+    "en": "3e480e32",
+    "pl": "To dla mnie po prostu za trudne. Słuchaj, możemy zapomnieć, że coś mówiłem? Jakoś zniosę tę dodatkową pracę. Nic mi nie będzie, naprawdę."
+  },
+  "RNPC.Liam.CycleP12.D": {
+    "en": "6c0ccf6e",
+    "pl": "Uwielbiam to moje wielkie pole pszenicy. Mam tak łatwo, pszenica sama rośnie! Twojej pracy to na pewno nie przypomina, XX."
+  },
+  "RNPC.Liam.CycleP12.O1": {
+    "en": "530f0fb2",
+    "pl": "Miewasz kłopoty z utrzymaniem pola?"
+  },
+  "RNPC.Liam.CycleP12.O1a": {
+    "en": "a83cb2fe",
+    "pl": "Ale żniwa to pewnie udręka."
+  },
+  "RNPC.Liam.CycleP12.O1b": {
+    "en": "b7432240",
+    "pl": "To bardzo zadbane pole."
+  },
+  "RNPC.Liam.CycleP12.O2": {
+    "en": "b48de520",
+    "pl": "Niesamowite, że sam uprawiasz i mielisz pszenicę na mąkę."
+  },
+  "RNPC.Liam.CycleP12.O2a": {
+    "en": "f0716a69",
+    "pl": "Bez takich rzeczy nie da się prowadzić interesu."
+  },
+  "RNPC.Liam.CycleP12.O2b": {
+    "en": "9d0a568c",
+    "pl": "Każdy radzi sobie, jak może. Nie oceniam."
+  },
+  "RNPC.Liam.CycleP12.R1": {
+    "en": "68436465",
+    "pl": "Nie, raczej nie. Przez pierwsze lata trudno było zapanować nad chwastami, ale ziemia jest już dość wyrobiona i nie jest tak źle."
+  },
+  "RNPC.Liam.CycleP12.R1a": {
+    "en": "3982dc17",
+    "pl": "No, najłatwiejsze to nie są. Ale Emma i Elizabeth nie mogą się doczekać, aż dorosną i będą mogły pomagać! Są najlepsze."
+  },
+  "RNPC.Liam.CycleP12.R1b": {
+    "en": "f6109219",
+    "pl": "O kurczę, XX, naprawdę tak myślisz? Takie słowa od każdego by mnie ucieszyły, ale ty przecież znasz się na uprawie! Więc znaczą jeszcze więcej."
+  },
+  "RNPC.Liam.CycleP12.R2": {
+    "en": "b313cd67",
+    "pl": "Tak myślisz, XX? Heh, ja głównie lubię to, że nie muszę jej od nikogo zamawiać. Interesy są zawsze takie oficjalne i poważne, strasznie mnie to krępuje."
+  },
+  "RNPC.Liam.CycleP12.R2a": {
+    "en": "c760355c",
+    "pl": "Gdy tak to ujmujesz, wychodzi na to, że po prostu unikam problemów. Ech, może pora na spacer..."
+  },
+  "RNPC.Liam.CycleP12.R2b": {
+    "en": "291ce4ed",
+    "pl": "Heh, dzięki. Zawsze głupio mi mówić to na głos, ale cieszę się, że mnie rozumiesz. Dzięki temu czuję się... mniej głupio."
+  },
+  "RNPC.Liam.CycleP13.D": {
+    "en": "a02c1e45",
+    "pl": "Hej, XX. Na pewno trochę gotujesz, prawda? Zawsze mnie ciekawiło, co sądzisz o moim piecu chlebowym? Caroline to prawdziwa gwiazda piekarni!"
+  },
+  "RNPC.Liam.CycleP13.O1": {
+    "en": "33542d00",
+    "pl": "Twój piec chlebowy ma imię?"
+  },
+  "RNPC.Liam.CycleP13.O1a": {
+    "en": "3eb1071b",
+    "pl": "Co za urocza historia."
+  },
+  "RNPC.Liam.CycleP13.O1b": {
+    "en": "0784d9a5",
+    "pl": "To trochę dziwne, nadawać piecowi imię."
+  },
+  "RNPC.Liam.CycleP13.O2": {
+    "en": "43db6773",
+    "pl": "Ile bochenków chleba pieczesz dziennie?"
+  },
+  "RNPC.Liam.CycleP13.O2a": {
+    "en": "e0896696",
+    "pl": "Przynajmniej zarabiasz dość dla sióstr."
+  },
+  "RNPC.Liam.CycleP13.O2b": {
+    "en": "954aee92",
+    "pl": "To znak, że Sun Haven staje na nogi."
+  },
+  "RNPC.Liam.CycleP13.R1": {
+    "en": "d3b14d92",
+    "pl": "Nie wiem, czemu piec ma imię, ale gdy dawno temu kupiłem piekarnię, znalazłem w środku na cegłach wyryty napis \"Caroline\".[]Od tamtej pory tak na niego mówię. Chyba nie uważasz, że to głupie, co?"
+  },
+  "RNPC.Liam.CycleP13.R1a": {
+    "en": "c2020d1b",
+    "pl": "Co za ulga! Bałem się, że weźmiesz mnie za dziwaka czy coś... Cieszę się, że ta historia ci się podoba."
+  },
+  "RNPC.Liam.CycleP13.R1b": {
+    "en": "942cdeee",
+    "pl": "Och... Poza Emmą i Elizabeth nikomu tego wcześniej nie mówiłem. Może powinienem przestać mówić do pieca po imieniu..."
+  },
+  "RNPC.Liam.CycleP13.R2": {
+    "en": "3efe284b",
+    "pl": "Przez długi czas wystarczał mi niewiele ponad tuzin bochenków. Ale teraz sprzedaję co najmniej trzy razy tyle![]Szczerze mówiąc, czasem naprawdę trudno za tym nadążyć."
+  },
+  "RNPC.Liam.CycleP13.R2a": {
+    "en": "c6ab2a4d",
+    "pl": "To dla nich wstaję codziennie z łóżka. Gdyby nie one, nie wiem, czy poradziłbym sobie z całą tą robotą.[]Och, przepraszam, XX. Nie chcę zrzucać na ciebie wszystkich swoich żalów. Porozmawiajmy o czymś innym..."
+  },
+  "RNPC.Liam.CycleP13.R2b": {
+    "en": "8379dbeb",
+    "pl": "Też tak myślę. Cieszę się, że miasteczko staje na nogi, ale te dodatkowe zamówienia zrobiły się bardzo męczące.[]Och, przepraszam, XX. Nie chcę zrzucać na ciebie wszystkich swoich żalów. Porozmawiajmy o czymś innym..."
+  },
+  "RNPC.Liam.CycleP14.D": {
+    "en": "28ad8f8b",
+    "pl": "Elizabeth namalowała niedawno mój portret. Jest przeurocza, a farby pożyczył jej Jun! Naprawdę muszę mu podziękować, tylko nie bardzo wiem jak..."
+  },
+  "RNPC.Liam.CycleP14.O1": {
+    "en": "f761f44b",
+    "pl": "Czemu nie wiesz, jak podziękować Junowi?"
+  },
+  "RNPC.Liam.CycleP14.O1a": {
+    "en": "22038d05",
+    "pl": "Po prostu powiedz mu, ile to dla ciebie znaczy. To wystarczy."
+  },
+  "RNPC.Liam.CycleP14.O1b": {
+    "en": "57360f3c",
+    "pl": "Skoro tak się tym martwisz, to nic nie rób."
+  },
+  "RNPC.Liam.CycleP14.O2": {
+    "en": "05e1febe",
+    "pl": "Elizabeth musi cię bardzo kochać, skoro maluje twoje portrety."
+  },
+  "RNPC.Liam.CycleP14.O2a": {
+    "en": "234b90bd",
+    "pl": "Nie wstydź się, Liam."
+  },
+  "RNPC.Liam.CycleP14.O2b": {
+    "en": "5137f13d",
+    "pl": "Wszyscy wiedzą, że kochasz siostry. To nic takiego."
+  },
+  "RNPC.Liam.CycleP14.R1": {
+    "en": "c6de39c9",
+    "pl": "No, jestem mu naprawdę wdzięczny, że dał Elizabeth swoje farby. To bardzo miłe z jego strony, ale... jak mu dobrze podziękować?[]A jeśli dam mu prezent i mu się nie spodoba? Och, to by było takie krępujące!"
+  },
+  "RNPC.Liam.CycleP14.R1a": {
+    "en": "7100f525",
+    "pl": "Tak myślisz, XX? Tak, chyba masz rację. Jun jest bardzo spokojny, raczej nie oczekuje prezentu. Hm, ale może świeże bułeczki?[]To chyba uczciwy prezent za farby."
+  },
+  "RNPC.Liam.CycleP14.R1b": {
+    "en": "61cc9d8b",
+    "pl": "To jeszcze gorzej! Teraz będę się tym zamartwiał całą noc! A wszystko przez jeden obrazek, rety!"
+  },
+  "RNPC.Liam.CycleP14.R2": {
+    "en": "8fadf289",
+    "pl": "Ojej! Obie siostry mnie kochają! A ja kocham je. Ale gdy zobaczyłem ten mały portret od Elizabeth, prawie się popłakałem.[]Ach, nie wierzę, że ci to powiedziałem!"
+  },
+  "RNPC.Liam.CycleP14.R2a": {
+    "en": "a057fab7",
+    "pl": "Łatwo powiedzieć! Nie mam czerwonych policzków, co? Teraz jeszcze tym się martwię! I wciąż nie wiem, jak podziękować Junowi!"
+  },
+  "RNPC.Liam.CycleP14.R2b": {
+    "en": "7bf65781",
+    "pl": "Wiem, że wszyscy wiedzą, ale płakać nad obrazkiem to jednak trochę wstyd, prawda? Nie mam czerwonych policzków, co? Teraz jeszcze tym się martwię! I wciąż nie wiem, jak podziękować Junowi!"
+  },
+  "RNPC.Liam.CycleP15.D": {
+    "en": "72dfae31",
+    "pl": "Emma i Elizabeth ciągle mówią, że chcą mieć zwierzątko... Zwykle wystarczy pluszak i zapominają, ale nie tym razem."
+  },
+  "RNPC.Liam.CycleP15.O1": {
+    "en": "73f14c72",
+    "pl": "A ty nie chcesz zwierzątka?"
+  },
+  "RNPC.Liam.CycleP15.O1a": {
+    "en": "4eb3a1b9",
+    "pl": "Lepiej nie ryzykuj i oszczędź sobie kłopotu."
+  },
+  "RNPC.Liam.CycleP15.O1b": {
+    "en": "45f0c627",
+    "pl": "Zaufaj siostrom i daj im więcej odpowiedzialności."
+  },
+  "RNPC.Liam.CycleP15.O2": {
+    "en": "6b7c01d1",
+    "pl": "Może potrzeba większego pluszaka."
+  },
+  "RNPC.Liam.CycleP15.O2a": {
+    "en": "dccc5cfe",
+    "pl": "Próbuj dalej z innymi pluszakami!"
+  },
+  "RNPC.Liam.CycleP15.O2b": {
+    "en": "9c655eca",
+    "pl": "Będzie warto!"
+  },
+  "RNPC.Liam.CycleP15.R1": {
+    "en": "d499a919",
+    "pl": "Chętnie miałbym zwierzątko, gdybym wcale nie musiał się nim zajmować. Ale siostry są za małe, by same opiekować się zwierzakiem. Na pewno skończyłoby się na tym, że wszystko robiłbym ja."
+  },
+  "RNPC.Liam.CycleP15.R1a": {
+    "en": "94fb60fd",
+    "pl": "Dokładnie tak myślałem. Tylko mam wyrzuty sumienia, że ciągle mówię im \"nie\". Ale chyba na tym polega wychowywanie dzieci."
+  },
+  "RNPC.Liam.CycleP15.R1b": {
+    "en": "42859c1a",
+    "pl": "XX, w zeszłym tygodniu Emma zgubiła spodnie. W środku dnia. W jednej chwili miała je na sobie, a w następnej już nie.[]Proszę, nie mów tak, jakby ktokolwiek znał moje siostry lepiej ode mnie, XX. To po prostu nieprawda."
+  },
+  "RNPC.Liam.CycleP15.R2": {
+    "en": "2b950667",
+    "pl": "Hm, chyba widziałem niedawno w sklepie wielobranżowym ogromnego misia...[]Kogo ja oszukuję? Nie mamy na niego miejsca. Może muszę po prostu poczekać, aż im przejdzie."
+  },
+  "RNPC.Liam.CycleP15.R2a": {
+    "en": "fb28b12f",
+    "pl": "Mówisz, jakbym spał na pieniądzach, XX. Nie uwzględniam pluszaków w budżecie... ale może powinienem?"
+  },
+  "RNPC.Liam.CycleP15.R2b": {
+    "en": "240e6430",
+    "pl": "Nie wiem, w domu i tak jest już ciasno. Poza tym to był <i>bardzo</i> drogi miś.[]Niestety nie śpię na pieniądzach. Nie uwzględniam pluszaków w budżecie... ale może powinienem?"
+  },
+  "RNPC.Liam.Dating.Accept": {
+    "en": "e75e69e9",
+    "pl": "Zaraz, chyba nie żartujesz? Yyy, przepraszam, po prostu... Nie myślałem, że aż tak mnie lubisz, ale... tak, będę twoim chłopakiem, XX!"
+  },
+  "RNPC.Liam.Dating.Decline": {
+    "en": "c6aa9b95",
+    "pl": "Och, yyy, dziękuję za propozycję, ale... nie sądzisz, że powinniśmy się lepiej poznać?[]<i>(Liam zgodzi się z tobą chodzić, gdy zdobędziesz u niego 10 serc!)</i>"
+  },
+  "RNPC.Liam.GR.Birthday.00": {
+    "en": "58f2dd9b",
+    "pl": "Myślisz, że właśnie to chciałem dostać na urodziny? Yyy... może to moja wina. Trzeba było powiedzieć, czego chcę."
+  },
+  "RNPC.Liam.GR.Birthday.01": {
+    "en": "6eb2bbe5",
+    "pl": "Od dawna nie dostałem na urodziny nic milszego, XX. Dziękuję."
+  },
+  "RNPC.Liam.GR.Birthday.02": {
+    "en": "625e7387",
+    "pl": "Och, XX, to naprawdę... to dla mnie, na urodziny? To bardzo dużo dla mnie znaczy, dziękuję."
+  },
+  "RNPC.Liam.GR.Birthday.03": {
+    "en": "f4dbf3e4",
+    "pl": "Nigdy... nie myślałem, że ktoś da mi coś takiego na urodziny. Czym sobie zasłużyłem na coś tak miłego? Dziękuję, XX..."
+  },
+  "RNPC.Liam.GR.Dislike.00": {
+    "en": "f52ce7b8",
+    "pl": "Yyy... ITEM... Nie wiem, co mam z tym zrobić."
+  },
+  "RNPC.Liam.GR.Good.00": {
+    "en": "5861b074",
+    "pl": "Och. ITEM. Dzięki. To z całą pewnością... prezent."
+  },
+  "RNPC.Liam.GR.Like.00": {
+    "en": "0385e30f",
+    "pl": "ITEM? XX, naprawdę mi to dajesz? To jest świetne!"
+  },
+  "RNPC.Liam.GR.Love.00": {
+    "en": "09949e65",
+    "pl": "Idealnie, ITEM! Właśnie tego potrzebowałem. Ratujesz mi życie, XX!"
+  },
+  "RNPC.Liam.GR.Unique.00": {
+    "en": "9f6166da",
+    "pl": "O, jabłko? Może użyję go do placka. Dzięki!"
+  },
+  "RNPC.Liam.GR.Unique.01": {
+    "en": "5194cd81",
+    "pl": "Ta jagoda jest prosto z lasu? Rosną dziko, ale świetnie nadają się do placków!"
+  },
+  "RNPC.Liam.GR.Unique.02": {
+    "en": "81a4723f",
+    "pl": "Świetnie się nada, by podtrzymać ogień w piecu. Dziękuję."
+  },
+  "RNPC.Liam.GR.Unique.03": {
+    "en": "033f246d",
+    "pl": "Zaraz, ten liść jest z któregoś z tych listków? Uważaj na siebie, XX!"
+  },
+  "RNPC.Liam.GR.Unique.04": {
+    "en": "03cd31b5",
+    "pl": "Grzyb? Będę musiał dać go na pizzę, heh... dzięki!"
+  },
+  "RNPC.Liam.GR.Unique.05": {
+    "en": "b401529a",
+    "pl": "Przepraszam, ale czemu dajesz mi kamień...?"
+  },
+  "RNPC.Liam.GR.Unique.06": {
+    "en": "ce87f317",
+    "pl": "Ta deska jest twojej roboty? Ładna, ale... nie wiem, co z nią zrobić..."
+  },
+  "RNPC.Liam.GR.Unique.07": {
+    "en": "c9d780c8",
+    "pl": "Hej, ale to nie z mojego pola, co? Heh, tylko się droczę... Własna uprawa, prawda? Dzięki, że się ze mną dzielisz. Pszenica zawsze się przyda."
+  },
+  "RNPC.Liam.GR.Unique.08": {
+    "en": "766d2188",
+    "pl": "Och... nasiona nie bardzo mi się przydadzą. To ty masz farmę, więc lepiej je zatrzymuj."
+  },
+  "RNPC.Liam.GR.Unique.09": {
+    "en": "fd4767c9",
+    "pl": "Och, zielony korzeń. Nie przepadam za ostrymi rzeczami, więc raczej mi się nie przyda."
+  },
+  "RNPC.Liam.GR.Unique.10": {
+    "en": "19da4d1a",
+    "pl": "To zabawne... Niedawno ostatnia czapka kucharska spaliła nam się w piecu, a ty przynosisz mi nową. Dzięki za ratunek, XX!"
+  },
+  "RNPC.Liam.GR.Unique.11": {
+    "en": "8b82aec3",
+    "pl": "Ciasteczka? Chętnie, dziękuję, XX!"
+  },
+  "RNPC.Liam.GR.Unique.12": {
+    "en": "2dd20253",
+    "pl": "Nowa kosa? Właśnie tego mi było trzeba! Bardzo ci dziękuję, XX."
+  },
+  "RNPC.Liam.GR.Unique.13": {
+    "en": "115d0f8b",
+    "pl": "Wszyscy zawsze dają mi mąkę... ale zawsze jej potrzebuję! Dziękuję."
+  },
+  "RNPC.Liam.GR.Unique.14": {
+    "en": "89524616",
+    "pl": "O rany, to... naprawdę duży miś! Emma i Elizabeth go <i>pokochają</i>! Bardzo ci dziękuję, XX."
+  },
+  "RNPC.Liam.GR.Unique.15": {
+    "en": "35b5af37",
+    "pl": "...Nie masz pojęcia, jak bardzo potrzebowałem kawy. Dziękuję, XX!"
+  },
+  "RNPC.Liam.GR.Unique.16": {
+    "en": "b7b31ee1",
+    "pl": "Ta kawa wygląda na wyjątkowo mocną... Skąd ją masz? Właściwie wszystko mi jedno. Po prostu potrzebuję kawy! Bardzo dziękuję!"
+  },
+  "RNPC.Liam.GR.Unique.17": {
+    "en": "0919d92a",
+    "pl": "Właściwie to nie znoszę ostrych rzeczy. Przepraszam."
+  },
+  "RNPC.Liam.GR.Unique.18": {
+    "en": "b277eb71",
+    "pl": "Czemu oddajesz mi obrączkę, XX? Nie podoba ci się...?"
+  },
+  "RNPC.Liam.GR.Unique.19": {
+    "en": "0b33208b",
+    "pl": "Te rękawice kuchenne miały być dla ciebie, XX. W piekarni mam ich pełno. Chyba nie są okropne, co? O nie, a może są okropne!! Jaki wstyd..."
+  },
+  "RNPC.Liam.GR.Unique.20": {
+    "en": "6297de44",
+    "pl": "Och, może nie lubisz takiej muzyki. Przepraszam, że zawracałem ci nią głowę..."
+  },
+  "RNPC.Liam.GR.Unique.21": {
+    "en": "4ca0c792",
+    "pl": "To, co masz w dłoni, to kamień? Och! Dla mnie, no to... OOSH'A WIXLIASHA! O'AJ'LOZA, O'AJ'LOZA, <color=#880808>O'AJ'LOZZZAAAAAA</color>!!!! RAAAA!![]...Co to było?!?! Kręci... kręci mi się w głowie... Hę? Nie! Wszystko w porządku! Naprawdę nic mi nie jest! Mogę zatrzymać ten kamień, serio! On... on naprawdę mi się podoba! Chcę go zatrzymać! Zostaw mnie w spokoju!"
+  },
+  "RNPC.Liam.IntroOL1": {
+    "en": "84f91200",
+    "pl": "Przejdź się kiedyś po moim polu pszenicy, jest tam naprawdę spokojnie. Tylko nie podepcz jej, proszę."
+  },
+  "RNPC.Liam.IntroOL2": {
+    "en": "a6d75268",
+    "pl": "Gdyby trzeba ci było pomocy, wiesz, gdzie mnie znaleźć. Zaraz, a wiesz, gdzie mnie znaleźć? Znajdziesz mnie w piekarni."
+  },
+  "RNPC.Liam.Likes": {
+    "en": "c483dcc8",
+    "pl": "Kapelusz kucharza, pluszak olbrzymiego króliczka, pluszak olbrzymiego misia, demoniczna kawa, kawa, bukiet czerwonych róż, bukiet niebieskich róż i gorąca czekolada"
+  },
+  "RNPC.Liam.MLP": {
+    "en": "c99780a9",
+    "pl": "Och, dzięki! Właściwie to trochę chciało mi się pić, więc mikstura może być w sam raz...[]<i>Liam wypija miksturę... i zapomina o wszystkim, co was łączyło!</i>[]Hm, nic z tego. Wciąż chce mi się pić. Ale dzięki, że próbujesz mi pomóc. Dobrze mieć w tobie przyjaciela, XX."
+  },
+  "RNPC.Liam.MLP.Married": {
+    "en": "a6ba1e7f",
+    "pl": "Och, dzięki! Właściwie to trochę chciało mi się pić, więc mikstura może być w sam raz...[]<i>Liam wypija miksturę... i zapomina o całym waszym małżeństwie!</i>[]Hm, nic z tego. Wciąż chce mi się pić. A co to za pierścionek mam na palcu? Skąd on się wziął? Za nic nie mogę sobie przypomnieć... No super, teraz <i>naprawdę</i> nie da mi to spokoju..."
+  },
+  "RNPC.Liam.OL.Dating1": {
+    "en": "0ce3416f",
+    "pl": "Mam nadzieję, że nie nudzi cię to, że jestem tylko piekarzem."
+  },
+  "RNPC.Liam.OL.Dating2": {
+    "en": "effb1fc8",
+    "pl": "Dziewczynki chyba planują napaść na ciebie z naklejkami, gdy znowu przyjdziesz. Żeby nie było, że nie ostrzegałem!"
+  },
+  "RNPC.Liam.OL.Dating3": {
+    "en": "51d985fd",
+    "pl": "Hej, yyy, niezła forma... mistrzuniu.[]Przepraszam, flirt nie jest moją mocną stroną."
+  },
+  "RNPC.Liam.OL.Dating4": {
+    "en": "7d45f596",
+    "pl": "Odkąd ze sobą chodzimy, planuję tort na naszą rocznicę. Mówię ci to tylko po to, żeby nie zapomnieć go skończyć!"
+  },
+  "RNPC.Liam.OL.Dating5": {
+    "en": "bb9b666e",
+    "pl": "Gdy do mnie podchodzisz, serce zaczyna mi walić. Ale z zupełnie innego powodu niż przy wszystkich innych."
+  },
+  "RNPC.Liam.OL.Fall1": {
+    "en": "34c1f6ea",
+    "pl": "Naprawdę potrzebuję pomysłu na nowy przepis. Masz jakiś? Ach, nie szkodzi, jeśli nie..."
+  },
+  "RNPC.Liam.OL.Fall2": {
+    "en": "65df21a1",
+    "pl": "Nigdy nie widziałem, żeby ktoś jadł tyle co Nathaniel! To właściwie trochę straszne..."
+  },
+  "RNPC.Liam.OL.Fall3": {
+    "en": "14cb9630",
+    "pl": "Ciekawe, czy Anne chciałaby sprzedawać moje wypieki w innych miasteczkach."
+  },
+  "RNPC.Liam.OL.Fall4": {
+    "en": "57e7f1c7",
+    "pl": "Och, to mi przypomina, że muszę wymyślić jakieś jesienne specjały!"
+  },
+  "RNPC.Liam.OL.Fall5": {
+    "en": "0f5e2163",
+    "pl": "Placek dyniowy to jeden z moich ulubionych jesiennych przysmaków, a wcale nie tak trudno go zrobić."
+  },
+  "RNPC.Liam.OL.MarriedFall1": {
+    "en": "95d93475",
+    "pl": "To już jesień? Życie mija mi tak szybko, że widzę tylko smugi. To pewnie przez ciebie, XX! Jestem z tobą <i>zbyt</i> szczęśliwy!"
+  },
+  "RNPC.Liam.OL.MarriedFall2": {
+    "en": "97831541",
+    "pl": "Wiesz, że jesteś dla dziewczynek wielkim wzorem? Chcą przeżywać przygody zupełnie jak ty!"
+  },
+  "RNPC.Liam.OL.MarriedFall3": {
+    "en": "c213666b",
+    "pl": "Upiekę wyjątkowe ciasto, tylko dla ciebie. Muszę tylko wymyślić, co do niego dodać."
+  },
+  "RNPC.Liam.OL.MarriedFall4": {
+    "en": "a7393101",
+    "pl": "Nie znudzę ci się, prawda, XX? Och, przepraszam. Po prostu musiałem zapytać..."
+  },
+  "RNPC.Liam.OL.MarriedFall5": {
+    "en": "171e1efd",
+    "pl": "Sun Haven to naprawdę piękne miasteczko, prawda? To niesamowite, że mogę je dzielić z tobą."
+  },
+  "RNPC.Liam.OL.MarriedSpring1": {
+    "en": "ff076400",
+    "pl": "Wiesz, to naprawdę miłe. Znowu mieć rodzinę."
+  },
+  "RNPC.Liam.OL.MarriedSpring2": {
+    "en": "b5bd539a",
+    "pl": "Może teraz, po ślubie, naprawdę mógłbym pomyśleć o zwierzątku dla Emmy i Elizabeth."
+  },
+  "RNPC.Liam.OL.MarriedSpring3": {
+    "en": "083d61ec",
+    "pl": "\"Małżeństwo\" to takie dorosłe słowo. Dziwnie mi myśleć, że to o mnie... Ledwo czuję się dorosły!"
+  },
+  "RNPC.Liam.OL.MarriedSpring4": {
+    "en": "ae1ece85",
+    "pl": "Dziwne, że w Sun Haven nie ma więcej małżeństw. Hej, może zapoczątkujemy modę?"
+  },
+  "RNPC.Liam.OL.MarriedSpring5": {
+    "en": "896714fb",
+    "pl": "Wciąż nie mogę uwierzyć, że ktoś taki jak ty wziął ślub z kimś takim jak ja... Oczywiście bardzo się cieszę!"
+  },
+  "RNPC.Liam.OL.MarriedSpring6": {
+    "en": "378d3315",
+    "pl": "Widziałem dziś parę wiosennych motyli... Przypominały mi nas. Och, ale ckliwe, co?"
+  },
+  "RNPC.Liam.OL.MarriedSpring7": {
+    "en": "d2723519",
+    "pl": "Ostatnio jestem taki szczęśliwy. To na pewno dzięki tobie, prawda?"
+  },
+  "RNPC.Liam.OL.MarriedSummer1": {
+    "en": "431b6d8d",
+    "pl": "Elizabeth ciągle powtarza, że gdy dorośnie, chce mieć farmę! Chyba jesteś dla niej wzorem."
+  },
+  "RNPC.Liam.OL.MarriedSummer2": {
+    "en": "fab9a4b0",
+    "pl": "Mam ogromne szczęście, że trafił mi się ktoś tak kochany jak ty, XX. Czym ja sobie na to zasłużyłem?"
+  },
+  "RNPC.Liam.OL.MarriedSummer3": {
+    "en": "6c19602e",
+    "pl": "Praca przy gorącym piecu w letni upał to nie żarty... Dobrze, że jesteś przy mnie, XX, bo od razu mi lżej."
+  },
+  "RNPC.Liam.OL.MarriedSummer4": {
+    "en": "27f1aebf",
+    "pl": "Zatrudniam cię do oficjalnego próbowania wypieków, XX. Zapłata? Darmowe wypieki!"
+  },
+  "RNPC.Liam.OL.MarriedSummer5": {
+    "en": "bbf7ac14",
+    "pl": "Przy tobie czuję, że niczego mi nie brakuje. Nie sądziłem, że to jeszcze możliwe, XX."
+  },
+  "RNPC.Liam.OL.MarriedWinter1": {
+    "en": "2e9ab52a",
+    "pl": "J-jak to, chcesz przyjść i ogrzać się ze mną przy piecu? To znaczy... jasne, że bym chciał!"
+  },
+  "RNPC.Liam.OL.MarriedWinter2": {
+    "en": "d774a15e",
+    "pl": "Nie mogę przestać o tobie myśleć, XX. W piekarni ciągle mnie to rozprasza!"
+  },
+  "RNPC.Liam.OL.MarriedWinter3": {
+    "en": "af914d70",
+    "pl": "Czy zima to też twoja ulubiona pora roku, XX? Ooch, chyba powinienem był zapytać o to już dawno..."
+  },
+  "RNPC.Liam.OL.MarriedWinter4": {
+    "en": "ba2cf9bd",
+    "pl": "Zbudujmy razem życie, tutaj, w Sun Haven."
+  },
+  "RNPC.Liam.OL.MarriedWinter5": {
+    "en": "e4734dfc",
+    "pl": "Praca w polu nawet w środku zimy? Ty nigdy nie przestaniesz mnie zadziwiać, co, XX?"
+  },
+  "RNPC.Liam.OL.Platonic1": {
+    "en": "25694603",
+    "pl": "Hej, ta chmura wygląda zupełnie jak rogalik."
+  },
+  "RNPC.Liam.OL.Platonic2": {
+    "en": "bcdd84bc",
+    "pl": "Czasem myślę, żeby znowu odwiedzić Północny Region. A potem myślę o tym dłużej i... no, jeszcze nigdy nie pojechałem."
+  },
+  "RNPC.Liam.OL.Platonic3": {
+    "en": "2e39b552",
+    "pl": "Mało kto wie, że wychowywanie dzieci to samo w sobie praca na cały etat."
+  },
+  "RNPC.Liam.OL.Platonic4": {
+    "en": "8904b7ec",
+    "pl": "W karczmie mają dobre jedzenie, ale zawsze brakuje mi w nim odrobiny świeżości.[]Och, tylko nie mów o tym Mari!"
+  },
+  "RNPC.Liam.OL.Platonic5": {
+    "en": "a95f73ee",
+    "pl": "Czasem mam wrażenie, że w Sun Haven naprawdę wszystko wraca do normy."
+  },
+  "RNPC.Liam.OL.Spring1": {
+    "en": "d1cd38ba",
+    "pl": "Cześć. Mam nadzieję, że masz dobry dzień?"
+  },
+  "RNPC.Liam.OL.Spring2": {
+    "en": "5a2bfc22",
+    "pl": "U mnie dziś w porządku, dzięki. Rozprostowuję tylko nogi, zanim wrócę do pracy... gdzie stoję cały dzień."
+  },
+  "RNPC.Liam.OL.Spring3": {
+    "en": "b8b613b5",
+    "pl": "Moje siostry bardzo się tobą interesują... yyy, to znaczy pracą na farmie. Nigdy nie widziały, jak rośnie jedzenie."
+  },
+  "RNPC.Liam.OL.Spring4": {
+    "en": "16fb908f",
+    "pl": "Wałkowanie ciasta przez cały dzień to zaskakująco ciężkie ćwiczenie. Wciąż czekam, aż urosną mi mięśnie..."
+  },
+  "RNPC.Liam.OL.Spring5": {
+    "en": "4e173b14",
+    "pl": "Wpadnij później do piekarni, XX. Mam świetne wypieki, których musisz spróbować."
+  },
+  "RNPC.Liam.OL.Spring6": {
+    "en": "5f243072",
+    "pl": "Wiosną wszystko wydaje się takie spokojne. Jakby życiowe troski były gdzieś bardzo daleko..."
+  },
+  "RNPC.Liam.OL.Spring7": {
+    "en": "b42b211d",
+    "pl": "Emma i Elizabeth strasznie się brudzą, gdy szukają kwiatów, ale nie umiem się na nie złościć."
+  },
+  "RNPC.Liam.OL.Summer1": {
+    "en": "3996d60c",
+    "pl": "Elizabeth tak szybko rośnie! Niesamowite, jak ten czas leci..."
+  },
+  "RNPC.Liam.OL.Summer2": {
+    "en": "94d431df",
+    "pl": "Lucia robi niesamowite ogniste kamienie, które przez wiele godzin grzeją mój piec! Jest wspaniała."
+  },
+  "RNPC.Liam.OL.Summer3": {
+    "en": "ab7d70e5",
+    "pl": "Lubisz ostre jedzenie, XX? Ja go nie znoszę! Od razu cieknie mi z nosa... Osobiście wolę słodycze."
+  },
+  "RNPC.Liam.OL.Summer4": {
+    "en": "7a362c73",
+    "pl": "Ciekawe, czy Elios lubi wypieki. Może kiedyś zaniosę mu ciasteczka! Albo poproszę Tonyę, żeby je dostarczyła..."
+  },
+  "RNPC.Liam.OL.Summer5": {
+    "en": "74018c35",
+    "pl": "Mam nadzieję, że Emma znajdzie w miasteczku jakichś przyjaciół. Przyda jej się dobry przykład!"
+  },
+  "RNPC.Liam.OL.Winter1": {
+    "en": "9958ea9a",
+    "pl": "Zimą w piekarni zawsze jest najprzytulniej. Nie chcę, żeby tak szybko wróciła wiosna!"
+  },
+  "RNPC.Liam.OL.Winter2": {
+    "en": "4bce4fd7",
+    "pl": "Znasz smak ciepłego chleba w zimny zimowy dzień? To fantastyczne uczucie!"
+  },
+  "RNPC.Liam.OL.Winter3": {
+    "en": "1abc3e51",
+    "pl": "Jak pewnie się domyślasz, Emma i Elizabeth uwielbiają śnieg. Mam z nimi teraz jeszcze więcej roboty niż zwykle."
+  },
+  "RNPC.Liam.OL.Winter4": {
+    "en": "6b105186",
+    "pl": "Naprawdę przydałaby mi się kawa. Albo dwie. Też tak czasem masz, XX?"
+  },
+  "RNPC.Liam.OL.Winter5": {
+    "en": "f2cae195",
+    "pl": "Zimą wszyscy chcą ciasta korzennego. Mam wrażenie, że co roku piekę ich setki."
+  },
+  "RNPC.Liam.GR.Unique.22": {
+    "en": "9f960db1",
+    "pl": "Ojej, XX... To naprawdę dla mnie? Heh, wyglądają na drogie. Miło wiedzieć, że tyle dla ciebie znaczę!"
+  },
+  "RNPC.Liam.GR.Unique.23": {
+    "en": "28294e21",
+    "pl": "O, ciekawe... W Wielkim Mieście lubią rogaliki z migdałami? Może powinienem trochę więcej poeksperymentować ze swoimi..."
+  }
+}

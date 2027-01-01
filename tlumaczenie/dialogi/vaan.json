@@ -1,0 +1,1490 @@
+{
+  "RNPC.Vaan.AcceptProposal": {
+    "en": "2c01c47d",
+    "pl": "Nareszcie! Tak, oczywiście, że powinniśmy wziąć ślub, XX! To ma największy sens na świecie.[]Zróbmy to w Sun Haven. Skontaktuję się z waszą Arcymaginią w sprawie ceremonii. Ty tylko się nie spóźnij! Powiedzmy o 16:00. Do zobaczenia jutro!"
+  },
+  "RNPC.Vaan.Cycle00.D": {
+    "en": "50b6f1b8",
+    "pl": "Och! Niespodziewana twarz w Nel'Vari. Czyli udało ci się znaleźć drogę do naszego miasta?"
+  },
+  "RNPC.Vaan.Cycle00.O1": {
+    "en": "f604bd88",
+    "pl": "Zgadza się. Mam na imię XX, jestem z Sun Haven."
+  },
+  "RNPC.Vaan.Cycle00.R1": {
+    "en": "1f7e1fa1",
+    "pl": "Ach, Sun Haven. Oczywiście. Jestem Vaan i to prawdziwa przyjemność cię poznać."
+  },
+  "RNPC.Vaan.Cycle01.D": {
+    "en": "5c9eaf5b",
+    "pl": "Dawno nikt nowy nie znalazł do nas drogi. Musisz mieć w sobie coś wyjątkowego, XX."
+  },
+  "RNPC.Vaan.Cycle01.O1": {
+    "en": "c0b0aa01",
+    "pl": "Ciekawe tatuaże."
+  },
+  "RNPC.Vaan.Cycle01.O1a": {
+    "en": "08ac2b83",
+    "pl": "Czyli jesteś mniej uduchowiony niż inne Elfy?"
+  },
+  "RNPC.Vaan.Cycle01.O1b": {
+    "en": "a077db9d",
+    "pl": "Czyli musisz być bardzo uduchowiony."
+  },
+  "RNPC.Vaan.Cycle01.O2": {
+    "en": "73a8019f",
+    "pl": "A czym się tu zajmujesz, Vaanie?"
+  },
+  "RNPC.Vaan.Cycle01.O2a": {
+    "en": "ef31b6be",
+    "pl": "Jak nauczyłeś się magii?"
+  },
+  "RNPC.Vaan.Cycle01.O2b": {
+    "en": "11f49277",
+    "pl": "Chyba jesteś w tym naprawdę dobry."
+  },
+  "RNPC.Vaan.Cycle01.R1": {
+    "en": "e0e636c7",
+    "pl": "Ach, podobają ci się? Robi je nam sam Starszy. Mają przedstawiać ducha każdego z nas.[]Czasem potrafią nawet zaświecić, ale tylko w chwilach głębokiego uduchowienia. Moje świeciły tylko raz: gdy pierwszy raz leciałem na chmurze."
+  },
+  "RNPC.Vaan.Cycle01.R1a": {
+    "en": "86baf27d",
+    "pl": "Hm? Skądże. Chyba źle mnie rozumiesz, XX. Rzadko się zdarza, by tatuaże świeciły.[]Nie licząc Starszego, mogę być nawet jednym z najbardziej uduchowionych mieszkańców Nel'Vari."
+  },
+  "RNPC.Vaan.Cycle01.R1b": {
+    "en": "b858aecf",
+    "pl": "Nie licząc Starszego, mogę być nawet jednym z najbardziej uduchowionych mieszkańców Nel'Vari.[]Ach! Nie chcę się przechwalać. Czasem język mam szybszy niż rozum."
+  },
+  "RNPC.Vaan.Cycle01.R2": {
+    "en": "bdd860d7",
+    "pl": "Głównie ćwiczę magię. Ostatnio próbuję dotrzeć do granic swojej wiedzy o magii wiatru. Szczerze mówiąc, to wyczerpujące."
+  },
+  "RNPC.Vaan.Cycle01.R2a": {
+    "en": "c337df8e",
+    "pl": "Uczyła mnie Smoczyca Świata. Nikt inny nie ma dość wiedzy, by wyszkolić mistrza magii wiatru."
+  },
+  "RNPC.Vaan.Cycle01.R2b": {
+    "en": "9984ba6f",
+    "pl": "Oczywiście, uczyłem się u samej Smoczycy Świata. Nikt inny nie ma dość wiedzy, by wyszkolić mistrza magii wiatru."
+  },
+  "RNPC.Vaan.Cycle02.D": {
+    "en": "1f6def17",
+    "pl": "Wiesz, dawniej często odwiedzałem Sun Haven. Masz piękną farmę."
+  },
+  "RNPC.Vaan.Cycle02.O1": {
+    "en": "2bc774bb",
+    "pl": "Kiedy to było?"
+  },
+  "RNPC.Vaan.Cycle02.O1a": {
+    "en": "b5431c0e",
+    "pl": "Czyli teraz, gdy jest uprawiana, jest brzydka?"
+  },
+  "RNPC.Vaan.Cycle02.O1b": {
+    "en": "f27db834",
+    "pl": "Tak też musiała ładnie wyglądać."
+  },
+  "RNPC.Vaan.Cycle02.O2": {
+    "en": "033a883f",
+    "pl": "Czemu odwiedzałeś Sun Haven?"
+  },
+  "RNPC.Vaan.Cycle02.O2a": {
+    "en": "105101d0",
+    "pl": "Co w nim takiego ciekawego?"
+  },
+  "RNPC.Vaan.Cycle02.O2b": {
+    "en": "89217837",
+    "pl": "Często się tak zauraczasz?"
+  },
+  "RNPC.Vaan.Cycle02.R1": {
+    "en": "826b9ab8",
+    "pl": "Zawsze lubiłem mieć oko na to, co dzieje się wokół lasu, ale farmę zacząłem odwiedzać dopiero, gdy stała opuszczona. Zarośnięta była taka piękna."
+  },
+  "RNPC.Vaan.Cycle02.R1a": {
+    "en": "70774a03",
+    "pl": "Nie, nie! Zupełnie nie to miałem na myśli.[]Chyba znowu mówimy różnymi językami."
+  },
+  "RNPC.Vaan.Cycle02.R1b": {
+    "en": "f48551c6",
+    "pl": "Ach, ale nie zrozum mnie źle. Z tobą wygląda świetnie. To znaczy, z twoją pracą. Dzięki tobie ma więcej uroku niż kiedykolwiek."
+  },
+  "RNPC.Vaan.Cycle02.R2": {
+    "en": "af8341ca",
+    "pl": "Częściowo po prostu ćwiczyłem magię. Potrzebowałem miejsca do latania, a niebo nad Sun Haven jest przyjemne i czyste.[]Ale potem zacząłem przyglądać się ludziom na dole. Chyba trochę zauroczyło mnie to miasteczko. Ciekawi mnie życie ludzi."
+  },
+  "RNPC.Vaan.Cycle02.R2a": {
+    "en": "13f821c4",
+    "pl": "Trudno dokładnie powiedzieć. Tak bardzo różni się od Nel'Vari, a ludzie i tak wydają się szczęśliwi. W każdym razie nie mam wpływu na to, co mnie ciekawi. Taka już natura, a Elfy nie zwykły wtrącać się w sprawy natury."
+  },
+  "RNPC.Vaan.Cycle02.R2b": {
+    "en": "df411043",
+    "pl": "Ach! Heh, XX, tym mnie zaskakujesz. Nie mam wpływu na to, co mnie ciekawi. Taka już natura, a Elfy nie zwykły wtrącać się w sprawy natury."
+  },
+  "RNPC.Vaan.Cycle03.D": {
+    "en": "a9fa03ab",
+    "pl": "XX! Dobrze cię widzieć. Miałem... ciężki poranek."
+  },
+  "RNPC.Vaan.Cycle03.O1a": {
+    "en": "56655edf",
+    "pl": "Nic ci się nie stało?"
+  },
+  "RNPC.Vaan.Cycle03.O1b": {
+    "en": "8ec99924",
+    "pl": "I dałeś się złapać?"
+  },
+  "RNPC.Vaan.Cycle03.O2": {
+    "en": "3673fb82",
+    "pl": "Co zwykle robisz, żeby odetchnąć po ciężkim dniu?"
+  },
+  "RNPC.Vaan.Cycle03.O2a": {
+    "en": "bdb0d229",
+    "pl": "Zawsze radzisz sobie z uczuciami w samotności?"
+  },
+  "RNPC.Vaan.Cycle03.O2b": {
+    "en": "f99b3c07",
+    "pl": "Możesz posiedzieć ze mną, jeśli trzeba ci towarzystwa."
+  },
+  "RNPC.Vaan.Cycle03.R1": {
+    "en": "5972c8b8",
+    "pl": "Przyłapano mnie dziś rano w Sun Haven. Podobno straż jest w pełnej gotowości.[]Ta strażniczka z naprawdę wielkim mieczem NIE była zachwycona, że siedzę na dachu ratusza."
+  },
+  "RNPC.Vaan.Cycle03.R1a": {
+    "en": "0223d114",
+    "pl": "Nie, nic mi nie jest. Łatwo uniknąć strzał, gdy jest się nad nimi. Ale dziękuję za troskę.[]Chyba muszę odwiedzać wasze miasteczko trochę dyskretniej, co?"
+  },
+  "RNPC.Vaan.Cycle03.R1b": {
+    "en": "2dc454ab",
+    "pl": "To nie takie proste. Ta strażniczka ma oczy jak jastrząb. Przysięgam, że przed nią nikt inny mnie nie zauważył. Chyba to nie moja wina."
+  },
+  "RNPC.Vaan.Cycle03.R2": {
+    "en": "c54ddb7f",
+    "pl": "Na początek uwielbiam zjeść flan. Potem zwykle po prostu uciekam sam między drzewa. Nigdzie nie jest tak spokojnie jak na cichej gałęzi w środku lasu."
+  },
+  "RNPC.Vaan.Cycle03.R2a": {
+    "en": "e559fd75",
+    "pl": "Nigdy się nad tym nie zastanawiałem. Ale tak, często szukam samotności, gdy muszę uporządkować myśli. Zawsze taki byłem."
+  },
+  "RNPC.Vaan.Cycle03.R2b": {
+    "en": "f727e4d8",
+    "pl": "To... bardzo miłe, XX. Zwykle szukam samotności, gdy muszę uporządkować myśli. Nie chodzi o ciebie, po prostu zawsze taki byłem. Ale cieszę się, że jesteś."
+  },
+  "RNPC.Vaan.Cycle04.D": {
+    "en": "d164b374",
+    "pl": "Hej, XX, podoba ci się w Nel'Vari? Mam nadzieję, że tak."
+  },
+  "RNPC.Vaan.Cycle04.O1": {
+    "en": "60f888d1",
+    "pl": "Jest tu przepięknie."
+  },
+  "RNPC.Vaan.Cycle04.O1a": {
+    "en": "2a3c3e2c",
+    "pl": "Zbyt łatwo tu trafić, przyda wam się więcej ochrony."
+  },
+  "RNPC.Vaan.Cycle04.O1b": {
+    "en": "e68497b0",
+    "pl": "Dziękuję za tak miłe powitanie, Vaanie."
+  },
+  "RNPC.Vaan.Cycle04.O2": {
+    "en": "2054532b",
+    "pl": "Odwiedzasz czasem Nivarę?"
+  },
+  "RNPC.Vaan.Cycle04.O2a": {
+    "en": "482ef80d",
+    "pl": "Myślisz, że Nivara da mi błogosławieństwo?"
+  },
+  "RNPC.Vaan.Cycle04.O2b": {
+    "en": "d07b8ca0",
+    "pl": "Czyli twoja magia to dar Nivary, tak jak u Eliosa."
+  },
+  "RNPC.Vaan.Cycle04.R1": {
+    "en": "9952a44c",
+    "pl": "Też tak myślisz? Cieszę się. Naprawdę zasługujesz na to, by tu być. W końcu nie każdy umiałby znaleźć drogę do naszego domu."
+  },
+  "RNPC.Vaan.Cycle04.R1a": {
+    "en": "8877959c",
+    "pl": "No cóż, XX, znalezienie naszego miasta nie ma być <i>niemożliwe</i>, tylko zarezerwowane dla wybranych."
+  },
+  "RNPC.Vaan.Cycle04.R1b": {
+    "en": "af23dd04",
+    "pl": "Nie ma za co. Z tobą Nel'Vari ma jeszcze więcej uroku. Mówię szczerze."
+  },
+  "RNPC.Vaan.Cycle04.R2": {
+    "en": "2b9a6e11",
+    "pl": "Oczywiście. Gdy Elf dorasta, idzie po jej błogosławieństwo. Moje ujawniło, że mam zdolności do magii wiatru. Jestem za to nieskończenie wdzięczny."
+  },
+  "RNPC.Vaan.Cycle04.R2a": {
+    "en": "5056549a",
+    "pl": "Tego nie wiem. Nivara oceni to sama, gdy się spotkacie.[]Po prostu bądź sobą, XX, a Nivara zobaczy cię tak, jak ja widzę... Na pewno uzna, że jesteś osobą godną."
+  },
+  "RNPC.Vaan.Cycle04.R2b": {
+    "en": "f2149d89",
+    "pl": "Mylisz się. Błogosławieństwo smoka nie daje magii. Ono ujawnia, kim naprawdę jesteśmy."
+  },
+  "RNPC.Vaan.Cycle05.D": {
+    "en": "e0457be9",
+    "pl": "XX, właśnie się nad czymś zastanawiałem. Chodzi o ciebie. Ale nie chcę pytać o nic, co by cię skrępowało."
+  },
+  "RNPC.Vaan.Cycle05.O1": {
+    "en": "4de6102f",
+    "pl": "Nie wstydź się. Pytaj, o co chcesz."
+  },
+  "RNPC.Vaan.Cycle05.O1a": {
+    "en": "0be2e3eb",
+    "pl": "Twój pierścień z rubinem?"
+  },
+  "RNPC.Vaan.Cycle05.O1b": {
+    "en": "1a6ef85e",
+    "pl": "To coś ważnego?"
+  },
+  "RNPC.Vaan.Cycle05.R1": {
+    "en": "1f3612f4",
+    "pl": "Wiem. Trochę mnie zadziwiasz, XX. Już teraz czuję, że będziesz kimś ważnym w moim życiu. Kimś, przy kim zmienię się na lepsze.[]Dlatego chcę ci coś dać. To mój pierścień z rubinem."
+  },
+  "RNPC.Vaan.Cycle05.R1ab": {
+    "en": "12c34137",
+    "pl": "Tak, ma dla mnie wielką wartość. Ufam, że o niego zadbasz. A przy okazji powinien cię też chronić. Wiem, że go nie zgubisz, XX."
+  },
+  "RNPC.Vaan.Cycle06.D": {
+    "en": "3cf7ac97",
+    "pl": "Hej, XX, cieszę się, że cię widzę.[]Właściwie chciałem cię zapytać... Może odwiedzimy razem twoją farmę? Co ty na to?"
+  },
+  "RNPC.Vaan.Cycle06.O1": {
+    "en": "24918820",
+    "pl": "Kto by pomyślał, że tak lubisz moją farmę."
+  },
+  "RNPC.Vaan.Cycle06.O1a": {
+    "en": "9fa17888",
+    "pl": "Brzmi świetnie!"
+  },
+  "RNPC.Vaan.Cycle06.O1b": {
+    "en": "c8f4e5ce",
+    "pl": "Może jednak nie."
+  },
+  "RNPC.Vaan.Cycle06.R1": {
+    "en": "d3265b65",
+    "pl": "Nie mówiłem już, że jest piękna? Świetnie ci z nią idzie.[]Siadywałem na pobliskim wzgórzu i myślałem o tym, co może się wydarzyć. Wiem, że brzmi to mgliście, ale to chyba coś jak... rozmyślanie o przyszłości, jeśli to ma sens?[]Ach. Ale może za bardzo się spieszę. To może na razie zostaniemy tutaj, w Nel'Vari? Pokażę ci jedno z moich ulubionych miejsc w wiosce."
+  },
+  "RNPC.Vaan.Cycle06.R1a": {
+    "en": "bb791100",
+    "pl": "Spotkajmy się pod moim domem i pójdziemy razem. Powiedzmy, jutro o 12:00. Już nie mogę się doczekać!"
+  },
+  "RNPC.Vaan.Cycle06.R1b": {
+    "en": "dd2339a3",
+    "pl": "Nic nie szkodzi, mogę poczekać. Ale nie będę czekać wiecznie, XX. Jeśli zmienisz zdanie, przyjdź pod mój dom. Jutro o 12:00."
+  },
+  "RNPC.Vaan.Cycle07.D": {
+    "en": "4b25b728",
+    "pl": "Hej, XX, to dla ciebie. No dalej, to prezent!"
+  },
+  "RNPC.Vaan.Cycle07.O1": {
+    "en": "759a37c7",
+    "pl": "Co mam z tym zrobić?"
+  },
+  "RNPC.Vaan.Cycle07.O1a": {
+    "en": "43f175a8",
+    "pl": "Brzmi nieciekawie."
+  },
+  "RNPC.Vaan.Cycle07.O1b": {
+    "en": "0cd59051",
+    "pl": "Brzmi dobrze!"
+  },
+  "RNPC.Vaan.Cycle07.O2": {
+    "en": "a81f57cf",
+    "pl": "Dajesz mi zielony korzeń?"
+  },
+  "RNPC.Vaan.Cycle07.O2a": {
+    "en": "17ed57ec",
+    "pl": "Można cieszyć się czymś w samotności, Vaanie."
+  },
+  "RNPC.Vaan.Cycle07.O2b": {
+    "en": "713530b4",
+    "pl": "Chętnie podzielę z tobą to, co kochasz."
+  },
+  "RNPC.Vaan.Cycle07.R1": {
+    "en": "b880ca62",
+    "pl": "Cóż, niektórzy dodają go do deserów, chyba do jakiejś zapiekanki z brzoskwiniami, ale ja wolę na surowo."
+  },
+  "RNPC.Vaan.Cycle07.R1a": {
+    "en": "7a9a27f7",
+    "pl": "Och, naprawdę tak myślisz? Większość osób odrzuca smak surowego zielonego korzenia. Nie dziwię się, że ciebie też."
+  },
+  "RNPC.Vaan.Cycle07.R1b": {
+    "en": "1ae173c3",
+    "pl": "Och, naprawdę tak myślisz? Większość osób odrzuca smak surowego zielonego korzenia. Dziwię się, że ciebie nie."
+  },
+  "RNPC.Vaan.Cycle07.R2": {
+    "en": "6d154bf6",
+    "pl": "Zgadza się, jest pyszny. Ale po co coś kochać, jeśli nie można się tym podzielić?"
+  },
+  "RNPC.Vaan.Cycle07.R2a": {
+    "en": "0ab6f098",
+    "pl": "Dobrze o tym wiem, ale teraz chcę podzielić się z tobą. Tylko że chyba nie mogę cię do niczego zmusić."
+  },
+  "RNPC.Vaan.Cycle07.R2b": {
+    "en": "4481d851",
+    "pl": "Szczerze mówiąc, cieszę się, że smakuje ci surowy zielony korzeń. Zdecydowanie nie jest dla każdego!"
+  },
+  "RNPC.Vaan.Cycle08.D": {
+    "en": "447386bf",
+    "pl": "Tak przywykłem do twojego widoku, że zapomniałem, że nie pochodzisz z Nel'Vari."
+  },
+  "RNPC.Vaan.Cycle08.O1": {
+    "en": "14fbea22",
+    "pl": "Gdzie chciałbyś mieszkać, gdyby nie Nel'Vari?"
+  },
+  "RNPC.Vaan.Cycle08.O1b": {
+    "en": "1949139c",
+    "pl": "Nie wiem, czy to dobry pomysł."
+  },
+  "RNPC.Vaan.Cycle08.R1": {
+    "en": "6c0229a1",
+    "pl": "Trudno powiedzieć. Niewiele znam miejsc poza Nel'Vari i Sun Haven. Ale słyszałem o niebotycznych, ośnieżonych szczytach w Północnym Regionie.[]Z jaką siłą musi tam dmuchać wiatr... Ciekawe, czego bym się od niego nauczył.[]Heh, od tego gadania o przygodach od razu mam na jakąś ochotę. Spędzimy trochę czasu razem, XX?"
+  },
+  "RNPC.Vaan.Cycle08.R1a": {
+    "en": "cb322f96",
+    "pl": "Dobrze! Spotkajmy się jutro wieczorem, o 17:00, pod moim domem. Nie mogę się doczekać, XX."
+  },
+  "RNPC.Vaan.Cycle08.R1b": {
+    "en": "91a15542",
+    "pl": "Hm, w pełni rozumiem. Gdyby jednak zmieniło ci się zdanie, przyjdź pod mój dom. Jutro wieczorem, o 17:00."
+  },
+  "RNPC.Vaan.Cycle09.D": {
+    "en": "29d36eeb",
+    "pl": "XX, najdroższy mój skarbie! Właśnie myślałem o tobie i o naszej przyszłości."
+  },
+  "RNPC.Vaan.Cycle09.O1": {
+    "en": "5be65f1e",
+    "pl": "O naszej przyszłości? I co takiego myślałeś?"
+  },
+  "RNPC.Vaan.Cycle09.O1a": {
+    "en": "b5d59637",
+    "pl": "Przyszłość jest całkowicie w naszych rękach."
+  },
+  "RNPC.Vaan.Cycle09.O1b": {
+    "en": "571aee2f",
+    "pl": "Chyba nie my wybieramy swoją przyszłość."
+  },
+  "RNPC.Vaan.Cycle09.O2": {
+    "en": "1a6bb685",
+    "pl": "Co chcesz osiągnąć w przyszłości?"
+  },
+  "RNPC.Vaan.Cycle09.O2a": {
+    "en": "8ace9cdc",
+    "pl": "Cierpliwości, na pewno coś się znajdzie."
+  },
+  "RNPC.Vaan.Cycle09.O2b": {
+    "en": "d7208414",
+    "pl": "Szukaj dalej. Kto nie szuka, ten nie znajdzie."
+  },
+  "RNPC.Vaan.Cycle09.R1": {
+    "en": "f3e68ca6",
+    "pl": "Nie jestem pewien! Tyle jest możliwości, XX. Po prostu cieszę się, że wreszcie jesteśmy razem. Nagle przyszłość jest jak jasna rzeka o wielu odnogach, a my wybieramy, którą popłyniemy."
+  },
+  "RNPC.Vaan.Cycle09.R1a": {
+    "en": "99ace2db",
+    "pl": "Czuję dokładnie to samo. XX, ciągle mnie zachwycasz. Zawsze wiedziałem, że idealnie do siebie pasujemy."
+  },
+  "RNPC.Vaan.Cycle09.R1b": {
+    "en": "b8763ccf",
+    "pl": "Zupełnie się z tym nie zgadzam, XX. Ale nic nie szkodzi, przekonasz się, gdy przyjdzie czas."
+  },
+  "RNPC.Vaan.Cycle09.R2": {
+    "en": "f244d6a0",
+    "pl": "Skoro o magii wiatru nauczyłem się już od Nivary wszystkiego, chętnie znalazłbym nowe źródło wiedzy. Wiem, że gdzieś istnieje, tylko nie wiem gdzie."
+  },
+  "RNPC.Vaan.Cycle09.R2ab": {
+    "en": "d95e119c",
+    "pl": "Masz rację. Muszę po prostu być otwarty na wszystkie możliwości."
+  },
+  "RNPC.Vaan.Cycle10.D": {
+    "en": "39ee9988",
+    "pl": "Wczoraj przez przypadek wleciałem w stado ptaków. Chyba przestraszyłem się bardziej niż one!"
+  },
+  "RNPC.Vaan.Cycle10.O1": {
+    "en": "30ffce1b",
+    "pl": "Jak to jest latać?"
+  },
+  "RNPC.Vaan.Cycle10.O1a": {
+    "en": "b66e35a4",
+    "pl": "To naprawdę aż tak ważne?"
+  },
+  "RNPC.Vaan.Cycle10.O1b": {
+    "en": "d2b1a639",
+    "pl": "Jak to zmieniło twoje myślenie?"
+  },
+  "RNPC.Vaan.Cycle10.O2": {
+    "en": "95e9432f",
+    "pl": "Zwierzęta to nie twoja mocna strona, co?"
+  },
+  "RNPC.Vaan.Cycle10.O2a": {
+    "en": "8d917027",
+    "pl": "Masz w sobie dużo energii. Praca ze zwierzętami może być dla ciebie trudna."
+  },
+  "RNPC.Vaan.Cycle10.O2b": {
+    "en": "d2f24298",
+    "pl": "Masz łagodnego ducha. Gdybyś spróbował, na pewno by się udało."
+  },
+  "RNPC.Vaan.Cycle10.R1": {
+    "en": "b716cd14",
+    "pl": "Czyli jednak cię to ciekawi? Dziwię się, że to pytanie nie padło wcześniej.[]Latanie to najbardziej wyzwalające uczucie na świecie. Zmienia to, jak myślisz o wszystkim: o odległości, o naturze, a nawet o innych."
+  },
+  "RNPC.Vaan.Cycle10.R1a": {
+    "en": "21915e60",
+    "pl": "Zdecydowanie. Kiedyś ci pokażę i zobaczysz. Gdy stoi się w miejscu, łatwo przeoczyć wiewiórki na drzewach albo sarnę po drugiej stronie jeziora.[]Z góry widać wszystko naraz. Właśnie wtedy zrozumiałem, że jestem tylko małym kawałkiem wiecznie zmiennego obrazu."
+  },
+  "RNPC.Vaan.Cycle10.R1b": {
+    "en": "71d8ed7c",
+    "pl": "Zrozumiałem, ile się na świecie dzieje. Gdy stoi się w miejscu, łatwo przeoczyć wiewiórki na drzewach albo sarnę po drugiej stronie jeziora.[]Z góry widać wszystko naraz. Właśnie wtedy zrozumiałem, że jestem tylko małym kawałkiem wiecznie zmiennego obrazu."
+  },
+  "RNPC.Vaan.Cycle10.R2": {
+    "en": "993a74be",
+    "pl": "Nie powiedziałbym, że źle mi z nimi idzie, po prostu mam mało doświadczenia. Może powinienem poprosić o radę Clemmetta."
+  },
+  "RNPC.Vaan.Cycle10.R2a": {
+    "en": "494dc03c",
+    "pl": "Jeszcze nawet nie spróbowałem, a już mi wróżysz porażkę? Liczyłem na trochę więcej wsparcia od ukochanej osoby."
+  },
+  "RNPC.Vaan.Cycle10.R2b": {
+    "en": "eba02e32",
+    "pl": "Nawet gdy w siebie wątpię, dodajesz mi sił. Naprawdę jesteś wiatrem w moich skrzydłach, XX."
+  },
+  "RNPC.Vaan.Cycle11.D": {
+    "en": "f3e2ea1c",
+    "pl": "Znasz już Iris? Bardzo mi pomogła z moim domem."
+  },
+  "RNPC.Vaan.Cycle11.O1": {
+    "en": "7beb1f7b",
+    "pl": "Czemu twój dom stoi tak daleko od innych?"
+  },
+  "RNPC.Vaan.Cycle11.O1a": {
+    "en": "cb52c01f",
+    "pl": "Brzmi trochę samotnie."
+  },
+  "RNPC.Vaan.Cycle11.O1b": {
+    "en": "087896a9",
+    "pl": "Taka samotność faktycznie brzmi spokojnie."
+  },
+  "RNPC.Vaan.Cycle11.O2": {
+    "en": "d45e613b",
+    "pl": "To twoja dobra przyjaciółka?"
+  },
+  "RNPC.Vaan.Cycle11.O2a": {
+    "en": "9490aba2",
+    "pl": "Mówisz, że jesteś silniejszy?"
+  },
+  "RNPC.Vaan.Cycle11.O2b": {
+    "en": "7c28223e",
+    "pl": "Czyli pomogła ci zbudować dom?"
+  },
+  "RNPC.Vaan.Cycle11.R1": {
+    "en": "438aaa77",
+    "pl": "Tak mi się podoba. Jest trochę ciszej i trochę bardziej po mojemu. To dla mnie ważne, by panować nad własną przestrzenią."
+  },
+  "RNPC.Vaan.Cycle11.R1a": {
+    "en": "16d11701",
+    "pl": "Bo tak jest, i o to właśnie chodzi. Może nie cenisz samotności tak jak ja."
+  },
+  "RNPC.Vaan.Cycle11.R1b": {
+    "en": "081d9b56",
+    "pl": "To na pewno też ma znaczenie. Spokój i cisza dają mi czas na medytację i skupienie na sobie."
+  },
+  "RNPC.Vaan.Cycle11.R2": {
+    "en": "687f4a9e",
+    "pl": "Iris? Jasne, znamy się od wielu lat. Bez niej wielu budynków w miasteczku w ogóle nie dałoby się zbudować, na przykład mojego domu.[]To druga najsilniejsza osoba w Nel'Vari, jeśli chodzi o magię. Oczywiście po mnie."
+  },
+  "RNPC.Vaan.Cycle11.R2a": {
+    "en": "8446a56d",
+    "pl": "Mówię tak tylko dlatego, że ja swoją sztukę już opanowałem. Ona chyba wciąż poznaje tajniki magii zaklinania."
+  },
+  "RNPC.Vaan.Cycle11.R2b": {
+    "en": "4bface72",
+    "pl": "\"Zbudować\" to może nie najlepsze słowo. Wymarzyłem sobie dom w pniu wielkiego drzewa, a ona stworzyła go swoją magią zaklinania."
+  },
+  "RNPC.Vaan.Cycle12.D": {
+    "en": "7aa5fd5f",
+    "pl": "XX, chyba masz teraz więcej siły, niż gdy się poznaliśmy. Ciekawe, to od pracy na farmie? A może chodzisz na przygody beze mnie?"
+  },
+  "RNPC.Vaan.Cycle12.O1": {
+    "en": "9447ea87",
+    "pl": "Ty przecież też chodzisz na przygody beze mnie, prawda?"
+  },
+  "RNPC.Vaan.Cycle12.O1a": {
+    "en": "d31f8959",
+    "pl": "Chcesz spędzać ze mną więcej czasu?"
+  },
+  "RNPC.Vaan.Cycle12.O1b": {
+    "en": "42c5b089",
+    "pl": "Myślisz, że spędzamy razem za dużo czasu?"
+  },
+  "RNPC.Vaan.Cycle12.O2": {
+    "en": "16a3f546",
+    "pl": "Nic na to nie poradzę, że przybywa mi sił."
+  },
+  "RNPC.Vaan.Cycle12.O2a": {
+    "en": "29fa0daf",
+    "pl": "Och, Vaanie, po tym wszystkim wciąż podziwiasz mnie z daleka?"
+  },
+  "RNPC.Vaan.Cycle12.O2b": {
+    "en": "a40b8608",
+    "pl": "Przestaniesz kiedyś obserwować mnie z daleka?"
+  },
+  "RNPC.Vaan.Cycle12.R1": {
+    "en": "8c0aaefb",
+    "pl": "Ach, tak. Nie chciałem, żeby zabrzmiało to jak zarzut. Czasem warto też pobyć osobno."
+  },
+  "RNPC.Vaan.Cycle12.R1ab": {
+    "en": "7c176401",
+    "pl": "Nie martwię się o nas, XX. Dobrze jest mieć trochę przestrzeni. Nivara powiedziała mi kiedyś: \"najwyższe drzewa w lesie nie rosną w swoim cieniu\"."
+  },
+  "RNPC.Vaan.Cycle12.R2": {
+    "en": "9a68e471",
+    "pl": "Jasne, że nie. Właściwie to nawet ci to służy. Po prostu cieszę się, że dobrze o siebie dbasz."
+  },
+  "RNPC.Vaan.Cycle12.R2a": {
+    "en": "8a6a5de5",
+    "pl": "Nic na to nie poradzę, że wciąż jestem tobą oczarowany. Zdobywasz moje serce za każdym razem, od pierwszego wejrzenia."
+  },
+  "RNPC.Vaan.Cycle12.R2b": {
+    "en": "b6b9e20a",
+    "pl": "Ach! Gdy tak to ujmujesz, brzmi to jak coś złego!"
+  },
+  "RNPC.Vaan.Cycle13.D": {
+    "en": "937fa90a",
+    "pl": "Czuję w wietrze zapach morza, nawet tak głęboko w lesie. To znaczy, że będzie szczęśliwy dzień!"
+  },
+  "RNPC.Vaan.Cycle13.O1": {
+    "en": "44e4c0da",
+    "pl": "Co dziś robisz?"
+  },
+  "RNPC.Vaan.Cycle13.O1b": {
+    "en": "ab062708",
+    "pl": "Brzmi niebezpiecznie."
+  },
+  "RNPC.Vaan.Cycle13.O2": {
+    "en": "60e700a0",
+    "pl": "Przecież nie wierzysz w szczęście."
+  },
+  "RNPC.Vaan.Cycle13.O2b": {
+    "en": "5508f04f",
+    "pl": "Odkąd mieszkam w Sun Haven, szczęście mi sprzyja."
+  },
+  "RNPC.Vaan.Cycle13.R1": {
+    "en": "edc7c18c",
+    "pl": "Ze szczytu Wielkiego Drzewa wystaje gruba gałąź, na której dobrze się siedzi. Chciałem dziś spędzić tam trochę czasu."
+  },
+  "RNPC.Vaan.Cycle13.R1a": {
+    "en": "800291fb",
+    "pl": "Tam w górze jest jak w osobnym małym świecie. Obserwuję też ptasie gniazdo, z którego chyba zaraz wyklują się pisklęta. Mam nadzieję, że to zobaczę!"
+  },
+  "RNPC.Vaan.Cycle13.R1b": {
+    "en": "b9964be9",
+    "pl": "Może i tak, ale właśnie w takich miejscach odnajduję wielką jasność umysłu."
+  },
+  "RNPC.Vaan.Cycle13.R2": {
+    "en": "beb55249",
+    "pl": "No, wiesz, że według mnie przyszłość jest całkowicie w naszych rękach. Ale siły z zewnątrz też mają wpływ, nawet jeśli mały."
+  },
+  "RNPC.Vaan.Cycle13.R2a": {
+    "en": "980c7b10",
+    "pl": "Ujmę to tak: im ciężej pracujesz, tym lepiej rozwija się farma. Ale czasem spadnie deszcz i farma rozwija się bez ciebie.[]To mały przykład na to, że szczęście może pomagać, nawet gdy w pełni panujemy nad tym, co robimy."
+  },
+  "RNPC.Vaan.Cycle13.R2b": {
+    "en": "a4369764",
+    "pl": "Bierzesz sprawy w swoje ręce i wybierasz własną przyszłość, a szczęście płynie za tobą."
+  },
+  "RNPC.Vaan.Cycle14.D": {
+    "en": "b89970ab",
+    "pl": "Jesteś zupełnie jak jeden z twoich plonów: z małego nasionka wyrasta coś silnego i pełnego wdzięku."
+  },
+  "RNPC.Vaan.Cycle14.O1": {
+    "en": "a51654e4",
+    "pl": "Mam być jak roślina?"
+  },
+  "RNPC.Vaan.Cycle14.O1a": {
+    "en": "bee57b0c",
+    "pl": "Nabijasz się ze mnie."
+  },
+  "RNPC.Vaan.Cycle14.O1b": {
+    "en": "4fa1c2f8",
+    "pl": "Gdy się mnie podleje??"
+  },
+  "RNPC.Vaan.Cycle14.O2": {
+    "en": "5d0bbae4",
+    "pl": "Nie ma drugiego takiego jak ty, Vaanie."
+  },
+  "RNPC.Vaan.Cycle14.O2a": {
+    "en": "3a38990c",
+    "pl": "Nawet ja czasem cię nie rozumiem."
+  },
+  "RNPC.Vaan.Cycle14.O2b": {
+    "en": "1cffa5d5",
+    "pl": "Dobrana z nas para."
+  },
+  "RNPC.Vaan.Cycle14.R1": {
+    "en": "77b93086",
+    "pl": "Tak! Wiesz, jesteś naprawdę rozkoszną roślinką, gdy się cię podleje."
+  },
+  "RNPC.Vaan.Cycle14.R1a": {
+    "en": "9abfcb1b",
+    "pl": "Zgadza się, mój ty skarbie, słoneczniku. Haha!"
+  },
+  "RNPC.Vaan.Cycle14.R1b": {
+    "en": "ea1c0085",
+    "pl": "Tak, mój ty skarbie, słoneczniku.[]Haha, po prostu lubię się z tobą droczyć."
+  },
+  "RNPC.Vaan.Cycle14.R2": {
+    "en": "e7a3fafe",
+    "pl": "Oczywiście, i ciebie też nie ma drugiego. Chyba głównie dlatego się w sobie zakochaliśmy, XX. Nikt inny do nas nie pasuje."
+  },
+  "RNPC.Vaan.Cycle14.R2a": {
+    "en": "7277b6be",
+    "pl": "Czyli cały czas tak czujesz? Może jednak naprawdę nie istnieje nikt, kto idealnie do mnie pasuje."
+  },
+  "RNPC.Vaan.Cycle14.R2b": {
+    "en": "1d0e7394",
+    "pl": "Dopóki mam cię w życiu, XX, niczego mi nie brak. Poleciałbym z tobą wszędzie."
+  },
+  "RNPC.Vaan.Cycle15.D": {
+    "en": "e39b7303",
+    "pl": "Masz zamyśloną minę, XX. Co ci chodzi po głowie?"
+  },
+  "RNPC.Vaan.Cycle15.O1": {
+    "en": "21b2af87",
+    "pl": "Myślę o przyszłości."
+  },
+  "RNPC.Vaan.Cycle15.O1a": {
+    "en": "ebd7a062",
+    "pl": "Skąd ta pewność?"
+  },
+  "RNPC.Vaan.Cycle15.O1b": {
+    "en": "a4df4654",
+    "pl": "Inaczej teraz widzisz przyszłość?"
+  },
+  "RNPC.Vaan.Cycle15.O2a": {
+    "en": "0ab9799a",
+    "pl": "Po prostu mam wątpliwości."
+  },
+  "RNPC.Vaan.Cycle15.O2b": {
+    "en": "ae542e7e",
+    "pl": "Tak sobie myślę, jak by to było, być razem już na zawsze."
+  },
+  "RNPC.Vaan.Cycle15.R1": {
+    "en": "b1c6340b",
+    "pl": "Rozumiem. Dawno nie rozmawialiśmy o przyszłości. Ja widzę ją jaśniej i wyraźniej, niż kiedykolwiek bym przypuszczał."
+  },
+  "RNPC.Vaan.Cycle15.R1ab": {
+    "en": "d31b5bf8",
+    "pl": "Och, wiem, że to zabrzmi ckliwie... ale nie da się inaczej.[]Odkąd mam ciebie, widzę w przyszłości samo szczęście. Mam nadzieję, że czujesz to samo, XX."
+  },
+  "RNPC.Vaan.Cycle15.R2": {
+    "en": "0b1b0f80",
+    "pl": "XX! Dziwię się, że pytasz. Oczywiście, że jestem szczęśliwy, jakżeby inaczej?[]Zresztą gdybym nie był, na pewno dałbym ci znać. To... nie byłoby ładne.[]Czemu pytasz?"
+  },
+  "RNPC.Vaan.Cycle15.R2a": {
+    "en": "0c750c3c",
+    "pl": "Nie sądziłem, że ta rozmowa pójdzie w tę stronę... Bez obaw, XX, zawsze będę stał u twego boku. Jeśli tego chcesz, oczywiście."
+  },
+  "RNPC.Vaan.Cycle15.R2b": {
+    "en": "8715834c",
+    "pl": "Czy mówisz o tym, o czym myślę, że mówisz? XX, to brzmi jak wielki krok. <i>Ten</i> wielki krok![]Wiedz, że zawsze będę stał u twego boku!"
+  },
+  "RNPC.Vaan.Cycle16.D": {
+    "en": "ba3b1d61",
+    "pl": "Trzeba kogoś wyjątkowego, by schwytać moją uwagę, XX. A teraz schwytane jest o wiele więcej!"
+  },
+  "RNPC.Vaan.Cycle16.O1": {
+    "en": "2356d93a",
+    "pl": "Nie lubię myśleć, że cię \"schwytano\"."
+  },
+  "RNPC.Vaan.Cycle16.O1a": {
+    "en": "62a060bd",
+    "pl": "Ależ właśnie nagrodą jesteś!"
+  },
+  "RNPC.Vaan.Cycle16.O1b": {
+    "en": "23cc13d1",
+    "pl": "Zawsze możemy mówić po prostu: \"mamy ślub!\"."
+  },
+  "RNPC.Vaan.Cycle16.O2": {
+    "en": "21e00baf",
+    "pl": "Nie czujesz się tym ślubem ograniczony?"
+  },
+  "RNPC.Vaan.Cycle16.O2a": {
+    "en": "ec4cd4aa",
+    "pl": "Czasem jesteś trochę zbyt intensywny."
+  },
+  "RNPC.Vaan.Cycle16.O2b": {
+    "en": "b250fc5c",
+    "pl": "Lubię, gdy cię ponosi."
+  },
+  "RNPC.Vaan.Cycle16.R1": {
+    "en": "c1a5699f",
+    "pl": "To tylko takie powiedzenie, ale rozumiem. Może lepszym słowem jest \"zdobyto\".[]Och, ale czy nie brzmię wtedy za bardzo jak nagroda?"
+  },
+  "RNPC.Vaan.Cycle16.R1a": {
+    "en": "6de311cd",
+    "pl": "Ach! XX, ale z ciebie żartowniś! Przez ciebie zrobią mi się zmarszczki od śmiechu."
+  },
+  "RNPC.Vaan.Cycle16.R1b": {
+    "en": "e13b1ce2",
+    "pl": "Chyba tak najprościej, co? Heh, tyle się przy tobie uśmiecham, XX, że już widzę te zmarszczki od śmiechu."
+  },
+  "RNPC.Vaan.Cycle16.R2": {
+    "en": "8b992472",
+    "pl": "Z kimkolwiek innym może tak. Ale ty zawsze wspierasz moją wolność, XX. Co więcej, przy tobie w niej rozkwitam.[]Heh, przepraszam, jeśli robię się zbyt poważny. Przy tobie mnie ponosi!"
+  },
+  "RNPC.Vaan.Cycle16.R2a": {
+    "en": "04120452",
+    "pl": "Przepraszam, XX. Nie wiedziałem, że ci to przeszkadza. Zawsze myślałem, że pasuje ci mój temperament, ale chyba się myliłem."
+  },
+  "RNPC.Vaan.Cycle16.R2b": {
+    "en": "08c13641",
+    "pl": "A ty rozpalasz go jeszcze bardziej! Mam szczęście, że znalazłem kogoś z taką samą pasją jak moja."
+  },
+  "RNPC.Vaan.Cycle17.D": {
+    "en": "7a6b998a",
+    "pl": "Byłem w środku medytacji na chmurze, gdy tuż obok mojej głowy przeleciał ptak. Otworzyłem oczy i pierwsze, co zobaczyłem, to ciebie na farmie.[]Nie wiem, ale ta chwila wydała mi się znacząca."
+  },
+  "RNPC.Vaan.Cycle17.O1": {
+    "en": "84888689",
+    "pl": "W jakim sensie znacząca?"
+  },
+  "RNPC.Vaan.Cycle17.O1a": {
+    "en": "232828e6",
+    "pl": "Mam szczęście, że tak kradnę twoją uwagę!"
+  },
+  "RNPC.Vaan.Cycle17.O1b": {
+    "en": "e397c1bb",
+    "pl": "Musisz poćwiczyć skupienie."
+  },
+  "RNPC.Vaan.Cycle17.O2": {
+    "en": "2f2f430f",
+    "pl": "Co to jest \"medytacja na chmurze\"?"
+  },
+  "RNPC.Vaan.Cycle17.O2a": {
+    "en": "a9e695fa",
+    "pl": "Ja na razie zostanę przy medytacji na ziemi."
+  },
+  "RNPC.Vaan.Cycle17.R1": {
+    "en": "f4b0a1ac",
+    "pl": "Jak to wyjaśnić... Z takiej wysokości widzę dalej niż ktokolwiek. Widziałem nawet Smoka Słońca, Eliosa, na szczycie jego góry. Ale z tego wszystkiego wzrok padł na ciebie i twoją farmę.[]Twoja farma była taka mała wobec całej reszty, a i tak tylko na nią chciałem patrzeć."
+  },
+  "RNPC.Vaan.Cycle17.R1a": {
+    "en": "5ef9a6a8",
+    "pl": "Bez wątpienia, XX, szczęście nie ma z tym nic wspólnego. Zupełnie mnie oczarowujesz, nawet podczas medytacji!"
+  },
+  "RNPC.Vaan.Cycle17.R1b": {
+    "en": "6b882d11",
+    "pl": "Chodziło mi o to, że skupiam się na <i>tobie</i>, ale chyba to umknęło."
+  },
+  "RNPC.Vaan.Cycle17.R2": {
+    "en": "cb37681b",
+    "pl": "To styl medytacji, który sam wymyśliłem! Jest dokładnie tym, czym się wydaje: siadasz na chmurze i medytujesz. Oczywiście wymaga to dużego doświadczenia w magii wiatru."
+  },
+  "RNPC.Vaan.Cycle17.R2a": {
+    "en": "1ad1965c",
+    "pl": "Chyba trudno byłoby ci dzielić ze mną to miejsce. Do takiego mistrzostwa pewnie brakuje ci kilkudziesięciu lat."
+  },
+  "RNPC.Vaan.Cycle17.R2b": {
+    "en": "acd8686e",
+    "pl": "To może najspokojniejsze miejsce, jakie znam. Chciałbym móc dzielić je z tobą, ale do takiego mistrzostwa pewnie brakuje ci kilkudziesięciu lat."
+  },
+  "RNPC.Vaan.Cycle18.D": {
+    "en": "7449b7cd",
+    "pl": "Rozmawiałem dziś z Nivarą. Pierwszy raz od bardzo dawna."
+  },
+  "RNPC.Vaan.Cycle18.O1": {
+    "en": "a8bfc7b7",
+    "pl": "Rzadziej z nią rozmawiasz?"
+  },
+  "RNPC.Vaan.Cycle18.O1a": {
+    "en": "ee791f13",
+    "pl": "To chyba trochę jak wagary?"
+  },
+  "RNPC.Vaan.Cycle18.O1b": {
+    "en": "41983edc",
+    "pl": "Nie sądzisz, że wciąż może cię wiele nauczyć?"
+  },
+  "RNPC.Vaan.Cycle18.O2": {
+    "en": "94ddc57a",
+    "pl": "O czym rozmawialiście?"
+  },
+  "RNPC.Vaan.Cycle18.O2a": {
+    "en": "404b2230",
+    "pl": "Daj znać, jeśli trzeba pomocy w sprawdzaniu tej myśli!"
+  },
+  "RNPC.Vaan.Cycle18.O2b": {
+    "en": "9cb4f595",
+    "pl": "Naprawdę myślisz, że mogła to wyczuć?"
+  },
+  "RNPC.Vaan.Cycle18.R1": {
+    "en": "2a5c7711",
+    "pl": "Tak. Właściwie nie zauważyłem, ile minęło od naszej ostatniej rozmowy. Myślisz, że to źle?"
+  },
+  "RNPC.Vaan.Cycle18.R1ab": {
+    "en": "322d4af1",
+    "pl": "Na pewno ma dla mnie jeszcze kilka lekcji, pewnie więcej, niż mi się zdaje. Masz rację, XX. Postaram się częściej ją odwiedzać."
+  },
+  "RNPC.Vaan.Cycle18.R2": {
+    "en": "31084319",
+    "pl": "Powiedziała, że mój duch jest silniejszy niż przy ostatnim spotkaniu. Zanim zdążyłem odpowiedzieć, dodała, że czuje w mojej energii mnóstwo miłości.[]Według Nivary bez poznania miłości nie ma wolności ducha. Wciąż to zgłębiam."
+  },
+  "RNPC.Vaan.Cycle18.R2a": {
+    "en": "f3524025",
+    "pl": "Heh, och, XX. Mam już od ciebie całą \"pomoc\", jakiej mi trzeba.[]Właściwie powinienem ci podziękować. Nie zdawałem sobie z tego sprawy, ale to ty przyspieszasz rozwój mojego ducha. I to po prostu będąc sobą! Naprawdę masz w sobie coś niezwykłego, XX."
+  },
+  "RNPC.Vaan.Cycle18.R2b": {
+    "en": "e816cd2b",
+    "pl": "Oczywiście, XX. Nie nam wątpić w smoczych opiekunów, a zwłaszcza w Nivarę. Przecież i w Eliosa się nie wątpi."
+  },
+  "RNPC.Vaan.Cycle19.D": {
+    "en": "e173ec03",
+    "pl": "XX, twoja miłość wypełnia moje serce jak wiatr niebo. Zacząłem myśleć, że może czas, by w naszej małej rodzinie pojawił się ktoś trzeci. Chodzi mi o dziecko. Co ty na to?"
+  },
+  "RNPC.Vaan.Cycle19.R1": {
+    "en": "76bb57a5",
+    "pl": "Nie znam lepszego sposobu, by dowieść mojej wiecznej miłości, niż wspólnie pielęgnować nowe życie. Nie mogę się tego doczekać, kochanie!"
+  },
+  "RNPC.Vaan.Cycle19.R2": {
+    "en": "539d71ee",
+    "pl": "Uważasz, że nasza miłość jest doskonała taka, jaka jest? Skoro tak myślisz, ufam ci. Nie zamierzam cię namawiać do czegoś, czego nie chcesz. Uznajmy sprawę za zamkniętą."
+  },
+  "RNPC.Vaan.CycleP09.D": {
+    "en": "0b556815",
+    "pl": "Tyle się ostatnio dzieje w Sun Haven! Miasteczko chyba naprawdę wraca do formy. Chętnie przyjrzałbym mu się bliżej, gdyby strażnicy nie byli tacy agresywni!"
+  },
+  "RNPC.Vaan.CycleP09.O1": {
+    "en": "361ae0a6",
+    "pl": "Czemu straż w Sun Haven tak cię nie znosi?"
+  },
+  "RNPC.Vaan.CycleP09.O1a": {
+    "en": "1bd02d0f",
+    "pl": "Może po prostu trzymaj się zasad."
+  },
+  "RNPC.Vaan.CycleP09.O1b": {
+    "en": "183ccf52",
+    "pl": "Nie powinni widzieć w tobie zagrożenia."
+  },
+  "RNPC.Vaan.CycleP09.O2": {
+    "en": "b2c8484b",
+    "pl": "Co najbardziej zmieniło się w Sun Haven?"
+  },
+  "RNPC.Vaan.CycleP09.O2a": {
+    "en": "0003d8fe",
+    "pl": "Ciekawie musi być patrzeć na to z góry."
+  },
+  "RNPC.Vaan.CycleP09.O2b": {
+    "en": "d3f802ea",
+    "pl": "Też chcę zobaczyć z nieba, jak miasteczko rośnie."
+  },
+  "RNPC.Vaan.CycleP09.R1": {
+    "en": "a9f953f1",
+    "pl": "No, do samych Elfów nic nie mają. Nie podoba im się tylko, że nie chcę \"przedstawić się\" w \"należyty sposób\", czy jakoś tak.[]Może bym to zrobił, gdyby przestali do mnie strzelać za każdym razem, gdy przelatuję! I ta strażniczka z wielkim mieczem! Kto ją nauczył tak mówić? Jeju![]Na tym polega problem ze społeczeństwem. Albo trzymasz się wszystkich zasad, albo jesteś do niczego. A potem wszyscy się dziwią, czemu ciągle przenoszę się z miejsca na miejsce."
+  },
+  "RNPC.Vaan.CycleP09.R1a": {
+    "en": "5aaa2417",
+    "pl": "Ech, po tym, jak mnie traktowali? Nie ma mowy."
+  },
+  "RNPC.Vaan.CycleP09.R1b": {
+    "en": "450087ea",
+    "pl": "Prawda?! Właśnie to próbuję im powiedzieć! Ale może już na to za późno. Chyba szczerze mnie nie znoszą, więc może nigdy nie nacieszę się Sun Haven w spokoju."
+  },
+  "RNPC.Vaan.CycleP09.R2": {
+    "en": "141f924b",
+    "pl": "No, to dość proste. Na pierwszym miejscu jest pewnie twoja farma, ale nie tylko ona. Jakby całe miasteczko było bardziej ruchliwe i gwarne niż wcześniej.[]Jeśli dawniej Sun Haven było zamierającym wietrzykiem, to teraz jest żwawym wichrem."
+  },
+  "RNPC.Vaan.CycleP09.R2a": {
+    "en": "348a158f",
+    "pl": "Bo jest. Zwykle wolę patrzeć na wszystko z lotu ptaka, ale chętnie obejrzałbym Sun Haven także z ziemi."
+  },
+  "RNPC.Vaan.CycleP09.R2b": {
+    "en": "84421641",
+    "pl": "Na pewno jest czym się nacieszyć. Ach, jaka szkoda, że nie każdy jest tak zdolny jak ja! Ale chętnie obejrzałbym Sun Haven także z ziemi."
+  },
+  "RNPC.Vaan.CycleP10.D": {
+    "en": "67443ad8",
+    "pl": "Spało się pewnie smacznie, a tymczasem przed świtem niebo zasnuła fantastyczna mgła. Tak orzeźwiająco się przez nią leci."
+  },
+  "RNPC.Vaan.CycleP10.O1": {
+    "en": "9cb34557",
+    "pl": "Czyli wstałeś przede mną, co?"
+  },
+  "RNPC.Vaan.CycleP10.O1a": {
+    "en": "ea65b504",
+    "pl": "Latanie musi być niesamowite."
+  },
+  "RNPC.Vaan.CycleP10.O1b": {
+    "en": "534b6fe0",
+    "pl": "A latanie nie ma żadnych wad?"
+  },
+  "RNPC.Vaan.CycleP10.O2": {
+    "en": "b230ca55",
+    "pl": "Nie marzniesz, gdy latasz?"
+  },
+  "RNPC.Vaan.CycleP10.O2a": {
+    "en": "92bcf114",
+    "pl": "To fascynujące. Czyli jesteś tak jakby odporny na zimno?"
+  },
+  "RNPC.Vaan.CycleP10.O2b": {
+    "en": "e7164568",
+    "pl": "Brzmi trochę niedorzecznie."
+  },
+  "RNPC.Vaan.CycleP10.R1": {
+    "en": "940387f8",
+    "pl": "Ojej, czyżby ktoś z farmy poczuł się niepewnie? Jednak nie zawsze wstajesz najwcześniej? Tylko się z tobą droczę.[]Tak, czasem lubię wstać naprawdę wcześnie i polatać. Zapiera dech, gdy pod tobą cały świat na żywo robi się jasny. To chyba taki wschód słońca na odwrót."
+  },
+  "RNPC.Vaan.CycleP10.R1a": {
+    "en": "7240a542",
+    "pl": "Uwierz mi, naprawdę tak jest. Nigdy z tego nie zrezygnuję. Nieważne, co, kto i dlaczego."
+  },
+  "RNPC.Vaan.CycleP10.R1b": {
+    "en": "c35e5ef6",
+    "pl": "Nie, raczej nie. No, jeśli już jest <i>jedna</i> zła rzecz, to gdy wpadnie się na robaka. Znasz to uczucie, gdy na pełnej prędkości zderzasz się twarzą z muszką?[]No tak, oczywiście, że nie, ale to jakby oberwać kamieniem!"
+  },
+  "RNPC.Vaan.CycleP10.R2": {
+    "en": "f1c29ae3",
+    "pl": "No tak. Trochę. Szczerze mówiąc, nauczyłem się, że \"zimno\" to głównie stan umysłu! To chyba przemawia przeze mnie Elf, ale nauczyłem się czuć z chłodem więź.[]Nie przeszkadza mi, bo jest częścią tego doświadczenia. Czyli i częścią mnie. Czy to brzmi trochę głupio?"
+  },
+  "RNPC.Vaan.CycleP10.R2a": {
+    "en": "bf45692c",
+    "pl": "Heh, nie powiedziałbym, że \"odporny\", raczej \"otwarty\". Jestem otwarty na zimno, bo zimno to po prostu część latania.[]Dzięki, że próbujesz mnie zrozumieć, XX. Da się ciebie lubić."
+  },
+  "RNPC.Vaan.CycleP10.R2b": {
+    "en": "ececbbc1",
+    "pl": "Hm. Mówię ci o tym, bo myślałem, że to zrozumiesz. Chyba się myliłem."
+  },
+  "RNPC.Vaan.CycleP11.D": {
+    "en": "5ff16970",
+    "pl": "Tak sobie niedawno myślałem, XX. Ty i ja jesteśmy jak bratnie płomienie!"
+  },
+  "RNPC.Vaan.CycleP11.O1": {
+    "en": "553bf70a",
+    "pl": "Co to jest bratni płomień?"
+  },
+  "RNPC.Vaan.CycleP11.O1a": {
+    "en": "36e9d9ef",
+    "pl": "Jakie ładne powiedzenie."
+  },
+  "RNPC.Vaan.CycleP11.O1b": {
+    "en": "0fe46829",
+    "pl": "W Nel'Vari mówicie czasem dość patetycznie."
+  },
+  "RNPC.Vaan.CycleP11.O2": {
+    "en": "1582d935",
+    "pl": "Jak to jesteśmy \"bratnimi płomieniami\"?"
+  },
+  "RNPC.Vaan.CycleP11.O2a": {
+    "en": "f98d539e",
+    "pl": "Świat stworzono do odkrywania."
+  },
+  "RNPC.Vaan.CycleP11.O2b": {
+    "en": "ff2f4d73",
+    "pl": "Ale ja podróżuję, żeby zarobić na życie."
+  },
+  "RNPC.Vaan.CycleP11.R1": {
+    "en": "0070cb1a",
+    "pl": "Ach, no wiesz. \"Dwie połówki jabłka\" albo \"ulepieni z jednej gliny\"? W Nel'Vari zwykle mówimy \"bratni płomień\", choć sam zawsze uważałem się raczej za \"wietrzyk\" niż za \"płomień\"."
+  },
+  "RNPC.Vaan.CycleP11.R1a": {
+    "en": "d2c3cbb7",
+    "pl": "Tak, w Nel'Vari na pewno umiemy się ładnie wysławiać. Ale lubię to, jak mówicie w Sun Haven. Bardziej swojsko i prosto z mostu."
+  },
+  "RNPC.Vaan.CycleP11.R1b": {
+    "en": "8f7e696d",
+    "pl": "Prawda? W Nel'Vari na pewno umiemy się ładnie wysławiać. Ale lubię to, jak mówicie w Sun Haven. Bardziej swojsko i prosto z mostu."
+  },
+  "RNPC.Vaan.CycleP11.R2": {
+    "en": "886941d9",
+    "pl": "Ty bywasz wszędzie. Nel'Vari, Sun Haven. Jestem prawie pewien, że widuję cię nawet w drodze do Withergate! A pochodzisz z Wielkiego Miasta.[]Ja też nie lubię zbyt długo siedzieć w jednym miejscu. Tyle jest na świecie do zobaczenia, a tacy jak my muszą ruszyć się z domu i to zobaczyć!"
+  },
+  "RNPC.Vaan.CycleP11.R2a": {
+    "en": "4d7b2e29",
+    "pl": "Dobrze powiedziane! I dodam, że to godne podziwu, że robisz to wszystko, choć nawet nie umiesz latać!"
+  },
+  "RNPC.Vaan.CycleP11.R2b": {
+    "en": "610b75d6",
+    "pl": "No jasne. Ale daj spokój. Chyba nie powiesz mi, że nie lubisz tej przygody...?"
+  },
+  "RNPC.Vaan.CycleP12.D": {
+    "en": "337a0ff3",
+    "pl": "Szybowałem nad lasem i usłyszałem rozkoszną muzykę. Dochodziła z tego dużego domu przy polu pszenicy w Sun Haven. Wiesz, o którym mówię?"
+  },
+  "RNPC.Vaan.CycleP12.O1": {
+    "en": "6f77c0ab",
+    "pl": "Lubisz taką muzykę?"
+  },
+  "RNPC.Vaan.CycleP12.O1a": {
+    "en": "c0c1576f",
+    "pl": "Nie lubię takiej muzyki."
+  },
+  "RNPC.Vaan.CycleP12.O1b": {
+    "en": "1e269b99",
+    "pl": "Trudno o lepsze miejsce do słuchania muzyki."
+  },
+  "RNPC.Vaan.CycleP12.O2": {
+    "en": "9d5037c8",
+    "pl": "To dom Claude'a."
+  },
+  "RNPC.Vaan.CycleP12.O2b": {
+    "en": "42e1b58d",
+    "pl": "\"Ponury\" to jedno z określeń."
+  },
+  "RNPC.Vaan.CycleP12.R1": {
+    "en": "bbbf1b51",
+    "pl": "Na pewno zupełnie nie przypominała elfickiej. Ale koiła. Bardzo miła niespodzianka w chmurach nad lasem!"
+  },
+  "RNPC.Vaan.CycleP12.R1a": {
+    "en": "5ada0e73",
+    "pl": "O? Pewnie wolisz głośną muzykę. Przy zbyt dużym hałasie trudno medytować, ale każdemu według gustu."
+  },
+  "RNPC.Vaan.CycleP12.R1b": {
+    "en": "20c345b2",
+    "pl": "To była naprawdę doskonała chwila, choć tylko chwila."
+  },
+  "RNPC.Vaan.CycleP12.R2": {
+    "en": "10c5cb21",
+    "pl": "Claude? To ten ponury z blond włosami? Chyba już go widziałem. Nie powiedziałbym, że to muzyk."
+  },
+  "RNPC.Vaan.CycleP12.R2a": {
+    "en": "f1aeb22e",
+    "pl": "Większość muzyków, których znam, to grzyby... Ale pomijając to, nie wygląda na zbyt szczęśliwego.[]W Nel'Vari najlepsi twórcy to ci najszczęśliwsi. W ich dziełach czuć szczęście. Tworzyć ze smutku, to brzmi dla mnie nie tak, ale może to po prostu ludzka rzecz."
+  },
+  "RNPC.Vaan.CycleP12.R2b": {
+    "en": "36eb66c6",
+    "pl": "Nie chcę oceniać go zbyt surowo. Po prostu chyba nigdy nie widziałem, żeby się uśmiechał.[]Wyobrażasz sobie, nigdy się nie uśmiechać? To byłoby takie smutne i nudne!"
+  },
+  "RNPC.Vaan.CycleP13.D": {
+    "en": "372a7adc",
+    "pl": "Ostatnio robię z Nivarą duże postępy. Spędź trochę czasu ze Smoczycą Świata, jeśli kiedyś poczujesz, że twój duch się zagubił."
+  },
+  "RNPC.Vaan.CycleP13.O1": {
+    "en": "2f92ff31",
+    "pl": "Przecież opanowałeś już swoją magię?"
+  },
+  "RNPC.Vaan.CycleP13.O1a": {
+    "en": "59cb1a69",
+    "pl": "No pewnie, że tak!"
+  },
+  "RNPC.Vaan.CycleP13.O1b": {
+    "en": "0b9707a1",
+    "pl": "Właściwie to nie."
+  },
+  "RNPC.Vaan.CycleP13.O2": {
+    "en": "8e5a181d",
+    "pl": "Jesteś bardzo uduchowiony, Vaanie?"
+  },
+  "RNPC.Vaan.CycleP13.O2a": {
+    "en": "2c70ed12",
+    "pl": "Ale mnie duchowość w magii nie pomaga."
+  },
+  "RNPC.Vaan.CycleP13.O2b": {
+    "en": "c2d9a4cc",
+    "pl": "To wyjaśnia, czemu masz tak silną magię."
+  },
+  "RNPC.Vaan.CycleP13.R1": {
+    "en": "d36dc797",
+    "pl": "Jasne, że tak, ale Nivara wciąż może mnie wiele nauczyć. Zresztą jej mądrość sięga o wiele dalej niż magia.[]Mówię o duchowości, XX! Na pewno choć trochę wiesz, co to takiego."
+  },
+  "RNPC.Vaan.CycleP13.R1a": {
+    "en": "0e44cea0",
+    "pl": "O, tak? To świetnie! Ciekawiło mnie, czy Smok Słońca uczy czegoś podobnego. Dobrze wiedzieć, że Nivara nie jest na świecie jedynym źródłem mądrości."
+  },
+  "RNPC.Vaan.CycleP13.R1b": {
+    "en": "ed095a79",
+    "pl": "O, nie? Ciekawiło mnie, czy Smok Słońca uczy też takich rzeczy, czy daje tylko zwykłe błogosławieństwo. Chyba nie każdy smok umie dzielić się mądrością tak jak Nivara."
+  },
+  "RNPC.Vaan.CycleP13.R2": {
+    "en": "bc010e31",
+    "pl": "Heh, wciąż możesz się paru rzeczy nauczyć o Elfach, XX.[]Duchowość to na jakimś poziomie część życia każdego Elfa. W mojej magii jest ważna, więc mocno się na niej skupiam."
+  },
+  "RNPC.Vaan.CycleP13.R2a": {
+    "en": "ed90b09f",
+    "pl": "XX, wychodzi z ciebie niewiedza. Twój duch bierze udział w każdym użyciu magii, czy to czujesz, czy nie."
+  },
+  "RNPC.Vaan.CycleP13.R2b": {
+    "en": "41c59cef",
+    "pl": "Na pewno między innymi dlatego. Gdyby skupić się bardziej na duchowości, pewnie i u ciebie byłoby podobnie!"
+  },
+  "RNPC.Vaan.CycleP14.D": {
+    "en": "c1800c4e",
+    "pl": "Gdy widzę w Sun Haven tylu różnych ludzi, zastanawiam się, jakie byłoby Nel'Vari, gdyby się bardziej otworzyło."
+  },
+  "RNPC.Vaan.CycleP14.O1": {
+    "en": "2eff553b",
+    "pl": "Otworzyło, czyli jak bardzo?"
+  },
+  "RNPC.Vaan.CycleP14.O1a": {
+    "en": "8875c5f1",
+    "pl": "Od wędrowców można się wiele nauczyć."
+  },
+  "RNPC.Vaan.CycleP14.O1b": {
+    "en": "6ab20449",
+    "pl": "A nie byłoby wtedy łatwym celem?"
+  },
+  "RNPC.Vaan.CycleP14.O2": {
+    "en": "534f3975",
+    "pl": "Skąd taka myśl?"
+  },
+  "RNPC.Vaan.CycleP14.O2a": {
+    "en": "52259b85",
+    "pl": "W Nel'Vari nauczyłeś się rzeczy, których większość osób nigdy nie pozna."
+  },
+  "RNPC.Vaan.CycleP14.O2b": {
+    "en": "6942ab23",
+    "pl": "W każdym mieście są ciekawi ludzie."
+  },
+  "RNPC.Vaan.CycleP14.R1": {
+    "en": "b9e0e252",
+    "pl": "Nel'Vari mogłoby skorzystać na różnorodności, którą w Sun Haven widać każdego dnia. Gdyby nasza wioska nie kryła się tak głęboko w lesie, moglibyśmy gościć podróżnych tak jak ludzie.[]Elfom przydałoby się spojrzenie z zewnątrz. Nie rozumiem, jak mamy się rozwijać, skoro niczego się od innych nie uczymy."
+  },
+  "RNPC.Vaan.CycleP14.R1a": {
+    "en": "d563a58c",
+    "pl": "Otóż to. Tak, Elfy są mistrzami obróbki drewna i mają za sobą mądrość Smoczycy Świata. Ale i tak myślę, że moglibyśmy być czymś więcej.[]Naprawdę podziwiam to, że ludzie z natury chcą poszerzać horyzonty. Gdyby tylko Elfy były takie same..."
+  },
+  "RNPC.Vaan.CycleP14.R1b": {
+    "en": "719f8ba1",
+    "pl": "Ach, czyli wiesz już o dawnych napaściach, które niemal zniszczyły całe Nel'Vari? Starszy tłumaczy tym naszą skrytość.[]Od tamtej napaści minęły setki lat. Głupio wciąż się ukrywać. XX, liczyłem, że przejrzysz te marne wymówki Starszego tak jak ja."
+  },
+  "RNPC.Vaan.CycleP14.R2": {
+    "en": "3736be7b",
+    "pl": "Mówiąc wprost, uważam, że Sun Haven jest takie, jakie powinno być miasto. Mieszkają w nim różni ludzie z każdego zakątka świata. Chciałbym móc żyć w takim miejscu."
+  },
+  "RNPC.Vaan.CycleP14.R2a": {
+    "en": "93963147",
+    "pl": "To prawda, obecność Nivary to ogromna przewaga. Zwłaszcza dla Błogosławionych, którzy mają w sobie magię.[]Opanowanie mojej magii bez pomocy smoka byłoby prawie niemożliwe."
+  },
+  "RNPC.Vaan.CycleP14.R2b": {
+    "en": "3286cf3f",
+    "pl": "Hm, no, masz rację. Mamy choćby Rel'Tara, że nie wspomnę o samej Smoczycy Świata. Może nie doceniam własnego domu.[]Dobrze się rozmawiało, XX."
+  },
+  "RNPC.Vaan.Dating.Accept": {
+    "en": "5511c8e1",
+    "pl": "Czyżbym zdobył twoje serce? Przyznam, że <i>moje</i> na pewno jest zdobyte. Więc wybór jest oczywisty. Będę twoim chłopakiem."
+  },
+  "RNPC.Vaan.Dating.Decline": {
+    "en": "d4841074",
+    "pl": "To dla mnie zaszczyt, że darzysz mnie takim uczuciem, ale najpierw lepiej się poznajmy. Romans będzie przez to słodszy.[]<i>(Vaan zgodzi się z tobą chodzić, gdy zdobędziesz u niego 10 serc!)</i>"
+  },
+  "RNPC.Vaan.GR.Birthday.00": {
+    "en": "87449e50",
+    "pl": "Nie tego się dziś po tobie spodziewałem, XX. Przepraszam, jeśli wyglądam na zawiedzionego."
+  },
+  "RNPC.Vaan.GR.Birthday.01": {
+    "en": "614e354d",
+    "pl": "Dziękuję, XX. To bardzo miły prezent urodzinowy."
+  },
+  "RNPC.Vaan.GR.Birthday.02": {
+    "en": "bd9ca69b",
+    "pl": "Dowiadujesz się o mnie różnych rzeczy, XX? Właśnie tego chciałem na urodziny!"
+  },
+  "RNPC.Vaan.GR.Dislike.00": {
+    "en": "df1ff6c4",
+    "pl": "Myślałem, że lepiej mnie znasz, XX."
+  },
+  "RNPC.Vaan.GR.Good.00": {
+    "en": "14949a52",
+    "pl": "XX, ITEM! Jakie piękne! Cóż za zadziwiający gest. Jak to u ciebie."
+  },
+  "RNPC.Vaan.GR.Like.00": {
+    "en": "76d7b498",
+    "pl": "ITEM! Wielkie dzięki, XX. Doceniam, że o mnie myślisz."
+  },
+  "RNPC.Vaan.GR.Love.00": {
+    "en": "8c005ff1",
+    "pl": "ITEM! Dziękuję, XX. Cieszę się, że tak dobrze mnie znasz."
+  },
+  "RNPC.Vaan.GR.Unique.00": {
+    "en": "8da04f2f",
+    "pl": "Czemu przynosisz mi coś takiego, XX? Nie potrzebuję broni."
+  },
+  "RNPC.Vaan.GR.Unique.01": {
+    "en": "e8794aca",
+    "pl": "Czerwona zupa warzywna? Jadłem ją kiedyś w ludzkiej karczmie... była pyszna. Dziękuję, że mi ją przynosisz, XX."
+  },
+  "RNPC.Vaan.GR.Unique.02": {
+    "en": "33a74a1e",
+    "pl": "Ach, przyda mi się do magii powietrza. Skąd wiesz, XX? Dziękuję."
+  },
+  "RNPC.Vaan.GR.Unique.03": {
+    "en": "4dbb509b",
+    "pl": "Chcesz o mnie zadbać, XX? Dobrze wykorzystam tę księgę, nie martw się. Dziękuję."
+  },
+  "RNPC.Vaan.GR.Unique.04": {
+    "en": "21d7d9b9",
+    "pl": "Peleryny nigdy mi się nie nudzą. Pasują do każdego stroju! Dziękuję, XX."
+  },
+  "RNPC.Vaan.GR.Unique.05": {
+    "en": "39028253",
+    "pl": "Glorit? Nie wiem, czemu dajesz mi coś takiego, ale prezentu nie odmówię. Dziękuję."
+  },
+  "RNPC.Vaan.GR.Unique.06": {
+    "en": "283a0b8b",
+    "pl": "Od ciebie nawet jabłko smakuje słodziej."
+  },
+  "RNPC.Vaan.GR.Unique.07": {
+    "en": "f9ede9d4",
+    "pl": "To z liściastego potwora? Hm, umiesz sobie radzić, XX."
+  },
+  "RNPC.Vaan.GR.Unique.08": {
+    "en": "0cfcd825",
+    "pl": "Heh, może wyhoduję z nich sobie drugi dom?"
+  },
+  "RNPC.Vaan.GR.Unique.09": {
+    "en": "75bd6838",
+    "pl": "Ta obrączka była znakiem naszej wiecznej miłości. Czujesz inaczej, XX?"
+  },
+  "RNPC.Vaan.GR.Unique.10": {
+    "en": "26f2078d",
+    "pl": "Myślałem, że ten pierścień spodoba ci się tak jak mnie. Musiałem się pomylić."
+  },
+  "RNPC.Vaan.GR.Unique.11": {
+    "en": "e245d83a",
+    "pl": "Nie podoba ci się? Rozumiem. Powinienem był lepiej poszukać muzyki, którą lubisz."
+  },
+  "RNPC.Vaan.GR.Unique.12": {
+    "en": "1821be41",
+    "pl": "Cóż ty tam masz w dłoni? Och, to dla mnie? Niech się dobrze przyj... OOSH'A WIXLIASHA! O'AJ'LOZA, O'AJ'LOZA, <color=#880808>O'AJ'LOZZZAAAAAA</color>!!!! RAAAA!![]...Nie!!!!! Nie! ...Ja... Co się właśnie stało? Co to były za wizje... Czemu... Hę? XX? Wciąż tu jesteś? Yyy, nie, wszystko w porządku. Zatrzymam ten kamień. Ja... nie mogę go oddać. Jest mój."
+  },
+  "RNPC.Vaan.IntroOL1": {
+    "en": "31a6fe3e",
+    "pl": "Patrz w górę, może niedługo znowu mnie zobaczysz."
+  },
+  "RNPC.Vaan.IntroOL2": {
+    "en": "4d2166e9",
+    "pl": "Nie mogę teraz długo rozmawiać, ale cieszę się, że oficjalnie się znamy, XX."
+  },
+  "RNPC.Vaan.Likes": {
+    "en": "0c3bd408",
+    "pl": "Zupa z czerwonych warzyw, flan, dwa groszki w strąku, podniebna płaszczka, liściosola, kryształ wody, small, duża księga many, bukiet czerwonych róż i bukiet niebieskich róż"
+  },
+  "RNPC.Vaan.MLP": {
+    "en": "a870bf76",
+    "pl": "Co to? Napój? Niech skosztuję...[]<i>Vaan wypija miksturę... i zapomina o wszystkim, co was łączyło!</i>[]Smakowało trochę dziwnie... A ten pierścień...?[]...Mam wrażenie, że zapomniałem o czymś bardzo mi drogim. Naprawdę dziwne. Dziękuję za prezent, XX."
+  },
+  "RNPC.Vaan.MLP.Married": {
+    "en": "6bff10b2",
+    "pl": "Co to? Napój? Niech skosztuję...[]<i>Vaan wypija miksturę... i zapomina o całym waszym małżeństwie!</i>[]Smakowało trochę dziwnie... A ten pierścień...?[]...Rozumiem. Chyba wiem, co się właśnie stało, ale powiedzmy, że się mylę, dobrze?"
+  },
+  "RNPC.Vaan.OL.Dating1": {
+    "en": "6bf8134f",
+    "pl": "Wszyscy w Nel'Vari myślą o lesie, a ja ostatnio tylko o tobie, XX."
+  },
+  "RNPC.Vaan.OL.Dating2": {
+    "en": "95615251",
+    "pl": "Masz w oczach iskrę, w którą mogę patrzeć bez końca."
+  },
+  "RNPC.Vaan.OL.Dating3": {
+    "en": "ea6e3d04",
+    "pl": "Ostatnio czuję się, jakbym unosił się w powietrzu. Nawet gdy tego nie robię!"
+  },
+  "RNPC.Vaan.OL.Dating4": {
+    "en": "0b29a93f",
+    "pl": "Żeby było jasne, XX: bardzo lubię, gdy mnie odwiedzasz. Rób to częściej."
+  },
+  "RNPC.Vaan.OL.Dating5": {
+    "en": "d04fa734",
+    "pl": "Las dziś cudnie pachnie. Czujesz?"
+  },
+  "RNPC.Vaan.OL.Fall1": {
+    "en": "a98e010e",
+    "pl": "W Sun Haven zaczynają spadać liście. Większość z nas uznałaby to za przerażające, ale według mnie to piękne."
+  },
+  "RNPC.Vaan.OL.Fall2": {
+    "en": "3452ba98",
+    "pl": "Świat na zewnątrz mieni się jesiennymi barwami. Powinienem ci to kiedyś pokazać z nieba."
+  },
+  "RNPC.Vaan.OL.Fall3": {
+    "en": "4f208479",
+    "pl": "W powietrzu czuć nutę chłodu."
+  },
+  "RNPC.Vaan.OL.Fall4": {
+    "en": "7ed813cd",
+    "pl": "Na twojej farmie sporo się ostatnio dzieje. Chyba dlatego ludzie nazywają ten czas \"porą zbiorów\"."
+  },
+  "RNPC.Vaan.OL.Fall5": {
+    "en": "387935a2",
+    "pl": "Widziałem dziś jesienny liść. Miał dokładnie taki kolor jak moje włosy!"
+  },
+  "RNPC.Vaan.OL.MarriedFall1": {
+    "en": "5af289ca",
+    "pl": "W Nel'Vari jesień to czas ciszy i przemijania... ale ja z tobą dopiero się rozkręcam, XX."
+  },
+  "RNPC.Vaan.OL.MarriedFall2": {
+    "en": "e4a0ed43",
+    "pl": "Zbierajmy razem liście... Uznajmy to za randkę."
+  },
+  "RNPC.Vaan.OL.MarriedFall3": {
+    "en": "add2277e",
+    "pl": "Macie w Sun Haven takie dziwne zwyczaje. Nie mogę się doczekać, aż mnie ich wszystkich nauczysz."
+  },
+  "RNPC.Vaan.OL.MarriedFall4": {
+    "en": "f6797cc3",
+    "pl": "Widziałem niedawno właścicieli karczmy w Sun Haven. Co za wspaniała para... Mam nadzieję, że będziemy tacy jak oni, XX."
+  },
+  "RNPC.Vaan.OL.MarriedFall5": {
+    "en": "f78d41e4",
+    "pl": "Liście mogą opaść, ale nasza miłość będzie trwać wiecznie."
+  },
+  "RNPC.Vaan.OL.MarriedSpring1": {
+    "en": "47875692",
+    "pl": "Uwielbiam, gdy wypowiadasz moje imię."
+  },
+  "RNPC.Vaan.OL.MarriedSpring2": {
+    "en": "e01fe1f9",
+    "pl": "W całym lesie nie ma nikogo, kto miałby tyle wdzięku co ty."
+  },
+  "RNPC.Vaan.OL.MarriedSpring3": {
+    "en": "17e6a25a",
+    "pl": "W twoich oczach widzę swoje odbicie... Idealne."
+  },
+  "RNPC.Vaan.OL.MarriedSpring4": {
+    "en": "525a0229",
+    "pl": "Kiedyś skończę naukę i wiem, że będziesz wtedy przy mnie, XX."
+  },
+  "RNPC.Vaan.OL.MarriedSpring5": {
+    "en": "21cab52c",
+    "pl": "Nic dziwnego, że osoba z moich marzeń jest z Sun Haven."
+  },
+  "RNPC.Vaan.OL.MarriedSpring6": {
+    "en": "942d2666",
+    "pl": "Niech ta wiosna i każda następna będzie wiosną naszej miłości."
+  },
+  "RNPC.Vaan.OL.MarriedSpring7": {
+    "en": "83295ecc",
+    "pl": "Wiosna w Sun Haven. Wiosna w Nel'Vari... Gdzie jeszcze powinniśmy razem zobaczyć wiosnę, XX?"
+  },
+  "RNPC.Vaan.OL.MarriedSummer1": {
+    "en": "9d7d233c",
+    "pl": "Letni żar nigdy mnie od ciebie nie odciągnie, XX."
+  },
+  "RNPC.Vaan.OL.MarriedSummer2": {
+    "en": "b12177a7",
+    "pl": "To lato naszej miłości."
+  },
+  "RNPC.Vaan.OL.MarriedSummer3": {
+    "en": "513fa026",
+    "pl": "Tyle jest na świecie do zobaczenia, ale nic nie może się równać z tobą."
+  },
+  "RNPC.Vaan.OL.MarriedSummer4": {
+    "en": "895f0156",
+    "pl": "Męczy cię letni upał, XX? Odpocznijmy i napijmy się razem miodowaru."
+  },
+  "RNPC.Vaan.OL.MarriedSummer5": {
+    "en": "504672fc",
+    "pl": "Co jest najlepsze w plaży w Sun Haven? Być na niej z tobą."
+  },
+  "RNPC.Vaan.OL.MarriedWinter1": {
+    "en": "b949c69d",
+    "pl": "Podobno ludzie piją coś, co nazywa się gorąca czekolada? Musisz mi kiedyś pokazać, jak się ją robi, XX."
+  },
+  "RNPC.Vaan.OL.MarriedWinter2": {
+    "en": "eb2cfca2",
+    "pl": "Na pewno wyglądasz olśniewająco w blasku śnieżnego zimowego księżyca."
+  },
+  "RNPC.Vaan.OL.MarriedWinter3": {
+    "en": "4c1cf474",
+    "pl": "Znasz to uczucie, gdy lecisz nad wzgórzami pokrytymi świeżym śniegiem i czujesz na twarzy zimowy chłód? Mam ci pokazać?"
+  },
+  "RNPC.Vaan.OL.MarriedWinter4": {
+    "en": "f99d93be",
+    "pl": "Chciałbym spróbować świątecznego ciastka. Umiesz takie piec?"
+  },
+  "RNPC.Vaan.OL.MarriedWinter5": {
+    "en": "7c08c375",
+    "pl": "Niech zima szaleje. Przy tobie i ogniu nigdy nie poczuję chłodu."
+  },
+  "RNPC.Vaan.OL.Platonic1": {
+    "en": "6de9005b",
+    "pl": "Ach, XX! Przepraszam, wciąż mam w nosie trochę wiatru."
+  },
+  "RNPC.Vaan.OL.Platonic2": {
+    "en": "013b7568",
+    "pl": "Żaden inny Elf z Nel'Vari nie wyrusza tak często w świat. Po prostu nie umiem usiedzieć, gdy wieje wiatr."
+  },
+  "RNPC.Vaan.OL.Platonic3": {
+    "en": "b123b835",
+    "pl": "Wiem, że masz dużo pracy, ale przyda ci się czysta zmiana ubrań."
+  },
+  "RNPC.Vaan.OL.Platonic4": {
+    "en": "58256c32",
+    "pl": "Ludzie w Sun Haven żyją z tak piękną regularnością. Chodzą do pracy, zajmują się dziećmi, dbają o zwierzęta... Codziennie, jak w zegarku."
+  },
+  "RNPC.Vaan.OL.Platonic5": {
+    "en": "2acf0e4e",
+    "pl": "Świetnie ci idzie praca na farmie, XX. Cieszę się, że jest w twoich rękach."
+  },
+  "RNPC.Vaan.OL.Spring1": {
+    "en": "68fcc034",
+    "pl": "Ciągle słyszę, że bujam w obłokach. Czasem mam wrażenie, że to prawda."
+  },
+  "RNPC.Vaan.OL.Spring2": {
+    "en": "e397ffaf",
+    "pl": "Zwykle chętnie bym pogadał, ale muszę lecieć. Niedługo porozmawiamy, obiecuję."
+  },
+  "RNPC.Vaan.OL.Spring3": {
+    "en": "ebb71c05",
+    "pl": "Och, to ty, XX. Niezbyt dobry moment, mam teraz trochę roboty."
+  },
+  "RNPC.Vaan.OL.Spring4": {
+    "en": "f9d590b1",
+    "pl": "Zgadnij, co się stało, XX! Wymyśliłem nową technikę magii wiatru! Patrz... Właściwie to się denerwuję, gdy patrzysz."
+  },
+  "RNPC.Vaan.OL.Spring5": {
+    "en": "8392c1d2",
+    "pl": "Robisz wrażenie jak na kogoś z farmy. Nie mogę oprzeć się myśli, że masz w sobie coś więcej."
+  },
+  "RNPC.Vaan.OL.Spring6": {
+    "en": "56642561",
+    "pl": "Wiosna to czas na znalezienie miłości. Nie sądzisz, XX?"
+  },
+  "RNPC.Vaan.OL.Spring7": {
+    "en": "9296b301",
+    "pl": "Nawet ja muszę przyznać, że o tej porze roku Nel'Vari aż mieni się naturalnym pięknem."
+  },
+  "RNPC.Vaan.OL.Summer1": {
+    "en": "e1b47a47",
+    "pl": "Latem wszystko jest takie piękne, choć trudno nie podlecieć zbyt blisko słońca."
+  },
+  "RNPC.Vaan.OL.Summer2": {
+    "en": "29ee8511",
+    "pl": "Czy to ciepły letni wietrzyk? Ach, nie, to tylko ty, XX."
+  },
+  "RNPC.Vaan.OL.Summer3": {
+    "en": "8f19454e",
+    "pl": "Liście są chyba suchsze niż zwykle."
+  },
+  "RNPC.Vaan.OL.Summer4": {
+    "en": "fb51d717",
+    "pl": "Nel'Vari to magiczne miejsce, a jednak nikt tu nie wie, co go omija."
+  },
+  "RNPC.Vaan.OL.Summer5": {
+    "en": "55ac08a2",
+    "pl": "Prawie się dziś spociłem. Prawie."
+  },
+  "RNPC.Vaan.OL.Winter1": {
+    "en": "4df73c99",
+    "pl": "Śnieg jest spokojny i piękny. Chciałbym, żeby każdy w Nel'Vari mógł go poczuć."
+  },
+  "RNPC.Vaan.OL.Winter2": {
+    "en": "83c0e2bc",
+    "pl": "Wczoraj leciałem przez śnieżycę. Nie... nie polecam."
+  },
+  "RNPC.Vaan.OL.Winter3": {
+    "en": "202548db",
+    "pl": "Mam pomysł, XX. Przemycisz do Nel'Vari kupkę śniegu... i trafimy Wesleya śnieżką!"
+  },
+  "RNPC.Vaan.OL.Winter4": {
+    "en": "90fe74ab",
+    "pl": "Nawet Nel'Vari czuje zimowy chłód, choć tak bardzo próbuje się ukryć przed resztą świata."
+  },
+  "RNPC.Vaan.OL.Winter5": {
+    "en": "3ca31820",
+    "pl": "Mówią, że nie ma dwóch takich samych płatków śniegu. Czasem myślę, że ze mną jest tak samo."
+  },
+  "RNPC.Vaan.GR.Unique.13": {
+    "en": "1a539ddd",
+    "pl": "Każdy kwiat od ciebie jest najsłodszy, XX. Dziękuję!"
+  },
+  "RNPC.Vaan.GR.Unique.14": {
+    "en": "c83273f4",
+    "pl": "Ach, widziałem raz człowieka, który sterował latającą maszyną... Miał bardzo podobny kapelusz. Dziękuję, że się nim ze mną dzielisz, XX."
+  }
+}

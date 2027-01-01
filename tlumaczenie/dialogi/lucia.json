@@ -1,0 +1,1550 @@
+{
+  "RNPC.Lucia.AcceptProposal": {
+    "en": "bb7a49e2",
+    "pl": "O mój smoku!! XX!! Tak, tak, <i>oczywiście</i>, że chcę z tobą wziąć ślub![]Przygotuję nam ceremonię na jutro. Postaraj się być przy ołtarzu o 16:00! Tak się cieszę, XX!"
+  },
+  "RNPC.Lucia.Cycle01.D": {
+    "en": "fe2923f2",
+    "pl": "Witaj, XX. Mimo nadciągającego mroku mam dobre przeczucia, odkąd tu mieszkasz... Jakby Sun Haven było żarem, w którym nagły wiatr znów wznieca płomień."
+  },
+  "RNPC.Lucia.Cycle01.O1": {
+    "en": "41ce192e",
+    "pl": "Jak to jest rządzić całym Sun Haven?"
+  },
+  "RNPC.Lucia.Cycle01.O1a": {
+    "en": "7322fa75",
+    "pl": "No, trzeba przyznać, że jesteś dość młoda."
+  },
+  "RNPC.Lucia.Cycle01.O1b": {
+    "en": "d5933955",
+    "pl": "Nie do wiary, że ktoś w ciebie wątpił."
+  },
+  "RNPC.Lucia.Cycle01.O2": {
+    "en": "89a85626",
+    "pl": "Jakie masz plany wobec Sun Haven?"
+  },
+  "RNPC.Lucia.Cycle01.O2a": {
+    "en": "7ac06a94",
+    "pl": "Zrobię, co w mojej mocy, by pomóc miasteczku."
+  },
+  "RNPC.Lucia.Cycle01.O2b": {
+    "en": "847def6b",
+    "pl": "Przede wszystkim myślę o sobie. Nic miasteczku nie obiecuję."
+  },
+  "RNPC.Lucia.Cycle01.R1": {
+    "en": "06173da4",
+    "pl": "Na pewno nie jest to łatwe. Na początku mało kto chciał widzieć we mnie przywódczynię, bo jestem taka młoda. Musiałam krok po kroku zdobywać poparcie każdego z osobna.[]Teraz, gdy trzeba podjąć jakąś decyzję, wszyscy patrzą na mnie."
+  },
+  "RNPC.Lucia.Cycle01.R1a": {
+    "en": "840b44f8",
+    "pl": "Dobrze o tym wiem, XX. Jeśli masz wobec mnie wątpliwości, daj sobie trochę czasu. Przekonasz się do mnie."
+  },
+  "RNPC.Lucia.Cycle01.R1b": {
+    "en": "d7278f62",
+    "pl": "Och, mój pierwszy rok u steru nie wyglądał tak różowo. Popełniłam wtedy sporo błędów.[]Dość powiedzieć, że miałam ogromne szczęście, bo na drodze do tytułu Arcymagini prowadził mnie Elios."
+  },
+  "RNPC.Lucia.Cycle01.R2": {
+    "en": "3f74022b",
+    "pl": "Próbujemy postawić gospodarkę Sun Haven na nogi i idzie nam to pod górkę. Musimy ściągnąć do miasteczka więcej podróżnych i nowych sklepów... Teraz to ważniejsze niż kiedykolwiek.[]Mimo to się nie martwię. Przed Sun Haven jasna przyszłość, a ja będę podsycać jej płomień. Pomożesz mi, XX?"
+  },
+  "RNPC.Lucia.Cycle01.R2a": {
+    "en": "855b5163",
+    "pl": "Jestem ci wdzięczna, XX. Masz w sobie coś takiego, że nie mogę oprzeć się myśli, że Sun Haven jest lepsze, odkąd tu jesteś."
+  },
+  "RNPC.Lucia.Cycle01.R2b": {
+    "en": "1fdd4c64",
+    "pl": "Chyba nie mogę mieć ci tego za złe, ale społeczność rozkwita tylko wtedy, gdy każdy coś z siebie daje. Mam nadzieję, że do nas dołączysz, XX."
+  },
+  "RNPC.Lucia.Cycle02.D": {
+    "en": "cf680399",
+    "pl": "Noc może być chłodna, XX. Gdyby trzeba było rozpalić ogień, wystarczy jedno moje proste zaklęcie. Śmiało proś!"
+  },
+  "RNPC.Lucia.Cycle02.O1": {
+    "en": "a7ee73d0",
+    "pl": "Właściwie to chcę zapytać o twoją magię. Kiedy ją odkryłaś?"
+  },
+  "RNPC.Lucia.Cycle02.O1a": {
+    "en": "b855a3cf",
+    "pl": "Dać dziecku taką moc? To chyba nieodpowiedzialne."
+  },
+  "RNPC.Lucia.Cycle02.O1b": {
+    "en": "b103b751",
+    "pl": "Nic dziwnego, że masz taką wprawę!"
+  },
+  "RNPC.Lucia.Cycle02.O2": {
+    "en": "96578938",
+    "pl": "Co najbardziej lubisz w swojej magii?"
+  },
+  "RNPC.Lucia.Cycle02.O2a": {
+    "en": "f2abca95",
+    "pl": "Do czego magia ognia przydaje się na co dzień?"
+  },
+  "RNPC.Lucia.Cycle02.O2b": {
+    "en": "fd03286a",
+    "pl": "Myślisz, że dzięki magii masz łatwiejszą pracę?"
+  },
+  "RNPC.Lucia.Cycle02.R1": {
+    "en": "f5923d75",
+    "pl": "Śmiało, większość osób ma do mnie pytania, gdy mnie poznaje.[]Dostałam błogosławieństwo, gdy miałam osiem lat. Moje magiczne zdolności ogromnie się wtedy wzmocniły, choć przyznaję, że musiałam się jeszcze sporo nauczyć.[]Długo nie miałam w magii żadnej wprawy. Innymi słowy, zupełnie nad nią nie panowałam.[]Na szczęście mój świętej pamięci dziadek nauczył mnie ją opanować. Nasze wspólne ćwiczenia z dzieciństwa to jedne z moich najdroższych wspomnień."
+  },
+  "RNPC.Lucia.Cycle02.R1a": {
+    "en": "621a3b74",
+    "pl": "Nie powiedziałabym, XX. Elios nigdy nie działa bezmyślnie i zawsze robi to, co najlepsze dla Sun Haven. Wiedział, że stanę się silną przywódczynią mieszkańców tego miasteczka."
+  },
+  "RNPC.Lucia.Cycle02.R1b": {
+    "en": "30b62e60",
+    "pl": "Opanowanie mojej magii to podróż na całe życie i wciąż w niej jestem. Z czasem zrodziła się między nami głęboka więź.[]Dzięki tej podróży stałam się taką przywódczynią, jakiej potrzebowało Sun Haven: Arcymaginią."
+  },
+  "RNPC.Lucia.Cycle02.R2": {
+    "en": "db4f6f90",
+    "pl": "Och, na co dzień na pewno się przydaje. Ale przede wszystkim zapewniła mi szacunek, choć byłam młodą przywódczynią.[]Gdy Elios dał mi błogosławieństwo, mieszkańcy Sun Haven stanęli za mną, bo władałam silną magią. Błogosławieństwo świadczy nie tylko o mocy, ale też o dyscyplinie i umiejętnościach.[]Pod nazwał mnie nawet swoim \"światłem przewodnim\"! To było przeurocze!"
+  },
+  "RNPC.Lucia.Cycle02.R2a": {
+    "en": "daaa8c07",
+    "pl": "No cóż, po pierwsze nigdy nie potrzebuję latarni. Zasilam też latarnię morską czarem, który wystarcza na całą noc.[]A, i gdy pada, pilnuję, by w miasteczku nie zgasły pochodnie. Właściwie to nawet lubię chodzić w deszczu i słuchać, jak krople z sykiem wyparowują mi ze skóry."
+  },
+  "RNPC.Lucia.Cycle02.R2b": {
+    "en": "f65e2943",
+    "pl": "Na pewno daje mi przewagę. Ale Sun Haven potrzebuje teraz każdej przewagi, jaką może mieć."
+  },
+  "RNPC.Lucia.Cycle03.D": {
+    "en": "48c7d257",
+    "pl": "Dzień dobry, XX. Mam wolną chwilę, jeśli chcesz porozmawiać.[]Masz do mnie jakieś pytania?"
+  },
+  "RNPC.Lucia.Cycle03.O1": {
+    "en": "8dc77c75",
+    "pl": "Ciekawi mnie... jaki jest twój ulubiony deser?"
+  },
+  "RNPC.Lucia.Cycle03.O1a": {
+    "en": "9333d1cf",
+    "pl": "Nie rozumiem. Jak on smakuje?"
+  },
+  "RNPC.Lucia.Cycle03.O1b": {
+    "en": "40358198",
+    "pl": "Naprawdę tak trudno go dostać?"
+  },
+  "RNPC.Lucia.Cycle03.O2": {
+    "en": "5757d225",
+    "pl": "Ten czerwony kolor włosów jest naturalny czy to też magia?"
+  },
+  "RNPC.Lucia.Cycle03.O2a": {
+    "en": "6d52eae7",
+    "pl": "Racja, jej włosy są ładniejsze od twoich."
+  },
+  "RNPC.Lucia.Cycle03.O2b": {
+    "en": "666c4087",
+    "pl": "No tak, ale twoje wyglądają jak prawdziwy ogień."
+  },
+  "RNPC.Lucia.Cycle03.R1": {
+    "en": "6103f9e4",
+    "pl": "Jest taki wyborny przysmak, na który trafiałam tylko w innych regionach. Nazywa się placek z księżycowym kremem. Przy okazji koniecznie spróbuj!"
+  },
+  "RNPC.Lucia.Cycle03.R1a": {
+    "en": "1669022b",
+    "pl": "Smakuje jak... Och, to na pewno brzmi niedorzecznie... Ale smakuje jak słodkie światło księżyca. Wyobraź sobie krem tak puszysty, że po każdym kęsie czujesz się lżej."
+  },
+  "RNPC.Lucia.Cycle03.R1b": {
+    "en": "c558a495",
+    "pl": "Poprosiłam kiedyś Liama, żeby spróbował go upiec, ale nie całkiem mu wyszło. Och, tylko niech to zostanie między nami![]Nie chciałam go urazić, więc powiedziałam, że jest idealny. Wiem, że nie powinnam kłamać, ale nie mogłam tak zdeptać Liama."
+  },
+  "RNPC.Lucia.Cycle03.R2": {
+    "en": "314bac00",
+    "pl": "Nigdy nie zrozumiem, czemu wszystkich tak fascynują moje włosy. Catherine ma o wiele bardziej kolorowe!"
+  },
+  "RNPC.Lucia.Cycle03.R2a": {
+    "en": "776f7e40",
+    "pl": "Nie do końca to miałam na myśli..."
+  },
+  "RNPC.Lucia.Cycle03.R2b": {
+    "en": "f3c22ba7",
+    "pl": "Cóż... dziękuję. Przyznaję, że to zbieg okoliczności, ale nic ponadto."
+  },
+  "RNPC.Lucia.Cycle04.D": {
+    "en": "887d11f8",
+    "pl": "Czasem patrzę na Sun Haven i przypominam sobie, że to ja za nie odpowiadam. Jako mała dziewczynka nigdy bym tego nie przypuszczała."
+  },
+  "RNPC.Lucia.Cycle04.O1": {
+    "en": "b89eae3f",
+    "pl": "Czyli pochodzisz z Sun Haven?"
+  },
+  "RNPC.Lucia.Cycle04.O1a": {
+    "en": "af7a3a95",
+    "pl": "Twój dziadek zostawił po sobie coś pięknego."
+  },
+  "RNPC.Lucia.Cycle04.O1b": {
+    "en": "3ca765a0",
+    "pl": "Nie myślisz czasem, że za bardzo trzymasz się przeszłości?"
+  },
+  "RNPC.Lucia.Cycle04.O2": {
+    "en": "6c2d3dea",
+    "pl": "Jak myślisz, co byś robiła, gdybyś nie była Arcymaginią Sun Haven?"
+  },
+  "RNPC.Lucia.Cycle04.O2a": {
+    "en": "f1a26092",
+    "pl": "Byłabyś świetną nauczycielką."
+  },
+  "RNPC.Lucia.Cycle04.O2b": {
+    "en": "5d470a47",
+    "pl": "Może zajmiesz się tym, gdy już nie będziesz Arcymaginią."
+  },
+  "RNPC.Lucia.Cycle04.R1": {
+    "en": "7f0922ef",
+    "pl": "Tak, i jestem z tego dumna! Wychowali mnie tu dziadkowie.[]Gdyby nie dziadek, jako dziecko nie opanowałabym swojej magii. Teraz myślę o nim przy każdym zaklęciu. W ten sposób podtrzymuję pamięć o nim."
+  },
+  "RNPC.Lucia.Cycle04.R1a": {
+    "en": "32db7422",
+    "pl": "Jak miło, XX. Dziękuję, że mnie słuchasz. Może to dziecinne, ale lubię go wspominać na głos, w opowieściach."
+  },
+  "RNPC.Lucia.Cycle04.R1b": {
+    "en": "025d78ad",
+    "pl": "Albo zupełnie nie rozumiesz własnych uczuć, albo nie wiesz jeszcze, co to znaczy stracić kogoś ważnego. Mam nadzieję, że to drugie."
+  },
+  "RNPC.Lucia.Cycle04.R2": {
+    "en": "40cf9828",
+    "pl": "Hm... Pewnie zostałabym nauczycielką, tak jak Jun. Uczyłabym dzieci panować nad magią, tak jak dziadek uczył mnie.[]Och, i uczniowie mówiliby na mnie \"mistrzyni\"! Małe płomyczki, jakie to urocze!"
+  },
+  "RNPC.Lucia.Cycle04.R2a": {
+    "en": "ea6c4061",
+    "pl": "Dziękuję, XX, też tak myślę. Och, i mogłabym wbijać do zeszytów pieczątki! Z napisami w stylu \"ALE OGIEŃ!\" i \"GORĄCA ROBOTA!\"[]No dobrze, postanowione. Byłabym nauczycielką, choćby dla samych pieczątek."
+  },
+  "RNPC.Lucia.Cycle04.R2b": {
+    "en": "87d83fbf",
+    "pl": "Szczerze mówiąc, nie mam pojęcia, kiedy to będzie.[]Bardzo dbam o to miasteczko, więc zamierzam zostać na stanowisku, dopóki nie znajdę następcy, którego będę całkowicie pewna."
+  },
+  "RNPC.Lucia.Cycle05.D": {
+    "en": "17781bb1",
+    "pl": "Słyszę, że wielu mówi na ciebie po prostu \"farma\". Podoba ci się to? Według mnie to urocze!"
+  },
+  "RNPC.Lucia.Cycle05.O1": {
+    "en": "472c1ce2",
+    "pl": "A ty masz jakiś przydomek?"
+  },
+  "RNPC.Lucia.Cycle05.O1a": {
+    "en": "7203929b",
+    "pl": "A co, jeśli zacznę mówić na ciebie \"żarogłowa\"?"
+  },
+  "RNPC.Lucia.Cycle05.O1b": {
+    "en": "3bdb2d74",
+    "pl": "Obiecuję, że nikomu nie zdradzę!"
+  },
+  "RNPC.Lucia.Cycle05.O2": {
+    "en": "0640eee8",
+    "pl": "Ludzie są tu naprawdę mili."
+  },
+  "RNPC.Lucia.Cycle05.O2a": {
+    "en": "86a98bdc",
+    "pl": "Chcę ich lepiej poznać."
+  },
+  "RNPC.Lucia.Cycle05.O2b": {
+    "en": "377822e4",
+    "pl": "Przywódczyni powinna umieć stać o własnych siłach."
+  },
+  "RNPC.Lucia.Cycle05.R1": {
+    "en": "ad8e200c",
+    "pl": "Cóż... No dobrze, XX. Powiem ci, bo naprawdę zaczynam ci ufać. Tylko nikomu tego nie powtarzaj![]W dzieciństwie dziadek nazywał mnie \"żarogłową\". Zwykle wtedy, gdy coś zbroiłam. I, tylko między nami, XX!, sama wciąż czasem tak na siebie mówię."
+  },
+  "RNPC.Lucia.Cycle05.R1a": {
+    "en": "6f13ba23",
+    "pl": "Obawiam się, że musiałabym odpowiedzieć ogniem...[]Żartuję, XX! Choć twoja mina była bezcenna."
+  },
+  "RNPC.Lucia.Cycle05.R1b": {
+    "en": "99185f8d",
+    "pl": "Wierzę ci, XX. Nie wiem czemu, ale ufam ci od pierwszego spotkania."
+  },
+  "RNPC.Lucia.Cycle05.R2": {
+    "en": "bf1bbc6a",
+    "pl": "Mieszkańcy to coś, co najbardziej kocham w Sun Haven. To oni tworzą to miasteczko. Bez nich nie miałabym tu nic do roboty. Czym jest przywódczyni, za którą nikt nie stoi?"
+  },
+  "RNPC.Lucia.Cycle05.R2a": {
+    "en": "28233266",
+    "pl": "Och, to dobrze![]Spróbuj częściej zagadywać sąsiadów. Kto poznaje ludzi, ten najszybciej znajduje swoje miejsce w nowej społeczności."
+  },
+  "RNPC.Lucia.Cycle05.R2b": {
+    "en": "e5b3a73c",
+    "pl": "Nie chcę cię urazić, XX, ale to naprawdę nieroztropne słowa. Od razu widać, że przywództwo to dla ciebie coś zupełnie obcego."
+  },
+  "RNPC.Lucia.Cycle06.D": {
+    "en": "e3270f7a",
+    "pl": "Pewnie znasz już w miasteczku prawie wszystkich. Mam nadzieję, że dobrze się dogadujecie!"
+  },
+  "RNPC.Lucia.Cycle06.O1": {
+    "en": "a27f21a4",
+    "pl": "Spotykasz się z ludźmi po pracy?"
+  },
+  "RNPC.Lucia.Cycle06.O1a": {
+    "en": "12443455",
+    "pl": "Chyba pierwszy raz widzę u ciebie tyle zapału. To urocze!"
+  },
+  "RNPC.Lucia.Cycle06.O1b": {
+    "en": "e6782c6d",
+    "pl": "Przywódczyni powinna trzymać dystans."
+  },
+  "RNPC.Lucia.Cycle06.O2": {
+    "en": "1c496b75",
+    "pl": "A wśród straży? Kto jest według ciebie najlepszy?"
+  },
+  "RNPC.Lucia.Cycle06.O2a": {
+    "en": "922a8ea2",
+    "pl": "Nikomu nie powiem, że masz ulubieńców!"
+  },
+  "RNPC.Lucia.Cycle06.O2b": {
+    "en": "3b881b75",
+    "pl": "Myślę dokładnie tak samo!"
+  },
+  "RNPC.Lucia.Cycle06.R1": {
+    "en": "d8714f27",
+    "pl": "Oczywiście! Prawdę mówiąc, tylko wtedy czuję się jak mieszkanka Sun Haven, a nie tylko jego przywódczyni.[]Uwielbiam słuchać, jak Nathaniel i Roza się przekomarzają. Z Catherine razem dorastałyśmy, więc znamy się dość dobrze. Kitty jest bardzo żywiołowa, ale chce dobrze. Właściwie to samo można powiedzieć o Anne.[]Staram się, jak mogę, poznawać mieszkańców. Nie dla każdego zawsze znajdę czas, ale cenię te chwile, które mam."
+  },
+  "RNPC.Lucia.Cycle06.R1a": {
+    "en": "09c4b705",
+    "pl": "To bardzo miłe, XX. Cieszę się, że należysz już do naszej rodziny. Bo dla mnie Sun Haven to właśnie jedna wielka rodzina![]Wiem, że to frazes, ale niektóre frazesy są prawdziwe!"
+  },
+  "RNPC.Lucia.Cycle06.R1b": {
+    "en": "49ae86b2",
+    "pl": "Nie będę przepraszać za to, że zależy mi na tutejszych przyjaciołach. Właśnie to najbardziej kocham w byciu Arcymaginią: mogę poznać wszystkich!"
+  },
+  "RNPC.Lucia.Cycle06.R2": {
+    "en": "b2211450",
+    "pl": "Tak kłopotliwe pytanie mogłoby wywołać sprzeczkę, wiesz? Ale... tylko między nami: Sophie to znakomita żołnierka.[]Proszę, nikomu tego nie powtarzaj, bo nie chcę zniechęcać żołnierzy, którzy chronią nasze miasteczko."
+  },
+  "RNPC.Lucia.Cycle06.R2a": {
+    "en": "1d8ca8c0",
+    "pl": "Och, cicho! Wiem, że żartujesz, ale naprawdę nie chcę nikogo urazić."
+  },
+  "RNPC.Lucia.Cycle06.R2b": {
+    "en": "82161f73",
+    "pl": "Dość już plotek na dzisiaj. Jak mówiłam, nie chcę nikogo urazić."
+  },
+  "RNPC.Lucia.Cycle07.D": {
+    "en": "1cfd7f0b",
+    "pl": "Przewodzenie Sun Haven wymaga mnóstwa pracy. Z prowadzeniem farmy jest pewnie tak samo."
+  },
+  "RNPC.Lucia.Cycle07.O1": {
+    "en": "a50ea213",
+    "pl": "Wiem już, jak nauczyłaś się magii, ale jak nauczyłaś się rządzić miasteczkiem?"
+  },
+  "RNPC.Lucia.Cycle07.O1a": {
+    "en": "99d71607",
+    "pl": "To nie brzmi jak solidne przygotowanie."
+  },
+  "RNPC.Lucia.Cycle07.O1b": {
+    "en": "5595ce42",
+    "pl": "Sprytnie. Nic dziwnego, że tak dobrze ci idzie!"
+  },
+  "RNPC.Lucia.Cycle07.O2": {
+    "en": "a71d6828",
+    "pl": "To miasteczko to owoc twojej ciężkiej pracy."
+  },
+  "RNPC.Lucia.Cycle07.O2a": {
+    "en": "0f3648be",
+    "pl": "Mam nadzieję, że też coś wnoszę!"
+  },
+  "RNPC.Lucia.Cycle07.O2b": {
+    "en": "bbdc40e1",
+    "pl": "Racja, ale wszyscy bierzemy przykład z ciebie."
+  },
+  "RNPC.Lucia.Cycle07.R1": {
+    "en": "3766c757",
+    "pl": "Gdy zaczynałam, uczyłam się z książek. A właściwie z dzienników dawnych przywódców Sun Haven.[]To miasteczko ma za sobą całe pokolenia historii, które przeszły przez ręce wybitnych przywódców. Ich doświadczenia były dla mnie bezcenną nauką."
+  },
+  "RNPC.Lucia.Cycle07.R1a": {
+    "en": "9142673e",
+    "pl": "Nieważne, jak to brzmi. Rozejrzyj się. Sun Haven wciąż stoi. Panuje tu porządek, i to na mój rozkaz.[]Wiem, że dobrze wypełniam swoją rolę. Ufam też, że ludzie w razie czego mnie rozliczą. I tobie też w tym ufam, XX."
+  },
+  "RNPC.Lucia.Cycle07.R1b": {
+    "en": "8ccbc7cc",
+    "pl": "Och, bzdura. To zasługa moich ludzi, a więc oczywiście i twoja! XX, masz jedyną farmę w okolicy, więc jesteś teraz ważną częścią społeczności Sun Haven."
+  },
+  "RNPC.Lucia.Cycle07.R2": {
+    "en": "c822305b",
+    "pl": "Dziękuję, ale do rozkwitu Sun Haven przyczynia się każdy mieszkaniec. Między innymi dlatego jest tu tak pięknie."
+  },
+  "RNPC.Lucia.Cycle07.R2a": {
+    "en": "6c355e96",
+    "pl": "XX, oczywiście, że tak. Podejrzewam nawet, że robisz więcej, niż ci się zdaje."
+  },
+  "RNPC.Lucia.Cycle07.R2b": {
+    "en": "f0a8dd0b",
+    "pl": "XX, powinniśmy rozmawiać codziennie, bo zawsze odchodzę w lepszym nastroju. Masz naprawdę dobrą duszę!"
+  },
+  "RNPC.Lucia.Cycle08.D": {
+    "en": "f5ccdfa6",
+    "pl": "Sun Haven z każdym dniem robi się coraz piękniejsze. Nie sądzisz, XX?"
+  },
+  "RNPC.Lucia.Cycle08.O1": {
+    "en": "fb28ff53",
+    "pl": "Spotykasz się tu z kimś, Lucio?"
+  },
+  "RNPC.Lucia.Cycle08.O1a": {
+    "en": "def32230",
+    "pl": "Może i tak!"
+  },
+  "RNPC.Lucia.Cycle08.R1": {
+    "en": "8f3e2eca",
+    "pl": "Och nie, w tej chwili nie. Mam bardzo mało wolnego czasu, więc wolę poczekać na kogoś naprawdę wyjątkowego. Choć wielbicieli na pewno mi nie brakowało.[]A co, czy to miało być <i>zaproszenie</i>, XX?"
+  },
+  "RNPC.Lucia.Cycle08.R1a": {
+    "en": "36a79c0b",
+    "pl": "Hihi. W takim razie może się gdzieś wybierzemy! Myślę, że znajdę na to czas. Spotkajmy się jutro o 17:00 przed ratuszem, dobrze?"
+  },
+  "RNPC.Lucia.Cycle08.R1b": {
+    "en": "840b61b7",
+    "pl": "Doprawdy? Musiałam źle cię zrozumieć. Gdyby jednak okazało się, że się nie pomyliłam, to może spotkajmy się jutro o 17:00 przed ratuszem?"
+  },
+  "RNPC.Lucia.Cycle09.D": {
+    "en": "0374d4c4",
+    "pl": "Witaj, XX! Ojej, chyba słońce trochę za mocno cię przypiekło. Policzki masz dziś wyjątkowo rumiane!"
+  },
+  "RNPC.Lucia.Cycle09.O1": {
+    "en": "998ec0d6",
+    "pl": "Ostatnio chyba dużo czasu spędzam na dworze..."
+  },
+  "RNPC.Lucia.Cycle09.O1a": {
+    "en": "86c4fd5d",
+    "pl": "Bardzo chętnie."
+  },
+  "RNPC.Lucia.Cycle09.O1b": {
+    "en": "2c622cb3",
+    "pl": "Przykro mi, mam za dużo pracy."
+  },
+  "RNPC.Lucia.Cycle09.R1": {
+    "en": "c7a90053",
+    "pl": "Naprawdę masz pełne ręce roboty! Ja zresztą też. Może zwolnimy na jeden wieczór i spędzimy trochę czasu razem? Tak jakby... na randce?"
+  },
+  "RNPC.Lucia.Cycle09.R1a": {
+    "en": "bd114004",
+    "pl": "Wspaniale! Spotkajmy się jutro wieczorem, o 17:00, przed moim domem. Nie mogę się doczekać, XX!"
+  },
+  "RNPC.Lucia.Cycle09.R1b": {
+    "en": "abd822de",
+    "pl": "Ojej, przepraszam, XX. Chyba po prostu źle odczytałam to, co jest między nami. Ale moja propozycja wciąż jest aktualna. Jeśli chcesz, przyjdź jutro wieczorem, o 17:00, pod mój dom."
+  },
+  "RNPC.Lucia.Cycle10.D": {
+    "en": "38f08876",
+    "pl": "XX, miałam nadzieję, że dziś na ciebie wpadnę. Czemu? Och, bez szczególnego powodu!"
+  },
+  "RNPC.Lucia.Cycle10.O1": {
+    "en": "1cbd710c",
+    "pl": "Lucio, patrzysz na mnie tak jakoś dziwnie."
+  },
+  "RNPC.Lucia.Cycle10.O1b": {
+    "en": "c7b60bf7",
+    "pl": "Co za niespodzianka!"
+  },
+  "RNPC.Lucia.Cycle10.O2": {
+    "en": "1be83f8e",
+    "pl": "To skoro już oficjalnie jesteśmy parą, mogę mówić na ciebie \"żarogłowa\"?"
+  },
+  "RNPC.Lucia.Cycle10.O2a": {
+    "en": "216aba7d",
+    "pl": "Dobrze, nie będę tak na ciebie mówić... przy ludziach."
+  },
+  "RNPC.Lucia.Cycle10.O2b": {
+    "en": "42c5504c",
+    "pl": "Jak sobie życzysz... żarogłowa."
+  },
+  "RNPC.Lucia.Cycle10.R1": {
+    "en": "4eced47f",
+    "pl": "Owszem, patrzę! Po prostu trochę się denerwuję. Mam dla ciebie prezent!"
+  },
+  "RNPC.Lucia.Cycle10.R1ab": {
+    "en": "4c1e8c44",
+    "pl": "To amulet, który wzmacnia zdolności magiczne. Wiem, że masz błogosławieństwo, tak jak ja, ale z tym amuletem twoja moc wejdzie na wyższy poziom.[]Zrobiłam go sama, gdy byłam jeszcze młoda i brakowało mi opanowania. Rzadko go używam, bo jest silniejszy, niż mi trzeba. Myślę, że tobie się przyda!"
+  },
+  "RNPC.Lucia.Cycle10.R2": {
+    "en": "eee4d199",
+    "pl": "Możesz, ale nie ponoszę odpowiedzialności za ewentualne oparzenia!"
+  },
+  "RNPC.Lucia.Cycle10.R2a": {
+    "en": "e84aba4c",
+    "pl": "Och, teraz to już się ze mną droczysz!"
+  },
+  "RNPC.Lucia.Cycle10.R2b": {
+    "en": "35990c86",
+    "pl": "Zbliżasz się do granicy między żartem a irytacją, XX."
+  },
+  "RNPC.Lucia.Cycle11.D": {
+    "en": "c6474634",
+    "pl": "Wybacz, jeśli jestem trochę zdyszana, XX. Właśnie ćwiczyłam w domu kule ognia."
+  },
+  "RNPC.Lucia.Cycle11.O1": {
+    "en": "7c6d66d9",
+    "pl": "Ćwiczysz magię ognia w domu?"
+  },
+  "RNPC.Lucia.Cycle11.O1a": {
+    "en": "b9b39664",
+    "pl": "Tajna sala treningowa? Czy to nie lekka przesada?"
+  },
+  "RNPC.Lucia.Cycle11.O1b": {
+    "en": "7a9851d3",
+    "pl": "Jesteś jak bohaterka powieści!"
+  },
+  "RNPC.Lucia.Cycle11.O2": {
+    "en": "06fdb583",
+    "pl": "Lucio, a tak naprawdę jak silna jest twoja magia?"
+  },
+  "RNPC.Lucia.Cycle11.O2a": {
+    "en": "ca6ecd04",
+    "pl": "Smok przegrał z tobą? To niesamowite!"
+  },
+  "RNPC.Lucia.Cycle11.O2b": {
+    "en": "5687ed89",
+    "pl": "Ta historia nie brzmi zbyt groźnie."
+  },
+  "RNPC.Lucia.Cycle11.R1": {
+    "en": "1fc848fa",
+    "pl": "Tak, mam pod domem salę treningową. Jest idealna do ćwiczenia zaklęć. Dziadek nazywał te ćwiczenia \"próbnymi alarmami pożarowymi\".[]Gdy następnym razem mnie odwiedzisz, przyjrzyj się dobrze mojemu posągowi sowy!"
+  },
+  "RNPC.Lucia.Cycle11.R1a": {
+    "en": "962fe91e",
+    "pl": "Nie jest może tak bardzo tajna, za to bezpieczna. Gdy byłam dzieckiem, musiałam mieć bezpieczne miejsce do ćwiczeń. Inaczej spłonęłoby pewnie pół Sun Haven!"
+  },
+  "RNPC.Lucia.Cycle11.R1b": {
+    "en": "67bd09c7",
+    "pl": "Och! Hah, tego bym nie powiedziała. Po prostu gdy byłam dzieckiem, potrzebowałam bezpiecznego miejsca do ćwiczeń. Inaczej spłonęłoby pewnie pół Sun Haven!"
+  },
+  "RNPC.Lucia.Cycle11.R2": {
+    "en": "9ad64bc7",
+    "pl": "Tak się składa, że odkąd Elios dał mi błogosławieństwo, opanowałam magię ognia do perfekcji. Ale to chyba nie do końca odpowiedź, prawda? Och, mam dla ciebie historię![]Kilka lat temu znalazłam pisklę smoka, które zaplątało się w ciernie. Było przerażone i ziało ogniem na wszystkie strony. Chciałam mu pomóc, ale mi nie pozwalało. Więc pokazałam mu, kto tu rządzi.[]Za każdym razem, gdy smok zionął w moją stronę, odpowiadałam większym płomieniem. W końcu się poddał i pozwolił mi się uwolnić!"
+  },
+  "RNPC.Lucia.Cycle11.R2a": {
+    "en": "db2ef704",
+    "pl": "To było tylko pisklę, ale i tak niełatwe zadanie! Poza tym chyba nigdy nie wątpisz w moją siłę, prawda, XX?"
+  },
+  "RNPC.Lucia.Cycle11.R2b": {
+    "en": "23c6c6eb",
+    "pl": "Zapamiętam to sobie, gdy następnym razem będziesz walczyć ze smokiem!"
+  },
+  "RNPC.Lucia.Cycle12.D": {
+    "en": "39b0c1e6",
+    "pl": "Dzień zawsze robi się lepszy, gdy na ciebie wpadam, XX.[]O czym chcesz porozmawiać?"
+  },
+  "RNPC.Lucia.Cycle12.O1": {
+    "en": "5af1d492",
+    "pl": "Nie musisz odpowiadać, ale czy twój tytuł czasem cię nie ogranicza?"
+  },
+  "RNPC.Lucia.Cycle12.O1a": {
+    "en": "5801cef8",
+    "pl": "Mamy szczęście, że cię mamy, Lucio."
+  },
+  "RNPC.Lucia.Cycle12.O1b": {
+    "en": "00a9ca7b",
+    "pl": "Nie sądzisz, że zaniedbujesz siebie?"
+  },
+  "RNPC.Lucia.Cycle12.O2": {
+    "en": "e036d41a",
+    "pl": "Zawsze masz wszystko pod kontrolą. Jak ty to robisz?"
+  },
+  "RNPC.Lucia.Cycle12.O2a": {
+    "en": "3e2c441a",
+    "pl": "Poniosły cię kiedyś emocje?"
+  },
+  "RNPC.Lucia.Cycle12.O2b": {
+    "en": "23da9777",
+    "pl": "Od tej strony twoje treningi to dla mnie nowość."
+  },
+  "RNPC.Lucia.Cycle12.R1": {
+    "en": "d784f5fd",
+    "pl": "Nie mam nic przeciwko temu pytaniu, XX. W pewnym sensie bycie Arcymaginią faktycznie ogranicza. We wszystkim, co robię, reprezentuję nasze miasteczko, więc muszę uważać.[]Ale satysfakcja z prowadzenia Sun Haven naprzód przeważa nad wszystkim. Poświęciłabym się tak jeszcze wiele razy."
+  },
+  "RNPC.Lucia.Cycle12.R1a": {
+    "en": "e8b36628",
+    "pl": "Dla swoich ludzi zrobiłabym wszystko. To znaczy także dla ciebie, XX."
+  },
+  "RNPC.Lucia.Cycle12.R1b": {
+    "en": "20c0cfa8",
+    "pl": "Zupełnie tak tego nie widzę. Może po prostu inaczej na to patrzymy, XX."
+  },
+  "RNPC.Lucia.Cycle12.R2": {
+    "en": "1a60499e",
+    "pl": "Częściowo to zasługa treningu. Żeby zapanować nad magią, musiałam nauczyć się oczyszczać umysł. Ta sama sztuczka pomaga mi nie tracić spokoju."
+  },
+  "RNPC.Lucia.Cycle12.R2a": {
+    "en": "e2fd7009",
+    "pl": "O tak... Raz, jako nastolatka, pokłóciłam się z Catherine, już nawet nie wiem o co. Strasznie na siebie krzyczałyśmy.[]Obie byłyśmy uparte i zdolne do magii, a to u nastolatek złe połączenie... Skończyło się tym, że przypadkiem spaliłam jej włosy.[]Ale to już przeszłość! Od tamtej pory nie pokłóciłyśmy się ani razu. Byłyśmy wtedy po prostu głupiutkimi dziewczynami."
+  },
+  "RNPC.Lucia.Cycle12.R2b": {
+    "en": "a1e134a3",
+    "pl": "Oczywiście, przy słowach \"magia ognia\" nie to pierwsze przychodzi do głowy, ale właśnie od tego dziadek zaczynał trening: od zwykłej medytacji."
+  },
+  "RNPC.Lucia.Cycle13.D": {
+    "en": "29f4015b",
+    "pl": "Dzięki tobie czuję się w Sun Haven bardziej u siebie niż kiedykolwiek. Nie sądziłam, że to możliwe!"
+  },
+  "RNPC.Lucia.Cycle13.O1": {
+    "en": "f9075e8b",
+    "pl": "Myślisz, że ludzie będą gadać? Arcymagini i ktoś z farmy..."
+  },
+  "RNPC.Lucia.Cycle13.O1a": {
+    "en": "7873f3d5",
+    "pl": "Nie wiem, nie chcę zaszkodzić twojej karierze."
+  },
+  "RNPC.Lucia.Cycle13.O1b": {
+    "en": "211f19bb",
+    "pl": "Masz rację, to nie ich sprawa."
+  },
+  "RNPC.Lucia.Cycle13.O2": {
+    "en": "15442ca5",
+    "pl": "Ostatnio jesteś jakby spokojniejsza."
+  },
+  "RNPC.Lucia.Cycle13.O2a": {
+    "en": "259f4203",
+    "pl": "Nie martwi cię, że przeze mnie mniej pracujesz?"
+  },
+  "RNPC.Lucia.Cycle13.O2b": {
+    "en": "84f0a272",
+    "pl": "To rozkosz widzieć, jak często się uśmiechasz."
+  },
+  "RNPC.Lucia.Cycle13.R1": {
+    "en": "8bcedc42",
+    "pl": "Nie sądzę. Zresztą to nie ma żadnego znaczenia. Niech gadają, ile chcą, ale ich słowa nie muszą nas nic obchodzić."
+  },
+  "RNPC.Lucia.Cycle13.R1a": {
+    "en": "d3216a57",
+    "pl": "O swoją karierę martwię się sama. Ty skup się na własnych sprawach, XX."
+  },
+  "RNPC.Lucia.Cycle13.R1b": {
+    "en": "2bcc8cf0",
+    "pl": "Gdy jesteśmy razem, wolę myśleć o nas i zapomnieć o całej reszcie."
+  },
+  "RNPC.Lucia.Cycle13.R2": {
+    "en": "918b01a4",
+    "pl": "Myślę, że wiem czemu. Nie udawaj niewiniątka, mówię oczywiście o tobie, XX![]Nigdy wcześniej nie miałam takiej równowagi między pracą a życiem prywatnym. Szczerze mówiąc, sama się dziwię, jaka to ulga."
+  },
+  "RNPC.Lucia.Cycle13.R2a": {
+    "en": "a393a505",
+    "pl": "Ani trochę! Nawet jeśli pracuję odrobinę mniej, to mam wrażenie, że myślę jaśniej. Powiedziałabym nawet, że robię teraz więcej niż przedtem."
+  },
+  "RNPC.Lucia.Cycle13.R2b": {
+    "en": "a5eff1b8",
+    "pl": "XX, to tobie muszę za to podziękować. Dzięki twojej miłości mój wewnętrzny płomień świeci jaśniej niż kiedykolwiek."
+  },
+  "RNPC.Lucia.Cycle14.D": {
+    "en": "badb710f",
+    "pl": "Po raz pierwszy od bardzo dawna przyszłość wydaje się jaśniejsza niż teraźniejszość."
+  },
+  "RNPC.Lucia.Cycle14.O1": {
+    "en": "b4f85591",
+    "pl": "Pamiętasz nasze pierwsze spotkanie?"
+  },
+  "RNPC.Lucia.Cycle14.O1a": {
+    "en": "8dbf1d8e",
+    "pl": "I co o mnie na początku myślałaś?"
+  },
+  "RNPC.Lucia.Cycle14.O1b": {
+    "en": "f1db1381",
+    "pl": "Właśnie kogoś takiego jak ja się spodziewałaś?"
+  },
+  "RNPC.Lucia.Cycle14.O2": {
+    "en": "940db522",
+    "pl": "W Sun Haven chyba wiedzie się ostatnio lepiej."
+  },
+  "RNPC.Lucia.Cycle14.O2a": {
+    "en": "8980e191",
+    "pl": "Lepiej nie robić sobie zbyt wielkich nadziei."
+  },
+  "RNPC.Lucia.Cycle14.O2b": {
+    "en": "b01f9a34",
+    "pl": "Czuję, że mogę tu mieszkać już zawsze."
+  },
+  "RNPC.Lucia.Cycle14.R1": {
+    "en": "a5882a95",
+    "pl": "Oczywiście, że tak! Z perspektywy czasu cieszę się, że Nathaniel od razu poszedł gdzieś z Lynn. Miło, że to ja mogłam cię powitać jako pierwsza!"
+  },
+  "RNPC.Lucia.Cycle14.R1ab": {
+    "en": "76ec64ff",
+    "pl": "Cóż... Po prostu cieszyłam się, że ktoś przejmie farmę. Jak wiesz, bardzo tego potrzebowaliśmy.[]Właściwie to chodziło o coś więcej. Zaimponowało mi, że podejmujesz takie ryzyko i zaczynasz tu nowe życie. Zaskakujesz mnie od samego początku, XX!"
+  },
+  "RNPC.Lucia.Cycle14.R2": {
+    "en": "eedd6521",
+    "pl": "Też to zauważyłam! Trochę większy ruch w miasteczku należał nam się już od dawna, więc bardzo mnie to cieszy.[]Płomień wreszcie się rozpala, XX. Sun Haven na pewno niedługo znów zapłonie pełnym blaskiem."
+  },
+  "RNPC.Lucia.Cycle14.R2a": {
+    "en": "020dc340",
+    "pl": "Tym razem, XX, się nie zgodzę. Właśnie teraz trzeba mieć wielkie nadzieje."
+  },
+  "RNPC.Lucia.Cycle14.R2b": {
+    "en": "7128e67a",
+    "pl": "Ja czuję tak już od dawna, XX. Ale przy tobie jest mi jeszcze łatwiej. Wiem, że czeka nas razem jasna przyszłość!"
+  },
+  "RNPC.Lucia.Cycle15.D": {
+    "en": "7b16c455",
+    "pl": "XX, kochanie, o czym myślisz? Coś cię chyba martwi."
+  },
+  "RNPC.Lucia.Cycle15.O1": {
+    "en": "3f057fb2",
+    "pl": "Ostatnio dużo myślę o naszej przyszłości."
+  },
+  "RNPC.Lucia.Cycle15.O1a": {
+    "en": "04c6cde1",
+    "pl": "Ale teraz już umiesz?"
+  },
+  "RNPC.Lucia.Cycle15.O1b": {
+    "en": "88eaea2f",
+    "pl": "Widzisz przyszłość bez Sun Haven?"
+  },
+  "RNPC.Lucia.Cycle15.O2a": {
+    "en": "0c5ece52",
+    "pl": "Nie umiem ocenić, czy naprawdę jesteś szczęśliwa."
+  },
+  "RNPC.Lucia.Cycle15.O2b": {
+    "en": "0d4d0dcb",
+    "pl": "Ale czy na tyle szczęśliwa... by zostać ze mną na zawsze?"
+  },
+  "RNPC.Lucia.Cycle15.R1": {
+    "en": "294a687b",
+    "pl": "Prawdę mówiąc, ja też. Może to głupie, ale już bardzo dawno nie umiałam myśleć o własnej przyszłości. A przynajmniej nie bez myślenia o Sun Haven."
+  },
+  "RNPC.Lucia.Cycle15.R1a": {
+    "en": "f8870a7d",
+    "pl": "Tak, z radością myślę o tutejszej przyszłości. Albo, jak to ujmujesz, o <i>naszej</i>.[]Wiem, że nigdy nie opuszczę Sun Haven, ale miło mieć przed sobą coś więcej niż tylko bycie Arcymaginią."
+  },
+  "RNPC.Lucia.Cycle15.R1b": {
+    "en": "83a89e77",
+    "pl": "Och, nie, nie. Wiem, że nigdy nie opuszczę Sun Haven. Ale i tak miło mieć przed sobą w przyszłości coś więcej niż tylko bycie Arcymaginią. Albo, jak to ujmujesz, w <i>naszej</i> przyszłości."
+  },
+  "RNPC.Lucia.Cycle15.R2": {
+    "en": "96e0ef5c",
+    "pl": "XX, zaskakujesz mnie! Masz wątpliwości? A może to moja wina?[]Jeśli dałam ci odczuć, że nie jestem z tobą szczęśliwa, to wiedz, że wcale tego nie chciałam!"
+  },
+  "RNPC.Lucia.Cycle15.R2a": {
+    "en": "2365ad87",
+    "pl": "Mogę tylko powiedzieć ci prawdę, XX. Od ciebie zależy, czy w nią uwierzysz."
+  },
+  "RNPC.Lucia.Cycle15.R2b": {
+    "en": "33df455d",
+    "pl": "O mój smoku... XX, czy ty pytasz, czy jestem gotowa na ślub??[]Nic nie ucieszyłoby mnie bardziej, XX! Gdy uznasz, że nadszedł czas, będę na ciebie czekać."
+  },
+  "RNPC.Lucia.Cycle16.D": {
+    "en": "85064b73",
+    "pl": "Najpierw dostałam błogosławieństwo, potem zostałam Arcymaginią, a teraz mam ślub za sobą... Coraz częściej myślę, że mój los jest po prostu związany z Sun Haven."
+  },
+  "RNPC.Lucia.Cycle16.O1": {
+    "en": "6a24dbdb",
+    "pl": "To dobrze, że ci się tu podoba!"
+  },
+  "RNPC.Lucia.Cycle16.O1a": {
+    "en": "cd759350",
+    "pl": "Dobrze ci tu było, co?"
+  },
+  "RNPC.Lucia.Cycle16.O1b": {
+    "en": "375a48a5",
+    "pl": "Masz stąd mnóstwo wspomnień."
+  },
+  "RNPC.Lucia.Cycle16.O2": {
+    "en": "5377657f",
+    "pl": "Naprawdę wierzysz w przeznaczenie?"
+  },
+  "RNPC.Lucia.Cycle16.O2a": {
+    "en": "228629bc",
+    "pl": "Przywództwo daje władzę."
+  },
+  "RNPC.Lucia.Cycle16.O2b": {
+    "en": "015b2f95",
+    "pl": "Mądrze powiedziane, Lucio."
+  },
+  "RNPC.Lucia.Cycle16.R1": {
+    "en": "a75b1ab9",
+    "pl": "XX, to zbyt skromnie powiedziane. Nie tylko mi się tu podoba. Sun Haven na zawsze będzie moim domem. Jestem w tym miejscu zakochana!"
+  },
+  "RNPC.Lucia.Cycle16.R1ab": {
+    "en": "9255ab39",
+    "pl": "Powiem zupełnie szczerze: mówiłam poważnie, że mój los jest związany z tym miasteczkiem. Naprawdę wierzę, że gdybym opuściła Sun Haven, zostawiłabym tu wszystko, co w moim życiu dobre."
+  },
+  "RNPC.Lucia.Cycle16.R2": {
+    "en": "8e4f3820",
+    "pl": "Jak najbardziej, XX. Przywódczyni musi wierzyć w wielki cel. Bo inaczej po co w ogóle miałaby przewodzić?"
+  },
+  "RNPC.Lucia.Cycle16.R2a": {
+    "en": "b0e093b9",
+    "pl": "Kto pragnie władzy tylko po to, by ją mieć, ten jest słabego ducha."
+  },
+  "RNPC.Lucia.Cycle16.R2b": {
+    "en": "ab5ec3bd",
+    "pl": "Dziękuję, XX, kochanie. Bez celu wszyscy bylibyśmy jak iskry w powietrzu: bez kierunku, i zaraz byśmy zgaśli."
+  },
+  "RNPC.Lucia.Cycle17.D": {
+    "en": "866ccae2",
+    "pl": "Ojej... Przepraszam, XX, jestem dziś wyjątkowo zmęczona. Topi, Pod i Kitty wpadli na wóz wędrownego kupca i narobili okropnego bałaganu. Przez cały ranek pomagałam go sprzątać."
+  },
+  "RNPC.Lucia.Cycle17.O1": {
+    "en": "846162ef",
+    "pl": "Wiesz, że wcale nie musiałaś im pomagać?"
+  },
+  "RNPC.Lucia.Cycle17.O1a": {
+    "en": "4cbbe5bc",
+    "pl": "A co oni robili??"
+  },
+  "RNPC.Lucia.Cycle17.O1b": {
+    "en": "6bb60106",
+    "pl": "Te dzieciaki ciągle tylko się bawią."
+  },
+  "RNPC.Lucia.Cycle17.O2": {
+    "en": "3cf27e2b",
+    "pl": "Masz dziś jeszcze pracę czy możesz odetchnąć?"
+  },
+  "RNPC.Lucia.Cycle17.O2a": {
+    "en": "5d976096",
+    "pl": "Nie możesz zapomnieć o jednym spotkaniu?"
+  },
+  "RNPC.Lucia.Cycle17.O2b": {
+    "en": "6b02015b",
+    "pl": "Przy tobie bycie Arcymaginią wygląda na łatwe."
+  },
+  "RNPC.Lucia.Cycle17.R1": {
+    "en": "f4686b72",
+    "pl": "Uwierz mi, wiem. Tych troje urwisów też zagoniłam do roboty, ale było mnóstwo do zbierania. Co gorsza, sam wóz też może być uszkodzony."
+  },
+  "RNPC.Lucia.Cycle17.R1ab": {
+    "en": "76679996",
+    "pl": "Tym razem bawili się w... jak to było... \"skakanego berka\"?[]Brzmi jak skrzyżowanie skakania przez plecy z berkiem. Najwyraźniej to świetny sposób, by przewrócić wóz górniczego kupca!"
+  },
+  "RNPC.Lucia.Cycle17.R2": {
+    "en": "d8512bb2",
+    "pl": "Niestety mam dziś sporo pracy. Ale to nie kłopot, na pewno znajdę wieczorem chwilę na odpoczynek."
+  },
+  "RNPC.Lucia.Cycle17.R2a": {
+    "en": "16c948bc",
+    "pl": "O nie, XX. Nawet gdybym tak zrobiła i ucięła sobie najlepszą drzemkę w życiu, miałabym tylko większe zaległości. Później byłabym jeszcze bardziej zmęczona i zestresowana."
+  },
+  "RNPC.Lucia.Cycle17.R2b": {
+    "en": "23beed4f",
+    "pl": "Hah! Och, dziękuję, XX. Ja tak tego nie czuję, ale dziękuję. Zachowajmy pozory przed resztą miasteczka, dobrze?"
+  },
+  "RNPC.Lucia.Cycle18.D": {
+    "en": "2e48ebd2",
+    "pl": "Tak wiele już za nami, XX. Myślę, że Sun Haven jest o krok od prawdziwej wielkości."
+  },
+  "RNPC.Lucia.Cycle18.O1": {
+    "en": "6235ec54",
+    "pl": "Czemu zawsze tak przejmujesz się Sun Haven?"
+  },
+  "RNPC.Lucia.Cycle18.O1a": {
+    "en": "d8118b62",
+    "pl": "Rozumiem, Lucio."
+  },
+  "RNPC.Lucia.Cycle18.O1b": {
+    "en": "9541ddb8",
+    "pl": "Musisz poświęcać mi więcej siebie."
+  },
+  "RNPC.Lucia.Cycle18.O2": {
+    "en": "712aacea",
+    "pl": "Cieszę się, że mogę dzielić ten czas z tobą."
+  },
+  "RNPC.Lucia.Cycle18.O2a": {
+    "en": "d01443a0",
+    "pl": "Czy to znaczy, że odtąd będziesz mniej pracować?"
+  },
+  "RNPC.Lucia.Cycle18.O2b": {
+    "en": "ecb40c81",
+    "pl": "Chcę z tobą pracować na naszą przyszłość, Lucio."
+  },
+  "RNPC.Lucia.Cycle18.R1": {
+    "en": "7fca5627",
+    "pl": "Oddałam Sun Haven całe życie. To była moja odpowiedź na \"wyższe powołanie\".[]Oddałam życie także tobie, ale zawsze będę musiała godzić bycie Arcymaginią z byciem twoją żoną."
+  },
+  "RNPC.Lucia.Cycle18.R1a": {
+    "en": "2f88e2e9",
+    "pl": "Wiem, że tak, XX. Między innymi dlatego to z tobą chcę spędzić resztę życia. Nie zawsze jest łatwo, ale będę się starać być wspaniałą żoną. Przekonasz się."
+  },
+  "RNPC.Lucia.Cycle18.R1b": {
+    "en": "1ea37d8f",
+    "pl": "Wiem, że nie zawsze będzie idealnie, ale to z tobą chcę spędzić resztę życia. Spróbuj tylko razem ze mną, a na pewno się uda."
+  },
+  "RNPC.Lucia.Cycle18.R2": {
+    "en": "3b4e6b78",
+    "pl": "Z nikim na świecie nie chciałabym teraz być bardziej niż z tobą, XX.[]Podźwignięcie Sun Haven kosztowało nas mnóstwo pracy, a teraz możemy razem patrzeć na owoce tej pracy."
+  },
+  "RNPC.Lucia.Cycle18.R2a": {
+    "en": "1b0446a7",
+    "pl": "Skądże! Myślę nawet, że odtąd musimy pracować jeszcze ciężej! Nie martw się, cały czas będę u twego boku. Zrobimy to razem."
+  },
+  "RNPC.Lucia.Cycle18.R2b": {
+    "en": "bbe1d5e9",
+    "pl": "Ja też jestem gotowa, XX. Myślę nawet, że odtąd musimy pracować jeszcze ciężej! Nie martw się, cały czas będę u twego boku. Zrobimy to razem."
+  },
+  "RNPC.Lucia.Cycle19.D": {
+    "en": "1536fdc3",
+    "pl": "XX, choć mamy tak zajęte życie, ciągle sobie wyobrażam, jak by to było mieć dziecko. Przecież <i>mamy</i> na nie czas, prawda?"
+  },
+  "RNPC.Lucia.Cycle19.R1": {
+    "en": "b2bfeb2d",
+    "pl": "Twoja pewność jak zwykle jest zaraźliwa! No dobrze, skoro uważasz, że znajdziemy czas na dziecko, to ja też tak myślę!"
+  },
+  "RNPC.Lucia.Cycle19.R2": {
+    "en": "bda47ad3",
+    "pl": "<i>Faktycznie</i> mamy mnóstwo zajęć. Może na dzieci przyjdzie czas później, tak?"
+  },
+  "RNPC.Lucia.CycleP10.D": {
+    "en": "a1e43c3e",
+    "pl": "Witaj, XX. Rozmawiałam niedawno z Nathanielem i mówił mi, że za miasteczkiem jest wyraźnie mniej potworów.[]Nie jest to przypadkiem twoja zasługa?"
+  },
+  "RNPC.Lucia.CycleP10.O1": {
+    "en": "8a684e9a",
+    "pl": "No, parę potworów mam na koncie."
+  },
+  "RNPC.Lucia.CycleP10.O1a": {
+    "en": "4e556544",
+    "pl": "Czy straż sama nie radzi sobie z potworami?"
+  },
+  "RNPC.Lucia.CycleP10.O1b": {
+    "en": "41f690df",
+    "pl": "Nie ma o czym mówić, miło jest pomagać."
+  },
+  "RNPC.Lucia.CycleP10.O2": {
+    "en": "1e5367a4",
+    "pl": "Czy potwory zagrażają miasteczku?"
+  },
+  "RNPC.Lucia.CycleP10.O2a": {
+    "en": "76d75a0b",
+    "pl": "Jak zamierzasz tego dokonać?"
+  },
+  "RNPC.Lucia.CycleP10.O2b": {
+    "en": "aa2b61f5",
+    "pl": "W lesie jest mnóstwo potworów!"
+  },
+  "RNPC.Lucia.CycleP10.R1": {
+    "en": "fb9708df",
+    "pl": "Umiesz uprawiać ziemię <i>i</i> walczyć! Bardzo godne pochwały, XX. Mówię szczerze. To nie twój obowiązek, ale im bezpieczniejsze lasy za miasteczkiem, tym lepiej!"
+  },
+  "RNPC.Lucia.CycleP10.R1a": {
+    "en": "5f363317",
+    "pl": "Ależ oczywiście, że miasteczko umie się obronić, XX. Straż świetnie sobie radzi, a ja w razie potrzeby zawsze chętnie pomogę.[]Chciałam ci po prostu podziękować za pomoc."
+  },
+  "RNPC.Lucia.CycleP10.R1b": {
+    "en": "50ec5eaa",
+    "pl": "Właśnie takiej postawy trzeba nam w Sun Haven! Mamy wielkie szczęście, że jest tu ktoś o tylu talentach. Elios mówił, że wyczuwa w tobie wielki potencjał, i to widać."
+  },
+  "RNPC.Lucia.CycleP10.R2": {
+    "en": "1b9f9022",
+    "pl": "W samym Sun Haven jest zupełnie bezpiecznie, ale to już chyba wiesz. Lasy jednak roją się od groźnych potworów.[]Dlatego podróż, przynajmniej pieszo, jest dość niebezpieczna dla kogoś, kto nie umie się bronić. Chcę to kiedyś zmienić, by każdy mógł bezpiecznie podróżować, jak tylko zechce."
+  },
+  "RNPC.Lucia.CycleP10.R2a": {
+    "en": "e588b90b",
+    "pl": "To może brzmieć jak wielkie zadanie, ale w Sun Haven mamy bardzo silnych żołnierzy. Może powołamy oddziały do walki z potworami?[]Choć wolałabym nie narażać naszych żołnierzy. Hm, muszę to naprawdę dobrze przemyśleć."
+  },
+  "RNPC.Lucia.CycleP10.R2b": {
+    "en": "87b65ef4",
+    "pl": "To może brzmieć jak wielkie zadanie, ale w Sun Haven mamy bardzo silnych żołnierzy. Może powołamy oddziały do walki z potworami?[]Choć wolałabym nie wystawiać naszych żołnierzy na takie niebezpieczeństwo. Hm, muszę to naprawdę dobrze przemyśleć."
+  },
+  "RNPC.Lucia.CycleP11.D": {
+    "en": "e92ab907",
+    "pl": "Mieszkasz w Sun Haven już od dobrego czasu, XX. Naprawdę nie wyobrażam sobie bez ciebie naszej społeczności!"
+  },
+  "RNPC.Lucia.CycleP11.O1": {
+    "en": "bd6eab99",
+    "pl": "Naprawdę tyle znaczę dla Sun Haven?"
+  },
+  "RNPC.Lucia.CycleP11.O1a": {
+    "en": "037e2643",
+    "pl": "Też mam nadzieję zostać tu na długo."
+  },
+  "RNPC.Lucia.CycleP11.O1b": {
+    "en": "28bf3489",
+    "pl": "Szczerze mówiąc, w Sun Haven jest dość nudno."
+  },
+  "RNPC.Lucia.CycleP11.O2": {
+    "en": "2241a14c",
+    "pl": "Trudno mieć na oku wszystkich mieszkańców?"
+  },
+  "RNPC.Lucia.CycleP11.O2a": {
+    "en": "ab149f7c",
+    "pl": "Jesteś prawdziwą przywódczynią."
+  },
+  "RNPC.Lucia.CycleP11.O2b": {
+    "en": "ec388bd3",
+    "pl": "Tak, to do ciebie podobne."
+  },
+  "RNPC.Lucia.CycleP11.R1": {
+    "en": "fd447690",
+    "pl": "Nie wyobrażam sobie Sun Haven bez Kitty, bez Emmetta ani bez <i>ciebie</i>! Każdy jest ważny, a co więcej, każdy jest <i>częścią</i> naszego miasteczka.[]Sun Haven nie byłoby takie samo, gdyby nie twoje bieganie po ulicach w tysiącu spraw. Mam nadzieję, że zostaniesz z nami na długo, XX."
+  },
+  "RNPC.Lucia.CycleP11.R1a": {
+    "en": "fe4d638e",
+    "pl": "Na to właśnie liczyłam! Należysz już do rodziny Sun Haven, nie możesz tak po prostu nas zostawić!"
+  },
+  "RNPC.Lucia.CycleP11.R1b": {
+    "en": "04156220",
+    "pl": "Naprawdę szkoda, że tak czujesz, XX. Gdyby cię tu zabrakło, bardzo byśmy tęsknili."
+  },
+  "RNPC.Lucia.CycleP11.R2": {
+    "en": "bc68d17f",
+    "pl": "Wcale nie. To nie tylko część mojej pracy, ale też coś, co naprawdę lubię.[]Może i przewodzę Sun Haven, ale to nic nie znaczy, jeśli nie znam ludzi, za których odpowiadam. Wymaga to mnóstwa pracy, ale kocham tę pracę."
+  },
+  "RNPC.Lucia.CycleP11.R2a": {
+    "en": "0974e43d",
+    "pl": "Och, daj spokój. To mieszkańcy Sun Haven są moim natchnieniem. Gdyby nie wy wszyscy, nie robiłabym tego!"
+  },
+  "RNPC.Lucia.CycleP11.R2b": {
+    "en": "83182fad",
+    "pl": "No cóż, całkiem dobrze mnie już znasz, XX. Chyba kończą mi się niespodzianki!"
+  },
+  "RNPC.Lucia.CycleP12.D": {
+    "en": "1d786bff",
+    "pl": "Witaj, XX. Nie zwracaj na mnie uwagi, właśnie wspominałam dziadka."
+  },
+  "RNPC.Lucia.CycleP12.O1": {
+    "en": "0b5efa11",
+    "pl": "Masz jakieś ulubione wspomnienie z czasów treningu?"
+  },
+  "RNPC.Lucia.CycleP12.O1a": {
+    "en": "d112e684",
+    "pl": "To dopiero historia, Lucio. Dziękuję, że mi opowiadasz."
+  },
+  "RNPC.Lucia.CycleP12.O1b": {
+    "en": "52bb82be",
+    "pl": "Rety, ty to masz co opowiadać."
+  },
+  "RNPC.Lucia.CycleP12.O2": {
+    "en": "53fe7ffe",
+    "pl": "Twój dziadek był chyba kimś niezwykłym."
+  },
+  "RNPC.Lucia.CycleP12.O2a": {
+    "en": "68b75ec8",
+    "pl": "To bardzo wzruszające, Lucio."
+  },
+  "RNPC.Lucia.CycleP12.O2b": {
+    "en": "c072a8f6",
+    "pl": "No ale już go nie ma, więc daj sobie spokój."
+  },
+  "RNPC.Lucia.CycleP12.R1": {
+    "en": "b9a526d7",
+    "pl": "Oczywiście! Wszystkie wspomnienia o dziadku są mi drogie, ale niektóre naprawdę się wyróżniają. Na przykład kiedyś...[]Już na początku treningu widać było, jaki mam talent. Strasznie zadzierałam nosa! Dziadek rzucił mi wyzwanie, a ja ochoczo je przyjęłam.[]Miałam zapalić cztery pochodnie i sprawić, by wszystkie płonęły jednocześnie. Pomyślałam, że to łatwizna, i włożyłam w to całą swoją moc.[]...A dziadek dokładnie tego się spodziewał. Koniec końców, gdy próbowałam utrzymać ogień, doszczętnie spopieliłam pochodnie. Ledwo panowałam nad magią.[]Przegrałam z kretesem, ale nauczyło mnie to czegoś bardzo ważnego: pokory. Nigdy tego nie zapomnę."
+  },
+  "RNPC.Lucia.CycleP12.R1ab": {
+    "en": "300560c2",
+    "pl": "Nie ma za co, XX. Uwielbiam wspominać czasy z dziadkiem. To ja powinnam dziękować, że mnie słuchasz."
+  },
+  "RNPC.Lucia.CycleP12.R2": {
+    "en": "0541d7ae",
+    "pl": "To prawda. Nie miał błogosławieństwa, tak jak ty i ja, ale to nie przeszkadzało mu uczyć mnie prostych, uniwersalnych zasad.[]Te zasady mnie ukształtowały i kieruję się nimi do dziś."
+  },
+  "RNPC.Lucia.CycleP12.R2a": {
+    "en": "9ebfe858",
+    "pl": "Prawda? Dziadka i babci już nie ma, ale mogę podtrzymywać pamięć o nich, gdy uczę innych tego, czego nauczyłam się od niego."
+  },
+  "RNPC.Lucia.CycleP12.R2b": {
+    "en": "c80836df",
+    "pl": "Naprawdę pora nauczyć się, które myśli lepiej zachować dla siebie, XX."
+  },
+  "RNPC.Lucia.CycleP13.D": {
+    "en": "fd567204",
+    "pl": "Jak się trzymasz, XX? Ja mam więcej pracy niż kiedykolwiek!"
+  },
+  "RNPC.Lucia.CycleP13.O1": {
+    "en": "d47cfd64",
+    "pl": "Co cię tak pochłania?"
+  },
+  "RNPC.Lucia.CycleP13.O1a": {
+    "en": "0309e1da",
+    "pl": "Jeśli ktoś da radę, to właśnie ty!"
+  },
+  "RNPC.Lucia.CycleP13.O1b": {
+    "en": "67edb6fe",
+    "pl": "Arcymagini musi się na to godzić."
+  },
+  "RNPC.Lucia.CycleP13.O2": {
+    "en": "acf06271",
+    "pl": "Dokąd pojechałabyś na wakacje?"
+  },
+  "RNPC.Lucia.CycleP13.O2a": {
+    "en": "c76b71ba",
+    "pl": "No proszę, ale z ciebie poszukiwaczka przygód."
+  },
+  "RNPC.Lucia.CycleP13.O2b": {
+    "en": "c310d09c",
+    "pl": "To nie brzmi jak spokojne wakacje!"
+  },
+  "RNPC.Lucia.CycleP13.R1": {
+    "en": "cf4aafcc",
+    "pl": "Sun Haven naprawdę nabrało ostatnio rozpędu. A dla Arcymagini to więcej obowiązków! Nie mam nic przeciwko, ale to więcej, niż przywykłam."
+  },
+  "RNPC.Lucia.CycleP13.R1a": {
+    "en": "0e00d835",
+    "pl": "Cóż, to na pewno celna uwaga. Nieważne, ile mam do zrobienia, dla Sun Haven zrobię wszystko, a nawet więcej."
+  },
+  "RNPC.Lucia.CycleP13.R1b": {
+    "en": "6e609a6f",
+    "pl": "Doskonale o tym wiem, XX. Nie jestem pewna, po co mi o tym przypominasz."
+  },
+  "RNPC.Lucia.CycleP13.R2": {
+    "en": "1ef9c07c",
+    "pl": "Nie mam czasu nawet myśleć o wakacjach, ale... gdybym mogła wybrać dowolne miejsce...[]Podobno w Północnym Regionie jest wiele starożytnych ruin. Z chęcią bym je zobaczyła.[]I mogłabym sprawdzić moc mojego ognia w starciu z mrozem północy!"
+  },
+  "RNPC.Lucia.CycleP13.R2ab": {
+    "en": "f999edba",
+    "pl": "Służba Sun Haven to dzieło mojego życia, ale gdybym kiedyś miała okazję, miło byłoby ruszyć na przygodę w nieznane strony i przeżyć coś nowego. Może kiedyś."
+  },
+  "RNPC.Lucia.CycleP14.D": {
+    "en": "a15a0d41",
+    "pl": "Masz swoje moce już od jakiegoś czasu, XX. Jak się do nich przyzwyczajasz?"
+  },
+  "RNPC.Lucia.CycleP14.O1": {
+    "en": "185c83a8",
+    "pl": "Chyba czuję się z nimi całkiem swobodnie."
+  },
+  "RNPC.Lucia.CycleP14.O1a": {
+    "en": "f616f3ea",
+    "pl": "Dobrze też być po twojej stronie!"
+  },
+  "RNPC.Lucia.CycleP14.O1b": {
+    "en": "bd9aa3e7",
+    "pl": "A jeśli... postanowię zmienić strony?"
+  },
+  "RNPC.Lucia.CycleP14.O2": {
+    "en": "92d7d82c",
+    "pl": "Ile czasu zajęło ci oswojenie się z mocami, Lucio?"
+  },
+  "RNPC.Lucia.CycleP14.O2a": {
+    "en": "1ac686ed",
+    "pl": "Wydajesz się do tego stworzona. Kto by pomyślał."
+  },
+  "RNPC.Lucia.CycleP14.O2b": {
+    "en": "db1da32e",
+    "pl": "Aż tyle, co?"
+  },
+  "RNPC.Lucia.CycleP14.R1": {
+    "en": "2d75ffb4",
+    "pl": "Cóż, skoro i ja mam błogosławieństwo, tym bardziej mnie to cieszy! Kiedyś będziesz dysponować niesamowitą potęgą, XX. Dobrze, że jesteś po naszej stronie!"
+  },
+  "RNPC.Lucia.CycleP14.R1a": {
+    "en": "8fc3cf2c",
+    "pl": "Gdy połączymy moce, zapewnimy Sun Haven przyszłość!"
+  },
+  "RNPC.Lucia.CycleP14.R1b": {
+    "en": "2b7c4cf8",
+    "pl": "Jeśli to miał być żart, to zupełnie mnie nie bawi. Nie żartuj tak ze swoich mocy, XX."
+  },
+  "RNPC.Lucia.CycleP14.R2": {
+    "en": "0b2acd49",
+    "pl": "Pamiętaj, że ćwiczyłam swoje moce już jako mała dziewczynka. Ale może nie do końca o to pytasz.[]Powiedziałabym, że rok albo dwa minęły, zanim naprawdę przywykłam, że je mam. Zanim poczułam, że nie są tylko czymś, nad czym trzeba panować, lecz prawdziwą częścią mnie."
+  },
+  "RNPC.Lucia.CycleP14.R2ab": {
+    "en": "3b16ce65",
+    "pl": "Każdy mistrz zaczynał jako niedoświadczony nowicjusz. I tak jest ze wszystkim![]Gdy na mnie patrzysz, widzisz dojrzałą Arcymaginię. Nie widzisz za to lat zwątpienia i zmagań."
+  },
+  "RNPC.Lucia.CycleP15.D": {
+    "en": "0eff3800",
+    "pl": "Mogę być szczera, XX? Plaża wygląda teraz naprawdę kusząco!"
+  },
+  "RNPC.Lucia.CycleP15.O1": {
+    "en": "d740c3f6",
+    "pl": "Przecież ty nie robisz sobie wakacji."
+  },
+  "RNPC.Lucia.CycleP15.O1a": {
+    "en": "7b6ca0a5",
+    "pl": "Chętnie poczuję piasek między palcami!"
+  },
+  "RNPC.Lucia.CycleP15.O1b": {
+    "en": "411dc806",
+    "pl": "Nie boisz się, że uszczypnie cię krab?"
+  },
+  "RNPC.Lucia.CycleP15.O2": {
+    "en": "19a4f93f",
+    "pl": "Co najbardziej lubisz robić na plaży?"
+  },
+  "RNPC.Lucia.CycleP15.O2a": {
+    "en": "677d469e",
+    "pl": "Z ciebie całkiem dobra uczennica."
+  },
+  "RNPC.Lucia.CycleP15.O2b": {
+    "en": "f8d1a0a6",
+    "pl": "Akurat, dzieciaki miałyby cię czegoś nauczyć."
+  },
+  "RNPC.Lucia.CycleP15.R1": {
+    "en": "486c5a4a",
+    "pl": "Krótki wypad na piasek to jeszcze nie wakacje. Uwielbiam czasem zanurzyć palce stóp w ciepłym piasku."
+  },
+  "RNPC.Lucia.CycleP15.R1a": {
+    "en": "1c523c6c",
+    "pl": "Może kiedyś do mnie dołączysz! Oczywiście jeśli kiedykolwiek znajdziemy wolną chwilę. Nie zapomnij najpierw o swojej pracy."
+  },
+  "RNPC.Lucia.CycleP15.R1b": {
+    "en": "d487b17a",
+    "pl": "Och, daj spokój. Jestem Arcymaginią Sun Haven. Nie będę się bać kilku małych krabów, które chcą mnie uszczypnąć w palec. A w każdym razie nie będę się bać zbyt mocno!"
+  },
+  "RNPC.Lucia.CycleP15.R2": {
+    "en": "dca32d3f",
+    "pl": "Właściwie to chciałabym się nauczyć budować porządne zamki z piasku. Ciągle widzę, jak robią to dzieci, ale chyba nie bardzo by mi szło. Może one by mnie nauczyły!"
+  },
+  "RNPC.Lucia.CycleP15.R2a": {
+    "en": "d80f9e33",
+    "pl": "Tak naprawdę nie boję się uczyć nowych rzeczy. Zawdzięczam to wyzwaniom, którym sprostałam w młodości."
+  },
+  "RNPC.Lucia.CycleP15.R2b": {
+    "en": "ce3cfa73",
+    "pl": "Szkoda, że tak czujesz. Od tylu osób możemy się czegoś nauczyć, a zwłaszcza od dzieci."
+  },
+  "RNPC.Lucia.Dating.Accept": {
+    "en": "1dc286c6",
+    "pl": "To chyba rozsądny następny krok w naszej znajomości... więc moja odpowiedź brzmi: tak! Będę twoją dziewczyną!"
+  },
+  "RNPC.Lucia.Dating.Decline": {
+    "en": "b7bee5cb",
+    "pl": "Nie wiedziałam, że tak ci się podobam. Bardzo mi to pochlebia, ale na razie muszę odmówić. Najpierw lepiej mnie poznaj, a potem zapytaj jeszcze raz, dobrze?[]<i>(Lucia zgodzi się z tobą chodzić, gdy zdobędziesz u niej 10 serc!)</i>"
+  },
+  "RNPC.Lucia.GR.Birthday.00": {
+    "en": "0d1490a9",
+    "pl": "To... nie jest zbyt odpowiedni prezent urodzinowy, XX."
+  },
+  "RNPC.Lucia.GR.Birthday.01": {
+    "en": "337d138d",
+    "pl": "Och, to miły prezent, XX. Przyznaję jednak, że liczyłam na to, że znasz mnie już trochę lepiej."
+  },
+  "RNPC.Lucia.GR.Birthday.02": {
+    "en": "546f83e0",
+    "pl": "Co za piękny prezent urodzinowy! Dziękuję, XX. Dzięki niemu mój wyjątkowy dzień jest odrobinę jaśniejszy."
+  },
+  "RNPC.Lucia.GR.Birthday.03": {
+    "en": "91572476",
+    "pl": "Och, XX. Nie wiem, co powiedzieć. Co za niesamowity prezent, i to na moje urodziny? To... naprawdę wiele dla mnie znaczy, chcę, żeby to było jasne. Dziękuję."
+  },
+  "RNPC.Lucia.GR.Dislike.00": {
+    "en": "c7581087",
+    "pl": "ITEM? Nie całkiem to rozumiem, ale chętnie przyjmę."
+  },
+  "RNPC.Lucia.GR.Good.00": {
+    "en": "38efe198",
+    "pl": "Prezentu chyba nie wypada odmówić. Dziękuję, XX. ITEM, no proszę."
+  },
+  "RNPC.Lucia.GR.Like.00": {
+    "en": "89478558",
+    "pl": "ITEM! XX, to cudowne! Prawdziwa z ciebie bratnia dusza."
+  },
+  "RNPC.Lucia.GR.Love.00": {
+    "en": "67a5a8f7",
+    "pl": "Czasem mam wrażenie, że znasz mnie lepiej niż ktokolwiek tutaj. ITEM! To absolutnie idealny prezent, XX. Nie wiem, jak ci dziękować."
+  },
+  "RNPC.Lucia.GR.Unique.00": {
+    "en": "2b340f25",
+    "pl": "Och, księga many! Właśnie tego potrzebowałam, XX! Zbyt dobrze mnie znasz. Jestem ci bardzo wdzięczna."
+  },
+  "RNPC.Lucia.GR.Unique.01": {
+    "en": "943802b1",
+    "pl": "Ach, właśnie tego potrzebowałam do magii ognia! Dziękuję, XX!"
+  },
+  "RNPC.Lucia.GR.Unique.02": {
+    "en": "bf6969c9",
+    "pl": "Absolutnie przepiękne... to prosto z kopalni w Sun Haven? Co za niesamowity prezent, XX. Dziękuję!"
+  },
+  "RNPC.Lucia.GR.Unique.03": {
+    "en": "9e0aa661",
+    "pl": "O, papryczka! Podoba mi się! Dzięki!"
+  },
+  "RNPC.Lucia.GR.Unique.04": {
+    "en": "2186c2c0",
+    "pl": "Właściwie to naprawdę przyda mi się zastrzyk energii. Dziękuję!"
+  },
+  "RNPC.Lucia.GR.Unique.05": {
+    "en": "2e429c09",
+    "pl": "Uwielbiam, gdy jedzenie jest trochę pikantne! Dzięki!"
+  },
+  "RNPC.Lucia.GR.Unique.06": {
+    "en": "6e756919",
+    "pl": "Mm, porządnie ostre! Takie, jak lubię! Dziękuję, XX!"
+  },
+  "RNPC.Lucia.GR.Unique.07": {
+    "en": "5490d6e6",
+    "pl": "O, jabłko! Dziękuję, XX. Przyda mi się mała przekąska!"
+  },
+  "RNPC.Lucia.GR.Unique.08": {
+    "en": "931bea37",
+    "pl": "Jagoda? Ależ dziękuję! Czyżby prosto z lasu?"
+  },
+  "RNPC.Lucia.GR.Unique.09": {
+    "en": "ded3d3cd",
+    "pl": "Bryłka węgla? Pewnie prosto z kopalni!"
+  },
+  "RNPC.Lucia.GR.Unique.10": {
+    "en": "3bf86a25",
+    "pl": "Walczysz z potworami, XX? Naprawdę masz w sobie więcej, niż widać na pierwszy rzut oka. I dziękuję za liść!"
+  },
+  "RNPC.Lucia.GR.Unique.11": {
+    "en": "fdf02cd7",
+    "pl": "Twoja własna robota, XX? Dziękuję!"
+  },
+  "RNPC.Lucia.GR.Unique.12": {
+    "en": "aa4215c6",
+    "pl": "Ten grzyb jest prosto z lasu, prawda? Nie mam zbyt wiele czasu na grzybobranie, więc dziękuję!"
+  },
+  "RNPC.Lucia.GR.Unique.13": {
+    "en": "a3554ca7",
+    "pl": "Na twojej farmie na pewno było mnóstwo kamieni, więc wcale mnie nie dziwi, że dzielisz się ze mną jednym, hihi."
+  },
+  "RNPC.Lucia.GR.Unique.14": {
+    "en": "c720ef34",
+    "pl": "Ta deska to twoje dzieło? Całkiem dobra robota!"
+  },
+  "RNPC.Lucia.GR.Unique.15": {
+    "en": "59e66ccc",
+    "pl": "Dzielisz się ze mną plonami, XX? Dziękuję!"
+  },
+  "RNPC.Lucia.GR.Unique.16": {
+    "en": "22f4b5c5",
+    "pl": "Och... dziękuję za nasiona, ale może następnym razem posadź je na swojej farmie?"
+  },
+  "RNPC.Lucia.GR.Unique.17": {
+    "en": "167819e3",
+    "pl": "Zielony korzeń! Przyda mi się do dzisiejszej kolacji! Dziękuję, XX."
+  },
+  "RNPC.Lucia.GR.Unique.18": {
+    "en": "87ced61b",
+    "pl": "Ojej, ryba z Wysp Magmowych? Chętnie ją zbadam... i skosztuję, hihi."
+  },
+  "RNPC.Lucia.GR.Unique.19": {
+    "en": "52bdbf64",
+    "pl": "Nie podoba ci się obrączka, XX? To może moja wina, powinnam była najpierw poznać twój gust."
+  },
+  "RNPC.Lucia.GR.Unique.20": {
+    "en": "b307b593",
+    "pl": "Nie podoba ci się płyta? Może mamy różne gusta... Szkoda."
+  },
+  "RNPC.Lucia.GR.Unique.21": {
+    "en": "8ad6f035",
+    "pl": "To miało ci pomóc, XX. Ja już tego nie potrzebuję. Może zachowam to dla kogoś innego..."
+  },
+  "RNPC.Lucia.GR.Unique.22": {
+    "en": "334bb06e",
+    "pl": "Co ty tu masz? Jakiś artefakt Amari? Wygląda na dzieło dzikorodnych. Bardzo ciekawe![]Gdybym miała zgadywać, po tych kolorowych paskach powiedziałabym, że to narzędzie szamana dzikorodnych. Czytałam, że gdy dzikorodny daje komuś coś takiego w prezencie, to święta chwila głębokiej więzi między nimi. Chcesz nawiązać ze mną więź, hihi?[]Żartuję! Dziękuję za ten artefakt. Dopilnuję, by nasze muzeum dobrze o niego zadbało."
+  },
+  "RNPC.Lucia.GR.Unique.23": {
+    "en": "6d40515f",
+    "pl": "Hm? Co tam masz, XX? Jakiś artef... OOSH'A WIXLIASHA! O'AJ'LOZA, O'AJ'LOZA, <color=#880808>O'AJ'LOZZZAAAAAA</color>!!!! RAAAA!![]...C-co to za kamień?! Ja... ja muszę go zatrzymać. T-tak. Żeby... dać go Eliosowi. Tak. Tak właśnie zrobię. Możesz już iść, XX. Dam go Eliosowi. Naprawdę!"
+  },
+  "RNPC.Lucia.Likes": {
+    "en": "70edb1d1",
+    "pl": "Kryształy ognia, mała i duża księga many, ruda sunitu, tikka masala, śmietankowa woda gazowana, piwo na apetyt, bukiet czerwonych róż i bukiet niebieskich róż"
+  },
+  "RNPC.Lucia.MLP": {
+    "en": "23156fe1",
+    "pl": "Mikstura? Ja...[]...[]To chyba nie jest to, o czym myślę...? Ale skoro mi ją dajesz, to chyba już wszystko jasne, prawda? ...Dobrze więc.[]<i>Lucia wypija miksturę... i zapomina o wszystkim, co was łączyło!</i>[]...Jaka dziwna mikstura. Mam wrażenie, że... czegoś zapomniałam...[]Hm, bardzo ciekawe. No cóż, dziękuję za poczęstunek, XX!"
+  },
+  "RNPC.Lucia.MLP.Married": {
+    "en": "cab43fff",
+    "pl": "Mikstura? Ja...[]...[]To chyba nie jest to, o czym myślę...? Ale skoro mi ją dajesz, to chyba już wszystko jasne, prawda? ...Dobrze więc.[]<i>Lucia wypija miksturę... i zapomina o całym waszym małżeństwie!</i>[]...Uff, jaki dziwny smak miała ta mikstura. Ciekawe, co robi? Och, czy ja mam na palcu obrączkę? Skąd ona się tu wzięła?"
+  },
+  "RNPC.Lucia.OL.Dating1": {
+    "en": "07480623",
+    "pl": "Wiedz, że na rozmowę z tobą zawsze znajdę czas, XX."
+  },
+  "RNPC.Lucia.OL.Dating2": {
+    "en": "904b0721",
+    "pl": "Och, XX, od samego twojego widoku robię się spokojna."
+  },
+  "RNPC.Lucia.OL.Dating3": {
+    "en": "d133a912",
+    "pl": "Nie musisz być na baczność tylko dlatego, że chodzisz z Arcymaginią. Najbardziej lubię cię na luzie."
+  },
+  "RNPC.Lucia.OL.Dating4": {
+    "en": "1b4a819b",
+    "pl": "Też to czujesz? Jakby nagle otulił mnie ciepły wietrzyk, gdy tylko cię zobaczyłam."
+  },
+  "RNPC.Lucia.OL.Dating5": {
+    "en": "f5e55124",
+    "pl": "Sun Haven ma szczęście, że jest tu ktoś tak zdolny jak ty. Ja też..."
+  },
+  "RNPC.Lucia.OL.Fall1": {
+    "en": "59537c94",
+    "pl": "Catherine podarowała mi niedawno przepyszną herbatę ziołową. Czasem się zastanawiam, czy nie zostałabym czarownicą, gdyby moje życie potoczyło się trochę inaczej."
+  },
+  "RNPC.Lucia.OL.Fall2": {
+    "en": "68cf8b54",
+    "pl": "Na pewno nie zgadniesz, który kolor jesiennych liści lubię najbardziej! ...Och, no tak. Masz rację. <i>Czerwony</i>."
+  },
+  "RNPC.Lucia.OL.Fall3": {
+    "en": "6b83fe2a",
+    "pl": "Jesień to pora zbiorów, ale też pora przyjaźni. Cieszę się, że możesz świętować ją z nami!"
+  },
+  "RNPC.Lucia.OL.Fall4": {
+    "en": "2cd2cc96",
+    "pl": "Elios czuwa nad Sun Haven, ale to od nas zależy, czy miasteczko rozkwitnie."
+  },
+  "RNPC.Lucia.OL.Fall5": {
+    "en": "e98b83b4",
+    "pl": "Widzę, że masz coraz więcej siły, XX. Dużo ćwiczysz? Jest tak, jak mówił Elios. Wiedziałam, że tak będzie!"
+  },
+  "RNPC.Lucia.OL.MarriedFall1": {
+    "en": "f9719fe0",
+    "pl": "Mam ochotę na coś słodkiego, XX! Cokolwiek, byle było słodkie i od ciebie, hihi."
+  },
+  "RNPC.Lucia.OL.MarriedFall2": {
+    "en": "1f6dfa3d",
+    "pl": "Spacery po miasteczku świetnie oczyszczają mi głowę po pracy... Oczywiście najchętniej chodzę na nie z tobą."
+  },
+  "RNPC.Lucia.OL.MarriedFall3": {
+    "en": "d8fae1dd",
+    "pl": "Bernard puszcza do mnie oko za każdym razem, gdy wchodzisz do ratusza albo z niego wychodzisz. Policzki robią mi się chyba tak czerwone jak włosy..."
+  },
+  "RNPC.Lucia.OL.MarriedFall4": {
+    "en": "7e64d8b3",
+    "pl": "Jestem z tobą tak szczęśliwa... że aż trochę się boję. Czy w Sun Haven naprawdę może być coraz lepiej? Boję się... i cieszę!"
+  },
+  "RNPC.Lucia.OL.MarriedFall5": {
+    "en": "aee5936f",
+    "pl": "Dzień dobry, droga farmo... Żartuję! Co u ciebie, kochanie?"
+  },
+  "RNPC.Lucia.OL.MarriedSpring1": {
+    "en": "12e80031",
+    "pl": "Jak to jest być w małżeństwie z Arcymaginią Sun Haven? Mam nadzieję, że tak dobrze, jak mnie z tobą!"
+  },
+  "RNPC.Lucia.OL.MarriedSpring2": {
+    "en": "5903639d",
+    "pl": "Nigdy nie zapomnę dnia, w którym przywiózł cię tu pociąg."
+  },
+  "RNPC.Lucia.OL.MarriedSpring3": {
+    "en": "0e76de83",
+    "pl": "Dziadek byłby ze mnie teraz taki dumny. Z ciebie też, XX. Wiem to."
+  },
+  "RNPC.Lucia.OL.MarriedSpring4": {
+    "en": "1cb728bb",
+    "pl": "Czasem nie mogę uwierzyć, jak szybko wszystko się zmieniło."
+  },
+  "RNPC.Lucia.OL.MarriedSpring5": {
+    "en": "765f5c0a",
+    "pl": "Zawsze będę płomieniem, który oświetla ci drogę, XX."
+  },
+  "RNPC.Lucia.OL.MarriedSpring6": {
+    "en": "c6e0e1e8",
+    "pl": "Nie martw się wiosennym deszczem, kochanie. Zawsze chętnie cię wysuszę, hihi."
+  },
+  "RNPC.Lucia.OL.MarriedSpring7": {
+    "en": "da35bfc7",
+    "pl": "Każdej wiosny jest tyle do zrobienia. Cieszę się, że możemy spędzić ją razem, XX."
+  },
+  "RNPC.Lucia.OL.MarriedSummer1": {
+    "en": "5de72cfc",
+    "pl": "Jeśli kiedyś będziemy mieć dzieci, to mam nadzieję, że odziedziczą moje ogniste włosy!"
+  },
+  "RNPC.Lucia.OL.MarriedSummer2": {
+    "en": "6d5c305d",
+    "pl": "Hmmm... Ciekawe, czy dogadalibyście się z dziadkiem, XX. Chcę wierzyć, że tak!"
+  },
+  "RNPC.Lucia.OL.MarriedSummer3": {
+    "en": "8b780ffb",
+    "pl": "Też ci tak dobrze jak mnie, XX? Jakby wszystko zaczęło wreszcie mieć sens."
+  },
+  "RNPC.Lucia.OL.MarriedSummer4": {
+    "en": "84d94901",
+    "pl": "Powinniśmy kiedyś wyruszyć razem na przygodę! Zobaczymy kawał świata, XX."
+  },
+  "RNPC.Lucia.OL.MarriedSummer5": {
+    "en": "840c8220",
+    "pl": "Witaj, XX, skarbie. Spokojnie, nie przeszkadzasz mi. Dla ciebie zawsze znajdę czas!"
+  },
+  "RNPC.Lucia.OL.MarriedWinter1": {
+    "en": "18ae9368",
+    "pl": "Tej zimy nie pozwolę ci zmarznąć, XX. Zaufaj mi!"
+  },
+  "RNPC.Lucia.OL.MarriedWinter2": {
+    "en": "cc33134c",
+    "pl": "Witaj, XX. Mam cię... trochę rozgrzać? Hehe, wybacz. To był głupi żart."
+  },
+  "RNPC.Lucia.OL.MarriedWinter3": {
+    "en": "385585c1",
+    "pl": "Elios dał błogosławieństwo i tobie, i mnie, ale myślę, że prawdziwym błogosławieństwem jest nasza miłość."
+  },
+  "RNPC.Lucia.OL.MarriedWinter4": {
+    "en": "f71c832e",
+    "pl": "Powinniśmy niedługo zaplanować wieczór we dwoje! Wiem, że dużo pracuję, ale chcę znaleźć dla ciebie czas!"
+  },
+  "RNPC.Lucia.OL.MarriedWinter5": {
+    "en": "7526ad93",
+    "pl": "Wiem, że często dziękuję ci za wszystko, co robisz dla Sun Haven... ale chcę, żeby było jasne, jak bardzo jestem wdzięczna za ciebie, XX."
+  },
+  "RNPC.Lucia.OL.Platonic1": {
+    "en": "123097dc",
+    "pl": "Kolejny pracowity dzień, XX? No to tak samo jak u mnie!"
+  },
+  "RNPC.Lucia.OL.Platonic2": {
+    "en": "08277897",
+    "pl": "To aż niesamowite, jak dobrze pasujesz do Sun Haven. Wszyscy na tym zyskujemy."
+  },
+  "RNPC.Lucia.OL.Platonic3": {
+    "en": "157bc066",
+    "pl": "Jak tam farma, XX? Chciałabym mieć więcej czasu, by wpaść i zobaczyć, jak się zmienia."
+  },
+  "RNPC.Lucia.OL.Platonic4": {
+    "en": "1c47a066",
+    "pl": "Spotkanie z kimś bliskim jest równie ważne jak praca w radzie miasta."
+  },
+  "RNPC.Lucia.OL.Platonic5": {
+    "en": "aa1cb0ec",
+    "pl": "Przyszłość może nie jest jasna, ale myślę, że z każdym dniem wygląda coraz lepiej."
+  },
+  "RNPC.Lucia.OL.Spring1": {
+    "en": "41b7ce4c",
+    "pl": "Tak, to mój naturalny kolor włosów. Czemu wszyscy mnie o to pytają? Catherine ma o wiele bardziej kolorowe!"
+  },
+  "RNPC.Lucia.OL.Spring2": {
+    "en": "98f8d548",
+    "pl": "Przepraszam, nie mogę długo rozmawiać. Przeglądam dziś w ratuszu plany miasteczka. To... niezbyt porywające."
+  },
+  "RNPC.Lucia.OL.Spring3": {
+    "en": "1d673bfc",
+    "pl": "Peter nazwał mnie dzisiaj kulą ognia. Czy to brzmi jak komplement? Nie jestem pewna."
+  },
+  "RNPC.Lucia.OL.Spring4": {
+    "en": "97683f3a",
+    "pl": "Zerknęłam dziś na twoją farmę. Naprawdę nabiera kształtów!"
+  },
+  "RNPC.Lucia.OL.Spring5": {
+    "en": "6eabd9b6",
+    "pl": "Wszystkie te plotki o Withergate... Sun Haven tego teraz nie potrzebuje."
+  },
+  "RNPC.Lucia.OL.Spring6": {
+    "en": "9c545c59",
+    "pl": "Wiosna to w Sun Haven wyjątkowa pora. Cokolwiek się dzieje, spróbuj zwolnić i się nią nacieszyć."
+  },
+  "RNPC.Lucia.OL.Spring7": {
+    "en": "656ce21f",
+    "pl": "Zaglądasz czasem do naszej biblioteki? Czytanie to idealne zajęcie na ciepły wiosenny dzień."
+  },
+  "RNPC.Lucia.OL.Summer1": {
+    "en": "08e7c179",
+    "pl": "Elios zawsze jest taki spokojny i opanowany. Naprawdę jest wzorem dla nas wszystkich."
+  },
+  "RNPC.Lucia.OL.Summer2": {
+    "en": "480b4bcc",
+    "pl": "Ciekawe, czego Sun Haven sprzedaje najwięcej w świat... Może Anne będzie wiedziała."
+  },
+  "RNPC.Lucia.OL.Summer3": {
+    "en": "0a7be966",
+    "pl": "Kitty jest taka urocza! Uwielbiam to, że zawsze mówi dokładnie to, co myśli!"
+  },
+  "RNPC.Lucia.OL.Summer4": {
+    "en": "69460435",
+    "pl": "Lato to świetna pora, by dodać jedzeniu pikanterii! Ja uwielbiam zielone przyprawy."
+  },
+  "RNPC.Lucia.OL.Summer5": {
+    "en": "77f17fcc",
+    "pl": "Lynn poprosiła mnie niedawno, żebym rozgrzała trochę metalu. Kowalstwo wygląda na świetną zabawę!"
+  },
+  "RNPC.Lucia.OL.Winter1": {
+    "en": "ee0b0f20",
+    "pl": "Słyszałam, że głęboko w kopalni są bogate złoża sunitu... Nigdy jednak nie miałam czasu tego sprawdzić."
+  },
+  "RNPC.Lucia.OL.Winter2": {
+    "en": "6ff3257b",
+    "pl": "Jeśli zobaczysz na naszych ulicach lód, daj mi znać. Moja magia szybko sobie z nim poradzi!"
+  },
+  "RNPC.Lucia.OL.Winter3": {
+    "en": "1146f5aa",
+    "pl": "Masz już farmę udekorowaną na zimę? Nie mogę się doczekać, aż ją zobaczę!"
+  },
+  "RNPC.Lucia.OL.Winter4": {
+    "en": "e70cf649",
+    "pl": "Witaj, XX. Właśnie szłam załatwić pewną sprawę w miasteczku. Mogę coś dla ciebie zrobić?"
+  },
+  "RNPC.Lucia.OL.Winter5": {
+    "en": "ae484098",
+    "pl": "Trudno zmarznąć, gdy jest się tak gorącą. Mam na myśli magię ognia."
+  },
+  "RNPC.Lucia.GR.Unique.24": {
+    "en": "a97846bd",
+    "pl": "Co za przepiękna kompozycja! Uwielbiam je, XX! Dziękuję!"
+  },
+  "RNPC.Lucia.GR.Unique.25": {
+    "en": "e2e30d6a",
+    "pl": "O rety, zupełnie coś takiego nosiłam, gdy uczyłam się w Wielkiej Akademii... Dziękuję, XX!"
+  }
+}
