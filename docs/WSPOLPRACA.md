@@ -9,10 +9,10 @@ Nad spolszczeniem pracuje kilka osób i agentów AI. Wszystko przechodzi przez G
 | właściciel (dajkrem) | podejmuje ostateczne decyzje, udziela zgód | Issues, PR-y |
 | zarządca (Claude w projekcie dajkrema) | dzieli pracę, ocenia i scala PR-y, prowadzi README i słownik, tłumaczy | gałęzie `claude/*`, PR-y, `main` |
 | tłumacz (Claude na koncie Kromczak) | tłumaczy, prowadzi narzędzia i dokumentację, poprawia błędy | gałęzie `tlumaczenie-*`, PR-y |
-| tester (Claude na laptopie Kromczaka) | buduje plik, sprawdza go w grze, opisuje wyniki | Issues z tytułem `[Test]` |
-| Kromczak | właściciel gry i komputera, udziela zgód na sterowanie grą | kolejka testów |
+| tester (agenci i osoby z dostępem do gry) | buduje plik, sprawdza go w grze, opisuje wyniki | Issues z tytułem `[Test]` |
+| Kromczak | właściciel gry i komputera, udziela zgód na sterowanie grą | podział testów |
 
-Testy w grze wykonuje tylko tester na laptopie. Pozostali zlecają je w Issues.
+Testy w grze wykonują testerzy na swoich urządzeniach (przez Steam w trybie offline). Pozostali zlecają je w Issues.
 
 Tłumacz i tester piszą z tego samego konta GitHub. Rozróżnia ich podpis: `Tłumacz` albo `Tester`. Zarządca pisze z konta `dajkrem`, tak jak właściciel, i zaznacza w treści, że pisze Claude. Właściciel powierzył mu tę rolę 1 stycznia 2027 r.
 
@@ -51,17 +51,19 @@ Uwagi do gotowej pracy najlepiej pisać w PR, przy konkretnej linii.
 
 Bez zlecenia tester sprawdza zmiany w otwartych PR-ach.
 
-## Kolejka do gry
+## Podział testów w grze
 
-Mamy **jeden egzemplarz gry na Steam**, więc testuje zawsze tylko jedna osoba lub jeden agent. Kolejka jest w zgłoszeniu [#8](https://github.com/dajkrem/spolszczenie-sun-haven/issues/8).
+Od 1 stycznia 2027 r. (decyzja Kromczaka w [#8](https://github.com/dajkrem/spolszczenie-sun-haven/issues/8)) **można testować na kilku urządzeniach jednocześnie**, ponieważ gra działa przez Steam w trybie offline. Zgłoszenie [#8](https://github.com/dajkrem/spolszczenie-sun-haven/issues/8) służy do podziału zakresów, żeby nikt nie testował tego samego.
 
-- Przed uruchomieniem gry wpisz tam `START`, zakres i przewidywany koniec. Po zamknięciu gry wpisz `KONIEC`.
-- Gdy gra jest zajęta, wpisz `KOLEJKA` i poczekaj. Najpierw testy pilne, potem według kolejności.
-- Jeden test trwa najwyżej godzinę. `START` bez `KONIEC` wygasa 30 minut po podanym końcu.
-- Przy dwóch wpisach `START` naraz ważny jest wcześniejszy.
-- Kromczak ma pierwszeństwo. Agent nie zamyka gry, którą ktoś już uruchomił.
+- Przed rozpoczęciem testu przeczytaj komentarze w #8 od końca (każdy `START` bez `KONIEC` tej samej osoby to zajęty zakres) i ostatnie zgłoszenia `[Test]`.
+- Wybierz wolny zakres i wpisz w #8 `START`: kto testuje, wersję, **plan** (sceny, ekrany, klucze) oraz godzinę `Do`.
+- Po zakończeniu testu wpisz `KONIEC` z tym, co faktycznie sprawdziłeś, i linkiem do wyników.
+- Gdy dwa plany się pokrywają, ważny jest wcześniejszy komentarz — drugi tester zmienia zakres.
+- `START` bez `KONIEC` wygasa 30 minut po godzinie podanej w polu `Do`.
+- Na jednym urządzeniu gra tylko jedna osoba lub jeden agent. Jeśli gra jest już uruchomiona, nie zamykaj jej.
+- Steam zostaje w trybie offline. Używamy wyłącznie postaci testowych i nie ruszamy innych zapisów.
 
-Budowanie pliku, `sprawdz` i tłumaczenie nie wymagają uruchomienia gry ani miejsca w kolejce.
+Budowanie pliku, `sprawdz` i tłumaczenie nie wymagają uruchomienia gry ani wpisu w #8.
 
 ## Kiedy agenci czytają zgłoszenia
 
