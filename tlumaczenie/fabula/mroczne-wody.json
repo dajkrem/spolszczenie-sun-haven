@@ -1,0 +1,1922 @@
+{
+  "DarkWaters01.D01": {
+    "en": "b77c93a6",
+    "pl": "Witaj, pływaku. Udało się. Nic cię nie pożarło, pływaku. To dobrze."
+  },
+  "DarkWaters01.D02": {
+    "en": "d85e3309",
+    "pl": "<color=#3969ff>Boss</color> chce cię widzieć, pływaku. Idź się przywitać. Nie każ mu czekać, pływaku. To zły pomysł. Bardzo zły pomysł, pływaku."
+  },
+  "DarkWaters01.D03": {
+    "en": "b5eca76a",
+    "pl": "Tam, w górę, pływaku. Przez ten tunel. Widzisz?[]Boss... widzi to, co my, pływaku. Szlamy pokazują nam wszystko..."
+  },
+  "DarkWaters01.D06": {
+    "en": "c98c322c",
+    "pl": "Hej! Widzę, że miasto już znalezione."
+  },
+  "DarkWaters01.D07": {
+    "en": "fe94ee8a",
+    "pl": "Dzięki, że mnie nie wydajesz tym kapeluszowym świrom.[]Ech, no, nie powinienem ich tak nazywać. To były porządne ryby, zanim założyły te głupie kapelusze."
+  },
+  "DarkWaters01.D08": {
+    "en": "57550919",
+    "pl": "Heeej, no dzięki! Przez to twoje gadanie przed tymi kapeluszowymi świrami jestem CAŁKIEM SPALONY.[]Ech, no, nie powinienem ich tak nazywać. To były porządne ryby, zanim założyły te głupie kapelusze."
+  },
+  "DarkWaters01.D09": {
+    "en": "af812001",
+    "pl": "No i? Jak ci się tu na razie podoba? Nie wydaje ci się, że coś tu jest trochę \"nie tak\"?"
+  },
+  "DarkWaters01.D10": {
+    "en": "342f94e4",
+    "pl": "Słuchaj, w zasadzie cię nie znam, ale umiem się przyznać, kiedy potrzebuję pomocy. A teraz potrzebuję. Jeśli odwagi masz tyle co siły, to chyba warto, żeby <color=#3969ff>Boss Jabbu</color> cię poznał. To nasz przywódca![]Tylko... nie ufaj niczemu, co ci tu ktokolwiek powie, dobra? Jak wielu innych w okolicy Boss Jabbu dziwnie się zachowuje, odkąd założył jeden z tych dziwacznych szlamowych kapeluszy. Ale najlepiej przekonaj się o tym na własne oczy![]Aha, a na imię mam Karish."
+  },
+  "DarkWaters01.D11": {
+    "en": "6f55a310",
+    "pl": "XX? Dobre imię. Ty ruszaj do <color=#3969ff>siedziby Bossa Jabbu</color>, a ja mam tymczasem coś do załatwienia. Zrobimy sobie randewuj, gdy oboje skończymy swoje misje!"
+  },
+  "DarkWaters01.O02": {
+    "en": "2a6daf3f",
+    "pl": "Gdzie jest wasz przywódca? Skąd wie, że tu jestem?"
+  },
+  "DarkWaters01.O04": {
+    "en": "0784c646",
+    "pl": "O, tak, widzę ten..."
+  },
+  "DarkWaters01.O05A": {
+    "en": "3054e541",
+    "pl": "O RANY, ZNIKNĘLI!"
+  },
+  "DarkWaters01.O05B": {
+    "en": "629173d7",
+    "pl": "H-hej, gdzie się podzialiście?!"
+  },
+  "DarkWaters01.O09A": {
+    "en": "0bcaae29",
+    "pl": "Przyznaję, coś tu jest nie w porządku."
+  },
+  "DarkWaters01.O09B": {
+    "en": "d5dec1c1",
+    "pl": "Mam od tego miejsca ciarki..."
+  },
+  "DarkWaters01.O10A": {
+    "en": "aa8b229a",
+    "pl": "Dzięki za ostrzeżenie, Karish. Jestem XX."
+  },
+  "DarkWaters01.O10B": {
+    "en": "d6445915",
+    "pl": "Skąd mam wiedzieć, że to twoje imię, skoro mówisz, żeby nikomu... Ech, nieważne. Jestem XX."
+  },
+  "DarkWaters01.O11B": {
+    "en": "5bb674d0",
+    "pl": "Yy, chyba \"rendez-vous\"..."
+  },
+  "DarkWaters02.D01": {
+    "en": "91fe111e",
+    "pl": "<i>...Yyy, no cóż. Niezręcznie.</i>[]<i>...Strzelasz w ciemno, że ten wielki rybolud to tak zwany \"Lord Jabbu\". Może spróbuj się do niego odezwać?</i>"
+  },
+  "DarkWaters02.D02": {
+    "en": "8b7d2756",
+    "pl": "CRIX'LIX VU'SHIA L'XQXRRRX![]...<i>Ekhem</i>. Wybacz, byłem... pogrążony w myślach. To ty jesteś tym głupim lądowcem, którego znaleźli moi niewolnicy, tak?"
+  },
+  "DarkWaters02.D02A": {
+    "en": "2a8da1e5",
+    "pl": "Z Sun Haven, powiadasz?"
+  },
+  "DarkWaters02.D02B": {
+    "en": "ecda38ed",
+    "pl": "Nic tu nie \"słychać\", tu się ciężko pracuje. Ktoś ty?"
+  },
+  "DarkWaters02.D02C": {
+    "en": "a1a52478",
+    "pl": "Wątpię, by ktoś, kto na tej głębokości nie umie nawet oddychać, przyszedł tu cokolwiek podbijać. Może powiesz mi, po co naprawdę tu jesteś?"
+  },
+  "DarkWaters02.D02D": {
+    "en": "ecd00ead",
+    "pl": "To podwodne miasto, zobaczysz tu mnóstwo \"ryboludzi\". Ktoś ty?"
+  },
+  "DarkWaters02.D03": {
+    "en": "f189f2fc",
+    "pl": "Mówiłem \"niewolnicy\"? Miałem na myśli <i>\"kumple\"</i>. Ach, ale dość o tym. <i>Ktoś ty</i>?"
+  },
+  "DarkWaters02.D04A": {
+    "en": "bdcaf17c",
+    "pl": "<i>Anioł</i>, co? Czyżbyście, skrzydlaci głupcy, wciąż się boczyli o to, co wam odebrano? A może, pobożne gołąbki, nie pamiętacie już <i>prawdziwych</i> panów Wieczności? Jak do nas trafiasz?"
+  },
+  "DarkWaters02.D04B": {
+    "en": "1eed19c9",
+    "pl": "A jak do nas trafiasz?"
+  },
+  "DarkWaters02.D04C": {
+    "en": "a7297c64",
+    "pl": "<i>Demon</i>, co? Zapytałbym, czy wracasz na łono tych, do których należysz, ale twoja żałosna rasa na pewno zbyt się rozgościła na tej nędznej planecie. Jak do nas trafiasz?"
+  },
+  "DarkWaters02.D04D": {
+    "en": "59dfadf8",
+    "pl": "<i>Żywiołak</i>, co? W najmroczniejszych snach nie śniłem, że przyjdzie mi gościć dziecię Wieczności. Ale na pewno brak ci rozumu, by pojąć moje obrzydzenie. Mów szybko: jak do nas trafiasz?"
+  },
+  "DarkWaters02.D05A": {
+    "en": "d9ec0e71",
+    "pl": "Oczywiście. A więc lądowcy odkryli już wir. Co za utrapienie. Zbyt wielu was na tym świecie."
+  },
+  "DarkWaters02.D05B": {
+    "en": "0735451f",
+    "pl": "A to zabawne. Najwyraźniej trafiasz tu przez wir, a to znaczy, że lądowcy już go odkryli. Co za utrapienie. Zbyt wielu lądowców na tym świecie."
+  },
+  "DarkWaters02.D06": {
+    "en": "e9e40108",
+    "pl": "Ugh! Możecie być CICHO?[]Próbuję tu zrobić coś ważnego!"
+  },
+  "DarkWaters02.D07": {
+    "en": "24315281",
+    "pl": "Jabbu, powiedz, proszę, temu ohydnemu pomiotowi z twojego rodu, żeby się zachowywał."
+  },
+  "DarkWaters02.D08": {
+    "en": "417aae09",
+    "pl": "SALLY... KOCHANIE... PROSZĘ... <b>SŁUCHAJ SIĘ</b>."
+  },
+  "DarkWaters02.D09": {
+    "en": "19834929",
+    "pl": "Jak chcesz, wujku Jabbu. Ale i tak wolałam cię, <i>zanim</i>  założyłeś ten dziwny szlamowy kapelusz. Siedzimy tu, odkąd rodzice mnie podrzucili, a to już TYDZIEŃ! Kiedy pójdziemy szukać muszli, jak rok temu? Aha, i jeszcze..."
+  },
+  "DarkWaters02.D10": {
+    "en": "500a141a",
+    "pl": "Chyba wystarczy już tej niebywale irytującej paplaniny. Na bezsensowne jedzenie muszli przyjdzie jeszcze czas. Do tej pory dzieci mają siedzieć <i>cicho</i>. Prawda, Jabbu?"
+  },
+  "DarkWaters02.D11": {
+    "en": "84d9c17a",
+    "pl": "...CICHO. TAK. PRAWDA."
+  },
+  "DarkWaters02.D12": {
+    "en": "980a5bab",
+    "pl": "...Jak chcesz."
+  },
+  "DarkWaters02.D13": {
+    "en": "199c2eab",
+    "pl": "To chyba było bezcenne spotkanie, nie sądzicie? Czeka nas jednak mnóstwo pracy, więc musimy cię pożegnać, obrzydliwy lądowcze.[]Przekaż, proszę, brudnym mieszkańcom twojej żałosnej wioseczki, że wszystko jest w porządku. Panujemy nad anomalią z wirem."
+  },
+  "DarkWaters02.D14": {
+    "en": "ca6e91c1",
+    "pl": "<i>Dziwny mężczyzna macha dłonią w wodzie, jakby wydawał milczący rozkaz...</i>"
+  },
+  "DarkWaters02.D15": {
+    "en": "1c4d7815",
+    "pl": "Straże, wyprowadźcie z pałacu naszego paskudnego gościa. Przed nim długa droga do domu."
+  },
+  "DarkWaters02.D16": {
+    "en": "028245a5",
+    "pl": "Aha, i niech <i>ktoś</i>  zarygluje drzwi. Męczy mnie to ciągłe przeszkadzanie!"
+  },
+  "DarkWaters02.D17": {
+    "en": "b21a60ba",
+    "pl": "No i... Było dziwnie czy <i>bardzo dziwnie</i>, XX?"
+  },
+  "DarkWaters02.D18": {
+    "en": "0637b2f3",
+    "pl": "No widzisz! Wiedziałem, że dostrzeżesz prawdę.[]Posłuchaj, XX, myślę, że właśnie teraz ważą się losy Głębin Brinestone. Ktoś knuje tu nikczemny spisek, a ja go udaremnię. Pomożesz mi?"
+  },
+  "DarkWaters02.D18A": {
+    "en": "0b4546c3",
+    "pl": "Jasne, że ci pomogę."
+  },
+  "DarkWaters02.D18B": {
+    "en": "4b42cbb7",
+    "pl": "Jesteś PEWIEN, że jest aż tak źle?"
+  },
+  "DarkWaters02.D19A": {
+    "en": "6d218cbe",
+    "pl": "Tak! Wiedziałem, że się zgodzisz! Połączymy siły, rozgromimy złoczyńców i uratujemy wszystkich! Ty i ja![]...Ale pogadajmy gdzieś na osobności. Strażnicy <i>tak jakby</i>  mnie ścigają. Nie możemy wrócić do mnie do domu, ale mam tajną kryjówkę, gdzie mogę się zaszyć i planować następne ruchy. Spotkajmy się tam, a wyjaśnię ci wszystko, co wiem."
+  },
+  "DarkWaters02.D19B": {
+    "en": "db596597",
+    "pl": "Czyli masz wątpliwości. Dobrze! Świat POTRZEBUJE takich, którzy wątpią! Spokojnie, wyjaśnię ci wszystko, co trzeba wiedzieć![]...Ale pogadajmy gdzieś na osobności. Strażnicy <i>tak jakby</i>  mnie ścigają. Nie możemy wrócić do mnie do domu, ale mam tajną kryjówkę, gdzie mogę się zaszyć i planować następne ruchy. Spotkajmy się tam, a wyjaśnię ci wszystko, co wiem."
+  },
+  "DarkWaters02.D20": {
+    "en": "9313db89",
+    "pl": "Idź na <color=#3969ff>południe</color>, z powrotem na rynek, ten z pomnikiem olbrzymiego rekina, dobra? Potem dalej na <color=#3969ff>południe</color>, przez szklany tunel. Stamtąd już prosto na <color=#3969ff>zachód</color>![]Trafisz do rozpadliny, w której jest moja tajna jaskinia. Spotkajmy się tam, a wyjaśnię ci wszystko, co jest do wyjaśnienia, zgoda? Będę czekać!"
+  },
+  "DarkWaters02.O01A": {
+    "en": "6664d682",
+    "pl": "Witajcie. Przybywam z Sun Haven."
+  },
+  "DarkWaters02.O01B": {
+    "en": "72c2e90c",
+    "pl": "Cześć wam. Co słychać?"
+  },
+  "DarkWaters02.O01C": {
+    "en": "24e51197",
+    "pl": "Przybywam podbić wasze miasto!"
+  },
+  "DarkWaters02.O01D": {
+    "en": "41d19d47",
+    "pl": "Widzę ryboludzi."
+  },
+  "DarkWaters02.O02": {
+    "en": "d9c1807e",
+    "pl": "\"Niewolnicy\"?"
+  },
+  "DarkWaters02.O03B": {
+    "en": "e1638fb5",
+    "pl": "Prowadzę... farmę."
+  },
+  "DarkWaters02.O04A": {
+    "en": "2a4a0830",
+    "pl": "Przez wir, na główkę."
+  },
+  "DarkWaters02.O04B": {
+    "en": "3d5e2792",
+    "pl": "Skokiem na brzuch, największym na świecie."
+  },
+  "DarkWaters02.O17A": {
+    "en": "339ea4ec",
+    "pl": "Dobra, przyznaję. To wszystko było dość dziwne."
+  },
+  "DarkWaters02.O17B": {
+    "en": "8f2962ce",
+    "pl": "No... Widuję dziwniejsze rzeczy. Ale i tak było całkiem dziwnie."
+  },
+  "DarkWaters02.O19": {
+    "en": "5286aee7",
+    "pl": "To gdzie znajdę tę kryjówkę?"
+  },
+  "DarkWaters03.D01": {
+    "en": "f85730e0",
+    "pl": "<i>To chyba miejsce, które opisał Karish... Rozglądasz się wśród skał i koralowców i dostrzegasz wejście do ukrytej jaskini! To musi być tutaj.</i>"
+  },
+  "DarkWaters03.D02": {
+    "en": "ea2f2168",
+    "pl": "XX! Łatwo było tu trafić, co? Nikt cię nie śledził? To NA PEWNO ty, XX? To nie żadna sztuczka?"
+  },
+  "DarkWaters03.D03": {
+    "en": "435f4563",
+    "pl": "Argh! Muszę ci zadać pytanie, na które <i>naprawdę</i>  umie odpowiedzieć tylko XX!"
+  },
+  "DarkWaters03.D04": {
+    "en": "8b0aabbf",
+    "pl": "Dobra, XX, o ile TAK się naprawdę nazywasz...[]...Jaki jest mój ulubiony kolor?"
+  },
+  "DarkWaters03.D05A": {
+    "en": "2324d4ce",
+    "pl": "Nie, kolor mojej rekiniej skóry! Jak go nazwać? Błękit nieba? Lazur? Wszystko jedno! To mój ulubiony, a twoja odpowiedź jest zła![]Ktoś z \"nich\" pewnie czytałby mi w myślach albo usmażył mnie jakimś dziwacznym cieplnym spojrzeniem czy coś.[]Dobra, oględziny zaliczone. Pogadajmy o planach, XX!"
+  },
+  "DarkWaters03.D05B": {
+    "en": "b820a069",
+    "pl": "No właśnie! Widzisz, ktoś z \"nich\" pewnie czytałby mi w myślach albo usmażył mnie jakimś dziwacznym cieplnym spojrzeniem czy coś.[]Dobra, oględziny zaliczone. Pogadajmy o planach, XX!"
+  },
+  "DarkWaters03.D06": {
+    "en": "236f9bc4",
+    "pl": "Jest tak, jak mówiłem. W Głębinach Brinestone dzieje się coś mrocznego. Odkąd Boss Jabbu ma nowego doradcę i wszyscy zaczęli nosić <color=#3969ff>szlamowe kapelusze</color>."
+  },
+  "DarkWaters03.D07": {
+    "en": "8d6683bf",
+    "pl": "Pojawiły się mniej więcej wtedy, co doradca Bossa Jabbu. Zaczęli je sprzedawać miejscowi kupcy i szybko stały się modne. A potem sprzedawcy zrobili się naprawdę nachalni...[]Próbowali nawet MNIE wcisnąć taki kapelusz, ale nie dałem się nabrać! Próbowałem ostrzec wszystkich innych, ale... No, nie do końca mi uwierzyli."
+  },
+  "DarkWaters03.D08": {
+    "en": "9579a557",
+    "pl": "Hehe, ja, yyy, no cóż. Może i mam zły nawyk... przepowiadania nieszczęść, których nie ma."
+  },
+  "DarkWaters03.D09": {
+    "en": "86e3cb87",
+    "pl": "Był na przykład taki jeden raz..."
+  },
+  "DarkWaters03.D10": {
+    "en": "6ccba4d5",
+    "pl": "Ludzie, ludzie!"
+  },
+  "DarkWaters03.D11": {
+    "en": "c9bb610e",
+    "pl": "OLBRZYMI lewiatan płynie prosto na miasto!"
+  },
+  "DarkWaters03.D12": {
+    "en": "cfacf636",
+    "pl": "Bez obaw, stawię mu czoła w walce i..."
+  },
+  "DarkWaters03.D13": {
+    "en": "401a5dfb",
+    "pl": "LEWIATAN?!"
+  },
+  "DarkWaters03.D14": {
+    "en": "7142730e",
+    "pl": "Każda ryba za siebie! W nogi!!!"
+  },
+  "DarkWaters03.D15": {
+    "en": "0ef874f0",
+    "pl": "S-słuchajcie..."
+  },
+  "DarkWaters03.D16": {
+    "en": "f498128e",
+    "pl": "Okazało się, że to była... po prostu bardzo duża skała.[]Hehe..."
+  },
+  "DarkWaters03.D17": {
+    "en": "01451ce4",
+    "pl": "Niestety nie! Kiedy naprawdę stało się nieszczęście, nikt nie chciał mi uwierzyć! Wierz mi, <i>próbowałem</i>. Nie przestałem nawet wtedy, gdy strażnicy zaczęli mi grozić! Ale wszyscy w mieście szanują Bossa Jabbu, w końcu to szef. Naprawdę trudno było podważyć jego słowo.[]W końcu Boss Jabbu, a właściwie ten jego \"doradca\", kazał mnie aresztować. Od tej pory się ukrywam... Unikam schwytania, próbując przy tym rozgryźć, co się dzieje i jak mogę wszystkich uratować!"
+  },
+  "DarkWaters03.D18": {
+    "en": "dd166946",
+    "pl": "Tak! Bo tak właśnie robi BOHATER!"
+  },
+  "DarkWaters03.D19": {
+    "en": "329c181e",
+    "pl": "Ale trudno być bohaterem, kiedy szuka cię tylu ludzi w mieście! Dobrze więc, że trafił mi się ktoś tak zdolny jak ty."
+  },
+  "DarkWaters03.D20": {
+    "en": "363b69ae",
+    "pl": "No tak. Wir.[]...Nie wiem! Ale wiem jedno: tuż przed tym, jak pojawił się mackogębny <i>(tak nazywam doradcę Bossa Jabbu!)</i>, na skraju miasta zbudowano <color=#3969ff>dziwną fabrykę</color>. Nigdy nie widzę, żeby ktoś tam wchodził albo wychodził, ale pracuje całymi dniami, codziennie.[]I bucha z niej jakaś dziwna CIEMNOŚĆ!"
+  },
+  "DarkWaters03.D21": {
+    "en": "c6a700cb",
+    "pl": "No właśnie. Nie wiem, co oni tam robią, ale nic dobrego. Potem mackogębny zaczyna doradzać Bossowi, potem kapelusze... i wir. Resztę chyba już znasz.[]Mackogębny nie wyglądał jednak na zadowolonego z tego wiru. Chyba nie wiedział, skąd się wziął ani co go wywołało. A potem zakazał wszystkim się do niego zbliżać. Stąd wiedziałem, że warto go sprawdzić."
+  },
+  "DarkWaters03.D22": {
+    "en": "0db3ad3f",
+    "pl": "<i>Opowiadasz Karishowi, jak w dniu twojego przyjazdu do Sun Haven pociąg spowiła chmura ciemności. Gdy relacjonujesz wydarzenia, które sprowadziły groźną ciemność na granicę Sun Haven, oczy robią mu się coraz większe.</i>"
+  },
+  "DarkWaters03.D23": {
+    "en": "438aaa2d",
+    "pl": "Niemożliwe! Ale ciekawe!! Teraz to już muszę wiedzieć więcej, XX! Ale potrzebuję twojej pomocy. Jesteś ze mną, prawda? Dobrze![]Są w mieście jeszcze inni, którzy nie założyli szlamowych kapeluszy. Musisz pójść ich za mnie wypytać, żebyśmy mogli dotrzeć do sedna tej zagadki."
+  },
+  "DarkWaters03.D24": {
+    "en": "5a8230e5",
+    "pl": "Jasne, XX? Wysyłam cię na misję zwiadowczą!"
+  },
+  "DarkWaters03.D25": {
+    "en": "9ba327df",
+    "pl": "SUPER, XX!"
+  },
+  "DarkWaters03.D26": {
+    "en": "d1612485",
+    "pl": "UWIELBIAM TWOJĄ PEWNOŚĆ SIEBIE! Na pewno niedługo będziemy walczyć z jakimś potworem, ale na razie potrzebujemy informacji!"
+  },
+  "DarkWaters03.D27": {
+    "en": "ba97c7d0",
+    "pl": "Dobra, oto lista osób, z którymi trzeba pogadać. Idź i dowiedz się, co wiedzą, dobrze?[]Na początek <color=#3969ff>karczmarz</color> z <color=#3969ff>karczmy na rynku</color>!"
+  },
+  "DarkWaters03.O04A": {
+    "en": "f9739450",
+    "pl": "C-czy to... żółty?"
+  },
+  "DarkWaters03.O04B": {
+    "en": "b177c9cb",
+    "pl": "Karish, nie mam pojęcia, jaki jest twój ulubiony kolor."
+  },
+  "DarkWaters03.O05": {
+    "en": "4e8cd9a1",
+    "pl": "To co się dzieje?"
+  },
+  "DarkWaters03.O06": {
+    "en": "9f45b440",
+    "pl": "O co w ogóle chodzi z tymi dziwacznymi kapeluszami?"
+  },
+  "DarkWaters03.O16": {
+    "en": "294ef80b",
+    "pl": "Czyli nikt ci tak naprawdę nie ufa, co?"
+  },
+  "DarkWaters03.O17": {
+    "en": "742dd717",
+    "pl": "Uratować wszystkich?"
+  },
+  "DarkWaters03.O19": {
+    "en": "805ab2de",
+    "pl": "A co z tym wszystkim ma wspólnego wir?"
+  },
+  "DarkWaters03.O20": {
+    "en": "3745474a",
+    "pl": "Ciemność, powiadasz?"
+  },
+  "DarkWaters03.O21": {
+    "en": "0a1139d4",
+    "pl": "No, właściwie to..."
+  },
+  "DarkWaters03.O24B": {
+    "en": "75f36315",
+    "pl": "Nuda. Nie mogę zamiast tego walczyć z fajnym potworem?"
+  },
+  "DarkWaters04.D01": {
+    "en": "f641dab5",
+    "pl": "No proszę, nowa twarz w mieście.[]Hę? Kapelusze? No, strasznie dziwne. Sporo moich stałych klientów zaczęło je nosić i teraz to jakby nie byli oni. Nie opowiadają dowcipów, nie piją solowaru, nie robią nic z tego, co kiedyś.[]Aż sam się dwa razy zastanowiłem, czy taki założyć. Ale strażnicy ciągle przychodzą i pytają, kiedy dołączę do tego szału..."
+  },
+  "DarkWaters04.D02": {
+    "en": "f10e46a3",
+    "pl": "<i>To chyba wszystko, co karczmarz ma do powiedzenia. Brzmi upiornie i potwierdza podejrzenia Karisha. Zakładanie tych \"kapeluszy\" to zdecydowanie zły pomysł...</i>[]<i>Sprawdzasz następne imię na liście. To ktoś, kogo Karish nazywa \"tym idiotą, co udaje strażnika\". Podobno stoi na południowo-wschodnim skraju miasta.</i>"
+  },
+  "DarkWaters05.D01": {
+    "en": "28e00b9b",
+    "pl": "Hej! Kto idzie! Och, tylko jakiś nudny lądowiec. Jeśli nie chcesz zaatakować miasta ani nic z tych rzeczy, to zjeżdżaj. Jestem na służbie.[]...Co? Co z kapeluszami? Grr, nawet mnie nie denerwuj! Gdy tylko Boss Jabbu zaczął nosić swój, kazał go włączyć do munduru całej straży miejskiej.[]...To dlaczego <i>ja</i>  nie mam kapelusza?! Mam! Spójrz tylko na moją głowę!![]...No dobra. <i>Niech ci będzie</i>. Prawda jest taka, że NIE MAM kapelusza, bo... tak <i>naprawdę</i>  nie należę do straży miejskiej. Mówią, że jestem za mały! To niesprawiedliwe! Ale co z tego? I tak mogę być strażnikiem! Zrobiłem sobie nawet własny kapelusz z dżemu i ruchomych oczek! Mam mundur, nie widzisz?![]HĘ? HĘ?! NIE WIDZISZ??? JESTEM PRAWDZIWYM STRAŻNIKIEM!! SPÓJRZ NA MNIE!! <i><b>PATRZ, MÓWIĘ</i></b>!!"
+  },
+  "DarkWaters05.D02": {
+    "en": "c1643413",
+    "pl": "<i>Yyy, no dobra. Ten gość musi chyba przepracować parę... spraw. W każdym razie przywódca miasta włączył kapelusze do munduru straży, czyli pewnie całą straż kontroluje mackogębny.</i>[]<i>To nic dobrego. Pora wypytać kolejną osobę z listy Karisha... Niejakiego \"Larry'ego\". Karish dopisał, że Larry przesiaduje na rynku. Cały dzień. Codziennie. Wiecznie. Przyrósł tam jak pąkla.</i>"
+  },
+  "DarkWaters06.D01": {
+    "en": "a03be421",
+    "pl": "Yh? O. Hę...[]Kapelusz?[]...[]No, hyhyhy. Kapelusze.[]Nooo.[]LUBIĘ KAPELUSZE, hyhyhy...[]Chciałem kapelusz. Śmieszny pan z mackami powiedział \"nie\". Do kapelusza trzeba mieć <i>mózg</i>. Ja nie mam mózgu, hyhyhy."
+  },
+  "DarkWaters06.D02": {
+    "en": "935a95ca",
+    "pl": "<i>No tak. Dobra. Nie ma mózgu, więc nie dali mu kapelusza. Biorąc pod uwagę całą resztę, to oczywiste, że \"kapelusze\" naprawdę kontrolują mózgi!</i>[]<i>Ta informacja chyba potwierdza teorie Karisha. Pora wrócić do jego kryjówki i podzielić się odkryciami.</i>"
+  },
+  "DarkWaters07.D00": {
+    "en": "a6dfafef",
+    "pl": "XX! Jesteś z powrotem! I co tam słychać w mieście?!"
+  },
+  "DarkWaters07.D01": {
+    "en": "6850a872",
+    "pl": "<i>Opowiadasz Karishowi o wszystkim, co już wiesz, a on kiwa głową po każdym zdaniu.</i>"
+  },
+  "DarkWaters07.D02": {
+    "en": "3d340463",
+    "pl": "Ha! Widzisz? WIEDZIAŁEM! Te dziwne galaretowate kapelusze kontrolują wszystkim mózgi! Dobrze, że przynajmniej <i>niektórzy</i>  mnie posłuchali. Ale w tym tempie niedługo całe miasto znajdzie się pod kontrolą mackogębnego."
+  },
+  "DarkWaters07.D03": {
+    "en": "aba8d74d",
+    "pl": "Nie mam pojęcia![]Ale... niech pomyślę. No, kiedy mackogębny przejął władzę, najpierw zakazał wszystkim wstępu do <color=#3969ff>Świętej Groty</color>..."
+  },
+  "DarkWaters07.D04": {
+    "en": "44f21f47",
+    "pl": "Tak! To taka stara jaskinia za miastem. Legenda głosi, że jest źródłem magii czy... czegoś tam. Nie zwracam zbytniej uwagi na stare, nudne legendy. Ale skoro mackogębny nie chce, żeby ktoś tam węszył, to wiesz, co to znaczy...[]To MUSI być ważne! Spotkajmy się przy <color=#3969ff>Świętej Grocie</color>! Razem odkryjemy, co mackogębny przed nami ukrywa!"
+  },
+  "DarkWaters07.D05": {
+    "en": "1a6c455f",
+    "pl": "Tak! XX! Ruszaj! Spotkajmy się przy <color=#3969ff>Świętej Grocie</color> i razem odkryjemy, co mackogębny przed nami ukrywa!"
+  },
+  "DarkWaters07.O02": {
+    "en": "7a9ab868",
+    "pl": "Co robimy?"
+  },
+  "DarkWaters07.O03": {
+    "en": "bd33e694",
+    "pl": "...Świętej Groty?"
+  },
+  "DarkWaters07.O04A": {
+    "en": "a99dac69",
+    "pl": "Dobrze, zobaczę, co da się znaleźć!"
+  },
+  "DarkWaters07.O04B": {
+    "en": "12a56657",
+    "pl": "Dobra. Święta Grota. No to chyba idę."
+  },
+  "DarkWaters08.D01": {
+    "en": "687d36c8",
+    "pl": "Hej, XX."
+  },
+  "DarkWaters08.D02": {
+    "en": "625f197c",
+    "pl": "Wygląda na to, że mackogębny wynajął mięśniaka, żeby nikt nie wszedł do groty. Ten gość raczej nas nie wpuści. Hmmm..."
+  },
+  "DarkWaters08.D03": {
+    "en": "30cd7cbd",
+    "pl": "Tak! Dobry pomysł, XX! Możemy go przynajmniej podpytać. Może jest tak głupi, na jakiego wygląda, i coś mu się wymknie! Spróbujmy!"
+  },
+  "DarkWaters08.D04": {
+    "en": "6732ca54",
+    "pl": "TAK! TO NAJLEPSZY POMYSŁ, JAKI SŁYSZAŁEM![]...Tylko że jeśli zaczniemy bójkę, na pewno zleci się straż miejska i... No, to by nie było dobre! Może zróbmy to powoli. Spróbujmy z nim pogadać... Może jest tak głupi, na jakiego wygląda, i coś mu się wymknie. Dawaj!"
+  },
+  "DarkWaters08.D05": {
+    "en": "847a0880",
+    "pl": "Czego chcecie, krewetki? Spadajcie. Już."
+  },
+  "DarkWaters08.D06": {
+    "en": "5079c57c",
+    "pl": "Co? Hę? O? Moje mięśnie? Głupio gadasz. Zjeżdżaj stąd, bo cię zetrę na koralowy pył."
+  },
+  "DarkWaters08.D07": {
+    "en": "25b94004",
+    "pl": "Dużo gadasz jak na coś wielkości kryla. Zjeżdżaj stąd, bo cię zetrę na koralowy pył."
+  },
+  "DarkWaters08.D08": {
+    "en": "acfc9e69",
+    "pl": "Rany, czy ten gość oberwał statkiem w głowę, czy co?"
+  },
+  "DarkWaters08.D09": {
+    "en": "5b405f36",
+    "pl": "Właściwie to statek oberwał <i>moją głową</i>.  Poszedł na samo dno morza."
+  },
+  "DarkWaters08.D10": {
+    "en": "8abbced8",
+    "pl": "Hmm. I co robimy...?"
+  },
+  "DarkWaters08.D12": {
+    "en": "ce01ebd9",
+    "pl": "Nic od was nie potrzebuję. Wejść można tylko z <color=#3969ff>oficjalną pieczęcią</color>.[]A teraz zmiatajcie, zanim przerobię was na przynętę."
+  },
+  "DarkWaters08.D13": {
+    "en": "f64d49dd",
+    "pl": "Cukierek? Nie potrzebuję cukierka. Wejść można tylko z <color=#3969ff>oficjalną pieczęcią</color>.[]A teraz zmiatajcie, zanim przerobię was na przynętę."
+  },
+  "DarkWaters08.D15": {
+    "en": "b6e19bf1",
+    "pl": "Hej, no tak! Widziałem, jak niektórzy strażnicy pokazują sobie jakąś paskudną pieczęć. Pewnie po niej poznają, kto ma wstęp do ściśle tajnych miejsc, takich jak ta grota."
+  },
+  "DarkWaters08.D16": {
+    "en": "e6376cd5",
+    "pl": "Hm, no... pamiętasz tę <color=#3969ff>fabrykę</color>, o której ci mówiłem? Tę, którą postawiono błyskawicznie, gdy mackogębny przybył do miasta? No więc ma w niej jakieś biuro. Widziałem kiedyś przez okno, jak do niego wchodził i z niego wychodził.[]Pewnie trzyma tam wszystkie swoje graty. Może jest tam nawet pieczęć, której potrzebujemy! Trzeba to sprawdzić!"
+  },
+  "DarkWaters08.D17": {
+    "en": "3ac0ee63",
+    "pl": "No chodź, XX! Co ty na to?!"
+  },
+  "DarkWaters08.D18": {
+    "en": "51f2e6c1",
+    "pl": "Tak! Nikt nie wejdzie do fabryki, ale chyba wiem, jak się tam zakraść![]Jest taka Żywiołaczka, która przesiaduje w karczmie. Ta z naprawdę groźną miną, pewnie ją kojarzysz? Rzecz w tym, że to piratka! A w dodatku <i>przemytniczka</i>![]Widziałem, jak robi dostawy do fabryki, i wpuszczają ją bez problemu... Może to brzmi, jakby przyjaźniła się z wrogiem, ale <i>jej</i>  lojalność można kupić."
+  },
+  "DarkWaters08.D19": {
+    "en": "c8335fad",
+    "pl": "Haha! TAK! Dokładnie tak, XX!"
+  },
+  "DarkWaters08.D20": {
+    "en": "a3a000e1",
+    "pl": "Powinna teraz siedzieć w karczmie. Idź i sprawdź, czy da się kupić trochę lojalności!"
+  },
+  "DarkWaters08.O01": {
+    "en": "4fd642bb",
+    "pl": "Kim jest ten wielkolud?"
+  },
+  "DarkWaters08.O02A": {
+    "en": "360c1abf",
+    "pl": "Może spróbujemy coś z niego wyciągnąć."
+  },
+  "DarkWaters08.O02B": {
+    "en": "01e09c4d",
+    "pl": "Skopmy mu tyłek i po sprawie."
+  },
+  "DarkWaters08.O05A": {
+    "en": "24b8ca1b",
+    "pl": "Hej, wielkoludzie. Masz pozwolenie na takie BICEPSY?"
+  },
+  "DarkWaters08.O05B": {
+    "en": "d193f785",
+    "pl": "Gadaj, co wiesz, bo zrobię z ciebie karmę dla ryb, tępaku."
+  },
+  "DarkWaters08.O11A": {
+    "en": "1b71697d",
+    "pl": "Możemy ci coś dać, żeby cię stąd ruszyć?"
+  },
+  "DarkWaters08.O11B": {
+    "en": "327820ef",
+    "pl": "Jak się przesuniesz, dam ci cukierka."
+  },
+  "DarkWaters08.O14": {
+    "en": "629d5bf7",
+    "pl": "Pieczęcią?"
+  },
+  "DarkWaters08.O15": {
+    "en": "f3fb2e0a",
+    "pl": "To, yyy... Skąd ją wziąć?"
+  },
+  "DarkWaters08.O17A": {
+    "en": "41a959fa",
+    "pl": "Tak, zróbmy to!"
+  },
+  "DarkWaters08.O17B": {
+    "en": "b2e54cf1",
+    "pl": "Jak nie my, to kto?"
+  },
+  "DarkWaters08.O18": {
+    "en": "66d4b83f",
+    "pl": "Czyli może uda się ją przeciągnąć na naszą stronę?"
+  },
+  "DarkWaters09.D01": {
+    "en": "875e5f47",
+    "pl": "Hę? Czego chcesz?"
+  },
+  "DarkWaters09.D02": {
+    "en": "984d7eff",
+    "pl": "\"<i>Propozycję biznesową</i>\"? BUAHAHA!! Kim ja niby jestem? Handlarką używanych koralowców? Czegokolwiek chcesz, przestań owijać w bawełnę i <i>wyduś to z siebie</i>."
+  },
+  "DarkWaters09.D03": {
+    "en": "6db3a4ea",
+    "pl": "Och, takie chodzą plotki? Jakiś kretyn z piaskiem zamiast mózgu za dużo kłapie skrzelami... Już ja się tym zajmę. Ale skoro wydało się, co trzeba, możesz mi od razu powiedzieć, czemu zawracasz mi głowę."
+  },
+  "DarkWaters09.D04": {
+    "en": "340997c9",
+    "pl": "...Wyduś to z siebie, zanim przywiążę cię do megajeżowca i zrzucę w rów oceaniczny."
+  },
+  "DarkWaters09.D05": {
+    "en": "a3b5badb",
+    "pl": "<i>Uznajesz, że lepiej nie marnować więcej czasu tej miłej pani, i krótko wyjaśniasz sytuację. Słucha cię z obojętną miną.</i>"
+  },
+  "DarkWaters09.D06": {
+    "en": "91847286",
+    "pl": "...<i>I co</i>? Jasne, robię dostawy do fabryki. Potrzebują cennej rudy, której akurat mam pod dostatkiem. Więcej taki wścibski lądowiec wiedzieć nie musi."
+  },
+  "DarkWaters09.D08A": {
+    "en": "2422718d",
+    "pl": "Hahahah. Dobre. <i>Nie masz</i>  niczego, czego bym chciała. Ale dobra, wiesz co? Skoro <i>tak bardzo</i>  chcesz mojej pomocy, zróbmy z tego małą grę. Lubisz gry, prawda, lądowcze?"
+  },
+  "DarkWaters09.D08B": {
+    "en": "5981f998",
+    "pl": "Nie... <i>NIE</i>! Żadnych TAŃCÓW! Przestań![]Grr. Dobra, słuchaj, <i>tak bardzo</i>  chcesz mojej pomocy? W porządku. Zróbmy z tego małą grę. Lubisz gry, prawda, lądowcze?"
+  },
+  "DarkWaters09.D09A": {
+    "en": "4d7faca2",
+    "pl": "I to mi się podoba.[]Zagramy w \"<i>Solankę do dna</i>\". Jest fajna i <i>nie</i>  wygrasz. Zasady są takie: zamawiam nam obojgu po kuflu <color=#3969ff>solowaru</color>. Wiesz w ogóle, co to solowar, lądowcze? ...Nie, oczywiście, że nie. Ale zaraz go wypijesz... No, <i>spróbujesz</i>  wypić, buahaha."
+  },
+  "DarkWaters09.D09B": {
+    "en": "839f3987",
+    "pl": "Od razu do rzeczy. Lubię to.[]Zagramy w \"<i>Pij, aż zapłaczesz</i>\". Jest fajna i <i>nie</i>  wygrasz. Zasady są takie: zamawiam nam obojgu po kuflu <color=#3969ff>solowaru</color>. Wiesz w ogóle, co to solowar, lądowcze? ...Nie, oczywiście, że nie. Ale zaraz go wypijesz... No, <i>spróbujesz</i>  wypić, buahaha."
+  },
+  "DarkWaters09.D09C": {
+    "en": "3ec98e40",
+    "pl": "Zamknij się, lądowcze. Gdybym chciała słuchać idiotycznej paplaniny, cały dzień gadałabym z tym ogórkiem przed wejściem.[]Zagramy w \"<i>Pij, aż zapłaczesz</i>\". Jest fajna i <i>nie</i>  wygrasz. Zasady są takie: zamawiam nam obojgu po kuflu <color=#3969ff>solowaru</color>. Wiesz w ogóle, co to solowar, lądowcze? ...Nie, oczywiście, że nie. Ale zaraz go wypijesz... No, <i>spróbujesz</i>  wypić, buahaha."
+  },
+  "DarkWaters09.D10": {
+    "en": "be6da167",
+    "pl": "JEŚLI wypijesz go <i>szybciej</i>  niż ja. Opróżnij kufel przede mną, a ci pomogę. Słowo korsarki."
+  },
+  "DarkWaters09.D11": {
+    "en": "937ad630",
+    "pl": "Słynne ostatnie słowa, lądowcze."
+  },
+  "DarkWaters09.D12": {
+    "en": "99a6cc42",
+    "pl": "<i>Nie smakuje</i>."
+  },
+  "DarkWaters09.D13": {
+    "en": "d90db6d2",
+    "pl": "<i>Zaria gwiżdże na karczmarza, który posłusznie przynosi do stolika dwa... PARUJĄCE? kufle solowaru...</i>"
+  },
+  "DarkWaters09.D14": {
+    "en": "97dc69be",
+    "pl": "Dobra, lądowcze. Do dna."
+  },
+  "DarkWaters09.D15": {
+    "en": "0ef2bb28",
+    "pl": "<i>Zaria od razu zaczyna opróżniać kufel. Ty wpatrujesz się w bulgoczącą breję w swoim i zastanawiasz się, czy to nie za wcześnie na śmierć...</i>"
+  },
+  "DarkWaters09.D16": {
+    "en": "248cde88",
+    "pl": "<i>Nie... Nie dasz rady! Od samych oparów kwaśno wykręca usta. To wygląda jak... jak gorąca smoła zmieszana ze złowrogim błotem... zmieszana z... zimną smołą.</i>"
+  },
+  "DarkWaters09.D17": {
+    "en": "733ba8e4",
+    "pl": "<i>Zaria opróżnia kufel i głośno beka.</i>"
+  },
+  "DarkWaters09.D18": {
+    "en": "514ae7fb",
+    "pl": "Co jest, lądowcze? Słaba głowa do solanki? Nie, czekaj! Ty nawet nie umiesz tego <i>wypić</i>!  Buahaha!![]Dobra gra, lądowcze. Jak znów najdzie cię ochota na wstyd, to może rewanż? Robienie z ciebie głupka to najlepsza zabawa, odkąd trafiłam do tej dziury na dnie morza."
+  },
+  "DarkWaters09.D19": {
+    "en": "1f1c084e",
+    "pl": "Jak chcesz, lądowcze. Odezwij się, gdy znów zechcesz przegrać."
+  },
+  "DarkWaters09.D20": {
+    "en": "784b5e57",
+    "pl": "<i>W pojedynkę nie masz szans wygrać w grę Zarii... Lepiej rozejrzyj się za czymś, co pomoże ci \"wygrać\" w inny, mniej uczciwy sposób...</i>"
+  },
+  "DarkWaters09.O01A": {
+    "en": "9756ee98",
+    "pl": "Mam dla ciebie propozycję biznesową."
+  },
+  "DarkWaters09.O01B": {
+    "en": "79235014",
+    "pl": "Podobno twoja lojalność jest na sprzedaż, korsarko."
+  },
+  "DarkWaters09.O01C": {
+    "en": "16fa11f2",
+    "pl": "Dzień dobry, groźna wodna pani. Potrzebuję pomocy!"
+  },
+  "DarkWaters09.O06A": {
+    "en": "41c1c3e3",
+    "pl": "Potrzebuję pomocy, proszę?"
+  },
+  "DarkWaters09.O06B": {
+    "en": "6932adfd",
+    "pl": "I co z tego, paniusiu? Pomóż mi."
+  },
+  "DarkWaters09.O07A": {
+    "en": "e86799c0",
+    "pl": "Zapewniam, że ci się to opłaci."
+  },
+  "DarkWaters09.O07B": {
+    "en": "95a9b2e6",
+    "pl": "(Spróbuj zdobyć jej pomoc fantastycznym tańcem.)"
+  },
+  "DarkWaters09.O08A": {
+    "en": "c81d4bac",
+    "pl": "Lubię gry."
+  },
+  "DarkWaters09.O08B": {
+    "en": "990b8891",
+    "pl": "W co gramy?"
+  },
+  "DarkWaters09.O08C": {
+    "en": "6872c08b",
+    "pl": "Ooo, UWIELBIAM gry! WŁAŚNIE jestem w grze! Nazywa się <i>Sun Haven</i> i..."
+  },
+  "DarkWaters09.O09": {
+    "en": "c6354a9b",
+    "pl": "I jak go wypiję, to wygram?"
+  },
+  "DarkWaters09.O10A": {
+    "en": "7d1f8225",
+    "pl": "Brzmi prosto."
+  },
+  "DarkWaters09.O10B": {
+    "en": "18a00a19",
+    "pl": "Oby solowar smakował jak czekolada!"
+  },
+  "DarkWaters09.O15A": {
+    "en": "96715720",
+    "pl": "Yyy... Do dna..."
+  },
+  "DarkWaters09.O15B": {
+    "en": "666b11bd",
+    "pl": "A nie możemy zagrać w kółko i krzyżyk?"
+  },
+  "DarkWaters09.O18A": {
+    "en": "ba720f1f",
+    "pl": "Jeszcze wygram twoją pomoc!"
+  },
+  "DarkWaters09.O18B": {
+    "en": "704fab71",
+    "pl": "Yyy, daj mi chwilę... na opracowanie strategii."
+  },
+  "DarkWaters10.D01": {
+    "en": "09a098e7",
+    "pl": "<i>Ta galaretka wygląda, jakby lubiła solowar. A gdyby tak...</i>[]<i>...Tak, to może się udać!</i>[]<i>Ocho, cóż za rozkosznie diabelski plan, XX!</i>"
+  },
+  "DarkWaters10.D02": {
+    "en": "e3def41b",
+    "pl": "<i>Szybko wpychasz galaretkę do kieszeni. Chyba nie ma nic przeciwko, o ile w grę wchodzi solowar!</i>"
+  },
+  "DarkWaters11.D01": {
+    "en": "b352791c",
+    "pl": "Już z powrotem, lądowcze? Trzeba ci przyznać, że masz więcej ikry niż rozumu. To nie był komplement.[]Hej, karczmarzu! Świeża solanka dla mnie i dla lądowca! Tylko tym razem <i>naprawdę</i>  wyskrob z dna beczki, buahaha!!"
+  },
+  "DarkWaters11.D02": {
+    "en": "8eb96aad",
+    "pl": "Możemy zaczynać, lądowcze?"
+  },
+  "DarkWaters11.D03": {
+    "en": "6b75b145",
+    "pl": "<i>Zaria warczy na twoją zuchwałość i zaczyna opróżniać kufel. Gdy jest zajęta chlup-chlup, wpychasz nowego galaretowatego kumpla pod stół i ostrożnie wlewasz swój napój do jego... otworu gębowego. Czy czym tam meduzy piją solowar...</i>"
+  },
+  "DarkWaters11.D04": {
+    "en": "23701f80",
+    "pl": "<i>*KHE KHE KHE*</i>... CO?![]Twój kufel jest PUSTY? Ja...[]Hę, chyba jednak cię nie doceniłam, lądowcze. Całkiem nieźle."
+  },
+  "DarkWaters11.D06": {
+    "en": "552d0697",
+    "pl": "Ha! Naprawdę myślisz, że uwierzę w uczciwą wygraną? NAPRAWDĘ?"
+  },
+  "DarkWaters11.D07": {
+    "en": "95eac08f",
+    "pl": "Ty podła...[]denna...[]<i>koralowa pijawko</i>...[]<i>TY PIASKOLUBNA</i>...[]<i><b>SMRODLIWA KRABIA PRZYNĘTO</i></b>..."
+  },
+  "DarkWaters11.D08": {
+    "en": "1777403a",
+    "pl": "BUAHAHAHAHA!!!"
+  },
+  "DarkWaters11.D09": {
+    "en": "71777963",
+    "pl": "AHAHAHAHAHAHA!!!"
+  },
+  "DarkWaters11.D10": {
+    "en": "8723398f",
+    "pl": "Z-zamknij się, lądowcze!! Buahahah...!! Po prostu... zamknij tę GŁUPIĄ jadaczkę, buahahah!!!"
+  },
+  "DarkWaters11.D11": {
+    "en": "b393d53f",
+    "pl": "Hahaha...Hahaha...ha...Ha..."
+  },
+  "DarkWaters11.D12": {
+    "en": "66231fa8",
+    "pl": "...Dobra. Przyznaję, jestem pod wrażeniem. Gdy pierwszy raz pojawiła się tu twoja gęba, pomyślałam sobie: \"Łał, co za kretyn! Gdyby jego mózg był solą, nie starczyłoby jej na posolenie krakersa\".[]Ale wiesz co, lądowcze? Jak przyjdzie co do czego, robisz wszystko, żeby dostać to, czego chcesz. Korsarka we mnie to szanuje.[]...Ale <i>inna</i>  część mnie <i>nie szanuje</i>.  Więc nie rób tego więcej. Nie wybaczam łatwo oszustw."
+  },
+  "DarkWaters11.D13": {
+    "en": "e744b22a",
+    "pl": "Czemu nie, lądowcze? Podoba mi się twój styl. Poza tym ten mackogębny dziwoląg nie zapłacił mi jeszcze ani grosza. Jeśli myśli, że wykręci się od rachunku, to w zapłacie wezmę jego <i>łzy</i>!"
+  },
+  "DarkWaters11.D14": {
+    "en": "f60e75a9",
+    "pl": "Wszyscy nazywają mnie tu Korsarką Redwash. Ty możesz mi mówić Zaria, skoro mamy razem pracować."
+  },
+  "DarkWaters11.D15": {
+    "en": "6ff133e6",
+    "pl": "Tak, tak. Dość uprzejmości. Chcesz się dostać do fabryki? Tak się składa, że mam do zrobienia ostatnią dostawę. Wprowadzę was, idiotów, głównym wejściem, bez obaw.[]...Hę? Jasne, że wiem, że pracujesz z tym rekinomózgim Amari. To on cię w to wszystko wciągnął, co?[]Heh, spotkajmy się we troje przed \"tajną kryjówką\" Karisha, błazenki. I pospiesz się, zanim zapomnę, że mam na was czekać."
+  },
+  "DarkWaters11.O02A": {
+    "en": "9c91348e",
+    "pl": "Ty pierwsza."
+  },
+  "DarkWaters11.O02B": {
+    "en": "8aae954f",
+    "pl": "Dać ci fory?"
+  },
+  "DarkWaters11.O03": {
+    "en": "31172970",
+    "pl": "Gotowe!"
+  },
+  "DarkWaters11.O04A": {
+    "en": "59e518f3",
+    "pl": "Widzisz? Właśnie dlatego nie należy oceniać książki po okła..."
+  },
+  "DarkWaters11.O04B": {
+    "en": "415f9222",
+    "pl": "O taaak, nie masz RACJI! Nie masz, nie masz, nie masz! N-I-E M..."
+  },
+  "DarkWaters11.O05": {
+    "en": "e0f1f489",
+    "pl": "Och. Yyy. A skąd TO się tu wzięło?"
+  },
+  "DarkWaters11.O06A": {
+    "en": "2e3cbef5",
+    "pl": "Yyy... Eee... Yyy..."
+  },
+  "DarkWaters11.O07A": {
+    "en": "684aa67d",
+    "pl": "Yyy, przepraszam...?"
+  },
+  "DarkWaters11.O07B": {
+    "en": "16fe4037",
+    "pl": "Zrobisz mi teraz krzywdę?"
+  },
+  "DarkWaters11.O07C": {
+    "en": "7f874759",
+    "pl": "Łał, całkiem ci do twarzy z tą dziką furią."
+  },
+  "DarkWaters11.O08": {
+    "en": "c9856953",
+    "pl": "Yyy...?"
+  },
+  "DarkWaters11.O09A": {
+    "en": "13147f9d",
+    "pl": "P-powiedz, co w tym śmiesznego...?"
+  },
+  "DarkWaters11.O09B": {
+    "en": "9aa42258",
+    "pl": "...Hahah...ha?"
+  },
+  "DarkWaters11.O10A": {
+    "en": "eaa63d1b",
+    "pl": "(Czy mózg jej się zepsuł...?)"
+  },
+  "DarkWaters11.O12": {
+    "en": "efa8552e",
+    "pl": "Czekaj... Czyli mi pomożesz?"
+  },
+  "DarkWaters11.O13A": {
+    "en": "1b69b2c5",
+    "pl": "Witaj w załodze!"
+  },
+  "DarkWaters11.O15A": {
+    "en": "afca25be",
+    "pl": "Się robi."
+  },
+  "DarkWaters11.O15B": {
+    "en": "e8d4ce68",
+    "pl": "Tak jest, proszę pani!"
+  },
+  "DarkWaters12.D01": {
+    "en": "e82491a9",
+    "pl": "Jesteś! Tobie też Zaria kazała tu przyjść? Mnie tak powiedziała, ale korsarce nigdy nie można do końca ufać..."
+  },
+  "DarkWaters12.D02": {
+    "en": "12cd4ba6",
+    "pl": "Słowo korsarki jest jak jej miecz..."
+  },
+  "DarkWaters12.D03": {
+    "en": "d3846fd3",
+    "pl": "...Nie gnie się."
+  },
+  "DarkWaters12.D04": {
+    "en": "a3ca2e89",
+    "pl": "TAK! Co za śmiały plan! Właśnie tego spodziewałbym się po Korsarce Redwash![]STARANUJEMY bramę fabryki i wedrzemy się do środka, powalając wszystko na swojej bohaterskiej drodze! Zdobędziemy własną <color=#3969ff>pieczęć</color>, wejdziemy do <color=#3969ff>groty</color> i..."
+  },
+  "DarkWaters12.D05": {
+    "en": "4925da43",
+    "pl": "Nie, IDIOTO!"
+  },
+  "DarkWaters12.D06": {
+    "en": "a0b51c02",
+    "pl": "Nie?! To po co nam taki wielki wóz?!"
+  },
+  "DarkWaters12.D07": {
+    "en": "becce415",
+    "pl": "Wy dwoje wejdziecie do pustych beczek. A potem wwiozą was prosto do fabryki, po cichu i bez kłopotu."
+  },
+  "DarkWaters12.D08": {
+    "en": "eae95069",
+    "pl": "Hmm. No, to chyba <i>mogłoby</i>  się udać. Ale gdzie tu <i>pasja</i>? Gdzie <i>wybuchowość</i>?"
+  },
+  "DarkWaters12.D09": {
+    "en": "074bd892",
+    "pl": "Jeśli w ciągu pięciu sekund nie wejdziesz do beczki, to beczka wejdzie w CIEBIE."
+  },
+  "DarkWaters12.D10": {
+    "en": "36a48686",
+    "pl": "No dobra. Skoro XX ci ufa, nie będę się kłócić. Tylko dotrzymaj swojej części umowy, dobra?"
+  },
+  "DarkWaters12.D11": {
+    "en": "c1688920",
+    "pl": "Tak! Ruszajmy!"
+  },
+  "DarkWaters12.D12": {
+    "en": "0bacfd70",
+    "pl": "Siedzicie w beczkach? Dobra, a teraz cisza."
+  },
+  "DarkWaters12.D13": {
+    "en": "2cc6e5d1",
+    "pl": "<i>*niuch, niuch*</i> Fuj! W tej beczce OKROPNIE śmierdzi! I czemu tu w środku tak się lepi? O nie, ohyda! Czy to solowar?!"
+  },
+  "DarkWaters12.D14": {
+    "en": "778af20b",
+    "pl": "<i>(...ZAMKNIJ...SIĘ...)</i>"
+  },
+  "DarkWaters12.D15": {
+    "en": "ca203061",
+    "pl": "Co... Tam... Masz?"
+  },
+  "DarkWaters12.D16": {
+    "en": "740755ed",
+    "pl": "To ja, galaretomózgi. Otwieraj bramę, chcę już skończyć interesy z wami, dziwolągi."
+  },
+  "DarkWaters12.D17": {
+    "en": "02cea049",
+    "pl": "Tak... Otworzyć... Bramę... Korsarka wiezie... <i>Kamieeenie</i>..."
+  },
+  "DarkWaters12.D18": {
+    "en": "212a68ed",
+    "pl": "<i>Brama fabryki otwiera się z szarpnięciem i wóz wtacza się do środka. W ciemnej beczce nic nie widzisz, ale wygląda na to, że nikomu nie chce się sprawdzać ładunku.</i>[]<i>Słyszysz, jak Zaria beszta strażnika za brak zapłaty, ale najwyraźniej nic nie wskórała. Warczy i odchodzi. Brama zatrzaskuje się za nią, a strażnicy, powłócząc nogami, się oddalają...</i>"
+  },
+  "DarkWaters12.D19": {
+    "en": "a6d7368b",
+    "pl": "PSSSSST, XX... Chyba droga wolna... Musimy wyskoczyć z beczek i szybko działać. Możemy?"
+  },
+  "DarkWaters12.D20": {
+    "en": "6d583f90",
+    "pl": "Hmm. Hej! Patrz, schody."
+  },
+  "DarkWaters12.D21": {
+    "en": "1693d724",
+    "pl": "Prowadzą na wyższy poziom... Chodźmy tam!"
+  },
+  "DarkWaters12.D22": {
+    "en": "20992c84",
+    "pl": "Rany... Co to za miejsce. Co oni tam na dole robią z tymi dziwnymi kamieniami? Czy oni... <i>wytwarzają</i>  z nich ciemność? Czyli to TUTAJ jest źródło ciemności, która zalewa miasto! Wiedziałem!"
+  },
+  "DarkWaters12.D23": {
+    "en": "ae12deac",
+    "pl": "Chodź, idziemy dalej. Skończymy z tym wszystkim tu i teraz, XX!"
+  },
+  "DarkWaters12.D24": {
+    "en": "445d120f",
+    "pl": "To tutaj... Ale zamknięte, oczywiście."
+  },
+  "DarkWaters12.D25": {
+    "en": "4e7a9a62",
+    "pl": "Tak, ale... Spójrz, co oni robią, XX! Nie ma czasu szukać klucza. Cokolwiek się tu dzieje, musimy to jak najszybciej powstrzymać!"
+  },
+  "DarkWaters12.D26": {
+    "en": "cc64de1b",
+    "pl": "Wyważymy drzwi! A mówiąc \"my\", mam na myśli \"ty\"! Narobimy mnóstwo hałasu, który na pewno zwróci uwagę! Ja odwrócę ich uwagę, a ty wejdź do biura, znajdź pieczęć i dostań się do groty! Wszystko w twoich rękach, XX!"
+  },
+  "DarkWaters12.D27": {
+    "en": "b8e1cd0e",
+    "pl": "XX, bycie bohaterem to <i>jedyne</i>,  czego zawsze chciałem. Wszystko, co <i>kiedykolwiek</i>  zrobiłem, zrobiłem po to, by temu sprostać! To dla mnie nietrudny wybór. Muszę go dokonać, bo dokonuję go <i>zawsze</i>."
+  },
+  "DarkWaters12.D28": {
+    "en": "40493ce8",
+    "pl": "Haha! Tak! Do dzieła, XX! Ty masz swoją misję, a ja swoją! Spokojnie, próbują mnie złapać od WIELU DNI! Przybiegną, jak tylko zobaczą, kto się kręci po ich cennej fabryce!"
+  },
+  "DarkWaters12.D29": {
+    "en": "a62ee020",
+    "pl": "<i>Karish spływa na dolny poziom, przewraca kopniakami worki świecącej rudy i prowokuje strażników. Powoli dociera do nich, co się dzieje, ale gdy już go zauważają, myślą wyłącznie o schwytaniu zbiegłego rekina.</i>[]<i>Z całej siły napierasz na drzwi, mocno ściskając klamkę. W końcu drzwi nie wytrzymują i czujesz, jak zamek się wygina i pęka. Otwarte!</i>"
+  },
+  "DarkWaters12.O03A": {
+    "en": "cb7188fa",
+    "pl": "Tak dostaniemy się do fabryki?"
+  },
+  "DarkWaters12.O03B": {
+    "en": "4820cf95",
+    "pl": "Niezły wózek, siostro."
+  },
+  "DarkWaters12.O10B": {
+    "en": "355a6400",
+    "pl": "Beczki... Czemu nie coś wygodnego? Na przykład poduszki?"
+  },
+  "DarkWaters12.O19": {
+    "en": "d8e8cf32",
+    "pl": "Tak, wyłaźmy z tych beczek!"
+  },
+  "DarkWaters12.O21A": {
+    "en": "7138e02b",
+    "pl": "Dobry pomysł."
+  },
+  "DarkWaters12.O21B": {
+    "en": "10794770",
+    "pl": "Ja... Ale po co nam schody... Jesteśmy pod wodą, nie możemy po prostu... Ech, nieważne. Chodźmy."
+  },
+  "DarkWaters12.O22A": {
+    "en": "ea61dba1",
+    "pl": "Ciekawe, po co to robią."
+  },
+  "DarkWaters12.O22B": {
+    "en": "764bd0ca",
+    "pl": "Czuję tu coś naprawdę dziwnego..."
+  },
+  "DarkWaters12.O24": {
+    "en": "832e3c58",
+    "pl": "Może gdzieś jest klucz?"
+  },
+  "DarkWaters12.O26A": {
+    "en": "e4a20d5f",
+    "pl": "Karish, na pewno?"
+  },
+  "DarkWaters12.O26B": {
+    "en": "4a96d804",
+    "pl": "Ale dlaczego, Karish?"
+  },
+  "DarkWaters12.O27A": {
+    "en": "63f23a71",
+    "pl": "No, skoro na pewno..."
+  },
+  "DarkWaters12.O27B": {
+    "en": "19d6f5b8",
+    "pl": "Dobrze, Karish. Rozumiem."
+  },
+  "DarkWaters13.D01": {
+    "en": "5c691163",
+    "pl": "<i>Tu jest cała SKRZYNIA żelaznych pieczęci z wizerunkiem jakiegoś potwora z mackami. Tak, to muszą być te. Zwędzisz tylko jedną, nikt nie zauważy...</i>[]<i>Gdy sięgasz po pieczęć, z dołu dobiegają odgłosy szamotaniny... Chyba dopadli Karisha. Niedobrze. Musisz się stąd wydostać, dotrzeć do groty i wszystkich uratować!</i>"
+  },
+  "DarkWaters13.D02": {
+    "en": "07ec2e53",
+    "pl": "Karish, tak? Czyli to ty jesteś tym ślimakiem, który tak mi się wymykał? Wygląda na to, że w końcu dogoniła cię własna głupota."
+  },
+  "DarkWaters13.D03": {
+    "en": "5aadb253",
+    "pl": "Tak! I co z tego?! Możesz mi odebrać mózg, ale nigdy nie odbierzesz mi honoru! Mojego bohaterskiego honoru!"
+  },
+  "DarkWaters13.D04": {
+    "en": "95607596",
+    "pl": "...Tak, nieważne. Zabierzcie tego głupca i zamknijcie w celi. Trzeba mu będzie dopasować jego własny \"kapelusz\"."
+  },
+  "DarkWaters13.D05": {
+    "en": "3566d719",
+    "pl": "<i>Chyba złapali Karisha. Możesz go uratować, ale najpierw musisz się przekraść obok starego mackogębnego...</i>"
+  },
+  "DarkWaters13.D06": {
+    "en": "1a2cefba",
+    "pl": "Aha, i widzę cię tam, lądowcze."
+  },
+  "DarkWaters13.D07": {
+    "en": "08f22ac4",
+    "pl": "<i>Och! Albo, yyy, może jednak nie...</i>"
+  },
+  "DarkWaters13.D08": {
+    "en": "c3d6effd",
+    "pl": "Podejdź tu. Już."
+  },
+  "DarkWaters13.D09": {
+    "en": "c21dc858",
+    "pl": "Żadnych sztuczek. Przyda mi się ktoś tak silny jak Karish, ale jeśli nie zrobisz, co każę, zawsze mogę go przerobić na przynętę."
+  },
+  "DarkWaters13.D10": {
+    "en": "f598c1c8",
+    "pl": "Tak myślałem.[]Cóż, skoro mieszkasz w Sun Haven, niestety nie mogę cię tak po prostu rzucić na pożarcie wielorybowi tygrysiemu. Dlatego oficjalnie wypędzam cię z Głębin Brinestone."
+  },
+  "DarkWaters13.D11": {
+    "en": "c3027e7c",
+    "pl": "O tak, na pewno <i>wszyscy</i>  ci uwierzą. Albo nie, właściwie jestem przekonany, że nikt ci nie uwierzy. Tylko dlatego puszczam cię wolno, lądowcze.[]Gdy tobie czas upływał na zakradaniu się do mojej fabryki, <i>ja</i>  rozgryzłem, jak zapanować nad wirem. Z jakiegoś powodu ciemność <i>ciągnie</i>  do ciebie. Przez tysiące lat nie widziałem czegoś takiego."
+  },
+  "DarkWaters13.D12": {
+    "en": "ea762612",
+    "pl": "Może to i ciekawe. Ale bez znaczenia. Nie ty mnie interesujesz. Wracaj do swojego żałosnego miasteczka i ciesz się czasem, który ci pozostał. Gdy skończę tu swoją pracę, całe Głębiny znajdą się pod naszą kontrolą."
+  },
+  "DarkWaters13.D13": {
+    "en": "6df2bfa2",
+    "pl": "W równym stopniu brak ci siły, znaczenia i racji. Żegnaj, lądowcze."
+  },
+  "DarkWaters13.D14": {
+    "en": "f66cc2e5",
+    "pl": "Obawiam się, że nie szukamy obecnie podłych, odrażających stworzeń. Żegnaj, lądowcze."
+  },
+  "DarkWaters13.D15": {
+    "en": "4140ea49",
+    "pl": "<i>Jednym ruchem nadgarstka doradca przesuwa wir w wodzie. Pojawia się tuż nad twoją głową! Jest zbyt silny, by mu uciec, i szybko cię wciąga, niosąc przez toń w przeciwną stronę...</i>"
+  },
+  "DarkWaters13.D16": {
+    "en": "501ceef5",
+    "pl": "<i>Budzisz się z zawrotami głowy na plaży przy swojej farmie. Wir... zniknął! Zamknął się! Niech go szlag, tego mackogębnego łotra...</i>[]<i>MUSI być jakiś sposób, by wrócić do Głębin Brinestone. Trzeba uratować Karisha, a los całego miasta wisi na włosku. Ale jak tam wrócić? W życiu nie dopłyniesz o własnych siłach aż na samo dno...</i>[]<i>Ale może... jest inny sposób...</i>[]<i>Najpierw jednak musisz się upodobnić do zaszlamionych mieszkańców. Masz pomysł, który może się udać... ale potrzebny ci będzie <color=#3969ff>dżem jabłkowy</color>. Gdy go zdobędziesz, Emmett ze <color=#3969ff>sklepu wielobranżowego</color> może mieć to, czego trzeba, by zrobić z dżemu przekonujące szlamowe przebranie!</i>"
+  },
+  "DarkWaters13.O08A": {
+    "en": "70b09203",
+    "pl": "(Zrób, co każe)"
+  },
+  "DarkWaters13.O08B": {
+    "en": "b140eb14",
+    "pl": "(Sprzeciw się)"
+  },
+  "DarkWaters13.O10": {
+    "en": "a3d74f18",
+    "pl": "Możesz mnie wypędzić, ale opowiem wszystkim, co tu się dzieje, a wtedy..."
+  },
+  "DarkWaters13.O11": {
+    "en": "02bda9ce",
+    "pl": "Ciemność... ciągnie do mnie?"
+  },
+  "DarkWaters13.O12A": {
+    "en": "7a2e647a",
+    "pl": "Nie ujdzie ci to na sucho!"
+  },
+  "DarkWaters13.O12B": {
+    "en": "d7cd60aa",
+    "pl": "Podbój świata? Super! Mogę się przyłączyć?"
+  },
+  "DarkWaters14.D01": {
+    "en": "e8ed7cee",
+    "pl": "Hę? Chcesz przyczepić sztuczne oczy do grudy <i>dżemu</i>? Do... przebrania?[]Ech, jak tam sobie chcesz. Widzę, że ci zależy, więc czemu nie? Pomogę. Mam oczy, które się nadadzą, ale są w czyimś zamówieniu... A wiesz co? Chyba nic się nie stanie. Chwilka, dzieciaku."
+  },
+  "DarkWaters14.D02": {
+    "en": "c39a357c",
+    "pl": "<i>Emmett grzebie chwilę za ladą i wyciąga nowiutkiego pluszowego misia. Po czym bez wahania wyrywa mu oczy i podaje je tobie. Przyczepiasz je do dżemowego szlamu i wygląda to całkiem przekonująco! Wkładasz szlam do kieszeni, żeby się nie zgubił.</i>"
+  },
+  "DarkWaters14.D03": {
+    "en": "ac18d07d",
+    "pl": "Oby się udało."
+  },
+  "DarkWaters14.D04": {
+    "en": "365457d4",
+    "pl": "Nie ma o czym mówić. Baw się dobrze ze szlamowym przebraniem."
+  },
+  "DarkWaters14.D05": {
+    "en": "d80697c0",
+    "pl": "E tam, tym się nie przejmuj. Zaufaj mi. Idź i baw się dobrze ze szlamowym przebraniem."
+  },
+  "DarkWaters14.D06": {
+    "en": "3a69be1b",
+    "pl": "Hej, hej! Panie Emmetcie! Czy przyszedł już ten miś, którego zamówiliśmy?"
+  },
+  "DarkWaters14.D07": {
+    "en": "220ceb8a",
+    "pl": "Proszę bardzo, mały."
+  },
+  "DarkWaters14.D08": {
+    "en": "43981565",
+    "pl": "Topi, ktoś wyrwał oczy Panu Pluszkowi..."
+  },
+  "DarkWaters14.D09": {
+    "en": "88e3922b",
+    "pl": "No!! Teraz to MIŚ POTWÓR!"
+  },
+  "DarkWaters14.D10": {
+    "en": "5249f58c",
+    "pl": "Tak, tak! Miś potwór! Hura!!"
+  },
+  "DarkWaters14.D11": {
+    "en": "836c94ac",
+    "pl": "<i>Nowy \"szlam\" na pewno pozwoli ci poruszać się po mieście bez wzbudzania podejrzeń. Problem w tym, jak się tam DOSTAĆ! Skoro wiru już nie ma, sam spryt nie wystarczy. Przydałby się za to worek KAMIENI...</i>"
+  },
+  "DarkWaters14.O03A": {
+    "en": "50adc032",
+    "pl": "Dzięki, Emmett!"
+  },
+  "DarkWaters14.O03B": {
+    "en": "6508308d",
+    "pl": "Yyy, no, mam nadzieję, że ten, kto zamówił misia, się nie obrazi..."
+  },
+  "DarkWaters15.D01": {
+    "en": "6b4b7925",
+    "pl": "<i>Tak, tyle kamienia powinno ci wystarczyć, by opaść aż na saaamo dno oceanu. Wracaj na plażę i skacz!</i>"
+  },
+  "DarkWaters16.D01": {
+    "en": "2a2ea750",
+    "pl": "<i>Dobra. Masz <color=#3969ff>kamień oddechu</color>, masz galaretowatego ślimaka... Chyba niczego już nie brakuje. Teraz wystarczy skoczyć i iść na dno!</i>"
+  },
+  "DarkWaters16.D02": {
+    "en": "7ed72b2f",
+    "pl": "<i>Skaczesz w słoną głębinę i szybko opadasz w dół, w dół, w dół, w ciemność. Niedługo potem sięgasz samego dna...</i>"
+  },
+  "DarkWaters16.D03": {
+    "en": "617aebd2",
+    "pl": "Intruz..."
+  },
+  "DarkWaters16.D04": {
+    "en": "8561fc23",
+    "pl": "...Tak. Jedno z nas, jedno z nas..."
+  },
+  "DarkWaters16.D05": {
+    "en": "f2c514aa",
+    "pl": "Tak. Idź..."
+  },
+  "DarkWaters16.D06": {
+    "en": "739f287e",
+    "pl": "<i>Szlam zadziałał! Nieźle jak na garść dżemu. Teraz jednak musisz znaleźć Karisha. Mackogębny kazał zamknąć go w celi, ale gdzie? Może ktoś w mieście powie ci coś więcej.</i>"
+  },
+  "DarkWaters16.O01A": {
+    "en": "ed5663a7",
+    "pl": "Banzai!!"
+  },
+  "DarkWaters16.O01B": {
+    "en": "55888cb5",
+    "pl": "Kałabanga!!"
+  },
+  "DarkWaters16.O01C": {
+    "en": "8d35d2ba",
+    "pl": "Na bombę!!"
+  },
+  "DarkWaters16.O01D": {
+    "en": "e198ed77",
+    "pl": "Patrzcie, jakie salto!!"
+  },
+  "DarkWaters16.O03A": {
+    "en": "defcfd3d",
+    "pl": "Yyy, nie! Żaden intruz! Patrzcie, mam tu ślimaka..."
+  },
+  "DarkWaters16.O03B": {
+    "en": "110cae55",
+    "pl": "Woda ci zalała oczy, koleś? Mam ślimaka na głowie!"
+  },
+  "DarkWaters16.O04": {
+    "en": "35d16ae0",
+    "pl": "Muszę się spotkać z Bossem Jabbu."
+  },
+  "DarkWaters17.D01": {
+    "en": "e2e39357",
+    "pl": "No weź! Chcę zamówić jeszcze solowaru! Argh!! Jesteś równie bystry jak przed zaszlamieniem!"
+  },
+  "DarkWaters17.D02": {
+    "en": "99cf9f05",
+    "pl": "O. To ty. Czyli udało ci się wrócić do miasta, hę? No cóż, jak widać, nie bardzo jest do czego wracać."
+  },
+  "DarkWaters17.D03": {
+    "en": "a072de77",
+    "pl": "\"<i>My</i>\"? Jakie znowu \"<i>MY</i>\"? <i>Mnie</i>  ten rekinomózgi kretyn obchodzi tyle co pół rafy. A teraz nie zawracaj mi głowy, muszę pomyśleć, co robić, skoro skończyłam tu robotę."
+  },
+  "DarkWaters17.D04": {
+    "en": "e7452186",
+    "pl": "Zawlekli go do Bossa tej dziury. Do tego wielkiego szkaradztwa na końcu miasta, na pewno kojarzysz. Muszą tam mieć jakieś cele i w jednej go trzymają."
+  },
+  "DarkWaters17.D05": {
+    "en": "573101a4",
+    "pl": "Buahah! Marne szanse, lądowcze. Pilnuje tego miejsca z tuzin strażników. Nie wejdziesz."
+  },
+  "DarkWaters17.D06": {
+    "en": "fb1db845",
+    "pl": "Nie.[]Życzę ci powodzenia, ale to by było na tyle. A teraz daj mi spokój, dobra?"
+  },
+  "DarkWaters17.D07": {
+    "en": "3bdb830c",
+    "pl": "<i>Musi być jakiś sposób, żeby namówić Zarię do pomocy... Może spróbuj porozmawiać z nią jeszcze raz?</i>"
+  },
+  "DarkWaters17.O01B": {
+    "en": "578c4c84",
+    "pl": "Zaraz... WSZYSCY są zaszlamieni?!"
+  },
+  "DarkWaters17.O02": {
+    "en": "95b400af",
+    "pl": "Karish ma kłopoty, musimy go ratować!"
+  },
+  "DarkWaters17.O03": {
+    "en": "b88d571a",
+    "pl": "Wiesz chociaż, gdzie trzymają Karisha?"
+  },
+  "DarkWaters17.O04": {
+    "en": "d21a1d05",
+    "pl": "Muszę iść pomóc Karishowi."
+  },
+  "DarkWaters17.O05": {
+    "en": "e36d51ad",
+    "pl": "Pomożesz mi, Zario?"
+  },
+  "DarkWaters18.D01": {
+    "en": "3f74240b",
+    "pl": "Czego znowu, lądowcze?"
+  },
+  "DarkWaters18.D02": {
+    "en": "6f57c25f",
+    "pl": "Ugh. Słuchaj, XX. Rozumiem. Chce ci się bawić w bohaterstwo i ratować wszystkich. To bardzo, bardzo urocze. Wręcz słodkie. Serio. Ale to jest prawdziwe życie. W prawdziwym życiu źli <i>wygrywają</i>, a wiesz dlaczego? Bo źli <i>robią to, co chcą</i>. Właśnie dlatego. Ciesz się, że zamknęli rekinomózgiego, a nie ciebie.[]Wracaj zrywać kwiatki, wąchać wiewiórki czy co tam robicie na suchym lądzie.[]Mówię ci to, bo jesteś w porządku. Zapomnij o Głębinach, zapomnij o tym mieście. Zapomnij o wszystkim i po prostu wracaj do domu. Nie pierwszy lądowiec zapomni o nas i o tych parszywych głębinach, więc po co masz być ostatnim?"
+  },
+  "DarkWaters18.D03": {
+    "en": "8e17fa12",
+    "pl": "...[]...Jak chcesz."
+  },
+  "DarkWaters18.D04": {
+    "en": "8ffbb6ca",
+    "pl": "Nie będzie."
+  },
+  "DarkWaters18.D05": {
+    "en": "63e3c359",
+    "pl": "No cóż, mnie <i>nie trzeba</i>  ratować, bo nie robię głupot. Na przykład nie udaję bohaterki. Sama o siebie dbam."
+  },
+  "DarkWaters18.D06": {
+    "en": "69b122d3",
+    "pl": "Jestem najgroźniejszą korsarką w całych Głębinach. Spuść lepiej z tonu, zanim ja ci pomogę."
+  },
+  "DarkWaters18.D07": {
+    "en": "26dde683",
+    "pl": "No, może i samotny... Ale działa. Im szybciej to do ciebie dotrze, tym lepiej na tym wyjdziesz."
+  },
+  "DarkWaters18.D08": {
+    "en": "492b02d2",
+    "pl": "Nic mnie to nie obchodzi."
+  },
+  "DarkWaters18.D09": {
+    "en": "703292f5",
+    "pl": "A czemu miałoby tak nie być? Czy w samotności jest coś ZŁEGO?"
+  },
+  "DarkWaters18.D10": {
+    "en": "8872282a",
+    "pl": "Jeśli bez przyjaciół nic z ciebie nie będzie, to od początku nic nie było. Spadaj."
+  },
+  "DarkWaters18.D11": {
+    "en": "da1b3fa4",
+    "pl": "Jak nie przestaniesz kłapać, to ci pokażę, co <i>naprawdę</i>  unieszczęśliwia."
+  },
+  "DarkWaters18.D12": {
+    "en": "82cfa7bd",
+    "pl": "Chyba <i>mogliby</i>.  Jeśli ktoś lubi takie bzdury..."
+  },
+  "DarkWaters18.D13": {
+    "en": "d24d7b53",
+    "pl": "HA. Niczego się nie \"boję\", lądowcze. Ale po co mam ryzykować dla kogoś, kogo nawet nie znam? A co dopiero, żeby mnie <i>obchodził</i>?"
+  },
+  "DarkWaters18.D14": {
+    "en": "ba958b01",
+    "pl": "Zgadza się. I nie zdobyłam tego tytułu, narażając życie z głupich powodów."
+  },
+  "DarkWaters18.D15": {
+    "en": "5a605177",
+    "pl": "Heh, takim głupcom jak rekinomózgi nie da się pomóc. Chyba oddadzą życie za nic."
+  },
+  "DarkWaters18.D16": {
+    "en": "eaff715b",
+    "pl": "Odwaga bez mózgu to wyrok śmierci."
+  },
+  "DarkWaters18.D17": {
+    "en": "851abfcb",
+    "pl": "No, jak chcesz. Może nadstawianie karku za innych to jest \"coś\". Ale to nie mój styl."
+  },
+  "DarkWaters18.D18": {
+    "en": "ec308c45",
+    "pl": "A co bezradny lądowiec może wiedzieć o stylu?"
+  },
+  "DarkWaters18.D19": {
+    "en": "31bd1769",
+    "pl": "Dużo głupot sobie myślisz, lądowcze."
+  },
+  "DarkWaters18.D20": {
+    "en": "70b55c1a",
+    "pl": "Tak? I co z tego? Że niby znowu ci pomogę czy co?"
+  },
+  "DarkWaters18.D21": {
+    "en": "935e789d",
+    "pl": "<i>Ugh</i>.[]Nawet GDYBYM ci pomogła, co możemy zrobić? Są tu dziesiątki idiotów, a każdemu szlam wysysa mózg. Nie mamy broni, żeby się włamać do Bossa. Więc to <i>bez sensu</i>."
+  },
+  "DarkWaters18.D23": {
+    "en": "026143a3",
+    "pl": "<i>Opowiadasz Zarii o kryjówce Karisha i o ukrytych tam zapasach bojowego sprzętu.</i>"
+  },
+  "DarkWaters18.D24": {
+    "en": "ec815db8",
+    "pl": "...Dobra. Pójdę z tobą rzucić okiem. Ale lepiej, żeby miał coś, co się nada, bo inaczej wynoszę się z tej dziury.[]Spotkamy się na miejscu, tylko żwawo. Nie chcę, żeby to całe \"atakowanie armii zahipnotyzowanych wrogów i starcie z superłotrem, który przejął miasto\" trwało cały dzień."
+  },
+  "DarkWaters18.HelpKarish": {
+    "en": "ba23be12",
+    "pl": "Bez ciebie nie pomogę Karishowi."
+  },
+  "DarkWaters18.O01A": {
+    "en": "6a317a0d",
+    "pl": "Wiesz, jak mam na imię."
+  },
+  "DarkWaters18.O01B": {
+    "en": "c1de537b",
+    "pl": "No weź, przecież się kumplujemy... tak jakby?"
+  },
+  "DarkWaters18.O02A": {
+    "en": "2630f31f",
+    "pl": "Muszę uratować Karisha."
+  },
+  "DarkWaters18.O02B": {
+    "en": "0d891a49",
+    "pl": "Nie zostawię Karisha. To mój kumpel."
+  },
+  "DarkWaters18.O03A": {
+    "en": "9c5c9776",
+    "pl": "Gdyby trzeba było ratować ciebie, Karish by pomógł."
+  },
+  "DarkWaters18.O03B": {
+    "en": "cefea0b4",
+    "pl": "No weź, to będzie fajna przygoda!"
+  },
+  "DarkWaters18.O03C": {
+    "en": "bd713997",
+    "pl": "Niezła z ciebie \"korsarka\". Boisz się paru strażników..."
+  },
+  "DarkWaters18.O05A": {
+    "en": "1ef55327",
+    "pl": "Brzmi jak bezpieczny, ale samotny sposób na życie."
+  },
+  "DarkWaters18.O05B": {
+    "en": "7e16fc7e",
+    "pl": "I zobacz, jak ci to dotąd wychodzi."
+  },
+  "DarkWaters18.O07A": {
+    "en": "5b2656fc",
+    "pl": "Wątpię."
+  },
+  "DarkWaters18.O07B": {
+    "en": "eaff3053",
+    "pl": "Na pewno naprawdę lubisz samotność?"
+  },
+  "DarkWaters18.O09A": {
+    "en": "8da43b46",
+    "pl": "Przyjaciele są ważni, bez nich jest się nikim."
+  },
+  "DarkWaters18.O09B": {
+    "en": "1f8c5234",
+    "pl": "Może i nie, ale czy przyjaciele nie dają szczęścia?"
+  },
+  "DarkWaters18.O09C": {
+    "en": "2596ca29",
+    "pl": "Samotność unieszczęśliwia."
+  },
+  "DarkWaters18.O13A": {
+    "en": "b6a2488c",
+    "pl": "Bo jesteś Korsarką Redwash!"
+  },
+  "DarkWaters18.O13B": {
+    "en": "0cae8d21",
+    "pl": "Nie chcesz pomagać innym?"
+  },
+  "DarkWaters18.O15A": {
+    "en": "141ee419",
+    "pl": "Za nic czy za coś?"
+  },
+  "DarkWaters18.O15B": {
+    "en": "53c63e1a",
+    "pl": "Bo on ma odwagę."
+  },
+  "DarkWaters18.O17A": {
+    "en": "404746c2",
+    "pl": "Przecież raz już nam pomogłaś."
+  },
+  "DarkWaters18.O17B": {
+    "en": "235c6954",
+    "pl": "To niewiele masz tego stylu."
+  },
+  "DarkWaters18.O17C": {
+    "en": "4e62c12c",
+    "pl": "Jak chcesz. Myślałby kto, że jesteś fajna!"
+  },
+  "DarkWaters18.O21": {
+    "en": "9cf108e7",
+    "pl": "Wiem, gdzie znajdziemy broń."
+  },
+  "DarkWaters18.Wrong": {
+    "en": "0f68469d",
+    "pl": "<i>Oj. To chyba była zła odpowiedź.</i>"
+  },
+  "DarkWaters19.D01": {
+    "en": "c9e10d9f",
+    "pl": "<i>Wygląda na to, że ktoś myszkuje w kryjówce Karisha. Ktokolwiek to jest, oby nie miał szlamu na głowie...</i>"
+  },
+  "DarkWaters19.D02": {
+    "en": "65e8b3c6",
+    "pl": "Czyli to tutaj? Rekinomózgi zgromadził tu niezłe graty..."
+  },
+  "DarkWaters19.D04": {
+    "en": "3d08b37c",
+    "pl": "Nie."
+  },
+  "DarkWaters19.D06": {
+    "en": "64cfb69d",
+    "pl": "To się nada."
+  },
+  "DarkWaters19.D07": {
+    "en": "51d871dc",
+    "pl": "Jak będziesz marnować czas na głupie pytania, pójdę bez ciebie.[]Dom Bossa ma wielkie drzwi. Chodźmy w nie <i>zapukać</i>."
+  },
+  "DarkWaters19.D08": {
+    "en": "a11d03f9",
+    "pl": "Idę do Bossa. Ty możesz tu siedzieć i zadawać głupie pytania, jeśli tego chcesz."
+  },
+  "DarkWaters19.D09": {
+    "en": "bf565380",
+    "pl": "Idę do Bossa. Ty możesz tu siedzieć i gadać do siebie, jeśli tego chcesz."
+  },
+  "DarkWaters19.O03": {
+    "en": "0b86b310",
+    "pl": "Coś ci wpadło w oko? Może skrzynka węgorzy elektrycznych?"
+  },
+  "DarkWaters19.O04": {
+    "en": "739a9881",
+    "pl": "Gdzieś tu stała katapulta strzelająca piłami łańcuchowymi..."
+  },
+  "DarkWaters19.O05": {
+    "en": "56328546",
+    "pl": "...A może wybuchowa rozgwiazda?"
+  },
+  "DarkWaters19.O06": {
+    "en": "76dcb140",
+    "pl": "Tylko to jedno?"
+  },
+  "DarkWaters19.O07A": {
+    "en": "1d5ede1e",
+    "pl": "Po co w ogóle pukać?"
+  },
+  "DarkWaters19.O07B": {
+    "en": "7dfac7f4",
+    "pl": "Ach, rozumiem. Że niby wysadzisz mu drzwi. Haha, bardzo śmieszne."
+  },
+  "DarkWaters20.D01": {
+    "en": "d6757099",
+    "pl": "Boss... Nie przeszkadzać... Masz wezwanie?"
+  },
+  "DarkWaters20.D02": {
+    "en": "039c520f",
+    "pl": "Wezwanie...? Tak... To musi być wezwanie... Od <i>Mistrza</i>... Przepuścimy..."
+  },
+  "DarkWaters20.D03": {
+    "en": "ef3fe543",
+    "pl": "<i>Łał! To naprawdę zadziałało! Strażnicy serio cię przepuszczą! I to bez wysadzania drzwi...</i>"
+  },
+  "DarkWaters20.D04": {
+    "en": "5712879b",
+    "pl": "Ty... Atakować...? My... Zmiażdżyć cię..."
+  },
+  "DarkWaters20.D05": {
+    "en": "9bfc8b84",
+    "pl": "<i>Wiesz co, jak się tak zastanowić, strażników jest strasznie dużo... Może walka ze wszystkimi naraz to zły pomysł... Byłoby świetnie, gdyby właśnie teraz wpadł ktoś z pomocą!</i>"
+  },
+  "DarkWaters20.D06": {
+    "en": "cd297783",
+    "pl": "<i>Po ostatnim wystrzale brama pałacu staje otworem!</i>"
+  },
+  "DarkWaters20.D07": {
+    "en": "f17ede9a",
+    "pl": "C-co... Drzwi... Robią bum...[]Uciekać... Straszne..."
+  },
+  "DarkWaters20.D08": {
+    "en": "db487a3d",
+    "pl": "Patrz, jak się rozbiegli od małego bum-bum! Banda tchórzy. Te szlamy działają chyba na mózgi, ale nie na kręgosłupy!"
+  },
+  "DarkWaters20.D09": {
+    "en": "e53ed3d6",
+    "pl": "Ktoś musiał odwrócić uwagę strażników, żebym mogła przygotować idealny strzał. Na szczęście świetnie ci idzie działanie innym na nerwy. Żaden szlamogłowy nie zauważył, że celuję.[]A teraz idź pomóc swojemu głupiemu przyjacielowi! Ja sprawdzę okolicę i zatrzymam strażników, gdyby chcieli iść za tobą."
+  },
+  "DarkWaters20.D10": {
+    "en": "19a76700",
+    "pl": "No idź już!"
+  },
+  "DarkWaters20.D11": {
+    "en": "e35a5ab3",
+    "pl": "Jeszcze jedno słowo, a następny wybuch będzie dla ciebie! No idź już!"
+  },
+  "DarkWaters20.O01A": {
+    "en": "748c6f87",
+    "pl": "Yyy, tak... Szlamowi przyjaciele, ten, yyy... Mackowaty, to znaczy  <i>Mistrz</i> mnie wzywa..."
+  },
+  "DarkWaters20.O01B": {
+    "en": "68d082dd",
+    "pl": "Dość tego! Z drogi, zanim skopię wam tyłki!"
+  },
+  "DarkWaters20.O06": {
+    "en": "c63807df",
+    "pl": "Rany! Mało brakowało, a byłoby po mnie!"
+  },
+  "DarkWaters20.O08": {
+    "en": "5f4757e6",
+    "pl": "Co tak długo?"
+  },
+  "DarkWaters20.O09B": {
+    "en": "a25049d8",
+    "pl": "Wiesz co, wygląda na to, że LUBISZ mi pomagać..."
+  },
+  "DarkWaters21A.D01": {
+    "en": "c36c41ee",
+    "pl": "...Co..."
+  },
+  "DarkWaters21A.O01": {
+    "en": "eeda6d39",
+    "pl": "(Chyba szykuje się walka!)"
+  },
+  "DarkWaters21B.D01": {
+    "en": "2e2dccd9",
+    "pl": "<i>Strażnik pada nieprzytomny na podłogę. Lepiej zejdź na dół do lochu i uwolnij Karisha!</i>"
+  },
+  "DarkWaters21C.D01": {
+    "en": "00ea678d",
+    "pl": "XX? To naprawdę ty? To nie jakaś sztuczka, prawda?"
+  },
+  "DarkWaters21C.D02": {
+    "en": "e613af0b",
+    "pl": "Tak! WIEDZIAŁEM, że mnie uratujesz! Nawet nie wymyślałem planu ucieczki, bo po co plan ucieczki, kiedy ma się tak dobrych przyjaciół jak ty? A teraz wypuść mnie z tej celi!"
+  },
+  "DarkWaters21C.D03": {
+    "en": "62922597",
+    "pl": "Zjawa? TAK! To moje pierwsze życzenie brzmi: chcę wyjść z tej celi![]...Jak to \"życzenia spełniają dżiny, a nie zjawy\"? Zaraz, XX, to JEDNAK ty! Tylko się ze mną droczysz, co?! Haha! Przekomiczne! A teraz wypuść mnie z tej celi!"
+  },
+  "DarkWaters21C.D04": {
+    "en": "86e9c5ac",
+    "pl": "Strażnik zamknął celę na szyfr z cyfr. Próbowałem patrzeć, ale od liczb boli mnie głowa! Na pewno gdzieś je zapisali! Rozejrzyj się, XX![]Pomógłbym ci szukać, ale, no... siedzę w celi!"
+  },
+  "DarkWaters21C.O01A": {
+    "en": "2501941a",
+    "pl": "Tak, to naprawdę ja."
+  },
+  "DarkWaters21C.O01B": {
+    "en": "50750df4",
+    "pl": "Zgadza się, Karish. Jestem zjawą, którą mackogębny wyczarował, by cię dręczyć."
+  },
+  "DarkWaters21C.O03": {
+    "en": "91f8f85b",
+    "pl": "Jak cię stąd wydostać?"
+  },
+  "DarkWaters22.D01": {
+    "en": "88b43a39",
+    "pl": "<i>Cela jest zamknięta na dziwny mechanizm, jakiego jeszcze nie znasz. Zamiast dziurki od klucza jest szereg obrotowych tarcz, każda z wybitymi cyframi. <color=#3969ff>Żeby otworzyć celę, trzeba chyba wybrać kolejno właściwe cyfry</color></i>.[]<i>Którą cyfrę wybierzesz najpierw?</i>"
+  },
+  "DarkWaters22.D02": {
+    "en": "6fdd7f65",
+    "pl": "<i>Gdy wybierasz cyfrę, w zamku coś klika. Którą cyfrę wybierzesz teraz?</i>"
+  },
+  "DarkWaters22.D03": {
+    "en": "aac5ca88",
+    "pl": "<i>Gdy wybierasz cyfrę, zamek nie wydaje żadnego dźwięku. To chyba zła cyfra!</i>"
+  },
+  "DarkWaters22.D04": {
+    "en": "d74b3ffc",
+    "pl": "<i>Zamek otwiera się z kliknięciem! Szyfr złamany! Powiedz Karishowi, że jest wolny!</i>"
+  },
+  "DarkWaters22.D05": {
+    "en": "2c1f2c2a",
+    "pl": "Masz ten szyfr! To było niesamowite, XX! Dobrze znów być wolnym rekinem.[]Ale jeszcze nie pora świętować! Pora stanąć z doradcą pięść w mackę. Spotkajmy się w sali tronowej Bossa Jabbu![]I więcej ENTUZJAZMU, XX!"
+  },
+  "DarkWaters23.D01": {
+    "en": "7ba9856d",
+    "pl": "Widzisz?! XX też tu jest! To koniec twoich podłych knowań, łotrze!"
+  },
+  "DarkWaters23.D02": {
+    "en": "d4b8f870",
+    "pl": "A więc jednak głupota sprowadza cię z powrotem, lądowcze. Może nie wyjaśniłem ci dość jasno, że powrót tutaj oznacza twoją zgubę.[]\"Zguba\" znaczy, że cię <i>zabijemy</i>,  żeby było całkiem jasne."
+  },
+  "DarkWaters23.D03": {
+    "en": "561b7674",
+    "pl": "Właśnie! Odkryliśmy cały twój spisek!"
+  },
+  "DarkWaters23.D04": {
+    "en": "fa31918d",
+    "pl": "...I co?"
+  },
+  "DarkWaters23.D05": {
+    "en": "5fdec3aa",
+    "pl": "I... Yyy... No, przyszliśmy cię POWSTRZYMAĆ, oczywiście!"
+  },
+  "DarkWaters23.D06": {
+    "en": "49100a8d",
+    "pl": "<i>Powstrzymać mnie</i>? Ja już wygrałem! Całe miasto jest pod moją kontrolą. Wkrótce ciemność okryje te wody i utopi wszystko w dławiącym uścisku <i>O'aj'lozy</i>. Tak jak było pisane!"
+  },
+  "DarkWaters23.D07": {
+    "en": "b4c5ae0b",
+    "pl": "Z bólem, większym, niż KIEDYKOLWIEK pojmiesz, przyznaję, że <i>nie</i>. Ciemność, która dręczy waszą odrażającą osadę, to dzieło <color=#3969ff>uzurpatora</color>. Podłej bestii, która przywłaszczyła sobie moc, jaka do niej nie należy.[]Nie martw się. Gdy ciemność pochłonie ten świat, uzurpator będzie cierpieć tak samo jak ty. Niech cię to chociaż pocieszy, muahaha!!"
+  },
+  "DarkWaters23.D08": {
+    "en": "9b19e999",
+    "pl": "Nie jestem pionkiem tego podłego smoka. \"Dynus\" to uzurpator, tępa bestia, która przywłaszczyła sobie moc, jaka do niej nie należy.[]Nie martw się. Gdy ciemność pochłonie ten świat, uzurpator będzie cierpieć tak samo jak ty. Niech cię to chociaż pocieszy, muahaha!!"
+  },
+  "DarkWaters23.D09": {
+    "en": "c75d390a",
+    "pl": "ZAMKNIJ. SIĘ.[]Ciągle tylko mruczysz dziwne rzeczy i śmiejesz się jak klaun. Odkąd tu jestem, nie robiłam NIC FAJNEGO i mam tego DOŚĆ!"
+  },
+  "DarkWaters23.D10": {
+    "en": "d1f906b3",
+    "pl": "Ojej, ten nieznośny pomiot Nagi jeszcze żyje? Myślałem, że już dawno nakarmiliśmy nim megajeżowca."
+  },
+  "DarkWaters23.D11": {
+    "en": "67b878be",
+    "pl": "Ja też!"
+  },
+  "DarkWaters23.D12": {
+    "en": "7b505d61",
+    "pl": "Nic na to nie poradzicie, marni głupcy. Mam do dyspozycji <i>małą armię</i>.  Mam ich tu wszystkich wezwać? Jak myślicie, jak pójdzie wam walka z rozszalałym tłumem? Pamiętajcie, że wszyscy w tej nędznej podmorskiej mieścinie są pod <i>moją</i>  kontrolą."
+  },
+  "DarkWaters23.D13": {
+    "en": "08a9d1e0",
+    "pl": "Yyy, <i>ja</i> nie, DZIWOLĄGU."
+  },
+  "DarkWaters23.D14": {
+    "en": "d38ec917",
+    "pl": "Tak, miałem na myśli, że pod <i>moją</i> kontrolą są <i>wszyscy, którzy się liczą</i>."
+  },
+  "DarkWaters23.D15": {
+    "en": "946ac20b",
+    "pl": "Właściwie to ma rację! Chyba już po nas![]O nie!"
+  },
+  "DarkWaters23.D16": {
+    "en": "bef1f761",
+    "pl": "Nie ma. Bossie Jabbu, czyń honory i rozkaż szybko stracić tych intruzów."
+  },
+  "DarkWaters23.D17": {
+    "en": "c1eb8b8c",
+    "pl": "T-tak... Straże... Użyć... Broni..."
+  },
+  "DarkWaters23.D18": {
+    "en": "1e91bce4",
+    "pl": "Jak to się nie liczę?! Wiesz, co się moim zdaniem nie liczy?! Te twoje głupie, brzydkie, ohydne, oślizgłe, obleśne, NUDNE KAPELUSZE!!"
+  },
+  "DarkWaters23.D19": {
+    "en": "045bd85b",
+    "pl": "<i>Sally podpływa na czubek głowy olbrzymiego Jabbu...</i>"
+  },
+  "DarkWaters23.D20": {
+    "en": "c645d172",
+    "pl": "GŁUPI SZLAMOWY KAPELUSZ!!!"
+  },
+  "DarkWaters23.D21": {
+    "en": "ede94d1d",
+    "pl": "Ja... Och. Tego się chyba nie spodziewałem.[]Serio, który z was miał nakarmić tym bachorem megajeżowca? Grrr, ktoś będzie miał spore kłopoty!"
+  },
+  "DarkWaters23.D22": {
+    "en": "389a7e16",
+    "pl": "Co? Nie ma... szlamu? Mój mózg... działa.[]...GRRR. Jak ŚMIESZ przychodzić do MOJEJ wioski i..."
+  },
+  "DarkWaters23.D23": {
+    "en": "c29d26b0",
+    "pl": "Milcz, spasiony wielorybie. Straże, tego też się pozbądźcie. Pozbądźcie się ich wszystkich."
+  },
+  "DarkWaters23.D24": {
+    "en": "6cd16c39",
+    "pl": "No i super!!! Właśnie dlatego jest Bossem!"
+  },
+  "DarkWaters23.D25": {
+    "en": "b8572596",
+    "pl": "Ludzie, zajmijcie się tą zdradziecką ośmiornicą."
+  },
+  "DarkWaters23.D26": {
+    "en": "9568e41d",
+    "pl": "Naprawdę myślicie, że <i>cokolwiek</i>  z tego ma choć najmniejsze znaczenie? Mam już całą moc, jakiej mi trzeba, by zbudzić <color=#3969ff>Śpiącego pod Jaskinią</color>. ŻADNE z was, robaki, nic na to nie poradzi![]O'aj'lozo! Okryj mnie swoją mocą!"
+  },
+  "DarkWaters23.D27": {
+    "en": "5d26bff7",
+    "pl": "Łoo! Kto zgasił światło? Nic nie widzę!"
+  },
+  "DarkWaters23.D28": {
+    "en": "cea288c0",
+    "pl": "Gdzie on się podział?! Ludzie! Szukać go!"
+  },
+  "DarkWaters23.D29": {
+    "en": "d50f698b",
+    "pl": "XX! Słyszysz, co on powiedział? Na pewno poszedł do <color=#3969ff>groty</color>! Ruszysz za nim ze mną, prawda?"
+  },
+  "DarkWaters23.D30": {
+    "en": "02745f3b",
+    "pl": "TAK! Chodźmy, XX!"
+  },
+  "DarkWaters23.D31": {
+    "en": "18b071be",
+    "pl": "H-hej! Wy dwoje! Stać! Natychmiast wracać na przesłuchanie![]...Ech, nieważne. Niech mi ktoś przyniesie coś do jedzenia. Umieram z głodu!"
+  },
+  "DarkWaters23.O01A": {
+    "en": "5a8d7139",
+    "pl": "Właśnie tak!"
+  },
+  "DarkWaters23.O01B": {
+    "en": "c35403cb",
+    "pl": "Przybywamy na ratunek."
+  },
+  "DarkWaters23.O02A": {
+    "en": "4a0cba9d",
+    "pl": "I co mi zrobisz, kałamarnico? Zachlapiesz mnie atramentem na śmierć?"
+  },
+  "DarkWaters23.O02B": {
+    "en": "3ce0befb",
+    "pl": "No dawaj!"
+  },
+  "DarkWaters23.O06A": {
+    "en": "7f4ccac2",
+    "pl": "To ty odpowiadasz za ciemność w Sun Haven?"
+  },
+  "DarkWaters23.O06B": {
+    "en": "c3ed1bfb",
+    "pl": "Jesteś sługusem Dynusa?"
+  },
+  "DarkWaters23.O10": {
+    "en": "bd53a1c1",
+    "pl": "W jednym ma rację: ja też mam tego dość!"
+  },
+  "DarkWaters23.O15": {
+    "en": "26826527",
+    "pl": "Nie! Jakiś sposób MUSI być! Po prostu MUSI!"
+  },
+  "DarkWaters23.O25A": {
+    "en": "b963454e",
+    "pl": "No, to było proste."
+  },
+  "DarkWaters23.O25B": {
+    "en": "0e86f452",
+    "pl": "Gra skończona, mackogębny."
+  },
+  "DarkWaters23.O27A": {
+    "en": "5e2d28f8",
+    "pl": "To jakieś zaklęcie ciemności."
+  },
+  "DarkWaters23.O27B": {
+    "en": "07d852eb",
+    "pl": "To nie jest zwykła ciemność... To... ZAAWANSOWANA CIEMNOŚĆ..."
+  },
+  "DarkWaters23.O29A": {
+    "en": "c3c6ea8f",
+    "pl": "Idę tuż za tobą, Karish."
+  },
+  "DarkWaters23.O29B": {
+    "en": "f76048ba",
+    "pl": "No... Chyba KTOŚ musi go powstrzymać."
+  },
+  "DarkWaters24.D02": {
+    "en": "3adf7595",
+    "pl": "XX! Okazuje się, że ten gość dalej pracuje dla mackogębnego. To co? Ty bijesz górą, ja dołem?!"
+  },
+  "DarkWaters24.D03": {
+    "en": "4651a27a",
+    "pl": "TAK! Ten osiłek zaraz padnie!"
+  },
+  "DarkWaters24.D04": {
+    "en": "463c907d",
+    "pl": "No chodź, XX! Damy radę! Uderzymy razem!"
+  },
+  "DarkWaters24.D05": {
+    "en": "2f7b8023",
+    "pl": "Wytrzymasz dziesięć minut bez hałasowania i działania innym na nerwy?"
+  },
+  "DarkWaters24.D06": {
+    "en": "c20eb592",
+    "pl": "Daruj sobie. Mamy robotę. Na pewno już wiecie, że mackogębny uciekł do wielkiej świętej jaskini, z której bucha ciemność."
+  },
+  "DarkWaters24.D07": {
+    "en": "078f75e0",
+    "pl": "Tak, ale ten gość..."
+  },
+  "DarkWaters24.D08": {
+    "en": "74d5e9b0",
+    "pl": "Daruj sobie."
+  },
+  "DarkWaters24.D09": {
+    "en": "179e081e",
+    "pl": "Och, yyy, dzień dobry, pani Zario...[]...Często, yyy, pani tu bywa...?"
+  },
+  "DarkWaters24.D10": {
+    "en": "7a40ae6b",
+    "pl": "Przestań wydawać dźwięki z tego paskudnego guza, który nazywasz głową, bo ci go ukręcę."
+  },
+  "DarkWaters24.D11": {
+    "en": "ae59d9f1",
+    "pl": "Tak, przepraszam, pani Zario. Już się zamykam, bo pani kazała, a ja..."
+  },
+  "DarkWaters24.D12": {
+    "en": "78000bd2",
+    "pl": "Policzę do \"jednego\", a jeśli nadal będziesz mi stał na drodze, zrobię z ciebie koralową ozdobę."
+  },
+  "DarkWaters24.D13": {
+    "en": "bd4d4ab4",
+    "pl": "J-jasne, pani Zario. P-przepraszam, pani Zario!! Yyy..."
+  },
+  "DarkWaters24.D14": {
+    "en": "ea495c76",
+    "pl": "No? Ktoś ma ochotę na kalmary?"
+  },
+  "DarkWaters24.D15": {
+    "en": "2f02634b",
+    "pl": "Nie wiem, co to znaczy![]Ale <i>brzmi</i>  jak wymyślne określenie na \"stłuczenie mackogębnego łotra na miazgę\"!"
+  },
+  "DarkWaters24.D16": {
+    "en": "90d605ac",
+    "pl": "Heh. Jasne, niech tak będzie."
+  },
+  "DarkWaters24.D17": {
+    "en": "06681a07",
+    "pl": "No chodź, XX!"
+  },
+  "DarkWaters24.O01": {
+    "en": "2fe50b0e",
+    "pl": "Ten gość wciąż tu jest?"
+  },
+  "DarkWaters24.O02": {
+    "en": "25543a76",
+    "pl": "Niech zgadnę, ten palant dalej nie chce się ruszyć?"
+  },
+  "DarkWaters24.O02A": {
+    "en": "a6ef9826",
+    "pl": "Bierzmy go!"
+  },
+  "DarkWaters24.O02B": {
+    "en": "d692e16d",
+    "pl": "Rany, no nie wiem, przyjrzyj mu się tylko. Jest całkiem duży..."
+  },
+  "DarkWaters24.O06A": {
+    "en": "d361f193",
+    "pl": "Zaria! Przychodzisz nam pomóc!"
+  },
+  "DarkWaters24.O06B": {
+    "en": "777f79fd",
+    "pl": "No, no, patrzcie, kto jednak się pojawił."
+  },
+  "DarkWaters24.O17A": {
+    "en": "9f8d9264",
+    "pl": "Kalmary? Teraz to brzmi świetnie!"
+  },
+  "DarkWaters24.O17B": {
+    "en": "64deb1fb",
+    "pl": "Czy kalmary naprawdę to znaczą? Przecież to... Ech, nieważne. Chodźmy!"
+  }
+}

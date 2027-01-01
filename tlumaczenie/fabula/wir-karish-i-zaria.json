@@ -1,0 +1,670 @@
+{
+  "GrottoDoor.D01": {
+    "en": "9c0c6540",
+    "pl": "Chyba już wiemy, czemu ta nędzna jaskinia jest taka \"święta\". Widziałam już kiedyś takie rzeźbienia: macki bestii i patrzące oczy... Z jakiegoś powodu przeszywa mnie to do szpiku kości.[]Cokolwiek czeka za tymi drzwiami, nie będzie z tym łatwo. Szykuj się na walkę."
+  },
+  "GrottoDoor.D02": {
+    "en": "0a9469d6",
+    "pl": "Czyli TO skrywała ta grota? Upiorne![]Hę? Czemu tak patrzysz? Jasne, że nigdy tu nie byłem. Nikt nie był! Mówiłem, że to \"święta\" grota, a nie \"ciekawa\". Pierwszy raz mam powód, żeby ją obejrzeć![]Wygląda na to, że mackogębny używał ciemności, by wzmocnić to, co jest za tymi złowieszczymi drzwiami. Ha! Oby to był silny przeciwnik, bo jestem gotów na wszystko! A ty?!"
+  },
+  "GrottoDoor.D03": {
+    "en": "e07e614f",
+    "pl": "<i>Sądząc po grubej skorupie soli i brudu na metalowych drzwiach, są bardzo stare. Świeże pęknięcia w tej skorupie podpowiadają jednak, że całkiem niedawno je otwierano...</i>[]<i>Z nowych szczelin tryska lodowata woda, od której cierpną kości. Co więcej, czujesz dziwną obecność, która bije z głębi, z samej głębokiej głębi.</i>[]<i>Na pewno chcesz już iść? Lepiej przygotuj się na walkę! Spokojnie, Zaria i Karish zaczekają, aż zechcesz ruszyć.</i>"
+  },
+  "GrottoDoor.D04": {
+    "en": "0a36cc20",
+    "pl": "Drzwi są szczelnie zamknięte, a ciężar tej głębi jest wprost... niezgłębiony! Oby mackogębny i jego przerośnięty pupil utknęli tam na długo."
+  },
+  "GrottoDoor.O03A": {
+    "en": "c01f27af",
+    "pl": "Idę."
+  },
+  "KarishBrotherVisit.D01": {
+    "en": "9de2c0c8",
+    "pl": "XX! Jesteś!"
+  },
+  "KarishBrotherVisit.D02": {
+    "en": "5ea37e45",
+    "pl": "Jeszcze nie! Ale będzie tu LADA CHWILA!"
+  },
+  "KarishBrotherVisit.D03": {
+    "en": "538bd74a",
+    "pl": "Jeszcze go nie ma! Ale będzie tu LADA CHWILA!"
+  },
+  "KarishBrotherVisit.D04": {
+    "en": "d7bbfbe2",
+    "pl": "C-czekaj!! Idzie, XX! Nie, nie <i>patrz</i>! Zachowuj się, yyy, naturalnie![]Zaraz... Jak moje włosy?[]A, no tak. Nie mam włosów![]Yyy... O rany, już jest!"
+  },
+  "KarishBrotherVisit.D05": {
+    "en": "8e7d5841",
+    "pl": "No, no, no! Mały Karish! Wciąż mieszkasz w starej rodzinnej ruderze, co?"
+  },
+  "KarishBrotherVisit.D06": {
+    "en": "7fd79887",
+    "pl": "H-hej, Lekhi! Co tam, starszy bracie?! Aha, i, yyy, tak! Chyba nigdy nie miałem powodu wyprowadzać się z rodzinnego domu. Pilnowałem go, odkąd wyjechałeś!"
+  },
+  "KarishBrotherVisit.D07": {
+    "en": "d1bd2da3",
+    "pl": "Hahah! Cały ty, Karish. Siedzieć w takim śmietniku![]Beznadziejny jak zawsze, co, rekinku?"
+  },
+  "KarishBrotherVisit.D08": {
+    "en": "a8f841df",
+    "pl": "H-heh. No wiesz, bracie. Po prostu staram się jak zawsze dbać o bezpieczeństwo Brinestone. Tak jak..."
+  },
+  "KarishBrotherVisit.D09": {
+    "en": "dfa92734",
+    "pl": "Tak jak <i>co</i>? No weź, naprawdę jeszcze nie dorosłeś? Nic cię tu nie czeka. Przestań bujać w pianie i bądź facetem, Karish.[]Kiedy usłyszałem, że uratowałeś Brinestone, pomyślałem, że w końcu dasz sobie spokój z tym bohaterstwem i ruszysz w świat, tak jak ja.[]A zastaję cię w <i>takim</i>  stanie? Pracujesz jako <i>rybonosz</i>? Weź się w garść!"
+  },
+  "KarishBrotherVisit.D10": {
+    "en": "a2c72ba3",
+    "pl": "Ja... No..."
+  },
+  "KarishBrotherVisit.D11": {
+    "en": "fa5d0b3a",
+    "pl": "Hę? Kto to powiedział?"
+  },
+  "KarishBrotherVisit.D12": {
+    "en": "e391d3e9",
+    "pl": "Łoo, hej, Lekhi, czekaj!"
+  },
+  "KarishBrotherVisit.D13": {
+    "en": "d8f32960",
+    "pl": "Kto to? Lądowiec? Tu, na dole? Co się dzieje, Karish?"
+  },
+  "KarishBrotherVisit.D14": {
+    "en": "b327364b",
+    "pl": "Ach, to... Yyy..."
+  },
+  "KarishBrotherVisit.D15": {
+    "en": "816b6825",
+    "pl": "No, widzisz, bracie... To jest XX. Z tą pomocą uratowałem Brinestone i zostałem bohaterem! I wreszcie wiem, jak mogę dalej być bohaterem w Brinestone!"
+  },
+  "KarishBrotherVisit.D16": {
+    "en": "534b14f5",
+    "pl": "To po prostu ktoś, z kim się przyjaźnię... Trochę mi się przydała ta pomoc, i tyle. Teraz w końcu wiem, jak mogę dalej być bohaterem w Brinestone!"
+  },
+  "KarishBrotherVisit.D17": {
+    "en": "155a4e1d",
+    "pl": "Karish, stary. Chcesz być do końca życia rozmarzonym szkrabem? W \"bohaterów\" bawiliśmy się, jak byliśmy mali. Musisz w końcu dorosnąć."
+  },
+  "KarishBrotherVisit.D18": {
+    "en": "1cacfdf8",
+    "pl": "Ja... Och..."
+  },
+  "KarishBrotherVisit.D19": {
+    "en": "aeb08644",
+    "pl": "Słuchaj, Karish. Jesteś moim młodszym bratem i cię kocham. Ale dorośnij, dobra? Czeka na ciebie cały świat. Przestań marnować tu czas!"
+  },
+  "KarishBrotherVisit.D20": {
+    "en": "4b4225d2",
+    "pl": "Ale mama mówiła..."
+  },
+  "KarishBrotherVisit.D21": {
+    "en": "aa99448c",
+    "pl": "Mama mówiła dużo rzeczy. Ale wiesz co? W końcu to tata miał rację. Zapomnij o tym miejscu i idź dalej."
+  },
+  "KarishBrotherVisit.D22": {
+    "en": "cd51aee0",
+    "pl": "Słuchaj, miło było cię znów zobaczyć, ale muszę już lecieć. Może się jeszcze kiedyś spotkamy, Karish. Oby do tego czasu coś ci wreszcie wbiło trochę rozumu do głowy."
+  },
+  "KarishBrotherVisit.D23": {
+    "en": "8be5d32d",
+    "pl": "...Heh... Jasne... No...[]...Do zobaczenia..."
+  },
+  "KarishBrotherVisit.D24": {
+    "en": "a4b33a4e",
+    "pl": "A ty, lądowcze! Nie nabijaj mu głowy bzdurami, dobra? Musi przestać zachowywać się jak dziecko i wreszcie dorosnąć!"
+  },
+  "KarishBrotherVisit.D25": {
+    "en": "d1e7f61c",
+    "pl": "Yyy. No..."
+  },
+  "KarishBrotherVisit.D26": {
+    "en": "45f4e955",
+    "pl": "KURCZĘ! C-czy on nie jest NAJFAJNIEJSZY?! Widzisz, jakie ma wielkie mięśnie?! Naprawdę sporo ćwiczy...!"
+  },
+  "KarishBrotherVisit.D27": {
+    "en": "f3b7ed3a",
+    "pl": "Co ty, XX![]No... Dobra. Może trochę. Ja po prostu..."
+  },
+  "KarishBrotherVisit.D28": {
+    "en": "49985b18",
+    "pl": "Oj, no weź, XX. On tylko próbował mnie czegoś nauczyć, i tyle... Po prostu jest ostatnio trochę inny, i tyle. Ma więcej na głowie, rodzinę, żonę... i... i tyle..."
+  },
+  "KarishBrotherVisit.D29": {
+    "en": "7506d875",
+    "pl": "Haha... Tak. Chyba muszę teraz trochę pomyśleć. Nienawidzę myśleć![]Pogadajmy później, jeśli możemy, XX."
+  },
+  "KarishBrotherVisit.D30": {
+    "en": "45e44b8e",
+    "pl": "Daj sobie tyle czasu, ile trzeba."
+  },
+  "KarishBrotherVisit.D31": {
+    "en": "b45ffb21",
+    "pl": "Dobrze... Pogadamy później."
+  },
+  "KarishBrotherVisit.O01A": {
+    "en": "f6ca870f",
+    "pl": "Twój brat już przyjechał?"
+  },
+  "KarishBrotherVisit.O01B": {
+    "en": "0548941c",
+    "pl": "No... Gdzie on jest?"
+  },
+  "KarishBrotherVisit.O10A": {
+    "en": "b3177493",
+    "pl": "A co złego w tym, że Karish chce pomagać swojej społeczności?"
+  },
+  "KarishBrotherVisit.O10B": {
+    "en": "9aadadc9",
+    "pl": "Rany, to ty jesteś bratem Karisha? Trochę z ciebie palant."
+  },
+  "KarishBrotherVisit.O14A": {
+    "en": "72a82ab2",
+    "pl": "Możesz mu powiedzieć, kim jestem."
+  },
+  "KarishBrotherVisit.O14B": {
+    "en": "e172adbb",
+    "pl": "Daj spokój. Nie musi wiedzieć."
+  },
+  "KarishBrotherVisit.O18A": {
+    "en": "ac6bf362",
+    "pl": "Nie słuchaj go, Karish. Masz wpływ na miejsce, które nazywasz domem."
+  },
+  "KarishBrotherVisit.O18B": {
+    "en": "ddcb8e2b",
+    "pl": "Mam mu skopać tyłek, Karish?"
+  },
+  "KarishBrotherVisit.O24A": {
+    "en": "37dcbaf6",
+    "pl": "Chyba miałeś już iść?"
+  },
+  "KarishBrotherVisit.O24B": {
+    "en": "2bd6992d",
+    "pl": "Spadaj stąd wreszcie, koleś."
+  },
+  "KarishBrotherVisit.O26A": {
+    "en": "f586f378",
+    "pl": "Wszystko w porządku, Karish?"
+  },
+  "KarishBrotherVisit.O26B": {
+    "en": "bc283a36",
+    "pl": "Widzę, że coś cię gryzie, Karish."
+  },
+  "KarishBrotherVisit.O27A": {
+    "en": "6e5fa07b",
+    "pl": "Czemu twój brat był dla ciebie taki niemiły?"
+  },
+  "KarishBrotherVisit.O27B": {
+    "en": "ef2cbc10",
+    "pl": "Mówiłeś, że twój brat jest fajny, a to palant."
+  },
+  "KarishBrotherVisit.O28A": {
+    "en": "4b27475b",
+    "pl": "No, skoro tak mówisz."
+  },
+  "KarishBrotherVisit.O28B": {
+    "en": "a638e2db",
+    "pl": "Chyba potrzebujesz czasu, żeby pomyśleć."
+  },
+  "TheWhirlpool1.D01": {
+    "en": "02a7c5e1",
+    "pl": "<i>Przy brzegu twojej farmy tworzy się wir! Co mogło wywołać coś tak dziwnego...?</i>[]<i>Może warto to sprawdzić? Ale ostrożnie! To może być niebezpieczne...</i>"
+  },
+  "TheWhirlpool1.D02": {
+    "en": "966c02dd",
+    "pl": "<i>Ktoś stoi na skale przy wirze! Co on tam może robić?</i>"
+  },
+  "TheWhirlpool1.D03": {
+    "en": "d7896281",
+    "pl": "Hę? Ach, pewnie ktoś stąd.[]Hej, trzymaj się z dala od wiru! Panuję nad sytuacją. Możesz wracać do wąchania kwiatków albo... gapienia się w chmury. Czy co tam robicie, miłośnicy powierzchni!"
+  },
+  "TheWhirlpool1.D04": {
+    "en": "a420da60",
+    "pl": "Ja to mam szczęście. Trafił mi się ktoś z wodorostami zamiast mózgu."
+  },
+  "TheWhirlpool1.D05": {
+    "en": "ac9c6eaa",
+    "pl": "Jak mówiłem! Po prostu ZACHOWAJ SPOKÓJ. Zbadam sprawę i uporam się z tym drobnym kłopotem, jasne? A ty zostań tam, gdzie jest bezpiecznie!"
+  },
+  "TheWhirlpool1.D06": {
+    "en": "67320821",
+    "pl": "Słuchaj, z tym wirem nie ma żartów. Podejdziesz za blisko, a w sekundę wciągnie cię pod wodę. W życiu nie starczy ci sił. Zaufaj mi, to nie sprawa dla miłośników powierzchni."
+  },
+  "TheWhirlpool1.D07": {
+    "en": "99a70fed",
+    "pl": "<i>Ignoruje cię... Co za typ!</i>[]<i>Patrzysz na wirującą wodę. Najwyraźniej <i>coś</i>  to powoduje. Może pora wziąć sprawy w swoje ręce i zbadać to osobiście.</i>"
+  },
+  "TheWhirlpool1.O02A": {
+    "en": "428cf053",
+    "pl": "Utknąłeś tam?"
+  },
+  "TheWhirlpool1.O02B": {
+    "en": "994f92cc",
+    "pl": "Hej, panie rybo! Co się dzieje?"
+  },
+  "TheWhirlpool1.O03": {
+    "en": "16f28c16",
+    "pl": "Ale skąd się wziął ten wir?"
+  },
+  "TheWhirlpool1.O05A": {
+    "en": "b1400e85",
+    "pl": "Mogę pomóc."
+  },
+  "TheWhirlpool1.O05B": {
+    "en": "d0a88600",
+    "pl": "Nie przydałaby ci się pomoc?"
+  },
+  "TheWhirlpool1.O06A": {
+    "en": "97be3815",
+    "pl": "Jeszcze zobaczymy."
+  },
+  "TheWhirlpool1.O06B": {
+    "en": "8ae3812c",
+    "pl": "Już ja ci pokażę!"
+  },
+  "TheWhirlpool2.D02": {
+    "en": "24337cb2",
+    "pl": "Łoo, niemożliwe! Skok prosto do wiru i NIE WSZYSTKIE kości połamane! Chyba nawet ANI JEDNA! Jak się mylę, to się mylę, a co do ciebie się pomyliłem![]Skoro podróż w dół za tobą, to co masz do powiedzenia, hę?"
+  },
+  "TheWhirlpool2.D03": {
+    "en": "6a11ef8f",
+    "pl": "...Hę? ACH. No tak. Pewnie nie wiesz, jak się mówi pod wodą. Ani jak się oddycha.[]Yyy, wytrzymaj, powietrzojadzie. Chyba wiem, co pomoże..."
+  },
+  "TheWhirlpool2.D04": {
+    "en": "175521bc",
+    "pl": "<i>...Patrząc, jak rybolud odpływa, zaczynasz się zastanawiać nad swoimi życiowymi decyzjami. Może skok do wiru na środku oceanu to... naprawdę głupi pomysł...</i>[]...[]<i>Jak długo w ogóle umiesz wstrzymać oddech? Chyba zaraz się okaże...</i>[]<i>Jeden Smok Słońca... Dwa Smoki Słońca... Trzy Smoki Słońca... Cztery Smoki Słońca...</i>"
+  },
+  "TheWhirlpool2.D05": {
+    "en": "897ff190",
+    "pl": "<i>O, patrz! Rybolud wraca. Co on ma w ręce?</i>"
+  },
+  "TheWhirlpool2.D06": {
+    "en": "dcf9145a",
+    "pl": "Proszę bardzo! To kawałek <color=#3969ff>kamienia oddechu</color>! Dopóki go trzymasz, możesz oddychać pod wodą! Nieźle, co?"
+  },
+  "TheWhirlpool2.D07": {
+    "en": "ab686b37",
+    "pl": "I jak się teraz czujesz, powietrzojadzie?"
+  },
+  "TheWhirlpool2.D08": {
+    "en": "1eba3be8",
+    "pl": "Ale może trochę mniej tych śpiewów. Na zewnętrznych rafach roi się od lewiatanów.[]...I smoczych rekinów.[]I olbrzymich kałamarnic.[]I megajeżowców. <i>Te</i>  są <i>najgorsze</i>.[]Krótko mówiąc, mnóstwo tu wielkich stworzeń, które cię zjedzą, jak nie będziesz ciszej!"
+  },
+  "TheWhirlpool2.D09": {
+    "en": "9b0374d1",
+    "pl": "Tylko się za bardzo nie rozluźniaj, powietrzojadzie. Na zewnętrznych rafach roi się od lewiatanów.[]...I smoczych rekinów.[]I olbrzymich kałamarnic.[]I megajeżowców. <i>Te</i>  są <i>najgorsze</i>.[]Krótko mówiąc, mnóstwo tu wielkich stworzeń, które cię zjedzą."
+  },
+  "TheWhirlpool2.D10": {
+    "en": "560a7377",
+    "pl": "To już nie wody powierzchniowe, rybko. To głębina! Całe życie spędzasz na powierzchni, wystarczy spojrzeć na te maciupkie skrzela! Hehe, takie małe i bezużyteczne. Tylko spójrz![]Tu na dole ciśnienie jest tak ogromne, że twoje małe skrzela nie działają za dobrze. A szkoda, bo na zewnętrznych rafach roi się od lewiatanów.[]...I smoczych rekinów.[]I olbrzymich kałamarnic.[]I megajeżowców. <i>Te</i>  są <i>najgorsze</i>.[]Krótko mówiąc, mnóstwo tu wielkich stworzeń, które cię zjedzą, jak będziesz się guzdrać!"
+  },
+  "TheWhirlpool2.D11": {
+    "en": "3a8cab73",
+    "pl": "Jesteś w Głębinach, a nie tam, gdzie rosną wodorosty. Ta ścieżka prowadzi prosto do Głębin Brinestone, skąd pochodzę."
+  },
+  "TheWhirlpool2.D12": {
+    "en": "b924ddd2",
+    "pl": "Nikt inny z miasta nie miał odwagi pomóc mi zbadać wiru, więc musiałem zająć się tym sam. Nie miałem pojęcia, co znajdę na górze, ale na pewno nie lądowca, który da w niego nura jak LEGENDA! To dopiero był skok!"
+  },
+  "TheWhirlpool2.D13": {
+    "en": "4f6c30e9",
+    "pl": "No, zwykle jest świetne. Ciągle coś się dzieje, pełno ciekawych ludzi. Ale... Zaledwie parę tygodni temu nasz przywódca przyjął <color=#3969ff>nowego doradcę</color>... Potem zaczął nosić ten <color=#3969ff>dziwny kapelusz</color>, a wkrótce nosiło je już mnóstwo ludzi!"
+  },
+  "TheWhirlpool2.D14": {
+    "en": "444131e0",
+    "pl": "Wszyscy w mieście powariowali! No, przynajmniej ci, którzy założyli te dziwne nowe kapelusze. A do tego znikąd pojawił się ten wir! Coś tu śmierdzi i wcale nie chodzi o ryby."
+  },
+  "TheWhirlpool2.D15": {
+    "en": "0aea9135",
+    "pl": "Nie, raczej zabawnie w stylu \"wszyscy w mieście wariują i koniec jest bliski\". Bo wszyscy w mieście... wariują. No, przynajmniej ci, którzy założyli te dziwne nowe kapelusze. A do tego znikąd pojawia się ten wir! Coś tu śmierdzi i wcale nie chodzi o ryby."
+  },
+  "TheWhirlpool2.D16": {
+    "en": "debf7e1b",
+    "pl": "I jeszcze magiczny wir, który prowadzi do twojego domu! Nikt inny mi nie wierzy, ale jestem pewien, że za wszystkim stoi ten doradca, którego przyjął nasz przywódca. NAPRAWDĘ dziwnie wygląda i gada jak... jak... jak jakiś zły klaun z mackami."
+  },
+  "TheWhirlpool2.D17": {
+    "en": "5b1bd7a0",
+    "pl": "No tak, ale..."
+  },
+  "TheWhirlpool2.D18": {
+    "en": "4a7498fa",
+    "pl": "Yyy, zapamiętaj, co chcesz powiedzieć!"
+  },
+  "TheWhirlpool2.D20": {
+    "en": "5057d1ea",
+    "pl": "Kto tam? Kim jesteś?"
+  },
+  "TheWhirlpool2.D21": {
+    "en": "928a3673",
+    "pl": "Z kim ta rozmowa, pływaku?"
+  },
+  "TheWhirlpool2.D22": {
+    "en": "d8d170fa",
+    "pl": "Nie jest tu bezpiecznie, pływaku.[]Dużo rzeczy może cię zjeść, pływaku.[]Chodź z nami, pływaku. Musisz poznać <color=#3969ff>naszego przywódcę</color>, pływaku."
+  },
+  "TheWhirlpool2.D23": {
+    "en": "270fd7a4",
+    "pl": "Tak, pływaku. Dobry pomysł. Chodź z nami, pływaku. Idź za nami, ale nie daj się zjeść."
+  },
+  "TheWhirlpool2.O01A": {
+    "en": "0afef921",
+    "pl": "Spróbuj mnie teraz zignorować, panie rybo!"
+  },
+  "TheWhirlpool2.O01B": {
+    "en": "3b5d50ba",
+    "pl": "Na brzuch!!"
+  },
+  "TheWhirlpool2.O01C": {
+    "en": "567073f3",
+    "pl": "Leeroy..."
+  },
+  "TheWhirlpool2.O01D": {
+    "en": "6e374095",
+    "pl": "Mam nadzieję, że umiem pływać...!"
+  },
+  "TheWhirlpool2.O02A": {
+    "en": "183d4214",
+    "pl": "Bul... Bul...... Bul."
+  },
+  "TheWhirlpool2.O02B": {
+    "en": "c362519a",
+    "pl": "MMM!!! MMMMMF!!!"
+  },
+  "TheWhirlpool2.O07A": {
+    "en": "9b9dbbc7",
+    "pl": "Mogę oddychać! Mogę mówić! Mogę śpieeewać!"
+  },
+  "TheWhirlpool2.O07B": {
+    "en": "3fb89c1a",
+    "pl": "O, super. Już się DOSŁOWNIE NIE TOPIĘ."
+  },
+  "TheWhirlpool2.O07C": {
+    "en": "79d9f152",
+    "pl": "Nie rozumiem... Przecież jestem wodnym Amari, tak jak ty. Czemu nie mogę oddychać w wodzie?"
+  },
+  "TheWhirlpool2.O10": {
+    "en": "06ff347c",
+    "pl": "Yyy, a gdzie ja właściwie jestem?"
+  },
+  "TheWhirlpool2.O11": {
+    "en": "db9e400f",
+    "pl": "A ten wir..."
+  },
+  "TheWhirlpool2.O12": {
+    "en": "30df8026",
+    "pl": "Czy Głębiny Brinestone to miłe miejsce?"
+  },
+  "TheWhirlpool2.O13B": {
+    "en": "64454353",
+    "pl": "Zabawnie, że boki zrywać?"
+  },
+  "TheWhirlpool2.O15": {
+    "en": "055092e2",
+    "pl": "Nowy doradca... dziwne kapelusze... ludzie zachowują się inaczej..."
+  },
+  "TheWhirlpool2.O16A": {
+    "en": "ed934ab5",
+    "pl": "Sporo do przemyślenia."
+  },
+  "TheWhirlpool2.O16B": {
+    "en": "ee2f8290",
+    "pl": "Chyba brakuje ci paru koralowców do pełnej rafy, koleś."
+  },
+  "TheWhirlpool2.O19": {
+    "en": "b851269b",
+    "pl": "Yyy... Cześć, chłopaki..."
+  },
+  "TheWhirlpool2.O20": {
+    "en": "fc79ba59",
+    "pl": "Ja tu, yyy, tylko sobie pływam."
+  },
+  "TheWhirlpool2.O21A": {
+    "en": "a6744cc6",
+    "pl": "...Ja... tak tylko gadam do siebie..."
+  },
+  "TheWhirlpool2.O21B": {
+    "en": "0f093d52",
+    "pl": "Ach, z tym ryboludem! Jest tam, za tą skałą!"
+  },
+  "TheWhirlpool2.O23": {
+    "en": "2e5201ac",
+    "pl": "Yyy, no dobra."
+  },
+  "ZariaCured.D01": {
+    "en": "08a01892",
+    "pl": "Co za dziwny wir. Czuję, jak jego magiczny ślad ciągnie się w powietrzu, jakby coś go <i>przyciągało</i>  do twojej farmy."
+  },
+  "ZariaCured.D02": {
+    "en": "d6444d92",
+    "pl": "Tak. Mniejsza z wirem. Chodźmy."
+  },
+  "ZariaCured.D03": {
+    "en": "cec35ca1",
+    "pl": "Co to za miejsce? <i>Tutaj</i>  przez cały czas była Zaria? Naprawdę lepiej, żeby to nie było oszustwo..."
+  },
+  "ZariaCured.D04": {
+    "en": "92c1ee42",
+    "pl": "...Prowadź."
+  },
+  "ZariaCured.D05": {
+    "en": "b73d48ab",
+    "pl": "Kto tam?!"
+  },
+  "ZariaCured.D06": {
+    "en": "ec326b95",
+    "pl": "XX? Czemu pukasz? Nie musisz...[]...Kto to stoi za tobą?"
+  },
+  "ZariaCured.D07": {
+    "en": "fde5aa92",
+    "pl": "...Zaria? Czy to <i>ty</i>?"
+  },
+  "ZariaCured.D08": {
+    "en": "a4d6a7ff",
+    "pl": "...Cordelia."
+  },
+  "ZariaCured.D09": {
+    "en": "558361c1",
+    "pl": "To <i>naprawdę</i>  ty."
+  },
+  "ZariaCured.D10": {
+    "en": "ba786339",
+    "pl": "TY KAŁUŻO MORSKICH SZUMOWIN."
+  },
+  "ZariaCured.D11": {
+    "en": "aaae8b4c",
+    "pl": "Ach tak?! I kto to mówi, panno Kałuża."
+  },
+  "ZariaCured.D12": {
+    "en": "40f479d6",
+    "pl": "Tylko. To. Powtórz."
+  },
+  "ZariaCured.D13": {
+    "en": "2a7bd524",
+    "pl": "Nie WTRĄCAJ SIĘ, XX! Może i była <i>jakąś</i>  przyjaciółką z dzieciństwa, ale mnie PORZUCIŁA."
+  },
+  "ZariaCured.D14": {
+    "en": "18e5e61f",
+    "pl": "Porzuciłam? PORZUCIŁAM?? Znikasz BEZ ŚLADU, nigdy więcej nie mogę cię odnaleźć i to JA porzuciłam CIEBIE?"
+  },
+  "ZariaCured.D15": {
+    "en": "63e7709a",
+    "pl": "CZEKAŁAM na ciebie, Cordelio! A ty NIGDY nie wróciłaś!!"
+  },
+  "ZariaCured.D16": {
+    "en": "a6835ee1",
+    "pl": "ZAMKNIJ SIĘ, XX."
+  },
+  "ZariaCured.D17": {
+    "en": "7744bc15",
+    "pl": "Milcz, szczurze kanałowy!"
+  },
+  "ZariaCured.D18": {
+    "en": "6e918c14",
+    "pl": "<i>Po prostu popijaj herbatę i kręć młynka palcami... W końcu się zmęczą...</i>"
+  },
+  "ZariaCured.D19": {
+    "en": "30e2a672",
+    "pl": "Czyli to prawda, co słyszałam? To ty jesteś Żywiołaczką Wody, która pracuje dla króla Withergate? Praca dla Króla Demonów, no wcale się nie dziwię."
+  },
+  "ZariaCured.D20": {
+    "en": "ea62469a",
+    "pl": "A co TO niby ma znaczyć?"
+  },
+  "ZariaCured.D21": {
+    "en": "89b065d9",
+    "pl": "To, że byłaś NIESAMOWITA i nic dziwnego, że pracujesz dla KRÓLA."
+  },
+  "ZariaCured.D22": {
+    "en": "1910a884",
+    "pl": "No proszę. To ty jesteś \"Korsarką Redwash\", która przemyca kontrabandę do Withergate. Wystarczy jedno słowo do Xyli albo króla i..."
+  },
+  "ZariaCured.D23": {
+    "en": "e84d7bcc",
+    "pl": "Tak? I <i>co</i>?"
+  },
+  "ZariaCured.D24": {
+    "en": "0da71f41",
+    "pl": "Nie jesteś tą dziewczynką, którą pamiętam."
+  },
+  "ZariaCured.D25": {
+    "en": "6d28d318",
+    "pl": "Tak to jest, kiedy porzucają cię przyjaciele."
+  },
+  "ZariaCured.D26": {
+    "en": "45bcc674",
+    "pl": "NIE porzuciłam cię. To TY zniknęłaś."
+  },
+  "ZariaCured.D27": {
+    "en": "443bf8b3",
+    "pl": "...Myślałam, że już nie wrócisz.[]<i>Czekałam</i>  na ciebie."
+  },
+  "ZariaCured.D28": {
+    "en": "68b6285f",
+    "pl": "A <i>ja</i>  wyjechałam uczyć się magii wody. A kiedy wróciłam cię odszukać..."
+  },
+  "ZariaCured.D29": {
+    "en": "b47e87bf",
+    "pl": "Jakie to ma teraz znaczenie? Co się stało, to się nie odstanie. Ani ja, ani ty nie zmienimy przeszłości."
+  },
+  "ZariaCured.D30": {
+    "en": "d51b4a63",
+    "pl": "<i>Znalazłam</i>  sposób na twój problem. Mam go gotowego od <i>lat</i>."
+  },
+  "ZariaCured.D31": {
+    "en": "61232f57",
+    "pl": "...Yyy.[]<i>Och</i>.[]...Naprawdę?"
+  },
+  "ZariaCured.D32": {
+    "en": "50ad087f",
+    "pl": "Tak, <i>naprawdę</i>. Okazuje się, że twoja przypadłość wcale nie jest taka rzadka wśród Żywiołaków Wody. Wielu z nas ma poza wodą słabą magiczną postać.[]Wystarczyło stworzyć zaklęcie, które wzmocni magię powstrzymującą cię przed rozpadem."
+  },
+  "ZariaCured.D33": {
+    "en": "6eb1ba9f",
+    "pl": "...Pierwsze słyszę."
+  },
+  "ZariaCured.D34": {
+    "en": "85e07727",
+    "pl": "BO UCIEKŁAŚ I NIE. MOGŁAM. CIĘ. ZNALEŹĆ."
+  },
+  "ZariaCured.D35": {
+    "en": "261e2940",
+    "pl": "...Jasne. Moja wina. ...To pomożesz mi czy nie?"
+  },
+  "ZariaCured.D36": {
+    "en": "df7f7a21",
+    "pl": "Już to <i>zrobiłam</i>. Wzmocniłam twój magiczny rdzeń, kiedy się na mnie wydzierałaś.[]...Powinno już być dobrze. To znaczy: możesz wyjść z wody."
+  },
+  "ZariaCured.D37": {
+    "en": "554c9642",
+    "pl": "...Naprawdę?"
+  },
+  "ZariaCured.D38": {
+    "en": "779f7ca9",
+    "pl": "Miło było cię znów zobaczyć, ale muszę wracać na dwór Withergate. Mam pracę."
+  },
+  "ZariaCured.D39": {
+    "en": "53a06311",
+    "pl": "Heh, tak. Jasne. Ciebie też miło było widzieć."
+  },
+  "ZariaCured.D40": {
+    "en": "68e3fa31",
+    "pl": "No, może teraz możesz mnie kiedyś odwiedzić, Zarie."
+  },
+  "ZariaCured.D42": {
+    "en": "41b1b0b0",
+    "pl": "...Pogadamy później, XX."
+  },
+  "ZariaCured.D43": {
+    "en": "bb916c2c",
+    "pl": "<i>Wszystko dobre, co się dobrze kończy... Prawda?</i>"
+  },
+  "ZariaCured.O01": {
+    "en": "97e90a27",
+    "pl": "No, to cała zwariowana historia, z kontrolą umysłów i w ogóle. Możemy już iść do Zarii?"
+  },
+  "ZariaCured.O03": {
+    "en": "d8a9b900",
+    "pl": "Po prostu chodź za mną! Zaprowadzę cię prosto do jej domu!"
+  },
+  "ZariaCured.O05": {
+    "en": "dea2a79a",
+    "pl": "(Zapukaj do drzwi Zarii...)"
+  },
+  "ZariaCured.O06A": {
+    "en": "47bf4b99",
+    "pl": "Yyy... Ta-dam!"
+  },
+  "ZariaCured.O06B": {
+    "en": "c7a2c3ee",
+    "pl": "Zario, poznaj na nowo Cordelię..."
+  },
+  "ZariaCured.O09A": {
+    "en": "dd242c38",
+    "pl": "W końcu znów możecie porozmawiać."
+  },
+  "ZariaCured.O09B": {
+    "en": "f5330c1e",
+    "pl": "O nie... C-chyba się rozpłaczę..."
+  },
+  "ZariaCured.O12A": {
+    "en": "bdba4d15",
+    "pl": "Hej, nie ma się o co kłócić!"
+  },
+  "ZariaCured.O12B": {
+    "en": "51ae556a",
+    "pl": "Yyy. Tego nie było w planach."
+  },
+  "ZariaCured.O15A": {
+    "en": "79c7652f",
+    "pl": "(Kibicuj Zarii)"
+  },
+  "ZariaCured.O15B": {
+    "en": "546f9183",
+    "pl": "(Kibicuj Cordelii)"
+  },
+  "ZariaCured.O15C": {
+    "en": "1af5ac7e",
+    "pl": "(Zachowaj się rozsądnie i milcz)"
+  },
+  "ZariaCured.O41A": {
+    "en": "1fec53af",
+    "pl": "...Yyy, i to wszystko?"
+  },
+  "ZariaCured.O41B": {
+    "en": "c57eee9a",
+    "pl": "Uwielbiam szczęśliwe zakończenia."
+  },
+  "TheWhirlpool2.O07D": {
+    "en": "6c3fba4c",
+    "pl": "Nie rozumiem... Przecież Żywiołak to ja. Czemu nie mogę oddychać w wodzie?"
+  },
+  "TheWhirlpool2.D24": {
+    "en": "a4bc6d34",
+    "pl": "Składasz się z ognia i dziwisz się, że nie możesz oddychać na dnie morza? Co tam <i>oddychać</i>, masz szczęście, że w ogóle jeszcze się palisz!"
+  },
+  "TheWhirlpool2.D25": {
+    "en": "842b3c32",
+    "pl": "Ciśnienie jest tu tak ogromne, że taki powierzchniowy Żywiołak jak ty pewnie w ogóle nie może oddychać! To nie twój żywioł, heh."
+  }
+}
