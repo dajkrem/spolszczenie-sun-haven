@@ -1,0 +1,1630 @@
+{
+  "RNPC.Zaria.AcceptProposal": {
+    "en": "73792b92",
+    "pl": "To się nie dzieje. Serio, chyba wariuję. Nie? To wszystko naprawdę? Świetnie. Nie wiem, czy <i>powinnam</i> powiedzieć \"tak\"... Ale dość tego zamartwiania się. Kończę z tym. Tak, XX. Zróbmy to.[]<i>Wejdę</i> na własnych nogach do tego twojego Sun Haven i sama wszystkiego dopilnuję. Bądź jutro o 16:00! Jasne?"
+  },
+  "RNPC.Zaria.Cycle01.D": {
+    "en": "88f51140",
+    "pl": "No proszę, kogo tu mamy. Nasz \"zbawca miasta\". Chyba przegapiłam wielką paradę i całe to świętowanie na twoją cześć."
+  },
+  "RNPC.Zaria.Cycle01.O1": {
+    "en": "afa55d8d",
+    "pl": "Właściwie ludzi w Głębinach Brinestone niezbyt obchodzi ten ratunek..."
+  },
+  "RNPC.Zaria.Cycle01.O1a": {
+    "en": "c74aa42b",
+    "pl": "No, dzięki za pomoc. Mam u ciebie dług."
+  },
+  "RNPC.Zaria.Cycle01.O1b": {
+    "en": "215df35d",
+    "pl": "Ty z nich wszystkich masz w sobie najmniej wdzięczności."
+  },
+  "RNPC.Zaria.Cycle01.O2": {
+    "en": "5c5c7157",
+    "pl": "Czyli... jesteś piratką?"
+  },
+  "RNPC.Zaria.Cycle01.O2a": {
+    "en": "f80fa870",
+    "pl": "...To na pewno znaczy \"korsarz\"?"
+  },
+  "RNPC.Zaria.Cycle01.O2b": {
+    "en": "4bb03644",
+    "pl": "Ani kapitan, ani admirał, ani... majtek? Nic?"
+  },
+  "RNPC.Zaria.Cycle01.R1": {
+    "en": "3fd1e42a",
+    "pl": "Jeśli zamierzasz tu zostać, to lepiej się przyzwyczaj. Tu na dole nie ma za bardzo za co dziękować, więc rzadko ktoś dziękuje, nawet gdy wypada."
+  },
+  "RNPC.Zaria.Cycle01.R1a": {
+    "en": "3902002e",
+    "pl": "Wolałabym nie mieć u nikogo takich długów do odebrania. Ale... Dzięki, że to mówisz."
+  },
+  "RNPC.Zaria.Cycle01.R1b": {
+    "en": "7470b052",
+    "pl": "A nie sądzisz, że ma to jakiś powód? Zejdź mi z oczu."
+  },
+  "RNPC.Zaria.Cycle01.R2": {
+    "en": "0b1189a3",
+    "pl": "Jestem <i>korsarką</i>. <i>Piraci</i> mają załogę. Ja pracuję sama."
+  },
+  "RNPC.Zaria.Cycle01.R2a": {
+    "en": "b16b584d",
+    "pl": "Och, czyli ktoś, kto NIE jest korsarzem, będzie pouczać korsarkę, kim jest korsarz? Czy to się właśnie dzieje? Korsarze pracują <i>sami</i>. Może i raz była między nami współpraca, ale to był przypadek. Jednorazowa sprawa. To się więcej nie powtórzy. <i>Nigdy</i>."
+  },
+  "RNPC.Zaria.Cycle01.R2b": {
+    "en": "1c6dfc9a",
+    "pl": "...Nie? Co z tobą, <i>głowa nie pracuje</i>? Korsarze pracują sami. Może i raz była między nami współpraca, ale to był przypadek. Jednorazowa sprawa. To się więcej nie powtórzy. <i>Nigdy</i>."
+  },
+  "RNPC.Zaria.Cycle02.D": {
+    "en": "7f9128e1",
+    "pl": "Czego chcesz tym razem? Nie dość już wyciągałam cię z kłopotów?"
+  },
+  "RNPC.Zaria.Cycle02.O1": {
+    "en": "9b1ed349",
+    "pl": "Nie mam kłopotów. Chcę tylko pogadać."
+  },
+  "RNPC.Zaria.Cycle02.O1a": {
+    "en": "d986298d",
+    "pl": "No tak, chcę czegoś. Chcę pogadać!"
+  },
+  "RNPC.Zaria.Cycle02.O1b": {
+    "en": "e083bebb",
+    "pl": "Za bardzo wszystkich podejrzewasz."
+  },
+  "RNPC.Zaria.Cycle02.O2": {
+    "en": "6718f6de",
+    "pl": "Widzę, że masz w Głębinach Brinestone dom."
+  },
+  "RNPC.Zaria.Cycle02.O2a": {
+    "en": "64977f0c",
+    "pl": "A co właściwie dostarczałaś do fabryki?"
+  },
+  "RNPC.Zaria.Cycle02.O2b": {
+    "en": "546de6b8",
+    "pl": "Wciąż nie wiem, co dostarczałaś..."
+  },
+  "RNPC.Zaria.Cycle02.R1": {
+    "en": "56628a5a",
+    "pl": "Nie, ty czegoś <i>chcesz</i>. Każdy czegoś chce. Może teraz chcesz tylko pogadać, ale niedługo wyjdzie na jaw, o co ci naprawdę chodzi. To <i>zawsze</i> zaczyna się od \"chcę tylko pogadać\"."
+  },
+  "RNPC.Zaria.Cycle02.R1a": {
+    "en": "2c5f98e3",
+    "pl": "Może i masz niewinne zamiary, XX. Ale czy poza naiwnym zapałem jest w twojej głowie coś jeszcze? Och, mam pomysł. Gdybym dała ci \"zadanie\", żeby na zawsze zostawić mnie w spokoju, to co ty na to? Dobra, zadanie zaczyna się... już![]...Nie? No cóż, warto było spróbować."
+  },
+  "RNPC.Zaria.Cycle02.R1b": {
+    "en": "8431fe98",
+    "pl": "Wiesz co? Lepiej być mądrą i ostrożną niż... no, tak jak <i>ty</i>. Jak by to nazwać, niezdarność i naiwność?"
+  },
+  "RNPC.Zaria.Cycle02.R2": {
+    "en": "a4f0d3a1",
+    "pl": "Mam kryjówki w całych Głębinach. Brinestone to po prostu jedno z moich większych miejsc pracy, zwłaszcza odkąd wzięłam zlecenie na dostawy od macko-gęby.[]Ale wiemy już, jak to się skończyło. Oczywiście gdy było po wszystkim, ta góra wielorybiego sadła, co każe się nazywać \"Bossem\", nie była gotowa wypłacić mi należnej zapłaty. Ale on jeszcze dostanie za swoje. Jak każdy, kto zadziera z Korsarką Redwash."
+  },
+  "RNPC.Zaria.Cycle02.R2a": {
+    "en": "7a57baa7",
+    "pl": "Nie miałam zamiaru ci o tym mówić. Ale co tam. Ta robota jest skończona.[]Dostarczałam rudę, która nazywa się <color=#3969ff>glorit</color>. Nie zdziwiłabym się, gdyby ta nazwa nic ci nie mówiła. Na lądzie jest dość rzadki, ale tutaj, w podwodnych rozpadlinach, można go wydobywać całymi lewiatanami.[]Tak się złożyło, że <i>weszłam</i> w posiadanie olbrzymich złóż tego czegoś. To byłby idealny interes, gdyby tylko ktoś mi porządnie zapłacił.[]Hę? Jasne, że mnie nie obchodziło, co zamierzają z tym gloritem robić. A czemu miałoby?"
+  },
+  "RNPC.Zaria.Cycle02.R2b": {
+    "en": "77e18c45",
+    "pl": "W ogóle nie zamierzałam ci mówić. Ale co tam. Ta robota jest skończona.[]Dostarczałam rudę, która nazywa się <color=#3969ff>glorit</color>. Nie zdziwiłabym się, gdyby ta nazwa nic ci nie mówiła. Na lądzie jest dość rzadki, ale tutaj, w podwodnych rozpadlinach, można go wydobywać całymi lewiatanami.[]Tak się złożyło, że <i>weszłam</i> w posiadanie olbrzymich złóż tego czegoś. To byłby idealny interes, gdyby tylko ktoś mi porządnie zapłacił.[]Hę? Jasne, że mnie nie obchodziło, co zamierzają z tym gloritem robić. A czemu miałoby?"
+  },
+  "RNPC.Zaria.Cycle03.D": {
+    "en": "fc09a38a",
+    "pl": "Smród w tym mieście trochę zelżał. Mam wrażenie, że lepiej mi się oddycha."
+  },
+  "RNPC.Zaria.Cycle03.O1": {
+    "en": "8bf7b7de",
+    "pl": "Masz jakieś fajne korsarskie opowieści?"
+  },
+  "RNPC.Zaria.Cycle03.O1a": {
+    "en": "cabfa10f",
+    "pl": "Chcę po prostu dowiedzieć się o tobie więcej."
+  },
+  "RNPC.Zaria.Cycle03.O1b": {
+    "en": "f1851ca1",
+    "pl": "Przeszłość wcale nie jest bez sensu."
+  },
+  "RNPC.Zaria.Cycle03.O2": {
+    "en": "5c470f6b",
+    "pl": "Czemu zostałaś korsarką?"
+  },
+  "RNPC.Zaria.Cycle03.O2a": {
+    "en": "d7133581",
+    "pl": "Mam nadzieję, że spotkasz kogoś godnego zaufania."
+  },
+  "RNPC.Zaria.Cycle03.O2b": {
+    "en": "881c8c2a",
+    "pl": "Warto ufać innym."
+  },
+  "RNPC.Zaria.Cycle03.R1": {
+    "en": "7834965b",
+    "pl": "Tylko tym dla ciebie jestem? \"Fajną korsarką\" od opowieści? Kimś, kto ma cię zabawiać bezsensownymi historyjkami z przeszłości?"
+  },
+  "RNPC.Zaria.Cycle03.R1a": {
+    "en": "ad457364",
+    "pl": "...Dobra. Kiedyś \"dostarczałam\" towar do takiego miasta Demonów niedaleko stąd, wzdłuż wybrzeża. Ciężka sprawa, bo musiałam wpłynąć na wody śródlądowe, a to samo błoto i muł.[]Już miałam się spotkać ze swoją wtyczką z miasta, gdy drogę próbowała mi odciąć załoga piratów, która chciała zabrać mi łup. Zamierzali sami go przemycić... eee, \"dostarczyć\".[]Tylko że ja <i>nigdy</i> nie pływam nad falami, a ich toporny statek nie miał szans dogonić mnie pod wodą.[]Trochę podróżujesz, prawda? Jeśli gdzieś po drodze trafisz na piracką kapitan, która każe się nazywać \"Eris Umbra\", powiedz jej, że <i>Korsarka Redwash pamięta jej twarz</i>."
+  },
+  "RNPC.Zaria.Cycle03.R1b": {
+    "en": "904a231d",
+    "pl": "Mówiłam, że to miasto mniej śmierdzi? Pomyliłam się, bo gdy się tu kręcisz, śmierdzi <i>gorzej</i> niż wcześniej."
+  },
+  "RNPC.Zaria.Cycle03.R2": {
+    "en": "d5ac948b",
+    "pl": "Zostałam korsarką, bo samemu łatwiej się pracuje. No i życie też było ciekawe. Nie muszę słuchać niczyich rozkazów, a co o wiele ważniejsze, nie musiałam nikomu <i>ufać</i>."
+  },
+  "RNPC.Zaria.Cycle03.R2a": {
+    "en": "d3e462aa",
+    "pl": "Dzięki za dobre życzenia, ale odkąd przestałam ufać innym, moje życie zmieniło się na lepsze. Poprzestańmy na tym."
+  },
+  "RNPC.Zaria.Cycle03.R2b": {
+    "en": "25a128ff",
+    "pl": "Jeszcze raz spróbujesz mnie obdarować taką mądrością, a ja \"obdaruję\" cię butem w zęby. Jasne?"
+  },
+  "RNPC.Zaria.Cycle04.D": {
+    "en": "1b321b2a",
+    "pl": "Znowu ty? Nieprędko się stąd wyniesiesz, co?"
+  },
+  "RNPC.Zaria.Cycle04.O1": {
+    "en": "b7f8b47d",
+    "pl": "Mam sobie iść?"
+  },
+  "RNPC.Zaria.Cycle04.O1a": {
+    "en": "21e45fa8",
+    "pl": "A jeśli zostanę, to więcej pogadamy?"
+  },
+  "RNPC.Zaria.Cycle04.O1b": {
+    "en": "45a01ddf",
+    "pl": "Dobra, może się wyniosę."
+  },
+  "RNPC.Zaria.Cycle04.O2": {
+    "en": "d9816203",
+    "pl": "Mam tu coś do zrobienia."
+  },
+  "RNPC.Zaria.Cycle04.O2a": {
+    "en": "632358de",
+    "pl": "W pustkowiu też jest piękno."
+  },
+  "RNPC.Zaria.Cycle04.O2b": {
+    "en": "469ca298",
+    "pl": "Jest tu tyle piękna. Kolorowe ryby, koral..."
+  },
+  "RNPC.Zaria.Cycle04.R1": {
+    "en": "d73e06a1",
+    "pl": "XX, nie obchodzi mnie, czy zostaniesz na sto lat, czy jutro wyjedziesz na zawsze. Rób, co chcesz."
+  },
+  "RNPC.Zaria.Cycle04.R1a": {
+    "en": "1824b744",
+    "pl": "Co, czyli więcej mnie <i>męczyć</i>? ...Jasne. Skoro tak bardzo chcesz, kto ci zabroni?"
+  },
+  "RNPC.Zaria.Cycle04.R1b": {
+    "en": "5db7f987",
+    "pl": "Miło było cię znać."
+  },
+  "RNPC.Zaria.Cycle04.R2": {
+    "en": "be45afbf",
+    "pl": "Na przykład co? Liczyć muszelki? W tym mieście nic nie ma, a już <i>naprawdę</i> nic nie ma poza nim. Przepłynęłam całe Głębiny, uwierz mi. To jedno wielkie podwodne pustkowie."
+  },
+  "RNPC.Zaria.Cycle04.R2a": {
+    "en": "2db61e10",
+    "pl": "Tak, bardzo poetyckie. Heh."
+  },
+  "RNPC.Zaria.Cycle04.R2b": {
+    "en": "7c775794",
+    "pl": "Szybko ci się to znudzi. Gdy zobaczysz jeden błyszczący kawał rafy, to jakby widzieć wszystkie."
+  },
+  "RNPC.Zaria.Cycle05.D": {
+    "en": "65a44ead",
+    "pl": "Och. Hej, XX."
+  },
+  "RNPC.Zaria.Cycle05.O1": {
+    "en": "66717087",
+    "pl": "Brzmisz dziś niemal przyjaźnie."
+  },
+  "RNPC.Zaria.Cycle05.O1a": {
+    "en": "7b6ccbb2",
+    "pl": "A w razie kłopotów pomożesz mi?"
+  },
+  "RNPC.Zaria.Cycle05.O1b": {
+    "en": "7924beec",
+    "pl": "Żadnych, z którymi sobie nie poradzę."
+  },
+  "RNPC.Zaria.Cycle05.O2": {
+    "en": "7ee6d37c",
+    "pl": "Nie masz żadnych przyjaciół? Może z kimś chodzisz?"
+  },
+  "RNPC.Zaria.Cycle05.O2a": {
+    "en": "61cbc70c",
+    "pl": "Ale nie masz nic przeciwko?"
+  },
+  "RNPC.Zaria.Cycle05.O2b": {
+    "en": "b0482b5a",
+    "pl": "Chyba tylko UDAJESZ, że lubisz być sama."
+  },
+  "RNPC.Zaria.Cycle05.R1": {
+    "en": "356124e6",
+    "pl": "Ciągle mnie nachodzisz. Nie mogę wiecznie się krzywić, więc równie dobrze mogę spróbować znosić cię przyjaźnie. Masz ostatnio jakieś kłopoty?"
+  },
+  "RNPC.Zaria.Cycle05.R1a": {
+    "en": "8ab9e07a",
+    "pl": "Heh, niezła próba. Już ci mówiłam, nie licz na to, że jeszcze kiedyś pójdziemy razem do roboty. Lepiej nie pakuj się w nic, bo nie będę po tobie sprzątać."
+  },
+  "RNPC.Zaria.Cycle05.R1b": {
+    "en": "020f0df5",
+    "pl": "Tak? Może jednak radzisz sobie lepiej, niż myślałam."
+  },
+  "RNPC.Zaria.Cycle05.R2": {
+    "en": "31baf042",
+    "pl": "Przyjaciele? <i>Chodzenie ze sobą</i>? To niedorzeczne. Gdybym już miała marnować czas na coś takiego, to tylko z kimś, kto jest tego <i>wart</i>. Jeśli ktoś taki istnieje, to na pewno go nie spotkałam. Pewnie nigdy nie spotkam. No trudno."
+  },
+  "RNPC.Zaria.Cycle05.R2a": {
+    "en": "5da2fa53",
+    "pl": "<b>W</b> <b>teorii</b>. Ani przez chwilę nie zrozum mnie źle, XX. Nie zamierzam stracić dla kogoś głowy jak jakaś rozmarzona uczennica. Ech, czemu ja ci w ogóle o tym mówię?"
+  },
+  "RNPC.Zaria.Cycle05.R2b": {
+    "en": "080cc314",
+    "pl": "Dużo głupich rzeczy ci się wydaje, co, XX?"
+  },
+  "RNPC.Zaria.Cycle06.D": {
+    "en": "d79f0843",
+    "pl": "Hę? Zaraz, to ty z tym całym \"będziesz ze mną chodzić?\" mówisz <i>serio</i>? Jestem w szoku, że w ogóle to pamiętasz. Myślałam, że masz pamięć złotej rybki, ahahaha!!"
+  },
+  "RNPC.Zaria.Cycle06.O1": {
+    "en": "2d7cd115",
+    "pl": "Brzmi, jakbyś się ze mnie nabijała..."
+  },
+  "RNPC.Zaria.Cycle06.O1a": {
+    "en": "2b924d33",
+    "pl": "Czemu tak myślisz?"
+  },
+  "RNPC.Zaria.Cycle06.O1b": {
+    "en": "7e7152f8",
+    "pl": "Może się zmęczę tym chodzeniem z tobą. A może nie..."
+  },
+  "RNPC.Zaria.Cycle06.O2": {
+    "en": "0ca3da00",
+    "pl": "Trudno cię zadowolić, Zario. Ale cię rozgryzę."
+  },
+  "RNPC.Zaria.Cycle06.O2a": {
+    "en": "a4716878",
+    "pl": "Jeśli myślisz, że tak łatwo się poddam, to się mylisz."
+  },
+  "RNPC.Zaria.Cycle06.O2b": {
+    "en": "00cea93a",
+    "pl": "Mam więcej siły, niż myślisz."
+  },
+  "RNPC.Zaria.Cycle06.R1": {
+    "en": "8dfb3a5d",
+    "pl": "Pff. Tylko się nie obrażaj, XX. Po prostu się trochę bawię. Niedługo znudzi ci się ta nieszczęsna próba chodzenia ze mną i znajdziesz sobie kogoś innego."
+  },
+  "RNPC.Zaria.Cycle06.R1a": {
+    "en": "2da43db8",
+    "pl": "Bo jest w tobie naiwność, XX. Urocza, ale naiwność. Może innym przydarzają się dobre rzeczy, ale nie mnie."
+  },
+  "RNPC.Zaria.Cycle06.R1b": {
+    "en": "146176d5",
+    "pl": "Aha. Wybacz, że nie pędzę stawiać pieniędzy na to, że ten mały \"związek\" się uda."
+  },
+  "RNPC.Zaria.Cycle06.R2": {
+    "en": "9af9cf76",
+    "pl": "Nie jestem zagadką do \"rozgryzienia\", XX. Zgodziłam się, bo uznałam, że to zabawny sposób na zabicie czasu. Popatrzę sobie, ile minie, zanim się poddasz i mnie porzucisz. Zobaczymy, kiedy pękniesz."
+  },
+  "RNPC.Zaria.Cycle06.R2a": {
+    "en": "67da3abf",
+    "pl": "Heh. Uwierzę, <i>gdy</i> zobaczę, i ani chwili wcześniej. Ale dobra. Udowodnij mi, że się mylę, jeśli myślisz, że dasz radę."
+  },
+  "RNPC.Zaria.Cycle06.R2b": {
+    "en": "e3955476",
+    "pl": "Myślisz, że tu chodzi o \"siłę\"? XX, dam ci radę: jeśli musisz się <i>zmuszać</i>, żeby kogoś lubić, to tak naprawdę go nie lubisz. Ale może brak ci dojrzałości, żeby to wiedzieć."
+  },
+  "RNPC.Zaria.Cycle07.D": {
+    "en": "efe7a464",
+    "pl": "Co jest nie tak, XX? Za mało się rumienię i chichoczę jak na twój gust?"
+  },
+  "RNPC.Zaria.Cycle07.O1": {
+    "en": "060e2b33",
+    "pl": "Boisz się, że cię nie polubię?"
+  },
+  "RNPC.Zaria.Cycle07.O1a": {
+    "en": "8bee29d1",
+    "pl": "Chcę cię dalej poznawać."
+  },
+  "RNPC.Zaria.Cycle07.O1b": {
+    "en": "3824f038",
+    "pl": "Wyjdź wreszcie ze swojej skorupy. Mam dość czekania."
+  },
+  "RNPC.Zaria.Cycle07.O2": {
+    "en": "501fa806",
+    "pl": "Czemu ze mną chodzisz, skoro chyba mnie nie lubisz?"
+  },
+  "RNPC.Zaria.Cycle07.O2a": {
+    "en": "1e1b3a18",
+    "pl": "Całe życie jesteś sama?"
+  },
+  "RNPC.Zaria.Cycle07.O2b": {
+    "en": "8aaf8809",
+    "pl": "Nie musisz już żyć w samotności."
+  },
+  "RNPC.Zaria.Cycle07.R1": {
+    "en": "8f5dc3fb",
+    "pl": "Mówię tylko, że kimkolwiek dla ciebie jestem, to nie jestem <i>naprawdę</i> ja. Myślisz, że czeka nas romans jak z bajki, ale to tylko kwestia czasu, zanim zrozumiesz, że jestem dokładnie taka, jaką mnie widzisz."
+  },
+  "RNPC.Zaria.Cycle07.R1a": {
+    "en": "4de55283",
+    "pl": "Heh... Gdy mówisz takie rzeczy, prawie robisz mi nadzieję. Ale skąd mam wiedzieć, że mówisz to <i>naprawdę</i>?"
+  },
+  "RNPC.Zaria.Cycle07.R1b": {
+    "en": "939cd4af",
+    "pl": "Wiesz, XX. Może i jest we mnie więcej, niż pokazuję, ale nigdy tego nie zobaczysz, jeśli dalej będziesz tak naciskać."
+  },
+  "RNPC.Zaria.Cycle07.R2": {
+    "en": "9e6733df",
+    "pl": "Nie mówiłam, że w ogóle cię nie <i>lubię</i>, XX. Chyba tego po mnie nie widać, co?[]Oto, do czego prowadzi życie w samotności. Daj znać, gdy przyznasz, że to cię przerasta, i zakończymy ten mały romans."
+  },
+  "RNPC.Zaria.Cycle07.R2a": {
+    "en": "ad635e42",
+    "pl": "<i>Większość</i> życia. Czemu miałabym wierzyć, że to się nagle zmieni?"
+  },
+  "RNPC.Zaria.Cycle07.R2b": {
+    "en": "05a073de",
+    "pl": "...Tak. Gdyby tylko tak łatwo było w to uwierzyć, XX. Byłam sama przez większość życia. Czemu miałabym wierzyć, że to się nagle zmieni?"
+  },
+  "RNPC.Zaria.Cycle08.D": {
+    "en": "03b8efa4",
+    "pl": "Poważnie, XX. Schodzisz tu do mnie prawie codziennie. Nie masz na lądzie nic lepszego do roboty?"
+  },
+  "RNPC.Zaria.Cycle08.O1": {
+    "en": "b8a47564",
+    "pl": "Odwiedź mnie kiedyś na lądzie."
+  },
+  "RNPC.Zaria.Cycle08.O1a": {
+    "en": "0c325744",
+    "pl": "Masz pełne prawo iść, gdzie chcesz, Zario."
+  },
+  "RNPC.Zaria.Cycle08.O1b": {
+    "en": "51ecb4b7",
+    "pl": "Nie dramatyzuj, Zario. Wyjdź na górę i mnie odwiedź."
+  },
+  "RNPC.Zaria.Cycle08.O2": {
+    "en": "a1117e8a",
+    "pl": "A co się stało z twoją rodziną i przyjaciółmi?"
+  },
+  "RNPC.Zaria.Cycle08.O2a": {
+    "en": "04b9f28d",
+    "pl": "Przykro mi. Strata przyjaciół zawsze boli."
+  },
+  "RNPC.Zaria.Cycle08.O2b": {
+    "en": "81714cc3",
+    "pl": "Zraziłaś ich swoją wrednością?"
+  },
+  "RNPC.Zaria.Cycle08.R1": {
+    "en": "7216a971",
+    "pl": "Uroczy pomysł, XX. Ale po co? Lepiej mi tu na dole. Uwierz mi. To wszystko na górze nie jest dla kogoś takiego jak ja."
+  },
+  "RNPC.Zaria.Cycle08.R1ab": {
+    "en": "a57e4317",
+    "pl": "Nie. <i>Nic nie rozumiesz</i>. Bo i skąd? Ja...[]...Zapomnij o tym."
+  },
+  "RNPC.Zaria.Cycle08.R2": {
+    "en": "49d6372c",
+    "pl": "Oho-ho. Śmiałe pytanie, XX. Masz szczęście, że tak cię lubię, bo inaczej ta śmiałość drogo by cię kosztowała... Ale umiem też docenić, że walisz prosto z mostu.[]Kiedyś byli tacy, których nazywałam przyjaciółmi. Ale... nasze drogi się rozeszły. Dawno temu."
+  },
+  "RNPC.Zaria.Cycle08.R2a": {
+    "en": "f7c3371b",
+    "pl": "Heh... Nieważne, czy ci przykro, czy nie. Oni odeszli, ja odeszłam. I tyle. Ale... Dzięki za współczucie. To... To chyba pomaga."
+  },
+  "RNPC.Zaria.Cycle08.R2b": {
+    "en": "28392b40",
+    "pl": "Pff, nie! Za jakiego potwora ty mnie masz, XX? Chociaż może sama na to zapracowałam, co? Ech..."
+  },
+  "RNPC.Zaria.Cycle09.D": {
+    "en": "935a8366",
+    "pl": "Straszne z ciebie utrapienie, wiesz o tym, XX?"
+  },
+  "RNPC.Zaria.Cycle09.O1": {
+    "en": "5d210a40",
+    "pl": "Zaraz, co znowu robię nie tak?"
+  },
+  "RNPC.Zaria.Cycle09.O1a": {
+    "en": "547f3e67",
+    "pl": "Yyy... Dobra. To randka?.."
+  },
+  "RNPC.Zaria.Cycle09.O1b": {
+    "en": "cb133d29",
+    "pl": "Właściwie to nie wiem..."
+  },
+  "RNPC.Zaria.Cycle09.R1": {
+    "en": "a122dea2",
+    "pl": "\"Znowu\". Zabawne. Nie chodzi o to, co robisz <i>teraz</i>, koralowy móżdżku. Chodzi o to, co robisz bez przerwy, odkąd cię znam.[]Naprawdę chcesz poznać prawdziwą mnie, XX? Naprawdę chcesz wiedzieć, czemu jestem, jaka jestem? Dobra. Pokażę ci. Wtedy przestaniesz się drapać po tyłku i całymi dniami pytać \"czemu\".[]I co? Dasz radę? Czy może się wycofujesz? Chodźmy razem do Sun Haven. No dalej! CZEKAM!"
+  },
+  "RNPC.Zaria.Cycle09.R1a": {
+    "en": "4f268753",
+    "pl": "Dobrze. Będę czekać jutro o 17:00 przed moim domem. Przyjdziesz albo nie."
+  },
+  "RNPC.Zaria.Cycle09.R1b": {
+    "en": "f3cb19ad",
+    "pl": "No tak. Wiedziałam. Będę czekać jutro o 17:00 przed moim domem. Przyjdziesz albo nie."
+  },
+  "RNPC.Zaria.Cycle10.D": {
+    "en": "86debc84",
+    "pl": "XX, słuchaj. Nie zrozum mnie źle. Lubię cię, ale lepiej już ze sobą nie rozmawiać."
+  },
+  "RNPC.Zaria.Cycle10.O1": {
+    "en": "07f49662",
+    "pl": "Skąd to się nagle wzięło, Zario?"
+  },
+  "RNPC.Zaria.Cycle10.O1a": {
+    "en": "64a1157a",
+    "pl": "Dla ciebie mogę tu zostać nawet na zawsze."
+  },
+  "RNPC.Zaria.Cycle10.O1b": {
+    "en": "af166c1c",
+    "pl": "Nie będziesz mi mówić, co mam robić."
+  },
+  "RNPC.Zaria.Cycle10.O2": {
+    "en": "dc9c5b8b",
+    "pl": "Nie było ci ze mną dobrze?"
+  },
+  "RNPC.Zaria.Cycle10.O2a": {
+    "en": "bba9af16",
+    "pl": "Bez ryzyka nie ma szczęścia."
+  },
+  "RNPC.Zaria.Cycle10.O2b": {
+    "en": "8a00bd6c",
+    "pl": "Możesz uciec od uczuć, ale nie od cierpienia."
+  },
+  "RNPC.Zaria.Cycle10.R1": {
+    "en": "caca2f2b",
+    "pl": "Jesteśmy z dwóch różnych światów. Twoje miejsce jest tam, na <i>górze</i>, a ja utknęłam tu, na <i>dole</i>. Nie będę cię prosić, żeby zniżać się do mojego poziomu. Mówiłam ci już, zapomnij o Brinestone i o tym podwodnym pustkowiu. Idź żyć własnym życiem, XX."
+  },
+  "RNPC.Zaria.Cycle10.R1a": {
+    "en": "bf8f5e7f",
+    "pl": "XX, jak grochem o ścianę! Próbuję ci <i>pomóc</i>, ale... strasznie mi to utrudniasz. Mam wrażenie, że tak po prostu nie odejdziesz, co? Ech. <i>Lepiej</i> dobrze wiedz, w co nas pakujesz, XX."
+  },
+  "RNPC.Zaria.Cycle10.R1b": {
+    "en": "856bb74a",
+    "pl": "Ależ z ciebie zakuta pała, XX! Próbuję ci <i>pomóc</i>. Naprawdę myślisz, że masz więcej rozumu niż wszyscy inni, co? Spróbuj kiedyś wyjąć głowę z tyłka i posłuchać, co mówią do ciebie inni.[]Jeśli nie zamierzasz spadać, to <i>lepiej</i> dobrze wiedz, w co nas pakujesz, XX."
+  },
+  "RNPC.Zaria.Cycle10.R2": {
+    "en": "79f0cda5",
+    "pl": "Wiesz, XX. Jestem korsarką, a nie kłamczuchą. Bawisz mnie i... gada mi się z tobą lepiej, niż chciałabym przyznać. Ale to <i>wszystko</i>. Lepiej zakończyć to teraz, zanim zabrniemy tak daleko, że będzie bolało."
+  },
+  "RNPC.Zaria.Cycle10.R2a": {
+    "en": "0ac4d138",
+    "pl": "A co ty możesz wiedzieć o ryzyku? ...Może to niesprawiedliwe z mojej strony. Nieważne. Może i masz rację, ale to nie znaczy, że mi się to <i>podoba</i>."
+  },
+  "RNPC.Zaria.Cycle10.R2b": {
+    "en": "a352ecd0",
+    "pl": "O rety, XX. Ależ to filozoficzne. To twoje własne czy z tatuażu jakiegoś nadętego nastolatka?[]...Nieważne. Może i masz rację. W <i>niesamowicie wkurzający</i> sposób, ale masz."
+  },
+  "RNPC.Zaria.Cycle11.D": {
+    "en": "a22ee21c",
+    "pl": "*<i>Wzdycha</i>*. Będę z tobą szczera, XX. Przydałaby mi się twoja opinia. Ktoś proponuje mi fuchę, przewóz pewnych <i>rzeczy</i>, ale nie wiem, czy to, co płacą, jest warte zachodu. No i musiałabym na jakiś czas wyjechać z miasta."
+  },
+  "RNPC.Zaria.Cycle11.O1": {
+    "en": "bdcb9af4",
+    "pl": "Pytasz tylko po to, żeby usłyszeć, że masz tego NIE brać?"
+  },
+  "RNPC.Zaria.Cycle11.O1a": {
+    "en": "2cee00f8",
+    "pl": "Jeśli to coś znaczy, nie chcę, żebyś wyjeżdżała."
+  },
+  "RNPC.Zaria.Cycle11.O1b": {
+    "en": "cfe9c510",
+    "pl": "Po prostu przyznaj, że mam cię prosić, żebyś została."
+  },
+  "RNPC.Zaria.Cycle11.O2": {
+    "en": "64c919ce",
+    "pl": "Żeby wszystko było jasne... \"Fucha\" to u ciebie \"przemyt\", tak?"
+  },
+  "RNPC.Zaria.Cycle11.O2a": {
+    "en": "31f6c07e",
+    "pl": "Przemyt to niebezpieczny fach. Bardzo do ciebie pasuje."
+  },
+  "RNPC.Zaria.Cycle11.O2b": {
+    "en": "f5e31a14",
+    "pl": "A może jakiś uczciwszy fach?"
+  },
+  "RNPC.Zaria.Cycle11.R1": {
+    "en": "817cc3f7",
+    "pl": "Pff. Akurat bym robiła coś tak dziecinnego. Gdybym chciała to wiedzieć, po prostu bym zapytała. Chciałam usłyszeć, co sądzisz o szczegółach tej roboty, ale zapomnij, że pytałam."
+  },
+  "RNPC.Zaria.Cycle11.R1a": {
+    "en": "8d52f404",
+    "pl": "No dobra. Niech będzie. To odpuszczę tę fuchę. Zresztą to i tak nie był dobry interes, więc równie dobrze mogę zostać tu, gdzie jestem..."
+  },
+  "RNPC.Zaria.Cycle11.R1b": {
+    "en": "11bc610d",
+    "pl": "To chyba szaleństwo sądzić, że zależy mi na twojej szczerej opinii, XX. Ale dobra, skoro masz o to jęczeć, to zostanę tu, gdzie jestem."
+  },
+  "RNPC.Zaria.Cycle11.R2": {
+    "en": "5725dac0",
+    "pl": "Heh. Dobra, masz mnie. Jestem przemytniczką. Co, nie podoba ci się to? Potraktuj mnie jak kupczynię, która sprzedaje rzeczy, jakich zwykli kupcy nie tkną. Albo wiń moich klientów. Albo mnie, jeśli tak bardzo chcesz."
+  },
+  "RNPC.Zaria.Cycle11.R2a": {
+    "en": "a5cc92f1",
+    "pl": "Możesz... się już zamknąć, XX...?[]I tak, to <i>bywa</i> niebezpieczny fach. Nigdy specjalnie nie obchodziło mnie, czy to moralne ani czym się to kończy. No, broni nie przemycam... ani niczego w tym stylu. Właściwie gdy widzę, że inni przemytnicy wożą coś takiego... dbam o to, żeby w Głębinach było o jednego przemytnika mniej."
+  },
+  "RNPC.Zaria.Cycle11.R2b": {
+    "en": "7d272b9c",
+    "pl": "Nie, bo <i>nie muszę</i>. Nigdy specjalnie nie obchodziło mnie, czy to moralne ani czym się to kończy. No, broni nie przemycam... ani niczego w tym stylu. Właściwie gdy widzę, że inni przemytnicy wożą coś takiego... dbam o to, żeby w Głębinach było o jednego przemytnika mniej."
+  },
+  "RNPC.Zaria.Cycle12.D": {
+    "en": "38aeadd5",
+    "pl": "Czyli jestem na ciebie <i>skazana</i>, XX? Cudownie. Ale jak \"my\" w ogóle mamy być razem? Będziesz tu jakoś schodzić codziennie? Jak długo naprawdę dasz tak radę?"
+  },
+  "RNPC.Zaria.Cycle12.O1": {
+    "en": "0297ea93",
+    "pl": "A może zamieszkam w Brinestone?"
+  },
+  "RNPC.Zaria.Cycle12.O1a": {
+    "en": "b6f79597",
+    "pl": "A może po prostu przenieś się do Sun Haven?"
+  },
+  "RNPC.Zaria.Cycle12.O1b": {
+    "en": "4032dd37",
+    "pl": "A może rozwiążemy twój problem?"
+  },
+  "RNPC.Zaria.Cycle12.O2": {
+    "en": "eceab7fa",
+    "pl": "Ooch, a może tak: olbrzymie akwarium."
+  },
+  "RNPC.Zaria.Cycle12.O2a": {
+    "en": "f1bed140",
+    "pl": "Przepraszam. Po prostu chcę być z tobą."
+  },
+  "RNPC.Zaria.Cycle12.O2b": {
+    "en": "0e2fbab3",
+    "pl": "Jakoś nie widzę, żebyś ty miała jakiś pomysł."
+  },
+  "RNPC.Zaria.Cycle12.R1": {
+    "en": "ad3ebf6d",
+    "pl": "XX, spójrz na siebie. Gdy siedzisz tu za długo, zaczynasz się marszczyć jak wyschnięta gąbka. Twarda z ciebie sztuka, ale nie udawajmy, że możesz tu mieszkać na stałe."
+  },
+  "RNPC.Zaria.Cycle12.R1a": {
+    "en": "070c6be5",
+    "pl": "<i>Już nie pamiętasz</i>, co ci mówiłam? Nie mogę. Gdybym tylko mogła wyjść z wody, XX. Ale <i>nie mogę</i>.[]...Przyjaciółka obiecała mi kiedyś, że poszuka sposobu, by \"wyleczyć\" mój problem. Ale odeszła i nigdy więcej jej nie zobaczyłam. Najgorsze, że byłam na tyle głupia, by w tę obietnicę uwierzyć."
+  },
+  "RNPC.Zaria.Cycle12.R1b": {
+    "en": "9c3dc495",
+    "pl": "To tylko pobożne życzenia, XX. Ślepa uliczka, którą już kiedyś szłam.[]Przyjaciółka obiecała mi kiedyś, że poszuka sposobu, by \"wyleczyć\" mój problem. Ale odeszła i nigdy więcej jej nie zobaczyłam. Najgorsze, że byłam na tyle głupia, by w tę obietnicę uwierzyć."
+  },
+  "RNPC.Zaria.Cycle12.R2": {
+    "en": "a08489cf",
+    "pl": "Tak, dokładnie o tym marzę. Romantyczne życie w <i>szklanej bańce</i>, z której patrzę, jak moja druga połówka codziennie wychodzi z domu i robi różne rzeczy beze mnie. O nie, już się rumienię."
+  },
+  "RNPC.Zaria.Cycle12.R2a": {
+    "en": "0f4ee4a3",
+    "pl": "...W porządku. Przynajmniej próbujesz znaleźć jakieś wyjście, choćby bez sensu. Nie wiedziałam, że jestem dla ciebie taka ważna, XX..."
+  },
+  "RNPC.Zaria.Cycle12.R2b": {
+    "en": "6746586a",
+    "pl": "Bo nie ma żadnych \"pomysłów\", XX. Kiedy w końcu otworzysz oczy i to zrozumiesz? Myślisz, że gdybym mogła, nic bym z tym nie zrobiła? Myślisz, że lubię być sama i lubię, gdy kusisz mnie szczęściem, którego <i>nie mogę mieć</i>?"
+  },
+  "RNPC.Zaria.Cycle13.D": {
+    "en": "486791fe",
+    "pl": "...[]...<i>No chyba żartujesz</i>. Mam sobie kiepski dzień, a tu nagle..."
+  },
+  "RNPC.Zaria.Cycle13.O1": {
+    "en": "57d983db",
+    "pl": "...A tu nagle co, Zario? Coś nie tak?"
+  },
+  "RNPC.Zaria.Cycle13.O1a": {
+    "en": "23a0ba0c",
+    "pl": "Nie chcę, żebyś miała kiepski dzień. Masz mnie."
+  },
+  "RNPC.Zaria.Cycle13.O1b": {
+    "en": "e0a488a2",
+    "pl": "Aż tak trudno było ci to przyznać?"
+  },
+  "RNPC.Zaria.Cycle13.O2": {
+    "en": "b5a071fa",
+    "pl": "Czemu miałaś kiepski dzień?"
+  },
+  "RNPC.Zaria.Cycle13.O2a": {
+    "en": "9a1deebc",
+    "pl": "Czemu myślałaś o takich rzeczach?"
+  },
+  "RNPC.Zaria.Cycle13.O2b": {
+    "en": "5b12c670",
+    "pl": "Jeśli ci od tego źle, to przestań o tym myśleć."
+  },
+  "RNPC.Zaria.Cycle13.R1": {
+    "en": "58f5fdc5",
+    "pl": "Nic![]...Ech. To właściwie żałosne. Nie powinnam ci mówić.[]...Co? Przestań tak na mnie patrzeć![]Bo... Sama nie wiem. Zrzucę na ciebie głaz? ...Nawet porządnej groźby nie umiem już wymyślić. Jeju, ale ze mną źle.[]Dobra, XX. Chcesz prawdy? Miałam kiepski dzień, mówiłam już. A potem zobaczyłam ciebie. I wtedy... poczułam, że ten dzień wcale nie jest taki zły."
+  },
+  "RNPC.Zaria.Cycle13.R1a": {
+    "en": "f35743ad",
+    "pl": "...Rany. Z moim życiem <i>naprawdę</i> jest coś nie tak, hehe. <i>Nie powinnam</i> ufać komuś, kto mówi mi takie rzeczy.[]Nie mówię, że ci <i>ufam</i>, XX, ale mówię: dzięki. Wielkie dzięki."
+  },
+  "RNPC.Zaria.Cycle13.R1b": {
+    "en": "b3b4c6fd",
+    "pl": "Tak. Było. I tak dla jasności, nie przyznałam się po to, żeby teraz było mi głupio."
+  },
+  "RNPC.Zaria.Cycle13.R2": {
+    "en": "6a48f894",
+    "pl": "Myślałam o różnych sprawach. Takich, o których <i>miałam</i> zapomnieć. Takich, których <i>nie powinnam</i> pamiętać. Od których czuję się źle, gdy o nich myślę. Od których mam kiepski dzień. ...Czy to już wystarczająco jasne?"
+  },
+  "RNPC.Zaria.Cycle13.R2a": {
+    "en": "d26eef69",
+    "pl": "Może dlatego, że jakiś natrętny, wkurzający lądowiec sprawia, że czuję to, czego już nigdy nie chciałam czuć?[]...Przepraszam za to \"wkurzający\". Po prostu... burzysz wiele murów, o których myślałam, że nigdy nie runą. Przez to wracają do mnie takie kawałki przeszłości, o których bardzo starałam się zapomnieć. Więc dzień miałam zepsuty, aż tu nagle ty i..."
+  },
+  "RNPC.Zaria.Cycle13.R2b": {
+    "en": "73f022c9",
+    "pl": "Wiesz, najgorsze w tej radzie jest to, że to nawet nie najgłupsza rzecz, jaką od ciebie słyszałam.[]...Przepraszam. Po prostu... burzysz wiele murów, o których myślałam, że nigdy nie runą. Przez to wracają do mnie takie kawałki przeszłości, o których bardzo starałam się zapomnieć. Więc dzień miałam zepsuty, aż tu nagle ty i..."
+  },
+  "RNPC.Zaria.Cycle14.D": {
+    "en": "5a32b0b9",
+    "pl": "Hej, XX. Możemy chwilę pogadać?"
+  },
+  "RNPC.Zaria.Cycle14.O1": {
+    "en": "90802778",
+    "pl": "Ze mną zawsze możesz pogadać, Zario."
+  },
+  "RNPC.Zaria.Cycle14.O1a": {
+    "en": "7bd9e249",
+    "pl": "To słucham."
+  },
+  "RNPC.Zaria.Cycle14.O1b": {
+    "en": "a906817c",
+    "pl": "To długa historia? Bo trochę mi się spieszy..."
+  },
+  "RNPC.Zaria.Cycle14.R1": {
+    "en": "162aa755",
+    "pl": "Tak, już to wiem, heh.[]Słuchaj, chyba jestem gotowa coś ci powiedzieć. Nie umiem owijać w bawełnę, XX. Nie wiem, czy naprawdę <i>może</i> nam się udać, ale... zasługujesz na to, by wiedzieć <i>czemu</i>.[]Zresztą to wszystko przez ciebie te uczucia i wspomnienia wylazły z dołu, w którym je trzymałam. Chyba coś mi się za to należy."
+  },
+  "RNPC.Zaria.Cycle14.R1a": {
+    "en": "01126773",
+    "pl": "Może to trochę poczekać? Muszę najpierw porządnie zebrać myśli. Spotkajmy się jutro o 17:00 u mnie. Lepiej się zjaw, XX. Inaczej możesz <i>zapomnieć</i>, że kiedykolwiek usłyszysz moją historię."
+  },
+  "RNPC.Zaria.Cycle14.R1b": {
+    "en": "cf9dc7ca",
+    "pl": "Spokojnie. Twój bezcenny plan dnia jest bezpieczny. Chcę się spotkać jutro przed moim domem. Powiedzmy o 17:00? Przyjdź, jeśli chcesz, ale jeśli cię nie będzie, możesz <i>zapomnieć</i>, że kiedykolwiek opowiem ci swoją historię."
+  },
+  "RNPC.Zaria.Cycle15.D": {
+    "en": "a74f978b",
+    "pl": "...Hej, XX."
+  },
+  "RNPC.Zaria.Cycle15.O1": {
+    "en": "b247ca8b",
+    "pl": "Cześć. Jak się teraz czujesz?"
+  },
+  "RNPC.Zaria.Cycle15.O1a": {
+    "en": "2155b14b",
+    "pl": "Nie mogło być inaczej, Zario."
+  },
+  "RNPC.Zaria.Cycle15.O1b": {
+    "en": "cccf94f3",
+    "pl": "Pomagam każdemu w potrzebie."
+  },
+  "RNPC.Zaria.Cycle15.O2": {
+    "en": "c4483cee",
+    "pl": "Możesz teraz wyjść na ląd?"
+  },
+  "RNPC.Zaria.Cycle15.O2a": {
+    "en": "670cf911",
+    "pl": "Nie, Zario. To dlatego, że jesteś dla mnie kimś wyjątkowym."
+  },
+  "RNPC.Zaria.Cycle15.O2b": {
+    "en": "067cf50f",
+    "pl": "To TERAZ będziesz moją dziewczyną?"
+  },
+  "RNPC.Zaria.Cycle15.R1": {
+    "en": "28f6af92",
+    "pl": "Nie jestem do końca pewna. Ja... nie wiem, co czuję. Nie czuję się inaczej <i>na ciele</i>. To <i>coś innego</i>. Szczęście? Ulga?[]Nie trzeba było tak szukać dla mnie Cordelii, XX. Ty...[]Och, kogo ja oszukuję. Jasne, że właśnie tak musiało być. Głupia jestem, że w ogóle się dziwię."
+  },
+  "RNPC.Zaria.Cycle15.R1a": {
+    "en": "3c031583",
+    "pl": "A ja robiłam wszystko, żeby ci to wybić z głowy. Ale... nie było na ciebie rady. Prawie zepsułam najlepszą rzecz, jaka mnie w życiu spotkała, a ty chyba nie masz mi tego za złe. Dzięki. Na pewno na to nie zasłużyłam."
+  },
+  "RNPC.Zaria.Cycle15.R1b": {
+    "en": "32cb21e4",
+    "pl": "Tak... Taka właśnie z ciebie osoba, co? Przepraszam, ja tylko... miałam chyba nadzieję, że jestem wyjątkowa, ale to tylko narzekanie. Ech. Teraz pomyślisz, że ze mnie <i>beksa</i>."
+  },
+  "RNPC.Zaria.Cycle15.R2": {
+    "en": "df5b9d3c",
+    "pl": "...Spróbowałam i faktycznie... nie zmieniłam się w żałosną, bezużyteczną kałużę. Więc... Tak. Mogę.[]Mogę teraz iść, gdzie tylko chcę. Mam... mam u ciebie dług, XX. <i>Ogromny</i> dług. Naprawdę nie masz pojęcia..."
+  },
+  "RNPC.Zaria.Cycle15.R2a": {
+    "en": "c19bc759",
+    "pl": "Ja... Przestań, XX. Jeju... Przestań na sekundę mówić <i>głupoty</i> i mnie posłuchaj, dobra? Wreszcie mam powód, żeby nie patrzeć tak ponuro na przyszłość z tobą. Mogę teraz iść w każde miejsce na świecie, XX... Ale nie chcę iść bez ciebie.[]Więc się nie martw, dobra? Nie porzucę cię."
+  },
+  "RNPC.Zaria.Cycle15.R2b": {
+    "en": "81bbc656",
+    "pl": "Jeju, XX. Myślałam, że <i>już</i> jestem twoją dziewczyną. Heh, ale może mam wreszcie powód, żeby nie patrzeć tak ponuro na przyszłość z tobą. Mogę teraz iść w każde miejsce na świecie, XX... Ale nie chcę iść bez ciebie.[]Więc się nie martw, dobra? Nie porzucę cię."
+  },
+  "RNPC.Zaria.Cycle16.D": {
+    "en": "93365b2e",
+    "pl": "Wyciągnij rękę. ...Co? Nie, to nie sztuczka. Po prostu wyciągnij ją na chwilę. Obiecuję, że to nic złego."
+  },
+  "RNPC.Zaria.Cycle16.O1": {
+    "en": "49ba8652",
+    "pl": "Yyy... Co to jest?"
+  },
+  "RNPC.Zaria.Cycle16.O1a": {
+    "en": "dd32cb04",
+    "pl": "Co mam z tym zrobić?"
+  },
+  "RNPC.Zaria.Cycle16.O1b": {
+    "en": "8244c325",
+    "pl": "Ooo, ciekawe, czy jest coś warta..."
+  },
+  "RNPC.Zaria.Cycle16.R1": {
+    "en": "d5433eaa",
+    "pl": "To moneta. Podobno z jakiegoś starożytnego cesarstwa czy czegoś takiego, nie wiem. Znalazłam ją w dniu, gdy zostawili mnie przyjaciele, i uświadomiła mi coś, co uznałam za prawdę... Że jestem sama i będę mieć w życiu tylko to, co sama sobie <i>wezmę</i>.[]To pewnie dla ciebie ogromny szok, że taka wściekła samotniczka jak ja została korsarką, co? Z jakiegoś powodu zatrzymałam tę głupią, wytartą przez fale monetę. Chyba miała mi przypominać, że mam być sama i nieszczęśliwa? Nie wiem.[]Ale teraz już jej nie potrzebuję. Mogę wyjść z wody i iść, gdzie mi się podoba. Przez to poczucie wolności nawet Głębiny są znośniejsze... Bo mogę z nich wyjść, kiedy tylko chcę.[]...I chyba też nie jestem już sama. Chcę, żeby ta moneta była twoja, XX. Nie umiem odpowiedzialnie pilnować własnych złych uczuć... Dlatego musisz to robić za mnie, heh."
+  },
+  "RNPC.Zaria.Cycle16.R1a": {
+    "en": "691eb95c",
+    "pl": "Eee, wszystko mi jedno. Strzeż jej jak skarbu albo wrzuć do rowu oceanicznego. Mówię, ta mała moneta i cały ten głupi smutek, który oznacza, to teraz <i>twoja</i> sprawa. Ja jestem od tego wolna, hehe."
+  },
+  "RNPC.Zaria.Cycle16.R1b": {
+    "en": "5e097c54",
+    "pl": "Nie robiłabym sobie nadziei. Dałam ją do wyceny i podobno takich monet jest całkiem sporo, a moja jest w dodatku w okropnym stanie. Ta mała moneta i cały ten głupi smutek, który oznacza, to teraz <i>twoja</i> sprawa. Ja jestem od tego wolna, hehe."
+  },
+  "RNPC.Zaria.Cycle17.D": {
+    "en": "061a0b50",
+    "pl": "Nie wyobrażam sobie już ani dnia bez ciebie, XX. Mam wrażenie, że odnalazłam coś, co dawno temu straciłam."
+  },
+  "RNPC.Zaria.Cycle17.O1": {
+    "en": "98d13dcb",
+    "pl": "Co takiego odnalazłaś?"
+  },
+  "RNPC.Zaria.Cycle17.O1a": {
+    "en": "476e824e",
+    "pl": "To żadne ryzyko, Zario. Obiecuję."
+  },
+  "RNPC.Zaria.Cycle17.O1b": {
+    "en": "e38dac6c",
+    "pl": "Tylko się nie zdziw, jeśli nam nie wyjdzie."
+  },
+  "RNPC.Zaria.Cycle17.O2": {
+    "en": "793a6631",
+    "pl": "Zario, dobrze ci ze mną?"
+  },
+  "RNPC.Zaria.Cycle17.O2a": {
+    "en": "606aab6a",
+    "pl": "Cieszę się, Zario. Z twojego szczęścia i z naszego."
+  },
+  "RNPC.Zaria.Cycle17.O2b": {
+    "en": "a05b8bda",
+    "pl": "Na zawsze? Ja i ty? Brzmi całkiem nieźle."
+  },
+  "RNPC.Zaria.Cycle17.R1": {
+    "en": "00eb9a04",
+    "pl": "Nie wiem. Miłość? Chyba tak bym to nazwała. Aż... trochę boli mnie od tego serce. Jakbym czuła <i>tak wiele</i> rzeczy, których nie czułam od <i>tak dawna</i>. Przyznam, że od początku <i>trochę</i> mi się podobasz, ale... nigdy nie sądziłam, że to może być coś prawdziwego.[]Wiedziałam, że możesz mnie kiedyś zostawić. Ale już się tym tak nie martwię. To ryzyko, które jestem gotowa podjąć."
+  },
+  "RNPC.Zaria.Cycle17.R1a": {
+    "en": "6a18373c",
+    "pl": "<i>Nie masz pojęcia</i>... jak bardzo chcę, żeby to była prawda."
+  },
+  "RNPC.Zaria.Cycle17.R1b": {
+    "en": "1f53970a",
+    "pl": "...Uwierz mi. Naprawdę, ale to naprawdę się nie zdziwię."
+  },
+  "RNPC.Zaria.Cycle17.R2": {
+    "en": "19fc6bed",
+    "pl": "Dobrze? XX, zawdzięczam ci całe <i>życie</i>. Dajesz mi coś, czego, jak myślałam, nigdy nie będę mieć, i przez ciebie inaczej patrzę na cały świat. Chcę spędzić z tobą życie, XX. Chcę cię mieć na zawsze."
+  },
+  "RNPC.Zaria.Cycle17.R2a": {
+    "en": "8763737b",
+    "pl": "Przestań. Bo jeszcze się... Ech. Po prostu... potrzymaj mnie za rękę czy coś. I nic nie mów."
+  },
+  "RNPC.Zaria.Cycle17.R2b": {
+    "en": "a16e7af4",
+    "pl": "Tylko żebym nie żałowała, że to powiedziałam. Bo inaczej wiesz, co się stanie... A przynajmniej możesz sobie wyobrazić."
+  },
+  "RNPC.Zaria.Cycle18.D": {
+    "en": "ae340ec3",
+    "pl": "Zaria, Korsarka Redwash... czyjąś <i>żoną</i>. Jeśli to żart, to ja chyba jestem puentą, co?"
+  },
+  "RNPC.Zaria.Cycle18.O1": {
+    "en": "02a40d71",
+    "pl": "Na co najbardziej liczysz w przyszłości?"
+  },
+  "RNPC.Zaria.Cycle18.O1a": {
+    "en": "0dbf49ef",
+    "pl": "Możesz być wszędzie, a wybierasz mój dom?"
+  },
+  "RNPC.Zaria.Cycle18.O1b": {
+    "en": "17a90616",
+    "pl": "Stać cię na coś ciekawszego."
+  },
+  "RNPC.Zaria.Cycle18.O2": {
+    "en": "215986b3",
+    "pl": "I jak ci się podobał ślub?"
+  },
+  "RNPC.Zaria.Cycle18.O2a": {
+    "en": "41b6c58a",
+    "pl": "No to teraz masz mnie."
+  },
+  "RNPC.Zaria.Cycle18.O2b": {
+    "en": "57a90c2f",
+    "pl": "Ooch, ale to moi przyjaciele."
+  },
+  "RNPC.Zaria.Cycle18.R1": {
+    "en": "d1f877ad",
+    "pl": "Chcesz szczerej odpowiedzi? Chcę z tobą zamieszkać, XX. Na twojej farmie. W Sun Haven. Na <i>powierzchni</i>, heh."
+  },
+  "RNPC.Zaria.Cycle18.R1a": {
+    "en": "dad6b8e9",
+    "pl": "A gdzie indziej znalazłabym swoją ulubioną osobę, XX?"
+  },
+  "RNPC.Zaria.Cycle18.R1b": {
+    "en": "01727db4",
+    "pl": "XX, jesteś niesamowitą osobą, ale czasem <i>nic do ciebie nie dociera</i>."
+  },
+  "RNPC.Zaria.Cycle18.R2": {
+    "en": "ca7cec72",
+    "pl": "Wolałabym mniejszą ceremonię. Tylu ludzi... Nikogo nie znałam, a do tego te wszystkie wstążki, tort i <i>gadanie</i>. Chciałam mieć cię tylko dla siebie, XX."
+  },
+  "RNPC.Zaria.Cycle18.R2a": {
+    "en": "1fa22fd8",
+    "pl": "Dobrze. I niech tak zostanie na długi, <i>bardzo długi</i> czas."
+  },
+  "RNPC.Zaria.Cycle18.R2b": {
+    "en": "24b6189e",
+    "pl": "Tak, TWOI przyjaciele. Ale... chyba będę mieć czas, żeby niedługo ich wszystkich poznać. Dziecinnie byłoby wziąć z kimś ślub i nie poznać ludzi, których ta osoba zna."
+  },
+  "RNPC.Zaria.Cycle19.D": {
+    "en": "1e7ea50d",
+    "pl": "Przez ciebie wprowadzam w życiu wielkie zmiany, moje... <i>kochanie</i>. Mówiłam ci już, że lepiej, żebym tego nie żałowała?"
+  },
+  "RNPC.Zaria.Cycle19.O1": {
+    "en": "8aa7b503",
+    "pl": "A co zmieniasz?"
+  },
+  "RNPC.Zaria.Cycle19.O1a": {
+    "en": "6f02505d",
+    "pl": "Czyli przemyt."
+  },
+  "RNPC.Zaria.Cycle19.O1b": {
+    "en": "0f180efc",
+    "pl": "Wolę, żebyś nie brała \"ryzykownych fuch\"."
+  },
+  "RNPC.Zaria.Cycle19.O2": {
+    "en": "526e3f44",
+    "pl": "Będziesz tęsknić za dawnym życiem pełnym przygód?"
+  },
+  "RNPC.Zaria.Cycle19.O2a": {
+    "en": "9199895f",
+    "pl": "Będziemy mieć przygody razem."
+  },
+  "RNPC.Zaria.Cycle19.O2b": {
+    "en": "7a21bde8",
+    "pl": "Nie chcę nudnego życia."
+  },
+  "RNPC.Zaria.Cycle19.R1": {
+    "en": "0912523d",
+    "pl": "Koniec z korsarstwem.[]No, przynajmniej zawieszam regularną korsarską działalność. Nie żebym naprawdę potrzebowała z tego pieniędzy, a odkąd jestem z tobą, chyba lepiej, żebym nie włóczyła się po świecie na ryzykownych \"fuchach\"."
+  },
+  "RNPC.Zaria.Cycle19.R1a": {
+    "en": "6e61df71",
+    "pl": "Tak, XX. Chodzi o <i>przemyt</i>. Po prostu bądź dla mnie dobrą drugą połówką, a nigdy nie będę musiała wracać do przemycania kontrabandy. Co ty na taki kompromis, skarbie?"
+  },
+  "RNPC.Zaria.Cycle19.R1b": {
+    "en": "f9994322",
+    "pl": "Tak, tak, wiem. Przecież twojej świeżo upieczonej żonie nie może stać się nic złego, co? Po czymś takim już nigdy nie zaznasz szczęścia. Prawda? <i>...PRAWDA?!</i>"
+  },
+  "RNPC.Zaria.Cycle19.R2": {
+    "en": "ef0daf76",
+    "pl": "XX, za <i>niczym</i> z dawnego życia nie będę tęsknić. O samotnym tkwieniu w podwodnym więzieniu i próbach niesłuchania natrętnego pytania, czemu zostawili mnie ci, których nazywałam przyjaciółmi, nigdy nie pomyślę z ciepłem. Teraz ty jesteś moim nowym życiem i tak jestem o wiele szczęśliwsza. Oczywiście <i>mam nadzieję</i>, że o wiele."
+  },
+  "RNPC.Zaria.Cycle19.R2a": {
+    "en": "bf59e3ed",
+    "pl": "Jak sobie życzysz, XX. Od tak dawna nic z nikim nie robiłam... że cieszę się, że w ogóle mam <i>coś</i> do roboty. No i oczywiście cieszę się, że robię to właśnie z tobą."
+  },
+  "RNPC.Zaria.Cycle19.R2b": {
+    "en": "ab760870",
+    "pl": "A kto mówi, że życie ma być nudne? Wszystko jest dla mnie takie <i>nowe</i>, XX. Możemy robić, co tylko chcesz. Chcę zobaczyć z tobą cały świat, ale <i>nie</i> chcę, żeby ktoś mi przy tym stroił fochy jak małe dziecko."
+  },
+  "RNPC.Zaria.Cycle20.D": {
+    "en": "5c0475ef",
+    "pl": "Wiesz, chyba nigdy tego tak naprawdę nie powiedziałam, ale... długo byłam dla ciebie strasznie wredna, co? <i>Przepraszam</i>, XX. Wcale ci się to nie należało. A ja nie zasługiwałam na to, że tak długo mnie znosisz."
+  },
+  "RNPC.Zaria.Cycle20.O1": {
+    "en": "7a8295bb",
+    "pl": "...Czemu akurat teraz mnie przepraszasz?"
+  },
+  "RNPC.Zaria.Cycle20.O1a": {
+    "en": "100eb0c6",
+    "pl": "Przyjmuję przeprosiny. Było ci ciężko, Zario. Nie przejmuj się."
+  },
+  "RNPC.Zaria.Cycle20.O1b": {
+    "en": "1dd0d04d",
+    "pl": "Przyjmuję przeprosiny, ale to nie zmienia tego, jak mnie traktowałaś."
+  },
+  "RNPC.Zaria.Cycle20.O2": {
+    "en": "7e935f27",
+    "pl": "Naprawdę się zmieniłaś."
+  },
+  "RNPC.Zaria.Cycle20.O2a": {
+    "en": "b8cf1f36",
+    "pl": "Zero wygłupów. Zrozumiano."
+  },
+  "RNPC.Zaria.Cycle20.O2b": {
+    "en": "22c45273",
+    "pl": "Nigdy nie będziesz musiała mi wybaczać, bo cię nie zranię."
+  },
+  "RNPC.Zaria.Cycle20.R1": {
+    "en": "aa2a0b14",
+    "pl": "Heh, muszę mieć powód? Ale... spędzam czas na powierzchni. Świeże, wietrzne powietrze dziwnie oczyszcza mi głowę. Jakby zwiało całą tę sól, muł i ciemność, które mieszkały mi w mózgu. Dziesiątki lat solanki, spłukane.[]No i kocham cię. Przepraszam, że dawniej źle cię traktowałam."
+  },
+  "RNPC.Zaria.Cycle20.R1a": {
+    "en": "9873b622",
+    "pl": "XX... Naprawdę na ciebie nie zasługuję.[]C-co? Łza w oku? Nie! To tylko... Woda."
+  },
+  "RNPC.Zaria.Cycle20.R1b": {
+    "en": "53a4ede7",
+    "pl": "Nie, nie zmienia. Powiedziałabym ci, że gdybym wiedziała, że się w tobie zakocham i weźmiemy ślub, to byłabym dla ciebie milsza, ale co to za okropne tłumaczenie? Ech. Kolejny żal do kolekcji, co?"
+  },
+  "RNPC.Zaria.Cycle20.R2": {
+    "en": "859b2d86",
+    "pl": "No tak, ale... nie zrozum mnie źle. Wciąż... Wdepczę cię w wodorosty czy coś, jeśli mnie kiedyś zdradzisz! Kocham cię bardziej niż kogokolwiek w życiu. Zdrady z twojej strony nigdy, ale to <i>nigdy</i> nie wybaczę."
+  },
+  "RNPC.Zaria.Cycle20.R2a": {
+    "en": "04f3a26e",
+    "pl": "Heh, dobrze. Ale nie powinnam musieć ci grozić. <i>Powinno</i> ci to samo przychodzić. Ale zrobię, co trzeba, żeby trzymać cię w ryzach dokładnie tam, gdzie cię chcę..."
+  },
+  "RNPC.Zaria.Cycle20.R2b": {
+    "en": "15320f05",
+    "pl": "D-dobrze. To dobrze. Bardzo dobrze. Ja... Och, czemu kręci mi się w głowie...?"
+  },
+  "RNPC.Zaria.Cycle21.D": {
+    "en": "ad757752",
+    "pl": "Hej, XX. Chcę cię o coś zapytać. Myślisz, że... warto mieć dziecko? To znaczy, czy to dobry pomysł?"
+  },
+  "RNPC.Zaria.Cycle21.R1": {
+    "en": "60a0f47a",
+    "pl": "Heh. Dobra, skoro masz taką pewność, to ci zaufam. Sama nie miałam zbyt fajnego dzieciństwa, ale może z własnym dzieckiem... mogę dać mu takie, jakiego sama nie miałam."
+  },
+  "RNPC.Zaria.Cycle21.R1b": {
+    "en": "61f85cd1",
+    "pl": "Eee, może kiedyś ci się odmieni. A może nie. Tak czy inaczej jestem z tobą szczęśliwa. Teraz, gdy mam ślub i dobre życie, myślę o swoim dzieciństwie. Było do bani. Gdybym miała własne dziecko, może mogłabym dać mu życie, jakiego sama nie miałam. I tyle."
+  },
+  "RNPC.Zaria.CycleP06.D": {
+    "en": "c2967a7b",
+    "pl": "Poważnie, XX. Co cię tu na dole tak ciekawi? Nie masz tam na górze jakiegoś zielonego kawałka lądu? Może paru powietrzojadów do towarzystwa?"
+  },
+  "RNPC.Zaria.CycleP06.O1": {
+    "en": "0f7df949",
+    "pl": "Właściwie to mam farmę."
+  },
+  "RNPC.Zaria.CycleP06.O1a": {
+    "en": "17c24b29",
+    "pl": "BARDZO ważną to może nie, ale..."
+  },
+  "RNPC.Zaria.CycleP06.O1b": {
+    "en": "7238ae97",
+    "pl": "Robię dużo więcej niż tylko to."
+  },
+  "RNPC.Zaria.CycleP06.O2": {
+    "en": "f601a816",
+    "pl": "Skoro tak nie znosisz Głębin, to może odwiedzisz kiedyś Sun Haven?"
+  },
+  "RNPC.Zaria.CycleP06.O2a": {
+    "en": "1b0a8ce5",
+    "pl": "No, jeśli zmienisz zdanie, chętnie cię oprowadzę."
+  },
+  "RNPC.Zaria.CycleP06.O2b": {
+    "en": "95f3ae76",
+    "pl": "Nie musisz być od razu niegrzeczna."
+  },
+  "RNPC.Zaria.CycleP06.R1": {
+    "en": "bf4a6e8c",
+    "pl": "...Farmę? Hm, nie zgadłabym. Czyli w domu uchodzisz za bardzo ważną osobę, co?"
+  },
+  "RNPC.Zaria.CycleP06.R1a": {
+    "en": "5a4fb29e",
+    "pl": "To dobrze. Miło musi być, gdy tylu ludzi cię ceni. Pff, <i>nie</i>, to <i>nie</i> był sarkazm."
+  },
+  "RNPC.Zaria.CycleP06.R1b": {
+    "en": "9481588e",
+    "pl": "Nic dziwnego. Ile osób z farmy skacze do magicznych wirów? Na pewno masz za sobą mnóstwo przygód. I kawał świata..."
+  },
+  "RNPC.Zaria.CycleP06.R2": {
+    "en": "719dc63f",
+    "pl": "Taa, nie. To się chyba nigdy nie zdarzy. <i>Nigdy</i>."
+  },
+  "RNPC.Zaria.CycleP06.R2a": {
+    "en": "346ce0c3",
+    "pl": "Heh. Dobra, będę pamiętać. Ale lepiej nie wstrzymuj oddechu."
+  },
+  "RNPC.Zaria.CycleP06.R2b": {
+    "en": "39aeb32f",
+    "pl": "Nie jestem \"niegrzeczna\". Jestem <i>szczera</i>. Pytasz, to mówię, jak jest. Nie podoba się? Trudno!"
+  },
+  "RNPC.Zaria.CycleP07.D": {
+    "en": "2e0ce6e5",
+    "pl": "Hej. Opowiedz mi więcej o swoim miasteczku na górze."
+  },
+  "RNPC.Zaria.CycleP07.O1": {
+    "en": "52ad8bff",
+    "pl": "...Czemu nagle ciekawi cię Sun Haven?"
+  },
+  "RNPC.Zaria.CycleP07.O1a": {
+    "en": "91e1355d",
+    "pl": "O Sun Haven mogę ci opowiadać, kiedy tylko chcesz."
+  },
+  "RNPC.Zaria.CycleP07.O1b": {
+    "en": "66f48cfc",
+    "pl": "Na pewno coś ukrywasz."
+  },
+  "RNPC.Zaria.CycleP07.O2": {
+    "en": "51b76b94",
+    "pl": "Co chcesz wiedzieć o Sun Haven?"
+  },
+  "RNPC.Zaria.CycleP07.O2a": {
+    "en": "5966d080",
+    "pl": "Nigdy nie widziałaś drzewa...?"
+  },
+  "RNPC.Zaria.CycleP07.O2b": {
+    "en": "ad3cc0dd",
+    "pl": "(Postaraj się opisać, jak wygląda drzewo)"
+  },
+  "RNPC.Zaria.CycleP07.R1": {
+    "en": "74173d5a",
+    "pl": "Bo jestem ciekawa. Może być, detektywie? O Głębinach wiem wszystko. Czasem... zastanawiam się, co jest po drugiej stronie. Zadowala cię ta odpowiedź?"
+  },
+  "RNPC.Zaria.CycleP07.R1a": {
+    "en": "75ab6854",
+    "pl": "...Naprawdę? No, dzięki... Dobrze to wiedzieć, XX. Będę pamiętać."
+  },
+  "RNPC.Zaria.CycleP07.R1b": {
+    "en": "87708eea",
+    "pl": "Dobra. To nic mi nie mów. Nie będę cię <i>błagać</i>, jeśli na to liczysz."
+  },
+  "RNPC.Zaria.CycleP07.R2": {
+    "en": "bb069442",
+    "pl": "Jakie to miejsce? I... jeszcze parę rzeczy.[]...Jak wyglądają drzewa?"
+  },
+  "RNPC.Zaria.CycleP07.R2a": {
+    "en": "a0d11ef1",
+    "pl": "Taa, zapomnij. Nie trzeba było w ogóle pytać."
+  },
+  "RNPC.Zaria.CycleP07.R2b": {
+    "en": "02a39956",
+    "pl": "...To był chyba najgorszy opis czegokolwiek, jaki w życiu słyszałam.[]...Hehe. Ale dzięki. Ja... no, doceniam to."
+  },
+  "RNPC.Zaria.CycleP08.D": {
+    "en": "f37b3407",
+    "pl": "Dobra, to ja mam pytanie. Skoro masz tam na górze tyle miejsc i lądów do zwiedzania, to po co w ogóle ciągle tu wracasz?"
+  },
+  "RNPC.Zaria.CycleP08.O1": {
+    "en": "db75181f",
+    "pl": "Czemu tak tu wszystkiego nienawidzisz?"
+  },
+  "RNPC.Zaria.CycleP08.O1a": {
+    "en": "dfc76380",
+    "pl": "Nie rozumiem, nie możesz po prostu pojechać na wakacje na powierzchnię?"
+  },
+  "RNPC.Zaria.CycleP08.O1b": {
+    "en": "37e0a50d",
+    "pl": "Nie przyszło mi to do głowy. Przepraszam."
+  },
+  "RNPC.Zaria.CycleP08.O2": {
+    "en": "c87c7eaf",
+    "pl": "Mam tu coś do zrobienia."
+  },
+  "RNPC.Zaria.CycleP08.O2a": {
+    "en": "3cb3c46a",
+    "pl": "No, odwiedzam przyjaciół. Na przykład ciebie!"
+  },
+  "RNPC.Zaria.CycleP08.O2b": {
+    "en": "d1bf561e",
+    "pl": "Mam swoje powody, paniusiu."
+  },
+  "RNPC.Zaria.CycleP08.R1": {
+    "en": "387a7ce8",
+    "pl": "Heh. \"Nienawidzę\"? <i>Wcale</i> nie nienawidzę. Po prostu nie ma tu za bardzo co lubić. Ludzie są niemili, okolica ponura. Nie jest fajnie, ale tak już jest. Niektórzy, tacy jak ty, mogą wpaść z wizytą i pooglądać wszystkie \"ładne\" widoki i ciekawych dziwaków.[]Ale niektórzy z nas <i>nie są</i> tu tylko z wizytą. Niektórzy <i>nie mają</i> wyboru."
+  },
+  "RNPC.Zaria.CycleP08.R1a": {
+    "en": "616e5a68",
+    "pl": "Nie muszę ci się tłumaczyć, XX. Po prostu o tym zapomnij, dobra?"
+  },
+  "RNPC.Zaria.CycleP08.R1b": {
+    "en": "1207662b",
+    "pl": "...Nie, zapomnij. Nie masz za co przepraszać. Jesteś w porządku, XX. Jak na wkurzającego, natrętnego lądowca, który nie wie, kiedy odpuścić."
+  },
+  "RNPC.Zaria.CycleP08.R2": {
+    "en": "6c9e0189",
+    "pl": "Jasne. \"Coś\". A co takiego?"
+  },
+  "RNPC.Zaria.CycleP08.R2a": {
+    "en": "991371e2",
+    "pl": "Hehe. Jasne, \"przyjaciół\". Myśl sobie tak dalej, jeśli chcesz.[]To urocze, ale z przyjaźnią jest tak: gdy już się zacznie, <i>zawsze się kończy</i>."
+  },
+  "RNPC.Zaria.CycleP08.R2b": {
+    "en": "7e635ce7",
+    "pl": "Jasne, że masz. Naprawdę umiesz sprawić, że głupio w ogóle o cokolwiek cię pytać, wiesz?"
+  },
+  "RNPC.Zaria.CycleP09.D": {
+    "en": "585130bb",
+    "pl": "Wyglądasz, jakby życie pod falami wreszcie przestało ci przeszkadzać. Można by cię nawet wziąć za kogoś stąd... gdyby nie to, że tak bardzo tu nie pasujesz."
+  },
+  "RNPC.Zaria.CycleP09.O1": {
+    "en": "46124d85",
+    "pl": "A jak się tu w ogóle bawisz?"
+  },
+  "RNPC.Zaria.CycleP09.O1a": {
+    "en": "e7c701b4",
+    "pl": "Niech zgadnę, denerwuję cię?"
+  },
+  "RNPC.Zaria.CycleP09.O1b": {
+    "en": "1e0669c4",
+    "pl": "...To ja, lśniące światło nadziei i radości na tej mrocznej i bezlitosnej podwodnej pustyni?"
+  },
+  "RNPC.Zaria.CycleP09.O2": {
+    "en": "f425dbe7",
+    "pl": "Zabierzesz mnie na następną korsarską przygodę?"
+  },
+  "RNPC.Zaria.CycleP09.O2a": {
+    "en": "4681ee71",
+    "pl": "Z kimś do pomocy szłoby ci lepiej."
+  },
+  "RNPC.Zaria.CycleP09.O2b": {
+    "en": "5e70be79",
+    "pl": "Nie możesz przestać zgrywać twardzielki i po prostu się ze mną zaprzyjaźnić?"
+  },
+  "RNPC.Zaria.CycleP09.R1": {
+    "en": "3be037f5",
+    "pl": "Siedzę i czekam. W tych stronach zawsze jest robota dla korsarza. Moja ostatnia duża fucha była kompletną klapą, bo <i>ktoś</i> obalił mojego zleceniodawcę. Ale nowe zlecenia ciągle wpadają. Właśnie skończyłam z bandą gówniarzy, którym zachciało się być piratami. Mam nadzieję, że nie planowali sami wydać tego złota, heh.[]...A poza tym, jeśli chodzi o \"zabawę\", to chyba gadam z tobą. Większość na dole nie lubi gadać, chyba że o interesach. Za to ty..."
+  },
+  "RNPC.Zaria.CycleP09.R1a": {
+    "en": "7a162db6",
+    "pl": "...Heh, nie. Nie \"denerwujesz\". Raczej jesteś... \"stałym punktem\"? Nawet \"czymś, czego się spodziewam\". W sensie, spodziewam się, że codziennie będziesz mnie stale denerwować... Hehe."
+  },
+  "RNPC.Zaria.CycleP09.R1b": {
+    "en": "590340de",
+    "pl": "No... co do <i>tego</i> to nie wiem, ale przyznam... że gadanie z tobą powoli staje się stałą częścią mojego dnia. Nawet prawie się go spodziewam. Oczywiście długo to nie potrwa. Ale na razie jest miło."
+  },
+  "RNPC.Zaria.CycleP09.R2": {
+    "en": "09681a31",
+    "pl": "To nie są \"korsarskie przygody\", XX. Nie żyję w bajeczce, którą czyta się dzieciom. To <i>prawdziwe życie</i> i robię <i>prawdziwe rzeczy</i>. Ale skoro pytasz, na pewno mówiłam ci to już mnóstwo razy: pracuję sama."
+  },
+  "RNPC.Zaria.CycleP09.R2a": {
+    "en": "0af6e6ac",
+    "pl": "Może, gdyby to był ktoś z takimi umiejętnościami jak ty. Ale to nie znaczy, że kogoś potrzebuję albo chcę. Chociaż... gdyby coś mnie kiedyś przerosło, przypomnę sobie o tobie. <i>Może</i>."
+  },
+  "RNPC.Zaria.CycleP09.R2b": {
+    "en": "7e2b00c3",
+    "pl": "Nie potrzebuję \"przyjaciół\", a już na pewno nie takich, którzy tak do mnie mówią. Zrób mi przysługę i popłyń daleko, daleko stąd."
+  },
+  "RNPC.Zaria.CycleP10.D": {
+    "en": "6c298180",
+    "pl": "Nigdy ci się to nie nudzi? To ciągłe bieganie, gadanie z każdym, kogo widzisz? Pomaganie wszystkim? Zgrywanie \"zbawcy\"?"
+  },
+  "RNPC.Zaria.CycleP10.O1": {
+    "en": "1438c5a5",
+    "pl": "Nie zapominaj, że Brinestone ocaliłaś i ty."
+  },
+  "RNPC.Zaria.CycleP10.O1a": {
+    "en": "2c5f52be",
+    "pl": "Nie wierzę ci."
+  },
+  "RNPC.Zaria.CycleP10.O1b": {
+    "en": "57d4793c",
+    "pl": "To wcale nie umniejsza twojej zasługi."
+  },
+  "RNPC.Zaria.CycleP10.O2": {
+    "en": "c737c441",
+    "pl": "Skoro już pytasz... energii jakoś nigdy mi nie brakuje."
+  },
+  "RNPC.Zaria.CycleP10.O2a": {
+    "en": "e07735c8",
+    "pl": "Będę, kimkolwiek chcesz."
+  },
+  "RNPC.Zaria.CycleP10.O2b": {
+    "en": "7ed786cf",
+    "pl": "Nie pomogę ci, jeśli masz być taka wredna."
+  },
+  "RNPC.Zaria.CycleP10.R1": {
+    "en": "0f605d38",
+    "pl": "Hah. Może i pomogłam powstrzymać parę potwornych dziwolągów, ale tylko dlatego, że <i>moja</i> głowa też była na pieńku. Zrobiłam to dla siebie."
+  },
+  "RNPC.Zaria.CycleP10.R1a": {
+    "en": "4370e53a",
+    "pl": "Uwierz mi na słowo, że...[]...[]...Dobra. Przyznaję, nie chciałam, żeby cierpiało <i>całe miasto</i>. Po prostu myślałam, że nic się z tym nie da zrobić. Chyba jednak się myliłam, co?"
+  },
+  "RNPC.Zaria.CycleP10.R1b": {
+    "en": "38e962e0",
+    "pl": "Musi być w tobie tyle obrzydliwego optymizmu? Aż mnie od tego żołądek boli. Ale dobra, wygrywasz. Ja też ocaliłam miasto. Rety, ale miłe uczucie.[]...Taa."
+  },
+  "RNPC.Zaria.CycleP10.R2": {
+    "en": "8864ad16",
+    "pl": "Co ty nie powiesz? Heh. Może jednak ktoś taki jak ty by mi się przydał, XX. W najgorszym razie do odwracania uwagi."
+  },
+  "RNPC.Zaria.CycleP10.R2a": {
+    "en": "8c796646",
+    "pl": "Jeju, ty serio nigdy się nie <i>zamykasz</i>, co? Hehe, nie wytrzymam."
+  },
+  "RNPC.Zaria.CycleP10.R2b": {
+    "en": "450414bc",
+    "pl": "Tak? Świetnie, bo <i>wcale</i> nie prosiłam cię o pomoc. To był ŻART, XX. W całości twoim kosztem."
+  },
+  "RNPC.Zaria.Dating.Accept": {
+    "en": "dfb1759e",
+    "pl": "ŻARTUJESZ. Myślisz, że chcesz chodzić ze <i>mną</i>? Nikt nigdy nie powiedział mi nic bardziej szalonego. Spadaj.[]...Ty tak <i>na poważnie</i>? To jest... Heh. Jasne, możemy ze sobą \"chodzić\". Prędzej czy później uciekniesz, ale przynajmniej zabawnie będzie popatrzeć."
+  },
+  "RNPC.Zaria.Dating.Decline": {
+    "en": "586414ea",
+    "pl": "Chyba żartujesz? XX... Nie chodziłabym z tobą przez milion lat. Płyń dalej.[]<i>(Aby Zaria zgodziła się z tobą chodzić, musisz mieć u niej 10 serc!)</i>"
+  },
+  "RNPC.Zaria.DeclineProposal.00": {
+    "en": "ce662f43",
+    "pl": "...To musi być żart. Nie śmieję się, ale to <i>musi</i> być żart."
+  },
+  "RNPC.Zaria.DeclineProposal.01": {
+    "en": "81e08c79",
+    "pl": "Przecież już mamy ślub, XX. Co z tobą? A może chcesz mieć... <i>podwójny</i> ślub? Urocze. Głupie też. Ale głównie urocze."
+  },
+  "RNPC.Zaria.DeclineProposal.02": {
+    "en": "a8c3de28",
+    "pl": "Co? Masz już z kimś ślub, koralowy móżdżku. Zejdź mi z oczu."
+  },
+  "RNPC.Zaria.GR.Birthday.00": {
+    "en": "e78d8f6d",
+    "pl": "Ale z ciebie wredota, XX."
+  },
+  "RNPC.Zaria.GR.Birthday.01": {
+    "en": "9d9af2d9",
+    "pl": "Eee, przynajmniej liczą się chęci. O żadnych innych swoich urodzinach... nie mogę nawet tego powiedzieć."
+  },
+  "RNPC.Zaria.GR.Birthday.02": {
+    "en": "fdb75acb",
+    "pl": "Na <i>moje</i> urodziny? ...Dzięki."
+  },
+  "RNPC.Zaria.GR.Birthday.03": {
+    "en": "815f7e7e",
+    "pl": "Nikt nigdy nie dał mi na urodziny tak miłego prezentu... Dzięki, XX. Naprawdę dużo to dla mnie znaczy."
+  },
+  "RNPC.Zaria.GR.Dislike.00": {
+    "en": "3e6d7bec",
+    "pl": "ITEM? Super, dzięki, że marnujesz mój czas takimi śmieciami."
+  },
+  "RNPC.Zaria.GR.Good.00": {
+    "en": "fca33a96",
+    "pl": "ITEM? No, dzięki, że się dzielisz, XX."
+  },
+  "RNPC.Zaria.GR.Like.00": {
+    "en": "b6ce08cc",
+    "pl": "ITEM? Skąd pomysł, żeby mi coś takiego dawać, XX? Eee, no, dzięki..."
+  },
+  "RNPC.Zaria.GR.Love.00": {
+    "en": "6cada3d7",
+    "pl": "ITEM? Skąd wiesz, że ja...? ...Dzięki. Podoba mi się. Bardzo."
+  },
+  "RNPC.Zaria.GR.Unique.01": {
+    "en": "933f25d2",
+    "pl": "Zerwane specjalnie dla mnie, XX? ...Dzięki. Wezmę."
+  },
+  "RNPC.Zaria.GR.Unique.02": {
+    "en": "20ef725e",
+    "pl": "To ciasto pachnie przepysznie. Mówisz, że <i>cytrynowe</i>? Chętnie zjem..."
+  },
+  "RNPC.Zaria.GR.Unique.03": {
+    "en": "e4581231",
+    "pl": "Takie puszyste i miękkie, a jednak takie kwaśne. Uwielbiam to."
+  },
+  "RNPC.Zaria.GR.Unique.04": {
+    "en": "edc80bad",
+    "pl": "Ha, gdy życie daje ci cytryny, co? Dzięki, XX."
+  },
+  "RNPC.Zaria.GR.Unique.05": {
+    "en": "44f16787",
+    "pl": "Nigdy nie widziałam bardziej apetycznej herbaty... Dzięki, że się dzielisz, XX."
+  },
+  "RNPC.Zaria.GR.Unique.06": {
+    "en": "383e96a7",
+    "pl": "Właśnie miałam ochotę się napić. Grr, za dobrze mnie znasz, XX."
+  },
+  "RNPC.Zaria.GR.Unique.07": {
+    "en": "fbb13342",
+    "pl": "Uch, porządnie kwaśne. Dokładnie takie, jak lubię. Dzięki."
+  },
+  "RNPC.Zaria.GR.Unique.08": {
+    "en": "8a5787a3",
+    "pl": "Ten klucz jest dokładnie tym, czego potrzebuję do tej zamkniętej skrzyni, którą niedawno \"znalazłam\". Dzięki, XX."
+  },
+  "RNPC.Zaria.GR.Unique.09": {
+    "en": "72aa2e3c",
+    "pl": "Hm, ta runa jest pełna energii wody. Dziękuję, że się nią ze mną dzielisz."
+  },
+  "RNPC.Zaria.GR.Unique.10": {
+    "en": "d5a7fa77",
+    "pl": "Arbuz, bo jest pełen WODY, XX? To ma być jakiś głupi żart, bo... Dobra, właściwie <i>faktycznie</i> wygląda całkiem nieźle, przyznaję. Pff, niech będzie! Dzięki, chyba!"
+  },
+  "RNPC.Zaria.GR.Unique.11": {
+    "en": "7e65c665",
+    "pl": "Każdemu przyda się w życiu trochę więcej kwasu. Dzięki, XX."
+  },
+  "RNPC.Zaria.GR.Unique.12": {
+    "en": "c25d2ede",
+    "pl": "Nie tak kwaśne, jak lubię, ale niezłe. Dzięki."
+  },
+  "RNPC.Zaria.GR.Unique.13": {
+    "en": "38f4f266",
+    "pl": "Właściwie chętnie napiję się czystej wody. Dzięki, XX. Naprawdę o mnie dbasz, co?"
+  },
+  "RNPC.Zaria.GR.Unique.14": {
+    "en": "917d4599",
+    "pl": "Wodny kryształ... Od bardzo dawna takiego nie widziałam. Dzięki, XX."
+  },
+  "RNPC.Zaria.GR.Unique.15": {
+    "en": "68f73e48",
+    "pl": "O wiele za słodkie. Zatrzymaj to sobie."
+  },
+  "RNPC.Zaria.GR.Unique.16": {
+    "en": "3919ea27",
+    "pl": "...Obrzydliwe."
+  },
+  "RNPC.Zaria.GR.Unique.17": {
+    "en": "b3b828e3",
+    "pl": "Czy ja ci wyglądam, jakbym była z ognia, XX? No?"
+  },
+  "RNPC.Zaria.GR.Unique.18": {
+    "en": "5b17bbf1",
+    "pl": "Uch, ktoś to naprawdę pije? Zabierz to ode mnie."
+  },
+  "RNPC.Zaria.GR.Unique.19": {
+    "en": "8d2c2de5",
+    "pl": "NIENAWIDZĘ sushi."
+  },
+  "RNPC.Zaria.GR.Unique.20": {
+    "en": "e79b34b3",
+    "pl": "Co to w ogóle za breja?"
+  },
+  "RNPC.Zaria.GR.Unique.21": {
+    "en": "012fab26",
+    "pl": "Co to jest? Kiepski żart o spacerze po desce? Zejdź mi z oczu!"
+  },
+  "RNPC.Zaria.GR.Unique.22": {
+    "en": "d6f0ad64",
+    "pl": "To się zupełnie gryzie z energią mojego żywiołu. Wynoś się."
+  },
+  "RNPC.Zaria.GR.Unique.23": {
+    "en": "a68f5d50",
+    "pl": "Masz W OGÓLE pojęcie, co trzymasz w rękach, XX? Zabierz to ŚWIŃSTWO ode mnie! Nie chcę na to nawet <i>patrzeć</i>."
+  },
+  "RNPC.Zaria.GR.Unique.24": {
+    "en": "1594f5bf",
+    "pl": "Co to? Oddajesz mi moją monetę? Heh, zawsze myślałam, że masz sentymentalną duszę, ale może takie drobiazgi cię nie ruszają. No to zapomnij. To tylko bezwartościowy stary dublon.[]*<i>Zaria przerzuca monetę przez ramię i moneta na zawsze znika z oczu i z pamięci. A przynajmniej dopóki, jak sądzisz, nie znajdzie jej ktoś inny</i>*."
+  },
+  "RNPC.Zaria.GR.Unique.25": {
+    "en": "7400a93d",
+    "pl": "Hę? Nie podoba ci się pierścionek ode mnie? Heh... Co za ulga, bo tego od ciebie też nie znosiłam! Naszego małżeństwa nie powinno pieczętować coś tak błahego jak pierścionki."
+  },
+  "RNPC.Zaria.GR.Unique.26": {
+    "en": "1e1eb224",
+    "pl": "...<i>Wciąż</i> masz to wiadro? Nie, nie \"chcę go z powrotem\"! Pozbądź się go![]<i>Możesz przysiąc, że przez króciutką chwilę na twarzy Zarii widać cień uśmiechu, ale znika równie szybko, jak się pojawił...</i>"
+  },
+  "RNPC.Zaria.Likes": {
+    "en": "c2c24acd",
+    "pl": "Wodny owoc, ciasto cytrynowe, beza cytrynowa, lemoniada, herbata wodnego smoka, koktajl żywiołów, dżem z kwaśnej śliwki, herbata z kwaśnej śliwki, napój z kwaśnej śliwki, sorbet z kwaśnej śliwki, mithrilowy klucz, adamantowy klucz, żelazny klucz, miedziany klucz, mithrilowy pierścień, adamantowy pierścień, żelazny pierścień, miedziany pierścień, arbuz, cytryna, kwaśna śliwka, jagoda kiwi, szklanka czystej wody, woda z maną, magiczna woda, woda kokosowa, woda z wróżkową wiśnią, złota runa wody, kryształ wody i runa wody"
+  },
+  "RNPC.Zaria.MLP": {
+    "en": "b2277dff",
+    "pl": "Co to jest? Mikstura, dla mnie? Ble. Nie lubię mikstur. Ale myślisz, że naprawdę powinnam ją wypić? Dobra, jeśli mogę komuś zaufać, to tobie. No to do dna.[]<i>Zaria wypija miksturę... i zapomina o całym waszym związku!</i>[]...Co? Zaraz, <i>czemu</i> ja to wypiłam? Chyba nie z twojej namowy, co, XX? Ech. Zejdź mi z oczu."
+  },
+  "RNPC.Zaria.MLP.Married": {
+    "en": "30268c3f",
+    "pl": "Co to jest? Mikstura, dla mnie? Ble. Nie lubię mikstur. Ale myślisz, że naprawdę powinnam ją wypić? Dobra, jeśli mogę komuś zaufać, to tobie. No to do dna.[]<i>Zaria wypija miksturę... i zapomina o całym waszym małżeństwie!</i>[]...Co? Zaraz, <i>czemu</i> ja to wypiłam? Chyba nie z twojej namowy, co, XX? Ech. Zejdź mi z oczu."
+  },
+  "RNPC.Zaria.OL.Dating1": {
+    "en": "5647e1f3",
+    "pl": "Cześć, \"skarbie\", hah. Znowu jedna z tych twoich słynnych małych przygód?"
+  },
+  "RNPC.Zaria.OL.Dating2": {
+    "en": "32ac78fc",
+    "pl": "Poproś mnie o całusa, a przepchnę cię przez rafę."
+  },
+  "RNPC.Zaria.OL.Dating3": {
+    "en": "5842a770",
+    "pl": "Jak to \"z nikim tak strasznym jeszcze nie chodzę\"?"
+  },
+  "RNPC.Zaria.OL.Dating4": {
+    "en": "1a824336",
+    "pl": "Pamiętasz ten numer z meduzą? Bo <i>ja</i> tak."
+  },
+  "RNPC.Zaria.OL.Dating5": {
+    "en": "6ef0b37b",
+    "pl": "Znowu przychodzisz mnie pomęczyć, XX?"
+  },
+  "RNPC.Zaria.OL.Fall1": {
+    "en": "88ab6e53",
+    "pl": "O tej porze roku widzę w falach jakieś dziwne małe roślinki. Wyglądają, jakby spadły gdzieś z lądu. Co to jest?"
+  },
+  "RNPC.Zaria.OL.Fall2": {
+    "en": "4e149ba9",
+    "pl": "Solanka jest dziś wyjątkowo słona. Fuj."
+  },
+  "RNPC.Zaria.OL.Fall3": {
+    "en": "54571085",
+    "pl": "W tutejszej karczmie kończą się napoje. Lepiej, żebym <i>nie</i> musiała łamać nikomu łusek, bo jeśli będę musiała, to połamię."
+  },
+  "RNPC.Zaria.OL.Fall4": {
+    "en": "a898e57c",
+    "pl": "Hę? Nie, nie słuchałam. To była próba zawracania mi głowy?"
+  },
+  "RNPC.Zaria.OL.Fall5": {
+    "en": "8ead96b9",
+    "pl": "Możesz kupić mój czas, <i>jeśli</i> zechcę go sprzedać."
+  },
+  "RNPC.Zaria.OL.MarriedFall1": {
+    "en": "998e1163",
+    "pl": "Czemu nikt mi nie mówił, że drzewa ZMIENIAJĄ KOLORY, XX?!"
+  },
+  "RNPC.Zaria.OL.MarriedFall2": {
+    "en": "88f3167c",
+    "pl": "Zaraz, w Sun Haven o tej porze tak niesamowicie pachnie <i>co roku</i>? Zupełnie nie jestem <i>przyzwyczajona</i> do zapachów."
+  },
+  "RNPC.Zaria.OL.MarriedFall3": {
+    "en": "3a17291d",
+    "pl": "Poznałam w Sun Haven taką jedną kupczynię. Myśli, że owinęła sobie cały świat wokół paluszka... Ale nigdy nie pływała z prawdziwymi rekinami."
+  },
+  "RNPC.Zaria.OL.MarriedFall4": {
+    "en": "32e0df9f",
+    "pl": "Może i jestem Żywiołaczką Wody, ale nie miałam tkwić w wodzie na zawsze. Musiałam wyjść między rośliny, tam, gdzie czuję całą energię świata."
+  },
+  "RNPC.Zaria.OL.MarriedFall5": {
+    "en": "8da43e20",
+    "pl": "Trzeba ci czegoś, XX? Zrobię dla ciebie wszystko. Eee, to znaczy, pomogę ci. Jeśli trzeba. I t-tylko jeśli znajdę czas!"
+  },
+  "RNPC.Zaria.OL.MarriedSpring1": {
+    "en": "c70fa107",
+    "pl": "Chodźmy kiedyś popatrzeć na drzewa, XX."
+  },
+  "RNPC.Zaria.OL.MarriedSpring2": {
+    "en": "eec624ce",
+    "pl": "Dawno nie było żadnego spaceru we dwoje. Ech. Nie każ mi się prosić. Nie <i>znoszę</i> się prosić."
+  },
+  "RNPC.Zaria.OL.MarriedSpring3": {
+    "en": "7bc03cdc",
+    "pl": "Nie mogę na ciebie patrzeć, bo moje wodne serce fika jakieś dziwne koziołki. Lepiej, żeby to nie był jakiś paskudny lądowy wirus od ciebie!"
+  },
+  "RNPC.Zaria.OL.MarriedSpring4": {
+    "en": "bcb154d5",
+    "pl": "Patrzę na ciebie i widzę całą wieczność, XX. Ty widzisz we mnie to samo, prawda?"
+  },
+  "RNPC.Zaria.OL.MarriedSpring5": {
+    "en": "795651d0",
+    "pl": "Wiesz, nigdy nie przepadałam za pierścionkami, ale ten od ciebie jest ładny..."
+  },
+  "RNPC.Zaria.OL.MarriedSummer1": {
+    "en": "98400824",
+    "pl": "Byłam niedawno na brzegu i chyba zaczęłam parować. Ech..."
+  },
+  "RNPC.Zaria.OL.MarriedSummer2": {
+    "en": "f6b66c3e",
+    "pl": "Przez to całe \"słońce\" zastanawiam się, czy na dnie morza naprawdę jest tak źle."
+  },
+  "RNPC.Zaria.OL.MarriedSummer3": {
+    "en": "619cba11",
+    "pl": "Latem słońce robi się takie GORĄCE! Jak wy, lądowcy, to wytrzymujecie?"
+  },
+  "RNPC.Zaria.OL.MarriedSummer4": {
+    "en": "2b062f82",
+    "pl": "Idź sobie, XX! Jest mi dość gorąco i bez patrzenia na ciebie."
+  },
+  "RNPC.Zaria.OL.MarriedSummer5": {
+    "en": "df1e01ca",
+    "pl": "Widzę, że w Sun Haven ludzie siedzą sobie na piasku. To wygląda... na świetną zabawę."
+  },
+  "RNPC.Zaria.OL.MarriedWinter1": {
+    "en": "b18a2b3c",
+    "pl": "Końcówki włosów ciągle mi zamarzają... Trochę to łaskocze, heh."
+  },
+  "RNPC.Zaria.OL.MarriedWinter2": {
+    "en": "d763ea1e",
+    "pl": "W porównaniu z powierzchnią nawet morze wydaje się teraz ciepłe."
+  },
+  "RNPC.Zaria.OL.MarriedWinter3": {
+    "en": "6158a512",
+    "pl": "O co chodzi z tymi światełkami w Sun Haven, XX? To jakby święto na całą porę roku czy coś."
+  },
+  "RNPC.Zaria.OL.MarriedWinter4": {
+    "en": "2265f903",
+    "pl": "Chcesz ze mną czegoś gorącego, XX? Mówię o kakao, koralowy móżdżku."
+  },
+  "RNPC.Zaria.OL.MarriedWinter5": {
+    "en": "60c7f802",
+    "pl": "Jestem teraz wyjątkowo szczęśliwa. Nie wiem, czy to ta pora roku, ludzie, ty czy... wszystko. Eee, pewnie wszystko."
+  },
+  "RNPC.Zaria.OL.Platonic1": {
+    "en": "1daa2ca9",
+    "pl": "Och... Hej, XX. Co tam?"
+  },
+  "RNPC.Zaria.OL.Platonic2": {
+    "en": "7749b727",
+    "pl": "Potrzebujesz czegoś, XX?"
+  },
+  "RNPC.Zaria.OL.Platonic3": {
+    "en": "a51e3fd6",
+    "pl": "Jakoś ta solanka jest dziś trochę mniej słona..."
+  },
+  "RNPC.Zaria.OL.Platonic4": {
+    "en": "b1af788c",
+    "pl": "Niech ci dziś dopisuje korsarskie szczęście."
+  },
+  "RNPC.Zaria.OL.Platonic5": {
+    "en": "e5bc674d",
+    "pl": "Żołądek wciąż nie znosi solowaru, XX? Heh."
+  },
+  "RNPC.Zaria.OL.Spring1": {
+    "en": "877db902",
+    "pl": "Tak? Jest jakiś powód, żeby mi zawracać głowę?"
+  },
+  "RNPC.Zaria.OL.Spring2": {
+    "en": "01c3acc4",
+    "pl": "Raz, dwa, trzy. Hę? Liczę coś w głowie. Nie twoja sprawa."
+  },
+  "RNPC.Zaria.OL.Spring3": {
+    "en": "3be2427b",
+    "pl": "Masz szczęście, że w ogóle <i>gadam</i> z tobą za darmo, lądowcu."
+  },
+  "RNPC.Zaria.OL.Spring4": {
+    "en": "f2d8f68d",
+    "pl": "Witaj w Głębinach. Wszystko tu jest do bani."
+  },
+  "RNPC.Zaria.OL.Spring5": {
+    "en": "46d76d90",
+    "pl": "Śmierdzi tu rybą. <i>Wszędzie</i> śmierdzi rybą."
+  },
+  "RNPC.Zaria.OL.Spring6": {
+    "en": "1d4222f8",
+    "pl": "Ustaw się w kolejce. Mnóstwo osób ma do mnie sprawę."
+  },
+  "RNPC.Zaria.OL.Spring7": {
+    "en": "6fca23da",
+    "pl": "Z wrogami nie gadam. Wrogów miażdżę."
+  },
+  "RNPC.Zaria.OL.Summer1": {
+    "en": "ecde4208",
+    "pl": "To, że woda jest ciepła, nie znaczy, że moje serce nie jest zimne. Co? Za mroczne dla ciebie?"
+  },
+  "RNPC.Zaria.OL.Summer2": {
+    "en": "4c1c8498",
+    "pl": "Ech. O tej porze roku woda robi się ciepła i wszystko śmierdzi gorącą rybą."
+  },
+  "RNPC.Zaria.OL.Summer3": {
+    "en": "6f1b7cf4",
+    "pl": "Jeszcze cię nie zjadł lewiatan, XX?"
+  },
+  "RNPC.Zaria.OL.Summer4": {
+    "en": "c2e545aa",
+    "pl": "Może i była między nami współpraca, ale to nie znaczy, że mamy sojusz. Pracuję sama."
+  },
+  "RNPC.Zaria.OL.Summer5": {
+    "en": "afd9e643",
+    "pl": "Hej, XX. Żałujesz już, że ta dziura jest ocalona?"
+  },
+  "RNPC.Zaria.OL.Winter1": {
+    "en": "1fe10a5b",
+    "pl": "Nie dość mam zmartwień bez ciebie, XX?"
+  },
+  "RNPC.Zaria.OL.Winter2": {
+    "en": "51e164f2",
+    "pl": "Widzę, że ten idiota z rekinim móżdżkiem dalej robi swoje numery. Jak można być tak wkurzającym?"
+  },
+  "RNPC.Zaria.OL.Winter3": {
+    "en": "c45eb086",
+    "pl": "Myślę o robocie. Bądź na chwilę cicho, dobra? A najlepiej na zawsze."
+  },
+  "RNPC.Zaria.OL.Winter4": {
+    "en": "69b15f15",
+    "pl": "Czy ja czuję w przypływie chłód? Ech."
+  },
+  "RNPC.Zaria.OL.Winter5": {
+    "en": "c96c14dc",
+    "pl": "Hej, XX... Jaki jest \"śnieg\"? A zresztą nieważne. Nie chcę wiedzieć."
+  },
+  "RNPC.Zaria.GR.Unique.27": {
+    "en": "2b347cbd",
+    "pl": "Dla mnie, naprawdę? ...Dzięki, XX. Są piękne."
+  },
+  "RNPC.Zaria.GR.Unique.28": {
+    "en": "4ed1ac54",
+    "pl": "Fuj. Zatrzymaj to sobie."
+  },
+  "RNPC.Zaria.GR.Unique.29": {
+    "en": "da7f7e01",
+    "pl": "Hm, zrobi swoje. Dzięki za ostrze, XX."
+  }
+}

@@ -1,0 +1,1522 @@
+{
+  "RNPC.Xyla.AcceptProposal": {
+    "en": "939f1d52",
+    "pl": "O! Heh, właściwie nie powinnam się dziwić. Tak naprawdę dziwi mnie co innego... że to według mnie całkiem niezły pomysł. Jasne, zróbmy to, XX![]Urządzę to nawet w tym twoim ukochanym ludzkim miasteczku. Zaczynamy o 16:00. Nie spóźnij się, szczurze kanałowy!"
+  },
+  "RNPC.Xyla.Cycle01.D": {
+    "en": "05a858ad",
+    "pl": "Znowu ty? Co, znudziło ci się Sun Haven?[]Och, naprawdę chcesz pogadać. To będzie dobre!"
+  },
+  "RNPC.Xyla.Cycle01.O1": {
+    "en": "94f0ee1c",
+    "pl": "Zaraz, skąd wiesz, że jestem z Sun Haven?"
+  },
+  "RNPC.Xyla.Cycle01.O1a": {
+    "en": "b7bb0428",
+    "pl": "Szpiegujesz Sun Haven?"
+  },
+  "RNPC.Xyla.Cycle01.O1b": {
+    "en": "85c09c36",
+    "pl": "Sun Haven ma straż..."
+  },
+  "RNPC.Xyla.Cycle01.O2": {
+    "en": "1c315d8b",
+    "pl": "Kim ty w ogóle jesteś?"
+  },
+  "RNPC.Xyla.Cycle01.O2a": {
+    "en": "291e478f",
+    "pl": "To nie było miłe."
+  },
+  "RNPC.Xyla.Cycle01.O2b": {
+    "en": "09743302",
+    "pl": "Dziwne, że w tym mieście jest miejsce dla tak niegrzecznego potwora."
+  },
+  "RNPC.Xyla.Cycle01.R1": {
+    "en": "2c1cd9ea",
+    "pl": "W odróżnieniu od waszego ludzkiego miasteczka my mamy tu oczy i uszy otwarte. Bierzcie z nas przykład i załatwcie sobie porządną ochronę."
+  },
+  "RNPC.Xyla.Cycle01.R1a": {
+    "en": "38aa7df9",
+    "pl": "No, <i>ja</i> nie szpieguję...[]Nie gorączkuj się tak, to prawie nie jest szpiegowanie. Zresztą to zwykła ostrożność. Wiesz chyba, co to ostrożność, co?"
+  },
+  "RNPC.Xyla.Cycle01.R1b": {
+    "en": "1bf10bb6",
+    "pl": "Ci strażnicy równie dobrze mogliby lunatykować. Zresztą raz naprawdę widziałam, jak jeden spał na służbie! Jeśli mnie pytasz, te wasze ludzkie armie są po prostu urocze."
+  },
+  "RNPC.Xyla.Cycle01.R2": {
+    "en": "e82aa9a7",
+    "pl": "Jestem Xyla i więcej się nie przedstawiam, więc nawet nie pytaj drugi raz. Dziwne, że taki szczur kanałowy jak ty sam znalazł drogę do Withergate."
+  },
+  "RNPC.Xyla.Cycle01.R2a": {
+    "en": "9f904eb7",
+    "pl": "Ups, nie chciałam zranić twoich uczuć, szczurze kanałowy. Tylko mi tu nie zacznij przeciekać."
+  },
+  "RNPC.Xyla.Cycle01.R2b": {
+    "en": "d2b35d66",
+    "pl": "Och, czyli masz zęby? Dobrze, podoba mi się to! W tych stronach czasem trzeba ugryźć, żeby przetrwać."
+  },
+  "RNPC.Xyla.Cycle02.D": {
+    "en": "e3808830",
+    "pl": "Znowu ty, przybłędo! Wyglądasz równie nudno jak zawsze."
+  },
+  "RNPC.Xyla.Cycle02.O1": {
+    "en": "43d9ef4e",
+    "pl": "A co ty robisz takiego wspaniałego?"
+  },
+  "RNPC.Xyla.Cycle02.O1a": {
+    "en": "1e97b820",
+    "pl": "Dobra, to... robi wrażenie."
+  },
+  "RNPC.Xyla.Cycle02.O1b": {
+    "en": "f4d4cb1c",
+    "pl": "No i co z tego?"
+  },
+  "RNPC.Xyla.Cycle02.O2": {
+    "en": "57f59df9",
+    "pl": "Wyglądasz... kolczasto. Czemu nosisz tyle kolców?"
+  },
+  "RNPC.Xyla.Cycle02.O2a": {
+    "en": "9506abcf",
+    "pl": "Tak tylko pytam!"
+  },
+  "RNPC.Xyla.Cycle02.O2b": {
+    "en": "2a357078",
+    "pl": "Dobra, to nie mów."
+  },
+  "RNPC.Xyla.Cycle02.R1": {
+    "en": "04090c44",
+    "pl": "Żartujesz, prawda? Jestem architektką, to ja zbudowałam to miasto! Mało tego, zasiadam w królewskiej radzie Króla Demonów. Zanim rzucisz komuś wyzwanie, dowiedz się, z kim rozmawiasz, przybłędo."
+  },
+  "RNPC.Xyla.Cycle02.R1a": {
+    "en": "f3fbcebf",
+    "pl": "Ooch, to takie urocze, gdy uznajesz wyższość lepszych od siebie!"
+  },
+  "RNPC.Xyla.Cycle02.R1b": {
+    "en": "dc895707",
+    "pl": "Możesz udawać, że to nic takiego, ale wiem, że to tylko udawanie."
+  },
+  "RNPC.Xyla.Cycle02.R2": {
+    "en": "261b0b5b",
+    "pl": "I nad tym się zastanawiasz na mój widok? Rany. Naprawdę umiesz zadawać trudne pytania. Nadajesz się na prawnika albo kogoś takiego, serio."
+  },
+  "RNPC.Xyla.Cycle02.R2ab": {
+    "en": "c33f4a48",
+    "pl": "Słuchaj, kolce dobrze wyglądają i ranią ludzi... Przypominają ci kogoś...?"
+  },
+  "RNPC.Xyla.Cycle03.D": {
+    "en": "71b9134f",
+    "pl": "Patrzcie no, komuś się marzy Withergate! Nie możesz wytrzymać z daleka, co?"
+  },
+  "RNPC.Xyla.Cycle03.O1": {
+    "en": "ce0535e9",
+    "pl": "Masz jakieś plany co do Withergate?"
+  },
+  "RNPC.Xyla.Cycle03.O1a": {
+    "en": "aae1af28",
+    "pl": "Brzmi trochę idealistycznie."
+  },
+  "RNPC.Xyla.Cycle03.O1b": {
+    "en": "3047adfc",
+    "pl": "Metropolia potworów, co? Jeśli ktoś da radę, to tylko ty."
+  },
+  "RNPC.Xyla.Cycle03.O2": {
+    "en": "e08a1d0f",
+    "pl": "Czyli podoba ci się w Withergate?"
+  },
+  "RNPC.Xyla.Cycle03.O2a": {
+    "en": "5a8bd2c9",
+    "pl": "To brzmi trochę wrednie."
+  },
+  "RNPC.Xyla.Cycle03.O2b": {
+    "en": "b26a1b19",
+    "pl": "Pewności siebie na pewno ci nie brakuje."
+  },
+  "RNPC.Xyla.Cycle03.R1": {
+    "en": "25e4579a",
+    "pl": "Jedno słowo: rozbudowa. Z miejscem, które mamy, poradziłam sobie oczywiście śpiewająco, ale chcę, żeby Withergate było prawdziwą metropolią!"
+  },
+  "RNPC.Xyla.Cycle03.R1a": {
+    "en": "1f878baf",
+    "pl": "Idealizm to sądzić, że takie złośliwe uwagi ujdą ci na sucho. Poważnie, przybłędo, wiesz w ogóle, z kim rozmawiasz?"
+  },
+  "RNPC.Xyla.Cycle03.R1b": {
+    "en": "fb8ccf9f",
+    "pl": "Umiesz poznać się na talencie. Masz więcej oleju w głowie, niż się wydaje, przybłędo."
+  },
+  "RNPC.Xyla.Cycle03.R2": {
+    "en": "9ac0885d",
+    "pl": "Gdyby mi się nie podobało, to chybabym wyjechała, nie? Jasne, że mi się tu podoba! W mieście tępych potworów i Demonów ktoś taki jak ja może mieć masę zabawy."
+  },
+  "RNPC.Xyla.Cycle03.R2a": {
+    "en": "eb0eb44e",
+    "pl": "Nie ma co się obrażać, przybłędo. Wcale nie próbuję zranić twoich uczuć. Gdybym próbowała, od razu byłoby to widać."
+  },
+  "RNPC.Xyla.Cycle03.R2b": {
+    "en": "00c20a2e",
+    "pl": "Uwierz mi, pewnością siebie daleko w tym mieście zajdziesz. Za to pochlebstwami nie... Chyba że trafisz na mój dobry dzień."
+  },
+  "RNPC.Xyla.Cycle04.D": {
+    "en": "e9033760",
+    "pl": "No hej, przybłędo. Czyżby droga się pomyliła? Ludzkie miasteczko jest tam, skąd cię przyniosło!"
+  },
+  "RNPC.Xyla.Cycle04.O1": {
+    "en": "764642b1",
+    "pl": "Masz jakieś hobby? Poza wkurzaniem ludzi, rzecz jasna."
+  },
+  "RNPC.Xyla.Cycle04.O1a": {
+    "en": "b24c9b08",
+    "pl": "Króla Demonów też pokonałaś?"
+  },
+  "RNPC.Xyla.Cycle04.O1b": {
+    "en": "38c04ed2",
+    "pl": "Nigdy w to nie gram."
+  },
+  "RNPC.Xyla.Cycle04.O2": {
+    "en": "783597d3",
+    "pl": "Wiesz, chyba zaczynam cię przejrzeć."
+  },
+  "RNPC.Xyla.Cycle04.O2a": {
+    "en": "7eed4220",
+    "pl": "Boisz się być miła, bo boisz się odrzucenia."
+  },
+  "RNPC.Xyla.Cycle04.O2b": {
+    "en": "4a5b7e95",
+    "pl": "Lubisz wszystkich drażnić, żeby zobaczyć, kto pęknie, a kto nie."
+  },
+  "RNPC.Xyla.Cycle04.R1": {
+    "en": "3e066986",
+    "pl": "Próbujesz mnie lepiej poznać? Niech będzie.[]Tak, lubię dawać wyzwania mózgowi, bo ciało mam idealne. Moja ulubiona gra to szachy. To dopiero strategia! W Withergate jestem niepokonana, a wliczam w to Dariusa."
+  },
+  "RNPC.Xyla.Cycle04.R1a": {
+    "en": "82777017",
+    "pl": "Król Demonów nie ma czasu na gry. Zresztą najlepsza strategia przeciwko królowi to w ogóle z nim nie grać, tak czy siak się przegrywa."
+  },
+  "RNPC.Xyla.Cycle04.R1b": {
+    "en": "6bb39c8f",
+    "pl": "No to nie ma sensu ze mną grać. Idź poćwiczyć tak z... pięćdziesiąt lat. Zacznij od maluchów i pnij się wyżej. Będę czekać na szczycie."
+  },
+  "RNPC.Xyla.Cycle04.R2": {
+    "en": "c9fb9a06",
+    "pl": "O, naprawdę? Jestem strasznie, ale to strasznie ciekawa. Co takiego niby wiesz?"
+  },
+  "RNPC.Xyla.Cycle04.R2a": {
+    "en": "a77641dc",
+    "pl": "To... jest... PRZEKOMICZNE! Strzał był, ale chybił o kilometr."
+  },
+  "RNPC.Xyla.Cycle04.R2b": {
+    "en": "64dfeebc",
+    "pl": "No proszę, przybłędo. Jasne, że lubię wszystkich drażnić. Po to przecież są![]Cholera, przyznam, że mnie zaskakujesz. Ten szczur kanałowy jednak ma mózg!"
+  },
+  "RNPC.Xyla.Cycle05.D": {
+    "en": "ac54bb13",
+    "pl": "Och, znowu ty. Nie masz kogo innego do zawracania głowy? Przyjaciół albo rodziny?"
+  },
+  "RNPC.Xyla.Cycle05.O1": {
+    "en": "0c521c20",
+    "pl": "A z kim ty tu zwykle spędzasz czas?"
+  },
+  "RNPC.Xyla.Cycle05.O1a": {
+    "en": "6ef59a82",
+    "pl": "Chyba nie masz zbyt wielu przyjaciół."
+  },
+  "RNPC.Xyla.Cycle05.O1b": {
+    "en": "b7fb7d40",
+    "pl": "Wiem, że mnie lubisz, nawet jeśli się nie przyznasz!"
+  },
+  "RNPC.Xyla.Cycle05.O2": {
+    "en": "ae3e6e14",
+    "pl": "Masz tu rodzinę? Albo w ogóle jakąś?"
+  },
+  "RNPC.Xyla.Cycle05.O2a": {
+    "en": "e5b48767",
+    "pl": "Litować się? Nad tobą? Proszę cię."
+  },
+  "RNPC.Xyla.Cycle05.O2b": {
+    "en": "9d3b8891",
+    "pl": "Od razu widać, że tęsknisz za mamusią."
+  },
+  "RNPC.Xyla.Cycle05.R1": {
+    "en": "10066726",
+    "pl": "Z królem i księciem, oczywiście. No i z Cordelią, bo zasiada ze mną w królewskiej radzie. Wiesz, z innymi raczej nie spędzam czasu... poza tobą, z jakiegoś powodu.[]A <i>czemu</i> w ogóle się z tobą zadaję? Ech, zaczynam się martwić o własne zmysły."
+  },
+  "RNPC.Xyla.Cycle05.R1a": {
+    "en": "a5c67c03",
+    "pl": "Mniej więcej, i dobrze mi z tym. Nie potrzebuję więcej osób, które marnują mi czas i zapychają głowę głupimi myślami. Tego mam dość od ciebie!"
+  },
+  "RNPC.Xyla.Cycle05.R1b": {
+    "en": "0f55ae82",
+    "pl": "Może masz rację, może w końcu mi odbiło...[]Od życia w tym mieście za bardzo zmiękłam. Muszę się z kimś pobić. Wybrałabym ciebie, ale wolę prawdziwe wyzwanie."
+  },
+  "RNPC.Xyla.Cycle05.R2": {
+    "en": "53d42f02",
+    "pl": "Nie, rodziny nie mam ani tu, ani nigdzie, o ile wiem. I zanim zaczniesz się nade mną litować: nie obchodzi mnie to. Mogę robić, co chcę i kiedy chcę. Więc nie wyjeżdżaj mi tu z uczuciami, jasne?"
+  },
+  "RNPC.Xyla.Cycle05.R2a": {
+    "en": "2aa27409",
+    "pl": "Wreszcie zaczynasz mówić tak, jakby to było miejsce dla ciebie."
+  },
+  "RNPC.Xyla.Cycle05.R2b": {
+    "en": "b750e209",
+    "pl": "Nie wiem, czy to miał być żart, czy po prostu brak ci rozumu."
+  },
+  "RNPC.Xyla.Cycle06.D": {
+    "en": "bdf5499c",
+    "pl": "Jeśli dalej będziesz się tu tak kręcić, to chyba schowam się w wesołym miasteczku."
+  },
+  "RNPC.Xyla.Cycle06.O1": {
+    "en": "d1717471",
+    "pl": "Czy to właśnie najbardziej lubisz w Withergate? Wesołe miasteczko?"
+  },
+  "RNPC.Xyla.Cycle06.O1a": {
+    "en": "cffd5347",
+    "pl": "Po co chcesz, żeby się ciebie bano?"
+  },
+  "RNPC.Xyla.Cycle06.O1b": {
+    "en": "77fc7dc3",
+    "pl": "Skąd... eee... pomysł, że cię pożądam?"
+  },
+  "RNPC.Xyla.Cycle06.O2": {
+    "en": "a8ef00c7",
+    "pl": "Czyli wesołe miasteczko to twój pomysł?"
+  },
+  "RNPC.Xyla.Cycle06.O2a": {
+    "en": "50e78744",
+    "pl": "Powstało tylko po to, żebyś się nie nudziła?"
+  },
+  "RNPC.Xyla.Cycle06.O2b": {
+    "en": "022d1c19",
+    "pl": "Znam to wesołe miasteczko. Naprawdę jest super!"
+  },
+  "RNPC.Xyla.Cycle06.R1": {
+    "en": "645fef65",
+    "pl": "No, wesołe miasteczko jest świetne, ale tak naprawdę najlepsza w Withergate jest moja pozycja.[]Wszyscy mnie tu szanują, boją się i pożądają jednocześnie. Czego chcieć więcej?"
+  },
+  "RNPC.Xyla.Cycle06.R1a": {
+    "en": "f66c922c",
+    "pl": "Mówisz jak prawdziwe pospólstwo. Notuj, szczurze kanałowy: strach to władza, a władza to wolność.[]Gdy pytasz, po co chcę, żeby się mnie bano, tak naprawdę pytasz: \"Po co chcesz być wolna?\"."
+  },
+  "RNPC.Xyla.Cycle06.R1b": {
+    "en": "8084f269",
+    "pl": "Och, daj spokój, szczurze kanałowy. Naprawdę myślisz, że nie widzę, jak mierzysz mnie wzrokiem od góry do dołu? Mówiłam ci już, mamy tu oczy i uszy otwarte."
+  },
+  "RNPC.Xyla.Cycle06.R2": {
+    "en": "aee0c72b",
+    "pl": "A jak myślisz? Jasne, to wesołe miasteczko to moje dziecko! Nie chciałam mieszkać w jakimś nudnym mieście bez nocnego życia, więc rzuciłam pomysł.[]Na szczęście Król Demonów ceni zabawę tak samo jak ja. Teraz mam gdzie się bawić i jeszcze mogę się tym chwalić."
+  },
+  "RNPC.Xyla.Cycle06.R2a": {
+    "en": "b940f908",
+    "pl": "Oczywiście. A co tam macie w Sun Haven? Bibliotekę? I mówisz mi, że się tam nie nudzisz? Jasne, akurat.[]Przyznaj po prostu, że my, potwory, umiemy się lepiej bawić niż ludzie. No już, wiem, że tak myślisz!"
+  },
+  "RNPC.Xyla.Cycle06.R2b": {
+    "en": "62702314",
+    "pl": "No ba, że super. Co lepiej zbliży wszystkich niż wesołe miasteczko? Zobaczysz, o sukcesie Withergate zdecydują gry i neony, a dziękować będą mnie."
+  },
+  "RNPC.Xyla.Cycle07.D": {
+    "en": "efef8014",
+    "pl": "Witaj z powrotem, przybłędo. Chyba zostajesz tu na dłużej, co?[]Trudno ci się dziwić. To miasto jest po prostu zbyt wspaniałe."
+  },
+  "RNPC.Xyla.Cycle07.O1": {
+    "en": "0d3e444f",
+    "pl": "Hej, a gdzie mieszkałaś przed Withergate?"
+  },
+  "RNPC.Xyla.Cycle07.O1a": {
+    "en": "47a1e5fd",
+    "pl": "Czyli wszystko zawdzięczasz Dariusowi, co?"
+  },
+  "RNPC.Xyla.Cycle07.O1b": {
+    "en": "8034ae95",
+    "pl": "Życie w jaskini? To dopiero hardkor."
+  },
+  "RNPC.Xyla.Cycle07.O2": {
+    "en": "a8b3bc14",
+    "pl": "Hej, gdybyś mogła mieszkać gdziekolwiek na świecie, to gdzie?"
+  },
+  "RNPC.Xyla.Cycle07.O2a": {
+    "en": "a46d6476",
+    "pl": "Jaskinia brzmi okropnie."
+  },
+  "RNPC.Xyla.Cycle07.O2b": {
+    "en": "bfcaf0f8",
+    "pl": "Chyba rozumiem, czemu byłoby ci tam dobrze."
+  },
+  "RNPC.Xyla.Cycle07.R1": {
+    "en": "bcbda98b",
+    "pl": "Zanim zbudowano miasto Withergate, był tu tylko zamek. Król Demonów przygarnął mnie, gdy Darius znalazł mnie w jaskini gdzieś w dziczy.[]Wcześniej właściwie nie miałam domu i muszę ci powiedzieć... trochę mi tego brakuje!"
+  },
+  "RNPC.Xyla.Cycle07.R1a": {
+    "en": "7ca7f171",
+    "pl": "Nikomu niczego nie zawdzięczam, przybłędo. Darius ma mój szacunek i lojalność, a nawet przyjaźń! Ale nie jestem jego własnością."
+  },
+  "RNPC.Xyla.Cycle07.R1b": {
+    "en": "3ff4dfd8",
+    "pl": "Wyjątkowo się z tobą zgadzam! Ale w deszcz ją zalewało, więc postanowiłam jednak pójść z Dariusem do zamku. Eee, jakoś to wyszło."
+  },
+  "RNPC.Xyla.Cycle07.R2": {
+    "en": "fda9d079",
+    "pl": "Gdziekolwiek, mówisz? Słyszałam, że Nagowie mają strasznie skomplikowane jaskinie, a w nich całe miasta. Nie wiem czemu, ale ciemna jaskinia, w której kapie woda, ma w sobie coś przytulnego."
+  },
+  "RNPC.Xyla.Cycle07.R2a": {
+    "en": "dd643013",
+    "pl": "Hej, pytasz, to odpowiadam. A co to miało być, tropikalna plaża? To nie w moim stylu."
+  },
+  "RNPC.Xyla.Cycle07.R2b": {
+    "en": "8cfe0510",
+    "pl": "W jaskini jest bezpiecznie i nikt ci nie przeszkadza. Szczerze mówiąc, nie wiem, czemu więcej osób nie mieszka w jaskiniach!"
+  },
+  "RNPC.Xyla.Cycle08.D": {
+    "en": "63f5651a",
+    "pl": "Skoro masz spędzać tu tyle czasu, to równie dobrze możesz się przydać. Większość mieszkańców coś wnosi, wiesz?"
+  },
+  "RNPC.Xyla.Cycle08.O1": {
+    "en": "bf70980f",
+    "pl": "Czy to stąd wzięła się cała ta technika?"
+  },
+  "RNPC.Xyla.Cycle08.O1a": {
+    "en": "caa6f435",
+    "pl": "Z-zaraz, co mi właśnie wciskasz do ręki?"
+  },
+  "RNPC.Xyla.Cycle08.O1b": {
+    "en": "6ea96453",
+    "pl": "Masz prezent? Dla mnie?"
+  },
+  "RNPC.Xyla.Cycle08.R1": {
+    "en": "4ae2aea6",
+    "pl": "Dobre pytanie, mój mały szczurku kanałowy. Chętnie przypisałabym sobie całą zasługę za nasze niesamowite światła, ale to jedyna część Withergate, którą zawdzięczamy komuś innemu. Wszystko o światłach wyjaśniły nam stare księgi, które znaleźliśmy.[]Chodzi mi o to, że czasem ktoś mądrzejszy od ciebie może cię czegoś nauczyć. I dlatego daję ci <i>to</i>."
+  },
+  "RNPC.Xyla.Cycle08.R1a": {
+    "en": "af546595",
+    "pl": "Dobra, dobra, tylko nie rób z tego wielkiej sprawy. Pomyślałam, że skoro powoli się... no, przyjaźnimy i w ogóle...[]W każdym razie to figura szachowa. Czarna królowa. Zwinęłam ją z szachów Króla Demonów, gdy przebudowywaliśmy salę tronową. Pomyślałam, że będzie ci o mnie przypominać. A co ważniejsze, o tym, czego możesz się ode mnie nauczyć.[]Poza tym nie chcę, żeby to mnie oskarżono o kradzież. Nie ma za co!"
+  },
+  "RNPC.Xyla.Cycle08.R1b": {
+    "en": "d09eef44",
+    "pl": "Dobra, dobra, mały szczurku kanałowy. Tylko nie rób z tego wielkiej sprawy. Pomyślałam, że skoro powoli się... no, przyjaźnimy i w ogóle...[]W każdym razie to figura szachowa. Czarna królowa. Zwinęłam ją z szachów Króla Demonów, gdy przebudowywaliśmy salę tronową. Pomyślałam, że będzie ci o mnie przypominać. A co ważniejsze, o tym, czego możesz się ode mnie nauczyć.[]Poza tym nie chcę, żeby to mnie oskarżono o kradzież. Nie ma za co!"
+  },
+  "RNPC.Xyla.Cycle09.D": {
+    "en": "4ce51621",
+    "pl": "... Dziwnie na mnie patrzysz. Ale nie tak, żeby chciało mi się śmiać.[]Dobra, robi się upiornie. O co ci chodzi?"
+  },
+  "RNPC.Xyla.Cycle09.O1": {
+    "en": "f81f0448",
+    "pl": "Xylo, z nikim nie chodzisz, prawda?"
+  },
+  "RNPC.Xyla.Cycle09.O1a": {
+    "en": "de47cc12",
+    "pl": "Może właśnie o to pytam."
+  },
+  "RNPC.Xyla.Cycle09.O1b": {
+    "en": "3c987736",
+    "pl": "Nie o to mi chodzi."
+  },
+  "RNPC.Xyla.Cycle09.R1": {
+    "en": "dfeb224c",
+    "pl": "Rety, śmiałe założenie, przybłędo. Chcesz wyjechać z miasta z siniakami? Jeśli z nikim nie chodzę, to tylko dlatego, że nikt tutaj nie jest wart mojego czasu.[]Och, zaraz, już rozumiem. Próbujesz zaprosić mnie na <i>randkę</i>, co? Buahaha, nie wiedziałam, że masz dość ikry, żeby o coś takiego zapytać."
+  },
+  "RNPC.Xyla.Cycle09.R1a": {
+    "en": "63b001c7",
+    "pl": "Nie wycofujesz się? Urocze. No dobra, zobaczymy, co z tego będzie. W najgorszym razie będzie przezabawnie! Bądź jutro o 17:00 przed moim mieszkaniem. Nie spóźnij się."
+  },
+  "RNPC.Xyla.Cycle09.R1b": {
+    "en": "bdff0ae6",
+    "pl": "Chcesz wiedzieć, co spotkało ostatnią osobę, która próbowała zgrywać przy mnie niedostępną? Powiedzmy, że to przez nią musieliśmy zbudować w mieście szpital.[]Zmień zdanie i bądź jutro o 17:00 przed moim mieszkaniem. Nie spóźnij się."
+  },
+  "RNPC.Xyla.Cycle10.D": {
+    "en": "57ab473d",
+    "pl": "Wiesz, w odpowiednim świetle wyglądasz całkiem nieźle, XX!"
+  },
+  "RNPC.Xyla.Cycle10.O1": {
+    "en": "e14f8fa1",
+    "pl": "Czekaj, chyba pierwszy raz mówisz do mnie po imieniu!"
+  },
+  "RNPC.Xyla.Cycle10.O1a": {
+    "en": "515e7d84",
+    "pl": "No, lepiej nie lub mnie za bardzo."
+  },
+  "RNPC.Xyla.Cycle10.O1b": {
+    "en": "6ef42204",
+    "pl": "A ty zawsze będziesz mi dokuczać!"
+  },
+  "RNPC.Xyla.Cycle10.O2": {
+    "en": "498fb5f5",
+    "pl": "Tak swoją drogą, kiepski ten komplement."
+  },
+  "RNPC.Xyla.Cycle10.O2a": {
+    "en": "f74b7ae5",
+    "pl": "Twój oddech jest dziś znośny."
+  },
+  "RNPC.Xyla.Cycle10.O2b": {
+    "en": "564e5a04",
+    "pl": "Twojej sile dorównuje tylko twoja uroda."
+  },
+  "RNPC.Xyla.Cycle10.R1": {
+    "en": "68783d70",
+    "pl": "Spokojnie, dla mnie zawsze będziesz szczurem kanałowym."
+  },
+  "RNPC.Xyla.Cycle10.R1a": {
+    "en": "8627f65b",
+    "pl": "Nie rozpędzaj się. Lubię cię, ale to nie jest żadna wielka przyjaźń ani nic w tym stylu."
+  },
+  "RNPC.Xyla.Cycle10.R1b": {
+    "en": "6373b10d",
+    "pl": "Ooch, jednak mnie znasz! Jak słodko, XX."
+  },
+  "RNPC.Xyla.Cycle10.R2": {
+    "en": "1c29d497",
+    "pl": "Lepszych komplementów ode mnie nie dostaniesz. Ale może po prostu brak mi dobrego przykładu. No dalej, pokaż, co potrafisz."
+  },
+  "RNPC.Xyla.Cycle10.R2a": {
+    "en": "bb3ca547",
+    "pl": "Ooch, naprawdę? Nikt nigdy nie powiedział mi nic milszego! Dzięki, XX, naprawdę wiesz, jak traktować dziewczynę."
+  },
+  "RNPC.Xyla.Cycle10.R2b": {
+    "en": "a1265229",
+    "pl": "... Nie wiem, na co byłam gotowa, ale na pewno nie na to. Chyba mi niedobrze."
+  },
+  "RNPC.Xyla.Cycle11.D": {
+    "en": "2a46a333",
+    "pl": "Po prostu nie możesz wytrzymać z daleka ode mnie, co, XX?"
+  },
+  "RNPC.Xyla.Cycle11.O1": {
+    "en": "74d02c14",
+    "pl": "Nie lubisz, gdy ktoś się tobą interesuje?"
+  },
+  "RNPC.Xyla.Cycle11.O1a": {
+    "en": "446a7b64",
+    "pl": "Tak, poproszę!"
+  },
+  "RNPC.Xyla.Cycle11.O1b": {
+    "en": "c6d1ab86",
+    "pl": "Nie mam czasu na takie rzeczy."
+  },
+  "RNPC.Xyla.Cycle11.R1": {
+    "en": "88c951a5",
+    "pl": "Zainteresowanie jest miłe, a uznanie jeszcze milsze. Ale że uwielbiam akurat TWOJE zainteresowanie, to już lekka przesada, nie sądzisz?[]No ale dobrze. Jeśli chcesz, możesz mnie porozpieszczać. W miarę swoich możliwości, rzecz jasna."
+  },
+  "RNPC.Xyla.Cycle11.R1a": {
+    "en": "eab099ca",
+    "pl": "Dobra, zrobię ci tę przyjemność. Bądź jutro o 17:00 przed moim mieszkaniem."
+  },
+  "RNPC.Xyla.Cycle11.R1b": {
+    "en": "9618fdaf",
+    "pl": "Jasne, że nie masz, szczurze kanałowy. Jutro o 17:00 masz być przed moim mieszkaniem."
+  },
+  "RNPC.Xyla.Cycle12.D": {
+    "en": "a5576a0d",
+    "pl": "Hej, XX! Całe miasto o nas gada, wiesz?"
+  },
+  "RNPC.Xyla.Cycle12.O1": {
+    "en": "1789b149",
+    "pl": "Jak to całe miasto o nas gada?"
+  },
+  "RNPC.Xyla.Cycle12.O1a": {
+    "en": "192e4b61",
+    "pl": "I co z tego? Niech gadają."
+  },
+  "RNPC.Xyla.Cycle12.O1b": {
+    "en": "70e958b5",
+    "pl": "Nie lubię, gdy ktoś o mnie gada."
+  },
+  "RNPC.Xyla.Cycle12.O2": {
+    "en": "c2396ca8",
+    "pl": "Czyli wciąż masz mnie za pospólstwo?"
+  },
+  "RNPC.Xyla.Cycle12.O2a": {
+    "en": "7fa7fe42",
+    "pl": "Może wcale nie chcę należeć do \"elity\"."
+  },
+  "RNPC.Xyla.Cycle12.O2b": {
+    "en": "fb3d3f18",
+    "pl": "Kiedyś tam dotrę!"
+  },
+  "RNPC.Xyla.Cycle12.R1": {
+    "en": "3ef221d3",
+    "pl": "Wszyscy już wiedzą, że jesteśmy razem. W końcu jestem tu kimś ważnym. Nie przejmuj się za bardzo, plotki umierają tak szybko, jak się rodzą."
+  },
+  "RNPC.Xyla.Cycle12.R1a": {
+    "en": "3d794313",
+    "pl": "I to jest właściwe podejście. Myślałam, że nigdy nie wzniesiesz się ponad swoją klasę, ale może jednak masz to, czego trzeba!"
+  },
+  "RNPC.Xyla.Cycle12.R1b": {
+    "en": "92c7d5bb",
+    "pl": "Ooch, nie wiedziałam, że z ciebie taki wrażliwy dzidziuś! Odpuść, XX."
+  },
+  "RNPC.Xyla.Cycle12.R2": {
+    "en": "58a1abeb",
+    "pl": "No pewnie. Daj spokój, XX, to, że ze mną chodzisz, nie znaczy, że od razu należysz do elity. Na szczyt trzeba sobie zapracować!"
+  },
+  "RNPC.Xyla.Cycle12.R2a": {
+    "en": "5e215799",
+    "pl": "Każdy tak mówi, dopóki nie dostanie szansy, a potem zawsze z niej korzysta. Głupio byłoby z niej nie skorzystać, XX."
+  },
+  "RNPC.Xyla.Cycle12.R2b": {
+    "en": "bef405a3",
+    "pl": "Może, jeśli dobrze to rozegrasz. Zresztą już nieraz były z tobą niespodzianki. Założę się, że masz ich w zanadrzu więcej."
+  },
+  "RNPC.Xyla.Cycle13.D": {
+    "en": "a2a1f9bd",
+    "pl": "Obija ci się tam jakaś myśl? Czy po prostu nie pamiętasz, jak się mruga?"
+  },
+  "RNPC.Xyla.Cycle13.O1": {
+    "en": "f358d481",
+    "pl": "Patrzę na te drzewa. Czemu wszystkie tutaj są martwe?"
+  },
+  "RNPC.Xyla.Cycle13.O1a": {
+    "en": "5d8a995a",
+    "pl": "Czemu?"
+  },
+  "RNPC.Xyla.Cycle13.O1b": {
+    "en": "cd69ad04",
+    "pl": "Czyli ty też nie wiesz."
+  },
+  "RNPC.Xyla.Cycle13.O2": {
+    "en": "ce037af7",
+    "pl": "Masz tu dużo pracy?"
+  },
+  "RNPC.Xyla.Cycle13.O2a": {
+    "en": "268a9bb7",
+    "pl": "Praca z królem to zaszczyt."
+  },
+  "RNPC.Xyla.Cycle13.O2b": {
+    "en": "157b1b42",
+    "pl": "Skoro się nudzisz, to chyba znaczy, że jesteś dobra w swojej pracy."
+  },
+  "RNPC.Xyla.Cycle13.R1": {
+    "en": "f7293a30",
+    "pl": "Wybacz, XX, o niektóre rzeczy trzeba pytać samego króla. Na przykład o to."
+  },
+  "RNPC.Xyla.Cycle13.R1ab": {
+    "en": "be04dbe5",
+    "pl": "Po prostu nie wolno mi o tym mówić. Zwykle nie trzymam się cudzych zasad, ale król Minos to chyba jedyna osoba w tym mieście, której ustępuję. Więc jeśli chcesz wiedzieć, idź zapytać króla."
+  },
+  "RNPC.Xyla.Cycle13.R2": {
+    "en": "53c300db",
+    "pl": "Nie za dużo. Withergate działa teraz właściwie samo. Jasne, wciąż zasiadam w radzie, ale to nic w porównaniu z tym, co było, gdy nadzorowałam budowę miasta.[]Wtedy czułam się jak prawdziwa szefowa! Teraz tylko pomagam królowi w nudnych sprawach."
+  },
+  "RNPC.Xyla.Cycle13.R2a": {
+    "en": "a1388d13",
+    "pl": "Rozmawiasz może z Dariusem? Zabrzmiało to zupełnie jak jeden z jego tekstów. W które, tak na marginesie, ani przez chwilę nie wierzę."
+  },
+  "RNPC.Xyla.Cycle13.R2b": {
+    "en": "038af5ad",
+    "pl": "Hm, racja. Chyba są gorsze rzeczy. Dzięki, XX, to mi naprawdę pomogło."
+  },
+  "RNPC.Xyla.Cycle14.D": {
+    "en": "9f005094",
+    "pl": "No proszę, czyżby mój ukochany szczur kanałowy?[]Och, przepraszam. Mam przestać tak do ciebie mówić? Nie ma mowy!"
+  },
+  "RNPC.Xyla.Cycle14.O1": {
+    "en": "0c01a374",
+    "pl": "Może czas wymyślić przezwisko dla ciebie."
+  },
+  "RNPC.Xyla.Cycle14.O1a": {
+    "en": "08c98305",
+    "pl": "Hm..."
+  },
+  "RNPC.Xyla.Cycle14.O1b": {
+    "en": "5d84fbcf",
+    "pl": "Zawsze mogę wrócić do twoich łask."
+  },
+  "RNPC.Xyla.Cycle14.O2": {
+    "en": "1cccd37f",
+    "pl": "Wiesz, już mi to nawet nie przeszkadza."
+  },
+  "RNPC.Xyla.Cycle14.O2a": {
+    "en": "e95548c5",
+    "pl": "Nie wiem, jak możesz być ciągle taka czujna."
+  },
+  "RNPC.Xyla.Cycle14.O2b": {
+    "en": "b82c0c82",
+    "pl": "Jeśli przy mnie wciąż masz się na baczności, to musisz się rozluźnić."
+  },
+  "RNPC.Xyla.Cycle14.R1": {
+    "en": "1d52173e",
+    "pl": "Ale tak długo jesteś już w moich łaskach. Naprawdę chcesz to wszystko zaprzepaścić, XX?"
+  },
+  "RNPC.Xyla.Cycle14.R1a": {
+    "en": "2e945947",
+    "pl": "Nie mów, że naprawdę się nad tym zastanawiasz![]Och, no jasne, żartujesz. Nie do wiary, że przez chwilę wzięłam to na poważnie!"
+  },
+  "RNPC.Xyla.Cycle14.R1b": {
+    "en": "7a19285b",
+    "pl": "Mocne słowa! Ale lepiej miej naprawdę dobry plan, jak mnie odzyskać, XX. Drugi raz nie pójdzie ci tak łatwo!"
+  },
+  "RNPC.Xyla.Cycle14.R2": {
+    "en": "dc5b897c",
+    "pl": "Hah, jasne, że nie! Widzę, jak ci drga twarz za każdym razem, gdy to mówię, XX. Mam oczy otwarte, pamiętasz?"
+  },
+  "RNPC.Xyla.Cycle14.R2a": {
+    "en": "3bae4940",
+    "pl": "Może czujna jestem tylko wtedy, gdy chodzi o ciebie! Heh, tego się chyba nigdy nie dowiesz."
+  },
+  "RNPC.Xyla.Cycle14.R2b": {
+    "en": "35826a4b",
+    "pl": "To nie tak, to raczej czujność z czułości. Ale jeśli mam przestać, to może po prostu będę zwracać na ciebie mniej uwagi."
+  },
+  "RNPC.Xyla.Cycle15.D": {
+    "en": "026ab34a",
+    "pl": "Czasem przypominam sobie, że gdy pierwszy raz cię zobaczyłam, droga prowadziła cię prosto z kanału. I wtedy myślę: \"Nie do wiary, że jestem z tym szczurem kanałowym!\"."
+  },
+  "RNPC.Xyla.Cycle15.O1": {
+    "en": "e33fac30",
+    "pl": "Czyżby dopadły cię w końcu wątpliwości?"
+  },
+  "RNPC.Xyla.Cycle15.O1a": {
+    "en": "39e10053",
+    "pl": "To nie moja wina, że do Withergate nie ma porządnej drogi..."
+  },
+  "RNPC.Xyla.Cycle15.O1b": {
+    "en": "02023815",
+    "pl": "Często mi to wypominasz, a kiedyś mieszkałaś w jaskini."
+  },
+  "RNPC.Xyla.Cycle15.O2a": {
+    "en": "7fcb49a0",
+    "pl": "O tak, rozumiem."
+  },
+  "RNPC.Xyla.Cycle15.O2b": {
+    "en": "3982721d",
+    "pl": "O tak, rozumiem... że nie rozumiem."
+  },
+  "RNPC.Xyla.Cycle15.R1": {
+    "en": "9ffeba54",
+    "pl": "Eee, nie ma tak dobrze... Nie co dzień trafia mi się ktoś, kto dotrzymuje mi kroku tak jak ty, XX. To jest coś warte, nawet jeśli przyszło z kanału!"
+  },
+  "RNPC.Xyla.Cycle15.R1a": {
+    "en": "434f0653",
+    "pl": "Mówisz, że to moja wina? No... właściwie formalnie masz rację. Cholera, może Withergate przydałaby się porządna droga. Powiem o tym królowi Minosowi."
+  },
+  "RNPC.Xyla.Cycle15.R1b": {
+    "en": "b6dda140",
+    "pl": "Zawsze wybrałabym jaskinię zamiast kanału. Jeśli się nie zgadzasz, to jesteś albo szczurem kanałowym, albo... no, Donovanem."
+  },
+  "RNPC.Xyla.Cycle15.R2": {
+    "en": "6140a281",
+    "pl": "Ech, wiesz, że nie znoszę ckliwych gadek. Ale skoro pytasz...[]Jest <i>maleńka, malusieńka</i> szansa, że jestem szczęśliwsza niż kiedykolwiek... tylko szansa![]Przyszło mi nawet do głowy, że mogłabym być taka szczęśliwa do końca życia, wiesz? Łapiesz, do czego zmierzam, XX? Czy to zbyt subtelne dla twojego szczurzego móżdżku?"
+  },
+  "RNPC.Xyla.Cycle15.R2a": {
+    "en": "e55b3933",
+    "pl": "No myślę! Mój palec serdeczny jest ostatnio jakiś lekki."
+  },
+  "RNPC.Xyla.Cycle15.R2b": {
+    "en": "a22339a8",
+    "pl": "Westchnęłabym, ale szkoda na ciebie oddechu... Powiedzmy po prostu, że mój palec serdeczny jest ostatnio jakiś lekki. Teraz łapiesz?"
+  },
+  "RNPC.Xyla.Cycle16.D": {
+    "en": "ada9ef60",
+    "pl": "Oto moja ulubiona osoba z farmy! Jaka część twojej farmy należy do mnie, skoro mamy już ślub?"
+  },
+  "RNPC.Xyla.Cycle16.O1": {
+    "en": "3ae39509",
+    "pl": "Yyy... żadna?"
+  },
+  "RNPC.Xyla.Cycle16.O1a": {
+    "en": "bda57457",
+    "pl": "Żeby dostać to, czego chcesz, nie potrzebujesz ślubu, Xylo."
+  },
+  "RNPC.Xyla.Cycle16.O1b": {
+    "en": "153aa220",
+    "pl": "To czy połowa twoich rzeczy jest moja?"
+  },
+  "RNPC.Xyla.Cycle16.O2": {
+    "en": "1801b0fb",
+    "pl": "Spodziewałaś się kiedyś takiej przyszłości?"
+  },
+  "RNPC.Xyla.Cycle16.O2a": {
+    "en": "ca09e48e",
+    "pl": "Ha, ha, ten twój sarkazm jest taki zabawny."
+  },
+  "RNPC.Xyla.Cycle16.O2b": {
+    "en": "af5188b8",
+    "pl": "No dobra, to chyba niespodzianka dla nas wszystkich."
+  },
+  "RNPC.Xyla.Cycle16.R1": {
+    "en": "ae99ec67",
+    "pl": "Co? Buuu. Myślałam, że w małżeństwie trzeba się wszystkim dzielić!"
+  },
+  "RNPC.Xyla.Cycle16.R1a": {
+    "en": "9f53f160",
+    "pl": "Hej, racja! Zawsze wolałam najpierw brać, a pytań unikać potem."
+  },
+  "RNPC.Xyla.Cycle16.R1b": {
+    "en": "b18ee4a7",
+    "pl": "Hę? Nie ma mowy![]Za ciężko na to pracowałam, żeby okradł mnie byle kto z pierścionkiem."
+  },
+  "RNPC.Xyla.Cycle16.R2": {
+    "en": "382552de",
+    "pl": "Czego, że ulegnę miłosnym sztuczkom jedynej osoby z farmą w ludzkim miasteczku? Oczywiście, XX, od początku taki był plan."
+  },
+  "RNPC.Xyla.Cycle16.R2a": {
+    "en": "84f110aa",
+    "pl": "Też tak myślę! Cieszę się, że tak szczerze i zgodnie doceniamy moje poczucie humoru."
+  },
+  "RNPC.Xyla.Cycle16.R2b": {
+    "en": "8702fd57",
+    "pl": "To znaczy, że w twoich planach nie było romansu z prawą ręką Króla Demonów Minosa w królewskiej radzie? Czy może po prostu miłości do Demona?[]Tak czy inaczej, nie udawaj, że nie jestem najbardziej ekscytującą rzeczą, jaka cię w życiu spotkała!"
+  },
+  "RNPC.Xyla.Cycle17.D": {
+    "en": "215dc478",
+    "pl": "Uwielbiam wesołe miasteczko, ale czasem mam wrażenie, że te gry są ustawione... Właściwie powinnam wygrywać z automatu."
+  },
+  "RNPC.Xyla.Cycle17.O1": {
+    "en": "6ac1af0a",
+    "pl": "A czemu miałabyś wygrywać?"
+  },
+  "RNPC.Xyla.Cycle17.O1a": {
+    "en": "ad0003c0",
+    "pl": "Po prostu graj lepiej!"
+  },
+  "RNPC.Xyla.Cycle17.O1b": {
+    "en": "b54120b7",
+    "pl": "Wygram coś dla ciebie."
+  },
+  "RNPC.Xyla.Cycle17.O2": {
+    "en": "f87ca5d4",
+    "pl": "Hej, wesołe miasteczko to twoje dzieło."
+  },
+  "RNPC.Xyla.Cycle17.O2a": {
+    "en": "82b24e12",
+    "pl": "Może jest w te gry po prostu lepszy od ciebie."
+  },
+  "RNPC.Xyla.Cycle17.O2b": {
+    "en": "2ec7b18a",
+    "pl": "Może oszukuje."
+  },
+  "RNPC.Xyla.Cycle17.R1": {
+    "en": "0cab1238",
+    "pl": "Bo to <i>moje</i> wesołe miasteczko! Beze mnie w ogóle nie byłoby żadnych nagród. A teraz nie mogę wygrać nawet jednej.[]A zresztą, po co mi te głupie pluszaki."
+  },
+  "RNPC.Xyla.Cycle17.R1a": {
+    "en": "1aa624b4",
+    "pl": "Heh, no oczywiście! Jakie to proste![]Dzięki za oświecenie, XX. Nie wiem, co bym zrobiła bez rady takiego szczura kanałowego jak ty."
+  },
+  "RNPC.Xyla.Cycle17.R1b": {
+    "en": "5ab567eb",
+    "pl": "Ech, tego mi tylko trzeba. Żeby ktoś z farmy ośmieszał mnie w moim własnym wesołym miasteczku."
+  },
+  "RNPC.Xyla.Cycle17.R2": {
+    "en": "a01195a8",
+    "pl": "Otóż to! Dlatego to takie głupie, że nie mogę wygrać w te cholerne gry. Widziałam, jak Donovan wychodził z wesołego miasteczka z całym naręczem zabawek. Co on takiego robi, czego ja nie robię??"
+  },
+  "RNPC.Xyla.Cycle17.R2a": {
+    "en": "e762da9b",
+    "pl": "Hmpf. Nie mam czasu całymi dniami ćwiczyć tych gier. Miło musi być bez stałej pracy. Naprawdę nie wiem, jak ten pchlarz tu sobie radzi."
+  },
+  "RNPC.Xyla.Cycle17.R2b": {
+    "en": "1df0ab26",
+    "pl": "Może... nie, to chyba nie w jego stylu. Nie znam go za dobrze, ale nie wygląda mi na oszusta."
+  },
+  "RNPC.Xyla.Cycle18.D": {
+    "en": "e59f89cf",
+    "pl": "Chociaż raz nie śmierdzisz ziemią ani kanałem! Nie mów mi, że to naprawdę kąpiel z mojego powodu?"
+  },
+  "RNPC.Xyla.Cycle18.O1": {
+    "en": "7a8237e5",
+    "pl": "Dla ciebie kąpiel? Nigdy w życiu, Xylo."
+  },
+  "RNPC.Xyla.Cycle18.O1a": {
+    "en": "66740929",
+    "pl": "Mogę powiedzieć ci to samo, Xylo."
+  },
+  "RNPC.Xyla.Cycle18.O1b": {
+    "en": "555a9d21",
+    "pl": "Ty też nieźle cuchniesz!"
+  },
+  "RNPC.Xyla.Cycle18.O2": {
+    "en": "eac19605",
+    "pl": "Naprawdę inaczej pachnę?"
+  },
+  "RNPC.Xyla.Cycle18.O2a": {
+    "en": "f379e522",
+    "pl": "Jeśli to mój jedyny problem, to chyba całkiem dobrze mi idzie!"
+  },
+  "RNPC.Xyla.Cycle18.O2b": {
+    "en": "08a2918e",
+    "pl": "Postaram się dla ciebie pachnieć pizzą."
+  },
+  "RNPC.Xyla.Cycle18.R1": {
+    "en": "3d7a822f",
+    "pl": "Ooch, naprawdę? To najsłodsze, co w życiu słyszałam![]Nigdy się nie zmieniaj, XX. Chcę cię mieć dokładnie tak jak teraz, z zapachem włącznie."
+  },
+  "RNPC.Xyla.Cycle18.R1a": {
+    "en": "0e48a9ee",
+    "pl": "Hehe, och, XX... tak, idealnie do siebie pasujemy. To już niezaprzeczalny fakt. Nikt nie dotrzymuje mi kroku tak jak ty!"
+  },
+  "RNPC.Xyla.Cycle18.R1b": {
+    "en": "8901ddad",
+    "pl": "Chyba twoje żarty straciły na finezji, XX. Zaczynasz brzmieć po prostu... irytująco."
+  },
+  "RNPC.Xyla.Cycle18.R2": {
+    "en": "ede3f529",
+    "pl": "Trochę... zaraz, to chyba jednak ktoś coś gotuje.[]Szkoda, że nie możesz ciągle pachnieć pizzą. Czyli jednak nie jesteś ideałem..."
+  },
+  "RNPC.Xyla.Cycle18.R2a": {
+    "en": "3b4e9f8f",
+    "pl": "Dobra, dobra, tylko nie zadzieraj nosa. Jak dla mnie mogę żyć bez zapachu pizzy. Po prostu byłoby miło, i tyle..."
+  },
+  "RNPC.Xyla.Cycle18.R2b": {
+    "en": "c547cf9e",
+    "pl": "No i proszę, omdlewam z zachwytu![]... Właściwie nie wiem, co to znaczy \"omdlewać z zachwytu\", ale wiesz, o co chodzi."
+  },
+  "RNPC.Xyla.Cycle19.D": {
+    "en": "b993c66e",
+    "pl": "Mam pomysł, skarbie. Chcę coś po sobie zostawić, a czy można to zacząć lepiej niż od dziecka? Co ty na to?"
+  },
+  "RNPC.Xyla.Cycle19.R1": {
+    "en": "79d0533e",
+    "pl": "Przyznam, że nigdy nie planowałam dzieci, ale ślubu też nie planowałam. Czasy się zmieniają, co nie znaczy, że moje ambicje też muszą! A matka byłaby ze mnie niesamowita, to pewne."
+  },
+  "RNPC.Xyla.Cycle19.R2": {
+    "en": "ca050420",
+    "pl": "Co jest, boisz się, że nasze dziecko wda się we mnie? Nie będę naciskać, jeśli naprawdę tego nie chcesz. Zresztą będę mieć więcej czasu na swoje obecne projekty."
+  },
+  "RNPC.Xyla.CycleP10.D": {
+    "en": "51246ab6",
+    "pl": "Widzę, że całkiem nieźle idzie ci zarabianie biletów. Tylko nie zadzieraj nosa, po prostu lenisz się trochę mniej niż przeciętny mieszkaniec Withergate!"
+  },
+  "RNPC.Xyla.CycleP10.O1": {
+    "en": "25133fe2",
+    "pl": "A czemu Withergate w ogóle używa biletów?"
+  },
+  "RNPC.Xyla.CycleP10.O1a": {
+    "en": "abb765d3",
+    "pl": "Papierowe pieniądze to bardzo nowatorski pomysł."
+  },
+  "RNPC.Xyla.CycleP10.O1b": {
+    "en": "dd45c74e",
+    "pl": "W Withergate twój pomysł chyba się sprawdza."
+  },
+  "RNPC.Xyla.CycleP10.O2": {
+    "en": "78a67ab2",
+    "pl": "Ciężko pracuję na te bilety."
+  },
+  "RNPC.Xyla.CycleP10.O2a": {
+    "en": "aed3fdce",
+    "pl": "Pracuję o wiele ciężej niż ty."
+  },
+  "RNPC.Xyla.CycleP10.O2b": {
+    "en": "fb832223",
+    "pl": "A ty nie wytrzymałabyś na farmie nawet <i>godziny</i>."
+  },
+  "RNPC.Xyla.CycleP10.R1": {
+    "en": "3fcfc8df",
+    "pl": "Cudowne, prawda? O wiele wygodniejsze niż te tandetne złote monety, które ludzie tak uwielbiają. No i idealnie pasują do naszego wesołego miasteczka![]Nie muszę chyba mówić, że to ja podsunęłam królowi Minosowi pomysł z biletami. Naprawdę jestem najlepsza!"
+  },
+  "RNPC.Xyla.CycleP10.R1ab": {
+    "en": "1b947ade",
+    "pl": "Chyba wreszcie zaczynasz łapać. Czasem, żeby rozwiązać problem, trzeba myśleć nieszablonowo, a nikt nie robi tego lepiej ode mnie!"
+  },
+  "RNPC.Xyla.CycleP10.R2": {
+    "en": "827bab9c",
+    "pl": "Dobra, dobra. Na pewno rozpiera cię duma z tej całej \"ciężkiej\" pracy na farmie. Wiesz w ogóle, jak ciężko pracuję ja?[]Jeden dzień w mojej skórze i na kolanach wracasz do swojej farmki!"
+  },
+  "RNPC.Xyla.CycleP10.R2a": {
+    "en": "d2899059",
+    "pl": "Ach tak? To wymień trzy pierwsze rzeczy, które robię codziennie po przebudzeniu. Co? Nie wiesz? Typowe. Zmiataj stąd, przybłędo!"
+  },
+  "RNPC.Xyla.CycleP10.R2b": {
+    "en": "87de0504",
+    "pl": "Ooch, uwielbiam, gdy ktoś się stawia, XX. Całkiem nieźle, jak na śmierdzącą przybłędę."
+  },
+  "RNPC.Xyla.CycleP11.D": {
+    "en": "74e87398",
+    "pl": "Ciągle przesiadujesz w tym niedorzecznym ogrodzie na dachu? Nigdy nie zrozumiem czemu!"
+  },
+  "RNPC.Xyla.CycleP11.O1": {
+    "en": "0411e740",
+    "pl": "A co ci się nie podoba w ogrodzie na dachu?"
+  },
+  "RNPC.Xyla.CycleP11.O1a": {
+    "en": "074203d3",
+    "pl": "Trochę to krótkowzroczne."
+  },
+  "RNPC.Xyla.CycleP11.O1b": {
+    "en": "e8d831bd",
+    "pl": "Ale dobrze, że jednak o nim pomyślałaś."
+  },
+  "RNPC.Xyla.CycleP11.O2": {
+    "en": "117e1731",
+    "pl": "Nikt inny w mieście niczego nie uprawia?"
+  },
+  "RNPC.Xyla.CycleP11.O2a": {
+    "en": "50d221cb",
+    "pl": "Ma wszystko oprócz prawdziwej farmy."
+  },
+  "RNPC.Xyla.CycleP11.R1": {
+    "en": "820eb665",
+    "pl": "Rozejrzyj się! Withergate ma wszystko, czego mu trzeba. To ja zaprojektowałam to miasto, pamiętasz?[]Ten ogród na dachu dodałam tylko dla formalności, na wypadek gdyby komuś naprawdę zachciało się uprawiać ziemię. Nie spodziewałam się, że ktoś będzie go faktycznie <i>używał</i>!"
+  },
+  "RNPC.Xyla.CycleP11.R1a": {
+    "en": "e5b3f2b6",
+    "pl": "Mocne słowa jak na kogoś, kto całymi dniami grzebie w ziemi na dachu!"
+  },
+  "RNPC.Xyla.CycleP11.R1b": {
+    "en": "9b1a3e3e",
+    "pl": "No jasne, że pomyślałam. Ale tak jak mówiłam, nie spodziewałam się, że ktoś go użyje. Chyba nawet ja nie zawsze umiem przewidzieć własny geniusz!"
+  },
+  "RNPC.Xyla.CycleP11.R2": {
+    "en": "f7793b73",
+    "pl": "W mieście nikt. Bo i po co? Withergate ma wszystko, czego można zapragnąć. Tak je zaprojektowałam."
+  },
+  "RNPC.Xyla.CycleP11.R2a": {
+    "en": "e8e0887e",
+    "pl": "Będziemy udawać, że farma na dachu nie jest prawdziwą farmą? To, że zajmuje całkiem porządny dach, nie znaczy, że jest jakaś udawana!"
+  },
+  "RNPC.Xyla.CycleP11.R2b": {
+    "en": "22767f38",
+    "pl": "No właśnie. Dzięki, że się ze mną zgadzasz. A teraz biegiem na tę swoją farmkę na dachu."
+  },
+  "RNPC.Xyla.CycleP12.D": {
+    "en": "f7fe1e54",
+    "pl": "Ech. Znowu ty, XX. Mam teraz trochę pracy, możesz się streszczać?"
+  },
+  "RNPC.Xyla.CycleP12.O1": {
+    "en": "40d04a0a",
+    "pl": "Mogę w czymś pomóc?"
+  },
+  "RNPC.Xyla.CycleP12.O1a": {
+    "en": "8178a8a0",
+    "pl": "Czasem trudno ci zazdrościć tej pracy."
+  },
+  "RNPC.Xyla.CycleP12.O1b": {
+    "en": "effd1fdb",
+    "pl": "Naprawdę masz dużo na głowie."
+  },
+  "RNPC.Xyla.CycleP12.O2": {
+    "en": "7284d24f",
+    "pl": "Więcej pracy niż zwykle?"
+  },
+  "RNPC.Xyla.CycleP12.O2a": {
+    "en": "040528cd",
+    "pl": "Darius jest księciem, nie powinnaś go tak krytykować."
+  },
+  "RNPC.Xyla.CycleP12.O2b": {
+    "en": "e11fc801",
+    "pl": "Chyba większość wie, kto tu naprawdę odwala czarną robotę."
+  },
+  "RNPC.Xyla.CycleP12.R1": {
+    "en": "7baa7417",
+    "pl": "No to zobaczmy. Znasz może ekipę od czyszczenia kanałów gotową harować na cztery zmiany albo masz ochotę włożyć grube rękawice i zrobić to osobiście?[]Dwa razy nie? Tak myślałam."
+  },
+  "RNPC.Xyla.CycleP12.R1ab": {
+    "en": "60245178",
+    "pl": "Przyznaję to z bólem, ale się zgadzam. Mimo to jestem architektką Withergate i członkinią królewskiej rady króla Minosa. Mojej pracy <i>powinno</i> być trudno zazdrościć."
+  },
+  "RNPC.Xyla.CycleP12.R2": {
+    "en": "9baa6686",
+    "pl": "Nic się przed tobą nie ukryje, co? Darius ciąąągle gada o tym, jaki to jest \"zajęty\", ale całą <i>prawdziwą</i> robotę odwalam ja!"
+  },
+  "RNPC.Xyla.CycleP12.R2a": {
+    "en": "927b5ba3",
+    "pl": "O tak, XX. Dzięki za przypomnienie. Uwierz mi, nie było potrzebne."
+  },
+  "RNPC.Xyla.CycleP12.R2b": {
+    "en": "9681e505",
+    "pl": "Też próbuję tak na to patrzeć. Takie ciche uznanie też ma w sobie coś z nagrody.[]Ale czasem chciałabym posmakować tego mniej cichego, rozumiesz?"
+  },
+  "RNPC.Xyla.CycleP13.D": {
+    "en": "f51bf5ab",
+    "pl": "Chętnie zorganizowałabym w Withergate turniej szachowy, ale zawsze coś mi wypada."
+  },
+  "RNPC.Xyla.CycleP13.O1": {
+    "en": "cac27e83",
+    "pl": "Chcesz zorganizować turniej szachowy?"
+  },
+  "RNPC.Xyla.CycleP13.O1a": {
+    "en": "7d23bb6c",
+    "pl": "Withergate dobrze by zrobił turniej szachowy."
+  },
+  "RNPC.Xyla.CycleP13.O1b": {
+    "en": "772aac7b",
+    "pl": "Nikomu w Withergate nie będzie się chciało grać w szachy."
+  },
+  "RNPC.Xyla.CycleP13.O2": {
+    "en": "e8682b8c",
+    "pl": "A co ci przeszkadza w zorganizowaniu turnieju?"
+  },
+  "RNPC.Xyla.CycleP13.O2a": {
+    "en": "db0fb6dc",
+    "pl": "Darius chce dobudować do zamku siedem skrzydeł?"
+  },
+  "RNPC.Xyla.CycleP13.O2b": {
+    "en": "30889427",
+    "pl": "Nie możesz po prostu ciężej pracować?"
+  },
+  "RNPC.Xyla.CycleP13.R1": {
+    "en": "07f93e4c",
+    "pl": "Jasne. Pamiętasz chyba, że w szachach jestem bestią? Z chęcią popisałabym się w wielkim turnieju dla całego miasta i pokazała wszystkim, kto tu rządzi."
+  },
+  "RNPC.Xyla.CycleP13.R1a": {
+    "en": "6f909b50",
+    "pl": "Cieszę się, że się zgadzasz, XX. Uwielbiam inne atrakcje Withergate, ale zawsze brakowało mi w mieście czegoś, co byłoby wyzwaniem dla umysłu.[]Kiedyś to w końcu zorganizuję."
+  },
+  "RNPC.Xyla.CycleP13.R1b": {
+    "en": "353359bf",
+    "pl": "No proszę, jaka szczerość. Hej, wiesz co? To ja mam wszystkie statystyki i dane o mieście! Zapamiętaj, że nikt nie chce słuchać twoich przemyśleń wyssanych z palca.[]A zwłaszcza ja."
+  },
+  "RNPC.Xyla.CycleP13.R2": {
+    "en": "25761c87",
+    "pl": "Od czego by tu zacząć! Zaległości mam na następne dwieście osiemdziesiąt lat.[]Głównie chodzi o rozbudowę miasta, choć Darius ciągle wspomina, że chce dobudować do zamku Withergate jeszcze siedem skrzydeł."
+  },
+  "RNPC.Xyla.CycleP13.R2a": {
+    "en": "c136d931",
+    "pl": "Ma taką wielką, dramatyczną wizję siedmiu wież na szczycie zamku. Jest tak okazała i niedorzeczna, że oczywiście absolutnie ją uwielbiam.[]Ale to co najmniej trzydzieści lat pracy więcej. Przeklęty Darius i jego nienaganny gust do przesadnej architektury!"
+  },
+  "RNPC.Xyla.CycleP13.R2b": {
+    "en": "eaa0e910",
+    "pl": "Jeju, rety. \"Ciężej pracować\", że też na to nie wpadłam, genialna myśl, XX. Oczywiście nabijam się z twojego głupiego pomysłu."
+  },
+  "RNPC.Xyla.CycleP14.D": {
+    "en": "e8fb88ba",
+    "pl": "Hej, XX. Masz chwilę? Potrzebuję opinii kogoś takiego jak ty."
+  },
+  "RNPC.Xyla.CycleP14.O1": {
+    "en": "7be21e09",
+    "pl": "Nie do wiary, że naprawdę chcesz mojej pomocy."
+  },
+  "RNPC.Xyla.CycleP14.O1a": {
+    "en": "73c5fad1",
+    "pl": "Nie przyszło mi to do głowy."
+  },
+  "RNPC.Xyla.CycleP14.O2a": {
+    "en": "e9ccc2f5",
+    "pl": "Chyba niewielu chciałoby się przenieść do Withergate."
+  },
+  "RNPC.Xyla.CycleP14.O2b": {
+    "en": "007aa557",
+    "pl": "Na początek można ułatwić wjazd do miasta."
+  },
+  "RNPC.Xyla.CycleP14.R1": {
+    "en": "c3f3058e",
+    "pl": "A co w tym takiego dziwnego? Przybywasz do Withergate z zewnątrz, a nie jestem aż taką ignorantką, żeby nie wiedzieć, że dzięki temu patrzysz na wszystko inaczej.[]Czasem właśnie takiego spojrzenia mi trzeba, jasne?"
+  },
+  "RNPC.Xyla.CycleP14.R1a": {
+    "en": "978c8fec",
+    "pl": "Nie przejmuj się. To we mnie najlepsze: myślę o wszystkim, o czym ty nie pomyślisz."
+  },
+  "RNPC.Xyla.CycleP14.R1b": {
+    "en": "e536a1e0",
+    "pl": "Widzisz? Masz głowę na karku. Szybko łapiesz."
+  },
+  "RNPC.Xyla.CycleP14.R2": {
+    "en": "c63f1148",
+    "pl": "Darius chce, żeby Withergate było całkiem samowystarczalne i nie potrzebowało przybyszów z zewnątrz.[]A tu proszę, jesteś z zewnątrz i świetnie sobie w Withergate radzisz. Ciągle myślę, co moglibyśmy zrobić, żeby przyciągnąć więcej takich osób i wszystkie ich talenty."
+  },
+  "RNPC.Xyla.CycleP14.R2a": {
+    "en": "4ee650c7",
+    "pl": "Nie pytałam, czy ktoś by się tu przeniósł, czy nie. Ale jeśli nie chcesz tego ze mną przemyśleć, to zapomnij o sprawie, dobra?"
+  },
+  "RNPC.Xyla.CycleP14.R2b": {
+    "en": "76fa8bfc",
+    "pl": "Wiem, wiem. To świetna uwaga, ale według księcia \"musimy chronić nasze granice\".[]Dostać się do Withergate z zewnątrz to nie była łatwa sprawa, XX. Ale może to dobry filtr. Do miasta wejdą tylko naprawdę ambitne szczury kanałowe, takie jak ty!"
+  },
+  "RNPC.Xyla.CycleP15.D": {
+    "en": "080f433d",
+    "pl": "Wiesz, to niedorzeczne, że masz mieszkanie tuż obok mojego."
+  },
+  "RNPC.Xyla.CycleP15.O1": {
+    "en": "f109e972",
+    "pl": "A co w tym niedorzecznego?"
+  },
+  "RNPC.Xyla.CycleP15.O1a": {
+    "en": "fa7c5165",
+    "pl": "To idź się poskarżyć."
+  },
+  "RNPC.Xyla.CycleP15.O1b": {
+    "en": "971c13b2",
+    "pl": "To śpij sobie na dachu!"
+  },
+  "RNPC.Xyla.CycleP15.O2": {
+    "en": "d0969cee",
+    "pl": "To nie był mój wybór, takie mieszkanie mi dali."
+  },
+  "RNPC.Xyla.CycleP15.O2a": {
+    "en": "6d256096",
+    "pl": "Nie będzie ze mną kłopotów."
+  },
+  "RNPC.Xyla.CycleP15.O2b": {
+    "en": "1d9ab82b",
+    "pl": "A teraz to już mam ochotę na małe kłopoty..."
+  },
+  "RNPC.Xyla.CycleP15.R1": {
+    "en": "4334379d",
+    "pl": "Bo najwyższe piętro <i>powinno</i> być tylko dla ważnych lokatorów. Zasiadam w królewskiej radzie, więc ja mam tam swoje miejsce.[]Ale ty? Po prostu nikt inny akurat nie szukał pokoju!"
+  },
+  "RNPC.Xyla.CycleP15.R1a": {
+    "en": "3f8f7082",
+    "pl": "Uważaj na ton, szczurze kanałowy. Zresztą Flemmett nie przyjmuje skarg."
+  },
+  "RNPC.Xyla.CycleP15.R1b": {
+    "en": "825e9ee5",
+    "pl": "Och, czyli tak! Myślisz, że to mieszkanie ci się należy, co? No to przysięgam, że będę <i>najgorszą</i> sąsiadką na świecie. Specjalnie dla ciebie!"
+  },
+  "RNPC.Xyla.CycleP15.R2": {
+    "en": "4b8d6247",
+    "pl": "Jasne, jasne, zwal winę na innych. Z klasą. Lepiej siedź tam cichutko, dobra? Nie potrzebuję kłopotów za ścianą."
+  },
+  "RNPC.Xyla.CycleP15.R2a": {
+    "en": "eb1de800",
+    "pl": "I dobrze! Bo źle znoszę irytujących sąsiadów. Jak myślisz, czemu twoje mieszkanie w ogóle stało puste?"
+  },
+  "RNPC.Xyla.CycleP15.R2b": {
+    "en": "111b9668",
+    "pl": "Uwierz mi, XX, wcale tego nie chcesz. Źle znoszę irytujących sąsiadów. Jak myślisz, czemu twoje mieszkanie w ogóle stało puste?"
+  },
+  "RNPC.Xyla.Dating.Accept": {
+    "en": "09d799ef",
+    "pl": "Naprawdę myślisz, że na mnie zasługujesz, co? No dobra... dam ci szansę. Ale lepiej dobrze celuj. Będę twoją dziewczyną."
+  },
+  "RNPC.Xyla.Dating.Decline": {
+    "en": "4598cb39",
+    "pl": "Co takiego, szczurze kanałowy? Chcesz ze mną CHODZIĆ? Ze wszystkich ofiar losu, które chcą ze mną chodzić w tym mieście, z ciebie jest <i>największa</i>, buahaha!![]<i>(Aby Xyla zgodziła się z tobą chodzić, musisz mieć u niej 10 serc!)</i>"
+  },
+  "RNPC.Xyla.GR.Birthday.00": {
+    "en": "ec929f63",
+    "pl": "Rety, dostaję od ciebie na urodziny jakiś badziew. Kto by się spodziewał."
+  },
+  "RNPC.Xyla.GR.Birthday.01": {
+    "en": "894b8d1a",
+    "pl": "Przyzwoity prezent urodzinowy. Biorę."
+  },
+  "RNPC.Xyla.GR.Birthday.02": {
+    "en": "9632a87b",
+    "pl": "No proszę, wiesz, czego taka dziewczyna jak ja chce na urodziny? Idealnie."
+  },
+  "RNPC.Xyla.GR.Birthday.03": {
+    "en": "4dd02c7a",
+    "pl": "No, no. Próbujesz zrobić na mnie wrażenie? Działa. To chyba najlepszy prezent urodzinowy, jaki dostałam. Choć trzeba przyznać, że mało kto ma odwagę mi coś dać."
+  },
+  "RNPC.Xyla.GR.Dislike.00": {
+    "en": "d51efbee",
+    "pl": "ITEM. Pudło. Może następnym razem, szczurze kanałowy."
+  },
+  "RNPC.Xyla.GR.Good.00": {
+    "en": "39988492",
+    "pl": "ITEM? Eee, dzięki. To chyba nie jest <i>najgorszy</i> prezent, jaki dostałam."
+  },
+  "RNPC.Xyla.GR.Like.00": {
+    "en": "a3b273cd",
+    "pl": "ITEM! Hej, no proszę! Dziwne, że to się jednak udało, balonie na wodę."
+  },
+  "RNPC.Xyla.GR.Love.00": {
+    "en": "50ec3262",
+    "pl": "ITEM? I o to chodzi! Dzięki, XX, naprawdę to doceniam!"
+  },
+  "RNPC.Xyla.GR.Unique.00": {
+    "en": "46a0a032",
+    "pl": "Idealnie. Skąd wiesz, że korona to coś w sam raz dla mnie?"
+  },
+  "RNPC.Xyla.GR.Unique.01": {
+    "en": "bd10bd61",
+    "pl": "Mała kłapiąca roślina? Jaka urocza. Dobra robota, XX. Oby tak dalej."
+  },
+  "RNPC.Xyla.GR.Unique.02": {
+    "en": "2ce03a2d",
+    "pl": "Co za piękna kusza. Dla mnie? Jak miło. Właściwie to brak mi teraz dla ciebie niemiłych słów."
+  },
+  "RNPC.Xyla.GR.Unique.03": {
+    "en": "e8cf63f3",
+    "pl": "O? No, dzięki. Materiałów budowlanych nigdy za wiele. Zużywamy je jak szaleni."
+  },
+  "RNPC.Xyla.GR.Unique.04": {
+    "en": "339def70",
+    "pl": "Szachownica? Hm... dobra, biorę. Dzięki."
+  },
+  "RNPC.Xyla.GR.Unique.05": {
+    "en": "60a14b8a",
+    "pl": "Ooch, pyszna zdrowa przekąska. Pas."
+  },
+  "RNPC.Xyla.GR.Unique.06": {
+    "en": "d6fe4e9e",
+    "pl": "Masz tupet, żeby dawać mi bryłę węgla. Szczerze mówiąc, to trochę pociągające."
+  },
+  "RNPC.Xyla.GR.Unique.07": {
+    "en": "30dfc234",
+    "pl": "O rety, ale musiało być ciężko zabić takiego groźnego, małego liściastego potwora. Nie do wiary, że żyjesz, szczurze kanałowy."
+  },
+  "RNPC.Xyla.GR.Unique.08": {
+    "en": "0fd91ca6",
+    "pl": "To z tej twojej farmki? Dobra, zrobię ci tę przyjemność i wezmę. Wielkie dzięki."
+  },
+  "RNPC.Xyla.GR.Unique.09": {
+    "en": "701331cf",
+    "pl": "Hę? Niczego nie uprawiam. Zatrzymaj sobie te nasiona."
+  },
+  "RNPC.Xyla.GR.Unique.10": {
+    "en": "eefe89b2",
+    "pl": "Fuj. Za jakiego Demona ty mnie masz? Następnym razem daj mi coś z odrobiną mięsa."
+  },
+  "RNPC.Xyla.GR.Unique.11": {
+    "en": "9ab2fa11",
+    "pl": "Złoto, co za oryginalność. Do budowy na nic, a w dodatku brzydkie. Porażka."
+  },
+  "RNPC.Xyla.GR.Unique.12": {
+    "en": "b83255dd",
+    "pl": "Bezużyteczny błyszczący kamyk, zawsze o takim marzyłam. Akurat."
+  },
+  "RNPC.Xyla.GR.Unique.13": {
+    "en": "7a396e00",
+    "pl": "Gah! Co to za elfickie śmieci? Zabierz to ode mnie!"
+  },
+  "RNPC.Xyla.GR.Unique.14": {
+    "en": "ce114feb",
+    "pl": "Co? Masz gust muzyczny prosto ze śmietnika czy jak? Chyba tak, skoro oddajesz mi tę płytę!"
+  },
+  "RNPC.Xyla.GR.Unique.15": {
+    "en": "0b7b2fd5",
+    "pl": "Mój pierścionek jest dla ciebie za mało stylowy? Biedactwo. No to oddawaj."
+  },
+  "RNPC.Xyla.GR.Unique.16": {
+    "en": "1c1ba765",
+    "pl": "Masz tupet, żeby zwracać mi ten prezent. To prawie pociągające, gdyby nie było takie wkurzające."
+  },
+  "RNPC.Xyla.GR.Unique.17": {
+    "en": "11e2a8df",
+    "pl": "A co to...?[]PFFFFT!! BUAHAHA!! Darius naprawdę dał ci się na to naciągnąć?! Ale jazda! Co za ubaw. UWIELBIAM to. Nie mogę się doczekać, aż mu pokażę, do kogo trafiła jego bezcenna korona, buahahaha!"
+  },
+  "RNPC.Xyla.GR.Unique.18": {
+    "en": "9a3faf50",
+    "pl": "Hę? Co to? Ooch, będziesz w niezłych tarapatach, jeśli ktoś cię tu z CZYMŚ TAKIM przyłapie. Ale ja? Ja nie boję się istot, które to zrobiły. Kto wie? Może kiedyś będę nimi nawet <i>rządzić</i>."
+  },
+  "RNPC.Xyla.GR.Unique.19": {
+    "en": "682a6a07",
+    "pl": "Co TO jest? To to coś robi fałszywe bilety?[]Najpierw rozbiorę to na części, kawałek po kawałku, i zobaczę DOKŁADNIE, jak ukradli moje projekty... Potem dowiem się, kto to zrobił... I rozbiorę GO na części, kawałek po kawałku!"
+  },
+  "RNPC.Xyla.GR.Unique.20": {
+    "en": "73ea59bc",
+    "pl": "Co to?[]...<b>TO <color=#880808>MÓJ</color> SCHEMAT</b>. Skąd to masz, XX?! Lepiej mi powiedz, bo...![]...<i>*WZDYCHA*</i>. Nieważne. Grzeczne z ciebie stworzonko, że mi to przynosisz, ale chyba wolę sama się dowiedzieć, kto mi to ukradł. Będę mieć dużo czasu, żeby zastanowić się, co mu zrobię..."
+  },
+  "RNPC.Xyla.Likes": {
+    "en": "10b827c0",
+    "pl": "Kłapiąca roślina, ciężka kusza, korona, withertort, ciasto czerwony aksamit, ryba glut, kotosyrena, bukiet czerwonych róż i bukiet niebieskich róż"
+  },
+  "RNPC.Xyla.MLP": {
+    "en": "6124ec41",
+    "pl": "Co to? Stawiasz mi drinka, co? Dobrze cię wytresowałam, mój mały szczurku kanałowy. Dokładnie wiesz, jakie drinki lubię. <i>Darmowe</i>![]<i>Xyla wypija miksturę... i zapomina o całym waszym związku!</i>[]Co za okropny drink. Zaraz, o czym to rozmawiałam? Co ja... czy ja o czymś zapomniałam? Ech, nieważne. Pewnie to nic istotnego."
+  },
+  "RNPC.Xyla.MLP.Married": {
+    "en": "6e7aafe4",
+    "pl": "Co to? Stawiasz mi drinka, co? Dobrze cię wytresowałam, mój mały szczurku kanałowy. Dokładnie wiesz, jakie drinki lubię. <i>Darmowe</i>![]<i>Xyla wypija miksturę... i zapomina o całym waszym małżeństwie!</i>[]To wszystko? Następnym razem przynieś coś z kopem. I czemu mam na palcu ten pierścionek? Ech, jest absolutnie paskudny. Co ja sobie myślałam, gdy <i>to</i> wkładałam?"
+  },
+  "RNPC.Xyla.OL.Dating1": {
+    "en": "26fcfe32",
+    "pl": "Nie kręć się ciągle koło mnie tylko dlatego, że ze sobą chodzimy. Wciąż muszę dbać o wizerunek."
+  },
+  "RNPC.Xyla.OL.Dating2": {
+    "en": "2e5d8646",
+    "pl": "Długo pracowałam na opinię twardego Demona. Tylko mi tego nie zepsuj!"
+  },
+  "RNPC.Xyla.OL.Dating3": {
+    "en": "ef5f19cf",
+    "pl": "Na co się gapisz? ... Jeju, ależ masz piękne oczy."
+  },
+  "RNPC.Xyla.OL.Dating4": {
+    "en": "4582ac26",
+    "pl": "Wiesz, że wciąż mam cię za szczura kanałowego, prawda?"
+  },
+  "RNPC.Xyla.OL.Dating5": {
+    "en": "ae7fe0d7",
+    "pl": "Gdyby ktoś pytał, walczysz na arenie, a nie pracujesz na farmie. Jasne? Będzie mi mniej wstyd."
+  },
+  "RNPC.Xyla.OL.Fall1": {
+    "en": "6afb101d",
+    "pl": "To wesołe miasteczko robi się coraz lepsze! To chyba dlatego, że <i>ja</i> je zbudowałam, co, XX?"
+  },
+  "RNPC.Xyla.OL.Fall2": {
+    "en": "58ec628d",
+    "pl": "Drzewa w Sun Haven jesienią zmieniają kolory? Na piękne? Ech, jakie nudy."
+  },
+  "RNPC.Xyla.OL.Fall3": {
+    "en": "12e8c8cc",
+    "pl": "Widziałam, jak ludzie przebierają się za potwory z okazji tych swoich dziwnych zwyczajów. Szczerze? Ubaw po pachy. Może kiedyś dołączę i sprawdzę, ilu idiotów się połapie, że to wcale nie kostium!"
+  },
+  "RNPC.Xyla.OL.Fall4": {
+    "en": "172d680a",
+    "pl": "Nietoperze już odlatują na zimę na południe. Chyba robi się zimniej."
+  },
+  "RNPC.Xyla.OL.Fall5": {
+    "en": "ddab8231",
+    "pl": "Z drogi, mam sprawy do załatwienia."
+  },
+  "RNPC.Xyla.OL.MarriedFall1": {
+    "en": "8eadb533",
+    "pl": "Ciężko być z kimś tak genialnym? Muszę rzucać niezły cień... Mam nadzieję, że nie przeszkadza ci mrok, skarbie."
+  },
+  "RNPC.Xyla.OL.MarriedFall2": {
+    "en": "1cdf2e8f",
+    "pl": "Dynus ma idealne życie. Leży na bogactwach, a wszyscy go czczą i mu usługują. Częściej rób tak ze mną, jasne?"
+  },
+  "RNPC.Xyla.OL.MarriedFall3": {
+    "en": "388eb183",
+    "pl": "Wiatr wyje, a drzewa mrocznego lasu się trzęsą... ach, to dopiero pogoda w moim guście! Bądź grzecznym szczurem kanałowym i mnie ogrzej."
+  },
+  "RNPC.Xyla.OL.MarriedFall4": {
+    "en": "16edc0c3",
+    "pl": "Och, a cóż to za potworny smród? A, to ty. No, przynajmniej <i>wyglądasz</i> uroczo."
+  },
+  "RNPC.Xyla.OL.MarriedFall5": {
+    "en": "da9f1928",
+    "pl": "Zapomnij o tych kolorowych liściach w tym rozsypującym się Sun Haven. Niczego poza mną nie potrzebujesz."
+  },
+  "RNPC.Xyla.OL.MarriedSpring1": {
+    "en": "cab2771b",
+    "pl": "Wiesz, że z twojej twarzy aż za łatwo się nabijać? Pomyślałam, że lepiej to usłyszeć od kogoś, kto cię kocha!"
+  },
+  "RNPC.Xyla.OL.MarriedSpring2": {
+    "en": "05d536a2",
+    "pl": "Szczur kanałowy! Ooch, prosto z kanału do mojego serca. Ale obrzydliwe!"
+  },
+  "RNPC.Xyla.OL.MarriedSpring3": {
+    "en": "63c66c62",
+    "pl": "Podoba mi się pierścionek od ciebie, ale przydałoby mu się parę kolców."
+  },
+  "RNPC.Xyla.OL.MarriedSpring4": {
+    "en": "0edadbdf",
+    "pl": "Odkąd mamy ślub, moja opinia tutaj właściwie legła w gruzach."
+  },
+  "RNPC.Xyla.OL.MarriedSpring5": {
+    "en": "d9e62396",
+    "pl": "Kiedyś muszę odwiedzić Sun Haven. Choćby po to, żeby wszystkich wystraszyć!"
+  },
+  "RNPC.Xyla.OL.MarriedSpring6": {
+    "en": "4c5ef9e2",
+    "pl": "Widziałam, jak ludzie z okazji wiosny dają sobie bukiety kwiatów. Spróbuj ze mną czegoś takiego, a będziesz nosić ten bukiet jako kapelusz, skarbie."
+  },
+  "RNPC.Xyla.OL.MarriedSpring7": {
+    "en": "9181baab",
+    "pl": "Wciąż śmierdzisz świeżymi kwiatami... ale szczerze mówiąc, alergia już mi chyba tak nie dokucza."
+  },
+  "RNPC.Xyla.OL.MarriedSummer1": {
+    "en": "2f8ffc73",
+    "pl": "Co mam zbudować teraz, XX? Może pałac, tylko dla nas?"
+  },
+  "RNPC.Xyla.OL.MarriedSummer2": {
+    "en": "22dc55d2",
+    "pl": "Czy wciąż mam cię nazywać szczurem kanałowym? Ale nie, to by znaczyło, że kocham szczura kanałowego."
+  },
+  "RNPC.Xyla.OL.MarriedSummer3": {
+    "en": "c0801aed",
+    "pl": "Liczę, że dużo dla mnie zrobisz, XX. Taka jest cena bycia z kimś takim jak ja!"
+  },
+  "RNPC.Xyla.OL.MarriedSummer4": {
+    "en": "71c405a7",
+    "pl": "Zanim wskoczysz ze mną do łóżka, zmyj z siebie całe to Sun Haven, XX."
+  },
+  "RNPC.Xyla.OL.MarriedSummer5": {
+    "en": "76719c85",
+    "pl": "Czasem tęsknię za swoją starą jaskinią. W Withergate jest zdecydowanie za dużo idiotów. Choć ty chyba do nich nie należysz, XX."
+  },
+  "RNPC.Xyla.OL.MarriedWinter1": {
+    "en": "3b0b45fa",
+    "pl": "Powiedz, skarbie, co jest zimniejsze? Śnieg czy ja? Ha!"
+  },
+  "RNPC.Xyla.OL.MarriedWinter2": {
+    "en": "661c91a4",
+    "pl": "Ze śniegiem byłby straszny kłopot. Na szczęście u nas go nie ma, więc mogę się skupić na tym, co mnie naprawdę interesuje... na przykład na tobie."
+  },
+  "RNPC.Xyla.OL.MarriedWinter3": {
+    "en": "36da5fee",
+    "pl": "Słyszałam, że ludzie zimą dają prezenty tym, których kochają. Lepiej, żebym dostała największy ze wszystkich!"
+  },
+  "RNPC.Xyla.OL.MarriedWinter4": {
+    "en": "34674507",
+    "pl": "Zimno ci? Wpadnij do mnie, zobaczymy, może trochę cię rozgrzeję."
+  },
+  "RNPC.Xyla.OL.MarriedWinter5": {
+    "en": "66fd87c5",
+    "pl": "Jest zimno, ale jestem z kimś, kto choć częściowo mi dorównuje. Chyba całkiem dobrze mi teraz, XX."
+  },
+  "RNPC.Xyla.OL.Platonic1": {
+    "en": "3fa76bdf",
+    "pl": "Nikt w tym mieście nie znosi moich docinków tak jak ty, XX!"
+  },
+  "RNPC.Xyla.OL.Platonic2": {
+    "en": "8c068bdd",
+    "pl": "Zasiadanie w królewskiej radzie to głównie użeranie się z mieszkańcami. I to głównie z głupimi."
+  },
+  "RNPC.Xyla.OL.Platonic3": {
+    "en": "cbdae074",
+    "pl": "A jak w ogóle jest w tym ludzkim miasteczku? Nudno, co? Tak myślałam."
+  },
+  "RNPC.Xyla.OL.Platonic4": {
+    "en": "e527febe",
+    "pl": "Nie mam w Withergate wielu bliskich przyjaciół. Większość za łatwo wystraszyć."
+  },
+  "RNPC.Xyla.OL.Platonic5": {
+    "en": "79858240",
+    "pl": "Darius i Cordelia zalegają z pracą dla króla Minosa... I znowu Xyla musi odwalać robotę za innych."
+  },
+  "RNPC.Xyla.OL.Spring1": {
+    "en": "704f8e71",
+    "pl": "Z drogi, szczurze kanałowy!"
+  },
+  "RNPC.Xyla.OL.Spring2": {
+    "en": "f791f098",
+    "pl": "Na co się gapisz, szczurze kanałowy?"
+  },
+  "RNPC.Xyla.OL.Spring3": {
+    "en": "876b5443",
+    "pl": "I jak tam jest w towarzystwie klasy wyższej?"
+  },
+  "RNPC.Xyla.OL.Spring4": {
+    "en": "52a024fb",
+    "pl": "Jeśli dalej będziesz się na mnie gapić, to ostatnia rzecz, na jaką się w życiu pogapisz."
+  },
+  "RNPC.Xyla.OL.Spring5": {
+    "en": "633cb051",
+    "pl": "Nie prowokuj mnie, przybłędo, bo ci pokażę, co potrafią te rogi."
+  },
+  "RNPC.Xyla.OL.Spring6": {
+    "en": "6c6b02b9",
+    "pl": "Czy ja czuję od ciebie zapach świeżych kwiatów? Fuj. Mam alergię na kwiaty."
+  },
+  "RNPC.Xyla.OL.Spring7": {
+    "en": "4b92c1a5",
+    "pl": "Niech zgadnę. Na zewnątrz jest wiosna, co? Ech, jak dobrze, że mieszkam tam, gdzie nie ma pór roku."
+  },
+  "RNPC.Xyla.OL.Summer1": {
+    "en": "b077af44",
+    "pl": "Ciekawe, jak długo ten stary cap Minos utrzyma się jeszcze na tronie... hę? No idź, powiedz mu, że tak mówiłam!"
+  },
+  "RNPC.Xyla.OL.Summer2": {
+    "en": "573d9555",
+    "pl": "Withergate jest coraz większe i coraz trudniej o nie dbać. Może powinnam wziąć sobie ucznia."
+  },
+  "RNPC.Xyla.OL.Summer3": {
+    "en": "70773077",
+    "pl": "Hmm, 50 biletów... Ciekawe, czy to wystarczy..."
+  },
+  "RNPC.Xyla.OL.Summer4": {
+    "en": "156a06a3",
+    "pl": "Darius paraduje jak jakiś zapatrzony w siebie paw. Podziwiam tę energię, ale chłopak powinien znać swoje miejsce."
+  },
+  "RNPC.Xyla.OL.Summer5": {
+    "en": "69701a98",
+    "pl": "Odpoczynek na gorącej plaży brzmi... miło. Musiałabym jakoś znieść słońce, ale czy to może być aż takie złe? Widziałam, że inne Demony dają radę, to czemu nie ja?"
+  },
+  "RNPC.Xyla.OL.Winter1": {
+    "en": "71acd605",
+    "pl": "To miasto działa o każdej porze roku. Może i zawsze jest tu noc, ale to miasto nigdy nie śpi."
+  },
+  "RNPC.Xyla.OL.Winter2": {
+    "en": "4219f8e5",
+    "pl": "Masz jakąś skargę na miasto? Idź z nią do Minosa albo Dariusa, ja mam ciekawsze zajęcia."
+  },
+  "RNPC.Xyla.OL.Winter3": {
+    "en": "4d248e33",
+    "pl": "Ooch, małemu szczurkowi kanałowemu zimno, bo zima taka zła i niedobra? Nie mazgaj się."
+  },
+  "RNPC.Xyla.OL.Winter4": {
+    "en": "498cce96",
+    "pl": "To ludzie tracą czas na <i>dekorowanie</i> na zimę? Jak dla mnie to straszne marnotrawstwo. Wolę dekorować dla siebie niż dla jakiejś zatęchłej tradycji."
+  },
+  "RNPC.Xyla.OL.Winter5": {
+    "en": "2271e9e2",
+    "pl": "Spędź zimę w Withergate. Nawet ty musisz przyznać, że jest tu lepsza niż w tym twoim Sun Haven."
+  },
+  "RNPC.Xyla.GR.Unique.21": {
+    "en": "7bf3823f",
+    "pl": "Ooch, próbujesz zdobyć mnie ładnymi kwiatkami? Jak zawsze ckliwie, mały szczurku kanałowy. Będę miła i je wezmę... To będzie dobra przekąska dla mojej kłapiącej rośliny!"
+  },
+  "RNPC.Xyla.GR.Unique.22": {
+    "en": "27786524",
+    "pl": "Co to? Mięso w postaci taniej, lekkiej i obrzydliwej rurki? To jest... To jest genialne! Niech no się temu przyjrzę, buahah!"
+  }
+}
