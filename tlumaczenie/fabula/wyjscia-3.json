@@ -1,0 +1,2738 @@
+{
+  "HO1.Shang.D01": {
+    "en": "a13c1237",
+    "pl": "<i>Ruszacie z Shangiem z Sun Haven ku odległemu Smoczemu Szczytowi. Masz pewność, że Elios już wie, że jesteście w drodze. Shang z przekonaniem mówi o bliskim Błogosławieństwie i nie może się doczekać spotkania ze swoim przeznaczeniem.</i>[]<i>Gdy zbliżacie się do podnóża góry Eliosa, postanawiacie przerwać wędrówkę i chwilę odpocząć...</i>"
+  },
+  "HO1.Shang.D02": {
+    "en": "5ab18e29",
+    "pl": "Lasy Sun Haven są bardzo piękne. Każdą gałąź i każdy liść przenika głęboka siła życia. Nigdy czegoś takiego nie widziałem."
+  },
+  "HO1.Shang.D03": {
+    "en": "3d9b676f",
+    "pl": "Lasy Jadeitowego Cesarstwa... trapi nieszczęście. Odkąd byłem dzieckiem, większość ziemi ogarnia dziwne usychanie. Jakby kraina powoli traciła siły i życie. Ale Sun Haven jest tak pełne życia... I nadziei."
+  },
+  "HO1.Shang.D04": {
+    "en": "aa495c75",
+    "pl": "Lasy Jadeitowego Cesarstwa... trapi nieszczęście. Odkąd byłem dzieckiem, większość ziemi ogarnia dziwne usychanie. Jakby kraina powoli traciła siły i życie. Mam nadzieję, że kiedyś pomogę znaleźć ratunek dla mojej ojczyzny. Ale Sun Haven jest tak pełne życia... I nadziei."
+  },
+  "HO1.Shang.D05": {
+    "en": "058a7f89",
+    "pl": "Mam nadzieję, że kiedyś będę mógł pomóc w szukaniu lekarstwa na to, co trapi moją ojczyznę. Do tego czasu będę jednak chronić to, co mi zostało. Takie jak przyjaźnie. I ciebie, XX. Przysięgam na swoje ostrze."
+  },
+  "HO1.Shang.D06": {
+    "en": "0e6d9a75",
+    "pl": "Tak. Myślę, że nadszedł czas, by opowiedzieć ci historię mojego miecza, XX.[]W dniu moich narodzin przed mym ojcem stanęła wyrocznia. Przyniosła dar dla nowo narodzonego pana: <i>Masatanę</i>. Mityczne ostrze, które przetnie wszystko."
+  },
+  "HO1.Shang.D07": {
+    "en": "ef652f8a",
+    "pl": "Yyy, tak. Mój miecz. Myślę, że nadszedł czas, by opowiedzieć ci jego historię, XX.[]W dniu moich narodzin przed mym ojcem stanęła wyrocznia. Przyniosła dar dla nowo narodzonego pana: <i>Masatanę</i>. Mityczne ostrze, które przetnie wszystko."
+  },
+  "HO1.Shang.D08": {
+    "en": "9d5b719d",
+    "pl": "Nie łudź się, XX. Moc tego ostrza to nie zaklęcie, lecz <i>klątwa</i>. Ostrze może przeciąć wszystko, ale klątwa sprawi, że zawiedzie dokładnie w chwili, gdy będę go najbardziej potrzebował.[]Nie mam pojęcia, kiedy to się stanie, więc każda chwila może być tą, w której klątwa wreszcie uderzy, a ostrze mnie zawiedzie."
+  },
+  "HO1.Shang.D09": {
+    "en": "4af94a01",
+    "pl": "Wiem, że moja podróż zakończy się kiedyś klęską. Dlatego muszę robić, co mogę, <i>teraz</i>, zanim klątwa mnie dosięgnie. Będę chronił tych, którzy są mi drodzy, i zbuduję dla nich świat. Klątwa <i>mnie nie</i> pokona."
+  },
+  "HO1.Shang.D10": {
+    "en": "763a78de",
+    "pl": "...To nie takie proste, XX. To ostrze jest przeznaczone właśnie mnie. Nie mogę po prostu uciec przed losem. Muszę przyjąć swoje przeznaczenie.[]...Ale nie myślmy teraz o losie, XX. Cieszmy się razem tą chwilą."
+  },
+  "HO1.Shang.D11": {
+    "en": "3d50292d",
+    "pl": "Wiele spraw zaprząta moje myśli, XX. Ale takie spokojne chwile z kimś takim jak ty... Heh. Przynoszą ukojenie mojej duszy. Zatrzymajmy razem tę chwilę. Niech przyszłość zaczeka."
+  },
+  "HO1.Shang.D12": {
+    "en": "eaa8df3e",
+    "pl": "Hm?! XX, słyszysz to? Co to...?"
+  },
+  "HO1.Shang.D13": {
+    "en": "5247d41f",
+    "pl": "No, no, no, no! ...No proszę![]Czy to nie ta nieznośna farmerska dusza, która uwielbia pozbywać się moich cudownych chwaściastych chwaścików? Pora na małą zemstę, nie uważasz?"
+  },
+  "HO1.Shang.D14": {
+    "en": "7c60d67b",
+    "pl": "Mwhahaha(<i>*kaszle*</i>!)...haha! Czas na zemstę!"
+  },
+  "HO1.Shang.D15": {
+    "en": "3b77b153",
+    "pl": "...![]...Rany! Uważaj, gdzie tym machasz, kolego! (Jeszcze komuś oko wydłubiesz!)[]Mam tego dość! Weedil znika! (Pa, pa!)"
+  },
+  "HO1.Shang.D16": {
+    "en": "d64f8908",
+    "pl": "Hm. To załatwia sprawę tego natręta. Nic ci nie jest, XX? ...Dobrze. Może dość już odpoczynku. Ruszamy dalej na szczyt?"
+  },
+  "HO1.Shang.D17": {
+    "en": "1064c03b",
+    "pl": "Wyczułem, że przede mną staniesz, Shangu."
+  },
+  "HO1.Shang.D18": {
+    "en": "81d1ffdd",
+    "pl": "Znasz już moje imię, smoku? Hm, legendy wiele mówiły o twojej zdumiewającej potędze, ale nie oddały ci sprawiedliwości. Jesteś dużo wspanialszy niż opowieści."
+  },
+  "HO1.Shang.D19": {
+    "en": "0c29b52d",
+    "pl": "Obserwuję cię, odkąd przybyłeś do Sun Haven. Wiem, z jakich krain pochodzisz i po co tu jesteś.[]Szukasz potęgi, Shangu. Lecz usłysz to ostrzeżenie: potęga bez mądrości to chaos. Jesteś już silny. Czy naprawdę potrzebujesz <i>więcej</i>?"
+  },
+  "HO1.Shang.D20": {
+    "en": "cda0b750",
+    "pl": "Spójrz w moją duszę, smoku, i udziel mi swojego Błogosławieństwa."
+  },
+  "HO1.Shang.D21": {
+    "en": "ad938656",
+    "pl": "Dobrze zatem. XX, pozwól, że porozmawiam z Shangiem sam na sam. Chcę zajrzeć w najgłębsze zakamarki jego duszy."
+  },
+  "HO1.Shang.D22": {
+    "en": "dcb675fb",
+    "pl": "<i>Elios i Shang rozmawiają tak długo, że wydaje się to wiecznością... Dla zabicia czasu liczysz źdźbła trawy, które widać na szczycie.</i>[]<i>1...</i>[]<i>2...</i>[]<i>3...</i>[]...[]<i>...Dochodzisz do źdźbła numer 4331, gdy nagle zbliża się Shang. Jego rozmowa z Eliosem dobiegła końca!</i>"
+  },
+  "HO1.Shang.D23": {
+    "en": "773336df",
+    "pl": "<i>Czy on wygląda... na rozgniewanego?</i>"
+  },
+  "HO1.Shang.D24": {
+    "en": "d708d2c0",
+    "pl": "Hm, nie sądziłem, że nadal tu będziesz, XX. Przykro mi, ale wracajmy do Sun Haven. Nie chcę już rozmawiać."
+  },
+  "HO1.Shang.D25": {
+    "en": "209d41d1",
+    "pl": "<i>Wygląda na to, że spotkanie Shanga z Eliosem nie poszło po jego myśli, a przez całą drogę do domu był bardzo rozgniewany... Czyżby nie zasłużył na Błogosławieństwo Eliosa?</i>"
+  },
+  "HO1.Shang.O02A": {
+    "en": "2adf9b8d",
+    "pl": "Jak wypadają w porównaniu z lasami w twoich stronach?"
+  },
+  "HO1.Shang.O02B": {
+    "en": "3c874b3f",
+    "pl": "Sun Haven naprawdę ma piękne lasy."
+  },
+  "HO1.Shang.O04": {
+    "en": "b03387a8",
+    "pl": "Jadeitowe Cesarstwo... usycha?"
+  },
+  "HO1.Shang.O05A": {
+    "en": "b0410d28",
+    "pl": "Wiesz, że nigdy nie opowiedziałeś mi o swoim mieczu?"
+  },
+  "HO1.Shang.O05B": {
+    "en": "787d8c0f",
+    "pl": "Jakie ostrze? Masz na myśli tę wielgachną katanę, którą wszędzie nosisz?"
+  },
+  "HO1.Shang.O06": {
+    "en": "c7063485",
+    "pl": "Cóż za imponujące zaklęcie!"
+  },
+  "HO1.Shang.O07": {
+    "en": "a8ec05e4",
+    "pl": "Łał, gdzie można się nauczyć takich przepotężnych zaklęć?"
+  },
+  "HO1.Shang.O08A": {
+    "en": "dd0657be",
+    "pl": "Łał, Shang. Kto by pomyślał. To naprawdę klątwa..."
+  },
+  "HO1.Shang.O08B": {
+    "en": "e23275cc",
+    "pl": "Ojej, kiepsko."
+  },
+  "HO1.Shang.O09A": {
+    "en": "05cfddd4",
+    "pl": "Ale skoro ostrze jest przeklęte, to czemu go nie wyrzucić?"
+  },
+  "HO1.Shang.O09B": {
+    "en": "79678315",
+    "pl": "To po prostu pozbądź się tego miecza."
+  },
+  "HO1.Shang.O10A": {
+    "en": "e431e26a",
+    "pl": "Ładny dziś dzień, prawda?"
+  },
+  "HO1.Shang.O10B": {
+    "en": "ccf6ba0f",
+    "pl": "Dobra, to chyba sobie razem posiedźmy."
+  },
+  "HO1.Shang.O11B": {
+    "en": "6fe65f94",
+    "pl": "Łał, bardzo poetyckie."
+  },
+  "HO1.Shang.O13A": {
+    "en": "ecc092fa",
+    "pl": "Weedil!"
+  },
+  "HO1.Shang.O13B": {
+    "en": "c100cdd9",
+    "pl": "Yyy, a ty to kto?"
+  },
+  "HO1.Shang.O14": {
+    "en": "c3bef8b1",
+    "pl": "Oj, oj!"
+  },
+  "HO1.Shang.O15A": {
+    "en": "ed9e80c5",
+    "pl": "Dzięki za ratunek."
+  },
+  "HO1.Shang.O15B": {
+    "en": "c0529082",
+    "pl": "Ale mu pokazałeś!"
+  },
+  "HO1.Shang.O16B": {
+    "en": "7a62276f",
+    "pl": "Obyśmy tylko nie trafili na więcej gadających chwastowych potworów."
+  },
+  "HO1.Shang.O18A": {
+    "en": "2585e308",
+    "pl": "Potęga Eliosa jest naprawdę niesamowita."
+  },
+  "HO1.Shang.O18B": {
+    "en": "6459f2d6",
+    "pl": "No, to GADAJĄCY SMOK. Jest całkiem super."
+  },
+  "HO1.Shang.O21B": {
+    "en": "eddb0ad2",
+    "pl": "Och, yyy, racja. Już mnie nie ma."
+  },
+  "HO1.Shang.O23A": {
+    "en": "6bc71bb8",
+    "pl": "Co powiedział Elios, Shang?"
+  },
+  "HO1.Shang.O23B": {
+    "en": "d040db4e",
+    "pl": "Chyba coś cię rozzłościło!"
+  },
+  "HO1.Shang.O24A": {
+    "en": "956f0cf0",
+    "pl": "Och, no dobrze..."
+  },
+  "HO1.Shang.O24B": {
+    "en": "9c39d094",
+    "pl": "Tak, na pewno! Jesteś zły!"
+  },
+  "HO1.Shang.Spawn": {
+    "en": "50edfd86",
+    "pl": "Jesteś, XX. Coś mi mówiło, że mogę na ciebie liczyć. Czy wyruszysz ze mną w drogę do Smoka Słońca?"
+  },
+  "HO1.Thorian.D01": {
+    "en": "4f0deb96",
+    "pl": "O, jesteś, XX. Pobądźmy chwilę sami, dobrze?"
+  },
+  "HO1.Thorian.D02": {
+    "en": "657b7472",
+    "pl": "Jesteśmy, XX. Wiem, że spacer po dokach nie był najbardziej ekscytujący, ale przynajmniej widok tu jest całkiem ładny."
+  },
+  "HO1.Thorian.D03": {
+    "en": "a4f3a06a",
+    "pl": "Nie mówiłem o jeziorze, XX."
+  },
+  "HO1.Thorian.D04": {
+    "en": "c56dc26d",
+    "pl": "<i>(Thorian uśmiecha się szeroko i chichocze)</i>. Gdy tak płoniesz rumieńcem, twoja twarz jaśnieje jeszcze bardziej, wiesz?"
+  },
+  "HO1.Thorian.D05": {
+    "en": "640429c7",
+    "pl": "Hehe, w rzeczy samej. Jesteś ucztą dla moich oczu, nawet nad tym jałowym jeziorem w tym nieszczęsnym mieście."
+  },
+  "HO1.Thorian.D06": {
+    "en": "419f5e56",
+    "pl": "Ech. Czy naprawdę tak trudno uwierzyć, że cię polubiłem, XX?"
+  },
+  "HO1.Thorian.D07": {
+    "en": "f577dbf4",
+    "pl": "Ani trochę. Nigdy bym się z tobą nie spotykał, gdybym sądził, że cokolwiek ci przez to grozi, zwłaszcza ze strony władz miasta.[]Zadbałem o kilka sytuacji, które zajmą Magów i śledczych, podczas gdy my będziemy cieszyć się wspólną chwilą."
+  },
+  "HO1.Thorian.D08": {
+    "en": "ebe6ebc2",
+    "pl": "Jesteś dla mnie kimś ważnym, XX. Zrobię wszystko, by być blisko ciebie."
+  },
+  "HO1.Thorian.D09": {
+    "en": "af4923f8",
+    "pl": "Nie. Dni, gdy zabierałem artefakty, minęły. Teraz skupiam się na tym, by oddać je prawowitym właścicielom."
+  },
+  "HO1.Thorian.D10": {
+    "en": "251907f7",
+    "pl": "Ach, masz na myśli to, że porzuciłem luksusowy dom, straciłem szanowaną pozycję i zrzekłem się zgromadzonego majątku?[]...To elementarne, XX. Związało mnie święte powołanie."
+  },
+  "HO1.Thorian.D11": {
+    "en": "c993b681",
+    "pl": "Tak, myślę, że to trafne określenie. W języku mojej rodzinnej wioski istniało jednak na to inne słowo."
+  },
+  "HO1.Thorian.D12": {
+    "en": "379ebd25",
+    "pl": "Hm. Może odrobinę. Mówię \"święte powołanie\", ale w mojej wiosce było na to inne słowo, o głębszym znaczeniu."
+  },
+  "HO1.Thorian.D13": {
+    "en": "fd83e696",
+    "pl": "Nazywaj to, jak chcesz. Wolno ci mnie osądzać i nie będę mieć żalu, jeśli osądzisz mnie surowo za to, co zrobiłem. Mówię \"święte powołanie\", ale w mojej wiosce było na to inne słowo, o głębszym znaczeniu."
+  },
+  "HO1.Thorian.D14": {
+    "en": "321e14e7",
+    "pl": "<i>Thorian rozpina koszulę i odsłania zielone znaki na piersi i ramionach...</i>[]...<i>Tatuaże</i>."
+  },
+  "HO1.Thorian.D15": {
+    "en": "1b1491ae",
+    "pl": "To elfie znaki. Otrzymałem je jako młodzieniec, wiele, <i>wiele</i> lat temu."
+  },
+  "HO1.Thorian.D16": {
+    "en": "4e94a02b",
+    "pl": "Owszem, XX. Otrzymałem je jako młodzieniec, wiele, <i>wiele</i> lat temu."
+  },
+  "HO1.Thorian.D17": {
+    "en": "4f347196",
+    "pl": "...Tak, w istocie. Ale to coś więcej niż zwykłe tatuaże. To elfie znaki. Otrzymałem je jako młodzieniec, wiele, <i>wiele</i> lat temu."
+  },
+  "HO1.Thorian.D18": {
+    "en": "604136d3",
+    "pl": "XX, nadszedł czas, by opowiedzieć ci o mojej przeszłości. O tym, skąd pochodzę i jaki mam cel."
+  },
+  "HO1.Thorian.D19": {
+    "en": "b66acfad",
+    "pl": "W miejscu odległym od tego miasta... Głęboko wśród liści elfiego lasu..."
+  },
+  "HO1.Thorian.D20": {
+    "en": "5f2afabf",
+    "pl": "Jest wioska. Nazywa się <color=#3969ff>Nel'Vari</color>."
+  },
+  "HO1.Thorian.D21": {
+    "en": "f8e3662a",
+    "pl": "Nie wątpię. Może kiedyś uda ci się samodzielnie odkryć tę wioskę. Ale uwierz mi, to miejsce piękne i spokojne jak żadne inne."
+  },
+  "HO1.Thorian.D22": {
+    "en": "ec92611d",
+    "pl": "A zatem znasz jej piękno z własnych oczu. Zgodzisz się więc, że to miejsce piękne i spokojne jak żadne inne."
+  },
+  "HO1.Thorian.D23": {
+    "en": "908e8d85",
+    "pl": "Gdy osiągnąłem odpowiedni wiek, dołączyłem do wspólnoty. Zostałem obrońcą wioski, który wyruszał poza jej granice, by strzec pokoju.[]Razem z innymi obrońcami odpierałem ataki wędrownych band Demonów i odciągałem napaści Potworzyńców..."
+  },
+  "HO1.Thorian.D24": {
+    "en": "9df3eec4",
+    "pl": "...Aż pewnego dnia, gdy byłem w głębi lasu, daleko od granic wioski..."
+  },
+  "HO1.Thorian.D25": {
+    "en": "40c3e2be",
+    "pl": "...Przyszli <i>oni</i>."
+  },
+  "HO1.Thorian.D26": {
+    "en": "d529ba87",
+    "pl": "...Ludzie. Przybyli do naszej wioski i zażądali dostępu do najświętszego z naszych miejsc... Do korzeni naszego Wielkiego Drzewa."
+  },
+  "HO1.Thorian.D27": {
+    "en": "f9f5e7cf",
+    "pl": "Nie, to nie był smok. To byli... Ludzie. Przybyli do naszej wioski i zażądali dostępu do najświętszego z naszych miejsc... Do korzeni naszego Wielkiego Drzewa."
+  },
+  "HO1.Thorian.D28": {
+    "en": "16695904",
+    "pl": "Podobno intruzi wierzyli, że pod drzewem jest wielkie źródło many. Choć w korzeniach Wielkiego Drzewa rzeczywiście kryje się potężna mana, nie miała ona postaci, która by im się przydała."
+  },
+  "HO1.Thorian.D29": {
+    "en": "fea58337",
+    "pl": "...Tak zaczął się konflikt, który trwał wiele pór roku. Sam też walczyłem, lecz w końcu żadna ze stron nie ogłosiła zwycięstwa. Na pewno nie mój lud.[]Po tych krwawych walkach Nel'Vari wycofało się w gąszcz liści. Ukryta Wioska Nel'Vari. Moi towarzysze i mieszkańcy wioski zwrócili się ku spokojnemu życiu, bezpieczni w ukryciu...[]Lecz moje \"święte powołanie\", w mojej ojczystej mowie <i>Ba'orai</i>, nie pozwalało mi na tym skończyć... Nie."
+  },
+  "HO1.Thorian.D30": {
+    "en": "f3d82dcd",
+    "pl": "Wrogowie, którzy zaatakowali Nel'Vari, mieli nazwę. W języku, który wtedy był dla mnie prostacki i obcy. To nie byli zwykli, przeciętni Ludzie. Nie jacyś tam bandyci ani zła armia. Nie...[]Nazywali siebie \"Kustoszami\".[]To było pierwsze słowo, jakiego nauczyłem się w ich języku."
+  },
+  "HO1.Thorian.D31": {
+    "en": "5b791cbc",
+    "pl": "<i>*wzdycha*</i>. Choć to odległa przeszłość, nigdy nie przebaczyłem ani nie zapomniałem. Wiedziałem, że ślepe poddanie się nienawiści byłoby głupie i zgubne. Spędziłem niezliczone dekady na wędrówce po świecie, uczyłem się i patrzyłem.[]Poznałem świat poza Nel'Vari lepiej, niż mogłem to sobie wyobrazić. I w tym czasie stworzyłem postać Profesora Thoriana."
+  },
+  "HO1.Thorian.D32": {
+    "en": "a211cb20",
+    "pl": "...Hmhmhm... To chyba najgorsza część mojej opowieści, XX...[]...Byłem Profesorem Thorianem tak długo, że z Elfa, którym byłem wcześniej, mogło już nic nie zostać. Nic prócz mojego <i>Ba'orai</i>. Podtrzymywałem je w sercu i uderzałem w dawnego wroga w jedyny sposób, jaki znałem.[]Nie rozlewając krwi. Nie przemocą..."
+  },
+  "HO1.Thorian.D33": {
+    "en": "fdbbf69b",
+    "pl": "Tak. Ukrywałem ciało. Zakrywałem znaki, chowałem elfie uszy. Stawałem się Profesorem Thorianem, bywałym w świecie znawcą dawnych ludów, a przede wszystkim ich artefaktów."
+  },
+  "HO1.Thorian.D34": {
+    "en": "a3b4dd9c",
+    "pl": "Ehm... No cóż, może i napisałem jeden czy dwa listy w ostrych słowach, ale przede wszystkim odbierałem im to, co ukradli. Artefakty.[]Ukrywałem ciało. Zakrywałem znaki, chowałem elfie uszy. Stawałem się Profesorem Thorianem, bywałym w świecie znawcą dawnych ludów, a przede wszystkim ich artefaktów."
+  },
+  "HO1.Thorian.D35": {
+    "en": "e77e1d46",
+    "pl": "...A potem, gdy nadeszła właściwa pora... Gdy zdobyłem już pewne zaufanie i odpowiednio wysoką pozycję...[]Cóż, resztę znasz."
+  },
+  "HO1.Thorian.D36": {
+    "en": "31e62b5f",
+    "pl": "Nie próbuję usprawiedliwiać się przed tobą. Chciałem ci tylko pokazać, kim naprawdę byłem. Może przynajmniej zrozumiesz, co mną kierowało, gdy robiłem to, co robiłem."
+  },
+  "HO1.Thorian.D36a": {
+    "en": "35aaf978",
+    "pl": "Chyba rozumiem, Thorianie."
+  },
+  "HO1.Thorian.D36b": {
+    "en": "83324994",
+    "pl": "Nadal mnie to nie przekonuje."
+  },
+  "HO1.Thorian.D37": {
+    "en": "58f0bd01",
+    "pl": "...Nie traćmy całego czasu na stare dzieje i mroczne myśli. Naprawdę chciałem miło spędzić z tobą czas, wiesz? Posiedź ze mną chwilę, XX. Opowiedz mi o swojej przeszłości. Jakie \"święte powołanie\" kieruje tobą?"
+  },
+  "HO1.Thorian.D38": {
+    "en": "ecf70144",
+    "pl": "<i>Thorian opiera się o barierkę, słucha z uwagą i z łagodnym uśmiechem na twarzy po cichu cię podziwia.</i>"
+  },
+  "HO1.Thorian.O02a": {
+    "en": "1547c25e",
+    "pl": "Woda wygląda teraz cudownie."
+  },
+  "HO1.Thorian.O02b": {
+    "en": "10cf766e",
+    "pl": "Wolę bardziej wytworne krajobrazy."
+  },
+  "HO1.Thorian.O03a": {
+    "en": "9041d8cc",
+    "pl": "(Zarumień się)"
+  },
+  "HO1.Thorian.O03b": {
+    "en": "0d06328c",
+    "pl": "Och... Chodziło ci o mnie!"
+  },
+  "HO1.Thorian.O03c": {
+    "en": "aff3a3d6",
+    "pl": "Próbujesz mi schlebiać, żeby nikt nie doniósł na ciebie Elyssii?"
+  },
+  "HO1.Thorian.O06": {
+    "en": "44161747",
+    "pl": "Ale nie boisz się, że ktoś zobaczy nas razem?"
+  },
+  "HO1.Thorian.O07a": {
+    "en": "d534edbc",
+    "pl": "Zrobiłeś to wszystko... tylko dla mnie?"
+  },
+  "HO1.Thorian.O07b": {
+    "en": "fcb8a8e3",
+    "pl": "Czyżby zniknął kolejny artefakt, i to przez ciebie?"
+  },
+  "HO1.Thorian.O09a": {
+    "en": "df15d95b",
+    "pl": "Czemu bierzesz to wszystko na siebie?"
+  },
+  "HO1.Thorian.O09b": {
+    "en": "5f9ed486",
+    "pl": "Tak bardzo utrudniłeś sobie życie... Czemu? Po co to wszystko?"
+  },
+  "HO1.Thorian.O10a": {
+    "en": "047888d8",
+    "pl": "\"Święte powołanie\"?"
+  },
+  "HO1.Thorian.O10b": {
+    "en": "e18077e6",
+    "pl": "Brzmi złowrogo."
+  },
+  "HO1.Thorian.O10c": {
+    "en": "1e4b228e",
+    "pl": "Wymówki za 3... 2... 1..."
+  },
+  "HO1.Thorian.O14a": {
+    "en": "5cfc122a",
+    "pl": "Te znaki... Co to jest?"
+  },
+  "HO1.Thorian.O14b": {
+    "en": "fb94e4d1",
+    "pl": "To elfie znaki, prawda?"
+  },
+  "HO1.Thorian.O14c": {
+    "en": "29fb5f95",
+    "pl": "Odlotowe tatuaże, stary."
+  },
+  "HO1.Thorian.O20a": {
+    "en": "faf82123",
+    "pl": "Słyszę tę nazwę nie pierwszy raz."
+  },
+  "HO1.Thorian.O20b": {
+    "en": "0451dd89",
+    "pl": "Znam Nel'Vari, zdarza mi się tam bywać."
+  },
+  "HO1.Thorian.O25a": {
+    "en": "233237ee",
+    "pl": "...Kto, Thorianie?"
+  },
+  "HO1.Thorian.O25b": {
+    "en": "f25ebfe7",
+    "pl": "Hmm, może Dynus? Podobno to palant."
+  },
+  "HO1.Thorian.O27": {
+    "en": "6dd3e5a6",
+    "pl": "Czego tam chcieli?"
+  },
+  "HO1.Thorian.O30a": {
+    "en": "fe3c33e6",
+    "pl": "...Thorianie, jaka straszna historia..."
+  },
+  "HO1.Thorian.O30b": {
+    "en": "033e817c",
+    "pl": "Łał, ale emocje!"
+  },
+  "HO1.Thorian.O31": {
+    "en": "3900ca6f",
+    "pl": "\"Postać\"? Czyli to nie prawdziwy ty?"
+  },
+  "HO1.Thorian.O32a": {
+    "en": "ae08e68f",
+    "pl": "...Odbierając im to, co ukradli."
+  },
+  "HO1.Thorian.O32b": {
+    "en": "cbe1bde4",
+    "pl": "...Wysyłając im obelżywe listy!"
+  },
+  "HO1.Thorian.O35a": {
+    "en": "420c703b",
+    "pl": "Rozumiem."
+  },
+  "HO1.Thorian.O35b": {
+    "en": "4e6ec31d",
+    "pl": "No nie wiem... Nadal myślę, że to było złe."
+  },
+  "HO1.Thorian.O37a": {
+    "en": "20198503",
+    "pl": "Dobrze... Opowiem ci wszystko."
+  },
+  "HO1.Thorian.O37b": {
+    "en": "705bcab1",
+    "pl": "Wszystko zaczęło się w dniu moich narodzin..."
+  },
+  "HO1.Thorian.O37c": {
+    "en": "ef9e421e",
+    "pl": "(Wolisz posiedzieć w ciszy)"
+  },
+  "HO1.Vivi.D01": {
+    "en": "84c0e58a",
+    "pl": "Niespodzianka! KARCZMA! Wszyscy uwielbiają chodzić do karczmy. Ale romantycznicka randka, co?"
+  },
+  "HO1.Vivi.D02": {
+    "en": "33ed4e3c",
+    "pl": "Pani karczmarka mówi, że jestem urocza i \"z ikrą\", więc daje mi kolację, jak wyczyszczę dach karczmy. Nigdy nie miałam tak łatwo o jedzenie."
+  },
+  "HO1.Vivi.D03": {
+    "en": "6fbb542c",
+    "pl": "Chyba z kimś innym wszystko może być fajne. Pani karczmarka mówi, że jestem urocza i \"z ikrą\", więc daje mi kolację, jak wyczyszczę dach karczmy. Nigdy nie miałam tak łatwo o jedzenie."
+  },
+  "HO1.Vivi.D04": {
+    "en": "a1fa085e",
+    "pl": "Hmm, ten sekret chyba mogę ci zdradzić <i>(W końcu i tak nie wyjdziesz z tej karczmy w jednym kawałku ani nic, hehehe...)</i>"
+  },
+  "HO1.Vivi.D05": {
+    "en": "60aac557",
+    "pl": "Nic! Zupełnie nic![]Właśnie miałam powiedzieć, że równie dobrze mogę się przyznać. Król Minos z Withergate wyznaczył nagrodę za twoją śliczną główkę. I przyszłam ją odebrać."
+  },
+  "HO1.Vivi.D06": {
+    "en": "aa883a66",
+    "pl": "Powiedzmy, że jego królewskiej wysokości nie spodobało się, że jakiś szpieg z Sun Haven plądruje mu miasto. <i>Hojnie</i> płaci za szybkie... usunięcie cię."
+  },
+  "HO1.Vivi.D07": {
+    "en": "45f9d415",
+    "pl": "Nie ma mowy! Na liście gończym jest napisane, WIELKIMI czerwonymi literami... \"NAGRODA ANULOWANA\". \"Anulowana\" to na pewno takie wymyślne słówko Demonów na <i>potrojona</i>. A może nawet <i>POCZWÓRNA</i>!"
+  },
+  "HO1.Vivi.D08": {
+    "en": "00769131",
+    "pl": "Ćśśś!! Ćś, ćś, ćś, ćśśś!! Nawet NIE ZACZYNAJ, bo nie chcę tego słuchać!"
+  },
+  "HO1.Vivi.D09": {
+    "en": "4a41b05a",
+    "pl": "Pomyśl, ile będziemy mieć pieniędzy, jak odbiorę tę nagrodę! To znaczy, ile <i>ja</i> będę mieć. Minos jest BOGATY!"
+  },
+  "HO1.Vivi.D10": {
+    "en": "3adeff9b",
+    "pl": "No to znasz już mój wielki plan. Naprawdę szkoda, nawet już zaczynałam cię lubić. Ale co tam, to tylko interesy, rozumiesz?"
+  },
+  "HO1.Vivi.D11": {
+    "en": "95c1a606",
+    "pl": "Grr! Pozory mylą, jeszcze się przekonasz."
+  },
+  "HO1.Vivi.D12": {
+    "en": "aae23860",
+    "pl": "Taki jest plan, złotko."
+  },
+  "HO1.Vivi.D13": {
+    "en": "0d238640",
+    "pl": "Hm? To znaczy, że naprawdę się mną interesujesz?[]...No dobra. Jestem z dzikorodnych Amari. Mówi ci to coś?"
+  },
+  "HO1.Vivi.D14": {
+    "en": "e9b9f4c4",
+    "pl": "Niektórzy Amari wolą być grzeczni i mieszkać w miastach obok cywilizowanych ludzi. Ale dzikorodni nie zapomnieli, co czyni prawdziwego Amari. Mieszkamy w DZICZY! Tam, gdzie jest fajnie i NIEBEZPIECZNIE, tak jak lubimy!"
+  },
+  "HO1.Vivi.D15": {
+    "en": "9a5db3c2",
+    "pl": "No to wiesz wszystko o dzikorodnych i o tym, że nie zapomnieli, co czyni prawdziwego Amari. Mieszkamy w DZICZY! Tam, gdzie jest fajnie i NIEBEZPIECZNIE, tak jak lubimy!"
+  },
+  "HO1.Vivi.D16": {
+    "en": "7bc6f05c",
+    "pl": "Życie w dziczy nie zawsze jest łatwe. Część mojego plemienia choruje, a dodatkowe pieniądze z nagrody za ciebie naprawdę pomogą nam stanąć na nogi.[]Wyobraź sobie... Dumni dzikorodni muszą odwalać brudną robotę dla jakiegoś marnego króla Demonów, żeby jakoś przeżyć!"
+  },
+  "HO1.Vivi.D17": {
+    "en": "b731d61d",
+    "pl": "Od tego dziewczynę może trafić AB-SO-LUT-NY szlag."
+  },
+  "HO1.Vivi.D18": {
+    "en": "0f98b41c",
+    "pl": "Ale nic się nie dzieje! Bo niedługo będziemy mieć tyle tych głupich monetek, ile trzeba na lekarstwa i wszystko inne, czego chce nasze plemię."
+  },
+  "HO1.Vivi.D19": {
+    "en": "6a848934",
+    "pl": "Poprosić? O pomoc? Mało wiesz o dzikorodnych, jeśli myślisz, że kiedykolwiek poprosimy o pomoc.[]Och, a co ja widzę? Czy to napoje, które zamówiłam?"
+  },
+  "HO1.Vivi.D20": {
+    "en": "1117a844",
+    "pl": "Masz charakter nawet w obliczu niechybnej zguby? Podoba mi się to. Szkoda, że na nic ci się to nie zda![]Och, a co ja widzę? Czy to napoje, które zamówiłam?"
+  },
+  "HO1.Vivi.D21": {
+    "en": "aa608a94",
+    "pl": "<i>Mari przynosi do stołu dwa pieniste kufle i żartobliwie zachęca \"dwa słodziaki\" do picia. Widzisz, jak Vivi bardzo niezdarnie wlewa czarny płyn do jednego z kufli, choć Amari wydaje się, że robi to super dyskretnie...</i>"
+  },
+  "HO1.Vivi.D22": {
+    "en": "34162eed",
+    "pl": "No to może się napijemy?"
+  },
+  "HO1.Vivi.D23": {
+    "en": "8ef72e38",
+    "pl": "Tak jest, tak jest! Pij do dna, hehe..."
+  },
+  "HO1.Vivi.D24": {
+    "en": "a8fd2fd9",
+    "pl": "Uch... brzuszek... coś mi niedobrze... hep..."
+  },
+  "HO1.Vivi.D25": {
+    "en": "d2e57688",
+    "pl": "...Wygląda na to, że \"trucizna\", którą wypiła Vivi, to tylko rozgniecione jagody. Wystarczy, żeby każdego porządnie rozbolał brzuch, ale nic poza tym.[]Nie wiem, co to były za dziwne wygłupy, ale dopilnuj, żeby Vivi trochę po tym odpoczęła. Na pewno wydobrzeje."
+  },
+  "HO1.Vivi.D26": {
+    "en": "3243d889",
+    "pl": "Auć... brzuszek boli..."
+  },
+  "HO1.Vivi.D27": {
+    "en": "77b3e8c9",
+    "pl": "Och, łał! Naprawdę to wypite!"
+  },
+  "HO1.Vivi.D28": {
+    "en": "88ae3464",
+    "pl": "<i>Trucizna działa natychmiast i zmienia twoje wnętrzności w ogień. Nie masz pewności, czy biec do szpitala... czy może raczej do toalety...</i>"
+  },
+  "HO1.Vivi.D29": {
+    "en": "09294df0",
+    "pl": "Spokojnie, XX.[]Wygląda na to, że ta \"trucizna\" to tylko rozgniecione jagody. Wystarczy, żeby każdego porządnie rozbolał brzuch, ale nic poza tym.[]Nie wiem, co to były za dziwne wygłupy, ale niedługo poczujesz się lepiej. Trochę więcej rozwagi, głuptasie!"
+  },
+  "HO1.Vivi.O01A": {
+    "en": "02f0d6f6",
+    "pl": "Prosto, ale przytulnie."
+  },
+  "HO1.Vivi.O01B": {
+    "en": "e60046af",
+    "pl": "Nieważne, dokąd się idzie na randkę. Ważne z kim."
+  },
+  "HO1.Vivi.O03": {
+    "en": "89aa2477",
+    "pl": "A tak naprawdę... to właściwie czemu na mnie polujesz?"
+  },
+  "HO1.Vivi.O04": {
+    "en": "3f6e1482",
+    "pl": "Co to było?"
+  },
+  "HO1.Vivi.O05A": {
+    "en": "17a81001",
+    "pl": "Król Minos? Ale czemu?"
+  },
+  "HO1.Vivi.O05B": {
+    "en": "cbf0e94e",
+    "pl": "Na pewno?"
+  },
+  "HO1.Vivi.O06": {
+    "en": "23500a67",
+    "pl": "Mam z Minosem całkiem dobre stosunki. Czy ta nagroda na pewno nie jest stara?"
+  },
+  "HO1.Vivi.O07A": {
+    "en": "2ebda71d",
+    "pl": "Właściwie \"anulowana\" znaczy..."
+  },
+  "HO1.Vivi.O09": {
+    "en": "86d97462",
+    "pl": "Czyli przebyłaś całą drogę do Sun Haven tylko po nagrodę za mnie?"
+  },
+  "HO1.Vivi.O10A": {
+    "en": "f2e84ff8",
+    "pl": "Naprawdę nie wyglądasz mi na zabójczynię."
+  },
+  "HO1.Vivi.O10B": {
+    "en": "e96c78a5",
+    "pl": "Nigdy nie weźmiesz mnie żywcem, Vivi!"
+  },
+  "HO1.Vivi.O12": {
+    "en": "7605c3b7",
+    "pl": "Skoro i tak już po mnie, to może opowiesz mi o sobie?"
+  },
+  "HO1.Vivi.O13A": {
+    "en": "d5e59978",
+    "pl": "Zupełnie nic."
+  },
+  "HO1.Vivi.O13B": {
+    "en": "b2340ac6",
+    "pl": "Chyba coś o nich było w książkach."
+  },
+  "HO1.Vivi.O15": {
+    "en": "f12b823b",
+    "pl": "To po co ci nagroda za mnie?"
+  },
+  "HO1.Vivi.O18A": {
+    "en": "15d3596f",
+    "pl": "Jeśli potrzebowałaś pomocy, to czemu po prostu nie poprosić?"
+  },
+  "HO1.Vivi.O18B": {
+    "en": "b2a444dc",
+    "pl": "No, za mnie żadnej nagrody nie dostaniesz."
+  },
+  "HO1.Vivi.O22A": {
+    "en": "a05a1ba4",
+    "pl": "(Wypij kufel bez trucizny)"
+  },
+  "HO1.Vivi.O22B": {
+    "en": "471a0668",
+    "pl": "(Wypij zatruty kufel)"
+  },
+  "HO1.Vivi.O24": {
+    "en": "43ff2bbf",
+    "pl": "Dobra, Vivi. Chodźmy do doktora Wornhardta..."
+  },
+  "HO1.Vivi.O25": {
+    "en": "1588a78e",
+    "pl": "Dzięki, Wornhardt."
+  },
+  "HO1.Vivi.O26": {
+    "en": "43d1fa4e",
+    "pl": "Mam nadzieję, że poczujesz się lepiej, Vivi!"
+  },
+  "HO1.Vivi.O29": {
+    "en": "58e33fe7",
+    "pl": "Uch... Dzięki, Wornhardt."
+  },
+  "HO1.Vivi.Spawn": {
+    "en": "d38f3566",
+    "pl": "To co, idziemy na romantyczną randkę?? Powiedz \"tak\"!!"
+  },
+  "HO1.Wesley.D01": {
+    "en": "5c10791f",
+    "pl": "No dobrze, tak jak wyjaśniałem po drodze, będziesz udawać dzieci, przed którymi poprowadzę seminarium. Po prostu reaguj naturalnie, tak jak twoim zdaniem reagowałoby dziecko. Dzięki temu wyobrażę sobie, jak zareagują <i>prawdziwe</i> dzieci."
+  },
+  "HO1.Wesley.D02": {
+    "en": "bc77b059",
+    "pl": "Doskonale. Wiedziałem, że od razu załapiesz. Starszy Gorwin świetnie udaje dzieci. Na pewno też dasz sobie radę."
+  },
+  "HO1.Wesley.D03": {
+    "en": "97f6a183",
+    "pl": "Bzdura. To wcale nie jest trudne. Na przykład starszy Gorwin świetnie udaje dzieci. Na pewno też dasz sobie radę."
+  },
+  "HO1.Wesley.D04": {
+    "en": "b0937314",
+    "pl": "Ekhem. A teraz wybacz. Potrzebuję chwili, żeby się \"wczuć\"."
+  },
+  "HO1.Wesley.D05": {
+    "en": "26c9a428",
+    "pl": "Dzień dobry, dzieci. W tym roku przygotowaliśmy bardzo wyjątkowe i ważne seminarium o historii waszego domu: Nel'Vari! Ojej, ile w tym roku widzę twarzy!"
+  },
+  "HO1.Wesley.D06": {
+    "en": "1fa81b53",
+    "pl": "Ależ zapał! Tak miło widzieć dzieci, które doceniają swoje korzenie.[]Hehe, korzenie. Jak u drzewa?[]...Rozumiecie?[]...Tak, no cóż, w każdym razie korzenie są ważne. Tak jak Wielkie Drzewo ma korzenie, tak mamy je i my."
+  },
+  "HO1.Wesley.D07": {
+    "en": "fb535bdc",
+    "pl": "Grrr. Miałem nadzieję, że potraktujesz to trochę poważniej, ale jesteś ZUPEŁNIE jak starszy Gorwin.[]Hmf. Dobrze. Chcesz dowcip?"
+  },
+  "HO1.Wesley.D08": {
+    "en": "c1648163",
+    "pl": "No to proszę: czemu grzyby zawsze są takie grzeczne?[]...[]"
+  },
+  "HO1.Wesley.D09": {
+    "en": "b09106a3",
+    "pl": "Bo boją się, że ktoś da im <i>BURĘ W BOROWIKU</i>!!"
+  },
+  "HO1.Wesley.D10": {
+    "en": "d2dc5480",
+    "pl": "<i>Wesley przez chwilę zaśmiewa się z własnego dowcipu, a ty patrzysz na to w milczeniu.</i>"
+  },
+  "HO1.Wesley.D11": {
+    "en": "55aa8e98",
+    "pl": "Tak, ty tam. Dziwne dziecko o kształtach osoby dorosłej, które wcale nie wygląda na mieszkańca Nel'Vari. O co chcesz zapytać?"
+  },
+  "HO1.Wesley.D12": {
+    "en": "1b0811ab",
+    "pl": "Tak! To znaczy nie. Nie dla ciebie. W dniu seminarium będą przekąski dla dzieci. Myślałem, że na dziś wystarczy ci zaradności, żeby samemu zadbać o posiłek.[]Zapomnijmy o przekąskach! Może przejdźmy dalej?"
+  },
+  "HO1.Wesley.D13": {
+    "en": "6eb86d73",
+    "pl": "To nie jest pytanie!! A poza tym zasiadanie w wielkiej radzie jest <i>łatwe</i>. To komedia jest <i>trudna</i>! Hmf![]To nie występ komediowy, tylko seminarium. Może przejdźmy dalej?"
+  },
+  "HO1.Wesley.D14": {
+    "en": "91286970",
+    "pl": "Och. No, dobrze. To mogę zrobić. Eee, skoro pytasz.[]...Ekhem. Urodziłem się tutaj, w Nel'Vari. Mój ojciec był... no cóż, był przywódcą Towarzystwa Odnowy. Ciężko pracował, by zachować historię i nauki Nel'Vari i uchronić je przed ponownym zapomnieniem."
+  },
+  "HO1.Wesley.D15": {
+    "en": "8be79862",
+    "pl": "Masz rację. Taki był. Całe życie pracował nad tym, by Nel'Vari zostało takie, jakie zawsze było. Naprawdę nic nie było dla niego ważniejsze."
+  },
+  "HO1.Wesley.D16": {
+    "en": "6dc07838",
+    "pl": "Tak, można to przypisać mojemu ojcu. Całe życie pracował nad tym, by Nel'Vari zostało takie, jakie zawsze było. Naprawdę nic nie było dla niego ważniejsze."
+  },
+  "HO1.Wesley.D17": {
+    "en": "8edc1674",
+    "pl": "Oczywiście, że tak. To bardzo ważne, żebyśmy trzymali się historii i zawsze pamiętali, by zapisywać ją na bieżąco. Pamiętaj: \"Dzisiejsze dziś to jutrzejsze wczoraj!\".[]W przyszłości mieszkańcy Nel'Vari będą szukać wskazówek także u <i>nas</i>. Nic nie może być ważniejsze, prawda?"
+  },
+  "HO1.Wesley.D18": {
+    "en": "055fca17",
+    "pl": "Hmf. Zadajesz za dużo pytań, zupełnie jak dzieci.[]...<i>Ech</i>. Uczono mnie, że przeszłość pokazuje, jak <i>powinno</i> być. Zawsze brzmiało to słusznie, ale jakoś nikt się ze mną do końca nie zgadza.[]A potem pojawiasz się <i>ty</i> i teraz naprawdę się zastanawiam, czy nie myliłem się przez cały ten czas."
+  },
+  "HO1.Wesley.D19": {
+    "en": "8cd7ac41",
+    "pl": "...<i>Ech</i>. Uczono mnie, że przeszłość pokazuje, jak <i>powinno</i> być. Zawsze brzmiało to słusznie, ale jakoś nikt się ze mną do końca nie zgadza.[]A potem pojawiasz się <i>ty</i> i teraz naprawdę się zastanawiam, czy nie myliłem się przez cały ten czas."
+  },
+  "HO1.Wesley.D20": {
+    "en": "10dea114",
+    "pl": "Hmf."
+  },
+  "HO1.Wesley.D21": {
+    "en": "86df7149",
+    "pl": "To wszystko tak się skomplikowało. Mam kiedyś zostać starszym, ale samodzielne decyzje są... trudne. Starszy Gorwin podejmuje je bez mrugnięcia pomarszczonym okiem.[]To wszystko TWOJA wina, XX! Więc teraz musisz mi powiedzieć, co robić!"
+  },
+  "HO1.Wesley.D22": {
+    "en": "276051cd",
+    "pl": "...Dobrze.[]No, może dobrze.[]Przynajmniej jest nad czym pomyśleć. Może masz rację, ale mój ojciec by się nie zgodził... Hmf."
+  },
+  "HO1.Wesley.D23": {
+    "en": "7d8a9ba4",
+    "pl": "Grr! Jak mam to zrobić?! Jeśli się pomylę, to wszystko będzie <i>MOJA</i> wina, i...[]...Hmf. Dobrze. Przynajmniej jest nad czym pomyśleć. Może masz rację, ale mój ojciec by się nie zgodził... Hmf."
+  },
+  "HO1.Wesley.D24": {
+    "en": "e9b6b68a",
+    "pl": "Ach tak?! N-no to...![]...Dobrze, NIECH BĘDZIE! Nauczę się nowych dowcipów! I co ty na to, hę?![]...Może zmiana to coś dobrego. Zmiana to rozwój, prawda? Przynajmniej jest nad czym pomyśleć. Może masz rację, ale mój ojciec by się nie zgodził... Hmf."
+  },
+  "HO1.Wesley.D25": {
+    "en": "98932b73",
+    "pl": "Koniec? A niech to, teraz muszę pisać od zera zupełnie NOWE seminarium!! Będę siedzieć całą noc...[]No trudno, Slate nie ma nic przeciwko, gdy zostaję w karczmie do późna. Hmf. No dobrze, jest, jak jest."
+  },
+  "HO1.Wesley.D26": {
+    "en": "61874097",
+    "pl": "Nie, nie... dość już mi pomagasz, XX. Nad tym muszę pomyśleć sam, tak jak zrobiłby to starszy...[]Hm. To chyba znaczy, że seminarium skończone. Mam dużo pracy i dużo do przemyślenia.[]Ale o dziwo było fajnie. Zwykle nie znoszę, gdy ktoś się ze mną nie zgadza, ale ty...[]No cóż, aż tak mi to nie przeszkadza."
+  },
+  "HO1.Wesley.D27": {
+    "en": "b236e887",
+    "pl": "Tak. Mnie też było miło \"spędzić z tobą czas\", XX. Może kiedyś to powtórzymy, gdy już dopracuję swoje seminarium..."
+  },
+  "HO1.Wesley.D28": {
+    "en": "f5123a8a",
+    "pl": "RANDKA?! To TO była randka??!! Ja- Ja...."
+  },
+  "HO1.Wesley.O01B": {
+    "en": "10a26bfc",
+    "pl": "Ale ze mnie kiepski materiał na aktora."
+  },
+  "HO1.Wesley.O04A": {
+    "en": "45c47017",
+    "pl": "Dasz radę!"
+  },
+  "HO1.Wesley.O04B": {
+    "en": "f481fe3c",
+    "pl": "To się źle skończy."
+  },
+  "HO1.Wesley.O05A": {
+    "en": "551c3438",
+    "pl": "Historia... hura?!"
+  },
+  "HO1.Wesley.O05B": {
+    "en": "e1a77c45",
+    "pl": "Buu, historia. Lepiej opowiedz nam dowcip."
+  },
+  "HO1.Wesley.O10": {
+    "en": "8a5b9b3c",
+    "pl": "Mogę zadać pytanie?"
+  },
+  "HO1.Wesley.O11A": {
+    "en": "db405efd",
+    "pl": "Czy będą jakieś przekąski?"
+  },
+  "HO1.Wesley.O11B": {
+    "en": "0c2f8a26",
+    "pl": "Twoje dowcipy są do niczego."
+  },
+  "HO1.Wesley.O13": {
+    "en": "f7726e68",
+    "pl": "Opowiesz nam o SWOICH korzeniach?"
+  },
+  "HO1.Wesley.O14A": {
+    "en": "9b6811df",
+    "pl": "Twój ojciec brzmi jak ktoś bardzo szlachetny."
+  },
+  "HO1.Wesley.O14B": {
+    "en": "43974f17",
+    "pl": "Czy to po nim masz miłość do historii?"
+  },
+  "HO1.Wesley.O16": {
+    "en": "da088300",
+    "pl": "Myślisz, że miał rację?"
+  },
+  "HO1.Wesley.O17A": {
+    "en": "d0f159c3",
+    "pl": "To ma sens... ale czy zmiana też nie jest czymś dobrym?"
+  },
+  "HO1.Wesley.O17B": {
+    "en": "a42e7fa3",
+    "pl": "Przeszłość nie zna wszystkich odpowiedzi na jutro."
+  },
+  "HO1.Wesley.O19": {
+    "en": "06c12064",
+    "pl": "...Wesley?"
+  },
+  "HO1.Wesley.O21A": {
+    "en": "c4903df5",
+    "pl": "Lepiej pomyśl o zmianach."
+  },
+  "HO1.Wesley.O21B": {
+    "en": "4a110c1e",
+    "pl": "Musisz robić to, co uważasz za słuszne."
+  },
+  "HO1.Wesley.O21C": {
+    "en": "fcfc999a",
+    "pl": "Serio, znajdź lepsze dowcipy. To by naprawdę pomogło."
+  },
+  "HO1.Wesley.O24": {
+    "en": "40b12bea",
+    "pl": "To... koniec seminarium?"
+  },
+  "HO1.Wesley.O25": {
+    "en": "105108f1",
+    "pl": "Czy mogę ci jakoś pomóc?"
+  },
+  "HO1.Wesley.O26A": {
+    "en": "4d204567",
+    "pl": "Fajnie było spędzić z tobą czas."
+  },
+  "HO1.Wesley.O26B": {
+    "en": "8cda668b",
+    "pl": "Trochę nietypowa, ale i tak całkiem urocza randka!"
+  },
+  "HO1.Wesley.Spawn": {
+    "en": "f2166ca1",
+    "pl": "Ach, jesteś. Wiedziałem, że mogę na ciebie liczyć, XX. Mam już prawie wszystko przygotowane. Pomożesz mi przećwiczyć seminarium?"
+  },
+  "HO1.Zaria": {
+    "en": "85feff0b",
+    "pl": "Zario?"
+  },
+  "HO1.Zaria.D01": {
+    "en": "c83bb8e3",
+    "pl": "Hej, XX? Po prostu bądź cicho. Nie chcę, żeby ktoś mi tu <i>gadał</i>, masz tylko <i>patrzeć</i>, jasne?"
+  },
+  "HO1.Zaria.D02": {
+    "en": "0c5e1c0c",
+    "pl": "....*<i>Ech</i>*. Chcesz wiedzieć o mnie to wszystko? Czemu nie wychodzę na powierzchnię, czemu siedzę w Głębinach, choć ich nie znoszę, czemu jestem <i>sama</i>? No to ci pokażę. Mam nadzieję, że to zniesiesz."
+  },
+  "HO1.Zaria.D03": {
+    "en": "d90a14da",
+    "pl": "No to płyńmy razem w górę wiru."
+  },
+  "HO1.Zaria.D04": {
+    "en": "35395c45",
+    "pl": "<i>Hę</i>? Nie, nic z tych rzeczy! Po prostu... Zamknij się i płyń za mną w górę wiru, rany."
+  },
+  "HO1.Zaria.D06": {
+    "en": "33563564",
+    "pl": "Zapomnij o tym."
+  },
+  "HO1.Zaria.D07": {
+    "en": "23e458a1",
+    "pl": "...Uch..."
+  },
+  "HO1.Zaria.D08": {
+    "en": "aa39f70c",
+    "pl": "No więc... XX... Ja..."
+  },
+  "HO1.Zaria.D09": {
+    "en": "80333855",
+    "pl": "Proszę!! Teraz widzisz na własne oczy, XX! No i co, tego chcesz?"
+  },
+  "HO1.Zaria.D10": {
+    "en": "91864aa7",
+    "pl": "Uch. Tak, to ja. A niby kto?"
+  },
+  "HO1.Zaria.D11": {
+    "en": "e6c4b578",
+    "pl": "Nie, baranie! Nadal jestem tuż przed tobą!"
+  },
+  "HO1.Zaria.D12": {
+    "en": "dae4cbb5",
+    "pl": "Nawet po tylu latach nie umiem utrzymać postaci dłużej niż parę sekund...[]...To strasznie żenujące. Ale teraz znasz prawdę.[]...Wiesz, <i>mówią</i>, że \"prawda cię wyzwoli\", ale wcale nie czuję się lepiej. Uch..."
+  },
+  "HO1.Zaria.D13": {
+    "en": "f9eaf192",
+    "pl": "Nic mi nie jest. To nie boli. W każdym razie nie fizycznie.[]Ale tak to wygląda. Nie umiem utrzymać postaci poza wodą. Czy <i>kiedykolwiek</i> trafił ci się Żywiołak Wody tak słaby jak ja? No dalej, <i>śmiej się</i>. Już mi nawet nie zależy."
+  },
+  "HO1.Zaria.D14": {
+    "en": "7207770b",
+    "pl": "...Tak? No to super. Ale to nie zmienia faktu, że i tak nie mogę opuścić wody.[]...To wszystko byłoby dużo prostsze, gdyby ktoś mnie <i>posłuchał i dał mi spokój</i>. Ale nie, ty nie umiesz słuchać, ty <i>po prostu nie umiesz</i> trzymać się z daleka..."
+  },
+  "HO1.Zaria.D15": {
+    "en": "88498085",
+    "pl": "Rany, XX, nie martw się. Postaram się nie zrobić \"kałuży\" na twoich tandetnych gratach. I tak nic innego nie mogę zrobić. Nie mogę opuścić wody, żeby to się nie stało.[]...To wszystko byłoby dużo prostsze, gdyby ktoś mnie <i>posłuchał i dał mi spokój</i>. Ale nie, ty nie umiesz słuchać, ty <i>po prostu nie umiesz</i> trzymać się z daleka..."
+  },
+  "HO1.Zaria.D16": {
+    "en": "2594850c",
+    "pl": "Cóż za spostrzegawczość, XX.[]Tak. To dlatego Zaria, postrach Głębin, Korsarka Redwash, nie może opuścić wody.[]...Bo jest żałosnym, zepsutym Żywiołakiem, który nie umie utrzymać postaci. Tak jak mówiłam, pośmiej się do woli."
+  },
+  "HO1.Zaria.D17": {
+    "en": "1394f68b",
+    "pl": "...Jasne.[]No, to było naprawdę głupie i teraz czuję się <i>naprawdę źle</i>. Pomóż mi wrócić do wody. Idę do domu."
+  },
+  "HO1.Zaria.D18": {
+    "en": "37c3a20f",
+    "pl": "Nie, XX. Daj spokój, ja chcę <i>iść</i>."
+  },
+  "HO1.Zaria.D19": {
+    "en": "aec5ff2e",
+    "pl": "<i>Zaria jest już na samym brzegu... Na pewno jest COŚ, co możesz zrobić, żeby cała ta wyprawa nie skończyła się przygnębiającą klapą...</i>[]<i>Widzisz stare drewniane wiadro, które utkwiło w mokrym piasku. Pewnie przyniósł je przypływ. Może by tak...</i>[]<i>Wyciągasz wiadro z piasku, otrzepujesz je i prezentujesz Zarii... A raczej kałuży, którą jest Zaria.[]Nie widać wyrazu jej twarzy (bo... w tej chwili NIE MA twarzy...), ale raczej na pewno jest zła...</i>"
+  },
+  "HO1.Zaria.D20": {
+    "en": "6f26281a",
+    "pl": "Ty. Chyba. <i>ŻARTUJESZ</b>."
+  },
+  "HO1.Zaria.D21": {
+    "en": "9aaee400",
+    "pl": "Po co."
+  },
+  "HO1.Zaria.D22": {
+    "en": "553cce48",
+    "pl": "...[]Jeśli przez ciebie poczuję się głupio, to..."
+  },
+  "HO1.Zaria.D23": {
+    "en": "859b8eba",
+    "pl": "<i>Zaria nie kończy groźby, za to pozwala ci nabrać się do wiadra. Biorąc wszystko pod uwagę, mieści się całkiem nieźle.</i>"
+  },
+  "HO1.Zaria.D24": {
+    "en": "707df61f",
+    "pl": "Ts. Niesiesz mnie z powrotem do wody, prawda?"
+  },
+  "HO1.Zaria.D25": {
+    "en": "6d7891bf",
+    "pl": "Super. Nie żebym miała wybór.[]Dobra. Tylko załatwmy to szybko. <i>I lepiej NIKOMU nie mów, co masz w wiadrze, bo pożałujesz!</i>"
+  },
+  "HO1.Zaria.D26": {
+    "en": "d4466ac2",
+    "pl": "Chwila! Mówisz, że to miejsce było zarośnięte i zapuszczone, kiedy trafiło w twoje ręce? I wygląda teraz <i>tak</i>? Skąd na to czas? I... Jaka w dotyku jest ziemia? Pewnie taka jak piasek, co?"
+  },
+  "HO1.Zaria.D27": {
+    "en": "5c7a9cc0",
+    "pl": "...Dobra. To co jeszcze masz mi do pokazania?"
+  },
+  "HO1.Zaria.D28": {
+    "en": "0f598569",
+    "pl": "Oby to było coś dobrego!"
+  },
+  "HO1.Zaria.D29": {
+    "en": "f356b62a",
+    "pl": "Łaaaał... XX, co to za ustrojstwo?"
+  },
+  "HO1.Zaria.D30": {
+    "en": "117da640",
+    "pl": "Ale czemu to jest takie <i>hipnotyzujące</i>? Mam wrażenie, że mogłabym... patrzeć na to godzinami..."
+  },
+  "HO1.Zaria.D31": {
+    "en": "9bd793f8",
+    "pl": "Jeszcze... nigdy czegoś takiego nie widziałam. A ten <i>dźwięk</i>..."
+  },
+  "HO1.Zaria.D32": {
+    "en": "f71d6512",
+    "pl": "No bo nigdy czegoś takiego nie widziałam, koralowy móżdżku! A ten <i>dźwięk</i>..."
+  },
+  "HO1.Zaria.D33": {
+    "en": "ef4f034d",
+    "pl": "...Czekaj, ktoś idzie?"
+  },
+  "HO1.Zaria.D34": {
+    "en": "579f9ed4",
+    "pl": "Och, cześć, XX![]...Czemu nosisz ze sobą wiadro?"
+  },
+  "HO1.Zaria.D35": {
+    "en": "4a44c03b",
+    "pl": "<i>((Ani. Słowa.))</i>"
+  },
+  "HO1.Zaria.D36": {
+    "en": "67dcb030",
+    "pl": "Hę? Mówisz coś?"
+  },
+  "HO1.Zaria.D37": {
+    "en": "9908bf89",
+    "pl": "Och? Chyba nie łapie cię gorączka? Może sprawdzę ci czoło..."
+  },
+  "HO1.Zaria.D38": {
+    "en": "49463e94",
+    "pl": "Och. No dobrze. Skoro tak mówisz, XX. Tylko dbaj o siebie, dobrze?"
+  },
+  "HO1.Zaria.D39": {
+    "en": "cf4d6616",
+    "pl": "...Jasne. Gadające wiadro. Chyba... nie łapie cię gorączka, XX? Może sprawdzę ci czoło."
+  },
+  "HO1.Zaria.D40": {
+    "en": "1e0e5689",
+    "pl": "XX, czy to nie przypadkiem jakieś uderzenie w głowę? Albo coś dziwnego do jedzenia? Nie będę cię leczył na siłę, tylko... Spróbuj trochę odpocząć, dobrze?"
+  },
+  "HO1.Zaria.D41": {
+    "en": "316b4237",
+    "pl": "...Dziwne."
+  },
+  "HO1.Zaria.D42": {
+    "en": "02c5ec19",
+    "pl": "Gdzie teraz jesteśmy?"
+  },
+  "HO1.Zaria.D43": {
+    "en": "6c42da18",
+    "pl": "...Czy to <i>drzewa</i>?"
+  },
+  "HO1.Zaria.D44": {
+    "en": "1bac3ab6",
+    "pl": "...Ale tu pięknie."
+  },
+  "HO1.Zaria.D45": {
+    "en": "91ec9484",
+    "pl": "...Dziękuję, XX."
+  },
+  "HO1.Zaria.D46": {
+    "en": "004741a2",
+    "pl": "Nikt <i>nigdy</i> nie zrobił dla mnie czegoś takiego. Nawet... nawet mi się nie śniło, że ląd może być taki piękny."
+  },
+  "HO1.Zaria.D47": {
+    "en": "6639e778",
+    "pl": "Niełatwo mi o tym mówić, XX. Ale... powiem ci.[]Miałam przyjaciół. Ale pewnego dnia... Zostawili mnie. Nie mogłam iść tam, dokąd szli oni, i nie miałam pojęcia czemu. To byli moi najlepsi przyjaciele, ale kiedy ich potrzebowałam, zostawili mnie dla miejsca, które było lśniące, nowe i niesamowite."
+  },
+  "HO1.Zaria.D48": {
+    "en": "fc76a7e7",
+    "pl": "To byli moi <i>najlepsi</i> przyjaciele. Przynajmniej dopóki mnie nie porzucili."
+  },
+  "HO1.Zaria.D49": {
+    "en": "b2928221",
+    "pl": "Nie. Wcale nie. To byli moi <i>najlepsi</i> przyjaciele. Przynajmniej dopóki mnie nie porzucili."
+  },
+  "HO1.Zaria.D50": {
+    "en": "95873b8c",
+    "pl": "Nauczyłam się wtedy czegoś ważnego. I od tamtej pory noszę to w sercu.[]...Drzewa naprawdę są piękne, XX. Wszystko tu na górze takie jest. Nie... Nie zapomnę tego. Nigdy.[]Ale pora iść. Zanieś mnie z powrotem do wody."
+  },
+  "HO1.Zaria.D51": {
+    "en": "d7a555df",
+    "pl": "Proszę, nie spieraj się ze mną. Możemy po prostu iść?"
+  },
+  "HO1.Zaria.D52": {
+    "en": "5a1ec97d",
+    "pl": "Hej, patrz! To ta osoba z farmy i jej gadające wiadro!"
+  },
+  "HO1.Zaria.D53": {
+    "en": "05513b72",
+    "pl": "Mama mówiła, że doktor mówił, że XX odbiła palma, ale ja tu żadnej palmy nie widzę..."
+  },
+  "HO1.Zaria.D54": {
+    "en": "f051b013",
+    "pl": "Z DROGI, BACHORY!"
+  },
+  "HO1.Zaria.D55": {
+    "en": "e11f6726",
+    "pl": "T-t-t-...! To wiadro NAPRAWDĘ gada!!"
+  },
+  "HO1.Zaria.D56": {
+    "en": "1a97e378",
+    "pl": "Aaa, to wiadro-potwór!"
+  },
+  "HO1.Zaria.D57": {
+    "en": "22967dcf",
+    "pl": "Dzięki, że robisz to dla mnie, XX. Ale wystarczy mi już siedzenia w wiadrze na całe życie."
+  },
+  "HO1.Zaria.D59": {
+    "en": "89cfd65c",
+    "pl": "Możesz po prostu <i>dać temu spokój</i>? Choć <i>raz</i>? <i>Grzecznie</i> proszę."
+  },
+  "HO1.Zaria.O00A": {
+    "en": "61f8637c",
+    "pl": "Co robimy przy wirze?"
+  },
+  "HO1.Zaria.O00B": {
+    "en": "869b5602",
+    "pl": "Daleko jeszcze? Mam dość tego chodzenia!"
+  },
+  "HO1.Zaria.O01": {
+    "en": "fa468b0f",
+    "pl": "Na co mam patrzeć?"
+  },
+  "HO1.Zaria.O02A": {
+    "en": "02386ee3",
+    "pl": "Dobrze... Możesz zaczynać."
+  },
+  "HO1.Zaria.O02B": {
+    "en": "aae9a486",
+    "pl": "Chyba nie zamierzasz zrobić nic, yyy, drastycznego, co?"
+  },
+  "HO1.Zaria.O07A": {
+    "en": "65b9ae1a",
+    "pl": "Zario, naprawdę nie wyglądasz dobrze. Coś się stało?"
+  },
+  "HO1.Zaria.O07B": {
+    "en": "822179c8",
+    "pl": "Rany, wyglądasz, jakby zaraz miało cię zemdlić..."
+  },
+  "HO1.Zaria.O08A": {
+    "en": "15451c29",
+    "pl": "Zario!!!"
+  },
+  "HO1.Zaria.O08B": {
+    "en": "af52ed32",
+    "pl": "Yyy... Czy moja farma właśnie zmieniła się w miejsce zbrodni...?"
+  },
+  "HO1.Zaria.O09A": {
+    "en": "74ce05cc",
+    "pl": "C-co? Kto to powiedział? Zaria... To ty?"
+  },
+  "HO1.Zaria.O09B": {
+    "en": "15f8821f",
+    "pl": "Łaaał, Zario? Mówisz do mnie zza grobu?"
+  },
+  "HO1.Zaria.O11": {
+    "en": "9f848e66",
+    "pl": "Czekaj... Czy ty jesteś... tą kałużą...?"
+  },
+  "HO1.Zaria.O13A": {
+    "en": "a7bf3393",
+    "pl": "Nie będę się z ciebie śmiać, Zario."
+  },
+  "HO1.Zaria.O13B": {
+    "en": "213a5df0",
+    "pl": "Kałuże to nie przelewki. Możesz zamoczyć mi rzeczy!"
+  },
+  "HO1.Zaria.O15": {
+    "en": "cd682a9a",
+    "pl": "Czyli to dlatego tkwisz tam na dole."
+  },
+  "HO1.Zaria.O16": {
+    "en": "0e8258a4",
+    "pl": "Mówię przecież, że nie będę się z ciebie śmiać."
+  },
+  "HO1.Zaria.O17": {
+    "en": "d3e33df6",
+    "pl": "...Czekaj!"
+  },
+  "HO1.Zaria.O19": {
+    "en": "5c3ece18",
+    "pl": "Yyy, to jak?"
+  },
+  "HO1.Zaria.O20": {
+    "en": "4cc8b416",
+    "pl": "Co, co?"
+  },
+  "HO1.Zaria.O21A": {
+    "en": "81f03091",
+    "pl": "Chcę ci pokazać, co cię omija, Zario."
+  },
+  "HO1.Zaria.O21B": {
+    "en": "c9b5a2c9",
+    "pl": "Przestań narzekać i właź do wiadra!"
+  },
+  "HO1.Zaria.O24A": {
+    "en": "43f92f23",
+    "pl": "Pokażę ci, skąd pochodzimy my, \"lądowcy\"."
+  },
+  "HO1.Zaria.O24B": {
+    "en": "4c58347c",
+    "pl": "No chodź, noc jest jeszcze młoda!"
+  },
+  "HO1.Zaria.O25": {
+    "en": "9b27f050",
+    "pl": "Zobacz moją farmę!"
+  },
+  "HO1.Zaria.O26A": {
+    "en": "8827044d",
+    "pl": "Jest jak piasek, w którym można coś uprawiać."
+  },
+  "HO1.Zaria.O26B": {
+    "en": "0e250af0",
+    "pl": "O \"zamkach z piasku\" każdy słyszał, ale o \"zamku z ziemi\" nikt..."
+  },
+  "HO1.Zaria.O27": {
+    "en": "6e4cae2a",
+    "pl": "Hmm, zobaczmy, co my tu mamy..."
+  },
+  "HO1.Zaria.O29": {
+    "en": "ab0b79f1",
+    "pl": "To wiatrak."
+  },
+  "HO1.Zaria.O30A": {
+    "en": "93ea0026",
+    "pl": "Dość hipnotyzujące, prawda?"
+  },
+  "HO1.Zaria.O30B": {
+    "en": "feb78ca9",
+    "pl": "AŻ TAK zachwyca cię wiatrak? Rany, NAPRAWDĘ musisz częściej wychodzić!"
+  },
+  "HO1.Zaria.O31": {
+    "en": "83b8c31d",
+    "pl": "Cieszę się, że mogę ci to pokazać."
+  },
+  "HO1.Zaria.O32": {
+    "en": "c2f6d966",
+    "pl": "Trzeba było przyznać się wcześniej, to wcześniej byśmy tu przyszli."
+  },
+  "HO1.Zaria.O36A": {
+    "en": "bc39f1f8",
+    "pl": "Och. To tylko, yyy... Kichnięcie."
+  },
+  "HO1.Zaria.O36B": {
+    "en": "d754d335",
+    "pl": "Och, to tylko moje magiczne gadające wiadro. Ciszej tam, wiadro!"
+  },
+  "HO1.Zaria.O37": {
+    "en": "23a7d9ac",
+    "pl": "Nie, nie. Naprawdę nic mi nie jest! Właściwie muszę już lecieć..."
+  },
+  "HO1.Zaria.O39": {
+    "en": "18ff832f",
+    "pl": "Nie dotykaj mnie!! To wiadro jest NAŁADOWANE!!"
+  },
+  "HO1.Zaria.O40": {
+    "en": "49d0bc73",
+    "pl": "Yyy... Muszę lecieć!"
+  },
+  "HO1.Zaria.O42": {
+    "en": "0aee84ef",
+    "pl": "To las."
+  },
+  "HO1.Zaria.O43A": {
+    "en": "5cc05bb1",
+    "pl": "Tak, w lesie jest pełno drzew."
+  },
+  "HO1.Zaria.O43B": {
+    "en": "384618d3",
+    "pl": "Nie, to olbrzymie lody na patyku. Tak, to drzewa!"
+  },
+  "HO1.Zaria.O45A": {
+    "en": "c82bdca0",
+    "pl": "Nie musisz mi dziękować."
+  },
+  "HO1.Zaria.O45B": {
+    "en": "e8913c10",
+    "pl": "Nie ma za co!"
+  },
+  "HO1.Zaria.O46": {
+    "en": "08b49c08",
+    "pl": "Czemu nikt dotąd nie zrobił dla ciebie czegoś takiego?"
+  },
+  "HO1.Zaria.O47A": {
+    "en": "30988c7f",
+    "pl": "Tak... mi przykro, Zario. Nic mi o tym nie mówiłaś."
+  },
+  "HO1.Zaria.O47B": {
+    "en": "b27a76f5",
+    "pl": "Brzmią jak beznadziejni przyjaciele."
+  },
+  "HO1.Zaria.O50A": {
+    "en": "eedd1f03",
+    "pl": "Co? Pora iść? Już?"
+  },
+  "HO1.Zaria.O50B": {
+    "en": "2cab8f18",
+    "pl": "Co?! Ale jest jeszcze ten dziwny teleportujący się sklepikarz, i czarownica, i..."
+  },
+  "HO1.Zaria.O51": {
+    "en": "00985e15",
+    "pl": "Dobrze, chodźmy..."
+  },
+  "HO1.Zaria.O57A": {
+    "en": "215844e8",
+    "pl": "Ale może kiedyś odwiedzisz powierzchnię i nie będziesz w wiadrze."
+  },
+  "HO1.Zaria.O57B": {
+    "en": "0ae90b86",
+    "pl": "Nie wiem, co ci jest, ale na pewno da się to jakoś naprawić, prawda?"
+  },
+  "HO1.Zaria.O59A": {
+    "en": "31469437",
+    "pl": "Ale Zaria..."
+  },
+  "HO1.Zaria.O59B": {
+    "en": "74634a62",
+    "pl": "Ojej, dobra, dobra..."
+  },
+  "HO1.Zaria.Spawn": {
+    "en": "642e91df",
+    "pl": "Lepiej, żeby to było warte zachodu, XX. Idziemy."
+  },
+  "HO2.Shang.D01": {
+    "en": "23748110",
+    "pl": "<i>Shang prowadzi cię do Sun Haven. Idziecie ramię w ramię, choć Shang zachowuje między wami niewielki dystans, gdy przechadzacie się ulicami miasteczka. Nie mówi ani słowa, a na jego twarzy miesza się wstyd i smutek.</i>[]<i>Podążasz w ciszy za nim, aż dociera do celu.</i>"
+  },
+  "HO2.Shang.D02": {
+    "en": "16f956c8",
+    "pl": "Dziękuję, XX. Po tym, jak się zachowałem i jak cię potraktowałem, wiem, że nie zasługuję na twój czas."
+  },
+  "HO2.Shang.D03": {
+    "en": "10b98f2a",
+    "pl": "Doceniam twoje przebaczenie, ale jeszcze na nie nie zasłużyłem. Proszę, pozwól mi to jakoś wynagrodzić."
+  },
+  "HO2.Shang.D04": {
+    "en": "f65a6d99",
+    "pl": "W istocie. Wiem, że poświęcasz mi uwagę, ale na twoje przebaczenie muszę dopiero zasłużyć. Proszę, pozwól mi spróbować to naprawić."
+  },
+  "HO2.Shang.D05": {
+    "en": "275eeb40",
+    "pl": "Chcę ci coś pokazać. Chodź za mną."
+  },
+  "HO2.Shang.D06": {
+    "en": "53a4618f",
+    "pl": "Och! Czy to dla ciebie za wysoko? Chodź tutaj, podam ci rękę..."
+  },
+  "HO2.Shang.D07": {
+    "en": "8c57b068",
+    "pl": "Gdy dzięki tobie postanowiłem nie odpływać, przyszedłem tu, dokładnie w to miejsce. Nie wiem czemu. Musiałem pobyć gdzieś sam i wszystko przemyśleć.[]Widziałem twoją farmę, swój statek. Brzeg oceanu...[]...W uszach wciąż dźwięczały mi słowa Eliosa."
+  },
+  "HO2.Shang.D08": {
+    "en": "3c2d3731",
+    "pl": "Postawił mnie przed prawdą, której, jak teraz rozumiem, nie mogę dłużej wypierać. W moich stronach panuje zamęt... Mój lud jest zagubiony. Nie zostało mi nic prócz pustki i zemsty.[]Jestem tylko jednym wojownikiem. Nie mogę zmienić losu.[]...Jego mądrość była niezaprzeczalna. Wyjaśniłem mu, że honor nakazuje mi stanąć przed cesarzową za to, co zrobiła, a on sprawił, że wyszedłem na gniewnego głupca, opętanego pustą żądzą zemsty."
+  },
+  "HO2.Shang.D09": {
+    "en": "a5a0dc34",
+    "pl": "Z początku nie. Elios nie chciał udzielić mi Błogosławieństwa, a ty nie chcesz, żebym odpływał. W tamtej chwili coś zrozumiałem...[]Czułem się <i>zagubiony</i>. To był ten sam mrok i ta sama beznadzieja, które czułem, gdy cesarzowa rozwiązała ród mojej rodziny, gdy wygnano mnie z ojczyzny. Ale... Gdy przybyłem do Sun Haven, to poczucie straty zaczęło... słabnąć.[]Duża część mnie płonie, by wrócić do cesarstwa i obalić żądną władzy cesarzową, ale teraz nie mogę uciec od pytania <i>czemu</i>? <i>Po co</i>? Czy poczuję się przez to lepiej? Czy poczuję się mniej zagubiony? Tak wiele już straciłem. Czy naprawdę chcę stracić jeszcze więcej?"
+  },
+  "HO2.Shang.D10": {
+    "en": "d24a45bc",
+    "pl": "Z początku tak było. Z nikim się nie zgadzałem. Elios nie chciał udzielić mi Błogosławieństwa, a ty nie chcesz, żebym odpływał. W tamtej chwili coś zrozumiałem...[]Czułem się <i>zagubiony</i>. To był ten sam mrok i ta sama beznadzieja, które czułem, gdy cesarzowa rozwiązała ród mojej rodziny, gdy wygnano mnie z ojczyzny. Ale... Gdy przybyłem do Sun Haven, to poczucie straty zaczęło... słabnąć.[]Duża część mnie płonie, by wrócić do cesarstwa i obalić żądną władzy cesarzową, ale teraz nie mogę uciec od pytania <i>czemu</i>? <i>Po co</i>? Czy poczuję się przez to lepiej? Czy poczuję się mniej zagubiony? Tak wiele już straciłem. Czy naprawdę chcę stracić jeszcze więcej?"
+  },
+  "HO2.Shang.D11": {
+    "en": "0cd3c4df",
+    "pl": "Myślę tylko o tym pytaniu. Porzucić misję, wyrzec się honoru rodziny... Jak mógłbym w ogóle to rozważać? A jednak... nie <i>chcę</i> dalej żyć w zagubieniu. Co mam zrobić?"
+  },
+  "HO2.Shang.D12": {
+    "en": "2e4f521f",
+    "pl": "Spodziewałem się to od ciebie usłyszeć. Cieszę się... że trwasz przy swoim zdaniu. Gdyby nie ty, płynąłbym teraz przez ocean ku niepewnemu losowi, zagubiony i sam. Dziękuję, XX. Zawdzięczam ci życie."
+  },
+  "HO2.Shang.D13": {
+    "en": "9fef7b58",
+    "pl": "Hm. <i>Teraz</i> namawiasz mnie do działania, XX? Gdyby to było takie proste. Zaczynam jednak widzieć, że wcale takie nie jest. ...Mimo to doceniam twoje wsparcie. Czy naprawdę staniesz u mego boku, cokolwiek postanowię?"
+  },
+  "HO2.Shang.D14": {
+    "en": "b3819ef5",
+    "pl": "Moja matka i ojciec przeszli przez bramę duchów. Widzieli, jak ich syn nabiera sił, i nie musieli patrzeć na koniec swojego rodu. Może w Jadeitowym Cesarstwie po prostu nic już na mnie nie czeka. Może muszę patrzeć przed siebie, a nie za siebie.[]...Tak. Od tej chwili Sun Haven jest moim nowym domem. Będę bronił jego i wszystkich jego mieszkańców. Jesteś dla mnie kimś drogim, XX. Liczy się tylko życie tutaj, z tobą. Przysięgam."
+  },
+  "HO2.Shang.D15": {
+    "en": "d31897a1",
+    "pl": "Nie składam obietnic, których nie zamierzam dotrzymać. Postanowione, XX. Lepiej żyć na wygnaniu z tobą, niż walczyć o dom, który już straciłem. Lud jest szczęśliwy, nawet jeśli wygnano jego prawowitego pana. Po co wciągać go w niepotrzebny konflikt?[]...To potrwa, ale chcę ugasić w sercu ogień zemsty. Choćby dla samego siebie."
+  },
+  "HO2.Shang.D16": {
+    "en": "8f557526",
+    "pl": "To także dla ciebie. Może nawet dla <i>wszystkich</i>. Niełatwo było usłyszeć słowa Eliosa, ale cieszę się, że tak szybko wziąłem je sobie do serca.[]Będę chronił Sun Haven i ciebie, XX. Ciebie, XX..."
+  },
+  "HO2.Shang.D17": {
+    "en": "8ed29e15",
+    "pl": "Hej, zwariowane dzieciaki! Złaźcie stamtąd!!"
+  },
+  "HO2.Shang.D18": {
+    "en": "d78be843",
+    "pl": "Hm. Było cudownie, XX, ale może lepiej zejdźmy już z tego dachu. Chyba przyciągamy niepożądaną uwagę."
+  },
+  "HO2.Shang.D19": {
+    "en": "61b7c406",
+    "pl": "...Ale zanim pójdziemy. XX, <i>dziękuję</i>. To spotkanie to więcej, niż zasłużyłem po tym, jak cię potraktowałem."
+  },
+  "HO2.Shang.D20": {
+    "en": "1f462a8d",
+    "pl": "Heeej!! Czy ja mówię do SIEBIE?! Złazić z dachu!!"
+  },
+  "HO2.Shang.D21": {
+    "en": "ff58e24f",
+    "pl": "Ekhem. Czyli... do zobaczenia niedługo, XX?"
+  },
+  "HO2.Shang.D22": {
+    "en": "d7e57e11",
+    "pl": "<i>Schodzicie z Shangiem z dachu, a strażnik odchodzi ciężkim krokiem, mamrocząc coś o \"dzisiejszej młodzieży bez szacunku\". Shang patrzy ci głęboko w oczy, jakby chciał coś powiedzieć...</i>[]<i>...Chyba jednak się rozmyśla, życzy ci tylko dobrej nocy i odchodzi...</i>"
+  },
+  "HO2.Shang.O02A": {
+    "en": "8a47082d",
+    "pl": "W porządku, Shang. Wybaczam ci tamto zachowanie."
+  },
+  "HO2.Shang.O02B": {
+    "en": "51e22d61",
+    "pl": "Tak, był z ciebie niezły palant."
+  },
+  "HO2.Shang.O04": {
+    "en": "969dc91e",
+    "pl": "Co ci chodzi po głowie?"
+  },
+  "HO2.Shang.O05A": {
+    "en": "ad742aee",
+    "pl": "Yyy, jak?"
+  },
+  "HO2.Shang.O05B": {
+    "en": "c7d8d03a",
+    "pl": "Łał, ale skok, stary! Ale... jak mam się tam dostać?"
+  },
+  "HO2.Shang.O06A": {
+    "en": "83ab31aa",
+    "pl": "Łał, niesamowity stąd widok."
+  },
+  "HO2.Shang.O06B": {
+    "en": "f4a52b2c",
+    "pl": "Hej, widzę stąd swój dom!"
+  },
+  "HO2.Shang.O07": {
+    "en": "11f1965e",
+    "pl": "Co ci powiedział Elios, Shang?"
+  },
+  "HO2.Shang.O08A": {
+    "en": "da37903f",
+    "pl": "Zgadzasz się z Eliosem?"
+  },
+  "HO2.Shang.O08B": {
+    "en": "26c86367",
+    "pl": "Myślisz, że Elios się myli?"
+  },
+  "HO2.Shang.O11A": {
+    "en": "d20c1b83",
+    "pl": "Zostań tu ze mną, w Sun Haven."
+  },
+  "HO2.Shang.O11B": {
+    "en": "a2259783",
+    "pl": "Daj spokój. Wracaj do domu i skop cesarzowej tyłek."
+  },
+  "HO2.Shang.O13": {
+    "en": "25659873",
+    "pl": "A co z twoim rodem? Z honorem?"
+  },
+  "HO2.Shang.O14": {
+    "en": "588873c6",
+    "pl": "Naprawdę tak myślisz, Shang?"
+  },
+  "HO2.Shang.O15A": {
+    "en": "53b061a8",
+    "pl": "Cieszę się, Shang."
+  },
+  "HO2.Shang.O15B": {
+    "en": "12584bed",
+    "pl": "To dla ciebie bardzo duży krok."
+  },
+  "HO2.Shang.O16A": {
+    "en": "70800596",
+    "pl": "W Sun Haven zawsze będziesz mieć dom."
+  },
+  "HO2.Shang.O16B": {
+    "en": "b7136933",
+    "pl": "Hej, czy tam na drodze to strażnik?"
+  },
+  "HO2.Shang.O19A": {
+    "en": "e7089340",
+    "pl": "Naprawdę się tym nie przejmuj."
+  },
+  "HO2.Shang.O19B": {
+    "en": "2dc5ed4c",
+    "pl": "A żebyś wiedział, kolego."
+  },
+  "HO2.Shang.O21A": {
+    "en": "c862680a",
+    "pl": "Do zobaczenia niedługo, Shang."
+  },
+  "HO2.Shang.O21B": {
+    "en": "01ba3c52",
+    "pl": "Rany, niech ten strażnik przestanie już krzyczeć."
+  },
+  "HO2.Shang.Spawn": {
+    "en": "5aaadaae",
+    "pl": "Witaj, XX. Dziękuję, że jesteś, mimo mojego wcześniejszego zachowania. Możemy iść? Proszę, chodź za mną."
+  },
+  "HO2.Thorian.D01": {
+    "en": "32681038",
+    "pl": "Jesteś, XX. Czy mylę się, sądząc, że chcesz mi pomóc?"
+  },
+  "HO2.Thorian.D02": {
+    "en": "b1b26dff",
+    "pl": "Szybko, Thorianie! Ładuj to na łódź!"
+  },
+  "HO2.Thorian.D03": {
+    "en": "1c9d966a",
+    "pl": "Tak. Mamy bardzo mało czasu, zanim nasze działania przyciągną niechcianą uwagę straży miejskiej i złomiarzy, którzy wychodzą nocą."
+  },
+  "HO2.Thorian.D04": {
+    "en": "a7d25d7c",
+    "pl": "XX, pomóż mi wnieść tę paczkę na łódź."
+  },
+  "HO2.Thorian.D05": {
+    "en": "647b76fe",
+    "pl": "Na trzy, XX...[]1...2..."
+  },
+  "HO2.Thorian.D06": {
+    "en": "bd45fee0",
+    "pl": "...3!"
+  },
+  "HO2.Thorian.D07": {
+    "en": "5b3faf3f",
+    "pl": "A niech mnie, XX! Nie doszedłem jeszcze do \"trzech\"... Nie spodziewałem się takiego zapału, hmhm. No dobrze, hej, hop!"
+  },
+  "HO2.Thorian.D08": {
+    "en": "acee9aa3",
+    "pl": "Dobrze, a teraz trzeba ją porządnie opuścić do łodzi..."
+  },
+  "HO2.Thorian.D09": {
+    "en": "fb10a589",
+    "pl": "Słyszysz to nad wodą? Ktoś idzie!"
+  },
+  "HO2.Thorian.D10": {
+    "en": "995fbd42",
+    "pl": "...Straż miejska?! O tej porze?"
+  },
+  "HO2.Thorian.D11": {
+    "en": "a517ef62",
+    "pl": "Do licha... Nikt nie może mnie zobaczyć..."
+  },
+  "HO2.Thorian.D12": {
+    "en": "d00d1afa",
+    "pl": "<i>Thorian przyciska się do ciebie, obejmuje cię i pochyla głowę... Jego zarost muska twoje czoło.</i>"
+  },
+  "HO2.Thorian.D13": {
+    "en": "cfff9d48",
+    "pl": "<i>Odwzajemniasz uścisk Thoriana, przyciągasz do siebie jego potężną postać i czujesz ciepło jego miarowego oddechu, gdy próbuje ukryć się na widoku.</i>"
+  },
+  "HO2.Thorian.D14": {
+    "en": "5a814766",
+    "pl": "<i>Stoisz w objęciach Thoriana z nadzieją, że wyglądacie dość przekonująco, by uchodzić za parę młodych zakochanych...</i>"
+  },
+  "HO2.Thorian.D15": {
+    "en": "8c983a6d",
+    "pl": "Hę? A co to?"
+  },
+  "HO2.Thorian.D16": {
+    "en": "b3f05f4f",
+    "pl": "Chyba nikt tu nielegalnie nie zbiera złomu, co?[]...Ech, co mnie to obchodzi? Tylko ciszej tam. Mam ważniejsze sprawy niż para grzebaczy w śmieciach."
+  },
+  "HO2.Thorian.D17": {
+    "en": "4ed1be98",
+    "pl": "...Uff."
+  },
+  "HO2.Thorian.D18": {
+    "en": "00496b4d",
+    "pl": "Hehe. Mamy szczęście, że te miejskie tępaki ledwo cokolwiek widzą przez te głupie hełmy."
+  },
+  "HO2.Thorian.D19": {
+    "en": "b547d609",
+    "pl": "W istocie. Przenieśmy paczkę na łódź, zanim zachce mu się wrócić."
+  },
+  "HO2.Thorian.D20": {
+    "en": "c0575c06",
+    "pl": "No już, XX. Razem ze mną."
+  },
+  "HO2.Thorian.D21": {
+    "en": "106a80fd",
+    "pl": "Wepchniemy ją do łodzi za jednym zamachem. Jesteś ze mną, XX?"
+  },
+  "HO2.Thorian.D22": {
+    "en": "81f057ef",
+    "pl": "Dobrze, pora ruszać."
+  },
+  "HO2.Thorian.D23": {
+    "en": "a43de685",
+    "pl": "Tak..."
+  },
+  "HO2.Thorian.D24": {
+    "en": "14f98e3f",
+    "pl": "Dziękuję, XX."
+  },
+  "HO2.Thorian.D25": {
+    "en": "d7492c4f",
+    "pl": "Nie jest mi miło wciągać cię w moją \"pracę\"... Ale gdy potrzebowałem pomocy, bez wahania stajesz u mego boku. Nigdy tego nie zapomnę."
+  },
+  "HO2.Thorian.D26": {
+    "en": "1ec4c894",
+    "pl": "Cieszę się, że tak się stało. Przykro mi jednak, jeśli tego żałujesz. Pamiętaj tylko, proszę, że to, że jesteś przy mnie w potrzebie, znaczy dla mnie wszystko."
+  },
+  "HO2.Thorian.D27": {
+    "en": "70b4a737",
+    "pl": "Hmhm. Noc jest jeszcze młoda, prawda? Uwinęliśmy się szybko... Szkoda by było zmarnować resztę tak pięknego wieczoru.[]Wrócimy do mnie?"
+  },
+  "HO2.Thorian.D28": {
+    "en": "83054cf7",
+    "pl": "Hmhm, chodźmy."
+  },
+  "HO2.Thorian.D29": {
+    "en": "51ceaae2",
+    "pl": "Szkoda tylko, że nie mam nic, co moglibyśmy razem zjeść na kolację. Niestety wybór jedzenia, które mogę teraz zdobyć, jest dość skromny."
+  },
+  "HO2.Thorian.D30": {
+    "en": "b5868115",
+    "pl": "Wygląda więc na to, że oboje mamy apetyt na to samo, XX..."
+  },
+  "HO2.Thorian.D31": {
+    "en": "d1fcf8dd",
+    "pl": "<i>Duże, silne dłonie Thoriana znajdują na stole twoje. Chwyta je mocno i patrzy ci w oczy.</i>"
+  },
+  "HO2.Thorian.D32": {
+    "en": "e01ad617",
+    "pl": "Mniej interesuje mnie herbata, a bardziej to, z kim ją piję, hmhm."
+  },
+  "HO2.Thorian.D33": {
+    "en": "d1fcf8dd",
+    "pl": "<i>Duże, silne dłonie Thoriana znajdują na stole twoje. Chwyta je mocno i patrzy ci w oczy.</i>"
+  },
+  "HO2.Thorian.D34": {
+    "en": "8cacc1e9",
+    "pl": "Wybacz. Będę pamiętać, że mam u ciebie dług za dzisiejszą pracę, i dopilnuję, by czekała cię za nią godziwa zapłata. Masz na to moje słowo."
+  },
+  "HO2.Thorian.D35": {
+    "en": "1ad2fe03",
+    "pl": "Cóż... Mam pod ręką parę kosztowności, które byłyby odpowiednią nagrodą. Właściwie zaraz ci coś przyniosę."
+  },
+  "HO2.Thorian.D36": {
+    "en": "2c51a0b4",
+    "pl": "<i>Tę chwilę przerywa ostre, głośne pukanie do drzwi Thoriana.</i>"
+  },
+  "HO2.Thorian.D37": {
+    "en": "9eca99a2",
+    "pl": "Hej! Czy ktoś tu mieszka?! Otwierać, w imieniu Rady!"
+  },
+  "HO2.Thorian.D38": {
+    "en": "c77f3041",
+    "pl": "Do diaska... Czyżby zobaczyli przez okno światło świecy?"
+  },
+  "HO2.Thorian.D39": {
+    "en": "317a1e82",
+    "pl": "Pomóżcie mi otworzyć te drzwi, chłopaki..."
+  },
+  "HO2.Thorian.D40": {
+    "en": "71da342d",
+    "pl": "Zaraz wyważą drzwi!"
+  },
+  "HO2.Thorian.D41": {
+    "en": "634f365c",
+    "pl": "...Muszę się natychmiast oddalić. Przepraszam."
+  },
+  "HO2.Thorian.D42": {
+    "en": "70ae36cd",
+    "pl": "...XX. Znowu mam u ciebie dług. Nie wiem, czy to błogosławieństwo, czy może klątwa, że wciąż patrzę, jak się dla mnie narażasz.[]...Dziękuję."
+  },
+  "HO2.Thorian.D43": {
+    "en": "458f8b45",
+    "pl": "XX, bardzo mi dziś pomagasz. Przepraszam, że tak szybko znikam, ale sytuacja jest dość poważna..."
+  },
+  "HO2.Thorian.D44": {
+    "en": "58680286",
+    "pl": "<i>Thorian pociąga za ukrytą dźwignię i rozlega się jęk trybów. Otwiera się mały, tajny właz, a Thorian nurkuje w nim w chwili, gdy ten zaczyna się już zamykać...</i>[]<i>I w samą porę, bo drzwi domu Thoriana otwierają się z hukiem, a do środka wkracza mały oddział straży miejskiej...</i>"
+  },
+  "HO2.Thorian.D45": {
+    "en": "26a57624",
+    "pl": "Co się tu dzieje? To pustostan!"
+  },
+  "HO2.Thorian.D46": {
+    "en": "610cbd11",
+    "pl": "...A to kto, u licha?"
+  },
+  "HO2.Thorian.D47": {
+    "en": "75abcf9d",
+    "pl": "Czy to nie ta osoba, która pomogła Magini Czasu w tym wielkim śledztwie?"
+  },
+  "HO2.Thorian.D48": {
+    "en": "a6a3e180",
+    "pl": "Nie mówcie, że ta łuskowata czytaczka czasu nadal szuka zbiegłego profesora? Myślałem, że mamy już te bzdury za sobą."
+  },
+  "HO2.Thorian.D49": {
+    "en": "790de733",
+    "pl": "Co za wrzód na... Po prostu stąd zmykaj, dobra?"
+  },
+  "HO2.Thorian.D50": {
+    "en": "d47f0640",
+    "pl": "Tak, jasne. Po prostu stąd zmykaj, dobra?"
+  },
+  "HO2.Thorian.D51": {
+    "en": "6800b974",
+    "pl": "No, to by było na tyle. Przynajmniej Thorian wyszedł z tego cało, gdziekolwiek jest."
+  },
+  "HO2.Thorian.D52": {
+    "en": "1b7daa8f",
+    "pl": "XX... Dziękuję. Za wszystko, co robisz, i za to, kim jesteś..."
+  },
+  "HO2.Thorian.O01a": {
+    "en": "00c2b967",
+    "pl": "Ruszajmy."
+  },
+  "HO2.Thorian.O01b": {
+    "en": "69388f23",
+    "pl": "Nie wiem, czy dam radę."
+  },
+  "HO2.Thorian.O04a": {
+    "en": "a3c44cad",
+    "pl": "Dobra, do dzieła."
+  },
+  "HO2.Thorian.O04b": {
+    "en": "f58da5ec",
+    "pl": "Pomogę... Ale tylko dlatego, że już tu jestem."
+  },
+  "HO2.Thorian.O05a": {
+    "en": "d8b1966e",
+    "pl": "(Zaczekaj...)"
+  },
+  "HO2.Thorian.O05b": {
+    "en": "ee3216bf",
+    "pl": "(Pchaj już teraz!)"
+  },
+  "HO2.Thorian.O12a": {
+    "en": "7b0b0e68",
+    "pl": "(Obejmij Thoriana)"
+  },
+  "HO2.Thorian.O12b": {
+    "en": "10d27a71",
+    "pl": "(Kaszlnij niezręcznie w dłoń)"
+  },
+  "HO2.Thorian.O15a": {
+    "en": "706f40b3",
+    "pl": "Och, kochanie..."
+  },
+  "HO2.Thorian.O15b": {
+    "en": "217a3d7a",
+    "pl": "Ooo, ja też cię kocham, stary."
+  },
+  "HO2.Thorian.O15c": {
+    "en": "86377fc5",
+    "pl": "Tak... Po bliższych oględzinach potwierdzam, że rzeczywiście masz nos."
+  },
+  "HO2.Thorian.O19a": {
+    "en": "5cb2c16c",
+    "pl": "Powiedz tylko, co mam robić."
+  },
+  "HO2.Thorian.O19b": {
+    "en": "3e28ee5a",
+    "pl": "Jeśli przez ciebie trafię do aresztu..."
+  },
+  "HO2.Thorian.O21a": {
+    "en": "404cba15",
+    "pl": "Oczywiście."
+  },
+  "HO2.Thorian.O21b": {
+    "en": "3903ad3e",
+    "pl": "Zawsze, Thorianie."
+  },
+  "HO2.Thorian.O21c": {
+    "en": "32fa0780",
+    "pl": "Miejmy to już za sobą."
+  },
+  "HO2.Thorian.O24a": {
+    "en": "7b928435",
+    "pl": "Cieszę się, że mogę ci pomóc."
+  },
+  "HO2.Thorian.O24b": {
+    "en": "da96c6b6",
+    "pl": "Uff, po co ja się na to zgadzam..."
+  },
+  "HO2.Thorian.O27a": {
+    "en": "1bdb4a86",
+    "pl": "Z przyjemnością."
+  },
+  "HO2.Thorian.O27b": {
+    "en": "2e73af0b",
+    "pl": "Tak, chodźmy uczcić dobrze wykonaną robotę!"
+  },
+  "HO2.Thorian.O27c": {
+    "en": "8c144cd4",
+    "pl": "To chyba lepsze niż stanie tutaj."
+  },
+  "HO2.Thorian.O29": {
+    "en": "92124127",
+    "pl": "Chcę tylko twojego towarzystwa."
+  },
+  "HO2.Thorian.O30": {
+    "en": "ba8c5c0b",
+    "pl": "Chyba tak..."
+  },
+  "HO2.Thorian.O31a": {
+    "en": "fbe5fcb2",
+    "pl": "Thorianie..."
+  },
+  "HO2.Thorian.O31b": {
+    "en": "7bf12cdc",
+    "pl": "Herbata wystarczy, naprawdę."
+  },
+  "HO2.Thorian.O32": {
+    "en": "bf167c66",
+    "pl": "Co masz na myśli, Thorianie?"
+  },
+  "HO2.Thorian.O33a": {
+    "en": "513936a3",
+    "pl": "Thorianie...?"
+  },
+  "HO2.Thorian.O33b": {
+    "en": "a034ff10",
+    "pl": "A miała być w nagrodę chociaż wielka kolacja."
+  },
+  "HO2.Thorian.O35a": {
+    "en": "af161768",
+    "pl": "O rany!"
+  },
+  "HO2.Thorian.O41a": {
+    "en": "d5b4493f",
+    "pl": "Idź. Będę cię osłaniać."
+  },
+  "HO2.Thorian.O42": {
+    "en": "8b5c82f2",
+    "pl": "A jak zamierzasz to zrobić, kolego?"
+  },
+  "HO2.Thorian.O45a": {
+    "en": "9e1338b4",
+    "pl": "Przepraszam... Czy to, yyy, nie jest mój pokój hotelowy?"
+  },
+  "HO2.Thorian.O45b": {
+    "en": "76d2ed26",
+    "pl": "Yyy, czy ktoś ma ochotę na herbatkę?"
+  },
+  "HO2.Thorian.O48a": {
+    "en": "92e793ab",
+    "pl": "...Zgadza się. Szukam tylko kolejnych wskazówek."
+  },
+  "HO2.Thorian.O48b": {
+    "en": "678c6d0f",
+    "pl": "Nie, nie ma tu żadnych wskazówek! To ja już pójdę!"
+  },
+  "HO2.Thorian.O49a": {
+    "en": "5c85ca09",
+    "pl": "Nie mów tak o Magini Czasu."
+  },
+  "HO2.Thorian.O49b": {
+    "en": "fbbd2464",
+    "pl": "Hej, nie obrażaj Elyssii... Bo będziemy mieć mały problem."
+  },
+  "HO2.Vivi.D01": {
+    "en": "0c479f3c",
+    "pl": "Dobra, to co to za magiczny sposób na pieniądze, hę? Nie mów mi, że zwiedzimy ruiny starożytnego cmentarzyska Elfów i splądrujemy je w poszukiwaniu skarbów?"
+  },
+  "HO2.Vivi.D02": {
+    "en": "cd2d1e0b",
+    "pl": "Dobra... To może... oswoimy Smoka Strażnika i sprzedamy go jako zwierzątko jakiemuś zadzierającemu nosa bogatemu dzieciakowi?"
+  },
+  "HO2.Vivi.D03": {
+    "en": "28225a0c",
+    "pl": "No to co, u licha, będziemy robić, hę?"
+  },
+  "HO2.Vivi.D04": {
+    "en": "00d76108",
+    "pl": "Uprawiać rolę?"
+  },
+  "HO2.Vivi.D05": {
+    "en": "5be8a4e7",
+    "pl": "...[]...No, ty masz farmę i zawsze ładnie pachniesz. Jak ziemia i chwasty.[]...Dobra. To jak się to robi?"
+  },
+  "HO2.Vivi.D06": {
+    "en": "34d980e1",
+    "pl": "Czy na pewno tak ludzie zarabiają pieniądze? Bo brzmi nudno."
+  },
+  "HO2.Vivi.D07": {
+    "en": "2f9aa7d1",
+    "pl": "Ha, kopanie jest łatwe! Zawsze kopię lepiej niż psi Amari."
+  },
+  "HO2.Vivi.D08": {
+    "en": "c0453a05",
+    "pl": "Hej, co to za dziwna włócznia? To jakaś specjalna broń?"
+  },
+  "HO2.Vivi.D09": {
+    "en": "1c9abb0a",
+    "pl": "Ooo, czyli to jakby... dziwna włócznia do walenia w ziemię? Chyba łapię."
+  },
+  "HO2.Vivi.D10": {
+    "en": "154e9f4a",
+    "pl": "Włócznie <i>to są</i> narzędzia!! Czyli to JEST dziwna włócznia, którą będę walić w ziemię!"
+  },
+  "HO2.Vivi.D11": {
+    "en": "c7655523",
+    "pl": "Łał! Nie miałam pojęcia, że uprawianie roli jest takie brutalne! Nic dziwnego, że tak dobrze walczysz."
+  },
+  "HO2.Vivi.D12": {
+    "en": "52a02318",
+    "pl": "Dobra... ale oby było warto, bo inaczej następnym razem walnę nią <i>ciebie</i>, jasne?"
+  },
+  "HO2.Vivi.D13": {
+    "en": "1a12e3cf",
+    "pl": "Hej, udało mi się! Tą włócznią-nie-włócznią łatwo się kopie! Podoba mi się."
+  },
+  "HO2.Vivi.D14": {
+    "en": "3304622e",
+    "pl": "Pfff. Na kogo ci wyglądam? Na jakiegoś Elfa, co sadzi w ziemi?"
+  },
+  "HO2.Vivi.D15": {
+    "en": "610af9c7",
+    "pl": "Grrr... Dobra."
+  },
+  "HO2.Vivi.D16": {
+    "en": "f655692a",
+    "pl": "Patrz, jest. <i>Hura</i>. I co teraz?"
+  },
+  "HO2.Vivi.D17": {
+    "en": "9d07b633",
+    "pl": "Och, racja. Jak chcesz, żeby coś rosło, to musisz to podlewać. Wiedziałam.[]Jak byłam mała, zawsze zaraz po deszczu chodziliśmy na jagody.[]Hm, to chyba jakby robić malutki deszcz, co? Ma to sens."
+  },
+  "HO2.Vivi.D18": {
+    "en": "7102be98",
+    "pl": "C-co?! Nie wierzę!! Udało mi się! Hej, patrz, XX! Wyhodowałam jakąś pokręconą, malutką pszenicę! Musi być na coś chora."
+  },
+  "HO2.Vivi.D19": {
+    "en": "9d1016b5",
+    "pl": "...Urosnąć, no tak. Łapię. I co potem?"
+  },
+  "HO2.Vivi.D20": {
+    "en": "ef417917",
+    "pl": "Łał, i to takie proste? Po prostu coś HODUJESZ i sprzedajesz?"
+  },
+  "HO2.Vivi.D21": {
+    "en": "d3124318",
+    "pl": "Wiesz, dzikorodni nie robią takich rzeczy jak uprawa roli. Ale masz głowę na karku i siłę, więc ci zaufam."
+  },
+  "HO2.Vivi.D22": {
+    "en": "860b1a28",
+    "pl": "Chyba Sun Haven naprawdę nie jest takie złe."
+  },
+  "HO2.Vivi.D23": {
+    "en": "df1dfd2d",
+    "pl": "Było super, ale teraz SPADAJ! Mam robotę!"
+  },
+  "HO2.Vivi.D24": {
+    "en": "814f615c",
+    "pl": "No, to do zobaczenia kiedyś, XX."
+  },
+  "HO2.Vivi.O02": {
+    "en": "25802890",
+    "pl": "...Nie."
+  },
+  "HO2.Vivi.O03": {
+    "en": "2c646569",
+    "pl": "Nauczę cię uprawiać rolę."
+  },
+  "HO2.Vivi.O04": {
+    "en": "ab499987",
+    "pl": "Uprawiać rolę!"
+  },
+  "HO2.Vivi.O05A": {
+    "en": "ec8e1be6",
+    "pl": "Najpierw spulchniamy ziemię."
+  },
+  "HO2.Vivi.O05B": {
+    "en": "b42e91fd",
+    "pl": "Kopiemy w ziemi, żeby włożyć do niej nasiona."
+  },
+  "HO2.Vivi.O08": {
+    "en": "72cf7fef",
+    "pl": "To motyka, wali się nią w ziemię."
+  },
+  "HO2.Vivi.O09A": {
+    "en": "7b711c57",
+    "pl": "Nie, to narzędzie rolnicze."
+  },
+  "HO2.Vivi.O09B": {
+    "en": "a9d8fd03",
+    "pl": "Tak. To dziwna włócznia do walenia w ziemię."
+  },
+  "HO2.Vivi.O11": {
+    "en": "c709ae86",
+    "pl": "Uderz motyką w ziemię."
+  },
+  "HO2.Vivi.O12A": {
+    "en": "7ac86574",
+    "pl": "Świetna robota, Vivi!"
+  },
+  "HO2.Vivi.O12B": {
+    "en": "e4e5103f",
+    "pl": "Nieźle... jak na początek."
+  },
+  "HO2.Vivi.O13": {
+    "en": "7e0c2248",
+    "pl": "A teraz zasadź to nasiono pszenicy w ziemi."
+  },
+  "HO2.Vivi.O14A": {
+    "en": "0bb6bd51",
+    "pl": "No weź, po prostu spróbuj."
+  },
+  "HO2.Vivi.O14B": {
+    "en": "407e11bb",
+    "pl": "Chcesz zarabiać pieniądze czy nie?"
+  },
+  "HO2.Vivi.O16A": {
+    "en": "fc1b04a2",
+    "pl": "Weź tę konewkę i podlej!"
+  },
+  "HO2.Vivi.O16B": {
+    "en": "52dd540c",
+    "pl": "Chlup na to wodą."
+  },
+  "HO2.Vivi.O18": {
+    "en": "5c557151",
+    "pl": "Nie jest \"chora\", po prostu musi urosnąć."
+  },
+  "HO2.Vivi.O19": {
+    "en": "0541d3f1",
+    "pl": "A potem ją sprzedajesz."
+  },
+  "HO2.Vivi.O20A": {
+    "en": "c1b54bb2",
+    "pl": "Tak! To takie proste."
+  },
+  "HO2.Vivi.O20B": {
+    "en": "05cb8451",
+    "pl": "No, żeby aż PROSTE, to nie powiem..."
+  },
+  "HO2.Vivi.O21A": {
+    "en": "942427b6",
+    "pl": "Zaufaj mi, to świetny sposób na zarabianie."
+  },
+  "HO2.Vivi.O21B": {
+    "en": "6a8b50d8",
+    "pl": "Naprawdę myślisz, że mam głowę na karku i siłę?"
+  },
+  "HO2.Vivi.O22A": {
+    "en": "2df439fb",
+    "pl": "Może w Sun Haven jest to, czego szukasz, Vivi."
+  },
+  "HO2.Vivi.O22B": {
+    "en": "24c86ef2",
+    "pl": "Przynajmniej nie próbujesz już mnie zabić."
+  },
+  "HO2.Vivi.O23A": {
+    "en": "d60af0f3",
+    "pl": "Dasz radę, Vivi. Tylko uwierz w siebie."
+  },
+  "HO2.Vivi.O23B": {
+    "en": "4d758057",
+    "pl": "Na razie, wiewióreczko."
+  },
+  "HO2.Vivi.Spawn": {
+    "en": "fcb06a20",
+    "pl": "No i? Czekam, XX!"
+  },
+  "HO2.Wesley.D01": {
+    "en": "c7127ce2",
+    "pl": "Przecież wiem! Ale to świetne miejsce, żeby po prostu odpocząć. Choć chyba nigdy wcześniej tu nie odpoczywałem. Zwykle pracuję albo myślę o pracy. Dziwnie tak siedzieć z zamiarem, żeby po prostu odpoczywać."
+  },
+  "HO2.Wesley.D02": {
+    "en": "bd6c9372",
+    "pl": "Ch- Chyba tak! I to zupełnie <i>nowe</i> spojrzenie. Starszy Gorwin nigdy się chyba nie przepracowywał i zawsze mi mówił, że powinienem \"trochę odpuścić\". Hmf. Może trzeba było posłuchać jego rady lata temu."
+  },
+  "HO2.Wesley.D03": {
+    "en": "ea5a5a39",
+    "pl": "Tak, chyba tak... i starszy Gorwin też. On nigdy się chyba nie przepracowywał i zawsze mi mówił, że powinienem \"trochę odpuścić\". Hmf. Może trzeba było posłuchać jego rady lata temu."
+  },
+  "HO2.Wesley.D04": {
+    "en": "96e5f68a",
+    "pl": "Hm. Przyszłość <i>wygląda</i> dobrze, ale nadal nie mam pewności.[]Widzę już jasno, że droga, na którą niektórzy z nas próbują skierować Nel'Vari, nie podoba się większości mieszkańców i wcale jej nie chcą. Żeby zmusić do niej Nel'Vari, potrzeba by... no cóż, tyranii.[]A ja... yyy, <i>nie</i> chcę być kiedyś starszym tyranem."
+  },
+  "HO2.Wesley.D05": {
+    "en": "de78172b",
+    "pl": "Nadal nie mam całkowitej pewności. Powiedz mi, XX. Czy wiesz o <i>bitwie</i>?"
+  },
+  "HO2.Wesley.D06": {
+    "en": "a4475bb5",
+    "pl": "Nel'Vari zawsze musiało bronić się przed agresywnymi obcymi. ...Ale dawno temu do Nel'Vari przybyła wielka armia Ludzi. Chcieli many naszego Wielkiego Drzewa.[]Elfy walczyły tak, jak nigdy wcześniej nie musiały. Kopiowaliśmy od Ludzi ich metalowe zbroje i broń...[]To było oczywiście przed moimi narodzinami. Mój ojciec, starszy Gorwin, a także poprzedni starszy... wszyscy to przeżyli.[]Wychowałem się na opowieściach z tamtych czasów. Choć nikt w Nel'Vari nie chce, by coś takiego się powtórzyło, chyba nie rozumieją, że otwarcie Nel'Vari... może ściągnąć katastrofę."
+  },
+  "HO2.Wesley.D07": {
+    "en": "d3f24ee8",
+    "pl": "Może i nie. Ale czuję, że muszę przynajmniej spróbować. Nie dowiem się, czy otwarcie Nel'Vari to naprawdę najlepsze wyjście, jeśli nie spróbuję go powstrzymać. A jeśli nie zdołam, to będzie jasne, jaka była prawdziwa odpowiedź.[]Rozumiem, co próbujesz powiedzieć, ale ty też musisz zrozumieć mnie."
+  },
+  "HO2.Wesley.D08": {
+    "en": "a4d0951b",
+    "pl": "Bezpieczniejsi? Na skraj naszego lasu napływa ciemna mgła, która zagłusza drzewa i wysusza rośliny. To nazywasz \"bezpieczniej\"?[]Rozumiem, co próbujesz powiedzieć, ale ty też musisz zrozumieć mnie."
+  },
+  "HO2.Wesley.D10": {
+    "en": "aca59475",
+    "pl": "Tak. To wieczór, kiedy mieszkańcy Nel'Vari spotykają się, żeby śpiewać. Publicznie. To się nazywa <i>karaoke</i>."
+  },
+  "HO2.Wesley.D11": {
+    "en": "8cb0ab83",
+    "pl": "Co? Ja nie.[]To znaczy, nie mógłbym. Nigdy wcześniej tego nie robiłem."
+  },
+  "HO2.Wesley.D12": {
+    "en": "fdc65a63",
+    "pl": "<i>Wesley upija łyk miodowaru, jakby chciał uniknąć odpowiedzi.</i>[]...[]"
+  },
+  "HO2.Wesley.D13": {
+    "en": "47605f8d",
+    "pl": "<i>Wesley nadal pije...</i>"
+  },
+  "HO2.Wesley.D14": {
+    "en": "59941d66",
+    "pl": "...<i>I nadal...</i>[]<i>Wesley niechcący opróżnia cały kufel miodowaru... Wygląda na to, że miód naprawdę uderzył mu do głowy!</i>"
+  },
+  "HO2.Wesley.D15": {
+    "en": "6e7a3d29",
+    "pl": "Dobra! <i>*hik!*</i> Myślisz, że nie umiem zaśpiewać pioszenki... <i>*hik!*</i> No to się MYLISZ, hmf. Ja... zaśpiewam... jeszcze ci pokaszę..."
+  },
+  "HO2.Wesley.D16": {
+    "en": "eb2001e7",
+    "pl": "Wesley, rozgrzany miodowarem, albo cię nie słyszy, albo ignoruje. Zrywa się z krzesła i wchodzi na scenę, a w karczmie zapada pełna osłupienia cisza...</i>"
+  },
+  "HO2.Wesley.D17": {
+    "en": "1eedb3e3",
+    "pl": "No, to dość... niespodziewane."
+  },
+  "HO2.Wesley.D18": {
+    "en": "62127519",
+    "pl": "Czy to <i>prawdziwy</i> Wesley?[]Co on tam robi?[]Chyba nie będzie naprawdę śpiewał, co? On nigdy nie śpiewa!"
+  },
+  "HO2.Wesley.D19": {
+    "en": "295b3213",
+    "pl": "Ehm, panie i panowie Elfowie, gorące brawa dla... Wesleya."
+  },
+  "HO2.Wesley.D20": {
+    "en": "925f28ee",
+    "pl": "<i>Dopingujesz Wesleya! I dobrze, bo nikt inny tego nie robi. Pozostali goście karczmy patrzą ze zdumieniem i nie wiedzą, czy naprawdę widzą to, co widzą...</i>"
+  },
+  "HO2.Wesley.D21": {
+    "en": "4c0e004b",
+    "pl": "<i>W milczeniu dołączasz do pozostałych gości karczmy, którzy patrzą ze zdumieniem i nie wiedzą, czy naprawdę widzą to, co widzą...</i>"
+  },
+  "HO2.Wesley.D22": {
+    "en": "57354dfb",
+    "pl": "Dziękuję, Slape. <i>*hik!*</i>. Dziękuję.[]Wieszcie co, <i>*hik!*</i>, chcę zadykedować tę pioszenkę... mojej najdroszszej duszy... XX <i>*hik!*</i>. Bez ciebie <i>*hik!*</i> bym tu teraz... nie ształ. TY, XX, jesteś <i>*hik!*</i> naplawdę szuper."
+  },
+  "HO2.Wesley.D23": {
+    "en": "4e060a0c",
+    "pl": "Wielkie dzięki, XX! To przez ciebie!"
+  },
+  "HO2.Wesley.D24": {
+    "en": "51ff112d",
+    "pl": "<i>*hik!*</i> Ekhem. Zaśpiewam teraz dla was... tradysyjną nelwalyjską pieśń o miłości...[]Oszywiście <i>*hik!*</i> w dawnej mowie..."
+  },
+  "HO2.Wesley.D25": {
+    "en": "b86f3548",
+    "pl": "OOOOO!!! LI'LAAAAAAAAAAAAhhhh...[]...DOOOEEEeeeeeEEEE!!![]VOU'LISH...[]...LAAAAAAAaaaaa......."
+  },
+  "HO2.Wesley.D26": {
+    "en": "abef095b",
+    "pl": "Yyy, no więc to był Wesley, proszę państwa. Dobry występ."
+  },
+  "HO2.Wesley.D27": {
+    "en": "b3822773",
+    "pl": "Uch... mój żołądek. Ile ja wypiłem tego miodowaru?"
+  },
+  "HO2.Wesley.D28": {
+    "en": "ef51cfaa",
+    "pl": "Tak... to by wszystko wyjaśniało.[]...Zrobiłem z siebie kompletnego głupca, hmf."
+  },
+  "HO2.Wesley.D29": {
+    "en": "9def5d3e",
+    "pl": "Hmf. To z całą pewnością <i>nie był</i> świetny występ. Ale... cieszę się, że ci się podobało. I szczerze? To było bardzo... fajne. Nigdy wcześniej nie robiłem nic takiego, ale skoro mnie namawiasz...[]No cóż, nie umiałem powiedzieć ci \"nie\". Chyba zaczyna mi się udzielać twój duch przygody, hmf."
+  },
+  "HO2.Wesley.D30": {
+    "en": "93959715",
+    "pl": "Hmf. Dziękuję za potwierdzenie. Ale... cieszę się, że chyba ci się podobało. I szczerze? To było bardzo... fajne. Nigdy wcześniej nie robiłem nic takiego, ale skoro mnie namawiasz...[]No cóż, nie umiałem powiedzieć ci \"nie\". Chyba zaczyna mi się udzielać twój duch przygody, hmf."
+  },
+  "HO2.Wesley.D31": {
+    "en": "99859da6",
+    "pl": "Ale... och! Która to godzina! Zrobiło się już dość późno. Lepiej skończmy na dziś, nie sądzisz? Pewnie jutro masz pracowity dzień. Ja na pewno."
+  },
+  "HO2.Wesley.O00": {
+    "en": "bebf9c59",
+    "pl": "To jest karczma."
+  },
+  "HO2.Wesley.O01A": {
+    "en": "5710b96e",
+    "pl": "Czy to jakby... INNE SPOJRZENIE?"
+  },
+  "HO2.Wesley.O01B": {
+    "en": "2ac5296b",
+    "pl": "Nivarze spodobałaby się taka zmiana spojrzenia."
+  },
+  "HO2.Wesley.O03": {
+    "en": "6b9efd78",
+    "pl": "Co myślisz o przyszłości?"
+  },
+  "HO2.Wesley.O04": {
+    "en": "5cfe0741",
+    "pl": "Czyli zgadzasz się, że zmiana jest potrzebna?"
+  },
+  "HO2.Wesley.O05A": {
+    "en": "ef79d3aa",
+    "pl": "O bitwie o Nel'Vari? Wiem."
+  },
+  "HO2.Wesley.O05B": {
+    "en": "eff7ffd0",
+    "pl": "Chyba nie."
+  },
+  "HO2.Wesley.O06A": {
+    "en": "03608634",
+    "pl": "Nie da się ochronić ludzi przed nimi samymi."
+  },
+  "HO2.Wesley.O06B": {
+    "en": "2ba54114",
+    "pl": "Czasy się zmieniły. Są bezpieczniejsi niż kiedyś."
+  },
+  "HO2.Wesley.O09": {
+    "en": "a82bce43",
+    "pl": "Gwarno dziś w karczmie."
+  },
+  "HO2.Wesley.O10A": {
+    "en": "007da5dc",
+    "pl": "Śpiewasz czasem karaoke?"
+  },
+  "HO2.Wesley.O10B": {
+    "en": "9766c686",
+    "pl": "Na pewno byłbyś świetny w karaoke!"
+  },
+  "HO2.Wesley.O11": {
+    "en": "31da38d4",
+    "pl": "No weź, na pewno znasz mnóstwo piosenek z Nel'Vari."
+  },
+  "HO2.Wesley.O14A": {
+    "en": "9d2bd528",
+    "pl": "...Dobrze się czujesz, Wesley?"
+  },
+  "HO2.Wesley.O14B": {
+    "en": "84aa1d6c",
+    "pl": "ŚPIEWAJ, WESLEY. ŚPIEWAJ!"
+  },
+  "HO2.Wesley.O15": {
+    "en": "38d87459",
+    "pl": "Może najpierw poczekaj, aż miodowar przestanie działać?"
+  },
+  "HO2.Wesley.O19A": {
+    "en": "6b6e40a9",
+    "pl": "(Dopinguj Wesleya)"
+  },
+  "HO2.Wesley.O19B": {
+    "en": "48a42899",
+    "pl": "(Milcz i rozkoszuj się żenadą)"
+  },
+  "HO2.Wesley.O26A": {
+    "en": "b62e9596",
+    "pl": "(Bij brawo)"
+  },
+  "HO2.Wesley.O26B": {
+    "en": "ebe054d5",
+    "pl": "(Siedź w niezręcznej ciszy)"
+  },
+  "HO2.Wesley.O27": {
+    "en": "bcd30cbd",
+    "pl": "Cały kufel... i to bardzo szybko."
+  },
+  "HO2.Wesley.O28A": {
+    "en": "724dc602",
+    "pl": "Nie mów tak. To był świetny występ."
+  },
+  "HO2.Wesley.O28B": {
+    "en": "905627a3",
+    "pl": "No, zdecydowanie!"
+  },
+  "HO2.Wesley.O31A": {
+    "en": "59f544d4",
+    "pl": "Szkoda, że już muszę iść, ale masz rację. Dobranoc."
+  },
+  "HO2.Wesley.O31B": {
+    "en": "4e38a444",
+    "pl": "Tak, jest późno. Lecę. Dobranoc."
+  },
+  "HO2.Wesley.Spawn": {
+    "en": "0bee490a",
+    "pl": "XX, jesteś. Zakładam, że chcesz spędzić ze mną wieczór? Chcę ci coś pokazać."
+  },
+  "HO2.Zaria.D01": {
+    "en": "95e5c034",
+    "pl": "No i co, wygodnie ci?"
+  },
+  "HO2.Zaria.D02": {
+    "en": "2a20927d",
+    "pl": "Jeśli myślisz, że taki kiepski tekst mnie zawstydzi, to się mylisz... Może następnym razem poproś grzecznie. Wtedy możesz dostać to, czego chcesz.[]Ale nie zaprosiłam cię po to, żeby siedzieć razem na kanapie. Cokolwiek byśmy oboje chcieli, mam ci coś ważnego do powiedzenia."
+  },
+  "HO2.Zaria.D03": {
+    "en": "70227636",
+    "pl": "Jest wypchana piórami feniksów. Zdobyłam cały ładunek od paru miłych przemytników. Chętnie podzielili się łupem w zamian za to, że zachowają głowy. Te pióra nie mokną i są suche nawet pod wodą. To chyba taki mój mały kawałek powierzchni.[]Ale nie zaprosiłam cię po to, żeby przytulać się na kanapie. Cokolwiek byśmy oboje chcieli, mam ci coś ważnego do powiedzenia."
+  },
+  "HO2.Zaria.D04": {
+    "en": "bea30e5b",
+    "pl": "Należy ci się porządne wyjaśnienie."
+  },
+  "HO2.Zaria.D05": {
+    "en": "20c64773",
+    "pl": "Nie będę się wahać, XX. Należy ci się porządne wyjaśnienie."
+  },
+  "HO2.Zaria.D06": {
+    "en": "5d9ca526",
+    "pl": "...[]Dobra. To było dawno, <i>dawno</i> temu. Ja-..."
+  },
+  "HO2.Zaria.D07": {
+    "en": "a7451c9f",
+    "pl": "Przepraszam, potrzebowałam chwili. Na czym skończyłam?"
+  },
+  "HO2.Zaria.D08": {
+    "en": "d436fe15",
+    "pl": "Kiedy byłam jeszcze dzieckiem..."
+  },
+  "HO2.Zaria.D09": {
+    "en": "83e450e2",
+    "pl": "<i>No chodź!</i>"
+  },
+  "HO2.Zaria.D10": {
+    "en": "e598c53a",
+    "pl": "Łał... Patrz na to. Jesteśmy tak blisko powierzchni!"
+  },
+  "HO2.Zaria.D11": {
+    "en": "0e0fde15",
+    "pl": "Hę? Zaria? Co robisz?"
+  },
+  "HO2.Zaria.D12": {
+    "en": "e9f60363",
+    "pl": "Yyy. Nic. Ja tylko..."
+  },
+  "HO2.Zaria.D13": {
+    "en": "c568272e",
+    "pl": "No chodź, Zarie. Chyba nie będziesz nas spowalniać, co?"
+  },
+  "HO2.Zaria.D14": {
+    "en": "35884af6",
+    "pl": "No co ty! Mówię tylko... A jeśli tam na górze jest strasznie?"
+  },
+  "HO2.Zaria.D15": {
+    "en": "be2f400e",
+    "pl": "Nie bój się tak. Będę z tobą. Obiecuję."
+  },
+  "HO2.Zaria.D16": {
+    "en": "0ee36be2",
+    "pl": "Nie mówiłam, że się boję, ja tylko... Dobra, nieważne! Płyniemy!"
+  },
+  "HO2.Zaria.D17": {
+    "en": "57a041b0",
+    "pl": "No już, słyszeliście Zarie. Nie stójcie tak, zobaczmy, co jest na <color=#3969ff>powierzchni</color>!"
+  },
+  "HO2.Zaria.D18": {
+    "en": "f078bd3b",
+    "pl": "Tak, płyniemy! Czas na przygodę!"
+  },
+  "HO2.Zaria.D19": {
+    "en": "e1684d05",
+    "pl": "Jesteś odważna, prawda, Zarie?"
+  },
+  "HO2.Zaria.D20": {
+    "en": "67000c78",
+    "pl": "No pewnie. Ruszajmy na przygodę, Cordelio!"
+  },
+  "HO2.Zaria.D21": {
+    "en": "503ec7ee",
+    "pl": "Hej, jesteście! Patrzcie na ten cały PIASEK! I jaki suchy! Patrzcie, jakie tu wszystko zielone."
+  },
+  "HO2.Zaria.D22": {
+    "en": "aff6ed58",
+    "pl": "Czyli tak wyglądają rośliny na powierzchni? <i>Zupełnie</i> nie są jak wodorosty. Wodorosty są takie rozmiękłe i oślizgłe... A tu wszystko takie lśniące i jasne. Nawet trochę <i>za</i> jasne. Uch, czy to słońce musi tu AŻ TAK grzać?[]Poszukajmy jakiegoś ciemniejszego miejsca, Zarie.[]...Zarie?"
+  },
+  "HO2.Zaria.D23": {
+    "en": "013f5e0d",
+    "pl": "Cordelio... Dziwnie się czuję."
+  },
+  "HO2.Zaria.D24": {
+    "en": "8e380a1a",
+    "pl": "C-co się dzieje z Zarią?!"
+  },
+  "HO2.Zaria.D25": {
+    "en": "7d49eb72",
+    "pl": "<i>Zarie!</i>"
+  },
+  "HO2.Zaria.D26": {
+    "en": "f35fb4fd",
+    "pl": "Pomogli mi wrócić do wody. Moje ciało odzyskało postać i nic mi nie było. Ale... Nie chcieli przestać odkrywać niesamowitego, cudownego, <i>zostaw-swoją-przyjaciółkę</i> świata na powierzchni.[]...Więc odeszli. Nigdy więcej ich nie widziałam."
+  },
+  "HO2.Zaria.D27": {
+    "en": "049dcec3",
+    "pl": "Tak, XX. Dla twojej wiadomości: to było BARDZO żenujące. Więc pomogli mi wrócić do wody. Moje ciało odzyskało postać i nic mi nie było. Ale... Nie chcieli przestać odkrywać niesamowitego, cudownego, <i>zostaw-swoją-przyjaciółkę</i> świata na powierzchni.[]...Więc odeszli. Nigdy więcej ich nie widziałam."
+  },
+  "HO2.Zaria.D28": {
+    "en": "6a09b617",
+    "pl": "Heh, to nie twoja wina. Więc nie przepraszaj. Tak to już jest z przyjaźnią, związkami, przyjaciółmi, rodziną...[]Jak już coś zaczniesz, to w końcu się to <i>skończy</i>. Nie obwiniam ich. Mieli cały świat do odkrycia, to nie ich wina, że nie mogłam iść za nimi."
+  },
+  "HO2.Zaria.D29": {
+    "en": "ac2c7d4e",
+    "pl": "Tak, no cóż. Może to dlatego, że jesteś trochę inną osobą. A przynajmniej <i>udajesz</i> inną.[]Wszyscy byli moimi przyjaciółmi, ale... Moja <i>najlepsza</i> przyjaciółka, zanim odeszła, coś mi obiecała. Powiedziała, że nauczy się magii i znajdzie sposób, żeby mnie naprawić.."
+  },
+  "HO2.Zaria.D30": {
+    "en": "81d3cbb6",
+    "pl": "...Co mi z obwiniania ich? Czuję się przez to tylko gorzej, jakbym musiała nosić w sobie jakąś wendetę.[]Wszyscy byli moimi przyjaciółmi, ale... Moja <i>najlepsza</i> przyjaciółka, zanim odeszła, coś mi obiecała. Powiedziała, że nauczy się magii i znajdzie sposób, żeby mnie naprawić."
+  },
+  "HO2.Zaria.D31": {
+    "en": "9add9c20",
+    "pl": "Ale nigdy tego nie zrobiła.[]Ufałam jej bardziej niż komukolwiek, ale całe moje zaufanie i nadzieje nie zmieniły tego, że o mnie zapomniała. Wszyscy zapomnieli."
+  },
+  "HO2.Zaria.D32": {
+    "en": "c113020d",
+    "pl": "Nie, raczej nie. Nie zajęłoby jej to tyle czasu. Była genialna nawet jako dziecko. Gdyby miała znaleźć na mnie lekarstwo, znalazłaby je już dawno, dawno temu."
+  },
+  "HO2.Zaria.D33": {
+    "en": "5ccfd6e3",
+    "pl": "Nie ma mowy. Była zdolna i silna nawet jako dziecko. Pewnie odniosła wielki sukces, a ja pewnie zawsze tylko jej zawadzałam."
+  },
+  "HO2.Zaria.D34": {
+    "en": "22ff9fef",
+    "pl": "Wierz mi, tyle to i ja wiem.[]Trudno mi ufać ludziom, XX. Myślałam, że już nigdy tego nie zrobię, i przyznam, że polegać tylko na sobie to była wolność. Ale ty po prostu <i>nie chcesz trzymać się ode mnie z daleka</i>. I co ja mam zrobić?"
+  },
+  "HO2.Zaria.D35": {
+    "en": "165176bb",
+    "pl": "Nie, nie chcę! W tym problem, XX! W tym <i>cały problem</i>. Nie chcę znowu zostać sama. Wszystko, na co tak ciężko pracowałam, przepadło. Jestem tak zła, że mogłabym cię nienawidzić, ale... Nie nienawidzę cię, XX. Ani trochę."
+  },
+  "HO2.Zaria.D36": {
+    "en": "36ea5cd0",
+    "pl": "W tym problem, XX! W tym <i>cały problem</i>. Ja też nie chcę zostać bez ciebie. Wszystko, na co tak ciężko pracowałam, przepadło. Jestem tak zła, że mogłabym cię nienawidzić, ale... Nie nienawidzę cię, XX. Ani trochę."
+  },
+  "HO2.Zaria.D37": {
+    "en": "cf762337",
+    "pl": "Co warta jest obietnica, której nikt nie dotrzymuje?"
+  },
+  "HO2.Zaria.D38": {
+    "en": "9a005765",
+    "pl": "Naprawdę tak myślisz?[]...Oby tak było. Ktoś już mi kiedyś coś takiego obiecał, XX. Jeśli nie dotrzymasz słowa... to ja...."
+  },
+  "HO2.Zaria.D39": {
+    "en": "41c4edee",
+    "pl": "Tak! Oczywiście, że tak! Więc lepiej, żeby to była obietnica na <i>serio</i>. Ktoś już mi kiedyś coś takiego obiecał, XX. Jeśli nie dotrzymasz słowa... to ja..."
+  },
+  "HO2.Zaria.D40": {
+    "en": "2ece0178",
+    "pl": "Tak. Zgadza się. Zrobię.[]...Więc nie złam obietnicy, dobra?"
+  },
+  "HO2.Zaria.D41": {
+    "en": "e372ccf7",
+    "pl": "No, teraz czuję się naprawdę okropnie. Tak jak nie czułam się od dziecka. Możemy zmienić temat, proszę?"
+  },
+  "HO2.Zaria.D42": {
+    "en": "eb2c720f",
+    "pl": "Nie, XX. To nie przez <i>ciebie</i> czuję się okropnie. To te wszystkie wspomnienia. Wspomnienia, które fakt faktem muszę odgrzebywać przez CIEBIE. Więc może zmienimy temat, <i>proszę</i>?"
+  },
+  "HO2.Zaria.D43": {
+    "en": "8be82d24",
+    "pl": "To ja ciebie prosiłam, XX. Nie możesz wziąć się w garść i coś wymyślić?"
+  },
+  "HO2.Zaria.D44": {
+    "en": "f5d1d23c",
+    "pl": "Uch. Ćśś.[]To może tak: opowiedz mi, co najbardziej lubisz na powierzchni."
+  },
+  "HO2.Zaria.D45": {
+    "en": "3a4dfc25",
+    "pl": "Deszcz? Widziałam deszcz na powierzchni wody, ale... Miło musi być w nim spacerować. Jakby być nad wodą i pod wodą jednocześnie. Tak, to brzmi odprężająco."
+  },
+  "HO2.Zaria.D46": {
+    "en": "062f1ef9",
+    "pl": "Skakanie? Tu na dole możesz płynąć, dokąd chcesz, komu potrzebne \"skakanie\"? Ale... To uczucie, kiedy nie masz gruntu pod stopami i nic cię nie złapie oprócz lądowania, brzmi chyba wyjątkowo ekscytująco."
+  },
+  "HO2.Zaria.D47": {
+    "en": "47373990",
+    "pl": "Uprawa ziemi, tak... Brzmi skromnie. <i>Naprawdę</i> ciekawi mnie, jaka ziemia jest w dotyku."
+  },
+  "HO2.Zaria.D48": {
+    "en": "e1ae2349",
+    "pl": "W Głębinach jest tylko jedna \"kraina\" i nazywa się <i>Głębiny</i>. Na powierzchni musi być tyle niesamowitych miejsc..."
+  },
+  "HO2.Zaria.D49": {
+    "en": "b2e47711",
+    "pl": "XX. Zejdź na ziemię. To się nie stanie.[]W moim życiu była dokładnie <i>jedna</i> osoba, która obiecała znaleźć dla mnie lekarstwo, a nie widziałam jej od dziecka."
+  },
+  "HO2.Zaria.D50": {
+    "en": "42473e7c",
+    "pl": "Nie dawaj mi nadziei tam, gdzie jej nie ma. Jestem Żywiołakiem Wody, XX. Czy ty w ogóle wiesz cokolwiek o Żywiołakach? Albo choćby o magii wody?"
+  },
+  "HO2.Zaria.D51": {
+    "en": "56850601",
+    "pl": "Rozwiązanie nie pojawi się tylko dlatego, że tego sobie życzysz. Po prostu... Daj temu spokój."
+  },
+  "HO2.Zaria.D52": {
+    "en": "c1fb26d4",
+    "pl": "...Co?"
+  },
+  "HO2.Zaria.D53": {
+    "en": "cc9577c9",
+    "pl": "Jaki to ma sens? Aż się palę, żeby spotkać przyjaciółkę, która całkiem mnie porzuciła. Wątpię, żeby choć trochę posunęła się naprzód z lekarstwem. A przede wszystkim <i>gdzie ty w ogóle chcesz jej szukać</i>?"
+  },
+  "HO2.Zaria.D54": {
+    "en": "c08ca41c",
+    "pl": "R-Rany!! Nie musisz krzyczeć mi do ucha![]...Ale jaki to ma sens? Aż się palę, żeby spotkać przyjaciółkę, która całkiem mnie porzuciła. Wątpię, żeby choć trochę posunęła się naprzód z lekarstwem. A przede wszystkim <i>gdzie ty w ogóle chcesz jej szukać</i>?"
+  },
+  "HO2.Zaria.D55": {
+    "en": "029fda57",
+    "pl": "...[]XX...[]...Uuuch. <i>Dooobra</i>.[]Oto, co pamiętam. Miała na imię <color=#3969ff>Cordelia</color>. Ciągle mówiła, że zostanie <color=#3969ff>Maginią</color>. Jest Żywiołakiem Wody.[]Łał, to na pewno bardzo zawęża poszukiwania, co?"
+  },
+  "HO2.Zaria.D56": {
+    "en": "0e05d139",
+    "pl": "Tak, jasne. Już wstrzymuję oddech."
+  },
+  "HO2.Zaria.D57": {
+    "en": "c3200be1",
+    "pl": "Nie będę na to czekać z zapartym tchem. Świat jest wielki, raczej na nią nie wpadniesz."
+  },
+  "HO2.Zaria.D58": {
+    "en": "e21402c1",
+    "pl": "XX, możesz po prostu przestać gadać? Po prostu... Usiądź obok mnie."
+  },
+  "HO2.Zaria.D59": {
+    "en": "b1ca56f9",
+    "pl": "Dziękuję. ...Chcę po prostu chwilę z tobą pobyć. Choć raz zapomnieć o wszystkim innym. Proszę?"
+  },
+  "HO2.Zaria.D60": {
+    "en": "a5045cf2",
+    "pl": "Heh. No, skoro tak ładnie prosisz... Chcę po prostu chwilę z tobą pobyć. Choć raz zapomnieć o wszystkim innym. Proszę?"
+  },
+  "HO2.Zaria.D61": {
+    "en": "052f89be",
+    "pl": "<i>Pierwszy raz, odkąd się znacie, Zaria chyba zmiękła... Chcesz jeszcze zapytać o jej tajemniczą, dawno utraconą przyjaciółkę, ale... No cóż, może i ZMIĘKŁA, ale lepiej nie kusić losu...</i>[]<i>Zaria wzdycha i mówi, że chce przez chwilę pobyć sama. Szanujesz jej życzenie i zbierasz się do wyjścia, ale mówi jeszcze, że później znowu się zobaczycie...</i>"
+  },
+  "HO2.Zaria.D62": {
+    "en": "37d161a9",
+    "pl": "<i>Mimo tego, co mówiła Zaria, nie możesz przestać myśleć o tej \"przyjaciółce\", która jest gdzieś tam na świecie. Po cichu postanawiasz, że od teraz będziesz mieć oczy szeroko otwarte...</i>"
+  },
+  "HO2.Zaria.O01A": {
+    "en": "11233208",
+    "pl": "Byłoby mi jeszcze wygodniej, gdybyś usiadła trochę bliżej."
+  },
+  "HO2.Zaria.O01B": {
+    "en": "499d744b",
+    "pl": "Właściwie tak. Twoja kanapa jest... zaskakująco wygodna."
+  },
+  "HO2.Zaria.O03B": {
+    "en": "15cb5f20",
+    "pl": "Na pewno chcesz mi o tym powiedzieć?"
+  },
+  "HO2.Zaria.O05": {
+    "en": "e0318f2b",
+    "pl": "Słucham..."
+  },
+  "HO2.Zaria.O06B": {
+    "en": "834032df",
+    "pl": "Co tam?"
+  },
+  "HO2.Zaria.O25A": {
+    "en": "f701c575",
+    "pl": "Czekaj, to... Co zrobili twoi przyjaciele?"
+  },
+  "HO2.Zaria.O25B": {
+    "en": "92dcac6e",
+    "pl": "O rany, zmieniłaś się w kałużę tuż przed nimi? To musiało być żenujące!"
+  },
+  "HO2.Zaria.O27": {
+    "en": "00d33966",
+    "pl": "...Och. Przykro mi."
+  },
+  "HO2.Zaria.O28A": {
+    "en": "5ab45fcf",
+    "pl": "Ja ich obwiniam. Jak mogli cię porzucić?"
+  },
+  "HO2.Zaria.O28B": {
+    "en": "71ae686c",
+    "pl": "Na pewno naprawdę ich nie obwiniasz?"
+  },
+  "HO2.Zaria.O31A": {
+    "en": "052975fe",
+    "pl": "Może ona nadal gdzieś tam jest i pracuje nad lekarstwem?"
+  },
+  "HO2.Zaria.O31B": {
+    "en": "fd7b220f",
+    "pl": "Ech, na pewno nie zjadł jej smok albo coś?"
+  },
+  "HO2.Zaria.O33A": {
+    "en": "c112cd38",
+    "pl": "Ja nie porzucę cię tak jak tamci."
+  },
+  "HO2.Zaria.O33B": {
+    "en": "12c340b9",
+    "pl": "No, ja nie jestem jak te smarkacze."
+  },
+  "HO2.Zaria.O34A": {
+    "en": "8230d1b3",
+    "pl": "Mam zostawić cię w spokoju?"
+  },
+  "HO2.Zaria.O34B": {
+    "en": "c1ed2d0c",
+    "pl": "Nie chcę zostawiać cię samej, Zario."
+  },
+  "HO2.Zaria.O36": {
+    "en": "2ef032aa",
+    "pl": "A jeśli obiecam, że nigdy cię nie opuszczę?"
+  },
+  "HO2.Zaria.O37A": {
+    "en": "0c00706d",
+    "pl": "Więc dotrzymam obietnicy!"
+  },
+  "HO2.Zaria.O37B": {
+    "en": "c54170d8",
+    "pl": "Yyy, czy to podchwytliwe pytanie?"
+  },
+  "HO2.Zaria.O39": {
+    "en": "67a32931",
+    "pl": "Tak, tak, zrobisz mi coś złego."
+  },
+  "HO2.Zaria.O40A": {
+    "en": "1e020490",
+    "pl": "Nie musisz nawet prosić."
+  },
+  "HO2.Zaria.O40B": {
+    "en": "1e63b04a",
+    "pl": "Nie złamię!"
+  },
+  "HO2.Zaria.O41A": {
+    "en": "582c46fa",
+    "pl": "Czy to przeze mnie?"
+  },
+  "HO2.Zaria.O41B": {
+    "en": "f01434bd",
+    "pl": "Yyy, o czym chcesz pogadać?"
+  },
+  "HO2.Zaria.O43": {
+    "en": "883baeb1",
+    "pl": "Rany, no, yyy..."
+  },
+  "HO2.Zaria.O44A": {
+    "en": "11f4932b",
+    "pl": "Ciche, deszczowe noce."
+  },
+  "HO2.Zaria.O44B": {
+    "en": "ea8fed30",
+    "pl": "Skakanie w powietrzu z miejsca na miejsce."
+  },
+  "HO2.Zaria.O44C": {
+    "en": "5b18d0cc",
+    "pl": "Kopanie w ziemi i sadzenie roślin."
+  },
+  "HO2.Zaria.O44D": {
+    "en": "01e069b4",
+    "pl": "Wyprawy przez wszystkie krainy."
+  },
+  "HO2.Zaria.O48": {
+    "en": "ee8dfba0",
+    "pl": "Może kiedyś przekonasz się na własnej skórze."
+  },
+  "HO2.Zaria.O49": {
+    "en": "400fefc0",
+    "pl": "A jeśli znajdę sposób, żebyś mogła zostać na lądzie... i nie zmienić się w kałużę?"
+  },
+  "HO2.Zaria.O50A": {
+    "en": "cb76fc64",
+    "pl": "Yyy..."
+  },
+  "HO2.Zaria.O50B": {
+    "en": "4a0de3c4",
+    "pl": "No, ja też jestem z Żywiołaków, ale... Nie..."
+  },
+  "HO2.Zaria.O51": {
+    "en": "0c31ea4f",
+    "pl": "A jeśli znajdę twoją przyjaciółkę?"
+  },
+  "HO2.Zaria.O52A": {
+    "en": "7bf63f1c",
+    "pl": "...A jeśli znajdę twoją dawną przyjaciółkę?"
+  },
+  "HO2.Zaria.O52B": {
+    "en": "1ad0bc5a",
+    "pl": "Mówię: A JEŚLI ZNAJDĘ TWOJĄ PRZYJACIÓŁKĘ?!"
+  },
+  "HO2.Zaria.O54": {
+    "en": "14d46bd2",
+    "pl": "No to... Opisz mi ją."
+  },
+  "HO2.Zaria.O55A": {
+    "en": "6538ba03",
+    "pl": "MOŻLIWE, że wiem, o kogo chodzi..."
+  },
+  "HO2.Zaria.O55B": {
+    "en": "655a83d8",
+    "pl": "Chyba jeszcze nikogo takiego nie znam..."
+  },
+  "HO2.Zaria.O58A": {
+    "en": "c18f5809",
+    "pl": "Dobrze, po prostu posiedźmy."
+  },
+  "HO2.Zaria.O58B": {
+    "en": "9ab7dac6",
+    "pl": "...Czy możesz usiąść trochę bliżej?"
+  },
+  "HO2.Zaria.Spawn": {
+    "en": "48228bed",
+    "pl": "*<i>Ech</i>*. Najwyższy czas, XX. No, na zewnątrz nic ci nie powiem. Wejdź do środka."
+  }
+}

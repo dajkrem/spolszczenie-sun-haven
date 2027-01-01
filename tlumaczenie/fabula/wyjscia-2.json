@@ -1,0 +1,2714 @@
+{
+  "HO1.Elyssia.D01": {
+    "en": "53d5bd15",
+    "pl": "XX! Punktualnie co do minuty! Idziemy?"
+  },
+  "HO1.Elyssia.D02": {
+    "en": "8b1e1831",
+    "pl": "No, jesteśmy."
+  },
+  "HO1.Elyssia.D03": {
+    "en": "8f86086d",
+    "pl": "Hehe... W mieście jest parę takich nieczynnych wind. Dzięki magii portali wiele z nich nie jest już potrzebnych, więc stoją puste i nieużywane.[]Wiem, że to przyziemne miejsce na randkę, ale..."
+  },
+  "HO1.Elyssia.D04": {
+    "en": "bba9501c",
+    "pl": "Wszyscy wiedzą, jak tobą manipulowałam, żeby odkryć prawdę o sprawie Thoriana. Jak ktokolwiek może mnie z tobą widzieć po tym, co zrobiłam..."
+  },
+  "HO1.Elyssia.D05": {
+    "en": "bfdbae11",
+    "pl": "Nie, nie! To zupełnie nie tak, XX. Wręcz przeciwnie, nie chodzi o ciebie, tylko o <i>mnie</i>. Wszyscy wiedzą, jak tobą manipulowałam, żeby odkryć prawdę o sprawie Thoriana. Jak ktokolwiek może mnie z tobą widzieć po tym, co zrobiłam..."
+  },
+  "HO1.Elyssia.D06": {
+    "en": "8ffd0831",
+    "pl": "...Masz rację, XX. Chyba muszę jeszcze trochę dorosnąć.[]Ale nie zabrałam cię tu tylko po to, żeby ukryć naszą randkę przed ludźmi! To miejsce naprawdę wiele dla mnie znaczy."
+  },
+  "HO1.Elyssia.D07": {
+    "en": "88c23e59",
+    "pl": "Kiedy byłam mała i dorastałam tu, w kwaterach, często czułam, że... nigdzie nie pasuję. Widzisz, Magowie w kwaterach zwykle trzymają się w grupach według talentów.[]Magowie ognia z magami ognia, magowie wody z magami wody... A gdzie w tym wszystkim ja? Miałam wyjątkowe talenty i często trafiałam na zajęcia \"specjalne\", sama, bez innych uczniów. Nie miałam z kim porównać talentów ani wymienić się zwyczajami."
+  },
+  "HO1.Elyssia.D08": {
+    "en": "e68a5578",
+    "pl": "Często tak. Było to dość trudne, gdy dorastałam i się uczyłam, ale jeszcze gorsze, gdy weszłam w dorosłość. Zrozumiałam, że prawdziwa siła znajomości polega na tym, że później zmieniają się w kontakty zawodowe.[]Ukończyłam naukę z wysokimi ocenami i od razu zajęłam się tym, do czego nadawałam się najlepiej: pomagałam miastu, szybko i pewnie rozwiązując sprawy kryminalne i inne zagadki. Ogromnie się cieszyłam, że mogę tak pomóc, i nigdy nie kwestionowałam swojego losu."
+  },
+  "HO1.Elyssia.D09": {
+    "en": "4d57a699",
+    "pl": "Myślę, że los daje poczucie bezpieczeństwa. Świadomość, że jest jakiś plan, wyraźna ścieżka, którą można iść..."
+  },
+  "HO1.Elyssia.D10": {
+    "en": "737d3b90",
+    "pl": "Nie zrozum mnie źle, XX. Nadal wierzę w los. Widziałam przeszłość i przyszłość, a moje wizje nigdy się nie myliły. Losu nie da się zmienić, ale zastanawiam się teraz, czy musi być taki..."
+  },
+  "HO1.Elyssia.D11": {
+    "en": "5479e344",
+    "pl": "...Och! Spójrz, XX! Mewa! Właśnie dlatego to miejsce jest dla mnie tak wyjątkowe. Świetnie się stąd patrzy na przelatujące ptaki."
+  },
+  "HO1.Elyssia.D12": {
+    "en": "77154c99",
+    "pl": "To takie moje małe zainteresowanie. Może nie do końca hobby, ale... coś przyjemnego.[]Patrzenie w niebo na ptaki, które swobodnie lecą przez bezkresny błękit, odpręża mnie. Oczyszcza mi umysł... A czasem i sumienie."
+  },
+  "HO1.Elyssia.D13": {
+    "en": "d745bef4",
+    "pl": "Kocham to, co robię, XX... Ale nie zawsze kocham to, co <i>muszę</i> robić. Na przykład okłamywanie ciebie.[]Chciałabym ci powiedzieć, że kłamałam tylko dlatego, że kazali mi przełożeni, ale gdyby nawet nie kazali... Czy powiedziałabym ci prawdę?[]Wiedziałam, że moim losem jest rozwiązać zagadkę skradzionych artefaktów. Czy postąpiłabym uczciwiej, gdyby nikt nie kazał mi kłamać? Na tym polega kłopot z losem i dlatego myśl o nim bywa taka ponura."
+  },
+  "HO1.Elyssia.D14": {
+    "en": "7ab7ecb6",
+    "pl": "Och, spójrz na te ptaki!"
+  },
+  "HO1.Elyssia.D15": {
+    "en": "8dc8f3eb",
+    "pl": "Zawsze zastanawiałam się, jak to jest latać. To musi być taka... wolność."
+  },
+  "HO1.Elyssia.D16": {
+    "en": "46401678",
+    "pl": "Spójrz, sowa! Magowie zawsze cenili sowy za mądrość. Ale mnie zawsze bliższe były kruki. Sowy są mądre, ale kruki są <i>przebiegłe</i>. Zawsze miałam się za przebiegłą, hehe.[]Choć teraz zastanawiam się, czy nie był to tylko sposób, żeby usprawiedliwić to, co robiłam. Ja nie \"kłamałam\"... Ja tylko... byłam \"przebiegła\"... Heh..."
+  },
+  "HO1.Elyssia.D17": {
+    "en": "e150488d",
+    "pl": "No, mądrości to ci na pewno nie brakuje. Mój zespół i ja byliśmy zupełnie bezradni wobec sztuczek Thoriana, a tobie udało się je rozgryźć bez trudu."
+  },
+  "HO1.Elyssia.D18": {
+    "en": "4683abd5",
+    "pl": "Och, naprawdę? Może nie liczy się to, ile ma się towarzystwa, ale jakie."
+  },
+  "HO1.Elyssia.D19": {
+    "en": "1e24f4e9",
+    "pl": "<i>(wstrzymuje oddech)</i> XX, tam! Ten ptak! To ten sam, którego już widziałam! Ten, o którym mówiłam, że przypomina mi ciebie, pamiętasz?"
+  },
+  "HO1.Elyssia.D20": {
+    "en": "2a364f82",
+    "pl": "Rozumiesz teraz? Czemu mówiłam, że przypomina mi ciebie?"
+  },
+  "HO1.Elyssia.D21": {
+    "en": "de15d78b",
+    "pl": "Och, XX, nie chodzi o to, że <i>wyglądasz</i> jak ten ptak. Po prostu mi ciebie przypomina."
+  },
+  "HO1.Elyssia.D22": {
+    "en": "f34f315f",
+    "pl": "Leci z taką siłą i pewnością, jakby sam był panem swojego losu. Może polecieć, dokąd tylko chce..."
+  },
+  "HO1.Elyssia.D23": {
+    "en": "714227fd",
+    "pl": "Wiem, że koniec końców to tylko głupiutkie myśli o ptaku. Tak naprawdę nic nie znaczą, a jednak..."
+  },
+  "HO1.Elyssia.D24": {
+    "en": "61ae2909",
+    "pl": "Na pewno myślisz, że mam ptasi móżdżek, XX."
+  },
+  "HO1.Elyssia.D25": {
+    "en": "ce45b0cd",
+    "pl": "Nie... nie jestem pewna. To wszystko jest takie zagmatwane. Życie jest proste, gdy myślę o faktach i nie kwestionuję losu."
+  },
+  "HO1.Elyssia.D26": {
+    "en": "143688e8",
+    "pl": "Och, XX, ale mnie rozśmieszasz. Czemu więcej ludzi nie jest tak zabawnych jak ty?"
+  },
+  "HO1.Elyssia.D27": {
+    "en": "ac501db0",
+    "pl": "Och, XX-"
+  },
+  "HO1.Elyssia.D28": {
+    "en": "9155a691",
+    "pl": "Nic, hehe... Wydawało mi się przez chwilę, że coś widzę, ale... Może to była tylko wizja tego, co nadejdzie."
+  },
+  "HO1.Elyssia.D29": {
+    "en": "f71f1c76",
+    "pl": "Zapomnijmy o wizjach i losie. Po prostu pobądźmy chwilę razem."
+  },
+  "HO1.Elyssia.D30": {
+    "en": "c422d042",
+    "pl": "Dziękuję, XX. Z całego serca."
+  },
+  "HO1.Elyssia.O01": {
+    "en": "144ae8d8",
+    "pl": "Czekaj, jeszcze chwila."
+  },
+  "HO1.Elyssia.O02": {
+    "en": "4d87c54c",
+    "pl": "Czy to nieczynna winda?"
+  },
+  "HO1.Elyssia.O03a": {
+    "en": "5d3f3ee9",
+    "pl": "Ale co, Elyssio?"
+  },
+  "HO1.Elyssia.O03b": {
+    "en": "4e72b5b5",
+    "pl": "Wstydzisz się pokazywać z kimś z farmy w Sun Haven?"
+  },
+  "HO1.Elyssia.O05a": {
+    "en": "573f79fe",
+    "pl": "Kogo obchodzi, co myślą inni?"
+  },
+  "HO1.Elyssia.O05b": {
+    "en": "616c1a6b",
+    "pl": "Mam to już za sobą. Ty też daj temu spokój."
+  },
+  "HO1.Elyssia.O06": {
+    "en": "598576c2",
+    "pl": "A co takiego dla ciebie znaczy?"
+  },
+  "HO1.Elyssia.O07": {
+    "en": "1fe2a813",
+    "pl": "Czyli byłaś sama?"
+  },
+  "HO1.Elyssia.O09a": {
+    "en": "2b31d062",
+    "pl": "Wygląda na to, że \"los\" nie zostawił ci innego wyboru."
+  },
+  "HO1.Elyssia.O09b": {
+    "en": "9a12bf4b",
+    "pl": "Czy na pewno chciałaś takiego losu?"
+  },
+  "HO1.Elyssia.O10a": {
+    "en": "4f2a8783",
+    "pl": "...Taki samotny?"
+  },
+  "HO1.Elyssia.O10b": {
+    "en": "eece828e",
+    "pl": "...Taki przesądzony?"
+  },
+  "HO1.Elyssia.O11": {
+    "en": "4743fcaa",
+    "pl": "Czyli obserwujesz ptaki?"
+  },
+  "HO1.Elyssia.O12": {
+    "en": "42fc835c",
+    "pl": "Sumienie?"
+  },
+  "HO1.Elyssia.O13": {
+    "en": "f7b95006",
+    "pl": "Mogę to zrozumieć..."
+  },
+  "HO1.Elyssia.O14a": {
+    "en": "a588b21d",
+    "pl": "Jakie urocze piórka."
+  },
+  "HO1.Elyssia.O14b": {
+    "en": "fe909126",
+    "pl": "Ciekawe, dokąd tak lecą."
+  },
+  "HO1.Elyssia.O16a": {
+    "en": "59c7a813",
+    "pl": "Hm, ja trzymam z sowami."
+  },
+  "HO1.Elyssia.O16b": {
+    "en": "298f6ab2",
+    "pl": "No, ja trzymam z krukami."
+  },
+  "HO1.Elyssia.O19a": {
+    "en": "f1d233a1",
+    "pl": "Co za niesamowity ptak."
+  },
+  "HO1.Elyssia.O19b": {
+    "en": "1f818c8e",
+    "pl": "Hej, wcale nie wyglądam jak ptak!!"
+  },
+  "HO1.Elyssia.O22": {
+    "en": "facd1bfd",
+    "pl": "To rzeczywiście brzmi jak ja."
+  },
+  "HO1.Elyssia.O24a": {
+    "en": "ae37fe06",
+    "pl": "Myślę, że chcesz mieć większy wpływ na swój los."
+  },
+  "HO1.Elyssia.O24b": {
+    "en": "13e8cfad",
+    "pl": "Ptasi móżdżek to chyba niewiele miejsca na myśli."
+  },
+  "HO1.Elyssia.O27": {
+    "en": "a4949e2c",
+    "pl": "Co?"
+  },
+  "HO1.Elyssia.O28": {
+    "en": "581ec77d",
+    "pl": "Co to było?"
+  },
+  "HO1.Elyssia.O29a": {
+    "en": "cfaa0902",
+    "pl": "...Tak, dobrze."
+  },
+  "HO1.Elyssia.O29b": {
+    "en": "ccdfaaa3",
+    "pl": "Ale ja chcę wiedzieć! To nie fair! Grr!! No dobra, niech będzie!"
+  },
+  "HO1.Kai.D01": {
+    "en": "56f6a256",
+    "pl": "Bardzo ci za to dziękuję! Zapowiada się nadzwyczaj pouczająco."
+  },
+  "HO1.Kai.D02": {
+    "en": "c23924b6",
+    "pl": "Dokąd udamy się najpierw?"
+  },
+  "HO1.Kai.D03": {
+    "en": "edc5e507",
+    "pl": "Rozumiem. Czyli ludzie przychodzą tu prosić się nawzajem o pomoc i ją otrzymują? Cóż za fantastyczny pomysł!"
+  },
+  "HO1.Kai.D04": {
+    "en": "7b6b9f2a",
+    "pl": "Hej, XX. Łał, kim jest ten nowy znajomy?"
+  },
+  "HO1.Kai.D05": {
+    "en": "026a0966",
+    "pl": "No to cześć, Kai. Witaj w Sun Haven."
+  },
+  "HO1.Kai.D06": {
+    "en": "f3642d34",
+    "pl": "Witam serdecznie! Zapewne mam zaszczyt ze skromną kupczynią z Sun Haven."
+  },
+  "HO1.Kai.D07": {
+    "en": "4996da36",
+    "pl": "Yyy, tak. Coś w tym stylu. Jestem też w sklepie rolniczym, w sklepie wędkarskim, w... no, XX wszystko ci opowie."
+  },
+  "HO1.Kai.D08": {
+    "en": "bd422afd",
+    "pl": "Ach, rozumiem. Wielka biblioteka! Bez wątpienia jej sale pełne są przeróżnych starożytnych i tajemnych ksiąg, które spisują fantastyczne dzieje!"
+  },
+  "HO1.Kai.D09": {
+    "en": "916d4abd",
+    "pl": "Tak... I mamy tu też zasadę ciszy. Proszę mówić ciszej."
+  },
+  "HO1.Kai.D10": {
+    "en": "4ae7cde0",
+    "pl": "Och, hehe, słusznie. Przepraszam, strażniczko ksiąg."
+  },
+  "HO1.Kai.D12": {
+    "en": "d50faf97",
+    "pl": "Książki są cudowne, ale co jeszcze ma do zaoferowania Sun Haven? Widziałem niedawno karczmę..."
+  },
+  "HO1.Kai.D13": {
+    "en": "1962c8e7",
+    "pl": "Ileż tu ciepła! Zapach gotowanych potraw, gwar znużonych światem poszukiwaczy przygód, którzy przyszli się napić..."
+  },
+  "HO1.Kai.D14": {
+    "en": "c7008bd7",
+    "pl": "Jako zahartowany odkrywca wyrzucony na brzeg na pewno <i>muszę</i> lubić takie miejsca."
+  },
+  "HO1.Kai.D15": {
+    "en": "2947d3fa",
+    "pl": "<i>Na razie</i> nie wydaje mi się zbyt znajome, ale jestem pewien, że wkrótce wszystko sobie przypomnę!"
+  },
+  "HO1.Kai.D16": {
+    "en": "a6e5463c",
+    "pl": "A kto to, ten twój nowy znajomy, XX? Przystojny chłopak, nie ma co."
+  },
+  "HO1.Kai.D17": {
+    "en": "7a21449a",
+    "pl": "Ech, jaki tam \"przystojny\", żono? Ja mam równie dobrą formę jak on. Tyle że moja jest okrągła!"
+  },
+  "HO1.Kai.D18": {
+    "en": "3b4212d1",
+    "pl": "Widzę, że słowa karczmarzy są równie ciepłe jak ich karczma![]Trochę chce mi się pić. Czy mogę prosić o wasz najciemniejszy trunek?"
+  },
+  "HO1.Kai.D19": {
+    "en": "3cdac231",
+    "pl": "Przyjaciele naszej farmy to i nasi przyjaciele! Jak szukasz czegoś dobrego i mocnego, to mamy coś w sam raz!"
+  },
+  "HO1.Kai.D20": {
+    "en": "d3f0fe55",
+    "pl": "<i>Mari podaje Kaiowi kufel pełen pienistego, groźnie wyglądającego trunku. Masz wrażenie, że słychać, jak cichutko syczy...</i>"
+  },
+  "HO1.Kai.D21": {
+    "en": "34c3ba5a",
+    "pl": "Bzdura! W poprzednim życiu żeglarza albo najemnika na pewno ciągle piłem takie rzeczy! Patrz!"
+  },
+  "HO1.Kai.D22": {
+    "en": "dd70825f",
+    "pl": "<i>Kai bierze duży łyk karczemnego grogu i natychmiast go wykasłuje.</i>"
+  },
+  "HO1.Kai.D23": {
+    "en": "4ceab012",
+    "pl": "Łeee! Uff...!"
+  },
+  "HO1.Kai.D24": {
+    "en": "663f66dd",
+    "pl": "Heh, no dobrze, czyli... może trochę odwykłem od trunków. Na pewno wróci mi to razem z pamięcią."
+  },
+  "HO1.Kai.D25": {
+    "en": "36b7b7a4",
+    "pl": "Trzymajcie się!"
+  },
+  "HO1.Kai.D26": {
+    "en": "bd3a2e31",
+    "pl": "Witajcie! Słyszałam, że w Sun Haven mamy nowego gościa. Widzę, że ktoś z farmy już się tobą zajmuje."
+  },
+  "HO1.Kai.D27": {
+    "en": "c1585ab2",
+    "pl": "Po szatach i strojności wnoszę, że jesteś Arcymaginią Sun Haven?"
+  },
+  "HO1.Kai.D28": {
+    "en": "b846a275",
+    "pl": "To doprawdy nic takiego! Rozmawiałem z wieloma Arcymagami..."
+  },
+  "HO1.Kai.D29": {
+    "en": "1b80a5c9",
+    "pl": "Zachowujesz się zupełnie jak urodzony dygnitarz! Czy dobrze słyszałam, że masz na imię Kai?"
+  },
+  "HO1.Kai.D30": {
+    "en": "65fcece8",
+    "pl": "Och, proszę wybaczyć mi nieuprzejmość. Nagle trochę zakręciło mi się w głowie. Może muszę chwilę odpocząć."
+  },
+  "HO1.Kai.D31": {
+    "en": "fd1eab92",
+    "pl": "Ojej, proszę, uważaj na siebie! XX, czy możesz odprowadzić Kaia do domu?"
+  },
+  "HO1.Kai.D33": {
+    "en": "a75e5710",
+    "pl": "T-to nic. Po prostu nagle uderzyło mi coś do głowy, to wszystko."
+  },
+  "HO1.Kai.D34": {
+    "en": "36a6e501",
+    "pl": "Nie jestem pewien...[]Wybacz, kręci mi się w głowie. Może zakończymy już nasze zwiedzanie?"
+  },
+  "HO1.Kai.D35": {
+    "en": "7fd0d7e1",
+    "pl": "Tak, przyda mi się odpoczynek.[]Ale muszę ci podziękować za tę wycieczkę. Świetnie ci poszło! Oglądając z tobą Sun Haven, czułem się dziwnie swobodnie. Na pewno to zasługa twoich zdolności przewodnika."
+  },
+  "HO1.Kai.D36": {
+    "en": "b4072db2",
+    "pl": "Ha, to brzmi jak coś, co koniecznie trzeba zobaczyć! ...Ale może innym razem?[]Muszę ci podziękować za tę wycieczkę. Świetnie ci poszło! Oglądając z tobą Sun Haven, czułem się dziwnie swobodnie. Na pewno to zasługa twoich zdolności przewodnika."
+  },
+  "HO1.Kai.O01B": {
+    "en": "0b41dec6",
+    "pl": "Przeprowadzka w nowe miejsce jest trudna... zwłaszcza gdy morze wyrzuca cię na plażę."
+  },
+  "HO1.Kai.O02": {
+    "en": "1c7a2eb8",
+    "pl": "Chodź za mną!"
+  },
+  "HO1.Kai.O04A": {
+    "en": "3857eceb",
+    "pl": "To Kai, niedawno się tu przeprowadził."
+  },
+  "HO1.Kai.O04B": {
+    "en": "7ee6ec18",
+    "pl": "To Kai. Morze wyrzuciło go na plażę!"
+  },
+  "HO1.Kai.O07A": {
+    "en": "832af43f",
+    "pl": "Tędy, Kai!"
+  },
+  "HO1.Kai.O07B": {
+    "en": "73b229ce",
+    "pl": "Chodź, jest jeszcze sporo fajnych rzeczy do zobaczenia."
+  },
+  "HO1.Kai.O08A": {
+    "en": "3b2b6f49",
+    "pl": "Tak, coś w tym stylu!"
+  },
+  "HO1.Kai.O08B": {
+    "en": "6e07d585",
+    "pl": "Yyy, jasne, można tak powiedzieć."
+  },
+  "HO1.Kai.O12A": {
+    "en": "496bcc3c",
+    "pl": "Znam właścicieli! Chodź."
+  },
+  "HO1.Kai.O12B": {
+    "en": "8cbb2aca",
+    "pl": "Nie przepadasz za książkami? Dobra, chodź za mną."
+  },
+  "HO1.Kai.O14A": {
+    "en": "ad1827bf",
+    "pl": "Dla mnie to ma sens!"
+  },
+  "HO1.Kai.O14B": {
+    "en": "6703d897",
+    "pl": "Czy wydaje ci się znajoma?"
+  },
+  "HO1.Kai.O20A": {
+    "en": "06351014",
+    "pl": "Nie wiem, czy to dobry pomysł, żeby to pić, Kai."
+  },
+  "HO1.Kai.O20B": {
+    "en": "52f471f9",
+    "pl": "Ten trunek wygląda, jakby miał cię zwalić z nóg."
+  },
+  "HO1.Kai.O24A": {
+    "en": "765a6cd5",
+    "pl": "Teraz pokażę ci ratusz."
+  },
+  "HO1.Kai.O24B": {
+    "en": "5286c806",
+    "pl": "Chodź, słaba głowo. Teraz idziemy do ratusza."
+  },
+  "HO1.Kai.O27A": {
+    "en": "4639ef93",
+    "pl": "Łał, skąd wiesz, Kai?"
+  },
+  "HO1.Kai.O27B": {
+    "en": "d9da99c8",
+    "pl": "Łał, Kai! Dobrze trafiłeś!"
+  },
+  "HO1.Kai.O29A": {
+    "en": "040740a2",
+    "pl": "Kai?"
+  },
+  "HO1.Kai.O29B": {
+    "en": "bedb6bd5",
+    "pl": "Halo? Kai? Jest tam kto? Haaalo?"
+  },
+  "HO1.Kai.O31A": {
+    "en": "d4597e7b",
+    "pl": "Spokojnie, zajmę się nim."
+  },
+  "HO1.Kai.O31B": {
+    "en": "70665d12",
+    "pl": "Kai mieszka w jaskini nad oceanem."
+  },
+  "HO1.Kai.O32": {
+    "en": "2849e23f",
+    "pl": "Coś ci się przypomina?"
+  },
+  "HO1.Kai.O32A": {
+    "en": "d8e4725d",
+    "pl": "Dobrze się czujesz, Kai?"
+  },
+  "HO1.Kai.O32B": {
+    "en": "2b09ff5d",
+    "pl": "Coś tobą wstrząsnęło."
+  },
+  "HO1.Kai.O34A": {
+    "en": "46d4a475",
+    "pl": "Lepiej odpocznij."
+  },
+  "HO1.Kai.O34B": {
+    "en": "03fe6772",
+    "pl": "Ale przed nami jeszcze wielki gadający smok!!"
+  },
+  "HO1.Kai.O35A": {
+    "en": "5c2e1b4d",
+    "pl": "Mam nadzieję, że szybko poczujesz się lepiej, Kai."
+  },
+  "HO1.Kai.O35B": {
+    "en": "81936808",
+    "pl": "Nie przemęczaj się, kolego."
+  },
+  "HO1.Kai.Spawn": {
+    "en": "770d0ce4",
+    "pl": "Witaj, XX. To co, oprowadzisz mnie po okolicy?"
+  },
+  "HO1.Karish.D01": {
+    "en": "87a0c24f",
+    "pl": "<i>Karish prowadzi cię przez czarne wody Głębin, kierując się tylko tym, co nazywa \"instynktem, pamięcią i dobrym zgadywaniem\". W pewnej chwili chowacie się przed wzrokiem ogromnego podwodnego stworzenia, które przepływa obok...</i>[]<i>Wkrótce docieracie do małej polany wśród skał i raf.</i>"
+  },
+  "HO1.Karish.D02": {
+    "en": "f8307cf4",
+    "pl": "No, XX, oto i ono! Co o tym myślisz?"
+  },
+  "HO1.Karish.D03": {
+    "en": "3f4708d2",
+    "pl": "Widzisz? Właśnie dlatego to miejsce jest takie wyjątkowe! Bo tak niesamowicie wygląda!"
+  },
+  "HO1.Karish.D04": {
+    "en": "557c49a0",
+    "pl": "Tak! Niesamowite, co?! Zdecydowanie było warto!"
+  },
+  "HO1.Karish.D05": {
+    "en": "3d759bb8",
+    "pl": "Ale to nie wszystko. XX, to dla mnie ważne miejsce. Nikomu go jeszcze nie pokazywałem. Kiedyś ciągle tu przychodziłem, zanim mój brat wyjechał! Ale teraz chyba nie zaglądam tu zbyt często. Właściwie nie pamiętam, kiedy ostatnio tu byłem...[]Ale dawniej to było nasze wyjątkowe miejsce, moje i brata. Przychodziliśmy tu razem trenować i gadać o różnych sprawach."
+  },
+  "HO1.Karish.D06": {
+    "en": "a6647846",
+    "pl": "No bo czemu by nie trenować gdzieś bliżej domu..."
+  },
+  "HO1.Karish.D07": {
+    "en": "7d090154",
+    "pl": "Tak. Było na uboczu, więc nikt nam nie przeszkadzał! Po wyjeździe brata stało się <i>moim</i> miejscem."
+  },
+  "HO1.Karish.D08": {
+    "en": "03e72ba0",
+    "pl": "Było na uboczu, więc nikt nam nie przeszkadzał! Po wyjeździe brata stało się <i>moim</i> miejscem."
+  },
+  "HO1.Karish.D09": {
+    "en": "1d79e183",
+    "pl": "Na początku przychodziłem tu codziennie i próbowałem stać się silniejszy![]..."
+  },
+  "HO1.Karish.D10": {
+    "en": "0c035997",
+    "pl": "Cokolwiek się działo, nie mogłem marnować ani chwili na użalanie się nad sobą..."
+  },
+  "HO1.Karish.D11": {
+    "en": "ffa41f94",
+    "pl": "Bo wiedziałem, że nadejdzie dzień, kiedy ludzie będą na mnie <i>liczyć</i>. Musiałem być gotowy! MUSIAŁEM być gotowy!"
+  },
+  "HO1.Karish.D12": {
+    "en": "e2bc359f",
+    "pl": "Wiedziałem, że nie ma czasu zwalniać. Mój brat zniknął, a był najsilniejszym, najbardziej niesamowitym bohaterem, jakiego znałem! Miałem kogoś wielkiego do zastąpienia i <i>nadal</i> próbuję to zrobić. To długa droga, wiesz?[]Ale po jakimś czasie chyba poczułem, że przychodzenie tu samemu nie ma za bardzo sensu. Może przypominało mi, jaki jestem samotny! Ha! Haha...[]Ale teraz ty tu ze mną jesteś, XX! I przypomniałem sobie, po co tu przychodziłem. Żeby trenować na prawdziwego bohatera!"
+  },
+  "HO1.Karish.D13": {
+    "en": "d3445b91",
+    "pl": "W Głębinach ludzie raczej nie troszczą się o siebie nawzajem. Każda ryba za siebie, a słabi zostają w tyle. Ale to wcale NIE MUSI tak być! Tego nauczył mnie brat... Kiedy stało się najgorsze, stanął na wysokości zadania."
+  },
+  "HO1.Karish.D14": {
+    "en": "e0ca0c21",
+    "pl": "No, dobrze."
+  },
+  "HO1.Karish.D15": {
+    "en": "cdba14df",
+    "pl": "Powiem ci, XX! <i>Zasługujesz</i> na to, żeby wiedzieć![]Wszystko zaczęło się, kiedy zachorowała moja mama. Zrobiła się bardzo słaba i wcale jej się nie poprawiało. Było nam z bratem naprawdę ciężko, ale...[]...Nasz tata? Jemu wcale nie było ciężko. Kiedy stało się jasne, że mama nie wyzdrowieje, odszedł. Do dziś pamiętam, jak mówił, że nic tu już na nas nie czeka. Że będzie lepiej, jeśli ją <i>zostawimy</i>.[]Szczerze, XX... Myślałem, że ma rację. No bo to był mój <i>tata</i>. Jak mógł się mylić, no nie? Ale mój brat... Mój brat powiedział mu, że to wszystko nieprawda i że nie zostawi mamy.[]Więc tata odszedł, a brat został. I ja zostałem z nim."
+  },
+  "HO1.Karish.D16": {
+    "en": "9800fcb1",
+    "pl": "Byliśmy przy niej do samego końca! Opiekowaliśmy się nią i ją chroniliśmy! Brat pokazał mi, że <i>można</i> dbać o siebie nawzajem. Wcale nie musi być tak, że każda ryba za siebie![]Mamy już nie ma. A brat się wyprowadził. Więc zostałem tylko ja.[]Chcę udowodnić, że umiem chronić ludzi i pomagać i że mogę być tak wspaniały jak mój brat."
+  },
+  "HO1.Karish.D17": {
+    "en": "e7490ca4",
+    "pl": "Wiesz, o co mi chodzi, prawda, XX? To nie brzmi dla ciebie głupio, co?"
+  },
+  "HO1.Karish.D18": {
+    "en": "c4783dde",
+    "pl": "To dobrze! Wielu tutejszych uważa, że bycie bohaterem jest śmieszne! Wiedziałem, że akurat ty pomyślisz inaczej! Między innymi dlatego jesteś kimś tak wyjątkowym, XX!"
+  },
+  "HO1.Karish.D19": {
+    "en": "42e2b48d",
+    "pl": "Ale właśnie to jest w tym piękne, XX! Ta walka o to, czego chcesz, nawet jeśli innym wydaje się to głupie! Nie szkodzi, bo wiem, że w głębi duszy naprawdę rozumiesz, XX. Czuję to!"
+  },
+  "HO1.Karish.D20": {
+    "en": "1631dd43",
+    "pl": "No, w końcu chodzi o pomaganie ludziom. Chcę chronić wszystkich, XX! Wiesz, jakie to trudne? Muszę być <i>super</i> silny. Żeby pomóc każdemu."
+  },
+  "HO1.Karish.D21": {
+    "en": "240a6d41",
+    "pl": "Tak, może to prawda. Ale i tak muszę próbować! Obiecałem to sobie, XX. No i mamie. Ona we mnie wierzyła, tak jak <i>wiem</i>, że ty też we mnie wierzysz!"
+  },
+  "HO1.Karish.D22": {
+    "en": "fafbf786",
+    "pl": "TAK! Wiedziałem! Wierz we mnie dalej, XX. Jeszcze ci POKAŻĘ!"
+  },
+  "HO1.Karish.D23": {
+    "en": "33a0785a",
+    "pl": "Widzę, że muszę cię bardziej przekonać. Myślałem, że już dość ci udowodniłem...[]...Ale najwyraźniej muszę iść dalej! Dalej i dalej, aż we mnie UWIERZYSZ!"
+  },
+  "HO1.Karish.D24": {
+    "en": "4019b50f",
+    "pl": "Zgadza się. Brat powiedział kiedyś, że jeśli wszyscy pilnują siebie nawzajem, to nikt nie musi pilnować sam siebie. Ja będę pilnował wszystkich, XX!"
+  },
+  "HO1.Karish.D25": {
+    "en": "6665b47e",
+    "pl": "Tak, a co do tego, nie martw się o mnie, XX! Siebie też przypilnuję!"
+  },
+  "HO1.Karish.D26": {
+    "en": "785248d9",
+    "pl": "Nigdy o tym nie pomyślałem, XX... Ale tak, dobrze. Ty możesz pilnować mnie, a ja będę pilnował wszystkich! TAK! To się uda!"
+  },
+  "HO1.Karish.D27": {
+    "en": "52854215",
+    "pl": "Czyli ciebie, XX? O to ci chodzi, prawda?! Na pewno! Tak, dobrze. Ty możesz pilnować mnie, a ja będę pilnował wszystkich! TAK! To się uda!"
+  },
+  "HO1.Karish.D28": {
+    "en": "680c3cd2",
+    "pl": "Och, hej. Nie chcę kończyć, ale lepiej wracajmy już do miasteczka! Mniej więcej o tej porze smocze wieloryby wypływają na łowy.[]Ale było super! Dziękuję, że przeżywasz to razem ze mną, XX!"
+  },
+  "HO1.Karish.D29": {
+    "en": "e46d2fd2",
+    "pl": "Chodź, XX! Za mną!"
+  },
+  "HO1.Karish.O02A": {
+    "en": "c6dbcda8",
+    "pl": "Jest piękne, Karish."
+  },
+  "HO1.Karish.O02B": {
+    "en": "6f8c9f08",
+    "pl": "Ryzykowaliśmy życie dla TEGO?"
+  },
+  "HO1.Karish.O05A": {
+    "en": "cce0583e",
+    "pl": "Trenowałeś w tym miejscu?"
+  },
+  "HO1.Karish.O12": {
+    "en": "85416c1c",
+    "pl": "Czemu tak bardzo chcesz być bohaterem?"
+  },
+  "HO1.Karish.O13A": {
+    "en": "3f0b0221",
+    "pl": "Opowiesz mi, co się stało?"
+  },
+  "HO1.Karish.O13B": {
+    "en": "e643eaa4",
+    "pl": "Brzmi, jakby kryła się za tym jakaś historia."
+  },
+  "HO1.Karish.O17A": {
+    "en": "e20a926f",
+    "pl": "To wcale nie jest głupie, Karish."
+  },
+  "HO1.Karish.O17B": {
+    "en": "9e4a3319",
+    "pl": "Jak na mój gust to wszystko jest trochę zbyt dramatyczne."
+  },
+  "HO1.Karish.O20A": {
+    "en": "5d26b8e1",
+    "pl": "Ale nie da się ciągle pomagać wszystkim."
+  },
+  "HO1.Karish.O20B": {
+    "en": "0541ad11",
+    "pl": "Próbujesz osiągnąć niemożliwe."
+  },
+  "HO1.Karish.O21A": {
+    "en": "a93e6f6e",
+    "pl": "Wierzę w ciebie, Karish."
+  },
+  "HO1.Karish.O21B": {
+    "en": "6fed536b",
+    "pl": "Nie wiem..."
+  },
+  "HO1.Karish.O24A": {
+    "en": "dff6d195",
+    "pl": "A co z tobą?"
+  },
+  "HO1.Karish.O24B": {
+    "en": "fbfdac11",
+    "pl": "Ale kto pilnuje strażnika?"
+  },
+  "HO1.Karish.O25A": {
+    "en": "4623b16a",
+    "pl": "A jeśli to ja będę pilnować ciebie?"
+  },
+  "HO1.Karish.O25B": {
+    "en": "8395088b",
+    "pl": "Karish, ty głuptasie. Ciebie też ktoś musi pilnować."
+  },
+  "HO1.Karish.O28A": {
+    "en": "90262621",
+    "pl": "O rety. Chodźmy!"
+  },
+  "HO1.Karish.O28B": {
+    "en": "8f32fe3b",
+    "pl": "...Smocze wieloryby...?"
+  },
+  "HO1.Karish.O1819": {
+    "en": "7b63b796",
+    "pl": "Czyli to dlatego tak bardzo chciałeś udowodnić, że jesteś bohaterem."
+  },
+  "HO1.Karish.O2223": {
+    "en": "5f1f2427",
+    "pl": "Czyli naprawdę poświęcasz się temu całemu \"bohaterstwu\", co?"
+  },
+  "HO1.KarishSpawn": {
+    "en": "d0887ea8",
+    "pl": "O, jesteś, XX! To co, idziemy?"
+  },
+  "HO1.Lucius.D01": {
+    "en": "24b315c1",
+    "pl": "Jeszcze raz dzięki... Że tu jesteś... XX... O kurczę!... Prawie... Już go miałem..."
+  },
+  "HO1.Lucius.D02": {
+    "en": "2b4b358d",
+    "pl": "Yyy, racja. Odłożę to."
+  },
+  "HO1.Lucius.D03": {
+    "en": "e1ea6491",
+    "pl": "Zaprosiłem cię tu, żeby porozmawiać, prawda? Przepraszam, XX. Zasłaniałem się pracą, żeby owijać w bawełnę."
+  },
+  "HO1.Lucius.D04": {
+    "en": "74d798e5",
+    "pl": "Uff."
+  },
+  "HO1.Lucius.D05": {
+    "en": "bd587022",
+    "pl": "O rany.."
+  },
+  "HO1.Lucius.D06": {
+    "en": "6c705087",
+    "pl": "No to zaczynamy..."
+  },
+  "HO1.Lucius.D07": {
+    "en": "c8bb2829",
+    "pl": "Yyy. A <i>ty</i>? Mogę zaczynać, XX?"
+  },
+  "HO1.Lucius.D08": {
+    "en": "ccd11926",
+    "pl": "Racja. No cóż, nie ma sensu dłużej tego odkładać..."
+  },
+  "HO1.Lucius.D09": {
+    "en": "07ef3542",
+    "pl": "<i>Lucius bierze głęboki oddech, jakby chciał dodać sobie odwagi.</i>[]<i>Nie masz pewności, czy to zadziałało...</i>"
+  },
+  "HO1.Lucius.D10": {
+    "en": "87907952",
+    "pl": "No więc... Wiesz, że jestem sługą Księżyca, prawda? I... pamiętasz, co ci mówiłem, prawda? O tym, jak postanowiłem zostać sługą, prawda?"
+  },
+  "HO1.Lucius.D11": {
+    "en": "31d1bedd",
+    "pl": "No więc muszę ci wyznać, że... jakby skłamałem. Bardzo.[]Tobie.[]O sobie.[]Widzisz, nie jestem sługą dopiero od 11 lat... Jestem nim od dziecka."
+  },
+  "HO1.Lucius.D12": {
+    "en": "fa34843f",
+    "pl": "Zresztą lepiej, że nie pamiętasz, bo to, yyy... nie była prawda. Jakby skłamałem. Bardzo.[]Tobie.[]O sobie.[]Widzisz, nie jestem sługą dopiero od 11 lat... Jestem nim od dziecka."
+  },
+  "HO1.Lucius.D13": {
+    "en": "2983a659",
+    "pl": "Zgadza się. Widzisz, sługą Księżyca nie <i>postanawia</i> się zostać. Trzeba się nim urodzić. Tak jak ja. I Opal. I pozostali."
+  },
+  "HO1.Lucius.D14": {
+    "en": "9c398591",
+    "pl": "<i>Wygląda na to, że Luciusowi trudno o tym mówić. Co powiesz, żeby poczuł się lepiej?</i>"
+  },
+  "HO1.Lucius.D15": {
+    "en": "969e8a74",
+    "pl": "Chodź tutaj, mały świetlny duszku... Prawie cię mam..."
+  },
+  "HO1.Lucius.D16": {
+    "en": "1d8c8314",
+    "pl": "Och... Racja. Przepraszam... Kiedy czymś bardzo się denerwuję, myśli trochę mi uciekają. Znowu to odłożę."
+  },
+  "HO1.Lucius.D17": {
+    "en": "4711aae0",
+    "pl": "Ale tak. Muszę ci wyznać prawdę o sługach. Widzisz, mieszkańcy Nel'Vari robią sobie tatuaże, żeby wyrazić wiarę, indywidualność, a nawet zawód. Ale... te znaki na moim ciele to nie tatuaże.[]Urodziłem się z nimi."
+  },
+  "HO1.Lucius.D18": {
+    "en": "3afae67b",
+    "pl": "Tak. To się nazywa <i>Naznaczenie Księżycem</i> i tak o nas mówią. Naznaczeni Księżycem."
+  },
+  "HO1.Lucius.D19": {
+    "en": "6f9c5d33",
+    "pl": "Chyba tak? To się nazywa <i>Naznaczenie Księżycem</i> i tak o nas mówią. Naznaczeni Księżycem."
+  },
+  "HO1.Lucius.D20": {
+    "en": "7d92bbf4",
+    "pl": "Heh, no cóż, widzisz... Naznaczeni Księżycem niezbyt pasują do Nel'Vari. Nikt nas nie nienawidzi ani nawet nie ma nam nic za złe. Po prostu... jesteśmy inni. A Elfy nie przepadają za nocą. W ich kulturze noc uchodzi za groźną i straszną."
+  },
+  "HO1.Lucius.D21": {
+    "en": "a0c06006",
+    "pl": "O rany! Nikt nas do tego nie <i>zmusza</i>. Mieszkamy w świątyni z własnej woli. Tak jest wygodniej ze względu na naszą pracę. A to, yyy, kolejna sprawa..."
+  },
+  "HO1.Lucius.D22": {
+    "en": "878c56c9",
+    "pl": "Wszystko inne, co ci mówiłem, to prawda. Słudzy pracują nocą, dbają o naturę, gdy inni odpoczywają. <i>Nie</i> powiedziałem ci tylko, że zbieramy też i gromadzimy manę Księżyca.[]Właściwie, yyy... No cóż, my jakby <i>musimy</i> to robić."
+  },
+  "HO1.Lucius.D23": {
+    "en": "da094e22",
+    "pl": "Heh, XX, chyba masz Nel'Vari za dużo gorsze miejsce, niż jest naprawdę. Nie, nikt nas do tego nie <i>zmusza</i>. Może oprócz nas samych. Widzisz, ja i inni słudzy... No cóż, jesteśmy jakby <i>zależni</i> od many Księżyca."
+  },
+  "HO1.Lucius.D24": {
+    "en": "f47c7175",
+    "pl": "To... Właśnie tak. To sekret, który zna niewiele osób. Nivara oczywiście wie. I starszy. Naznaczeni Księżycem potrzebują many z Księżyca. Ale to wcale nie jest złe. Pracuję nocą, dbam o równowagę w naturze i w naturalny sposób wchłaniam tyle many, ile mi trzeba.[]Wszyscy na tym zyskują!"
+  },
+  "HO1.Lucius.D25": {
+    "en": "20bfef8c",
+    "pl": "Tak. Przepraszam, XX. Naprawdę. Chodzi o to, że kiedy zaczęliśmy rozmawiać, a ty to przecież ta niesamowita postać z zewnątrz, o której mówiła sama Nivara... Którą osobiście przywitał starszy...[]Co miałem powiedzieć? \"Cześć, mam na imię Lucius. Jestem uzależniony od mocy Księżyca.\"... Po prostu nie bardzo wiedziałem, jak ci to powiedzieć. Ale skoro dalej rozmawialiśmy, wiedziałem, że w końcu o to zapytasz. Więc wymyśliłem głupią historyjkę, żeby cię chronić... i może też siebie."
+  },
+  "HO1.Lucius.D26": {
+    "en": "e26e9c8b",
+    "pl": "...Dzięki. Jak teraz o tym myślę, to okłamywanie ciebie było dość głupie. Prawda i tak musiałaby w końcu wyjść na jaw albo ktoś inny by ci ją powiedział. Po prostu bałem się, że źle o mnie pomyślisz, a przez kłamstwo ryzykowałem, że pomyślisz o mnie jeszcze gorzej. Rany, i tak źle, i tak niedobrze."
+  },
+  "HO1.Lucius.D27": {
+    "en": "520e361a",
+    "pl": "...Tak. Jak teraz o tym myślę, to okłamywanie ciebie było dość głupie. Prawda i tak musiałaby w końcu wyjść na jaw albo ktoś inny by ci ją powiedział. Po prostu bałem się, że źle o mnie pomyślisz, a przez kłamstwo ryzykowałem, że pomyślisz o mnie jeszcze gorzej. Rany, i tak źle, i tak niedobrze."
+  },
+  "HO1.Lucius.D28": {
+    "en": "1540bb2e",
+    "pl": "N-nie, wcale nie! To ja po prostu świetnie kłamię... chyba? Jak teraz o tym myślę, to okłamywanie ciebie było dość głupie. Prawda i tak musiałaby w końcu wyjść na jaw albo ktoś inny by ci ją powiedział. Po prostu bałem się, że źle o mnie pomyślisz, a przez kłamstwo ryzykowałem, że pomyślisz o mnie jeszcze gorzej. Rany, i tak źle, i tak niedobrze."
+  },
+  "HO1.Lucius.D29": {
+    "en": "6686b9ba",
+    "pl": "Chyba tak... Gdy rodzi się dziecko Naznaczone Księżycem, trzeba podawać mu manę, dopóki uczy się wchłaniać ją z natury. Te dawki są jednak jeszcze ważniejsze, gdy dziecko dorasta do swoich znaków.[]To był całkiem niewinny wieczór. Byłem tylko małym chłopcem i o zmierzchu łapałem świetlne duszki, tak jak dziś, i nie usłyszałem, jak rodzice wołają mnie do domu na dawkę many. Pamiętam, że próbowałem pokazać im słoik ze świetlnymi duszkami, ale gdy starszy Plato zobaczył moje ramię... wiedział, że jest już za późno."
+  },
+  "HO1.Lucius.D30": {
+    "en": "70e06afb",
+    "pl": "Nie martw się, XX, już nie boli. Po kilku dodatkowych dawkach odzyskałem pełną władzę w ręce, ale noszę bliznę po swoim błędzie. Uważają mnie za szczęściarza, bo to jedyny skutek mojego spotkania z ciemną stroną Księżyca.[]Dziś inni Naznaczeni Księżycem patrzą na moje ramię i traktują je jako przykład... tego, co może się stać, gdy ktoś nie bierze swoich obowiązków na poważnie."
+  },
+  "HO1.Lucius.D31": {
+    "en": "33287c1a",
+    "pl": "Chyba masz rację, XX. Ale nie ma się czym martwić, już nie boli. Po kilku dodatkowych dawkach odzyskałem pełną władzę w ręce, ale noszę bliznę po swoim błędzie. Uważają mnie za szczęściarza, bo to jedyny skutek mojego spotkania z ciemną stroną Księżyca.[]Dziś inni Naznaczeni Księżycem patrzą na moje ramię i traktują je jako przykład... tego, co może się stać, gdy ktoś nie bierze swoich obowiązków na poważnie."
+  },
+  "HO1.Lucius.D32": {
+    "en": "5cc03bcb",
+    "pl": "Dziękuję, że mnie słuchasz... No to już wiesz, XX. Czy to zmienia to, co do mnie czujesz? Proszę, mów śmiało, zniosę szczerość, której tobie odmówiłem. Nawet na nią zasługuję."
+  },
+  "HO1.Lucius.D33": {
+    "en": "cfabd19d",
+    "pl": "No <i>to</i> co za ulga. Na pewno słowa \"Naznaczony Księżycem\" słyszysz dziś po raz pierwszy, a teraz się okazuje, że, yyy... <i>chodzisz</i> z kimś takim na randki. Równie dobrze mogłem nigdy nie dostać od ciebie ani chwili nocy. Albo, no cóż, w twoim przypadku ani chwili <i>dnia</i>."
+  },
+  "HO1.Lucius.D34": {
+    "en": "937a8b54",
+    "pl": "Zgadza się. Mam Księżyc i mam ciebie. Czego więcej trzeba takiemu facetowi jak ja? Hm, może korzennego miodowaru... Ale i tak mam szczęście z tym, co mam."
+  },
+  "HO1.Lucius.D35": {
+    "en": "336a260a",
+    "pl": "Wiem, że tak. Szkoda, że nie powiedziałem ci wcześniej... Na pewno słowa \"Naznaczony Księżycem\" słyszysz dziś po raz pierwszy, a teraz się okazuje, że, yyy... <i>chodzisz</i> z kimś takim na randki. Równie dobrze mogłem nigdy nie dostać od ciebie ani chwili nocy. Albo, no cóż, w twoim przypadku ani chwili <i>dnia</i>."
+  },
+  "HO1.Lucius.D36": {
+    "en": "e4bcf10a",
+    "pl": "\"Kocham\" to może <i>trochę</i> za mocne słowo. Na pewno Księżyc mnie przyciąga, ale... Tylko bez zazdrości. Nie chcę się z nim żenić ani nic... tak dziwnego. Chcę tylko, yyy, dużo się na niego gapić. Ale tak <i>bardzo</i> dużo. To wszystko."
+  },
+  "HO1.Lucius.D37": {
+    "en": "d2078f67",
+    "pl": "Hehe. Dzięki, XX. Dzięki za wszystko."
+  },
+  "HO1.Lucius.O01A": {
+    "en": "115e5cb5",
+    "pl": "No to o czym chcesz ze mną porozmawiać?"
+  },
+  "HO1.Lucius.O01B": {
+    "en": "82700c88",
+    "pl": "Czy nie zaprosiłeś mnie tu, żeby o czymś porozmawiać?"
+  },
+  "HO1.Lucius.O03A": {
+    "en": "d580c72d",
+    "pl": "Rzeczywiście wyglądasz na strasznie zdenerwowanego."
+  },
+  "HO1.Lucius.O03B": {
+    "en": "bcf3dbaa",
+    "pl": "NAPRAWDĘ nie chcesz o tym rozmawiać, co?"
+  },
+  "HO1.Lucius.O07A": {
+    "en": "614c9f82",
+    "pl": "Kiedy tylko chcesz."
+  },
+  "HO1.Lucius.O07B": {
+    "en": "4dfde507",
+    "pl": "Wykrztuś. To. Wreszcie!"
+  },
+  "HO1.Lucius.O10A": {
+    "en": "2c8f372d",
+    "pl": "Pamiętam."
+  },
+  "HO1.Lucius.O10B": {
+    "en": "bb0c967a",
+    "pl": "Yyy, nie pamiętam..."
+  },
+  "HO1.Lucius.O11": {
+    "en": "77fbba09",
+    "pl": "Naprawdę? Od dziecka?"
+  },
+  "HO1.Lucius.O14A": {
+    "en": "75b0de74",
+    "pl": "Po prostu oddychaj, Luciusie. Nie musisz mi mówić niczego, czym nie chcesz się dzielić."
+  },
+  "HO1.Lucius.O14B": {
+    "en": "71ba39e7",
+    "pl": "Nie przeszkadza mi, że to nie była prawda. Na pewno miałeś ważny powód."
+  },
+  "HO1.Lucius.O14C": {
+    "en": "46fb656d",
+    "pl": "O rany, czyżby pora na super soczyste sekrety??"
+  },
+  "HO1.Lucius.O15": {
+    "en": "1df7d422",
+    "pl": "Luciusie!"
+  },
+  "HO1.Lucius.O17A": {
+    "en": "a648e552",
+    "pl": "Urodziłeś się z nimi?"
+  },
+  "HO1.Lucius.O17B": {
+    "en": "74f84520",
+    "pl": "Czyli jako niemowlę byłeś jakby... wytatuowany?"
+  },
+  "HO1.Lucius.O18": {
+    "en": "5063f26a",
+    "pl": "Po co kłamać w takiej sprawie?"
+  },
+  "HO1.Lucius.O20": {
+    "en": "32e33929",
+    "pl": "Ale... czemu każą wam mieszkać w starej świątyni z dala od wszystkich?"
+  },
+  "HO1.Lucius.O21": {
+    "en": "e7f6e162",
+    "pl": "O co chodzi?"
+  },
+  "HO1.Lucius.O22A": {
+    "en": "61746af8",
+    "pl": "Czy ktoś was do tego zmusza?"
+  },
+  "HO1.Lucius.O22B": {
+    "en": "17da2a9e",
+    "pl": "Niech zgadnę, Wesley każe wam to robić."
+  },
+  "HO1.Lucius.O23": {
+    "en": "0e8d27be",
+    "pl": "Zależni?"
+  },
+  "HO1.Lucius.O23A": {
+    "en": "c51e63f4",
+    "pl": "Ale czemu to przede mną ukrywać??"
+  },
+  "HO1.Lucius.O23B": {
+    "en": "2ab8a40e",
+    "pl": "Nadal nie bardzo rozumiem, czemu kłamałeś..."
+  },
+  "HO1.Lucius.O25A": {
+    "en": "f815616f",
+    "pl": "Nie mam ci tego za złe i rozumiem, czemu nakłamałeś."
+  },
+  "HO1.Lucius.O25B": {
+    "en": "997e37d8",
+    "pl": "Nie musiałeś tego przede mną ukrywać, Luciusie."
+  },
+  "HO1.Lucius.O25C": {
+    "en": "2957bba8",
+    "pl": "Rany, tak łatwo mnie nabrać? Ależ ze mnie gapa..."
+  },
+  "HO1.Lucius.O28": {
+    "en": "aebc28f6",
+    "pl": "Zależność od many musi być trudna. Jak sobie z tym radzisz?"
+  },
+  "HO1.Lucius.O29A": {
+    "en": "c978ef3b",
+    "pl": "Och, Luciusie... Czy to nadal boli?"
+  },
+  "HO1.Lucius.O29B": {
+    "en": "84b7b36d",
+    "pl": "Sam to sobie zrobiłeś, czyny mają konsekwencje."
+  },
+  "HO1.Lucius.O30": {
+    "en": "58732da3",
+    "pl": "Dziękuję, że opowiadasz mi, co się stało."
+  },
+  "HO1.Lucius.O31": {
+    "en": "1aed8ac5",
+    "pl": "No, drugi raz już tego błędu nie popełnisz!"
+  },
+  "HO1.Lucius.O32A": {
+    "en": "9a0e0c80",
+    "pl": "To nic nie zmienia, Luciusie. Jesteś, kim jesteś."
+  },
+  "HO1.Lucius.O32B": {
+    "en": "4e30299f",
+    "pl": "Trudno mi to wszystko ogarnąć..."
+  },
+  "HO1.Lucius.O33": {
+    "en": "7e34c0fc",
+    "pl": "No, samotność masz już za sobą."
+  },
+  "HO1.Lucius.O34": {
+    "en": "bf0cea38",
+    "pl": "Chodź, te świetlne duszki same się nie złapią."
+  },
+  "HO1.Lucius.O35": {
+    "en": "e02ce19e",
+    "pl": "Tak, tak, kochasz księżyc..."
+  },
+  "HO1.Lucius.O36": {
+    "en": "1b68cf31",
+    "pl": "Podaj mi siatkę, pokażę ci, jak prawdziwy talent łapie świecące kuleczki."
+  },
+  "HO1.Lucius.Spawn": {
+    "en": "6910407c",
+    "pl": "Cześć, XX! Cieszę się, że jesteś. To znaczy, właściwie trochę się tym martwię... ale kiedyś trzeba wypić to piwo, prawda?"
+  },
+  "HO1.Miyeon.D01": {
+    "en": "0b4ed969",
+    "pl": "Mam nadzieję, że lubisz herbatę, XX. Parzyłam ją przez <i>cały</i> dzień. Nie uwierzysz, jaka jest dobra!"
+  },
+  "HO1.Miyeon.D02": {
+    "en": "310d032f",
+    "pl": "Zgadza się! To idealny czas na zaparzenie tej herbaty. To nie jest zwykła herbata, tylko herbata z anielskiej moroszki. Te jagody bardzo długo oddają pełnię smaku."
+  },
+  "HO1.Miyeon.D03": {
+    "en": "87c2dab6",
+    "pl": "No, może... Ale to nie jest zwykła herbata, tylko herbata z anielskiej moroszki. Cały dzień to idealny czas na jej zaparzenie. Te jagody bardzo długo oddają pełnię smaku."
+  },
+  "HO1.Miyeon.D04": {
+    "en": "3c225b54",
+    "pl": "Herbata z anielskiej moroszki uchodzi za napój, który tworzy więzi. Jeśli dwie osoby wypiją ją razem, to znaczy, że naprawdę umieją się do siebie zbliżyć."
+  },
+  "HO1.Miyeon.D05": {
+    "en": "0b4ad0eb",
+    "pl": "Miyeon? Co...? Co to ma znaczyć?!"
+  },
+  "HO1.Miyeon.D06": {
+    "en": "7ac769c1",
+    "pl": "D-Dzień dobry, Ojcze. Matko. Ja, yyy... Ja..."
+  },
+  "HO1.Miyeon.D07": {
+    "en": "003b5ce0",
+    "pl": "Ojciec zabronił ci zadawać się z tym kimś z farmy, Miyeon. Wytłumacz się."
+  },
+  "HO1.Miyeon.D08": {
+    "en": "98ab2deb",
+    "pl": "Ja... Ja... Zaprosiłam XX na herbatę! Zaparzyłam dość dla wszystkich, proszę, usiądźcie!"
+  },
+  "HO1.Miyeon.D09": {
+    "en": "b6aff3c5",
+    "pl": "Zaparzyłaś <i>herbatę</i>?"
+  },
+  "HO1.Miyeon.D10": {
+    "en": "d6edae20",
+    "pl": "To niedorzeczne, Miyeon. <i>Miałaś</i> się uczyć w swoim pokoju."
+  },
+  "HO1.Miyeon.D11": {
+    "en": "efd7ccb0",
+    "pl": "Przepraszam, ale może gdybyście ty i XX napili się razem herbaty, moglibyście..."
+  },
+  "HO1.Miyeon.D12": {
+    "en": "72edea31",
+    "pl": "A <i>po co</i> mielibyśmy to robić?"
+  },
+  "HO1.Miyeon.D13": {
+    "en": "50a9edcd",
+    "pl": "Yyy... B-bo, ojcze... Widzisz, XX i ja... Jesteśmy.... Jesteśmy...."
+  },
+  "HO1.Miyeon.D14": {
+    "en": "323124f6",
+    "pl": "Niedorzeczność! Nie chcę tego słuchać!"
+  },
+  "HO1.Miyeon.D15": {
+    "en": "f686b014",
+    "pl": "Miyeon nie potrzebuje \"przyjaźni\", a już na pewno nie z <i>tobą</i>."
+  },
+  "HO1.Miyeon.D16": {
+    "en": "ec8e81ef",
+    "pl": "Och, Miyeon. Czemu to robisz?"
+  },
+  "HO1.Miyeon.D17": {
+    "en": "6f29adf0",
+    "pl": "Co to miało znaczyć, ty..."
+  },
+  "HO1.Miyeon.D18": {
+    "en": "bfbb2855",
+    "pl": "P-proszę was! Proszę! Napijmy się razem dobrej herbaty. C-chcesz pierwszą filiżankę, ojcze? Ja..."
+  },
+  "HO1.Miyeon.D19": {
+    "en": "78deb874",
+    "pl": "<i>Miyeon niechcący upuszcza czajnik i wrząca herbata rozlewa się po całych kolanach jej ojca. Jego i tak już kwaśna mina tężeje jeszcze bardziej niż zwykle... bardziej ze <b>złości</b> niż z bólu...</i>"
+  },
+  "HO1.Miyeon.D20": {
+    "en": "38cb7456",
+    "pl": "Och... O nie..."
+  },
+  "HO1.Miyeon.D21": {
+    "en": "95f02741",
+    "pl": "Miyeon..."
+  },
+  "HO1.Miyeon.D22": {
+    "en": "9c2e54a6",
+    "pl": "Pora, żeby twoje <i>towarzystwo</i> już sobie <i>poszło</i>."
+  },
+  "HO1.Miyeon.D23": {
+    "en": "f1b708df",
+    "pl": "Ja... Tak mi przykro...[]...XX, może już na ciebie... pora..."
+  },
+  "HO1.Miyeon.D24": {
+    "en": "c95b6887",
+    "pl": "<i>No, to była klapa! Oby mama i tata Miyeon nie byli na nią zbyt źli...</i>"
+  },
+  "HO1.Miyeon.D25": {
+    "en": "b262ef44",
+    "pl": "Cz-czekaj, XX!"
+  },
+  "HO1.Miyeon.D26": {
+    "en": "1114805f",
+    "pl": "Nie... To mnie jest przykro. Nie byłam z tobą szczera, gdy zapraszałam cię na randkę. Bałam się, że jeśli ci powiem, jaki mam plan... to nie przyjmiesz zaproszenia...[]Jeśli już nigdy się do mnie nie odezwiesz.. Ja...."
+  },
+  "HO1.Miyeon.D27": {
+    "en": "cc2a9619",
+    "pl": "Bardzo, bardzo mi przykro. Nie byłam z tobą szczera, gdy zapraszałam cię na randkę. Bałam się, że jeśli ci powiem, jaki mam plan... to nie przyjmiesz zaproszenia...[]Jeśli już nigdy się do mnie nie odezwiesz.. Ja...."
+  },
+  "HO1.Miyeon.D28": {
+    "en": "3f774738",
+    "pl": "Nie jestem pewna.. Rodzina jest dla mnie bardzo ważna, ale ty też. Ja po prostu... Nie wiem, co mam zrobić. Czuję się zagubiona. ...Zasługujesz na coś lepszego, XX."
+  },
+  "HO1.Miyeon.D29": {
+    "en": "a5b015be",
+    "pl": "...Dziękuję. Nie wiem, czym zasłużyłam na kogoś tak wyrozumiałego jak ty, XX.[]O-Od teraz chcę żyć <i>po swojemu</i>, tak jak <i>ty</i>. Jeśli matce i ojcu się to nie spodoba, to... to...[]To ich <i>przekonamy</i>. S-słyszysz? Ja... naprawdę, naprawdę tak myślę![]Ale tak mi przykro z powodu dzisiejszego wieczoru. Niedługo znowu porozmawiamy, prawda?"
+  },
+  "HO1.Miyeon.D30": {
+    "en": "0242b7d4",
+    "pl": "<i>Tak mi przykro</i> z powodu dzisiejszego wieczoru.[]O-Od teraz chcę żyć <i>po swojemu</i>, tak jak <i>ty</i>. Jeśli matce i ojcu się to nie spodoba, to... to...[]To ich <i>przekonamy</i>. S-słyszysz? Ja... naprawdę, naprawdę tak myślę![]Ale tak mi przykro z powodu dzisiejszego wieczoru. Niedługo znowu porozmawiamy, prawda? ...Mam nadzieję."
+  },
+  "HO1.Miyeon.O01A": {
+    "en": "eb86ba3f",
+    "pl": "Cały dzień?"
+  },
+  "HO1.Miyeon.O01B": {
+    "en": "418bf2e1",
+    "pl": "Cały dzień parzenia to chyba przesada jak na filiżankę herbaty."
+  },
+  "HO1.Miyeon.O04A": {
+    "en": "4f668a9e",
+    "pl": "Rozumiem... A czemu są cztery filiżanki?"
+  },
+  "HO1.Miyeon.O04B": {
+    "en": "c0098dfb",
+    "pl": "Ble, nie cierpię herbaty."
+  },
+  "HO1.Miyeon.O05A": {
+    "en": "52905b71",
+    "pl": "Twoi rodzice?"
+  },
+  "HO1.Miyeon.O05b": {
+    "en": "e95a36d2",
+    "pl": "Ale niezręęęcznie..."
+  },
+  "HO1.Miyeon.O09A": {
+    "en": "6b377095",
+    "pl": "No dalej, siadajcie. Napijmy się razem herbaty."
+  },
+  "HO1.Miyeon.O09B": {
+    "en": "4e8d2f63",
+    "pl": "Tak, a ona parzyła to cały dzień, więc nie marnujmy."
+  },
+  "HO1.Miyeon.O11A": {
+    "en": "d520f0df",
+    "pl": "Polubić się?"
+  },
+  "HO1.Miyeon.O11B": {
+    "en": "6dfb9c9e",
+    "pl": "Przestać być wrogami?"
+  },
+  "HO1.Miyeon.O13A": {
+    "en": "ff0ca9a8",
+    "pl": "Miyeon i ja chodzimy ze sobą."
+  },
+  "HO1.Miyeon.O13B": {
+    "en": "191b0da9",
+    "pl": "Łączy mnie z Miyeon bliska przyjaźń."
+  },
+  "HO1.Miyeon.O16A": {
+    "en": "30e9ec1f",
+    "pl": "Nie możecie po prostu cieszyć się szczęściem Miyeon?"
+  },
+  "HO1.Miyeon.O16B": {
+    "en": "168c0025",
+    "pl": "Przestańcie już być tacy wredni."
+  },
+  "HO1.Miyeon.O20A": {
+    "en": "38ec74aa",
+    "pl": "W porządku, Miyeon..."
+  },
+  "HO1.Miyeon.O20B": {
+    "en": "a9e205fa",
+    "pl": "Haha, dobrze ci tak, wredoto!"
+  },
+  "HO1.Miyeon.O23B": {
+    "en": "a1231904",
+    "pl": "Hej, miała być herbata!"
+  },
+  "HO1.Miyeon.O25A": {
+    "en": "121cb6d4",
+    "pl": "Hej. Przykro mi z powodu tej randki..."
+  },
+  "HO1.Miyeon.O25B": {
+    "en": "33ef2490",
+    "pl": "No więc o rodzicach nie było wcześniej ani słowa..."
+  },
+  "HO1.Miyeon.O26": {
+    "en": "41c935b6",
+    "pl": "Myślisz, że twoi rodzice kiedykolwiek mnie polubią?"
+  },
+  "HO1.Miyeon.O28A": {
+    "en": "ec93be4b",
+    "pl": "W porządku. Dam ci tyle czasu, ile trzeba, żeby to poukładać."
+  },
+  "HO1.Miyeon.O28B": {
+    "en": "b56fcf30",
+    "pl": "Jasne. To do zobaczenia kiedyś."
+  },
+  "HO1.Miyeon.Spawn": {
+    "en": "cc8ee4ae",
+    "pl": "Och, XX! Jesteś! Tak się cieszę. Chcesz... spędzić teraz ze mną trochę czasu?"
+  },
+  "HO2.Elyssia.058b": {
+    "en": "cdf435d0",
+    "pl": "Haha. Elios tatą. To jakieś szaleństwo."
+  },
+  "HO2.Elyssia.D01": {
+    "en": "fb1c4d0c",
+    "pl": "Jeszcze... jeszcze nigdy nie jechałam takim pociągiem. W najśmielszych snach... To niesamowite!"
+  },
+  "HO2.Elyssia.D02": {
+    "en": "1f7573b2",
+    "pl": "W wizjach przeszłości i przyszłości widziałam tak wiele świata... A teraz jestem tutaj i jadę pociągiem w teraźniejszości! Właśnie w tej chwili tworzę nową wizję przyszłości."
+  },
+  "HO2.Elyssia.D03": {
+    "en": "93b1f42e",
+    "pl": "O rety...! Hehe, podróż pociągiem z kimś, kto wydaje się piękny, na pewno jest przyjemniejsza... Sama się o tym przekonuję, gdy patrzę na ciebie!"
+  },
+  "HO2.Elyssia.D04": {
+    "en": "070bcd8b",
+    "pl": "Hehe, może i nie. Ale to mój pierwszy raz w pociągu! W wizjach przeszłości i przyszłości widziałam tak wiele świata... A teraz jestem tutaj i jadę pociągiem w teraźniejszości! Właśnie w tej chwili tworzę nową wizję przyszłości."
+  },
+  "HO2.Elyssia.D05": {
+    "en": "19cc604d",
+    "pl": "Nie wiem. Nie wiem, czy w ogóle o coś zapytam. Czy będę choć godna rozmowy z tak niesamowitym i legendarnym stworzeniem?"
+  },
+  "HO2.Elyssia.D06": {
+    "en": "6a9a80d6",
+    "pl": "Och, XX... Mam nadzieję, że masz rację. Po raz pierwszy od dawna nie czuję się pewnie przed spotkaniem ze swoim losem..."
+  },
+  "HO2.Elyssia.D07": {
+    "en": "5b5356bf",
+    "pl": "Elyssio, to ty? Nie wiedziałam, że jeździsz pociągiem! Och, jesteście teraz na randce? To może przyniosę wam, gołąbeczki, darmowe przekąski. Na koszt firmy!"
+  },
+  "HO2.Elyssia.D08": {
+    "en": "25ab7b3a",
+    "pl": "O rety! Jak niespodziewanie i jak miło z twojej strony!"
+  },
+  "HO2.Elyssia.D09": {
+    "en": "0333da30",
+    "pl": "D-dziękuję, XX...! Och, przepraszam! Po prostu nie przywykłam, żeby ktoś publicznie nazywał mnie swoją \"dziewczyną\"! "
+  },
+  "HO2.Elyssia.D10": {
+    "en": "1888948e",
+    "pl": "Tak, właśnie. To tylko przyjacielska wycieczka... Ale darmowym przekąskom i tak nie powiem \"nie\"!"
+  },
+  "HO2.Elyssia.D11": {
+    "en": "4a8b6a9c",
+    "pl": "Hehe, tak... Wiem, że tak to czujesz, ale czy naprawdę trzeba było... krzyczeć aż tak głośno? "
+  },
+  "HO2.Elyssia.D12": {
+    "en": "beb6202a",
+    "pl": "<i>Spędzasz z Elyssią przyjemną, choć poza tym mało ekscytującą podróż pociągiem do Sun Haven. Podczas ostatniej jazdy pociągiem z dziewczyną zgasły światła, a krainę najechały chmury ciemności... Dobrze więc, że tym razem tak się nie stało!</i>"
+  },
+  "HO2.Elyssia.D13": {
+    "en": "64d8a914",
+    "pl": "Czyli to jest Sun Haven? Wiedziałam, że będzie małe, ale..."
+  },
+  "HO2.Elyssia.D14": {
+    "en": "64a77235",
+    "pl": "Bardzo chętnie w to wierzę, choć to miejsce tak bardzo różni się od Wielkiego Miasta. Nie mogę się doczekać, aż zobaczę miasteczko z bliska po drodze do Smoka Słońca."
+  },
+  "HO2.Elyssia.D15": {
+    "en": "2baa7a48",
+    "pl": "Jak uroczo to ujęte! Nie mogę się doczekać, aż zobaczę tę przytulność z bliska po drodze do Smoka Słońca."
+  },
+  "HO2.Elyssia.D16": {
+    "en": "3068b858",
+    "pl": "Czyli wolisz mieszkać w jakimś bardziej \"egzotycznym\" miejscu? Teraz tym bardziej ciekawi mnie, co w ogóle przyciągnęło cię do Sun Haven, i jeszcze bardziej nie mogę się doczekać, aż zobaczę miasteczko z bliska po drodze do Smoka Słońca!"
+  },
+  "HO2.Elyssia.D17": {
+    "en": "2b502c8c",
+    "pl": "Ojej... Bardzo dramatycznie to ujmujesz. Ale teraz tym bardziej ciekawi mnie, co w ogóle przyciągnęło cię do Sun Haven, i jeszcze bardziej nie mogę się doczekać, aż zobaczę miasteczko z bliska po drodze do Smoka Słońca!"
+  },
+  "HO2.Elyssia.D18": {
+    "en": "c6ba391f",
+    "pl": "...A skoro o tym mowa...[]...To jest Smoczy Szczyt, prawda?"
+  },
+  "HO2.Elyssia.D19": {
+    "en": "8f804338",
+    "pl": "Jeśli Smok Słońca nie wiedział, że przybędę, to teraz już na pewno wie."
+  },
+  "HO2.Elyssia.D20": {
+    "en": "9e6631f6",
+    "pl": "Tak. Jestem tego pewna. Chodź, XX. Chodźmy razem, dobrze?"
+  },
+  "HO2.Elyssia.D21": {
+    "en": "56723edc",
+    "pl": "Och!"
+  },
+  "HO2.Elyssia.D22": {
+    "en": "9e8cafcb",
+    "pl": "Och, XX, przecież ja już wiem, kto to jest! Jak mogłabym zapomnieć Lucię, dziewczynę, która została Arcymaginią!"
+  },
+  "HO2.Elyssia.D23": {
+    "en": "e992cf95",
+    "pl": "Jak mogłabym zapomnieć Lucię, dziewczynę, która została Arcymaginią!"
+  },
+  "HO2.Elyssia.D24": {
+    "en": "5da5b57a",
+    "pl": "Elyssio...! Kiedy widziałam cię ostatnio, uczyłaś się u Arcymaga Galvangera! Co cię sprowadza do Sun Haven?"
+  },
+  "HO2.Elyssia.D25": {
+    "en": "3ec4ebfa",
+    "pl": "A ja ostatnio widziałam cię na ceremonii Arcymagów, gdy przyjmowałaś swój urząd!"
+  },
+  "HO2.Elyssia.D26": {
+    "en": "87a3c9be",
+    "pl": "Można było się domyślić, że gdy tylko XX przywróci pociąg do Wielkiego Miasta, wasze drogi się zejdą! Wielkie talenty się przyciągają, hehe."
+  },
+  "HO2.Elyssia.D27": {
+    "en": "4cc5b073",
+    "pl": "<i>*Ekhem*</i>... Tak, z pewnością...[]Właściwie XX towarzyszy mi w drodze do Eliosa, Smoka Słońca."
+  },
+  "HO2.Elyssia.D28": {
+    "en": "3438b0b2",
+    "pl": "Czyli przyjeżdżasz do Eliosa? To fantastyczna wiadomość! Tak się cieszę, że nasze miasteczko odwiedza coraz więcej osób z Wielkiego Miasta. To chyba dobrze wróży na przyszłość.[]Oczywiście jako przywódczyni miasteczka zgadzam się na waszą wędrówkę na Smoczy Szczyt. Wiem, że tak utalentowana Magini jak ty nie potrzebuje eskorty straży. Koniecznie musimy dłużej porozmawiać, gdy już wrócisz!"
+  },
+  "HO2.Elyssia.D29": {
+    "en": "fe140943",
+    "pl": "P-przywódczyni <i>miasteczka</i> też?"
+  },
+  "HO2.Elyssia.D30": {
+    "en": "e24a08a9",
+    "pl": "Ach, to nie czas na zazdrość o Lucię! Pokaż mi drogę na Smoczy Szczyt, XX."
+  },
+  "HO2.Elyssia.D31": {
+    "en": "9ba6326d",
+    "pl": "...Obiecuję, że nic ci przy mnie nie grozi, hihi."
+  },
+  "HO2.Elyssia.D32": {
+    "en": "bb336863",
+    "pl": "Hehe, brzmisz tak oficjalnie! ...Nie żebym narzekała. "
+  },
+  "HO2.Elyssia.D33": {
+    "en": "20ada4df",
+    "pl": "No dobrze, poddaję się! Możesz mnie chronić, XX! "
+  },
+  "HO2.Elyssia.D34": {
+    "en": "25465a4e",
+    "pl": "Idę tuż za tobą."
+  },
+  "HO2.Elyssia.D35": {
+    "en": "ed3a0af8",
+    "pl": "Dobrze... Jesteśmy. I mówisz, że mam po prostu, eee, podejść do olbrzymiego Smoka Słońca?"
+  },
+  "HO2.Elyssia.D36": {
+    "en": "a4ffe02c",
+    "pl": "XX, Elyssio... Podejdźcie do mnie razem."
+  },
+  "HO2.Elyssia.D37": {
+    "en": "6c21fa20",
+    "pl": "Ojej! Oboje?"
+  },
+  "HO2.Elyssia.D38": {
+    "en": "86d81765",
+    "pl": "Elyssio..."
+  },
+  "HO2.Elyssia.D39": {
+    "en": "71fb3bc7",
+    "pl": "D-dzień dobry, potężny Smoku Słońca. Staję przed tobą, by-"
+  },
+  "HO2.Elyssia.D40": {
+    "en": "fb06dae7",
+    "pl": "Wiem, czemu przede mną stajesz, Elyssio. Od wielu lat wiedziałem, że nadejdzie ten dzień, choć nie spodziewałem się, że będzie ci towarzyszyć XX."
+  },
+  "HO2.Elyssia.D41": {
+    "en": "124fde36",
+    "pl": "Dobra robota, XX. Jak zawsze przerastasz oczekiwania. Mam wam obojgu coś do powiedzenia. Nadszedł czas, by Elyssia poznała swoje prawdziwe pochodzenie."
+  },
+  "HO2.Elyssia.D42": {
+    "en": "edad1a99",
+    "pl": "\"Prawdziwe pochodzenie\"? Eliosie... Eee, to znaczy Smoku Słońca... Możesz mi powiedzieć, skąd pochodzę?"
+  },
+  "HO2.Elyssia.D43": {
+    "en": "efc1f404",
+    "pl": "W rzeczy samej. Właściwie tylko ja mogę ci to powiedzieć. Ty, Elyssio, jesteś z mojej własnej mocy."
+  },
+  "HO2.Elyssia.D44": {
+    "en": "b0118108",
+    "pl": "Nie... Nie rozumiem..."
+  },
+  "HO2.Elyssia.D45": {
+    "en": "d3365e26",
+    "pl": "Wyjaśnię.[]Dawno, dawno temu, gdy świat był dużo bardziej naiwny, tak jak i ja, poznawałem ten świat i swoje w nim miejsce..,"
+  },
+  "HO2.Elyssia.D46": {
+    "en": "5b5dec36",
+    "pl": "Tak. Jako młody Smok Strażnik nie miałem w sobie pokory.[]Przez jej brak, przez swoją pychę, podejmowałem pochopne decyzje, których potem żałowałem.[]Brakowało mi zrozumienia i mądrości, którymi dziś się z wami dzielę."
+  },
+  "HO2.Elyssia.D47": {
+    "en": "4e78b102",
+    "pl": "Jako młody Smok Strażnik nie miałem w sobie pokory.[]Przez jej brak, przez swoją pychę, podejmowałem pochopne decyzje, których potem żałowałem.[]Brakowało mi zrozumienia i mądrości, którymi dziś się z wami dzielę."
+  },
+  "HO2.Elyssia.D48": {
+    "en": "89cacd92",
+    "pl": "Ale, Smoku Słońca, co to może mieć wspólnego ze <i>mną</i>?"
+  },
+  "HO2.Elyssia.D49": {
+    "en": "8a80fb5a",
+    "pl": "Właśnie tu, na Smoczym Szczycie, patrzyłem na to, ile moja pycha kosztowała świat.[]Zagubieni ludzie stawiali świątynie na moją cześć, a ci, których hojnie obdarzyłem Błogosławieństwem, pochłaniali wszystko, na czym spoczął ich wzrok. Jednym uderzeniem skrzydła, niczym motyl, zmieniłem spokojną dolinę w przemysłową.[]Poczułem się mały i zrozumiałem, jakiej pokory mi brakowało. Wiedziałem, że muszę coś zrobić, że muszę nauczyć się szanować własną moc. Dokonałem więc wyboru.[]W tamtej chwili odrzuciłem część swojej mocy. Jeśli miałem być prawdziwym strażnikiem, musiałem nauczyć się prowadzić innych mądrością, a nie tylko siłą.[]Energia, którą wtedy odrzuciłem, rozeszła się z wiatrem i wróciła do natury. Przywróciła magię światu, który nazywałem domem.[]... Aż znowu przybrała kształt. Elyssio, ta energia to ty."
+  },
+  "HO2.Elyssia.D50": {
+    "en": "9953d0f6",
+    "pl": "<i>Elyssia patrzy na swoje dłonie, jakby po raz pierwszy widziała swoje łuski w nowym świetle</i>"
+  },
+  "HO2.Elyssia.D51": {
+    "en": "ef54d1b1",
+    "pl": "No, to chyba rozwiązuje zagadkę moich mocy, prawda?"
+  },
+  "HO2.Elyssia.D52": {
+    "en": "41e38af5",
+    "pl": "Yyy, no cóż... Każda zagadka ma rozwiązanie. Chyba mało co jeszcze mnie dziwi."
+  },
+  "HO2.Elyssia.D53": {
+    "en": "18d285aa",
+    "pl": "Przyznaję, że to... To nie przypomina <i>żadnej</i> odpowiedzi, jaką kiedykolwiek znalazłam. Tak wiele wyjaśnia i... w głębi duszy wcale w to nie wątpię."
+  },
+  "HO2.Elyssia.D54": {
+    "en": "f87c579c",
+    "pl": "Jesteś sobą, Elyssio. Nie jesteś mną. Powstałaś z magii tego świata, z many, która przybrała kształt i znalazła życie. Twoje przeznaczenie jest tylko twoje, a twoje moce należą tylko do ciebie.[]Wyczuwam w tobie silną potrzebę, by udowodnić innym swoją wartość, rozwijając dla nich swoją moc. Lecz choć przeznaczenie to z góry ustalony kres, o drodze, która do niego prowadzi, decydujesz tylko ty. Rozumiesz?"
+  },
+  "HO2.Elyssia.D55": {
+    "en": "908f35ef",
+    "pl": "...Tak. Teraz rozumiem. Dziękuję, Smoku Słońca."
+  },
+  "HO2.Elyssia.D56": {
+    "en": "fb66fe19",
+    "pl": "A może powinnam powiedzieć... \"Tato\"! "
+  },
+  "HO2.Elyssia.D57": {
+    "en": "556dd9d4",
+    "pl": "Hmm... Nie nazwałbym siebie \"ojcem\". Ale patrzyłem, na jaką kobietę wyrosłaś, i widziałem, jak stajesz się bohaterką, jaką chyba sam chciałbym być w twoim wieku.[]Elyssio, możesz tu wracać, kiedy tylko zechcesz. Smoczy Szczyt jest twój."
+  },
+  "HO2.Elyssia.D58": {
+    "en": "c1ed35ab",
+    "pl": "Hihihi, tylko żartuję.[]Dziękuję, Eliosie. Może innym razem skorzystam z zaproszenia."
+  },
+  "HO2.Elyssia.D59": {
+    "en": "b4b5bbb5",
+    "pl": "<i>Opuszczacie z Elyssią Smoczy Szczyt. Mimo wagi tego, co właśnie usłyszała, Elyssia stąpa jakby... lżej. Po krótkim pożegnaniu z Lucią wsiadacie do pociągu powrotnego do Wielkiego Miasta...</i>"
+  },
+  "HO2.Elyssia.D60": {
+    "en": "d34ec171",
+    "pl": "Dziękuję, XX. To, że jesteś ze mną w tej podróży, znaczy dla mnie wszystko. Dobrze było zobaczyć twoje Sun Haven, choćby na krótko. A to, czego się o sobie dowiedziałam, jest bezcenne."
+  },
+  "HO2.Elyssia.D61": {
+    "en": "1ddee69c",
+    "pl": "Chyba nigdy nie czułam się lepiej. Dobrze było zobaczyć twoje Sun Haven, choćby na krótko. A to, czego się o sobie dowiedziałam, jest bezcenne."
+  },
+  "HO2.Elyssia.D62": {
+    "en": "b44468d7",
+    "pl": "Nie na tyle się nastawiałam, gdy ruszaliśmy w drogę. Dobrze było zobaczyć twoje Sun Haven, choćby na krótko. A to, czego się o sobie dowiedziałam, jest bezcenne."
+  },
+  "HO2.Elyssia.D63": {
+    "en": "ce40852e",
+    "pl": "Chyba wiem, co muszę teraz zrobić. Wreszcie zaczynam wszystko rozumieć, i to dzięki tobie. Mimo tego, co zrobiłam... nadal we mnie wierzysz. Dziękuję, XX."
+  },
+  "HO2.Elyssia.D64": {
+    "en": "e7d56884",
+    "pl": "XX... "
+  },
+  "HO2.Elyssia.D65": {
+    "en": "666536b1",
+    "pl": "Wiesz co? Myślę, że naprawdę tak będzie!"
+  },
+  "HO2.Elyssia.D66": {
+    "en": "b183b31f",
+    "pl": "To była długa, dziwna podróż. Mam jeszcze trochę pracy, ale nie mogę się doczekać, aż znowu cię zobaczę. Do zobaczenia, XX."
+  },
+  "HO2.Elyssia.O01a": {
+    "en": "af50823d",
+    "pl": "Pociągi to naprawdę coś niezwykłego."
+  },
+  "HO2.Elyssia.O01b": {
+    "en": "c3c9943c",
+    "pl": "To moja pierwsza podróż pociągiem z tak piękną dziewczyną."
+  },
+  "HO2.Elyssia.O01c": {
+    "en": "16343a49",
+    "pl": "To tylko pociąg, kobieto. Nic specjalnego."
+  },
+  "HO2.Elyssia.O04": {
+    "en": "8e142b3e",
+    "pl": "O co zapytasz Eliosa, gdy go zobaczysz?"
+  },
+  "HO2.Elyssia.O05a": {
+    "en": "eeaf2365",
+    "pl": "Chętnie odpowie na twoje pytania."
+  },
+  "HO2.Elyssia.O05b": {
+    "en": "e3aa3f81",
+    "pl": "Dowiesz się, czy jesteś godna, kiedy zajrzy ci w duszę."
+  },
+  "HO2.Elyssia.O08a": {
+    "en": "979c9699",
+    "pl": "Poproszę przekąski dla mojej dziewczyny."
+  },
+  "HO2.Elyssia.O08b": {
+    "en": "5fd51229",
+    "pl": "To przyjacielska wycieczka."
+  },
+  "HO2.Elyssia.O08c": {
+    "en": "5b22a2f6",
+    "pl": "ONA NIE JEST MOJĄ DZIEWCZYNĄ!!"
+  },
+  "HO2.Elyssia.O13a": {
+    "en": "0dabdeda",
+    "pl": "Gdy lepiej je poznasz, okaże się dużo większe."
+  },
+  "HO2.Elyssia.O13b": {
+    "en": "0ebcad28",
+    "pl": "Nie \"małe\", tylko \"przytulne\"."
+  },
+  "HO2.Elyssia.O13c": {
+    "en": "e04b3ff7",
+    "pl": "Ja tam wolę mieszkać w mieście Demonów albo w wiosce Elfów."
+  },
+  "HO2.Elyssia.O13d": {
+    "en": "0afbaa9f",
+    "pl": "Tak, w porównaniu z Wielkim Miastem to opuszczona placówka beznadziejnego smutku."
+  },
+  "HO2.Elyssia.O19a": {
+    "en": "ec5d2ded",
+    "pl": "Gotowa?"
+  },
+  "HO2.Elyssia.O19b": {
+    "en": "b5996371",
+    "pl": "Czy na pewno chcesz to zrobić?"
+  },
+  "HO2.Elyssia.O21a": {
+    "en": "be3c1a8f",
+    "pl": "Lucio, to jest Elyssia..."
+  },
+  "HO2.Elyssia.O21b": {
+    "en": "9008690d",
+    "pl": "Chyba się znacie, prawda?"
+  },
+  "HO2.Elyssia.O26a": {
+    "en": "cb7ff90d",
+    "pl": "Nie trzeba było długo czekać, żeby wpaść na Elyssię."
+  },
+  "HO2.Elyssia.O26b": {
+    "en": "bf19db30",
+    "pl": "Nie masz pojęcia, co przez nią przechodzę, Lucio..."
+  },
+  "HO2.Elyssia.O29a": {
+    "en": "12ae6a20",
+    "pl": "Lucia jest bardzo utalentowana."
+  },
+  "HO2.Elyssia.O29b": {
+    "en": "0807a5f6",
+    "pl": "Tak, naprawdę się przepracowuje."
+  },
+  "HO2.Elyssia.O31a": {
+    "en": "cd85c8c9",
+    "pl": "Panie przodem, moja droga."
+  },
+  "HO2.Elyssia.O31b": {
+    "en": "cc460124",
+    "pl": "Nie, to ja ochronię CIEBIE!"
+  },
+  "HO2.Elyssia.O31c": {
+    "en": "a9c2e372",
+    "pl": "Dobrze, chodź za mną."
+  },
+  "HO2.Elyssia.O35a": {
+    "en": "54faa949",
+    "pl": "Tak. Podejdź i porozmawiaj z Eliosem."
+  },
+  "HO2.Elyssia.O35b": {
+    "en": "9219256b",
+    "pl": "Nie martw się, on nie gryzie... Mocno."
+  },
+  "HO2.Elyssia.O37a": {
+    "en": "a90f3fd5",
+    "pl": "Elios chce widzieć nas oboje? Ciekawe..."
+  },
+  "HO2.Elyssia.O37b": {
+    "en": "fff21885",
+    "pl": "Oj, oj... Chyba mamy kłopoty."
+  },
+  "HO2.Elyssia.O40a": {
+    "en": "a46f7619",
+    "pl": "Czy to jakiś mój błąd, Eliosie?"
+  },
+  "HO2.Elyssia.O40b": {
+    "en": "e3205747",
+    "pl": "Beze mnie Elyssia mogłaby się zgubić!"
+  },
+  "HO2.Elyssia.O44a": {
+    "en": "823541fb",
+    "pl": "Chwila... Czyli Elyssia to jakby... Twoja CÓRKA?"
+  },
+  "HO2.Elyssia.O44b": {
+    "en": "074d6fcf",
+    "pl": "O matko! Czyli to ty stworzyłeś Elyssię?!"
+  },
+  "HO2.Elyssia.O45a": {
+    "en": "c6e90418",
+    "pl": "Każdy był kiedyś młody."
+  },
+  "HO2.Elyssia.O45b": {
+    "en": "089e359f",
+    "pl": "Mów dalej..."
+  },
+  "HO2.Elyssia.O51a": {
+    "en": "35ee79c7",
+    "pl": "Elyssio, czemu to cię bardziej nie szokuje?!"
+  },
+  "HO2.Elyssia.O51b": {
+    "en": "94081f9c",
+    "pl": "Bardzo spokojnie przyjmujesz wiadomość, że jesteś taką tam magiczną smoczą energią."
+  },
+  "HO2.Elyssia.O58a": {
+    "en": "6c3ff4b7",
+    "pl": "Dziękuję za twoją mądrość, Eliosie."
+  },
+  "HO2.Elyssia.O59a": {
+    "en": "8adaf901",
+    "pl": "To była z tobą cudowna podróż, Elyssio."
+  },
+  "HO2.Elyssia.O59b": {
+    "en": "78042a27",
+    "pl": "Na pewno dobrze się po tym czujesz?"
+  },
+  "HO2.Elyssia.O59c": {
+    "en": "ff5d95a1",
+    "pl": "No... To dopiero była jazda."
+  },
+  "HO2.Elyssia.O63a": {
+    "en": "fae32dd0",
+    "pl": "Nigdy nie przestanę w ciebie wierzyć, Elyssio. Nigdy."
+  },
+  "HO2.Elyssia.O63b": {
+    "en": "191faba5",
+    "pl": "Mam nadzieję, że wszystko ci się ułoży, przyjaciółko."
+  },
+  "HO2.Kai.D01": {
+    "en": "86396917",
+    "pl": "Jesteśmy!"
+  },
+  "HO2.Kai.D02": {
+    "en": "276ef585",
+    "pl": "No, to na pewno lepsze niż stanie na plaży, prawda? Hehe. A poza tym spójrz, dokąd możemy się stąd wybrać!"
+  },
+  "HO2.Kai.D03": {
+    "en": "7cd34bd9",
+    "pl": "Zgadza się. Możesz patrzeć na ocean i marzyć o dalekich krainach, ale książki naprawdę cię tam <i>zabiorą</i>! No, przynajmniej w wyobraźni. Chyba że to magiczne książki... Zakładam, że te nie są magiczne."
+  },
+  "HO2.Kai.D04": {
+    "en": "27634111",
+    "pl": "Słuchaj, Kai, ten twój pomysł na małą randkę w bibliotece jest super, mega uroczy i w ogóle, ale czy możecie być trochę ciszej?[]<i>*mamrocze*</i>... MNIE nikt nigdy nie zabiera na randkę do biblioteki... głupie farmerskie szczęście... <i>*mamrocze*</i>"
+  },
+  "HO2.Kai.D05": {
+    "en": "2b6c54a7",
+    "pl": "Och! Tak, Amando! Postaramy się być cicho."
+  },
+  "HO2.Kai.D06": {
+    "en": "79aa202b",
+    "pl": "Nie muszę robić z tobą nic szalonego ani ekscytującego, XX. Wspólna lektura to coś idealnego. Możemy razem odkrywać świat na kartach książek."
+  },
+  "HO2.Kai.D07": {
+    "en": "503395c5",
+    "pl": "Och, doprawdy? Zaraz się zarumienię! Którą książkę przeczytamy najpierw?"
+  },
+  "HO2.Kai.D08": {
+    "en": "91aa4b2c",
+    "pl": "Historia, tak? Wierz lub nie, ale to jeden z moich ulubionych tematów. Proszę, wybrałem dla nas coś dobrego. Przeczytam..."
+  },
+  "HO2.Kai.D09": {
+    "en": "932a6254",
+    "pl": "<i>\"Historia Czterech Regionów i ich ludów\"</i>. Uznałem, że powinienem poczytać o Czterech Regionach, skoro teraz w nich mieszkam!"
+  },
+  "HO2.Kai.D10": {
+    "en": "9b4a6537",
+    "pl": "<i>Kai czyta ci rozdział o historii Wschodniego Regionu. Jest trochę nudny, ale sama narracja Kaia to świetna rozrywka.</i>"
+  },
+  "HO2.Kai.D11": {
+    "en": "b9acbd8a",
+    "pl": "Mógłbym czytać takie książki cały dzień. Zawsze można się dowiedzieć czegoś nowego, wiesz?"
+  },
+  "HO2.Kai.D12": {
+    "en": "7af901d6",
+    "pl": "Haha! No chodź, XX. Przynajmniej spróbuj ze mną. Którą książkę przeczytamy najpierw?"
+  },
+  "HO2.Kai.D13": {
+    "en": "aa236bea",
+    "pl": "Romans na randce? To ma sens! Proszę, wybrałem dla nas coś dobrego. Przeczytam..."
+  },
+  "HO2.Kai.D14": {
+    "en": "1dc202ae",
+    "pl": "<i>\"Zbiegłe serce\"</i>. Amanda mówi, że to jest dobre!"
+  },
+  "HO2.Kai.D15": {
+    "en": "f931b87d",
+    "pl": "<i>Kai zaczyna czytać. Historia rozkręca się powoli, ale szybko robi się... strasznie pikantna. Pod koniec pierwszego rozdziału oboje macie rumieńce.</i>"
+  },
+  "HO2.Kai.D16": {
+    "en": "ce093989",
+    "pl": "Amanda na pewno nie przesadzała, gdy mówiła, jaka to pikantna historia!"
+  },
+  "HO2.Kai.D17": {
+    "en": "f40a8e58",
+    "pl": "Możecie z łaski swojej być ciszej.<i>*mamrocze*</i> MNIE nikt nie czyta... Czy TO jest sprawiedliwe?? <i>*mamrocze*</i>"
+  },
+  "HO2.Kai.D18": {
+    "en": "0770a2f0",
+    "pl": "Och! Jeszcze raz przepraszam, Amando!"
+  },
+  "HO2.Kai.D19": {
+    "en": "1c906418",
+    "pl": "Może teraz ty wybierzesz coś nowego do czytania, XX?"
+  },
+  "HO2.Kai.D20": {
+    "en": "9d93135b",
+    "pl": "<i>Rozglądasz się dookoła. Tyle tu książek, jak wybrać jedną? Nagle twoją uwagę przyciąga oprawiony w skórę tom z brzegami zdobionymi lśniącym złotem.</i>"
+  },
+  "HO2.Kai.D21": {
+    "en": "8581b9e5",
+    "pl": "Ooo, <i>\"Znamienite postacie świata\"</i>. Wygląda ciekawie. Zobaczmy...[]...Dawni królowie i królowe... Arcymagowie... Och, hej, to Lucia! A to jej dziadek? Ha! Te same rude włosy.[]Wygląda na to, że aby się tu znaleźć, trzeba być bogatym albo ważnym. Albo i jednym, i drugim![]Z tym \"światem\" mówili poważnie, są tu postacie zewsząd! I jakie świetne mają portrety.[]...Hej! Spójrz, ten ktoś ma <i>tak samo na imię</i> jak ja, haha. Nigdy nie spotkałem innego Kaia."
+  },
+  "HO2.Kai.D22": {
+    "en": "9f8b1fde",
+    "pl": "Hmm. Tak, spójrz na ten portret. Masz rację... <i>Wygląda</i> jak ja, tylko w niedorzecznym stroju. Może to mój dawno zaginiony kuzyn?[]...Kuzyn, który... nosi to samo imię co ja?"
+  },
+  "HO2.Kai.D23": {
+    "en": "e40b52f4",
+    "pl": "Och. Ekhem... \"Książę Kai ze Starego Królestwa Qh'aab, szósty syn Wielkiego... Cesarza... Xara...zika...\"...[]Przepraszam, nagle trochę zakręciło mi się w głowie."
+  },
+  "HO2.Kai.D24": {
+    "en": "667ed236",
+    "pl": "...Tak, na to wygląda. Możesz w to uwierzyć? Chyba jestem <i>księciem</i>. Xarazik... to imię coś mi mówi...[]To znaczy, podobno to mój ojciec."
+  },
+  "HO2.Kai.D25": {
+    "en": "95b5af65",
+    "pl": "Proszę ostatni raz. BŁAGAM o ciszę. []<i>*mamrocze*</i>"
+  },
+  "HO2.Kai.D26": {
+    "en": "b445379c",
+    "pl": "Czemu to nie <i>ja</i> znalazłam przystojnego księcia wyrzuconego na plażę... Głupie farmerskie szczęście... <i>*mamrocze*</i>"
+  },
+  "HO2.Kai.D27": {
+    "en": "dce1b34a",
+    "pl": "Przepraszam, Amando, ale... Tak, XX? Tak mówi ta książka. Byłem pewnie w jakiejś podróży, gdy mój statek się rozbił i trafiłem do Sun Haven. Wspomnienia nadal nie wracają..."
+  },
+  "HO2.Kai.D28": {
+    "en": "89f9c397",
+    "pl": "Proszę, proszę, spokojnie...[]Nie wracam do swojego królestwa."
+  },
+  "HO2.Kai.D29": {
+    "en": "e09e6ba2",
+    "pl": "Buduję sobie ŻYCIE w <i>Sun Haven</i>. Takie, w którym robię, co chcę, żeby być szczęśliwym. Łowię i gotuję, nawet jeśli w żadnym z tych zajęć nie jestem jeszcze najlepszy.[]...Nie chcę być księciem w jakimś dalekim królestwie za morzem. Daj spokój, XX, czy ty mnie nie znasz?"
+  },
+  "HO2.Kai.D30": {
+    "en": "d877efab",
+    "pl": "Tak! Całkowicie. Kimkolwiek byłem przedtem, to już przeszłość. Liczy się tylko to, kim jestem teraz, a jestem po prostu... Kaiem z Sun Haven."
+  },
+  "HO2.Kai.D31": {
+    "en": "5036df09",
+    "pl": "To <i>najgłupsza</i> rzecz, jaką <i>kiedykolwiek</i> słyszałam."
+  },
+  "HO2.Kai.D32": {
+    "en": "5bb1de65",
+    "pl": "...Gdybym ja miała szansę zostać księżniczką, tobym z niej skorzystała."
+  },
+  "HO2.Kai.D33": {
+    "en": "92ef9dc3",
+    "pl": "Dziękuję, XX. Wiem, że może brzmi to dla ciebie jak szaleństwo, ale pomyśl. Jestem <i>szóstym</i> synem jakiegoś starego, nadętego cesarza? Pewnie nikt tam nawet za mną nie tęskni. No, może poza moimi licznymi wielbicielkami, hehe."
+  },
+  "HO2.Kai.D34": {
+    "en": "cbe2cb25",
+    "pl": "Najpierw gadacie w mojej miłej, cichej bibliotece, potem krzyczycie, a teraz jesteś księciem, ale chcesz zostać w tym miasteczku, w którym nic się nie dzieje?"
+  },
+  "HO2.Kai.D35": {
+    "en": "cdf264f0",
+    "pl": "Muszę was prosić, żebyście wyszli, i to <i>już</i>. [] <i>*mamrocze*</i> Nie no, nie mogę. Wyobraźcie sobie bibliotekę księcia. I tak po prostu z niej zrezygnować. Co za marnowanie dobrej literatury! <i>*mamrocze*</i>"
+  },
+  "HO2.Kai.D36": {
+    "en": "6bbe61da",
+    "pl": "Hehe. Chyba nie da się uszczęśliwić wszystkich. O to jedno nie trzeba się martwić, gdy nie jest się księciem."
+  },
+  "HO2.Kai.D37": {
+    "en": "03ff745a",
+    "pl": "Tak... Z tym się zgodzę. Może oboje się z tym prześpijmy, co? Nie myśl, że to coś między nami zmienia. Nie jestem \"Księciem Kaiem z Qa'bobczegośtam\". Jestem po prostu Kai. Ten sam Kai.[]Tyle że byłem księciem. Ale już nie jestem!"
+  },
+  "HO2.Kai.D38": {
+    "en": "a774326c",
+    "pl": "Hehe... Och, i hej, może nie muszę nawet o to pytać, ale czy możesz... nikomu nie mówić? O tym, że jestem księciem?"
+  },
+  "HO2.Kai.D39": {
+    "en": "6a740186",
+    "pl": "A ty, Amando? Czy mogę ci zaufać, że zachowasz mój sek-"
+  },
+  "HO2.Kai.D40": {
+    "en": "626b1c54",
+    "pl": "Nie. Mów. Do mnie."
+  },
+  "HO2.Kai.D41": {
+    "en": "a15f7085",
+    "pl": "Dobrze! Uznajmy to za obietnicę, że sekret jest bezpieczny!"
+  },
+  "HO2.Kai.O01": {
+    "en": "9dd54fc0",
+    "pl": "Zabierasz mnie do biblioteki?"
+  },
+  "HO2.Kai.O02": {
+    "en": "cd89039a",
+    "pl": "...Dokąd?"
+  },
+  "HO2.Kai.O05A": {
+    "en": "a964b1fa",
+    "pl": "To czemu wybrałeś bibliotekę?"
+  },
+  "HO2.Kai.O05B": {
+    "en": "8d1e9bee",
+    "pl": "Będziemy tylko czytać?"
+  },
+  "HO2.Kai.O06": {
+    "en": "88538e6c",
+    "pl": "Ale z ciebie głuptas, Kai. Romantyczny głuptas."
+  },
+  "HO2.Kai.O07": {
+    "en": "4666d4e4",
+    "pl": "Przeczytajmy książkę o historii."
+  },
+  "HO2.Kai.O11": {
+    "en": "c114891e",
+    "pl": "Nuuuda. Nie możemy iść zabijać smoków albo coś?"
+  },
+  "HO2.Kai.O12": {
+    "en": "58b54ef5",
+    "pl": "Przeczytajmy jakiś romans."
+  },
+  "HO2.Kai.O18A": {
+    "en": "cc049240",
+    "pl": "Jasne, przepraszam."
+  },
+  "HO2.Kai.O18B": {
+    "en": "3fd8e414",
+    "pl": "O tak, naaaprawdę przepraszam, serio."
+  },
+  "HO2.Kai.O20": {
+    "en": "5e97722e",
+    "pl": "Może ta?"
+  },
+  "HO2.Kai.O21": {
+    "en": "2918c682",
+    "pl": "I... strasznie przypomina też ciebie..."
+  },
+  "HO2.Kai.O22A": {
+    "en": "f20282c2",
+    "pl": "Co mówi książka?"
+  },
+  "HO2.Kai.O23": {
+    "en": "74e15ce4",
+    "pl": "Kai... to TY."
+  },
+  "HO2.Kai.O24": {
+    "en": "23fd8d5f",
+    "pl": "Przepraszam, ale czy ty właśnie mówisz, że <i>JESTEŚ KSIĘCIEM</i>?!"
+  },
+  "HO2.Kai.O27A": {
+    "en": "7fc6b13c",
+    "pl": "Nie chcesz wrócić do swojego królestwa?"
+  },
+  "HO2.Kai.O27B": {
+    "en": "58641bac",
+    "pl": "Musimy znaleźć sposób, żebyś wrócił do swojego królestwa!"
+  },
+  "HO2.Kai.O28": {
+    "en": "b4073d09",
+    "pl": "... Co?"
+  },
+  "HO2.Kai.O29A": {
+    "en": "b07553bd",
+    "pl": "Na pewno, Kai?"
+  },
+  "HO2.Kai.O29B": {
+    "en": "2b6d6097",
+    "pl": "Mówisz poważnie?"
+  },
+  "HO2.Kai.O32A": {
+    "en": "0d110531",
+    "pl": "Popieram twoją decyzję, Kai."
+  },
+  "HO2.Kai.O32B": {
+    "en": "24e64ce3",
+    "pl": "Mam nadzieję, że to dobry wybór, Kai."
+  },
+  "HO2.Kai.O36": {
+    "en": "bffc9a68",
+    "pl": "Trudno to wszystko ogarnąć..."
+  },
+  "HO2.Kai.O37A": {
+    "en": "1e6222e2",
+    "pl": "Tak, prześpijmy się z tym."
+  },
+  "HO2.Kai.O37B": {
+    "en": "6266439d",
+    "pl": "Będę potrzebować BARDZO dużo snu..."
+  },
+  "HO2.Kai.O38B": {
+    "en": "faee5d37",
+    "pl": "Uch, to będzie TAKIE TRUDNE, ale tak..."
+  },
+  "HO2.Kai.Spawn": {
+    "en": "934533b4",
+    "pl": "Cieszę się, że jesteś, XX. Idziemy?"
+  },
+  "HO2.Karish.D01": {
+    "en": "3df638da",
+    "pl": "To co, zaczynamy, XX?"
+  },
+  "HO2.Karish.D02": {
+    "en": "c2e5dee2",
+    "pl": "To moja NOWA praca! Pomogę WSZYSTKIM w Głębinach Brinestone! Będę filarem społeczności, będę zmieniał życie innych i sprawię, że mój dom stanie się lepszy! Tak jak w naszych rozmowach i tak jak żyją ludzie w Sun Haven! To świt NOWEJ ERY w Brinestone!"
+  },
+  "HO2.Karish.D04": {
+    "en": "d1de4e12",
+    "pl": "...Co?! Nie! My tu na dole nawet NIE MAMY pożarów!"
+  },
+  "HO2.Karish.D05": {
+    "en": "7ad5de9f",
+    "pl": "No więc, XX... Prawda jest taka, że..."
+  },
+  "HO2.Karish.D06": {
+    "en": "947a135f",
+    "pl": "Zostaję... RYBONOSZEM!"
+  },
+  "HO2.Karish.D07": {
+    "en": "75de717d",
+    "pl": "Tak!! Rozmawiałem o tym nawet z Bossem Jabbu. Opowiedziałem mu, jak nasz ostatni rybonosz prawie nic nie robił. Powiedział, że mogę robić, co chcę, bylebym zszedł mu z oczu i przestał zawracać mu głowę! I... żebym naprawił okno, które stłukłem, kiedy wskoczyłem do jego gabinetu..."
+  },
+  "HO2.Karish.D09": {
+    "en": "ddb6478c",
+    "pl": "Zgadza się! Mam! Chodźmy, XX!!"
+  },
+  "HO2.Karish.D10": {
+    "en": "bc706d28",
+    "pl": "Dobra! Zobaczmy... Mam! Paczka dla karczmarza! Łał, wysłano ją LATA temu! No to pora ją dostarczyć!"
+  },
+  "HO2.Karish.D11": {
+    "en": "c636d67a",
+    "pl": "Moja noga! Moja noga!!"
+  },
+  "HO2.Karish.D12": {
+    "en": "6842b943",
+    "pl": "Kto to rzucił?!"
+  },
+  "HO2.Karish.D13": {
+    "en": "989d871f",
+    "pl": "Nie dziękuj! Ja tylko wykonuję swoją pracę, obywatelu!"
+  },
+  "HO2.Karish.D14": {
+    "en": "4b27741a",
+    "pl": "Chodźmy, XX! Jest jeszcze dużo poczty do dostarczenia!"
+  },
+  "HO2.Karish.D15": {
+    "en": "b5d077db",
+    "pl": "Dobra, Zario... Zobaczmy, co dla ciebie mamy...[]Hę. Nikt nie wysłał Zarii ŻADNEJ poczty."
+  },
+  "HO2.Karish.D16": {
+    "en": "4546bb4c",
+    "pl": "Czego tak sterczysz na MOIM podwórku, płetwi móżdżku?"
+  },
+  "HO2.Karish.D17": {
+    "en": "93ef123e",
+    "pl": "Och, hej, Zario!! Właśnie miałem dostarczyć ci pocztę, ale okazuje się, że nikt nic do ciebie nie pisze. Chyba nie masz żadnych przyjaciół!"
+  },
+  "HO2.Karish.D18": {
+    "en": "82e4c50a",
+    "pl": "CO TO MIAŁO BYĆ??"
+  },
+  "HO2.Karish.D19": {
+    "en": "c8063003",
+    "pl": "Yyy, oj, oj! Lepiej chodźmy dalej, XX!"
+  },
+  "HO2.Karish.D20": {
+    "en": "8b634bdd",
+    "pl": "Dobra! Zobaczmy, jaką pocztę ma Boss Jabbu...[]...Łał, ma <i>mnóstwo</i> rachunków...[]...Kary za zwłokę...[]...O rany, ile pieniędzy Boss Jabbu jest winien ludziom?!"
+  },
+  "HO2.Karish.D21": {
+    "en": "0b3f6f4e",
+    "pl": "Yyy, przepraszam! Co wy tu niby robicie?"
+  },
+  "HO2.Karish.D22": {
+    "en": "e04b3b5c",
+    "pl": "Mam MNÓSTWO poczty do Bossa! Tylko spójrz!"
+  },
+  "HO2.Karish.D23": {
+    "en": "73451b33",
+    "pl": "Och. Yyy, tak, słusznie. Boss Jabbu kazał mi przekazać, że ta <i>bardzo ważna</i> poczta ma zostać... odłożona do akt...[]...Za miastem. Na stosie. Obłożona zanętą.[]I zawsze tak rób z jego pocztą. Na wieki."
+  },
+  "HO2.Karish.D24": {
+    "en": "6a95c91b",
+    "pl": "Łał! Ale dziwne! Jak on ją w ogóle przeczyta, skoro leży za miastem na stosie, obłożona zanętą?! Według mnie drapieżniki po prostu ją zeżrą, ale co ja tam wiem? Boss Jabbu to mądry gość, więc na pewno ma swoje powody!"
+  },
+  "HO2.Karish.D25": {
+    "en": "03fee45a",
+    "pl": "Tak... Jasne..."
+  },
+  "HO2.Karish.D26": {
+    "en": "4899b56d",
+    "pl": "Teraz zanieśmy pocztę do sklepu magicznego, XX!"
+  },
+  "HO2.Karish.D27": {
+    "en": "1c5320f5",
+    "pl": "<i>Towarzyszysz Karishowi po całych Głębinach Brinestone, gdy roznosi listy i paczki. Wszyscy w mieście są zaskoczeni, choć i bardzo wdzięczni, że wreszcie dostają swoją pocztę. Karish uparcie stara się doręczać ją szybko i z pasją.</i>[]<i>...Może z odrobinę za dużą pasją, sądząc po liczbie stłuczonych okien, ale dopiero się uczy!</i>[]<i>W końcu docieracie do ostatniego domu...</i>"
+  },
+  "HO2.Karish.D28": {
+    "en": "7a66af35",
+    "pl": "Dobra, jeszcze tylko jeden dom i na dziś koniec![]Hehe, ciekawe, kto tu mieszka!"
+  },
+  "HO2.Karish.D29": {
+    "en": "e7722416",
+    "pl": "Zajrzyjmy do mojej niezawodnej torby..."
+  },
+  "HO2.Karish.D30": {
+    "en": "89be884f",
+    "pl": "Haha, wiem! Tylko żartuję, XX. A teraz zajrzyjmy do mojej niezawodnej torby i zobaczmy, co dla mnie mam..."
+  },
+  "HO2.Karish.D31": {
+    "en": "07bf858d",
+    "pl": "Hmmm. Och, hej, poczta od mojego brata! Właściwie to przysłał parę listów. Ciekawe, co pisze.[]Ooo, patrz! Pisze tu, że urodziło mu się dziecko! Haha, jestem wujkiem i nawet o tym nie wiedziałem![]...A w tym liście jest już kolejne![]...I jeszcze jedno.[]...I jeszcze...[]Łał, a tu pisze, że urodziły się BLIŹNIĘTA!"
+  },
+  "HO2.Karish.D32": {
+    "en": "574eaa7e",
+    "pl": "Hej, tu pisze, że razem z rodziną słyszał, jak uratowałem Brinestone! Och, patrz, a tutaj... Niemożliwe!"
+  },
+  "HO2.Karish.D33": {
+    "en": "b5de5ced",
+    "pl": "Nie uwierzysz, XX! Brat pisze, że będzie podróżował w interesach i że ODWIEDZI Brinestone![]Mój brat przyjeżdża w odwiedziny, XX! Poznacie się i w ogóle! Czy to nie niesamowite?!"
+  },
+  "HO2.Karish.D34": {
+    "en": "83ca1cdf",
+    "pl": "No nie?! Ten list wysłano już jakiś czas temu... Czyli może tu być lada chwila! Nie mogę się doczekać, aż się poznacie!"
+  },
+  "HO2.Karish.D35": {
+    "en": "da5dfb82",
+    "pl": "Och, o to się nie martw, XX! Na pewno! Na żywo będzie nawet jeszcze wspanialszy! Nie mogę się doczekać, aż się poznacie!"
+  },
+  "HO2.Karish.D36": {
+    "en": "ae2696bf",
+    "pl": "Dzięki za pomoc z pocztą, XX. Zebrało się jej <i>MNÓSTWO</i>, ale daliśmy radę!"
+  },
+  "HO2.Karish.D37": {
+    "en": "c375a188",
+    "pl": "Czuję, że dziś naprawdę zrobiłem coś ważnego! Ludzie ucieszyli się tak, jak nigdy jeszcze nie widziałem. Nie wiem, czy zrozumiesz, o co mi chodzi, ale czuję się... naprawdę spełniony! Nie wiem, czy czuję się jak <i>bohater</i>, ale czuję... że coś zmieniłem!"
+  },
+  "HO2.Karish.D38": {
+    "en": "83fef862",
+    "pl": "Gdyby nie ty, XX, nigdy bym nie pomyślał, żeby robić coś takiego. No i gdyby nie ty, całe miasto opanowałyby złe mózgowe szlamy... Czyli mam u ciebie naprawdę duży dług, co?"
+  },
+  "HO2.Karish.D39": {
+    "en": "29f14495",
+    "pl": "Myślę, że Brinestone czeka świetlana przyszłość. Będę dalej pomagał wszystkim na nią pracować! Chcę mieć cię przy sobie przez cały czas, XX."
+  },
+  "HO2.Karish.D40": {
+    "en": "11d782e8",
+    "pl": "No to ustalone! Przyszłość jest jasna i świetlana! To niesamowite, XX! Czuję się wspaniale!"
+  },
+  "HO2.Karish.D41": {
+    "en": "235c660a",
+    "pl": "Heh, chyba można tak powiedzieć![]Pewnie masz dziś mnóstwo do zrobienia, co? Może pora, żebyśmy oboje już lecieli. Muszę się przygotować na wizytę brata!"
+  },
+  "HO2.Karish.D42": {
+    "en": "519055c7",
+    "pl": "Nie mogę się doczekać naszej następnej rozmowy, XX, ale teraz muszę zacząć trening. Jutro dostarczę pocztę jeszcze SZYBCIEJ! Pokażę bratu, jak daleko zaszedłem!"
+  },
+  "HO2.Karish.D43": {
+    "en": "fd9ce3a0",
+    "pl": "Zobaczymy, XX! Przyszłość może nie jest jasna, ale i tak lśni! To niesamowite! Czuję się wspaniale!"
+  },
+  "HO2.Karish.O01A": {
+    "en": "92d0ce98",
+    "pl": "Co będziemy robić?"
+  },
+  "HO2.Karish.O01B": {
+    "en": "d97e04cb",
+    "pl": "Ale co właściwie?"
+  },
+  "HO2.Karish.O02": {
+    "en": "6dcf12f1",
+    "pl": "Zostajesz... lekarzem?"
+  },
+  "HO2.Karish.O03": {
+    "en": "dbf81ba0",
+    "pl": "...Strażakiem?"
+  },
+  "HO2.Karish.O04A": {
+    "en": "6725a004",
+    "pl": "Poddaję się."
+  },
+  "HO2.Karish.O04B": {
+    "en": "dc21a7f9",
+    "pl": "To CO to za wielka, niesamowita nowa praca?"
+  },
+  "HO2.Karish.O06A": {
+    "en": "3fa51944",
+    "pl": "Rybonoszem?"
+  },
+  "HO2.Karish.O06B": {
+    "en": "ed848e61",
+    "pl": "I to wszystko? To będziesz robić? Roznosić pocztę?"
+  },
+  "HO2.Karish.O06C": {
+    "en": "4683aa4f",
+    "pl": "Och, rybonoszem. To urocze."
+  },
+  "HO2.Karish.O08": {
+    "en": "1dcdf69f",
+    "pl": "Popatrz, która godzina! Nie masz poczty do dostarczenia?"
+  },
+  "HO2.Karish.O10": {
+    "en": "f3fbcf24",
+    "pl": "Nie ma skrzynki? No to chyba musisz zapukać do drzwi i...-"
+  },
+  "HO2.Karish.O14A": {
+    "en": "5b03cd8a",
+    "pl": "Yyy, tak... Chodźmy!"
+  },
+  "HO2.Karish.O14B": {
+    "en": "c3d07646",
+    "pl": "To ja stoję za tym potworem."
+  },
+  "HO2.Karish.O19": {
+    "en": "97081e15",
+    "pl": "Taaak... Dobry pomysł..."
+  },
+  "HO2.Karish.O25": {
+    "en": "c2b0b810",
+    "pl": "\"Do akt\", jaaasne..."
+  },
+  "HO2.Karish.O28A": {
+    "en": "dfaf99a6",
+    "pl": "Zobaczmy, co na ciebie czeka."
+  },
+  "HO2.Karish.O28B": {
+    "en": "c60cc78c",
+    "pl": "To TWÓJ dom, głuptasie."
+  },
+  "HO2.Karish.O31A": {
+    "en": "287afdfc",
+    "pl": "To się nazywa duża, szczęśliwa rodzina."
+  },
+  "HO2.Karish.O31B": {
+    "en": "1a04ef22",
+    "pl": "Yyy, no, na pewno się nie nudzą..."
+  },
+  "HO2.Karish.O33A": {
+    "en": "042b58ef",
+    "pl": "Ale super, Karish!"
+  },
+  "HO2.Karish.O33B": {
+    "en": "c73cf164",
+    "pl": "Mam nadzieję, że dorówna twoim opowieściom."
+  },
+  "HO2.Karish.O36A": {
+    "en": "6d066bf4",
+    "pl": "Cieszę się, że mogę pomóc."
+  },
+  "HO2.Karish.O36B": {
+    "en": "a441d010",
+    "pl": "Nie muszę tego robić z tobą codziennie, co? Nogi mi odpadają..."
+  },
+  "HO2.Karish.O37A": {
+    "en": "74f42725",
+    "pl": "NAPRAWDĘ robisz coś ważnego, Karish."
+  },
+  "HO2.Karish.O37B": {
+    "en": "b6f87b9a",
+    "pl": "Tak, tak. Trochę spokojniej, gwiazdo."
+  },
+  "HO2.Karish.O38A": {
+    "en": "5f343e82",
+    "pl": "Nic mi nie jesteś winien."
+  },
+  "HO2.Karish.O38B": {
+    "en": "d7524179",
+    "pl": "Na pewno znajdziesz sposób, żeby mi się odwdzięczyć."
+  },
+  "HO2.Karish.O39A": {
+    "en": "a3f59163",
+    "pl": "Ja też chcę być przy tobie, Karish."
+  },
+  "HO2.Karish.O39B": {
+    "en": "6b3a763a",
+    "pl": "Zobaczymy, dokąd poniosą nas fale... pływy losu... Czy coś tam."
+  },
+  "HO2.Karish.O40A": {
+    "en": "51b45179",
+    "pl": "Czyli można śmiało powiedzieć, że lubisz tę pracę, co?"
+  },
+  "HO2.Karish.O41": {
+    "en": "2dc01c0a",
+    "pl": "Mam na dziś jeszcze parę planów."
+  },
+  "HO2.Karish.O42A": {
+    "en": "870ae08f",
+    "pl": "Ja też nie mogę się doczekać naszej następnej rozmowy. Na razie, Karish."
+  },
+  "HO2.Karish.O42B": {
+    "en": "737d6698",
+    "pl": "Tylko pamiętaj o rozciąganiu, zanim zrobisz coś szalonego."
+  },
+  "HO2.Karish.Spawn": {
+    "en": "7fa98a98",
+    "pl": "Już czas, XX! Idziemy?"
+  },
+  "HO2.Lucius.D02": {
+    "en": "75007680",
+    "pl": "Tak, właśnie tak. To stary sprzęt, który mieliśmy w świątyni. Nikogo innego nie ciekawił, więc wziąłem go sobie. Zupełnie zmienia to, jak patrzy się na gwiazdy. I właściwie na wszystko."
+  },
+  "HO2.Lucius.D03": {
+    "en": "822188c9",
+    "pl": "To się nazywa \"teleskop\"! To stary sprzęt, który mieliśmy w świątyni. Nikogo innego nie ciekawił, więc wziąłem go sobie. Zupełnie zmienia to, jak patrzy się na gwiazdy. I właściwie na wszystko."
+  },
+  "HO2.Lucius.D04": {
+    "en": "ee98bcd5",
+    "pl": "Próbuję znaleźć pewien gwiazdozbiór..."
+  },
+  "HO2.Lucius.D05": {
+    "en": "2f3360cd",
+    "pl": "Gwiazdozbiory to grupy gwiazd, które tworzą rozpoznawalny wzór. To część dawnej sztuki czytania z gwiazd. Kiedyś uprawiano ją w świątyni, ale w pewnym momencie ją porzucono. W świątynnych magazynach znalazłem parę dzienników o czytaniu z gwiazd."
+  },
+  "HO2.Lucius.D06": {
+    "en": "56ea7c53",
+    "pl": "Zgadza się! Ale to nie są <i>tylko</i> kształty. One coś znaczą. Tak jak ten tutaj. No dalej, spójrz przez teleskop!"
+  },
+  "HO2.Lucius.D07": {
+    "en": "8c7340e0",
+    "pl": "No i co myślisz, XX? Robi wrażenie, prawda?"
+  },
+  "HO2.Lucius.D08": {
+    "en": "e0b8ee3b",
+    "pl": "Ten gwiazdozbiór- Zaraz, hę? Daj mi na chwilę zerknąć.[]...Och. Chyba potrąciłem teleskop. Nie to chciałem ci pokazać, heh..."
+  },
+  "HO2.Lucius.D09": {
+    "en": "3ce40217",
+    "pl": "Ach, według moich tekstów o czytaniu z gwiazd to... Hm. Dziwne. Jest tu strona o czerwonej gwieździe w oddali Wieczności, ale ktoś chyba wylał gęsty atrament na całą resztę kartki. Kto by zrobił coś takiego? Niektórzy nie mają za grosz szacunku do książek![]No ale trudno, i tak nie to chciałem ci pokazać. Zaraz, tylko poprawię ustawienie teleskopu.."
+  },
+  "HO2.Lucius.D10": {
+    "en": "469cc721",
+    "pl": "Jest! Spójrz na to, XX. Najjaśniejsze gwiazdy tworzą wzór, z którego składa się gwiazdozbiór."
+  },
+  "HO2.Lucius.D11": {
+    "en": "cbd3d11a",
+    "pl": "Ten nazywa się \"Smok\". Smok ma być strażnikiem i przewodnikiem w Wieczności, a tych, którzy znajdą się w jego blasku, chroni jego czujne oko. Starszy Plato opowiadał nam legendę, że smoki przybyły do naszego świata właśnie z Wieczności, podążając za tym Smokiem z gwiazd.[]To pewnie stek gryfich bzdur, ale wydało mi się ciekawe. Powiedz, XX, kogo według ciebie przedstawia gwiazdozbiór Smoka? Eliosa czy Nivarę?"
+  },
+  "HO2.Lucius.D12": {
+    "en": "2612e138",
+    "pl": "Wydaje ci się, że przypomina Eliosa, hm? To ma sens. W końcu <i>jesteś</i> z Sun Haven! Może dawni obserwatorzy gwiazd, którzy pierwsi zauważyli i opisali ten gwiazdozbiór, myśleli o Eliosie, gdy nadawali mu nazwę."
+  },
+  "HO2.Lucius.D13": {
+    "en": "7e6c336d",
+    "pl": "Naprawdę tak myślisz? Nivara to Smoczyca Świata, ale zastanawiam się, czy nie ma głębszej więzi z tym, co leży poza naszym światem. Nigdy nie poznałem Nivary tak dobrze, jak powinienem. Może muszę to zmienić..."
+  },
+  "HO2.Lucius.D14": {
+    "en": "978d7605",
+    "pl": "Ciebie, XX? No cóż... Robisz na mnie takie wrażenie, że można by cię wziąć za smoka! Och, może jesteś nowym wcieleniem <i>pierwszego</i> smoka. Hehe, wyobrażasz sobie, gdyby coś tak szalonego było prawdą?"
+  },
+  "HO2.Lucius.D15": {
+    "en": "33d6de4a",
+    "pl": "Właściwie chciałem ci pokazać jeszcze jeden gwiazdozbiór, XX. Daj mi chwilkę..."
+  },
+  "HO2.Lucius.D16": {
+    "en": "fe889360",
+    "pl": "Chcę zobaczyć wszystko. Czy zdarza ci się patrzeć w bezkres gwiazd, XX? On jest... bezkresny! Ciągnie się w nieskończoność. Tam jest tak wiele, XX. Musi w tym być <i>jakaś</i> mądrość, której możemy się nauczyć."
+  },
+  "HO2.Lucius.D17": {
+    "en": "a148bbd0",
+    "pl": "Tak. Czy zdarza ci się patrzeć w bezkres gwiazd, XX? On jest... bezkresny! Ciągnie się w nieskończoność. Tam jest tak wiele, XX. Musi w tym być <i>jakaś</i> mądrość, której możemy się nauczyć."
+  },
+  "HO2.Lucius.D18": {
+    "en": "7aa0e887",
+    "pl": "Kiedy patrzyłem w niebo i widziałem, jaki jestem przy nim mały... Czułem się... mały! I to było miłe uczucie! Gdy czułem się taki mały, łatwiej było znieść samotność. Rany, czy to w ogóle ma sens? No, przynajmniej dla <i>mnie</i> ma.[]Ale potem... No cóż, poznałem <i>ciebie</i>, XX. I zrozumiałem... że może nie jestem tak mały i nieważny, jak myślałem. A raczej trudniej było mi dalej to sobie wmawiać.[]Może to, że od innych w Nel'Vari dzielił mnie cały świat, <i>jednak</i> bolało mnie bardziej, niż myślałem. Muszę przyznać, że zakochanie się okazało się bardzo kłopotliwe! Yyy, nie żebym żałował.[]Ach! Znalazłem gwiazdozbiór, który chciałem ci pokazać. Mogę już przestać gadać i zacząć pokazywać. Uff."
+  },
+  "HO2.Lucius.D19": {
+    "en": "7faf7b6d",
+    "pl": "Jest wiele cichych języków, ale czuję, że gwiazdy umieją powiedzieć słowa, które nam wszystkim tak trudno wypowiedzieć. Ukryte znaczenia, niczym bukiet z gwiezdnego pyłu."
+  },
+  "HO2.Lucius.D20": {
+    "en": "b15e5e99",
+    "pl": "Heh, umiesz zgadnąć, co przedstawia ten, XX?"
+  },
+  "HO2.Lucius.D21": {
+    "en": "9fe8e35f",
+    "pl": "Zgadza się! To Serce Niebios. Oznacza nieskończoną miłość, oddanie... Takie tam.[]W każdym razie pokazuje się je osobie, którą <i>się</i> kocha. To znaczy tak mówi książka."
+  },
+  "HO2.Lucius.D22": {
+    "en": "1c1121ac",
+    "pl": "Ech, mogę chyba zrozumieć tego \"króliczka\". Ale nie, to ma być serce. Dokładnie gwiazdozbiór Serca Niebios. Oznacza nieskończoną miłość, oddanie... Takie tam.[]W każdym razie pokazuje się je osobie, którą <i>się</i> kocha. To znaczy tak mówi książka."
+  },
+  "HO2.Lucius.D23": {
+    "en": "5efa7e2b",
+    "pl": "Blisko, ale nie! To nie kamień, właściwie to ma być serce. Dokładnie gwiazdozbiór Serca Niebios. Oznacza nieskończoną miłość, oddanie... Takie tam.[]W każdym razie pokazuje się je osobie, którą <i>się</i> kocha. To znaczy tak mówi książka."
+  },
+  "HO2.Lucius.D24": {
+    "en": "e983c267",
+    "pl": "Hehe, no tak <i>mówi</i> książka![]XX, zanim cię poznałem, szukałem piękna na nocnym niebie. Gwiazdy nie odtrącają się nawzajem ani nie mają ze sobą kłopotów. Ale teraz... wiem, że nieskończone piękno jest też na ziemi.[]To ty, XX!"
+  },
+  "HO2.Lucius.D25": {
+    "en": "efc31f24",
+    "pl": "No cóż, to oczywiście tylko słowa ze starej, zatęchłej księgi o czytaniu z gwiazd.[]XX, zanim cię poznałem, szukałem piękna na nocnym niebie. Gwiazdy nie odtrącają się nawzajem ani nie mają ze sobą kłopotów. Ale teraz... wiem, że nieskończone piękno jest też na ziemi.[]To ty, XX!"
+  },
+  "HO2.Lucius.D26": {
+    "en": "e9bb4dc8",
+    "pl": "Yyy, chyba w końcu powiedziałem wszystko, co chciałem powiedzieć. Prawda?"
+  },
+  "HO2.Lucius.D26A": {
+    "en": "9fe14b0c",
+    "pl": "Och, Luciusie, to było niesamowite."
+  },
+  "HO2.Lucius.D26B": {
+    "en": "ff21de54",
+    "pl": "Łał, ale ckliwe."
+  },
+  "HO2.Lucius.D27": {
+    "en": "dccb6ed2",
+    "pl": "Zasługujesz na to, żeby to usłyszeć. Mam dla ciebie tyle słów. Po prostu nie przywykłem do tego, że naprawdę mogę je powiedzieć na głos. Kiedy to przemyślałem, postanowiłem, że nie wytrzymam ani dnia dłużej, nie pokazując ci, ile naprawdę dla mnie znaczysz."
+  },
+  "HO2.Lucius.D28": {
+    "en": "04da8acd",
+    "pl": "Może, ale mam dla ciebie tyle słów. Po prostu nie przywykłem do tego, że naprawdę mogę je powiedzieć na głos. Kiedy to przemyślałem, postanowiłem, że nie wytrzymam ani dnia dłużej, nie pokazując ci, ile naprawdę dla mnie znaczysz."
+  },
+  "HO2.Lucius.D29": {
+    "en": "5fc4e323",
+    "pl": "Nie musisz mówić tego teraz, XX. Ja po prostu ci dziękuję. Przyjmujesz mnie takim, jaki byłem i jaki jestem. Przestałem już wierzyć, że ktoś się mną zainteresuje. A jednak oto my, na randce, patrzymy razem w gwiazdy. Czuję się jak we śnie."
+  },
+  "HO2.Lucius.D30": {
+    "en": "06b2938b",
+    "pl": "O nic więcej nie mogę prosić, XX."
+  },
+  "HO2.Lucius.D31": {
+    "en": "b8388548",
+    "pl": "Och! Dziękuję za propozycję, ale to nie będzie konieczne. Mam tylko nadzieję, że czujesz to samo."
+  },
+  "HO2.Lucius.D32": {
+    "en": "95a94d22",
+    "pl": "Chodź, moje Gwiezdne Światełko. Mam ci jeszcze więcej do pokazania w Wieczności."
+  },
+  "HO2.Lucius.D33": {
+    "en": "4101665c",
+    "pl": "<i>Spędzasz z Luciusem trochę czasu, patrząc w bezkresne niebo.[]...Aż nagłe terkotanie w drzewach przerywa wasze wspólne chwile! Lucius mówi ci, że to chyba szopy znowu się kłócą, i żegna się, bo obowiązki wzywają. Zanim się obejrzysz, znika w gęstym lesie. No cóż, czasem tak to już bywa..."
+  },
+  "HO2.Lucius.O01A": {
+    "en": "0524c40e",
+    "pl": "Czy to teleskop?"
+  },
+  "HO2.Lucius.O01B": {
+    "en": "96837690",
+    "pl": "Ale ma pan tu wielką rurę."
+  },
+  "HO2.Lucius.O02": {
+    "en": "4b2ad736",
+    "pl": "To... co robisz z tym teleskopem?"
+  },
+  "HO2.Lucius.O04A": {
+    "en": "90d9c848",
+    "pl": "Gwiazdozbiór?"
+  },
+  "HO2.Lucius.O04B": {
+    "en": "0dbdaf02",
+    "pl": "Gwiazdo-co takiego?"
+  },
+  "HO2.Lucius.O05": {
+    "en": "4751e3a6",
+    "pl": "Czyli szukasz kształtów w gwiazdach?"
+  },
+  "HO2.Lucius.O07": {
+    "en": "cfe931c3",
+    "pl": "Yyy, a co to <i>jest</i>?"
+  },
+  "HO2.Lucius.O08": {
+    "en": "387931d8",
+    "pl": "Ale teraz już chcę wiedzieć, co to jest?"
+  },
+  "HO2.Lucius.O09A": {
+    "en": "0258e86b",
+    "pl": "To trochę rozczarowujące, ale czego teraz szukasz?"
+  },
+  "HO2.Lucius.O09B": {
+    "en": "c026635f",
+    "pl": "Hej, chcę jeszcze popatrzeć na tę straszną czerwoną gwiazdę...!"
+  },
+  "HO2.Lucius.O10": {
+    "en": "9460a893",
+    "pl": "Jak nazywa się ten?"
+  },
+  "HO2.Lucius.O11A": {
+    "en": "9e6b1032",
+    "pl": "Eliosa."
+  },
+  "HO2.Lucius.O11B": {
+    "en": "e7e006fa",
+    "pl": "Nivarę."
+  },
+  "HO2.Lucius.O11C": {
+    "en": "df5fcdfd",
+    "pl": "Mnie. To ja jestem smokiem. Wrr!"
+  },
+  "HO2.Lucius.O15A": {
+    "en": "b722125a",
+    "pl": "Co chcesz tam w górze zobaczyć?"
+  },
+  "HO2.Lucius.O15B": {
+    "en": "5f8fafe4",
+    "pl": "Naprawdę myślisz, że te gwiazdy coś znaczą?"
+  },
+  "HO2.Lucius.O16": {
+    "en": "cc33e6d5",
+    "pl": "Może i jest."
+  },
+  "HO2.Lucius.O17": {
+    "en": "2c401c78",
+    "pl": "Bo ja wiem, brzmi trochę podejrzanie..."
+  },
+  "HO2.Lucius.O18": {
+    "en": "59e95503",
+    "pl": "Co chcesz mi pokazać, Luciusie?"
+  },
+  "HO2.Lucius.O19": {
+    "en": "a21c0f5f",
+    "pl": "A co to za jeden?"
+  },
+  "HO2.Lucius.O20A": {
+    "en": "fc1c1ba2",
+    "pl": "To serce?"
+  },
+  "HO2.Lucius.O20B": {
+    "en": "bf1eb901",
+    "pl": "Jakiś... króliczek?"
+  },
+  "HO2.Lucius.O20C": {
+    "en": "9b62198f",
+    "pl": "To kamień."
+  },
+  "HO2.Lucius.O21A": {
+    "en": "4857d228",
+    "pl": "Och, czyżby..."
+  },
+  "HO2.Lucius.O21B": {
+    "en": "eabbd0a9",
+    "pl": "To czemu pokazujesz je mnie?"
+  },
+  "HO2.Lucius.O27": {
+    "en": "abd5b8fb",
+    "pl": "A jeśli powiem, że też cię kocham?"
+  },
+  "HO2.Lucius.O29A": {
+    "en": "935de43c",
+    "pl": "Dla mnie to też jak sen."
+  },
+  "HO2.Lucius.O29B": {
+    "en": "eb08d905",
+    "pl": "Jeśli chcesz, mogę cię uszczypnąć."
+  },
+  "HO2.Lucius.O32": {
+    "en": "93181d53",
+    "pl": "Nie mogę się doczekać, Luciusie."
+  },
+  "HO2.Lucius.Spawn": {
+    "en": "3dd98283",
+    "pl": "Cześć, XX! Idziemy? Wszystko już przygotowałem, a gwiazdy mają dziś świecić wyjątkowo jasno..."
+  },
+  "HO2.Miyeon.D01": {
+    "en": "d09a941b",
+    "pl": "No dobrze, XX. Zaczynamy?"
+  },
+  "HO2.Miyeon.D02": {
+    "en": "a5749a65",
+    "pl": "Hihi... Daj mi tylko chwilkę, żebym wszystko rozstawiła, dobrze?"
+  },
+  "HO2.Miyeon.D03": {
+    "en": "34e5e731",
+    "pl": "Zgadza się! Rozmawiałam z Junem... I miał dla mnie wiele rad. Właściwie większość z nich znałam już od ciebie, ale gdy usłyszałam to od Juna, utwierdziłam się w tym wszystkim.[]Powiedział, że powinnam jeszcze raz spróbować malowania... I chcę to zrobić z tobą, XX. Mam już wszystko, czego nam trzeba."
+  },
+  "HO2.Miyeon.D04": {
+    "en": "c4e9ca1b",
+    "pl": "Bo jeszcze ich nie namalowaliśmy, głuptasku.[]Rozmawiałam z Junem... I miał dla mnie wiele rad. Właściwie większość z nich znałam już od ciebie, ale gdy usłyszałam to od Juna, utwierdziłam się w tym wszystkim.[]Powiedział, że powinnam jeszcze raz spróbować malowania... I chcę to zrobić z tobą, XX. Mam już wszystko, czego nam trzeba."
+  },
+  "HO2.Miyeon.D05": {
+    "en": "00ab7364",
+    "pl": "Jun wyjaśnił mi, że malarstwo to sztuka, która nie wymaga doskonałości. Właściwie chodzi w niej <i>właśnie</i> o drobne błędy. To one sprawiają, że coś jest wyjątkowe, i lepiej pokazują artystę.[]Bo doskonałość jest niemożliwa. Można tylko próbować <i>ukryć</i> niedoskonałość, ale to nieuczciwe wobec samego siebie."
+  },
+  "HO2.Miyeon.D06": {
+    "en": "fd601c7c",
+    "pl": "Na początku jego słowa trochę mnie zaniepokoiły. Ale potem je przemyślałam. <i>Chcę</i> być szczera ze sobą, XX. Mam... dość tego, że <i>nie jestem</i> ze sobą szczera."
+  },
+  "HO2.Miyeon.D07": {
+    "en": "ca1d8060",
+    "pl": "Nie chcę czegoś robić tylko dlatego, że chce tego mój ojciec. Kocham go i matkę też... Ale chyba chcę żyć własnym życiem..."
+  },
+  "HO2.Miyeon.D08": {
+    "en": "bcc406f1",
+    "pl": "Dobrze! Chyba już wiem, co namaluję. Nie podglądaj, kiedy pracuję! A ty co namalujesz, XX?"
+  },
+  "HO2.Miyeon.D09": {
+    "en": "f4981f67",
+    "pl": "<i>Świat jest twoim płótnem! A przynajmniej to płótno jest twoim płótnem. Namaluj, co ci w duszy gra!</i>?"
+  },
+  "HO2.Miyeon.D10": {
+    "en": "0c5ad38e",
+    "pl": "<i>Malujesz Sun Haven z lotu ptaka. Próbujesz umieścić na nim wszystkich z miasteczka, ale większość przypomina rozmazane, kolorowe kleksy. Ta brązowa plama TROCHĘ przypomina Emmetta, prawda?</i>[]<i>Mimo to myślisz, że obraz jest całkiem dobry. Może nie doskonały, ale całkiem dobry.</i>"
+  },
+  "HO2.Miyeon.D11": {
+    "en": "509fd1d0",
+    "pl": "<i>Malujesz swoją farmę i próbujesz oddać wszystkie ozdoby i dom. Trudno jednak zmieścić tak dużą farmę na małym płótnie. Postanawiasz dodać tego gościa, Weedila, ale zaraz dociera do ciebie, że to zły pomysł.</i>[]<i>Mimo to myślisz, że obraz jest całkiem dobry. Może nie doskonały, ale całkiem dobry.</i>"
+  },
+  "HO2.Miyeon.D12": {
+    "en": "9b81904e",
+    "pl": "<i>Malujesz Eliosa, wielkiego i potężnego. Otacza go wieniec czerwonych płomieni, gdy triumfalnie stoi na szczycie swojej góry. No, właściwie wygląda to raczej jak dziwny pies oblany keczupem.</i>[]<i>Mimo to myślisz, że obraz jest całkiem dobry. Może nie doskonały, ale całkiem dobry.</i>"
+  },
+  "HO2.Miyeon.D13": {
+    "en": "1a8d5cb3",
+    "pl": "Jak ci idzie malowanie, XX?"
+  },
+  "HO2.Miyeon.D14": {
+    "en": "e1c264f0",
+    "pl": "Ja... nie wiem, co myśleć o swoim."
+  },
+  "HO2.Miyeon.D15": {
+    "en": "ae6e51e5",
+    "pl": "N-nie... wygląda źle. Dopiero uczę się malować, więc to jasne, że nie jest dobry. Po prostu przestanę."
+  },
+  "HO2.Miyeon.D16": {
+    "en": "d7df8a0f",
+    "pl": "...[]Yyy...[]No...[]To znaczy..."
+  },
+  "HO2.Miyeon.D17": {
+    "en": "b53d7fc4",
+    "pl": "No dobrze. Spróbuję go skończyć..."
+  },
+  "HO2.Miyeon.D18": {
+    "en": "b356b752",
+    "pl": "...J-już! Skończyłam! I to <i>nic złego</i>, że nie wygląda doskonale! Bo... dobrze się bawiłam przy malowaniu, prawda?"
+  },
+  "HO2.Miyeon.D19": {
+    "en": "24fd8b5f",
+    "pl": "Och! Yyy, no, jest <i>gotowy</i>, ale...[]...Nie chcę ci go pokazać!"
+  },
+  "HO2.Miyeon.D20": {
+    "en": "88415ccd",
+    "pl": "To znaczy, <i>jeszcze</i> nie. Przepraszam! Za bardzo się wstydzę![]...Ale mam propozycję. Pokażę ci ten obraz, jeśli..."
+  },
+  "HO2.Miyeon.D21": {
+    "en": "164f6289",
+    "pl": "<i>JEŚLI</i> kiedyś weźmiemy ślub."
+  },
+  "HO2.Miyeon.D22": {
+    "en": "4c5d83ce",
+    "pl": "...Tak! Właśnie tak, XX. Chyba <i>jeszcze</i> nie jesteśmy na tym etapie, ale myślę, że kiedyś możemy być...[]Jeśli weźmiemy ślub, to będę żyć z miłością swojego życia... a jeśli nie, to nie będę musiała pokazywać ci obrazu. Czyli tak czy inaczej... wygrywam!"
+  },
+  "HO2.Miyeon.D23": {
+    "en": "2439248a",
+    "pl": "Umiem być sprytna, kiedy trzeba, hihi..."
+  },
+  "HO2.Miyeon.D24": {
+    "en": "91ba42c6",
+    "pl": "P-podstępna? Po prostu myślę strategicznie, tak jak każe mi ojciec. Hihi."
+  },
+  "HO2.Miyeon.D25": {
+    "en": "cbc9f412",
+    "pl": "Dziękuję. Podoba mi się, że mnie nie poganiasz. Dajesz mi czas, żebym zrozumiała, co czuję. Dzięki temu czuję się... bezpieczna.[]Yyy, no, obrazy są skończone. Nie pomyślałam za bardzo, co będziemy robić potem.[]O nie, teraz robi się niezręcznie, prawda?"
+  },
+  "HO2.Miyeon.D26": {
+    "en": "389dcc36",
+    "pl": "Gwiazdy?"
+  },
+  "HO2.Miyeon.D27": {
+    "en": "9402030e",
+    "pl": "Tak... miło tu."
+  },
+  "HO2.Miyeon.D28": {
+    "en": "7091cb10",
+    "pl": "Hej, XX?"
+  },
+  "HO2.Miyeon.D29": {
+    "en": "801a81c8",
+    "pl": "...Dziękuję."
+  },
+  "HO2.Miyeon.O01": {
+    "en": "eb4d78fc",
+    "pl": "Ale... co zaczynamy?"
+  },
+  "HO2.Miyeon.O02A": {
+    "en": "2a6a2e64",
+    "pl": "Malowanie?"
+  },
+  "HO2.Miyeon.O02B": {
+    "en": "3cbe6b2e",
+    "pl": "Hej, na tych obrazach nie ma żadnej farby!"
+  },
+  "HO2.Miyeon.O04": {
+    "en": "550d1d67",
+    "pl": "Jak malowanie ma ci pomóc?"
+  },
+  "HO2.Miyeon.O05A": {
+    "en": "3915678a",
+    "pl": "Myślę, że to ma sens."
+  },
+  "HO2.Miyeon.O05B": {
+    "en": "f49159bd",
+    "pl": "Łaaał, ale to głęęębokie."
+  },
+  "HO2.Miyeon.O06": {
+    "en": "b600cf40",
+    "pl": "Szczera ze sobą?"
+  },
+  "HO2.Miyeon.O07A": {
+    "en": "cc44beea",
+    "pl": "Do malowania! Chcę zobaczyć, co stworzysz!"
+  },
+  "HO2.Miyeon.O07B": {
+    "en": "e1f7aaeb",
+    "pl": "Mniej gadania, więcej malowania."
+  },
+  "HO2.Miyeon.O08": {
+    "en": "a454cadb",
+    "pl": "Hmm, niech pomyślę..."
+  },
+  "HO2.Miyeon.O09A": {
+    "en": "5b677e15",
+    "pl": "Namaluj Sun Haven."
+  },
+  "HO2.Miyeon.O09B": {
+    "en": "63e267b7",
+    "pl": "Namaluj swoją farmę."
+  },
+  "HO2.Miyeon.O09C": {
+    "en": "a8e150f0",
+    "pl": "Namaluj wypasiony obraz Eliosa, cały w odlotowych płomieniach."
+  },
+  "HO2.Miyeon.O13A": {
+    "en": "022f01ea",
+    "pl": "Całkiem nieźle mi idzie!"
+  },
+  "HO2.Miyeon.O13B": {
+    "en": "a512839e",
+    "pl": "Wygląda źle, ale co tam."
+  },
+  "HO2.Miyeon.O14": {
+    "en": "81a1f304",
+    "pl": "Na pewno twój obraz jest w porządku."
+  },
+  "HO2.Miyeon.O15A": {
+    "en": "cb87251b",
+    "pl": "Dasz radę, Miyeon."
+  },
+  "HO2.Miyeon.O15B": {
+    "en": "30738930",
+    "pl": "Hej, a nauka akceptowania swoich wad?"
+  },
+  "HO2.Miyeon.O16": {
+    "en": "44e46e93",
+    "pl": "Dasz radę."
+  },
+  "HO2.Miyeon.O17": {
+    "en": "01b69fff",
+    "pl": "Zapomnij o wszystkich niedoskonałościach. Po prostu maluj to, co chcesz."
+  },
+  "HO2.Miyeon.O18A": {
+    "en": "d979adf2",
+    "pl": "Mogę zobaczyć?"
+  },
+  "HO2.Miyeon.O18B": {
+    "en": "051b5fd4",
+    "pl": "Zobaczmy, co namalowałaś!"
+  },
+  "HO2.Miyeon.O20": {
+    "en": "96a676c6",
+    "pl": "Jeśli?"
+  },
+  "HO2.Miyeon.O21": {
+    "en": "439fb96f",
+    "pl": "Ślub?"
+  },
+  "HO2.Miyeon.O22A": {
+    "en": "99ae45a3",
+    "pl": "Bardzo sprytne."
+  },
+  "HO2.Miyeon.O22B": {
+    "en": "fc1b5558",
+    "pl": "Kto by pomyślał, że umiesz być taka podstępna..."
+  },
+  "HO2.Miyeon.O24": {
+    "en": "7999c3b0",
+    "pl": "Dobrze, nie będę podglądać twojego obrazu."
+  },
+  "HO2.Miyeon.O25A": {
+    "en": "8f08eed9",
+    "pl": "Po prostu popatrzmy razem w gwiazdy."
+  },
+  "HO2.Miyeon.O25B": {
+    "en": "6b4ccb30",
+    "pl": "Przestań się martwić i popatrz ze mną w gwiazdy."
+  },
+  "HO2.Miyeon.O27A": {
+    "en": "e182a20b",
+    "pl": "Niczego więcej nam nie trzeba, Miyeon."
+  },
+  "HO2.Miyeon.O27B": {
+    "en": "3794bbb6",
+    "pl": "Tak, gwiazdy są ładne, a patrzeć na nie można ZA DARMO!"
+  },
+  "HO2.Miyeon.O28": {
+    "en": "1032684d",
+    "pl": "Tak?"
+  },
+  "HO2.Miyeon.Spawn": {
+    "en": "d6b17d51",
+    "pl": "Hej! Jesteś, XX. Ciekawi cię, co dla nas zaplanowałam?"
+  }
+}
