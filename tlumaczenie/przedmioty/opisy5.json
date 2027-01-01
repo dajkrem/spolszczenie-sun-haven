@@ -13,7 +13,7 @@
   },
   "TomatoJam.Description": {
     "en": "df0469d2",
-    "pl": "Pyszny dżem z pomidorów. Założę się, że w przyszłości będą go dodawać do wszystkiego. Po zjedzeniu zwiększa umiejętność walki i uprawy."
+    "pl": "Pyszny dżem z pomidorów. Założę się, że w przyszłości będą go dodawać do wszystkiego. Po zjedzeniu zwiększa umiejętność walki i rolnictwa."
   },
   "TomatoJuice.Description": {
     "en": "759a98f6",
@@ -29,7 +29,7 @@
   },
   "TombmelonJam.Description": {
     "en": "cacb150f",
-    "pl": "Cierpki dżem z grobowego melona, nasycony maną. Po zjedzeniu zwiększa umiejętność uprawy."
+    "pl": "Cierpki dżem z grobowego melona, nasycony maną. Po zjedzeniu zwiększa umiejętność rolnictwa."
   },
   "ToothJuice.Description": {
     "en": "0548c251",
@@ -121,7 +121,7 @@
   },
   "Withercake.Description": {
     "en": "fc7a14fc",
-    "pl": "Przysmak demonów. Składniki są wątpliwej jadalności, więc zdecydowanie trzeba do niego przywyknąć."
+    "pl": "Przysmak Demonów. Składniki są wątpliwej jadalności, więc zdecydowanie trzeba do niego przywyknąć."
   },
   "WithergateMiningPotion.Description": {
     "en": "dc11f46b",
@@ -217,11 +217,11 @@
   },
   "WithergateSeafood.Description": {
     "en": "fc195b0f",
-    "pl": "Owoce morza przyrządzone w egzotyczny sposób... Gdzie demony z Withergate nauczyły się tak gotować?"
+    "pl": "Owoce morza przyrządzone w egzotyczny sposób... Gdzie Demony z Withergate nauczyły się tak gotować?"
   },
   "AcousticGuitar.Description": {
     "en": "b74d97da",
-    "pl": "Gitara popularna w Regionie Zachodnim. Wielu młodych muzyków zaczyna naukę właśnie od niej."
+    "pl": "Gitara popularna w Zachodnim Regionie. Wielu młodych muzyków zaczyna naukę właśnie od niej."
   },
   "AlienPlushie.Description": {
     "en": "54da26b1",
@@ -229,7 +229,7 @@
   },
   "AloeVeraPlant.Description": {
     "en": "d049b6b9",
-    "pl": "Rośnie dziko na Wyspach Południowych i na pustyniach Regionu Wschodniego. Kleisty żel z jego liści świetnie działa na drobne oparzenia."
+    "pl": "Rośnie dziko na Wyspach Południowych i na pustyniach Wschodniego Regionu. Kleisty żel z jego liści świetnie działa na drobne oparzenia."
   },
   "Amp.Description": {
     "en": "0e80c046",
@@ -405,7 +405,7 @@
   },
   "BeachHammock.Description": {
     "en": "d7d096e0",
-    "pl": "Hamak wymyśliły elfy, ale szybko spodobał się wielu rasom w Czterech Regionach."
+    "pl": "Hamak wymyśliły Elfy, ale szybko spodobał się wielu rasom w Czterech Regionach."
   },
   "BeachRug.Description": {
     "en": "308e7101",
@@ -561,7 +561,7 @@
   },
   "BlueLinedWoodenTable.Description": {
     "en": "cb4f41bf",
-    "pl": "Blat tego drewnianego biurka ma ciemnoniebieską obwódkę. Dla demonów i zamożnych potworów to jasny znak: biurko do pracy i nauki."
+    "pl": "Blat tego drewnianego biurka ma ciemnoniebieską obwódkę. Dla Demonów i zamożnych potworów to jasny znak: biurko do pracy i nauki."
   },
   "BlueLockers.Description": {
     "en": "45e9f4a8",
@@ -805,7 +805,7 @@
   },
   "CarvedElvenRoundTable.Description": {
     "en": "96b2e3ed",
-    "pl": "Rzeźbiony ręcznie, a mimo to idealnie gładki. Jak te elfy to robią?"
+    "pl": "Rzeźbiony ręcznie, a mimo to idealnie gładki. Jak te Elfy to robią?"
   },
   "CarvedElvenSquareTable.Description": {
     "en": "4a2f1983",
@@ -921,7 +921,7 @@
   },
   "ChooChooTrainToy.Description": {
     "en": "539fdb5d",
-    "pl": "Te ręcznie robione pociągi są wszędzie w Regionie Zachodnim. Dzieci (i dorośli z obsesją na punkcie pociągów) je uwielbiają."
+    "pl": "Te ręcznie robione pociągi są wszędzie w Zachodnim Regionie. Dzieci (i dorośli z obsesją na punkcie pociągów) je uwielbiają."
   },
   "ChubbyDynusPlushie.Description": {
     "en": "ee43d542",
@@ -993,7 +993,7 @@
   },
   "CobraPlushie.Description": {
     "en": "272cf1a5",
-    "pl": "Jadowity wąż z dalekich krain... więc demony oczywiście zrobiły z niego uroczego pluszaka."
+    "pl": "Jadowity wąż z dalekich krain... więc Demony oczywiście zrobiły z niego uroczego pluszaka."
   },
   "CoffeeMug.Description": {
     "en": "a3cf93b4",
@@ -1073,7 +1073,7 @@
   },
   "CrateOfTentacles.Description": {
     "en": "b6722dcc",
-    "pl": "\"Idź, zjedz skrzynkę macek\" to popularne powiedzenie demonów, ale kto by pomyślał, że mówią to dosłownie..."
+    "pl": "\"Idź, zjedz skrzynkę macek\" to popularne powiedzenie Demonów, ale kto by pomyślał, że mówią to dosłownie..."
   },
   "CrateOfToys.Description": {
     "en": "d4628b37",
@@ -1093,7 +1093,7 @@
   },
   "CuckooWallClock.Description": {
     "en": "49a96507",
-    "pl": "W Regionie Wschodnim taki zegar to od dawna ulubieniec, a teraz szał na kukułki ogarnia resztę krainy."
+    "pl": "We Wschodnim Regionie taki zegar to od dawna ulubieniec, a teraz szał na kukułki ogarnia resztę krainy."
   },
   "CuteMonsterPlushie.Description": {
     "en": "d9efe9bd",
@@ -1193,7 +1193,7 @@
   },
   "DeepSeaTable.Description": {
     "en": "4e726858",
-    "pl": "W głębinach niełatwo o meble, więc większość morskiego ludu bierze to, co najpraktyczniejsze.... na przykład wielki kamień!"
+    "pl": "W głębinach niełatwo o meble, więc większość morskiego ludu bierze to, co najpraktyczniejsze... na przykład wielki kamień!"
   },
   "DeepSeaWardrobe.Description": {
     "en": "1d1573cc",
@@ -1217,7 +1217,7 @@
   },
   "DemonDramaTV.Description": {
     "en": "22dec18f",
-    "pl": "Trzeba przyznać demonom jedno: wiedzą, jak zrobić widowisko!"
+    "pl": "Trzeba przyznać Demonom jedno: wiedzą, jak zrobić widowisko!"
   },
   "DiamondDisplay.Description": {
     "en": "f6f60811",
@@ -1333,7 +1333,7 @@
   },
   "ElvenLoreTapestry.Description": {
     "en": "44b593be",
-    "pl": "Utkany z naturalnych włókien leśnych pnączy. Przedstawia legendę o powstaniu elfów, które zrodziły się z wielkiego drzewa."
+    "pl": "Utkany z naturalnych włókien leśnych pnączy. Przedstawia legendę o powstaniu Elfów, które zrodziły się z wielkiego drzewa."
   },
   "ElvenSewingMachine.Description": {
     "en": "d36b8076",
@@ -1377,7 +1377,7 @@
   },
   "ExplorersTrophy.Description": {
     "en": "b56260cd",
-    "pl": "Złote trofeum za skompletowanie zestawu eksploracji w muzeum Sun Haven."
+    "pl": "Złote trofeum za skompletowanie zestawu odkrywania w muzeum Sun Haven."
   },
   "EyeballStreamer.Description": {
     "en": "d3d14a69",
@@ -1689,7 +1689,7 @@
   },
   "GothicChaiseCouch.Description": {
     "en": "a55c8635",
-    "pl": "Taki styl kanap uwielbiają najbardziej wpływowe (i najbogatsze) demony z Withergate. Ta to tylko podróbka z materiałów godnych prostego ludu... czyli ciebie!"
+    "pl": "Taki styl kanap uwielbiają najbardziej wpływowe (i najbogatsze) Demony z Withergate. Ta to tylko podróbka z materiałów godnych prostego ludu... czyli ciebie!"
   },
   "GothicCouch.Description": {
     "en": "d2305885",
@@ -1809,7 +1809,7 @@
   },
   "Harp.Description": {
     "en": "f0efb7e2",
-    "pl": "Harfa o pięknych strunach, ulubiony instrument aniołów."
+    "pl": "Harfa o pięknych strunach, ulubiony instrument Aniołów."
   },
   "HayFilledWheelBarrow.Description": {
     "en": "fc464a41",
@@ -1825,7 +1825,7 @@
   },
   "HerbalistPoster.Description": {
     "en": "8bd3f679",
-    "pl": "Plakat sklepu zielarza gdzieś w Regionie Wschodnim."
+    "pl": "Plakat sklepu zielarza gdzieś we Wschodnim Regionie."
   },
   "HiddenPearlClam.Description": {
     "en": "a0054522",
@@ -1861,7 +1861,7 @@
   },
   "HolidayTree.Description": {
     "en": "7ae3e327",
-    "pl": "W Regionie Zachodnim na zimę ścina się sosnę i ją ozdabia. To drzewko jest jednak sztuczne. Jakie to ekologiczne!"
+    "pl": "W Zachodnim Regionie na zimę ścina się sosnę i ją ozdabia. To drzewko jest jednak sztuczne. Jakie to ekologiczne!"
   },
   "HolidayWardrobe.Description": {
     "en": "9be683cf",
