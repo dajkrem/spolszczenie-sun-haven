@@ -1,0 +1,1558 @@
+{
+  "BaseballSet.Description": {
+    "en": "4db1e7a0",
+    "pl": "Co jest takiego niezwykłego w biegu do bazy domowej? Przecież co noc biegniesz do domu, ile sił w nogach!"
+  },
+  "PlasticTeaSet.Description": {
+    "en": "c47a575b",
+    "pl": "Idealny dla gości podwieczorku w wieku od 3 do 3300 lat."
+  },
+  "UnsprungJackintheBox.Description": {
+    "en": "4bdcd7c0",
+    "pl": "On tam jest. Czeka, ukrywa się. Co on knuje?!"
+  },
+  "JackintheBox.Description": {
+    "en": "f297a9f2",
+    "pl": "\"Nareszcie! Jestem wolny od tego pudełkowatego więzienia! Mogę wcielić w życie swoje niecne plany!\""
+  },
+  "GreatMageFoxPlushie.Description": {
+    "en": "fe7e6f10",
+    "pl": "Każde dziecko w Wielkim Mieście marzy, by zostać potężnym magiem. Takie urocze pluszaki podsycają te marzenia."
+  },
+  "FormalFroggiePlushie.Description": {
+    "en": "54bc0c8c",
+    "pl": "Żabka żwawa, żwirowa i żurnalowo odziana."
+  },
+  "GriffonPlushie.Description": {
+    "en": "368e4ad0",
+    "pl": "Na wolności coraz trudniej o gryfa. Dzięki temu pluszakowi najmłodsi mogą zobaczyć bestię, która powoli staje się mitem."
+  },
+  "AngelFoxPlushie.Description": {
+    "en": "172bb635",
+    "pl": "Ten uroczy skrzydlaty przyjaciel występuje w popularnej serii książek dla dzieci. Teraz możesz przytulać go co noc!"
+  },
+  "CityGuardHelmet.Description": {
+    "en": "c6da3161",
+    "pl": "Złocony hełm w stylu słynnej straży Wielkiego Miasta. Cały dochód idzie na wsparcie straży."
+  },
+  "CityGuardChestPlate.Description": {
+    "en": "9470b3f0",
+    "pl": "Złocony napierśnik w stylu słynnej straży Wielkiego Miasta. Cały dochód idzie na wsparcie straży."
+  },
+  "CityGuardGloves.Description": {
+    "en": "f7b48713",
+    "pl": "Złocone płytowe rękawice w stylu słynnej straży Wielkiego Miasta. Cały dochód idzie na wsparcie straży."
+  },
+  "CityGuardPants.Description": {
+    "en": "931fa2b5",
+    "pl": "Złocone płytowe spodnie w stylu słynnej straży Wielkiego Miasta. Cały dochód idzie na wsparcie straży."
+  },
+  "DragonMailArmor.Description": {
+    "en": "4cfddc9b",
+    "pl": "Mieszkańcy Wielkiego Miasta zapomnieli, jak ważne w ich historii były smoki, ale smocze wzory ani trochę nie wyszły z mody."
+  },
+  "DragonMailCape.Description": {
+    "en": "30c8aba7",
+    "pl": "Gruby królewski aksamit otula cię jak skrzydła potężnego smoka."
+  },
+  "EnchantedLightArmor.Description": {
+    "en": "028db68e",
+    "pl": "Zaklinanie to z początku elficka magia, ale w Wielkim Mieście powoli doskonalą własną jej odmianę, by nadać broni i zbrojom wspaniały blask."
+  },
+  "MultiplateHelmet.Description": {
+    "en": "cc34cd86",
+    "pl": "Cud sztuki kowalskiej. Ten hełm składa się z zachodzących na siebie płyt, między którymi prawie nie widać łączeń. Świetnie wygląda i chroni jak żaden inny."
+  },
+  "MultiplateChest.Description": {
+    "en": "1efd813c",
+    "pl": "Cud sztuki kowalskiej. Ten pancerz składa się z zachodzących na siebie płyt, między którymi prawie nie widać łączeń. Świetnie wygląda i chroni jak żaden inny."
+  },
+  "MultiplatePants.Description": {
+    "en": "2da69785",
+    "pl": "Cud sztuki kowalskiej. Te buty składają się z zachodzących na siebie płyt, między którymi prawie nie widać łączeń. Świetnie wyglądają i chronią jak żadne inne."
+  },
+  "YoungMageSet.Description": {
+    "en": "597f1b5b",
+    "pl": "Kopia mundurka uczniów magii z Wielkiej Akademii, słynnej szkoły wiedzy."
+  },
+  "HighMageDress.Description": {
+    "en": "09799330",
+    "pl": "W Wielkim Mieście arcymagowie to gwiazdy. Zostać jednym z nich jest piekielnie trudno, ale ubrać się jak oni to łatwizna!"
+  },
+  "YoungWizardHat.Description": {
+    "en": "6bfa00c7",
+    "pl": "Tak, nawet ty możesz włożyć szatę i czapkę czarodzieja."
+  },
+  "YoungWizardSet.Description": {
+    "en": "e3041f5e",
+    "pl": "Starsi uczniowie Wielkiej Akademii zwykle noszą mundurki z większym rozmachem, takie jak ten."
+  },
+  "ZeppelinPilotsSet.Description": {
+    "en": "58c8a9b1",
+    "pl": "Sterowiec to jeden z najwytworniejszych środków transportu, jeśli nie boisz się wysokości. Ich piloci często noszą podobny strój."
+  },
+  "SteampunkSet.Description": {
+    "en": "b57c80cf",
+    "pl": "Mieszkańcy Wielkiego Miasta żyją w samym sercu nowoczesnej kultury i nauki. Nic dziwnego, że wyrobili sobie tak fantastyczny gust."
+  },
+  "InventorGoggles.Description": {
+    "en": "0445ac8b",
+    "pl": "Wielkie Miasto stworzyła mana. Ale to wynalazki wyniosły je ponad najwyższe chmury."
+  },
+  "HighSocietySet.Description": {
+    "en": "d1c614d5",
+    "pl": "Nie ma wyższych sfer niż złocone kluby i magicznie przystrzyżone alejki najlepszych dzielnic Wielkiego Miasta."
+  },
+  "FancyMageSet.Description": {
+    "en": "40022010",
+    "pl": "Wspaniale fioletowy magiczny strój dla maga, który rozumie, że moda to najpotężniejsze z zaklęć."
+  },
+  "FloppyRoseSunHat.Description": {
+    "en": "872a853a",
+    "pl": "Dawniej takie czerwone kapelusze nosiły tylko szacowne damy z klasą. Potem polubiła je też młodzież (i to ta bardziej łobuzerska)."
+  },
+  "TinkerersTopHat.Description": {
+    "en": "6d637ded",
+    "pl": "Tak, skórzany cylinder nie każdemu przypadnie do gustu... Ale widzisz te super gogle?!"
+  },
+  "RagstoRichesWig.Description": {
+    "en": "26d67f54",
+    "pl": "W najwspanialszym mieście świata sprzedają też najwspanialsze kapelusze świata. Zrzuć więc łachmany i ciesz się bogactwem."
+  },
+  "FlightmastersWig.Description": {
+    "en": "72834f20",
+    "pl": "Takiego uniesienia i objętości nie znajdziesz nigdzie poniżej 6000 metrów."
+  },
+  "DockWorkersBandana.Description": {
+    "en": "8ca907a7",
+    "pl": "Zwykła szmatka zawiązana na głowie. To niewiele, ale jest praktyczna i świetnie się sprawdza w długie dni pracy."
+  },
+  "SimpleWondersHat.Description": {
+    "en": "7b470556",
+    "pl": "Nie każdy woli drogie, krzykliwe nakrycia głowy. Niektórym do szczęścia wystarczą zwykły kapelusz, świeża stokrotka... I pełne konto w banku."
+  },
+  "WiltingFeatherTopHat.Description": {
+    "en": "61a96727",
+    "pl": "Autentyczne pióro, naturalnie i ręcznie pozyskane z symbolu historycznej gospodarności władz Wielkiego Miasta*.\n\n*pióro mewy, znalezione w publicznym koszu na śmieci"
+  },
+  "GearMaidenWig.Description": {
+    "en": "9df971ca",
+    "pl": "Superurocza peruka, choć określenie \"zębatka w głowie\" traktuje trochę zbyt dosłownie."
+  },
+  "SimpleSpellDamageTome.Description": {
+    "en": "c56ea5d8",
+    "pl": "W tej księdze spisano dzieje magii. Kto ją przeczyta, ten zyska mądrość i moc. To wydanie dla młodszych czytelników."
+  },
+  "AdvancedSpellDamageTome.Description": {
+    "en": "752b18f8",
+    "pl": "W tej księdze spisano dzieje magii. Kto ją przeczyta, ten zyska mądrość i moc."
+  },
+  "SimpleAttackDamageTome.Description": {
+    "en": "9c713b0f",
+    "pl": "Rozprawa o dyplomacji za pomocą siły zbrojnej. Można się z niej nauczyć tego i owego o walce. To wydanie dla młodszych czytelników."
+  },
+  "AdvancedAttackDamageTome.Description": {
+    "en": "e27aea58",
+    "pl": "Rozprawa o dyplomacji za pomocą siły zbrojnej. Można się z niej nauczyć tego i owego o walce."
+  },
+  "SimpleHealthTome.Description": {
+    "en": "7ebe78ca",
+    "pl": "Podręcznik o nowoczesnych sposobach na lepsze zdrowie, hart ducha i długie życie. To wydanie dla młodszych czytelników."
+  },
+  "AdvancedHealthTome.Description": {
+    "en": "101222b6",
+    "pl": "Podręcznik o nowoczesnych sposobach na lepsze zdrowie, hart ducha i długie życie."
+  },
+  "ExtraordinaryHealthPotion.Description": {
+    "en": "661bae89",
+    "pl": "Mikstura zdrowia tak silna, że przywraca nadzwyczajną ilość zdrowia. Dzięki niej żołnierze trzymają się na nogach nawet w najcięższym boju."
+  },
+  "ExtraordinarySpeedPotion.Description": {
+    "en": "0df5bb2a",
+    "pl": "Ciekawi cię, czemu w Wielkim Mieście praca idzie tak szybko? Dzięki całym wiadrom tej mikstury robotnicy są szybcy i lekcy na nogach!"
+  },
+  "Two-In-OneRecoveryPotion.Description": {
+    "en": "70f126db",
+    "pl": "Nikomu nie udał się przepis, który w jednym naparze przywraca dość zdrowia i many... Stopiono więc ze sobą dwie butelki: w jednej jest mikstura zdrowia, w drugiej many."
+  },
+  "AmazingElixirofFarming.Description": {
+    "en": "bebbda59",
+    "pl": "Mikstura uwarzona z samej istoty rolnictwa. Po wypiciu znacznie poszerza wiedzę o rolnictwie."
+  },
+  "AmazingElixirofMining.Description": {
+    "en": "88518e02",
+    "pl": "Mikstura uwarzona z samej istoty górnictwa. Po wypiciu znacznie poszerza wiedzę o górnictwie."
+  },
+  "AmazingElixirofFishing.Description": {
+    "en": "1bc4f4af",
+    "pl": "Mikstura uwarzona z samej istoty wędkarstwa. Po wypiciu znacznie poszerza wiedzę o wędkarstwie."
+  },
+  "PlainHotDog.Description": {
+    "en": "4433da00",
+    "pl": "To hot dog. Trudno tu coś zepsuć."
+  },
+  "LoadedHotDog.Description": {
+    "en": "88cda8a0",
+    "pl": "Wszystko, czego tylko można chcieć na hot dogu... Właśnie tutaj, na hot dogu!"
+  },
+  "FancyHotDog.Description": {
+    "en": "2d3ef74a",
+    "pl": "Ten blask, ten szyk... ten keczup! Zjeść tego hot doga to wydać fortunę na uliczne jedzenie, ale warto. To nie zwykła przekąska, to symbol pozycji i bogactwa."
+  },
+  "BearyCuteBurger.Description": {
+    "en": "be5b8cff",
+    "pl": "Jakby mieszkańców Wielkiego Miasta trzeba było zachęcać do kupowania burgerów. Ale trzeba przyznać, że jest uroczy!"
+  },
+  "BurgerwithManaSauce.Description": {
+    "en": "e273456e",
+    "pl": "Co to jest sos z many? Sos nasycony maną? Keczup barwiony na niebiesko? Kto wie. Ale jest smaczny!"
+  },
+  "ClassicGoldenBurger.Description": {
+    "en": "dd2e519f",
+    "pl": "Burger, który zbudował miasto. Przepis nie zmienił się od czasów, gdy Wielkie Miasto było o wiele mniejsze i znacznie mniej wielkie."
+  },
+  "LoadedFries.Description": {
+    "en": "e4580aad",
+    "pl": "Może trochę frytek do tego chili, sera, papryki, śmietany i przypraw?"
+  },
+  "ManaCone.Description": {
+    "en": "f1096203",
+    "pl": "Śmietanka zamrożona lodową magią. Powstają w niej pyszne, maleńkie kryształki many, a całość sprzedaje się jako lody."
+  },
+  "DoubleScoopDelight.Description": {
+    "en": "2a7303f8",
+    "pl": "To dzień na dwie gałki."
+  },
+  "MeltingManaPop.Description": {
+    "en": "497f743b",
+    "pl": "Trochę trudno go zjeść, bo się topi, ale da się zrobić."
+  },
+  "SundaeSwirl.Description": {
+    "en": "4f7ccac1",
+    "pl": "Gałka tego, gałka tamtego, a wszystko zakręcone w kremowy, pyszny, lodowy bałagan."
+  },
+  "PinkLemonCoffeenade.Description": {
+    "en": "bef59831",
+    "pl": "Kawa spotyka lemoniadę, a lemoniada spotyka róż w tej boskiej mieszance rozkoszy."
+  },
+  "MagesManaBrew.Description": {
+    "en": "24d3fb07",
+    "pl": "Popijanie mikstur z butelki jest fajne, ale magowie z Wielkiego Miasta potrzebowali napoju z maną, który lepiej nadaje się na spotkania po godzinach."
+  },
+  "LavaBrew.Description": {
+    "en": "f7c59261",
+    "pl": "Sos karmelowy i śmietanka podgrzane w magmie prosto z Wysp Magmowych. Egzotyczne, pyszne i bardzo, bardzo gorące!"
+  },
+  "ChippedJavaBlast.Description": {
+    "en": "ebe6d11b",
+    "pl": "To odpryśnięcie ma być ozdobą. Tak... Właśnie tak. Pęknięcia są teraz bardzo modne..."
+  },
+  "Espresso.Description": {
+    "en": "2ee7bd0e",
+    "pl": "Bo zwykła kawa okazała się za słaba, by zbudować miasto."
+  },
+  "HibiscusTea.Description": {
+    "en": "4b233b72",
+    "pl": "Kwiat hibiskusa, lekko zaparzony w filtrowanej wodzie. Łagodniejszej herbaty nie znajdziesz."
+  },
+  "DecafMocha.Description": {
+    "en": "144fb6a4",
+    "pl": "Cały smak kawy, żadnych skutków ubocznych kawy. I to jest mokka!"
+  },
+  "MagicManaBoba.Description": {
+    "en": "23759d0c",
+    "pl": "Maleńkie kropelki many nasycają tę herbatę boba energią i magicznym smakiem."
+  },
+  "Croquembouche.Description": {
+    "en": "1937ff51",
+    "pl": "Kto wie, jak to się wymawia, kto wie, z czego to zrobiono. Ważne jest jedno: pycha!"
+  },
+  "PannaCotta.Description": {
+    "en": "1250c9f2",
+    "pl": "Jeden z wielu kulinarnych cudów, które stworzyli mistrzowie kuchni z Wielkiego Miasta."
+  },
+  "Macarons.Description": {
+    "en": "1053f9a4",
+    "pl": "Makaroniki, czyli \"te małe ciasteczkowe kanapki\", to jeden z najpopularniejszych przysmaków Wielkiego Miasta."
+  },
+  "AlmondCroissant.Description": {
+    "en": "de4fe500",
+    "pl": "Czy rogalik może być jeszcze wytworniejszy? Wystarczy posypać go płatkami migdałów!"
+  },
+  "ChocolateMousseCake.Description": {
+    "en": "6b3e0631",
+    "pl": "Mus to mus. Trzeba zjeść. Na szczęście smakuje dokładnie tak dobrze, jak wygląda."
+  },
+  "FruitandCheesePlatter.Description": {
+    "en": "5083dac9",
+    "pl": "Nadmiar zbyt drogich przekąsek. W Wielkim Mieście to zwykła porcja."
+  },
+  "CucumberSandwiches.Description": {
+    "en": "937e07f6",
+    "pl": "Eee... Jak na kanapki, to chyba pudło?"
+  },
+  "MushroomSaute.Description": {
+    "en": "11911402",
+    "pl": "Proste, ale pyszne. Podstawy sztuki kulinarnej."
+  },
+  "Ravioli.Description": {
+    "en": "c92e2101",
+    "pl": "Makaron nadziewany serem. Do czego doprowadziła nas nauka?! (do pysznego jedzenia)"
+  },
+  "SmokedGoudaCrepe.Description": {
+    "en": "8a9b1028",
+    "pl": "Skomplikowane połączenie smaków, które może nie być dla osób o słabym sercu ani o przeciętnym podniebieniu."
+  },
+  "LegendaryGreatSword.Description": {
+    "en": "d37fe4f6",
+    "pl": "Nieporęcznie wielki, zapierająco piękny. Broń godna najszlachetniejszych i najpotężniejszych wojowników."
+  },
+  "LegendaryHammer.Description": {
+    "en": "11738268",
+    "pl": "Młotem można budować miasta albo miażdżyć wrogów. Tak czy inaczej to narzędzie imperiów."
+  },
+  "LilWick.Description": {
+    "en": "d492f33c",
+    "pl": "Ogniki many to delikatne stworzenia. Potrzebują specjalnych pojemników, by ich energia się nie ulotniła. A ten potrzebuje też twojej pomocy, by wyruszyć na przygodę!"
+  },
+  "Boltz.Description": {
+    "en": "f3001832",
+    "pl": "Tygrysy są piękne i majestatyczne... Nic dziwnego, że ktoś w końcu wyhodował modnego tygrysa, który mieści się na kolanach!"
+  },
+  "B33TY.Description": {
+    "en": "c408d8a7",
+    "pl": "Pełza, lata, terkocze i warczy! To twój mechaniczny żuk, gotowy iść wszędzie tam, gdzie tylko się odważysz."
+  },
+  "BUTT3RB0T.Description": {
+    "en": "cdb9af32",
+    "pl": "Motylku, robociku, leć do domu, leć."
+  },
+  "T3A1000.Description": {
+    "en": "8cb89e4b",
+    "pl": "Herbatka z plotkami? Ten robotyczny kumpel będzie chodzić za tobą krok w krok i PARZYĆ herbatę!"
+  },
+  "CreamPoof.Description": {
+    "en": "c6e9c4db",
+    "pl": "Przy całej tej kulinarnej magii Wielkiego Miasta było kwestią czasu, aż wciągnie ona jakiegoś głodnego psiaka. To na pewno najsłodszy piesek na świecie!"
+  },
+  "SP4RK2000.Description": {
+    "en": "709303ca",
+    "pl": "Specjalny Przyjaciel \"4\" Rozsądnych Dzieciaków 2000 to najnowsze dzieło inżynierii przyjaźni. Zabierz go do wody, zabierz do jaskiń! Wszędzie, bo przyjaźń nie kończy się tam, gdzie zaczyna się przygoda."
+  },
+  "Asta.Description": {
+    "en": "36ef8945",
+    "pl": "Pewnej pamiętnej nocy nad Wielkim Miastem spadł z nieba lśniący meteor. W żarzącym się kraterze leżała cała sterta tych boskich stworzonek! To chętnie się z tobą zaprzyjaźni."
+  },
+  "Albascroll.Description": {
+    "en": "fa213104",
+    "pl": "Setki lat temu Szalony Mag Moogar spisał na pergaminie swoje najpotężniejsze zaklęcia... A potem zamienił ten zwój w rybę. Bo jest szalony, pamiętasz?"
+  },
+  "Alchemyjack.Description": {
+    "en": "af4b57e6",
+    "pl": "Magowie z Wielkiego Miasta zaczęli się zastanawiać: co by się stało, gdyby poddać rybę alchemii?"
+  },
+  "HocusPuffus.Description": {
+    "en": "b5e46866",
+    "pl": "Ta rozdymka przystosowała się do bogatych w manę wód Zdroju i jest jeszcze groźniejsza niż jej zwyczajni kuzyni."
+  },
+  "SpectralDrifter.Description": {
+    "en": "41797cba",
+    "pl": "Raz jest w świecie materialnym, a raz go tam nie ma. Trudno złowić taką rybę!"
+  },
+  "Eyelotl.Description": {
+    "en": "f8397c99",
+    "pl": "Mruga czy puszcza oko...?"
+  },
+  "Archerfish.Description": {
+    "en": "c8beec0c",
+    "pl": "Ciesz się, że nie umie strzelać poza wodą!"
+  },
+  "GeometricSquid.Description": {
+    "en": "b45dc108",
+    "pl": "Dzięki dziwnemu geometrycznemu kształtowi może ukryć się w mistycznych wodach Zdroju i czekać tam na ofiarę."
+  },
+  "PrismMinnow.Description": {
+    "en": "afa9859b",
+    "pl": "W magicznych wodach Zdroju wszystko jest cudowne, nawet najmarniejsza strzebla."
+  },
+  "GreatCityCarWhistle.Description": {
+    "en": "5a9b9c62",
+    "pl": "Ten gwizdek przywoła twoje miejskie auto."
+  },
+  "MechaLionWhistle.Description": {
+    "en": "21563b5d",
+    "pl": "Ten gwizdek przywoła twojego wspaniałego mechanicznego lwa."
+  },
+  "SteampunkSkateboardWhistle.Description": {
+    "en": "cf9eb16e",
+    "pl": "Ten gwizdek przywoła twoją fantastyczną deskorolkę na parę."
+  },
+  "MechaFlyingFishWhistle.Description": {
+    "en": "27f9feae",
+    "pl": "Ten gwizdek przywoła twoją latającą deskę w kształcie ryby."
+  },
+  "EnchantedBookWhistle.Description": {
+    "en": "c4b4cf4d",
+    "pl": "Ten gwizdek przywoła twoją zaczarowaną latającą księgę."
+  },
+  "EnchantedFrogWhistle.Description": {
+    "en": "09e3df98",
+    "pl": "Ten gwizdek przywoła twoją królewską żabę."
+  },
+  "EnchantedTortoiseWhistle.Description": {
+    "en": "33c20368",
+    "pl": "Ten gwizdek przywoła twojego żółwia z zaklęciem szybkości."
+  },
+  "HorseWhistle.Description": {
+    "en": "506e92c1",
+    "pl": "Ten gwizdek przywoła twojego zaufanego wierzchowca na kopytach."
+  },
+  "PegasusWhistle.Description": {
+    "en": "38c09530",
+    "pl": "Ten gwizdek przywoła twojego magicznego latającego konia."
+  },
+  "Conjurmelon.Description": {
+    "en": "29e8b5ec",
+    "pl": "Na wzgórzu Wielkiego Miasta melony nie rosną. Ale to nic, magowie po prostu nauczyli się je wyczarowywać."
+  },
+  "Hexfruit.Description": {
+    "en": "f5650b2b",
+    "pl": "Na ten owoc padł straszny urok. Strasznie pyszny urok."
+  },
+  "CrystalFruit.Description": {
+    "en": "af185df8",
+    "pl": "Pewien mag wizjoner skrystalizował cukier w tym owocu i zamienił go w chrupiącą przekąskę."
+  },
+  "Spellberry.Description": {
+    "en": "dac93a71",
+    "pl": "Jak to się czaruje? Yyy, czekaj. J-A-G-O-D-A."
+  },
+  "SugarApple.Description": {
+    "en": "52759f5a",
+    "pl": "Elficka uprawa spotyka ludzkie gusta, a efektem jest wyjątkowo słodkie \"cukrowe\" jabłko!"
+  },
+  "Avocado.Description": {
+    "en": "d8ca35c6",
+    "pl": "Te egzotyczne jagody nie rosną już w swojej prastarej ojczyźnie, Iseron. Dziś uprawia się je tylko w innych częściach świata."
+  },
+  "ConjurmelonBruschetta.Description": {
+    "en": "4a39d428",
+    "pl": "Chleb trochę nasiąka od melona, ale i tak jest całkiem dobra."
+  },
+  "HexfruitWizardsBowl.Description": {
+    "en": "971f5751",
+    "pl": "Dość owoców, by nakarmić całą gromadę czarodziejów."
+  },
+  "CrystalFruitEnergyBar.Description": {
+    "en": "72341ee4",
+    "pl": "Wielkie Miasto działa właściwie tylko dzięki tym pełnym energii batonikom."
+  },
+  "SpellberryTartlets.Description": {
+    "en": "7bcc96a8",
+    "pl": "Cierpkie, z nutą magii i zaklęć. Pyszne."
+  },
+  "SugarAppleHerbalSoup.Description": {
+    "en": "9bb73222",
+    "pl": "Ziołowa zupa, której smak wzbogaciło słodkie cukrowe jabłko."
+  },
+  "AvocadoToast.Description": {
+    "en": "06f64455",
+    "pl": "A komu potrzebne własne mieszkanie?"
+  },
+  "GrilledConjurmelon.Description": {
+    "en": "7835e2c2",
+    "pl": "Dzięki rusztowi cały sok został w środku!"
+  },
+  "RoastedHexfruitSalad.Description": {
+    "en": "5fe54b23",
+    "pl": "Pieczeń spotyka owoc, a owoc spotyka sałatkę."
+  },
+  "CrystalFruitMousse.Description": {
+    "en": "2051bd3c",
+    "pl": "Ubity mus, który trochę chrupie."
+  },
+  "SpellberryGlazedDorado.Description": {
+    "en": "1f852af8",
+    "pl": "Kruche mięso dorady w polewie z soku czarojagód ma bardzo niezwykły smak."
+  },
+  "SugarAppleBruleewithIceCream.Description": {
+    "en": "bdfd6ccd",
+    "pl": "Na pewno da się tu jakoś dorzucić jeszcze więcej cukru?"
+  },
+  "Guacamole.Description": {
+    "en": "18ebe4c3",
+    "pl": "Kto umie gadać, ten umie i guacać."
+  },
+  "BewitchingFruitTray.Description": {
+    "en": "8328dec7",
+    "pl": "Owocowa taca z aprobatą Catherine."
+  },
+  "TreasureFindersBreakfast.Description": {
+    "en": "e1e44909",
+    "pl": "Coś na wzmocnienie dla znużonego łupieżcy."
+  },
+  "GoldenConjurmelon.Description": {
+    "en": "1dbe2755",
+    "pl": "Lśniący złoty czarmelon. Ten złoty produkt sprzedasz za wysoką cenę."
+  },
+  "GoldenHexfruit.Description": {
+    "en": "09141ba4",
+    "pl": "Lśniący złoty heksowoc. Ten złoty produkt sprzedasz za wysoką cenę."
+  },
+  "GoldenCrystalFruit.Description": {
+    "en": "dee1d834",
+    "pl": "Lśniący złoty kryształowy owoc. Ten złoty produkt sprzedasz za wysoką cenę."
+  },
+  "GoldenSpellberry.Description": {
+    "en": "a4c753ba",
+    "pl": "Lśniąca złota czarojagoda. Ten złoty produkt sprzedasz za wysoką cenę."
+  },
+  "GoldenSugarApple.Description": {
+    "en": "6f02804d",
+    "pl": "Lśniące złote cukrowe jabłko. Ten złoty produkt sprzedasz za wysoką cenę."
+  },
+  "GoldenAvocado.Description": {
+    "en": "b5adac16",
+    "pl": "Lśniące złote awokado. Ten złoty produkt sprzedasz za wysoką cenę."
+  },
+  "ConjurmelonJuice.Description": {
+    "en": "c08ad1e1",
+    "pl": "Tak dobry, że chce się wyczarować drugą szklankę."
+  },
+  "SugarAppleJuice.Description": {
+    "en": "915cd3f0",
+    "pl": "Trzy razy słodszy niż każdy inny sok jabłkowy."
+  },
+  "SpellberryJuice.Description": {
+    "en": "37e52b46",
+    "pl": "Prawie tak silny jak mikstura many. Przywraca nie tylko siły, ale i manę."
+  },
+  "AvocadoSmoothie.Description": {
+    "en": "ee484cfc",
+    "pl": "Awokado jeszcze nigdy nie było tak gładkie."
+  },
+  "HexfruitJam.Description": {
+    "en": "686c409d",
+    "pl": "Słodki dżem z heksowoców i dużej ilości cukru, nasycony maną. Po zjedzeniu zwiększa umiejętność odkrywania."
+  },
+  "SpellberryJam.Description": {
+    "en": "624dcacc",
+    "pl": "Słodki dżem z czarojagód i dużej ilości cukru, nasycony maną. Po zjedzeniu zwiększa umiejętność walki."
+  },
+  "CrystalFruitJam.Description": {
+    "en": "fdd8d41d",
+    "pl": "Słodki dżem z kryształowych owoców i dużej ilości cukru, nasycony maną. Po zjedzeniu zwiększa umiejętność rolnictwa."
+  },
+  "CrystalFruitIceCream.Description": {
+    "en": "9afe02dd",
+    "pl": "Mróz zamienił kryształki many w chrupiące lodowe płatki, które pozostają zimne nawet w największym słońcu."
+  },
+  "AvocadoIceCream.Description": {
+    "en": "e3f8698b",
+    "pl": "Ty wrzeszczysz, ja wrzeszczę, wszyscy wrzeszczymy... że chcemy awokado?\n\nPo zjedzeniu zwiększa obrażenia zaklęć."
+  },
+  "ConjurmelonSorbet.Description": {
+    "en": "48d186aa",
+    "pl": "Wyczarowany słodki, lodowaty smak.\n\nPo zjedzeniu zwiększa obrażenia zaklęć."
+  },
+  "SugarAppleIceCream.Description": {
+    "en": "e5db66db",
+    "pl": "Tak dobre, że zjesz je szybko nawet za cenę zamrożonego mózgu!\n\nPo zjedzeniu zwiększa obrażenia zaklęć."
+  },
+  "RoastedAlbascroll.Description": {
+    "en": "d6a9d633",
+    "pl": "Szalony Mag Moogar raczej nie przypuszczał, że jego ryba z magicznego zwoju trafi do pieca. No cóż!"
+  },
+  "LeafWrappedHocusPuffus.Description": {
+    "en": "c915a59b",
+    "pl": "W liściach można chrupać tę rybę bez obawy, że ukłuje cię w palec jeden z jej licznych kolców."
+  },
+  "GrilledAlchemyjack.Description": {
+    "en": "c822c3f8",
+    "pl": "Grillowanie to też alchemia: surowe jedzenie zamienia się w pyszny posiłek."
+  },
+  "SearedSpectralDrifter.Description": {
+    "en": "3d0b5ca3",
+    "pl": "Obsmażanie naprawdę wydobywa wielowymiarowy smak."
+  },
+  "RoastedPrismMinnow.Description": {
+    "en": "32338f1b",
+    "pl": "Wszystkie barwy szklanego pryzmatu, upieczone do perfekcji."
+  },
+  "LeafWrappedGeometricSquid.Description": {
+    "en": "71daec02",
+    "pl": "Od którego kąta zacząć?"
+  },
+  "GrilledArcherfish.Description": {
+    "en": "22ccafc2",
+    "pl": "Smak prosto w dziesiątkę!"
+  },
+  "SearedEyelotl.Description": {
+    "en": "8511b70a",
+    "pl": "Lepiej na patelni niż w oko."
+  },
+  "AlbascrollSashimi.Description": {
+    "en": "8acf419e",
+    "pl": "Nietknięte ogniem. Naprawdę czuć w nim te obłąkane bazgroły."
+  },
+  "AlchemyjackSashimi.Description": {
+    "en": "8595f16d",
+    "pl": "Dobra, surowa alchemia."
+  },
+  "ArcherfishRoll.Description": {
+    "en": "6fc4783e",
+    "pl": "Wygląda jak mała tarcza. Jakie to trafne."
+  },
+  "GeometricSquidRoll.Description": {
+    "en": "dec8a1f7",
+    "pl": "Miała same kąty, a teraz jest cała okrągła!"
+  },
+  "ConjurmelonTreeSeeds.Description": {
+    "en": "28b2bbe4",
+    "pl": "Z tych maleńkich nasion po posadzeniu wyrośnie drzewko pełne czarmelonów."
+  },
+  "HexfruitTreeSeeds.Description": {
+    "en": "fb7a3d40",
+    "pl": "Z tych maleńkich nasion po posadzeniu wyrośnie drzewko pełne heksowoców."
+  },
+  "CrystalFruitTreeSeeds.Description": {
+    "en": "c31a8702",
+    "pl": "Z tych maleńkich nasion po posadzeniu wyrośnie drzewko pełne kryształowych owoców."
+  },
+  "SpellberryTreeSeeds.Description": {
+    "en": "c1a32f07",
+    "pl": "Z tych maleńkich nasion po posadzeniu wyrośnie drzewko pełne czarojagód."
+  },
+  "SugarAppleTreeSeeds.Description": {
+    "en": "32a66a16",
+    "pl": "Z tych maleńkich nasion po posadzeniu wyrośnie drzewko pełne cukrowych jabłek."
+  },
+  "AvocadoTreeSeeds.Description": {
+    "en": "ac00f67b",
+    "pl": "Z tych maleńkich nasion po posadzeniu wyrośnie drzewko pełne awokado."
+  },
+  "GreatCitySellingPortal.Description": {
+    "en": "638f13c0",
+    "pl": "Połączony wprost z najlepiej strzeżonymi i najwytworniejszymi skarbcami Wielkiego Miasta, a do tego wygląda po prostu legendarnie!"
+  },
+  "GreatCityRegalFence.Description": {
+    "en": "ef040fd4",
+    "pl": "Królewski płot w stylu Wielkiego Miasta do domu i na farmę."
+  },
+  "GreatCityRegalGate.Description": {
+    "en": "0024be0e",
+    "pl": "Wytworna furtka z Wielkiego Miasta. Dzięki niej wszystko zostanie na farmie (albo poza nią)."
+  },
+  "SteamPunkFence.Description": {
+    "en": "68c5f151",
+    "pl": "Retrofuturystyczny płot do domu i na farmę."
+  },
+  "SteamPunkGate.Description": {
+    "en": "523c40c7",
+    "pl": "Furtka obita metalem. Dzięki niej wszystko zostanie na farmie (albo poza nią)."
+  },
+  "PillarFence.Description": {
+    "en": "e5c96831",
+    "pl": "Płot z pięknych kamiennych kolumn do domu i na farmę."
+  },
+  "PillarGate.Description": {
+    "en": "fa036311",
+    "pl": "Ciężka kamienna furtka. Dzięki niej wszystko zostanie na farmie (albo poza nią)."
+  },
+  "PotatoHammer.Description": {
+    "en": "2cc6acb2",
+    "pl": "Gdy masz tylko ziemniaka..."
+  },
+  "LightningHammer.Description": {
+    "en": "5e63ab60",
+    "pl": "W potężnej głowicy tego młota uwięziono chaotyczną energię błyskawic. Dzięki niej każdy cios ma elektryczną moc."
+  },
+  "GhostlyGreatSword.Description": {
+    "en": "872ee3d9",
+    "pl": "Miecz nasycony tajemniczą widmową energią. Podczas walki zdaje się zawodzić."
+  },
+  "PepperGreatSword.Description": {
+    "en": "91ce32fe",
+    "pl": "Doda twoim cięciom trochę pikanterii. A może raczej BARDZO dużo!"
+  },
+  "GiantLantern.Description": {
+    "en": "31d349a7",
+    "pl": "(gwizd podziwu) O tak, to dopiero duża latarenka. Ale czym ją zapalić?"
+  },
+  "ShiningSunite.Description": {
+    "en": "b331bc1e",
+    "pl": "Wyjątkowo potężny kawałek sunitu, odkryty przed laty przez dawnego przywódcę Sun Haven."
+  },
+  "ProfessorThoriansUsual.Description": {
+    "en": "e9186bc2",
+    "pl": "Dokładnie tak, jak lubi Thorian. No, prawie...."
+  },
+  "AWitchsGuideToPotioncraft.Description": {
+    "en": "358dd7dd",
+    "pl": "Autorka: Catherine, czarownica z Sun Haven."
+  },
+  "LetterToGemmett.Description": {
+    "en": "75e3f3b1",
+    "pl": "Zaadresowany do \"pani Gemmett Emmettson\"."
+  },
+  "MetalPipe.Description": {
+    "en": "d3277541",
+    "pl": "Imponująca robota. W Sun Haven nie widuje się takich metalowych rur!"
+  },
+  "WindUpKey.Description": {
+    "en": "ac4a640d",
+    "pl": "Klucz, którym nakręca się mechanizm urządzenia."
+  },
+  "EmptyHusk.Description": {
+    "en": "d04e05ec",
+    "pl": "Odłamano z tego robota wszystkie niebezpieczne części. Została tylko niezwykle wytrzymała obudowa."
+  },
+  "HollowTube.Description": {
+    "en": "0a74f419",
+    "pl": "Była częścią robota, a teraz można przerobić ją na coś mniej groźnego."
+  },
+  "Barker.Description": {
+    "en": "8da07e20",
+    "pl": "Magia Thoriana potrafiła przywołać wielkiego, rozszalałego koronożuka. Zanim jednak czar się udał, pojawił się o wiele mniejszy i mniej groźny żuk. Wygląda na to, że teraz opieka nad nim spada na ciebie!"
+  },
+  "ElyssiaWeddingRing.Description": {
+    "en": "f51e4107",
+    "pl": "Obrączka Elyssii"
+  },
+  "ElyssiaTrident.Description": {
+    "en": "06191f5b",
+    "pl": "Smocza łuska Elyssii"
+  },
+  "ThorianWeddingRing.Description": {
+    "en": "2cc9cd6b",
+    "pl": "Obrączka Thoriana"
+  },
+  "ThorianTrident.Description": {
+    "en": "fff8ee7e",
+    "pl": "Kamienna odznaka Thoriana"
+  },
+  "ElyssiaRecord.Description": {
+    "en": "2c08d339",
+    "pl": "Płyta z piosenką Elyssii. Możesz ją puścić, kiedy tylko chcesz."
+  },
+  "ThorianRecord.Description": {
+    "en": "ed59d236",
+    "pl": "Płyta z piosenką Thoriana. Możesz ją puścić, kiedy tylko chcesz."
+  },
+  "ChronologicallyCoordinatedClocks.Description": {
+    "en": "582b41ae",
+    "pl": "Kilka zegarów, z których każdy pokazuje czas w innej części świata."
+  },
+  "MagicGlobe.Description": {
+    "en": "e5ad9025",
+    "pl": "Zaklęty globus, który na bieżąco śledzi ruch słońca i księżyca, i... Hej, zaraz, a skąd Thorian w ogóle to ma?!"
+  },
+  "MagnifyingGlassCollection.Description": {
+    "en": "b2c7563a",
+    "pl": "Kolekcja ładnych lup do badania najdrobniejszych szczegółów otaczającego świata."
+  },
+  "MonaVara.Description": {
+    "en": "545bb169",
+    "pl": "Wyrafinowany portret Nivary, Smoczycy Świata. Kolekcjoner dałby za niego fortunę, ale Thorian wolał zobaczyć twój uśmiech przy rozrywaniu papieru."
+  },
+  "BoxFullOfHammers.Description": {
+    "en": "98da00e4",
+    "pl": "Waży mniej więcej tyle... co skrzynka pełna młotów!"
+  },
+  "ProfessorsPotion.Description": {
+    "en": "b5f495b2",
+    "pl": "Wymyślna mikstura. Pod przytłaczającym zapachem drogich perfum czuć ledwie nutkę naturalnego aromatu."
+  },
+  "ChronoMagesPotion.Description": {
+    "en": "17aaf5d7",
+    "pl": "Czerwona mikstura w złotej oprawie, olśniewającej jak łuski samego Smoka Słońca."
+  },
+  "AgedGift.Description": {
+    "en": "40c1e33f",
+    "pl": "Prezent w skromnym papierze, jaki można znaleźć w wielu sklepach z upominkami w Wielkim Mieście."
+  },
+  "OrnatelyWrappedGift.Description": {
+    "en": "a60610af",
+    "pl": "Prezent w gustownym papierze. Powściągliwy, ale widać, że dość drogi."
+  },
+  "GreatCityTeleportation.Description": {
+    "en": "aee1c353",
+    "pl": "Przenosi gracza do Wielkiego Miasta!"
+  },
+  "GearworkGlamourTable.Description": {
+    "en": "3f776090",
+    "pl": "Tryby przemysłu kręcą się bez wytchnienia... Na szczęście ten stoi w miejscu!"
+  },
+  "GearworkGlamourStool.Description": {
+    "en": "2c3d0d04",
+    "pl": "Ze starannie, ręcznie wybranych kawałków odzyskanego metalu. Bardzo rzemieślniczy."
+  },
+  "GearworkGlamourDesk.Description": {
+    "en": "519d9033",
+    "pl": "Ładne biurko ze wszystkimi narzędziami i drobiazgami, jakich wymaga precyzyjna praca przy zębatkach."
+  },
+  "GearworkGlamourLamp.Description": {
+    "en": "46ea5148",
+    "pl": "Pociągnij za dźwignię i poczuj magię elektryczności! (Zastrzeżenie: elektryczność to tak naprawdę nie magia)"
+  },
+  "GearworkGlamourCouch.Description": {
+    "en": "45d49eb4",
+    "pl": "Lepszego miejsca do siedzenia nie zaprojektuje żaden inżynier."
+  },
+  "GearworkGlamourBed.Description": {
+    "en": "ab224b36",
+    "pl": "Liczenie owiec nie działa? Spróbuj liczyć zębatki."
+  },
+  "GearworkGlamourWardrobe.Description": {
+    "en": "df14408b",
+    "pl": "Śrubki i nakrętki dla twoich kapeluszy i płaszczy."
+  },
+  "GearworkGlamourRug.Description": {
+    "en": "71e3adad",
+    "pl": "To, że nie jesteś trybikiem w maszynie, nie znaczy, że twój dywan nie może tak wyglądać."
+  },
+  "GearworkGlamourExtraordinaryInvention.Description": {
+    "en": "29ff050b",
+    "pl": "Ciekawe urządzenie o niezwykłej budowie, które robi... Coś?"
+  },
+  "GearworkGlamourClock.Description": {
+    "en": "c1194524",
+    "pl": "Mechanizm chodzi jak... no, jak w zegarku!"
+  },
+  "MemberoftheGearHood.Description": {
+    "en": "fcf01383",
+    "pl": "Gruby kaptur, który skrywa tożsamość i oznacza przynależność do tajemniczego, mrocznego klubu kujonów."
+  },
+  "MemberoftheGearCape.Description": {
+    "en": "4b0097fd",
+    "pl": "Peleryny zawsze są w modzie, jeśli modę projektujesz ty."
+  },
+  "MemberoftheGearShirt.Description": {
+    "en": "fed0d875",
+    "pl": "Właściwy strój na każde spotkanie miłośników zębatek."
+  },
+  "MemberoftheGearPants.Description": {
+    "en": "260a690c",
+    "pl": "Miłość do maszyn nie znaczy, że nie można wyglądać modnie i szykownie."
+  },
+  "IngeniousTopHat.Description": {
+    "en": "fa03d610",
+    "pl": "Kapelusz, który trzyma się nawet pod takim kątem? To szaleństwo! ...Nie, to GENIALNE!"
+  },
+  "IngeniousDress.Description": {
+    "en": "3fd2cabc",
+    "pl": "To mniej sukienka, a bardziej cud inżynierii. Podczas chodzenia jej plisy zdają się rozkładać bez końca."
+  },
+  "PrizeWinningDress.Description": {
+    "en": "0133ebb8",
+    "pl": "Sukienka za pierwsze miejsce. Łatwo zgadnąć, dlaczego."
+  },
+  "PrizeWinningShoes.Description": {
+    "en": "d45b90f9",
+    "pl": "Oczywiście żadna nagroda nie jest pełna bez butów."
+  },
+  "NewlyInventedGoggles.Description": {
+    "en": "4793987f",
+    "pl": "Popychają technikę mody w śmiałym nowym kierunku, soczewka po soczewce."
+  },
+  "NewlyInventedShirt.Description": {
+    "en": "b7a3783a",
+    "pl": "Elegancka nowa wersja, w której poprawiono różne mikrowady poprzednich modeli koszul."
+  },
+  "NewlyInventedPants.Description": {
+    "en": "0979646c",
+    "pl": "Wciąż pachną nowością!"
+  },
+  "GearGrinderMask.Description": {
+    "en": "3dbfba8a",
+    "pl": "Kto ci podskoczy, gdy masz na sobie taką maskę? Właśnie, nikt."
+  },
+  "GearGrinderChestplate.Description": {
+    "en": "6581f18b",
+    "pl": "Wykuty tak, by wytrzymać siłę pięćdziesięciu tysięcy niutonów. Cokolwiek to znaczy."
+  },
+  "GearGrinderGloves.Description": {
+    "en": "64bf76da",
+    "pl": "Wytopione z zębatek, którym trochę zabrakło do ideału."
+  },
+  "GearGrinderLegs.Description": {
+    "en": "627182bb",
+    "pl": "Ciężkie jak głazy i stworzone do tupania. Idealne."
+  },
+  "MechanicalPilotHelmet.Description": {
+    "en": "00818134",
+    "pl": "Skomplikowana maszyneria dla oczu, stworzona do szybkich lotów. A do tego fajnie wygląda!"
+  },
+  "MechanicalPilotCoat.Description": {
+    "en": "7f0cf0f6",
+    "pl": "Choć nie widać tego po tym stylowym płaszczu, ma grzać w mroźnych wyższych warstwach atmosfery."
+  },
+  "MechanicalPilotPants.Description": {
+    "en": "9d46ae15",
+    "pl": "O wiele wygodniejsze, niż wyglądają. Wytrzymają największe przeciążenia."
+  },
+  "DeluxeWeldedTopHat.Description": {
+    "en": "aa6d3f24",
+    "pl": "Jeśli twój kapelusz nie jest spawany, to co ty w ogóle robisz ze swoim życiem?"
+  },
+  "DeluxeWeldedShirt.Description": {
+    "en": "e08f683b",
+    "pl": "Z twardych metalowych płyt, a mimo to uszyta tak, by wcale nie krępować ruchów."
+  },
+  "DeluxeWeldedGloves.Description": {
+    "en": "d9ea7145",
+    "pl": "Spawy, które pasują jak ulał!"
+  },
+  "DeluxeWeldedPants.Description": {
+    "en": "5f7fb580",
+    "pl": "Ktoś mógł dospawać do nich kieszeń..."
+  },
+  "WeldedEarrings.Description": {
+    "en": "db7a668e",
+    "pl": "Kto by pomyślał, że kolczyki da się zespawać!"
+  },
+  "WeldedGown.Description": {
+    "en": "88ea3e35",
+    "pl": "Tkanina spotyka metal, a metal spotyka palnik w wybuchu pomysłowej mody."
+  },
+  "WeldedPants.Description": {
+    "en": "09415163",
+    "pl": "Większość spodni szyje się igłą i nitką... Te zlutowano z metalu i iskier!"
+  },
+  "B1UBB35.Description": {
+    "en": "66ea9a16",
+    "pl": "Mówili mu, że jego akwarium to więzienie. Mówili mu, że ryba nigdy nie zbuduje maszyny. Mylili się."
+  },
+  "BU1LBEE.Description": {
+    "en": "ecf1eadd",
+    "pl": "Cuda inżynierii stworzyły wreszcie idealnego towarzysza i latarkę w jednym."
+  },
+  "FlyingSailboatMountWhistle.Description": {
+    "en": "1aa4b816",
+    "pl": "Ten gwizdek przywoła twoją fachowo zbudowaną latającą żaglówkę."
+  },
+  "MaskoftheDead.Description": {
+    "en": "d6962198",
+    "pl": "Maska na wzór malowanych twarzy, które oddają cześć tym po drugiej stronie."
+  },
+  "ShirtoftheDead.Description": {
+    "en": "7ac7e476",
+    "pl": "Mimo nazwy to barwna, pełna wyrazu kurtka, która wychwala piękno życia."
+  },
+  "GlovesoftheDead.Description": {
+    "en": "a04b36dc",
+    "pl": "Trochę przyprószone pyłem z cukrowych czaszek."
+  },
+  "PantsoftheDead.Description": {
+    "en": "de1527a6",
+    "pl": "Idź przez świętujący tłum w odpowiednio ponurym stylu."
+  },
+  "WigofLife.Description": {
+    "en": "6a4fe90c",
+    "pl": "Jedna czerwona róża oznacza żarliwą pamięć o tych, którzy byli przed nami."
+  },
+  "DressofLife.Description": {
+    "en": "f10ac860",
+    "pl": "Zwiewna czerwona sukienka. Niektórzy twierdzą, że porusza się niemal jak duch."
+  },
+  "ShoesofLife.Description": {
+    "en": "2cfab0b1",
+    "pl": "Nie da się przecież iść przez życie bez ładnych butów, prawda?"
+  },
+  "AlebrijeMountWhistle.Description": {
+    "en": "537ac402",
+    "pl": "Ten gwizdek przywoła twojego alebrije z ognia duchów."
+  },
+  "Xochi.Description": {
+    "en": "d8c7362a",
+    "pl": "Ciekawski mały duszek spoza zaświatów. Chyba chce ci towarzyszyć."
+  },
+  "GardenPartyChair.Description": {
+    "en": "1e40d755",
+    "pl": "Usiądź wygodnie i ciesz się widokiem, który masz dzięki własnej pracy."
+  },
+  "GardenPartyPicnic.Description": {
+    "en": "a677a9d8",
+    "pl": "Nic zbyt wytwornego ani ciężkiego, w sam raz, by goście mieli siły podczas czarownego wieczoru."
+  },
+  "GardenPartyPottedTree.Description": {
+    "en": "18757c6c",
+    "pl": "Po co sadzić drzewa w ziemi, gdzie utkną na dobre? W najlepszych ogrodach wszystko można przestawić!"
+  },
+  "GardenPartyStringLight.Description": {
+    "en": "4c90eba9",
+    "pl": "Idealne światło tworzy idealny nastrój, a te światełka są do tego idealne!"
+  },
+  "GardenPartyLantern.Description": {
+    "en": "3432c9fd",
+    "pl": "Jak gwiazdy migoczą w górze, tak twój ogród zamigocze na dole."
+  },
+  "GardenPartySweetFern.Description": {
+    "en": "63c98db7",
+    "pl": "Uprawia się ją, bo jak żadna inna roślina potrafi dopełnić wystroju."
+  },
+  "GardenPartyHat.Description": {
+    "en": "9f9b9ce4",
+    "pl": "Jest tak zielony, jakby wyrósł razem z kwiatami!"
+  },
+  "GardenPartyDress.Description": {
+    "en": "8e23d5c8",
+    "pl": "Świetna na herbatkę w ogrodzie, a do tego nie boi się ziemi."
+  },
+  "FancyFrondWig.Description": {
+    "en": "b01f09b4",
+    "pl": "Nie masz wytwornego kapelusza? Nie ma sprawy, zerwij coś z krzaczka!"
+  },
+  "FancyFrondShirt.Description": {
+    "en": "e227f082",
+    "pl": "Zgrabnie złożona i podwinięta, jakby ubierała cię sama matka natura."
+  },
+  "FancyFrondPants.Description": {
+    "en": "84bae608",
+    "pl": "Pozostać nieskazitelnie czystym wśród ziemi, liści i kamieni: oto cała istota wytworności."
+  },
+  "BloomingCurlsWig.Description": {
+    "en": "9823e6d0",
+    "pl": "Złote loki, tak barwne i naturalne jak rozkwitająca stokrotka."
+  },
+  "BloomingBlouse.Description": {
+    "en": "3dea9d2d",
+    "pl": "Bluzka, która naprawdę rozkwita!"
+  },
+  "BloomingSkirt.Description": {
+    "en": "0f1d1f8e",
+    "pl": "Na ogrodowej ścieżce i na przystrzyżonym trawniku będziesz w niej najbarwniejszym kwiatem w bukiecie."
+  },
+  "WovenWoodWig.Description": {
+    "en": "07985ffe",
+    "pl": "Schludna fryzura dla tych, którzy chcą dołączyć do zabawy w ogrodzie."
+  },
+  "WovenWoodShirt.Description": {
+    "en": "6cff902c",
+    "pl": "Kamizelka zapięta na ostatni guzik. Nikt w ogrodzie nie będzie wyglądać bardziej szykownie."
+  },
+  "WovenWoodPants.Description": {
+    "en": "83d8e012",
+    "pl": "Dopracowane techniką plecenia drewna. Idealne spodnie na herbatkę w ogrodzie."
+  },
+  "Frondella.Description": {
+    "en": "033d384e",
+    "pl": "Wygląda na to, że jeden ze świetlików postanowił zostać po przyjęciu. Teraz nie chce się od ciebie odczepić!"
+  },
+  "MilkmaidWig.Description": {
+    "en": "6c8eba74",
+    "pl": "Prosty biały czepek, który tylko trochę pachnie sianem. Utrzyma niesforne loki z dala od oczu."
+  },
+  "MilkmaidDress.Description": {
+    "en": "21291d8f",
+    "pl": "Kokarda służy tylko do ozdoby, ale kto by narzekał."
+  },
+  "MilkmaidShoes.Description": {
+    "en": "988f84d3",
+    "pl": "Wygodne i łatwe do włożenia... Ale uważaj na błoto!"
+  },
+  "BacktoNatureHat.Description": {
+    "en": "01876273",
+    "pl": "Owiały go dzikie wiatry natury i do tweedu poprzyczepiało się wszystkiego po trochu."
+  },
+  "BacktoNatureShirt.Description": {
+    "en": "e10befe3",
+    "pl": "Widzisz te góry, daleko na horyzoncie? Idź i zobacz je z bliska."
+  },
+  "BacktoNaturePants.Description": {
+    "en": "01b666f9",
+    "pl": "Podwinięte nogawki pozwalają swobodnie wędrować po polach i dolinach."
+  },
+  "DarlingLifeWig.Description": {
+    "en": "c3ccdc1f",
+    "pl": "Życie w chatce nie zawsze jest luksusowe, ale taka prostota to styl sam w sobie."
+  },
+  "DarlingLifeShirt.Description": {
+    "en": "0b1b01b7",
+    "pl": "Stara bluzka, która wiele razy schła na słońcu po praniu w balii."
+  },
+  "DarlingLifeSkirt.Description": {
+    "en": "c17dd524",
+    "pl": "Łatany fartuch, uszyty ręcznie z tego, co było pod ręką. Trochę praktyczny, ale chodzi głównie o klimat."
+  },
+  "WickerWig.Description": {
+    "en": "e5a1f49c",
+    "pl": "Kapelusz z suszonej trzciny z doliny, wypieczony w słońcu i nasadzony na rozwianą wiatrem głowę."
+  },
+  "WickerSweaterVest.Description": {
+    "en": "39c44028",
+    "pl": "Na polach bywa chłodno. Wiadomo, że wtedy najlepsza jest kamizelka."
+  },
+  "WickerPants.Description": {
+    "en": "89c0061b",
+    "pl": "Na te gładkie, wygodne spodnie poszła tylko najlepsza wiklina."
+  },
+  "WickerGlasses.Description": {
+    "en": "95e2f35d",
+    "pl": "Skromne okulary, ręcznie wyrzeźbione z ciemnego drewna."
+  },
+  "BloomingButterflyWagonMountWhistle.Description": {
+    "en": "e255f2be",
+    "pl": "Ten gwizdek przywoła twój trzepoczący motyli wóz."
+  },
+  "ElyssiasLamp.Description": {
+    "en": "f46868d9",
+    "pl": "Elyssii zawsze podobało się to, że magowie mają słabość do wymyślnych ozdób."
+  },
+  "ElyssiaPlushie.Description": {
+    "en": "39fd3190",
+    "pl": "Czyżby magia czasu zamieniła Elyssię w pluszaka?! Cóż... Przynajmniej wciąż jest superurocza i świetna do tulenia!"
+  },
+  "ElyssiasBookshelf.Description": {
+    "en": "9655aef6",
+    "pl": "Na tych złoconych półkach stoi sporo podręczników z czasów, gdy Elyssia uczyła się w Wielkiej Akademii."
+  },
+  "ElyssiasWardrobe.Description": {
+    "en": "c2718c9d",
+    "pl": "Szafa, w której wszystko jest na czasie. I to dosłownie!"
+  },
+  "ElyssiasCouch.Description": {
+    "en": "519c368b",
+    "pl": "Mieszkanie w akademiku miało wiele zalet, na przykład piękne meble!"
+  },
+  "ElyssiasDesk.Description": {
+    "en": "f399d7ee",
+    "pl": "Wszystkie drobiazgi, których Elyssia potrzebuje, by rozwikłać kolejną zagadkę."
+  },
+  "ElyssiasEndTable.Description": {
+    "en": "cfc313a0",
+    "pl": "Elyssia ucieszyłaby się, że macie taki sam gust w dziedzinie stolików."
+  },
+  "ElyssiasTable.Description": {
+    "en": "277c200f",
+    "pl": "Stół na każdą okazję i na każdy czas."
+  },
+  "ElyssiasChair.Description": {
+    "en": "24f88c6d",
+    "pl": "Czas usiąść, co?"
+  },
+  "ElyssiasRug.Description": {
+    "en": "a6123907",
+    "pl": "Zdobi go złota róża, znak rocznika Elyssii z Wielkiej Akademii."
+  },
+  "ElyssiasBed.Description": {
+    "en": "c1fb0fc3",
+    "pl": "Idealne na jedną z ulubionych pór Elyssii: porę snu!"
+  },
+  "DragonessHorns.Description": {
+    "en": "cbcf7daf",
+    "pl": "W każdym z nas siedzi mały smok, prawda?"
+  },
+  "ElyssiaWings.Description": {
+    "en": "25fa1ffe",
+    "pl": "Rozwiń skrzydła."
+  },
+  "DragonessOutfitSet.Description": {
+    "en": "0ff18d66",
+    "pl": "Jeden z najmodniejszych stylów, jakie nosili uczniowie Wielkiej Akademii za czasów Elyssii."
+  },
+  "ElyssiaTails.Description": {
+    "en": "ec3b3ab6",
+    "pl": "Smoczy ogon? Raczej wlokący się ogon!"
+  },
+  "TimelessWig.Description": {
+    "en": "c6064096",
+    "pl": "Elyssia nosiła dawniej krótkie włosy, zgodnie z regulaminem Akademii. Ale to było dawno temu, co widać po jej dzisiejszej bujnej grzywie."
+  },
+  "TimelessOutfitSet.Description": {
+    "en": "f3e787a5",
+    "pl": "Koszula w stylu absolwentów Wielkiej Akademii. Naprawdę ponadczasowa!"
+  },
+  "ClockedInWig.Description": {
+    "en": "1d761b8d",
+    "pl": "Zakon Magów ostro traktuje nowych rekrutów, więc na szczyt trafiają tylko najzdolniejsi."
+  },
+  "ClockedInOutfit.Description": {
+    "en": "968afe79",
+    "pl": "Szorstkie ciuchy, które często noszą świeżo upieczeni magowie Zakonu, zanim zasłużą na szaty."
+  },
+  "DragonOnesieOutfit.Description": {
+    "en": "1ee87c14",
+    "pl": "Zapomnij o \"smoku w środku\". Teraz czas na smoka NA ZEWNĄTRZ!"
+  },
+  "WinterWarmthOutfit.Description": {
+    "en": "8c4b1681",
+    "pl": "Zimy w Wielkim Mieście bywają mroźne. Elyssia bardzo lubiła takie ciepłe ubrania."
+  },
+  "SolarDelightOutfit.Description": {
+    "en": "31b7cd22",
+    "pl": "Magowie z Solarium sterują za pomocą magii pogodą w Wielkim Mieście. Elyssia uznała, że to zupełnie nie jej dziedzina."
+  },
+  "ElyssiaWig.Description": {
+    "en": "9c964967",
+    "pl": "W stylu wszystkim znanej pani detektyw, która czyta z fusów."
+  },
+  "ElyssiaDress.Description": {
+    "en": "21074e0f",
+    "pl": "Podobną sukienkę mogła nosić Elyssia na samym początku kariery maga."
+  },
+  "ElyssiaBoots.Description": {
+    "en": "04969c5d",
+    "pl": "Buty stworzone do przecierania szlaków."
+  },
+  "GreatDetectiveOutfit.Description": {
+    "en": "1d421f20",
+    "pl": "Elyssia miała pomóc w rozwiązaniu najbardziej niezwykłych zbrodni Wielkiego Miasta. Na pewno zamierzała przy tym odpowiednio wyglądać."
+  },
+  "TimelessMageWig.Description": {
+    "en": "61259f7a",
+    "pl": "Grzywka jest zawsze ponadczasowa."
+  },
+  "TimelessMageDress.Description": {
+    "en": "49120b5a",
+    "pl": "Nie ubieraj się na dziś ani nawet na jutro. Ubieraj się na wieczność!"
+  },
+  "TimelessMageShoes.Description": {
+    "en": "75f40a4b",
+    "pl": "Gotowe zostawiać ślady w czasie."
+  },
+  "SunrayHornsHeadband.Description": {
+    "en": "9eea9576",
+    "pl": "Słońce już wschodzi..."
+  },
+  "SunrayDress.Description": {
+    "en": "7f486206",
+    "pl": "Sukienka (w przenośni) gorętsza od słońca!"
+  },
+  "SunrayBoots.Description": {
+    "en": "59eaa373",
+    "pl": "Czy to promyk słońca w twoim kroku?"
+  },
+  "ScaleProtectingEarmuffs.Description": {
+    "en": "dab390a8",
+    "pl": "Chyba nie chcesz odmrozić sobie łusek, co?"
+  },
+  "ScaleProtectingSweater.Description": {
+    "en": "8a5f03f1",
+    "pl": "Ciepła bluza w barwach dawnej uczelni Elyssii, Wielkiej Akademii."
+  },
+  "ScaleProtectingPants.Description": {
+    "en": "5fa185c4",
+    "pl": "Ciepłe dresowe spodnie w barwach dawnej uczelni Elyssii, Wielkiej Akademii."
+  },
+  "GreatArmyPrincessOutfit.Description": {
+    "en": "a32a1e4c",
+    "pl": "Przez jakiś czas Elyssia myślała, by zostać magiem bojowym w Wielkiej Armii. Kusiła ją moda elity tego korpusu, ale ostatecznie zrezygnowała."
+  },
+  "Albie.Description": {
+    "en": "36624ef7",
+    "pl": "Ten ciekawski maluch był klasowym pupilem Elyssii! Jakimś cudem przebył czas i przestrzeń, by chodzić za tobą krok w krok. Ciekawe..."
+  },
+  "ThoriansBed.Description": {
+    "en": "99850846",
+    "pl": "Idealnie pościelone. Idealnie ozdobione. Tylko nie dotykaj żadnych przeklętych artefaktów."
+  },
+  "ThoriansBasketofScrolls.Description": {
+    "en": "af0839ba",
+    "pl": "Zwoje o takim to artefakcie i takiej to historii... Niektóre spisano w zupełnie nieznanych językach."
+  },
+  "ThoriansCouch.Description": {
+    "en": "2cc09f23",
+    "pl": "Dość wytworna kanapa, na którą Thorian sobie pozwolił."
+  },
+  "ThoriansChest.Description": {
+    "en": "041f5268",
+    "pl": "Ta skrzynia idealnie pomieści najlepsze klejnoty!"
+  },
+  "ThoriansChair.Description": {
+    "en": "db2871e5",
+    "pl": "Thorian spędził tu wiele nocy nad miejscowymi artefaktami i historią. Jakie to praktyczne!"
+  },
+  "ThoriansDesk.Description": {
+    "en": "a2801a99",
+    "pl": "Zaskakujące, ale panuje na nim lekki bałagan."
+  },
+  "ThoriansWardrobe.Description": {
+    "en": "7d927305",
+    "pl": "Oczywiście na najbardziej dżentelmeńskie ubrania."
+  },
+  "ThoriansRug.Description": {
+    "en": "df8b475f",
+    "pl": "Thorian ma dość wymyślny gust do wystroju."
+  },
+  "ThoriansLamps.Description": {
+    "en": "d32c706a",
+    "pl": "Profesor lubi studiować księgi przy świetle lampy."
+  },
+  "ThoriansEndTable.Description": {
+    "en": "bfb38d61",
+    "pl": "Na tym małym stoliku Thorian zostawiał niedokończone lektury. Teraz ty też możesz!"
+  },
+  "ThorianPlushie.Description": {
+    "en": "f14d6d46",
+    "pl": "Całkiem przystojny pluszak. Tak przynajmniej uważa sam profesor Thorian."
+  },
+  "ThoriansAncientVase.Description": {
+    "en": "2d19a0c6",
+    "pl": "Jakoś już sama nazwa budzi pewne... oczywiste podejrzenia..."
+  },
+  "ThorianWig.Description": {
+    "en": "87e09e99",
+    "pl": "W pewnym momencie Thorian bardzo polubił gogle."
+  },
+  "ThorianSet.Description": {
+    "en": "b6c3a32d",
+    "pl": "Rześki strój, który nie krępuje ruchów. W sam raz dla profesora, który jest ciągle w biegu."
+  },
+  "HistoriansSunglasses.Description": {
+    "en": "cf271215",
+    "pl": "W takich cackach na nosie na pewno wydostaniemy się z Wielkiego Miasta."
+  },
+  "HistoriansSet.Description": {
+    "en": "ba7d924a",
+    "pl": "Luźniejszy strój na zwykłe spotkania."
+  },
+  "ArchivistSet.Description": {
+    "en": "346f08bc",
+    "pl": "W swojej pracy Thorian badał czasem relikty, których jeszcze do końca nie wykopano. Takie zadania wymagały stroju w teren."
+  },
+  "LostWigs.Description": {
+    "en": "354256c4",
+    "pl": "Świat jest wielki. Łatwo się w nim zgubić."
+  },
+  "LostSet.Description": {
+    "en": "4c05ef44",
+    "pl": "Nigdy nie wiadomo, dokąd zaprowadzi cię droga ani czego będzie ci trzeba, by ją przetrwać."
+  },
+  "LostSeedlingCoat.Description": {
+    "en": "35c7012d",
+    "pl": "Stary płaszcz, który dobrze służył Thorianowi w czasach wędrówki."
+  },
+  "LostSeedlingPants.Description": {
+    "en": "77d23e9f",
+    "pl": "Thorian nie miał pojęcia, że te buty zaprowadzą go do miasta, o jakim mu się nie śniło."
+  },
+  "VintageSnorkelMask.Description": {
+    "en": "c634c74e",
+    "pl": "Porządny strój kąpielowy to nic śmiesznego!"
+  },
+  "VintageSwimsuitTop.Description": {
+    "en": "fc9ea103",
+    "pl": "Thorian zdecydowanie ceni nieco starszy styl."
+  },
+  "VintageSwimsuitBottom.Description": {
+    "en": "e7b17f26",
+    "pl": "Klap, klap, klap, klap..."
+  },
+  "HistoricallyAccurateWig.Description": {
+    "en": "2ae96e16",
+    "pl": "Dawno temu Thorian zapuszczał włosy. Był wtedy o wiele młodszy i o wiele mniej dżentelmeński."
+  },
+  "HistoricallyAccurateShirt.Description": {
+    "en": "308e61f5",
+    "pl": "Takie koszule były popularne w Wielkim Mieście wiele, wiele lat temu."
+  },
+  "HistoricallyAccurateSkirt.Description": {
+    "en": "4a7864bf",
+    "pl": "Takie spódnice były popularne w Wielkim Mieście wiele, wiele lat temu."
+  },
+  "HistoricInvestigatorSet.Description": {
+    "en": "08d98961",
+    "pl": "Historia to zagadka. Idź i ją rozwiąż!"
+  },
+  "ThrowbackSet.Description": {
+    "en": "28e7078f",
+    "pl": "To nie do końca styl Thoriana... Przynajmniej nie w tym dziesięcioleciu!"
+  },
+  "VintageSwimCap.Description": {
+    "en": "3ca07d28",
+    "pl": "Damy z Wielkiego Miasta nosiły dawniej taki czepek, by chronić cenne loki przed falami."
+  },
+  "VintageCroppedSwimsuit.Description": {
+    "en": "c0865486",
+    "pl": "Dość śmiały jak na czasy, z których pochodzi."
+  },
+  "VintageSwimShorts.Description": {
+    "en": "28252502",
+    "pl": "Zdaje się, że dawniej ludzie naprawdę lubili poziome paski."
+  },
+  "Corvil.Description": {
+    "en": "1b43f13f",
+    "pl": "Świat jest trudny, a o towarzyszy niełatwo. Trzymaj tych dobrych blisko siebie, mawia Thorian."
+  },
+  "TimelessPants.Description": {
+    "en": "ca04dff1",
+    "pl": "Spodnie w stylu absolwentów Wielkiej Akademii. Naprawdę ponadczasowe!"
+  },
+  "ContemporaryBed.Description": {
+    "en": "0b84a96d",
+    "pl": "Śmietanka towarzyska miasta za nic nie położyłaby się w czymś mniej nowoczesnym."
+  },
+  "ContemporaryChair.Description": {
+    "en": "462e0f36",
+    "pl": "Lekkie i pozbawione wyrazu. Idealne."
+  },
+  "ContemporaryCouch.Description": {
+    "en": "d365c800",
+    "pl": "Poduszki obito bardzo śliskim sztucznym materiałem, który alchemicy z Wielkiego Miasta nazywają \"ekoskórą\"."
+  },
+  "ContemporaryEnd Table.Description": {
+    "en": "cedcab2c",
+    "pl": "Marmurowy blat, metalowa podstawa. Ani śladu drewna na tym cudeńku. No dalej, sprawdź."
+  },
+  "ContemporaryLamp.Description": {
+    "en": "7803c97b",
+    "pl": "Nowoczesny półmrok wymaga nowoczesnego oświetlenia."
+  },
+  "ContemporaryRug.Description": {
+    "en": "bc500cf1",
+    "pl": "Złote pasy oznaczają, że to dywan raczej \"do podziwiania\", a niekoniecznie \"do chodzenia\"."
+  },
+  "ContemporaryTable.Description": {
+    "en": "af916983",
+    "pl": "Ogromna bryła szykownego marmuru, wydobyta spod ulic samego Wielkiego Miasta."
+  },
+  "ElyssiaChest.Description": {
+    "en": "2d6c9b99",
+    "pl": "Skrzynia ze wszystkimi łupami z dodatku \"Ponadczasowy styl Elyssii\"!"
+  },
+  "ThorianChest.Description": {
+    "en": "babf06ac",
+    "pl": "Skrzynia ze wszystkimi łupami z dodatku \"Historyczna kolekcja Thoriana\"!"
+  },
+  "DiaDeDelightsChest.Description": {
+    "en": "4125b818",
+    "pl": "Skrzynia ze wszystkimi łupami z dodatku \"Día de los Muertos\"!"
+  },
+  "CozyCottageChest.Description": {
+    "en": "91c84c6a",
+    "pl": "Skrzynia ze wszystkimi łupami z dodatku \"Przytulna chatka\"!"
+  },
+  "GearworkGlamourChest.Description": {
+    "en": "d30a5976",
+    "pl": "Skrzynia ze wszystkimi łupami z dodatku \"Zębatkowa elegancja\"!"
+  },
+  "GardenPartyChest.Description": {
+    "en": "96297e87",
+    "pl": "Skrzynia ze wszystkimi łupami z dodatku \"Przyjęcie w ogrodzie\"!"
+  },
+  "HistoricElvenTotem.Description": {
+    "en": "4c0d1838",
+    "pl": "Pradawny totem, który wygląda na elficki. Coś podpowiada, że naprawdę nie należy go dotykać."
+  },
+  "HistoricScrolls.Description": {
+    "en": "fc699bd9",
+    "pl": "Te historyczne zwoje opisują artefakty z całego świata i ich moce. Na każdym widnieje pieczęć Zakonu Kustoszy, więc co one tu robią?"
+  },
+  "HistoricArtifactNecklace.Description": {
+    "en": "6d248ddc",
+    "pl": "Ile razy zabierano ten artefakt z jego domu? Oby znalazł u ciebie stały."
+  },
+  "TimelessCityscapePainting.Description": {
+    "en": "0b05980b",
+    "pl": "Obraz ukazuje Wielkie Miasto nocą, w całej jego sennej chwale. Zaraz, czemu z tyłu ktoś zamazał numer klasy?"
+  },
+  "TimelessReports.Description": {
+    "en": "56bf7e64",
+    "pl": "Ten długi raport trzeba było oddać już dawno temu. Pieczęć z zegarem na górze wygląda znajomo..."
+  },
+  "TimelessTypewriter.Description": {
+    "en": "7b321f42",
+    "pl": "Nowy wynalazek z Wielkiego Miasta. Mają go tylko najlepsi i najbystrzejsi! Z tyłu widnieje napis \"Własność Zakonu Magów\". Dziwne!"
+  },
+  "SpicyFishingBait.Buff.Description": {
+    "en": "5b5d4457",
+    "pl": "Przez godzinę suwak w minigrze wędkarskiej porusza się o 25% szybciej, ale łatwiej złowić rzadkie ryby. Zwiększa umiejętność wędkarstwa o 15 na godzinę."
+  },
+  "ReallySpicyFishingBait.Buff.Description": {
+    "en": "3f81fb7c",
+    "pl": "Przez godzinę suwak w minigrze wędkarskiej porusza się o 50% szybciej, ale łatwiej złowić rzadkie ryby. Zwiększa umiejętność wędkarstwa o 25 na godzinę."
+  },
+  "IncredibleAttackPotion.Buff.Description": {
+    "en": "7727f64f",
+    "pl": "Daje <color=#FFC332><sprite=\"max_attack_damage_icon\" index=0> +12 obrażeń ataku</color> na 10 minut."
+  },
+  "IncredibleSpellDamagePotion.Buff.Description": {
+    "en": "705c46f8",
+    "pl": "Daje <color=#FFC332><sprite=\"magic_damage_icon\" index=0> +13 obrażeń zaklęć</color> na 10 minut."
+  },
+  "ElvenRuralWindow.Description": {
+    "en": "b7f2eaeb",
+    "pl": "Wpuszcza leśną manę z okolic Nel'Vari prosto do twojego domu."
+  },
+  "ElvenFactoryArchedWindow.Description": {
+    "en": "fb68df38",
+    "pl": "Nie każde łukowe okno jest magiczne, ale nelvariańskie często tak."
+  },
+  "Plume.Description": {
+    "en": "39baba5e",
+    "pl": "Jego olśniewające pióra zwiastują porę kwitnienia wiśni, a on chętnie się nimi popisuje."
+  },
+  "Sakura.Description": {
+    "en": "da2d967d",
+    "pl": "Futerko miękkie jak świeże kwiaty sakury! (Uwaga: to futerko TO są świeże kwiaty sakury)."
+  },
+  "Hissbiscus.Description": {
+    "en": "bad11970",
+    "pl": "Rozkłada kaptur, by cię nastraszyć... Ale jest zbyt uroczy, żeby to zadziałało!"
+  },
+  "Hana.Description": {
+    "en": "3c6e5fc9",
+    "pl": "Po co skakać z drzewa na drzewo, skoro można stać się drzewem."
+  },
+  "Kohana.Description": {
+    "en": "857d4280",
+    "pl": "Ta wściekła rybka jest bardzo dumna ze swoich barw kwitnącej wiśni, więc okaż jej trochę szacunku!"
+  },
+  "Anchovies.Description": {
+    "en": "e25355d1",
+    "pl": "Myślisz, że spór o ananasa był zły? Teraz możemy się kłócić o podwodną pizzę!"
+  },
+  "Burber.Description": {
+    "en": "3689a2a8",
+    "pl": "Dużo szczeka, mało gryzie. Właściwie to wcale nie gryzie!"
+  },
+  "Kizzy.Description": {
+    "en": "1fc6173f",
+    "pl": "Ta mała krabka uznała, że skoro rolka jest dość dobra na talerz sushi, to jest też dość dobra dla niej."
+  },
+  "Yaki.Description": {
+    "en": "26f53580",
+    "pl": "Można powiedzieć, że jest dziecinny, ale przy odrobinie uniesienia to pupil dla każdego."
+  },
+  "Scramble.Description": {
+    "en": "8b198663",
+    "pl": "Nie wiadomo, jakie zwariowane zaklęcie zamienia jajka na bekonie w magicznego komara... Dobrze chociaż, że pije tylko syrop!"
+  },
+  "Panelope.Description": {
+    "en": "ba215ee4",
+    "pl": "Jak to nie lubisz naleśników z żądłem?"
+  },
+  "Burry.Description": {
+    "en": "dffb2722",
+    "pl": "Kto by pomyślał, że truskawka może skakać. Ale podobno kiedyś musi być ten pierwszy raz..."
+  },
+  "Creme.Description": {
+    "en": "dc255e18",
+    "pl": "Uprzejmie prosi, by nie majstrować przy jej idealnie ułożonych płetwach z kremu. Bardzo dziękuje."
+  },
+  "Blu.Description": {
+    "en": "8fd2c405",
+    "pl": "Ostrzeżenie: buduje tamy z każdego owocu, który wpadnie mu w łapki."
+  },
+  "Betty.Description": {
+    "en": "09e62881",
+    "pl": "Życie sorbetu jest ciężkie, gdy całe ciało tkwi w pucharku. Może iść z tobą?"
+  },
+  "SakuraPetChest.Description": {
+    "en": "2a79c2ab",
+    "pl": "Skrzynia ze wszystkimi łupami z dodatku \"Pupile sakury\"!"
+  },
+  "SweetPetChest.Description": {
+    "en": "d48fbb36",
+    "pl": "Skrzynia ze wszystkimi łupami z dodatku \"Słodkie pupile\"!"
+  },
+  "SavoryPetChest.Description": {
+    "en": "3dcdf770",
+    "pl": "Skrzynia ze wszystkimi łupami z dodatku \"Pupile przekąski\"!"
+  },
+  "MountStable.Description": {
+    "en": "0ddbce19",
+    "pl": "Platforma, na której cały świat może podziwiać twoje niesamowite wierzchowce."
+  }
+}
