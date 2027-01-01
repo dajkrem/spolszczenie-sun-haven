@@ -1,0 +1,26 @@
+name: Błąd w tłumaczeniu
+description: Zgłoś zły, ucięty albo nieprzetłumaczony tekst
+title: "[Błąd] "
+body:
+  - type: input
+    id: miejsce
+    attributes:
+      label: Miejsce w grze
+      placeholder: Ekwipunek, opis ziemniaka
+    validations:
+      required: true
+  - type: textarea
+    id: obecny
+    attributes:
+      label: Obecny tekst
+    validations:
+      required: true
+  - type: textarea
+    id: propozycja
+    attributes:
+      label: Na czym polega błąd i co proponujesz
+      description: Nie dołączaj danych osobowych, zapisów rozgrywki ani plików gry.
+  - type: input
+    id: wersja
+    attributes:
+      label: Wersja gry i spolszczenia

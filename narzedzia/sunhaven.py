@@ -38,6 +38,12 @@ ZNACZNIKI = re.compile(
 )
 
 
+def znaczniki(tekst):
+    # W kilku oryginałach brakuje ">" po "</color". Traktujemy je jak poprawne.
+    tekst = re.sub(r"</color(?!>)", "</color>", tekst)
+    return collections.Counter(z.lower() for z in ZNACZNIKI.findall(tekst))
+
+
 def skrot(tekst):
     """Krótki skrót oryginału. Pozwala wykryć zmianę tekstu po aktualizacji gry."""
     return hashlib.sha256(tekst.encode("utf-8")).hexdigest()[:8]
@@ -118,8 +124,8 @@ def sprawdz(tlum, en=None):
             continue
         if wpis["en"] != skrot(en[klucz]):
             bledy.append(f"{plik}: {klucz}: oryginał się zmienił, sprawdź tłumaczenie")
-        a = collections.Counter(z.lower() for z in ZNACZNIKI.findall(en[klucz]))
-        b = collections.Counter(z.lower() for z in ZNACZNIKI.findall(pl))
+        a = znaczniki(en[klucz])
+        b = znaczniki(pl)
         if a != b:
             bledy.append(f"{plik}: {klucz}: znaczniki: brakuje {dict(a - b)}, nadmiar {dict(b - a)}")
     return bledy
