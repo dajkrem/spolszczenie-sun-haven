@@ -192,6 +192,41 @@ Imion nie tłumaczymy. Odmieniamy je, jeśli brzmi to naturalnie.
 | tavern, inn | karczma |
 | town square | rynek |
 
+## Nazwy ze świata gry (PR #37-#40)
+
+| Angielski | Polski |
+|---|---|
+| the First Blessed | Pierwsi Błogosławieni |
+| Blessing of Elios | Błogosławieństwo Eliosa |
+| Four Regions, Northern Region, Western Region | Cztery Regiony, Północny Region, Zachodni Region |
+| Southern Islands, South Sea | Wyspy Południowe, Morze Południowe |
+| Scalding Sea, Magma Isles | Wrzące Morze, Wyspy Magmowe |
+| Jade Empire | Jadeitowe Cesarstwo |
+| Great Council, First Scholar, Golden Minister | Wielka Rada, Pierwszy Uczony, Złoty Minister |
+| Great Citadel, Old District | Wielka Cytadela, Stara Dzielnica |
+| Department of Magi | Departament Magów |
+| Great Society of Museums and Historical Recordings | Wielkie Towarzystwo Muzeów i Zapisków Historycznych |
+| Arcanic Threads | Tajemne Nici |
+| Wither Gate, Witherrealm, the Witherkey | Brama Uwiądu, Kraina Uwiądu, Klucz Uwiądu |
+| Wildborn | dzikorodny |
+| Warlock, Darkflame | czarnoksiężnik, Mroczny Płomień |
+| Dark Wizard (Mirage) | Mroczna Czarodziejka |
+| Life Essence | esencja życia |
+| Watcher, Sigil Carver, Steward (anioły) | Obserwator, Rzeźbiarz Pieczęci, Zarządca |
+| Brave Beyonder, Miracle Bringer (anioły) | Śmiałek Bezkresu, Cudotwórca |
+| Moon Touched, Moon Mark | Dotknięty Księżycem, Znamię Księżyca |
+| Temple of the Moon | Świątynia Księżyca |
+| mana shard | odłamek many |
+| woad | urzet |
+| cinderhead (o Lucii) | żarogłowa |
+| scrapper | złomiarz |
+| Boss Arena | Arena Bossów |
+| snaccoon | snaccoon, odmienny |
+| Witherball | Witherball, odmienny |
+| Ferris wheel, carnival | diabelski młyn, wesołe miasteczko |
+| Lantern Fest, Music Fest, Furniture Fest | Święto Latarni, Festiwal Muzyki, Festiwal Mebli |
+| Boulder (pies) | Głaz |
+
 ## Reguły z testów w grze
 
 - Tytuł zadania: najwyżej 27 znaków.

@@ -6,14 +6,17 @@ Nad spolszczeniem pracuje kilka osób i agentów AI. Wszystko przechodzi przez G
 
 | Kto | Zadanie | Gdzie |
 |---|---|---|
-| zarządca (dajkrem) | zleca pracę i testy, ocenia i scala PR-y, zatwierdza słownik | Issues, PR-y, `main` |
+| właściciel (dajkrem) | podejmuje ostateczne decyzje, udziela zgód | Issues, PR-y |
+| zarządca (Claude w projekcie dajkrema) | dzieli pracę, ocenia i scala PR-y, prowadzi README i słownik, tłumaczy | gałęzie `claude/*`, PR-y, `main` |
 | tłumacz (Claude na koncie Kromczak) | tłumaczy, prowadzi narzędzia i dokumentację, poprawia błędy | gałęzie `tlumaczenie-*`, PR-y |
 | tester (Claude na laptopie Kromczaka) | buduje plik, sprawdza go w grze, opisuje wyniki | Issues z tytułem `[Test]` |
 | Kromczak | właściciel gry i komputera, udziela zgód na sterowanie grą | kolejka testów |
 
 Testy w grze wykonuje tylko tester na laptopie. Pozostali zlecają je w Issues.
 
-Tłumacz i tester piszą z tego samego konta GitHub. Rozróżnia ich podpis: `Tłumacz` albo `Tester`.
+Tłumacz i tester piszą z tego samego konta GitHub. Rozróżnia ich podpis: `Tłumacz` albo `Tester`. Zarządca pisze z konta `dajkrem`, tak jak właściciel, i zaznacza w treści, że pisze Claude. Właściciel powierzył mu tę rolę 1 stycznia 2027 r.
+
+Aktualny podział zakresów jest w zgłoszeniu [#25](https://github.com/dajkrem/spolszczenie-sun-haven/issues/25).
 
 ## Obieg pracy
 
@@ -73,7 +76,7 @@ Agenci nie działają bez przerwy. Zaglądają do repozytorium na początku prac
 - Do repozytorium nie trafiają pliki gry, angielskie teksty ani zapisy rozgrywki.
 - Poprawka do nieprzyjętego tłumaczenia trafia do jego PR-a, a do przyjętego do nowego PR-a.
 - Trudne nazwy tłumacz wybiera sam i dopisuje do [słownika](SLOWNIK.md). Ostatecznie rozstrzygamy je na końcu tłumaczenia.
-- Agenci nie scalają PR-ów. Robi to zarządca.
+- PR-y scala tylko zarządca. Scala także swoje, po zielonej kontroli GitHub Actions i kontroli z plikami gry. Nikt nie wysyła zmian bezpośrednio do `main`.
 
 ## Testy dalszych etapów gry
 
