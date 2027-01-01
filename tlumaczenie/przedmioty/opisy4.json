@@ -77,7 +77,7 @@
   },
   "WaterBear.Description": {
     "en": "a7cf5797",
-    "pl": "W dawnym języku demonów nazywa się \"tardigrada\", ale \"niesporczak\" brzmi o wiele uroczej."
+    "pl": "W dawnym języku Demonów nazywa się \"tardigrada\", ale \"niesporczak\" brzmi o wiele uroczej."
   },
   "WhitebellyShark.Description": {
     "en": "36aefd4b",
@@ -149,7 +149,7 @@
   },
   "AppleJam.Description": {
     "en": "966b480e",
-    "pl": "Słodki dżem z jabłek i dużej ilości cukru, nasycony maną. Po zjedzeniu zwiększa umiejętność uprawy."
+    "pl": "Słodki dżem z jabłek i dużej ilości cukru, nasycony maną. Po zjedzeniu zwiększa umiejętność rolnictwa."
   },
   "AppleJuice.Description": {
     "en": "c283355c",
@@ -193,7 +193,7 @@
   },
   "BananaJam.Description": {
     "en": "c1692b49",
-    "pl": "Słodki dżem z bananów i dużej ilości cukru, nasycony maną. Po zjedzeniu zwiększa umiejętność uprawy i eksploracji."
+    "pl": "Słodki dżem z bananów i dużej ilości cukru, nasycony maną. Po zjedzeniu zwiększa umiejętność rolnictwa i odkrywania."
   },
   "BananaPeelPie.Description": {
     "en": "822c70cd",
@@ -285,7 +285,7 @@
   },
   "BrineBerryJam.Description": {
     "en": "50bd31c7",
-    "pl": "Słony dżem z słonojagód i dużej ilości cukru, nasycony maną. Po zjedzeniu zwiększa umiejętność eksploracji."
+    "pl": "Słony dżem z słonojagód i dużej ilości cukru, nasycony maną. Po zjedzeniu zwiększa umiejętność odkrywania."
   },
   "BrineBerrySalad.Description": {
     "en": "47de6e1f",
@@ -457,7 +457,7 @@
   },
   "CinnaberryJam.Description": {
     "en": "8f6a9dd5",
-    "pl": "Pikantny dżem z cynamonówek i kryształów ognia, nasycony maną. Po zjedzeniu zwiększa umiejętność walki i uprawy."
+    "pl": "Pikantny dżem z cynamonówek i kryształów ognia, nasycony maną. Po zjedzeniu zwiększa umiejętność walki i rolnictwa."
   },
   "Cinnamon.Description": {
     "en": "c0e8a798",
@@ -581,7 +581,7 @@
   },
   "DeadEyeShrimpCocktail.Description": {
     "en": "ba24b4f4",
-    "pl": "Demony mówią na takie koktajle hors d'oeuvres. Ogólnie to wytworne przekąski na wytworne przyjęcia demonów."
+    "pl": "Demony mówią na takie koktajle hors d'oeuvres. Ogólnie to wytworne przekąski na wytworne przyjęcia Demonów."
   },
   "DefenseEssence.Description": {
     "en": "a704fe6f",
@@ -593,11 +593,11 @@
   },
   "DemonCoffee.Description": {
     "en": "2f56675c",
-    "pl": "Gęsta jak błoto i równie paskudnie pachnie, ale demony żłopią ją na dobry początek dnia."
+    "pl": "Gęsta jak błoto i równie paskudnie pachnie, ale Demony żłopią ją na dobry początek dnia."
   },
   "DemonDrink.Description": {
     "en": "aa39f3d6",
-    "pl": "Diabelski napar, który demony często piją na wyjątkowe okazje i w święta."
+    "pl": "Diabelski napar, który Demony często piją na wyjątkowe okazje i w święta."
   },
   "DemonEnergyJuice.Description": {
     "en": "fd013a2c",
@@ -753,7 +753,7 @@
   },
   "FathomFruitJam.Description": {
     "en": "0e0a4074",
-    "pl": "Słony dżem z owoców głębin i dużej ilości cukru, nasycony maną. Po zjedzeniu zwiększa umiejętność wędkarstwa i eksploracji."
+    "pl": "Słony dżem z owoców głębin i dużej ilości cukru, nasycony maną. Po zjedzeniu zwiększa umiejętność wędkarstwa i odkrywania."
   },
   "FathomFruitLinguine.Description": {
     "en": "3459946e",
@@ -937,7 +937,7 @@
   },
   "GoldenPomegranateJam.Description": {
     "en": "18fe657c",
-    "pl": "Złoty dżem z złotych granatów, nasycony maną. Po zjedzeniu zwiększa umiejętność eksploracji i uprawy."
+    "pl": "Złoty dżem z złotych granatów, nasycony maną. Po zjedzeniu zwiększa umiejętność odkrywania i rolnictwa."
   },
   "GoldenRaspberry.Description": {
     "en": "362f236e",
@@ -969,7 +969,7 @@
   },
   "GrapeJuice.Description": {
     "en": "b15a83f5",
-    "pl": "Winogrona, które jako pierwsze uprawiały elfy, mają z natury dużo many. Dzięki temu sok z nich pomaga ją odnowić."
+    "pl": "Winogrona, które jako pierwsze uprawiały Elfy, mają z natury dużo many. Dzięki temu sok z nich pomaga ją odnowić."
   },
   "GrayScale.Description": {
     "en": "04b8403c",
@@ -1133,7 +1133,7 @@
   },
   "Lasagna.Description": {
     "en": "9ed2dd5a",
-    "pl": "Klasyczne danie z Regionu Wschodniego. Warstwy sosu i makaronu dają sycącą kolację."
+    "pl": "Klasyczne danie ze Wschodniego Regionu. Warstwy sosu i makaronu dają sycącą kolację."
   },
   "LavenderHoney.Description": {
     "en": "88040c57",
@@ -1149,11 +1149,11 @@
   },
   "Lemonade.Description": {
     "en": "01fb5897",
-    "pl": "Gdy życie daje ci cytryny, brutalnie je zmiażdż i wypij ich sok - przysłowie demonów"
+    "pl": "Gdy życie daje ci cytryny, brutalnie je zmiażdż i wypij ich sok - przysłowie Demonów"
   },
   "LemonJam.Description": {
     "en": "a2c22967",
-    "pl": "Kwaskowy dżem ze świeżo zmiażdżonych cytryn. Po zjedzeniu zwiększa umiejętność uprawy."
+    "pl": "Kwaskowy dżem ze świeżo zmiażdżonych cytryn. Po zjedzeniu zwiększa umiejętność rolnictwa."
   },
   "LemonMeringue.Description": {
     "en": "e9011c16",
@@ -1365,7 +1365,7 @@
   },
   "NectarineJam.Description": {
     "en": "d3021669",
-    "pl": "Słodki dżem z nektar-ynek i dużej ilości cukru, nasycony maną. Po zjedzeniu zwiększa umiejętność uprawy."
+    "pl": "Słodki dżem z nektar-ynek i dużej ilości cukru, nasycony maną. Po zjedzeniu zwiększa umiejętność rolnictwa."
   },
   "NectarineSmoothie.Description": {
     "en": "74e94a64",
@@ -1397,7 +1397,7 @@
   },
   "OrangeJam.Description": {
     "en": "da77b57f",
-    "pl": "Słodki dżem z pomarańczy i dużej ilości cukru, nasycony maną. Po zjedzeniu zwiększa umiejętność eksploracji."
+    "pl": "Słodki dżem z pomarańczy i dużej ilości cukru, nasycony maną. Po zjedzeniu zwiększa umiejętność odkrywania."
   },
   "OrangeJuice.Description": {
     "en": "6718e709",
@@ -1433,7 +1433,7 @@
   },
   "PeachJam.Description": {
     "en": "00fa71a0",
-    "pl": "Słodki dżem z brzoskwiń i dużej ilości cukru, nasycony maną. Po zjedzeniu zwiększa umiejętność uprawy i wędkarstwa."
+    "pl": "Słodki dżem z brzoskwiń i dużej ilości cukru, nasycony maną. Po zjedzeniu zwiększa umiejętność rolnictwa i wędkarstwa."
   },
   "PepperoniMusicPizza.Description": {
     "en": "943df4f3",
@@ -1465,7 +1465,7 @@
   },
   "PineappleJam.Description": {
     "en": "0b12d7b4",
-    "pl": "Słodki cytrusowy dżem ze świeżo zmiażdżonych ananasów. Po zjedzeniu zwiększa umiejętność eksploracji."
+    "pl": "Słodki cytrusowy dżem ze świeżo zmiażdżonych ananasów. Po zjedzeniu zwiększa umiejętność odkrywania."
   },
   "PineappleJuice.Description": {
     "en": "5ece3c74",
@@ -1505,7 +1505,7 @@
   },
   "PotPie.Description": {
     "en": "01a7f1eb",
-    "pl": "Solidna zapiekanka z głębokiego, ciężkiego garnka. W Regionie Zachodnim to zwykłe danie rolników, a mimo to bardzo smaczne."
+    "pl": "Solidna zapiekanka z głębokiego, ciężkiego garnka. W Zachodnim Regionie to zwykłe danie rolników, a mimo to bardzo smaczne."
   },
   "PotRoast.Description": {
     "en": "ac51cb2a",
@@ -1513,7 +1513,7 @@
   },
   "PricklepopPearJam.Description": {
     "en": "d9acaa58",
-    "pl": "Zaskakująco słodki dżem z dojrzałej kolczatkowej gruszki, nasycony maną. Po zjedzeniu zwiększa umiejętność eksploracji."
+    "pl": "Zaskakująco słodki dżem z dojrzałej kolczatkowej gruszki, nasycony maną. Po zjedzeniu zwiększa umiejętność odkrywania."
   },
   "PrickletotPearJam.Description": {
     "en": "e7347184",
@@ -1605,7 +1605,7 @@
   },
   "RoastedTurnip.Description": {
     "en": "8be86137",
-    "pl": "W Regionie Wschodnim pieczona rzepa uchodzi za jedzenie dla biedaków, ale na zachodzie to swego rodzaju przysmak."
+    "pl": "We Wschodnim Regionie pieczona rzepa uchodzi za jedzenie dla biedaków, ale na zachodzie to swego rodzaju przysmak."
   },
   "RockCandyGem.Description": {
     "en": "27f44384",
@@ -1617,7 +1617,7 @@
   },
   "RootBeer.Description": {
     "en": "1965d0a1",
-    "pl": "Napój, który jako pierwsze warzyły elfy. Był zbyt pyszny, by długo pozostał tajemnicą."
+    "pl": "Napój, który jako pierwsze warzyły Elfy. Był zbyt pyszny, by długo pozostał tajemnicą."
   },
   "SalmonRoll.Description": {
     "en": "9230deec",
@@ -1641,7 +1641,7 @@
   },
   "Sausage.Description": {
     "en": "3ef760b7",
-    "pl": "Kuzynka hot doga z Regionu Wschodniego."
+    "pl": "Kuzynka hot doga ze Wschodniego Regionu."
   },
   "Scallopapaya.Description": {
     "en": "7d211ad5",
@@ -1653,7 +1653,7 @@
   },
   "ScallopapayaJam.Description": {
     "en": "87e43ac3",
-    "pl": "Słony dżem z muszlopapai i dużej ilości cukru, nasycony maną. Po zjedzeniu zwiększa umiejętność uprawy."
+    "pl": "Słony dżem z muszlopapai i dużej ilości cukru, nasycony maną. Po zjedzeniu zwiększa umiejętność rolnictwa."
   },
   "ScallopapayaSmoothie.Description": {
     "en": "b71a8899",
@@ -1681,7 +1681,7 @@
   },
   "ShimmerootJam.Description": {
     "en": "f6fe919f",
-    "pl": "Pikantny dżem z migokorzeni i kryształów ognia, nasycony maną. Po zjedzeniu zwiększa umiejętność eksploracji."
+    "pl": "Pikantny dżem z migokorzeni i kryształów ognia, nasycony maną. Po zjedzeniu zwiększa umiejętność odkrywania."
   },
   "ShimmerootTreat.Description": {
     "en": "c3612e2c",
@@ -1797,7 +1797,7 @@
   },
   "SoulOrbJam.Description": {
     "en": "12f0b7f9",
-    "pl": "Lekko świecący dżem z kul duszy i dużej ilości iskrzącego pyłu, nasycony maną. Po zjedzeniu ogromnie zwiększa umiejętność uprawy i wędkarstwa."
+    "pl": "Lekko świecący dżem z kul duszy i dużej ilości iskrzącego pyłu, nasycony maną. Po zjedzeniu ogromnie zwiększa umiejętność rolnictwa i wędkarstwa."
   },
   "SourPlum.Description": {
     "en": "0e93107c",
@@ -1821,7 +1821,7 @@
   },
   "Spaghetti.Description": {
     "en": "81a2d4f9",
-    "pl": "Makaron w słodkawym sosie pomidorowym, podstawa kuchni Regionu Wschodniego."
+    "pl": "Makaron w słodkawym sosie pomidorowym, podstawa kuchni Wschodniego Regionu."
   },
   "SpeedPotion.Description": {
     "en": "4aec4b22",
@@ -1937,7 +1937,7 @@
   },
   "SugarPlumJam.Description": {
     "en": "07b86446",
-    "pl": "Supersłodki dżem z cukrowych śliwek i dużej ilości cukru, nasycony maną. Po zjedzeniu zwiększa umiejętność eksploracji."
+    "pl": "Supersłodki dżem z cukrowych śliwek i dużej ilości cukru, nasycony maną. Po zjedzeniu zwiększa umiejętność odkrywania."
   },
   "SugarPlumJuice.Description": {
     "en": "917719cf",

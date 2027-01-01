@@ -1,7 +1,7 @@
 {
   "ElixirOfFarming.Description": {
     "en": "9d642114",
-    "pl": "Eliksir uwarzony z esencji wzrostu i uprawy. Kto go wypije, lepiej rozumie uprawę."
+    "pl": "Eliksir uwarzony z esencji wzrostu i rolnictwa. Kto go wypije, lepiej rozumie rolnictwo."
   },
   "ElixirOfFishing.Description": {
     "en": "e7f97784",
@@ -117,11 +117,11 @@
   },
   "ExplorationEXP.Description": {
     "en": "bcec88f5",
-    "pl": "Doświadczenie w umiejętności eksploracji."
+    "pl": "Doświadczenie w umiejętności odkrywania."
   },
   "ExplorationSkillTome.Description": {
     "en": "eebc5cc7",
-    "pl": "Mistyczna księga, nasycona samą esencją eksploracji. Jej lektura daje większą biegłość i doświadczenie w odkrywaniu świata."
+    "pl": "Mistyczna księga, nasycona samą esencją odkrywania. Jej lektura daje większą biegłość i doświadczenie w odkrywaniu świata."
   },
   "FabledFabric.Description": {
     "en": "158f0c03",
@@ -145,11 +145,11 @@
   },
   "FarmingEXP.Description": {
     "en": "a48abbd9",
-    "pl": "Doświadczenie w umiejętności uprawy."
+    "pl": "Doświadczenie w umiejętności rolnictwa."
   },
   "FarmingSkillTome.Description": {
     "en": "66b4da40",
-    "pl": "Mistyczna księga, nasycona samą esencją uprawy. Jej lektura daje większą biegłość i doświadczenie na roli."
+    "pl": "Mistyczna księga, nasycona samą esencją rolnictwa. Jej lektura daje większą biegłość i doświadczenie na roli."
   },
   "Feather.Description": {
     "en": "80c8bc26",
@@ -449,7 +449,7 @@
   },
   "ManaBabyBottle.Description": {
     "en": "eb363dda",
-    "pl": "Wszystkie ludy świata, od nieuchwytnych elfów po demony nie z tej ziemi, najlepiej rosną na odrobinie czystej energii many."
+    "pl": "Wszystkie ludy świata, od nieuchwytnych Elfów po Demony nie z tej ziemi, najlepiej rosną na odrobinie czystej energii many."
   },
   "ManaDrop.Description": {
     "en": "240c16aa",
@@ -597,7 +597,7 @@
   },
   "RefinedConcrete.Description": {
     "en": "bc25a002",
-    "pl": "Ważny wynalazek demonów. Po co wykuwać cegły w górach, skoro można zrobić własne?"
+    "pl": "Ważny wynalazek Demonów. Po co wykuwać cegły w górach, skoro można zrobić własne?"
   },
   "RefinedGlass.Description": {
     "en": "81311c6b",
@@ -609,7 +609,7 @@
   },
   "RefinedPlastic.Description": {
     "en": "d8873ffc",
-    "pl": "Może najważniejszy wynalazek demonów: \"miękki metal\". Łatwo go formować i wytrzymuje bardzo, bardzo długo."
+    "pl": "Może najważniejszy wynalazek Demonów: \"miękki metal\". Łatwo go formować i wytrzymuje bardzo, bardzo długo."
   },
   "RockNRollChest.Description": {
     "en": "c3133a19",
@@ -1509,7 +1509,7 @@
   },
   "FolkShirt.Description": {
     "en": "3d71b54f",
-    "pl": "Koszula z mocną kamizelką, często noszona w Regionie Północnym."
+    "pl": "Koszula z mocną kamizelką, często noszona w Północnym Regionie."
   },
   "FroggyHat.Description": {
     "en": "4ff2e6f8",
@@ -1553,7 +1553,7 @@
   },
   "HornHeadband.Description": {
     "en": "eaf2f00e",
-    "pl": "Niektórzy zazdroszczą demonom wspaniałych rogów. Stąd takie zabawne opaski."
+    "pl": "Niektórzy zazdroszczą Demonom wspaniałych rogów. Stąd takie zabawne opaski."
   },
   "IceCreamHat.Description": {
     "en": "e88c63a9",
@@ -1581,7 +1581,7 @@
   },
   "MagicCirclet.Description": {
     "en": "337f2ee0",
-    "pl": "Niemożliwie cienki metal, spleciony we wspaniały diadem. Jak te elfy to robią?"
+    "pl": "Niemożliwie cienki metal, spleciony we wspaniały diadem. Jak te Elfy to robią?"
   },
   "MagicShirt.Description": {
     "en": "1564407a",
@@ -1797,7 +1797,7 @@
   },
   "WesternHat.Description": {
     "en": "0980410d",
-    "pl": "Noszą go poganiacze bydła w Regionie Zachodnim."
+    "pl": "Noszą go poganiacze bydła w Zachodnim Regionie."
   },
   "WitchHat.Description": {
     "en": "e6ded5aa",
@@ -1853,7 +1853,7 @@
   },
   "Brimmy.Description": {
     "en": "0b65f53a",
-    "pl": "Impy to dzikie, gryzące stworki, które często chodzą za demonami. Szanują tylko najpotężniejszych opiekunów."
+    "pl": "Impy to dzikie, gryzące stworki, które często chodzą za Demonami. Szanują tylko najpotężniejszych opiekunów."
   },
   "Brrrry.Description": {
     "en": "d007292f",
@@ -1881,7 +1881,7 @@
   },
   "Crumble.Description": {
     "en": "57a0d3f9",
-    "pl": "Gargulce chodzą za demonami od niepamiętnych czasów. Ta chętnie pochodzi za tobą!"
+    "pl": "Gargulce chodzą za Demonami od niepamiętnych czasów. Ta chętnie pochodzi za tobą!"
   },
   "Darter.Description": {
     "en": "4e55785d",
@@ -1909,7 +1909,7 @@
   },
   "Fangy.Description": {
     "en": "e9398862",
-    "pl": "Żarożmije nie pochodzą z bagien Withergate, ale gdy król demonów Aster dowiedział się o tym gatunku, szybko kazał sprowadzić setki tych groźnych stworzeń."
+    "pl": "Żarożmije nie pochodzą z bagien Withergate, ale gdy król Demonów Aster dowiedział się o tym gatunku, szybko kazał sprowadzić setki tych groźnych stworzeń."
   },
   "Fido.Description": {
     "en": "c702e49b",
@@ -1933,11 +1933,11 @@
   },
   "Griffith.Description": {
     "en": "b2ab78b8",
-    "pl": "Gryfy z Regionu Wschodniego słyną z majestatycznych \"łysych\" głów o białych piórach."
+    "pl": "Gryfy ze Wschodniego Regionu słyną z majestatycznych \"łysych\" głów o białych piórach."
   },
   "Grimble.Description": {
     "en": "30ba7629",
-    "pl": "Maleńkie yeti z surowej dziczy Regionu Północnego. Szuka jedzenia, a ty wyglądasz na kogoś, kto wie, gdzie je znaleźć."
+    "pl": "Maleńkie yeti z surowej dziczy Północnego Regionu. Szuka jedzenia, a ty wyglądasz na kogoś, kto wie, gdzie je znaleźć."
   },
   "Grimbus.Description": {
     "en": "91da36cb",

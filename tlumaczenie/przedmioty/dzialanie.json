@@ -309,7 +309,7 @@
   },
   "ExplorationTotem.HelpDescription": {
     "en": "96b47c46",
-    "pl": "Plony zebrane do 5 pól od totemu dają 2 punkty doświadczenia eksploracji."
+    "pl": "Plony zebrane do 5 pól od totemu dają 2 punkty doświadczenia odkrywania."
   },
   "FallScarecrow.HelpDescription": {
     "en": "2c4801b3",
@@ -321,7 +321,7 @@
   },
   "FarmingTotem.HelpDescription": {
     "en": "2710513c",
-    "pl": "Plony zebrane do 5 pól od totemu dają 2 punkty doświadczenia uprawy."
+    "pl": "Plony zebrane do 5 pól od totemu dają 2 punkty doświadczenia rolnictwa."
   },
   "FireFertilizerTotem.HelpDescription": {
     "en": "4547b5a6",
@@ -1289,11 +1289,11 @@
   },
   "ExplorationSkillTome.UseDescription": {
     "en": "7b07b2a1",
-    "pl": "(Prawy przycisk: +1 punkt umiejętności eksploracji)"
+    "pl": "(Prawy przycisk: +1 punkt umiejętności odkrywania)"
   },
   "FarmingSkillTome.UseDescription": {
     "en": "5678afce",
-    "pl": "(Prawy przycisk: +1 punkt umiejętności uprawy)"
+    "pl": "(Prawy przycisk: +1 punkt umiejętności rolnictwa)"
   },
   "Fertilizer.UseDescription": {
     "en": "3772f77a",
@@ -1485,11 +1485,11 @@
   },
   "ExplorationSkillTome.UseDescription.Controller": {
     "en": "7b07b2a1",
-    "pl": "(Prawy przycisk: +1 punkt umiejętności eksploracji)"
+    "pl": "(Prawy przycisk: +1 punkt umiejętności odkrywania)"
   },
   "FarmingSkillTome.UseDescription.Controller": {
     "en": "5678afce",
-    "pl": "(Prawy przycisk: +1 punkt umiejętności uprawy)"
+    "pl": "(Prawy przycisk: +1 punkt umiejętności rolnictwa)"
   },
   "Fertilizer.UseDescription.Controller": {
     "en": "3772f77a",
