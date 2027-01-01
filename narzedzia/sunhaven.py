@@ -44,6 +44,10 @@ ZAMIENIONE = {
     for kto in ("Elyssia", "Thorian") for a, b in ("YN", "NY")
 }
 
+# Gra pokazuje tu dosłowne "\\n\\n" z oryginału zamiast nowej linii (#31, A8).
+# W polskim tekście zastępuje je spacja.
+DOSLOWNE_N = {"Tooltips.Armor.Text", "Tooltips.FishingNet.Text", "Food.BuffDescription.02"}
+
 
 def znaczniki(tekst):
     # W kilku oryginałach brakuje ">" po "</color". Traktujemy je jak poprawne.
@@ -132,6 +136,8 @@ def sprawdz(tlum, en=None):
         if wpis["en"] != skrot(en[klucz]):
             bledy.append(f"{plik}: {klucz}: oryginał się zmienił, sprawdź tłumaczenie")
         a = znaczniki(en[ZAMIENIONE.get(klucz, klucz)])
+        if klucz in DOSLOWNE_N:
+            del a["\\n"]
         b = znaczniki(pl)
         if a != b:
             bledy.append(f"{plik}: {klucz}: znaczniki: brakuje {dict(a - b)}, nadmiar {dict(b - a)}")

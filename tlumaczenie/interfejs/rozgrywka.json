@@ -1,7 +1,7 @@
 {
   "Tooltips.Armor.Text": {
     "en": "4b83dea1",
-    "pl": "Obrywasz zbyt mocno? Wykuj na kowadle <color=#39CCFF>miedzianą zbroję</color>!\\n\\nZbroję kupisz też w Kuźni Solona."
+    "pl": "Obrywasz zbyt mocno? Wykuj na kowadle <color=#39CCFF>miedzianą zbroję</color>! Zbroję kupisz też w Kuźni Solona."
   },
   "Tooltips.Armor.Text01": {
     "en": "0afd7207",
@@ -45,7 +45,7 @@
   },
   "Tooltips.FishingNet.Text": {
     "en": "a62f9fe2",
-    "pl": "<color=#39CCFF>Sieć rybacka</color> sama łowi ryby. Wróć później i sprawdź, co się złapało!\\n\\nWskazówka: <color=#39CCFF>sieci rybackie</color> mają różne rozmiary!"
+    "pl": "<color=#39CCFF>Sieć rybacka</color> sama łowi ryby. Wróć później i sprawdź, co się złapało! Wskazówka: <color=#39CCFF>sieci rybackie</color> mają różne rozmiary!"
   },
   "Tooltips.FishingNet.Text01": {
     "en": "3e925527",
@@ -1149,7 +1149,7 @@
   },
   "BonusReward": {
     "en": "341d828f",
-    "pl": "Dodatkowa nagroda!\n<size=60%>(Wybierz jedną)"
+    "pl": "Bonus!\n<size=60%>(Wybierz jedną)"
   },
   "Sun Haven": {
     "en": "5e989a8c",
