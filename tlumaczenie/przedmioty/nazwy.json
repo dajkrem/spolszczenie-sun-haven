@@ -157,7 +157,7 @@
   },
   "BushChest.Name": {
     "en": "7dfdc28f",
-    "pl": "Skrzynia z krzewu"
+    "pl": "Napierśnik z krzewu"
   },
   "BushGloves.Name": {
     "en": "861d3fb9",
@@ -197,15 +197,15 @@
   },
   "CandleCostume.Name": {
     "en": "a2c6c66b",
-    "pl": "Kostium ze świecą"
+    "pl": "Kostium świecy"
   },
   "CandleCostumeHat.Name": {
     "en": "7e2b84af",
-    "pl": "Kapelusz z kostiumu świecy"
+    "pl": "Kapelusz od kostiumu świecy"
   },
   "CandleDress.Name": {
     "en": "f45c9458",
-    "pl": "Sukienka ze świecą"
+    "pl": "Woskowa sukienka"
   },
   "CandleWitchHat.Name": {
     "en": "831af687",
@@ -737,7 +737,7 @@
   },
   "KittyWeddingRing.Name": {
     "en": "f94ced4d",
-    "pl": "Kocia obrączka"
+    "pl": "Obrączka Kitty"
   },
   "LeafCape.Name": {
     "en": "c7118b19",
@@ -1237,15 +1237,15 @@
   },
   "ShantyBoots.Name": {
     "en": "d6dc2b1a",
-    "pl": "Buty z chaty"
+    "pl": "Szantowe buty"
   },
   "ShantyHat.Name": {
     "en": "0ff2fa30",
-    "pl": "Kapelusz z chaty"
+    "pl": "Szantowy kapelusz"
   },
   "ShantyTop.Name": {
     "en": "726aba50",
-    "pl": "Bluzka z chaty"
+    "pl": "Szantowa bluzka"
   },
   "ShatteredSpiritHelm.Name": {
     "en": "c78a8354",
@@ -1261,7 +1261,7 @@
   },
   "SheerGreenCropSweater.Name": {
     "en": "9b493856",
-    "pl": "Prześwitujący zielony sweter na plony"
+    "pl": "Krótki prześwitujący zielony sweter"
   },
   "SheerGreenSweater.Name": {
     "en": "cebafb30",
@@ -1377,11 +1377,11 @@
   },
   "SpiritHalfRobe.Name": {
     "en": "fced3838",
-    "pl": "Duchowa szata do połowy"
+    "pl": "Krótka szata duchów"
   },
   "SpiritMask.Name": {
     "en": "9725a326",
-    "pl": "Duchowa maska"
+    "pl": "Maska duchów"
   },
   "SpiritMoonBeltedSkirt.Name": {
     "en": "277e0775",
@@ -1413,7 +1413,7 @@
   },
   "SpiritSideMask.Name": {
     "en": "44f57f31",
-    "pl": "Duchowa boczna maska"
+    "pl": "Maska duchów na bok"
   },
   "SpookyGloves.Name": {
     "en": "1383dc7a",
@@ -1517,7 +1517,7 @@
   },
   "TallCaptainHat.Name": {
     "en": "ffe1f435",
-    "pl": "Wysoki kapelusz"
+    "pl": "Wysoki kapelusz kapitana"
   },
   "TechAcademiaStudentGlasses.Name": {
     "en": "51e9a00d",
@@ -1717,7 +1717,7 @@
   },
   "XylasQueenChessPiece.Name": {
     "en": "53ac17a8",
-    "pl": "Hetman Xyli"
+    "pl": "Szachowa królowa Xyli"
   },
   "XylaWeddingRing.Name": {
     "en": "81200255",
@@ -2061,7 +2061,7 @@
   },
   "ManaSap.Name": {
     "en": "79a502de",
-    "pl": "Sok many"
+    "pl": "Żywica many"
   },
   "MonsterCandy.Name": {
     "en": "b78dc357",
@@ -2213,7 +2213,7 @@
   },
   "BabyStump.Name": {
     "en": "a7884b75",
-    "pl": "Dziecięcy pniak"
+    "pl": "Pniaczek"
   },
   "CementSlime.Name": {
     "en": "6d977a20",
@@ -2293,7 +2293,7 @@
   },
   "BrinestoneChest.Name": {
     "en": "d9ae916f",
-    "pl": "Skrzynia z Brinestone"
+    "pl": "Napierśnik z Brinestone"
   },
   "BrinestoneGauntlets.Name": {
     "en": "5122ccb3",
@@ -2409,7 +2409,7 @@
   },
   "SeaSaltTwist.Name": {
     "en": "fd65aff0",
-    "pl": "Skręt z solą morską"
+    "pl": "Zakręcony precel z solą morską"
   },
   "TropicalSlime.Name": {
     "en": "26de747f",
@@ -2461,7 +2461,7 @@
   },
   "OceanBrickFloorTile.Name": {
     "en": "d9b77577",
-    "pl": "Ceglana płytka podłogowa oceanu"
+    "pl": "Podłoga z oceanicznej cegły"
   },
   "ScalloPapayaFruitTreeSeed.Name": {
     "en": "a8a1ec42",
@@ -4765,19 +4765,19 @@
   },
   "KittyWig.Name": {
     "en": "783abd44",
-    "pl": "Kocia peruka"
+    "pl": "Peruka Kitty"
   },
   "KittyShirt.Name": {
     "en": "b69f1d52",
-    "pl": "Kocia koszula"
+    "pl": "Koszula Kitty"
   },
   "KittySkirt.Name": {
     "en": "f1cab784",
-    "pl": "Kocia spódnica"
+    "pl": "Spódnica Kitty"
   },
   "KittyTail.Name": {
     "en": "4ed96a44",
-    "pl": "Koci ogon"
+    "pl": "Ogon Kitty"
   },
   "NyaWig.Name": {
     "en": "75b02f79",
@@ -4861,7 +4861,7 @@
   },
   "KittyPlushie.Name": {
     "en": "300a8dc7",
-    "pl": "Koci pluszak"
+    "pl": "Pluszak Kitty"
   },
   "BakerWrappedWig.Name": {
     "en": "11485cff",
@@ -25517,7 +25517,7 @@
   },
   "KittyGift.Name": {
     "en": "44b9ee39",
-    "pl": "Koci prezent"
+    "pl": "Prezent od Kitty"
   },
   "LeafGift.Name": {
     "en": "a410b83b",
@@ -25725,7 +25725,7 @@
   },
   "KittyRecord.Name": {
     "en": "b5d6f21e",
-    "pl": "Kocia płyta"
+    "pl": "Płyta Kitty"
   },
   "LiamRecord.Name": {
     "en": "f562be9d",
