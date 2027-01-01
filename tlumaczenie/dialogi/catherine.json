@@ -1,0 +1,1550 @@
+{
+  "RNPC.Catherine.AcceptProposal": {
+    "en": "4cb3e9b2",
+    "pl": "Marzyłam o tej chwili! Sądziłam, że będę na nią gotowa, a teraz czuję się, jakbym unosiła się nad ziemią.[]Oczywiście, że za ciebie wyjdę, XX!! Przygotuję ceremonię, a ty po prostu bądź jutro o 16:00 przy ołtarzu."
+  },
+  "RNPC.Catherine.Cycle00.D": {
+    "en": "7853487c",
+    "pl": "Nazywasz się XX, prawda? Bardzo mi miło, jestem Catherine. Prowadzę tutejszy sklep rolniczy."
+  },
+  "RNPC.Catherine.Cycle00.O1": {
+    "en": "1faf78f2",
+    "pl": "Zgadza się - zaraz, skąd znasz moje imię?"
+  },
+  "RNPC.Catherine.Cycle00.R1": {
+    "en": "fa3c50bd",
+    "pl": "Och, to ty nie wiesz? Dziwię się, że tego nie widać. Jestem wiedźmą! Wywróżenie imienia nowej osoby na farmie nie było trudne."
+  },
+  "RNPC.Catherine.Cycle01.D": {
+    "en": "55137dd0",
+    "pl": "Witam ponownie naszą nową siłę na farmie. Miło widzieć, że poznajesz miasteczko.[]Masz ochotę chwilę pogadać?"
+  },
+  "RNPC.Catherine.Cycle01.O1": {
+    "en": "f3d783b3",
+    "pl": "Chcę ci powiedzieć, że Catherine to śliczne imię."
+  },
+  "RNPC.Catherine.Cycle01.O1a": {
+    "en": "6e2ab2dc",
+    "pl": "Jak to: najnowsze nowe sąsiedztwo?"
+  },
+  "RNPC.Catherine.Cycle01.O1b": {
+    "en": "c39e29f7",
+    "pl": "Spodziewałaś się po mnie straszliwej nudy?"
+  },
+  "RNPC.Catherine.Cycle01.O2": {
+    "en": "f09704f0",
+    "pl": "Ostatnim razem mówiłaś, że jesteś wiedźmą."
+  },
+  "RNPC.Catherine.Cycle01.O2a": {
+    "en": "80db29af",
+    "pl": "Czyli zajmujesz się czarną magią?"
+  },
+  "RNPC.Catherine.Cycle01.O2b": {
+    "en": "0e1f4c95",
+    "pl": "Ani trochę mi to nie przeszkadza!"
+  },
+  "RNPC.Catherine.Cycle01.R1": {
+    "en": "77388f3e",
+    "pl": "A myślałam, że to ja tu jestem od uroków! Cieszę się, że nasze najnowsze nowe sąsiedztwo nie jest straszliwie nudne."
+  },
+  "RNPC.Catherine.Cycle01.R1a": {
+    "en": "7096eabd",
+    "pl": "Dopiero co poznałam drugą nową osobę, Lynn. Kochana dziewczyna, ale niezbyt rozmowna.[]Nic do niej nie mam, ale potrzebuję kogoś, kto dotrzyma mi kroku w rozmowie, wiesz? Gdy ktoś nie mówi tyle co ja, czuję się jak straszna gaduła."
+  },
+  "RNPC.Catherine.Cycle01.R1b": {
+    "en": "86abc510",
+    "pl": "Nie do końca. Po prostu większość rolników, których znam, nie ma w sobie tyle... ikry co ty. Słowo daję, że to komplement!"
+  },
+  "RNPC.Catherine.Cycle01.R2": {
+    "en": "4f2b8805",
+    "pl": "Zgadza się. Chyba cię to nie niepokoi? Na pewno znasz już Lucię.[]Nie para się czarostwem jak ja, ale jest Błogosławiona. Skoro nie zraziła cię jej wewnętrzna więź z magią, to i moje czarostwo na pewno ci nie przeszkodzi."
+  },
+  "RNPC.Catherine.Cycle01.R2a": {
+    "en": "8f650ed6",
+    "pl": "Powiem to tylko raz, więc zapamiętaj: czarna magia jest dla czarnoksiężników. Wiedźmy, takie jak ja, posługują się magią, nie krzywdząc przy tym ludzi ani zwierząt. Jasne?"
+  },
+  "RNPC.Catherine.Cycle01.R2b": {
+    "en": "451ede94",
+    "pl": "Nie muszę nawet odczytywać twojej aury, żeby widzieć, że świetnie się dogadamy."
+  },
+  "RNPC.Catherine.Cycle02.D": {
+    "en": "47111694",
+    "pl": "Witaj znowu, XX. Kolejny piękny dzień, nie sądzisz? Łatwiej się pracuje, kiedy pogoda dopisuje."
+  },
+  "RNPC.Catherine.Cycle02.O1": {
+    "en": "b41d0a28",
+    "pl": "Czym się tu właściwie zajmujesz?"
+  },
+  "RNPC.Catherine.Cycle02.O1a": {
+    "en": "5f473a5b",
+    "pl": "Czy to wszystko jest bezpieczne?"
+  },
+  "RNPC.Catherine.Cycle02.O1b": {
+    "en": "b39529d9",
+    "pl": "Po co przychodzić po leki do ciebie, skoro można iść do doktora Wornhardta?"
+  },
+  "RNPC.Catherine.Cycle02.O2": {
+    "en": "e423a1f6",
+    "pl": "Wyglądasz na kogoś, kto ma plan. Jakie masz cele?"
+  },
+  "RNPC.Catherine.Cycle02.O2a": {
+    "en": "65184227",
+    "pl": "Na pewno wkrótce kogoś znajdziesz, Catherine!"
+  },
+  "RNPC.Catherine.Cycle02.O2b": {
+    "en": "7ec4dd74",
+    "pl": "Po co rzucać zaklęcia, skoro magia Eliosa pomaga całemu miasteczku?"
+  },
+  "RNPC.Catherine.Cycle02.R1": {
+    "en": "f27b1726",
+    "pl": "Specjalizuję się w lekach ziołowych, ale bawię się też w mikstury."
+  },
+  "RNPC.Catherine.Cycle02.R1a": {
+    "en": "cdc76296",
+    "pl": "Ludzie nieraz wątpili w moje wyroby, ale zmieniają zdanie, kiedy naprawdę ich spróbują. Proszę, XX, weź próbkę!"
+  },
+  "RNPC.Catherine.Cycle02.R1b": {
+    "en": "dd94f059",
+    "pl": "Wornhardt jest świetny w swoim fachu, ale nie wzmocni cię tak jak ja. Wypróbuj kiedyś moje zioła regenerujące, a zobaczysz, o czym mówię."
+  },
+  "RNPC.Catherine.Cycle02.R2": {
+    "en": "48befd66",
+    "pl": "Szczerze mówiąc, chcę po prostu zobaczyć, jak moje miasteczko znów rozkwita. Chodzę nawet po okolicy i rzucam drobne zaklęcia, żeby interesy trochę odżyły.[]No i wiesz... nie miałabym nic przeciwko, żeby przy okazji znaleźć sobie kogoś uroczego!"
+  },
+  "RNPC.Catherine.Cycle02.R2a": {
+    "en": "c6f3c62f",
+    "pl": "O, tak myślisz? Czy wiesz coś, o czym ja nie wiem, XX?[]Żartuję tylko, ale dzięki za wiarę we mnie!"
+  },
+  "RNPC.Catherine.Cycle02.R2b": {
+    "en": "2ee5fe61",
+    "pl": "To chyba właśnie nas różni, XX. Nie umiem siedzieć z założonymi rękami, gdy ktoś inny naprawia wszystko za mnie."
+  },
+  "RNPC.Catherine.Cycle03.D": {
+    "en": "8fb27203",
+    "pl": "XX, mam do ciebie pytanie. Czy moje uszy nie wyglądają w tym kapeluszu na wielkie? Wiesz co, zapomnij, że pytam."
+  },
+  "RNPC.Catherine.Cycle03.O1": {
+    "en": "749b346d",
+    "pl": "Właściwie to nie wiem, czy to twoje prawdziwe uszy, czy część kapelusza..."
+  },
+  "RNPC.Catherine.Cycle03.O1a": {
+    "en": "8a2729ea",
+    "pl": "Pierwszy raz spotykam króliczą Amari."
+  },
+  "RNPC.Catherine.Cycle03.O1b": {
+    "en": "e36cca87",
+    "pl": "Muszę zapytać: czy ty masz naprawdę, ale to naprawdę dobry słuch?"
+  },
+  "RNPC.Catherine.Cycle03.O2": {
+    "en": "71aed3b3",
+    "pl": "Duże uszy to po prostu lepszy słuch, prawda? Muzyka musi brzmieć niesamowicie!"
+  },
+  "RNPC.Catherine.Cycle03.O2a": {
+    "en": "db9fb820",
+    "pl": "Tam płyty, ja wolę muzykę na żywo."
+  },
+  "RNPC.Catherine.Cycle03.O2b": {
+    "en": "d9e788b3",
+    "pl": "Kto by pomyślał, że masz tak świetny gust muzyczny!"
+  },
+  "RNPC.Catherine.Cycle03.R1": {
+    "en": "8503e6b5",
+    "pl": "Dobrze, że chociaż pytasz. Zbyt wiele osób po prostu sięga i za nie szarpie. To boli![]Aha, i to chyba odpowiada na twoje pytanie. Tak, to moje uszy. Proszę, nie ciągnij za nie."
+  },
+  "RNPC.Catherine.Cycle03.R1a": {
+    "en": "959e57d8",
+    "pl": "Cieszę się, że jestem tą pierwszą! I tak, mam naprawdę bardzo dobry słuch. Wiem, że nie pytasz, ale nie trzeba być wiedźmą, żeby widzieć, że zaraz padłoby to pytanie."
+  },
+  "RNPC.Catherine.Cycle03.R1b": {
+    "en": "cca953c4",
+    "pl": "Wiedziałam, że o to zapytasz... Tak, słyszę nawet szepty z drugiego końca rynku."
+  },
+  "RNPC.Catherine.Cycle03.R2": {
+    "en": "f0448e7e",
+    "pl": "O, to prawda. Uwielbiam słuchać fortepianu. Czasem jednak potrzebuję czegoś z energią. Wtedy sięgam po płytę Gavina Knappa. Nikt, kogo słyszałam, nie gra na gitarze tak dobrze!"
+  },
+  "RNPC.Catherine.Cycle03.R2a": {
+    "en": "28a40169",
+    "pl": "No jasne, muzyka na żywo zawsze jest lepsza. Ale nie musisz się z tym tak wynosić."
+  },
+  "RNPC.Catherine.Cycle03.R2b": {
+    "en": "14a3b751",
+    "pl": "Właściwie to nie słuchałam dużo muzyki, dopóki nie porozmawiałam o niej z Claude'em. Nie, serio, to była cała rozmowa![]W każdym razie wpadłam na niego przed sklepem z płytami i to on otworzył mnie na świat muzyki. Teraz zaglądam tam co tydzień."
+  },
+  "RNPC.Catherine.Cycle04.D": {
+    "en": "e6ce591c",
+    "pl": "Cześć, XX! Zawsze się cieszę, gdy widzę cię w miasteczku."
+  },
+  "RNPC.Catherine.Cycle04.O1": {
+    "en": "e29f2ff8",
+    "pl": "Catherine, zawsze tryskasz radością. Czy coś cię w ogóle złości?"
+  },
+  "RNPC.Catherine.Cycle04.O1a": {
+    "en": "e13d77fb",
+    "pl": "Też miewam na to ochotę!"
+  },
+  "RNPC.Catherine.Cycle04.O1b": {
+    "en": "e62d47dd",
+    "pl": "Umiesz rzucać klątwy? Czy to nie znaczy, że parasz się czarną magią?"
+  },
+  "RNPC.Catherine.Cycle04.O2": {
+    "en": "9603b238",
+    "pl": "Z kim w Sun Haven najbardziej lubisz spędzać czas?"
+  },
+  "RNPC.Catherine.Cycle04.O2b": {
+    "en": "d90c6b15",
+    "pl": "Myślisz, że Anne cię nie lubi?"
+  },
+  "RNPC.Catherine.Cycle04.R1": {
+    "en": "ef6f67a0",
+    "pl": "Wiem, że na ogół wydaję się bardzo opanowana, ale czasem naprawdę się zapalam. Zwykle wtedy, gdy widzę, że ktoś traktuje kogoś niesprawiedliwie albo okrutnie.[]Przyznaję, że rzuciłam w życiu parę klątw na ludzi, którzy moim zdaniem na to zasłużyli. Ale to było tylko w czasach, gdy byłam nastolatką."
+  },
+  "RNPC.Catherine.Cycle04.R1a": {
+    "en": "b9962107",
+    "pl": "Och, to dobrze. Bałam się, że będziesz mnie za to oceniać![]Zresztą od tamtej pory dorosłam. Nie zajmuję się już mrocznymi praktykami."
+  },
+  "RNPC.Catherine.Cycle04.R1b": {
+    "en": "cde3ecba",
+    "pl": "Przecież mówiłam, że to było za nastoletnich lat, prawda? Od tamtej pory dorosłam, XX. Nie zajmuję się już mrocznymi praktykami."
+  },
+  "RNPC.Catherine.Cycle04.R2": {
+    "en": "e90dece6",
+    "pl": "Zawsze świetnie dogadywałam się z Lucią. I uwierz lub nie, ale doskonale się bawię z Anne. Nie wiem tylko, czy ona czuje to samo."
+  },
+  "RNPC.Catherine.Cycle04.R2ab": {
+    "en": "af3a9030",
+    "pl": "Cóż, zawsze kończy się na tym, że prawię jej kazanie o moralności. Kiedyś robiłam to na poważnie, ale teraz już dla zabawy. Po prostu lubię grać jej na nerwach, hehe."
+  },
+  "RNPC.Catherine.Cycle05.D": {
+    "en": "be8b2961",
+    "pl": "Właśnie poznałam paru podróżnych z Północnego Regionu. Na północy musi być strasznie zimno... Bardzo się cieszę, że u nas jest ciepło!"
+  },
+  "RNPC.Catherine.Cycle05.O1": {
+    "en": "18153299",
+    "pl": "Pochodzisz z Sun Haven czy się tu sprowadziłaś?"
+  },
+  "RNPC.Catherine.Cycle05.O1a": {
+    "en": "e1b04476",
+    "pl": "Co cię tu trzyma?"
+  },
+  "RNPC.Catherine.Cycle05.O1b": {
+    "en": "efc16015",
+    "pl": "Aż tak kochasz Sun Haven?"
+  },
+  "RNPC.Catherine.Cycle05.O2": {
+    "en": "a8a3f68e",
+    "pl": "Dużo podróżowałaś poza Sun Haven?"
+  },
+  "RNPC.Catherine.Cycle05.O2a": {
+    "en": "0f3646ac",
+    "pl": "Jeśli wielkie miasto było dla ciebie nudne, to już twoja wina."
+  },
+  "RNPC.Catherine.Cycle05.O2b": {
+    "en": "a3cfd7cf",
+    "pl": "Nie rozumiem, jak można chcieć tak żyć."
+  },
+  "RNPC.Catherine.Cycle05.R1": {
+    "en": "0433a836",
+    "pl": "Ja i całe moje rodzeństwo urodziliśmy się tutaj, w Sun Haven. Cała nasza ósemka![]Reszta miotu przeniosła się do innych miast, ale ja po prostu nie umiałam stąd wyjechać."
+  },
+  "RNPC.Catherine.Cycle05.R1a": {
+    "en": "acb7c33b",
+    "pl": "Hm... Wiesz, po prostu widzę tu swoją przyszłość. I nie mówię, że dosłownie, jak w kryształowej kuli - zresztą do wróżenia wolę fusy.[]Ojej, rozgadałam się. Mówiąc krótko, chcę tu założyć rodzinę. Ot i cała tajemnica!"
+  },
+  "RNPC.Catherine.Cycle05.R1b": {
+    "en": "c418fbf6",
+    "pl": "Nie dziw się tak! Na pewno przyznasz mi rację, kiedy wszystkich poznasz. To ludzie sprawiają, że to miasteczko jest wyjątkowe."
+  },
+  "RNPC.Catherine.Cycle05.R2": {
+    "en": "be0799cd",
+    "pl": "Niezbyt. Kiedyś byłam z rodziną na wakacjach na dalekim zachodzie. Wszędzie przemysł, wszyscy strasznie zabiegani. Szczerze mówiąc, nie zachwyciło mnie to."
+  },
+  "RNPC.Catherine.Cycle05.R2a": {
+    "en": "78e16cca",
+    "pl": "XX, życie jest tak nudne, jakim je uczynisz. Albo, jak w tej chwili, tak irytujące, jakim je uczynisz.[]Mówię, że mnie irytujesz."
+  },
+  "RNPC.Catherine.Cycle05.R2b": {
+    "en": "c0fcefdd",
+    "pl": "W pełni się zgadzam! Ruchliwe miasto ma swój urok, ale dajcie mi chociaż parę drzew, pod którymi można usiąść w upalny dzień."
+  },
+  "RNPC.Catherine.Cycle06.D": {
+    "en": "2d9b0882",
+    "pl": "Kiedy spaceruję po miasteczku, wspominam wszystkie cudowne chwile z dzieciństwa."
+  },
+  "RNPC.Catherine.Cycle06.O1": {
+    "en": "35fba566",
+    "pl": "Catherine, co tam masz w koszyku?"
+  },
+  "RNPC.Catherine.Cycle06.O1b": {
+    "en": "ea46c26b",
+    "pl": "To bardzo miłe z twojej strony, dzięki, Catherine."
+  },
+  "RNPC.Catherine.Cycle06.R1": {
+    "en": "717182ac",
+    "pl": "A, właśnie, mam coś dla ciebie! Proszę, spójrz: to najsilniejszy amulet, jaki kiedykolwiek zrobiłam. Wiem, że może ci pomóc, XX. Noś go przy sobie, a się przekonasz!"
+  },
+  "RNPC.Catherine.Cycle06.R1a": {
+    "en": "483ac09a",
+    "pl": "To ważna rzecz, więc dobrze jej pilnuj! Chyba mogę ci zaufać, XX. Teraz twoja kolej, żeby tego dowieść."
+  },
+  "RNPC.Catherine.Cycle06.R1b": {
+    "en": "c9611071",
+    "pl": "Dbaj o niego, dobrze? Naprawdę się nad nim napracowałam. Chyba mogę ci zaufać, XX. Teraz twoja kolej, żeby tego dowieść."
+  },
+  "RNPC.Catherine.Cycle07.D": {
+    "en": "2f7e7dfe",
+    "pl": "Przepraszam, jeśli jestem dziś trochę nieswoja. Moja aura jest bardziej różowa niż zwykle."
+  },
+  "RNPC.Catherine.Cycle07.O1": {
+    "en": "f206903e",
+    "pl": "Spotykasz się z kimś?"
+  },
+  "RNPC.Catherine.Cycle07.O1a": {
+    "en": "8a2645e7",
+    "pl": "Właściwie to chętnie pójdę z tobą na randkę."
+  },
+  "RNPC.Catherine.Cycle07.O1b": {
+    "en": "5f38e0c5",
+    "pl": "Och, nic z tych rzeczy."
+  },
+  "RNPC.Catherine.Cycle07.R1": {
+    "en": "5dec61a0",
+    "pl": "Ależ nie, żadnych romansów. Mam mnóstwo przyjaciół, ale <i>tylko</i> przyjaciół. Właściwie to nie przeżyłam tu zbyt wielu miłości.[]Czemu pytasz, XX? Czyżby chodziło ci o <i>randkę</i>?"
+  },
+  "RNPC.Catherine.Cycle07.R1a": {
+    "en": "f44454c1",
+    "pl": "Hehe, oczywiście, że się z tobą umówię, XX! Spotkajmy się jutro o 17:00 przed moim domem."
+  },
+  "RNPC.Catherine.Cycle07.R1b": {
+    "en": "b9c01690",
+    "pl": "Rozumiem. Cóż... jeśli zmienisz zdanie, to może spotkamy się jutro o 17:00 przed moim domem?"
+  },
+  "RNPC.Catherine.Cycle08.D": {
+    "en": "1bf3e4d1",
+    "pl": "Czy ja dziwnie pachnę? Rano wybuchła mi mikstura. Czarostwo bywa brudną robotą..."
+  },
+  "RNPC.Catherine.Cycle08.O1": {
+    "en": "d21fdf29",
+    "pl": "Jak to się w ogóle stało, że zajęłaś się czarostwem?"
+  },
+  "RNPC.Catherine.Cycle08.O1a": {
+    "en": "6465c608",
+    "pl": "Nauczyłaś się czarostwa jako dziecko?"
+  },
+  "RNPC.Catherine.Cycle08.O1b": {
+    "en": "619fe562",
+    "pl": "Ale z ciebie była psotnica!"
+  },
+  "RNPC.Catherine.Cycle08.O2": {
+    "en": "ed6489bb",
+    "pl": "Czy chcesz coś osiągnąć jako wiedźma?"
+  },
+  "RNPC.Catherine.Cycle08.O2a": {
+    "en": "8e847820",
+    "pl": "Po co uprawiać magię, skoro nie masz żadnych wielkich celów?"
+  },
+  "RNPC.Catherine.Cycle08.O2b": {
+    "en": "a8373753",
+    "pl": "Liczy się tylko to, że cię to uszczęśliwia."
+  },
+  "RNPC.Catherine.Cycle08.R1": {
+    "en": "9446b369",
+    "pl": "Może to zabrzmi źle, ale zaczęłam zaglądać do zaklęć jako dziecko, żeby płatać figle rodzeństwu z miotu. Całymi miesiącami udawało mi się to ukrywać!"
+  },
+  "RNPC.Catherine.Cycle08.R1a": {
+    "en": "89e90176",
+    "pl": "Tak, zaczęłam dość wcześnie. Dziecko zdecydowanie nie powinno mieć takiej mocy, to pewne.[]Ale teraz się to opłaca: utrzymuję się wyłącznie ze swojej magii!"
+  },
+  "RNPC.Catherine.Cycle08.R1b": {
+    "en": "15be1d77",
+    "pl": "O tak! Na szczęście wyrosłam z nadużywania magii.[]Szczerze mówiąc, wywołałam mnóstwo bójek. Dobrze, że mama w końcu mnie przejrzała."
+  },
+  "RNPC.Catherine.Cycle08.R2": {
+    "en": "2d10251d",
+    "pl": "Od swojego rzemiosła chcę tylko tego, żeby mnie i moim bliskim żyło się wygodnie. Dzięki czarostwu jest to o niebo łatwiejsze."
+  },
+  "RNPC.Catherine.Cycle08.R2a": {
+    "en": "d56add52",
+    "pl": "Pamiętaj, że ćwiczę od dziecka. Wiem, co robię, i naprawdę nie potrzebuję twojej krytyki, XX."
+  },
+  "RNPC.Catherine.Cycle08.R2b": {
+    "en": "39db41e9",
+    "pl": "Też tak myślę. Czasem wystarczy po prostu dbać o własne szczęście.[]Hej, może kiedyś pokażę ci parę zaklęć!"
+  },
+  "RNPC.Catherine.Cycle09.D": {
+    "en": "3b5bb5f3",
+    "pl": "Mam wrażenie, że spotkania z tobą stały się częścią mojego dnia, tak jak przycinanie roślin."
+  },
+  "RNPC.Catherine.Cycle09.O1": {
+    "en": "00114344",
+    "pl": "Nie mogę przestać o tobie myśleć."
+  },
+  "RNPC.Catherine.Cycle09.O1a": {
+    "en": "d2125325",
+    "pl": "Z chęcią się z tobą umówię, Catherine."
+  },
+  "RNPC.Catherine.Cycle09.O1b": {
+    "en": "2b42cf89",
+    "pl": "Mam teraz trochę na głowie."
+  },
+  "RNPC.Catherine.Cycle09.R1": {
+    "en": "18548866",
+    "pl": "Och! XX, to takie słodkie. Pochlebia mi, że o mnie myślisz![]To może gdzieś razem wyjdziemy, hm?"
+  },
+  "RNPC.Catherine.Cycle09.R1a": {
+    "en": "13ca6dbc",
+    "pl": "Jak miło to słyszeć! Przyjdź do mnie jutro o 17:00. Nie mogę się doczekać!"
+  },
+  "RNPC.Catherine.Cycle09.R1b": {
+    "en": "ef8140fa",
+    "pl": "Co ty powiesz? Cóż... jeśli zmienią ci się plany, przyjdź do mnie jutro o 17:00."
+  },
+  "RNPC.Catherine.Cycle10.D": {
+    "en": "aa4b80f4",
+    "pl": "XX! Mam nadzieję, że jesz warzywa, hehe. To najlepszy sposób, żeby zachować siły!"
+  },
+  "RNPC.Catherine.Cycle10.O1": {
+    "en": "2e43c414",
+    "pl": "Od dawna chcę ci powiedzieć... Masz przepiękne włosy!"
+  },
+  "RNPC.Catherine.Cycle10.O1a": {
+    "en": "b43fee86",
+    "pl": "Nie do wiary!"
+  },
+  "RNPC.Catherine.Cycle10.O1b": {
+    "en": "b8cba16e",
+    "pl": "Ani przez chwilę w to nie wierzę."
+  },
+  "RNPC.Catherine.Cycle10.O2": {
+    "en": "e8c41070",
+    "pl": "Tak się zastanawiam... Czy ty rzuciłaś na mnie urok miłosny??"
+  },
+  "RNPC.Catherine.Cycle10.O2a": {
+    "en": "e375bc5e",
+    "pl": "Zaraz, to był tylko żart..."
+  },
+  "RNPC.Catherine.Cycle10.O2b": {
+    "en": "4db1e84d",
+    "pl": "Teraz to brzmi, jakbyś naprawdę to zrobiła!"
+  },
+  "RNPC.Catherine.Cycle10.R1": {
+    "en": "e3bb7569",
+    "pl": "Ojej, dziękuję, XX! Znam najlepsze ziołowe sposoby na zdrowe, lśniące włosy. Nie ma w tym ani krzty magii!"
+  },
+  "RNPC.Catherine.Cycle10.R1a": {
+    "en": "7521f783",
+    "pl": "Uwierz, XX, bo to prawda. Jeśli kiedyś do mnie wpadniesz, mogę ci nawet pokazać swój przepis!"
+  },
+  "RNPC.Catherine.Cycle10.R1b": {
+    "en": "72276f10",
+    "pl": "Nie wiem, czy żartujesz, czy... dobra, mówisz serio. No wiesz, XX. Daj spokój, nie jestem kłamczuchą."
+  },
+  "RNPC.Catherine.Cycle10.R2": {
+    "en": "7ec901e6",
+    "pl": "O? Dopiero teraz przyszło ci to do głowy? Hm... Rzuciłam... Czy nie rzuciłam... Chyba nigdy się nie dowiesz!"
+  },
+  "RNPC.Catherine.Cycle10.R2ab": {
+    "en": "a9e48b79",
+    "pl": "Oj, daj spokój, XX. Oczywiście, że nie! Jeśli czujesz jakiekolwiek porywy serca, to płyną od ciebie i nie możesz zwalać winy na mnie."
+  },
+  "RNPC.Catherine.Cycle11.D": {
+    "en": "6152b433",
+    "pl": "Dzisiejszy dzień jest jakiś leniwy. A jak tobie mija, XX?"
+  },
+  "RNPC.Catherine.Cycle11.O1": {
+    "en": "70de8821",
+    "pl": "Jeśli masz lenia, mogę ci coś ugotować. Jakie jest twoje ulubione danie?"
+  },
+  "RNPC.Catherine.Cycle11.O1a": {
+    "en": "71f5d898",
+    "pl": "Nie lubię ciasta."
+  },
+  "RNPC.Catherine.Cycle11.O1b": {
+    "en": "a15de21f",
+    "pl": "Skoro warzysz mikstury, to na pewno świetnie gotujesz!"
+  },
+  "RNPC.Catherine.Cycle11.O2": {
+    "en": "53bf6298",
+    "pl": "Jak spędzasz leniwe dni?"
+  },
+  "RNPC.Catherine.Cycle11.O2a": {
+    "en": "fa8201fc",
+    "pl": "Czemu przypominają ci zaklęcia?"
+  },
+  "RNPC.Catherine.Cycle11.O2b": {
+    "en": "64d0a3bb",
+    "pl": "Masz ulubiony wiersz?"
+  },
+  "RNPC.Catherine.Cycle11.R1": {
+    "en": "b5c1e0bf",
+    "pl": "Potrafię wtrąbić solidny kawał zapiekanki ze wszystkim, zwłaszcza z dodatkową marchewką. A na deser szarlotka z cynamonem!"
+  },
+  "RNPC.Catherine.Cycle11.R1a": {
+    "en": "46ffb1e4",
+    "pl": "Co! To niemożliwe... XX, musisz spróbować ciasta ze sklepu Liama. Niebo w gębie, nie wiem, jak on to robi. Gdybym go nie znała, uznałabym, że też jest wiedźmą."
+  },
+  "RNPC.Catherine.Cycle11.R1b": {
+    "en": "62cf56b8",
+    "pl": "Dzięki za wiarę we mnie, ale... Niestety okropnie gotuję. Mikstury i maści to dla mnie bułka z masłem, ale prawdziwa bułka z masłem? Nawet nie ma co próbować.[]Musisz spróbować ciasta ze sklepu Liama. Niebo w gębie, nie wiem, jak on to robi. Gdybym go nie znała, uznałabym, że też jest wiedźmą."
+  },
+  "RNPC.Catherine.Cycle11.R2": {
+    "en": "dc02612e",
+    "pl": "Uwielbiam tomiki poezji. Przypominają mi zaklęcia."
+  },
+  "RNPC.Catherine.Cycle11.R2a": {
+    "en": "dfc8abb1",
+    "pl": "W słowach jest moc, wiesz? Na tym w sumie opiera się czarostwo. Jeśli ktoś napisze mocny wiersz z określonym zamiarem, to w zasadzie jest to zaklęcie."
+  },
+  "RNPC.Catherine.Cycle11.R2b": {
+    "en": "8d33cd52",
+    "pl": "Nie mam jednego ulubionego, ale w bibliotece jest tomik wierszy miłosnych. To taka moja wstydliwa przyjemność... Pod koniec zawsze się rumienię!"
+  },
+  "RNPC.Catherine.Cycle12.D": {
+    "en": "2316374e",
+    "pl": "Twoja magia jest teraz o wiele silniejsza, XX. Naprawdę się cieszę, że masz błogosławieństwo Eliosa."
+  },
+  "RNPC.Catherine.Cycle12.O1": {
+    "en": "b2a91a37",
+    "pl": "Byłaś kiedyś u Eliosa na Smoczym Szczycie?"
+  },
+  "RNPC.Catherine.Cycle12.O1a": {
+    "en": "ad8fa27d",
+    "pl": "Dziwię się, że wędrówka jest wyzwaniem dla kogoś takiego jak ty."
+  },
+  "RNPC.Catherine.Cycle12.O1b": {
+    "en": "95983074",
+    "pl": "Droga na Smoczy Szczyt jest ciężka. Widocznie ty jesteś twardsza!"
+  },
+  "RNPC.Catherine.Cycle12.O2": {
+    "en": "247f25b8",
+    "pl": "Nigdy nie dostałaś jego błogosławieństwa?"
+  },
+  "RNPC.Catherine.Cycle12.O2a": {
+    "en": "fa225174",
+    "pl": "W takim razie to niesamowite, że masz tak głęboką więź z magią."
+  },
+  "RNPC.Catherine.Cycle12.O2b": {
+    "en": "5c56af8c",
+    "pl": "Łączy cię z magią naprawdę wyjątkowa więź."
+  },
+  "RNPC.Catherine.Cycle12.R1": {
+    "en": "b0cc03e7",
+    "pl": "Tak, odwiedziłam Eliosa. Przebywanie przy tak potężnej magii było prawdziwym zaszczytem... choć wspinaczka na górę niezbyt mi się podobała.[]Cieszę się, że mam to za sobą, ale też że nie muszę tego powtarzać!"
+  },
+  "RNPC.Catherine.Cycle12.R1a": {
+    "en": "b082619c",
+    "pl": "Wędrówka to żaden problem, ale przedzieranie się pod eskortą przez potwory i żar z nieba to zupełnie co innego. Doceń mnie trochę, XX!"
+  },
+  "RNPC.Catherine.Cycle12.R1b": {
+    "en": "55647c45",
+    "pl": "Oj, dzięki! Przez tydzień miałam pęcherze na piętach, haha.[]Choć było ciężko, błogosławieństwo Smoka Słońca było tego warte. Szczerze mówiąc, ani wcześniej, ani później nie czułam się tak dobrze."
+  },
+  "RNPC.Catherine.Cycle12.R2": {
+    "en": "b5486ca7",
+    "pl": "Niestety nie. Inaczej mogłabym przepuszczać magię przez własne ciało, tak jak ty i Lucia. Ale chyba całkiem nieźle sobie radzę ze swoim czarostwem."
+  },
+  "RNPC.Catherine.Cycle12.R2ab": {
+    "en": "822c3b39",
+    "pl": "Magia jest wszędzie, XX. Każdy ma z nią więź, tylko niektórzy nie zwracają na to uwagi. Ja po prostu zwracam, to wszystko."
+  },
+  "RNPC.Catherine.Cycle13.D": {
+    "en": "349998b5",
+    "pl": "Ostatnio mam świetny humor. To chyba twoja wina!"
+  },
+  "RNPC.Catherine.Cycle13.O1": {
+    "en": "2e28fa78",
+    "pl": "Czy wiesz, że promieniejesz? Bo promieniejesz."
+  },
+  "RNPC.Catherine.Cycle13.O1a": {
+    "en": "86c4d292",
+    "pl": "Mówię tak, bo to prawda."
+  },
+  "RNPC.Catherine.Cycle13.O1b": {
+    "en": "7b862aed",
+    "pl": "Nie muszę, ale lubię!"
+  },
+  "RNPC.Catherine.Cycle13.O2": {
+    "en": "50109bef",
+    "pl": "Zawsze masz dobry humor, nawet zanim zostaliśmy parą."
+  },
+  "RNPC.Catherine.Cycle13.O2a": {
+    "en": "5a230734",
+    "pl": "Założę się, że gdy się złościsz, też jesteś śliczna."
+  },
+  "RNPC.Catherine.Cycle13.O2b": {
+    "en": "16085ac8",
+    "pl": "Teraz mnie to ciekawi, chcę to zobaczyć."
+  },
+  "RNPC.Catherine.Cycle13.R1": {
+    "en": "4d6e76a2",
+    "pl": "Och, przestań! Mówisz tak tylko dlatego, że twoim zdaniem wypada."
+  },
+  "RNPC.Catherine.Cycle13.R1ab": {
+    "en": "c8831a6f",
+    "pl": "OCH! Właśnie do mnie dotarło: upuściłam na zapleczu worek świecącego proszku. To pewnie dlatego promienieję.[]...Ale komplement i tak mi się podobał."
+  },
+  "RNPC.Catherine.Cycle13.R2": {
+    "en": "198caecb",
+    "pl": "To chyba prawda. No, w większości. Nieczęsto się złoszczę, ale kiedy już, to <i>nie jest</i> ładny widok. Mam nadzieję, że nigdy tego nie zobaczysz."
+  },
+  "RNPC.Catherine.Cycle13.R2a": {
+    "en": "043c9000",
+    "pl": "Zupełnie nie o to mi chodziło! Tym razem ci się upiecze, XX."
+  },
+  "RNPC.Catherine.Cycle13.R2b": {
+    "en": "9b1ae045",
+    "pl": "Nawet tak nie żartuj, XX. Mówię ci, w złości się nie hamuję. Nawet dla ciebie!"
+  },
+  "RNPC.Catherine.Cycle14.D": {
+    "en": "b40a7839",
+    "pl": "Nie czujesz, że Sun Haven nabiera tempa? Jest prawie tak jak dziesięć lat temu!"
+  },
+  "RNPC.Catherine.Cycle14.O1": {
+    "en": "0a854198",
+    "pl": "Myślisz, że Sun Haven naprawdę stanie na nogi?"
+  },
+  "RNPC.Catherine.Cycle14.O1a": {
+    "en": "b8314575",
+    "pl": "Chyba też to widzę. Sun Haven wraca do życia!"
+  },
+  "RNPC.Catherine.Cycle14.O1b": {
+    "en": "1a55f23d",
+    "pl": "Też chcę mieć kiedyś w sobie tyle optymizmu co ty."
+  },
+  "RNPC.Catherine.Cycle14.O2": {
+    "en": "c8322d6c",
+    "pl": "Myślisz, że będzie ci brakowało ciszy i spokoju?"
+  },
+  "RNPC.Catherine.Cycle14.O2a": {
+    "en": "8cda3fb4",
+    "pl": "Wiem, że mam tu swoje miejsce... przy tobie!"
+  },
+  "RNPC.Catherine.Cycle14.O2b": {
+    "en": "87fb8384",
+    "pl": "Cieszę się po prostu, że możemy przestać tak się martwić o przyszłość miasteczka."
+  },
+  "RNPC.Catherine.Cycle14.R1": {
+    "en": "06746425",
+    "pl": "Zawsze wierzyłam w nasz mały dom, przecież wiesz. Może doszukuję się czegoś w mylących energiach, ale naprawdę myślę, że dla Sun Haven nadszedł niedawno przełom."
+  },
+  "RNPC.Catherine.Cycle14.R1a": {
+    "en": "ed38ad91",
+    "pl": "Nie mogę się doczekać, aż zobaczysz miasteczko w pełnym rozkwicie! No i karczma jest taka wesoła, gdy pełno w niej dziwnych podróżnych. XX, cieszę się, że możesz to przeżyć."
+  },
+  "RNPC.Catherine.Cycle14.R1b": {
+    "en": "698944bb",
+    "pl": "To nie optymizm, XX. Optymizm nie ma podstaw. Ja opieram się na tym, co widzę i czuję. To duża różnica."
+  },
+  "RNPC.Catherine.Cycle14.R2": {
+    "en": "3e92a65d",
+    "pl": "Może, ale w Sun Haven zawsze znajdzie się cichy kącik. Między innymi za to kocham to miejsce. Kimkolwiek jesteś, masz tu swoje miejsce."
+  },
+  "RNPC.Catherine.Cycle14.R2a": {
+    "en": "272c65a9",
+    "pl": "O, dziś wyjątkowo słodko? Mm, uwielbiam takie słodycze!"
+  },
+  "RNPC.Catherine.Cycle14.R2b": {
+    "en": "5ef77ed7",
+    "pl": "Może, ale nie ogłaszajmy jeszcze zwycięstwa. Nie powinniśmy zwalniać, zanim dotrzemy do celu, prawda?[]XX, pracujmy dalej, żeby Sun Haven było najlepsze, jak to tylko możliwe!"
+  },
+  "RNPC.Catherine.Cycle15.D": {
+    "en": "caf79fad",
+    "pl": "Najbardziej ekscytujące w byciu wiedźmą jest to, że widzi się to, czego nie widzą inni. Energie są ostatnio takie żywe! Czuję, że na horyzoncie czai się coś wielkiego."
+  },
+  "RNPC.Catherine.Cycle15.O1": {
+    "en": "56db48bc",
+    "pl": "Trudno było nauczyć się odczytywać te energie?"
+  },
+  "RNPC.Catherine.Cycle15.O1a": {
+    "en": "a758048b",
+    "pl": "Szczerze? Tak, rozumiem."
+  },
+  "RNPC.Catherine.Cycle15.O1b": {
+    "en": "32230823",
+    "pl": "Szczerze? Nie wiem."
+  },
+  "RNPC.Catherine.Cycle15.O2a": {
+    "en": "7d341e6f",
+    "pl": "Oby to nie była pomyłka."
+  },
+  "RNPC.Catherine.Cycle15.O2b": {
+    "en": "2bc72b5d",
+    "pl": "Ja też widzę cię w swojej przyszłości, Catherine."
+  },
+  "RNPC.Catherine.Cycle15.R1": {
+    "en": "b8676568",
+    "pl": "Żeby zajść tak daleko jako wiedźma, musiałam się sporo napracować, ale nigdy nie miałam poczucia, że to się nie opłaciło.[]Bez swoich zdolności nie byłabym tą samą osobą. Pewnie to rozumiesz, prawda?"
+  },
+  "RNPC.Catherine.Cycle15.R1a": {
+    "en": "c86f45a2",
+    "pl": "Heh, wiedziałam, że nawet nie muszę pytać. Doskonale mnie rozumiesz."
+  },
+  "RNPC.Catherine.Cycle15.R1b": {
+    "en": "592a06d2",
+    "pl": "Naprawdę nie wiesz na pewno? Nie tego się spodziewałam. Widocznie nie czujesz tego tak jak ja."
+  },
+  "RNPC.Catherine.Cycle15.R2": {
+    "en": "118a25b2",
+    "pl": "Na to mogę odpowiedzieć bez odczytywania energii. Jestem bardzo szczęśliwa w naszym związku, XX.[]Kiedy pierwszy raz zobaczyłam cię w miasteczku, czułam wokół ciebie wyjątkową aurę. Nie spodziewałam się tylko, że stanę się jej częścią! Ale cieszę się, bo kiedy myślę o przyszłości, widzę właśnie ciebie."
+  },
+  "RNPC.Catherine.Cycle15.R2a": {
+    "en": "96e5d6d3",
+    "pl": "Czy masz jakiś powód, by sądzić, że się mylę, XX...?"
+  },
+  "RNPC.Catherine.Cycle15.R2b": {
+    "en": "9cee6f56",
+    "pl": "Naprawdę tak myślisz? Wygląda na to, że wszechświat nie połączył nas przypadkiem!"
+  },
+  "RNPC.Catherine.Cycle16.D": {
+    "en": "4e7ee7ac",
+    "pl": "Spójrz na nas, po ślubie! Jak w bajce: \"Farma i wiedźma\".[]Ee, może jednak nie."
+  },
+  "RNPC.Catherine.Cycle16.O1": {
+    "en": "1c39c081",
+    "pl": "Moim zdaniem \"Farma i wiedźma\" brzmi uroczo."
+  },
+  "RNPC.Catherine.Cycle16.O1a": {
+    "en": "f29ea5a6",
+    "pl": "Niech to będzie wesoła historia!"
+  },
+  "RNPC.Catherine.Cycle16.O1b": {
+    "en": "245a1e33",
+    "pl": "To będzie pierwsza z wielu."
+  },
+  "RNPC.Catherine.Cycle16.O2": {
+    "en": "559e4d03",
+    "pl": "Czy małżeństwo jest takie, jak sobie wyobrażałaś?"
+  },
+  "RNPC.Catherine.Cycle16.O2a": {
+    "en": "91f9e91c",
+    "pl": "To, co nas łączy, nie przypomina niczego innego."
+  },
+  "RNPC.Catherine.Cycle16.O2b": {
+    "en": "230f87d9",
+    "pl": "Nie bardzo rozumiem, co masz na myśli."
+  },
+  "RNPC.Catherine.Cycle16.R1": {
+    "en": "89c60fba",
+    "pl": "Hehe, czyżby? W takim razie to pierwszy rozdział naszej wspólnej opowieści."
+  },
+  "RNPC.Catherine.Cycle16.R1ab": {
+    "en": "76de7b87",
+    "pl": "Och, XX. Mam szczęście, że jesteśmy małżeństwem. Wiedziałam to od początku."
+  },
+  "RNPC.Catherine.Cycle16.R2": {
+    "en": "cb80e35a",
+    "pl": "Wiesz, nigdy się nad tym za bardzo nie zastanawiałam. Chciałam tylko kochać i stworzyć z kimś głęboką więź.[]Myślę, że z tobą naprawdę to mam, XX. Więc chyba małżeństwo rzeczywiście jest wszystkim, co sobie wyobrażałam!"
+  },
+  "RNPC.Catherine.Cycle16.R2a": {
+    "en": "fb5cd7fe",
+    "pl": "Tak mnie to cieszy, XX. Wiedziałam, że to właśnie z tobą mam dzielić życie."
+  },
+  "RNPC.Catherine.Cycle16.R2b": {
+    "en": "5a44dd18",
+    "pl": "Cóż, nie mogę oczekiwać, że w naszym małżeństwie wszystko będzie idealne. Nic się nie stało, jeśli nie do końca rozumiesz, choć naprawdę bym chciała, żeby było inaczej."
+  },
+  "RNPC.Catherine.Cycle17.D": {
+    "en": "f90a6f69",
+    "pl": "Hej, kochanie, jak ci idzie praca?"
+  },
+  "RNPC.Catherine.Cycle17.O1": {
+    "en": "7da01eb0",
+    "pl": "Mam pełne ręce roboty. A ty?"
+  },
+  "RNPC.Catherine.Cycle17.O1a": {
+    "en": "8b0f520c",
+    "pl": "Masz rodzinę, ale masz też własne życie."
+  },
+  "RNPC.Catherine.Cycle17.O1b": {
+    "en": "3d6ddca0",
+    "pl": "Powinnaś bardziej skupić się na naszym związku."
+  },
+  "RNPC.Catherine.Cycle17.O2": {
+    "en": "3220deef",
+    "pl": "Jakie energie odczytujesz w naszym małżeństwie?"
+  },
+  "RNPC.Catherine.Cycle17.O2a": {
+    "en": "a810d253",
+    "pl": "Jeśli trzeba, z radością będę czekać z tobą choćby wieczność."
+  },
+  "RNPC.Catherine.Cycle17.O2b": {
+    "en": "dde7a577",
+    "pl": "A ja właśnie odczytuję energie, które mówią, że jesteś przeurocza!"
+  },
+  "RNPC.Catherine.Cycle17.R1": {
+    "en": "12bec51a",
+    "pl": "Trochę się martwiłam, że życie małżeńskie odbije się na mojej pracy.[]Ale szczerze mówiąc, nic się właściwie nie zmieniło. Nie sądziłam, że małżeństwo może być takie... wygodne. Uwielbiam to!"
+  },
+  "RNPC.Catherine.Cycle17.R1a": {
+    "en": "52970098",
+    "pl": "Och, wierz mi, dobrze o tym wiem! Ale tak do siebie pasujemy, XX, że nie mogę uwierzyć we własne szczęście. Naprawdę jesteśmy dla siebie stworzeni, prawda?"
+  },
+  "RNPC.Catherine.Cycle17.R1b": {
+    "en": "e2c10a4b",
+    "pl": "Ja... szczerze mam nadzieję, że tak nie myślisz, XX. Chcę, żeby nasz związek dawał wolność, a nie ograniczał."
+  },
+  "RNPC.Catherine.Cycle17.R2": {
+    "en": "4f697caa",
+    "pl": "Och, trudno to wyjaśnić. Ale w moim odczytywaniu aur i energii potrzeba czasu, żeby obraz stał się jasny.[]Nic nie szkodzi. Ty i ja mamy cały czas tego świata."
+  },
+  "RNPC.Catherine.Cycle17.R2ab": {
+    "en": "4a226fd2",
+    "pl": "Hehe, no jasne, że musisz palnąć coś tak ckliwego!"
+  },
+  "RNPC.Catherine.Cycle18.D": {
+    "en": "3f9e1132",
+    "pl": "Ostatnio mam ochotę uczyć się najróżniejszych nowych rzeczy!"
+  },
+  "RNPC.Catherine.Cycle18.O1": {
+    "en": "4956842f",
+    "pl": "Czego się teraz uczysz?"
+  },
+  "RNPC.Catherine.Cycle18.O1a": {
+    "en": "e4baa2fd",
+    "pl": "Naprawdę musisz uczyć się jeszcze więcej magii?"
+  },
+  "RNPC.Catherine.Cycle18.O1b": {
+    "en": "764324a4",
+    "pl": "Jesteś taka ciekawa świata, uwielbiam to."
+  },
+  "RNPC.Catherine.Cycle18.O2": {
+    "en": "80ef3c4b",
+    "pl": "Skąd bierzesz czas na tyle nauki?"
+  },
+  "RNPC.Catherine.Cycle18.O2a": {
+    "en": "a2f554d3",
+    "pl": "Przecież masz tyle pracy, jak ty to robisz?"
+  },
+  "RNPC.Catherine.Cycle18.O2b": {
+    "en": "6941254d",
+    "pl": "Masz chyba jeszcze więcej na głowie niż ja."
+  },
+  "RNPC.Catherine.Cycle18.R1": {
+    "en": "c4ccc7ba",
+    "pl": "Anne miała zestaw takich osobliwych kart. Mówiła, że wiedźmy w Zachodnim Regionie szaleją teraz na ich punkcie. Nazywają się \"kartami tarota\".[]Mogę się nauczyć odczytywać z nich los, podobnie jak z fusów."
+  },
+  "RNPC.Catherine.Cycle18.R1a": {
+    "en": "0c597da9",
+    "pl": "Czy <i>muszę</i>? Może nie, ale to nie znaczy, że nie chcę. Sądziłam, że ucieszy cię wieść, co u mnie słychać, ale chyba nie."
+  },
+  "RNPC.Catherine.Cycle18.R1b": {
+    "en": "5995b917",
+    "pl": "Niedługo nauczę się wszystkich kart, a potem wywróżę z nich naszą przyszłość! Ale będzie zabawa."
+  },
+  "RNPC.Catherine.Cycle18.R2": {
+    "en": "4f725367",
+    "pl": "Jeśli naprawdę chcę coś zrobić, nic mnie nie powstrzyma. Wiesz, ważne jest dla mnie, żeby znaleźć w życiu miejsce na nowe pasje."
+  },
+  "RNPC.Catherine.Cycle18.R2a": {
+    "en": "d9cd003c",
+    "pl": "Hej, całkiem szybko się uczę! A jeśli codziennie skończę pracę parę minut wcześniej, to naprawdę się to sumuje."
+  },
+  "RNPC.Catherine.Cycle18.R2b": {
+    "en": "d5b714c7",
+    "pl": "Chcę przeżywać każdy dzień w pełni. Jeśli zostaje mi wolna chwila, chcę ją spędzać na nauce czegoś nowego albo z tobą!"
+  },
+  "RNPC.Catherine.Cycle19.D": {
+    "en": "274b97b6",
+    "pl": "XX! Zaglądałam w przyszłość i... coś zobaczyłam. To tylko interpretacja, ale chyba ujrzałam wizję, w której ty i ja mamy <i>dziecko</i>! Myślisz, że to, co widziałam, może się sprawdzić?"
+  },
+  "RNPC.Catherine.Cycle19.R1": {
+    "en": "2996db5a",
+    "pl": "Czuję dokładnie to samo, kochanie! Och, jakie to ekscytujące! Czy my zaraz założymy własną rodzinę?"
+  },
+  "RNPC.Catherine.Cycle19.R2": {
+    "en": "85f73714",
+    "pl": "Naprawdę? W takim razie pewnie źle odczytałam wizję. Mam nadzieję, że nie czujesz z mojej strony nacisku. Pamiętaj, XX, że cię kocham i chcę tylko twojego szczęścia."
+  },
+  "RNPC.Catherine.CycleP10.D": {
+    "en": "4f5e138f",
+    "pl": "Czasem czuję, że moje czarostwo nie... dorasta do pięt Błogosławionym takim jak Lucia."
+  },
+  "RNPC.Catherine.CycleP10.O1": {
+    "en": "ef79bcf4",
+    "pl": "Twoje czarostwo jest bardzo przydatne."
+  },
+  "RNPC.Catherine.CycleP10.O1a": {
+    "en": "0887826a",
+    "pl": "Musisz po prostu skupić się na tym, w czym jesteś dobra."
+  },
+  "RNPC.Catherine.CycleP10.O1b": {
+    "en": "b4b344ec",
+    "pl": "Nawet Błogosławieni czasem tak się czują."
+  },
+  "RNPC.Catherine.CycleP10.O2": {
+    "en": "e6aa1bc9",
+    "pl": "Co potrafi ktoś Błogosławiony, czego nie umie wiedźma?"
+  },
+  "RNPC.Catherine.CycleP10.O2a": {
+    "en": "ee069f87",
+    "pl": "Może poprosisz Eliosa o błogosławieństwo?"
+  },
+  "RNPC.Catherine.CycleP10.O2b": {
+    "en": "578eca50",
+    "pl": "Może nie jest tak efektowne, ale twoje czarostwo i tak jest godne podziwu."
+  },
+  "RNPC.Catherine.CycleP10.R1": {
+    "en": "83746622",
+    "pl": "Heh, dziękuję, XX. Też tak uważam. Po prostu czasem widzę kogoś Błogosławionego i przy tej surowej mocy moje rzemiosło wydaje się takie skromne."
+  },
+  "RNPC.Catherine.CycleP10.R1ab": {
+    "en": "d885f32f",
+    "pl": "Chyba masz całkowitą rację. Zwykle bardzo wierzę w swoje zdolności, ale każdy czasem w siebie wątpi, prawda? Nawet Lucia na pewno też! Dzięki za wysłuchanie."
+  },
+  "RNPC.Catherine.CycleP10.R2": {
+    "en": "83d73f3e",
+    "pl": "Czarostwo jest o wiele bardziej powściągliwe niż magia, którą widzisz u Błogosławionych.[]Nie miotamy ogniem ani nie przywołujemy błyskawic, chodzi raczej o odczytywanie naturalnych aur żywych istot. O życie w zgodzie z naturą i czerpanie z tej energii."
+  },
+  "RNPC.Catherine.CycleP10.R2a": {
+    "en": "d81ec849",
+    "pl": "Nie chciałabym zrobić czegoś takiego, XX. Nie chcę rezygnować z tego, kim jestem."
+  },
+  "RNPC.Catherine.CycleP10.R2b": {
+    "en": "cf77b0da",
+    "pl": "Wiem i masz rację. Chyba właśnie to naprawdę w nim lubię. Nie muszę się popisywać, jestem wiedźmą!"
+  },
+  "RNPC.Catherine.CycleP11.D": {
+    "en": "9e629549",
+    "pl": "Słyszałam, że niektórzy puszczają roślinom muzykę. Podobno dzięki temu lepiej rosną. Połączyć muzykę z roślinami to moim zdaniem fantastyczny pomysł."
+  },
+  "RNPC.Catherine.CycleP11.O1": {
+    "en": "52e42582",
+    "pl": "Jaką muzykę puściłabyś roślinie?"
+  },
+  "RNPC.Catherine.CycleP11.O1a": {
+    "en": "185b5034",
+    "pl": "Chyba masz mnóstwo pytań o świat."
+  },
+  "RNPC.Catherine.CycleP11.O1b": {
+    "en": "063d9321",
+    "pl": "Trudno mi to wszystko ogarnąć."
+  },
+  "RNPC.Catherine.CycleP11.O2": {
+    "en": "6583fffa",
+    "pl": "Myślisz, że od muzyki rośliny naprawdę rosną?"
+  },
+  "RNPC.Catherine.CycleP11.O2a": {
+    "en": "04c2c12b",
+    "pl": "Brzmi jak strata czasu."
+  },
+  "RNPC.Catherine.CycleP11.O2b": {
+    "en": "d316ecf4",
+    "pl": "Już widzę, jak puszczasz muzykę wszystkim swoim roślinom."
+  },
+  "RNPC.Catherine.CycleP11.R1": {
+    "en": "cfe749b2",
+    "pl": "Nie wiem. Lubię myśleć, że nawet muzyka ma aurę. Dźwięki, drgania, rytm, wszystko to ma swoją energię. Przynajmniej ja tak uważam.[]Może to zależy od tego, jak ma rosnąć roślina. Głośna i hałaśliwa dla dużych i dorodnych, a cicha i stonowana dla delikatnych i małych? Kto wie!"
+  },
+  "RNPC.Catherine.CycleP11.R1a": {
+    "en": "ce14aac9",
+    "pl": "Hehe, na pewno już dawno to widać, XX. Życie jest zagadką, a ja lubię ją rozwiązywać."
+  },
+  "RNPC.Catherine.CycleP11.R1b": {
+    "en": "a95d4502",
+    "pl": "Może to brzmi dość szalenie, ale właśnie tak lubię myśleć. Życie jest zagadką, a ja lubię ją rozwiązywać."
+  },
+  "RNPC.Catherine.CycleP11.R2": {
+    "en": "b72b7ee0",
+    "pl": "Nie wiem! Po prostu brzmi to jak świetna zabawa, nawet jeśli nie działa. Poza tym to dobra wymówka, żeby słuchać dużo muzyki."
+  },
+  "RNPC.Catherine.CycleP11.R2a": {
+    "en": "6b07e46c",
+    "pl": "Nic nie jest stratą czasu, jeśli sprawia ci radość. Spróbuj żyć, nie ograniczając się tylko do tego, co uznajesz za \"warte czasu\", XX. Ja na pewno tak robię."
+  },
+  "RNPC.Catherine.CycleP11.R2b": {
+    "en": "d47773e8",
+    "pl": "Zabawne, co? Mówiłam, że to świetna zabawa! Teraz będę musiała kiedyś spróbować. Ciekawe, czy to naprawdę działa![]Oczywiście tak naprawdę liczy się sama zabawa, prawda?"
+  },
+  "RNPC.Catherine.CycleP12.D": {
+    "en": "86bb3751",
+    "pl": "Nic w tym dziwnego, ale ludzie ciągle kupują u mnie najładniejsze rośliny. A tak naprawdę te najbardziej przydatne bywają najmniej urodziwe."
+  },
+  "RNPC.Catherine.CycleP12.O1": {
+    "en": "a26a4de8",
+    "pl": "Rośliny bywają skomplikowane, prawda?"
+  },
+  "RNPC.Catherine.CycleP12.O1a": {
+    "en": "4f420784",
+    "pl": "Nigdy nie zwątpię w twoją wiedzę o wszystkim, co zielone."
+  },
+  "RNPC.Catherine.CycleP12.O1b": {
+    "en": "fdfe26f2",
+    "pl": "Skąd tyle wiesz o roślinach?"
+  },
+  "RNPC.Catherine.CycleP12.O2": {
+    "en": "dad42e63",
+    "pl": "Chyba umiesz dostrzec wartość we wszystkim."
+  },
+  "RNPC.Catherine.CycleP12.O2a": {
+    "en": "d407acd7",
+    "pl": "Skoro to się nie sprzedaje, to może trzeba się tego pozbyć."
+  },
+  "RNPC.Catherine.CycleP12.O2b": {
+    "en": "30a59543",
+    "pl": "A może nauczysz ludzi, do czego służą różne rośliny?"
+  },
+  "RNPC.Catherine.CycleP12.R1": {
+    "en": "34809fc3",
+    "pl": "To prawda. Temat może i jest bardzo skomplikowany, ale moim zdaniem też niezwykle ciekawy. Jedne rośliny i zioła przydają się w czarostwie, inne na co dzień.[]Większość nadaje się do obu rzeczy, tylko na różne sposoby. "
+  },
+  "RNPC.Catherine.CycleP12.R1a": {
+    "en": "c645631b",
+    "pl": "Nie wiem, czy się ze mnie nie nabijasz, ale się zgadzam! Nigdy we mnie nie wątp, hehe."
+  },
+  "RNPC.Catherine.CycleP12.R1b": {
+    "en": "b1ffd33a",
+    "pl": "Cóż, dziecięca zabawa rozkwitła w o wiele poważniejsze zainteresowanie. Uczyłam się z doświadczenia i z ksiąg botanicznych. Z jednego i drugiego mnóstwo.[]A, i z tym \"rozkwitaniem\" to było celowe!"
+  },
+  "RNPC.Catherine.CycleP12.R2": {
+    "en": "7840124c",
+    "pl": "Nie oczekuję, że każdy będzie wiedział o roślinach tyle co ja, po prostu trochę mi smutno.[]Smrodziec świetnie usuwa plamy ze wszystkiego, ale śmierdzi i wygląda nijako, więc nikt go nie kupuje.[]Uważam, że wszystko ma wartość, trzeba tylko wiedzieć, gdzie szukać."
+  },
+  "RNPC.Catherine.CycleP12.R2a": {
+    "en": "a9389a2b",
+    "pl": "Gdybym w ogóle go nie sprzedawała, to tylko pogorszyłoby sprawę. Wtedy nikt by się <i>nigdy</i> nie dowiedział, ile wart jest smrodziec.[]Rozumiem, że patrzysz na to od strony interesów, ale to po prostu nie ja."
+  },
+  "RNPC.Catherine.CycleP12.R2b": {
+    "en": "45594e34",
+    "pl": "To naprawdę świetny pomysł, XX. Ja mam na to trochę za dużo pracy, ale wiem, że Emmett zawsze znajdzie czas.[]Nie zna się na tym tak jak ja, ale da sobie radę! Muszę z nim pogadać, żeby dodał to do swojego rozkładu zajęć."
+  },
+  "RNPC.Catherine.CycleP13.D": {
+    "en": "4fb8c4a1",
+    "pl": "Uczę się czytać z dłoni. To trochę trudne, ale też bardzo zabawne!"
+  },
+  "RNPC.Catherine.CycleP13.O1": {
+    "en": "29139c0e",
+    "pl": "To z dłoni da się czytać?"
+  },
+  "RNPC.Catherine.CycleP13.O1a": {
+    "en": "9193d59a",
+    "pl": "Często martwisz się o przyszłość?"
+  },
+  "RNPC.Catherine.CycleP13.O1b": {
+    "en": "4595bbb3",
+    "pl": "Często myślisz o przeszłości?"
+  },
+  "RNPC.Catherine.CycleP13.O2": {
+    "en": "71f82689",
+    "pl": "Po co uczyć się czytać z dłoni?"
+  },
+  "RNPC.Catherine.CycleP13.O2a": {
+    "en": "6450bb3e",
+    "pl": "Brzmi bez sensu."
+  },
+  "RNPC.Catherine.CycleP13.O2b": {
+    "en": "1973b919",
+    "pl": "Świat potrzebuje więcej osób, które myślą tak jak ty!"
+  },
+  "RNPC.Catherine.CycleP13.R1": {
+    "en": "54ae82be",
+    "pl": "Cóż, nie czyta się z niej jak z książki. Chodzi raczej o śledzenie kształtu dłoni i przepływającej przez nią aury.[]W końcu mówi się, że dłoń wiele zdradza o człowieku. Jego przeszłość i przyszłość."
+  },
+  "RNPC.Catherine.CycleP13.R1a": {
+    "en": "276bf70f",
+    "pl": "Moim zdaniem nie ma sensu zbytnio martwić się o przyszłość, ale to nie znaczy, że nie należy o niej myśleć.[]Chcę wykorzystać czas, który mam teraz, żeby wszystkim moim bliskim żyło się dobrze w kolejnych latach. Może dłonie mi w tym pomogą!"
+  },
+  "RNPC.Catherine.CycleP13.R1b": {
+    "en": "7163530f",
+    "pl": "Moim zdaniem nie warto zbytnio rozpamiętywać przeszłości, ale to, kim byliśmy, i tak jest bardzo ważne. Bez swojej przeszłości nie byłabym tą samą osobą.[]Na pewno większość ludzi czuje podobnie. Dobrze więc raz na jakiś czas odkryć swoją przeszłość na nowo."
+  },
+  "RNPC.Catherine.CycleP13.R2": {
+    "en": "33653b03",
+    "pl": "Po prostu mnie to interesuje. Poza tym kiedyś może się komuś przydać. Chęć pomocy w przyszłości to powód dobry jak każdy inny."
+  },
+  "RNPC.Catherine.CycleP13.R2a": {
+    "en": "60fe9607",
+    "pl": "Może dla ciebie brzmi to \"bez sensu\", ale mnie dodaje energii. Każdy jest inny. Wiesz o tym, prawda?"
+  },
+  "RNPC.Catherine.CycleP13.R2b": {
+    "en": "b1d87dd5",
+    "pl": "Hehe. Potrzebuje, ale wtedy nie byłabym taka wyjątkowa! Żartuję, byłoby wspaniale, gdyby więcej osób tak myślało."
+  },
+  "RNPC.Catherine.CycleP14.D": {
+    "en": "956a9c95",
+    "pl": "Myślę o swoich następnych urodzinach i nie mogę się zdecydować, co kupić rodzeństwu z miotu."
+  },
+  "RNPC.Catherine.CycleP14.O1": {
+    "en": "e73a1af2",
+    "pl": "Czemu kupujesz coś rodzeństwu na <i>swoje</i> urodziny?"
+  },
+  "RNPC.Catherine.CycleP14.O1a": {
+    "en": "3a507e66",
+    "pl": "Twoja mama urodziła ośmioro dzieci naraz?!"
+  },
+  "RNPC.Catherine.CycleP14.O1b": {
+    "en": "c1129bdc",
+    "pl": "Czy tak jest u wszystkich Amari?"
+  },
+  "RNPC.Catherine.CycleP14.O2": {
+    "en": "1edcea48",
+    "pl": "To zbliżają się twoje urodziny?"
+  },
+  "RNPC.Catherine.CycleP14.O2a": {
+    "en": "b7e57747",
+    "pl": "Możesz im powróżyć!"
+  },
+  "RNPC.Catherine.CycleP14.O2b": {
+    "en": "c993f89a",
+    "pl": "Taa, powodzenia."
+  },
+  "RNPC.Catherine.CycleP14.R1": {
+    "en": "b24d3ac0",
+    "pl": "Och, no bo to też ich urodziny. W końcu wszyscy urodziliśmy się tego samego dnia! Trudna sprawa, bo jest ich siedmioro..."
+  },
+  "RNPC.Catherine.CycleP14.R1a": {
+    "en": "6699a78b",
+    "pl": "No tak. A co twoim zdaniem znaczy \"miot\"? Jedni Amari rodzą jedno dziecko, a inni całe mioty!"
+  },
+  "RNPC.Catherine.CycleP14.R1b": {
+    "en": "a7898c38",
+    "pl": "Nie! Jedni Amari rodzą jedno dziecko, a inni całe mioty!"
+  },
+  "RNPC.Catherine.CycleP14.R2": {
+    "en": "47455b26",
+    "pl": "Och, moje urodziny wcale nie są tak szybko! Ale przy tylu braciach i siostrach planowanie prezentów dla wszystkich zajmuje cały rok.[]Chcę dać z siebie wszystko, żeby każdy był szczęśliwy, ale z roku na rok jest coraz trudniej. Tym razem naprawdę się męczę!"
+  },
+  "RNPC.Catherine.CycleP14.R2a": {
+    "en": "f2395960",
+    "pl": "Uwielbiam ten pomysł![]Och, ale moje rodzeństwo niezbyt lubi moje czarostwo... za dużo figli w dzieciństwie, hehe."
+  },
+  "RNPC.Catherine.CycleP14.R2b": {
+    "en": "4c7cda0c",
+    "pl": "Jasne, dzięki za pomoc..."
+  },
+  "RNPC.Catherine.CycleP15.D": {
+    "en": "49fe9c4b",
+    "pl": "Wszystkie dni są ostatnio takie piękne. Deszcz czy słońce, mogłabym bez końca patrzeć na przepływające chmury."
+  },
+  "RNPC.Catherine.CycleP15.O1": {
+    "en": "07b2d642",
+    "pl": "Czy zdarza ci się przepowiadać złe rzeczy?"
+  },
+  "RNPC.Catherine.CycleP15.O1a": {
+    "en": "abfa1906",
+    "pl": "Brzmi skomplikowanie."
+  },
+  "RNPC.Catherine.CycleP15.O1b": {
+    "en": "dc0d23fb",
+    "pl": "Chyba dobrze się na tym znasz."
+  },
+  "RNPC.Catherine.CycleP15.O2": {
+    "en": "7cd20458",
+    "pl": "Nie czytasz z chmur?"
+  },
+  "RNPC.Catherine.CycleP15.O2a": {
+    "en": "d4f032b2",
+    "pl": "Patrzenie na chmury to chyba nudna rozrywka."
+  },
+  "RNPC.Catherine.CycleP15.O2b": {
+    "en": "db56f78e",
+    "pl": "Brzmi bardzo kojąco."
+  },
+  "RNPC.Catherine.CycleP15.R1": {
+    "en": "af83ede5",
+    "pl": "Przepowiadam najróżniejsze rzeczy. Czasem dobre, czasem złe. Ważne jednak, żeby do każdej przepowiedni podchodzić bezstronnie.[]Nie ja decyduję, co niesie los, ja tylko tłumaczę znaczenie tego, co widzę. Trudno jednak o pełną bezstronność."
+  },
+  "RNPC.Catherine.CycleP15.R1ab": {
+    "en": "d8d9d4aa",
+    "pl": "To trochę trudne, ale z czasem robi się o wiele łatwiejsze. Najtrudniej jest oczyścić umysł i otworzyć się na wszechświat."
+  },
+  "RNPC.Catherine.CycleP15.R2": {
+    "en": "e6f581a1",
+    "pl": "Cóż, aeromancja polega na badaniu kształtu i gęstości chmur, żeby odczytać z nich los. Na ogół jednak nie podchodzę do patrzenia na chmury aż tak poważnie.[]Czasem miło się od tego oderwać i po prostu odpocząć, nie myśląc o niczym."
+  },
+  "RNPC.Catherine.CycleP15.R2a": {
+    "en": "5f4281dc",
+    "pl": "Hm, nie przypominam sobie, żebym prosiła o twoją opinię."
+  },
+  "RNPC.Catherine.CycleP15.R2b": {
+    "en": "2c3238d3",
+    "pl": "To prawda. Spróbuj kiedyś. Nawet jeśli to tylko odpoczynek, nasze umysły i ciała, a także nasza energia, czasem tego potrzebują."
+  },
+  "RNPC.Catherine.Dating.Accept": {
+    "en": "4cee58b5",
+    "pl": "Z radością będę twoją dziewczyną, XX. No to... jestem twoją dziewczyną!"
+  },
+  "RNPC.Catherine.Dating.Decline": {
+    "en": "c6dbd8c6",
+    "pl": "Nie sądzisz, że trochę się spieszysz? Najpierw spróbujmy się poznać.[]<i>(Aby Catherine zgodziła się z tobą chodzić, musisz mieć u niej 10 serc!)</i>"
+  },
+  "RNPC.Catherine.GR.Birthday.00": {
+    "en": "b6bb4477",
+    "pl": "Nie bierz tego zbyt mocno do siebie, XX, ale jeśli to najlepszy prezent urodzinowy, jaki przyszedł ci do głowy, to chyba wolałabym nie dostać zupełnie nic..."
+  },
+  "RNPC.Catherine.GR.Birthday.01": {
+    "en": "cce1c1ca",
+    "pl": "Zawsze miło dostać prezent na urodziny! Dziękuję, XX."
+  },
+  "RNPC.Catherine.GR.Birthday.02": {
+    "en": "d65428e4",
+    "pl": "O rany, jaki cudowny prezent na moje urodziny! Dziękuję!"
+  },
+  "RNPC.Catherine.GR.Birthday.03": {
+    "en": "727aa103",
+    "pl": "Jaki śliczny prezent! To specjalnie na moje urodziny? Jak miło, że o mnie myślisz!"
+  },
+  "RNPC.Catherine.GR.Dislike.00": {
+    "en": "40164351",
+    "pl": "Och... my, królicze Amari, zwykle nie przepadamy za takimi rzeczami. Chyba nie mylisz mnie z Kitty, co...?"
+  },
+  "RNPC.Catherine.GR.Good.00": {
+    "en": "032cfd81",
+    "pl": "ITEM, dziękuję. Na pewno znajdę dla tego jakieś zastosowanie."
+  },
+  "RNPC.Catherine.GR.Like.00": {
+    "en": "94fb48cf",
+    "pl": "ITEM, no proszę, i to jaki okaz! Wielkie dzięki!"
+  },
+  "RNPC.Catherine.GR.Love.00": {
+    "en": "fa58de7a",
+    "pl": "Czy ty umiesz wróżyć? ITEM, właśnie tego chciałam!"
+  },
+  "RNPC.Catherine.GR.Unique.00": {
+    "en": "6d97c70b",
+    "pl": "Właściwie to... nie interesuje mnie twoje mięso. Ale i tak dzięki?"
+  },
+  "RNPC.Catherine.GR.Unique.01": {
+    "en": "b663bf88",
+    "pl": "Nie wiem, co mam zrobić z tą rybą. Chyba nie mylisz mnie z Kitty, co?"
+  },
+  "RNPC.Catherine.GR.Unique.02": {
+    "en": "e77b6d42",
+    "pl": "Och, o księgi many teraz niełatwo. Dzięki, XX!"
+  },
+  "RNPC.Catherine.GR.Unique.03": {
+    "en": "796efb76",
+    "pl": "Oj, dziękuję! Zawsze powtarzam, że konewek nigdy za wiele."
+  },
+  "RNPC.Catherine.GR.Unique.04": {
+    "en": "b70e28df",
+    "pl": "Ta zupa pachnie przepysznie! Bardzo ci dziękuję, XX!"
+  },
+  "RNPC.Catherine.GR.Unique.05": {
+    "en": "64a2b240",
+    "pl": "Oj, marchewka? Skąd wiesz, że to moje ulubione, hehe? Dziękuję!"
+  },
+  "RNPC.Catherine.GR.Unique.06": {
+    "en": "b6d73360",
+    "pl": "Ooo, czy to sałatka borówkowa?? Dla mnie?! Z chęcią zjem, dziękuję!"
+  },
+  "RNPC.Catherine.GR.Unique.07": {
+    "en": "95d5e8f2",
+    "pl": "Migokorzeń? Rany, specjalnie dla mnie, XX? Dziękuję!"
+  },
+  "RNPC.Catherine.GR.Unique.08": {
+    "en": "fb3cc805",
+    "pl": "To... to najpiękniejsza konewka, jaką w życiu widziałam. Dla mnie? Dziękuję, XX."
+  },
+  "RNPC.Catherine.GR.Unique.09": {
+    "en": "59573962",
+    "pl": "To... To najpiękniejsza konewka, jaką w życiu widziałam. Nawet nie wiedziałam, że coś takiego może istnieć. Dziękuję, XX!"
+  },
+  "RNPC.Catherine.GR.Unique.10": {
+    "en": "9cb4b5c0",
+    "pl": "Jakie soczyste jabłko! Marchewka to nie jest, ale i tak chętnie je wezmę, hihi."
+  },
+  "RNPC.Catherine.GR.Unique.11": {
+    "en": "8c343fc0",
+    "pl": "Zbierasz dary lasu? Dzięki, że dzielisz się ze mną zbiorami!"
+  },
+  "RNPC.Catherine.GR.Unique.12": {
+    "en": "f01486cd",
+    "pl": "Hm. Może ktoś w koszarach bardziej by to... docenił?"
+  },
+  "RNPC.Catherine.GR.Unique.13": {
+    "en": "b6296a51",
+    "pl": "Czy to liść listka? Uważaj tam na siebie! Są małe, ale i tak mogą ci zrobić krzywdę."
+  },
+  "RNPC.Catherine.GR.Unique.14": {
+    "en": "c969400e",
+    "pl": "Och, kłoda. Eee... dzięki?"
+  },
+  "RNPC.Catherine.GR.Unique.15": {
+    "en": "88dac23d",
+    "pl": "Grzyb? Poproszę! Skoro takie znajdujesz, to musisz nieźle znać się na zbieractwie, XX."
+  },
+  "RNPC.Catherine.GR.Unique.16": {
+    "en": "f1c230cf",
+    "pl": "Kamienie raczej do niczego mi się nie przydadzą..."
+  },
+  "RNPC.Catherine.GR.Unique.17": {
+    "en": "d8c1bb6c",
+    "pl": "Deska całkiem ładna, ale... czemu mi ją dajesz?"
+  },
+  "RNPC.Catherine.GR.Unique.18": {
+    "en": "38903255",
+    "pl": "To z twojej uprawy? Od razu widać! Dzięki, że się dzielisz, XX!"
+  },
+  "RNPC.Catherine.GR.Unique.19": {
+    "en": "f8a2294c",
+    "pl": "Eee... na pewno chcesz oddawać te nasiona? Przecież są ci potrzebne, prawda?"
+  },
+  "RNPC.Catherine.GR.Unique.20": {
+    "en": "d8cb3f54",
+    "pl": "Zielony korzeń to znakomita przyprawa! Dzięki za uzupełnienie moich zapasów, XX."
+  },
+  "RNPC.Catherine.GR.Unique.21": {
+    "en": "45304695",
+    "pl": "Ooo, nasiona drzew! Na pewno spróbuję je posadzić, dziękuję!"
+  },
+  "RNPC.Catherine.GR.Unique.22": {
+    "en": "c1822f34",
+    "pl": "Hej... to miało zostać u ciebie, a nie wrócić do mnie..."
+  },
+  "RNPC.Catherine.GR.Unique.23": {
+    "en": "bf1d9d26",
+    "pl": "Ten amulet miał być dla ciebie, XX. Nie chodziło o to, żeby go oddawać..."
+  },
+  "RNPC.Catherine.GR.Unique.24": {
+    "en": "775e5423",
+    "pl": "Może twój gust muzyczny nie jest taki, jak sądziłam. Mój błąd..."
+  },
+  "RNPC.Catherine.GR.Unique.25": {
+    "en": "5703fb04",
+    "pl": "Co to za dziwny kamień? To-... OOSH'A WIXLIASHA! O'AJ'LOZA, O'AJ'LOZA, <color=#880808>O'AJ'LOZZZAAAAAA</color>!!!! RAAAA!![]...Co?! Co?!?! Ja... Co się właśnie stało... Co ja... Hę? Nie! Chcę zatrzymać ten kamień! Wszystko w porządku, naprawdę."
+  },
+  "RNPC.Catherine.GR.Unique.26": {
+    "en": "8d68449b",
+    "pl": "O nie! Kto pozwolił zwiędnąć temu kwiatuszkowi?"
+  },
+  "RNPC.Catherine.GR.Unique.27": {
+    "en": "dfe2fa84",
+    "pl": "To najpiękniejszy bukiet, jaki w życiu widziałam! Czy to dla mnie, XX? Jest cudowny!"
+  },
+  "RNPC.Catherine.Likes": {
+    "en": "57123e86",
+    "pl": "Dynia, owoc niebieskiego księżyca, lawenda, grzybowy placek, jagodowy placek, marchewkowy sok, marchewkowe ciasto, sałatka borówkowa, migokorzeń, bukiet czerwonych róż, bukiet niebieskich róż oraz mithrilowa, sunitowa i gloritowa konewka"
+  },
+  "RNPC.Catherine.MLP": {
+    "en": "e5c0ba4c",
+    "pl": "To mikstura twojej roboty? Nigdy takiej nie widziałam... Mam ją wypić? No dobrze...[]<i>Catherine wypija miksturę... i zapomina o całym waszym związku!</i>[]...Fuj, trochę ostrzejsza, niż myślałam. Hm. W każdym razie dzięki za poczęstunek! Dobrze się z tobą przyjaźnić, XX."
+  },
+  "RNPC.Catherine.MLP.Married": {
+    "en": "b5284837",
+    "pl": "To mikstura twojej roboty? Nigdy takiej nie widziałam... Mam ją wypić? No dobrze...[]<i>Catherine wypija miksturę... i zapomina o całym waszym małżeństwie!</i>[]...Uf, ostrzejsza, niż się spodziewałam. W każdym razie chyba do zobaczenia, XX? Muszę ustalić, skąd się wzięła ta obrączka na moim palcu."
+  },
+  "RNPC.Catherine.OL.Dating1": {
+    "en": "fb8026f3",
+    "pl": "Dla ciebie zawsze mam czas, XX. Jak się dziś miewasz?"
+  },
+  "RNPC.Catherine.OL.Dating2": {
+    "en": "f9f7a453",
+    "pl": "Wiedziałam, że Sun Haven czekają wspaniałe rzeczy. Nie spodziewałam się tylko, że mnie też!"
+  },
+  "RNPC.Catherine.OL.Dating3": {
+    "en": "c9cfb366",
+    "pl": "Co za spotkanie, XX. A może szukasz właśnie mnie? Hehe."
+  },
+  "RNPC.Catherine.OL.Dating4": {
+    "en": "98d7b7c5",
+    "pl": "Och, widzisz? Wiatr właśnie zakręcił małe kółko... co to może znaczyć?"
+  },
+  "RNPC.Catherine.OL.Dating5": {
+    "en": "1755ecdb",
+    "pl": "Myślę, że jesteś najlepszym, co spotkało Sun Haven od bardzo dawna, XX. A na pewno najlepszym, co spotkało mnie."
+  },
+  "RNPC.Catherine.OL.Fall1": {
+    "en": "e12fa582",
+    "pl": "Jesień to taka piękna pora roku, a do tego właśnie wtedy kwitną najlepsze dzikie zioła!"
+  },
+  "RNPC.Catherine.OL.Fall2": {
+    "en": "a0a5d790",
+    "pl": "Czy mam jakieś liście na kapeluszu? Nie? To dobrze."
+  },
+  "RNPC.Catherine.OL.Fall3": {
+    "en": "20e84237",
+    "pl": "Nie wiem jak ty, XX, ale jesień to moja ulubiona pora roku!"
+  },
+  "RNPC.Catherine.OL.Fall4": {
+    "en": "eebdefae",
+    "pl": "Rześkie powietrze dodaje sił, nie sądzisz?"
+  },
+  "RNPC.Catherine.OL.Fall5": {
+    "en": "a5ff2337",
+    "pl": "Dynie to idealne warzywo na jesień! ...A może to owoc? Zapomniałam."
+  },
+  "RNPC.Catherine.OL.Intro1": {
+    "en": "ee38221c",
+    "pl": "Z chęcią pogadałabym dłużej, ale mam teraz trochę za dużo pracy. Na pewno zobaczymy się później!"
+  },
+  "RNPC.Catherine.OL.Intro2": {
+    "en": "215c31be",
+    "pl": "Naprawdę jestem ciekawa, co wyjdzie z twojej farmy. Ta stara ziemia od lat potrzebowała opieki."
+  },
+  "RNPC.Catherine.OL.MarriedFall1": {
+    "en": "cc7e159b",
+    "pl": "Liście się zmieniają... i nasze życie też!"
+  },
+  "RNPC.Catherine.OL.MarriedFall2": {
+    "en": "cd799bc0",
+    "pl": "Powinnam ci kiedyś zrobić na kolację pieczoną dynię!"
+  },
+  "RNPC.Catherine.OL.MarriedFall3": {
+    "en": "9acd224a",
+    "pl": "Wiesz, właśnie trwa sezon na składniki do mikstur miłosnych..."
+  },
+  "RNPC.Catherine.OL.MarriedFall4": {
+    "en": "0e7e0b80",
+    "pl": "Jak tam twoja farma, XX? Życie z kimś z farmy to świetna zabawa, hihi."
+  },
+  "RNPC.Catherine.OL.MarriedFall5": {
+    "en": "fe6e01c6",
+    "pl": "Wiem, za jakie plony <i>ja</i> jestem wdzięczna... za ciebie!"
+  },
+  "RNPC.Catherine.OL.MarriedSpring1": {
+    "en": "5c781aa5",
+    "pl": "Dzięki tobie poznałam zupełnie nowy rodzaj szczęścia, XX."
+  },
+  "RNPC.Catherine.OL.MarriedSpring2": {
+    "en": "973bb0f3",
+    "pl": "Czasem rozmyślam o swoim życiu i się zastanawiam, jakim cudem stało się takie idealne."
+  },
+  "RNPC.Catherine.OL.MarriedSpring3": {
+    "en": "c2cb2cc2",
+    "pl": "Sama zostałam wiedźmą, ale to przez ciebie zostałam żoną. Teraz jestem wiedźmożoną! Czyją żoną? Twoją żoną!"
+  },
+  "RNPC.Catherine.OL.MarriedSpring4": {
+    "en": "714bf743",
+    "pl": "Jako pierwsza z całego rodzeństwa wzięłam ślub. Wszyscy mi strasznie zazdroszczą! Hehe."
+  },
+  "RNPC.Catherine.OL.MarriedSpring5": {
+    "en": "3252b112",
+    "pl": "Moje życie w Sun Haven zawsze było ciepłe i słoneczne, ale teraz jest lepsze, niż mogłabym sobie wymarzyć. Kocham cię, XX."
+  },
+  "RNPC.Catherine.OL.MarriedSpring6": {
+    "en": "f1468966",
+    "pl": "Masz dla mnie wiosenny bukiet? Tylko się droczę, hihi."
+  },
+  "RNPC.Catherine.OL.MarriedSpring7": {
+    "en": "9fd1f1c6",
+    "pl": "Odkąd cię znam, XX, wiosenny wietrzyk wydaje się odrobinę cieplejszy."
+  },
+  "RNPC.Catherine.OL.MarriedSummer1": {
+    "en": "564bd1c7",
+    "pl": "Lato to pora miłości... nie wiesz o tym, XX, hihi?"
+  },
+  "RNPC.Catherine.OL.MarriedSummer2": {
+    "en": "3bf1ff88",
+    "pl": "Wszystko wydaje się o wiele wyraźniejsze. Czy to dzięki tobie, XX?"
+  },
+  "RNPC.Catherine.OL.MarriedSummer3": {
+    "en": "143e8d48",
+    "pl": "Lato w idealnym miasteczku z moją idealną drugą połówką. Cudownie!"
+  },
+  "RNPC.Catherine.OL.MarriedSummer4": {
+    "en": "8dafff9c",
+    "pl": "Czy uszy mi przed chwilą drgnęły? Och, przepraszam! To na twój widok."
+  },
+  "RNPC.Catherine.OL.MarriedSummer5": {
+    "en": "597f4c61",
+    "pl": "Może przejdziemy się później po parku, co ty na to?"
+  },
+  "RNPC.Catherine.OL.MarriedWinter1": {
+    "en": "d8451203",
+    "pl": "Lepiej się nie wyziębiaj, XX! Nie chcę, żeby zrobił się z ciebie sopel!"
+  },
+  "RNPC.Catherine.OL.MarriedWinter2": {
+    "en": "abd676c4",
+    "pl": "Warzę na zimę coś naprawdę wyjątkowego - nie, nie miksturę! Gorącą czekoladę!"
+  },
+  "RNPC.Catherine.OL.MarriedWinter3": {
+    "en": "5b1d5ba8",
+    "pl": "Te wszystkie zimowe ozdoby... miasteczko wydaje się dzięki nim takie ciepłe, nawet w mróz. Cieszę się, że jesteś tu ze mną, XX."
+  },
+  "RNPC.Catherine.OL.MarriedWinter4": {
+    "en": "1111ff42",
+    "pl": "Dobrze mieć pod ręką taką silną osobę z farmy jak ty... możesz odśnieżać za mnie! Hehe, tylko żartuję."
+  },
+  "RNPC.Catherine.OL.MarriedWinter5": {
+    "en": "4c5600ef",
+    "pl": "Brr! Chodźmy razem do karczmy, XX. Tam jest miło i ciepło!"
+  },
+  "RNPC.Catherine.OL.Platonic1": {
+    "en": "08d0f0ec",
+    "pl": "Hej, XX. Mam nadzieję, że dobrze ci się ostatnio wiedzie."
+  },
+  "RNPC.Catherine.OL.Platonic2": {
+    "en": "460ce518",
+    "pl": "Niektórzy nie znoszą ziemi pod paznokciami. A ja? Uwielbiam to."
+  },
+  "RNPC.Catherine.OL.Platonic3": {
+    "en": "4b23325e",
+    "pl": "Czasem myślę, że gdybym nie była wiedźmą, prowadziłabym farmę, tak jak ty."
+  },
+  "RNPC.Catherine.OL.Platonic4": {
+    "en": "142f2bd0",
+    "pl": "Mamy szczęście, że w Sun Haven tak dużo pada. Po porządnym deszczu wszystko jest zielone i bujne."
+  },
+  "RNPC.Catherine.OL.Platonic5": {
+    "en": "2e98329b",
+    "pl": "Wróżenie z fusów jest fajne, ale najbardziej lubię samo picie herbaty!"
+  },
+  "RNPC.Catherine.OL.Spring1": {
+    "en": "dea70118",
+    "pl": "XX, patrz! Widzisz tę chmurę? To znak nadchodzącego szczęścia! ...Albo urazu ciała. Czekaj, muszę zajrzeć do swojej książeczki o aeromancji."
+  },
+  "RNPC.Catherine.OL.Spring2": {
+    "en": "fb068e44",
+    "pl": "Czy tylko mnie się zdaje, czy w powietrzu jest dziś trochę więcej magii niż zwykle?"
+  },
+  "RNPC.Catherine.OL.Spring3": {
+    "en": "9581eb91",
+    "pl": "Co takiego? A, tak, marchewka na moim kapeluszu jest prawdziwa. Cóż poradzę, lubię mieć przekąski pod ręką. To znaczy, na głowie!"
+  },
+  "RNPC.Catherine.OL.Spring4": {
+    "en": "71483e70",
+    "pl": "Wybacz, XX, wylałam dziś na sukienkę smrodziec. Wiem, śmierdzi okropnie."
+  },
+  "RNPC.Catherine.OL.Spring5": {
+    "en": "22ce2200",
+    "pl": "Życzę ci dobrego końca dnia, XX!"
+  },
+  "RNPC.Catherine.OL.Spring6": {
+    "en": "420e70b2",
+    "pl": "Wiosną najlepiej szukać ziół, których będę potrzebować przez cały rok. Suszę je, żeby dłużej wytrzymały!"
+  },
+  "RNPC.Catherine.OL.Spring7": {
+    "en": "8a81a143",
+    "pl": "Ach, Sun Haven. Nigdzie indziej wiosna nie jest aż tak urocza."
+  },
+  "RNPC.Catherine.OL.Summer1": {
+    "en": "066f0e20",
+    "pl": "Uff! Muszę sprawdzić, czy umiem zrobić maść na upał."
+  },
+  "RNPC.Catherine.OL.Summer2": {
+    "en": "a7c51c35",
+    "pl": "A psik! Och, przepraszam, XX. Od letniej wilgoci zawsze kicham..."
+  },
+  "RNPC.Catherine.OL.Summer3": {
+    "en": "fff3213d",
+    "pl": "Zioła chyba zbiorę dopiero wieczorem... nie będzie tak gorąco!"
+  },
+  "RNPC.Catherine.OL.Summer4": {
+    "en": "8a3e0a64",
+    "pl": "Hej, XX. Jak znosisz upał?"
+  },
+  "RNPC.Catherine.OL.Summer5": {
+    "en": "9511db81",
+    "pl": "Słońce tak mi grzeje uszy! Nie, serio, dotknij."
+  },
+  "RNPC.Catherine.OL.Winter1": {
+    "en": "1be2eaa8",
+    "pl": "Dzięki śniegowi wszystko jest takie ciche i spokojne."
+  },
+  "RNPC.Catherine.OL.Winter2": {
+    "en": "cf854a7d",
+    "pl": "Widziałam niedawno śnieżnego lisa! Są szybkie, więc trudno je wypatrzyć."
+  },
+  "RNPC.Catherine.OL.Winter3": {
+    "en": "f3ac4a84",
+    "pl": "Muszę potem zrobić na drutach szalik."
+  },
+  "RNPC.Catherine.OL.Winter4": {
+    "en": "1e15db49",
+    "pl": "Czy jest lepsze miejsce na zimę niż Sun Haven?"
+  },
+  "RNPC.Catherine.OL.Winter5": {
+    "en": "047e770d",
+    "pl": "Nie mogłabym mieszkać na Wyspach Południowych... tam w ogóle nie ma zimy!"
+  }
+}
