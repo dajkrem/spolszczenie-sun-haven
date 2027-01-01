@@ -1,0 +1,2002 @@
+{
+  "LargeBookshelf.Description": {
+    "en": "7de332e6",
+    "pl": "Bardzo duży regał. Pomieści wszystkie twoje księgi tajemne, mądre teksty i powieści o magicznych przygodach."
+  },
+  "LargeFishingNet.Description": {
+    "en": "381302a5",
+    "pl": "Sama łowi ryby w rzece, w stawach i na plaży twojej farmy. Jest duża, więc złowi naprawdę dużo ryb."
+  },
+  "LargeGroundHay.Description": {
+    "en": "ef5303a5",
+    "pl": "Duża sterta rozrzuconego siana. Idealna ozdoba podłogi na każdej farmie."
+  },
+  "LargeHayPile.Description": {
+    "en": "fc701964",
+    "pl": "Duży stos siana. Idealna ozdoba każdej farmy."
+  },
+  "LargeKettlePot.Description": {
+    "en": "15ece2bd",
+    "pl": "Solidny żelazny kocioł, bez którego żadna kuchnia nie jest kompletna."
+  },
+  "LargeMoonGlobe.Description": {
+    "en": "77b8b323",
+    "pl": "Ciekawe, czy któraś z twoich krów spróbuje go przeskoczyć?"
+  },
+  "LargePaintBrush.Description": {
+    "en": "6bdc8e4d",
+    "pl": "Porządny pędzel. Z takim kolosem można nieźle pomalować."
+  },
+  "LargeSack.Description": {
+    "en": "8f6b7e96",
+    "pl": "Duży worek z juty. Świetny do trzymania wszelkich drobiazgów na farmie."
+  },
+  "LargeSunflower.Description": {
+    "en": "d5c99d1a",
+    "pl": "Już jest duży, a dasz wiarę, że te kwiaty rosną jeszcze większe?"
+  },
+  "LargeWhiteFluffyRug.Description": {
+    "en": "d8140bcd",
+    "pl": "Ten ogromny dywan jest tak puszysty i miękki, że aż trudno się na nim nie położyć."
+  },
+  "LargeWindow.Description": {
+    "en": "36fbf71a",
+    "pl": "Wielka szyba, przez którą można oglądać świat."
+  },
+  "LargeWithergateLamp.Description": {
+    "en": "f63a6ca2",
+    "pl": "Xyla zaprojektowała je osobiście jako latarnie uliczne dla Withergate, ale pomysł nie przeszedł. Przerobiono go za to na serię lamp podłogowych, takich jak ta."
+  },
+  "LeafyCubby.Description": {
+    "en": "f745199f",
+    "pl": "Dzięki tej skrytce nic już nie będzie walać się jak jesienne liście."
+  },
+  "LEDBatBanner.Description": {
+    "en": "00c39b89",
+    "pl": "Technika z Withergate to naprawdę coś. W ten hipnotyzujący baner można wpatrywać się cały dzień!"
+  },
+  "LEDSkullBanner.Description": {
+    "en": "6343dd7c",
+    "pl": "\"LED\" to skrót od \"dioda elektroluminescencyjna\". Mówiąc prościej: \"świeci się i fajnie na to patrzeć\"."
+  },
+  "LightBlueRug.Description": {
+    "en": "1112d44a",
+    "pl": "Po prostu zwykły, puszysty jasnoniebieski dywan."
+  },
+  "LightGrayDiamondCouch.Description": {
+    "en": "42adfe4e",
+    "pl": "Obicie tej kanapy jest pikowane guzikami, które układają się w romby."
+  },
+  "LightGreenLinedWoodenTable.Description": {
+    "en": "2172d49c",
+    "pl": "Zielona obwódka oznacza, że to biurko medyczne. Takie same stoją w szpitalach i gabinetach lekarskich."
+  },
+  "LimitedEditionDynusPlushie.Description": {
+    "en": "c086b581",
+    "pl": "Powstała tylko garstka tych pluszaków. Przez ich rzadkość i sławę Dynusa to jedna z najbardziej pożądanych pamiątek, jakie można dostać w ręce (albo w pazury)."
+  },
+  "LineOfPipes.Description": {
+    "en": "e721a7d1",
+    "pl": "Ładny, równy rząd rur. Tylko... nie pytaj, dokąd prowadzą."
+  },
+  "LittleGreenVial.Description": {
+    "en": "862a31bf",
+    "pl": "Maleńka fiolka z zielonego szkła, gotowa na odrobinę mikstury lub ziołowego naparu."
+  },
+  "LoafOfBread.Description": {
+    "en": "58c13d35",
+    "pl": "Idealny rumiany bochenek świeżo upieczonego chleba. Jak na ironię, wygląda ZBYT dobrze, by go zjeść."
+  },
+  "LogPile.Description": {
+    "en": "65eff77c",
+    "pl": "Starannie ułożony stos kłód, które cierpliwie czekają na wszelkie zajęcia związane z kłodami."
+  },
+  "LongBeigeRug.Description": {
+    "en": "609f7025",
+    "pl": "Aksamitny beżowy dywan ze złotą obwódką. Ładnie wyglądałby niemal wszędzie."
+  },
+  "LongBells.Description": {
+    "en": "a350db0b",
+    "pl": "Te małe dzwonki kołyszą się na zimowym wietrze jak świąteczne dzwonki wietrzne."
+  },
+  "LongBlueWoodenBench.Description": {
+    "en": "991d2733",
+    "pl": "Bardzo długa ławka, pokryta gładkim niebieskim lakierem."
+  },
+  "LongFringeBlackRug.Description": {
+    "en": "4fc1d71a",
+    "pl": "Dłuższy niż zwykle dywan, świetny na długą podłogę."
+  },
+  "LongGreenRug.Description": {
+    "en": "982e29fd",
+    "pl": "Aksamitny zielony dywan ze złotą obwódką. Ładnie wyglądałby niemal wszędzie."
+  },
+  "LongPurpleRug.Description": {
+    "en": "dabcdbbc",
+    "pl": "Aksamitny fioletowy dywan z ciemnofioletową obwódką. Ładnie wyglądałby niemal wszędzie."
+  },
+  "LongPurpleWoodenBench.Description": {
+    "en": "941f248b",
+    "pl": "Bardzo długa ławka, pomalowana na fiolet, z którego słynie Withergate."
+  },
+  "LongRedDesertRug.Description": {
+    "en": "231633fe",
+    "pl": "Utkany ze specjalnych trzcin odpornych na piasek. Idealny na pustynię... albo na twoją farmę!"
+  },
+  "LongRedRug.Description": {
+    "en": "022d2f7c",
+    "pl": "Aksamitny czerwony dywan ze złotą obwódką. Ładnie wyglądałby niemal wszędzie."
+  },
+  "LongWallMirror.Description": {
+    "en": "6673168d",
+    "pl": "Lustro na wysokość człowieka, w sam raz, by obejrzeć się od stóp do głów."
+  },
+  "LongWoodenDisplayTable.Description": {
+    "en": "ea79a681",
+    "pl": "Bardzo, bardzo długi stół wystawowy, na którym można pochwalić się mnóstwem rzeczy."
+  },
+  "LuckyBambooPlant.Description": {
+    "en": "1dfce674",
+    "pl": "Kupcy zza Morza Wschodniego przysięgają, że ta egzotyczna trawa przynosi szczęście."
+  },
+  "LuckyCatPlushie.Description": {
+    "en": "344f1743",
+    "pl": "Podobno ten pluszak przynosi szczęście w pieniądzach. Może to tylko legenda, ale i tak jest superuroczy!"
+  },
+  "LuminesentPumpkin.Description": {
+    "en": "d540bab7",
+    "pl": "Mała dynia, która świeci czystą maną. Iris zaklęła ją na urodziny kogoś bardzo jej bliskiego."
+  },
+  "LushBirdBath.Description": {
+    "en": "7addab19",
+    "pl": "Gdy ptaszki wpadają na twoją farmę, kąpią się w luksusie."
+  },
+  "LushLeafPlant.Description": {
+    "en": "7ec618ea",
+    "pl": "Zbytkowna roślina o najbujniejszych i najsoczystszych liściach."
+  },
+  "LynnAnvil.Description": {
+    "en": "f811b39e",
+    "pl": "Osobiste kowadło Lynn. Sporo już przeszło."
+  },
+  "Magazines.Description": {
+    "en": "e0f37654",
+    "pl": "Pisma na najróżniejsze tematy. Wygląda na to, że słowo drukowane robi w tej krainie karierę."
+  },
+  "MagazineStand.Description": {
+    "en": "a8b9dffc",
+    "pl": "Pełen pism z różnych stron. Prawie każdy znajdzie tu coś ciekawego."
+  },
+  "MagentaChaiseCouch.Description": {
+    "en": "04aeefb7",
+    "pl": "Jeden z bardziej wymyślnych mebli eksperymentalnych rzemieślników z Wielkiego Miasta."
+  },
+  "MagicWandHolder.Description": {
+    "en": "ea7789a8",
+    "pl": "Różdżki zawsze powinny być czyste i porządnie ułożone."
+  },
+  "MahoganyCounter.Description": {
+    "en": "6cc0d884",
+    "pl": "Drobno szlifowane drewno z egzotycznych tropikalnych drzew Wysp Południowych. Ten piękny blat pokaże wszystkim i twoje bogactwo, i twój gust."
+  },
+  "MailboxLamp.Description": {
+    "en": "f852d7f3",
+    "pl": "\"Musimy za wszelką cenę bronić tej lampy przed straszliwymi listonoszami\" - każdy pies na świecie"
+  },
+  "MantelClock.Description": {
+    "en": "cd28351a",
+    "pl": "Na biurku albo nad kominkiem będzie robić wrażenie."
+  },
+  "MapleKitchenCabinet.Description": {
+    "en": "f9bc678a",
+    "pl": "Wisząca szafka z dobrego klonowego drewna. Mnóstwo miejsca na kuchenne narzędzia, a blat zostaje wolny."
+  },
+  "MarbleChessboard.Description": {
+    "en": "673236e0",
+    "pl": "Piękna szachownica z marmuru. Wygląda na niezwykle cenną, a na spodzie widnieje napis \"Własność Arcymaga Luviviusa\"."
+  },
+  "MarigoldLeafRug.Description": {
+    "en": "223cd27f",
+    "pl": "W splocie tego puszystego dywanu pięknie uchwycono falujące liście nagietka."
+  },
+  "MaroonElvenVase.Description": {
+    "en": "a18c61fa",
+    "pl": "Pięknie uformowany gliniany wazon, pokryty bordową glazurą."
+  },
+  "MeatloafPainting.Description": {
+    "en": "b2423bc2",
+    "pl": "Jest piękny."
+  },
+  "MedicalGradeMicroscope.Description": {
+    "en": "57b1bbbc",
+    "pl": "Dzięki dziwnej magii luster ten osobliwy przyrząd pokazuje rzeczy z bardzo, bardzo bliska."
+  },
+  "MediumWithergateLamp.Description": {
+    "en": "b818aa82",
+    "pl": "Ciężka bańka ze szkła z bagiennego piasku, zawieszona na solidnym żelaznym słupie. Wygląda niepowtarzalnie."
+  },
+  "MetalBucket.Description": {
+    "en": "ff16a588",
+    "pl": "Zwykłe wiadro z kutego metalu, jakich pełno na farmach takich jak twoja."
+  },
+  "MetalCoffeePot.Description": {
+    "en": "928b7e97",
+    "pl": "Tego rzemieślniczego dzbanka właśnie brakuje na twoim pustym blacie."
+  },
+  "MetalStandingMirror.Description": {
+    "en": "564fc9be",
+    "pl": "Wysokie lustro w ciężkiej żelaznej ramie. Sporo waży, ale na pewno jest solidne."
+  },
+  "MetalSunWallPlaque.Description": {
+    "en": "a26efaf9",
+    "pl": "Z grubsza wykuty znak słońca, popularny wśród mieszkańców Sun Haven."
+  },
+  "MilkCarton.Description": {
+    "en": "e74a4f31",
+    "pl": "Mleko tradycyjnie trzyma się w szklanych butlach, ale niektórzy rolnicy zaczęli pakować je w te nowomodne kartony."
+  },
+  "MilkChurn.Description": {
+    "en": "d9250243",
+    "pl": "W dawnych czasach robiło się w czymś takim masło. Dziś oczywiście mamy bardziej wyrafinowane sposoby, na przykład magiczne stoły."
+  },
+  "MinerSnaccoonPlush.Description": {
+    "en": "1f6f0328",
+    "pl": "Pluszowy snaccoon w stylu górnika. Uroku ma tyle, ile złoża w kopalni!"
+  },
+  "MiniDukeStatue.Description": {
+    "en": "cbf839d5",
+    "pl": "Posąg z litego złota, który przedstawia najważniejszego wspólnika Anne: jej jaszczurkę Duke'a."
+  },
+  "MiyeonsAmateurPainting.Description": {
+    "en": "915026d3",
+    "pl": "Miyeon próbowała namalować fontannę w parku. Nie... za bardzo jej wyszło. Ale za chęci należy się szóstka! No i anielska cierpliwość!"
+  },
+  "ModelTrainSet.Description": {
+    "en": "d2ed739a",
+    "pl": "Model pociągu. Zaraz, wygląda znajomo... Czy to nie ten pociąg, którym przyjechaliście z Lynn do Sun Haven? Lynn musiała go zrobić sama. Cóż za mistrzowska robota!"
+  },
+  "ModestTealFridge.Description": {
+    "en": "c26cda0b",
+    "pl": "Zwykła lodówka. Nic szczególnego, ale ma swój urok i daje radę."
+  },
+  "MonsterFireplace.Description": {
+    "en": "866e3739",
+    "pl": "Świetne miejsce, by ogrzać stopy... albo szpony, albo macki, albo szlam, albo... cokolwiek lubisz ogrzewać."
+  },
+  "MonsterMouthBed.Description": {
+    "en": "f81e46c7",
+    "pl": "Zapomnij o pluskwach. Pilnuj, żeby nie ugryzło cię łóżko!"
+  },
+  "MonsterMouthChair.Description": {
+    "en": "24664dfe",
+    "pl": "Daj odpocząć zmęczonym zębom... to znaczy STOPOM... na tym potwornym krześle."
+  },
+  "MonsterMouthCouch.Description": {
+    "en": "fb08228c",
+    "pl": "Może wygląda trochę złowrogo, ale i tak jest całkiem wygodna."
+  },
+  "MonsterMouthEndTable.Description": {
+    "en": "54c20e7b",
+    "pl": "Świetny stolik na twoje drobiazgi... tylko, yyy, uważaj na zęby."
+  },
+  "MonsterMouthTable.Description": {
+    "en": "e4acf572",
+    "pl": "Potwory-stoły nie są takie złe. Mogą wyglądać strasznie, ale tak naprawdę chcą tylko być stołami."
+  },
+  "MonsterMouthWardrobe.Description": {
+    "en": "b8c0f95f",
+    "pl": "Ta szafa jest głodna... TWOICH UBRAŃ!"
+  },
+  "MonstrousPumpkin.Description": {
+    "en": "4dd513c8",
+    "pl": "Ktoś naprawdę się postarał, by ta uśmiechnięta dynia wyglądała wyjątkowo diabelsko!"
+  },
+  "MoodyFlowerPainting.Description": {
+    "en": "558179ec",
+    "pl": "W grubej ramie. Od tego dzieła bije naprawdę niepowtarzalna energia."
+  },
+  "MoonBanner.Description": {
+    "en": "3f75724e",
+    "pl": "Ozdobny gobelin z pięknym gwiaździstym niebem. Nie powstydziłby się go nawet zamek Withergate."
+  },
+  "MoonMirror.Description": {
+    "en": "0dfe0fbc",
+    "pl": "Niełatwo się w nim przejrzeć, ale czemu wygoda miałaby być ważniejsza od stylu?"
+  },
+  "MoontouchedFountain.Description": {
+    "en": "18e268c9",
+    "pl": "Nie, Lucius nie miał pozwolenia, by zabrać tę fontannę ze świątyni."
+  },
+  "MoontouchedMirror.Description": {
+    "en": "6472d698",
+    "pl": "Księżycu, Księżycu, powiedz przecie..."
+  },
+  "MortarAndPestle.Description": {
+    "en": "33c0cdae",
+    "pl": "Trudno o coś bardziej staroświeckiego niż moździerz, ale jest tak przydatny i wygodny, że używa się go do dziś."
+  },
+  "MouseBuddyDecoration.Description": {
+    "en": "66f3f5d7",
+    "pl": "Hej, skoro Wornhardt może mieć myszkę, to czemu nie ty?"
+  },
+  "MovingBox.Description": {
+    "en": "b8648df8",
+    "pl": "Karton pełen przypadkowych gratów, które zawsze jadą z tobą przy przeprowadzce."
+  },
+  "MushroomBed.Description": {
+    "en": "fc78c22d",
+    "pl": "Połóż głowę na aksamitnych kapeluszach i śnij swoje grzybowe sny."
+  },
+  "MushroomBookshelf.Description": {
+    "en": "1343367d",
+    "pl": "Pełen książek i grzybów. Ale głównie grzybów."
+  },
+  "MushroomCarpet.Description": {
+    "en": "8198be2d",
+    "pl": "Miękki lniany dywan z uroczymi grzybkami na brzegach."
+  },
+  "MushroomCoatRack.Description": {
+    "en": "2988a19c",
+    "pl": "Ktoś ręcznie wyrzeźbił grzybki, na których można powiesić płaszcz. Jakie to urocze!"
+  },
+  "MushroomEndTable.Description": {
+    "en": "02657505",
+    "pl": "Mały grzybowy stolik. Zmieści się na nim wszystko, od kapelusza po trzon."
+  },
+  "MushroomTable.Description": {
+    "en": "fa12dc6e",
+    "pl": "Postaw na nim kawę albo grzyby. A co tam, nawet grzybową kawę."
+  },
+  "MysteriousBlackBottle.Description": {
+    "en": "ce519b10",
+    "pl": "Mocno przyciemniana butelka. To, co w środku, pozostaje tajemnicą... oczywiście do chwili otwarcia."
+  },
+  "MysticalFirePit.Description": {
+    "en": "5b0cef16",
+    "pl": "Magiczny płomień, który płonie, ale nie grzeje, jakby był ogniem widmem."
+  },
+  "MysticEyeBanner.Description": {
+    "en": "8e90167d",
+    "pl": "Ten osobliwy baner wywieszają wróżbici w całej krainie."
+  },
+  "MysticOrb.Description": {
+    "en": "b0a61808",
+    "pl": "Uwaga: kula może wywoływać nagłe napady zadumy."
+  },
+  "MysticsBookshelf.Description": {
+    "en": "2983ddec",
+    "pl": "Regał zapchany tekstami o wszystkim, co mistyczne i magiczne. Nie urządzaj bez niego komnaty czarodzieja!"
+  },
+  "NatureChair.Description": {
+    "en": "f9c52101",
+    "pl": "Z prezentami na urodziny nie ma problemu. Idziesz do lasu, znajdujesz jakiś pniak i mówisz, że to krzesło. - Vivi"
+  },
+  "NauticalDoormat.Description": {
+    "en": "020cbe3d",
+    "pl": "Może nie mieszkasz na łodzi na pełnym morzu, ale dzięki tej wycieraczce możesz się tak poczuć."
+  },
+  "NelVarianTranslationTexts.Description": {
+    "en": "2edf3d21",
+    "pl": "Tom za tomem odręcznych notatek Wesleya. Może kiedyś znajdziesz czas, by je przestudiować..."
+  },
+  "NelVariAquarium.Description": {
+    "en": "81d4b4bb",
+    "pl": "Zabawny elficki domek dla wszystkich ryb z twojej kolekcji."
+  },
+  "NelVariBalloons.Description": {
+    "en": "4ecb7050",
+    "pl": "Świąteczne nelvariańskie balony. Są pełne zaklętego powietrza, więc nigdy z nich nie ucieka!"
+  },
+  "NelVariBarnArch.Description": {
+    "en": "c85b3389",
+    "pl": "Stare dębowe drewno wygięte w łuk i ozdobione pnączami i liliami z głębi lasu."
+  },
+  "NelVariManaInfuser.Description": {
+    "en": "753b2904",
+    "pl": "Kryształ, który zamienia energię many w wygodne kule many."
+  },
+  "NelvariQuilt.Description": {
+    "en": "22fba0c1",
+    "pl": "Całe pokolenia elfickich babć szyły dokładnie taką samą narzutę."
+  },
+  "NelVariSellingPortal.Description": {
+    "en": "eba1909b",
+    "pl": "Mistyczny portal prosto do elfickich kupców, którzy chętnie kupią to, co masz na sprzedaż."
+  },
+  "NelVariSnaccoonPlush.Description": {
+    "en": "390fbda1",
+    "pl": "Snaccoony z Nel'Vari uwielbiają owoce i jagody. Nic dziwnego, elfickie lasy są ich pełne."
+  },
+  "NelvariTreehouseBed.Description": {
+    "en": "e43b50d9",
+    "pl": "Zwykłe łóżko, ale to chyba porządna elficka robota. Koc wygląda na ręcznie robiony."
+  },
+  "NelvariTreehouseChair.Description": {
+    "en": "09ec0020",
+    "pl": "Krzesło z wielu kawałków drewna, a ani śladu gwoździ. Jak to się wszystko trzyma?"
+  },
+  "NelvariTreehouseCounter.Description": {
+    "en": "26d5d689",
+    "pl": "Solidny blat, chyba niedawno ktoś zrobił go ręcznie."
+  },
+  "NelvariTreehouseRug.Description": {
+    "en": "eec7a32e",
+    "pl": "Na tym miękkim, puszystym dywanie widnieje kiełek. Jest w nim coś... dziwnie znajomego..."
+  },
+  "NelvariTreehouseSideTable.Description": {
+    "en": "89e058cd",
+    "pl": "Solidny stolik, chyba niedawno ktoś zrobił go ręcznie."
+  },
+  "NelvariTreehouseWoodenSquareTable.Description": {
+    "en": "786b4f53",
+    "pl": "Solidny stół, chyba niedawno ktoś zrobił go ręcznie."
+  },
+  "NeonBat.Description": {
+    "en": "b52a4a1a",
+    "pl": "Neonowa lampa na ścianę w kształcie nietoperza. Jaka urocza!"
+  },
+  "NeonDragonHeadLight.Description": {
+    "en": "dedc322e",
+    "pl": "Cała radość ze smoka bez zagrożenia pożarem."
+  },
+  "NeonPinkLDesk.Description": {
+    "en": "9e0fa8e2",
+    "pl": "Biurko do kąta. Oszczędza miejsce i świetnie wygląda. Same zalety!"
+  },
+  "NeonSign.Description": {
+    "en": "4f227a42",
+    "pl": "Powstał pod czujnym okiem Xyli. W tym projekcie bez trudu rozpoznasz jej rękę."
+  },
+  "NiceBookshelf.Description": {
+    "en": "9cec5b4c",
+    "pl": "Ma jedwabiście gładki lakier. Na żadnej innej półce twoje książki nie będą wyglądać lepiej."
+  },
+  "NiceDoubleBed.Description": {
+    "en": "96b8ed44",
+    "pl": "Bardzo duże łóżko, by dzielić je z ukochaną osobą. Albo mieć je całe dla siebie!"
+  },
+  "NiceSofa.Description": {
+    "en": "b2965cff",
+    "pl": "Bo twoja pupa zasługuje tylko na to, co najlepsze."
+  },
+  "NiceWardrobe.Description": {
+    "en": "3ea205bf",
+    "pl": "Z najlepszego drewna, dla ubrań, które zasługują na najlepsze miejsce."
+  },
+  "NiceWoodenLamp.Description": {
+    "en": "700b7476",
+    "pl": "Gustownie rzeźbiona drewniana lampa."
+  },
+  "NiceWoodenNightStand.Description": {
+    "en": "f560924b",
+    "pl": "Przy tej szykownej szafce nawet najnudniejsze łóżko wygląda na królewskie."
+  },
+  "NightSkyChest.Description": {
+    "en": "6df2c744",
+    "pl": "Skrzynia, na której namalowano nocne niebo. Super."
+  },
+  "NightskyRug.Description": {
+    "en": "992be110",
+    "pl": "Może nie umiesz chodzić po niebie, ale po tym puszystym fioletowym dywanie już tak."
+  },
+  "NightSmallPainting.Description": {
+    "en": "d1eb5ead",
+    "pl": "Spokojna nocna scena. Od dłuższego patrzenia robi się trochę sennie."
+  },
+  "NivaraBlanket.Description": {
+    "en": "7d694fc0",
+    "pl": "Koc z wizerunkiem Nivary, Smoczycy Świata."
+  },
+  "NoSailingPoster.Description": {
+    "en": "8af98a1d",
+    "pl": "Ten znak na pewno odstraszy uprzykrzone żaglówki."
+  },
+  "OakKitchenCabinet.Description": {
+    "en": "1768dba4",
+    "pl": "Szafka z pięknego bejcowanego dębu z Regionu Północnego. Pasuje do każdej kuchni."
+  },
+  "OakKitchenIsland.Description": {
+    "en": "fcbb3336",
+    "pl": "Wyspa kuchenna z pięknego bejcowanego dębu z Regionu Północnego. Pasuje do każdej kuchni."
+  },
+  "OakKitchenSinkCounter.Description": {
+    "en": "55911984",
+    "pl": "Blat z pięknego bejcowanego dębu z Regionu Północnego. Pasuje do każdej kuchni."
+  },
+  "OakPlankFloorTile.Description": {
+    "en": "6d5e64df",
+    "pl": "Ciemne deski, które dodadzą wnętrzu dramatyzmu."
+  },
+  "OctopusPlushie.Description": {
+    "en": "0a4c3017",
+    "pl": "Osiem nóg czystego pluszowego uroku."
+  },
+  "OldScythe.Description": {
+    "en": "e8c39d23",
+    "pl": "Ostrze jest tak cienkie, że nie przetrwa już ani jednego ostrzenia. Teraz to tylko ozdoba... albo złom, zależnie od gustu."
+  },
+  "OldStrawHat.Description": {
+    "en": "5bd34988",
+    "pl": "Klasyczne nakrycie głowy rolników z każdego zakątka krainy. Upleciony z suchej słomy i gotowy, by go powiesić."
+  },
+  "OrangeBatWallLantern.Description": {
+    "en": "5b8ecad2",
+    "pl": "Śmiało, oszalej na punkcie tej świetnej lampy. To normalne."
+  },
+  "OrangesFilledWheelbarrow.Description": {
+    "en": "b863e2e2",
+    "pl": "Pomarańczowo ci? To dobrze, bo ta taczka jest pełna pomarańczy!"
+  },
+  "OrangeSliceBed.Description": {
+    "en": "6ddfb555",
+    "pl": "W pomarańczach jest witamina C, a w tym łóżku witamina S. Jak sen."
+  },
+  "OrangeSliceBookshelf.Description": {
+    "en": "965ce421",
+    "pl": "Dobrze, że ten regał nie ma kształtu banana, prawda?"
+  },
+  "OrangeSliceChair.Description": {
+    "en": "9bbf6d86",
+    "pl": "Zapomnij o kawałku nieba. To osobliwe krzesło to kawałek pomarańczy."
+  },
+  "OrangeSliceCouch.Description": {
+    "en": "0f114077",
+    "pl": "Ile pomarańczy się na niej zmieści! Zaraz, czy to były pomarańcze? Chodziło o ludzi..."
+  },
+  "OrangeSliceLamp.Description": {
+    "en": "4e520ea7",
+    "pl": "Przy każdym włączeniu i wyłączeniu tej lampy najdzie cię ochota na soczystą pomarańczę."
+  },
+  "OrangeSliceNightstand.Description": {
+    "en": "a5cb3505",
+    "pl": "Przy twoim łóżku będzie wyglądać tak pomarańczastycznie, że zapomnisz, że nie ma takiego słowa."
+  },
+  "OrangeSliceRug.Description": {
+    "en": "9b754556",
+    "pl": "Dywan tak apetyczny, że chce się go zjeść! Uwaga: nie jeść dywanu."
+  },
+  "OrangeSliceTable.Description": {
+    "en": "b80faeb4",
+    "pl": "Czy istnieje lepszy stół do jedzenia pomarańczy? Nie. Nie istnieje."
+  },
+  "OrangeSliceWardrobe.Description": {
+    "en": "d44ff186",
+    "pl": "Skoro szafy robi się z drewna, to czemu nie z pomarańczy? A nie, czekaj, jest!"
+  },
+  "OrchestralBass.Description": {
+    "en": "fa6048c3",
+    "pl": "Nawet jeśli nie masz pojęcia, jak na nim grać, ten wielki kontrabas to świetny temat do rozmowy."
+  },
+  "OrganicPainting.Description": {
+    "en": "d1920e2c",
+    "pl": "Minimalistyczny obraz jakiejś rośliny. Bardzo modny."
+  },
+  "OrnamentStreamers.Description": {
+    "en": "7586886c",
+    "pl": "Przystrój dom tymi odświętnymi zimowymi girlandami."
+  },
+  "OrnateSquareBlueRug.Description": {
+    "en": "20a6de03",
+    "pl": "Sprowadzony z dalekiej krainy i utkany przez mistrzów. Jakością nie ma sobie równych."
+  },
+  "OshoPlant.Description": {
+    "en": "3715d8ad",
+    "pl": "Szerokie liście tej rośliny świetnie chłoną światło, więc idealnie nadaje się do domu."
+  },
+  "PaddleballRug.Description": {
+    "en": "f1d552f1",
+    "pl": "Raz, dwa, trzy... Oj, ile to już było..."
+  },
+  "PaintBrushCup.Description": {
+    "en": "6bf6f392",
+    "pl": "Kubek na pędzel. Dzięki specjalnej glazurze mokra farba do niego nie przywiera."
+  },
+  "PaintersDesignEasel.Description": {
+    "en": "12b2545e",
+    "pl": "Przy tej artystycznej sztaludze obudzisz w sobie malarza."
+  },
+  "PaintersEasel.Description": {
+    "en": "f6e57815",
+    "pl": "Idealna do malowania obrazów, którymi ozdobisz dom.\n\nDrożej niż w sklepie z obrazami, ale za to jak wygodnie."
+  },
+  "PajamaSnaccoonPlush.Description": {
+    "en": "d62bd9fb",
+    "pl": "Snaccoony robią dwie rzeczy: jedzą i śpią. Ten jest już w piżamie i gotowy do drzemki!"
+  },
+  "PaperLanternStrand.Description": {
+    "en": "8f0cef87",
+    "pl": "W papierowych lampionach płoną łagodne świece. Przypominają, by pożegnać przeszłość i powitać to, co nowe."
+  },
+  "PaperScroll.Description": {
+    "en": "a6a81e30",
+    "pl": "Zapieczętowany woskiem. Co może być w środku? To tylko ozdoba, więc pewnie nic. Ale i tak wygląda super!"
+  },
+  "PartyLeftovers.Description": {
+    "en": "2af3e4c7",
+    "pl": "No dobrze, resztki po wczorajszej imprezie wciąż leżą... ale kto powiedział, że impreza się skończyła?"
+  },
+  "PatternedFloorTile.Description": {
+    "en": "35e2a1b6",
+    "pl": "Cienkie kamienne płytki starannie ułożone we wzór. Takie podłogi są bardzo popularne w Regionie Wschodnim."
+  },
+  "PawnChessPiece.Description": {
+    "en": "ec866728",
+    "pl": "Może się wydawać, że samotny pionek niewiele zdziała, ale żaden poważny szachista lekkomyślnie go nie zlekceważy."
+  },
+  "PawPrintDoormat.Description": {
+    "en": "3921e53c",
+    "pl": "Wycieraczki nie są tylko dla ludzi! Pokaż przyjaciołom na czterech łapach, że też są mile widziani."
+  },
+  "PeacefulWaterfallPainting.Description": {
+    "en": "c300ce24",
+    "pl": "Gdy patrzy się na ten spokojny obraz, prawie słychać łagodny szum wody."
+  },
+  "PeachPainting.Description": {
+    "en": "630df97e",
+    "pl": "Owoce zawsze były bardzo popularne w martwej naturze. Tu jest naprawdę brzoskwiniowo."
+  },
+  "PeacockIceSculpture.Description": {
+    "en": "fd333168",
+    "pl": "Rety, te pióra w ogonie na pewno niełatwo było wyrzeźbić!"
+  },
+  "PendantNecklace.Description": {
+    "en": "f6c5e452",
+    "pl": "Rodzinny naszyjnik z dawnych czasów. Jest zbyt kruchy, by go nosić."
+  },
+  "PenguinPlushie.Description": {
+    "en": "503f5067",
+    "pl": "Trzyma nawet małe serduszko. Jaki uroczy!"
+  },
+  "PerfumeBottle.Description": {
+    "en": "b29d080a",
+    "pl": "Szykowne perfumy z Wielkiego Miasta. Damy w całych Czterech Regionach płacą za nie grube pieniądze."
+  },
+  "PersonalMedKit.Description": {
+    "en": "a5941037",
+    "pl": "Nawet jeśli w domu nie ma lekarza, trzeba być gotowym na każdy nagły wypadek!"
+  },
+  "PetBed.Description": {
+    "en": "fd9d3b2e",
+    "pl": "Mnóstwo miejsca dla ciebie i wszystkich małych przyjaciół."
+  },
+  "PetCarrier.Description": {
+    "en": "5b42fb61",
+    "pl": "W tym luksusowym transporterze twój pupil będzie bezpieczny."
+  },
+  "PetChair.Description": {
+    "en": "452e7371",
+    "pl": "Siad, piesku."
+  },
+  "PetCouch.Description": {
+    "en": "d153b826",
+    "pl": "Odporna na zadrapania, sierść i tajemnicze żółte plamy."
+  },
+  "PetEndTable.Description": {
+    "en": "5fe8f5b3",
+    "pl": "Stolik czy buda? Oczywiście jedno i drugie!"
+  },
+  "PetTable.Description": {
+    "en": "7ca8516f",
+    "pl": "Kładzenie łap na stole jest niegrzeczne!"
+  },
+  "PetWardrobe.Description": {
+    "en": "1a4c7172",
+    "pl": "Świetna na wszystkie zapasowe obroże, miski, karmę i tak dalej..."
+  },
+  "PetWaterBowl.Description": {
+    "en": "6d45dd0c",
+    "pl": "Pupile też bywają spragnione!"
+  },
+  "Piano.Description": {
+    "en": "9e03bb29",
+    "pl": "Dobrze nastrojone pianino, które doda klasy każdemu domowi."
+  },
+  "PicnicTable.Description": {
+    "en": "2d92d2ef",
+    "pl": "Przestronny ogrodowy stół do posiłków na łonie natury."
+  },
+  "PiggyBank.Description": {
+    "en": "c26b40f8",
+    "pl": "Gliniana świnka z otworem na bilety w grzbiecie. Jaki uroczy pomysł."
+  },
+  "PigletPlushie.Description": {
+    "en": "3a5f81fe",
+    "pl": "Dobrze, pluszaczku. Dobrze."
+  },
+  "PileOfPresents.Description": {
+    "en": "ffc8be3e",
+    "pl": "Pudełka w kolorowym papierze. Ciekawe, co jest w środku!"
+  },
+  "PineDesk.Description": {
+    "en": "33314c45",
+    "pl": "Proste biurko z sosnowego drewna. Wciąż pachnie lekko dziką sosną z północy. Bardzo odświeżające, o ile lubisz wąchać biurka..."
+  },
+  "PinkElvenVase.Description": {
+    "en": "c8182fe8",
+    "pl": "Pięknie uformowany gliniany wazon, pokryty różową glazurą."
+  },
+  "PinkHairbrush.Description": {
+    "en": "b9b3cf1b",
+    "pl": "Do walki z potworem trzeba miecza, ale do walki z kiepskim dniem włosów wystarczy szczotka."
+  },
+  "PinkLotusFlower.Description": {
+    "en": "d301af39",
+    "pl": "Różowe lotosy z elfickich lasów kwitną raz na 500 lat... chyba że ktoś zaklęciem zmusi je, by zakwitły wcześniej, rzecz jasna."
+  },
+  "PinkMatDesk.Description": {
+    "en": "14f0ec83",
+    "pl": "Zwyczajne drewniane biurko, ale z miękką różową matą, dzięki której łokcie nie bolą podczas pisania."
+  },
+  "PinkPawTable.Description": {
+    "en": "e46d0b3b",
+    "pl": "Drewniany stół, po mistrzowsku wycięty w kształt wielkiej kociej łapy. Na wszelki wypadek pomalowano go na jaskrawy róż."
+  },
+  "PinkShellChair.Description": {
+    "en": "f448f762",
+    "pl": "Krzesła z muszli mogą wyglądać dziwnie, ale zaprojektowano je tak, by były wygodne. Lepszego krzesła nie znajdziesz!"
+  },
+  "PinkTableRunnerDiningTable.Description": {
+    "en": "a80ea394",
+    "pl": "Stół do jadalni z ręcznie robionym różowym bieżnikiem. Jaki uroczy!"
+  },
+  "PinkWateringCan.Description": {
+    "en": "ff0cc9a9",
+    "pl": "Urocza różowa konewka. Służy tylko do ozdoby, bo jest zbyt urocza, by jej używać."
+  },
+  "PirateAnchor.Description": {
+    "en": "7ff15f36",
+    "pl": "Kotwiczenie ma już za sobą. Teraz jest po prostu piękną ozdobą ściany."
+  },
+  "PirateBed.Description": {
+    "en": "2436e59b",
+    "pl": "Najlepsze łóżko, jakie można kupić za zakopany skarb."
+  },
+  "PirateCannon.Description": {
+    "en": "e3e99f67",
+    "pl": "Wielkie, paskudne działo... ale to tylko replika i nie da się z niej strzelać. Szkoda!"
+  },
+  "PirateChair.Description": {
+    "en": "28f774dc",
+    "pl": "Kto by pomyślał, że krzesła mogą być piratami. Arrrrr."
+  },
+  "PirateChest.Description": {
+    "en": "ec5528fa",
+    "pl": "Nie rób sobie nadziei. W środku nie ma zaginionego skarbu, to tylko urocza ozdobna skrzynia."
+  },
+  "PirateHammock.Description": {
+    "en": "91401dd0",
+    "pl": "Stary kawałek żagla, przerobiony na prymitywny piracki hamak."
+  },
+  "PirateTreasureMap.Description": {
+    "en": "e3024ad8",
+    "pl": "Postrzępiona mapa skarbów, która pokazuje miejsce legendarnego pirackiego skarbu. Szkoda, że czytanie map nigdy ci nie szło!"
+  },
+  "PirateWardrobe.Description": {
+    "en": "79279938",
+    "pl": "W tej szafie z beczki ułożysz i schowasz wszystkie zapasowe drewniane nogi."
+  },
+  "PirateWoodPost.Description": {
+    "en": "b1882f8c",
+    "pl": "Solidny drewniany słup, do którego cumuje się statek, żeby nie odpłynął z falami!"
+  },
+  "Pitchfork.Description": {
+    "en": "7bf4d479",
+    "pl": "Ogromny żelazny widelec. Lepiej używać go do siana, a nie przy stole."
+  },
+  "PizzaBox.Description": {
+    "en": "f38be4c9",
+    "pl": "Według napisu to porcja dla 4 osób. No i świetnie, zjem za cztery."
+  },
+  "PlainPumpkin.Description": {
+    "en": "632306e3",
+    "pl": "Świeża z pola i gotowa na wszelkie dyniowe wybryki."
+  },
+  "PlantRack.Description": {
+    "en": "85245400",
+    "pl": "Zaczarowane rośliny, które czerpią wilgoć z powietrza. Nigdy nie trzeba ich podlewać!"
+  },
+  "PoisonedApples.Description": {
+    "en": "54952dc2",
+    "pl": "Te trujące jabłka rosną w ciemnych lasach Withergate. Potworzyńcy wolą jednak dodać jeszcze trochę trucizny, żeby były wyjątkowo ostre."
+  },
+  "PoolTable.Description": {
+    "en": "7d9d0745",
+    "pl": "Gra wymyślona przez demony: kijami wbija się kule do dziur. Stukot zderzających się marmurowych kul jest już wręcz kultowy."
+  },
+  "PopSensationAcousticFoam.Description": {
+    "en": "cb132266",
+    "pl": "Specjalna pianka, która tłumi niechciane dźwięki, gdy nagrywasz w studiu."
+  },
+  "PopSensationBasicSpeaker.Description": {
+    "en": "e62f4c3b",
+    "pl": "Standardowy sprzęt do głośnej muzyki."
+  },
+  "PopSensationBed.Description": {
+    "en": "b7fc2cfb",
+    "pl": "Podbijanie sceny naprawdę męczy. Po występie odpocznij w tym sensacyjnym łóżku."
+  },
+  "PopSensationCastChair.Description": {
+    "en": "5c7a4cf4",
+    "pl": "Trochę mniej olśniewające i mniej wygodne krzesło dla członków ekipy."
+  },
+  "PopSensationCostumeCart.Description": {
+    "en": "d40afacc",
+    "pl": "Żołnierze mają zbrojownię, smoki mają skarbiec... A gwiazdy popu mają kostiumy."
+  },
+  "PopSensationDressingRoomTable.Description": {
+    "en": "47a3e1c1",
+    "pl": "Szuflady są zapchane brokatem i odrzuconymi tekstami piosenek."
+  },
+  "PopSensationKeyboard.Description": {
+    "en": "c3e11097",
+    "pl": "Nudne stare fortepiany są niemodne. Wybacz, Claude!"
+  },
+  "PopSensationLargeSpeaker.Description": {
+    "en": "39df3dd9",
+    "pl": "Oby ci w pierwszym rzędzie mieli zatyczki do uszu."
+  },
+  "PopSensationLCouch.Description": {
+    "en": "7c659d33",
+    "pl": "W świecie gwiazd popu taka kanapa to w zasadzie tron."
+  },
+  "PopSensationMicrophone.Description": {
+    "en": "7b8d01ad",
+    "pl": "Różdżka jest dla czarodzieja, a mikrofon dla gwiazdy popu!"
+  },
+  "PopSensationNeonLights.Description": {
+    "en": "9528f359",
+    "pl": "Niech płyną nuty."
+  },
+  "PopSensationRug.Description": {
+    "en": "c71bbbf7",
+    "pl": "Jesteś gwiazdą, prawda? To czemu twój dywan nie miałby być gwiazdą?"
+  },
+  "PopSensationSmallSpeaker.Description": {
+    "en": "d780b72c",
+    "pl": "Mały, ale potężny."
+  },
+  "PopSensationStageLight.Description": {
+    "en": "2910abde",
+    "pl": "Rzuca najbardziej popowe światło."
+  },
+  "PopSensationStarChair.Description": {
+    "en": "7f971bfa",
+    "pl": "Kto chce posadzić tu swoją pupę, ten lepiej niech będzie gwiazdą."
+  },
+  "PopSensationTable.Description": {
+    "en": "0984c3d6",
+    "pl": "Wypolerowany jak lustro i zupełnie odporny na ślady po spontanicznych tańcach na stole."
+  },
+  "PottedBushPlant.Description": {
+    "en": "03ff480f",
+    "pl": "Zwykły krzew, który rośnie w całym Regionie Zachodnim. Dobrze czuje się w doniczce."
+  },
+  "PottedDesertFern.Description": {
+    "en": "bc8a6ce1",
+    "pl": "Wytrzymała paproć z suchych pustyń na krańcach Regionu Wschodniego. Wygląda na to, że w doniczce jest sam suchy piasek."
+  },
+  "PottedFieldcress.Description": {
+    "en": "11eeeb9d",
+    "pl": "To gatunek inwazyjny, ale niektórzy lubią jej małe żółte kwiatki i trzymają ją w domu."
+  },
+  "PottedSweetGrassBush.Description": {
+    "en": "7d1eeb26",
+    "pl": "Źdźbła słodkiej trawy prosto z piaszczystych Wysp Południowych. Ziemia w doniczce też stamtąd pochodzi."
+  },
+  "PricklyDemonPlant.Description": {
+    "en": "9a59653e",
+    "pl": "To tak naprawdę kaktus, który przystosował się do życia w wiecznych ciemnościach."
+  },
+  "PrinceDariusBust.Description": {
+    "en": "cc6db5ca",
+    "pl": "Okaż wierność królewskiej rodzinie Withergate tym popiersiem księcia Dariusa. Wygląda jak żywy."
+  },
+  "PrincessVanityTable.Description": {
+    "en": "6a212546",
+    "pl": "To, że nie mieszkasz w zamku, nie znaczy, że nie możesz żyć jak księżniczka."
+  },
+  "PumpkinBed.Description": {
+    "en": "b31a069c",
+    "pl": "O tak, pod tym czymś na pewno siedzi potwór. Nie ma wątpliwości."
+  },
+  "PumpkinCarriage.Description": {
+    "en": "f98fda6d",
+    "pl": "Tak, to kareta z wielkiej wydrążonej dyni. Obcych może to dziwić, ale dla szlachty z Withergate to przejażdżka pierwszej klasy."
+  },
+  "PumpkinChair.Description": {
+    "en": "39064f23",
+    "pl": "Cudownie pomarańczowe jak prawdziwa dynia, a do siedzenia o wiele wygodniejsze."
+  },
+  "PumpkinCouch.Description": {
+    "en": "696a058e",
+    "pl": "Siadaj na dyni, ale ostrożnie... nie wciśnij jej oczu."
+  },
+  "PumpkinFilledWheelbarrow.Description": {
+    "en": "a3ec8771",
+    "pl": "Pełna plonów z dyniowego pola... Zaraz, czy jedna z nich właśnie zachichotała?"
+  },
+  "PumpkinLamp.Description": {
+    "en": "7c51d0ae",
+    "pl": "Maleńka dynia ze światełkiem w środku. Świetna na upiorny spacer o północy albo po prostu do sypialni."
+  },
+  "PumpkinNightstand.Description": {
+    "en": "dc0ad85e",
+    "pl": "O, kolejny stolik, na którym możesz trzymać cenne dynie. Co za szczęście."
+  },
+  "PumpkinPlushie.Description": {
+    "en": "fbd1ad96",
+    "pl": "Gdyby zrobiła się w nim dziura, czym ją załatać? Oczywiście ŁATĄ z dyni."
+  },
+  "PumpkinRug.Description": {
+    "en": "4156f3b1",
+    "pl": "Nie zawsze można pospacerować po dyniowym polu, ale po dyni już tak. Przynajmniej po takiej z dywanu."
+  },
+  "PumpkinTable.Description": {
+    "en": "875391af",
+    "pl": "Upiornie rzeźbiony stół, przykryty powiewnym dyniowym obrusem."
+  },
+  "PumpkinTrio.Description": {
+    "en": "e01ecf9b",
+    "pl": "Stosik małych dyń, które chętnie wpadną do ciebie z wizytą."
+  },
+  "PumpkinWardrobe.Description": {
+    "en": "504aa846",
+    "pl": "Twoje ubrania zawsze będą dyniowo świeże."
+  },
+  "PurpleBatRug.Description": {
+    "en": "3fd46c64",
+    "pl": "Najbardziej niegodziwy dywan na świecie albo zwrot biletów."
+  },
+  "PurpleBook.Description": {
+    "en": "3f9efec7",
+    "pl": "Wielka powieść fantasy, otwarta na przypadkowej stronie. Wygląda się przy niej na prawdziwego mola książkowego."
+  },
+  "PurpleBookStack.Description": {
+    "en": "fcdec48f",
+    "pl": "Stos starych książek o wędkarstwie. Nie ma w nich dla ciebie nic nowego, ale będą ciekawą ozdobą."
+  },
+  "PurpleBowDecoration.Description": {
+    "en": "5d7a49f7",
+    "pl": "W całych Czterech Regionach dzieci często wiążą włosy takimi kokardami. Ta jednak służy tylko do ozdoby."
+  },
+  "PurpleCabrioleCouch.Description": {
+    "en": "9fe5e9b0",
+    "pl": "Zagięte oparcia tej stylowej kanapy wyglądają prawie tak, jakby chciała cię porządnie, po kanapowemu przytulić."
+  },
+  "PurpleCouchSeat.Description": {
+    "en": "8ff12932",
+    "pl": "Odpocznij na tej idealnie fioletowej kanapie."
+  },
+  "PurpleElvenVase.Description": {
+    "en": "fa3f04cd",
+    "pl": "Pięknie uformowany gliniany wazon, pokryty fioletową glazurą."
+  },
+  "PurpleEyeWallLantern.Description": {
+    "en": "ed40481d",
+    "pl": "Latarenka w kształcie wielkiego fioletowego oka. Dość szalona, ale do zwykłego potwornego domu pasuje jak ulał."
+  },
+  "PurpleJar.Description": {
+    "en": "95272067",
+    "pl": "Słoik z fioletowego szkła. Światło, które przez niego przechodzi, nabiera lekko fioletowej poświaty."
+  },
+  "PurpleLoveseat.Description": {
+    "en": "ecb470dd",
+    "pl": "Ta kanapa ma dwie poduszki. Jedną dla ciebie, a drugą dla twojej miłości!"
+  },
+  "PurpleMatDesk.Description": {
+    "en": "9c483014",
+    "pl": "Zwyczajne drewniane biurko, ale z miękką fioletową matą, dzięki której łokcie nie bolą podczas pisania."
+  },
+  "PurpleNightstand.Description": {
+    "en": "8dcf3427",
+    "pl": "Ładna mała szafka nocna z szufladami pomalowanymi na fioletowo."
+  },
+  "PurpleOttoman.Description": {
+    "en": "c2dc0fed",
+    "pl": "Nie, to nie sen. Na tym meblu naprawdę POWINNO się trzymać nogi."
+  },
+  "PurpleQuill.Description": {
+    "en": "c286dc41",
+    "pl": "Pióro i kałamarz, niezbędne w gabinecie każdego pisarza."
+  },
+  "PurpleQuiltedSofa.Description": {
+    "en": "9e3bdd30",
+    "pl": "Z wełny tak puszystej, że można zapomnieć, że się na czymś siedzi."
+  },
+  "PurpleSemiRoundRug.Description": {
+    "en": "7627193f",
+    "pl": "Półokrągły dywan, który ładnie przylega do drzwi i ścian."
+  },
+  "PurpleStringLights.Description": {
+    "en": "0ae91a59",
+    "pl": "Błyszczące fioletowe światełka na jednym sznurku. Dobre dla nastroju albo po prostu dla zabawy."
+  },
+  "PurpleStump.Description": {
+    "en": "899a718a",
+    "pl": "Pniak dziwnego fioletowego drzewa. W najgorszym razie będzie z niego dobry stołek."
+  },
+  "PurpleTeapot.Description": {
+    "en": "62dbbb16",
+    "pl": "Naprawdę nie ma to jak filiżanka dobrej herbaty."
+  },
+  "PurpleWallShelf.Description": {
+    "en": "754f659b",
+    "pl": "Z drewna z nawiedzonego lasu Withergate. Nie gwarantujemy, że nie ma w niej duchów."
+  },
+  "PurpleWoodenChair.Description": {
+    "en": "23bc3434",
+    "pl": "Zwykłe, proste krzesło, zrobione z nawiedzonego fioletowego drewna."
+  },
+  "PurpleWoodenSquareDesk.Description": {
+    "en": "ee4a8337",
+    "pl": "Zrobione z drzew z lasu Withergate. Wygląda dość niesamowicie, ale jest tak samo mocne i niezawodne jak każde inne."
+  },
+  "PuzzleCube.Description": {
+    "en": "4f2ecebc",
+    "pl": "Łamigłówka z kolorowych płytek. Nad rozwiązaniem można spędzić całe godziny."
+  },
+  "PuzzlePieceRug.Description": {
+    "en": "586a914a",
+    "pl": "Idealnie pasuje do każdego pokoju."
+  },
+  "RackOfVials.Description": {
+    "en": "1b77d2e5",
+    "pl": "Poukładane fiolki to szczęśliwe fiolki."
+  },
+  "RainbowCloudWallLamp.Description": {
+    "en": "104841c5",
+    "pl": "Ta urocza tęczowa lampa doda koloru każdemu wnętrzu."
+  },
+  "RainbowJars.Description": {
+    "en": "93c18411",
+    "pl": "Zestaw słoików we wszystkich kolorach tęczy. Lubiane za tęczowe odblaski, które rzucają, gdy światło padnie pod odpowiednim kątem."
+  },
+  "RainbowPoster.Description": {
+    "en": "e57c6ed1",
+    "pl": "Twoja własna tęcza, która doda pokojowi koloru."
+  },
+  "Rake.Description": {
+    "en": "bd2602aa",
+    "pl": "Cóż to za dziwne narzędzie rolnicze? Wygląda jak jakiś dziwny grzebień na kiju... Ciekawe, do czego używali go dawni rolnicy."
+  },
+  "RecordPlayer.Description": {
+    "en": "df181b74",
+    "pl": "Odtwarza płyty z muzyką."
+  },
+  "RedAndBlueBottles.Description": {
+    "en": "e70468e4",
+    "pl": "Czemu butelki zawsze wyglądają najładniej, gdy nic w nich nie ma? Dziwne są te ozdoby."
+  },
+  "RedBarnPainting.Description": {
+    "en": "22a5275c",
+    "pl": "Śliczny obraz z wielką czerwoną stodołą. Do domu na farmie niemal idealny."
+  },
+  "RedBarStool.Description": {
+    "en": "758485d8",
+    "pl": "Nie trzeba mieszkać w karczmie, by wziąć ten wygodny stołek do domu."
+  },
+  "RedBookStack.Description": {
+    "en": "0e75f7ee",
+    "pl": "Stos starych książek o walce. Nie ma w nich dla ciebie nic nowego, ale będą ciekawą ozdobą."
+  },
+  "RedBurstCouch.Description": {
+    "en": "594554de",
+    "pl": "Ta kanapa wprost wybucha promienną czerwienią. Na gościach na pewno zrobi wrażenie."
+  },
+  "RedButterflyCouch.Description": {
+    "en": "99e12b35",
+    "pl": "Oparcie tej kanapy przypomina faliste skrzydła motyla. Celowo czy nie, i tak wygląda bardzo wytwornie."
+  },
+  "RedElvenVase.Description": {
+    "en": "5fdc21b9",
+    "pl": "Pięknie uformowany gliniany wazon, pokryty czerwoną glazurą."
+  },
+  "RedFlatheadChest.Description": {
+    "en": "e8a42583",
+    "pl": "W tej ślicznej czerwonej skrzyni stylowo schowasz swoje rzeczy."
+  },
+  "RedHandheldMirror.Description": {
+    "en": "e5534df9",
+    "pl": "Poręczne lusterko, w którym można obejrzeć się pod każdym kątem."
+  },
+  "RedHighHeels.Description": {
+    "en": "49e642f8",
+    "pl": "Wielka moda z Withergate szaleje na punkcie tych osobliwie wysokich butów, ale są o wiele za niewygodne, by choć spróbować je włożyć."
+  },
+  "RedMixingPot.Description": {
+    "en": "2a8a16a1",
+    "pl": "Szeroki garnek, idealny do mieszania wszelkich mieszanek. Brakuje tylko łyżki."
+  },
+  "RedMug.Description": {
+    "en": "d074a1b9",
+    "pl": "Ceramiczny kubek z czerwoną glazurą. Pomieści prawie każdy napój, jaki przyjdzie ci do głowy."
+  },
+  "RedNeonDoorLight.Description": {
+    "en": "02571681",
+    "pl": "Ten przyćmiony neon na drzwi stworzy idealny nastrój."
+  },
+  "RedQuiltedCouch.Description": {
+    "en": "223b0ff2",
+    "pl": "Wypikowanie całej kanapy musiało trwać bardzo długo."
+  },
+  "RedRoseBouquet.Description": {
+    "en": "a6d5ded0",
+    "pl": "Naręcze jaskrawoczerwonych róż. Może się wydawać, że ułożono je byle jak, ale tak naprawdę zrobiono to bardzo starannie."
+  },
+  "RedRoseBouquetRecipe.Description": {
+    "en": "d05cf5f4",
+    "pl": "Odblokuj wszystkim graczom możliwość robienia bukietu czerwonych róż!"
+  },
+  "RedRoseVase.Description": {
+    "en": "5aa5e3df",
+    "pl": "Pojedyncza czerwona róża. Jakie to dramatyczne, jakie romantyczne."
+  },
+  "RedRug.Description": {
+    "en": "ed4e5243",
+    "pl": "Po prostu zwykły, puszysty czerwony dywan."
+  },
+  "RedTissueBox.Description": {
+    "en": "9dd3992f",
+    "pl": "Pudełko miękkich chusteczek. Otrzyj łzy albo wygodnie wydmuchaj nos."
+  },
+  "RegalBedCanopy.Description": {
+    "en": "3d226cc6",
+    "pl": "Łóżko godne króla... albo rolnika."
+  },
+  "ReindeerDecoration.Description": {
+    "en": "33174ae8",
+    "pl": "Bardziej świątecznego jelenia nie ma na całym świecie."
+  },
+  "ReindeerIceSculpture.Description": {
+    "en": "6a771f5e",
+    "pl": "Pełne gracji ruchy renifera, idealnie uchwycone w ogromnej, wymyślnej kostce lodu."
+  },
+  "RetroCarnivalTV.Description": {
+    "en": "20f184db",
+    "pl": "Ale zwariowany telewizor!"
+  },
+  "RetroPenguinRecordCover.Description": {
+    "en": "2513510c",
+    "pl": "Okładka do powieszenia: album \"Chłodne rytmy z Pingusiem i Kaczym Chodem\"."
+  },
+  "RetroTV.Description": {
+    "en": "09210036",
+    "pl": "Pokazuje wszystko w czerni i bieli. Bardzo retro."
+  },
+  "RockingChair.Description": {
+    "en": "9b5690d2",
+    "pl": "Wybujaj z siebie wszystkie troski i stresy dnia w tym wygodnym fotelu."
+  },
+  "RockinPoster.Description": {
+    "en": "e8db8d82",
+    "pl": "Scena muzyczna Wielkiego Miasta przekracza granice i robi zamieszanie w całych Czterech Regionach."
+  },
+  "RockNRollAmp.Description": {
+    "en": "acfb0d5e",
+    "pl": "Ktoś przerobił to cacko tak, że skala sięga aż do 12."
+  },
+  "RockNRollBed.Description": {
+    "en": "16c3f211",
+    "pl": "Rock, sen i od nowa."
+  },
+  "RockNRollCouch.Description": {
+    "en": "2df24f26",
+    "pl": "Drogie poduszki z czerwonego aksamitu. Po szalonych rockowych imprezach wiele razy pękały i wiele razy je zszywano."
+  },
+  "RockNRollEndTable.Description": {
+    "en": "c086ea0b",
+    "pl": "Można prosić o werble?"
+  },
+  "RockNRollGoldRecordAward.Description": {
+    "en": "34564582",
+    "pl": "Płyta pokryta czystym złotem! Już nie gra, ale na pewno wygląda super."
+  },
+  "RockNRollLamp.Description": {
+    "en": "ff02b064",
+    "pl": "Lampa równie metalowa jak twój gust muzyczny."
+  },
+  "RockNRollTable.Description": {
+    "en": "d3fdcd1c",
+    "pl": "Przysuń krzesło do stołu... ROCKA."
+  },
+  "RockNRollWardrobe.Description": {
+    "en": "00a456d3",
+    "pl": "Idealne miejsce na stare stroje z koncertów, puste okładki płyt i brudne buty."
+  },
+  "RoosterLantern.Description": {
+    "en": "7e289bb1",
+    "pl": "Arkusze papieru elegancko ułożone w kolorowego koguta, na pamiątkę udanego Święta Latarni."
+  },
+  "RoundBlueWoodenCoffeeTable.Description": {
+    "en": "8d83009f",
+    "pl": "Żaden salon nie jest kompletny bez dużego stolika kawowego, przy którym można się czegoś napić."
+  },
+  "RoundStringLights.Description": {
+    "en": "dd20a58b",
+    "pl": "Błyszczące światełka na jednym sznurku. Dobre dla nastroju albo po prostu dla zabawy."
+  },
+  "RoundWallClock.Description": {
+    "en": "10addaf2",
+    "pl": "Porządny zegar od mistrzów zegarmistrzostwa z Regionu Wschodniego. Jego tykanie dziwnie uspokaja."
+  },
+  "RoyalBlackColumn.Description": {
+    "en": "54ae8896",
+    "pl": "Wyrzeźbiona dokładnie tak jak kolumny w zamku Withergate. Jakie to potwornie królewskie!"
+  },
+  "RoyalDesk.Description": {
+    "en": "e32645e7",
+    "pl": "Biurko w stylu, który od dawna uwielbiają demoniczni władcy. Coraz częściej trafia do domów zamożnych mieszczan."
+  },
+  "RoyalTable.Description": {
+    "en": "b64afff5",
+    "pl": "Stół w stylu, który od dawna uwielbiają demoniczni władcy. Coraz częściej trafia do domów zamożnych mieszczan."
+  },
+  "RoyalWithergateFireplace.Description": {
+    "en": "6dc9908c",
+    "pl": "Ogrzej swoją demoniczną komnatę tą wystawną kopią kominków z zamku Withergate."
+  },
+  "RoyalWithergateRug.Description": {
+    "en": "8c200572",
+    "pl": "Kopia dywanów z zamku Withergate. Niech twoja podłoga poczuje smak królewskiego życia."
+  },
+  "RusticBrickFireplace.Description": {
+    "en": "ba8b20c7",
+    "pl": "Ręcznie robione cegły ułożone tak jak w dawnych kominkach. W domu będzie ciepło, przytulnie i staroświecko."
+  },
+  "RusticElegantWindow.Description": {
+    "en": "9f836305",
+    "pl": "Okno na świat (z twojej obory)."
+  },
+  "RusticKitchenCounter.Description": {
+    "en": "c254638f",
+    "pl": "Blat w stylu starych wiejskich domów z Regionu Wschodniego."
+  },
+  "SackOfBeans.Description": {
+    "en": "60aa3272",
+    "pl": "Pękaty worek suszonej fasoli, zawiązany i gotowy do spiżarni."
+  },
+  "SackOfCoffeeBeans.Description": {
+    "en": "52bd45e1",
+    "pl": "Może nie wyrośnie z nich łodyga do nieba, ale na swój sposób na pewno są magiczne."
+  },
+  "SackOfFlour.Description": {
+    "en": "434ce264",
+    "pl": "Czy jest kuchnia bez wielkiego jutowego worka drobno zmielonej mąki?"
+  },
+  "SackOfGrains.Description": {
+    "en": "305407b7",
+    "pl": "Pękaty worek różnych ziaren, zawiązany i gotowy do spiżarni."
+  },
+  "SackOfOats.Description": {
+    "en": "4c9ee595",
+    "pl": "Pękaty worek płatków owsianych, zawiązany i gotowy do spiżarni."
+  },
+  "SackOfSugar.Description": {
+    "en": "9ab58794",
+    "pl": "Ciężki worek iskrzących kryształków cukru, jednej z najważniejszych grup żywności."
+  },
+  "SagemaryPlant.Description": {
+    "en": "88b99054",
+    "pl": "Szałwiomaryn w doniczce. Przyjemnie pachnie, zwłaszcza w łagodnym porannym świetle."
+  },
+  "SandCastle.Description": {
+    "en": "d7275987",
+    "pl": "Stać, kto zbliża się do mojego zamku z piasku?"
+  },
+  "SandDollarRug.Description": {
+    "en": "114cc18f",
+    "pl": "Chodzi się po nim o wiele milej niż po prawdziwym piaskowym dolarze."
+  },
+  "SandwichSign.Description": {
+    "en": "da4f99ef",
+    "pl": "Tablica z łupku, na której kredą można wypisać reklamę towarów albo coś na poprawę nastroju."
+  },
+  "SassyPlant.Description": {
+    "en": "6e2a1f2d",
+    "pl": "Kłapie na wszystko, co się do niej zbliży. Jaka zadziorna!"
+  },
+  "Scarecrow.Description": {
+    "en": "7a31efca",
+    "pl": "Żadne pole nie jest kompletne bez stracha na wróble, a najlepiej dwóch."
+  },
+  "ScarfSnaccoonPlush.Description": {
+    "en": "ae44804f",
+    "pl": "Mały pluszowy snaccoon, opatulony i gotowy na zimę!"
+  },
+  "ScuzzyPlushie.Description": {
+    "en": "1539ccce",
+    "pl": "Scuzzy w wersji pluszowego misia! Taki, można powiedzieć, puszysty Scuzzy."
+  },
+  "SeaBunnyPlushie.Description": {
+    "en": "025c3b2f",
+    "pl": "Morski króliczek? Raczej morski słodziaczek!"
+  },
+  "SeasideBed.Description": {
+    "en": "311c4092",
+    "pl": "Muszla szumi, morze szumi, a ty śpisz."
+  },
+  "SeasideChair.Description": {
+    "en": "bebc8d52",
+    "pl": "Siedzenie jest super, ale nie zapominaj czasem wstać i rozprostować płetwy."
+  },
+  "SeasideChest.Description": {
+    "en": "2759b51c",
+    "pl": "Morski lud świetnie odnawia obskurne pirackie skrzynie i robi z nich takie urocze cacka."
+  },
+  "SeasideEndTable.Description": {
+    "en": "6dccd3e8",
+    "pl": "Jedyny stolik, jakiego potrzebujesz podczas odpoczynku na tropikalnym brzegu."
+  },
+  "SeasideLamp.Description": {
+    "en": "e7506de6",
+    "pl": "Pod wodą trudno zapalić latarnię (no, w zasadzie jest to niemożliwe). Dlatego morski lud oświetla sobie życie pod falami zaklętymi perłami, które same świecą."
+  },
+  "SeasideTable.Description": {
+    "en": "60f84596",
+    "pl": "Przy takich stołach odbyła się niejedna dyplomatyczna debata (i niejeden podwieczorek) morskiego ludu."
+  },
+  "SeasideWardrobe.Description": {
+    "en": "1f7179fe",
+    "pl": "Ta wytworna szafa jest wodoszczelna do 4000 metrów!"
+  },
+  "Shelf.Description": {
+    "en": "90888368",
+    "pl": "Zwykła drewniana półka. W sam raz, by wystawić na ścianie swoje drobiazgi."
+  },
+  "ShimmerLeafPlant.Description": {
+    "en": "6b9b5a2c",
+    "pl": "Nazwę zawdzięcza temu, że w świetle wczesnego poranka zdaje się migotać."
+  },
+  "ShinyLeatherSageStool.Description": {
+    "en": "98702613",
+    "pl": "Stołek obity mocno wypolerowaną skórą. Uważaj, żeby się z niego nie ześliznąć!"
+  },
+  "ShinyYellowMug.Description": {
+    "en": "4b35811b",
+    "pl": "Przed wypaleniem pokryto go wyjątkowo lśniącą glazurą, więc pięknie się błyszczy."
+  },
+  "ShippingBox.Description": {
+    "en": "7bf2470a",
+    "pl": "Pudło, zapakowane i gotowe ruszyć w drogę do celu."
+  },
+  "ShootingStarPlushie.Description": {
+    "en": "6646756a",
+    "pl": "Rzuć tego pluszaka nad głową i pomyśl życzenie. Pewnie się nie spełni, ale będzie uroczo."
+  },
+  "ShySnakePlant.Description": {
+    "en": "98e6e379",
+    "pl": "To tropikalne pnącze nazywa się \"nieśmiałe\", bo lubi się ciasno zwijać. Trzeba mnóstwa czułości i troski, by się rozwinęło."
+  },
+  "SideDeskTable.Description": {
+    "en": "a4548a1a",
+    "pl": "Zwykły drewniany stół, który ładnie przylega do ściany."
+  },
+  "SillyChickenLantern.Description": {
+    "en": "0c1d5b61",
+    "pl": "Arkusze papieru elegancko ułożone w kolorowego głupiutkiego kurczaka, na pamiątkę udanego Święta Latarni."
+  },
+  "Silo.Description": {
+    "en": "4d6f30f7",
+    "pl": "Silosy karmią wszystkie zwierzęta na tej samej mapie i mieszczą MNÓSTWO paszy... więc możesz mieć MNÓSTWO zwierząt! Pamiętaj: aby przenieść postawiony silos, użyj kilofa!"
+  },
+  "SliceOfCherryPie.Description": {
+    "en": "b5b503ca",
+    "pl": "Zaraz, a gdzie reszta placka?!"
+  },
+  "SlimeBed.Description": {
+    "en": "0238933a",
+    "pl": "Miłe, wygodne łóżko... pokryte jakimiś ośmioma centymetrami szlamu."
+  },
+  "SlobertPlushie.Description": {
+    "en": "3cb28529",
+    "pl": "O, pluszak Sloberta. I patrzcie, zrobiony ze szlamu. Jak cudownie."
+  },
+  "SlotMachine.Description": {
+    "en": "ff392ef7",
+    "pl": "Wygląda krzykliwie i kusząco, ale jaka jest szansa, że naprawdę coś wygrasz?"
+  },
+  "SmallAquarium.Description": {
+    "en": "46bd1873",
+    "pl": "Zabawny mały domek dla wszystkich ryb z twojej kolekcji."
+  },
+  "SmallBlueCooler.Description": {
+    "en": "1bc12ec3",
+    "pl": "Inaczej \"przenośna lodówka\". Ta wyjątkowa skrzynka trzyma wszystko w chłodzie."
+  },
+  "SmallFishingNet.Description": {
+    "en": "1d28b15d",
+    "pl": "Sama łowi ryby w rzece, w stawach i na plaży twojej farmy. Nie jest największa, ale i tak złowi sporo ryb."
+  },
+  "SmallGroundHay.Description": {
+    "en": "1f67e8d0",
+    "pl": "Mała sterta rozrzuconego siana. Idealna ozdoba podłogi na każdej farmie."
+  },
+  "SmallHayPile.Description": {
+    "en": "0139fb70",
+    "pl": "Mały stos siana. Idealna ozdoba każdej farmy."
+  },
+  "SmallMysticsBookshelf.Description": {
+    "en": "c461d50d",
+    "pl": "Małe półki z samymi niezbędnymi magicznymi pozycjami dla każdego mistyka."
+  },
+  "SmallPonyPainting.Description": {
+    "en": "e6d8a407",
+    "pl": "Namalowanie tak szczegółowego kucyka na tak małym płótnie wymagało nie lada talentu."
+  },
+  "SmallPotionPoster.Description": {
+    "en": "0e9ef710",
+    "pl": "Plakat reklamujący \"Emporium przecenionych mikstur Szalonego Eddy'ego\"."
+  },
+  "SmallPottedBush.Description": {
+    "en": "b9125a90",
+    "pl": "Zwykły krzew w glinianym wazonie."
+  },
+  "SmallRedVanityMirror.Description": {
+    "en": "a01b8b47",
+    "pl": "Próżność to niska cena za urodę."
+  },
+  "SmallSack.Description": {
+    "en": "8235ca83",
+    "pl": "Mały worek z juty. Świetny do trzymania wszelkich drobiazgów na farmie."
+  },
+  "SmallSeaweed.Description": {
+    "en": "ec678e16",
+    "pl": "Wodorosty łatwo hodować w domu. Rosną jak chwasty!"
+  },
+  "SmallStoneFireplace.Description": {
+    "en": "a8dbc9fb",
+    "pl": "Miniaturowy kominek. Może jest mały i uroczy, ale daje dość ciepła na najchłodniejsze noce."
+  },
+  "SmallSunflower.Description": {
+    "en": "f6370902",
+    "pl": "Teraz jest mały, ale te kwiaty potrafią być naprawdę ogromne!"
+  },
+  "SmallVial.Description": {
+    "en": "f22db696",
+    "pl": "Nieważna wielkość fiolki, ważne, co w niej bulgocze."
+  },
+  "SmallWithergateLamp.Description": {
+    "en": "69c30a0a",
+    "pl": "Demony z Withergate do perfekcji opanowały dmuchanie szkła, więc masowo wyrabiają takie odjazdowe lampy."
+  },
+  "SmallWoodenBookshelf.Description": {
+    "en": "2820be2e",
+    "pl": "Coś małego na skromną kolekcję ulubionych książek."
+  },
+  "SnaccoonBed.Description": {
+    "en": "b46e8b31",
+    "pl": "Myślisz, że gdy się w nim położysz, ktoś przyniesie ci górę jedzenia?"
+  },
+  "SnaccoonChair.Description": {
+    "en": "06b41d0d",
+    "pl": "Bardzo miękkie krzesło. Jakby siedzieć na prawdziwym snaccoonie."
+  },
+  "SnaccoonCouch.Description": {
+    "en": "9004af4b",
+    "pl": "Idealne miejsce na drzemkę po tym, jak napchasz się jedzeniem."
+  },
+  "SnaccoonNightstand.Description": {
+    "en": "468251ca",
+    "pl": "Urocza szafka nocna ze snaccoonem. Pytanie nie brzmi, czy jej potrzebujesz, tylko ile sztuk weźmiesz?"
+  },
+  "SnaccoonPlushie.Description": {
+    "en": "09edba3f",
+    "pl": "Dobrze nakarmiony wełną pulchny pluszak, gotowy na długą drzemkę w twoim domu."
+  },
+  "SnaccoonPoster.Description": {
+    "en": "20f4f2b8",
+    "pl": "Plakat ze snaccoonem. Żaden prawdziwy miłośnik snaccoonów nie może się bez niego obejść."
+  },
+  "SnaccoonTable.Description": {
+    "en": "0f70a4c1",
+    "pl": "Na szczęście ten stół ma o wiele mniej futra niż oryginał."
+  },
+  "SnaccoonWardrobe.Description": {
+    "en": "1314c835",
+    "pl": "Wielki pluszowy snaccoon stoi na straży wszystkich twoich ubrań (jeśli nie przeszkadza ci, że śpi w pracy)."
+  },
+  "SnailPlushie.Description": {
+    "en": "05fe6387",
+    "pl": "W całym Withergate małe potwory co noc tulą się w łóżku do swoich pluszowych ślimaków."
+  },
+  "SnakeStatue.Description": {
+    "en": "cab18ba1",
+    "pl": "Dziwny, obmyty przez fale posąg wężowego stworzenia. Chyba znaleziono go głęboko pod wodą."
+  },
+  "SnowBuddy.Description": {
+    "en": "3e385065",
+    "pl": "Wesoły bałwan, z którym miło spędzić święta."
+  },
+  "SnowDayBed.Description": {
+    "en": "176fc7cb",
+    "pl": "Co to ma być? Łóżko dla bałwanów?"
+  },
+  "SnowDayBookshelf.Description": {
+    "en": "51c53b2b",
+    "pl": "Wszystkie książki są albo o śniegu, albo ze śniegu."
+  },
+  "SnowDayChair.Description": {
+    "en": "b19dc3ee",
+    "pl": "Krzesło w całości z lodu i śniegu! Tak, jest bardzo zimne."
+  },
+  "SnowDayCouch.Description": {
+    "en": "85093cf3",
+    "pl": "Poduszki są wypchane, a jakże, śniegiem."
+  },
+  "SnowDayEndTable.Description": {
+    "en": "efb409b8",
+    "pl": "Ktoś zostawił ten stolik na dworze na całą zeszłą zimę. Teraz to stolik ze śniegu. No tak."
+  },
+  "SnowDayLamp.Description": {
+    "en": "5a4becf8",
+    "pl": "Rozjaśni nawet najbardziej śnieżny dzień."
+  },
+  "SnowDayRug.Description": {
+    "en": "4e36db73",
+    "pl": "Jakby chodzić po świeżo spadłym śniegu."
+  },
+  "SnowDayTable.Description": {
+    "en": "faeb9c75",
+    "pl": "Ktoś pomysłowo wyrzeźbił z ogromnej bryły lodu gustowny stół."
+  },
+  "SnowflakeRug.Description": {
+    "en": "86a36e02",
+    "pl": "Wiesz, mówią, że nie ma dwóch takich samych dywanów ze śnieżynką..."
+  },
+  "SnowGlobeIceSculpture.Description": {
+    "en": "2bb0ce64",
+    "pl": "To raczej lodowa kula."
+  },
+  "SoapBottle.Description": {
+    "en": "920e99ff",
+    "pl": "Producenci mydła są już tak dobrzy, że zaczęli lać je do butelek. Co za nowość!"
+  },
+  "SoccerBall.Description": {
+    "en": "3b306426",
+    "pl": "Dla jednych futbol, dla innych kopana."
+  },
+  "SoggySandcastle.Description": {
+    "en": "854669b5",
+    "pl": "Kai chciał zrobić ci idealny prezent urodzinowy. Cóż, liczą się chęci, prawda?"
+  },
+  "Soundotronic800.Description": {
+    "en": "cc683299",
+    "pl": "Nowomodny odtwarzacz muzyki. Podobno robią go inżynierowie z Wielkiego Miasta. Podobno projekt był też ściśle tajny i żaden egzemplarz nie miał trafić do sprzedaży..."
+  },
+  "SpareWoodenWheel.Description": {
+    "en": "c7b8e878",
+    "pl": "Zapasowe drewniane koło do wozu, tak na wypadek, gdyby ktoś złapał gumę."
+  },
+  "SpiderPlushie.Description": {
+    "en": "218fb091",
+    "pl": "Osiem nóg czystego pluszowego uroku. Jak nawet najzagorzalszy wróg pająków mógłby odmówić temu słodkiemu maluchowi?"
+  },
+  "SpiderwebPainting.Description": {
+    "en": "faf9e2b9",
+    "pl": "Sieć pająka jako obraz. Bardzo gotycka, bardzo pajęcza."
+  },
+  "SpireaFlowerBasket.Description": {
+    "en": "26a7b278",
+    "pl": "Tawuła to krzew o pięknych kwiatach. W Regionie Północnym wierzą, że wszędzie, gdzie rośnie, zwiastuje szczęście i dostatek."
+  },
+  "SpiritOrb.Description": {
+    "en": "9f6f864f",
+    "pl": "W krainie duchów, gdzie rosną te płatki, po zerwaniu płoną jak upiorne ogniki. Na tym świecie po prostu unoszą się w powietrzu."
+  },
+  "SpiritPetalBed.Description": {
+    "en": "55951711",
+    "pl": "Rozmowa z duchami fae pewnie porządnie cię zmęczy. Zdrzemnij się w tym łóżku i naładuj duchowe baterie."
+  },
+  "SpiritPetalChair.Description": {
+    "en": "695ba27c",
+    "pl": "Na tym zaklętym krześle prawie słychać cichutkie dzwoneczki duchów fae."
+  },
+  "SpiritPetalCouch.Description": {
+    "en": "bb150c92",
+    "pl": "Liście lilii i płatki lotosu, zaklęte energią duchów fae tak, jak nie umiałby żaden śmiertelny zaklinacz."
+  },
+  "SpiritPetalEndTable.Description": {
+    "en": "209fd682",
+    "pl": "Stolik na wszystkie twoje rzeczy związane z duchami fae."
+  },
+  "SpiritPetalLamp.Description": {
+    "en": "dcb3ba8c",
+    "pl": "Lampa w kształcie lilii. Jej łagodny blask przyciąga pobliskie duchy fae."
+  },
+  "SpiritPetalRug.Description": {
+    "en": "3efbe80d",
+    "pl": "Misternie utkany w hołdzie duchom fae."
+  },
+  "SpiritPetalTable.Description": {
+    "en": "59910229",
+    "pl": "Jedzenie na wielkim liściu lilii nie jest najłatwiejsze, ale kwiat przynajmniej ładnie pachnie."
+  },
+  "SpiritPetalWardrobe.Description": {
+    "en": "1d81e8e9",
+    "pl": "Mistyczna szafa, która w magiczny sposób łączy świat materialny z... wnętrzem szafy."
+  },
+  "SpookyBed.Description": {
+    "en": "b62cfc71",
+    "pl": "Odeśpij wszystkie cukierki w tym upiornym łóżku."
+  },
+  "SpookyChair.Description": {
+    "en": "0bc3fa87",
+    "pl": "Siedź w pokoju."
+  },
+  "SpookyCouch.Description": {
+    "en": "c7b53e6c",
+    "pl": "Kanapa jak najbardziej może być upiorna. Wystarczy przyczepić do niej dość dyń."
+  },
+  "SpookyEndTable.Description": {
+    "en": "77612708",
+    "pl": "Nawiedza go żałobny duch obłąkanej lampy stołowej."
+  },
+  "SpookyLampPost.Description": {
+    "en": "c5b62783",
+    "pl": "Masz ochotę na nawiedzony spacer o północy?"
+  },
+  "SpookyPainting.Description": {
+    "en": "e0d42c9c",
+    "pl": "Niesamowity krajobraz o zachodzie słońca."
+  },
+  "SpookyPumpkinCauldron.Description": {
+    "en": "6b1111fc",
+    "pl": "Wredna dynia, po brzegi pełna bulgoczącego dyniowego wywaru."
+  },
+  "SpookyRug.Description": {
+    "en": "952a98bb",
+    "pl": "Ten dywan jest dyniowo puszysty! To znaczy, że jest z dyni."
+  },
+  "SpookyStackOfPumpkins.Description": {
+    "en": "0e8f597f",
+    "pl": "Stos małych dyniowych latarni, których buzie wołają... o cukierki!"
+  },
+  "SpookyTable.Description": {
+    "en": "430f78c6",
+    "pl": "Mnóstwo miejsca na wszystkie twoje upiorne smakołyki."
+  },
+  "SpookyWardrobe.Description": {
+    "en": "428633c5",
+    "pl": "Może powinna nazywać się SZATAniera, co? ...Dobra, już wychodzę."
+  },
+  "SpringAquarium.Description": {
+    "en": "2ada4f0c",
+    "pl": "Zabawny wiosenny domek dla wszystkich ryb z twojej kolekcji."
+  },
+  "SpringScarecrow.Description": {
+    "en": "10651b3a",
+    "pl": "Strach na wróble, który odstrasza wiosenne szkodniki, czyhające na twoje plony."
+  },
+  "SpringSellingPortal.Description": {
+    "en": "bcdf1453",
+    "pl": "Dzięki temu portalowi na twojej farmie przez cały rok będzie duch wiosny!"
+  },
+  "SprinklesPlushie.Description": {
+    "en": "bab96a1f",
+    "pl": "Pluszak na wzór słynnego pupila. Teraz masz DWA RAZY więcej Sprinkles!"
+  },
+  "SproutingPlant.Description": {
+    "en": "441e9f65",
+    "pl": "Roślina, która dopiero zaczęła kiełkować. Podobno ten gatunek zakwita dopiero po setkach lat."
+  },
+  "SquareCoffeeTable.Description": {
+    "en": "2e4352b9",
+    "pl": "Prostszego stolika kawowego chyba już nie ma, ale i tak ładnie wygląda."
+  },
+  "SquidMonsterStatue.Description": {
+    "en": "51f591c9",
+    "pl": "Starożytny posąg wydobyty z bagien Withergate. Przedstawia istotę z pierwotnej rasy, która żyła tu na długo przed przybyciem potworów."
+  },
+  "SquidPlushie.Description": {
+    "en": "9aa610bf",
+    "pl": "Kałamarnice najlepiej czują się w ciemnych głębinach oceanu. Ta mała pluszowa kałamarnica najlepiej poczuje się na twojej kanapie."
+  },
+  "StackOfLetters.Description": {
+    "en": "301d6d10",
+    "pl": "Stos zapieczętowanych listów. Tylko do wysłania czy do odebrania?"
+  },
+  "StackOfPresents.Description": {
+    "en": "7e9b0231",
+    "pl": "Prezentów NIGDY za wiele. Nigdy."
+  },
+  "StandeeFilledHay.Description": {
+    "en": "7191009c",
+    "pl": "Ożyw nudne stare stogi siana uroczymi drewnianymi figurkami."
+  },
+  "StandingCoffin.Description": {
+    "en": "0afa0a6b",
+    "pl": "Tobie może wydawać się upiorna, ale dla wampira to po prostu łóżko."
+  },
+  "StandingLeafDecor.Description": {
+    "en": "a754c052",
+    "pl": "Prawdziwe liście ułożone w ładną, naturalną ozdobę domu."
+  },
+  "StarChair.Description": {
+    "en": "20462504",
+    "pl": "Komu potrzebne krzesła z czegoś tak nudnego jak drewno, skoro można mieć krzesło z gwiazdy? No właśnie."
+  },
+  "StarfishRug.Description": {
+    "en": "29027917",
+    "pl": "Na tak miękkim, kudłatym dywanie aż chce się położyć, wyłączyć mózg i obudzić w sobie rozgwiazdę."
+  },
+  "StarlightBed.Description": {
+    "en": "6057ef70",
+    "pl": "Gwiezdni Krzyżowcy też muszą gdzieś się zdrzemnąć."
+  },
+  "StarlightChair.Description": {
+    "en": "03ff9979",
+    "pl": "Gdy Gwiezdni Krzyżowcy nie odkrywają skarbów bezkresnej Wieczności, chętnie odpoczywają w takich złoconych fotelach."
+  },
+  "StarlightCouch.Description": {
+    "en": "eec5a41c",
+    "pl": "Kto by pomyślał, że Wieczność jest tak pełna uroczych, puszystych poduszek?"
+  },
+  "StarlightEndTable.Description": {
+    "en": "8d0bc80d",
+    "pl": "Gwiezdni Krzyżowcy cenią dobry budzik, który wyrwie ich ze snu i wezwie do wiecznej służby."
+  },
+  "StarlightLamp.Description": {
+    "en": "39622a20",
+    "pl": "Ojej, w tej lampie wszystko jest gwiazdą! Klosz ma gwiazdki, sznurek ma gwiazdkę, a światło daje dosłownie miniaturowa gwiazda, schwytana i zamieniona w ognisko świetlnej energii... Jakie to urocze!"
+  },
+  "StarlightNightLight.Description": {
+    "en": "93c321cc",
+    "pl": "Maleńka kropla schwytanego gwiezdnego światła w skromnej lampce nocnej."
+  },
+  "StarlightRug.Description": {
+    "en": "936ff29d",
+    "pl": "Dywan z eterycznych nici z mapą zaledwie jednej z niezliczonych gromad gwiazd Wieczności."
+  },
+  "StarlightStorageChest.Description": {
+    "en": "7f99aec4",
+    "pl": "Każdy Gwiezdny Krzyżowiec potrzebuje solidnej skrzyni na swoje niebiańskie skarby. Tak naprawdę większość potrzebuje dwóch albo trzech. Albo ośmiu. Albo dwudziestu..."
+  },
+  "StarlightTable.Description": {
+    "en": "b429d73f",
+    "pl": "Czy oni NAPRAWDĘ zaklęli szklany stół tak, by wirował na nim obraz galaktyki? Tak. Owszem."
+  },
+  "StarlightWardrobe.Description": {
+    "en": "42dee0fd",
+    "pl": "Mistyczna szafa z dalekiego, zapomnianego miejsca, do którego nie sięgają nawet gwiazdy. Ma mnóstwo miejsca na koszulki i tym podobne."
+  },
+  "StaticTV.Description": {
+    "en": "04731470",
+    "pl": "Głupi telewizor znowu szwankuje!"
+  },
+  "SteppingStones.Description": {
+    "en": "0a9ecec8",
+    "pl": "Świetnie się po niej stąpa, tylko pilnuj równowagi!"
+  },
+  "StoneFloorTile.Description": {
+    "en": "d4eb9fe6",
+    "pl": "Kamień pocięty na równe płytki. Wyjdzie z nich znakomita ścieżka albo podłoga."
+  },
+  "StoneLantern.Description": {
+    "en": "c3f562a1",
+    "pl": "Latarenka wyciosana z kamienia. Na krańcach Regionu Północnego takimi często oznacza się drogi."
+  },
+  "StoneMortarAndPestle.Description": {
+    "en": "bebc1f4e",
+    "pl": "Świetny do ucierania składników na lecznicze napoje... albo od czasu do czasu na złowrogą miksturę..."
+  },
+  "StoneOven.Description": {
+    "en": "ef00c180",
+    "pl": "Stary kamienny piec, jakiego mogła używać twoja babcia. Opala się go drewnem, ale wciąż świetnie piecze wszystko."
+  },
+  "StrawberryAndCreamCake.Description": {
+    "en": "4cd1a316",
+    "pl": "Lekkie, puszyste i o smaku truskawek. Bardziej orzeźwiającego ciasta już nie ma."
+  },
+  "StreetSignCollage.Description": {
+    "en": "e82b096c",
+    "pl": "Kilka dziwnych znaków drogowych. Ciekawe, co one oznaczają?"
+  },
+  "StumpStool.Description": {
+    "en": "fc77a93f",
+    "pl": "Modny i nowatorski stołek czy stary pniak? Piękno naprawdę jest w oku właściciela pniaka."
+  },
+  "SummerAquarium.Description": {
+    "en": "b92a9537",
+    "pl": "Zabawny letni domek dla wszystkich ryb z twojej kolekcji."
+  },
+  "SummerScarecrow.Description": {
+    "en": "f33649ee",
+    "pl": "Strach na wróble, który odstrasza letnie szkodniki, czyhające na twoje plony."
+  },
+  "SummerSellingPortal.Description": {
+    "en": "641762a3",
+    "pl": "Dzięki temu portalowi na twojej farmie przez cały rok będzie duch lata!"
+  },
+  "SunflowerRug.Description": {
+    "en": "09d2935d",
+    "pl": "Ten przezabawny dywan wygląda jak wielki słonecznik i rozjaśni każdy pokój."
+  },
+  "SunHavenFireplace.Description": {
+    "en": "1a08c8ae",
+    "pl": "Śliczny kominek, dzieło murarzy z samego Sun Haven."
+  },
+  "SunHavenRug.Description": {
+    "en": "340785d1",
+    "pl": "Wytarty stary dywan z herbem Sun Haven."
+  },
+  "SunHavenSellingPortal.Description": {
+    "en": "2583272c",
+    "pl": "Mistyczny portal prosto do Wielkiego Miasta i wszystkich chętnych kupców, którzy czekają na to, co masz na sprzedaż."
+  },
+  "SunnyDaySmallPainting.Description": {
+    "en": "5ce274e3",
+    "pl": "Malowniczy widok cudownie słonecznego dnia."
+  },
+  "SunsetSmallPainting.Description": {
+    "en": "c55abbdb",
+    "pl": "Artysta idealnie uchwycił głębokie barwy zachodu słońca."
+  },
+  "SurfboardDisplay.Description": {
+    "en": "63a483c2",
+    "pl": "Świeżo nawoskowana i gotowa ujarzmić dziką falę. Albo po prostu uroczo wyglądać w twoim domu."
+  },
+  "SwanIceSculpture.Description": {
+    "en": "141c01a4",
+    "pl": "Tak realistyczna, że wygląda, jakby miała odlecieć."
+  },
+  "SweepingBroom.Description": {
+    "en": "6a795bc5",
+    "pl": "Pogromczyni kłębków kurzu."
+  },
+  "SweetheartPlant.Description": {
+    "en": "71437d2d",
+    "pl": "W Regionie Północnym młodzi zakochani dają sobie tę roślinę na znak oddania. Stąd jej nazwa."
+  },
+  "SwirlyNightPainting.Description": {
+    "en": "d022db7a",
+    "pl": "Barwny, wirujący, surrealistyczny krajobraz."
+  },
+  "TailorStoreModel.Description": {
+    "en": "ed058fd7",
+    "pl": "Model sklepu krawieckiego z Withergate, który zrobiła Xyla. Czy w środku jest też mała Arianella?"
+  },
+  "TallCandelabra.Description": {
+    "en": "7755fa50",
+    "pl": "Wysoki kandelabr. Daje mnóstwo światła, a przy tym robi wrażenie."
+  },
+  "TallPlant.Description": {
+    "en": "69541220",
+    "pl": "Wygląda na jakąś paproć czy coś."
+  },
+  "TargetPracticePaper.Description": {
+    "en": "08bbb458",
+    "pl": "O wiele tańsze niż słomiana tarcza. Te papierowe cele to ostatni krzyk mody wśród młodych strzelców."
+  },
+  "TeaAltar.Description": {
+    "en": "80aa6164",
+    "pl": "Podobno w krainie daleko za Morzem Wschodnim ludzie odprawiają wymyślne ceremonie herbaciane przy takich właśnie ołtarzach."
+  },
+  "TeaKettle.Description": {
+    "en": "4b20035a",
+    "pl": "Nigdy nie gódź się na byle jaki czajnik."
+  },
+  "TealAndYellowOrnateRug.Description": {
+    "en": "cc53f05f",
+    "pl": "Przyciągający wzrok dywan z jaskrawych, splecionych ze sobą nici: morskich i żółtych."
+  },
+  "TealBubbleCouch.Description": {
+    "en": "38ecaff7",
+    "pl": "Poduszki-bąbelki to nowa moda, która podbija Wielkie Miasto. Nic dziwnego, że takie kanapy dotarły aż do Sun Haven."
+  },
+  "TealCraftersStool.Description": {
+    "en": "ec28b288",
+    "pl": "Stołek do warsztatu. Podczas długiej pracy twoja pupa będzie miała jak w puchu."
+  },
+  "TealSectionalCouch.Description": {
+    "en": "7a03bb12",
+    "pl": "Potężna modułowa kanapa z czterema poduszkami. Pasuje do kąta, a może też przedzielić pokój."
+  },
+  "TerracottaPot.Description": {
+    "en": "93ae9b67",
+    "pl": "Solidna doniczka z nieszkliwionej terakoty. Jest dość ciężka, ale w twoim domu będzie wyglądać świetnie!"
+  },
+  "ThickGreenPipe.Description": {
+    "en": "b4173404",
+    "pl": "Woda z bagna, woda z basenu, szlam... te rury poradzą sobie ze wszystkim."
+  },
+  "ThinBell.Description": {
+    "en": "adef95ac",
+    "pl": "Nazywany czasem dzwonkiem anielskim, bo jego dźwięk przypomina szum anielskich skrzydeł."
+  },
+  "ThornyPlanter.Description": {
+    "en": "3354449b",
+    "pl": "Donica pełna cudownie kłujących roślinek."
+  },
+  "ThreeDrawerCrate.Description": {
+    "en": "db05a17f",
+    "pl": "Firmy przewozowe szybko pokochały te skrzynki za kilka osobnych przegródek."
+  },
+  "TinBucket.Description": {
+    "en": "2b320544",
+    "pl": "Małe wiadro, w którym da się przenieść prawie wszystko. Teraz jednak wygląda na puste."
+  },
+  "TireChair.Description": {
+    "en": "a6c8f414",
+    "pl": "Ze starych opon DA SIĘ zrobić WSZYSTKO - Donovan"
+  },
+  "TisTheSeasonBed.Description": {
+    "en": "37b512df",
+    "pl": "Uwaga: leżenie w tym łóżku może wywołać wizje cukrowych śliwek tańczących w głowie."
+  },
+  "TisTheSeasonCouch.Description": {
+    "en": "2dde926e",
+    "pl": "Prezenty rozpakowane, ajerkoniak wypity... Czas usiąść i dojść do siebie."
+  },
+  "TisTheSeasonHollyEndTable.Description": {
+    "en": "76d128a9",
+    "pl": "Uroczy stolik, starannie przystrojony ostrokrzewem i świątecznymi świecami."
+  },
+  "TisTheSeasonJollyEndTable.Description": {
+    "en": "bbb648ae",
+    "pl": "Zrobiony w 100% ze świątecznych polan."
+  },
+  "TisTheSeasonRug.Description": {
+    "en": "5b5d2a44",
+    "pl": "Odświętne wzory, które wniosą ducha Festiwalu Zimowego prosto do twojego domu."
+  },
+  "TisTheSeasonWardrobe.Description": {
+    "en": "4ffde124",
+    "pl": "Gałęzie ostrokrzewu, jemioła, taśma i papier do pakowania... Tak, na ubrania też starczy tu miejsca."
+  },
+  "TisTheSeasonWoodenChair.Description": {
+    "en": "de6eaec1",
+    "pl": "Miękka aksamitna poduszka dla twojej świątecznej pupy."
+  },
+  "TisTheSeasonWreathLamp.Description": {
+    "en": "17091948",
+    "pl": "Goście Festiwalu Zimowego często oświetlają sobie drogę wśród ciemnych drzew płonącymi wieńcami z ostrokrzewu."
+  },
+  "ToyBearChair.Description": {
+    "en": "a64718ca",
+    "pl": "Oto moje miśkowe krzesło."
+  },
+  "ToyBearCouch.Description": {
+    "en": "a8cd13bf",
+    "pl": "To wielki pluszowy miś, tylko że się na nim siedzi. Super."
+  },
+  "ToyBearPlushie.Description": {
+    "en": "3d311141",
+    "pl": "Komu NIE przydałby się jeszcze jeden miś?"
+  },
+  "ToyBed.Description": {
+    "en": "ce65587c",
+    "pl": "Połóż głowę i śnij o... a o czym by innym? O zabawkach!"
+  },
+  "ToyBlockChair.Description": {
+    "en": "f37f6801",
+    "pl": "Nie jest to najwygodniejsze krzesło na świecie, ale na pewno najfajniejsze."
+  },
+  "ToyBlockTable.Description": {
+    "en": "cba1c3b4",
+    "pl": "To blat, który ktoś byle jak ustawił na drewnianych klockach..."
+  },
+  "ToyBlockWardrobe.Description": {
+    "en": "336155b9",
+    "pl": "To raczej skrzynia na zabawki niż szafa, ale wystarczy."
+  },
+  "ToyCubeTable.Description": {
+    "en": "a13927a1",
+    "pl": "Nawet nie próbuj jej układać."
+  },
+  "ToyDuckPlushie.Description": {
+    "en": "2711cf15",
+    "pl": "Kaczki to nie zabawki. Chyba że pluszowe."
+  },
+  "ToyTrain.Description": {
+    "en": "527c0777",
+    "pl": "Proszę wsiadać, odjazd na zabawę."
+  },
+  "ToyVendingMachine.Description": {
+    "en": "5318aa99",
+    "pl": "Maszyna pełna zabawek. Wrzuć bilet, przekręć korbkę i wyskoczy nagroda!"
+  },
+  "ToyWatchClock.Description": {
+    "en": "cc5486c7",
+    "pl": "Pokazuje czas jak prawdziwy zegar... Czyli to chyba po prostu prawdziwy zegar? A nie zabawka??"
+  }
+}
