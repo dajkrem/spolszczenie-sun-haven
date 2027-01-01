@@ -429,7 +429,7 @@
   },
   "Quest.SeekAdvice.EndText": {
     "en": "1ea73576",
-    "pl": "Witaj, XX. Czego ci potrzeba?[]... ... ...[]Claude? Elios?[]... ... ...[]Rozumiem. Mogę ci powiedzieć jedno, XX. Claude tak naprawdę nie pochodzi <i>stąd</i>,  przeprowadził się do Sun Haven kilka lat temu. Pamiętam, że mówił, że przyjechał z \"miasta\", czyli z <i>Wielkiego Miasta</i>.[]To także twoje rodzinne strony, prawda? Claude mówił mi, że był tam dość sławny. Może jego nazwisko coś ci mówi?[]Tak czy inaczej, Claude to dobry człowiek. Skoro Elios uważa, że może pomóc, to może porozmawiaj z naszym doradcą, Junem? Ma znakomite podejście do ludzi. Na pewno doradzi, jak sprawić, żeby Claude trochę się otworzył."
+    "pl": "Witaj, XX. Czego ci potrzeba?[]... ... ...[]Claude? Elios?[]... ... ...[]Rozumiem. Mogę ci powiedzieć jedno, XX. Claude tak naprawdę nie pochodzi <i>stąd</i>, przeprowadził się do Sun Haven kilka lat temu. Pamiętam, że mówił, że przyjechał z \"miasta\", czyli z <i>Wielkiego Miasta</i>.[]To także twoje rodzinne strony, prawda? Claude mówił mi, że był tam dość sławny. Może jego nazwisko coś ci mówi?[]Tak czy inaczej, Claude to dobry człowiek. Skoro Elios uważa, że może pomóc, to może porozmawiaj z naszym doradcą, Junem? Ma znakomite podejście do ludzi. Na pewno doradzi, jak sprawić, żeby Claude trochę się otworzył."
   },
   "Quest.SeekAdvice.FarewellText.00": {
     "en": "4487fff0",
@@ -569,7 +569,7 @@
   },
   "Quest.ShinyHooves.BBDescription": {
     "en": "8d63c66d",
-    "pl": "Potrzebuję dostawy, jeśli ktoś ma czas. Sylvius ma dobrą <color=#39CCFF>pastę do kopyt</color>, a ja chcę się nią wypucować na randkę. Każdemu, kto dostarczy mi <color=#39CCFF>pastę do kopyt</color>,  na pewno się odwdzięczę!"
+    "pl": "Potrzebuję dostawy, jeśli ktoś ma czas. Sylvius ma dobrą <color=#39CCFF>pastę do kopyt</color>, a ja chcę się nią wypucować na randkę. Każdemu, kto dostarczy mi <color=#39CCFF>pastę do kopyt</color>, na pewno się odwdzięczę!"
   },
   "Quest.ShinyHooves.Description": {
     "en": "5c457214",
@@ -605,7 +605,7 @@
   },
   "Quest.ShoreLeaveSurprise.EndText": {
     "en": "0f976417",
-    "pl": "Czyżbym czuł <i>mleko</i>?  Tak, wspaniale. Wydaje się też bardzo świeże. Oto obiecana zapłata. Moi ludzie będą bardzo zadowoleni."
+    "pl": "Czyżbym czuł <i>mleko</i>? Tak, wspaniale. Wydaje się też bardzo świeże. Oto obiecana zapłata. Moi ludzie będą bardzo zadowoleni."
   },
   "Quest.ShoreLeaveSurprise.Name": {
     "en": "46d22113",
@@ -761,7 +761,7 @@
   },
   "Quest.SolonNeedsCoal.Description": {
     "en": "cf739ba2",
-    "pl": "Przynieś Solonowi <color=#39CCFF>10 węgli</color> z kopalni, żeby mógł skończyć zamówienie."
+    "pl": "Przynieś Solonowi <color=#39CCFF>10 brył węgla</color> z kopalni, żeby mógł skończyć zamówienie."
   },
   "Quest.SolonNeedsCoal.Dialogue": {
     "en": "fe344ed1",
@@ -785,7 +785,7 @@
   },
   "Quest.SolonNeedsCoal.R2": {
     "en": "81b3a78e",
-    "pl": "Przyniesiesz mi <color=#39CCFF>10 węgli</color>? Najlepiej jak najszybciej."
+    "pl": "Przyniesiesz mi <color=#39CCFF>10 brył węgla</color>? Najlepiej jak najszybciej."
   },
   "Quest.SolonNeedsCoal.R2a": {
     "en": "0dcdb409",
@@ -1021,7 +1021,7 @@
   },
   "Quest.StarOfTheShow.BBDescription": {
     "en": "f0c62da1",
-    "pl": "Ktoś chce zamówić metalową gwiazdę na czubek świątecznej choinki. Pomysł jest prosty, ale żeby odlać ją z metalu, muszę zrobić kilka form. Potrzebuję czegoś trwałego, ale miękkiego, piaskowiec będzie dobry. Zapłacę za  <color=#39CCFF>12 sztuk rudy piaskowca</color>."
+    "pl": "Ktoś chce zamówić metalową gwiazdę na czubek świątecznej choinki. Pomysł jest prosty, ale żeby odlać ją z metalu, muszę zrobić kilka form. Potrzebuję czegoś trwałego, ale miękkiego, piaskowiec będzie dobry. Zapłacę za <color=#39CCFF>12 sztuk rudy piaskowca</color>."
   },
   "Quest.StarOfTheShow.Description": {
     "en": "3f56c8f9",
@@ -1185,11 +1185,11 @@
   },
   "Quest.SunHavenInk.BBDescription": {
     "en": "a7c60cc4",
-    "pl": "Cześć! Tu Topi. Chcę <color=#39CCFF>węgiel</color>, żebyśmy z Podem mogli po sobie rysować. Proszę przynieść <color=#39CCFF>5 węgli</color>!"
+    "pl": "Cześć! Tu Topi. Chcę <color=#39CCFF>węgiel</color>, żebyśmy z Podem mogli po sobie rysować. Proszę przynieść <color=#39CCFF>5 brył węgla</color>!"
   },
   "Quest.SunHavenInk.Description": {
     "en": "dfd36ecf",
-    "pl": "Topi prosi o <color=#39CCFF>5 węgli</color>, żeby mogli z Podem po sobie rysować. Wbrew rozsądkowi przynieś mu <color=#39CCFF>5 węgli</color>."
+    "pl": "Topi prosi o <color=#39CCFF>5 brył węgla</color>, żeby mogli z Podem po sobie rysować. Wbrew rozsądkowi przynieś mu <color=#39CCFF>5 brył węgla</color>."
   },
   "Quest.SunHavenInk.EndText": {
     "en": "3ac0d5cf",

@@ -125,7 +125,7 @@
   },
   "Quest.WornhardtsPaperweights.Name": {
     "en": "ee664b52",
-    "pl": "Przyciski do papieru Wornhardta"
+    "pl": "Przyciski do papieru"
   },
   "Quest.WornhardtsSupplies.BBDescription": {
     "en": "d670a192",
@@ -145,7 +145,7 @@
   },
   "Quest.WornhardtWantsCheese.D": {
     "en": "1aaab44f",
-    "pl": "Hej, kochanie! Przepraszam, że zawracam głowę, ale mam prośbę. A właściwie to <i>Charlie</i>  ma prośbę!"
+    "pl": "Hej, kochanie! Przepraszam, że zawracam głowę, ale mam prośbę. A właściwie to <i>Charlie</i> ma prośbę!"
   },
   "Quest.WornhardtWantsCheese.Description": {
     "en": "bb72aab8",
@@ -353,7 +353,7 @@
   },
   "Quest.ZariaWantsEggs.Name": {
     "en": "e152d35f",
-    "pl": "Zaria chce ciasta cytrynowego!"
+    "pl": "Zaria chce ciasta!"
   },
   "Quest.ZariaWantsEggs.OverrideTurnInText": {
     "en": "d14d19fb",
@@ -517,7 +517,7 @@
   },
   "Quest.SnaccoonFestival0.Name": {
     "en": "0b07e016",
-    "pl": "Festiwal Snaccoonów skrada się coraz bliżej!"
+    "pl": "Nadchodzi święto snaccoonów"
   },
   "Quest.SnaccoonFestival0.Description": {
     "en": "1ac557cd",
@@ -565,11 +565,11 @@
   },
   "Quest.ExtraPolish.BBDescription": {
     "en": "e586be5b",
-    "pl": "Pilnie potrzebuję pasty do butów... W tych okolicznościach wystarczy <color=#3969ff>węgiel</color>. Poproszę <color=#3969ff>10 węgli</color>."
+    "pl": "Pilnie potrzebuję pasty do butów... W tych okolicznościach wystarczy <color=#3969ff>węgiel</color>. Poproszę <color=#3969ff>10 brył węgla</color>."
   },
   "Quest.ExtraPolish.Description": {
     "en": "6638a0f8",
-    "pl": "Buty Thoriana wymagają wypastowania, ale skoro nie może teraz dostać pasty, wystarczy <color=#3969ff>węgiel</color>. Profesor potrzebuje <color=#3969ff>10 węgli</color>, by ukryć rysy na butach."
+    "pl": "Buty Thoriana wymagają wypastowania, ale skoro nie może teraz dostać pasty, wystarczy <color=#3969ff>węgiel</color>. Profesor potrzebuje <color=#3969ff>10 brył węgla</color>, by ukryć rysy na butach."
   },
   "Quest.ExtraPolish.EndText": {
     "en": "7a9becfa",
@@ -661,11 +661,11 @@
   },
   "Quest.LensaHand.BBDescription": {
     "en": "4a47f2be",
-    "pl": "Opiekunom Wielkiego Solarium niebezpiecznie kończy się szkło! Nie do wiary, że w dzisiejszych czasach brakuje nawet <color=#3969ff>szkła</color>! Czy ktoś o obywatelskim sercu może dostarczyć mi <color=#3969ff>10 piasków</color>? Nasi Magowie Ognia wytopią z niego szkło..."
+    "pl": "Opiekunom Wielkiego Solarium niebezpiecznie kończy się szkło! Nie do wiary, że w dzisiejszych czasach brakuje nawet <color=#3969ff>szkła</color>! Czy ktoś o obywatelskim sercu może dostarczyć mi <color=#3969ff>10 porcji piasku</color>? Nasi Magowie Ognia wytopią z niego szkło..."
   },
   "Quest.LensaHand.Description": {
     "en": "fa3833b5",
-    "pl": "Kenzie potrzebuje <color=#3969ff>piasku</color> na szkło. <color=#3969ff>10 piasków</color> zaspokoi jej potrzeby."
+    "pl": "Kenzie potrzebuje <color=#3969ff>piasku</color> na szkło. <color=#3969ff>10 porcji piasku</color> zaspokoi jej potrzeby."
   },
   "Quest.LensaHand.EndText": {
     "en": "a07a02fa",
@@ -813,7 +813,7 @@
   },
   "Quest.ThinkInk.EndText": {
     "en": "e0555f64",
-    "pl": "Wiedziałam, że to ty przyniesiesz mi melony, XX! A tak szczerze... do atramentu potrzebowałam tylko <i>dziewięciu</i>...  Dziesiąty to przekąska, hehe! Proszę, weź to w nagrodę."
+    "pl": "Wiedziałam, że to ty przyniesiesz mi melony, XX! A tak szczerze... do atramentu potrzebowałam tylko <i>dziewięciu</i>... Dziesiąty to przekąska, hehe! Proszę, weź to w nagrodę."
   },
   "Quest.ThinkInk.Name": {
     "en": "785e8bcc",
@@ -897,7 +897,7 @@
   },
   "Quest.WarcastersCrystals.Name": {
     "en": "c1c98ae3",
-    "pl": "Kryształy dla magów bojowych"
+    "pl": "Kryształy magów bojowych"
   },
   "Quest.WhenFishFly.BBDescription": {
     "en": "c10c471f",
@@ -981,7 +981,7 @@
   },
   "Quest.BrightLightBigCityQuest.Name": {
     "en": "3aefba93",
-    "pl": "Jasne światło, wielkie miasto"
+    "pl": "Jasne światło, duże miasto"
   },
   "Quest.BrightLightBigCityQuest.OverrideTurnInText": {
     "en": "1bd2a5c9",

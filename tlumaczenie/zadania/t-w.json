@@ -45,7 +45,7 @@
   },
   "Quest.TheDoctorsBrew.BBDescription": {
     "en": "009385ab",
-    "pl": "Uwaga, wszyscy rolnicy: pilnie potrzebuję  <color=#39CCFF>krakeniego jarmużu</color>! Na pewno doda mojemu najnowszemu wywarowi dokładnie tego, czego mu trzeba, ale moje łapy okropnie radzą sobie z kopaniem, a o konewkach nie mam pojęcia. I tu wkraczacie wy. Szacuję, że <color=#39CCFF>6 krakenich jarmużów</color> wystarczy."
+    "pl": "Uwaga, wszyscy rolnicy: pilnie potrzebuję <color=#39CCFF>krakeniego jarmużu</color>! Na pewno doda mojemu najnowszemu wywarowi dokładnie tego, czego mu trzeba, ale moje łapy okropnie radzą sobie z kopaniem, a o konewkach nie mam pojęcia. I tu wkraczacie wy. Szacuję, że <color=#39CCFF>6 krakenich jarmużów</color> wystarczy."
   },
   "Quest.TheDoctorsBrew.Description": {
     "en": "97ef8ee5",
@@ -193,7 +193,7 @@
   },
   "Quest.TheKingsLostPet.Description": {
     "en": "0739935e",
-    "pl": "Charon mówi, że coś blokuje dalszą drogę. Muszę to zbadać i jakoś usunąć przeszkodę.  Charon cumuje przy mojej farmie, jeśli będę potrzebować powrotu."
+    "pl": "Charon mówi, że coś blokuje dalszą drogę. Muszę to zbadać i jakoś usunąć przeszkodę. Charon cumuje przy mojej farmie, jeśli będę potrzebować powrotu."
   },
   "Quest.TheKingsLostPet.Name": {
     "en": "d21a3249",
@@ -281,7 +281,7 @@
   },
   "Quest.TheMusicalProdigy.EndText": {
     "en": "2f2cf602",
-    "pl": "Hm? Czego chcesz?[]... ... ...[]Elios?[]... ... ...[]Och. Słuchaj, to brzmi poważnie, ale chyba nie mogę ci w tym pomóc.[]A tak właściwie, <i>co</i>  powiedział ci Elios?[]...Albo nie, nieważne.[]Przykro mi, ale lepiej zapomnij o tym, co mówił Elios.[]<i>Wygląda na to, że Claude nie jest gotów mówić o tym, co wie. Może Lucia, która rządzi miasteczkiem, wie o nim coś więcej?</i>"
+    "pl": "Hm? Czego chcesz?[]... ... ...[]Elios?[]... ... ...[]Och. Słuchaj, to brzmi poważnie, ale chyba nie mogę ci w tym pomóc.[]A tak właściwie, <i>co</i> powiedział ci Elios?[]...Albo nie, nieważne.[]Przykro mi, ale lepiej zapomnij o tym, co mówił Elios.[]<i>Wygląda na to, że Claude nie jest gotów mówić o tym, co wie. Może Lucia, która rządzi miasteczkiem, wie o nim coś więcej?</i>"
   },
   "Quest.TheMusicalProdigy.FarewellText.00": {
     "en": "9f66fb96",
@@ -525,7 +525,7 @@
   },
   "Quest.ToDragonsMeet.EndText": {
     "en": "961bedd2",
-    "pl": "Spocznij, XX.[]... ... ...[]Hę? Potrzebujesz eskorty na Smoczy Szczyt?[]Przykro mi, ale nie mogę tego zrobić. Teraz każdy żołnierz musi być gotowy bronić Sun Haven przed atakiem.[]W zasadzie <i>mogłabym</i>  oddać ci Pinta, ale... tylko by cię spowalniał. Szczerze mówiąc, nie sądzę, żeby eskorta była ci jeszcze potrzebna.[]Idź przez wschodnią dzicz, a potem na północ, na Smoczy Szczyt. Tylko uważaj na kaktusy, żołnierzu."
+    "pl": "Spocznij, XX.[]... ... ...[]Hę? Potrzebujesz eskorty na Smoczy Szczyt?[]Przykro mi, ale nie mogę tego zrobić. Teraz każdy żołnierz musi być gotowy bronić Sun Haven przed atakiem.[]W zasadzie <i>mogłabym</i> oddać ci Pinta, ale... tylko by cię spowalniał. Szczerze mówiąc, nie sądzę, żeby eskorta była ci jeszcze potrzebna.[]Idź przez wschodnią dzicz, a potem na północ, na Smoczy Szczyt. Tylko uważaj na kaktusy, żołnierzu."
   },
   "Quest.ToDragonsMeet.FarewellText.01": {
     "en": "deddb2f8",
@@ -613,11 +613,11 @@
   },
   "Quest.TouchSand.BBDescription": {
     "en": "5ddd517c",
-    "pl": "Buduję największy zamek z piasku NA ŚWIECIE, ale potrzebuję bardzo, bardzo dużo piasku!! Czy ktoś mi pomoże? Myślę, że <color=#39CCFF>15 piasków</color> wystarczy... Chyba."
+    "pl": "Buduję największy zamek z piasku NA ŚWIECIE, ale potrzebuję bardzo, bardzo dużo piasku!! Czy ktoś mi pomoże? Myślę, że <color=#39CCFF>15 porcji piasku</color> wystarczy... Chyba."
   },
   "Quest.TouchSand.Description": {
     "en": "fe002624",
-    "pl": "Twoje dziecko chce zbudować olbrzymi zamek z piasku. Przynieś mu <color=#39CCFF>15 piasków</color>."
+    "pl": "Twoje dziecko chce zbudować olbrzymi zamek z piasku. Przynieś mu <color=#39CCFF>15 porcji piasku</color>."
   },
   "Quest.TouchSand.EndText": {
     "en": "616f3386",
@@ -1009,7 +1009,7 @@
   },
   "Quest.ViviWantsAcornMilk.Name": {
     "en": "2fc21edf",
-    "pl": "Vivi chce mleka żołędziowego!"
+    "pl": "Vivi chce mleka!"
   },
   "Quest.ViviWantsAcornMilk.O1": {
     "en": "1332730f",
@@ -1069,7 +1069,7 @@
   },
   "Quest.WantedWorms.EndText": {
     "en": "afe9c8d5",
-    "pl": "XX jak zawsze nie zawodzi, i to z najbardziej egzotycznym łupem w karierze: wielkim workiem robaków. Heh... Tylko się droczę. Dzięki za robaki. ...Nie, <i>nie</i>  powiem ci, po co mi one! Nie umiesz czytać?!"
+    "pl": "XX jak zawsze nie zawodzi, i to z najbardziej egzotycznym łupem w karierze: wielkim workiem robaków. Heh... Tylko się droczę. Dzięki za robaki. ...Nie, <i>nie</i> powiem ci, po co mi one! Nie umiesz czytać?!"
   },
   "Quest.WantedWorms.Name": {
     "en": "ae57eff4",
@@ -1257,7 +1257,7 @@
   },
   "Quest.WheatWonders.EndText": {
     "en": "bf22c3c5",
-    "pl": "Hm? <i>Naprawdę</i>  chciało ci się zebrać całą tę pszenicę? Ja tylko żartowałam, kiedy ci to zleciłam, ale widzę, że z tym rolniczym interesem to u ciebie na poważnie.[]Skoro mowa o interesach, mam do załatwienia własne, więc daruję sobie długie gratulacje. Ale zaglądaj czasem. Może kiedyś zrobimy coś razem, co?"
+    "pl": "Hm? <i>Naprawdę</i> chciało ci się zebrać całą tę pszenicę? Ja tylko żartowałam, kiedy ci to zleciłam, ale widzę, że z tym rolniczym interesem to u ciebie na poważnie.[]Skoro mowa o interesach, mam do załatwienia własne, więc daruję sobie długie gratulacje. Ale zaglądaj czasem. Może kiedyś zrobimy coś razem, co?"
   },
   "Quest.WheatWonders.Name": {
     "en": "7659359a",
@@ -1297,7 +1297,7 @@
   },
   "Quest.WhereItsWetter.Name": {
     "en": "f8837856",
-    "pl": "Tam, gdzie jest bardziej mokro"
+    "pl": "Tam, gdzie mokro"
   },
   "Quest.WhereItsWetter.OverrideTurnInText": {
     "en": "9fe36ab1",

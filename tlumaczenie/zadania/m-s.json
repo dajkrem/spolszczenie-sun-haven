@@ -17,7 +17,7 @@
   },
   "Quest.MirrorMirror.Name": {
     "en": "71713f08",
-    "pl": "Lustereczko, powiedz przecie..."
+    "pl": "Lustereczko, powiedz..."
   },
   "Quest.MiyeonHasAGift": {
     "en": "25047c2d",
@@ -309,11 +309,11 @@
   },
   "Quest.NoManLikeSnowman.BBDescription": {
     "en": "e20cd18b",
-    "pl": "Emma i Elizabeth ulepiły bałwana i chciały marchewkę na nos... a potem zachciało im się węgielków na guziki. Czy ktoś mógłby mi pomóc? Potrzebuję <color=#39CCFF>1 marchewki</color> i <color=#39CCFF>3 węgli</color>. Dziewczynki na pewno podziękują!"
+    "pl": "Emma i Elizabeth ulepiły bałwana i chciały marchewkę na nos... a potem zachciało im się węgielków na guziki. Czy ktoś mógłby mi pomóc? Potrzebuję <color=#39CCFF>1 marchewki</color> i <color=#39CCFF>3 brył węgla</color>. Dziewczynki na pewno podziękują!"
   },
   "Quest.NoManLikeSnowman.Description": {
     "en": "3ec5133a",
-    "pl": "Liam potrzebuje składników na bałwana. Przynieś mu <color=#39CCFF>1 marchewkę</color> i <color=#39CCFF>3 węgle</color>."
+    "pl": "Liam potrzebuje składników na bałwana. Przynieś mu <color=#39CCFF>1 marchewkę</color> i <color=#39CCFF>3 bryły węgla</color>."
   },
   "Quest.NoManLikeSnowman.EndText": {
     "en": "0d503955",
@@ -325,7 +325,7 @@
   },
   "Quest.NoManLikeSnowman.OverrideTurnInText": {
     "en": "dedf9d13",
-    "pl": "Przynieś Liamowi 1 marchewkę i 3 węgle"
+    "pl": "Przynieś Liamowi 1 marchewkę i 3 bryły węgla"
   },
   "Quest.NoodlesForGiuseppe.BBDescription": {
     "en": "bc3bf7ed",
@@ -497,7 +497,7 @@
   },
   "Quest.PeerPressure.BBDescription": {
     "en": "d31f2d25",
-    "pl": "Wesley bez przerwy mówi o <color=#39CCFF>liściach drep choi</color>. Trzyma je w domu dla zapachu i upiera się, żebym ja też tak robiła. Muszę spróbować, bo inaczej <i>nigdy</i>  nie przestanie mi o tym gadać. Czy ktoś mógłby przynieść mi <color=#39CCFF>5 liści drep choi</color>, żebym miała to z głowy? Dzięki."
+    "pl": "Wesley bez przerwy mówi o <color=#39CCFF>liściach drep choi</color>. Trzyma je w domu dla zapachu i upiera się, żebym ja też tak robiła. Muszę spróbować, bo inaczej <i>nigdy</i> nie przestanie mi o tym gadać. Czy ktoś mógłby przynieść mi <color=#39CCFF>5 liści drep choi</color>, żebym miała to z głowy? Dzięki."
   },
   "Quest.PeerPressure.Description": {
     "en": "1d55bc83",
@@ -729,7 +729,7 @@
   },
   "Quest.PizzaPartyForOne.Name": {
     "en": "28acbf6f",
-    "pl": "Jednoosobowa impreza z pizzą"
+    "pl": "Pizza dla jednej osoby"
   },
   "Quest.PlanInAction.Description": {
     "en": "affbdc46",
@@ -1313,7 +1313,7 @@
   },
   "Quest.RSH.Cafe.Name": {
     "en": "8830a174",
-    "pl": "Odbudowa Sun Haven - kawiarnia"
+    "pl": "Odbudowa: kawiarnia"
   },
   "Quest.RSH.ClothingStore.Description": {
     "en": "2cae1684",
@@ -1321,7 +1321,7 @@
   },
   "Quest.RSH.ClothingStore.Name": {
     "en": "5a620150",
-    "pl": "Odbudowa Sun Haven - sklep z ubraniami"
+    "pl": "Odbudowa: sklep odzieżowy"
   },
   "Quest.RSH.DogHouse.Description": {
     "en": "84cf8cdc",
@@ -1329,11 +1329,11 @@
   },
   "Quest.RSH.DogHouse.Name": {
     "en": "4bb34f31",
-    "pl": "Odbudowa Sun Haven - psia buda"
+    "pl": "Odbudowa: psia buda"
   },
   "Quest.RSH.ExtraLargeTable.Name": {
     "en": "7d07af40",
-    "pl": "Odbudowa Sun Haven - bardzo duży stół"
+    "pl": "Odbudowa: bardzo duży stół"
   },
   "Quest.RSH.GeneralStore.Description": {
     "en": "07ef99b8",
@@ -1341,11 +1341,11 @@
   },
   "Quest.RSH.LargeTable.Name": {
     "en": "e8e9b45d",
-    "pl": "Odbudowa Sun Haven - duży stół"
+    "pl": "Odbudowa: duży stół"
   },
   "Quest.RSH.MediumTable.Name": {
     "en": "05d7080e",
-    "pl": "Odbudowa Sun Haven - średni stół"
+    "pl": "Odbudowa: średni stół"
   },
   "Quest.RSH.OwlStatue.Description": {
     "en": "2208f36d",
@@ -1353,7 +1353,7 @@
   },
   "Quest.RSH.OwlStatue.Name": {
     "en": "278a491d",
-    "pl": "Odbudowa Sun Haven - posąg sowy"
+    "pl": "Odbudowa: posąg sowy"
   },
   "Quest.RSH.Salon.Description": {
     "en": "85bf3a05",
@@ -1365,7 +1365,7 @@
   },
   "Quest.RSH.SmallTable.Name": {
     "en": "7cc97ab6",
-    "pl": "Odbudowa Sun Haven - mały stół"
+    "pl": "Odbudowa: mały stół"
   },
   "Quest.SapForTheSoul.Description": {
     "en": "ff27951d",
