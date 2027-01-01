@@ -6253,7 +6253,7 @@
   },
   "ConstructionTable.Name": {
     "en": "c780e112",
-    "pl": "Budowlany stół"
+    "pl": "Stół budowlany"
   },
   "CookingPot.Name": {
     "en": "d18e054c",
@@ -7237,7 +7237,7 @@
   },
   "AdvancedSpellDamagePotion.Name": {
     "en": "ad753a3a",
-    "pl": "Zaawansowana mikstura mocy zaklęć"
+    "pl": "Zaawansowana mikstura obrażeń zaklęć"
   },
   "AlbinoSquidRings.Name": {
     "en": "26fa5021",
@@ -8069,7 +8069,7 @@
   },
   "IncredibleSpellDamagePotion.Name": {
     "en": "0df43524",
-    "pl": "Niesamowita mikstura mocy zaklęć"
+    "pl": "Niesamowita mikstura obrażeń zaklęć"
   },
   "IslandPunch.Name": {
     "en": "35cec222",
@@ -9257,7 +9257,7 @@
   },
   "SpellDamagePotion.Name": {
     "en": "55378864",
-    "pl": "Mikstura mocy zaklęć"
+    "pl": "Mikstura obrażeń zaklęć"
   },
   "ApplePie.Name": {
     "en": "7b39516a",
@@ -17593,7 +17593,7 @@
   },
   "BonusSpellDamage.Name": {
     "en": "d549601d",
-    "pl": "Dodatkowa moc zaklęć"
+    "pl": "Dodatkowe obrażenia zaklęć"
   },
   "BookwormPotion.Name": {
     "en": "31bd87c6",
@@ -26321,7 +26321,7 @@
   },
   "Miracle.Name": {
     "en": "8428a926",
-    "pl": "Miracle"
+    "pl": "Cud"
   },
   "PrimalNature.Name": {
     "en": "99278842",
@@ -31557,11 +31557,11 @@
   },
   "SimpleSpellDamageTome.Name": {
     "en": "0f767acc",
-    "pl": "Prosta księga mocy zaklęć"
+    "pl": "Prosta księga obrażeń zaklęć"
   },
   "AdvancedSpellDamageTome.Name": {
     "en": "9335d89a",
-    "pl": "Zaawansowana księga mocy zaklęć"
+    "pl": "Zaawansowana księga obrażeń zaklęć"
   },
   "SimpleAttackDamageTome.Name": {
     "en": "3c557e8b",
