@@ -517,7 +517,7 @@
   },
   "DuneslitherHood.MenuName": {
     "en": "3e6aeb92",
-    "pl": "Kaptur wydmowego pełzacza"
+    "pl": "Kaptur pełzacza"
   },
   "DuneslitherTail.MenuName": {
     "en": "2e235ca3",
@@ -529,7 +529,7 @@
   },
   "EasternRegionBraids.MenuName": {
     "en": "5fd40bef",
-    "pl": "Warkocze ze Wschodniego Regionu"
+    "pl": "Wschodnie warkocze"
   },
   "EasyBreezy.MenuName": {
     "en": "cea2e096",
@@ -665,7 +665,7 @@
   },
   "FieryWingedLashes.MenuName": {
     "en": "39afc42f",
-    "pl": "Ogniste skrzydlate rzęsy"
+    "pl": "Skrzydła z ognia"
   },
   "FireElemental.MenuName": {
     "en": "bac6742c",
@@ -805,7 +805,7 @@
   },
   "GreatArmyBuzz.MenuName": {
     "en": "b544398c",
-    "pl": "Na rekruta Wielkiej Armii"
+    "pl": "Na rekruta"
   },
   "GroomedMustache.MenuName": {
     "en": "ed0c0601",
@@ -989,7 +989,7 @@
   },
   "LightborneWild.MenuName": {
     "en": "8d3c0a8e",
-    "pl": "Dzikie zrodzone ze światła"
+    "pl": "Dzikie światło"
   },
   "Lightfyre.MenuName": {
     "en": "c9a00da6",
@@ -1029,7 +1029,7 @@
   },
   "LongSleeveShirt.MenuName": {
     "en": "e0d5115d",
-    "pl": "Koszulka z długim rękawem"
+    "pl": "Długi rękaw"
   },
   "LongTails.MenuName": {
     "en": "3fb30598",
@@ -1273,7 +1273,7 @@
   },
   "Poppy.MenuName": {
     "en": "652eb3ac",
-    "pl": "Mak"
+    "pl": "Sterczące"
   },
   "PorpoiseChompers.MenuName": {
     "en": "7b09f73f",
@@ -1365,7 +1365,7 @@
   },
   "RuffledAdventurer.MenuName": {
     "en": "04156135",
-    "pl": "Potargany poszukiwacz przygód"
+    "pl": "Potargany podróżnik"
   },
   "RuffledRanger.MenuName": {
     "en": "43b78bbd",
@@ -1553,7 +1553,7 @@
   },
   "SilverFeatherCirclet.MenuName": {
     "en": "d244d5b8",
-    "pl": "Diadem ze srebrnych piór"
+    "pl": "Diadem ze srebra"
   },
   "Skintone1.MenuName": {
     "en": "907e06a5",
@@ -1605,7 +1605,7 @@
   },
   "Slitted.MenuName": {
     "en": "53a94971",
-    "pl": "Pionowe źrenice"
+    "pl": "Nacięte"
   },
   "SmolderingGaze.MenuName": {
     "en": "fae426fe",
@@ -1637,15 +1637,15 @@
   },
   "SouthernIsleBraids.MenuName": {
     "en": "7ab861c3",
-    "pl": "Warkocze z Wysp Południowych"
+    "pl": "Południowe warkocze"
   },
   "SouthernIslesBands.MenuName": {
     "en": "1530b4d0",
-    "pl": "Opaski z Wysp Południowych"
+    "pl": "Południowe opaski"
   },
   "SouthernIsSouthernIsleBraidsandBraids.MenuName": {
     "en": "84462b1c",
-    "pl": "Warkocze z Wysp Południowych"
+    "pl": "Południowe warkocze"
   },
   "Spiked.MenuName": {
     "en": "0c67fc7f",
@@ -1653,11 +1653,11 @@
   },
   "SpikedBangsClean.MenuName": {
     "en": "5a0a2363",
-    "pl": "Nastroszona grzywka, schludna"
+    "pl": "Gładka grzywka"
   },
   "SpikedBangsMessy.MenuName": {
     "en": "bded45eb",
-    "pl": "Nastroszona grzywka, potargana"
+    "pl": "Potargana grzywka"
   },
   "SpikedScaled.MenuName": {
     "en": "6e9d5245",
@@ -2121,7 +2121,7 @@
   },
   "WearyWandererFlat.MenuName": {
     "en": "e4659872",
-    "pl": "Gładki znużony wędrowiec"
+    "pl": "Gładki wędrowiec"
   },
   "WellGroomed.MenuName": {
     "en": "d16cfbbc",
@@ -2201,11 +2201,11 @@
   },
   "AttackDamage.Help.00": {
     "en": "257a53a5",
-    "pl": "<sprite=\"attack_damage_icon\" index=0>  Obrażenia: 2-3\n<sprite=\"attack_speed_icon\" index=0>  Szybkość użycia: 9"
+    "pl": "<sprite=\"attack_damage_icon\" index=0> Obrażenia: 2-3\n<sprite=\"attack_speed_icon\" index=0> Szybkość użycia: 9"
   },
   "AttackDamage.Help.01": {
     "en": "362b646d",
-    "pl": "<sprite=\"attack_damage_icon\" index=0>  Obrażenia: 3-5\n<sprite=\"attack_speed_icon\" index=0>  Szybkość użycia: 9.5"
+    "pl": "<sprite=\"attack_damage_icon\" index=0> Obrażenia: 3-5\n<sprite=\"attack_speed_icon\" index=0> Szybkość użycia: 9.5"
   },
   "AttackDamage.Help.02": {
     "en": "1d556b16",
@@ -2213,19 +2213,19 @@
   },
   "AttackDamage.Help.03": {
     "en": "83598fb0",
-    "pl": "<sprite=\"attack_damage_icon\" index=0>  Obrażenia: 5-8\n<sprite=\"attack_speed_icon\" index=0> Szybkość użycia: 10"
+    "pl": "<sprite=\"attack_damage_icon\" index=0> Obrażenia: 5-8\n<sprite=\"attack_speed_icon\" index=0> Szybkość użycia: 10"
   },
   "AttackDamage.Help.04": {
     "en": "c7217f7b",
-    "pl": "<sprite=\"attack_damage_icon\" index=0>  Obrażenia: 6-10"
+    "pl": "<sprite=\"attack_damage_icon\" index=0> Obrażenia: 6-10"
   },
   "AttackDamage.Help.05": {
     "en": "7282c658",
-    "pl": "<sprite=\"attack_damage_icon\" index=0>  Obrażenia: 7-11\n<sprite=\"attack_speed_icon\" index=0> Szybkość użycia: 11"
+    "pl": "<sprite=\"attack_damage_icon\" index=0> Obrażenia: 7-11\n<sprite=\"attack_speed_icon\" index=0> Szybkość użycia: 11"
   },
   "AttackDamage.Help.06": {
     "en": "74110f0c",
-    "pl": "<sprite=\"attack_damage_icon\" index=0>  Obrażenia: 7-12"
+    "pl": "<sprite=\"attack_damage_icon\" index=0> Obrażenia: 7-12"
   },
   "AttackDamage.Help.07": {
     "en": "21648d77",
@@ -2233,15 +2233,15 @@
   },
   "AttackDamage.Help.08": {
     "en": "5ec28118",
-    "pl": "<sprite=\"attack_damage_icon\" index=0>  Obrażenia: 8-13\n<sprite=\"attack_speed_icon\" index=0> Szybkość ataku: 9"
+    "pl": "<sprite=\"attack_damage_icon\" index=0> Obrażenia: 8-13\n<sprite=\"attack_speed_icon\" index=0> Szybkość ataku: 9"
   },
   "AttackDamage.Help.09": {
     "en": "97ade220",
-    "pl": "<sprite=\"attack_damage_icon\" index=0>  Obrażenia: 9-15"
+    "pl": "<sprite=\"attack_damage_icon\" index=0> Obrażenia: 9-15"
   },
   "AttackDamage.Help.10": {
     "en": "09b9022a",
-    "pl": "<sprite=\"attack_damage_icon\" index=0>  Obrażenia: 9-16\n<sprite=\"attack_speed_icon\" index=0> Szybkość ataku: 10"
+    "pl": "<sprite=\"attack_damage_icon\" index=0> Obrażenia: 9-16\n<sprite=\"attack_speed_icon\" index=0> Szybkość ataku: 10"
   },
   "AttackDamage.Help.11": {
     "en": "f044e289",
@@ -2249,11 +2249,11 @@
   },
   "AttackDamage.Help.12": {
     "en": "97e70696",
-    "pl": "<sprite=\"attack_damage_icon\" index=0>  Obrażenia: 10-16\n<sprite=\"attack_speed_icon\" index=0> Szybkość użycia: 15"
+    "pl": "<sprite=\"attack_damage_icon\" index=0> Obrażenia: 10-16\n<sprite=\"attack_speed_icon\" index=0> Szybkość użycia: 15"
   },
   "AttackDamage.Help.13": {
     "en": "d9561b05",
-    "pl": "<sprite=\"attack_damage_icon\" index=0>  Obrażenia: 10-17"
+    "pl": "<sprite=\"attack_damage_icon\" index=0> Obrażenia: 10-17"
   },
   "AttackDamage.Help.14": {
     "en": "064f6e15",
@@ -2265,15 +2265,15 @@
   },
   "AttackDamage.Help.16": {
     "en": "76772b81",
-    "pl": "<sprite=\"attack_damage_icon\" index=0>  Obrażenia: 12-20\n<sprite=\"attack_speed_icon\" index=0> Szybkość ataku: 11"
+    "pl": "<sprite=\"attack_damage_icon\" index=0> Obrażenia: 12-20\n<sprite=\"attack_speed_icon\" index=0> Szybkość ataku: 11"
   },
   "AttackDamage.Help.17": {
     "en": "d34bd31c",
-    "pl": "<sprite=\"attack_damage_icon\" index=0>  Obrażenia: 13-21\n<sprite=\"attack_speed_icon\" index=0> Szybkość użycia: 14"
+    "pl": "<sprite=\"attack_damage_icon\" index=0> Obrażenia: 13-21\n<sprite=\"attack_speed_icon\" index=0> Szybkość użycia: 14"
   },
   "AttackDamage.Help.18": {
     "en": "e3a932b8",
-    "pl": "<sprite=\"attack_damage_icon\" index=0>  Obrażenia: 13-22\n<sprite=\"attack_speed_icon\" index=0> Szybkość ataku: 12"
+    "pl": "<sprite=\"attack_damage_icon\" index=0> Obrażenia: 13-22\n<sprite=\"attack_speed_icon\" index=0> Szybkość ataku: 12"
   },
   "AttackDamage.Help.19": {
     "en": "9e78ced7",
@@ -2281,19 +2281,19 @@
   },
   "AttackDamage.Help.20": {
     "en": "e57df40b",
-    "pl": "<sprite=\"attack_damage_icon\" index=0>  Obrażenia: 14-23"
+    "pl": "<sprite=\"attack_damage_icon\" index=0> Obrażenia: 14-23"
   },
   "AttackDamage.Help.21": {
     "en": "896475c4",
-    "pl": "<sprite=\"attack_damage_icon\" index=0>  Obrażenia: 15-25"
+    "pl": "<sprite=\"attack_damage_icon\" index=0> Obrażenia: 15-25"
   },
   "AttackDamage.Help.22": {
     "en": "6fd6697d",
-    "pl": "<sprite=\"attack_damage_icon\" index=0>  Obrażenia: 16-27\n<sprite=\"attack_speed_icon\" index=0> Szybkość użycia: 14"
+    "pl": "<sprite=\"attack_damage_icon\" index=0> Obrażenia: 16-27\n<sprite=\"attack_speed_icon\" index=0> Szybkość użycia: 14"
   },
   "AttackDamage.Help.23": {
     "en": "670ccc7c",
-    "pl": "<sprite=\"attack_damage_icon\" index=0>  Obrażenia: 17-28\n<sprite=\"attack_speed_icon\" index=0> Szybkość ataku: 13"
+    "pl": "<sprite=\"attack_damage_icon\" index=0> Obrażenia: 17-28\n<sprite=\"attack_speed_icon\" index=0> Szybkość ataku: 13"
   },
   "AttackDamage.Help.24": {
     "en": "28f3a568",
@@ -2301,7 +2301,7 @@
   },
   "AttackDamage.Help.25": {
     "en": "ad926f41",
-    "pl": "<sprite=\"attack_damage_icon\" index=0>  Obrażenia: 18-31"
+    "pl": "<sprite=\"attack_damage_icon\" index=0> Obrażenia: 18-31"
   },
   "AttackDamage.Help.26": {
     "en": "ca746eeb",
@@ -2309,7 +2309,7 @@
   },
   "AttackDamage.Help.27": {
     "en": "37ec7df0",
-    "pl": "<sprite=\"attack_damage_icon\" index=0>  Obrażenia: 21-35"
+    "pl": "<sprite=\"attack_damage_icon\" index=0> Obrażenia: 21-35"
   },
   "AttackDamage.Help.28": {
     "en": "fc65b555",
@@ -2317,15 +2317,15 @@
   },
   "AttackDamage.Help.29": {
     "en": "55dd3c66",
-    "pl": "<sprite=\"attack_damage_icon\" index=0>  Obrażenia: 22-37"
+    "pl": "<sprite=\"attack_damage_icon\" index=0> Obrażenia: 22-37"
   },
   "AttackDamage.Help.30": {
     "en": "89a46b76",
-    "pl": "<sprite=\"attack_damage_icon\" index=0>  Obrażenia: 24-40\n<sprite=\"attack_speed_icon\" index=0> Szybkość ataku: 15"
+    "pl": "<sprite=\"attack_damage_icon\" index=0> Obrażenia: 24-40\n<sprite=\"attack_speed_icon\" index=0> Szybkość ataku: 15"
   },
   "AttackDamage.Help.31": {
     "en": "7cecc017",
-    "pl": "<sprite=\"attack_damage_icon\" index=0>  Obrażenia: 25-42"
+    "pl": "<sprite=\"attack_damage_icon\" index=0> Obrażenia: 25-42"
   },
   "AttackDamage.Help.32": {
     "en": "52aa2224",
@@ -2349,11 +2349,11 @@
   },
   "AttackDamage.Help.37": {
     "en": "e380e6c0",
-    "pl": "<sprite=\"attack_damage_icon\" index=0>  Obrażenia: 13-22\n<sprite=\"attack_speed_icon\" index=0> Szybkość użycia: 13"
+    "pl": "<sprite=\"attack_damage_icon\" index=0> Obrażenia: 13-22\n<sprite=\"attack_speed_icon\" index=0> Szybkość użycia: 13"
   },
   "AttackDamage.Help.38": {
     "en": "70985e41",
-    "pl": "<sprite=\"attack_damage_icon\" index=0>  Obrażenia: 10-16\n<sprite=\"attack_speed_icon\" index=0> Szybkość użycia: 12"
+    "pl": "<sprite=\"attack_damage_icon\" index=0> Obrażenia: 10-16\n<sprite=\"attack_speed_icon\" index=0> Szybkość użycia: 12"
   },
   "AttackSpeed.Help.00": {
     "en": "f6cf1d33",
