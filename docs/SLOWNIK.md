@@ -15,6 +15,16 @@ Propozycje do zatwierdzenia. Jeśli zmieniasz termin, popraw go też w istnieją
 | General Store | sklep wielobranżowy |
 | Solon's Smithery | Kuźnia Solona |
 | Gilded Rest Inn | gospoda Pozłacany Spoczynek |
+| the Ascent | Podejście |
+| Dock District | Dzielnica Portowa |
+| Main Plaza | Główny Plac |
+| Great Smithery | Wielka Kuźnia |
+| Curio Bazaar | Bazar Osobliwości |
+| Plaza Coffee, Teacup Cafe | Kawa na Placu, kawiarnia Filiżanka |
+| Great Station | Wielki Dworzec |
+| the Myriad | Miriada |
+| altar room | sala ołtarzowa |
+| sanctum, sanctuary (Nivary) | sanktuarium |
 
 ## Waluty i statystyki
 
@@ -78,6 +88,28 @@ Propozycje do zatwierdzenia. Jeśli zmieniasz termin, popraw go też w istnieją
 | elementi | żywiołek |
 | Dragon's Meet | Smoczy Szczyt |
 | Stone of Tongues | Kamień Języków |
+| Soul Sap | duszosok |
+| brain slime | mózgoszlam |
+| brinebrew | solowar |
+| Brine Berry | słonojagoda |
+| Walk Choy | drep choi, nieodmienne |
+| Deadeye Shrimp | celnooka krewetka |
+| Citrus Star | cytrusowa gwiazdka |
+| Scallo-Papaya | muszlopapaja |
+| Brr-nana | brr-nan |
+| Kraken Kale | krakeni jarmuż |
+| Snappy Plant | kłapiąca roślina |
+| Hexfruit | heksowoc |
+| Conjurmelon | czarmelon |
+| Spellberry | czarojagoda |
+| Alchemyjack | alchemiczny karanks |
+| Leafie, Leafie's Leaf | listek, liść Listka |
+| Scorpepper, Peppinch | skorpieprz, szczypieprz |
+| Prickletot | kolczatek |
+| treefolk | drzewce |
+| glorite, sunite | glorit, sunit |
+| mana conduit | przewodnik many |
+| infuse with mana | nasycać maną |
 
 ## Zaklęcia
 
@@ -116,7 +148,12 @@ Imion nie tłumaczymy. Odmieniamy je, jeśli brzmi to naturalnie.
 | Guardian Dragon | Smok Strażnik, o Nivarze: Smoczyca Strażniczka |
 | Order of Mages | Zakon Magów |
 | Great Army | Wielka Armia |
-| Elder | Starszy |
+| Elder | starszy, starszy elfów |
+| Enchantress, Air Mage | Zaklinaczka, Mag Powietrza |
+| Warcasters | magowie bojowi |
+| dry-lander | lądowiec |
+| Potion Master | Mistrz Mikstur |
+| Conductor | konduktor |
 
 ## Do ustalenia
 
