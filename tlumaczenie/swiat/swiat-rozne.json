@@ -1,0 +1,310 @@
+{
+  "Arena.Raimi.ArenaInfo": {
+    "en": "f87ae490",
+    "pl": "To miejsce nazywamy <color=#3969ff>Areną Bossów</color>. To starożytna arena wykuta w górskiej skale. Z dawnych zapisków wiemy, że zbudowali ją pierwsi ludzcy osadnicy w Sun Haven.[]Gdy ci pierwsi ludzie otrzymali Błogosławieństwo Eliosa, sprawdzali tu swoje nowe moce w walce z silnymi przeciwnikami. Walcząc na tej arenie, podtrzymujemy dawną tradycję i nie wychodzimy z wprawy."
+  },
+  "Arena.Raimi.BattleStarted": {
+    "en": "797c6801",
+    "pl": "Nie mogę teraz rozmawiać. Trwa walka."
+  },
+  "Arena.Raimi.Challenger": {
+    "en": "03138023",
+    "pl": "I to mi się podoba! Dzisiejszy przeciwnik to <color=#39CCFF>1111</color>. Z kim chcesz walczyć?"
+  },
+  "Arena.Raimi.Champion": {
+    "en": "5e1ed82f",
+    "pl": "Mistrzowski (zalecany poziom 50)"
+  },
+  "Arena.Raimi.Completed": {
+    "en": "3b6021d3",
+    "pl": "Wygląda na to, że dzisiejszy przeciwnik już leży na deskach.[]Wróć we <color=#3969ff>wtorek</color> albo w <color=#3969ff>sobotę</color>, by zmierzyć się z nowym potworem!"
+  },
+  "Arena.Raimi.Easy": {
+    "en": "efb6ea93",
+    "pl": "Łatwy (zalecany poziom 20)"
+  },
+  "Arena.Raimi.GetArenaInfo": {
+    "en": "a24df69b",
+    "pl": "Opowiedz mi o arenie."
+  },
+  "Arena.Raimi.GetRules": {
+    "en": "1766be61",
+    "pl": "Jakie są zasady walki?"
+  },
+  "Arena.Raimi.Hard": {
+    "en": "cb56a385",
+    "pl": "Trudny (zalecany poziom 40)"
+  },
+  "Arena.Raimi.HereForAFight": {
+    "en": "76d8c5dd",
+    "pl": "Chcę walczyć!"
+  },
+  "Arena.Raimi.LetBattleBegin": {
+    "en": "1ee22cfd",
+    "pl": "W takim razie przygotujcie się! Niech walka... się zacznie!!"
+  },
+  "Arena.Raimi.LookingForFight": {
+    "en": "807c1082",
+    "pl": "Szukasz walki, farmerska duszo? Najpierw koniecznie zapytaj o zasady."
+  },
+  "Arena.Raimi.Medium": {
+    "en": "278f7800",
+    "pl": "Średni (zalecany poziom 30)"
+  },
+  "Arena.Raimi.NoBattle": {
+    "en": "ec6cd503",
+    "pl": "Przykro mi, farmerska duszo. Walki na <color=#3969ff>Arenie Bossów</color> odbywają się tylko we <color=#3969ff>wtorek</color> i <color=#3969ff>sobotę</color>. Wróć innego dnia, a znajdziemy ci godnego przeciwnika."
+  },
+  "Arena.Raimi.OhNothing": {
+    "en": "e77a5bb2",
+    "pl": "A, nic takiego."
+  },
+  "Arena.Raimi.ReadyToLeave": {
+    "en": "f01a9596",
+    "pl": "Świetna walka, po mistrzowsku! Chcesz już stąd wyjść?"
+  },
+  "Arena.Raimi.ReadyToStart": {
+    "en": "1e9af6c3",
+    "pl": "Na pewno chcesz zacząć?"
+  },
+  "Arena.Raimi.Rules": {
+    "en": "2552ca72",
+    "pl": "Gdy przyjmiesz wyzwanie, do walki z potężnym bossem staniesz <color=#3969ff>ty i wszyscy twoi przyjaciele obecni na arenie</color>. To proste: albo wy pokonacie jego, albo on was.[]Aby wygrać, możesz używać wszystkich swoich narzędzi i umiejętności. Kto straci przytomność, zostanie przeniesiony poza arenę i nie wróci już do tej walki.[]Przegrywacie, jeśli wszyscy padną, zanim boss zostanie pokonany. Za zwycięstwo czekają cię niesamowite nagrody."
+  },
+  "BlackMarket.Mirage.Inspect01": {
+    "en": "e2825bff",
+    "pl": "Na co się gapisz? Mroczna Czarodziejka to dla ciebie nowość? Ojej, polecisz z płaczem do Arcymagini, że w mieście jest Mroczna Czarodziejka?? A może sprowadza cię tu coś innego..."
+  },
+  "BlackMarket.Mirage.Inspect02": {
+    "en": "9e49d11b",
+    "pl": "Dobijmy targu..."
+  },
+  "BlackMarket.Mirage.Inspect03": {
+    "en": "5b10bfde",
+    "pl": "Niczego nie chcę."
+  },
+  "BlackMarket.Mirage.Inspect04": {
+    "en": "2e020260",
+    "pl": "Jestem Mroczną Czarodziejką. Praktykuję mroczną magię. Dlaczego? Bo nie jestem zasmarkanym tchórzem, ot co. Handluję <color=#3969ff>esencją życia</color>. Wygląda na to, że masz w sobie trochę mocy. Co ty na to?[]Mogę <color=#3969ff>zamienić</color> twoje <color=#3969ff>zdrowie</color> i <color=#3969ff>manę</color>. <color=#3969ff>Zamieniam</color> po <color=#3969ff>10 punktów naraz</color>. Mana na zdrowie, zdrowie na manę... wszystko mi jedno.[]Ile to kosztuje? Hehe... No cóż, ja też chcę <i>skosztować</i>. Przy każdej zamianie <color=#3969ff>na zawsze zabiorę ci 10 punktów maksymalnego zdrowia i 10 punktów maksymalnej many</color>. Nie patrz tak na mnie. Wszystko ma swoją cenę.[]Pamiętaj też, że <color=#3969ff>NIE</color> obniżę twojego zdrowia ani many <color=#3969ff>poniżej 30</color> i mogę to zrobić tylko raz dziennie. Nie potrzebuję tu wysuszonej skorupy, która ściągnie uwagę na mój interes."
+  },
+  "BlackMarket.Mirage.Inspect05": {
+    "en": "de07838d",
+    "pl": "Pff. Dziś już dobiliśmy targu. Wróć jutro."
+  },
+  "KrustyFight.Lynn.OL1": {
+    "en": "f07a37a9",
+    "pl": "Och, tylko spójrz, XX. Biedactwo jest całe obrośnięte skałami i mchem."
+  },
+  "KrustyFight.Lynn.OL2": {
+    "en": "8f4452da",
+    "pl": "Wydaje się zły, ale chyba tak naprawdę lubi, gdy to wszystko z niego odpada. Nie przerywajmy, XX."
+  },
+  "KrustyFight.Lynn.OL3": {
+    "en": "db0d1c21",
+    "pl": "Myślisz, że to działa, XX?"
+  },
+  "KrustyFight.Lynn.OL4": {
+    "en": "e95bedb6",
+    "pl": "Och, mam nadzieję, że dobrze robimy. Możemy się o tym przekonać tylko w jeden sposób, trzeba chyba robić swoje."
+  },
+  "KrustyFight.Lynn.OL5": {
+    "en": "c59b1823",
+    "pl": "Ciekawe, czy przyszedł na twoją farmę po pomoc? Może uznał, że świetnie radzisz sobie z kilofem, XX."
+  },
+  "KrustyFight.Lynn.OL6": {
+    "en": "97aaf829",
+    "pl": "Czy on się wreszcie uspokaja?"
+  },
+  "KrustyFight.Lynn.OL7": {
+    "en": "c2ecbf7c",
+    "pl": "Ramiona palą mnie żywym ogniem..."
+  },
+  "KrustyFight.Lynn.OL8": {
+    "en": "831d51de",
+    "pl": "Musimy już być blisko, nie sądzisz?"
+  },
+  "KrustyFight.Lynn.OL9": {
+    "en": "d13ecb63",
+    "pl": "Po tym wszystkim... już nigdy nie chcę machać kilofem..."
+  },
+  "KrustyFight.Nathaniel.OL1": {
+    "en": "594cce67",
+    "pl": "Do boju ze mną, XX! Raz-dwa się z nim uporamy."
+  },
+  "KrustyFight.Nathaniel.OL2": {
+    "en": "021ab213",
+    "pl": "To na pewno zrzędliwa bestia, ale chyba jej się podoba, że strącamy z niej to paskudztwo."
+  },
+  "KrustyFight.Nathaniel.OL3": {
+    "en": "c2363294",
+    "pl": "Raz, dwa, cios. Raz, dwa, cios. Hę? A, wybacz, pilnuję tylko tempa."
+  },
+  "KrustyFight.Nathaniel.OL4": {
+    "en": "02d40502",
+    "pl": "Nie przestawajmy, XX. Kolejny dzień, kolejna bitwa."
+  },
+  "KrustyFight.Nathaniel.OL5": {
+    "en": "c7f1fcee",
+    "pl": "Uff. Dobrze, że ten potwór pojawił się na twojej farmie, a nie w koszarach. Pinto wyskoczyłby ze strachu z podków."
+  },
+  "KrustyFight.Nathaniel.OL6": {
+    "en": "94598d33",
+    "pl": "Słuchaj, XX, myślisz, że nasze ciosy już coś dają?"
+  },
+  "KrustyFight.Nathaniel.OL7": {
+    "en": "9aaf182a",
+    "pl": "Auć, od tego machania mieczem zrobił mi się na dłoni pęcherz."
+  },
+  "KrustyFight.Nathaniel.OL8": {
+    "en": "2a78e55b",
+    "pl": "Po tym wszystkim mój biedny mieczyk będzie wymagał porządnego ostrzenia."
+  },
+  "KrustyFight.Nathaniel.OL9": {
+    "en": "2944f95c",
+    "pl": "Zaczynam myśleć, że trzeba było wezwać do pomocy kilku żołnierzy..."
+  },
+  "QuestManager.GrapesQuest": {
+    "en": "04bade9e",
+    "pl": "Winogrona są... martwe! Nie przetrwały nocy, choć Edwin mówił co innego. Coś poszło nie tak. Może Edwin wie więcej?"
+  },
+  "QuestManager.PeaceWithWithergate.D1": {
+    "en": "1533a54d",
+    "pl": "Masz minę, jakby było coś, o czym nie wiem, XX. Chyba znów pokładam w tobie całą wiarę, hehe.[]Na razie... po prostu sobie tu postoję. W tym nawiedzonym, ciemnym lesie."
+  },
+  "QuestManager.PeaceWithWithergate.D2": {
+    "en": "55a198aa",
+    "pl": "XX! Tak szybko z powrotem? Mam nadzieję, że masz już plan. Nie boję się tego ciemnego lasu, ale wcale nie lubię tak w nim stać."
+  },
+  "QuestManager.PeaceWithWithergate.D3": {
+    "en": "e6410b9c",
+    "pl": "Oto jestem, XX. Choć przyznam, że nie bardzo wiem po co... Withergate nie leży w stronie twojej farmy. Zatrzymujemy się tu po zapasy? Ostatnie przygotowania przed ciężkim marszem przez dzicz?"
+  },
+  "QuestManager.PeaceWithWithergate.D4": {
+    "en": "ea766776",
+    "pl": "Dobrze, XX. Mówisz, że za tymi drzwiami jest król? A więc to tu. Chcesz już się z nim spotkać razem ze mną?"
+  },
+  "QuestManager.PeaceWithWithergate.O1": {
+    "en": "3f72c84a",
+    "pl": "Bez obaw, mam wszystko pod kontrolą."
+  },
+  "QuestManager.PeaceWithWithergate.O2": {
+    "en": "8fdef2ab",
+    "pl": "Tak, coś w tym stylu. Chodź za mną."
+  },
+  "QuestManager.PeaceWithWithergate.O3": {
+    "en": "727707e1",
+    "pl": "Zaczekaj, jeszcze nie teraz."
+  },
+  "QuestManager.PeaceWithWithergate.O4": {
+    "en": "c13ea1b5",
+    "pl": "Trzymaj się, Lucio!"
+  },
+  "QuestManager.RaimiIntro.D1": {
+    "en": "02c28b3c",
+    "pl": "Masz ten błysk w oku. Ciągnie cię do przygód, prawda? W takim razie możesz mi pomóc."
+  },
+  "QuestManager.RaimiIntro.D2": {
+    "en": "1057c094",
+    "pl": "Chcę zobaczyć, co potrafisz. Znam miejsce, gdzie są prawdziwe potwory. Jeśli w pojedynkę pokonasz je wszystkie, czeka cię zasłużony łup i mój szacunek!"
+  },
+  "QuestManager.RaimiIntro.D3": {
+    "en": "7ef7cab6",
+    "pl": "Hola, potrzebujesz broni! Wróć, gdy ją zdobędziesz."
+  },
+  "QuestManager.RaimiIntro.O1": {
+    "en": "25958323",
+    "pl": "Jasne!"
+  },
+  "QuestManager.RaimiIntro.O2": {
+    "en": "98343ea5",
+    "pl": "Nie wiem, mam sporo na głowie..."
+  },
+  "SHDog.Boulder": {
+    "en": "93fe3ac0",
+    "pl": "Głaz"
+  },
+  "SHDog.Feeding01.D01": {
+    "en": "1ca72eaf",
+    "pl": "<i>(Ten pies jest chyba bezpański i nie jada zbyt dobrze. Patrzy na ciebie z mieszaniną ciekawości i nieufności.)</i>"
+  },
+  "SHDog.Feeding01.D02": {
+    "en": "0fe2338f",
+    "pl": "<i>(Rzucasz psu kawał mięsa. Psiak skupia całą uwagę na darmowym posiłku i pożera go, nawet na ciebie nie patrząc.)</i>[]<i>(Gdy kończy jeść, oblizuje pysk i przez chwilę ci się przygląda, aż nagle...)</i>"
+  },
+  "SHDog.Feeding02.D01": {
+    "en": "a8711ae0",
+    "pl": "<i>(Pies chyba ma się trochę lepiej. Żebra, które było widać pod rzadką sierścią, są wyraźnie mniej widoczne. Patrzy na ciebie z tą samą nieufnością... Choć może i z odrobiną nadziei.)</i>"
+  },
+  "SHDog.Feeding02.D02": {
+    "en": "c5fbafa3",
+    "pl": "<i>(Rzucasz psu kawał mięsa. Zjada go szybko, ale nie tak gorączkowo jak ostatnio.)</i>[]<i>(Gdy kończy jeść, oblizuje pysk i przez chwilę ci się przygląda, aż nagle...)</i>"
+  },
+  "SHDog.Feeding03.D01": {
+    "en": "1565bec5",
+    "pl": "<i>(Pies, który leniwie leży na trawie, ożywia się, gdy czuje, że się zbliżasz. Trzyma dystans, ale już niewielki. Patrzy na ciebie wyczekująco wilgotnymi, ciemnymi oczami.)</i>"
+  },
+  "SHDog.Feeding03.D02": {
+    "en": "4eba55dd",
+    "pl": "<i>(Pies zjada podane mięso, tym razem trochę wolniej... Niemal od niechcenia. Gdy kończy, obwąchuje cię i przez chwilę stoi bez ruchu, aż nagle...)</i>"
+  },
+  "SHDog.Feeding.BackAway": {
+    "en": "ffc15915",
+    "pl": "Wycofaj się powoli..."
+  },
+  "SHDog.Feeding.DogGrowls": {
+    "en": "5472a44a",
+    "pl": "<i>Pies kuli się i warczy, gdy podchodzisz.</i>"
+  },
+  "SHDog.Feeding.Food": {
+    "en": "6b3ebbd0",
+    "pl": "Podaj jedzenie."
+  },
+  "SHDog.Feeding.Friendly": {
+    "en": "97c9d7a6",
+    "pl": "<i>Głaz patrzy na ciebie, a na jego psim pysku maluje się życzliwość.</i>"
+  },
+  "SHDog.Feeding.GoodDog": {
+    "en": "f04f90ac",
+    "pl": "Dobry pies!"
+  },
+  "SHDog.Feeding.Happy": {
+    "en": "3d41e0ae",
+    "pl": "<i>Głaz wygląda na szczęśliwego.</i>"
+  },
+  "SHDog.Feeding.NoMeat": {
+    "en": "fadc732c",
+    "pl": "Nie masz przy sobie żadnego mięsa."
+  },
+  "SHDog.Feeding.Pet": {
+    "en": "f0bffc63",
+    "pl": "Pogłaszcz."
+  },
+  "SHDog.Feeding.Thanks": {
+    "en": "f74eac1c",
+    "pl": "<i>Głaz leniwie macha ogonem w podzięce.</i>"
+  },
+  "SHDog.Feeding.Wags": {
+    "en": "1488e093",
+    "pl": "<i>Głaz macha ogonem.</i>"
+  },
+  "SHDog.StrayDog": {
+    "en": "6b5ffe8d",
+    "pl": "Bezpański pies"
+  },
+  "Trashcans.Interact.D1": {
+    "en": "b312e101",
+    "pl": "<i>Co dla jednych jest śmieciem, dla innych jest skarbem... Tak przynajmniej mówią. Naprawdę chcesz szukać w koszu skarbów? Lepiej, żeby nikt cię nie zobaczył, bo byłby wstyd!</i>"
+  },
+  "Trashcans.Interact.D2": {
+    "en": "018951bb",
+    "pl": "Ten kosz jest już wybrany do czysta."
+  },
+  "Trashcans.Interact.O1A": {
+    "en": "59a0e810",
+    "pl": "(Raczej nie...)"
+  },
+  "Trashcans.Interact.O1B": {
+    "en": "a64f64fc",
+    "pl": "(Przeszukaj śmieci)"
+  }
+}

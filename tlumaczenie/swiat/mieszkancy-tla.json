@@ -1,0 +1,1114 @@
+{
+  "StoneOfTongues.Auria.D1": {
+    "en": "0f317524",
+    "pl": "<i>Anielica unosi się w powietrzu niemal bezgłośnie. W uszach rozbrzmiewa ci ciche dzwonienie, jakby odległe, nieznane słowa...</i>"
+  },
+  "StoneOfTongues.Auria.D2": {
+    "en": "31547e64",
+    "pl": "Żaden widok nie dorówna temu ze skraju Niebios, ale czasem miło odwiedzić miejsca, które oglądam z wysoka."
+  },
+  "StoneOfTongues.Auria.Name": {
+    "en": "ba4eec2d",
+    "pl": "Auria"
+  },
+  "StoneOfTongues.Damon.D1": {
+    "en": "45a5ef17",
+    "pl": ".svvvQ Kkwww, Qwwrhhhgg !Kkwqqkvvv Zzxxq Wxxqzzq"
+  },
+  "StoneOfTongues.Damon.D2": {
+    "en": "e62f5407",
+    "pl": "Ależ to miasto urosło! Minęło kilkaset lat, może warto pomyśleć o powrocie."
+  },
+  "StoneOfTongues.Damon.Name": {
+    "en": "564bbb78",
+    "pl": "Damon"
+  },
+  "StoneOfTongues.Mipsy.D1": {
+    "en": "7b032065",
+    "pl": "<i>Dziewczyna Amari patrzy na ciebie ciepło, ale chyba umie mówić tylko dziwnym, świergotliwym językiem. Może to jakaś obca mowa?</i>"
+  },
+  "StoneOfTongues.Mipsy.D2": {
+    "en": "7cfe5f9d",
+    "pl": "HEJ. Gdzie tu dzikorodna może coś zjeść? HEJ, DO CIEBIE MÓWIĘ. Odpowiadaj, ale już!! Pożałujesz! No co, w ogóle <i>rozumiesz</i>, co mówię?!?! Uch. Cywilizowani są najgooorsi."
+  },
+  "StoneOfTongues.Mipsy.Name": {
+    "en": "0b685aac",
+    "pl": "Mipsy"
+  },
+  "StoneOfTongues.Petal.D1": {
+    "en": "620dd3a2",
+    "pl": "Eee... E Esa Oyi'a Eso. C'cessa Nel'Varians Uoum, E Esa...?"
+  },
+  "StoneOfTongues.Petal.D2": {
+    "en": "da45ac21",
+    "pl": "Eee... Chyba idę w złą stronę. I czy mieszkańcy Nel'Vari w ogóle mówią moim językiem, ciekawe...?"
+  },
+  "StoneOfTongues.Petal.Name": {
+    "en": "b83a3f99",
+    "pl": "Petal"
+  },
+  "TNPC.AccordionPlayer": {
+    "en": "ec1ed571",
+    "pl": "Hę? Mój instrument nazywa się \"akordeon\"! To klasyka we Wschodnim Regionie, bardzo ceniona przez osoby o wyrobionym guście muzycznym!"
+  },
+  "TNPC.Admirers": {
+    "en": "f0298fef",
+    "pl": "Claude jest jak marzenie!![]Taaak! O rety... jest taki przystojny <i>i</i> utalentowany![]A dla mnie jest tajemniczy, czyli dokładnie w moim typie![]Chyba pisze nową piosenkę![]Myślicie, że on naprawdę jest... <i>szept... szept... szept...</i>"
+  },
+  "TNPC.Allan": {
+    "en": "27d1b668",
+    "pl": "Byle mag wyczaruje kulę ognia albo przeniesie miasto czy dwa. Ale prawdziwy mistrz sztuk magicznych używa swej mocy, by ujarzmiać i zdumiewać czynami niepojętego mistycyzmu!"
+  },
+  "TNPC.AnnesOldMentor": {
+    "en": "acac8f88",
+    "pl": "Hmhmhm, wygląda na to, że mała Anne nieźle sobie radzi. Stary kanciarz aż czuje się trochę dumny..."
+  },
+  "TNPC.Ashton": {
+    "en": "add2ef11",
+    "pl": "Mama mówiła, że wiosenna praca będzie fajna, ale ja tylko zamiatam podłogi i układam towar na półkach. To wcale nie jest fajne!"
+  },
+  "TNPC.AspenAndRuby": {
+    "en": "47900b3d",
+    "pl": "Próbowaliśmy namówić Petera na łowienie ryb pod lodem, ale tylko się zaśmiał. Nie wie, co traci!"
+  },
+  "TNPC.Batilda": {
+    "en": "949ff855",
+    "pl": "Przeklęte dzieciaki... ciągle malują tu na dole swoje graffiti. No nic, zobaczmy, co mi dziś zostawiły."
+  },
+  "TNPC.Beachgoer": {
+    "en": "80972833",
+    "pl": "To jest życie..."
+  },
+  "TNPC.Beethany": {
+    "en": "ca8a7605",
+    "pl": "Szukam najładniejszych wiosennych stokrotek. Zrobię wianek dla Arcymagini!"
+  },
+  "TNPC.Bernold": {
+    "en": "8d4e61d3",
+    "pl": "Gdzie nie spojrzeć, miasto ciągnie się chyba całymi kilometrami! Nie do wiary... A to tylko jeden POZIOM. Pod nami jest ich WIĘCEJ! Po prostu kręci mi się w głowie!"
+  },
+  "TNPC.Bobby": {
+    "en": "af5aca8e",
+    "pl": "Znam plaże na wszystkich Wyspach Południowych. Ale niewiele z nich dorównuje tej w Sun Haven! Tutejszy piasek jest idealny do rzeźbienia!"
+  },
+  "TNPC.BoredScrapper": {
+    "en": "0955cd9a",
+    "pl": "Hę? Jesteś z górnego miasta? Zostaw nas w spokoju! Próbujemy tylko zarobić na życie..."
+  },
+  "TNPC.BrinedJellyfish": {
+    "en": "3dcce817",
+    "pl": "<i>Ta meduza wygląda, jakby wypiła o kilka solowarów za dużo...</i>"
+  },
+  "TNPC.Bullies": {
+    "en": "b5c64a9c",
+    "pl": "<i>Myślicie, że byliśmy za wredni dla tego dzieciaka? W końcu zabraliśmy mu już zeszyt.</i>[]Pff, i co z tego! Jaki dzidziuś buduje most ze <i>skał</i>?[]<b>I tak pewnie zrobi następny.</b>[]Właśnie! To ten też zburzymy![]<i>Racja, racja.</i>"
+  },
+  "TNPC.BusySeamstress": {
+    "en": "661e4a09",
+    "pl": "Gdy babcia to robi, wydaje się to takie proste... ale ona jest mistrzynią krawiectwa od sześciuset lat."
+  },
+  "TNPC.CafeGroupOfFriends": {
+    "en": "afe0ca13",
+    "pl": "Ktoś powinien był odnowić tę kawiarnię lata temu! To idealne miejsce, by nasza paczka spotykała się na herbatę."
+  },
+  "TNPC.Carolers": {
+    "en": "41b48c55",
+    "pl": "<i>Fa-la-la-la-laaa, fa-la-la-la-looo, kochamy święta całym sercem, tylko odśnieżania nie!</i>"
+  },
+  "TNPC.Carter": {
+    "en": "a5dddda8",
+    "pl": "Dlaczego żaden mag nie może zaczarować miotły, żeby sama zamiatała? Nie marnowałbym wtedy całego dnia na tę beznadziejną robotę... Ale chyba nawet największe miasto świata potrzebuje zamiataczy..."
+  },
+  "TNPC.Charlotte": {
+    "en": "136eb63c",
+    "pl": "Robię sobie przerwę od robienia na drutach. Każdej jesieni dziergam szalik dla każdego z rodziny. Ten, nad którym teraz pracuję, jest dla wnuka mojego brata ze Wschodniego Regionu... Już prawie skończyłam, potem zostanie mi tylko osiemset trzydzieści sześć!"
+  },
+  "TNPC.Chuckles": {
+    "en": "38148bcf",
+    "pl": "Chodź po bajeczny latający balonik, kształt i rozmiar dowolny! Hę? Co takiego? <i>Hel</i>? Co to za bajdurzenie? Te baloniki są pełne magii powietrza!"
+  },
+  "TNPC.CompetingMerchant": {
+    "en": "81c587a0",
+    "pl": "Więc to tutaj Anne, ta wielka kupczyni, zbija fortunę? Dajcie mi dwa tygodnie, a wygryzę ją z miasteczka! Muszę tylko najpierw zacząć na siebie zarabiać..."
+  },
+  "TNPC.Conrad": {
+    "en": "c28be22e",
+    "pl": "Muszę przyznać, że picie na plaży to świetna odmiana!"
+  },
+  "TNPC.Corrie.PostGNQ": {
+    "en": "1ae3add3",
+    "pl": "Profesor Thorian poszukiwany! Wielka Rada wyznaczyła ogromną nagrodę dla każdego, kto doprowadzi zhańbionego profesora przed oblicze sprawiedliwości!"
+  },
+  "TNPC.Corrie.PreGNQ": {
+    "en": "1337ab44",
+    "pl": "Kolejny artefakt skradziony w środku nocy! Wielka Rada zapewnia, że ma wszystko pod kontrolą, i prosi obywateli, by na razie nie panikowali!"
+  },
+  "TNPC.Dennis": {
+    "en": "28200d54",
+    "pl": "Heheh, patrz! Mam zdecydowanie najbrzydszy sweter ze wszystkich! Hę? Nie wiesz, że brzydki sweter to tradycja zimowego festiwalu? Trzeba iść z duchem czasu!"
+  },
+  "TNPC.DirtyScrapper": {
+    "en": "caa431d1",
+    "pl": "To moje miejsce, jasne? Wszystko, co tu leży, jest moje! Takie są zasady na tych ulicach, ty ofiaro z górnego miasta!"
+  },
+  "TNPC.DizzyMonster": {
+    "en": "41d460b4",
+    "pl": "Ooo... <i>bek!</i>... chyba o kilka razy za dużo na tym diabelskim młynie...[]Wszystko... <i>bek!</i> wiruje... tak mi się kręci... <i>bek!</i>"
+  },
+  "TNPC.Edgar": {
+    "en": "890d2259",
+    "pl": "To ja! Zelzor! Czarodziej... eee, <i>światła</i>. Tak, światła. Wpadłem tylko do biblioteki w Sun Haven poszukać książki o... mrocznej magii. Wyłącznie po to, by wiedzieć, jakiej magii <i>nie</i> używać, rzecz jasna! Heh... tak..."
+  },
+  "TNPC.Ernest": {
+    "en": "83e2594b",
+    "pl": "Tam-ta-dam... Uwielbiam nasz rynek. Gdy byłem chłopcem, co rano spacerowałem z ojcem po tym bruku.[]Teraz chcę, by było tu ładnie i czysto dla kolejnych ojców i synów."
+  },
+  "TNPC.Erwin": {
+    "en": "b74c1299",
+    "pl": "Muzyka niczego sobie. Tylko moje liście jakoś jej nie czują. Nie grają tu czegoś bardziej klasycznego?"
+  },
+  "TNPC.EthanAndSammie": {
+    "en": "3a875335",
+    "pl": "Kapitan Nathaniel to najlepszy wojownik w Sun Haven! Jak urosnę, będę jego port-ucznikiem... po-rucz-minkiem? Por-ucz-nitem... grrr, jak to się tam mówi!"
+  },
+  "TNPC.EveAndMint": {
+    "en": "5f60e401",
+    "pl": "Co takiego ma w sobie gorąca czekolada, że jest taka pyyyszna?[]Może to kakao... a może cały ten cukier."
+  },
+  "TNPC.EvictedTenant01": {
+    "en": "d25e99ba",
+    "pl": "H-hej, dlaczego mój klucz nie działa?? Flemmett chyba znowu nie zmienił mi zamków? Spóźniam się z czynszem tylko jeden dzień!!"
+  },
+  "TNPC.EvictedTenant02": {
+    "en": "88e57f70",
+    "pl": "Flemmett nie jest wcale taki zły. Jasne, jest zrzędliwy i niegrzeczny, i chyba naprawdę <i>lubi</i> wyrzucać ludzi z mieszkań, ale...[]...A w sumie to może on NAPRAWDĘ jest zły!"
+  },
+  "TNPC.EvictedTenant03": {
+    "en": "37a38836",
+    "pl": "Mam znajomego, który wynajmuje mieszkanie w Zachodnim Regionie. Mówi, że tam nie wyrzucają za spóźniony czynsz, a do tego mają basen! Ale musiałbym wyprowadzić się z Withergate... ech..."
+  },
+  "TNPC.FashionableWoman": {
+    "en": "7fe3b647",
+    "pl": "Ojej, nie wiem, czy ten kapelusz do mnie pasuje... ale kupię go na wszelki wypadek."
+  },
+  "TNPC.FelixAndNoel": {
+    "en": "2ca30720",
+    "pl": "Ronald robi najlepsze pierniki na domki z piernika! Daje nam ich, ile chcemy, byle obiecać, że zje domek, gdy skończymy!"
+  },
+  "TNPC.FieldTrip": {
+    "en": "3e4e9ff3",
+    "pl": "Moja klasa przyjechała na wycieczkę z Wysp Południowych! Płynęliśmy statkiem naprawdę długo, ale warto było zobaczyć te piękne liście. Na naszej wyspie liście są zielone przez cały rok!"
+  },
+  "TNPC.FinleyAndAvery": {
+    "en": "c86d5c5e",
+    "pl": "Miejscowy doktor polecił nam to miejsce na piknik i faktycznie jest tu pięknie! Mam nadzieję, że zdążymy mu podziękować, zanim ruszymy w dalszą drogę do następnego miasteczka."
+  },
+  "TNPC.FlierBoy": {
+    "en": "8cc85a9a",
+    "pl": "Hej, ty! Chcesz zdobyć serce swojej prawdziwej miłości? Zobacz nowości w sklepie Cynthii z miłosnymi... i... i... Zapomniałem, co jeszcze kazała mi mówić."
+  },
+  "TNPC.Gary": {
+    "en": "c32a76e2",
+    "pl": "Może nie strzegę miasteczka przed złymi potworami ani szalejącymi bestiami, ale pilnowanie, by wszyscy byli bezpieczni w wodzie, też jest ważne!"
+  },
+  "TNPC.GhostlyChild": {
+    "en": "09bcc698",
+    "pl": "BuuUUuuUUuu... Jestem duuUuuUchem...[]Oby tylko tata nie złościł się, że wyciąłem dziury w jego poszewce..."
+  },
+  "TNPC.GoldieAndChilly": {
+    "en": "aa4af081",
+    "pl": "Ten park to taki miły dodatek do Sun Haven! Nie do wiary, że przed Lucią żaden przywódca miasteczka nie pomyślał, by go założyć."
+  },
+  "TNPC.Gomez": {
+    "en": "54ce4a12",
+    "pl": "T-to niesprawiedliwe! Tyle pracowałem nad lodową rzeźbą, a ona pękła! Dlaczego NIGDY nic mi nie wychodzi?!"
+  },
+  "TNPC.Greenson": {
+    "en": "98ea8f24",
+    "pl": "Co roku to samo. Przychodzi tu wielu gości, więc wiosną musimy siać nową trawę... no cóż, to nic trudnego. Wystarczy rozrzucić nasiona i niech rosną!"
+  },
+  "TNPC.GroupOfFriends": {
+    "en": "43bc3bd8",
+    "pl": "Uff, najlepsze w upalnym dniu jest to, że można usiąść w karczmie i odpocząć przy zimnych napojach.[]<i>Czyżby? Bo moim zdaniem najlepsze w upalnym dniu jest to, że słońce wreszcie zachodzi!</i>"
+  },
+  "TNPC.GuitarPlayer": {
+    "en": "eaeea1d2",
+    "pl": "No dalej! Niech muzyka cię wypełni i porwie do tańca!"
+  },
+  "TNPC.Harold": {
+    "en": "f5a53703",
+    "pl": "O nie!! Nie trzeba było zostawiać sieci na zimę! Zginęły w śniegu i nigdzie ich nie mogę znaleźć!! Tata mi za to zmyje głowę!"
+  },
+  "TNPC.Harrison": {
+    "en": "9988fd00",
+    "pl": "Cii! Nie zdradź mnie, proszę! Próbuję obserwować miejscowe kraby. Jeśli przychodzisz z nimi walczyć, nie ma sprawy, zachowuj się jak zwykle. Po prostu udawaj, że mnie tu nie ma!"
+  },
+  "TNPC.HoodedTraveler": {
+    "en": "ec173da6",
+    "pl": "Hę? Jestem tu tylko przejazdem... ty nie wchodzisz w drogę mnie, ja nie wchodzę w drogę tobie."
+  },
+  "TNPC.HotDogKid": {
+    "en": "10d62122",
+    "pl": "Chcę wystąpić w konkursie hot dogów, ale mówią, że jestem za mały! To niesprawiedliwe!"
+  },
+  "TNPC.HotSpringsSnacoon": {
+    "en": "2f371924",
+    "pl": "<i>Wygląda na to, że temu wielkoludowi będzie ciepło przez całą zimę!</i>"
+  },
+  "TNPC.Hunk": {
+    "en": "7c05ddce",
+    "pl": "Chętnie pomagam kuzynowi Emmettowi! ...A może to mój wujek? W każdym razie na pewno rodzina!"
+  },
+  "TNPC.Imogen": {
+    "en": "bbdaa562",
+    "pl": "I wy to <i>nazywacie</i> festiwalem muzyki? Starożytne miasto-cytadela O'aj'loza ma o wiele lepszą uroczystość muzyczną.[]Wspaniała akustyka i <i>obłędna</i> muzyka. Bardzo plemienna, bardzo surowa. Nie zrozumiesz zawiłości Ceremonii Krwawego Księżyca."
+  },
+  "TNPC.Jackson": {
+    "en": "54a8a0c4",
+    "pl": "Buu! Jestem strasznym Potworzyńcem! Przychodzę z miasta potworów, żeby cię zjeść!![]Hah, nie, to tylko dynia na głowie. Ale strach, co? ...Jak to nie?!"
+  },
+  "TNPC.Jerry": {
+    "en": "57334b71",
+    "pl": "Rzeźby przejrzyste jak dusza artysty, lecz ulotne jak topniejący lód na patyku! Oto PRAWDZIWA SZTUKA!"
+  },
+  "TNPC.JhinAndLauren": {
+    "en": "bbf86773",
+    "pl": "Łał, patrz na to![]To zupełnie, jakbyśmy używali magii ognia, tak jak Lucia!"
+  },
+  "TNPC.JunStudent01": {
+    "en": "544347c4",
+    "pl": "Ech... moje drzewo wygląda raczej jak kupa zielonej mazi. Jak Jun to robi, że wydaje się takie proste?[]\"Z czasem nabierzesz wprawy\", mówi Jun. Ale ile to trwa?!"
+  },
+  "TNPC.JunStudent02": {
+    "en": "f979bf10",
+    "pl": "Wiesz co? W sumie może to malowanie <i>naprawdę</i> zaczyna mi wychodzić!"
+  },
+  "TNPC.JunStudent03": {
+    "en": "60815c6b",
+    "pl": "W takim tempie moje obrazy trafią wkrótce do galerii sztuki w Wielkim Mieście![]...Ech, no dobrze, <i>tak</i> wspaniałe jeszcze nie są, ale może kiedyś...!"
+  },
+  "TNPC.JuniorCadetAron": {
+    "en": "9d83ee4e",
+    "pl": "Młodszy kadet Aron melduje się na służbie! Hę? Zaraz, to nie kapitan. Chcę dostawać rozkazy od kapitana!"
+  },
+  "TNPC.Kailey": {
+    "en": "7da709d2",
+    "pl": "Mój przyjaciel lubi gadać. Dużo. Ale to nic, gdy jego opowieści robią się nudne, po prostu słucham śpiewu ptaków, nya!"
+  },
+  "TNPC.Kal": {
+    "en": "2b9fafa9",
+    "pl": "Nie obchodzi mnie, czy to najelegantsza, czy najbardziej obskurna budka z hot dogami. Mnie smakują wszystkie!"
+  },
+  "TNPC.LadyAlyssa": {
+    "en": "43833020",
+    "pl": "Mój Jabcio kupił mi tego pięknego konika morskiego, by uczcić ocalenie miasta. Czyż to nie najpiękniejsze i najbardziej majestatyczne stworzenie na świecie? ...Gdyby tylko chciał się ruszyć... No dalej, ty przemoczony ośle! Wio![]<i>Wygląda na to, że komuś przydadzą się lekcje jazdy.</i>"
+  },
+  "TNPC.LazyBlacksmith.OL1": {
+    "en": "dcf8cf67",
+    "pl": "Jasne, miło byłoby wrócić do pracy i w ogóle... Ale skoro już mam przerwę, mogę się nią nacieszyć."
+  },
+  "TNPC.LazyBlacksmith.OL2": {
+    "en": "425a28a3",
+    "pl": "ZzZZzzz..."
+  },
+  "TNPC.LazyBlacksmith.OL3": {
+    "en": "581220ee",
+    "pl": "Kocha, nie kocha. Kocha, nie... <i>nie</i>... kocha... no nieee!"
+  },
+  "TNPC.LazyBlacksmith.OL4": {
+    "en": "6653d19f",
+    "pl": "Ćwiczenia izometryczne! Dołączysz się?"
+  },
+  "TNPC.LeadProspector": {
+    "en": "1c09117d",
+    "pl": "Wiem, że obaj wolelibyście wrócić do pracy w <color=#39CCFF>kamieniołomie piaskowca</color>, ale spójrzcie na to z dobrej strony: wreszcie mamy przerwę!"
+  },
+  "TNPC.Leslie": {
+    "en": "416d9f2a",
+    "pl": "Czekam w kolejce od godziny... Ale na pewno będzie warto."
+  },
+  "TNPC.Linda": {
+    "en": "f69a4915",
+    "pl": "...zzZZzz...zzZ-![]Och... <i>ziew</i>, przepraszam. Do doktora? Proszę <i>ziew</i>... proszę wejść...[]...zzZZzz..."
+  },
+  "TNPC.Lockjaw": {
+    "en": "09672030",
+    "pl": "Po prostu... Po prostu znikaj stąd! Chcesz, to idź do jaskini. Co mnie to obchodzi? Mackogęby i tak mi nie zapłacił za całe to pilnowanie..."
+  },
+  "TNPC.Lockjaw.R1": {
+    "en": "e59509b5",
+    "pl": "Już idę!"
+  },
+  "TNPC.LowlyScrapper": {
+    "en": "54c5088a",
+    "pl": "Nigdy nie wiadomo, co znajdzie się w Zdroju. Ci z górnego miasta są tacy rozrzutni... Wyrzucają do śmieci mnóstwo cennych rzeczy."
+  },
+  "TNPC.MageClass": {
+    "en": "9a36de19",
+    "pl": "Aby jak najlepiej kierować swoją magiczną energią, czyli <i>maną</i>, trzeba najpierw... hej! Czy ktokolwiek mnie słucha?!"
+  },
+  "TNPC.MaggieAndHacly": {
+    "en": "5ce2afe4",
+    "pl": "<i>Zaraz... Uwolniły się od szlamów... Ale dalej poprawiają teksty informacyjne? Próbujesz pstryknąć palcami, ostro gwizdnąć, klasnąć, podłubać w nosie... Nic nie wyrywa ich z tego transu zombie. Upiorne!</i>"
+  },
+  "TNPC.MaggieAndHalcySlugged": {
+    "en": "c5afb2ca",
+    "pl": "<i>Zdaje się, że bez końca poprawiają stronę za stroną tekstów informacyjnych... Co za straszny los!</i>"
+  },
+  "TNPC.Martha": {
+    "en": "7444894a",
+    "pl": "Tej samej książki nie przeczytasz tu dwa razy! Chyba że kupisz ją dwa razy... Tak czy inaczej, to największe bogactwo słowa pisanego w całej krainie! Oczywiście zaraz po bibliotece Wielkiej Akademii."
+  },
+  "TNPC.Mateo01": {
+    "en": "1aa86fd2",
+    "pl": "Trochę dziś gorąco, prawda? Ale ja dobrze znoszę upał."
+  },
+  "TNPC.Mateo02": {
+    "en": "f06e8153",
+    "pl": "Ach, niedługo zima, prawda? Będę musiał znaleźć sobie inne miejsce, póki znów się nie ociepli."
+  },
+  "TNPC.Mateo03": {
+    "en": "39403d94",
+    "pl": "Cieszę się, że kawiarnia znów działa... Nigdy nie przepadałem za jedzeniem w karczmie. Ciekawe, kto ją naprawił? Będę musiał kiedyś podziękować."
+  },
+  "TNPC.MattAndMaddie": {
+    "en": "4270a776",
+    "pl": "Patrz, patrz! Robię orła na śniegu! To znaczy Anioła! Chcę być prawdziwym Aniołem... mają takie ładne skrzydła!"
+  },
+  "TNPC.Maurice": {
+    "en": "f313b2ae",
+    "pl": "Hm, czy naprawdę dla tego <i>on</i> opuścił miasto? Przyznaję, ma to pewien sielski urok... jak na wieśniaczą osadę."
+  },
+  "TNPC.Melissa": {
+    "en": "9086b24e",
+    "pl": "Mama mówi, że od wiosennego deszczu rosną wiosenne kwiaty, ale ja nie chcę zmoknąć! Na wszelki wypadek mam jej parasolkę..."
+  },
+  "TNPC.Mime": {
+    "en": "630fea4b",
+    "pl": "...[]...[]...[]...<i>Nie masz pojęcia, co próbuje ci powiedzieć ten milczący człowiek...</i>"
+  },
+  "TNPC.MonsterFolk": {
+    "en": "fb4a6684",
+    "pl": "Ach, jak cudofnie! Mrok Smoka Księżyca sięga już tak daleko, że Potworzyńcy mogą wreszcie zwiedzać świat![]<b>Hahaha, no! Moc Smoka Ksienżyca jest niesamofita!</b>"
+  },
+  "TNPC.MonsterfolkChild": {
+    "en": "442b9a7c",
+    "pl": "Hę? No i co, że jestem prawdziwym potworem? Nie wydasz mnie chyba temu dziwnemu łowcy? Jest taki głupi, że wziął mnie za ludzkiego dzieciaka w przebraniu! Haha!"
+  },
+  "TNPC.Morton": {
+    "en": "2a43522f",
+    "pl": "Heheh... kukurydza! Tak, naprawdę dobra."
+  },
+  "TNPC.MushroomBand": {
+    "en": "918927de",
+    "pl": "Takie grzyby to dusza towarzystwa!"
+  },
+  "TNPC.MusicFan": {
+    "en": "87d114c4",
+    "pl": "Uwierzysz, że ten pianista to jeszcze dziecko? Claude niech lepiej uważa, mamy tu kolejnego wirtuoza!"
+  },
+  "TNPC.Oliver": {
+    "en": "02b426b8",
+    "pl": "<i>\"Implikacje zaawansowanego metafizycznego transportu wspomaganego magią\"</i>?! Co to w ogóle znaczy?? O rany![]Nigdy nie zdążę przed egzaminami!! Nie myślałem, że będzie tyle książek do przeczytania!!"
+  },
+  "TNPC.Olivia": {
+    "en": "fb19faf8",
+    "pl": "XX, prawda? Rezerwacja obowiązuje tak długo, jak będzie trzeba. Rachunek płaci Zakon Magów, więc mnie to nie robi różnicy!"
+  },
+  "TNPC.OnDutyGuard": {
+    "en": "c031219a",
+    "pl": "<i>*hik!*</i> Yyy, wszysko f pszondku... Pilnuję tylko feftiwalu i f ogóle... <i>*hik!*</i> Yyy... nooo dobra, wypiłem tlochę ajerkoniaku... nie mów Rozie, co? Som śfięta!!"
+  },
+  "TNPC.Ophelia": {
+    "en": "583a672c",
+    "pl": "Cześć! O, wyglądasz na kogoś naprawdę ważnego. Pewnie szukasz Elyssii? Odwiedza ją wielu ważnych gości z Zakonu Magów. Jeśli dobrze się znacie, na pewno nie będzie miała nic przeciwko, by wpuścić cię do swojego mieszkania."
+  },
+  "TNPC.PianoProdigy": {
+    "en": "1ec716af",
+    "pl": "Przepraszam, skupiam się teraz na muzyce."
+  },
+  "TNPC.PumpkinArtist": {
+    "en": "c560b6ac",
+    "pl": "Nieważne, jak się staram, moje dynie wychodzą urocze zamiast strasznych... co robię źle?!"
+  },
+  "TNPC.RealMan": {
+    "en": "84dd2843",
+    "pl": "<i>Ten człowiek zachowuje się trochę dziwnie. Chcesz spytać, czy nie jest chory, ale uznajesz, że niegrzecznie byłoby się wtrącać. Postanawiasz pozwolić temu panu zająć się swoimi sprawami.</i>"
+  },
+  "TNPC.Rei": {
+    "en": "445f1bb6",
+    "pl": "Rzeźby z piasku są <i>tak</i> niemodne! Wszyscy <i>prawdziwi</i> artyści pracują teraz w lodzie!"
+  },
+  "TNPC.Rocky": {
+    "en": "e23f2e00",
+    "pl": "Nie do wiary, że nikt poza mną nie chciał prowadzić konkursu jedzenia hot dogów! Będzie super!"
+  },
+  "TNPC.RowanAndTai": {
+    "en": "1d838c08",
+    "pl": "Po co grabić liście na kupę, jeśli się w nią nie skacze? Jupiii!"
+  },
+  "TNPC.RoyalPianist": {
+    "en": "6e021ff3",
+    "pl": "Ja... nie gram... na życzenieee..."
+  },
+  "TNPC.Sadie": {
+    "en": "eae627b1",
+    "pl": "Na słońcu piwo szybciej kwaśnieje, ale jedzenie z grilla jest tego warte."
+  },
+  "TNPC.Saria": {
+    "en": "30306ca8",
+    "pl": "Witaj, jestem z Północnego Regionu. Teraz, gdy śnieg jest głęboki, zabieram moją sforę na małą wyprawę przez regiony. Dobrze im robi trochę ruchu, wiesz? ...Tylko uważaj na żółty śnieg!"
+  },
+  "TNPC.Schreyer.OL1": {
+    "en": "9e0e50c0",
+    "pl": "Pociąg z Sun Haven znów jeździ bez zakłóceń! Mądrość Wielkiej Rady potwierdza: doniesienia o dziwnych ciemnych chmurach nad torami to PLOTKA!"
+  },
+  "TNPC.Schreyer.OL2": {
+    "en": "8399330f",
+    "pl": "W tym roku znów nas przybyło! Decyzją Wielkiej Rady rusza budowa nowej części miasta, a podatki odpowiednio wzrosną!"
+  },
+  "TNPC.Schreyer.OL3": {
+    "en": "bc404ef9",
+    "pl": "Z rozkazu Wielkiej Rady wzmacnia się ochronę Dzielnicy Portowej! Obywatele, pomóżcie ją uporządkować: przestrzegajcie prawa i zgłaszajcie każde zauważone przestępstwo!"
+  },
+  "TNPC.Schreyer.OL4": {
+    "en": "7263e3f4",
+    "pl": "Dzielnica Magów donosi o rekordowej liczbie nowych magów w mieście! Wielka Rada zamierza uczcić to osiągnięcie, data uroczystości zostanie jeszcze ustalona!"
+  },
+  "TNPC.Schreyer.OL5": {
+    "en": "736349ef",
+    "pl": "Wydział Turystyki Miejskiej ogłosił Wielkie Miasto \"najlepszym miejscem na hot doga\"! Wielka Rada dziękuje obywatelom za wspieranie miejscowych firm z branży hot dogów!"
+  },
+  "TNPC.ScrapperBoy": {
+    "en": "b274f889",
+    "pl": "Kupisz te buty, co, co? Kupisz? Są po jakimś bogaczu, słowo!"
+  },
+  "TNPC.ShadyPeople": {
+    "en": "a0f728a5",
+    "pl": "<i>szept szept, szept szept</i>...[]...Hę? Możesz spadać? Nie ma tu nic do oglądania."
+  },
+  "TNPC.SightSeeingGhost": {
+    "en": "4edcea7c",
+    "pl": "Łał, Withergate! Idealne miejsce na urlop! Tylko tu tak ciemno... Szkoda, że lampa w moim aparacie nie świeci mocniej..."
+  },
+  "TNPC.Silver": {
+    "en": "ef0e5c2c",
+    "pl": "Te dziwne buty z Północnego Regionu naprawdę działają! Wcale nie zapadam się w śnieg!"
+  },
+  "TNPC.SlimeKid": {
+    "en": "f3f12617",
+    "pl": "Dlaczego te pupile są takie drogie? Mam tylko... jeden... <i>dwa</i> bilety![]Grr... Hej, ty! Daj mi parę biletów, żebym mógł kupić pupila!"
+  },
+  "TNPC.SolonsExApprentice": {
+    "en": "60be9093",
+    "pl": "Hrmf... Byłem kiedyś czeladnikiem Solona, ale mówił, że moje miedziane hełmy zawsze są powgniatane. Jeśli <i>ja</i> nie jestem dość dobry, to nikt nie jest."
+  },
+  "TNPC.SunbathingBeachgoer": {
+    "en": "d93de65e",
+    "pl": "Ależ to słońce grzeje! Dobrze byłoby popływać, żeby się ochłodzić."
+  },
+  "TNPC.SunburnedBeachgoer": {
+    "en": "80992155",
+    "pl": "Ależ tu gorące słońce! Obym tylko się nie spalił!"
+  },
+  "TNPC.SusieAndLitz": {
+    "en": "49d6e5ef",
+    "pl": "Gdy skończymy lepić bałwana, znajdę mu patyk. Będzie miał miecz do walki z potworami!"
+  },
+  "TNPC.Swimmers": {
+    "en": "809e949b",
+    "pl": "Założę się, że dopłynę na samo dno![]<i>Ej... yyy, chyba nie ma w tej wodzie REKINÓW, co?</i>[]No weź, nie bądź takim tchórzem! W wodzie na pewno nic nie ma."
+  },
+  "TNPC.TableTopGamers": {
+    "en": "dadbc4a2",
+    "pl": "Robi się już trochę chłodno, więc posiedzimy w ciepłej karczmie i pogramy w tę grę.[]No... w sumie <i>nie znamy</i> zasad, ale spróbujemy!"
+  },
+  "TNPC.Talia": {
+    "en": "bfa39943",
+    "pl": "Jako dziewczynka w Północnym Regionie co roku dekorowałam jesienny stóg siana. Teraz mieszkam w Sun Haven, ale chcę podtrzymać rodzinną tradycję!"
+  },
+  "TNPC.TavernPatrons": {
+    "en": "08526745",
+    "pl": "Heeejjj... <i>*hik!*</i> co myślicie o tej nowej osobie na farmie?[]<i>Mówisz o tej starej farmie za miasteczkiem?</i>[]No! A jaką inną tu mamy? <i>*hik!*</i>[]<b>Oby było lepiej niż ostatnio...</b>"
+  },
+  "TNPC.TeriAndLiz": {
+    "en": "860c1936",
+    "pl": "Ach, jesienne niebo jest zawsze najczystsze. Idealne do zapisywania ruchów ciał niebieskich... Moim zdaniem mają one wiele wspólnego z magią. Kiedyś sama Arcyrada opublikuje moje badania!"
+  },
+  "TNPC.Theodore": {
+    "en": "0e84e592",
+    "pl": "Ach tak, to właśnie w latach spędzonych w Wielkiej Akademii zgłębiałem dzieje Żywiołaków. Co przypomina mi porywającą historię o moim profesorze z trzeciego roku...[]<i>Mężczyzna zaczyna nudno i drobiazgowo wspominać czasy Akademii... BARDZO długo...</i>"
+  },
+  "TNPC.TinaAndPip": {
+    "en": "ead8a0ca",
+    "pl": "Lody są takie pyszne! Ale za szybko się topią![]<i>To jedz szybciej, głuptasie!</i>[]Hej, to dobry pomysł!"
+  },
+  "TNPC.Tommy": {
+    "en": "68e1cf91",
+    "pl": "O rany, same SKARPETKI? A ja chciałem coś fajnego, na przykład szaty maga! Hm... a może to magiczne skarpetki maga?"
+  },
+  "TNPC.Tourist": {
+    "en": "fa4b4eb0",
+    "pl": "O rany... Jak ja mam zobaczyć całe to miasto, zanim skończy mi się urlop?!"
+  },
+  "TNPC.UnfortunateMan": {
+    "en": "8c61d31f",
+    "pl": "O nie, burger spadł mi w piasek! W sumie nie jest <i>aż tak</i> zapiaszczony... czy ktoś by się dowiedział, gdybym...?"
+  },
+  "TNPC.UnluckyAdventurer01": {
+    "en": "823c0a8d",
+    "pl": "To nic poważnego, po prostu spadłem po drodze na Smoczy Szczyt."
+  },
+  "TNPC.UnluckyAdventurer02": {
+    "en": "16c46828",
+    "pl": "Doktor Wornhardt na pewno wypisze mnie lada dzień.[]...Na pewno!"
+  },
+  "TNPC.UnluckyAdventurer03": {
+    "en": "4319fc8d",
+    "pl": "Lada... dzień... na... pewno...[]..."
+  },
+  "TNPC.Vanessa": {
+    "en": "9a735895",
+    "pl": "Śnieg... powiem ci, dzieciaki mają z niego świetną zabawę, ale dla dorosłych to po prostu kolejna rzecz do ogarnięcia!"
+  },
+  "TNPC.VisitingSoldiers": {
+    "en": "3b1f7228",
+    "pl": "Wiesz, co roku chciałbym, żeby Wielki Generał wysłał do Sun Haven na inspekcję kogoś innego... ale odkąd ktoś odnowił kawiarnię, już tak nie narzekam.[]<i>Ja też! To idealne miejsce, by odpocząć przed drogą powrotną do kwatery głównej. Nawet jeśli czeka nas długi marsz...</i>"
+  },
+  "TNPC.WGBullies": {
+    "en": "633d3ff3",
+    "pl": "Hę? Co to za DZIWADŁO?[]<i>Chyba nietutejsze...</i>[]<b>No, co za cudak!</b>"
+  },
+  "TNPC.Walt": {
+    "en": "03a19bd2",
+    "pl": "Z mojej farmy pod Sun Haven jest tu szmat drogi, ale warto! Ten sklep ma świetne ceny nasion. Jeśli prowadzisz farmę, skorzystaj z okazji!"
+  },
+  "TNPC.WiseOldMan": {
+    "en": "8151173e",
+    "pl": "Wiesz, czego nauczyło mnie życie? Kto rano wstaje, ten zrywa cytryny i robi z nich lemoniadę. Albo jakoś tak, eheheh..."
+  },
+  "TNPC.Zane": {
+    "en": "b7562f96",
+    "pl": "Zaufaj mi. Z hot dogami jest tak: im tańszy, tym lepszy!"
+  },
+  "TNPC.Zenos": {
+    "en": "c1ab3640",
+    "pl": "Przeklęty król Minos! Byłem <i>szlachcicem</i> w Withergate... póki nie przestałem śmiać się z jego żartów przy kolacji...[]\"Awansował\" mnie na królewskiego rybaka..."
+  },
+  "TNPCName.AccordionPlayer": {
+    "en": "b50e1eb9",
+    "pl": "Akordeonista"
+  },
+  "TNPCName.Admirers": {
+    "en": "9f9aae69",
+    "pl": "Wielbicielki"
+  },
+  "TNPCName.Allan": {
+    "en": "28235768",
+    "pl": "Allan"
+  },
+  "TNPCName.AnnesOldMentor": {
+    "en": "f70a0c73",
+    "pl": "Dawny mentor Anne"
+  },
+  "TNPCName.Ashtom": {
+    "en": "f076060a",
+    "pl": "Ashton"
+  },
+  "TNPCName.AspenAndRuby": {
+    "en": "010411af",
+    "pl": "Aspen i Ruby"
+  },
+  "TNPCName.Batilda": {
+    "en": "e22b64d9",
+    "pl": "Batilda"
+  },
+  "TNPCName.Beachgoer": {
+    "en": "0cd4935b",
+    "pl": "Plażowicz"
+  },
+  "TNPCName.Beethany": {
+    "en": "8eff14a0",
+    "pl": "Beethany"
+  },
+  "TNPCName.Bernold": {
+    "en": "f35502e2",
+    "pl": "Bernold"
+  },
+  "TNPCName.Bobby": {
+    "en": "4a70dab2",
+    "pl": "Bobby"
+  },
+  "TNPCName.BoredScrapper": {
+    "en": "e6b7b71f",
+    "pl": "Znudzony złomiarz"
+  },
+  "TNPCName.BrinedJellyfish": {
+    "en": "2b2999c9",
+    "pl": "Zasolona meduza"
+  },
+  "TNPCName.Bullies": {
+    "en": "83db0d64",
+    "pl": "Łobuzy"
+  },
+  "TNPCName.BusySeamstress": {
+    "en": "aa40c009",
+    "pl": "Zajęta krawcowa"
+  },
+  "TNPCName.CafeGroupOfFriends": {
+    "en": "ca0f3d3c",
+    "pl": "Paczka przyjaciół"
+  },
+  "TNPCName.Carolers": {
+    "en": "7fad9605",
+    "pl": "Kolędnicy"
+  },
+  "TNPCName.Carter": {
+    "en": "25eb92ae",
+    "pl": "Carter"
+  },
+  "TNPCName.Charlotte": {
+    "en": "2e7041b7",
+    "pl": "Charlotte"
+  },
+  "TNPCName.Chuckles": {
+    "en": "3e646829",
+    "pl": "Chuckles"
+  },
+  "TNPCName.CompetingMerchnat": {
+    "en": "2bf75473",
+    "pl": "Konkurencyjny kupiec"
+  },
+  "TNPCName.Conrad": {
+    "en": "b92f9184",
+    "pl": "Conrad"
+  },
+  "TNPCName.Corrie": {
+    "en": "eda8a7d0",
+    "pl": "Corrie"
+  },
+  "TNPCName.Dennis": {
+    "en": "16fed142",
+    "pl": "Dennis"
+  },
+  "TNPCName.DirtyScrapper": {
+    "en": "81c16fb6",
+    "pl": "Brudny złomiarz"
+  },
+  "TNPCName.DizzyMonster": {
+    "en": "45201d44",
+    "pl": "Skołowany potwór"
+  },
+  "TNPCName.Dmitri": {
+    "en": "aee2ee18",
+    "pl": "Dmitri"
+  },
+  "TNPCName.Edgar": {
+    "en": "877f4b9f",
+    "pl": "Edgar"
+  },
+  "TNPCName.Ernest": {
+    "en": "6aa5c501",
+    "pl": "Ernest"
+  },
+  "TNPCName.Erwin": {
+    "en": "36b8d763",
+    "pl": "Erwin"
+  },
+  "TNPCName.EthanAndSammie": {
+    "en": "be45323b",
+    "pl": "Ethan i Sammie"
+  },
+  "TNPCName.EveAndMint": {
+    "en": "841c0629",
+    "pl": "Eve i Mint"
+  },
+  "TNPCName.EvictedTenant": {
+    "en": "abe49d39",
+    "pl": "Eksmitowany lokator"
+  },
+  "TNPCName.FashionableWoman": {
+    "en": "f0ccba40",
+    "pl": "Modna kobieta"
+  },
+  "TNPCName.FelixAndNoel": {
+    "en": "bd1559ee",
+    "pl": "Felix i Noel"
+  },
+  "TNPCName.FieldTrip": {
+    "en": "29ab4776",
+    "pl": "Szkolna wycieczka"
+  },
+  "TNPCName.FinleyAndAvery": {
+    "en": "d9a14ed5",
+    "pl": "Finley i Avery"
+  },
+  "TNPCName.FlierBoy": {
+    "en": "6e9b99da",
+    "pl": "Chłopiec z ulotkami"
+  },
+  "TNPCName.Gary": {
+    "en": "55f21269",
+    "pl": "Gary"
+  },
+  "TNPCName.GhostlyChild": {
+    "en": "474bce1a",
+    "pl": "Upiorne dziecko"
+  },
+  "TNPCName.GoldieAndChilly": {
+    "en": "96372c68",
+    "pl": "Goldie i Chilly"
+  },
+  "TNPCName.Gomez": {
+    "en": "d9e1b51a",
+    "pl": "Gomez"
+  },
+  "TNPCName.GreatCityGuard": {
+    "en": "37848242",
+    "pl": "Strażnik z Wielkiego Miasta"
+  },
+  "TNPCName.GreatCityGuard01": {
+    "en": "bb26f9be",
+    "pl": "Strażnik miejski nr 1"
+  },
+  "TNPCName.GreatCityGuard02": {
+    "en": "b911f5b7",
+    "pl": "Strażnik miejski nr 2"
+  },
+  "TNPCName.GreatCityGuard03": {
+    "en": "4d813877",
+    "pl": "Strażnik miejski nr 3"
+  },
+  "TNPCName.Greenson": {
+    "en": "f9ac07a8",
+    "pl": "Greenson"
+  },
+  "TNPCName.GuardsVoice": {
+    "en": "6b434887",
+    "pl": "Głos strażnika"
+  },
+  "TNPCName.GuitarPlayer": {
+    "en": "7f70734e",
+    "pl": "Gitarzysta"
+  },
+  "TNPCName.Harold": {
+    "en": "00b45a02",
+    "pl": "Harold"
+  },
+  "TNPCName.Harrison": {
+    "en": "0a1a08c0",
+    "pl": "Harrison"
+  },
+  "TNPCName.HoodedTraveler": {
+    "en": "634e6eb6",
+    "pl": "Podróżny w kapturze"
+  },
+  "TNPCName.HotDogKid": {
+    "en": "3e6e6da1",
+    "pl": "Chłopiec od hot dogów"
+  },
+  "TNPCName.Hunk": {
+    "en": "d2a46f22",
+    "pl": "Hunk"
+  },
+  "TNPCName.Imogen": {
+    "en": "2afba007",
+    "pl": "Imogen"
+  },
+  "TNPCName.InstructorAntwon": {
+    "en": "4e733f4b",
+    "pl": "Instruktor Antwon"
+  },
+  "TNPCName.Jackson": {
+    "en": "502ae197",
+    "pl": "Jackson"
+  },
+  "TNPCName.Jerry": {
+    "en": "7b717950",
+    "pl": "Jerry"
+  },
+  "TNPCName.JhinAndLauren": {
+    "en": "706c7849",
+    "pl": "Jhin i Lauren"
+  },
+  "TNPCName.JuniorCadetAron": {
+    "en": "24bf307d",
+    "pl": "\"Młodszy kadet\" Aron"
+  },
+  "TNPCName.JunsStudent": {
+    "en": "dfe098d7",
+    "pl": "Uczeń Juna"
+  },
+  "TNPCName.Kailey": {
+    "en": "dab1fc63",
+    "pl": "Kailey"
+  },
+  "TNPCName.Kal": {
+    "en": "6fef7243",
+    "pl": "Kal"
+  },
+  "TNPCName.Kali": {
+    "en": "0200603f",
+    "pl": "Kali"
+  },
+  "TNPCName.LadyAlyssa": {
+    "en": "7bacdbf3",
+    "pl": "Lady Alyssa"
+  },
+  "TNPCName.LazyBlacksmith": {
+    "en": "76e78b3a",
+    "pl": "Leniwy kowal"
+  },
+  "TNPCName.LeadProspector": {
+    "en": "dbae1c66",
+    "pl": "Główny poszukiwacz"
+  },
+  "TNPCName.Lekhi": {
+    "en": "aa6b5e8b",
+    "pl": "Lekhi"
+  },
+  "TNPCName.Leslie": {
+    "en": "fdc888d5",
+    "pl": "Leslie"
+  },
+  "TNPCName.Linda": {
+    "en": "1bda9e50",
+    "pl": "Linda"
+  },
+  "TNPCName.Lockjaw": {
+    "en": "3aea0578",
+    "pl": "Szczękościsk"
+  },
+  "TNPCName.LowlyScrapper": {
+    "en": "84cc3000",
+    "pl": "Marny złomiarz"
+  },
+  "TNPCName.Mages": {
+    "en": "721d4bb2",
+    "pl": "Magowie"
+  },
+  "TNPCName.MaggieAndHalcy": {
+    "en": "755be245",
+    "pl": "Maggie i Halcy"
+  },
+  "TNPCName.Martha": {
+    "en": "019bfd9c",
+    "pl": "Martha"
+  },
+  "TNPCName.Mateo": {
+    "en": "8272dcce",
+    "pl": "Mateo"
+  },
+  "TNPCName.MattAndMaddie": {
+    "en": "4f1832ff",
+    "pl": "Matt i Maddie"
+  },
+  "TNPCName.Maurice": {
+    "en": "679946fa",
+    "pl": "Maurice"
+  },
+  "TNPCName.Melissa": {
+    "en": "3fa72d13",
+    "pl": "Melissa"
+  },
+  "TNPCName.Mime": {
+    "en": "ead88177",
+    "pl": "Mim"
+  },
+  "TNPCName.Monsterfolk": {
+    "en": "e2b0b488",
+    "pl": "Potworzyńcy"
+  },
+  "TNPCName.MonsterfolkChild": {
+    "en": "bc152770",
+    "pl": "Dziecko Potworzyńców"
+  },
+  "TNPCName.Morton": {
+    "en": "72cbf7fe",
+    "pl": "Morton"
+  },
+  "TNPCName.MusicFan": {
+    "en": "94b7a0ff",
+    "pl": "Miłośnik muzyki"
+  },
+  "TNPCName.MysteryFigure": {
+    "en": "da7069ac",
+    "pl": "Tajemnicza postać"
+  },
+  "TNPCName.OfficiatorArtus": {
+    "en": "b34ab1ce",
+    "pl": "Przedstawiciel Artus"
+  },
+  "TNPCName.Oliver": {
+    "en": "7efa869d",
+    "pl": "Oliver"
+  },
+  "TNPCName.Olivia": {
+    "en": "a78a4203",
+    "pl": "Olivia"
+  },
+  "TNPCName.OnDutyGuard": {
+    "en": "0c9b60c9",
+    "pl": "Strażnik na służbie"
+  },
+  "TNPCName.Ophelia": {
+    "en": "ab061919",
+    "pl": "Ophelia"
+  },
+  "TNPCName.PianoProdigy": {
+    "en": "f88a1d1f",
+    "pl": "Mały wirtuoz fortepianu"
+  },
+  "TNPCName.PumpkinArtist": {
+    "en": "c365e81a",
+    "pl": "Dyniowy artysta"
+  },
+  "TNPCName.RealMan": {
+    "en": "6bd0fbe5",
+    "pl": "\"Prawdziwy\" człowiek"
+  },
+  "TNPCName.Rei": {
+    "en": "d8b97fdf",
+    "pl": "Rei"
+  },
+  "TNPCName.Rocky": {
+    "en": "e7f5d406",
+    "pl": "Rocky"
+  },
+  "TNPCName.RowanAndTai": {
+    "en": "7bccaac8",
+    "pl": "Rowan i Tai"
+  },
+  "TNPCName.RoyalPianist": {
+    "en": "8ade6295",
+    "pl": "Królewski pianista"
+  },
+  "TNPCName.Sadie": {
+    "en": "0e9f7139",
+    "pl": "Sadie"
+  },
+  "TNPCName.Saria": {
+    "en": "c4e18d71",
+    "pl": "Saria"
+  },
+  "TNPCName.Schreyer": {
+    "en": "9d163d69",
+    "pl": "Schreyer"
+  },
+  "TNPCName.ScrapperKid": {
+    "en": "dd745bec",
+    "pl": "Mały złomiarz"
+  },
+  "TNPCName.ShadowySmuggler": {
+    "en": "59839846",
+    "pl": "Mroczny przemytnik"
+  },
+  "TNPCName.ShadyPeople": {
+    "en": "d399de37",
+    "pl": "Podejrzane typy"
+  },
+  "TNPCName.SightseeingGhost": {
+    "en": "927e2ff2",
+    "pl": "Duch na wycieczce"
+  },
+  "TNPCName.Silver": {
+    "en": "a0b43df0",
+    "pl": "Silver"
+  },
+  "TNPCName.SlimeKid": {
+    "en": "9bf8e3be",
+    "pl": "Szlamowy dzieciak"
+  },
+  "TNPCName.SolonsExApprentice": {
+    "en": "d6253f8e",
+    "pl": "Były czeladnik Solona"
+  },
+  "TNPCName.SunbathingBeachgoer": {
+    "en": "e7cd8ec9",
+    "pl": "Plażowicz na słońcu"
+  },
+  "TNPCName.SunburnedBeachgoer": {
+    "en": "5399b5d4",
+    "pl": "Spalony plażowicz"
+  },
+  "TNPCName.SusieAndLitz": {
+    "en": "f41db872",
+    "pl": "Susie i Litz"
+  },
+  "TNPCName.Swimmers": {
+    "en": "c50beb85",
+    "pl": "Pływacy"
+  },
+  "TNPCName.TableTopGamers": {
+    "en": "145f6cb7",
+    "pl": "Miłośnicy planszówek"
+  },
+  "TNPCName.Talia": {
+    "en": "eb50e09a",
+    "pl": "Talia"
+  },
+  "TNPCName.TavernPatrons": {
+    "en": "4f3be594",
+    "pl": "Bywalcy karczmy"
+  },
+  "TNPCName.TeriAndLiz": {
+    "en": "29d91d10",
+    "pl": "Teri i Liz"
+  },
+  "TNPCName.Theodore": {
+    "en": "71cdd1b9",
+    "pl": "Theodore"
+  },
+  "TNPCName.TinaAndPip": {
+    "en": "88b0b01f",
+    "pl": "Tina i Pip"
+  },
+  "TNPCName.Tommy": {
+    "en": "5bee7cef",
+    "pl": "Tommy"
+  },
+  "TNPCName.Tourist": {
+    "en": "fd74bc9c",
+    "pl": "Turysta"
+  },
+  "TNPCName.UnfortunateMan": {
+    "en": "7f1e60bd",
+    "pl": "Pechowiec"
+  },
+  "TNPCName.UnluckyAdventurer": {
+    "en": "699541bf",
+    "pl": "Pechowy śmiałek"
+  },
+  "TNPCName.Vanessa": {
+    "en": "b33a5559",
+    "pl": "Vanessa"
+  },
+  "TNPCName.VisitingSoldiers": {
+    "en": "bdc046f4",
+    "pl": "Żołnierze w odwiedzinach"
+  },
+  "TNPCName.Walt": {
+    "en": "61d00806",
+    "pl": "Walt"
+  },
+  "TNPCName.WiseOldMan": {
+    "en": "73e65241",
+    "pl": "Stary mędrzec"
+  },
+  "TNPCName.YoungZaria": {
+    "en": "a9d99fb2",
+    "pl": "Młoda Zaria"
+  },
+  "TNPCName.Zach": {
+    "en": "024e5d46",
+    "pl": "Zach"
+  },
+  "TNPCName.Zane": {
+    "en": "29b829a9",
+    "pl": "Zane"
+  },
+  "TNPCName.Zenos": {
+    "en": "85c46478",
+    "pl": "Zenos"
+  }
+}
