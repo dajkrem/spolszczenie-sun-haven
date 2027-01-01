@@ -1725,7 +1725,7 @@
   },
   "ArcheologistChest.Name": {
     "en": "3589e21b",
-    "pl": "Skrzynia archeologa"
+    "pl": "Napierśnik archeologa"
   },
   "ArcheologistGloves.Name": {
     "en": "1243a197",
@@ -5369,7 +5369,7 @@
   },
   "ValkyrieCrest.Name": {
     "en": "8325b663",
-    "pl": "Grzebień walkirii"
+    "pl": "Hełm walkirii"
   },
   "ValkyrieDress.Name": {
     "en": "47efc0d2",
@@ -6041,7 +6041,7 @@
   },
   "PhoenixGuardianChest.Name": {
     "en": "184f9591",
-    "pl": "Skrzynia strażnika feniksa"
+    "pl": "Napierśnik strażnika feniksa"
   },
   "PhoenixGuardianPants.Name": {
     "en": "18de93b8",
@@ -9497,7 +9497,7 @@
   },
   "BaroqueHalfMoonTable.Name": {
     "en": "586876bd",
-    "pl": "Barokowy księżycowy stół do połowy"
+    "pl": "Barokowy półokrągły stolik"
   },
   "BarrelCluster.Name": {
     "en": "93fbf3e8",
@@ -9529,15 +9529,15 @@
   },
   "BatMonsterStatue.Name": {
     "en": "8927be96",
-    "pl": "Nietoperzowy potworny posąg"
+    "pl": "Posąg potwornego nietoperza"
   },
   "BatPlushie.Name": {
     "en": "0a5a0193",
-    "pl": "Nietoperzowy pluszak"
+    "pl": "Pluszowy nietoperz"
   },
   "BatPoster.Name": {
     "en": "dff3041c",
-    "pl": "Nietoperzowy plakat"
+    "pl": "Plakat z nietoperzem"
   },
   "BatStreamer.Name": {
     "en": "2e52f8c7",
@@ -9545,15 +9545,15 @@
   },
   "BatTeaSet.Name": {
     "en": "ebd34715",
-    "pl": "Nietoperzowy serwis do herbaty"
+    "pl": "Serwis do herbaty z nietoperzem"
   },
   "BattyBoxes.Name": {
     "en": "5d276660",
-    "pl": "Nietoperzowe pudła"
+    "pl": "Pudła z nietoperzem"
   },
   "BatWindow.Name": {
     "en": "a3fe13eb",
-    "pl": "Nietoperzowe okno"
+    "pl": "Okno z nietoperzem"
   },
   "BeachBall.Name": {
     "en": "c87b9ecc",
@@ -9733,11 +9733,11 @@
   },
   "BlueHibiscusPlanter.Name": {
     "en": "5b11c28b",
-    "pl": "Niebieska donica z hibiskusa"
+    "pl": "Donica z niebieskim hibiskusem"
   },
   "BlueLinedWoodenTable.Name": {
     "en": "80d6b7e4",
-    "pl": "Niebieski listwowy drewniany stół"
+    "pl": "Drewniany stół z niebieską listwą"
   },
   "BlueLockers.Name": {
     "en": "3cb6f44c",
@@ -9749,7 +9749,7 @@
   },
   "BlueRoseBouquet.Name": {
     "en": "345573e5",
-    "pl": "Bukiet z niebieskiej róży"
+    "pl": "Bukiet niebieskich róż"
   },
   "BlueRug.Name": {
     "en": "b219e680",
@@ -9865,7 +9865,7 @@
   },
   "BunnyCarrotPainting.Name": {
     "en": "bfa014df",
-    "pl": "Króliczy marchewkowy obraz"
+    "pl": "Obraz z króliczym polem marchewek"
   },
   "BunnyCouch.Name": {
     "en": "1007eea7",
@@ -10093,11 +10093,11 @@
   },
   "ChickenLantern.Name": {
     "en": "480dfb01",
-    "pl": "Latarenka z kurczaka"
+    "pl": "Latarenka kura"
   },
   "ChickLantern.Name": {
     "en": "7b10e8b7",
-    "pl": "Latarenka kurczątka"
+    "pl": "Latarenka kurczątko"
   },
   "ChooChooTrainToy.Name": {
     "en": "994d0e40",
@@ -10485,7 +10485,7 @@
   },
   "ElegantBass.Name": {
     "en": "45a62d18",
-    "pl": "Elegancki okoń"
+    "pl": "Elegancki kontrabas"
   },
   "ElegantVanityPainting.Name": {
     "en": "67d76627",
@@ -10493,7 +10493,7 @@
   },
   "ElvenLampPotion.Name": {
     "en": "b7dd4003",
-    "pl": "Mikstura elfickiej lampy"
+    "pl": "Elficka lampa z mikstury"
   },
   "ElvenLeafBed.Name": {
     "en": "aca83d14",
@@ -11073,7 +11073,7 @@
   },
   "HoneyPot.Name": {
     "en": "4ff8df70",
-    "pl": "Miodowa doniczka"
+    "pl": "Garnek na miód"
   },
   "HonorificKatana.Name": {
     "en": "582cf1c0",
@@ -12965,7 +12965,7 @@
   },
   "StarlightStorageChest.Name": {
     "en": "1b11e898",
-    "pl": "Skrzynia do przechowywania gwiezdnego blasku"
+    "pl": "Pojemna skrzynia gwiezdnego blasku"
   },
   "StarlightTable.Name": {
     "en": "1b470012",
@@ -18293,7 +18293,7 @@
   },
   "PetBabyDragonChest.Name": {
     "en": "e3b62271",
-    "pl": "Dziecięca smocza skrzynia dla pupila"
+    "pl": "Skrzynia małego smoczka"
   },
   "PetBabyTigerChest.Name": {
     "en": "c7abfe47",
@@ -19525,47 +19525,47 @@
   },
   "BaseballHat(Black).Name": {
     "en": "410e5da0",
-    "pl": "Czapka z daszkiem (czarny)"
+    "pl": "Czapka z daszkiem (czarna)"
   },
   "BaseballHat(Blue).Name": {
     "en": "51ffdf5b",
-    "pl": "Czapka z daszkiem (niebieski)"
+    "pl": "Czapka z daszkiem (niebieska)"
   },
   "BaseballHat(Brown).Name": {
     "en": "01cb55c0",
-    "pl": "Czapka z daszkiem (brązowy)"
+    "pl": "Czapka z daszkiem (brązowa)"
   },
   "BaseballHat(Gray).Name": {
     "en": "fc3fc333",
-    "pl": "Czapka z daszkiem (szary)"
+    "pl": "Czapka z daszkiem (szara)"
   },
   "BaseballHat(Green).Name": {
     "en": "f5d1c1b6",
-    "pl": "Czapka z daszkiem (zielony)"
+    "pl": "Czapka z daszkiem (zielona)"
   },
   "BaseballHat(Orange).Name": {
     "en": "4189cc44",
-    "pl": "Czapka z daszkiem (pomarańczowy)"
+    "pl": "Czapka z daszkiem (pomarańczowa)"
   },
   "BaseballHat(Pink).Name": {
     "en": "bca511b8",
-    "pl": "Czapka z daszkiem (różowy)"
+    "pl": "Czapka z daszkiem (różowa)"
   },
   "BaseballHat(Purple).Name": {
     "en": "6fff9a88",
-    "pl": "Czapka z daszkiem (fioletowy)"
+    "pl": "Czapka z daszkiem (fioletowa)"
   },
   "BaseballHat(Red).Name": {
     "en": "5fe0facd",
-    "pl": "Czapka z daszkiem (czerwony)"
+    "pl": "Czapka z daszkiem (czerwona)"
   },
   "BaseballHat(White).Name": {
     "en": "24ef93b7",
-    "pl": "Czapka z daszkiem (biały)"
+    "pl": "Czapka z daszkiem (biała)"
   },
   "BaseballHat(Yellow).Name": {
     "en": "541d53eb",
-    "pl": "Czapka z daszkiem (żółty)"
+    "pl": "Czapka z daszkiem (żółta)"
   },
   "BasicSkirt(Black).Name": {
     "en": "0a7a6b48",
@@ -23109,47 +23109,47 @@
   },
   "SlashTankTop(Black).Name": {
     "en": "1ae87cf8",
-    "pl": "Bluzka z rozcięciem (czarny)"
+    "pl": "Bluzka z rozcięciem (czarna)"
   },
   "SlashTankTop(Blue).Name": {
     "en": "0fe13757",
-    "pl": "Bluzka z rozcięciem (niebieski)"
+    "pl": "Bluzka z rozcięciem (niebieska)"
   },
   "SlashTankTop(Brown).Name": {
     "en": "be5aa839",
-    "pl": "Bluzka z rozcięciem (brązowy)"
+    "pl": "Bluzka z rozcięciem (brązowa)"
   },
   "SlashTankTop(Gray).Name": {
     "en": "9a371e83",
-    "pl": "Bluzka z rozcięciem (szary)"
+    "pl": "Bluzka z rozcięciem (szara)"
   },
   "SlashTankTop(Green).Name": {
     "en": "6edb645c",
-    "pl": "Bluzka z rozcięciem (zielony)"
+    "pl": "Bluzka z rozcięciem (zielona)"
   },
   "SlashTankTop(Orange).Name": {
     "en": "442b9aa5",
-    "pl": "Bluzka z rozcięciem (pomarańczowy)"
+    "pl": "Bluzka z rozcięciem (pomarańczowa)"
   },
   "SlashTankTop(Pink).Name": {
     "en": "197b1d10",
-    "pl": "Bluzka z rozcięciem (różowy)"
+    "pl": "Bluzka z rozcięciem (różowa)"
   },
   "SlashTankTop(Purple).Name": {
     "en": "83be34df",
-    "pl": "Bluzka z rozcięciem (fioletowy)"
+    "pl": "Bluzka z rozcięciem (fioletowa)"
   },
   "SlashTankTop(Red).Name": {
     "en": "4d2f4cf8",
-    "pl": "Bluzka z rozcięciem (czerwony)"
+    "pl": "Bluzka z rozcięciem (czerwona)"
   },
   "SlashTankTop(White).Name": {
     "en": "00e2e628",
-    "pl": "Bluzka z rozcięciem (biały)"
+    "pl": "Bluzka z rozcięciem (biała)"
   },
   "SlashTankTop(Yellow).Name": {
     "en": "e6c50e09",
-    "pl": "Bluzka z rozcięciem (żółty)"
+    "pl": "Bluzka z rozcięciem (żółta)"
   },
   "SlimeHat(Black).Name": {
     "en": "a74def71",
@@ -23337,47 +23337,47 @@
   },
   "SpookyHairBow(Black).Name": {
     "en": "19cab25e",
-    "pl": "Upiorny łuk (czarny)"
+    "pl": "Upiorna kokarda (czarna)"
   },
   "SpookyHairBow(Blue).Name": {
     "en": "fb064ecf",
-    "pl": "Upiorny łuk (niebieski)"
+    "pl": "Upiorna kokarda (niebieska)"
   },
   "SpookyHairBow(Brown).Name": {
     "en": "716f3874",
-    "pl": "Upiorny łuk (brązowy)"
+    "pl": "Upiorna kokarda (brązowa)"
   },
   "SpookyHairBow(Gray).Name": {
     "en": "ba1693c7",
-    "pl": "Upiorny łuk (szary)"
+    "pl": "Upiorna kokarda (szara)"
   },
   "SpookyHairBow(Green).Name": {
     "en": "80390baa",
-    "pl": "Upiorny łuk (zielony)"
+    "pl": "Upiorna kokarda (zielona)"
   },
   "SpookyHairBow(Orange).Name": {
     "en": "f293c715",
-    "pl": "Upiorny łuk (pomarańczowy)"
+    "pl": "Upiorna kokarda (pomarańczowa)"
   },
   "SpookyHairBow(Pink).Name": {
     "en": "559d8795",
-    "pl": "Upiorny łuk (różowy)"
+    "pl": "Upiorna kokarda (różowa)"
   },
   "SpookyHairBow(Purple).Name": {
     "en": "600c50b5",
-    "pl": "Upiorny łuk (fioletowy)"
+    "pl": "Upiorna kokarda (fioletowa)"
   },
   "SpookyHairBow(Red).Name": {
     "en": "c5bee10c",
-    "pl": "Upiorny łuk (czerwony)"
+    "pl": "Upiorna kokarda (czerwona)"
   },
   "SpookyHairBow(White).Name": {
     "en": "3fa1bd70",
-    "pl": "Upiorny łuk (biały)"
+    "pl": "Upiorna kokarda (biała)"
   },
   "SpookyHairBow(Yellow).Name": {
     "en": "d10ef36e",
-    "pl": "Upiorny łuk (żółty)"
+    "pl": "Upiorna kokarda (żółta)"
   },
   "SpookyTopHat(Black).Name": {
     "en": "2ab2df56",
@@ -23733,91 +23733,91 @@
   },
   "StripedShirt1(Black).Name": {
     "en": "bb00e531",
-    "pl": "Koszulka w paski 1 (czarny)"
+    "pl": "Koszulka w paski 1 (czarna)"
   },
   "StripedShirt1(Blue).Name": {
     "en": "5c39f136",
-    "pl": "Koszulka w paski 1 (niebieski)"
+    "pl": "Koszulka w paski 1 (niebieska)"
   },
   "StripedShirt1(Brown).Name": {
     "en": "49bb6bf5",
-    "pl": "Koszulka w paski 1 (brązowy)"
+    "pl": "Koszulka w paski 1 (brązowa)"
   },
   "StripedShirt1(Gray).Name": {
     "en": "fc078995",
-    "pl": "Koszulka w paski 1 (szary)"
+    "pl": "Koszulka w paski 1 (szara)"
   },
   "StripedShirt1(Green).Name": {
     "en": "7b3a842c",
-    "pl": "Koszulka w paski 1 (zielony)"
+    "pl": "Koszulka w paski 1 (zielona)"
   },
   "StripedShirt1(Orange).Name": {
     "en": "f3736730",
-    "pl": "Koszulka w paski 1 (pomarańczowy)"
+    "pl": "Koszulka w paski 1 (pomarańczowa)"
   },
   "StripedShirt1(Pink).Name": {
     "en": "336f4744",
-    "pl": "Koszulka w paski 1 (różowy)"
+    "pl": "Koszulka w paski 1 (różowa)"
   },
   "StripedShirt1(Purple).Name": {
     "en": "61eeb471",
-    "pl": "Koszulka w paski 1 (fioletowy)"
+    "pl": "Koszulka w paski 1 (fioletowa)"
   },
   "StripedShirt1(Red).Name": {
     "en": "4efb56c0",
-    "pl": "Koszulka w paski 1 (czerwony)"
+    "pl": "Koszulka w paski 1 (czerwona)"
   },
   "StripedShirt1(White).Name": {
     "en": "95afd2ae",
-    "pl": "Koszulka w paski 1 (biały)"
+    "pl": "Koszulka w paski 1 (biała)"
   },
   "StripedShirt1(Yellow).Name": {
     "en": "6fd1cf97",
-    "pl": "Koszulka w paski 1 (żółty)"
+    "pl": "Koszulka w paski 1 (żółta)"
   },
   "StripedShirt2(Black).Name": {
     "en": "982557bd",
-    "pl": "Koszulka w paski 2 (czarny)"
+    "pl": "Koszulka w paski 2 (czarna)"
   },
   "StripedShirt2(Blue).Name": {
     "en": "2f2ec21d",
-    "pl": "Koszulka w paski 2 (niebieski)"
+    "pl": "Koszulka w paski 2 (niebieska)"
   },
   "StripedShirt2(Brown).Name": {
     "en": "2c2db6cc",
-    "pl": "Koszulka w paski 2 (brązowy)"
+    "pl": "Koszulka w paski 2 (brązowa)"
   },
   "StripedShirt2(Gray).Name": {
     "en": "5184c996",
-    "pl": "Koszulka w paski 2 (szary)"
+    "pl": "Koszulka w paski 2 (szara)"
   },
   "StripedShirt2(Green).Name": {
     "en": "32f71133",
-    "pl": "Koszulka w paski 2 (zielony)"
+    "pl": "Koszulka w paski 2 (zielona)"
   },
   "StripedShirt2(Orange).Name": {
     "en": "e1dfff73",
-    "pl": "Koszulka w paski 2 (pomarańczowy)"
+    "pl": "Koszulka w paski 2 (pomarańczowa)"
   },
   "StripedShirt2(Pink).Name": {
     "en": "252e03b9",
-    "pl": "Koszulka w paski 2 (różowy)"
+    "pl": "Koszulka w paski 2 (różowa)"
   },
   "StripedShirt2(Purple).Name": {
     "en": "9f8c3733",
-    "pl": "Koszulka w paski 2 (fioletowy)"
+    "pl": "Koszulka w paski 2 (fioletowa)"
   },
   "StripedShirt2(Red).Name": {
     "en": "2bdc3945",
-    "pl": "Koszulka w paski 2 (czerwony)"
+    "pl": "Koszulka w paski 2 (czerwona)"
   },
   "StripedShirt2(White).Name": {
     "en": "9e027223",
-    "pl": "Koszulka w paski 2 (biały)"
+    "pl": "Koszulka w paski 2 (biała)"
   },
   "StripedShirt2(Yellow).Name": {
     "en": "0b2b20ab",
-    "pl": "Koszulka w paski 2 (żółty)"
+    "pl": "Koszulka w paski 2 (żółta)"
   },
   "SunDress(Black).Name": {
     "en": "cde5093b",
