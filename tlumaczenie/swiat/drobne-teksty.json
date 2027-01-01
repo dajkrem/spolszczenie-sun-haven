@@ -1,0 +1,1658 @@
+{
+  "AboutToLeaveActually": {
+    "en": "fa450e6c",
+    "pl": "Właśnie mam iść..."
+  },
+  "ActuallyBusy": {
+    "en": "192e8e1b",
+    "pl": "Tak się składa, że nie mam teraz czasu."
+  },
+  "ActuallyNeverMind01": {
+    "en": "a5df87ff",
+    "pl": "Albo nie, nieważne."
+  },
+  "ActuallyNevermind00": {
+    "en": "96ab6075",
+    "pl": "Albo nieważne."
+  },
+  "Alright": {
+    "en": "fa6bb507",
+    "pl": "Dobrze."
+  },
+  "AlrightTrailOff": {
+    "en": "570ab9e1",
+    "pl": "No dobrze..."
+  },
+  "AnyHobbies": {
+    "en": "922bc67f",
+    "pl": "Masz jakieś hobby?"
+  },
+  "Anytime": {
+    "en": "07067677",
+    "pl": "Zawsze do usług!"
+  },
+  "AreYouAlright": {
+    "en": "068cb5bb",
+    "pl": "Wszystko w porządku?"
+  },
+  "AreYouHappy": {
+    "en": "b82fe553",
+    "pl": "Dobrze ci w naszym związku?"
+  },
+  "AreYouHappyIn": {
+    "en": "ed08a883",
+    "pl": "Czy nasz związek daje ci szczęście?"
+  },
+  "AreYouOkay": {
+    "en": "c7e055a6",
+    "pl": "Nic ci nie jest?"
+  },
+  "AskRNPCToDateYou01": {
+    "en": "8613dae6",
+    "pl": "<i>Czy"
+  },
+  "AskRNPCToDateYou02": {
+    "en": "178afb39",
+    "pl": "ma zostać twoją drugą połówką?</i>"
+  },
+  "AwwwShucks": {
+    "en": "a3ac57ff",
+    "pl": "Ojej, no co ty..."
+  },
+  "BabyCrib.D01": {
+    "en": "f77c75f1",
+    "pl": "<i>Maluszek patrzy na ciebie i ziewa. Co za słodziak!</i>"
+  },
+  "BabyCrib.D02": {
+    "en": "8751d9ea",
+    "pl": "Zaopiekuję się tobą, maluszku!"
+  },
+  "BabyCrib.Interact": {
+    "en": "9b557aeb",
+    "pl": "Zajrzyj do maluszka"
+  },
+  "BabyCrib.O01": {
+    "en": "db775f9b",
+    "pl": "Nakarm maluszka!"
+  },
+  "BabyCrib.O02": {
+    "en": "dbb2db1a",
+    "pl": "Pocałuj maluszka."
+  },
+  "BabyCrib.O03": {
+    "en": "a36a5363",
+    "pl": "Sprawdź, co u maluszka."
+  },
+  "BabyCrib.O04": {
+    "en": "7abe71d3",
+    "pl": "Przewiń maluszka."
+  },
+  "BabyCrib.R01A": {
+    "en": "241aa404",
+    "pl": "<i>Maluszek już dziś jadł. Nakarm go jutro!</i>"
+  },
+  "BabyCrib.R01B": {
+    "en": "ed6439fa",
+    "pl": "<i>No proszę, jaki głodny maluszek!</i>"
+  },
+  "BabyCrib.R02": {
+    "en": "bdfd3663",
+    "pl": "<i>Co za słodki mały urwis!</i>"
+  },
+  "BabyCrib.R03": {
+    "en": "367f8e8a",
+    "pl": "<i>Uff... Na zmianę pieluchy NIGDY nie jest za wcześnie, prawda? ...Tym razem brudna robota przypada tobie. Druga połowa powinna to docenić!</i>"
+  },
+  "BabyCrib.R04": {
+    "en": "3dbc1c29",
+    "pl": "<i>Maluszek ma już dziś zmienioną pieluchę. Przewiń go jutro!</i>"
+  },
+  "BeFine": {
+    "en": "5de30ee4",
+    "pl": "Dam sobie radę."
+  },
+  "BeenExpectingMe": {
+    "en": "af1282a0",
+    "pl": "Mam rozumieć, że to na mnie czekasz?"
+  },
+  "BossJabbu": {
+    "en": "3df00cea",
+    "pl": "Boss Jabbu"
+  },
+  "BossSign.Herman": {
+    "en": "c7133dbe",
+    "pl": "Uwaga! W tych wodach czai się Biała Kałamarnica! Nie podchodź, jeśli nie chcesz skończyć w atramencie! - Peter\n<color=#39CCFF><i>(Niepokonana Biała Kałamarnica opuści twoją farmę 19. dnia)</i></color>"
+  },
+  "BossSign.KingSlimius": {
+    "en": "11a0db89",
+    "pl": "Strzeż się szlamu! Ma nienasycony apetyt i słabość do mięciutkich poszukiwaczy przygód!"
+  },
+  "BossSign.Krusty": {
+    "en": "13fbc37d",
+    "pl": "Raaarrgh!!! RAAAAAARGH! Rargh.\n<i>(W wolnym tłumaczeniu: \"Nie zbliżać się, nie-skały! Rargh.\")</i>\n<color=#39CCFF><i>(Niepokonany Krusty opuści twoją farmę 20. dnia)</i></color>"
+  },
+  "BossSign.Viper": {
+    "en": "7dec836e",
+    "pl": "Uwaga! Bardzo duża i bardzo zła żarożmija! Zachowaj ostrożność, a najlepiej w ogóle nie wchodź! \n\n- Rastus, największy ze Straży Withergate króla Minosa."
+  },
+  "BossSign.Weedil": {
+    "en": "5025a522",
+    "pl": "Podejdźcie, jeśli macie odwagę, żałośni farmerzy! Waszymi kosami wydłubię sobie resztki z zębów!\n- Weedil, wielki i potężny\n<color=#39CCFF><i>(Niepokonany Weedil opuści twoją farmę 9. dnia)</i></color>"
+  },
+  "BossWeed.Elizabeth.Inspect": {
+    "en": "ed7a3ef3",
+    "pl": "Chyba się nie poddasz, co? Jeszcze raz! Proszę?"
+  },
+  "BossWeed.Emma.Inspect": {
+    "en": "6e9a6b81",
+    "pl": "No dalej, dalej! Spróbujmy jeszcze raz! Damy radę!"
+  },
+  "BossWeed.Jump": {
+    "en": "e958dcb5",
+    "pl": "SKACZ!"
+  },
+  "BossWeed.Liam.Inspect": {
+    "en": "cf9897b7",
+    "pl": "Cóż... Przynajmniej nie jest tak niebezpiecznie, jak się spodziewałem. Pozwolisz wygrać jakiemuś chwastowi? Spróbuj jeszcze raz!"
+  },
+  "BrainSluggedGuard": {
+    "en": "ea98712b",
+    "pl": "Strażnik z mózgoszlamem"
+  },
+  "BrinestoneDeepsEntranceRoadBlock": {
+    "en": "11c171bc",
+    "pl": "<i>Brakuje ci sił, by oprzeć się miażdżącym falom wiru. Aby wejść do wiru, potrzeba <color=#3969ff>15 poziomu walki</color>.</i>"
+  },
+  "BrinestoneDeepsGuard": {
+    "en": "21f4e3d7",
+    "pl": "Strażnik Głębin Brinestone"
+  },
+  "BrinestoneGuard": {
+    "en": "f08b5207",
+    "pl": "Strażnik Brinestone"
+  },
+  "ChangeYourMindLetMeKnow": {
+    "en": "9f760ed9",
+    "pl": "Rozumiem. W razie zmiany zdania daj znać!"
+  },
+  "ChangedMyMind": {
+    "en": "4a9b7038",
+    "pl": "Jednak zmieniam zdanie."
+  },
+  "ChattyElf": {
+    "en": "e5fc65b8",
+    "pl": "Gadatliwy Elf"
+  },
+  "ChildsVoice": {
+    "en": "b9aa350f",
+    "pl": "Głos dziecka"
+  },
+  "ClaudeBackYardRoadBlock": {
+    "en": "b805e82c",
+    "pl": "Nie powinno się wchodzić na podwórko Claude'a bez zaproszenia."
+  },
+  "CombatDungeon.Chest01": {
+    "en": "914e72d6",
+    "pl": "Aby otworzyć tę skrzynię, ukończ 1 piętro lochu."
+  },
+  "CombatDungeon.Chest05": {
+    "en": "4484490e",
+    "pl": "Aby otworzyć tę skrzynię, ukończ 5 piętro lochu."
+  },
+  "CombatDungeon.Chest10": {
+    "en": "8cb83250",
+    "pl": "Aby otworzyć tę skrzynię, ukończ 10 piętro lochu."
+  },
+  "CombatDungeon.Chest15": {
+    "en": "c3a0736d",
+    "pl": "Aby otworzyć tę skrzynię, ukończ 15 piętro lochu."
+  },
+  "CombatDungeon.Chest20": {
+    "en": "50317db2",
+    "pl": "Aby otworzyć tę skrzynię, ukończ 20 piętro lochu."
+  },
+  "CombatDungeon.Chest25": {
+    "en": "92497c37",
+    "pl": "Aby otworzyć tę skrzynię, ukończ 25 piętro lochu."
+  },
+  "CombatDungeon.Chest30": {
+    "en": "0f26003c",
+    "pl": "Aby otworzyć tę skrzynię, ukończ 30 piętro lochu."
+  },
+  "CombatDungeon.Chests": {
+    "en": "e6745214",
+    "pl": "Aby otworzyć tę skrzynię, ukończ piętro lochu nr 1111."
+  },
+  "CombatDungeon.Reward": {
+    "en": "de823f07",
+    "pl": "To już piętro 1111. Oto twoja nagroda."
+  },
+  "ComeBackLater": {
+    "en": "6d16917e",
+    "pl": "To ja, hm, wrócę później."
+  },
+  "Confrim": {
+    "en": "0f07d48c",
+    "pl": "Potwierdź."
+  },
+  "CouldChangeSunHaven": {
+    "en": "fbe443a6",
+    "pl": "Gdyby dało się zmienić w Sun Haven jedną rzecz, co by to było?"
+  },
+  "DoesThatHappenAlot": {
+    "en": "be776c98",
+    "pl": "Często się to zdarza?"
+  },
+  "DontMentionIt": {
+    "en": "97cb1060",
+    "pl": "Nie ma o czym mówić!"
+  },
+  "DontMentionItPeriod": {
+    "en": "4cfd2982",
+    "pl": "Nie ma o czym mówić."
+  },
+  "DontWantTrouble": {
+    "en": "d0035d17",
+    "pl": "Nie chcę żadnych kłopotów..."
+  },
+  "Elevator": {
+    "en": "77bca2dd",
+    "pl": "Winda"
+  },
+  "Elevator.DownHall": {
+    "en": "e349f8f1",
+    "pl": "W dół do korytarza z mieszkaniami"
+  },
+  "Elevator.DownLobby": {
+    "en": "14caff35",
+    "pl": "W dół do holu"
+  },
+  "Elevator.DownSewer": {
+    "en": "191515c3",
+    "pl": "W dół do kanałów"
+  },
+  "Elevator.GC.GrandMetroStation": {
+    "en": "b9fc6c03",
+    "pl": "Jedź na Wielki Dworzec"
+  },
+  "Elevator.GC.TrainPlatform": {
+    "en": "0db45a29",
+    "pl": "Jedź na peron"
+  },
+  "Elevator.GoingUp": {
+    "en": "6c1af6a1",
+    "pl": "Na górę?"
+  },
+  "Elevator.UpHall": {
+    "en": "d187aefc",
+    "pl": "W górę do korytarza z mieszkaniami"
+  },
+  "Elevator.UpLobby": {
+    "en": "c3b8c36f",
+    "pl": "W górę do holu"
+  },
+  "Elevator.UpRooftop": {
+    "en": "cbf746c6",
+    "pl": "W górę na farmę na dachu"
+  },
+  "Elevator.WhichFloor": {
+    "en": "81431e82",
+    "pl": "Na które piętro jedziesz?"
+  },
+  "ErGoodLuckWithThat": {
+    "en": "a5240b7b",
+    "pl": "Yyy, no to powodzenia!"
+  },
+  "Everyone": {
+    "en": "da2e5dc5",
+    "pl": "Wszyscy"
+  },
+  "ExcitedGotIt": {
+    "en": "aca2a322",
+    "pl": "Jasne!"
+  },
+  "ExcitedToStartAnew": {
+    "en": "bddc24bb",
+    "pl": "Cieszę się na ten nowy początek."
+  },
+  "ExpectingMeToLeave": {
+    "en": "af966c41",
+    "pl": "Myślisz, że sobie pójdę?"
+  },
+  "FactoryGuard": {
+    "en": "26f2deaf",
+    "pl": "Strażnik fabryki"
+  },
+  "FairyCowMother": {
+    "en": "70326908",
+    "pl": "Krowa Chrzestna"
+  },
+  "FleeingVillager": {
+    "en": "a27601a8",
+    "pl": "Uciekający mieszkaniec"
+  },
+  "FrightenedVillager": {
+    "en": "65b5b782",
+    "pl": "Przerażony mieszkaniec"
+  },
+  "Frog": {
+    "en": "5a9be7ac",
+    "pl": "Żaba"
+  },
+  "FromWithergate": {
+    "en": "7962272c",
+    "pl": "Jestem z Withergate."
+  },
+  "GCHotelDoorNotification": {
+    "en": "4b1016d4",
+    "pl": "Hm... winda ani drgnie. Pewnie działa tylko dla tych, którzy mają w mieście nocleg."
+  },
+  "GetOutOfHere": {
+    "en": "54b72cd2",
+    "pl": "Zjeżdżaj stąd."
+  },
+  "GiveGift": {
+    "en": "c37d84f9",
+    "pl": "Daj prezent"
+  },
+  "GiveUp": {
+    "en": "68664951",
+    "pl": "Poddaj się."
+  },
+  "GoldWhatAreYouSelling": {
+    "en": "980c02ee",
+    "pl": "<sprite=\"gold_icon\" index=0> Co sprzedajesz?"
+  },
+  "GoodToMeetYou": {
+    "en": "4cbe9229",
+    "pl": "Miło mi, jestem XX."
+  },
+  "GoodnightPlayer": {
+    "en": "c0d8a0cd",
+    "pl": "Dobranoc, XX."
+  },
+  "GotIt": {
+    "en": "5179dad0",
+    "pl": "Jasne."
+  },
+  "GreatCityAnomaly.01": {
+    "en": "a66b1e77",
+    "pl": "<i>Nie wygląda to na anomalię, więc lepiej zostawić ten przedmiot w spokoju.</i>"
+  },
+  "GreatCityAnomaly.02": {
+    "en": "4a4b003b",
+    "pl": "<i>Chwila! Tego nie było w wizji Elyssii. Na anomalii widnieje symbol nakreślony białą, kredową substancją. Niszczysz go kamieniem Elyssii i w jego miejscu ryjesz jej pieczęć.</i>"
+  },
+  "GreatCityAnomaly.03": {
+    "en": "e396719f",
+    "pl": "<i>Chwila! Tego nie było w wizji Elyssii. Oznaczasz to znakiem Elyssii.</i>"
+  },
+  "GreatCityAnomaly.04": {
+    "en": "680833df",
+    "pl": "Szukaj anomalii"
+  },
+  "Griffon": {
+    "en": "80e8f4b8",
+    "pl": "Gryf"
+  },
+  "Griffon.D1": {
+    "en": "7f59aae3",
+    "pl": "<i>(Gryf wita cię przyjaznym spojrzeniem.)</i>"
+  },
+  "Griffon.D2": {
+    "en": "9c232433",
+    "pl": "<i>(Gryf chyba nawet cię nie zauważa. Może lepiej zostawić go na razie w spokoju.)</i>"
+  },
+  "Griffon.O1": {
+    "en": "dcfd7e86",
+    "pl": "Leć na farmę w Sun Haven"
+  },
+  "Griffon.O2": {
+    "en": "53c72ba7",
+    "pl": "Leć na farmę w Nel'Vari"
+  },
+  "Griffon.O3": {
+    "en": "6a483b3d",
+    "pl": "Leć do kopalni w Nel'Vari"
+  },
+  "Griffon.O4": {
+    "en": "8f262a08",
+    "pl": "Nieważne"
+  },
+  "Griffon.O5": {
+    "en": "25c0387f",
+    "pl": "Pogłaszcz gryfa"
+  },
+  "GruffTraveler": {
+    "en": "5b610899",
+    "pl": "Burkliwy podróżny"
+  },
+  "GruffVoice": {
+    "en": "c866ee3b",
+    "pl": "Burkliwy głos"
+  },
+  "Guard": {
+    "en": "c8d3fc56",
+    "pl": "Strażnik"
+  },
+  "GuardRoadBlock01": {
+    "en": "132cc19c",
+    "pl": "Stać! Z rozkazu Arcymagini Lucii nie mogę cię przepuścić!"
+  },
+  "GuardRoadBlock02": {
+    "en": "c470e972",
+    "pl": "Przykro mi, nie możesz tam teraz wejść."
+  },
+  "GuardRoadBlock03": {
+    "en": "ace13514",
+    "pl": "Przykro mi, nie możesz tam wejść bez broni."
+  },
+  "Guards": {
+    "en": "948e5af9",
+    "pl": "Strażnicy"
+  },
+  "Happy": {
+    "en": "725accb5",
+    "pl": "Radość"
+  },
+  "HavingDoubts": {
+    "en": "ee4244c2",
+    "pl": "Mam wątpliwości."
+  },
+  "HelloAgainXX": {
+    "en": "5e584a68",
+    "pl": "Witaj znowu, XX."
+  },
+  "Hm": {
+    "en": "6e72d95c",
+    "pl": "Hm."
+  },
+  "Hmm": {
+    "en": "6ebac813",
+    "pl": "Hmm..."
+  },
+  "Hmph": {
+    "en": "c65f88c7",
+    "pl": "...Hmpf."
+  },
+  "HowCanIHelp": {
+    "en": "4d35ea21",
+    "pl": "Jak mogę pomóc?"
+  },
+  "HowDidYouEndUpHere": {
+    "en": "50b1992b",
+    "pl": "Co cię tu sprowadziło?"
+  },
+  "HowDoIDoThat": {
+    "en": "03827b84",
+    "pl": "Jak mam to zrobić?"
+  },
+  "HowOldAreYou": {
+    "en": "9b181de4",
+    "pl": "Ile masz lat?"
+  },
+  "Huh": {
+    "en": "55c3e5da",
+    "pl": "Co?"
+  },
+  "Hurray": {
+    "en": "4bf6feb4",
+    "pl": "Hura!"
+  },
+  "IGotIT": {
+    "en": "65b83cba",
+    "pl": "Jasne."
+  },
+  "IGotNothingToSay": {
+    "en": "aa49b4ca",
+    "pl": "Nie mam nic do powiedzenia!"
+  },
+  "IHateThisItem": {
+    "en": "90430312",
+    "pl": "Nie znoszę tego przedmiotu: ITEM."
+  },
+  "ILikeThisItem": {
+    "en": "455e23b5",
+    "pl": "Lubię ten przedmiot: ITEM."
+  },
+  "ILoveThisItem": {
+    "en": "1d909045",
+    "pl": "Uwielbiam ten przedmiot: ITEM!"
+  },
+  "IPromise": {
+    "en": "ed9a73ed",
+    "pl": "Obiecuję!"
+  },
+  "ISee": {
+    "en": "420c703b",
+    "pl": "Rozumiem."
+  },
+  "IUnderstand": {
+    "en": "7f0271ea",
+    "pl": "Rozumiem."
+  },
+  "IWantToStayLonger": {
+    "en": "320e0165",
+    "pl": "Chcę zostać dłużej."
+  },
+  "IWould": {
+    "en": "021ba324",
+    "pl": "Chętnie."
+  },
+  "IdLikeToStayALittleLonger": {
+    "en": "837ee39c",
+    "pl": "Chcę zostać jeszcze trochę."
+  },
+  "ImNotReadyYet": {
+    "en": "e5eecfcb",
+    "pl": "Jeszcze nie teraz."
+  },
+  "ImPlayer": {
+    "en": "444e20df",
+    "pl": "Jestem XX."
+  },
+  "ImReady": {
+    "en": "8815dd55",
+    "pl": "Możemy!"
+  },
+  "ImReadyPeriod": {
+    "en": "ed78af89",
+    "pl": "Możemy zaczynać."
+  },
+  "ImReadyToGoNow": {
+    "en": "f5a11368",
+    "pl": "Możemy już iść."
+  },
+  "ImXXTheNewFarmer": {
+    "en": "35604201",
+    "pl": "Jestem XX i teraz ja prowadzę tu farmę."
+  },
+  "Infuse": {
+    "en": "9bc775bc",
+    "pl": "Nasyć"
+  },
+  "InjuredFighter": {
+    "en": "fe5b4864",
+    "pl": "Wojownik"
+  },
+  "ItWasMyPleasure": {
+    "en": "dad7fcfb",
+    "pl": "Cała przyjemność po mojej stronie."
+  },
+  "ItsTheLeastICouldDo": {
+    "en": "7fd20af0",
+    "pl": "Przynajmniej tyle mogę zrobić."
+  },
+  "JeezFine": {
+    "en": "171047fb",
+    "pl": "Rany, no dobra!"
+  },
+  "KaiHouseBlock": {
+    "en": "6cbc2475",
+    "pl": "To jakaś wilgotna nadmorska jaskinia... Wolę teraz nie włazić w takie miejsca."
+  },
+  "KarishHomeRoadBlock": {
+    "en": "71d264ef",
+    "pl": "Chyba tu mieszka Karish. Kręcą się tu strażnicy, pewnie go szukają... Lepiej trzymać się z daleka."
+  },
+  "LeadTheWay": {
+    "en": "81dd0b06",
+    "pl": "Prowadź."
+  },
+  "LeftGuard": {
+    "en": "c06fa5a3",
+    "pl": "Lewy strażnik"
+  },
+  "LetMeSeeTrailOff": {
+    "en": "cf81b83e",
+    "pl": "Niech spojrzę..."
+  },
+  "LetsDoIt": {
+    "en": "25a5d9bc",
+    "pl": "Do dzieła!"
+  },
+  "LetsGo": {
+    "en": "d35083c9",
+    "pl": "Chodźmy."
+  },
+  "LetsStartTheShow": {
+    "en": "a6d5fef9",
+    "pl": "Zaczynamy przedstawienie!"
+  },
+  "LikeToLeave": {
+    "en": "ffeb290f",
+    "pl": "Chcę już iść."
+  },
+  "LikeWhat": {
+    "en": "5b14f19a",
+    "pl": "Na przykład co?"
+  },
+  "ListenIn": {
+    "en": "6f00beb3",
+    "pl": "Posłuchaj"
+  },
+  "ListenToMyWords": {
+    "en": "5fcc3ff2",
+    "pl": "Słuchaj moich słów, XX...[]"
+  },
+  "ManaInfuser.D": {
+    "en": "fcea750b",
+    "pl": "Nasyć 10 many za 1 <sprite=\"orb_icon\" index=0>"
+  },
+  "ManaInfuser.R1": {
+    "en": "b5db706a",
+    "pl": "Nasyć 10 many (1 <sprite=\"orb_icon\" index=0>)"
+  },
+  "ManaInfuser.R2": {
+    "en": "ebef6956",
+    "pl": "Nasyć 100 many (10 <sprite=\"orb_icon\" index=0>)"
+  },
+  "ManaInfuser.R3": {
+    "en": "656a8d1c",
+    "pl": "Nasyć całą manę (1111 <sprite=\"orb_icon\" index=0>)"
+  },
+  "MansVoice": {
+    "en": "9ea3fffd",
+    "pl": "Męski głos"
+  },
+  "MaybeInAMinute": {
+    "en": "ccec4094",
+    "pl": "Może za chwilkę."
+  },
+  "MaybeLater": {
+    "en": "bfdbb4fe",
+    "pl": "Może później."
+  },
+  "Merchant.Wigs.Vendor.Name": {
+    "en": "e09f3ea2",
+    "pl": "Sprzedawca peruk"
+  },
+  "MinesGate.AdamantKeys": {
+    "en": "a3ed09d1",
+    "pl": "Adamantowe klucze"
+  },
+  "MinesGate.Close": {
+    "en": "7d9eb7ac",
+    "pl": "Zamknij"
+  },
+  "MinesGate.CopperKeys": {
+    "en": "cf97cc98",
+    "pl": "Miedziane klucze"
+  },
+  "MinesGate.InsertKey01": {
+    "en": "017f0cac",
+    "pl": "Aby otworzyć tylko na dziś, włóż: <temp_key></temp_key>. Aby otworzyć na stałe, włóż: <perm_key></perm_key>."
+  },
+  "MinesGate.InsertKey02": {
+    "en": "a998eff1",
+    "pl": "Aby otworzyć na stałe, włóż: <item_plural></item_plural>, sztuk: <count></count>."
+  },
+  "MinesGate.InsertKey03": {
+    "en": "e8b99462",
+    "pl": "Aby otworzyć na stałe, włóż: <item_with_indefinite_article></item_with_indefinite_article>."
+  },
+  "MinesGate.InsertKey04": {
+    "en": "cf05bba2",
+    "pl": "Aby otworzyć na stałe, włóż: <item_with_definite_article></item_with_definite_article>."
+  },
+  "MinesGate.IronKeys": {
+    "en": "8a360f48",
+    "pl": "Żelazne klucze"
+  },
+  "MinesGate.MithrilKeys": {
+    "en": "6c6cb91d",
+    "pl": "Mithrilowe klucze"
+  },
+  "MinesGate.SunnteKeys": {
+    "en": "e2c63270",
+    "pl": "Sunitowe klucze"
+  },
+  "MinesGate.UseKey": {
+    "en": "ae6e5929",
+    "pl": "Użyj: <temp_key_item></temp_key_item>."
+  },
+  "MinesGate.UseKeys": {
+    "en": "42057c16",
+    "pl": "Użyj: <item_plural></item_plural>, sztuk: <count></count>."
+  },
+  "MinesGate.Warning01": {
+    "en": "27865325",
+    "pl": "(najpierw otwórz poprzednie kopalnie)"
+  },
+  "MinesGate.Warning02": {
+    "en": "f401d1bd",
+    "pl": "W tym zamku chyba już tkwi klucz."
+  },
+  "MiningMuseumRoadBlock": {
+    "en": "ab07a2f6",
+    "pl": "<i>Zanim wyjdę, muszę pomóc tej biednej dziewczynie!</i>"
+  },
+  "Mom": {
+    "en": "e65ccf65",
+    "pl": "Mama"
+  },
+  "MuffledVoice": {
+    "en": "91c2afd2",
+    "pl": "Stłumiony głos"
+  },
+  "MurmuringCrowd": {
+    "en": "97c6bb21",
+    "pl": "Szemrzący tłum"
+  },
+  "Museum.Completion.D1": {
+    "en": "47578179",
+    "pl": "Muzeum jest kompletne! Ach, cóż za wyborny widok! Dzieło mojego życia ukończone na moich oczach! Absolutnie, bezsprzecznie i niebywale wspaniałe! Najwyższa klasa!"
+  },
+  "Museum.Completion.D2": {
+    "en": "e7e7d6f6",
+    "pl": "Już prawie, a wszystko dzięki twojej ciężkiej pracy!"
+  },
+  "Museum.Completion.D3": {
+    "en": "34f59fba",
+    "pl": "Zaszliśmy daleko, ale jeszcze trochę przed nami! Tak trzymaj!"
+  },
+  "Museum.Completion.D4": {
+    "en": "7aa9568f",
+    "pl": "Do celu jeszcze daleko, ale damy radę. Głowa do góry i pierś do przodu, ot co!"
+  },
+  "MuseumLobbyRoadBlock": {
+    "en": "a560d8af",
+    "pl": "<i>Nie wiem, co to za miejsce... lepiej się tu nie kręcić.</i>"
+  },
+  "MyNameIsXX": {
+    "en": "79b59302",
+    "pl": "Jestem XX!"
+  },
+  "MyPleasure": {
+    "en": "c4a93eaa",
+    "pl": "Cała przyjemność po mojej stronie."
+  },
+  "MysteriousAssassin": {
+    "en": "41b30709",
+    "pl": "Tajemniczy zabójca"
+  },
+  "MysteriousVoice": {
+    "en": "cd647147",
+    "pl": "Tajemniczy głos"
+  },
+  "NeedAnyHelp": {
+    "en": "3c724d1a",
+    "pl": "Potrzebujesz pomocy?"
+  },
+  "NeedToSpeakToDynus": {
+    "en": "8b65bbb8",
+    "pl": "Muszę porozmawiać z Dynusem."
+  },
+  "NelVariBlock": {
+    "en": "2d4aabb2",
+    "pl": "Las przed tobą wygląda wyjątkowo upiornie... Lepiej nie zapuszczać się tam bez potrzeby."
+  },
+  "NoExcited": {
+    "en": "4dcb71f5",
+    "pl": "Nie!"
+  },
+  "NoImNotReady": {
+    "en": "719192f2",
+    "pl": "Nie, jeszcze nie teraz."
+  },
+  "NoProblem": {
+    "en": "082cb158",
+    "pl": "Żaden problem."
+  },
+  "NoSweat": {
+    "en": "8904e549",
+    "pl": "Drobiazg."
+  },
+  "NoThanks": {
+    "en": "ddb19c69",
+    "pl": "Nie, dziękuję."
+  },
+  "NorthForestGuard": {
+    "en": "3028ccdf",
+    "pl": "Strażnik Północnego Lasu"
+  },
+  "NotSureAboutThat": {
+    "en": "fbf02d06",
+    "pl": "Nie mam pewności."
+  },
+  "NotYet": {
+    "en": "46438371",
+    "pl": "Jeszcze nie."
+  },
+  "NothingLikeThat": {
+    "en": "0242e2b7",
+    "pl": "Nie, nic z tych rzeczy."
+  },
+  "NothingOfInterest": {
+    "en": "46c0015b",
+    "pl": "Nie ma tu chyba nic ciekawego"
+  },
+  "OfCourse": {
+    "en": "404cba15",
+    "pl": "Oczywiście."
+  },
+  "Okay": {
+    "en": "03b25bed",
+    "pl": "Dobrze."
+  },
+  "OkayBeRightBack": {
+    "en": "1f1bf07c",
+    "pl": "Dobrze, zaraz wracam."
+  },
+  "OkayMaybeNextTime": {
+    "en": "7d795bc9",
+    "pl": "Nic nie szkodzi, może następnym razem."
+  },
+  "OnMyWay": {
+    "en": "75967565",
+    "pl": "Już idę!"
+  },
+  "Portals.AcceptingVisitors": {
+    "en": "df399342",
+    "pl": "Ciekawe, czy przyjmują teraz gości? Hmm..."
+  },
+  "Portals.EnterAnyways": {
+    "en": "d92a960f",
+    "pl": "Wejdź mimo to."
+  },
+  "Portals.EnterRequireHearts": {
+    "en": "3442159d",
+    "pl": "<color=\"red\">Wejdź mimo to. (Wymaga 8 serc, postać: 1111)"
+  },
+  "Portals.EnterWhirlpool": {
+    "en": "f32a3400",
+    "pl": "Wejdź w wir"
+  },
+  "Portals.HangoutRequireHearts": {
+    "en": "a32bde98",
+    "pl": "(Wymaga 15 serc, postać: 1111)"
+  },
+  "Portals.Knock": {
+    "en": "61622162",
+    "pl": "Zapukaj"
+  },
+  "Portals.Pod.Closed": {
+    "en": "f3dbadc1",
+    "pl": "Musimy teraz odpocząć. Zajrzysz ponownie między 8:00 a 20:00? Dziękujemy. - Kara"
+  },
+  "Portals.Pod.Greeting": {
+    "en": "829dbff1",
+    "pl": "Cześć! Mama teraz odpoczywa, ale ja tu jestem!"
+  },
+  "Portals.SomethingOnOtherSide": {
+    "en": "143f3275",
+    "pl": "Coś po drugiej stronie blokuje przejście"
+  },
+  "Portals.Topi.Closed": {
+    "en": "c61e919a",
+    "pl": "Wybacz, śpimy albo Tonya znowu zmusza nas do \"Rodzinnych Ćwiczeń\". Jesteśmy między 8:00 a 20:00 - Giuseppe"
+  },
+  "Portals.Topi.Greeting": {
+    "en": "f773b75e",
+    "pl": "Cześć, mama i tata są teraz zajęci, ale ja tu jestem!"
+  },
+  "Potioncraft.Examinable01": {
+    "en": "6d75f57a",
+    "pl": "<i>Mikstura zgęstniała, trudno ją nazwać płynem...</i>"
+  },
+  "Potioncraft.Examinable02": {
+    "en": "07d4e67a",
+    "pl": "<i>Mikstura jest rzadka i słaba, jakby składniki się rozwarstwiły...</i>"
+  },
+  "Potioncraft.Examinable03": {
+    "en": "7c44e625",
+    "pl": "<i>Mikstura bulgocze i syczy. Trzeba ją czymś uspokoić!</i>"
+  },
+  "Potioncraft.Examinable04": {
+    "en": "373412d4",
+    "pl": "<i>Mikstura stoi nieruchomo, jakby straciła całą moc...</i>"
+  },
+  "Potioncraft.Examinable05": {
+    "en": "4a8fa05b",
+    "pl": "<i>Dodasz ten składnik do wywaru?</i>"
+  },
+  "Potioncraft.Examinable06": {
+    "en": "13cabfd2",
+    "pl": "<i>Wywar dobrze zareagował na składnik! Zajrzyj do kociołka, żeby sprawdzić, czego potrzeba teraz.</i>"
+  },
+  "Potioncraft.Examinable07": {
+    "en": "db1b5d79",
+    "pl": "<i>Nie... To nie było to. Zajrzyj do księgi Catherine i ustal, którego składnika potrzeba!</i>"
+  },
+  "Potioncraft.Examinable08": {
+    "en": "aa76efe4",
+    "pl": "<i>Składniki mikstur najwyższej jakości. Kto by pomyślał, że coś takiego trafia do butelek, z których pijesz?</i>"
+  },
+  "QuestioningTheLocals.BoredScrapper": {
+    "en": "6a8a60f8",
+    "pl": "Co? Ja nic nie wiem!"
+  },
+  "QuestioningTheLocals.DirtyScrapper": {
+    "en": "c1702ee8",
+    "pl": "Chyba że masz coś ciekawego ze Zdroju. Inaczej nie mamy o czym gadać."
+  },
+  "QuestioningTheLocals.LowlyScrapper": {
+    "en": "031e2691",
+    "pl": "Nie gadam z władzami..."
+  },
+  "RatherStay": {
+    "en": "f45dce32",
+    "pl": "Wolę zostać."
+  },
+  "ReadSign": {
+    "en": "7c0d1b1b",
+    "pl": "Przeczytaj tabliczkę"
+  },
+  "ReadyToGo": {
+    "en": "afeae125",
+    "pl": "Możemy ruszać."
+  },
+  "ReadyToHeadBack": {
+    "en": "2bb8cff7",
+    "pl": "Wracamy?"
+  },
+  "ReadyToLeave": {
+    "en": "0a2aecb5",
+    "pl": "Możemy już wychodzić."
+  },
+  "Repair.Barrel.Inspect01": {
+    "en": "d8f96a00",
+    "pl": "<i>Co ten Ronald trzymał w tej beczce?! Rozerwało ją od środka! Ale może dałoby się ją naprawić, gdyby były materiały?</i>"
+  },
+  "Repair.Barrel.Inspect02": {
+    "en": "783d0df5",
+    "pl": "Pełna jedzenia dla koni ze stajni."
+  },
+  "Repair.Bench.Inspect01": {
+    "en": "6bf09bb9",
+    "pl": "<i>Na tym już nikt nie usiądzie... Ba, to wręcz niebezpieczne! Może da się naprawić ławkę, jeśli znajdą się materiały?</i>"
+  },
+  "Repair.Birdhouse.Inspect01": {
+    "en": "f8197115",
+    "pl": "<i>Trochę troski, uwagi i materiałów, a ten domek dla ptaków będzie jak nowy.</i>"
+  },
+  "Repair.Birdhouse.Inspect02": {
+    "en": "955baaf6",
+    "pl": "Przynajmniej jeden ptaszek docenia twoją pracę."
+  },
+  "Repair.PottedPlant.Inspect01": {
+    "en": "4133bc4a",
+    "pl": "<i>O tak, ta doniczka jest stłuczona. Zdecydowanie trzeba ją wymienić, nie ma co.</i>"
+  },
+  "Repair.PottedPlant.Inspect02": {
+    "en": "a9454357",
+    "pl": "Szczęśliwa mała roślinka w doniczce!"
+  },
+  "Repair.Swingset.Inspect01": {
+    "en": "7a5ed3c1",
+    "pl": "<i>Ta huśtawka pamięta lepsze czasy... Ale da się ją naprawić, jeśli znajdą się materiały.</i>"
+  },
+  "Repair.Swingset.Inspect02": {
+    "en": "cd2bc3b2",
+    "pl": "Tyle zachodu, a dzieci nawet nie są nią zainteresowane..."
+  },
+  "Repair.Windmill.Inspect01": {
+    "en": "abd2bd44",
+    "pl": "<i>Ten wiatrak już nie miele tak jak dawniej. Myślisz, że dasz radę go naprawić?</i>"
+  },
+  "Repair.Windmill.Inspect02": {
+    "en": "eff7d73e",
+    "pl": "Kręci się i kręci, tak jak powinien."
+  },
+  "RepairSign.Barrel": {
+    "en": "3e8c4ed1",
+    "pl": "Naprawa: 15 drewnianych desek, 6 żelaznych sztabek i 1 kryształ ognia."
+  },
+  "RepairSign.Bench": {
+    "en": "4f663023",
+    "pl": "Naprawa: 20 drewnianych desek, 6 miedzianych sztabek i 1 porcja nasion dębu."
+  },
+  "RepairSign.Birdhouse": {
+    "en": "0020845b",
+    "pl": "Naprawa: 10 drewnianych desek i 6 porcji pszenicy."
+  },
+  "RepairSign.Cafe": {
+    "en": "d1d3b966",
+    "pl": "Naprawa: 80 drewnianych desek i 6000 szt. złota."
+  },
+  "RepairSign.ClothingStore": {
+    "en": "a5e3a67e",
+    "pl": "Naprawa: 25 drewnianych desek, 5 tkanin i 3000 szt. złota."
+  },
+  "RepairSign.DogHouse": {
+    "en": "f9eb847f",
+    "pl": "Naprawa: 25 drewnianych desek."
+  },
+  "RepairSign.GeneralStore": {
+    "en": "124ee997",
+    "pl": "Dział zamknięty.[]Gdyby naprawić to miejsce, sklep wielobranżowy mógłby sprzedawać dodatkowy przedmiot."
+  },
+  "RepairSign.GeneralStore.01": {
+    "en": "bbdf848c",
+    "pl": "Naprawa: 20 drewnianych desek i 2000 szt. złota."
+  },
+  "RepairSign.GeneralStore.02": {
+    "en": "cb6755e2",
+    "pl": "Naprawa: 30 drewnianych desek i 3000 szt. złota."
+  },
+  "RepairSign.GeneralStore.03": {
+    "en": "2196aa10",
+    "pl": "Naprawa: 40 drewnianych desek i 4000 szt. złota."
+  },
+  "RepairSign.GeneralStore.04": {
+    "en": "04a23819",
+    "pl": "Naprawa: 10 drewnianych desek i 1000 szt. złota."
+  },
+  "RepairSign.GeneralStore.Hunk": {
+    "en": "dd98330e",
+    "pl": "Teren budowy! Uwaga: przystojniak przy pracy"
+  },
+  "RepairSign.OwlStatue": {
+    "en": "e259a622",
+    "pl": "Naprawa: 50 kamieni."
+  },
+  "RepairSign.PottedPlant": {
+    "en": "3d008580",
+    "pl": "Naprawa: 1 gliniana doniczka, 3 proste nawozy ziemi i 3 jagody."
+  },
+  "RepairSign.Repair": {
+    "en": "1196b6c5",
+    "pl": "Napraw"
+  },
+  "RepairSign.Salon": {
+    "en": "a2314705",
+    "pl": "Naprawa: 30 drewnianych desek, 10 tkanin i 3000 szt. złota."
+  },
+  "RepairSign.SwingSet": {
+    "en": "da98265e",
+    "pl": "Naprawa: 12 drewnianych desek i 2 wiszące szpule liny."
+  },
+  "RepairSign.Windmill": {
+    "en": "82cf0eac",
+    "pl": "Naprawa: 50 drewnianych desek, 15 desek z twardego drewna i 5 żelaznych sztabek."
+  },
+  "RightGuard": {
+    "en": "47458798",
+    "pl": "Prawy strażnik"
+  },
+  "RightTrailOff": {
+    "en": "d7dec529",
+    "pl": "Prawda..."
+  },
+  "SH.Examinable.MailSack": {
+    "en": "385feb78",
+    "pl": "<i>Wszystkie listy w tym worku są zaadresowane do ciebie! Kto mógł je wysłać?</i>"
+  },
+  "SeeYa": {
+    "en": "f8e9e235",
+    "pl": "Do zobaczenia."
+  },
+  "SeeYaExcited": {
+    "en": "ae24a82c",
+    "pl": "Do zobaczenia!"
+  },
+  "SeeYouAround": {
+    "en": "117bcc53",
+    "pl": "Do zobaczenia."
+  },
+  "Seedil": {
+    "en": "cfe4c7ac",
+    "pl": "Seedil"
+  },
+  "SewerEntranceRoadBlock": {
+    "en": "f5919896",
+    "pl": "<i>To chyba wejście do kanałów Withergate. Jest ciemno, zimno i okropnie śmierdzi. Za nic w świecie tam nie wejdę!</i>"
+  },
+  "ShadyGuy": {
+    "en": "f29128c1",
+    "pl": "Podejrzany typ"
+  },
+  "ShiningSuniteDepositBox": {
+    "en": "e1e40ec3",
+    "pl": "<i>Bernard zostawił w skrzyni próbkę sunitu. Postąpisz honorowo i zostawisz zastaw, prawda?</i>"
+  },
+  "Sign.SandstoneQuarry": {
+    "en": "f7812e7d",
+    "pl": "Kamieniołom piaskowca"
+  },
+  "Sign.WheatField": {
+    "en": "cfa5c2b0",
+    "pl": " \n Centrum miasta <sprite=\"right_arrow\" index=0>\n Dworzec <sprite=\"down_arrow\" index=0>\n "
+  },
+  "Signs.Arena.CandySlime": {
+    "en": "7643f38e",
+    "pl": "<i>Dzisiejsza specjalna walka: wyjątkowo groźny <color=#39CCFF>cukierkowy szlam</color>! Wejdź na arenę i rzuć mu wyzwanie... jeśli masz odwagę!</i>"
+  },
+  "Signs.Arena.NoBrawl": {
+    "en": "facbb45e",
+    "pl": "<i>Dziś nie ma specjalnej walki! Wróć innym razem i sprawdź swoje siły! Pamiętaj, że specjalne walki odbywają się w każdy <color=#3969ff>wtorek</color> i w każdą <color=#3969ff>sobotę</color>!</i>"
+  },
+  "Signs.Arena.OakGuardian": {
+    "en": "25739b8f",
+    "pl": "<i>Dzisiejsza specjalna walka: wyjątkowo groźny <color=#39CCFF>dębowy strażnik</color>! Wejdź na arenę i rzuć mu wyzwanie... jeśli masz odwagę!</i>"
+  },
+  "Signs.Arena.Tyrantviper": {
+    "en": "dcab0899",
+    "pl": "<i>Dzisiejsza specjalna walka: wyjątkowo groźna <color=#39CCFF>żmija tyranka</color>! Wejdź na arenę i rzuć jej wyzwanie... jeśli masz odwagę!</i>"
+  },
+  "Signs.Quarry": {
+    "en": "ba989010",
+    "pl": " Arena <sprite=\"Up_arrow\" index=0>\n Kamieniołom <sprite=\"right_arrow\" index=0>\n Sun Haven <sprite=\"left_arrow\" index=0>"
+  },
+  "Signs.Quarry.01": {
+    "en": "90df474c",
+    "pl": "Arena <sprite=\"Up_arrow\" index=0>"
+  },
+  "Signs.Quarry.02": {
+    "en": "1486e1d6",
+    "pl": "Kamieniołom <sprite=\"right_arrow\" index=0>"
+  },
+  "Signs.Quarry.03": {
+    "en": "861ffb79",
+    "pl": "Sun Haven <sprite=\"left_arrow\" index=0>"
+  },
+  "Signs.Sandstone": {
+    "en": "cc46dfc2",
+    "pl": "Kamieniołom piaskowca <sprite=\"left_arrow\" index=0>"
+  },
+  "Signs.StreetArrows.01": {
+    "en": "6887e97e",
+    "pl": "Gloritowa jaskinia <sprite=\"Up_arrow\" index=0>"
+  },
+  "Signs.StreetArrows.02": {
+    "en": "2d31df8b",
+    "pl": "Sklep z wierzchowcami <sprite=\"Up_arrow\" index=0>"
+  },
+  "Signs.StreetArrows.03": {
+    "en": "223cc735",
+    "pl": "Miasto Withergate <sprite=\"right_arrow\" index=0>"
+  },
+  "Signs.StreetArrows.04": {
+    "en": "d15155e8",
+    "pl": "Las Withergate <sprite=\"down_arrow\" index=0>"
+  },
+  "Signs.StreetArrows.05": {
+    "en": "203dc3d7",
+    "pl": "Wielkie Drzewo <sprite=\"Up_arrow\" index=0>"
+  },
+  "Signs.StreetArrows.06": {
+    "en": "c16fa313",
+    "pl": "Kopalnie Nel'Vari <sprite=\"Right_arrow\" index=0>"
+  },
+  "Signs.WheatField": {
+    "en": "8ce724ea",
+    "pl": " \nPiekarnia <sprite=\"left_arrow\" index=0> \n Centrum miasta <sprite=\"right_arrow\" index=0> \n\n"
+  },
+  "Signs.WheatField.01": {
+    "en": "b25c982c",
+    "pl": "Piekarnia <sprite=\"left_arrow\" index=0>"
+  },
+  "Signs.WheatField.02": {
+    "en": "c42fd6d4",
+    "pl": "Centrum miasta <sprite=\"right_arrow\" index=0>"
+  },
+  "Signs.Wilderness1": {
+    "en": "7d738448",
+    "pl": " Gloritowa jaskinia <sprite=\"up_arrow\" index=0>\n Głęboka dzicz <sprite=\"right_arrow\" index=0>\n Miasto Sun Haven <sprite=\"left_arrow\" index=0>"
+  },
+  "Signs.Wilderness1.01": {
+    "en": "c42d9e6c",
+    "pl": "Gloritowa jaskinia <sprite=\"up_arrow\" index=0>"
+  },
+  "Signs.Wilderness1.02": {
+    "en": "c8ae4f12",
+    "pl": "Głęboka dzicz <sprite=\"right_arrow\" index=0>"
+  },
+  "Signs.Wilderness1.03": {
+    "en": "30ed25a5",
+    "pl": "Miasto Sun Haven <sprite=\"left_arrow\" index=0>"
+  },
+  "SoWhoAreYou": {
+    "en": "3e02654d",
+    "pl": "To kim jesteś?"
+  },
+  "StayALittleLonger": {
+    "en": "353b5826",
+    "pl": "Zostanę jeszcze trochę."
+  },
+  "SternVoice": {
+    "en": "ed35b2e8",
+    "pl": "Surowy głos"
+  },
+  "SteveAndRob": {
+    "en": "21666100",
+    "pl": "Steve i Rob"
+  },
+  "SunHavenTaxi.CartBroken": {
+    "en": "2a90e703",
+    "pl": "Wóz dalej zepsuty. Nigdzie nie jadę."
+  },
+  "SunHavenTaxi.D01": {
+    "en": "7f6db29d",
+    "pl": "Hm? Do głębokiej dziczy?"
+  },
+  "SunHavenTaxi.NoMoney": {
+    "en": "e6a063a8",
+    "pl": "Przykro mi, nie masz dość pieniędzy. Chyba czeka cię spacer..."
+  },
+  "SunHavenTaxi.NotToday": {
+    "en": "ac6b188b",
+    "pl": "Nie dzisiaj."
+  },
+  "SureLoveTo": {
+    "en": "08fd5818",
+    "pl": "Jasne, z przyjemnością!"
+  },
+  "Sweet": {
+    "en": "7a62b266",
+    "pl": "Super."
+  },
+  "TavernPatron": {
+    "en": "4ae63d0b",
+    "pl": "Gość karczmy"
+  },
+  "Teleporter.GC.Destination": {
+    "en": "c022fa54",
+    "pl": "Dokąd chcesz się przenieść?"
+  },
+  "Teleporter.GC.DockDistrict": {
+    "en": "9120bcce",
+    "pl": "Dzielnica Portowa"
+  },
+  "Teleporter.GC.GrandMetroStation": {
+    "en": "6409a057",
+    "pl": "Wielki Dworzec"
+  },
+  "Teleporter.GC.Locked": {
+    "en": "e88b9b9e",
+    "pl": "Ciekawe, do czego to służy..."
+  },
+  "Teleporter.GC.MageDistrict": {
+    "en": "8b80d38c",
+    "pl": "Dzielnica Magów"
+  },
+  "Teleporter.GC.Name": {
+    "en": "2d6f5aed",
+    "pl": "Teleport w Wielkim Mieście"
+  },
+  "ThankYou": {
+    "en": "8569efc4",
+    "pl": "Dziękuję."
+  },
+  "ThankYouForBlessing": {
+    "en": "8c0d8d39",
+    "pl": "Dziękuję za błogosławieństwo."
+  },
+  "Thanks": {
+    "en": "f51bead4",
+    "pl": "Dzięki."
+  },
+  "ThanksExcited": {
+    "en": "1aa7b1c1",
+    "pl": "Dzięki!"
+  },
+  "That SoundsLikeFun": {
+    "en": "3dd0c7da",
+    "pl": "Brzmi świetnie!"
+  },
+  "ThatMakesSenseToMe": {
+    "en": "e6bad888",
+    "pl": "Jak dla mnie to ma sens."
+  },
+  "ThatSoundsPeaceful": {
+    "en": "ff912bc7",
+    "pl": "Brzmi spokojnie."
+  },
+  "ThatsHorrible": {
+    "en": "b0b8d692",
+    "pl": "To straszne!"
+  },
+  "ThatsIncredible": {
+    "en": "752e188d",
+    "pl": "Niesamowite!"
+  },
+  "ThinkingAboutFuture": {
+    "en": "cad24bd7",
+    "pl": "Myślę ostatnio o naszej przyszłości."
+  },
+  "ThinkingAboutSomething": {
+    "en": "4909d88c",
+    "pl": "Chyba o czymś rozmyślasz."
+  },
+  "ThisIsWhatIGot": {
+    "en": "5b96d2b0",
+    "pl": "Mogę rzucić okiem?"
+  },
+  "ThisItemIsOkay": {
+    "en": "fc2b7aba",
+    "pl": "Ten przedmiot jest w porządku: ITEM."
+  },
+  "ThisSeemsImportant": {
+    "en": "8c5cf609",
+    "pl": "Na pewno? To wygląda na coś ważnego."
+  },
+  "ThoriansVault.Examinable01": {
+    "en": "edc15182",
+    "pl": "<i>W którą stronę obrócisz posąg?</i>"
+  },
+  "ThoriansVault.Examinable02": {
+    "en": "9d815c2f",
+    "pl": "<i>Wszystkie posągi stoją we właściwy sposób. Porozmawiaj z Elyssią, żeby odkryć prawdziwą wizję!</i>"
+  },
+  "ThoriansVault.Examinable03": {
+    "en": "8c5de264",
+    "pl": "Posąg jest już zwrócony we właściwą stronę."
+  },
+  "ThreeEllipsis": {
+    "en": "ab5df625",
+    "pl": "..."
+  },
+  "TrainConductor": {
+    "en": "53d7eaac",
+    "pl": "Konduktor"
+  },
+  "UghTrailOff": {
+    "en": "06291b22",
+    "pl": "Ech..."
+  },
+  "UhHuh": {
+    "en": "c47a3dd9",
+    "pl": "No."
+  },
+  "UmBye": {
+    "en": "272dc917",
+    "pl": "Hm, to cześć..."
+  },
+  "UnderwaterFactoryRoadBlock": {
+    "en": "c182d433",
+    "pl": "<i>Złowroga fabryka bucha gęstymi kłębami ciemności. W środku na pewno dzieje się coś złego, ale masz przeczucie, że na razie lepiej się tam nie zbliżać...</i>"
+  },
+  "UnderwaterGrottoRoadBlock": {
+    "en": "bed78c73",
+    "pl": "Nie wyglądasz na kogoś stąd. Zmiataj, zanim przerobię cię na przynętę."
+  },
+  "UnderwaterHideOutRoadBlock": {
+    "en": "17f405a6",
+    "pl": "Zanim tam pójdę, muszę się dowiedzieć, co tu się dzieje."
+  },
+  "UnderwaterPalaceRoadBlock": {
+    "en": "c3de6659",
+    "pl": "Siedziby Bossa pilnuje mnóstwo strażników ze szlamem na głowach. Lepiej się tu nie kręcić, póki nie będzie powodu, by wrócić."
+  },
+  "UnderwaterThroneRoomRoadBlock": {
+    "en": "586e9744",
+    "pl": "<i>Nie powinno mnie tu teraz być. Muszę iść do <color=#3969ff>sali więziennej</i>."
+  },
+  "Unlock": {
+    "en": "4ac709aa",
+    "pl": "Odblokuj"
+  },
+  "UnlockKarishCell": {
+    "en": "32efb195",
+    "pl": "Otwórz celę"
+  },
+  "UnlockKarishCellClue01": {
+    "en": "06f5bcef",
+    "pl": "<i>Czytaj uważnie, głupcze! Twój szlam może i daje mi władzę nad twoim umysłem, ale nie poprawia twoich żałosnych zdolności umysłowych. <color=#3969ff>Pierwsza</color> cyfra szyfru to <color=#3969ff>liczba cel w więzieniu</color>!</i>"
+  },
+  "UnlockKarishCellClue02": {
+    "en": "147d276b",
+    "pl": "<i>Czytaj uważnie, głupcze! Twój szlam może i daje mi władzę nad twoim umysłem, ale nie poprawia twoich żałosnych zdolności umysłowych. <color=#3969ff>Druga</color> cyfra szyfru to <color=#3969ff>liczba poduszek w więzieniu pomnożona przez 2</color>!</i>"
+  },
+  "UnlockKarishCellClue03": {
+    "en": "bb7be518",
+    "pl": "<i>Czytaj uważnie, głupcze! Twój szlam może i daje mi władzę nad twoim umysłem, ale nie poprawia twoich żałosnych zdolności umysłowych. <color=#3969ff>Trzecia</color> cyfra szyfru to <color=#3969ff>liczba więźniów, którzy siedzą teraz w więzieniu</color>!</i>"
+  },
+  "UnlockKarishCellClue04": {
+    "en": "6f12216e",
+    "pl": "<i>Czytaj uważnie, głupcze! Twój szlam może i daje mi władzę nad twoim umysłem, ale nie poprawia twoich żałosnych zdolności umysłowych. <color=#3969ff>Czwarta</color> cyfra szyfru to <color=#3969ff>promień sali więziennej podzielony przez sześciokrotność liczby cel, minus czternastokrotność liczby skrzyń w więzieniu, podzielone przez ośmiokrotność liczby więźniów</color>!</i>[]<i>...Po namyśle to o wiele za trudne dla takich głupców jak wy. Dlatego <color=#3969ff>czwarta</color> cyfra szyfru to po prostu <color=#3969ff>1</color>!</i>"
+  },
+  "UnlockKarishCellOL": {
+    "en": "064db212",
+    "pl": "XX! Zamknęli mnie tu na jakiś dziwny mechanizm. Waliłem w niego, gryzłem go, znowu waliłem... I nic! Gdzieś muszą być wskazówki, jak otworzyć te zamki... Rozejrzyj się! Dasz radę, ja to wiem!"
+  },
+  "View": {
+    "en": "dcc839a4",
+    "pl": "Zobacz"
+  },
+  "ViewHeatViper.01": {
+    "en": "6f106a36",
+    "pl": "No i po przerośniętym królewskim robalu. Patrzcie tylko, osuwisko, które spowodował, też już zniknęło! Co za szczęście."
+  },
+  "ViewHeatViper.02": {
+    "en": "d07d32b5",
+    "pl": "Żarożmii chyba podoba się na nowych włościach... Nie wygląda na to, żeby miała się stąd szybko ruszyć."
+  },
+  "ViviHouseBlock": {
+    "en": "862899e1",
+    "pl": "To opuszczony namiot... w środku panuje niezły bałagan. Kto by mieszkał w takiej norze?"
+  },
+  "VoiceFromCrowd": {
+    "en": "e57aaa7e",
+    "pl": "Głos z tłumu"
+  },
+  "VoiceFromTheCrowd": {
+    "en": "348a5023",
+    "pl": "Głos z tłumu"
+  },
+  "WGElevator.Warning": {
+    "en": "a98c95cc",
+    "pl": "Najpierw kup mieszkanie"
+  },
+  "Wait": {
+    "en": "1a1a1ac7",
+    "pl": "Czekaj..."
+  },
+  "WelcomeToSunHaven": {
+    "en": "e4a81595",
+    "pl": "Witaj w Sun Haven!"
+  },
+  "WellI": {
+    "en": "3125997d",
+    "pl": "No, ja..."
+  },
+  "WellTrailOff": {
+    "en": "5af35db6",
+    "pl": "Cóż..."
+  },
+  "What": {
+    "en": "a4949e2c",
+    "pl": "Co?"
+  },
+  "WhatACuteDeer": {
+    "en": "43dfa50e",
+    "pl": "Jaki uroczy jeleń!"
+  },
+  "WhatAboutMe": {
+    "en": "39136e11",
+    "pl": "A co ze mną?"
+  },
+  "WhatAreYouSelling": {
+    "en": "fc1dd6d9",
+    "pl": "Co sprzedajesz?"
+  },
+  "WhatAreYouTalkingAbout": {
+    "en": "046accd1",
+    "pl": "O czym ty mówisz?"
+  },
+  "WhatDidHeSayToYou": {
+    "en": "8f4e79e5",
+    "pl": "Co ci powiedział?"
+  },
+  "WhatDidYouDo": {
+    "en": "32189bb5",
+    "pl": "I co było potem?"
+  },
+  "WhatDoYouDo": {
+    "en": "78833836",
+    "pl": "Co robisz, kiedy nie pracujesz?"
+  },
+  "WhatDoYouDoAroundHere": {
+    "en": "6cd3048d",
+    "pl": "Czym się tu zajmujesz?"
+  },
+  "WhatDoYouDoHere": {
+    "en": "7f154f6e",
+    "pl": "Czym się tu zajmujesz?"
+  },
+  "WhatDoYouMean": {
+    "en": "c8ac7dce",
+    "pl": "Jak to?"
+  },
+  "WhatDoYouMeanByThat": {
+    "en": "d8fbfa4b",
+    "pl": "Co masz na myśli?"
+  },
+  "WhatDoYouNeed": {
+    "en": "52c6a4f6",
+    "pl": "Czego potrzebujesz?"
+  },
+  "WhatDoYouThinkOfMyFarm": {
+    "en": "b045c1cd",
+    "pl": "Co myślisz o mojej farmie?"
+  },
+  "WhatDoYouWant": {
+    "en": "3e17dbf9",
+    "pl": "Czego chcesz?"
+  },
+  "WhatIsIt": {
+    "en": "bbff7b98",
+    "pl": "O co chodzi?"
+  },
+  "WhatIsItLucius.": {
+    "en": "d9a058f9",
+    "pl": "O co chodzi, Luciusie?"
+  },
+  "WhatIsThisPlace": {
+    "en": "4f4ea439",
+    "pl": "Co to za miejsce?"
+  },
+  "WhatWillYouDo": {
+    "en": "c32197f5",
+    "pl": "Co teraz zrobisz?"
+  },
+  "WhatsGoingOn": {
+    "en": "91c063b9",
+    "pl": "Co się dzieje?"
+  },
+  "WhatsTheHoldUp": {
+    "en": "66f0a2d9",
+    "pl": "Na co czekamy?"
+  },
+  "WhatsWrong": {
+    "en": "9cbeb172",
+    "pl": "Coś nie tak?"
+  },
+  "Whirlpool": {
+    "en": "1f81f68d",
+    "pl": "Wróć na powierzchnię"
+  },
+  "WhoAreYou": {
+    "en": "80495816",
+    "pl": "Kim jesteś?"
+  },
+  "WhosThere": {
+    "en": "0d2ba71f",
+    "pl": "Kto tam?!"
+  },
+  "WhyAreYouDoingThat": {
+    "en": "4294342b",
+    "pl": "Dlaczego to robisz?"
+  },
+  "WhyAreYouSoRude": {
+    "en": "0d748cca",
+    "pl": "Skąd ta nieuprzejmość?"
+  },
+  "WhyIsThat": {
+    "en": "bba4fa1e",
+    "pl": "A czemu?"
+  },
+  "WhyNot": {
+    "en": "fae1cd1b",
+    "pl": "Czemu nie?"
+  },
+  "WhyNotExcited": {
+    "en": "abf92cd6",
+    "pl": "Czemu nie?!"
+  },
+  "Wilderness2aBlock": {
+    "en": "7538a1af",
+    "pl": "Lepiej nie zapuszczać się zbyt głęboko w gęsty las bez ważnego powodu."
+  },
+  "WithergateApartment": {
+    "en": "ad6ea396",
+    "pl": "Mieszkanie w Withergate"
+  },
+  "WithergateEntranceRoadBlock": {
+    "en": "a0cf94f7",
+    "pl": "Stać, nikt obcy nie przejdzie. Wiesz, co mówił książę Darius... zmiataj stąd."
+  },
+  "WithergateOutskirts": {
+    "en": "f7980d32",
+    "pl": "Obrzeża Withergate"
+  },
+  "WithergateSewerBarn": {
+    "en": "794648b0",
+    "pl": "Stodoła w kanałach Withergate"
+  },
+  "WithergateSewerBarn.Locked": {
+    "en": "9eca92d5",
+    "pl": "Drzwi są zamknięte, ale przez dziurkę od klucza widać jakąś upiorną stodołę w kanałach. Może da się gdzieś w pobliżu kupić klucz do tego zamka..."
+  },
+  "WithergateSewerBarn.Unlocking": {
+    "en": "29797b2f",
+    "pl": "Ciekawe, czy ten klucz pasuje do drzwi..."
+  },
+  "Witherguard": {
+    "en": "d326bc36",
+    "pl": "Strażnik Withergate"
+  },
+  "WomansVoice": {
+    "en": "bd612ff2",
+    "pl": "Kobiecy głos"
+  },
+  "XXPlayerName": {
+    "en": "083d409b",
+    "pl": "XX."
+  },
+  "YeahMustBeIt": {
+    "en": "4fee24a4",
+    "pl": "Tak, to na pewno to..."
+  },
+  "YeahThisIsNice": {
+    "en": "0da7d59e",
+    "pl": "Tak... Miło tu."
+  },
+  "YeahTrailOff": {
+    "en": "08a70054",
+    "pl": "Tak..."
+  },
+  "YeahWhatever": {
+    "en": "8b5e6073",
+    "pl": "Dobra, nieważne."
+  },
+  "YesDear": {
+    "en": "9b756b72",
+    "pl": "Dobrze, kochanie..."
+  },
+  "YesElios": {
+    "en": "fbef7ad1",
+    "pl": "Tak, Eliosie."
+  },
+  "YesLetsGo": {
+    "en": "d8451d9f",
+    "pl": "<sprite=\"quest_assets\" index=0> Tak, chodźmy!"
+  },
+  "YouBet": {
+    "en": "97a64874",
+    "pl": "No pewnie!"
+  },
+  "YoureWelcome": {
+    "en": "124eb273",
+    "pl": "Proszę bardzo."
+  },
+  "Yup": {
+    "en": "cdc7ebc0",
+    "pl": "Jasne!"
+  }
+}

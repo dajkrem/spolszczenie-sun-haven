@@ -1,0 +1,590 @@
+{
+  "MushroomFest.Cordi.Name": {
+    "en": "165442f3",
+    "pl": "Cordi"
+  },
+  "MushroomFest.EndGameEarly.D1": {
+    "en": "8459c194",
+    "pl": "Większość osób nie dociera tak daleko bez sporej sterty grzybów. A ty, XX, masz już dość grzybów?"
+  },
+  "MushroomFest.EndGameEarly.D2": {
+    "en": "cf7eedcb",
+    "pl": "Dobrze, w takim razie odprowadzę cię do Cordi i Sepsa, żeby można je było oddać."
+  },
+  "MushroomFest.EndGameEarly.D3": {
+    "en": "dc6a2a2e",
+    "pl": "To wracaj tam i zbierz jak najwięcej grzybów, zanim skończy się czas!"
+  },
+  "MushroomFest.EndGameEarly.O1A": {
+    "en": "f4df089d",
+    "pl": "Mam dość szukania grzybów!"
+  },
+  "MushroomFest.EndGameEarly.O1B": {
+    "en": "8f9ff9a1",
+    "pl": "Chcę jeszcze poszukać grzybów!"
+  },
+  "MushroomFest.Event.Anne.OL": {
+    "en": "64805f2b",
+    "pl": "Trzeba było po prostu zapłacić komuś, żeby szukał grzybów za mnie..."
+  },
+  "MushroomFest.Event.Bernard.OL": {
+    "en": "6fc20e41",
+    "pl": "Aż tutaj cię przywiało, XX? Imponujące![]Za dotarcie do końca labiryntu jako pierwsza osoba należy ci się ta nagroda! Ręcznie robiony pluszowy grzyb![]A teraz wracaj tam i zbierz jak najwięcej grzybów, zanim skończy się czas!"
+  },
+  "MushroomFest.Event.Camilla.OL": {
+    "en": "9a399395",
+    "pl": "Do polowania na grzyby się nie nadaję. Zjem po prostu to, co wy znajdziecie!"
+  },
+  "MushroomFest.Event.Catherine.OL": {
+    "en": "489325c7",
+    "pl": "Mam już cały koszyk! A ty, XX? Myślisz, że dotrzymasz mi kroku?"
+  },
+  "MushroomFest.Event.Claude.OL": {
+    "en": "177401e7",
+    "pl": "Kilka chyba znalazłem. To naprawdę nie jest takie trudne."
+  },
+  "MushroomFest.Event.Cordi.OL": {
+    "en": "350fee62",
+    "pl": "Tik-tak! Lepiej ruszaj na polowanie, zanim skończy ci się czas!"
+  },
+  "MushroomFest.Event.Darius.OL": {
+    "en": "7391cac3",
+    "pl": "Naprawdę myślisz, że wziąłbym udział w tak niedorzecznym marnowaniu czasu?"
+  },
+  "MushroomFest.Event.Donovan.OL": {
+    "en": "2c0398f6",
+    "pl": "Ile masz już grzybów? Ja mam... 2!"
+  },
+  "MushroomFest.Event.Elizabeth.OL": {
+    "en": "de7d36f2",
+    "pl": "Zostajemy w tyle!"
+  },
+  "MushroomFest.Event.Elyssia.OL": {
+    "en": "7bf9602e",
+    "pl": "Nie sądzę, żebym wygrała tę tradycyjną zabawę z Sun Haven, ale miło mi, że mam od ciebie zaproszenie, XX!"
+  },
+  "MushroomFest.Event.Emma.OL": {
+    "en": "3a4945fb",
+    "pl": "Uśmiech... Możemy już iść?!"
+  },
+  "MushroomFest.Event.Emmett.OL": {
+    "en": "8d9f027b",
+    "pl": "Zbierz dla mnie parę soczystych, dobra?"
+  },
+  "MushroomFest.Event.Giuseppe.OL": {
+    "en": "da3e224e",
+    "pl": "To kiedy zjemy te wszystkie grzyby, które znajdziecie?"
+  },
+  "MushroomFest.Event.Iris.OL": {
+    "en": "cbe60098",
+    "pl": "...[]...[]...Och! Przepraszam. Wyczuwam grzyby. ...\"Oszukiwanie\"? Jak to może być oszukiwanie?"
+  },
+  "MushroomFest.Event.Jun.OL": {
+    "en": "443e9215",
+    "pl": "Ojej, z której to strony przyszedłem? Z prawej czy z lewej? Hmm..."
+  },
+  "MushroomFest.Event.Kai.OL": {
+    "en": "2659a6c1",
+    "pl": "Grzyby zaskakująco trudno znaleźć, zwłaszcza że się nie ruszają!"
+  },
+  "MushroomFest.Event.Kara.OL": {
+    "en": "80cd339e",
+    "pl": "Walcz o pierwsze miejsce, XX. Dasz radę!"
+  },
+  "MushroomFest.Event.Karish.OL": {
+    "en": "def94fbd",
+    "pl": "Znajdę STO grzybów! Mam już jednego, czyli potrzebuję jeszcze tylko... Eee... Dużo więcej!"
+  },
+  "MushroomFest.Event.Kitty.OL": {
+    "en": "262ab531",
+    "pl": "Znajduję mnóstwo grzybów, nya! No, może tylko kilka..."
+  },
+  "MushroomFest.Event.Liam.OL": {
+    "en": "8d3d0562",
+    "pl": "Jeszcze tylko jedno zdjęcie i idziemy dalej... Czekaj, to wyszło nieostre."
+  },
+  "MushroomFest.Event.Lucia.OL": {
+    "en": "a676c0e9",
+    "pl": "Jak myślisz, kto teraz prowadzi, XX? Znalazłam ledwie parę marnych muchomorków, więc na pewno nie ja!"
+  },
+  "MushroomFest.Event.Lucius.OL": {
+    "en": "52a73acc",
+    "pl": "Na twoim miejscu bym się poddał, XX! Najwięcej grzybów na pewno zbierze Iris. Taka jest prawda."
+  },
+  "MushroomFest.Event.Lynn.OL": {
+    "en": "7cc1a6a3",
+    "pl": "Ty też nie możesz wyjść z labiryntu, XX?"
+  },
+  "MushroomFest.Event.Miyeon.OL": {
+    "en": "4a7065f9",
+    "pl": "Och, szkoda, że nie jestem w tym lepsza... Mam wrażenie, że z kimś takim jak Catherine nie mam szans."
+  },
+  "MushroomFest.Event.Nathaniel.OL": {
+    "en": "6add513a",
+    "pl": "Szukanie grzybów jest wystarczająco trudne, a co dopiero w labiryncie? To już wyższa szkoła jazdy!"
+  },
+  "MushroomFest.Event.Peter.OL": {
+    "en": "a57159b0",
+    "pl": "Ach, co ja tam wiem o szukaniu grzybów? Postoję tu sobie i pokręcę młynka palcami!"
+  },
+  "MushroomFest.Event.Pod.OL": {
+    "en": "808f34dc",
+    "pl": "Topi mówił, że mi pomoże, ale nie dzieli się grzybami, które znajdujemy..."
+  },
+  "MushroomFest.Event.Seps.OL": {
+    "en": "7c661806",
+    "pl": "O rany! Czas na polowanie na grzyby! Ciekawe, kto wygra w tym roku!"
+  },
+  "MushroomFest.Event.Shang.OL": {
+    "en": "25090af2",
+    "pl": "Czy nie lepiej szukać grzybów, zamiast tracić czas na pogaduszki?"
+  },
+  "MushroomFest.Event.Solon.OL": {
+    "en": "68cb0c3a",
+    "pl": "Czas ucieka."
+  },
+  "MushroomFest.Event.Thorian.OL": {
+    "en": "66bb7df7",
+    "pl": "Grzyby powinno być łatwo znaleźć... A jednak jakoś nie mogę natrafić na żadnego."
+  },
+  "MushroomFest.Event.Tonya.OL": {
+    "en": "6c96ec43",
+    "pl": "Myślisz, że zajmiesz pierwsze miejsce, XX?"
+  },
+  "MushroomFest.Event.Topi.OL": {
+    "en": "c604ef8b",
+    "pl": "Pod nie jest zbyt dobry w szukaniu grzybów, więc mu pomogę."
+  },
+  "MushroomFest.Event.Vaan.OL": {
+    "en": "4689dfa0",
+    "pl": "Mógłbym zaprowadzić cię do kilku grzybów, które wypatrzyłem z góry, ale inni mogliby uznać to za bardzo nieuczciwe. Przykro mi."
+  },
+  "MushroomFest.Event.Vivi.OL": {
+    "en": "1599406e",
+    "pl": "Grzyby są takie nudne. Następnym razem powinniśmy polować NA SIEBIE NAWZAJEM!"
+  },
+  "MushroomFest.Event.Wesley.OL": {
+    "en": "792e78c8",
+    "pl": "Iris na pewno ma to polowanie na grzyby w kieszeni. To typowe, że najwięcej szczęścia do grzybów ma ktoś z Nel'Vari."
+  },
+  "MushroomFest.Event.Wornhardt.OL": {
+    "en": "4649ad57",
+    "pl": "Nie daj się labiryntowi, XX. Licz kroki i pamiętaj, skąd idziesz, a się nie zgubisz.[]...W przeciwieństwie do mnie..."
+  },
+  "MushroomFest.Event.Xyla.OL": {
+    "en": "6ee6a4a7",
+    "pl": "Nie ma mowy, żebym brudziła sobie pazury dla jakichś śmierdzących grzybów."
+  },
+  "MushroomFest.Event.Zaria.OL": {
+    "en": "415ef143",
+    "pl": "Polowanie? Nie. Nie dla mnie."
+  },
+  "MushroomFest.Merchant.Clothing.OL": {
+    "en": "3aeeb407",
+    "pl": "Letni szyk wyszedł z mody, teraz pora na jesień. Odśwież dziś swoją garderobę czy coś tam."
+  },
+  "MushroomFest.Merchant.Food.OL": {
+    "en": "13ff837b",
+    "pl": "Te przepisy przekazała mi moja praprababcia. Musisz ich spróbować, złotko."
+  },
+  "MushroomFest.Merchant.Furniture.OL": {
+    "en": "fade318b",
+    "pl": "Nie tylko grzyby możesz zabrać do domu! Zobacz moje meble, z nimi na pewno będziesz w dobrym grzybie, znaczy, trybie!"
+  },
+  "MushroomFest.Merchant.Plushie.OL": {
+    "en": "1bb69c91",
+    "pl": "Całe lato szyłam pluszaki. Mam nadzieję, że któryś ci się spodoba."
+  },
+  "MushroomFest.Merchant.Plushie.Shop.Name": {
+    "en": "f6bccce8",
+    "pl": "Pluszaki"
+  },
+  "MushroomFest.Merchant.Plushie.Vendor.Name": {
+    "en": "35e7dde2",
+    "pl": "Sprzedawczyni pluszaków"
+  },
+  "MushroomFest.PostEvent.Anne.OL": {
+    "en": "41f2e7a1",
+    "pl": "Kto by pomyślał, że ludzie robią tyle szumu wokół grzybów? Świat jest pełen niespodzianek."
+  },
+  "MushroomFest.PostEvent.Bernard.OL": {
+    "en": "bfffe78c",
+    "pl": "Och, próbowałem sił w polowaniu, ale znalazłem tylko cztery marne grzybki! Musisz mnie nauczyć, jak ty to robisz, XX."
+  },
+  "MushroomFest.PostEvent.Camilla.OL": {
+    "en": "1ff0b3df",
+    "pl": "Kolejny niesamowity Festiwal Grzybów! Nie mogę się doczekać następnego."
+  },
+  "MushroomFest.PostEvent.Catherine.OL": {
+    "en": "c8b413c4",
+    "pl": "Ale zabawa! Najwyraźniej czeka mnie jeszcze dużo pracy, zanim zostanę mistrzynią polowania na grzyby, ale to nic!"
+  },
+  "MushroomFest.PostEvent.Claude.OL": {
+    "en": "60393ea6",
+    "pl": "Co? Czy to takie dziwne, że znalazłem kilka grzybów?"
+  },
+  "MushroomFest.PostEvent.Cordi.D1": {
+    "en": "e0bc0e26",
+    "pl": "Mamy nadzieję, że to był niesamowicie grzybowy czas, o tak, mamy!"
+  },
+  "MushroomFest.PostEvent.Cordi.O1": {
+    "en": "caf1623a",
+    "pl": "Dobrze się bawię."
+  },
+  "MushroomFest.PostEvent.Cordi.O2": {
+    "en": "981f0ca8",
+    "pl": "Nigdy więcej nie chcę widzieć żadnego grzyba..."
+  },
+  "MushroomFest.PostEvent.Cordi.R1": {
+    "en": "a111fc85",
+    "pl": "To właśnie lubimy słyszeć, o tak!"
+  },
+  "MushroomFest.PostEvent.Cordi.R2": {
+    "en": "6e442041",
+    "pl": "Czyli widzimy się za rok, prawda?!"
+  },
+  "MushroomFest.PostEvent.Darius.OL": {
+    "en": "65131658",
+    "pl": "Co za głupie marnowanie mojego czasu."
+  },
+  "MushroomFest.PostEvent.Donovan.OL": {
+    "en": "33dbcaa0",
+    "pl": "Ojej, fatalnie mi poszło na tym polowaniu. Chyba jestem kiepski w szukaniu grzybów, co? No trudno!"
+  },
+  "MushroomFest.PostEvent.Elizabeth.OL": {
+    "en": "2c0079dd",
+    "pl": "Mogę za rok polować z tobą, XX? Liam jest dobrym starszym bratem, ale niezbyt dobrym zbieraczem grzybów..."
+  },
+  "MushroomFest.PostEvent.Elyssia.OL": {
+    "en": "aedd71a5",
+    "pl": "Myślę, że byłaby ze mnie świetna grzybiarka... Gdybym tylko miała czas poćwiczyć!"
+  },
+  "MushroomFest.PostEvent.Emma.OL": {
+    "en": "57c699ba",
+    "pl": "Liam zmarnował nam cały czas! Grrr! A miałam wygrać!"
+  },
+  "MushroomFest.PostEvent.Emmett.OL": {
+    "en": "fdce8501",
+    "pl": "Okazuje się, że JEDNAK mi płacą za to, że tu jestem... Tylko że w grzybach.[]Ciekawe, jaki jest kurs grzybów do złota?"
+  },
+  "MushroomFest.PostEvent.Giuseppe.OL": {
+    "en": "f58111cd",
+    "pl": "Mmmm, grzyby..."
+  },
+  "MushroomFest.PostEvent.Iris.OL": {
+    "en": "beff33f8",
+    "pl": "Dziś na kolację zjem grzyby, na cześć tego wspaniałego festiwalu."
+  },
+  "MushroomFest.PostEvent.Jun.OL": {
+    "en": "fdb91393",
+    "pl": "Wszyscy wspaniale spisaliście się podczas polowania! Trzy razy hura dla wszystkich!"
+  },
+  "MushroomFest.PostEvent.Kai.OL": {
+    "en": "63220e73",
+    "pl": "Szukanie grzybów jest trudniejsze, niż się wydaje, nawet jeśli ma się cztery ręce! Świetnie ci poszło, XX."
+  },
+  "MushroomFest.PostEvent.Kara.OL": {
+    "en": "1a07bfba",
+    "pl": "Czy chłopcy dobrze się bawili w labiryncie, XX?"
+  },
+  "MushroomFest.PostEvent.Karish.OL": {
+    "en": "4ae862f3",
+    "pl": "Wow! Poważnie, naprawdę, serio mnie mdli, XX! Ale i tak nie mogę przestać! Moc grzybów!!"
+  },
+  "MushroomFest.PostEvent.Kitty.OL": {
+    "en": "38f18945",
+    "pl": "Wywęszyłam tyle grzybów, nyan... Jak mogłam nie wygrać?"
+  },
+  "MushroomFest.PostEvent.Liam.OL": {
+    "en": "36dd8770",
+    "pl": "Chyba spędziłem za dużo czasu na robieniu zdjęć... A za mało na szukaniu grzybów, heh..."
+  },
+  "MushroomFest.PostEvent.Lucia.OL": {
+    "en": "a8112aba",
+    "pl": "Dałam z siebie wszystko, choć przyznaję, że zbieranie grzybów nie jest moim największym talentem."
+  },
+  "MushroomFest.PostEvent.Lucius.OL": {
+    "en": "bb733618",
+    "pl": "Świetna robota! Nawet Iris musiała się przy tobie nieźle napocić, a to najlepsza grzybiarka, jaką znam."
+  },
+  "MushroomFest.PostEvent.Lynn.OL": {
+    "en": "5c58e302",
+    "pl": "W mojej wiosce we Wschodnim Regionie grzybów było sporo, ale nie wyrastały z ziemi tak szybko jak tutaj!"
+  },
+  "MushroomFest.PostEvent.Miyeon.OL": {
+    "en": "71d1466e",
+    "pl": "Myślałam o tym, żeby wznieść się do Niebios, skąd widziałabym wszystkie grzyby... Ale to byłoby oszustwo, prawda? Nie chcę być oszustką!"
+  },
+  "MushroomFest.PostEvent.Nathaniel.OL": {
+    "en": "dcd8164f",
+    "pl": "Dobra, świetne polowanie! A teraz jemy grzyby!"
+  },
+  "MushroomFest.PostEvent.Peter.OL": {
+    "en": "9de96590",
+    "pl": "Ciągle powtarzam, że powinniśmy urządzić festiwal wędkarski, ale Lucia mówi, że miałbym nieuczciwą przewagę."
+  },
+  "MushroomFest.PostEvent.Pod.OL": {
+    "en": "9e7b4f37",
+    "pl": "Możemy już zjeść ciasto? To nie są SAME grzyby, prawda?"
+  },
+  "MushroomFest.PostEvent.Seps.OL": {
+    "en": "3ad57cf4",
+    "pl": "Są jakieś dobre grzyby?"
+  },
+  "MushroomFest.PostEvent.Shang.OL": {
+    "en": "e12ecdbe",
+    "pl": "Wolałem nie tracić czasu na głupią zabawę w szukanie grzybów po lesie. Zamiast tego zjadłem trochę grillowanych."
+  },
+  "MushroomFest.PostEvent.Solon.OL": {
+    "en": "773228bc",
+    "pl": "Lynn znalazła całkiem sporo grzybów. Jestem z niej dumny."
+  },
+  "MushroomFest.PostEvent.Thorian.OL": {
+    "en": "043b943e",
+    "pl": "Przyznaję, że wyniki są zaskakujące. Dobrze, że na nikogo nie postawiłem."
+  },
+  "MushroomFest.PostEvent.Tonya.OL": {
+    "en": "8acd668e",
+    "pl": "W tym labiryncie było cię wszędzie pełno, XX. Świetna praca nóg!"
+  },
+  "MushroomFest.PostEvent.Topi.OL": {
+    "en": "53c0b2a1",
+    "pl": "Fuj, grzyby smakują dziwnie. Mogłem zapolować na coś dobrego."
+  },
+  "MushroomFest.PostEvent.Vaan.OL": {
+    "en": "1c082840",
+    "pl": "Miło było patrzeć, jak wszyscy uganiacie się za tymi grzybami. Z niecierpliwością czekam na przyszłoroczne widowisko."
+  },
+  "MushroomFest.PostEvent.Vivi.OL": {
+    "en": "ab6da40f",
+    "pl": "Grzyby? Nie... Znalazłam za to trochę żołędzi. Nie, są moje! Wszystkie moje!! Zatrzymaj sobie swoje grzyby!"
+  },
+  "MushroomFest.PostEvent.Wesley.OL": {
+    "en": "ac711afc",
+    "pl": "Wyznam, że przegrać i z Amari, <i>i</i> z Człowiekiem to odrobinę upokarzające. Choć ten cały \"Claude\" wygląda jak na Człowieka dość osobliwie..."
+  },
+  "MushroomFest.PostEvent.Wornhardt.OL": {
+    "en": "43121f7a",
+    "pl": "Charlie świetnie węszyłby za grzybami, szkoda tylko, że nie mogłem go dziś zabrać."
+  },
+  "MushroomFest.PostEvent.Xyla.OL": {
+    "en": "6abeacb9",
+    "pl": "Wybacz, poluję na coś o wiele smakowitszego niż jakaś obrzydliwa leśna pleśń."
+  },
+  "MushroomFest.PostEvent.Zaria.OL": {
+    "en": "2ec24939",
+    "pl": "Nie, \"polowanie na grzyby\" jest głupie. Ale zjadłam trochę grillowanych grzybów z tym kocurem. Były całkiem dobre, choć rozmowa z kocurem jest równie ciekawa jak ze ślimakiem morskim."
+  },
+  "MushroomFest.PreEvent.Anne.OL": {
+    "en": "84dbaa25",
+    "pl": "Grzyby, co? Niech zgadnę, ten dziwny grzybowy typ zjawił się na twoim progu i ciebie też namówił, żeby tu przyjść?"
+  },
+  "MushroomFest.PreEvent.Bernard.OL": {
+    "en": "e1c79b1e",
+    "pl": "Jak widać, trochę mi się udzielił grzybowy nastrój! Heheh. Nie mogłem się powstrzymać!"
+  },
+  "MushroomFest.PreEvent.Camilla.OL": {
+    "en": "9ec01acb",
+    "pl": "Pokaż mi swoją minę do polowania na grzyby, XX![]...Poważnie? Tylko na tyle cię stać?"
+  },
+  "MushroomFest.PreEvent.Catherine.OL": {
+    "en": "87b4b592",
+    "pl": "Cieszysz się na wielkie polowanie na grzyby? Bo ja tak! Ćwiczyłam cały rok, hehe."
+  },
+  "MushroomFest.PreEvent.Claude.OL": {
+    "en": "1e2ca1ad",
+    "pl": "Chyba dołączę do polowania na grzyby."
+  },
+  "MushroomFest.PreEvent.Cordi.D1": {
+    "en": "10e52117",
+    "pl": "Hejka, hej! Co słychać, grzybowi imprezowicze?"
+  },
+  "MushroomFest.PreEvent.Cordi.O1": {
+    "en": "313021bc",
+    "pl": "Możemy zaczynać polowanie na grzyby."
+  },
+  "MushroomFest.PreEvent.Cordi.O2": {
+    "en": "edf8d8e1",
+    "pl": "Nie chcę teraz rozmawiać."
+  },
+  "MushroomFest.PreEvent.Cordi.R1": {
+    "en": "52faf788",
+    "pl": "O rety! Tak szybko? To po co dłużej czekać! Chodźcie wszyscy! Polowanie na grzyby właśnie się zaczyna!!"
+  },
+  "MushroomFest.PreEvent.Darius.OL": {
+    "en": "346b1e40",
+    "pl": "Nie ma podlejszego jedzenia niż grzyby. Absolutnie okropne."
+  },
+  "MushroomFest.PreEvent.Donovan.OL": {
+    "en": "f7d8bbad",
+    "pl": "Słyszałem, że Demony takie jak Darius i Xyla nienawidzą grzybów. Ale ty chyba tak nie masz, co?"
+  },
+  "MushroomFest.PreEvent.Elizabeth.OL": {
+    "en": "f109622b",
+    "pl": "Muszę pomagać starszemu bratu Liamowi szukać grzybów podczas polowania. To nie jest oszukiwanie, prawda? Przecież jestem jego siostrą."
+  },
+  "MushroomFest.PreEvent.Elyssia.OL": {
+    "en": "857b0afd",
+    "pl": "Ciekawe, czy moje moce czasu pomogą mi w polowaniu na grzyby? Hmm... Chyba nie."
+  },
+  "MushroomFest.PreEvent.Emma.OL": {
+    "en": "98a2a34f",
+    "pl": "Mój starszy brat wygra polowanie na grzyby! Zobaczysz!"
+  },
+  "MushroomFest.PreEvent.Emmett.OL": {
+    "en": "f1eeeede",
+    "pl": "Eh... Jak tak pomyślę, czy ktoś mi płaci za to, że tu jestem?"
+  },
+  "MushroomFest.PreEvent.Giuseppe.OL": {
+    "en": "1f8e73b4",
+    "pl": "Mm, nie mogę się doczekać grillowanych grzybów!"
+  },
+  "MushroomFest.PreEvent.Iris.OL": {
+    "en": "7d4e2989",
+    "pl": "Ciekawy jest ten grzybowy lud. Czytałam, że pierwotnie ożywił go pradawny czar rzucony przez Elfa. Chętnie dowiedziałabym się o nim więcej, ale tak trudno się z nim rozmawia..."
+  },
+  "MushroomFest.PreEvent.Jun.OL": {
+    "en": "6e63852a",
+    "pl": "Grzyby to wspaniałe źródło pożywienia. Podobno w dawnych czasach były ważną częścią diety wielu rdzennych ludów tej krainy. Ludzi, Amari, Elfów..."
+  },
+  "MushroomFest.PreEvent.Kai.OL": {
+    "en": "b44a67e3",
+    "pl": "Przyznam, że grzyby to dla mnie nowość. Nie pamiętam, żebym je kiedyś jadł, ale naprawdę je pokochałem! Znasz smak dobrej zupy grzybowej, XX?"
+  },
+  "MushroomFest.PreEvent.Kara.OL": {
+    "en": "84058d05",
+    "pl": "Ciekawe, kto w tym roku wygra polowanie. Będę kibicować wszystkim!"
+  },
+  "MushroomFest.PreEvent.Karish.OL": {
+    "en": "24488eea",
+    "pl": "Nie mogę przestać jeść grzybów! Poważnie, XX! Mdli mnie od nich, ale są takie dobre! Moc grzybów! Jem, aż się pochoruję! Tak, tak, tak!!"
+  },
+  "MushroomFest.PreEvent.Kitty.OL": {
+    "en": "1ac4dc72",
+    "pl": "Nie mogę się doczekać, aż zapoluję na te wszystkie śliczne grzybki! Wygram, czuję to, nya!"
+  },
+  "MushroomFest.PreEvent.Liam.OL": {
+    "en": "5e65aec5",
+    "pl": "Te Festiwale Grzybów zawsze inspirują mnie do pieczenia z grzybami. Może później zrobię parę pizz z grzybami..."
+  },
+  "MushroomFest.PreEvent.Lucia.OL": {
+    "en": "c99ef790",
+    "pl": "Historia skromnego grzyba jest niezwykła, XX. Nie lekceważ tego, jak ważny był dla dawnych cywilizacji. To dzięki niemu ludzie nie chodzili głodni!"
+  },
+  "MushroomFest.PreEvent.Lucius.OL": {
+    "en": "e962327e",
+    "pl": "Cały festiwal tylko dla grzybów! Powinni urządzić podobny, ale nocą. Wtedy wszyscy moglibyśmy podziwiać niesamowite grzyby, które najchętniej wyrastają po ciemku."
+  },
+  "MushroomFest.PreEvent.Lynn.OL": {
+    "en": "6fe17e7e",
+    "pl": "Muszę przyznać, że ta tańcząca Cordi to było... trochę za dużo. Ale ten festiwal zapowiada się bardzo ciekawie!"
+  },
+  "MushroomFest.PreEvent.Miyeon.OL": {
+    "en": "47e1314b",
+    "pl": "W Niebiosach nigdy nie mieliśmy grzybów. Mój tata mówi, że to jedzenie dla \"naziemnych\". Ale mnie nawet smakują."
+  },
+  "MushroomFest.PreEvent.Nathaniel.OL": {
+    "en": "a17e7222",
+    "pl": "Szczerze mówiąc, kiepski ze mnie grzybiarz. Ale jeść je? <i>To</i> mógłbym robić cały dzień!"
+  },
+  "MushroomFest.PreEvent.Peter.OL": {
+    "en": "cc0b365c",
+    "pl": "Pewnie nie możesz się doczekać polowania na grzyby, co?"
+  },
+  "MushroomFest.PreEvent.Pod.OL": {
+    "en": "738d93ab",
+    "pl": "Mam nadzieję, że znajdę jakiegoś grzyba..."
+  },
+  "MushroomFest.PreEvent.Seps.OL": {
+    "en": "12dc466c",
+    "pl": "Masz wszystko, co trzeba na polowanie? Bo wiesz, to dzisiaj."
+  },
+  "MushroomFest.PreEvent.Shang.OL": {
+    "en": "2b56109c",
+    "pl": "Potrafię docenić historię takiego festiwalu. Grzyby były kiedyś ważnym źródłem pożywienia. Zawdzięczamy życie temu, że wyżywiły naszych przodków."
+  },
+  "MushroomFest.PreEvent.Solon.OL": {
+    "en": "9aefbc81",
+    "pl": "Grzyby są niezłe. Ale nie tak dobre jak porządny kawał mięcha. To pewne."
+  },
+  "MushroomFest.PreEvent.Thorian.OL": {
+    "en": "e43d2759",
+    "pl": "Będę obserwował polowanie. Pospiesz się, jeśli chcesz mieć choć cień szansy na więcej grzybów niż ta dziewczyna, Iris. Mówię ci, lepiej jej nie lekceważyć."
+  },
+  "MushroomFest.PreEvent.Tonya.OL": {
+    "en": "cd664b2c",
+    "pl": "Kilka lat temu wygrywałam polowanie na grzyby, ale teraz muszę pilnować dzieciaków."
+  },
+  "MushroomFest.PreEvent.Topi.OL": {
+    "en": "785765cf",
+    "pl": "Spróbuję wygrać polowanie na grzyby! A ty?"
+  },
+  "MushroomFest.PreEvent.Vaan.OL": {
+    "en": "23ccc7c7",
+    "pl": "Weźmiesz udział w polowaniu? Ja oczywiście zamierzam wypatrywać najlepszych grzybów z nieba. Miło będzie patrzeć na ciebie z góry."
+  },
+  "MushroomFest.PreEvent.Vivi.OL": {
+    "en": "aed22eb4",
+    "pl": "Grzyby są w porządku. Trochę jak mięso... Gdyby mięso było smutne. Ale festiwal żołędzi? To by dopiero było coś!"
+  },
+  "MushroomFest.PreEvent.Wesley.OL": {
+    "en": "7d81b3a7",
+    "pl": "Nigdy nie opuściłbym porządnego święta grzybów. Tobie także życzę powodzenia podczas polowania."
+  },
+  "MushroomFest.PreEvent.Wornhardt.OL": {
+    "en": "94eede26",
+    "pl": "Nie jestem największym miłośnikiem grzybów, ale Charlie je uwielbia. Przyniosę mu parę ładnych okazów."
+  },
+  "MushroomFest.PreEvent.Xyla.OL": {
+    "en": "f5b63a4c",
+    "pl": "Próbowałam rozszarpać tego nieznośnego grzybowego dziwoląga na strzępy, ale przez ten idiotyczny taniec ciągle umykał moim pazurom. Aż mnie skręca ze złości."
+  },
+  "MushroomFest.PreEvent.Zaria.OL": {
+    "en": "51d0741a",
+    "pl": "Grzyby, tak? Heh, nie są takie złe. Ale nie zamierzam brać udziału w tym głupim polowaniu."
+  },
+  "MushroomFest.Seps.Name": {
+    "en": "4203efb9",
+    "pl": "Seps"
+  },
+  "MushroomFest.TNPC.Amelia.Name": {
+    "en": "3ab854ae",
+    "pl": "Amelia"
+  },
+  "MushroomFest.TNPC.Amelia.OL": {
+    "en": "c6465745",
+    "pl": "Mój starszy brat jest taki niesprawiedliwy. Zjadłam dopiero czterdzieści sześć grzybów! Nie mogę jeszcze jednego?"
+  },
+  "MushroomFest.TNPC.Cole.Name": {
+    "en": "47b57de0",
+    "pl": "Cole"
+  },
+  "MushroomFest.TNPC.Cole.OL": {
+    "en": "ed297609",
+    "pl": "Polowanie? Nie, to nie dla mnie. Przyszedłem tylko najeść się grzybów. Ale tobie życzę powodzenia."
+  },
+  "MushroomFest.TNPC.James.Name": {
+    "en": "9345a35a",
+    "pl": "James"
+  },
+  "MushroomFest.TNPC.James.OL": {
+    "en": "223df298",
+    "pl": "Zawsze chciałem spróbować grzyba, ale... One tak dziwnie wyglądają! W tym roku to zrobię... Obiecuję![]...A może jednak nie..."
+  },
+  "MushroomFest.TNPC.Russel.Name": {
+    "en": "61b74da8",
+    "pl": "Russel"
+  },
+  "MushroomFest.TNPC.Russel.OL": {
+    "en": "cc9b1729",
+    "pl": "Pomożesz mi pilnować mojej młodszej siostry? Zje za dużo grzybów i rozboli ją brzuch!"
+  },
+  "MushroomFest.TNPC.Wolk.Name": {
+    "en": "64515588",
+    "pl": "Wolk"
+  },
+  "MushroomFest.TNPC.Wolk.OL": {
+    "en": "0e56b9fc",
+    "pl": "Wierz mi, polowanie na grzyby zawsze wygrywa Elf!"
+  }
+}

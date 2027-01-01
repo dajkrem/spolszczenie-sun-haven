@@ -1,0 +1,1770 @@
+{
+  "WinterFest.AttendEvent.D1": {
+    "en": "d77a565f",
+    "pl": "Wesołej zimy, XX! Idziemy na Festiwal Zimowy?"
+  },
+  "WinterFest.AttendEvent.O1": {
+    "en": "e9af2568",
+    "pl": "<sprite=\"quest_assets\" index=0> Chodźmy na festiwal!"
+  },
+  "WinterFest.EliosSnowman.D1": {
+    "en": "8447eba9",
+    "pl": "<i>Ktoś lepił Eliosa ze śniegu! Niezły początek, ale brakuje mu kilku części... Może uda ci się go dokończyć, jeśli znajdziesz odpowiednie materiały?[]W pobliżu na pewno coś się nada. Rozejrzyj się!</i>"
+  },
+  "WinterFest.EliosSnowman.D2": {
+    "en": "aff3c00b",
+    "pl": "<i>To Elios, tylko że ze śniegu! Ciekawe, czy udzieli ci śnieżnego błogosławieństwa?</i>"
+  },
+  "WinterFest.EliosSnowman.O1": {
+    "en": "b7c1f7cb",
+    "pl": "Dodaj rogi!"
+  },
+  "WinterFest.EliosSnowman.O2": {
+    "en": "7238c746",
+    "pl": "Dokończ ogon!"
+  },
+  "WinterFest.EliosSnowman.O3": {
+    "en": "39a56c0c",
+    "pl": "Zrób mu oczy!"
+  },
+  "WinterFest.EliosSnowman.R1A": {
+    "en": "59c7e863",
+    "pl": "<i>Chyba nie masz nic, co nadałoby się na rogi Eliosa. Może się rozejrzyj? Jakieś gałęzie byłyby w sam raz.</i>"
+  },
+  "WinterFest.EliosSnowman.R1B": {
+    "en": "2d6e7f66",
+    "pl": "<i>Wbijasz gałęzie w śnieżną głowę Eliosa. Proszę, jak prawdziwy! No, prawie.</i>"
+  },
+  "WinterFest.EliosSnowman.R2A": {
+    "en": "91305dfd",
+    "pl": "<i>Aby dokończyć ogon, potrzebujesz śniegu. Na szczęście jest środek zimy, więc śniegu nie brakuje.</i>"
+  },
+  "WinterFest.EliosSnowman.R2B": {
+    "en": "001f702a",
+    "pl": "<i>Z kupki śniegu lepisz Eliosowi długi smoczy ogon. Całkiem niezła robota, trzeba przyznać.</i>"
+  },
+  "WinterFest.EliosSnowman.R3A": {
+    "en": "6e7b084c",
+    "pl": "<i>Chyba nie masz nic, co nadałoby się na oczy Eliosa. Bałwany mają zwykle oczy z kamyków. Poszukaj jakichś w okolicy.</i>"
+  },
+  "WinterFest.EliosSnowman.R3B": {
+    "en": "400a5b27",
+    "pl": "<i>Wciskasz dwa kamyki tam, gdzie Elios powinien mieć oczy. Ładne ślepka!</i>"
+  },
+  "WinterFest.EndEvent.Anne.OL2": {
+    "en": "95a8d702",
+    "pl": "Słowo daję, coś jest ze mną nie tak... W tym roku <i>dawanie</i> prezentów podobało mi się chyba bardziej niż ich <i>dostawanie</i>."
+  },
+  "WinterFest.EndEvent.Camila.OL2": {
+    "en": "8e9155da",
+    "pl": "Cóż za idealny Festiwal Zimowy. Ach, szkoda, że nie wzięłam aparatu. Zrobiłabym wszystkim zdjęcia."
+  },
+  "WinterFest.EndEvent.Catherine.OL2": {
+    "en": "8f8b4cab",
+    "pl": "Ach, wiesz, o czym zapomnieliśmy? O dekorowaniu świątecznych ciasteczek! No trudno, i tak sporo się działo."
+  },
+  "WinterFest.EndEvent.Claude.OL2": {
+    "en": "faf94e27",
+    "pl": "Naprawdę powinni urządzać ten festiwal gdzieś w środku. Na dworze jest za zimno."
+  },
+  "WinterFest.EndEvent.Darius.OL2": {
+    "en": "1a18708a",
+    "pl": "Chyba znam gorsze sposoby na spędzenie ostatniego dnia zimy."
+  },
+  "WinterFest.EndEvent.Donovan.OL2": {
+    "en": "9962088e",
+    "pl": "W Sun Haven umieją zrobić festiwal. Trochę zbyt \"wzruszający\" jak na mój gust, ale jedzenie było super, a ta zabawa z prezentami to już w ogóle."
+  },
+  "WinterFest.EndEvent.Elizabeth.OL2": {
+    "en": "3ae2bcb0",
+    "pl": "Nie mów Emmie ani Liamowi, ale oddałam jej swój prezent. Dochowasz tajemnicy, prawda?"
+  },
+  "WinterFest.EndEvent.Elyssia.OL2": {
+    "en": "a7c02277",
+    "pl": "<i>Powinnam</i> aresztować Thoriana i wtrącić go do celi... Ale są święta. Sprawiedliwość może poczekać."
+  },
+  "WinterFest.EndEvent.Emma.OL2": {
+    "en": "05de7e9a",
+    "pl": "Hihi, w tym roku mam DWA prezenty!"
+  },
+  "WinterFest.EndEvent.Emmett.OL2": {
+    "en": "21086721",
+    "pl": "Dostałem od Bernarda świetny prezent! Nową czapkę z daszkiem! Co prawda daje mi to samo co roku, ale o tej porze zawsze potrzebuję nowej."
+  },
+  "WinterFest.EndEvent.Giuseppe.OL2": {
+    "en": "3e32dadd",
+    "pl": "O nie... Tonya kupiła mi kolejną parę butów do biegania. To się źle skończy..."
+  },
+  "WinterFest.EndEvent.Iris.OL2": {
+    "en": "ba1d2328",
+    "pl": "Dziękujemy za zaproszenie. Było cudownie."
+  },
+  "WinterFest.EndEvent.Jun.OL2": {
+    "en": "241b84df",
+    "pl": "Ach, co za wspaniały Festiwal Zimowy! Wszyscy wydają się teraz sobie tacy bliscy."
+  },
+  "WinterFest.EndEvent.Kai.OL2": {
+    "en": "ffffb934",
+    "pl": "Pożegnajmy zimę wesołym festiwalem!"
+  },
+  "WinterFest.EndEvent.Kara.OL2": {
+    "en": "86adca36",
+    "pl": "Przepraszam, skarbie. Jestem trochę zmęczona po tym wszystkim. Przypilnujesz, żeby Pod nie narozrabiał? Na Festiwalu Zimowym zawsze roznosi go energia."
+  },
+  "WinterFest.EndEvent.Karish.OL2": {
+    "en": "eaa0f440",
+    "pl": "Ale macie tu na górze zwariowane święta. Podobają mi się!"
+  },
+  "WinterFest.EndEvent.Kitty.OL2": {
+    "en": "d375c52d",
+    "pl": "Nya, napij się ze mną jeszcze gorącej czekolady!"
+  },
+  "WinterFest.EndEvent.Liam.OL2": {
+    "en": "ecda2478",
+    "pl": "Dziewczynkom chyba naprawdę spodobały się prezenty. Cieszę się, bo obie zasługują na trochę radości..."
+  },
+  "WinterFest.EndEvent.Lucia.OL2": {
+    "en": "3168d9aa",
+    "pl": "Chyba mogę śmiało ogłosić, że Festiwal Zimowy się udał! Masz wszystko, o czym ci się marzyło, XX?"
+  },
+  "WinterFest.EndEvent.Lucius.OL2": {
+    "en": "df7325cf",
+    "pl": "W świątyni nigdy nie robimy takich fajnych rzeczy! Może zapoczątkujemy własne tradycje Festiwalu Zimowego?"
+  },
+  "WinterFest.EndEvent.Lynn.OL2": {
+    "en": "5a6ed862",
+    "pl": "Szkoda, że Solon nie chciał przyjść na festiwal. Próbowałam go namówić, ale powiedział, że woli napić się ajerkoniaku i nadrobić przez święta trochę pracy."
+  },
+  "WinterFest.EndEvent.Mari.OL2": {
+    "en": "c1429ed7",
+    "pl": "Ach, już nie mogę się doczekać długiej drzemki, jak tylko to wszystko się skończy."
+  },
+  "WinterFest.EndEvent.Miyeon.OL2": {
+    "en": "79ed25d8",
+    "pl": "Chciałabym, żeby Festiwal Zimowy trwał codziennie. To taka idealna pora roku."
+  },
+  "WinterFest.EndEvent.Nathaniel.OL2": {
+    "en": "cdf7b20e",
+    "pl": "Rany, ale jestem wykończony. A potem czeka nas jeszcze świętowanie w koszarach! Ech."
+  },
+  "WinterFest.EndEvent.Pod.OL2": {
+    "en": "7264add6",
+    "pl": "Ale fajny ten smok Topiego, nie? Jego tata mu go zrobił! Ma szczęście, że ma tatę, co mu robi różne rzeczy."
+  },
+  "WinterFest.EndEvent.Raimi.OL2": {
+    "en": "24367e3a",
+    "pl": "To dla takich spokojnych chwil naprawdę żyję."
+  },
+  "WinterFest.EndEvent.Ronald.OL2": {
+    "en": "438aabde",
+    "pl": "Zjadłbym burgera. A ty?"
+  },
+  "WinterFest.EndEvent.Roza.OL2": {
+    "en": "f911f2d4",
+    "pl": "Jako dziewczynka uwielbiałam Festiwal Zimowy. Teraz mam na głowie inne sprawy."
+  },
+  "WinterFest.EndEvent.Shang.OL2": {
+    "en": "23557913",
+    "pl": "Spełniło się to, na co liczysz, XX?"
+  },
+  "WinterFest.EndEvent.Thorian.OL2": {
+    "en": "43e5e45f",
+    "pl": "Ta dziewczyna, Elyssia, rzuca mi krzywe spojrzenia. Chyba nie gniewa się jeszcze o to, że zabrałem z powrotem te wszystkie artefakty, co?"
+  },
+  "WinterFest.EndEvent.Tonya.OL2": {
+    "en": "45b72bd4",
+    "pl": "Zrób sobie postanowienie noworoczne. To obietnica, którą składasz sobie na nowy rok. Robię to co roku i naprawdę trzyma mnie w ryzach!"
+  },
+  "WinterFest.EndEvent.Topi.OL2": {
+    "en": "5e9bdb70",
+    "pl": "Dostałem zabawkowego SMOKA! A ty co masz?"
+  },
+  "WinterFest.EndEvent.Vaan.OL2": {
+    "en": "47c10c36",
+    "pl": "Daj mi znać, jeśli będziecie mieć jeszcze jakieś festiwale, dobrze? Chętnie przyjdę."
+  },
+  "WinterFest.EndEvent.Vivi.OL2": {
+    "en": "20fa7000",
+    "pl": "Rodzina, przyjaciele, ciepło, bla, bla, bla. Czy zima może się już skończyć?"
+  },
+  "WinterFest.EndEvent.Wesley.OL2": {
+    "en": "387dcbfb",
+    "pl": "Sun Haven rzeczywiście ma własne niezwykłe tradycje. Hmf. Może kiedyś lepiej się im przyjrzę."
+  },
+  "WinterFest.EndEvent.Wornhardt.OL2": {
+    "en": "befb39c8",
+    "pl": "Charlie byłby w siódmym niebie, gdyby mógł tu być. Tyle jedzenia! Może za rok go przemycę..."
+  },
+  "WinterFest.EndEvent.Xyla.OL2": {
+    "en": "9c972f8f",
+    "pl": "Mogłam spędzić wieczór w klubie w Withergate, a zamiast tego Darius zaciągnął mnie tutaj. No cóż, przynajmniej było trochę zabawy."
+  },
+  "WinterFest.EndEvent.Zaria.OL2": {
+    "en": "dbc5bb42",
+    "pl": "Wszyscy razem, w świątecznym nastroju. To nawet miłe."
+  },
+  "WinterFest.ExplainSecertSanta.D1": {
+    "en": "6bdbd4f4",
+    "pl": "Witaj, XX! Pięknego zimowego dnia."
+  },
+  "WinterFest.ExplainSecertSanta.D2": {
+    "en": "06a911ac",
+    "pl": "Nie, nie. Nic z tych rzeczy, XX. Chcę cię zaprosić do zabawy w tajemnicze prezenty na Festiwalu Zimowym!"
+  },
+  "WinterFest.ExplainSecertSanta.D3": {
+    "en": "0c0f0906",
+    "pl": "Tak. Właściwie to tradycja, którą zapoczątkował dziadek Lucii. Pozwól, że wyjaśnię, na czym polega.[]<color=#39CCFF>Wylosujemy osobę, której dasz prezent</color>, a ktoś inny przygotuje prezent dla CIEBIE.[]Każdy szykuje upominek dla wylosowanej osoby, a na <color=#39CCFF>Festiwalu Zimowym 28. dnia</color> wszyscy dostają swoje prezenty!"
+  },
+  "WinterFest.ExplainSecertSanta.D4": {
+    "en": "c25cd04f",
+    "pl": "W rzeczy samej. Widzisz, <color=#39CCFF>nie będziesz wiedzieć, od kogo jest twój prezent</color>! Każdy musi <color=#39CCFF>zgadnąć</color>, kto go obdarował, haha! Na tym polega cała zabawa."
+  },
+  "WinterFest.ExplainSecertSanta.D5": {
+    "en": "b91af403",
+    "pl": "Zgadza się. Oczywiście jeśli zechcesz wziąć udział. Wtedy podam ci imię wylosowanej osoby.[]Znajdziesz mnie na <color=#39CCFF>rynku od dziś aż do 28. dnia</color>. Po prostu daj mi przedmiot, który ma być prezentem. Dopilnuję, żeby był ładnie zapakowany.[]Nie musisz brać udziału, ale wtedy też nic nie dostaniesz! Jeśli masz ochotę się bawić, przynieś mi prezent na <color=#39CCFF>rynek przed Festiwalem Zimowym, który odbędzie się 28. dnia</color>."
+  },
+  "WinterFest.ExplainSecertSanta.D6": {
+    "en": "a7f316d6",
+    "pl": "Ach tak, ten drobny szczegół.[]W tym roku twój tajemniczy prezent dostanie...[]..."
+  },
+  "WinterFest.ExplainSecertSanta.D7": {
+    "en": "c859333b",
+    "pl": "Wystarczy wiedzieć, co ta osoba lubi. Prezent na Festiwal Zimowy jest jak każdy inny, tylko ważniejszy, bo świąteczny. Daj więc po prostu coś, co zwykle sprawia jej radość![]Czy wszystko jasne?"
+  },
+  "WinterFest.ExplainSecertSanta.D8": {
+    "en": "6f1c993f",
+    "pl": "Oczywiście. Znasz już imię osoby, której dasz prezent. Dla pewności wpisałem je do twojego <color=#39CCFF>dziennika zadań</color>.[]Zanim nadejdzie <color=#39CCFF>28. dzień</color>, znajdź mnie na rynku i przekaż mi swój prezent.[]Na Festiwalu Zimowym wszyscy wymienimy się upominkami! Dostaniesz prezent od tajemniczej osoby, a potem spróbujesz zgadnąć od kogo![]Udział nie jest obowiązkowy, ale bez niego ty też nic nie dostaniesz! A co podarować? Po prostu <color=#39CCFF>coś, co ta osoba zwykle lubi</color>!"
+  },
+  "WinterFest.ExplainSecertSanta.D9": {
+    "en": "0275658a",
+    "pl": "Wspaniale! Pamiętaj, że będę na rynku aż do <color=#39CCFF>28. dnia</color>. Przynieś mi prezent, a ja przechowam go do Festiwalu Zimowego, który odbędzie się 28. dnia.[]Nie mogę się doczekać, co wybierzesz. Na razie do widzenia, XX!"
+  },
+  "WinterFest.ExplainSecertSanta.O1A": {
+    "en": "b6457a69",
+    "pl": "Dzień dobry, Bernardzie. Potrzebujesz czegoś?"
+  },
+  "WinterFest.ExplainSecertSanta.O1B": {
+    "en": "5382e989",
+    "pl": "Nie mów, że znowu potrzebujesz zupy?"
+  },
+  "WinterFest.ExplainSecertSanta.O2": {
+    "en": "6c34d9dd",
+    "pl": "Tajemnicze prezenty?"
+  },
+  "WinterFest.ExplainSecertSanta.O3": {
+    "en": "195c53ab",
+    "pl": "Brzmi, jakby był w tym jakiś haczyk."
+  },
+  "WinterFest.ExplainSecertSanta.O4": {
+    "en": "8731356a",
+    "pl": "Czyli ktoś da mi prezent, a ja mam zgadnąć kto?"
+  },
+  "WinterFest.ExplainSecertSanta.O5": {
+    "en": "b80659e9",
+    "pl": "Dla kogo mam przygotować prezent?"
+  },
+  "WinterFest.ExplainSecertSanta.O6": {
+    "en": "03239b7e",
+    "pl": "Skąd mam wiedzieć, co podarować?"
+  },
+  "WinterFest.ExplainSecertSanta.O7A": {
+    "en": "ccdf0ac8",
+    "pl": "Możesz wyjaśnić wszystko jeszcze raz?"
+  },
+  "WinterFest.ExplainSecertSanta.O7B": {
+    "en": "58cf62b5",
+    "pl": "Dobrze, wszystko jasne."
+  },
+  "WinterFest.Feast.Anne.OL1": {
+    "en": "42e819ef",
+    "pl": "Czyli to dzięki tobie była w tym roku zupa, co? Nieźle jak na darmowy posiłek, przyznaję."
+  },
+  "WinterFest.Feast.Anne.OL2": {
+    "en": "4a6c382d",
+    "pl": "Rany, z czego była ta zupa? Z kamieni? Chyba ukruszyłam ząb, auć!"
+  },
+  "WinterFest.Feast.Camila.OL1": {
+    "en": "65fbc998",
+    "pl": "O tym zimowym święcie będzie się mówić przez cały rok!"
+  },
+  "WinterFest.Feast.Camila.OL2": {
+    "en": "793405dd",
+    "pl": "Nie dajmy się przygnębić jednej marnej kolacji! Festiwal wciąż trwa, spróbujmy się dobrze bawić."
+  },
+  "WinterFest.Feast.Catherine.OL1": {
+    "en": "d6b4d492",
+    "pl": "Jak ci smakowała świąteczna kolacja, XX? Zawsze budzi we mnie wspomnienia... Przypomina mi kolacje z moim rodzeństwem, hihi."
+  },
+  "WinterFest.Feast.Catherine.OL2": {
+    "en": "f12bb74a",
+    "pl": "Jedzenie było świetne! No, oprócz zupy..."
+  },
+  "WinterFest.Feast.Claude.OL1": {
+    "en": "2ad5cf9b",
+    "pl": "Zwykle nie lubię jeść w towarzystwie, zwłaszcza tak licznym. Ale kolacja była dobra."
+  },
+  "WinterFest.Feast.Claude.OL2": {
+    "en": "30c6f55b",
+    "pl": "W tym roku ludzie chyba nie bawili się zbyt dobrze. No trudno."
+  },
+  "WinterFest.Feast.D1": {
+    "en": "8a4e4b45",
+    "pl": "Cieszę się, że tak wielu z was przybyło na tegoroczny Festiwal Zimowy! Wszyscy w Sun Haven ciężko w tym roku pracowali: i strażnicy na patrolach, i dzieci nad książkami.[]Każdy z nas ma swój udział w pomyślności Sun Haven i choć nastały niezwykłe czasy, wszyscy spisaliśmy się wspaniale!"
+  },
+  "WinterFest.Feast.D2": {
+    "en": "94decfd2",
+    "pl": "<i>Wiwatujesz na słowa Lucii, a kilka osób się przyłącza. Lucia promienieje i dziękuje ci uprzejmym skinieniem głowy. Po chwili mówi dalej...</i>"
+  },
+  "WinterFest.Feast.D3": {
+    "en": "424a8885",
+    "pl": "<i>Pytasz na głos, co z zupą i kiedy będzie gotowa. Ronald cię słyszy, śmieje się i daje znak, że to już niedługo. Lucia mówi dalej...</i>"
+  },
+  "WinterFest.Feast.D4": {
+    "en": "97cb8dd2",
+    "pl": "Zbierzmy się wszyscy razem i podzielmy tym, co mamy. Niech dobra wola dnia dzisiejszego zrodzi dobrą wolę jutra, na przyszły rok i na wszystkie kolejne!"
+  },
+  "WinterFest.Feast.D5": {
+    "en": "887c7361",
+    "pl": "<i>Lucia kończy przemowę i rozlegają się brawa. Kłania się z właściwą sobie godnością i gestem ucisza tłum.</i>"
+  },
+  "WinterFest.Feast.D6": {
+    "en": "154c4560",
+    "pl": "A skoro o tym mowa, drodzy przyjaciele i szanowni goście: zasiądźmy do tegorocznej zimowej uczty!"
+  },
+  "WinterFest.Feast.D7": {
+    "en": "26349f03",
+    "pl": "Zupa grzybowa? Od razu przypomina mi się szkolenie. Jadaliśmy to co wieczór!"
+  },
+  "WinterFest.Feast.D8": {
+    "en": "d8e4b61b",
+    "pl": "Grzyby są dziwne i gumowate, nyan. Następnym razem zróbmy kremową zupę RYBNĄ, nya!"
+  },
+  "WinterFest.Feast.D9": {
+    "en": "0377df12",
+    "pl": "Hm, nie sądziłam, że zupa pomidorowa może być szczególnie świąteczna, a jednak idealnie pasuje do naszej kolacji."
+  },
+  "WinterFest.Feast.D10": {
+    "en": "055de674",
+    "pl": "Pyszna..."
+  },
+  "WinterFest.Feast.D11": {
+    "en": "99d07771",
+    "pl": "Rosół jest w tym roku świetny! Soli w sam raz, a proporcja kurczaka do makaronu też niczego sobie. To znaczy, że jednego i drugiego jest mnóstwo."
+  },
+  "WinterFest.Feast.D12": {
+    "en": "4bd81ed7",
+    "pl": "Co to ma być? Smakuje jak gorąca ziemia! Tylko mi nie mów, że to jakaś pretensjonalna zupa dla \"koneserów\"."
+  },
+  "WinterFest.Feast.D13": {
+    "en": "75da8d42",
+    "pl": "Yyy... Nie chcę być niegrzeczna, ale ta zupa jest okropna."
+  },
+  "WinterFest.Feast.D14": {
+    "en": "a759209e",
+    "pl": "Naprawdę? Mnie smakuje! No, może nie jest <i>dobra</i>, ale da się zjeść."
+  },
+  "WinterFest.Feast.Darius.OL1": {
+    "en": "66d0bbc0",
+    "pl": "Jaka skromna, mała tradycja. I nie jest to komplement."
+  },
+  "WinterFest.Feast.Darius.OL2": {
+    "en": "9a55160a",
+    "pl": "To było o wiele gorsze, niż się spodziewałem. Niemal mi zaimponowaliście. Naprawdę okropny, okropny posiłek."
+  },
+  "WinterFest.Feast.Donovan.OL1": {
+    "en": "0a32b62e",
+    "pl": "Łał, zawsze się tu tak dobrze je? Czy tylko od święta? Mówię tylko, że mógłbym się przyzwyczaić."
+  },
+  "WinterFest.Feast.Donovan.OL2": {
+    "en": "a6f86413",
+    "pl": "Będę szczery, ta zupa śmierdziała. I to jak."
+  },
+  "WinterFest.Feast.Elizabeth.OL1": {
+    "en": "1e5336f6",
+    "pl": "Liam mówi, że w naszej starej wiosce nie było takich zimowych świąt. Cieszę się, że mieszkamy teraz w Sun Haven, bo tu jest fajnie!"
+  },
+  "WinterFest.Feast.Elizabeth.OL2": {
+    "en": "508488aa",
+    "pl": "Ta zupa była taka ohydna, że nie przełknęłam ani łyżki! Liam mówił, że to niegrzeczne, dopóki sam jej nie spróbował. Wtedy powiedział, że nie muszę jeść!"
+  },
+  "WinterFest.Feast.Elyssia.OL1": {
+    "en": "1a1a7ad4",
+    "pl": "Zupa była fantastyczna! I taka sycąca w ten mroźny zimowy dzień."
+  },
+  "WinterFest.Feast.Elyssia.OL2": {
+    "en": "07c1c357",
+    "pl": "Tej zupy z radością już nigdy więcej nie zjem..."
+  },
+  "WinterFest.Feast.Emma.OL1": {
+    "en": "81700b6d",
+    "pl": "Mniam, mniam! Myślisz, że została jeszcze gorąca czekolada? To było najlepsze!"
+  },
+  "WinterFest.Feast.Emma.OL2": {
+    "en": "22f2ef87",
+    "pl": "Fuj, chyba nie pomagasz przy tej zupie, co? Była ohydna!"
+  },
+  "WinterFest.Feast.Emmett.OL1": {
+    "en": "32ec6840",
+    "pl": "Nie znoszę brać wolnego w pracy, ale dla tej zupy chyba było warto."
+  },
+  "WinterFest.Feast.Emmett.OL2": {
+    "en": "73835615",
+    "pl": "Zmarnowałem dzień wolnego. Dla tej zupy zdecydowanie <i>nie</i> było warto."
+  },
+  "WinterFest.Feast.Giuseppe.OL1": {
+    "en": "39036efa",
+    "pl": "To tobie mam dziękować za tegoroczną zupę? Była wyśmienita! Idealnie dopełniła cały posiłek."
+  },
+  "WinterFest.Feast.Giuseppe.OL2": {
+    "en": "989cdbd7",
+    "pl": "Jadłem w życiu różne okropności i mówię ci, to była ścisła czołówka. Czwarte miejsce co najmniej, może nawet trzecie."
+  },
+  "WinterFest.Feast.Iris.OL1": {
+    "en": "c0ad0803",
+    "pl": "Cóż za wspaniała przemowa i kolacja. Dziękujemy, że możemy świętować z wami."
+  },
+  "WinterFest.Feast.Iris.OL2": {
+    "en": "13960a8b",
+    "pl": "Zupy Ludzi z pewnością... różnią się od zup z Nel'Vari."
+  },
+  "WinterFest.Feast.Jun.OL1": {
+    "en": "799ddfc2",
+    "pl": "Ach, te kolory i światła... Nie są <i>konieczne</i>, by cieszyć się posiłkiem z przyjaciółmi, ale z pewnością dodają świątecznego nastroju."
+  },
+  "WinterFest.Feast.Jun.OL2": {
+    "en": "9e561955",
+    "pl": "To był dość... <i>egzotyczny</i> dobór składników do zupy, XX."
+  },
+  "WinterFest.Feast.Kai.OL1": {
+    "en": "cc9ec7e5",
+    "pl": "Znakomita zupa! Podobno to po części twoja zasługa? Moje gratulacje."
+  },
+  "WinterFest.Feast.Kai.OL2": {
+    "en": "0f3f327e",
+    "pl": "Co za okropna zupa. Przypomniała mi ledwie jadalną breję, którą dawali nam pod koniec długich rejsów. Szczerze mówiąc, trochę mi tego smaku brakowało."
+  },
+  "WinterFest.Feast.Kara.OL1": {
+    "en": "c14e9ac4",
+    "pl": "Lucia pięknie przemawiała. Cieszę się, że ja nigdy nie muszę stawać przed ludźmi i mówić, heh."
+  },
+  "WinterFest.Feast.Kara.OL2": {
+    "en": "f5029780",
+    "pl": "Lucia tak pięknie przemawiała, a wszyscy rozmawiają tylko o zupie. Jakie to smutne!"
+  },
+  "WinterFest.Feast.Karish.OL1": {
+    "en": "b611feae",
+    "pl": "Zupa była niezła. Ale wolałbym... mniej gotowaną. I... z większą ilością ryb."
+  },
+  "WinterFest.Feast.Karish.OL2": {
+    "en": "4c6991ef",
+    "pl": "To ma być ta cała \"zupa\"? Okropność!"
+  },
+  "WinterFest.Feast.Kitty.OL1": {
+    "en": "948cec30",
+    "pl": "Świąteczna kolacja była w tym roku taaaka dobra, nya! Ronald i Mari świetnie gotują, muszę częściej jadać w karczmie!"
+  },
+  "WinterFest.Feast.Kitty.OL2": {
+    "en": "888f54a0",
+    "pl": "Dzięki, że to ty nosisz składniki do zupy, ale może następnym razem weź coś pysznego, na przykład rybę?"
+  },
+  "WinterFest.Feast.Liam.OL1": {
+    "en": "8157b7a7",
+    "pl": "Lucia miała naprawdę ładną przemowę, prawda? Przypomniała mi, co jest najważniejsze o tej porze roku."
+  },
+  "WinterFest.Feast.Liam.OL2": {
+    "en": "a080f4be",
+    "pl": "Dziewczynki nawet nie tknęły zupy, za to najadły się słodyczy... Teraz w życiu dziś nie zasną..."
+  },
+  "WinterFest.Feast.Lucia.OL1": {
+    "en": "b7ddf762",
+    "pl": "Witaj, XX! Jeszcze raz dziękuję za pomoc z zupą. W tylu sprawach na tobie polegamy. Naprawdę się cieszę, że cię mamy."
+  },
+  "WinterFest.Feast.Lucia.OL2": {
+    "en": "a164d059",
+    "pl": "Och, XX. Pewnie zabrakło ci czasu, by zdobyć porządne składniki. Może to nasza wina, prosiliśmy na ostatnią chwilę. No cóż, może za rok pójdzie lepiej?"
+  },
+  "WinterFest.Feast.Lucius.OL1": {
+    "en": "c3796059",
+    "pl": "Ta zupa była pyszna! Ciekawe, czy kucharze daliby mi przepis?"
+  },
+  "WinterFest.Feast.Lucius.OL2": {
+    "en": "16609983",
+    "pl": "Ta zupa była bardzo niedobra! A może zupa na Festiwal Zimowy właśnie tak ma smakować? W takim razie była bardzo dobra! Ja po prostu... nie cierpiałem jej jeść."
+  },
+  "WinterFest.Feast.Lynn.OL1": {
+    "en": "f745becc",
+    "pl": "Ojej, wszystko było takie pyszne. Nie wiedziałam, co wybrać! Co za wspaniałe święto."
+  },
+  "WinterFest.Feast.Lynn.OL2": {
+    "en": "705c0b9c",
+    "pl": "Yyy, XX... mogę być z tobą szczera? Zupa była... <i>naprawdę</i> niezbyt dobra..."
+  },
+  "WinterFest.Feast.Mari.OL1": {
+    "en": "460ae243",
+    "pl": "I jak, brzuch pełny? Należało ci się, po takiej ciężkiej pracy!"
+  },
+  "WinterFest.Feast.Mari.OL2": {
+    "en": "fa34b992",
+    "pl": "Ech, zupa zdecydowanie nie była hitem, co? Powiem tylko, że gotowaliśmy z tego, co było."
+  },
+  "WinterFest.Feast.Miyeon.OL1": {
+    "en": "73f57909",
+    "pl": "Ta zupa była pyszna! Idealny posiłek na tak piękny Festiwal Zimowy."
+  },
+  "WinterFest.Feast.Miyeon.OL2": {
+    "en": "d8058b60",
+    "pl": "Yyy... Mam nadzieję, że ten, kto gotował zupę, nie słyszał, co o niej mówili..."
+  },
+  "WinterFest.Feast.Nathaniel.OL1": {
+    "en": "d972818c",
+    "pl": "Rany, ale się najadłem! Nie zmieszczę już ani kęsa. No, może jeszcze kawałek ciasta..."
+  },
+  "WinterFest.Feast.Nathaniel.OL2": {
+    "en": "62c687fb",
+    "pl": "Nie wiem, na co wszyscy narzekają! Według mnie zupa była w porządku."
+  },
+  "WinterFest.Feast.O1A": {
+    "en": "b7e62f9a",
+    "pl": "(Wiwatuj na słowa Lucii)"
+  },
+  "WinterFest.Feast.O1B": {
+    "en": "b14fd947",
+    "pl": "(Zapytaj głośno, kiedy będzie zupa)"
+  },
+  "WinterFest.Feast.O6A": {
+    "en": "a6717a04",
+    "pl": "Jedzmy!"
+  },
+  "WinterFest.Feast.O6B": {
+    "en": "17b54033",
+    "pl": "Nareszcie! Umieram z głodu!"
+  },
+  "WinterFest.Feast.Pod.OL1": {
+    "en": "88356666",
+    "pl": "Zimowe ciasto jest dobre! Czemu musimy na nie czekać aż do zimy?"
+  },
+  "WinterFest.Feast.Pod.OL2": {
+    "en": "3a75a164",
+    "pl": "Ta zupa smakuje jak coś, co kiedyś zrobiliśmy z Topim, tylko że ma mniej błota."
+  },
+  "WinterFest.Feast.Raimi.OL1": {
+    "en": "9a080049",
+    "pl": "Dobrze jest czasem przestać się pilnować i po prostu odpocząć, prawda?"
+  },
+  "WinterFest.Feast.Raimi.OL2": {
+    "en": "37b77524",
+    "pl": "Robiłem zupy z gorszych rzeczy. Ale ta i tak nie była zbyt dobra."
+  },
+  "WinterFest.Feast.Ronald.OL1": {
+    "en": "06e1bfe3",
+    "pl": "Hej! Mam nadzieję, że zupa smakowała! Nie mogłem cię zawieść po tym całym zachodzie ze składnikami."
+  },
+  "WinterFest.Feast.Ronald.OL2": {
+    "en": "9848b1e9",
+    "pl": "Chyba ugotowaliśmy razem najgorszą zupę świata. Heh, no cóż. Raz na wozie, raz pod wozem."
+  },
+  "WinterFest.Feast.Roza.OL1": {
+    "en": "59ff29ea",
+    "pl": "Nie zwracaj na mnie uwagi. Zbieram tylko kolacje dla żołnierzy w koszarach. Festiwal Zimowy to jeszcze nie powód, żeby wymigiwali się od ćwiczeń."
+  },
+  "WinterFest.Feast.Roza.OL2": {
+    "en": "844c17e0",
+    "pl": "Podobno zupa była katastrofą. No trudno, żołnierze zjedzą, co dostaną. Potraktujmy to jako część szkolenia."
+  },
+  "WinterFest.Feast.Shang.OL1": {
+    "en": "b8cf1d30",
+    "pl": "Zupa była sycąca. Wyrazy uznania dla jej twórców."
+  },
+  "WinterFest.Feast.Shang.OL2": {
+    "en": "e092f8b3",
+    "pl": "Ta breja miała być zupą? Ohyda."
+  },
+  "WinterFest.Feast.Thorian.OL1": {
+    "en": "8d58eed7",
+    "pl": "Dobra strawa. Warto było tu przybyć, nawet w te zaspy."
+  },
+  "WinterFest.Feast.Thorian.OL2": {
+    "en": "f71e162d",
+    "pl": "Wyjątkowo nędzna zupa. Chyba to nie twoje dzieło?"
+  },
+  "WinterFest.Feast.Tonya.OL1": {
+    "en": "362992e5",
+    "pl": "Mam nadzieję, że nie jesz za dużo, XX. Giuseppe <i>zawsze</i> przesadza."
+  },
+  "WinterFest.Feast.Tonya.OL2": {
+    "en": "1f5857a8",
+    "pl": "Nie znam się na gotowaniu zup, ale mam dla ciebie radę na przyszły rok: użyj prawdziwych składników."
+  },
+  "WinterFest.Feast.Topi.OL1": {
+    "en": "a82280ff",
+    "pl": "Oby za rok zrobili więcej ciastek. Są najlepsze!"
+  },
+  "WinterFest.Feast.Topi.OL2": {
+    "en": "a95633ad",
+    "pl": "Ta zupa była NIESAMOWITA! W mojej był kamień!"
+  },
+  "WinterFest.Feast.Vaan.OL1": {
+    "en": "78e556da",
+    "pl": "Przyznaję, że na początku nie rozumiałem, czemu robicie tyle szumu wokół zimowego święta. Teraz chyba rozumiem to znacznie lepiej."
+  },
+  "WinterFest.Feast.Vaan.OL2": {
+    "en": "fa6c5c25",
+    "pl": "Jadałem już zupy z kuchni Ludzi i, delikatnie mówiąc, zupełnie tak nie smakowały."
+  },
+  "WinterFest.Feast.Vivi.OL1": {
+    "en": "3587eceb",
+    "pl": "Zupa była niezła. Ale przydałoby się więcej żołędzi."
+  },
+  "WinterFest.Feast.Vivi.OL2": {
+    "en": "f9dae227",
+    "pl": "Nie wiem, czemu wszystkim ta zupa nie smakowała. Była zupełnie jak ta, którą robiła moja babcia!"
+  },
+  "WinterFest.Feast.Wesley.OL1": {
+    "en": "ec1dac1f",
+    "pl": "Zupa była całkiem niezła. Wręcz pyszna. Mniej żołędziowa niż zimowe zupy w Nel'Vari, ale i tak bardzo dobra."
+  },
+  "WinterFest.Feast.Wesley.OL2": {
+    "en": "749885be",
+    "pl": "Fuj! CO to była za okropna zupa? Za rok poproszę porządną zupę nelvariańską."
+  },
+  "WinterFest.Feast.Wornhardt.OL1": {
+    "en": "1b9d0626",
+    "pl": "Heh, zaniosę Charliemu trochę resztek."
+  },
+  "WinterFest.Feast.Wornhardt.OL2": {
+    "en": "706aba4b",
+    "pl": "Oby nikt nie zjadł za dużo tej zupy, bo przez cały tydzień będę leczyć bóle brzucha."
+  },
+  "WinterFest.Feast.Xyla.OL1": {
+    "en": "598f3d84",
+    "pl": "Ta cała radość i zachwyty nad \"byciem razem\". Aż mam zgagę, fuj."
+  },
+  "WinterFest.Feast.Xyla.OL2": {
+    "en": "72f82391",
+    "pl": "Te miny, kiedy próbowali zupy, hah! Ubaw po pachy! Dla tego widoku warto było skosztować tej paskudnej brei."
+  },
+  "WinterFest.Feast.Zaria.OL1": {
+    "en": "47d8d7b9",
+    "pl": "Jedzenie na powierzchni jest... naprawdę fantastyczne. W ogóle nie smakuje solanką ani rybim szlamem."
+  },
+  "WinterFest.Feast.Zaria.OL2": {
+    "en": "14e56bfc",
+    "pl": "Jadłam rybi szlam lepszy od tej brei."
+  },
+  "WinterFest.Intro.D1": {
+    "en": "875660de",
+    "pl": "Dzień dobry w ten zimowy poranek. Wiem, że masz pełne ręce roboty, ale czy znajdziesz czas na pewną prośbę?"
+  },
+  "WinterFest.Intro.D2": {
+    "en": "06731ac7",
+    "pl": "Chodzi o Festiwal Zimowy. Ronald i Mari, właściciele karczmy, chcą ugotować wielki garnek zupy na świąteczną kolację. Mamy jednak pewien kłopot..."
+  },
+  "WinterFest.Intro.D3": {
+    "en": "e38d97b3",
+    "pl": "Ojej. To aż tak widać? Oczywiście masz rację. Brakuje nam składników do zupy. Liczyliśmy, że dostarczysz Ronaldowi i Mari to, czego potrzebują.[]Wielu mieszkańców przez cały rok czeka na świąteczną kolację. Twoja pomoc znaczyłaby dla nich wszystko, XX."
+  },
+  "WinterFest.Intro.D4": {
+    "en": "05ffdeca",
+    "pl": "Czułem w głębi serca, że możemy na ciebie liczyć, XX. Jak zawsze.[]Mari i Ronald mają w tym roku kilka zup do wyboru. Gdy zbierzesz składniki, przyjdź do <color=#39CCFF>ratusza</color>. Na zewnątrz stoi <color=#39CCFF>garnek na zupę</color>, na którym sprawdzisz, czego potrzeba. Jasne?"
+  },
+  "WinterFest.Intro.D5": {
+    "en": "48022caf",
+    "pl": "Jeszcze raz dziękuję i nie mogę się doczekać spotkania w ratuszu! Ach, już czuję zapach tej zupy..."
+  },
+  "WinterFest.Intro.O1B": {
+    "en": "49766a0d",
+    "pl": "Co znowu?"
+  },
+  "WinterFest.Intro.O2A": {
+    "en": "df342e80",
+    "pl": "Mam pomóc zebrać składniki, prawda?"
+  },
+  "WinterFest.Intro.O2B": {
+    "en": "5d42a50e",
+    "pl": "Niech zgadnę, mam przynieść składniki?"
+  },
+  "WinterFest.Intro.O3A": {
+    "en": "43a78bbe",
+    "pl": "Ani słowa więcej, pomogę."
+  },
+  "WinterFest.Intro.O3B": {
+    "en": "c8fe7f21",
+    "pl": "No tak, mam przynieść składniki. Wiadomo."
+  },
+  "WinterFest.Intro.O4A": {
+    "en": "8ef84bf6",
+    "pl": "Garnek na zupę przed ratuszem. Jasne."
+  },
+  "WinterFest.Intro.O5A": {
+    "en": "41a74416",
+    "pl": "Biorę się do pracy."
+  },
+  "WinterFest.SecertSantaEnd.D1": {
+    "en": "8c949a77",
+    "pl": "Brawo, XX! Trafiony strzał. Dobra robota![]O! A teraz chyba ktoś spróbuje odgadnąć ciebie..."
+  },
+  "WinterFest.SecertSantaEnd.D2": {
+    "en": "e1038dbe",
+    "pl": "I w ten sposób wszyscy już wiedzą, od kogo są prezenty! Wspaniale! Mam nadzieję, że się podobają. Organizowanie tej zabawy to była czysta przyjemność![]Wrócimy do reszty i będziemy świętować dalej?"
+  },
+  "WinterFest.SecretSanta.Anne.OL1": {
+    "en": "dedb4f63",
+    "pl": "Dzyń, dzyń! Mamy trafienie. To było aż tak oczywiste?"
+  },
+  "WinterFest.SecretSanta.Anne.OL2": {
+    "en": "101287d6",
+    "pl": "E? Nie, to nie ja. Dałam prezent komuś innemu."
+  },
+  "WinterFest.SecretSanta.Bernard.OL": {
+    "en": "fc8ec056",
+    "pl": "Śmiało, XX! Jeśli szukasz wskazówki, od kogo jest prezent, dobrze mu się przyjrzyj! Na pewno zgadniesz!"
+  },
+  "WinterFest.SecretSanta.Catherine.OL1": {
+    "en": "6e4327ba",
+    "pl": "Tak! To ja! Skąd wiesz?"
+  },
+  "WinterFest.SecretSanta.Catherine.OL2": {
+    "en": "9ae4cd68",
+    "pl": "Dobry strzał, ale tym razem twój prezent nie jest ode mnie!"
+  },
+  "WinterFest.SecretSanta.Claude.OL1": {
+    "en": "3abf5353",
+    "pl": "Tak, to ja. Ten papier do pakowania dostałem parę lat temu w prezencie. Uznałem, że w końcu go na coś zużyję, choć jest koszmarny."
+  },
+  "WinterFest.SecretSanta.Claude.OL2": {
+    "en": "85d65073",
+    "pl": "Nie, to nie ja."
+  },
+  "WinterFest.SecretSanta.Darius.OL1": {
+    "en": "83a7179c",
+    "pl": "Trafna odpowiedź. Dedukcja idzie ci lepiej, niż sądziłem. Tak, prezent jest ode mnie."
+  },
+  "WinterFest.SecretSanta.Darius.OL2": {
+    "en": "3d875fdd",
+    "pl": "Oczywiście wolisz, żeby to był prezent ode <i>mnie</i>. Idź dalej, zgaduj."
+  },
+  "WinterFest.SecretSanta.Donovan.OL1": {
+    "en": "3aea549e",
+    "pl": "Heeej, zgadza się! To ja jestem twoim tajemniczym Mikołajem! Brawo!"
+  },
+  "WinterFest.SecretSanta.Donovan.OL2": {
+    "en": "1b76ba9f",
+    "pl": "Nie, wybacz. Twój prezent nie jest ode mnie."
+  },
+  "WinterFest.SecretSanta.Elyssia.OL1": {
+    "en": "cf03e42a",
+    "pl": "Sprawa rozwiązana! Jak zwykle świetna robota, XX."
+  },
+  "WinterFest.SecretSanta.Elyssia.OL2": {
+    "en": "b66bf3cb",
+    "pl": "Przykro mi, musisz myśleć dalej. Ten prezent nie jest ode mnie."
+  },
+  "WinterFest.SecretSanta.EndEvent.D1": {
+    "en": "daf82691",
+    "pl": "Spójrz, jacy wszyscy są szczęśliwi! Ach, cudownie. Dziękuję wam wszystkim![] Wracamy do Sun Haven?"
+  },
+  "WinterFest.SecretSanta.EndEvent.O1": {
+    "en": "1c720474",
+    "pl": "Rozumiem. Daj znać, kiedy zechcesz iść."
+  },
+  "WinterFest.SecretSanta.Iris.OL1": {
+    "en": "8988e479",
+    "pl": "Zgadza się. Prezent jest ode mnie. Podoba ci się?"
+  },
+  "WinterFest.SecretSanta.Iris.OL2": {
+    "en": "51f66f05",
+    "pl": "Och, nie. Twój prezent nie jest ode mnie, przykro mi."
+  },
+  "WinterFest.SecretSanta.Jun.OL1": {
+    "en": "d67273ad",
+    "pl": "Świetna odpowiedź! Twój prezent jest ode mnie, XX. Brawo."
+  },
+  "WinterFest.SecretSanta.Jun.OL2": {
+    "en": "0117f2dd",
+    "pl": "Twój prezent nie jest ode mnie. Jeśli chwilę pomyślisz, na pewno wydedukujesz, od kogo jest. Szukaj wskazówek w samym prezencie."
+  },
+  "WinterFest.SecretSanta.Kai.OL1": {
+    "en": "307a9781",
+    "pl": "Hehe, chyba nietrudno było zgadnąć, że to ja, co?"
+  },
+  "WinterFest.SecretSanta.Kai.OL2": {
+    "en": "a153d19b",
+    "pl": "Przykro mi! Ze mną to pudło!"
+  },
+  "WinterFest.SecretSanta.Karish.OL1": {
+    "en": "004df418",
+    "pl": "Hej, super! Trafienie, XX! Brawo! Podoba ci się mój prezent?"
+  },
+  "WinterFest.SecretSanta.Karish.OL2": {
+    "en": "3072936e",
+    "pl": "Hah, to nie ja, XX!"
+  },
+  "WinterFest.SecretSanta.Kitty.OL1": {
+    "en": "e07d69d9",
+    "pl": "Nya! Zgadza się! Starałam się, żeby łatwo było zgadnąć, że to ja. Chyba nie masz nic przeciwko?"
+  },
+  "WinterFest.SecretSanta.Kitty.OL2": {
+    "en": "8d4773cc",
+    "pl": "Nyan, dałam prezent komuś innemu, nie tobie, XX."
+  },
+  "WinterFest.SecretSanta.Liam.OL1": {
+    "en": "ed5a8753",
+    "pl": "Hej, przyłapany! Zgadza się, twój prezent jest ode mnie."
+  },
+  "WinterFest.SecretSanta.Liam.OL2": {
+    "en": "7aeb88d7",
+    "pl": "Och? Ja? Nie, dałem prezent komuś innemu. Zgaduj dalej!"
+  },
+  "WinterFest.SecretSanta.Lucia.OL1": {
+    "en": "34a0606e",
+    "pl": "Brawo, XX. Masz rację, tajemniczy prezent jest ode mnie."
+  },
+  "WinterFest.SecretSanta.Lucia.OL2": {
+    "en": "9b3411f2",
+    "pl": "Hihi, pochlebia mi, że o mnie myślisz, ale w tym roku dałam prezent komuś innemu!"
+  },
+  "WinterFest.SecretSanta.Lucius.OL1": {
+    "en": "9a326e1b",
+    "pl": "Zgadza się! Hura! Jak ty to robisz, że tak dobrze zgadujesz?"
+  },
+  "WinterFest.SecretSanta.Lucius.OL2": {
+    "en": "6b2614c0",
+    "pl": "W tym roku twój prezent nie jest ode mnie!"
+  },
+  "WinterFest.SecretSanta.Lynn.OL1": {
+    "en": "8a6ba986",
+    "pl": "Oj, miałam nadzieję, że trochę dłużej cię pozwodzę. Masz mnie."
+  },
+  "WinterFest.SecretSanta.Lynn.OL2": {
+    "en": "3b064f59",
+    "pl": "Przepraszam, twój prezent nie jest ode mnie. To na pewno ktoś inny."
+  },
+  "WinterFest.SecretSanta.Miyeon.OL1": {
+    "en": "556ca8f1",
+    "pl": "Zgadza się, to ja, XX! Mam nadzieję, że prezent ci się podoba..."
+  },
+  "WinterFest.SecretSanta.Miyeon.OL2": {
+    "en": "8de9afb6",
+    "pl": "Och, przykro mi. To nie ja..."
+  },
+  "WinterFest.SecretSanta.Nathaniel.OL1": {
+    "en": "f6b51811",
+    "pl": "Och, ach, zdradził mnie ten worek? Na pewno, co? Wybacz, zapomniałem w tym roku o papierze... ale tak, prezent jest ode mnie!"
+  },
+  "WinterFest.SecretSanta.Nathaniel.OL2": {
+    "en": "7ac1a578",
+    "pl": "Nie! To nie ja. Spróbuj z kimś innym."
+  },
+  "WinterFest.SecretSanta.PlayerGuess1": {
+    "en": "15d0c0bd",
+    "pl": "Myślę, że prezent jest od CIEBIE!"
+  },
+  "WinterFest.SecretSanta.PlayerGuess2": {
+    "en": "df5ff479",
+    "pl": "Hm, chyba to nie ty..."
+  },
+  "WinterFest.SecretSanta.Shang.OL1": {
+    "en": "560cc1d9",
+    "pl": "Trafna odpowiedź. Ciekawe, czy to było zbyt oczywiste?"
+  },
+  "WinterFest.SecretSanta.Shang.OL2": {
+    "en": "2ca54e9b",
+    "pl": "Hm? Zgaduj dalej, XX."
+  },
+  "WinterFest.SecretSanta.Thorian.OL1": {
+    "en": "aef20aff",
+    "pl": "Nienaganna dedukcja. Tak, to ja przygotowałem ten prezent."
+  },
+  "WinterFest.SecretSanta.Thorian.OL2": {
+    "en": "7e5ff2b2",
+    "pl": "Przykro mi, ale nie."
+  },
+  "WinterFest.SecretSanta.Vaan.OL1": {
+    "en": "7695b8cc",
+    "pl": "Przyznaję, masz mnie. Prezent jest ode mnie. Brawo."
+  },
+  "WinterFest.SecretSanta.Vaan.OL2": {
+    "en": "1d030bd9",
+    "pl": "Chciałbym móc powiedzieć, że jest ode mnie, ale niestety musisz zgadywać dalej."
+  },
+  "WinterFest.SecretSanta.Vivi.OL1": {
+    "en": "74ff5ffa",
+    "pl": "Co?! Skąd wiesz, że to ja?! Pewnie szpiegujesz mnie przy pakowaniu, fuj!"
+  },
+  "WinterFest.SecretSanta.Vivi.OL2": {
+    "en": "dfc8764b",
+    "pl": "Nie ma mowy, to nie ja! Zgaduj dalej!"
+  },
+  "WinterFest.SecretSanta.Wesley.OL1": {
+    "en": "70613e87",
+    "pl": "Pewnie od razu wiesz, że to ja, prawda? Masz wprawne oko do nelvariańskich tradycji prezentowych!"
+  },
+  "WinterFest.SecretSanta.Wesley.OL2": {
+    "en": "b4db2add",
+    "pl": "Hmf, to nie ja. Twój prezent musi być od kogoś innego."
+  },
+  "WinterFest.SecretSanta.Wornhardt.OL1": {
+    "en": "0d22c0bc",
+    "pl": "W tym roku pakowałem go w gabinecie... Bałem się, że przejdzie zapachem szpitala. Chyba mnie zdradził, co? Masz rację!"
+  },
+  "WinterFest.SecretSanta.Wornhardt.OL2": {
+    "en": "adef08db",
+    "pl": "Niestety to nie ja. Zgaduj dalej!"
+  },
+  "WinterFest.SecretSanta.Xyla.OL1": {
+    "en": "eaf0f1e1",
+    "pl": "Oczywiście, że wiesz, że to ja. A kto inny? I lepiej, żeby prezent ci się podobał!"
+  },
+  "WinterFest.SecretSanta.Xyla.OL2": {
+    "en": "8b11d74d",
+    "pl": "Wybacz, tym razem nie masz tyle szczęścia, żeby to był prezent ode mnie. Spróbuj jeszcze raz."
+  },
+  "WinterFest.SecretSanta.Zaria.OL1": {
+    "en": "11e513ae",
+    "pl": "Heh, niezły strzał. Za którym razem, co?"
+  },
+  "WinterFest.SecretSanta.Zaria.OL2": {
+    "en": "1da4f249",
+    "pl": "Nie. Zgaduj dalej."
+  },
+  "WinterFest.SecretSantaEnd.Anne.OL1": {
+    "en": "cf83c148",
+    "pl": "To od ciebie mam ten prezent, prawda? Heh, wiedziałam. Dziękuję. Nawet ja muszę przyznać, że to całkiem... miłe."
+  },
+  "WinterFest.SecretSantaEnd.Anne.OL2": {
+    "en": "342cfafe",
+    "pl": "To od ciebie mam ten prezent, prawda? Heh, wiedziałam. Ale będę szczera. Dostawałam już lepsze."
+  },
+  "WinterFest.SecretSantaEnd.Catherine.OL1": {
+    "en": "1c5b861a",
+    "pl": "To ty jesteś moim tajemniczym Mikołajem? Wiedziałam! Dziękuję za prezent, widać, że wybrany z sercem."
+  },
+  "WinterFest.SecretSantaEnd.Catherine.OL2": {
+    "en": "29294673",
+    "pl": "To ty jesteś moim tajemniczym Mikołajem? Wiedziałam! Dziękuję za prezent, ale może następnym razem trochę dłużej pomyśl nad wyborem?"
+  },
+  "WinterFest.SecretSantaEnd.Claude.OL1": {
+    "en": "c224415a",
+    "pl": "To na pewno ty, prawda? Podoba mi się, więc dzięki."
+  },
+  "WinterFest.SecretSantaEnd.Claude.OL2": {
+    "en": "0ea7d312",
+    "pl": "To na pewno ty, prawda? Prezent jest chyba w porządku. Ale raczej nigdy z niego nie skorzystam."
+  },
+  "WinterFest.SecretSantaEnd.Darius.OL1": {
+    "en": "ec712bc8",
+    "pl": "Mój prezent jest od ciebie, prawda? Łatwo było zgadnąć. I jest całkiem stosowny, dobra robota."
+  },
+  "WinterFest.SecretSantaEnd.Darius.OL2": {
+    "en": "c7a914eb",
+    "pl": "Mój prezent jest od ciebie, prawda? Łatwo było zgadnąć. Prezent był dość bezmyślny, choć twoja nieudolność ani mnie nie dziwi, ani nie porusza."
+  },
+  "WinterFest.SecretSantaEnd.Donovan.OL1": {
+    "en": "1d758b35",
+    "pl": "Coś czuję, że mój prezent jest od ciebie, co? Wiedziałem! Czułem na nim twój zapach. Swoją drogą, świetny prezent. Super."
+  },
+  "WinterFest.SecretSantaEnd.Donovan.OL2": {
+    "en": "6afcb575",
+    "pl": "Coś czuję, że mój prezent jest od ciebie, co? Wiedziałem! Czułem na nim twój zapach. No wiesz, prezent jest trochę do kitu, ale chyba i tak lepszy od tego, który sam dałem."
+  },
+  "WinterFest.SecretSantaEnd.Elyssia.OL1": {
+    "en": "981c06ab",
+    "pl": "Twój prezent jest absolutnie cudowny, XX! Tak się cieszę, że dobrze mnie znasz."
+  },
+  "WinterFest.SecretSantaEnd.Elyssia.OL2": {
+    "en": "16247c2f",
+    "pl": "Przywykłam już do prezentów, które niezbyt trafiają w mój gust. Chyba trudno coś dla mnie wybrać."
+  },
+  "WinterFest.SecretSantaEnd.Iris.OL1": {
+    "en": "29c98fd7",
+    "pl": "Czy się nie mylę, że mój prezent jest od ciebie? Tak właśnie myślałam. Jest śliczny, dziękuję."
+  },
+  "WinterFest.SecretSantaEnd.Iris.OL2": {
+    "en": "13c0eb59",
+    "pl": "Czy się nie mylę, że mój prezent jest od ciebie? Tak właśnie myślałam. Nie wiem, czy właśnie tego szukałam, ale cieszę się, że to od ciebie."
+  },
+  "WinterFest.SecretSantaEnd.Jun.OL1": {
+    "en": "6a3a8c63",
+    "pl": "Ach, szybko wydedukowałem, że mój prezent jest od ciebie. Chyba za dobrze cię znam! A sądząc po prezencie, ty też <i>mnie</i> znasz aż za dobrze!"
+  },
+  "WinterFest.SecretSantaEnd.Jun.OL2": {
+    "en": "9cc20cb2",
+    "pl": "Ach, szybko wydedukowałem, że mój prezent jest od ciebie. Chyba za dobrze cię znam! Ale może za mało ci o sobie opowiadałem, bo prezent wydaje mi się... trochę przypadkowy."
+  },
+  "WinterFest.SecretSantaEnd.Kai.OL1": {
+    "en": "b602ed3d",
+    "pl": "Hej, niech pomyślę... czy to TY stoisz za moim prezentem? Hehe, nigdy nie zapominam dobrych prezentów, a ten na pewno zapamiętam!"
+  },
+  "WinterFest.SecretSantaEnd.Kai.OL2": {
+    "en": "a8015b81",
+    "pl": "Hej, niech pomyślę... czy to TY stoisz za moim prezentem? Nigdy nie zapominam dobrych prezentów, choć muszę wyznać, że ten może nie zapaść mi w pamięć..."
+  },
+  "WinterFest.SecretSantaEnd.Karish.OL1": {
+    "en": "c7db5dab",
+    "pl": "Mój prezent jest od CIEBIE, prawda?! Wiedziałem! Niesamowity! Dziękuję!"
+  },
+  "WinterFest.SecretSantaEnd.Karish.OL2": {
+    "en": "f1a1fa8d",
+    "pl": "Mój prezent jest od ciebie, prawda? Wiedziałem! To był... na pewno jakiś prezent!"
+  },
+  "WinterFest.SecretSantaEnd.Kitty.OL1": {
+    "en": "f7be1ce8",
+    "pl": "Nya, mój prezent jest od CIEBIE? Jest suuuper! Bardzo dziękuję!"
+  },
+  "WinterFest.SecretSantaEnd.Kitty.OL2": {
+    "en": "6694f02a",
+    "pl": "Mój prezent jest od CIEBIE? No, przynajmniej fajnie się go <i>rozpakowywało</i>, nyan."
+  },
+  "WinterFest.SecretSantaEnd.Liam.OL1": {
+    "en": "7bf98386",
+    "pl": "Hej... to od ciebie jest mój prezent, tak? Och, to dobrze. Bałem się, że nie trafię, heh. Świetny prezent, dziękuję!"
+  },
+  "WinterFest.SecretSantaEnd.Liam.OL2": {
+    "en": "a6636b02",
+    "pl": "Hej... to od ciebie jest mój prezent, tak? Och, to dobrze. Bałem się, że nie trafię, heh. Może spodoba się dziewczynkom..."
+  },
+  "WinterFest.SecretSantaEnd.Lucia.OL1": {
+    "en": "5443e23e",
+    "pl": "Niech spojrzę... Nathaniel na pewno by mi czegoś takiego nie dał... więc zostajesz ty! Mam rację, prawda? Hihi, świetny prezent! Postawię go w domu na kominku!"
+  },
+  "WinterFest.SecretSantaEnd.Lucia.OL2": {
+    "en": "e31c53d7",
+    "pl": "Niech spojrzę... Nathaniel na pewno by mi czegoś takiego nie dał... więc zostajesz ty! Na pewno znajdę na to jakieś miejsce, dziękuję."
+  },
+  "WinterFest.SecretSantaEnd.Lucius.OL1": {
+    "en": "abbd2066",
+    "pl": "Dziękuję za bajeczny prezent, XX! Mam szczęście, że to od ciebie go dostałem."
+  },
+  "WinterFest.SecretSantaEnd.Lucius.OL2": {
+    "en": "abc5e01f",
+    "pl": "Dziękuję za prezent. Liczyłem na coś trochę innego, ale na pewno wybór nie był przypadkowy."
+  },
+  "WinterFest.SecretSantaEnd.Lynn.OL1": {
+    "en": "4a1c7642",
+    "pl": "Dobrze... raz kozie śmierć... Ekhem, czy tajemniczy prezent jest od ciebie, XX? ...Wiedziałam! Przy okazji, podoba mi się. Dziękuję!"
+  },
+  "WinterFest.SecretSantaEnd.Lynn.OL2": {
+    "en": "fca90322",
+    "pl": "Dobrze... raz kozie śmierć... Ekhem, czy tajemniczy prezent jest od ciebie, XX? ...Wiedziałam! To nie jest coś, co lubię, ale na pewno liczą się chęci."
+  },
+  "WinterFest.SecretSantaEnd.Miyeon.OL1": {
+    "en": "97352ea4",
+    "pl": "Mój prezent jest od ciebie, prawda? Ja... Bardzo mi się podoba, XX!"
+  },
+  "WinterFest.SecretSantaEnd.Miyeon.OL2": {
+    "en": "afbc0ff0",
+    "pl": "Mój prezent jest od ciebie, prawda? To... nie do końca to, czego chciałam. Przepraszam. Ale i tak jest dobry! Przepraszam!"
+  },
+  "WinterFest.SecretSantaEnd.Nathaniel.OL1": {
+    "en": "9eac6b53",
+    "pl": "Zdam się na przeczucie. Mój prezent jest od ciebie, prawda, XX? Hah, wiedziałem! Podoba mi się, swoją drogą."
+  },
+  "WinterFest.SecretSantaEnd.Nathaniel.OL2": {
+    "en": "619379a9",
+    "pl": "Zdam się na przeczucie. Mój prezent jest od ciebie, prawda, XX? Hah, wiedziałem! Nie do końca w moim guście, ale nic nie szkodzi. Oddam go Pinto czy komuś."
+  },
+  "WinterFest.SecretSantaEnd.Shang.OL1": {
+    "en": "68dc9cca",
+    "pl": "Mój prezent jest od ciebie, czyż nie? Hm. To godny prezent, dziękuję."
+  },
+  "WinterFest.SecretSantaEnd.Shang.OL2": {
+    "en": "25ad31d9",
+    "pl": "Mój prezent jest od ciebie, czyż nie? Hm. Przynajmniej doceniam starania."
+  },
+  "WinterFest.SecretSantaEnd.Thorian.OL1": {
+    "en": "1f357979",
+    "pl": "Znakomity prezent, XX. Dziękuję i zgodnie ze świątecznym zwyczajem zawsze będę go cenić."
+  },
+  "WinterFest.SecretSantaEnd.Thorian.OL2": {
+    "en": "88edd2e6",
+    "pl": "Umiesz wybierać prezenty, XX. Szkoda tylko, że nie takie, których ktoś by <i>chciał</i>."
+  },
+  "WinterFest.SecretSantaEnd.Vaan.OL1": {
+    "en": "3aae9928",
+    "pl": "Wystarczyła mi chwila, by poznać, że mój prezent jest od ciebie. Znakomity, bardzo dziękuję."
+  },
+  "WinterFest.SecretSantaEnd.Vaan.OL2": {
+    "en": "b15d200e",
+    "pl": "Wystarczyła mi chwila, by poznać, że mój prezent jest od ciebie. Ale niezbyt mi się podoba. Może powinniśmy się lepiej poznać?"
+  },
+  "WinterFest.SecretSantaEnd.Vivi.OL1": {
+    "en": "912be0f9",
+    "pl": "Mój prezent jest od CIEBIE, prawda?! Wiedziałam! I to całkiem dobry! Ten cały Festiwal Zimowy nie jest taki zły."
+  },
+  "WinterFest.SecretSantaEnd.Vivi.OL2": {
+    "en": "1f7007bc",
+    "pl": "Mój prezent jest od CIEBIE, prawda?! Wiedziałam! Jeśli na Festiwalu Zimowym dostaje się takie graty, to za rok chyba to prześpię!"
+  },
+  "WinterFest.SecretSantaEnd.Wesley.OL1": {
+    "en": "5ee20367",
+    "pl": "Hmf. Zaryzykuję i powiem, że mój prezent jest od ciebie, prawda? Muszę przyznać, że jest bardzo ładny. Dziękuję."
+  },
+  "WinterFest.SecretSantaEnd.Wesley.OL2": {
+    "en": "0135e08a",
+    "pl": "Hmf. Zaryzykuję i powiem, że mój prezent jest od ciebie, prawda? Szczerze mówiąc, rozczarował mnie. A jestem szczery."
+  },
+  "WinterFest.SecretSantaEnd.Wornhardt.OL1": {
+    "en": "9da193a7",
+    "pl": "Na moje wyczucie mój prezent jest od ciebie, prawda? Podoba mi się!"
+  },
+  "WinterFest.SecretSantaEnd.Wornhardt.OL2": {
+    "en": "6cf8d73f",
+    "pl": "Na moje wyczucie mój prezent jest od ciebie, prawda? Doceniam gest, ale może za rok po prostu weź jakieś przekąski dla Charliego?"
+  },
+  "WinterFest.SecretSantaEnd.Xyla.OL1": {
+    "en": "3c0f158d",
+    "pl": "Rzadko się mylę i to nie jest jeden z tych przypadków. Mój prezent jest od ciebie. Dobry, swoją drogą. Podoba mi się."
+  },
+  "WinterFest.SecretSantaEnd.Xyla.OL2": {
+    "en": "c78a1aa4",
+    "pl": "Rzadko się mylę i to nie jest jeden z tych przypadków. Mój prezent jest od ciebie. Poznałam po tym, jaki jest marny."
+  },
+  "WinterFest.SecretSantaEnd.Zaria.OL1": {
+    "en": "8b48bfec",
+    "pl": "Czyli to <i>ciebie</i> mam winić za ten prezent, co? No to dzięki, heh..."
+  },
+  "WinterFest.SecretSantaEnd.Zaria.OL2": {
+    "en": "6ff72c80",
+    "pl": "Czyli to <i>ciebie</i> mam winić za ten \"prezent\", co? Dzięki za zmarnowanie mi czasu."
+  },
+  "WinterFest.SoupComplete.D1": {
+    "en": "177d8209",
+    "pl": "Doskonale! Na tegoroczną zupę powinno wystarczyć. Sun Haven znowu może na ciebie liczyć, XX."
+  },
+  "WinterFest.SoupComplete.O1A": {
+    "en": "6b4d03c5",
+    "pl": "No jasne, przecież są święta!"
+  },
+  "WinterFest.SoupComplete.O1B": {
+    "en": "382dd57d",
+    "pl": "Cóż, taka już moja rola."
+  },
+  "WinterFest.SoupPot.D1": {
+    "en": "bffba199",
+    "pl": "Zupa na ucztę Festiwalu Zimowego wciąż potrzebuje składników."
+  },
+  "WinterFest.SoupPot.D2": {
+    "en": "475c35ac",
+    "pl": "Garnek jest pełen po brzegi, a składniki gotują się powoli na ucztę Festiwalu Zimowego!"
+  },
+  "WinterFest.SoupPot.O1A": {
+    "en": "97e73ec2",
+    "pl": "Dorzucę teraz kilka składników."
+  },
+  "WinterFest.SoupPot.O2A": {
+    "en": "cd5bf8c7",
+    "pl": "Pachnie pysznie!"
+  },
+  "WinterFest.StartSecertSanta.D1": {
+    "en": "5788821f",
+    "pl": "Na razie wszystko idzie gładko! Bardzo się cieszę, że nowe pokolenie Sun Haven tak świetnie sobie radzi.[]Ach... ale skoro wszyscy są już po kolacji, może czas na naszą tradycję prezentów? Zbiorę wszystko, gdy tylko dasz znak."
+  },
+  "WinterFest.StartSecertSanta.O1": {
+    "en": "7b157fc2",
+    "pl": "Rozumiem. Daj znać, a wtedy zaczniemy rozdawanie prezentów."
+  },
+  "WinterFest.StartSecretSanta.D1": {
+    "en": "ce11b64d",
+    "pl": "Och, przykro mi, XX. W tym roku nie mam od ciebie żadnego prezentu... więc niestety nie możesz wziąć udziału. Przepraszam."
+  },
+  "WinterFest.StartSecretSanta.D2": {
+    "en": "f8c3e5da",
+    "pl": "Wspaniale! Daj mi chwilkę, a wszystko przygotuję."
+  },
+  "WinterFest.StartSecretSanta.D3": {
+    "en": "09293878",
+    "pl": "Dobrze, mamy już wszystkich uczestników zabawy! Zaczynamy, moi drodzy?"
+  },
+  "WinterFest.StartSecretSanta.D4": {
+    "en": "4ec3fcdd",
+    "pl": "<i>Bernard zaczyna rozdawać prezenty. Wszyscy przyglądają się im z ciekawością, jakby już próbowali zgadnąć, od kogo są.</i>"
+  },
+  "WinterFest.StartSecretSanta.D5": {
+    "en": "154bfdcf",
+    "pl": "Łap, XX!"
+  },
+  "WinterFest.StartSecretSanta.D6": {
+    "en": "a056f39c",
+    "pl": "<i>Bernard rzuca ci prezent. Ma zaskakująco dobrą rękę. Paczka ląduje idealnie na twoich kolanach.</i>"
+  },
+  "WinterFest.StartSecretSanta.D7": {
+    "en": "894f6700",
+    "pl": "Uwaga, wszyscy! Czas zgadnąć, od kogo są prezenty! XX, może zaczniesz?"
+  },
+  "SnowFest.Merchant.Clothing.OL": {
+    "en": "707b16c0",
+    "pl": "Nie chcę tu stąpać po skorupkach orzechów, ale naprawdę przydałaby ci się pomoc ze stylem... Jak to co, przecież moje malowane ubrania to najwyższa półka!"
+  },
+  "SnowFest.Merchant.Food.OL": {
+    "en": "9d78909a",
+    "pl": "Odpędź chłód dobrym posiłkiem. Mamy słodkie, mamy słone, mamy keks. Weź coś na ząb, przecież wiesz, że chcesz!"
+  },
+  "SnowFest.Merchant.Furniture.OL": {
+    "en": "9dcf7ebb",
+    "pl": "Ręcznie rzeźbione, ręcznie malowane, najlepsze z najlepszych. Kupuj albo nie blokuj kolejki."
+  },
+  "SnowFest.Merchant.SnowyWindow.OL": {
+    "en": "9b3e663a",
+    "pl": "Zaczarowanie tego nietopniejącego śniegu to ciężka praca, ale twój dom nigdy nie będzie wyglądał lepiej!"
+  },
+  "SnowFest.Merchant.SnowyWindow.Shop.Name": {
+    "en": "2f869c03",
+    "pl": "Śnieżne okno"
+  },
+  "SnowFest.Merchant.SnowyWindow.Vendor.Name": {
+    "en": "60dc222b",
+    "pl": "Sprzedawca śnieżnych okien"
+  },
+  "SnowFest.PostEvent.Anne.OL.DariusNoPlayerWin": {
+    "en": "03fc21f5",
+    "pl": "Oj, czy przegrana ze mną jest aż taka zła, XX? Może któregoś dnia ci się to spodoba."
+  },
+  "SnowFest.PostEvent.Anne.OL.DariusWin": {
+    "en": "efdb03aa",
+    "pl": "Dobrze nam się razem walczyło. Może nawet trochę jak drużynie marzeń, co ty na to?"
+  },
+  "SnowFest.PostEvent.Anne.OL.LuciaNoPlayerWin": {
+    "en": "db6ae346",
+    "pl": "No i wielka klapa. Byłam pewna, że z tobą w drużynie wygramy, XX. Ale czasem już zdarzało mi się mylić."
+  },
+  "SnowFest.PostEvent.Anne.OL.LuciaWin": {
+    "en": "0d4579c4",
+    "pl": "Świetna gra, XX. Ale następnym razem spróbuj dołączyć do <i>mojej</i> drużyny!"
+  },
+  "SnowFest.PostEvent.Catherine.OL.DariusNoPlayerWin": {
+    "en": "cd01e688",
+    "pl": "Dawaliśmy z siebie wszystko, ale oni chyba dali z siebie więcej. No cóż, tak bywa, prawda?"
+  },
+  "SnowFest.PostEvent.Catherine.OL.DariusWin": {
+    "en": "dde43508",
+    "pl": "Nieźle nam się od ciebie dostało, XX. Dobrze, że była w tym choć odrobina litości!"
+  },
+  "SnowFest.PostEvent.Catherine.OL.LuciaNoPlayerWin": {
+    "en": "87f6d1e9",
+    "pl": "Chyba nie oberwało ci się zbyt wieloma śnieżkami? Mogę zrobić ci ziołową miksturę, która złagodzi siniaki."
+  },
+  "SnowFest.PostEvent.Catherine.OL.LuciaWin": {
+    "en": "be2420f9",
+    "pl": "Udało nam się, XX! Poszło ci wspaniale!"
+  },
+  "SnowFest.PostEvent.Claude.OL.DariusNoPlayerWin": {
+    "en": "22185b54",
+    "pl": "Pewnie właśnie żałujesz wyboru drużyny, co?"
+  },
+  "SnowFest.PostEvent.Claude.OL.DariusWin": {
+    "en": "71ac9ac6",
+    "pl": "Darius będzie się przechwalał tym zwycięstwem... Bardzo długo. No cóż."
+  },
+  "SnowFest.PostEvent.Claude.OL.LuciaNoPlayerWin": {
+    "en": "b9ddce82",
+    "pl": "Darius niezbyt dobrze znosi porażkę. Musiał być pewien, że z tobą w drużynie wygramy."
+  },
+  "SnowFest.PostEvent.Claude.OL.LuciaWin": {
+    "en": "7d4ea315",
+    "pl": "Darius niezbyt dobrze znosi porażkę. Mam nadzieję, że wiesz, kogo dziś udało ci się rozzłościć, heh."
+  },
+  "SnowFest.PostEvent.Darius.OL.DariusNoPlayerWin": {
+    "en": "a58bdfd8",
+    "pl": "To był zły wybór, choć na pewno nie muszę ci tego mówić. Heh."
+  },
+  "SnowFest.PostEvent.Darius.OL.DariusWin": {
+    "en": "f6d7b5cf",
+    "pl": "Hahah! Bułka z masłem, co? Od teraz będą pamiętać o naszej wyższości!"
+  },
+  "SnowFest.PostEvent.Darius.OL.LuciaNoPlayerWin": {
+    "en": "10b440cf",
+    "pl": "Zrobiliśmy dziś z siebie głupców. Ba... Następnym razem zbiorę lepszą drużynę!"
+  },
+  "SnowFest.PostEvent.Darius.OL.LuciaWin": {
+    "en": "d13223e9",
+    "pl": "Nie dołączyć do mojej drużyny to był błąd. Zapamiętaj to sobie!"
+  },
+  "SnowFest.PostEvent.Donovan.OL.DariusNoPlayerWin": {
+    "en": "50690b8d",
+    "pl": "Myślałem, że wygrana będzie fajna, ale teraz Darius nie może się zamknąć. Aż uszy bolą."
+  },
+  "SnowFest.PostEvent.Donovan.OL.DariusWin": {
+    "en": "f567eafc",
+    "pl": "Świetnie ci poszło! Mnie świetnie poszło! Wszystkim nam świetnie poszło! Nawet Darius chyba nie był taki zły."
+  },
+  "SnowFest.PostEvent.Donovan.OL.LuciaNoPlayerWin": {
+    "en": "d70b720c",
+    "pl": "Przegraliśmy, i co z tego? Szczerze mówiąc, warto było choćby po to, żeby zobaczyć, jak Darius obrywa śnieżkami."
+  },
+  "SnowFest.PostEvent.Donovan.OL.LuciaWin": {
+    "en": "0b67f9a0",
+    "pl": "Świetna gra! Przegrywać niefajnie, ale warto było choćby po to, żeby zobaczyć, jak Darius obrywa śnieżkami."
+  },
+  "SnowFest.PostEvent.Elyssia.OL.DariusNoPlayerWin": {
+    "en": "8726de60",
+    "pl": "Może zwycięstwo nie było nam pisane, ale i tak dzielnie walczyliśmy!"
+  },
+  "SnowFest.PostEvent.Elyssia.OL.DariusWin": {
+    "en": "62306107",
+    "pl": "Uff, a miałam nadzieję, że potraktujesz nas trochę łagodniej. W przyszłym roku będziesz w naszej drużynie, prawda? Żeby było sprawiedliwie!"
+  },
+  "SnowFest.PostEvent.Elyssia.OL.LuciaNoPlayerWin": {
+    "en": "dc519e7c",
+    "pl": "Przysięgam, że nie przewidywałam twoich ruchów, zaglądając w przyszłość, XX. To była uczciwa przegrana, heheh."
+  },
+  "SnowFest.PostEvent.Elyssia.OL.LuciaWin": {
+    "en": "1ec45013",
+    "pl": "Słodkie zwycięstwo! Warto było tłuc się tu pociągiem, heheh."
+  },
+  "SnowFest.PostEvent.Iris.OL.DariusNoPlayerWin": {
+    "en": "e0ec4c06",
+    "pl": "Przykro mi z powodu twojej przegranej, XX. Ale spójrz na to z dobrej strony: <i>ja</i> wygrałam!"
+  },
+  "SnowFest.PostEvent.Iris.OL.DariusWin": {
+    "en": "c191d9a8",
+    "pl": "Dziękuję za pomoc. To tak naprawdę tobie zawdzięczamy zwycięstwo."
+  },
+  "SnowFest.PostEvent.Iris.OL.LuciaNoPlayerWin": {
+    "en": "13840719",
+    "pl": "Daliśmy z siebie wszystko i to się liczy. Zawsze będzie następny raz."
+  },
+  "SnowFest.PostEvent.Iris.OL.LuciaWin": {
+    "en": "a42b8775",
+    "pl": "Gra w drużynie Demona była trochę... Ekstremalna. Mam nadzieję, że nie przyjmą naszej porażki zbyt surowo."
+  },
+  "SnowFest.PostEvent.Jun.OL.DariusNoPlayerWin": {
+    "en": "e1dc3649",
+    "pl": "Twoja gra była dla mnie inspiracją, XX. Niech nasza porażka ci tego nie przesłoni."
+  },
+  "SnowFest.PostEvent.Jun.OL.DariusWin": {
+    "en": "603dd9b1",
+    "pl": "Niczego innego się po tobie nie spodziewałem, XX! Dzięki tobie musiałem przekroczyć własne granice."
+  },
+  "SnowFest.PostEvent.Jun.OL.LuciaNoPlayerWin": {
+    "en": "980895ac",
+    "pl": "Zwycięstwo jest o wiele słodsze, kiedy wszyscy współpracujemy! Twoja drużyna też spisała się wspaniale, XX."
+  },
+  "SnowFest.PostEvent.Jun.OL.LuciaWin": {
+    "en": "4ce3f3d0",
+    "pl": "Zwycięstwo jest o wiele słodsze, kiedy wszyscy współpracujemy! Druga drużyna też spisała się bardzo dobrze!"
+  },
+  "SnowFest.PostEvent.Kai.OL.DariusNoPlayerWin": {
+    "en": "a526c4d8",
+    "pl": "Starałem się, jak mogłem. Mam nadzieję, że nie przegraliśmy przeze mnie, to byłby spory wstyd!"
+  },
+  "SnowFest.PostEvent.Kai.OL.DariusWin": {
+    "en": "9775ea27",
+    "pl": "Dwa razy się zastanowię, zanim znów stanę przeciw tobie na śnieżnym polu bitwy! Ale i tak była to świetna zabawa."
+  },
+  "SnowFest.PostEvent.Kai.OL.LuciaNoPlayerWin": {
+    "en": "60b83635",
+    "pl": "Nie martw się, XX. Nie będę się przed tobą pysznił zwycięstwem. Cieszę się po prostu, że mogłem wziąć udział w tak fajnych zawodach!"
+  },
+  "SnowFest.PostEvent.Kai.OL.LuciaWin": {
+    "en": "4c9258d6",
+    "pl": "Dobra gra, XX! Nie mam żalu, sama gra ze wszystkimi była świetną zabawą."
+  },
+  "SnowFest.PostEvent.Karish.OL.DariusNoPlayerWin": {
+    "en": "6eea76fa",
+    "pl": "NIE WIERZĘ, ŻE UDAŁO MI SIĘ Z TOBĄ WYGRAĆ!! To były fory, prawda, XX?! Inaczej to nie ma sensu!"
+  },
+  "SnowFest.PostEvent.Karish.OL.DariusWin": {
+    "en": "8f87f713",
+    "pl": "Tak, tak, TAK!! WYGRALIŚMY!! I to DOŚĆ ŁATWO! ...To znaczy, dzięki tobie. Trenujmy jeszcze więcej, żeby za rok wygrać jeszcze BARDZIEJ!"
+  },
+  "SnowFest.PostEvent.Karish.OL.LuciaNoPlayerWin": {
+    "en": "402f4f44",
+    "pl": "Jak mogliśmy przegrać?! Na pewno oszukiwali, XX! Tak... Nie ufam tamtej drużynie. Później wszystkich prześwietlę i dojdę, jak oszukiwali!"
+  },
+  "SnowFest.PostEvent.Karish.OL.LuciaWin": {
+    "en": "8687c6f4",
+    "pl": "Tak, XX!!! Dostać od ciebie w kość to było coś SUPER! W przyszłym roku znowu dołącz do drugiej drużyny, żebyśmy mogli urządzić wielki rewanż!!"
+  },
+  "SnowFest.PostEvent.Kitty.OL.DariusNoPlayerWin": {
+    "en": "d7ebbc2b",
+    "pl": "Chyba po prostu za mało się staraliśmy, nyan... Tak mi smutno!"
+  },
+  "SnowFest.PostEvent.Kitty.OL.DariusWin": {
+    "en": "fd563aaf",
+    "pl": "Nyan, przegraliśmy... Następnym razem zagraj w naszej drużynie, XX! Proszę, nya?"
+  },
+  "SnowFest.PostEvent.Kitty.OL.LuciaNoPlayerWin": {
+    "en": "b6f3e3ce",
+    "pl": "Nya!! Wygraliśmy! Ojej, XX, nie smuć się, że twoja drużyna przegrała, nyan. To była bardzo, bardzo dobra gra, nya!"
+  },
+  "SnowFest.PostEvent.Kitty.OL.LuciaWin": {
+    "en": "4ec412ca",
+    "pl": "Nya!! Wygraliśmy, XX! Wielkie dzięki, że tak dobrze walczysz na śnieżki, nya!"
+  },
+  "SnowFest.PostEvent.Liam.OL.DariusNoPlayerWin": {
+    "en": "a55a3326",
+    "pl": "Hej, ci z drugiej drużyny byli dość straszni... Zrobiliśmy, co się dało."
+  },
+  "SnowFest.PostEvent.Liam.OL.DariusWin": {
+    "en": "387142c9",
+    "pl": "<i>(Liam wydaje się wstrząśnięty śnieżkową rzezią, którą właśnie przeżył. Może najlepiej... Dać mu odpocząć.)</i>"
+  },
+  "SnowFest.PostEvent.Liam.OL.LuciaNoPlayerWin": {
+    "en": "6cdd29a8",
+    "pl": "Kiedy okazało się, że jesteś w drugiej drużynie, myślałem, że już po nas, a jednak udało nam się wygrać. To pewnie były fory, heh."
+  },
+  "SnowFest.PostEvent.Liam.OL.LuciaWin": {
+    "en": "689a57b9",
+    "pl": "Uff, udało się nie przegrać. Tak naprawdę to wszystko dzięki tobie, XX."
+  },
+  "SnowFest.PostEvent.Lucia.OL.DariusNoPlayerWin": {
+    "en": "585b0bed",
+    "pl": "Walczyliśmy dzielnie i jestem dumna z każdego z nas. Za rok na pewno wygramy!"
+  },
+  "SnowFest.PostEvent.Lucia.OL.DariusWin": {
+    "en": "319d9e27",
+    "pl": "Wiedziałam, że walka z tobą nie będzie łatwa, XX, ale nie spodziewałam się tak sromotnej porażki. Naprawdę trzeba się z tobą liczyć!"
+  },
+  "SnowFest.PostEvent.Lucia.OL.LuciaNoPlayerWin": {
+    "en": "6190f650",
+    "pl": "Wygrana z tobą była prawdziwym wyzwaniem, XX. Dziękuję, że trzeba było dać z siebie wszystko. To był dobry trening i świetna zabawa, hehe."
+  },
+  "SnowFest.PostEvent.Lucia.OL.LuciaWin": {
+    "en": "0ea4c335",
+    "pl": "Nie mogłam mieć większego szczęścia niż ty po mojej stronie, XX! Trzeba się z tobą liczyć, o czym przekonała się druga drużyna."
+  },
+  "SnowFest.PostEvent.Lucius.OL.DariusNoPlayerWin": {
+    "en": "96754e68",
+    "pl": "Chyba nie trafiłem cię żadną śnieżką, XX? Rzuciłem ich tyle, że nie mam pojęcia, gdzie poleciały."
+  },
+  "SnowFest.PostEvent.Lucius.OL.DariusWin": {
+    "en": "0f6196c1",
+    "pl": "Wygraliśmy! Na pewno to po części twoja zasługa, XX. Nie mam wątpliwości!"
+  },
+  "SnowFest.PostEvent.Lucius.OL.LuciaNoPlayerWin": {
+    "en": "db803ee7",
+    "pl": "Nawet z tymi strasznymi Demonami I tobą nasza drużyna nie wygrała. Kurczę, czy ja aż tak źle rzucam śniegiem?"
+  },
+  "SnowFest.PostEvent.Lucius.OL.LuciaWin": {
+    "en": "76ac1c8d",
+    "pl": "Wow, jeszcze nigdy nie oberwałem taką ilością śniegu! Ale widowisko, XX. Nawet nie jestem zły, że znalazłem się po drugiej stronie!"
+  },
+  "SnowFest.PostEvent.Lynn.OL.DariusNoPlayerWin": {
+    "en": "a894b11b",
+    "pl": "Lucia mówi, że \"nic się nie stało, kiedy się przegra\", ale naprawdę wolałabym wygrać..."
+  },
+  "SnowFest.PostEvent.Lynn.OL.DariusWin": {
+    "en": "23740ae6",
+    "pl": "Jak dobrze, że to już koniec... Walka z tobą jest straszna, nawet jeśli to tylko śnieżki!"
+  },
+  "SnowFest.PostEvent.Lynn.OL.LuciaNoPlayerWin": {
+    "en": "96793daf",
+    "pl": "Dzięki za taryfę ulgową, XX. Och, <i>wiem</i>, że to na pewno były fory!"
+  },
+  "SnowFest.PostEvent.Lynn.OL.LuciaWin": {
+    "en": "b47eae6f",
+    "pl": "Cieszę się po prostu, że nie oberwałam w głowę zbyt wieloma śnieżkami. Strasznie mocno nimi rzucali!"
+  },
+  "SnowFest.PostEvent.Miyeon.OL.DariusNoPlayerWin": {
+    "en": "312eafc8",
+    "pl": "Dzięki, że mnie bronisz, XX, nawet jeśli w końcu nie wygraliśmy."
+  },
+  "SnowFest.PostEvent.Miyeon.OL.DariusWin": {
+    "en": "571d0b37",
+    "pl": "O-och! XX! Zmierzyć się z tobą w bitwie na śnieżki to było... Coś niezwykłego. To znaczy, twoja gra robi wrażenie..."
+  },
+  "SnowFest.PostEvent.Miyeon.OL.LuciaNoPlayerWin": {
+    "en": "0b7dea13",
+    "pl": "Nie mogę uwierzyć, że moja drużyna wygrała z twoją, XX... To na pewno były fory, prawda?"
+  },
+  "SnowFest.PostEvent.Miyeon.OL.LuciaWin": {
+    "en": "de83932e",
+    "pl": "Dziękuję za grę w naszej drużynie, XX. To ty przesądzasz o zwycięstwie!"
+  },
+  "SnowFest.PostEvent.Nathaniel.OL.DariusNoPlayerWin": {
+    "en": "cfb06f9b",
+    "pl": "Nawet we dwoje nie daliśmy rady wygrać, co? Lepiej bierzmy się do treningu!"
+  },
+  "SnowFest.PostEvent.Nathaniel.OL.DariusWin": {
+    "en": "e2c872e7",
+    "pl": "Przez cały przyszły rok będę ćwiczył trzy razy więcej, żeby być w szczytowej formie na nasz rewanż, XX!"
+  },
+  "SnowFest.PostEvent.Nathaniel.OL.LuciaNoPlayerWin": {
+    "en": "e792fe1c",
+    "pl": "Z tobą wygrana na pewno nie była łatwa, XX!"
+  },
+  "SnowFest.PostEvent.Nathaniel.OL.LuciaWin": {
+    "en": "1f75f81c",
+    "pl": "Haha! Pokazaliśmy tamtej drużynie, kto tu rządzi! Wiedziałem, że będziesz mnie osłaniać, XX."
+  },
+  "SnowFest.PostEvent.Peter.OL.DariusNoPlayerWin": {
+    "en": "b6c80108",
+    "pl": "Nie zależało mi specjalnie na wygranej, ale gorycz porażki i tak boli..."
+  },
+  "SnowFest.PostEvent.Peter.OL.DariusWin": {
+    "en": "fe44539e",
+    "pl": "Ojej, było dość ostro, XX. Może trzeba było po prostu iść dziś na ryby pod lodem."
+  },
+  "SnowFest.PostEvent.Peter.OL.LuciaNoPlayerWin": {
+    "en": "96e7b684",
+    "pl": "Trzeba było trzymać się mistrzów, XX. Ja prawie nie kiwnąłem palcem."
+  },
+  "SnowFest.PostEvent.Peter.OL.LuciaWin": {
+    "en": "d79fd872",
+    "pl": "To była naprawdę niezła zabawa! Mówiłem, że jestem w swoim żywiole, XX!"
+  },
+  "SnowFest.PostEvent.Shang.OL.DariusNoPlayerWin": {
+    "en": "f054368a",
+    "pl": "Przemyśl tę porażkę, XX. Musimy nauczyć się, co możemy robić lepiej w przyszłych bitwach."
+  },
+  "SnowFest.PostEvent.Shang.OL.DariusWin": {
+    "en": "e95919a8",
+    "pl": "A więc byłem za słaby, żeby cię pokonać, XX? Najwyraźniej czeka mnie jeszcze wiele treningu."
+  },
+  "SnowFest.PostEvent.Shang.OL.LuciaNoPlayerWin": {
+    "en": "36095d1c",
+    "pl": "Zwycięstwo nie przyszło tak łatwo, jak sobie wyobrażałem. Muszę pracować ciężej."
+  },
+  "SnowFest.PostEvent.Shang.OL.LuciaWin": {
+    "en": "03f43972",
+    "pl": "Dobrze ci poszło. Zapamiętam tę porażkę, by następnym razem dodała mi sił."
+  },
+  "SnowFest.PostEvent.Thorian.OL.DariusNoPlayerWin": {
+    "en": "af8b6714",
+    "pl": "Podcięliśmy ci skrzydła, co? Nie daj się ponieść ego. Z chłodną głową wygrana była w zasięgu ręki."
+  },
+  "SnowFest.PostEvent.Thorian.OL.DariusWin": {
+    "en": "783c85c6",
+    "pl": "Czy mam obrzucić śniegiem kogoś jeszcze?"
+  },
+  "SnowFest.PostEvent.Thorian.OL.LuciaNoPlayerWin": {
+    "en": "3a99fac4",
+    "pl": "To tylko dziecięca bitwa na śnieżki. Głowa do góry i pogódź się z porażką."
+  },
+  "SnowFest.PostEvent.Thorian.OL.LuciaWin": {
+    "en": "4168ebda",
+    "pl": "Nigdy nie dajesz się prześcignąć, prawda? O nie, nigdy."
+  },
+  "SnowFest.PostEvent.Vaan.OL.DariusNoPlayerWin": {
+    "en": "cd60f2f4",
+    "pl": "Żałuję tylko, że nie walczyłem zacieklej, żebyśmy mogli razem zasmakować zwycięstwa, XX. Czuję, że zawiodłem..."
+  },
+  "SnowFest.PostEvent.Vaan.OL.DariusWin": {
+    "en": "368a82de",
+    "pl": "Przegrana z tobą jest najmniej gorzką z porażek, XX. Mam nadzieję, że to nie przeze mnie były jakieś fory!"
+  },
+  "SnowFest.PostEvent.Vaan.OL.LuciaNoPlayerWin": {
+    "en": "189fbcc0",
+    "pl": "Zwycięstwo ma słodko-gorzki smak, kiedy nie mogę go z tobą dzielić. Ach, trudno."
+  },
+  "SnowFest.PostEvent.Vaan.OL.LuciaWin": {
+    "en": "87fd3d49",
+    "pl": "Z tobą po mojej stronie wygrana była dziecinnie prosta, XX. Brawo!"
+  },
+  "SnowFest.PostEvent.Vivi.OL.DariusNoPlayerWin": {
+    "en": "539e46d6",
+    "pl": "Dobrze, że to nie była moja drużyna, bo obrzucanie cię śniegiem to najlepsze, co robiłam od wieków!"
+  },
+  "SnowFest.PostEvent.Vivi.OL.DariusWin": {
+    "en": "181539bf",
+    "pl": "Jesteśmy najlepsi! Jesteśmy najlepsi! A wszystko dzięki MNIE! No dobra, twoja pomoc też się przydała. Chyba."
+  },
+  "SnowFest.PostEvent.Vivi.OL.LuciaNoPlayerWin": {
+    "en": "f49f384c",
+    "pl": "Hej, XX! Świetnie ci poszło! ...Żartuję! Fatalnie! Następnym razem lepiej się postaraj, jeśli chcesz być znowu w mojej drużynie."
+  },
+  "SnowFest.PostEvent.Vivi.OL.LuciaWin": {
+    "en": "3df9cec5",
+    "pl": "Dobra, dobra. Moja głupia drużyna przegrała. Nieważne! Za rok pokonam was wszystkich z moją nowiutką drużyną. To będą... Miażdżyciele Żołędzi!! Tak, o to chodzi!"
+  },
+  "SnowFest.PostEvent.Wesley.OL.DariusNoPlayerWin": {
+    "en": "829b7aef",
+    "pl": "To była dobra walka. Mam nadzieję, że masz w porażce znacznie więcej pokory niż Książę Demonów w zwycięstwie."
+  },
+  "SnowFest.PostEvent.Wesley.OL.DariusWin": {
+    "en": "bedea66c",
+    "pl": "Wygraliśmy bitwę, ale po co? Moim zdaniem to bezsensowna przemoc."
+  },
+  "SnowFest.PostEvent.Wesley.OL.LuciaNoPlayerWin": {
+    "en": "a70970b4",
+    "pl": "Cieszę się, że masz w porażce znacznie więcej pokory niż Książę Demonów. To, jak traktujemy porażkę, jest równie ważne jak to, jak traktujemy zwycięstwo."
+  },
+  "SnowFest.PostEvent.Wesley.OL.LuciaWin": {
+    "en": "11faa26b",
+    "pl": "Książę Demonów uwielbia narzekać. Hmph. Przywódca powinien nauczyć się przegrywać z pokorą."
+  },
+  "SnowFest.PostEvent.Wornhardt.OL.DariusNoPlayerWin": {
+    "en": "b538e3e1",
+    "pl": "Jakieś obrażenia, XX? Wszyscy nieźle oberwaliśmy."
+  },
+  "SnowFest.PostEvent.Wornhardt.OL.DariusWin": {
+    "en": "6117b4a3",
+    "pl": "Rany, XX, chyba nie chodziło o to, żeby zrobić nam krzywdę, co? Rzucasz śnieżkami jak... Jak <i>smok</i> albo coś takiego!"
+  },
+  "SnowFest.PostEvent.Wornhardt.OL.LuciaNoPlayerWin": {
+    "en": "e72d4477",
+    "pl": "Nie musiałem bawić się w medyka tak często, jak się obawiałem, heh. Twoja drużyna wyszła z tego cało, XX?"
+  },
+  "SnowFest.PostEvent.Wornhardt.OL.LuciaWin": {
+    "en": "799b16c7",
+    "pl": "Nie musiałem bawić się w medyka tak często, jak się obawiałem, heh. Dobra robota, XX!"
+  },
+  "SnowFest.PostEvent.Xyla.OL.DariusNoPlayerWin": {
+    "en": "cb821b68",
+    "pl": "Biedny mały szczurek kanałowy. Może teraz znasz swoje miejsce?"
+  },
+  "SnowFest.PostEvent.Xyla.OL.DariusWin": {
+    "en": "8e85cfcd",
+    "pl": "Dołączyć do mojej drużyny to było mądre posunięcie. Rób tak dalej, a zajdziesz w życiu daleko."
+  },
+  "SnowFest.PostEvent.Xyla.OL.LuciaNoPlayerWin": {
+    "en": "5e736b95",
+    "pl": "Następnym razem w mojej drużynie masz wygrać, mały szczurku kanałowy. Kiedy wściekam się po przegranej, nie odpowiadam za swoje czyny!"
+  },
+  "SnowFest.PostEvent.Xyla.OL.LuciaWin": {
+    "en": "e6bd8e17",
+    "pl": "Kogo my tu mamy, mały zdrajca. Tak, zdrajca! Trzeba było stanąć po stronie tej najgroźniejszej i najpiękniejszej! Pożałujesz tej zdrady, mały szczurku kanałowy."
+  },
+  "SnowFest.PostEvent.Zaria.OL.DariusNoPlayerWin": {
+    "en": "478f6ee9",
+    "pl": "Chyba w końcu wiemy, kto z nas jest silniejszy, co?"
+  },
+  "SnowFest.PostEvent.Zaria.OL.DariusWin": {
+    "en": "1925bcf0",
+    "pl": "Dobra gra, XX. Przyznam, że współpraca z tobą nie jest taka zła."
+  },
+  "SnowFest.PostEvent.Zaria.OL.LuciaNoPlayerWin": {
+    "en": "98e83fc3",
+    "pl": "Trochę mnie dziś zawodzisz, XX. Oczekiwałam po tobie dużo więcej."
+  },
+  "SnowFest.PostEvent.Zaria.OL.LuciaWin": {
+    "en": "1c29d5d3",
+    "pl": "Śmiało, napawaj się swoim małym zwycięstwem. Za rok na pewno dołączysz do mojej drużyny, bo jak nie, to popamiętasz!"
+  },
+  "SnowFest.PreEvent.Anne.OL": {
+    "en": "b4a4adf7",
+    "pl": "Eh, czemu by się nie wyluzować i nie zagrać? W końcu to czas radości i tak dalej."
+  },
+  "SnowFest.PreEvent.Catherine.OL": {
+    "en": "dab902cc",
+    "pl": "Poczekaj, aż posmakujesz moich śnieżek! Na każdą rzuciłam klątwę, hehe.[]Och, tylko żartuję.[]...A może nie?"
+  },
+  "SnowFest.PreEvent.Claude.OL": {
+    "en": "80f34ce5",
+    "pl": "Co roku Lucia pyta, czy skomponuję \"porywającą balladę\" na bitwę na śnieżki. Jeszcze nie widziałem takiej, która dałaby mi natchnienie."
+  },
+  "SnowFest.PreEvent.Darius.OL": {
+    "en": "1cf5e0ab",
+    "pl": "Przyszedłem tu na bitwę, a tu okazuje się, że chodzi o rzucanie się śnieżkami jak dzieci.[]...Oczywiście jako kapitan Lodowych Demonów wezmę udział."
+  },
+  "SnowFest.PreEvent.Donovan.OL": {
+    "en": "0a6a78fd",
+    "pl": "To będzie niesamowite! Mam nadzieję, że będziesz w mojej drużynie, XX!"
+  },
+  "SnowFest.PreEvent.Elyssia.OL": {
+    "en": "b206bec5",
+    "pl": "Nie będę chyba w tej samej drużynie co Thorian, prawda? Wystarczająco trudno nie robić scen, kiedy poszukiwany zbieg z Wielkiego Miasta chodzi na wolności. Grać z nim w jednej śnieżkowej drużynie to już byłaby przesada!"
+  },
+  "SnowFest.PreEvent.Iris.OL": {
+    "en": "04815602",
+    "pl": "Mam nadzieję, że trafię więcej razy, niż sama oberwę, heh. Obawiam się, że rzucanie śniegiem nie jest moim największym talentem."
+  },
+  "SnowFest.PreEvent.Jun.OL": {
+    "en": "7153668a",
+    "pl": "Niech dziś zabłyśnie wasz duch rywalizacji! Pamiętajcie tylko, że najważniejsza jest zabawa."
+  },
+  "SnowFest.PreEvent.Kai.OL": {
+    "en": "f9aa3f6e",
+    "pl": "Wiem, że mam dodatkową parę rąk, ale obiecuję, że użyję tylko dwóch! Nie chcę, żeby gra była nieuczciwa."
+  },
+  "SnowFest.PreEvent.Karish.OL": {
+    "en": "272f988c",
+    "pl": "No dalej, XX! Będziemy w tej samej drużynie czy JAK? Powiedz, że tak!"
+  },
+  "SnowFest.PreEvent.Kitty.OL": {
+    "en": "7c617250",
+    "pl": "Nie będziesz rzucać śnieżkami za mocno, prawda, XX, nyan?"
+  },
+  "SnowFest.PreEvent.Liam.OL": {
+    "en": "afdd1a4b",
+    "pl": "To już pora na bitwę na śnieżki? Co roku jestem chodzącym celem... Ale dasz mi fory, prawda?"
+  },
+  "SnowFest.PreEvent.Lucia.OL": {
+    "en": "78120a60",
+    "pl": "Też weźmiesz udział w bitwie na śnieżki, XX?[]Jako kapitan Ognistych Dusz nie mogę się doczekać, aż zmierzymy się na polu bitwy, hehe."
+  },
+  "SnowFest.PreEvent.Lucius.OL": {
+    "en": "7ad4d92d",
+    "pl": "Rzucanie śniegiem? Chyba rozumiem: cała frajda z bitwy, a nikomu nie dzieje się poważna krzywda. Hę! Co za fajny pomysł!"
+  },
+  "SnowFest.PreEvent.Lynn.OL": {
+    "en": "a3abd28b",
+    "pl": "Solon mówi, że powinnam umieć rzucić śnieżką z siłą armaty, ale nie wiem, czy dorównam czystą siłą komuś takiemu jak Nathaniel."
+  },
+  "SnowFest.PreEvent.Miyeon.OL": {
+    "en": "b0459638",
+    "pl": "Ojej... Czy będę w twojej drużynie, XX? Przysięgam, że dam z siebie wszystko..."
+  },
+  "SnowFest.PreEvent.Nathaniel.OL": {
+    "en": "8abea220",
+    "pl": "W której jesteś drużynie, XX? Ja oczywiście w drużynie Lucii. Miło, kiedy choć raz ktoś inny bierze na siebie obowiązki kapitana, heheh."
+  },
+  "SnowFest.PreEvent.Peter.OL": {
+    "en": "74ba0ba1",
+    "pl": "Czym jest śnieg, jak nie zamarzniętą wodą? Czyli chyba jestem w swoim żywiole!"
+  },
+  "SnowFest.PreEvent.Shang.OL": {
+    "en": "9c4681ee",
+    "pl": "Hm. Wezmę udział, choćby po to, żeby nie stracić refleksu."
+  },
+  "SnowFest.PreEvent.Thorian.OL": {
+    "en": "bdf760b7",
+    "pl": "Zamierzasz grać przeciwko mnie, XX? Uprzedzam, za bardzo cię szanuję, żeby się powstrzymywać."
+  },
+  "SnowFest.PreEvent.Vaan.OL": {
+    "en": "403f8938",
+    "pl": "Zasady pewnie zabraniają mi wzbijać się w powietrze podczas bitwy na śnieżki. Nieuczciwa przewaga oczywiście byłaby nie w porządku."
+  },
+  "SnowFest.PreEvent.Vivi.OL": {
+    "en": "5108b689",
+    "pl": "No dalej! Zaczynajmy już! I czy możemy rzucać czymś fajniejszym, na przykład kamieniami?"
+  },
+  "SnowFest.PreEvent.Wesley.OL": {
+    "en": "b2929740",
+    "pl": "Zwyczaj rzucania w siebie czymś w ramach \"walki\" nie spotkałby się w Nel'Vari z dobrym przyjęciem, tyle ci mogę powiedzieć."
+  },
+  "SnowFest.PreEvent.Wornhardt.OL": {
+    "en": "563c9594",
+    "pl": "Nie martw się, będę w pogotowiu, gdyby ktoś ucierpiał podczas bitwy na śnieżki, bez względu na drużynę!"
+  },
+  "SnowFest.PreEvent.Xyla.OL": {
+    "en": "00f9874b",
+    "pl": "Wolałabym rzucać czymś bardziej emocjonującym, ale nie dziwi mnie, że wy w Sun Haven jesteście tacy miękcy. Nie martw się, dodam moim rzutom dużo pikanterii."
+  },
+  "SnowFest.PreEvent.Zaria.OL": {
+    "en": "9aae988f",
+    "pl": "Rzucanie śnieżkami? Heh, dobra. Może być trochę zabawy, ale nie licz na fory!"
+  },
+  "SnowFest.TNPC.Ashe.Name": {
+    "en": "bb84787e",
+    "pl": "Ashe"
+  },
+  "SnowFest.TNPC.Ashe.OL": {
+    "en": "5ada4b59",
+    "pl": "Popatrz tylko, teraz oboje mamy ogony! Ten gość ma szczęście, że nie marznie na śniegu, brr!"
+  },
+  "SnowFest.TNPC.Belle.Name": {
+    "en": "7c473264",
+    "pl": "Belle"
+  },
+  "SnowFest.TNPC.Belle.OL": {
+    "en": "d68140be",
+    "pl": "Umiem robić najdokładniejsze aniołki na śniegu, chcesz zobaczyć?!"
+  },
+  "SnowFest.TNPC.Brooke.OL": {
+    "en": "45ed16a1",
+    "pl": "J-Jest z-z-za z-zimno!"
+  },
+  "SnowFest.TNPC.Cyra.OL": {
+    "en": "f742d70d",
+    "pl": "Ta pogoda szczypie nawet moje płomyki."
+  },
+  "SnowFest.TNPC.Jubilee.Name": {
+    "en": "9e79336e",
+    "pl": "Jubilee"
+  },
+  "SnowFest.TNPC.Jubilee.OL": {
+    "en": "4be06912",
+    "pl": "Ciekawe, czy znajdę tu jakiś styl do mojej następnej kolekcji... Myślę o zieleni. Nie, o czerwieni. Hmm... A czemu nie oba. Tak, zieleń i czerwień, idealnie!"
+  }
+}

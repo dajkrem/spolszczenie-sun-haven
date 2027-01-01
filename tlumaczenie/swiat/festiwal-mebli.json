@@ -1,0 +1,906 @@
+{
+  "FurnitureFest.Albert.Argument4": {
+    "en": "e6d14b53",
+    "pl": "Tak, kochanie..."
+  },
+  "FurnitureFest.Albert.Argument6": {
+    "en": "cb366e41",
+    "pl": "Nie trzeba nic wydawać, kochanie. Mam już swój fotel."
+  },
+  "FurnitureFest.Albert.Argument8": {
+    "en": "5864e4ca",
+    "pl": "Ehe... Nic, kochanie..."
+  },
+  "FurnitureFest.Allison.OL": {
+    "en": "6bd52cb0",
+    "pl": "Uważaj na siebie na tym festiwalu, dobrze?"
+  },
+  "FurnitureFest.Angel.Craftsman.Fest.OL": {
+    "en": "42693d83",
+    "pl": "Każdy skręt boskiego metalu, każdy ścieg uświęconej nici... Doprowadzone do perfekcji starannym, precyzyjnym ułożeniem. To zaszczyt pokazywać niezrównane piękno Niebiańskiej Krainy tym, którzy stąpają po ziemi."
+  },
+  "FurnitureFest.AngelCraftsman": {
+    "en": "6eb9b888",
+    "pl": "Anielski rzemieślnik"
+  },
+  "FurnitureFest.Anne.OL.Spring": {
+    "en": "5d06c2a7",
+    "pl": "Na takich imprezach zawsze jest co oglądać i co kupować. Musiałam wynająć kogoś do noszenia moich zakupów, a aukcja jeszcze się nawet nie zaczęła!"
+  },
+  "FurnitureFest.Anne.PostOL.Spring": {
+    "en": "eabf5805",
+    "pl": "Na takich imprezach zawsze jest co oglądać i co kupować. Musiałam wynająć kogoś do noszenia moich zakupów!"
+  },
+  "FurnitureFest.Anne.Regift.OL": {
+    "en": "b67d8aed",
+    "pl": "Wiedziałam! Ktoś zwinął moje rzeczy! Naprawdę muszę zainwestować w lepsze zabezpieczenia. Dzięki za zwrot, XX."
+  },
+  "FurnitureFest.Armor": {
+    "en": "a592855d",
+    "pl": "Zbroje"
+  },
+  "FurnitureFest.Auction.Event.Start1": {
+    "en": "2a8f288f",
+    "pl": "Zbliża się pora na wielką <color=#39CCFF>aukcję</color>! Czy możemy zaczynać, XX? Upewnij się, że masz przy sobie dość pieniędzy. Nigdy nie wiadomo, co trafi pod młotek!"
+  },
+  "FurnitureFest.Auction.Event.Start2": {
+    "en": "8c1661ab",
+    "pl": "Niech licytacja się rozpocznie."
+  },
+  "FurnitureFest.Auction.Event.Start3": {
+    "en": "5ece795d",
+    "pl": "Wspaniale! Podejdźcie wszyscy bliżej! Aukcja zaraz się zacznie!"
+  },
+  "FurnitureFest.Auction.Event.Start5": {
+    "en": "242eb146",
+    "pl": "Daj mi tylko znać, kiedy możemy ruszać, XX. Zaczniemy na twój znak."
+  },
+  "FurnitureFest.Camilla.OL": {
+    "en": "ed9d312d",
+    "pl": "Uwielbiam Festiwal Mebli! Cztery razy w roku i nigdy się nie nudzi. Pamiętaj, żeby zachować monety na aukcję!"
+  },
+  "FurnitureFest.Capes": {
+    "en": "9908d8c3",
+    "pl": "Peleryny"
+  },
+  "FurnitureFest.Catherine.OL.Fall": {
+    "en": "bc5ca02f",
+    "pl": "Uff, ale gorąco bije od tej kuźni. Zostanę tutaj, przy tych wszystkich roślinach, hehe."
+  },
+  "FurnitureFest.Catherine.OL.Spring": {
+    "en": "053eb612",
+    "pl": "O, cześć, XX! Robię amulety na sprzedaż na festiwalu. Jeszcze nie są całkiem gotowe..."
+  },
+  "FurnitureFest.Catherine.OL.Summer": {
+    "en": "f524f4c5",
+    "pl": "Latem jest tak gorąco... Wiesz, co ktoś powinien zrobić? Stoisko z zimnymi napojami!"
+  },
+  "FurnitureFest.Catherine.OL.Winter": {
+    "en": "00643696",
+    "pl": "Niebiańska Kraina musi być niewiarygodnie piękna. Nie zrozum mnie źle, uwielbiam być Amari, ale myślę, że byłby ze mnie też całkiem niezły Anioł, hehe."
+  },
+  "FurnitureFest.Catherine.PostOL.Spring": {
+    "en": "9da6c86d",
+    "pl": "O, XX! Kilka przejezdnych czarownic zamówiło wszystkie moje amulety! Będę musiała pracować jeszcze szybciej, żeby zrealizować całe zamówienie..."
+  },
+  "FurnitureFest.Catherine.Regift.OL": {
+    "en": "d9e6cbca",
+    "pl": "Hej, myślałam, że to zgubiłam! Mówisz, że ktoś to ukradł? Grrr... Chyba jeszcze dziś wieczorem popracuję nad klątwą na złodziei..."
+  },
+  "FurnitureFest.Claude.OL.Fall": {
+    "en": "d362809f",
+    "pl": "Ale zrobili zamieszanie z przenoszeniem pieca z kuźni na sam środek festiwalu. Ciekawe, jak im się to w ogóle udało?"
+  },
+  "FurnitureFest.Claude.OL.Spring": {
+    "en": "96d133af",
+    "pl": "Poszperałem trochę na stoisku z muzyką. Znalazłem kilka płyt, które mogą mi się spodobać."
+  },
+  "FurnitureFest.Claude.OL.Summer": {
+    "en": "2b46d393",
+    "pl": "Może sprawdzę, co mają tym razem na aukcji. A ty, XX?"
+  },
+  "FurnitureFest.Claude.OL.Winter": {
+    "en": "3b4e2700",
+    "pl": "Hm? Wybacz, XX. Nadrabiam właśnie zaległości ze starym znajomym."
+  },
+  "FurnitureFest.Claude.PostOL.Summer": {
+    "en": "bc746675",
+    "pl": "Udało ci się tym razem wylicytować coś dobrego? Mnie nie."
+  },
+  "FurnitureFest.Claude.PostOL.Winter": {
+    "en": "f30a9929",
+    "pl": "Tak się zagadałem, że przegapiłem aukcję. No cóż."
+  },
+  "FurnitureFest.Claude.Regift.OL": {
+    "en": "04a44054",
+    "pl": "Hm? Ktoś mi to ukradł? Chyba nawet nie zauważyłem. W każdym razie dzięki za zwrot. Może zabiję okna deskami."
+  },
+  "FurnitureFest.Clothing": {
+    "en": "5bea3ab3",
+    "pl": "Ubrania"
+  },
+  "FurnitureFest.Crops": {
+    "en": "0abd7c58",
+    "pl": "Plony"
+  },
+  "FurnitureFest.Darius.OL.Fall": {
+    "en": "62066230",
+    "pl": "Wykonanie jest dobre, tyle mogę przyznać. Ale materiał, z którego zrobiono tę broń, nie umywa się do stali kutej z glorytem, jakiej używają zbrojownie Withergate."
+  },
+  "FurnitureFest.Darius.OL.Spring": {
+    "en": "53f98222",
+    "pl": "Większa część tego festiwalu powinna być poświęcona rzemiosłu Demonów. Nie ma lepszego stylu budowania!"
+  },
+  "FurnitureFest.Darius.OL.Summer": {
+    "en": "1e3580bf",
+    "pl": "Niedorzeczne, cały festiwal poświęcony jakimś wyspom na południu. Kogo obchodzą tak odległe krainy?"
+  },
+  "FurnitureFest.Darius.OL.Winter": {
+    "en": "e4147d5a",
+    "pl": "Prowadzę prywatną rozmowę, jeśli łaska."
+  },
+  "FurnitureFest.Darius.PostOL.Winter": {
+    "en": "b86d974f",
+    "pl": "Udało ci się chociaż znaleźć jakieś ciekawe błyskotki na tej żałosnej aukcyjce?"
+  },
+  "FurnitureFest.Darius.Regift.OL": {
+    "en": "a3e3315b",
+    "pl": "Złodziej okradł dwór Withergate?! To niedopuszczalna zbrodnia sama w sobie, a co gorsza, okradziono <i>mnie</i>. Dziękuję za zwrot skradzionego mienia."
+  },
+  "FurnitureFest.Decorations": {
+    "en": "5a02b053",
+    "pl": "Dekoracje"
+  },
+  "FurnitureFest.Demon.Craftsman.Fest.OL.": {
+    "en": "6b6a7dfd",
+    "pl": "Nasze budynki stawiamy z kamienia uwiądu. Trudno go znaleźć i nigdy nie pęka. Nigdy. Tylko Demony umieją go obrabiać, więc napawaj się demoniczną chwałą!"
+  },
+  "FurnitureFest.DemonCraftsman": {
+    "en": "8d6c687e",
+    "pl": "Demoni rzemieślnik"
+  },
+  "FurnitureFest.Donovan.OL.Fall": {
+    "en": "3dbf8b09",
+    "pl": "Rany, ta dziewczyna ma <i>obsesję</i> na punkcie stodół. Znasz ją, XX?"
+  },
+  "FurnitureFest.Donovan.OL.Spring": {
+    "en": "ddd9af1c",
+    "pl": "Eee, te rzeczy są jak na mój gust trochę zbyt wymyślne. I za drogie na moją kieszeń. Ale aukcja na pewno będzie niezła."
+  },
+  "FurnitureFest.Donovan.OL.Summer": {
+    "en": "6240504e",
+    "pl": "Hej, popatrz na tego gościa! Może to trochę prymitywne, ale trzeba docenić rzemiosło."
+  },
+  "FurnitureFest.Donovan.OL.Winter": {
+    "en": "835b9b9f",
+    "pl": "Eee. Niezbyt mnie ciekawią te rzeczy z Północnego Regionu. Zostanę tam, gdzie stoję, darujmy sobie aukcję."
+  },
+  "FurnitureFest.Donovan.PostOL.Fall": {
+    "en": "738ce25e",
+    "pl": "Ech, teraz jest smutna i płacze, bo nie mogła kupić stodoły? Koty, mówię ci..."
+  },
+  "FurnitureFest.Donovan.PostOL.Spring": {
+    "en": "c6e48d48",
+    "pl": "Mam nadzieję, że udało ci się kupić na aukcji to, co trzeba, bo mnie na pewno nie! Nic tam nie wpadło mi w oko."
+  },
+  "FurnitureFest.Donovan.PostOL.Winter": {
+    "en": "aa6406d8",
+    "pl": "Nie znoszę dźwięku stóp skrzypiących na śniegu. Przypomina mi marsz w szeregu..."
+  },
+  "FurnitureFest.Donovan.Regift.OL": {
+    "en": "fd23576c",
+    "pl": "Hej! Zastanawiałem się, gdzie to położyłem! Ktoś to ukradł, co? Chyba powinienem zamykać drzwi na klucz."
+  },
+  "FurnitureFest.Eastern.Region.Smith.Fest.OL": {
+    "en": "c64a628a",
+    "pl": "Wszystko zależy od wyczucia czasu i powtarzalności. Panuj nad metalem i nie daj mu panować nad sobą. Traktuj go jak część własnego ciała. Przecież to nie palce poruszają tobą, prawda? To ty poruszasz palcami![]<i>Trzeba przyznać, że metafora kowala jest trochę... niejasna. Chyba jednak rozumiesz, o co mniej więcej chodzi.</i>"
+  },
+  "FurnitureFest.EasternRegionSmith": {
+    "en": "f9b74a0a",
+    "pl": "Kowal z Wschodniego Regionu"
+  },
+  "FurnitureFest.Elven.Woodcrafter.Fest.OL.": {
+    "en": "6debce00",
+    "pl": "Wybacz, moje prace są tylko na pokaz. Przedstawiam tu tradycyjną elficką snycerkę. Proszę, oglądaj, ile chcesz!"
+  },
+  "FurnitureFest.ElvenWoodcrafter": {
+    "en": "15087d3c",
+    "pl": "Elficki snycerz"
+  },
+  "FurnitureFest.Elyssia.OL.Fall": {
+    "en": "313f3d8d",
+    "pl": "Myślisz, że gdybym ubłagała Zakon Magów, znaleźliby w budżecie pieniądze na zbroję dla mnie?"
+  },
+  "FurnitureFest.Elyssia.OL.Spring": {
+    "en": "4e3fb818",
+    "pl": "Nie mów nikomu, ale mam niezły trop w sprawie być może nielegalnej sprzedaży na tym właśnie targu. Teraz muszę tylko ustalić, kto to..."
+  },
+  "FurnitureFest.Elyssia.OL.Summer": {
+    "en": "92ce74a4",
+    "pl": "Mam tu wypatrywać przestępstw, ale zapach świeżo zrobionego jedzenia trochę mnie rozprasza."
+  },
+  "FurnitureFest.Elyssia.OL.Winter": {
+    "en": "59dcc38c",
+    "pl": "M-M-Muszę zostawać na aukcję? Jest tak zimno. Jak można robić zakupy w taką pogodę?"
+  },
+  "FurnitureFest.Elyssia.PostOL.Fall": {
+    "en": "99f26fec",
+    "pl": "Idealnie równe uderzenia młota doświadczonego kowala zawsze dziwnie mnie uspokajały."
+  },
+  "FurnitureFest.Elyssia.PostOL.Spring": {
+    "en": "45e98d50",
+    "pl": "My, rodowici mieszkańcy Wielkiego Miasta, mamy na tym festiwalu mnóstwo powodów, by chwalić się swoim miastem!"
+  },
+  "FurnitureFest.Elyssia.PostOL.Summer": {
+    "en": "f140bebb",
+    "pl": "Naprawdę nie doceniałam, ile wspaniałych rzeczy przewija się przez ulice Sun Haven!"
+  },
+  "FurnitureFest.Elyssia.PostOL.Winter": {
+    "en": "5e1a3488",
+    "pl": "Klejnoty z Północnego Regionu to jeden z największych hitów w Wielkim Mieście! Chyba sięgnę po oszczędności, żeby kupić sobie kilka..."
+  },
+  "FurnitureFest.Fishing": {
+    "en": "79cea8ff",
+    "pl": "Wędkarstwo"
+  },
+  "FurnitureFest.Food": {
+    "en": "e4eb1806",
+    "pl": "Jedzenie"
+  },
+  "FurnitureFest.Furniture": {
+    "en": "c50440e0",
+    "pl": "Meble"
+  },
+  "FurnitureFest.Gems": {
+    "en": "60243296",
+    "pl": "Klejnoty"
+  },
+  "FurnitureFest.Great.City.Tech.Agent.Fest.OL": {
+    "en": "9767dfbd",
+    "pl": "Niesamowite gadżety, które wyrwą twoją kuchnię z mrocznych dni przeszłości i przeniosą ją na niezwykłą granicę technologicznej innowacji!! Nie patrz na cenę, niech zakupy robi serce!"
+  },
+  "FurnitureFest.GreatCityTechAgent": {
+    "en": "02ff36df",
+    "pl": "Agent techniczny z Wielkiego Miasta"
+  },
+  "FurnitureFest.Hunk.OL": {
+    "en": "a26bf35b",
+    "pl": "Nie żebym nie doceniał dodatkowej roboty... Ale Anne zawsze przesadza z zakupami! Uff... Jutro będą mnie boleć plecy."
+  },
+  "FurnitureFest.Iris.OL.Fall": {
+    "en": "1b7e23db",
+    "pl": "Widać było gdzieś sprzedawcę nasion, XX? Sama chętnie bym do niego zajrzała. Nasiona uprawiane w tej części świata muszą się bardzo różnić od tych, z którymi pracuję w Nel'Vari."
+  },
+  "FurnitureFest.Iris.OL.Spring": {
+    "en": "8fe34c54",
+    "pl": "Chcesz podziwiać elficką snycerkę? Cieszę się, że inne kultury mają kontakt z tradycyjnym rzemiosłem Elfów."
+  },
+  "FurnitureFest.Iris.OL.Summer": {
+    "en": "6dbb7929",
+    "pl": "Hmm, ciekawe, czy któryś z kupców zgodziłby się na wymianę? Mam mnóstwo świeżo wyhodowanych roślin. Oczywiście zaczarowanych."
+  },
+  "FurnitureFest.Iris.OL.Winter": {
+    "en": "7cb5079c",
+    "pl": "Jest tak zimno, a mimo to wszyscy wciąż szukają zakupów i dobrych okazji. Nie zdawałam sobie sprawy, jak pracowite jest wasze społeczeństwo... Choć ma to sens, skoro tak zawładnęło tą krainą..."
+  },
+  "FurnitureFest.Iris.Regift.OL": {
+    "en": "a5cdf9b2",
+    "pl": "Szukałam tego! Zakładałam, że po prostu gdzieś to zapodziałam, ale wieść o kradzieży jest znacznie bardziej niepokojąca. Kto w Nel'Vari zrobiłby coś takiego?"
+  },
+  "FurnitureFest.Judith.Argument1": {
+    "en": "92543fa4",
+    "pl": "Pamiętaj! Jesteśmy tu, żeby <i>oglądać</i>, a nie kupować."
+  },
+  "FurnitureFest.Judith.Argument2": {
+    "en": "00ecd449",
+    "pl": "Pamiętasz, co się stało, kiedy ostatnio poszedłeś na aukcję?"
+  },
+  "FurnitureFest.Judith.Argument3": {
+    "en": "6d95c5b2",
+    "pl": "Wydałeś o wiele za dużo pieniędzy... Na fotel, którego nie potrzebowaliśmy!"
+  },
+  "FurnitureFest.Judith.Argument5": {
+    "en": "affa8fcf",
+    "pl": "Nie obchodzi mnie, jak często się w nim wylegujesz. Koniec z wydawaniem pieniędzy!"
+  },
+  "FurnitureFest.Judith.Argument7": {
+    "en": "8dcf3b54",
+    "pl": "Co to było?!"
+  },
+  "FurnitureFest.Jun.OL.Fall": {
+    "en": "0738012c",
+    "pl": "Duma mnie rozpiera, kiedy widzę, jak nasi miejscowi kowale dają z siebie wszystko!"
+  },
+  "FurnitureFest.Jun.OL.Spring": {
+    "en": "f521b05c",
+    "pl": "Planujesz wziąć udział w aukcji, XX?"
+  },
+  "FurnitureFest.Jun.OL.Summer": {
+    "en": "6619f8a2",
+    "pl": "Zastanawiam się, czy festiwal w tym sezonie nie budzi u Wornhardta tęsknoty za rodzinnym południem. Sprawdzisz, czy dobrze się czuje, XX?"
+  },
+  "FurnitureFest.Jun.OL.Winter": {
+    "en": "8dce1a35",
+    "pl": "Mam nadzieję, że chłód nie spowolni ci myślenia, XX. Umysł przyda ci się na aukcji!"
+  },
+  "FurnitureFest.Jun.PostOL.Spring": {
+    "en": "63effbe7",
+    "pl": "Sam nigdy nic nie kupuję, ale co sezon z przyjemnością oglądam aukcję!"
+  },
+  "FurnitureFest.Jun.PostOL.Winter": {
+    "en": "bdb8ba6f",
+    "pl": "O Liama bym się za bardzo nie martwił. Każdy ma swoje troski, z którymi musi się uporać."
+  },
+  "FurnitureFest.Jun.Regift.OL": {
+    "en": "34248cad",
+    "pl": "Podejrzewałem, że ktoś mi to ukradł. Chcę wierzyć, że ta osoba miała po prostu mniej szczęścia w życiu i była w potrzebie, choć liczę, że następnym razem zdobędzie się na uczciwość i najpierw zapyta."
+  },
+  "FurnitureFest.Kai.OL.Fall": {
+    "en": "02cced45",
+    "pl": "Nawet tutaj słyszę nieustanny brzęk młota o stal. Lynn i jej towarzysze są naprawdę oddani swojemu rzemiosłu!"
+  },
+  "FurnitureFest.Kai.OL.Spring": {
+    "en": "35c4838d",
+    "pl": "Wszystkie te piękne rzeczy z Czterech Regionów w jednym miejscu? Niesamowite! Może wydam parę monet na coś ładnego dla siebie."
+  },
+  "FurnitureFest.Kai.OL.Summer": {
+    "en": "acc15184",
+    "pl": "Rzemiosło Nag z Wysp Południowych jest niesamowite! Nigdy wcześniej nie widziałem czegoś takiego."
+  },
+  "FurnitureFest.Kai.OL.Winter": {
+    "en": "eb3aa44f",
+    "pl": "Brr... Jest tak zimno, że aż nie chce się dotykać monet. Może w tym sezonie sobie daruję, hm?"
+  },
+  "FurnitureFest.Kai.PostOL.Fall": {
+    "en": "415c5e4a",
+    "pl": "Nawet tutaj słyszę nieustanny brzęk młota o stal. Lynn i jej towarzysze są naprawdę oddani swojemu rzemiosłu!"
+  },
+  "FurnitureFest.Kai.PostOL.Spring": {
+    "en": "d236a2c5",
+    "pl": "Wylicytowałem na aukcji nową kotwicę! A tobie trafiło się coś ładnego, XX?"
+  },
+  "FurnitureFest.Kai.PostOL.Winter": {
+    "en": "04250bc9",
+    "pl": "Tak... Zimno... Może... Po prostu... Zapadnę w mały sen zimowy? Hibernacja? ZzzzZzz..."
+  },
+  "FurnitureFest.Kai.Regift.OL": {
+    "en": "60d0d581",
+    "pl": "Ach, więc ktoś jednak zwędził to z mojego domu. W końcu niełatwo pilnować rzeczy w jaskini. No cóż, przynajmniej mam to z powrotem! Do następnej kradzieży, heh..."
+  },
+  "FurnitureFest.Karish.OL.Fall": {
+    "en": "4d6b577a",
+    "pl": "Hej, hej! Patrz, XX! Darmowe jedzenie![]<i>Karish chwyta jedną z metalowych sztabek i wgryza się w nią, a z jego ust wyskakuje na ziemię ostry biały ząb...</i>[]O, czekaj! To metalowe sztabki! Nic dziwnego, że są takie ohydne. Myślałem, że to strasznie brzydkie ciastka!"
+  },
+  "FurnitureFest.Karish.OL.Spring": {
+    "en": "7a057c81",
+    "pl": "Czyli wszyscy mamy wrzeszczeć na jakiegoś gościa, żeby nam coś sprzedał? Hah! Te całe \"aukcje\" brzmią super!"
+  },
+  "FurnitureFest.Karish.OL.Summer": {
+    "en": "8e967e64",
+    "pl": "To całe gadanie o Wyspach Południowych przypomina mi, że nigdy tam nie byłem. Kiedyś na pewno się wybiorę!"
+  },
+  "FurnitureFest.Karish.OL.Winter": {
+    "en": "700044a0",
+    "pl": "Błyszczące kamyki? Nie rozumiem, co w nich takiego wyjątkowego. Moim zdaniem to trochę głupie!"
+  },
+  "FurnitureFest.Karish.PostOL.Fall": {
+    "en": "eba50b0f",
+    "pl": "Czyli mówisz, że z tych metalowych sztabek robią broń, zbroje i tak dalej? Niesamowite! Ale jak się pływa w zbroi z metalu?!"
+  },
+  "FurnitureFest.Karish.PostOL.Spring": {
+    "en": "17ca0f1e",
+    "pl": "Wow! Muszę przyznać, że aukcja była dużo nudniejsza, niż myślałem. Trafiło ci się coś fajnego?"
+  },
+  "FurnitureFest.Karish.Regift.OL": {
+    "en": "c40fabb7",
+    "pl": "Tak! Po prostu WIEDZIAŁEM, że znajdziesz te skradzione rzeczy przede mną! Nikt cię nie pokona, XX! Złodziej roztrzaskany na milion kawałków?! Mam nadzieję, że coś dla mnie zostało!"
+  },
+  "FurnitureFest.Kitty.OL.Fall": {
+    "en": "6bacb0f2",
+    "pl": "Może w tym sezonie na aukcji będzie porządna, duża stodoła, nya?"
+  },
+  "FurnitureFest.Kitty.OL.Spring": {
+    "en": "3470c7f1",
+    "pl": "Mam nadzieję, że na aukcji będzie duża stodoła, nya! Kupię ją dla moich zwierząt."
+  },
+  "FurnitureFest.Kitty.OL.Summer": {
+    "en": "9cdea3d0",
+    "pl": "Myślisz, że tym razem na aukcji będzie stodoła, XX, nya? Myślisz?"
+  },
+  "FurnitureFest.Kitty.OL.Winter": {
+    "en": "20476d02",
+    "pl": "W tym sezonie nie będę się przejmować stodołą, nya. Popatrzę sobie tylko na te wszystkie śliczne balony!"
+  },
+  "FurnitureFest.Kitty.PostOL.Fall": {
+    "en": "99b66157",
+    "pl": "Nigdy nie znajdę stodoły, nyan..."
+  },
+  "FurnitureFest.Kitty.PostOL.Spring": {
+    "en": "a5747c6e",
+    "pl": "W tym sezonie na aukcji nie było dużej stodoły, nyan... Może następnym razem?"
+  },
+  "FurnitureFest.Kitty.PostOL.Summer": {
+    "en": "ec3ae906",
+    "pl": "Znowu nie było stodoły, nyan. Tak mi smutno..."
+  },
+  "FurnitureFest.Kitty.PostOL.Winter": {
+    "en": "a1872894",
+    "pl": "Nya, chyba w końcu wszystko się ułożyło, prawda? Nyaa!"
+  },
+  "FurnitureFest.Kitty.Regift.OL": {
+    "en": "b7b83424",
+    "pl": "Kitty myślała, że to zgubiła, nya! Dziękuję za zwrot! Nie martw się, od teraz zwierzaki Kitty będą bardzo uważnie wypatrywać złodziei, nya!"
+  },
+  "FurnitureFest.Leave": {
+    "en": "13e215ce",
+    "pl": "Na pewno chcesz wyjść? Jeśli to zrobisz, wydarzenie się zakończy i nie będzie można wrócić!"
+  },
+  "FurnitureFest.Lewis.OL": {
+    "en": "4ed2fd29",
+    "pl": "Ileż tu inspiracji! Dlatego zawsze znajduję czas, żeby wpaść na chociaż jedną taką imprezę. No dobrze, zobaczmy.... Czy to już zapisałem?"
+  },
+  "FurnitureFest.Liam.OL.Fall": {
+    "en": "1d335474",
+    "pl": "Cały dzień pracuję przy gorącym piecu, ale ten w kuźni to coś zupełnie innego. Podziwiam Lynn, że to wytrzymuje!"
+  },
+  "FurnitureFest.Liam.OL.Spring": {
+    "en": "9c2a0b0b",
+    "pl": "Czekasz na aukcję, XX? Na pewno niedługo się zacznie."
+  },
+  "FurnitureFest.Liam.OL.Summer": {
+    "en": "1dd0e4d9",
+    "pl": "Jun martwi się, że Wornhardt tęskni za domem. Chyba rozumiem, jak Wornhardt może się czuć tak daleko od domu i w ogóle..."
+  },
+  "FurnitureFest.Liam.OL.Winter": {
+    "en": "95c9fbc5",
+    "pl": "...Hm? Och, to nic takiego, XX. Baw się dobrze na aukcji, dobrze?"
+  },
+  "FurnitureFest.Liam.PostOL.Spring": {
+    "en": "b561df40",
+    "pl": "Dobrze, że dziewczynki zostały w domu... Na pewno wykrzykiwałyby oferty na aukcji, heheh..."
+  },
+  "FurnitureFest.Liam.PostOL.Winter": {
+    "en": "09d0d057",
+    "pl": "Dobrze się bawisz, XX? To dobrze..."
+  },
+  "FurnitureFest.Liam.Regift.OL": {
+    "en": "28c42cf8",
+    "pl": "Ojej. Kiedy to zniknęło z piekarni, miałem nadzieję, że zabrały to dziewczynki. Złodziej grasujący po Sun Haven to coś znacznie gorszego... Cóż, dziękuję, XX. Odniosę to na miejsce."
+  },
+  "FurnitureFest.Lucia.OL.Fall": {
+    "en": "a75f1d1e",
+    "pl": "Jestem bardzo dumna z Lynn i wszystkiego, co osiągnęła, odkąd przybyła do Sun Haven. Nie martw się, XX... Z twoich osiągnięć też jestem dumna, hehe."
+  },
+  "FurnitureFest.Lucia.OL.Spring": {
+    "en": "ffcd8604",
+    "pl": "Ale frekwencja w tym sezonie! Ten festiwal powinien dobrze zrobić gospodarce Sun Haven."
+  },
+  "FurnitureFest.Lucia.OL.Summer": {
+    "en": "4add3b62",
+    "pl": "Ależ dziś gorąco. Zaufaj mi, jestem magiczką ognia, więc znam się na gorącu! Hehe. Mam nadzieję, że wszyscy uczestnicy festiwalu dbają o ochłodę."
+  },
+  "FurnitureFest.Lucia.OL.Winter": {
+    "en": "2c98cab2",
+    "pl": "Widać było gdzieś Liama, XX? Dziś jakby nie jest sobą. Mam nadzieję, że dobrze się czuje."
+  },
+  "FurnitureFest.Lucia.PostOL.Winter": {
+    "en": "131da3e4",
+    "pl": "W sumie uważam, że było to wspaniałe zakończenie całego roku Festiwali Mebli. A ty co myślisz, XX?"
+  },
+  "FurnitureFest.Lucia.Regift.OL": {
+    "en": "cdaf6dc2",
+    "pl": "Ktoś mi to ukradł! Bardzo dziękuję za zwrot, XX!"
+  },
+  "FurnitureFest.Lucius.OL.Fall": {
+    "en": "f46ec98e",
+    "pl": "Ogień i metal, co? Zupełnie jak przy budowie Świątyni Księżyca!"
+  },
+  "FurnitureFest.Lucius.OL.Spring": {
+    "en": "dcd66da0",
+    "pl": "Chciałem wziąć udział w aukcji, ale podobno tutejsi nie przyjmują kul many jako waluty. Szkoda."
+  },
+  "FurnitureFest.Lucius.OL.Summer": {
+    "en": "b427587a",
+    "pl": "Jak ten pan od aukcji chce krzyczeć w taki upał?"
+  },
+  "FurnitureFest.Lucius.OL.Winter": {
+    "en": "aa25cc33",
+    "pl": "Większość mieszkańców Nel'Vari zimą odpoczywa, ale widzę, że w Sun Haven nic z tych rzeczy! Dla Wesleya sama myśl o tak gorączkowej zimowej krzątaninie musi być okropna!"
+  },
+  "FurnitureFest.Lucius.PostOL.Spring": {
+    "en": "595df608",
+    "pl": "Ale zabawa! Udało ci się zdobyć to, na co liczysz, XX?"
+  },
+  "FurnitureFest.Lucius.PostOL.Summer": {
+    "en": "22287b17",
+    "pl": "Praca pana od aukcji wygląda na ciężką. Zostanę przy spokojnych nocnych lasach, dziękuję."
+  },
+  "FurnitureFest.Lucius.Regift.OL": {
+    "en": "d6ccee03",
+    "pl": "Niesamowite! Mam coś, co wygląda dokładnie tak samo! ...Och, skoro o tym mówisz, to <i>faktycznie</i> ma więcej sensu, że ukradziono to z mojego pokoju. Dzięki za zwrot, XX."
+  },
+  "FurnitureFest.Lynn's.Mom.Fest.OL": {
+    "en": "5a73f4f9",
+    "pl": "Hah! Sam Solon zaprosił mnie na festiwal, jak mogłabym odmówić? Ale mną się nie przejmuj, patrz na Lynn. To ona jest prawdziwą gwiazdą!"
+  },
+  "FurnitureFest.Lynn.OL.Fall": {
+    "en": "3eaf1e87",
+    "pl": "<i>Lynn jest całkowicie skupiona na kuciu... Reprezentuje umiejętności Wschodniego Regionu!</i>"
+  },
+  "FurnitureFest.Lynn.OL.Spring": {
+    "en": "e2557d60",
+    "pl": "Solon poprosił mnie, żebym \"przyjrzała się\" towarom na stoisku z bronią i zbrojami... Myślę jednak, że tak naprawdę chodziło mu o \"szpiegowanie\"..."
+  },
+  "FurnitureFest.Lynn.OL.Summer": {
+    "en": "b4aa5870",
+    "pl": "Planujesz udział w aukcji, XX? Mam nadzieję, że wygrasz to, czego szukasz!"
+  },
+  "FurnitureFest.Lynn.OL.Winter": {
+    "en": "89844c83",
+    "pl": "Cieszę się, że Solon zimą lubi zwolnić tempo... Palce wciąż mnie bolą po festiwalu z <i>poprzedniego</i> sezonu..."
+  },
+  "FurnitureFest.Lynn.PostOL.Fall": {
+    "en": "27729e1a",
+    "pl": "Wybacz, XX... Jestem... Trochę... Zajęta...."
+  },
+  "FurnitureFest.Lynn.PostOL.Summer": {
+    "en": "21dbea97",
+    "pl": "Na aukcji był naprawdę ładny młot, ale... Cóż, nie miałam dość pieniędzy, żeby go wygrać."
+  },
+  "FurnitureFest.Lynn.Regift.OL": {
+    "en": "80f93dd4",
+    "pl": "Zastanawiałam się, gdzie to się podziało!! Złodziej ukradł to z mojego domu? Ojej... To naprawdę niepokojące. Dziękuję za zwrot."
+  },
+  "FurnitureFest.Miyeon.OL.Fall": {
+    "en": "16bdd5ad",
+    "pl": "Lynn, ta kowalka, jest tak młoda, a już tak utalentowana. Bardzo mnie inspiruje... Może nawet trochę jej zazdroszczę."
+  },
+  "FurnitureFest.Miyeon.OL.Spring": {
+    "en": "4126b4c4",
+    "pl": "Słyszałam, że na aukcji będzie kilka bardzo eleganckich rzeczy. Może spróbuję kupić coś mamie i tacie..."
+  },
+  "FurnitureFest.Miyeon.OL.Winter": {
+    "en": "355d3b3e",
+    "pl": "To niezwykłe, prawda? Jakie to wspaniałe, że możemy się spotkać i docenić nawzajem swoje kultury. Mam nadzieję, że rzemiosło Aniołów jest dla ciebie równie piękne jak dla mnie."
+  },
+  "FurnitureFest.Miyeon.PostOL.Spring": {
+    "en": "467947d3",
+    "pl": "Chyba wydałam na aukcji trochę za dużo. Mam nadzieję, że tata nie będzie zły..."
+  },
+  "FurnitureFest.Miyeon.Regift.OL": {
+    "en": "f6d87f95",
+    "pl": "O-ojej... Dziękuję, XX, myślałam, że to przepadło na zawsze... Nie chcę nawet myśleć, że ktoś to ukradł! Porozmawiam z tatą o lepszym zabezpieczeniu domu."
+  },
+  "FurnitureFest.Mounts": {
+    "en": "0df9565a",
+    "pl": "Wierzchowce"
+  },
+  "FurnitureFest.Naga.Craftsman.Fest.OL": {
+    "en": "96822535",
+    "pl": "Morze daje nam wszystko, czego potrzebujemy. Rzadko musimy przerabiać to, co uda się zebrać, a mimo to nasze rzemiosło dorównuje Aniołom elegancją i przepychem! Tylko... Zanim usiądziesz, upewnij się, że wyschło, dobrze?"
+  },
+  "FurnitureFest.NagaCraftsman": {
+    "en": "3b821d5a",
+    "pl": "Rzemieślnik Nag"
+  },
+  "FurnitureFest.Nathaniel.OL.Fall": {
+    "en": "e4b26d07",
+    "pl": "Bum! Haha! Spójrz, jak machają tymi młotami! I pomyśl, z każdym uderzeniem w metal broń i zbroje robią się twardsze. Zupełnie jak w życiu: po każdym ciosie wracasz z większą siłą!"
+  },
+  "FurnitureFest.Nathaniel.OL.Spring": {
+    "en": "f445df92",
+    "pl": "Hmm... Zobaczmy. Mógłbym wziąć trochę wolnych środków z koszar i kupić jedną z tych zbroi...[]Ale wtedy należałaby do Wielkiej Armii! No cóż."
+  },
+  "FurnitureFest.Nathaniel.OL.Summer": {
+    "en": "0014839e",
+    "pl": "W zasadzie wciąż jestem na warcie, ale to nie znaczy, że nie mogę czegoś zjeść, skoro już tu stoję!"
+  },
+  "FurnitureFest.Nathaniel.OL.Winter": {
+    "en": "8a8db073",
+    "pl": "Ach, Północny Region! Od razu wracają wspomnienia szkolenia na pograniczu w Wielkiej Armii. Osobiście nawet lubiłem ten szron na brodzie każdego ranka."
+  },
+  "FurnitureFest.Nathaniel.PostOL.Fall": {
+    "en": "b1c4130e",
+    "pl": "Bum! Haha! Spójrz, jak machają tymi młotami! I pomyśl, z każdym uderzeniem w metal broń i zbroje robią się twardsze. Zupełnie jak w życiu: po każdym ciosie wracasz z większą siłą!"
+  },
+  "FurnitureFest.Nathaniel.Regift.OL": {
+    "en": "b6011f6b",
+    "pl": "Uff, dzięki, XX! Trochę się martwiłem, kiedy to zniknęło. Prawie myślałem, że trzeba będzie zamknąć całe miasteczko. Od tej chwili my w koszarach będziemy wypatrywać złodziei."
+  },
+  "FurnitureFest.Northern.Region.Gem.Dealer.Fest.OL": {
+    "en": "c54392b3",
+    "pl": "Bwahaha! Podejdź, podejdź! Przyjechałem aż z północy, żeby pokazać moje śliczne klejnociki! Trafią do kupców w całej krainie, więc niedługo będzie je można kupić! Bwahaha!"
+  },
+  "FurnitureFest.NorthernRegionGemDealer": {
+    "en": "23bece83",
+    "pl": "Handlarz klejnotów z Północnego Regionu"
+  },
+  "FurnitureFest.Pets": {
+    "en": "7dc1cd7e",
+    "pl": "Pupile"
+  },
+  "FurnitureFest.Raimi.OL": {
+    "en": "3df55abd",
+    "pl": "Jestem tu tylko po to, by pilnować spokoju. Nathaniel na czas festiwalu daje większości straży miejskiej wolne, choć oni wolą spędzać je w karczmie."
+  },
+  "FurnitureFest.Records": {
+    "en": "47a84e92",
+    "pl": "Płyty"
+  },
+  "FurnitureFest.Resources": {
+    "en": "e89b30aa",
+    "pl": "Surowce"
+  },
+  "FurnitureFest.Rosa.OL": {
+    "en": "d9893b97",
+    "pl": "Ta aukcja jest pod naszą ochroną. To nie groźba, tylko fakt."
+  },
+  "FurnitureFest.Shang.OL.Fall": {
+    "en": "c475256b",
+    "pl": "Mało co daje tyle satysfakcji, co obserwowanie mistrzów przy pracy. Hm... Może nawet wykują jakąś porządną broń."
+  },
+  "FurnitureFest.Shang.OL.Spring": {
+    "en": "a5fd5b0e",
+    "pl": "Liczyłem, że na tym targu znajdę coś przydatnego. Może jednak zmarnowałem czas."
+  },
+  "FurnitureFest.Shang.OL.Summer": {
+    "en": "45bad198",
+    "pl": "\"Wyspy Południowe\" skrywają więcej tajemnic, niż wielu w tych stronach podejrzewa. Mogę tu znaleźć coś naprawdę cennego."
+  },
+  "FurnitureFest.Shang.OL.Winter": {
+    "en": "8c76ae89",
+    "pl": "Czytałem, że Północny Region jest rozległy, choć wciąż dość dziki. Może pewnego dnia zobaczę jego bezkres na własne oczy i przemierzę nieprzetarte szlaki na własnych nogach."
+  },
+  "FurnitureFest.Shang.PostOL.Fall": {
+    "en": "9a10ae1b",
+    "pl": "Mało co daje tyle satysfakcji, co obserwowanie mistrzów przy pracy. Hm... Może nawet wykują jakąś porządną broń."
+  },
+  "FurnitureFest.Shang.PostOL.Summer": {
+    "en": "fcd57d8c",
+    "pl": "<i>Shang wydaje się głęboko zamyślony, a może to słońce daje mu się we znaki...? Tak czy inaczej, chyba lepiej mu nie przeszkadzać.</i>"
+  },
+  "FurnitureFest.Shang.Regift.OL": {
+    "en": "6ff5b544",
+    "pl": "Hm. Dziękuję za zwrot tego, co mi zabrano. To małe zwycięstwo nad małą zbrodnią. Mimo to każę moim ludziom mieć oczy otwarte. Złodziej <i>stanie</i> przed sądem."
+  },
+  "FurnitureFest.Solon.Fest.OL.Fall": {
+    "en": "abad5166",
+    "pl": "Trzymaj się z daleka! Piec jest dziś rozgrzany jak nigdy! Kowale potrzebują tego, żeby nadążyć z robotą, hahaha!"
+  },
+  "FurnitureFest.Solon.Fest.OL.Other": {
+    "en": "e24b36f4",
+    "pl": "Nie ma tu nic aż tak wyjątkowego, czego sam nie zrobiłbym w swojej kuźni."
+  },
+  "FurnitureFest.Sophie.OL": {
+    "en": "35724712",
+    "pl": "Roza traktuje pracę w ochronie trochę zbyt poważnie. Jest przekonana, że czają się tu złodzieje, którzy tylko czekają, żeby włamać się ludziom do domów i sprzedać ich własne meble i dekoracje! Daj spokój... Kto zrobiłby coś tak szalonego?"
+  },
+  "FurnitureFest.Southern.Isles.Woodcrafter.Fest.OL": {
+    "en": "65bd123a",
+    "pl": "Mieszkańcy Wysp Południowych zajmują się snycerką niemal tak długo jak Elfy! Mamy swój własny styl, doskonalony przez pokolenia. Rzeźbienia opowiadają naszą historię!"
+  },
+  "FurnitureFest.SouthernIslesWoodcrafter": {
+    "en": "733c8089",
+    "pl": "Snycerz z Wysp Południowych"
+  },
+  "FurnitureFest.Stall.Dialogue.OL": {
+    "en": "b364ee45",
+    "pl": "Witaj na stoisku: <STALL>!"
+  },
+  "FurnitureFest.Sweeper.Kid.Fest.OL.": {
+    "en": "187ce683",
+    "pl": "Ci z Wielkiego Miasta wynajęli mnie, żebym \"dbał o czystość ich stanowisk\", ale ile bym nie zamiatał, każą mi pracować ciężej! Przecież ile można zamiatać!!"
+  },
+  "FurnitureFest.Tech.Agent.OL": {
+    "en": "779628c8",
+    "pl": "Niesamowita technika prosto z Wielkiego Miasta! Podejdź i zobacz na własne oczy!"
+  },
+  "FurnitureFest.TechAgent": {
+    "en": "3b173a04",
+    "pl": "Agent techniczny"
+  },
+  "FurnitureFest.Thorian.OL.Fall": {
+    "en": "7d01fa85",
+    "pl": "Zwróć uwagę, że nie widać tu ani jednego magicznego młota, tylko czyste umiejętności. Oto rzemieślnik godny swojego miana."
+  },
+  "FurnitureFest.Thorian.OL.Spring": {
+    "en": "07280245",
+    "pl": "Szkoda, że cały majątek włożyłem w swoje badania. Może jeśli przesunę część środków, następnym razem przygotuję się lepiej."
+  },
+  "FurnitureFest.Thorian.OL.Summer": {
+    "en": "7d40be5c",
+    "pl": "Ach, te peleryny wyglądają bosko. Widać, że są warte każdego grosza."
+  },
+  "FurnitureFest.Thorian.OL.Winter": {
+    "en": "f24d60ef",
+    "pl": "Nigdy nie widziałem tylu kamieni. Chyba zabiorę kilka do domu, do mojej kolekcji klejnotów."
+  },
+  "FurnitureFest.Thorian.PostOL.Fall": {
+    "en": "c51ca17d",
+    "pl": "Raczej nie znajdę tu żadnych artefaktów, ale miło popatrzeć na rękodzieło w tak rozsądnych cenach."
+  },
+  "FurnitureFest.Thorian.PostOL.Spring": {
+    "en": "a3e5b7b3",
+    "pl": "Mnóstwo na tym festiwalu błahostek. Mam nadzieję, że mądrze wydasz pieniądze."
+  },
+  "FurnitureFest.Thorian.PostOL.Summer": {
+    "en": "8224fe20",
+    "pl": "Na litość, czy takich aukcji nie robi się pod dachem? Ten upał jest nie do zniesienia!"
+  },
+  "FurnitureFest.Thorian.PostOL.Winter": {
+    "en": "05b37add",
+    "pl": "Obróbka tych klejnotów jest mierna w porównaniu z pracami dawnych Elfów. Białobrody Gorwin zostawiłby tę marną kolekcję daleko w tyle."
+  },
+  "FurnitureFest.UnhingedFan": {
+    "en": "0f9b786a",
+    "pl": "Szalona fanka"
+  },
+  "FurnitureFest.UnhingedFan.D1": {
+    "en": "27733e53",
+    "pl": "Heheh, czyż kawalerowie i panny do wzięcia nie są po prostu BOSCY przez wielkie \"B\"?! Wiedziałam, że to ja muszę przywieźć na festiwal ich ekskluzywne gadżety! Chodź, rzuć okiem!!"
+  },
+  "FurnitureFest.UnhingedFan.D2": {
+    "en": "a4278eae",
+    "pl": "Heheh! Oczywiście oni DOSKONALE wiedzą, że to sprzedaję. Mówię na wszelki wypadek!"
+  },
+  "FurnitureFest.UnhingedFan.R1": {
+    "en": "268277e6",
+    "pl": "Eee, jasne... Rzucę okiem."
+  },
+  "FurnitureFest.UnhingedFan.R2": {
+    "en": "d80334c5",
+    "pl": "(Zignoruj szaloną kobietę i odejdź)"
+  },
+  "FurnitureFest.Vaan.OL.Fall": {
+    "en": "ced43a4d",
+    "pl": "Elfy z Nel'Vari mogłyby się wiele nauczyć, patrząc na pracę waszych kowali. Prawdę mówiąc, wiele by się nauczyły, patrząc na pracę <i>kogokolwiek</i> stąd."
+  },
+  "FurnitureFest.Vaan.OL.Spring": {
+    "en": "467c4d63",
+    "pl": "Jeśli na którymś stoisku coś szczególnego wpadnie ci w oko, może dasz mi znać, XX? Dopilnuję, żeby było dobrej jakości, specjalnie dla ciebie."
+  },
+  "FurnitureFest.Vaan.OL.Winter": {
+    "en": "3f018bb7",
+    "pl": "Klejnoty z Północnego Regionu to niezwykły widok, prawda? Ich blask przypomina mi ciebie, XX."
+  },
+  "FurnitureFest.Vaan.Regift.OL": {
+    "en": "81e08283",
+    "pl": "Ach, więc wiatry losu zdecydowały, że ma to do mnie wrócić, i to z twoich rąk, XX! Ja też będę od teraz wypatrywać złodziei."
+  },
+  "FurnitureFest.Vivi.OL.Fall": {
+    "en": "81ed51d2",
+    "pl": "Po co komu te wszystkie wymyślne narzędzia rolnicze? Wystarczy parę patyków i miska wody!"
+  },
+  "FurnitureFest.Vivi.OL.Spring": {
+    "en": "61394cb4",
+    "pl": "Amulety czarownicy?! I tutejsi tak po prostu pozwalają na to tej Długouchej?! Błee. Zaraz zwymiotuję."
+  },
+  "FurnitureFest.Vivi.OL.Summer": {
+    "en": "0b6f0cb2",
+    "pl": "Patrz, oto prawdziwe rzemiosło dzikorodnych! Komu potrzeba czegoś więcej, mam rację? Pytam: \"MAM RACJĘ\"?!"
+  },
+  "FurnitureFest.Vivi.OL.Winter": {
+    "en": "97aef9cf",
+    "pl": "Ooo rany, kupa bezużytecznych świecidełek z wielkiego, pustego, zimnego miejsca pełnego śniegu i martwych drzew. Dzięki, nie."
+  },
+  "FurnitureFest.Vivi.PostOL.Spring": {
+    "en": "7954d787",
+    "pl": "Banda czarownic właśnie wykupiła wszystkie te badziewne amulety!! Nie wiecie, ćwoki, jakie niebezpieczne są te całe czary?!"
+  },
+  "FurnitureFest.Vivi.PostOL.Summer": {
+    "en": "a4e397e6",
+    "pl": "Grr... Dlaczego tak mało osób docenia styl dzikorodnych? Wszyscy jesteście BEZNADZIEJNI!"
+  },
+  "FurnitureFest.Vivi.Regift.OL": {
+    "en": "e5d722fb",
+    "pl": "HEJ!! To TY mi to podwędzasz?! Zresztą nieważne! Tak czy siak dowiem się, kto to zrobił! A wtedy czas na zemstę! Zemstę!!"
+  },
+  "FurnitureFest.Weapons": {
+    "en": "aafc7b0e",
+    "pl": "Broń"
+  },
+  "FurnitureFest.Wesley.OL.Fall": {
+    "en": "94a1477b",
+    "pl": "Muszę przyznać, że od tego walenia młotami pęka mi głowa. Czy obróbka metalu zawsze jest tak... nieznośna? Cieszę się, że Nel'Vari jej nie potrzebuje, chyba że do ochrony zabytków."
+  },
+  "FurnitureFest.Wesley.OL.Spring": {
+    "en": "c3716ffb",
+    "pl": "Aukcje przypominają pewną naszą tradycję z Nel'Vari. Ciekawie będzie zobaczyć, jak bardzo."
+  },
+  "FurnitureFest.Wesley.OL.Winter": {
+    "en": "f2202611",
+    "pl": "Może powinienem wziąć próbkę kilku klejnotów z tego \"Północnego Regionu\". Wiem, że starszy Gorwin sam chętnie by je obejrzał...[]Choć nie pochwalam tego, jak bezmyślnie wydobywa się je na masową skalę."
+  },
+  "FurnitureFest.Wesley.PostOL.Spring": {
+    "en": "a71187de",
+    "pl": "Hm, było zdecydowanie... głośniej niż podczas naszych tradycji w Nel'Vari. Ale starszy Gorwin na pewno byłby zachwycony."
+  },
+  "FurnitureFest.Wesley.Regift.OL": {
+    "en": "20477a1d",
+    "pl": "Wiedziałem! Ktoś włamał się do mojego domu i to ukradł! Hmph. Jeśli to jeden z tych \"żarcików\" Vaana, tym razem posunął się o wiele za daleko! Dziękuję, XX."
+  },
+  "FurnitureFest.Wildborn.Craftsman.Fest.OL": {
+    "en": "d933837d",
+    "pl": "Gwoździe? Nie... Wystarczy parę ostrych kości. Chodź, popatrz! Pokażę ci."
+  },
+  "FurnitureFest.WildbornCraftsman": {
+    "en": "6462c2d7",
+    "pl": "Dzikorodny rzemieślnik"
+  },
+  "FurnitureFest.Wornhardt.OL.Fall": {
+    "en": "dc598842",
+    "pl": "Aż tutaj czuję żar z tego pieca. Jak Solon i Lynn wytrzymują to codziennie w kuźni? Może powinienem im zrobić wykład o nawadnianiu organizmu."
+  },
+  "FurnitureFest.Wornhardt.OL.Spring": {
+    "en": "d5d74917",
+    "pl": "Znajdujesz wszystko, czego szukasz, XX? Albo niech zgadnę, czekasz na aukcję, co?"
+  },
+  "FurnitureFest.Wornhardt.OL.Summer": {
+    "en": "052cbd9a",
+    "pl": "<i>Wornhardt wpatruje się w rzeźby z Wysp Południowych i chyba cię nie zauważa.</i>"
+  },
+  "FurnitureFest.Wornhardt.OL.Winter": {
+    "en": "5ec34da6",
+    "pl": "Ciekawe, czy Liam myśli o domu. Łatwo jest rozpamiętywać przeszłość. Patrzmy lepiej w przyszłość, choćby na aukcję!"
+  },
+  "FurnitureFest.Wornhardt.PostOL.Spring": {
+    "en": "096f8666",
+    "pl": "Chyba nie poszło za dużo pieniędzy na aukcji, XX?"
+  },
+  "FurnitureFest.Wornhardt.PostOL.Summer": {
+    "en": "5f611502",
+    "pl": "Hm? O, cześć, XX. Wybacz, ten sezonowy festiwal budzi we mnie mnóstwo dawnych wspomnień. Dobrze się bawisz?"
+  },
+  "FurnitureFest.Wornhardt.PostOL.Winter": {
+    "en": "977be205",
+    "pl": "Jeśli Liam będzie wyglądał naprawdę źle, daj mi znać, dobrze? Wierz lub nie, zły stan ducha potrafi odbić się na zdrowiu."
+  },
+  "FurnitureFest.Wornhardt.Regift.OL": {
+    "en": "c470cee5",
+    "pl": "Ojej, to skradziono ze szpitala! Nie wiem, kto zniżyłby się do okradania lekarzy, ale dziękuję za zwrot."
+  },
+  "FurnitureFest.Xyla.OL.Fall": {
+    "en": "e292914e",
+    "pl": "Tak, tak. Młot uderza w metal, robi się wielkie \"bum\". Chłopcy na pewno mają radochę."
+  },
+  "FurnitureFest.Xyla.OL.Spring": {
+    "en": "75baf75c",
+    "pl": "Te telewizory to praktycznie antyki. Nie mają nawet wysokiej rozdzielczości!"
+  },
+  "FurnitureFest.Xyla.OL.Summer": {
+    "en": "2ac9dd99",
+    "pl": "Przynajmniej jedzenie mają tu całkiem niezłe. Choć wolałabym, żeby było trochę mocniej smażone w głębokim oleju."
+  },
+  "FurnitureFest.Xyla.OL.Winter": {
+    "en": "37ee7d26",
+    "pl": "Ta rudowłosa magiczka tu rządzi? Ta dziewczyna nie przetrwałaby w Withergate jednego dnia."
+  },
+  "FurnitureFest.Xyla.PostOL.Fall": {
+    "en": "10889c9e",
+    "pl": "Tak, tak. Młot uderza w metal, robi się wielkie \"bum\". Chłopcy na pewno mają radochę."
+  },
+  "FurnitureFest.Xyla.Regift.OL": {
+    "en": "cbaea9ef",
+    "pl": "Czyli jakiś mały kurdupel ośmielił się włamać do mojego mieszkania i mnie okraść? Czas na agresywną modernizację zabezpieczeń."
+  },
+  "FurnitureFest.Zaria.OL.Fall": {
+    "en": "f50ecb21",
+    "pl": "Gorący metal i ciężkie młoty? O wiele lepsze niż ten koralowy szajs, którego używają w Głębinach."
+  },
+  "FurnitureFest.Zaria.OL.Spring": {
+    "en": "4b15cf6f",
+    "pl": "Ludzie tak się ekscytują sprzedażą stołów i krzeseł? Cóż, każda wymówka jest dobra, żeby urządzić imprezę."
+  },
+  "FurnitureFest.Zaria.OL.Summer": {
+    "en": "a8ea2e9c",
+    "pl": "Meh. Nigdy nie lubiłam rzemiosła morskich Nag. Muszle, wodorosty... Pff. Mam tego dość na całe życie."
+  },
+  "FurnitureFest.Zaria.OL.Winter": {
+    "en": "fa4830b5",
+    "pl": "Nieraz miałam do czynienia z klejnotami. Większość mieszkańców Głębin nie docenia ich wartości... Dzięki temu łatwo je przemycać do kupców na powierzchni, heheh..."
+  },
+  "FurnitureFest.Zaria.Regift.OL": {
+    "en": "83468649",
+    "pl": "Więc jakiś mały łachmyta myśli, że może mnie okraść? Lepiej niech się modli, żebym go nigdy nie dorwała, bo dopilnuję, żeby już nigdy nie ukradł choćby pąkli."
+  }
+}
