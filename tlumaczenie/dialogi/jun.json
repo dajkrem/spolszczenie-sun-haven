@@ -1,0 +1,1546 @@
+{
+  "RNPC.Jun.AcceptProposal": {
+    "en": "5384440d",
+    "pl": "XX! Tyle razy wyobrażałem sobie tę chwilę... Tak, biorę z tobą ślub![]Zróbmy ceremonię jutro o 16:00. Przygotuję ołtarz, ty musisz tylko przyjść. Do zobaczenia!"
+  },
+  "RNPC.Jun.Cycle00.D": {
+    "en": "7dcb4664",
+    "pl": "Och! To ty...[]Eee, nowe ręce do pracy na farmie! Przepraszam, bujałem w obłokach. Jestem Jun."
+  },
+  "RNPC.Jun.Cycle00.O1": {
+    "en": "a81579aa",
+    "pl": "Nie chcę cię straszyć. Mam na imię XX."
+  },
+  "RNPC.Jun.Cycle00.R1": {
+    "en": "2c63de52",
+    "pl": "Nie, nie, wszystko w porządku. Po prostu się zamyśliłem. Naprawdę miło mi cię poznać, XX."
+  },
+  "RNPC.Jun.Cycle01.D": {
+    "en": "ab73d499",
+    "pl": "XX, jak dobrze znów cię widzieć![]Jeśli masz czas, chętnie zapytam, co u ciebie. W końcu jestem tutejszym doradcą."
+  },
+  "RNPC.Jun.Cycle01.O1": {
+    "en": "df7c612c",
+    "pl": "Jasne, porozmawiajmy!"
+  },
+  "RNPC.Jun.Cycle01.O1a": {
+    "en": "b92692a0",
+    "pl": "Dobrze się tu czuję."
+  },
+  "RNPC.Jun.Cycle01.O1b": {
+    "en": "d496ee67",
+    "pl": "Czasem się tu gubię."
+  },
+  "RNPC.Jun.Cycle01.O2": {
+    "en": "d23765d9",
+    "pl": "Czym zajmujesz się jako doradca?"
+  },
+  "RNPC.Jun.Cycle01.O2a": {
+    "en": "c1bb365d",
+    "pl": "Ludzie muszą nauczyć się sami radzić sobie z problemami."
+  },
+  "RNPC.Jun.Cycle01.O2b": {
+    "en": "db3e901f",
+    "pl": "To miasteczko ma szczęście, że ma kogoś takiego jak ty."
+  },
+  "RNPC.Jun.Cycle01.R1": {
+    "en": "6e68c165",
+    "pl": "Jak ci się tu mieszka, XX?"
+  },
+  "RNPC.Jun.Cycle01.R1a": {
+    "en": "06bb4705",
+    "pl": "Naprawdę miło to słyszeć, XX. Już teraz widać po tobie o wiele więcej swobody niż na początku."
+  },
+  "RNPC.Jun.Cycle01.R1b": {
+    "en": "53aa2298",
+    "pl": "Chętnie bym pomógł, ale... okropnie tłumaczę drogę."
+  },
+  "RNPC.Jun.Cycle01.R2": {
+    "en": "b2a7f4af",
+    "pl": "Najprościej mówiąc, rozmawiam z ludźmi o ich problemach. Jeśli coś cię przytłoczy, przyjdź do mnie. Każdy potrzebuje kogoś, z kim może porozmawiać."
+  },
+  "RNPC.Jun.Cycle01.R2a": {
+    "en": "35793507",
+    "pl": "Dziwi mnie, że mówisz coś takiego."
+  },
+  "RNPC.Jun.Cycle01.R2b": {
+    "en": "810b38aa",
+    "pl": "Dzięki, XX. Wiedziałem, że masz dobre serce."
+  },
+  "RNPC.Jun.Cycle02.D": {
+    "en": "6e8633c3",
+    "pl": "I jak, miłość od pierwszego wejrzenia? To znaczy do Sun Haven?"
+  },
+  "RNPC.Jun.Cycle02.O1": {
+    "en": "aeb8292e",
+    "pl": "Mieszkasz tu już jakiś czas, prawda, Jun? Nadal ci się tu podoba?"
+  },
+  "RNPC.Jun.Cycle02.O1a": {
+    "en": "b48d15ff",
+    "pl": "Myślę, że Sun Haven jeszcze stanie na nogi!"
+  },
+  "RNPC.Jun.Cycle02.O1b": {
+    "en": "bc541ee3",
+    "pl": "Jak ty to robisz, że wciąż masz w sobie tyle optymizmu?"
+  },
+  "RNPC.Jun.Cycle02.O2": {
+    "en": "76197437",
+    "pl": "Też jesteś przyjezdny, tak jak ja?"
+  },
+  "RNPC.Jun.Cycle02.O2a": {
+    "en": "e77bb4f3",
+    "pl": "Nie ma po co się przeprowadzać, jeśli jest się szczęśliwym."
+  },
+  "RNPC.Jun.Cycle02.O2b": {
+    "en": "75c2deb3",
+    "pl": "Mieszkać całe życie w jednym domu? Brzmi strasznie nudno."
+  },
+  "RNPC.Jun.Cycle02.R1": {
+    "en": "0303b3c6",
+    "pl": "Oczywiście, Sun Haven jest wspaniałe. Chciałbym tylko, żeby lepiej mu się wiodło. Ale ludzie mają tu silną wolę, więc jestem dobrej myśli.[]Sztuka w tym, żeby nie tracić nadziei, a jeśli ktoś ją straci, to wtedy wkraczam ja."
+  },
+  "RNPC.Jun.Cycle02.R1a": {
+    "en": "091ebc6f",
+    "pl": "Właśnie o takim optymizmie mówię! Od początku wiem, że masz pogodne usposobienie, ale miło słyszeć to od ciebie."
+  },
+  "RNPC.Jun.Cycle02.R1b": {
+    "en": "1e567a19",
+    "pl": "Dbam o siebie. To znaczy, że robię spis swoich zmartwień i lęków i wszystko zapisuję. Może to nie dla każdego, ale u mnie działa."
+  },
+  "RNPC.Jun.Cycle02.R2": {
+    "en": "32b2d184",
+    "pl": "Ani trochę, urodziłem się i wychowałem w Sun Haven. Nigdy nawet nie odwiedziłem Wielkiego Miasta. Mój mały domek to jedyny dom, jaki miałem w życiu."
+  },
+  "RNPC.Jun.Cycle02.R2a": {
+    "en": "268774e1",
+    "pl": "O, zdecydowanie. Hej, wpadaj do mnie, kiedy tylko chcesz! No wiesz, żeby zobaczyć mój dom. Mieszkam tuż nad Liamem. To też świetny sąsiad."
+  },
+  "RNPC.Jun.Cycle02.R2b": {
+    "en": "b0637978",
+    "pl": "Dobrze wiedzieć, że masz mnie za nudziarza!"
+  },
+  "RNPC.Jun.Cycle03.D": {
+    "en": "4f595c14",
+    "pl": "Nawet w trudnych czasach Sun Haven to przepiękne miasteczko. A z tobą jest jeszcze piękniejsze!"
+  },
+  "RNPC.Jun.Cycle03.O1": {
+    "en": "cd24a418",
+    "pl": "Martwisz się o Sun Haven, skoro tak blisko jest miasto potworów?"
+  },
+  "RNPC.Jun.Cycle03.O1a": {
+    "en": "c9d195c8",
+    "pl": "Ludzie tylko wpadną w panikę i pogorszą sprawę."
+  },
+  "RNPC.Jun.Cycle03.O1b": {
+    "en": "f2860e30",
+    "pl": "Wierzę w tutejszych ludzi."
+  },
+  "RNPC.Jun.Cycle03.O2": {
+    "en": "9ea3438f",
+    "pl": "Masz w miasteczku ulubione miejsce?"
+  },
+  "RNPC.Jun.Cycle03.O2a": {
+    "en": "7116d764",
+    "pl": "Moim zdaniem to nie jest głupie, brzmi pięknie!"
+  },
+  "RNPC.Jun.Cycle03.O2b": {
+    "en": "46efe491",
+    "pl": "Nie ma innego miejsca, do którego lubisz chodzić?"
+  },
+  "RNPC.Jun.Cycle03.R1": {
+    "en": "2528190e",
+    "pl": "Mówisz o Withergate? Nie boję się, że potwory zaatakują miasteczko, jeśli o to pytasz. Martwię się za to o mieszkańców Sun Haven.[]To nigdy nie jest dobre, gdy napięcie ogarnia całą społeczność."
+  },
+  "RNPC.Jun.Cycle03.R1a": {
+    "en": "88c0fe90",
+    "pl": "Nie mogę się z tym zgodzić. Zdziwiłoby cię, jak dobrzy potrafią być ludzie, kiedy da się im szansę. Mam nadzieję, że wkrótce zobaczysz tę dobroć na własne oczy, bo chyba bardzo ci tego trzeba."
+  },
+  "RNPC.Jun.Cycle03.R1b": {
+    "en": "11537da5",
+    "pl": "Zgadzam się całym sercem. Sun Haven ma szczęście do troskliwych i życzliwych mieszkańców. Takich jak ty, XX."
+  },
+  "RNPC.Jun.Cycle03.R2": {
+    "en": "7fd1a84f",
+    "pl": "To nic ekscytującego, ale kocham swój dom. Mam na zewnątrz ławkę i kiedy słońce zachodzi nad polem pszenicy... Czy to głupie, że właśnie tam jestem najszczęśliwszy?"
+  },
+  "RNPC.Jun.Cycle03.R2a": {
+    "en": "2d1c7311",
+    "pl": "W takim razie wpadaj. Nie znam lepszego sposobu na czas spędzony sam na sam ze sobą niż ciche, piękne miejsce. Mam szczęście, że to mój dom."
+  },
+  "RNPC.Jun.Cycle03.R2b": {
+    "en": "70a37752",
+    "pl": "Cóż, z mojego domu widać sam czubek twojego domu na farmie. Szczerze mówiąc, twoja farma też wygląda bardzo spokojnie, przynajmniej z tego, co widziałem."
+  },
+  "RNPC.Jun.Cycle04.D": {
+    "en": "17db5424",
+    "pl": "Tryskasz dziś energią. Na pewno masz za sobą dobrą noc, co?[]To jedna z pierwszych rzeczy, które mówię klientom: dobry sen to klucz do zdrowego podejścia!"
+  },
+  "RNPC.Jun.Cycle04.O1": {
+    "en": "1d162650",
+    "pl": "Dlaczego w ogóle chciałeś zostać doradcą?"
+  },
+  "RNPC.Jun.Cycle04.O1a": {
+    "en": "8039c868",
+    "pl": "Naprawdę myślisz, że dzięki tobie ludzie są szczęśliwsi?"
+  },
+  "RNPC.Jun.Cycle04.O1b": {
+    "en": "88aaf50b",
+    "pl": "Twoja praca naprawdę kształtuje przyszłość Sun Haven!"
+  },
+  "RNPC.Jun.Cycle04.O2": {
+    "en": "f1291c1e",
+    "pl": "To jakie masz rady, żeby dobrze spać w nocy?"
+  },
+  "RNPC.Jun.Cycle04.O2a": {
+    "en": "1956218c",
+    "pl": "Marna to rada."
+  },
+  "RNPC.Jun.Cycle04.O2b": {
+    "en": "9fc30b66",
+    "pl": "Dzięki, Jun, bardzo mi pomagasz!"
+  },
+  "RNPC.Jun.Cycle04.R1": {
+    "en": "a4e25bb8",
+    "pl": "Zawsze przeżywam historie innych, nawet kiedy nie mają ze mną nic wspólnego. Po części dlatego, że z natury dobrze słucham.[]To też jeden z powodów, dla których tak lubię uczyć... Och, nie wiesz, że jestem też nauczycielem tutejszych dzieci?"
+  },
+  "RNPC.Jun.Cycle04.R1a": {
+    "en": "810ac14a",
+    "pl": "Oczywiście! Sama rozmowa z przyjacielem potrafi zdziałać cuda dla zdrowia psychicznego."
+  },
+  "RNPC.Jun.Cycle04.R1b": {
+    "en": "6c6a1661",
+    "pl": "Chyba masz rację. Nigdy tak o tym nie myślałem, ale to właściwie ogromna odpowiedzialność."
+  },
+  "RNPC.Jun.Cycle04.R2": {
+    "en": "1d9789dc",
+    "pl": "Codziennie ciężko pracuję, żeby się zmęczyć. Nie ma to jak położyć się do łóżka z poczuciem porządnego zmęczenia.[]Ale tak naprawdę wszystko zależy od planowania czasu. Kiedy się ściemni, zerkaj na zegar, żeby przypadkiem nie siedzieć zbyt długo."
+  },
+  "RNPC.Jun.Cycle04.R2a": {
+    "en": "c22c23c0",
+    "pl": "Mogę ci tylko powiedzieć, co działa u mnie, XX. Co z tym zrobisz, zależy od ciebie."
+  },
+  "RNPC.Jun.Cycle04.R2b": {
+    "en": "a92102ad",
+    "pl": "Pomaganie, kiedy tylko mogę, daje mi dużo satysfakcji. Heh, to chyba takie moje hobby."
+  },
+  "RNPC.Jun.Cycle05.D": {
+    "en": "cc874704",
+    "pl": "Cześć, XX. Myślisz chyba o niebieskich migdałach. Coś cię gryzie?"
+  },
+  "RNPC.Jun.Cycle05.O1": {
+    "en": "7bd15aad",
+    "pl": "Co masz na myśli, Jun?"
+  },
+  "RNPC.Jun.Cycle05.O1b": {
+    "en": "09c4d26c",
+    "pl": "No nie wiem."
+  },
+  "RNPC.Jun.Cycle05.R1": {
+    "en": "dfd6ff3e",
+    "pl": "Och, nic takiego. Może wyczuwam coś, czego wcale nie ma. A może jednak coś naprawdę cię rozprasza![]Wiesz co, XX? Możemy kiedyś porozmawiać na osobności, jeśli chcesz."
+  },
+  "RNPC.Jun.Cycle05.R1a": {
+    "en": "c45cd4d6",
+    "pl": "Tak się cieszę, że też tak uważasz! Spotkajmy się jutro o 10:00 przed moim domem."
+  },
+  "RNPC.Jun.Cycle05.R1b": {
+    "en": "26fd1c12",
+    "pl": "Na pewno? Jeśli zmienisz zdanie, spotkajmy się jutro o 10:00 przed moim domem."
+  },
+  "RNPC.Jun.Cycle06.D": {
+    "en": "b723ab08",
+    "pl": "Uwielbiam spotykać cię w miasteczku, XX. Dzięki tobie Sun Haven jest jeszcze bliższe ideału!"
+  },
+  "RNPC.Jun.Cycle06.O1": {
+    "en": "a96e88ec",
+    "pl": "Mam wrażenie, że mogę powiedzieć ci wszystko, Jun."
+  },
+  "RNPC.Jun.Cycle06.O1a": {
+    "en": "976dea25",
+    "pl": "Ufam ci już od dawna."
+  },
+  "RNPC.Jun.Cycle06.O1b": {
+    "en": "454a1074",
+    "pl": "A jednak nie mam tej pewności."
+  },
+  "RNPC.Jun.Cycle06.O2": {
+    "en": "b64a60ea",
+    "pl": "Jak wygląda twój idealny dzień?"
+  },
+  "RNPC.Jun.Cycle06.O2a": {
+    "en": "0a41c065",
+    "pl": "Wszystko w tym aż krzyczy: \"Jun\"."
+  },
+  "RNPC.Jun.Cycle06.O2b": {
+    "en": "adc5aa18",
+    "pl": "Nie umiem wyobrazić sobie lepszego dnia."
+  },
+  "RNPC.Jun.Cycle06.R1": {
+    "en": "3af929b6",
+    "pl": "Cenię sobie to, że potrafię zdobyć czyjeś zaufanie. Ludzie mi się zwierzają, bo umiem dochować tajemnicy, naprawdę umiem. Możesz mi ufać bardziej niż komukolwiek, XX."
+  },
+  "RNPC.Jun.Cycle06.R1a": {
+    "en": "39b2541b",
+    "pl": "Słyszeć to od ciebie... Cóż, z wzajemnością. Więcej osób zwierza się mnie niż ja komuś, więc jestem wdzięczny, że mam ciebie, XX."
+  },
+  "RNPC.Jun.Cycle06.R1b": {
+    "en": "0041f302",
+    "pl": "Rozumiem. Nie spiesz się, XX."
+  },
+  "RNPC.Jun.Cycle06.R2": {
+    "en": "2c5d60fd",
+    "pl": "Hm, dobre pytanie. Najpewniej rano bym malował, a po południu pospacerował po miasteczku. Lubię patrzeć, jak znajomi po prostu żyją swoim życiem.[]A wieczorem oglądałbym zachód słońca sprzed domu, z miską pysznej, pożywnej sałatki."
+  },
+  "RNPC.Jun.Cycle06.R2ab": {
+    "en": "83aea9a2",
+    "pl": "Och, zapomniałem o czymś ważnym! Ten dzień nie byłby idealny bez ciebie, XX."
+  },
+  "RNPC.Jun.Cycle07.D": {
+    "en": "8fb6cabb",
+    "pl": "Masz dziś inną fryzurę? Zaraz, to tylko wiatr. Daj, poprawię ci włosy."
+  },
+  "RNPC.Jun.Cycle07.O1": {
+    "en": "468d4506",
+    "pl": "Och... dziękuję, Jun."
+  },
+  "RNPC.Jun.Cycle07.O1a": {
+    "en": "5f46378f",
+    "pl": "Próbujesz zaprosić mnie na randkę?"
+  },
+  "RNPC.Jun.Cycle07.O1b": {
+    "en": "8deb74bb",
+    "pl": "Może tak, a może nie."
+  },
+  "RNPC.Jun.Cycle07.R1": {
+    "en": "9a8b782a",
+    "pl": "Nie ma za co, XX. Chyba całkiem dobrze cię już znam, więc zauważam, kiedy coś jest z tobą nie tak.[]Słuchaj, a może fajnie byłoby spędzić razem trochę czasu? Tylko ty i ja?"
+  },
+  "RNPC.Jun.Cycle07.R1a": {
+    "en": "e92084dc",
+    "pl": "Heh... cóż, może i tak! Odpowiada ci to, XX? Jeśli chcesz, przyjdź do mnie do domu. Jutro o 17:00?"
+  },
+  "RNPC.Jun.Cycle07.R1b": {
+    "en": "22adba8a",
+    "pl": "Och? Trudno ci się zdecydować, XX. Ale jeśli chcesz, przyjdź do mnie do domu. Jutro o 17:00?"
+  },
+  "RNPC.Jun.Cycle08.D": {
+    "en": "bb13d926",
+    "pl": "XX, moja druga połówko! Odkąd jesteśmy razem, życie w Sun Haven jest idealne."
+  },
+  "RNPC.Jun.Cycle08.O1": {
+    "en": "76703637",
+    "pl": "Myślisz, że ludzie będą o nas gadać?"
+  },
+  "RNPC.Jun.Cycle08.O1a": {
+    "en": "6b3ed084",
+    "pl": "Masz rację, to nie powinno mieć znaczenia."
+  },
+  "RNPC.Jun.Cycle08.O1b": {
+    "en": "a98655fb",
+    "pl": "Nie mogę przestać o tym myśleć."
+  },
+  "RNPC.Jun.Cycle08.O2": {
+    "en": "d30e2199",
+    "pl": "Jak długo chcesz mieszkać w Sun Haven?"
+  },
+  "RNPC.Jun.Cycle08.O2a": {
+    "en": "783598fe",
+    "pl": "Ani trochę, czuję to samo."
+  },
+  "RNPC.Jun.Cycle08.O2b": {
+    "en": "38bc894c",
+    "pl": "Nie wyobrażam sobie, żeby zostać tu na zawsze."
+  },
+  "RNPC.Jun.Cycle08.R1": {
+    "en": "c3bd2a39",
+    "pl": "Jak znam ludzi z tego miasteczka... najpewniej tak. Ale co to za różnica? Mnie to ani trochę nie obchodzi."
+  },
+  "RNPC.Jun.Cycle08.R1a": {
+    "en": "6bba4ea9",
+    "pl": "Masz głowę na karku, XX."
+  },
+  "RNPC.Jun.Cycle08.R1b": {
+    "en": "0c592e6e",
+    "pl": "Jeśli naprawdę cię to martwi, pamiętaj, że to minie. Plotki nie trwają wiecznie, prawda?"
+  },
+  "RNPC.Jun.Cycle08.R2": {
+    "en": "24681c57",
+    "pl": "Och, nigdy nie zamierzam wyjeżdżać. To miasteczko skradło mi serce... tak jak ty. To chyba nie problem?"
+  },
+  "RNPC.Jun.Cycle08.R2a": {
+    "en": "57cd198a",
+    "pl": "Nie wiesz nawet, jaka to ulga słyszeć to od ciebie."
+  },
+  "RNPC.Jun.Cycle08.R2b": {
+    "en": "89e90ebc",
+    "pl": "Och... Naprawdę? Dziwi mnie, że tak to czujesz, XX."
+  },
+  "RNPC.Jun.Cycle09.D": {
+    "en": "9bd50c86",
+    "pl": "Przyznaję, XX, ciągle o tobie myślę. Zaczynam już nawet wyobrażać sobie naszą wspólną przyszłość!"
+  },
+  "RNPC.Jun.Cycle09.O1": {
+    "en": "b78beb1b",
+    "pl": "Dziwnie na mnie patrzysz..."
+  },
+  "RNPC.Jun.Cycle09.O1b": {
+    "en": "6a8d5d05",
+    "pl": "Obiecuję, że będę go strzec."
+  },
+  "RNPC.Jun.Cycle09.R1": {
+    "en": "9c2bab9f",
+    "pl": "Po prostu nie mogę się doczekać![]XX, mam coś dla ciebie. To prezent. Chcę, żeby zawsze był przy tobie, dobrze?"
+  },
+  "RNPC.Jun.Cycle09.R1ab": {
+    "en": "47108d7d",
+    "pl": "To mój pamiętnik, w którym zapisuję wszystkie swoje myśli i pomysły. Proszę, weź go! Potraktuj to jak mój sposób na podzielenie się z tobą myślami."
+  },
+  "RNPC.Jun.Cycle10.D": {
+    "en": "fd89ce64",
+    "pl": "XX! Przez chwilę zapomniałem, że nie śpię. Czasem widuję cię w snach."
+  },
+  "RNPC.Jun.Cycle10.O1": {
+    "en": "af8bc2bc",
+    "pl": "Naprawdę ci się śnię?"
+  },
+  "RNPC.Jun.Cycle10.O1a": {
+    "en": "3f473a9b",
+    "pl": "To mi schlebia."
+  },
+  "RNPC.Jun.Cycle10.O1b": {
+    "en": "72054e85",
+    "pl": "To trochę dziwne..."
+  },
+  "RNPC.Jun.Cycle10.O2": {
+    "en": "1449d324",
+    "pl": "Nie doszukuj się w tym niczego, ale co byłoby dobrym prezentem-niespodzianką dla ciebie?"
+  },
+  "RNPC.Jun.Cycle10.O2a": {
+    "en": "02077d75",
+    "pl": "Oj, no weź!"
+  },
+  "RNPC.Jun.Cycle10.O2b": {
+    "en": "c902ab7a",
+    "pl": "No cóż, warto było spróbować."
+  },
+  "RNPC.Jun.Cycle10.R1": {
+    "en": "5daf1f8b",
+    "pl": "Czasami... właściwie to dość często. Mam nadzieję, że cię to nie krępuje. To zresztą tylko głupie sny."
+  },
+  "RNPC.Jun.Cycle10.R1a": {
+    "en": "ee5cf024",
+    "pl": "Och, dzięki niebiosom. Bałem się, że weźmiesz mnie za jakiegoś dziwaka!"
+  },
+  "RNPC.Jun.Cycle10.R1b": {
+    "en": "cb431c7a",
+    "pl": "Bałem się, że tak to odbierzesz. Przepraszam, XX, ale nie mam wpływu na to, co mi się śni."
+  },
+  "RNPC.Jun.Cycle10.R2": {
+    "en": "d176f4f5",
+    "pl": "Och, XX, nie drocz się ze mną. Chętnie po prostu spędzę z tobą czas. Nie potrzebuję wymyślnych prezentów."
+  },
+  "RNPC.Jun.Cycle10.R2a": {
+    "en": "4e52a3f1",
+    "pl": "No dobrze, niech pomyślę... Właściwie szukam nowej ozdoby do domu. Bardzo ucieszyłaby mnie nowa roślina doniczkowa!"
+  },
+  "RNPC.Jun.Cycle10.R2b": {
+    "en": "53fdda37",
+    "pl": "Ciągle mnie czymś zaskakujesz, XX. Już myślę, że znam cię na wylot, a tu znowu niespodzianka."
+  },
+  "RNPC.Jun.Cycle11.D": {
+    "en": "3f3789a6",
+    "pl": "Po tym całym wspólnym czasie jesteś mi bliżej niż kiedykolwiek, XX. Nie wiem, jak mógłbym być jeszcze szczęśliwszy."
+  },
+  "RNPC.Jun.Cycle11.O1": {
+    "en": "10bbe26e",
+    "pl": "Ktoś był ci już kiedyś tak bliski?"
+  },
+  "RNPC.Jun.Cycle11.O1a": {
+    "en": "0bca7648",
+    "pl": "Może trochę szkoda, ale to nic, z czym nie dam sobie rady."
+  },
+  "RNPC.Jun.Cycle11.O1b": {
+    "en": "5c8fff88",
+    "pl": "Nie przeszkadzałoby mi to, masz prawo do własnego życia."
+  },
+  "RNPC.Jun.Cycle11.O2": {
+    "en": "8eb62268",
+    "pl": "Jun, coraz bardziej czuję, że jesteśmy dla siebie stworzeni."
+  },
+  "RNPC.Jun.Cycle11.O2a": {
+    "en": "9e31d5a0",
+    "pl": "W ogóle nie wierzę w przeznaczenie."
+  },
+  "RNPC.Jun.Cycle11.O2b": {
+    "en": "b03c3a20",
+    "pl": "Połączyło nas przeznaczenie, bez dwóch zdań!"
+  },
+  "RNPC.Jun.Cycle11.R1": {
+    "en": "8010a0fe",
+    "pl": "Ciekawi mnie... A gdyby tak było? Jak by ci było z tą myślą?"
+  },
+  "RNPC.Jun.Cycle11.R1a": {
+    "en": "fc3d4491",
+    "pl": "Dziękuję za szczerość. Nie martw się, XX, to były tylko przelotne zauroczenia. Nigdy jeszcze nie czułem z nikim takiej więzi jak z tobą."
+  },
+  "RNPC.Jun.Cycle11.R1b": {
+    "en": "d3faf91a",
+    "pl": "Bardzo zdrowe podejście. XX, podejrzewam, że z ciebie też byłby dobry doradca![]A odpowiadając na twoje pytanie: to były tylko przelotne zauroczenia. Nigdy jeszcze nie czułem z nikim takiej więzi jak z tobą."
+  },
+  "RNPC.Jun.Cycle11.R2": {
+    "en": "8758d559",
+    "pl": "Mocno wierzę w przeznaczenie i jestem pewien, że moim jesteś ty. XX, pozwólmy, żeby nasze losy się dopełniły."
+  },
+  "RNPC.Jun.Cycle11.R2a": {
+    "en": "7daecab7",
+    "pl": "Cóż, to niezbyt romantyczne..."
+  },
+  "RNPC.Jun.Cycle11.R2b": {
+    "en": "fc606f0b",
+    "pl": "I nic na tym świecie nas nie rozdzieli, XX. Nic."
+  },
+  "RNPC.Jun.Cycle12.D": {
+    "en": "070ad4b1",
+    "pl": "XX, masz na koncie jakieś próby malowania? Kiedyś cię nauczę!"
+  },
+  "RNPC.Jun.Cycle12.O1": {
+    "en": "5a7043be",
+    "pl": "Masz taki talent, Jun. Aż ci zazdroszczę!"
+  },
+  "RNPC.Jun.Cycle12.O1a": {
+    "en": "982a7064",
+    "pl": "U mnie to praca na farmie."
+  },
+  "RNPC.Jun.Cycle12.O1b": {
+    "en": "2d71325f",
+    "pl": "Nic mnie tak nie odpręża jak ty, Jun."
+  },
+  "RNPC.Jun.Cycle12.O2": {
+    "en": "c63ca5aa",
+    "pl": "Ciągle uczysz. Nie męczy cię czasem nauka z dziećmi?"
+  },
+  "RNPC.Jun.Cycle12.O2a": {
+    "en": "1046bb60",
+    "pl": "Oj, Jun, będziesz kiedyś najlepszym tatą na świecie!"
+  },
+  "RNPC.Jun.Cycle12.O2b": {
+    "en": "8b9c607f",
+    "pl": "Nie wiem, jak możesz wytrzymać tyle czasu z dziećmi."
+  },
+  "RNPC.Jun.Cycle12.R1": {
+    "en": "4c37fa78",
+    "pl": "To nic takiego, po prostu znajduję rzeczy, które uspokajają mi umysł, i je ćwiczę. Tak samo jest z medytacją.[]Masz jakieś takie hobby, coś, co cię odpręża?"
+  },
+  "RNPC.Jun.Cycle12.R1a": {
+    "en": "94e44380",
+    "pl": "No tak, mogłem się domyślić."
+  },
+  "RNPC.Jun.Cycle12.R1b": {
+    "en": "5f431f57",
+    "pl": "Ach, XX! Przez ciebie ciągle się rumienię!"
+  },
+  "RNPC.Jun.Cycle12.R2": {
+    "en": "846b25a0",
+    "pl": "Nigdy mi się to nie znudzi, zwłaszcza z dziećmi. Kiedy pomagam im uczyć się rozwiązywać problemy i iść za ciekawością, czuję, że moje dni mają sens.[]Kiedyś będę uczyć własne dzieci i patrzeć, jak rosną, a to będzie miało jeszcze większy sens."
+  },
+  "RNPC.Jun.Cycle12.R2a": {
+    "en": "947c97a2",
+    "pl": "Dziękuję, XX. To wiele dla mnie znaczy, zwłaszcza z twoich ust."
+  },
+  "RNPC.Jun.Cycle12.R2b": {
+    "en": "3ec10245",
+    "pl": "Pierwsze słyszę, że dzieci tak cię męczą, XX. Kiedyś może to być problem."
+  },
+  "RNPC.Jun.Cycle13.D": {
+    "en": "216fc9fe",
+    "pl": "XX, mój skarbie. Myślałem o tobie, kiedy malowałem wczoraj wieczorem."
+  },
+  "RNPC.Jun.Cycle13.O1": {
+    "en": "f83b10db",
+    "pl": "Hej, czemu jeszcze nie ma mnie na żadnym twoim obrazie?"
+  },
+  "RNPC.Jun.Cycle13.O1a": {
+    "en": "c107f9cc",
+    "pl": "To takie miłe!"
+  },
+  "RNPC.Jun.Cycle13.O1b": {
+    "en": "1e6b8f15",
+    "pl": "Malujesz mnie i nic mi nie mówisz? Nie wiem, co o tym myśleć."
+  },
+  "RNPC.Jun.Cycle13.O2": {
+    "en": "1d04e866",
+    "pl": "Masz jakieś cele jako malarz, Jun?"
+  },
+  "RNPC.Jun.Cycle13.O2a": {
+    "en": "cc1238f0",
+    "pl": "Rozumiem. Rywalizacja zepsułaby całą przyjemność."
+  },
+  "RNPC.Jun.Cycle13.O2b": {
+    "en": "e7c70040",
+    "pl": "Rozumiem. Robisz to dla siebie, nie dla innych."
+  },
+  "RNPC.Jun.Cycle13.R1": {
+    "en": "d365a5c5",
+    "pl": "Och, yyy, cóż... Nie chcę cię okłamywać, XX. Możliwe, że już jesteś."
+  },
+  "RNPC.Jun.Cycle13.R1a": {
+    "en": "0963ca24",
+    "pl": "Och, to dobrze! Bałem się, że cię to skrępuje.[]Pewnego dnia zauważyłem cię na polu, a za tobą zachodziło słońce. Po prostu mnie natchnęło."
+  },
+  "RNPC.Jun.Cycle13.R1b": {
+    "en": "e490f0b7",
+    "pl": "Przepraszam, jeśli cię to krępuje. Pewnego dnia zauważyłem cię na polu, a za tobą zachodziło słońce. Po prostu mnie natchnęło."
+  },
+  "RNPC.Jun.Cycle13.R2": {
+    "en": "c4491451",
+    "pl": "Fajnie byłoby kiedyś namalować duży mural. Ale poza tym malowanie to dla mnie po prostu odpoczynek. Nie chcę go sobie psuć zbyt wielkimi celami. Ma to sens?"
+  },
+  "RNPC.Jun.Cycle13.R2ab": {
+    "en": "41f11c46",
+    "pl": "Niektórzy nie umieją oddzielić ambicji od hobby i rzucają coś, co kochają, tylko dlatego, że nikt ich nie docenia.[]Cieszę się, że z tobą jest inaczej, XX."
+  },
+  "RNPC.Jun.Cycle14.D": {
+    "en": "1904bd95",
+    "pl": "Dobrze się dziś czujesz? Wygląda na to, że masz za sobą dobrze przespaną noc."
+  },
+  "RNPC.Jun.Cycle14.O1": {
+    "en": "9c341200",
+    "pl": "Śniło mi się, że latam na smoczych skrzydłach. A tobie coś się śniło?"
+  },
+  "RNPC.Jun.Cycle14.O1a": {
+    "en": "2552eec0",
+    "pl": "No, to już nie taka wielka przygoda."
+  },
+  "RNPC.Jun.Cycle14.O1b": {
+    "en": "a7cd9278",
+    "pl": "Brzmi całkiem fajnie!"
+  },
+  "RNPC.Jun.Cycle14.O2": {
+    "en": "aca4a4a8",
+    "pl": "Zawsze mnie dostrzegasz, Jun. Mam szczęście, że jesteś taki uważny."
+  },
+  "RNPC.Jun.Cycle14.O2a": {
+    "en": "66192f58",
+    "pl": "Dziwne, mój wzrok padł na ciebie dopiero przy pierwszej rozmowie."
+  },
+  "RNPC.Jun.Cycle14.O2b": {
+    "en": "2803c51f",
+    "pl": "Ja też mam cię na oku od pierwszego dnia tutaj."
+  },
+  "RNPC.Jun.Cycle14.R1": {
+    "en": "83256313",
+    "pl": "Smocze skrzydła? Mój na pewno nie był taką przygodą jak twój.[]Śniło mi się, że jestem chmurą na niebie i patrzę na ludzi w miasteczku. Mogłem nawet zaglądać im do domów, jakby były domkami dla lalek. Dziwny sen, ale też dość wyjątkowy."
+  },
+  "RNPC.Jun.Cycle14.R1a": {
+    "en": "afc3b622",
+    "pl": "Może następnym razem dołączę do ciebie na niebie na smoczych skrzydłach. Pomarzyć zawsze można!"
+  },
+  "RNPC.Jun.Cycle14.R1b": {
+    "en": "c078049b",
+    "pl": "Tak myślisz? Po części też tak sądzę. Szkoda, że nie jesteśmy chmurami na niebie, XX."
+  },
+  "RNPC.Jun.Cycle14.R2": {
+    "en": "ac2c3599",
+    "pl": "XX, zauważyłem cię od razu. Jak mógłbym nie zauważyć? To ja mam tu szczęście!"
+  },
+  "RNPC.Jun.Cycle14.R2a": {
+    "en": "823e98b7",
+    "pl": "Och, hm. Ani razu? To trochę rozczarowujące..."
+  },
+  "RNPC.Jun.Cycle14.R2b": {
+    "en": "44f9f9c8",
+    "pl": "Naprawdę? Czyli od samego początku zerkaliśmy na siebie ukradkiem? Jakie to urocze!"
+  },
+  "RNPC.Jun.Cycle15.D": {
+    "en": "c9e8aee2",
+    "pl": "Potrzebujesz czegoś? Chcę mieć pewność, że niczego ci nie brakuje."
+  },
+  "RNPC.Jun.Cycle15.O1": {
+    "en": "d1c252d4",
+    "pl": "Nie musisz się o mnie martwić."
+  },
+  "RNPC.Jun.Cycle15.O1a": {
+    "en": "d09d515b",
+    "pl": "I niech tak zostanie."
+  },
+  "RNPC.Jun.Cycle15.O1b": {
+    "en": "130a7bdd",
+    "pl": "Będziemy dbać o siebie nawzajem, Jun."
+  },
+  "RNPC.Jun.Cycle15.O2a": {
+    "en": "4ec68fd2",
+    "pl": "Mam wątpliwości."
+  },
+  "RNPC.Jun.Cycle15.O2b": {
+    "en": "5a208ded",
+    "pl": "Po prostu myślę o naszej wspólnej przyszłości."
+  },
+  "RNPC.Jun.Cycle15.R1": {
+    "en": "20fc31c9",
+    "pl": "Nic na to nie poradzę, taką mam pracę! Równie dobrze można prosić ptaka, żeby nie latał ani nie śpiewał.[]Zawsze będę się o ciebie troszczyć, XX."
+  },
+  "RNPC.Jun.Cycle15.R1a": {
+    "en": "f1b03149",
+    "pl": "Heh, to do ciebie takie podobne. Zawsze pozwalasz mi być sobą."
+  },
+  "RNPC.Jun.Cycle15.R1b": {
+    "en": "35c05560",
+    "pl": "Heh, to do ciebie takie podobne. Tylko tobie przyszłoby do głowy, żeby zadbać o doradcę."
+  },
+  "RNPC.Jun.Cycle15.R2": {
+    "en": "7cd8c42e",
+    "pl": "Oczywiście, że tak, XX. A ty nie? Coś jest nie tak?"
+  },
+  "RNPC.Jun.Cycle15.R2a": {
+    "en": "97c44ef0",
+    "pl": "Cóż, przynajmniej o tym rozmawiamy. Pierwszy krok to zawsze nazwać problem. Jeśli chcesz to razem przepracować, XX, to ja też."
+  },
+  "RNPC.Jun.Cycle15.R2b": {
+    "en": "8d4428af",
+    "pl": "Och... XX, jeśli mówisz to, o czym myślę, to wiedz, że dużo już się nad tym zastanawiałem.[]Nie boję się zobowiązań, a myśl, że spędzę z tobą resztę życia, jest... jak marzenie!"
+  },
+  "RNPC.Jun.Cycle16.D": {
+    "en": "88f15e46",
+    "pl": "Jeszcze niedawno myślałem, że Sun Haven niczym mnie już nie zaskoczy. Teraz wiem, jak bardzo się myliłem!"
+  },
+  "RNPC.Jun.Cycle16.O1": {
+    "en": "33adcff7",
+    "pl": "Chcesz powiedzieć, że ta niespodzianka to ja?"
+  },
+  "RNPC.Jun.Cycle16.O1a": {
+    "en": "ffd74fe8",
+    "pl": "Trochę to trwało, ale ze mną jest już tak samo."
+  },
+  "RNPC.Jun.Cycle16.O1b": {
+    "en": "8acc5bce",
+    "pl": "Mam dokładnie tak samo."
+  },
+  "RNPC.Jun.Cycle16.O2": {
+    "en": "b2cdad3f",
+    "pl": "Naprawdę zaczynałeś się tu nudzić?"
+  },
+  "RNPC.Jun.Cycle16.O2a": {
+    "en": "e181c165",
+    "pl": "Może i mnie przydałaby się taka wprawa."
+  },
+  "RNPC.Jun.Cycle16.O2b": {
+    "en": "1d105f90",
+    "pl": "Czasem na pewno się nudzisz."
+  },
+  "RNPC.Jun.Cycle16.R1": {
+    "en": "7d52d999",
+    "pl": "Jesteś największą niespodzianką mojego życia, XX. Kiedy pierwszy raz cię zobaczyłem, świat stanął na głowie."
+  },
+  "RNPC.Jun.Cycle16.R1a": {
+    "en": "f569de68",
+    "pl": "Rozumiem. \"Miłość od pierwszego wejrzenia\" chyba nie jest dla każdego."
+  },
+  "RNPC.Jun.Cycle16.R1b": {
+    "en": "259497a5",
+    "pl": "Wiem, XX. A skoro mamy już za sobą ślub, to mamy też całe życie, żeby się nawzajem zaskakiwać."
+  },
+  "RNPC.Jun.Cycle16.R2": {
+    "en": "9c22c8f8",
+    "pl": "Nie przekręcaj moich słów, XX. Nie mówiłem, że się nudzę, tylko że nie czekały mnie tu już żadne niespodzianki.[]Rozumiem, że można to uznać za jedno i to samo. Ale ja zamiast nudy czuję spokój i zadowolenie."
+  },
+  "RNPC.Jun.Cycle16.R2a": {
+    "en": "46b34f0a",
+    "pl": "Trzeba trochę wprawy, ale na pewno dasz radę. Najtrudniej pamiętać, że nuda jest w porządku i sama w sobie nie jest niczym złym.[]Niektórzy unikają jej, jakby zależało od tego ich życie. A ja zawsze wybiorę odrobinę nudy zamiast pustych rozrywek."
+  },
+  "RNPC.Jun.Cycle16.R2b": {
+    "en": "4be7fa5e",
+    "pl": "Cóż... raz musiałem godzinę czekać w kolejce w ratuszu, bo Albert wypytywał o granicę swojej działki. <i>To</i> było nudne!"
+  },
+  "RNPC.Jun.Cycle17.D": {
+    "en": "2a16c074",
+    "pl": "Moje kochanie, XX, mam nadzieję, że miło spędzasz dzień. Widzę, że już masz pot na czole!"
+  },
+  "RNPC.Jun.Cycle17.O1": {
+    "en": "b7ad0e84",
+    "pl": "...Naprawdę aż tak się pocę?"
+  },
+  "RNPC.Jun.Cycle17.O1a": {
+    "en": "2b601567",
+    "pl": "W takim razie mnie to też nie przeszkadza!"
+  },
+  "RNPC.Jun.Cycle17.O1b": {
+    "en": "28043080",
+    "pl": "Nie chcę wyglądać przy tobie jak siedem nieszczęść, Jun."
+  },
+  "RNPC.Jun.Cycle17.O2": {
+    "en": "79db37fa",
+    "pl": "Mam nadzieję, że tobie dzień też dobrze mija!"
+  },
+  "RNPC.Jun.Cycle17.O2a": {
+    "en": "1a1a617b",
+    "pl": "Czasem zapominam, ile ty robisz jednego dnia."
+  },
+  "RNPC.Jun.Cycle17.O2b": {
+    "en": "5d9106ce",
+    "pl": "Potrzebujemy \"Dnia Juna\", żeby uczcić to, ile robisz dla Sun Haven."
+  },
+  "RNPC.Jun.Cycle17.R1": {
+    "en": "e3e6ec4d",
+    "pl": "Och! Przepraszam, XX, nie chciałem cię zawstydzić.[]A zresztą mnie się to podoba! Dzięki temu wiem, że ciężko pracujesz."
+  },
+  "RNPC.Jun.Cycle17.R1a": {
+    "en": "01133a01",
+    "pl": "Ach, to dobrze! Trzeba się z takimi rzeczami oswoić. Spędzamy razem życie, a to znaczy, że dzielimy się <i>wszystkim</i>."
+  },
+  "RNPC.Jun.Cycle17.R1b": {
+    "en": "d0409f58",
+    "pl": "XX, musisz się z takimi rzeczami oswoić. Spędzamy razem życie, przecież wiesz. To znaczy, że dzielimy się <i>wszystkim</i>."
+  },
+  "RNPC.Jun.Cycle17.R2": {
+    "en": "2b6d0d85",
+    "pl": "Cóż, jak dotąd powstrzymałem Emmę i Elizabeth od bójki o książkę, którą obie chciały, potem pozbierałem trochę śmieci w miasteczku, a teraz rozmawiam z tobą![]Można powiedzieć, że to dla mnie zwykły dzień."
+  },
+  "RNPC.Jun.Cycle17.R2a": {
+    "en": "461e2329",
+    "pl": "I kto to mówi! Nie dałbym rady dotrzymać ci kroku choćby przez jeden dzień!"
+  },
+  "RNPC.Jun.Cycle17.R2b": {
+    "en": "ce7b994f",
+    "pl": "Hah! Wyobrażasz sobie małe chorągiewki z moją twarzą?[]Chyba nie mam aż tak wielkiego ego. Strasznie by mnie to krępowało!"
+  },
+  "RNPC.Jun.Cycle18.D": {
+    "en": "cbc7054f",
+    "pl": "Nie pamiętam, co mi się dziś śniło, ale obudziłem się z poczuciem zupełnego spokoju. Ciekawe, co działo się w mojej głowie!"
+  },
+  "RNPC.Jun.Cycle18.O1": {
+    "en": "eae67893",
+    "pl": "Czy nie budzisz się tak zawsze?"
+  },
+  "RNPC.Jun.Cycle18.O1a": {
+    "en": "3ca1af2f",
+    "pl": "Ja też cenię sobie ciszę o poranku."
+  },
+  "RNPC.Jun.Cycle18.O1b": {
+    "en": "19b9ebdf",
+    "pl": "Ja lubię od razu po przebudzeniu brać się do pracy."
+  },
+  "RNPC.Jun.Cycle18.O2": {
+    "en": "937f1c98",
+    "pl": "Chyba wiem, co ci się śniło."
+  },
+  "RNPC.Jun.Cycle18.O2a": {
+    "en": "b63d7d4c",
+    "pl": "Właściwie chodziło mi o zachód słońca nad farmą."
+  },
+  "RNPC.Jun.Cycle18.O2b": {
+    "en": "60bdf119",
+    "pl": "Oczywiście, że ja!"
+  },
+  "RNPC.Jun.Cycle18.R1": {
+    "en": "9be6cb62",
+    "pl": "Ludzi często to dziwi, ale tak naprawdę sypiam dość niespokojnie. Dlatego spokojny poranek jest dla mnie ważny na początek dnia."
+  },
+  "RNPC.Jun.Cycle18.R1a": {
+    "en": "4d35e96f",
+    "pl": "To ma sens. Ty i ja to bratnie dusze."
+  },
+  "RNPC.Jun.Cycle18.R1b": {
+    "en": "ab88ee7d",
+    "pl": "Ach, to ma sens. W końcu na farmie jest dużo pracy. Ale obawiam się, że gdybym od razu zabrał się do pracy, głowa nie byłaby gotowa na nowy dzień."
+  },
+  "RNPC.Jun.Cycle18.R2": {
+    "en": "7ed08160",
+    "pl": "Och, przestań. Już wiem, co powiesz: ty!"
+  },
+  "RNPC.Jun.Cycle18.R2a": {
+    "en": "23637679",
+    "pl": "Och! Właściwie to dobry strzał. Prawie czuję, że tak było.[]No cóż, chyba nigdy się nie dowiem. Ale teraz mam ochotę obejrzeć dzisiejszy zachód słońca!"
+  },
+  "RNPC.Jun.Cycle18.R2b": {
+    "en": "10a39d6f",
+    "pl": "Wiesz, XX, mam też inne zainteresowania oprócz ciebie. Ale... pewnie masz rację."
+  },
+  "RNPC.Jun.Cycle19.D": {
+    "en": "7dd3c165",
+    "pl": "Nasze wspólne życie jest dla mnie po prostu cudowne, XX. Ale zastanawiam się, mój skarbie: czy to już pora pomyśleć o dziecku? Moim zdaniem jesteśmy na to gotowi. Oczywiście jeśli tego chcesz."
+  },
+  "RNPC.Jun.Cycle19.R1": {
+    "en": "71f433a4",
+    "pl": "W takim razie powinniśmy chyba na poważnie pomyśleć o dziecku, XX! Wiem, że będziemy fantastycznymi rodzicami."
+  },
+  "RNPC.Jun.Cycle19.R2": {
+    "en": "3175652a",
+    "pl": "Nie? W porządku, dziecko to bardzo duże i poważne zobowiązanie. To znaczy, że nie jest dla każdego. Wiedz, że jeśli kiedyś zmienisz zdanie, ja jestem gotowy i czekam."
+  },
+  "RNPC.Jun.CycleP10.D": {
+    "en": "7b773fd8",
+    "pl": "Ach, XX. Miałem nadzieję, że cię znajdę. Masz ochotę na ankietę dla mieszkańców?"
+  },
+  "RNPC.Jun.CycleP10.O1": {
+    "en": "1301a925",
+    "pl": "Czemu robisz ankietę dla mieszkańców?"
+  },
+  "RNPC.Jun.CycleP10.O1a": {
+    "en": "76739488",
+    "pl": "Za dużo robisz, Jun!"
+  },
+  "RNPC.Jun.CycleP10.O1b": {
+    "en": "daf05689",
+    "pl": "Pewnie takie informacje przydają ci się w pracy."
+  },
+  "RNPC.Jun.CycleP10.O2": {
+    "en": "d80ab5c6",
+    "pl": "Niech będzie. Pokaż tę ankietę, Jun."
+  },
+  "RNPC.Jun.CycleP10.O2a": {
+    "en": "6214b8fb",
+    "pl": "Jest świetna! Nie muszę tyle rozmawiać z ludźmi."
+  },
+  "RNPC.Jun.CycleP10.O2b": {
+    "en": "1bc987dc",
+    "pl": "To świetny sposób, żeby sprawdzić, kto w miasteczku potrzebuje pomocy."
+  },
+  "RNPC.Jun.CycleP10.R1": {
+    "en": "f019d3fc",
+    "pl": "To nic takiego. Lubię od czasu do czasu przygotować coś takiego, żeby sprawdzić, co mieszkańcy Sun Haven myślą o różnych sprawach."
+  },
+  "RNPC.Jun.CycleP10.R1ab": {
+    "en": "4b96f373",
+    "pl": "Ach, to niekoniecznie do pracy! Po prostu lubię wiedzieć, co kto o czym myśli.[]Jasne, przydaje mi się to jako doradcy, ale miło też po prostu poznać myśli i uczucia wszystkich."
+  },
+  "RNPC.Jun.CycleP10.R2": {
+    "en": "16f56752",
+    "pl": "Doskonale. Cieszę się, że masz ochotę poświęcić czas i pomóc! Czasem ludzie są na to zbyt zajęci, ale to też w porządku.[]Robię to wszystko głównie po to, żeby Sun Haven było jak najlepsze, więc liczy się każdy głos![]W każdym razie ankieta to tak naprawdę jedno pytanie: co myślisz o tablicy ogłoszeń w miasteczku?"
+  },
+  "RNPC.Jun.CycleP10.R2a": {
+    "en": "83bfb433",
+    "pl": "Rozumiem. Czyli cenisz ją za to, że nie trzeba bezpośrednio rozmawiać z innymi. Nie do końca taki jest jej cel, ale skoro tak to czujesz..."
+  },
+  "RNPC.Jun.CycleP10.R2b": {
+    "en": "c37eb0a1",
+    "pl": "Czyli masz o niej raczej dobre zdanie? Miło to słyszeć, XX. Wierzę, że wzajemna pomoc to najlepszy sposób na zbudowanie silnej społeczności!"
+  },
+  "RNPC.Jun.CycleP11.D": {
+    "en": "4e8e6fcd",
+    "pl": "Witaj ponownie. Jak ci mija dzień? Ja właśnie skończyłem rozmowę z klientem."
+  },
+  "RNPC.Jun.CycleP11.O1": {
+    "en": "57e81ccf",
+    "pl": "O czym rozmawialiście z klientem?"
+  },
+  "RNPC.Jun.CycleP11.O1a": {
+    "en": "a286e0ad",
+    "pl": "Rozumiem, nie przejmuj się."
+  },
+  "RNPC.Jun.CycleP11.O1b": {
+    "en": "96383620",
+    "pl": "Nuda. Chcę poznać pikantne szczegóły."
+  },
+  "RNPC.Jun.CycleP11.O2": {
+    "en": "d6480142",
+    "pl": "Z iloma osobami pracujesz w Sun Haven?"
+  },
+  "RNPC.Jun.CycleP11.O2a": {
+    "en": "38f06b4f",
+    "pl": "Skąd bierzesz na to wszystko czas?"
+  },
+  "RNPC.Jun.CycleP11.O2b": {
+    "en": "5fd5d05d",
+    "pl": "Twój plan dnia to na pewno jeden wielki chaos."
+  },
+  "RNPC.Jun.CycleP11.R1": {
+    "en": "76ebbfb9",
+    "pl": "Tego akurat nigdy ci nie powiem! Przepraszam, XX. Nie bierz tego do siebie, ale nie mogę rozmawiać o klientach z innymi. To bardzo prywatne sprawy, wiesz.[]Przepraszam, jeśli brzmi to surowo, ale tę część swojej pracy traktuję niezwykle poważnie."
+  },
+  "RNPC.Jun.CycleP11.R1a": {
+    "en": "d636512c",
+    "pl": "Dziękuję. Nie uwierzysz, jak natarczywie niektórzy dopytują, z kim i o czym rozmawiam![]Heh, ludzie są po prostu z natury ciekawscy."
+  },
+  "RNPC.Jun.CycleP11.R1b": {
+    "en": "078429af",
+    "pl": "Rozumiem twoją ciekawość, XX, ale nie mogę naruszyć prywatności klienta. Przyznam, że trochę mi przykro, że w ogóle o to pytasz..."
+  },
+  "RNPC.Jun.CycleP11.R2": {
+    "en": "be95654c",
+    "pl": "Hm, na to chyba mogę odpowiedzieć.[]Ogólnie mówiąc, pracuję z wieloma osobami. Niektórych klientów widuję co tydzień, a innych widziałem tylko raz czy dwa, gdy zmagali się z jakimś problemem.[]Nie liczy się jednak, jak często mnie potrzebują. Zawsze jestem przy nich, kiedy trzeba."
+  },
+  "RNPC.Jun.CycleP11.R2a": {
+    "en": "ff697785",
+    "pl": "Czasem sam nie wiem! Ale to część mojej pracy. Jeśli chcę pomóc klientowi, muszę znaleźć dla niego czas."
+  },
+  "RNPC.Jun.CycleP11.R2b": {
+    "en": "705c8206",
+    "pl": "To prawda, zwykle mam na głowie mały bałagan. Ale warto, skoro dzięki temu mogę pomóc każdemu."
+  },
+  "RNPC.Jun.CycleP12.D": {
+    "en": "d0781686",
+    "pl": "Słoneczne dni są zawsze miłe, ale od czasu do czasu doceniam też porządnie ponury dzień."
+  },
+  "RNPC.Jun.CycleP12.O1": {
+    "en": "1a6f4cc5",
+    "pl": "Czy w Sun Haven często bywa ponuro?"
+  },
+  "RNPC.Jun.CycleP12.O1a": {
+    "en": "b42d5de6",
+    "pl": "Pogoda w Sun Haven rzeczywiście jest chyba przewidywalna."
+  },
+  "RNPC.Jun.CycleP12.O1b": {
+    "en": "469018df",
+    "pl": "Dopóki pogoda sprzyja uprawom, nic mi nie przeszkadza."
+  },
+  "RNPC.Jun.CycleP12.O2": {
+    "en": "2421f9d5",
+    "pl": "Co lubisz robić w ponure dni?"
+  },
+  "RNPC.Jun.CycleP12.O2a": {
+    "en": "d8c903c3",
+    "pl": "Na pewno umiesz zawsze dostrzec dobre strony."
+  },
+  "RNPC.Jun.CycleP12.O2b": {
+    "en": "c1ecf6d3",
+    "pl": "Nie ma mowy, nie cierpię ponurych dni."
+  },
+  "RNPC.Jun.CycleP12.R1": {
+    "en": "c21e628c",
+    "pl": "Zwykle nie. To trochę nietypowe dla naszej pogody, jeśli jeszcze tego nie widać. Skoro masz farmę, to pewnie wolisz, żeby pogoda jak najczęściej sprzyjała uprawom!"
+  },
+  "RNPC.Jun.CycleP12.R1a": {
+    "en": "d4085747",
+    "pl": "To chyba dobrze, prawda? Bez wielkich niespodzianek na pewno dużo łatwiej prowadzić farmę."
+  },
+  "RNPC.Jun.CycleP12.R1b": {
+    "en": "4b2cd0a4",
+    "pl": "Ach, gdyby tylko każdy miał w sobie tyle luzu co ty, XX. Świat byłby lepszym miejscem."
+  },
+  "RNPC.Jun.CycleP12.R2": {
+    "en": "3fe5092b",
+    "pl": "Cóż, to idealna wymówka, żeby odpocząć w domu. Lubię się położyć i może zająć zagadkami albo układanką z obrazkiem.[]Jeśli starasz się dostrzegać dobre strony, to moim zdaniem w niemal każdej sytuacji znajdziesz coś dobrego."
+  },
+  "RNPC.Jun.CycleP12.R2a": {
+    "en": "cbe6c41d",
+    "pl": "Tę umiejętność opanowałem bardzo dobrze, to na pewno. Wszystko bierze się z tego, że doceniam każdy dzień, niezależnie od tego, jaki jest."
+  },
+  "RNPC.Jun.CycleP12.R2b": {
+    "en": "d03e5568",
+    "pl": "Rozumiem. To chyba nic dziwnego, bo większość ludzi pewnie by się z tobą zgodziła. Mimo to czuję, że wiele cię omija, skoro nie widzisz dobra w każdym dniu."
+  },
+  "RNPC.Jun.CycleP13.D": {
+    "en": "25053dc2",
+    "pl": "Jak się dziś masz, XX?"
+  },
+  "RNPC.Jun.CycleP13.O1": {
+    "en": "f8c7846e",
+    "pl": "A jak <i>ty</i> się masz, Jun?"
+  },
+  "RNPC.Jun.CycleP13.O1a": {
+    "en": "e409a47c",
+    "pl": "Nie trać dobrego humoru, Sun Haven na ciebie liczy!"
+  },
+  "RNPC.Jun.CycleP13.O1b": {
+    "en": "3c99a76e",
+    "pl": "To całe doradzanie to chyba bułka z masłem."
+  },
+  "RNPC.Jun.CycleP13.O2": {
+    "en": "e986d4cf",
+    "pl": "Mam pełne ręce... farmerskich spraw."
+  },
+  "RNPC.Jun.CycleP13.O2a": {
+    "en": "4a1ecc01",
+    "pl": "Cieszę się, że mogę pomóc Sun Haven."
+  },
+  "RNPC.Jun.CycleP13.O2b": {
+    "en": "2dc565d2",
+    "pl": "Nawet nie zauważam, że tak jest."
+  },
+  "RNPC.Jun.CycleP13.R1": {
+    "en": "3964cb14",
+    "pl": "Och, hah. Aż mnie na chwilę zatkało. Tak przywykłem do pytania innych, jak się mają, że nigdy nie myślę o sobie.[]Właściwie mam się całkiem dobrze, dziękuję, że pytasz. Uwielbiam pytać innych, jak się mają, ale miło, kiedy raz na jakiś czas ktoś zapyta mnie."
+  },
+  "RNPC.Jun.CycleP13.R1a": {
+    "en": "32942fac",
+    "pl": "Dobrze o tym wiem. To wielkie zadanie, ale cieszę się, że mogę się go podjąć. Takie dobre słowo jak twoje bardzo mi je ułatwia. Naprawdę za to dziękuję."
+  },
+  "RNPC.Jun.CycleP13.R1b": {
+    "en": "52a7e896",
+    "pl": "Praca doradcy to o wiele więcej niż pytanie ludzi, jak się mają, XX.[]Doceniam, że pytasz, co u mnie, ale proszę, nie próbuj udzielać ludziom porad..."
+  },
+  "RNPC.Jun.CycleP13.R2": {
+    "en": "f7321d98",
+    "pl": "Z tego, co widzę, \"farmerskie sprawy\" to najróżniejsze rzeczy! To naprawdę niesamowite, ile ty robisz.[]Lubię myśleć, że odrobina twojej energii udzieliła się wszystkim."
+  },
+  "RNPC.Jun.CycleP13.R2a": {
+    "en": "4f215fc3",
+    "pl": "Na pewno! Dobrze, że w naszym miasteczku mieszka tyle oddanych osób. Może i nie jesteśmy tacy wielcy jak Wielkie Miasto, ale mamy wielkie serca.[]Dlatego lubię wiedzieć, co u kogo słychać, i pytać, jak się kto miewa."
+  },
+  "RNPC.Jun.CycleP13.R2b": {
+    "en": "61b20121",
+    "pl": "Cóż, zawsze masz sporo pracy, więc nie ma w tym nic dziwnego. Ale moja praca polega na tym, żeby wiedzieć, jak się kto czuje na co dzień.[]Dlatego lubię pogadać z ludźmi i zapytać, jak się mają. "
+  },
+  "RNPC.Jun.CycleP14.D": {
+    "en": "71e2233a",
+    "pl": "Ciało i umysł ostre jak brzytwa, XX?"
+  },
+  "RNPC.Jun.CycleP14.O1": {
+    "en": "048974b6",
+    "pl": "Czemu pytasz, czy moje ciało jest ostre?"
+  },
+  "RNPC.Jun.CycleP14.O1a": {
+    "en": "ececb39d",
+    "pl": "To bardzo ciekawa teoria."
+  },
+  "RNPC.Jun.CycleP14.O1b": {
+    "en": "e5fddc45",
+    "pl": "Może zostaw fizjologię Wornhardtowi."
+  },
+  "RNPC.Jun.CycleP14.O2": {
+    "en": "bd887421",
+    "pl": "Słuchaj, od dawna chcę o to zapytać. Jak układasz sobie włosy?"
+  },
+  "RNPC.Jun.CycleP14.O2a": {
+    "en": "797f5594",
+    "pl": "Ale masz niebieskie włosy i ciemną farbę czy ciemne włosy i niebieską farbę?"
+  },
+  "RNPC.Jun.CycleP14.O2b": {
+    "en": "14dd6769",
+    "pl": "Na pewno jesteś jedyny w swoim rodzaju, Jun."
+  },
+  "RNPC.Jun.CycleP14.R1": {
+    "en": "3f958c69",
+    "pl": "Dobre pytanie. Cóż, wierzę, że zdrowie psychiczne i fizyczne są ze sobą bardzo ściśle związane.[]Zdrowe ciało jest ważne, żeby mieć zdrowy umysł i ducha. Dlatego mówię wszystkim klientom, żeby dobrze się odżywiali i dużo spali."
+  },
+  "RNPC.Jun.CycleP14.R1a": {
+    "en": "d5fed9b4",
+    "pl": "Prawda? Musimy pamiętać, żeby każda część nas była zdrowa i silna."
+  },
+  "RNPC.Jun.CycleP14.R1b": {
+    "en": "32dc901a",
+    "pl": "Przykro mi, że nie widzisz, jak ważna jest równowaga ciała i umysłu, XX. Mimo to życzę ci zdrowia i dobrego samopoczucia."
+  },
+  "RNPC.Jun.CycleP14.R2": {
+    "en": "123f579b",
+    "pl": "Catherine opracowała to dla mnie ze swoich roślin. Nie miałem pojęcia, że z czegoś takiego jak zielony korzeń da się zrobić farbę do włosów! Myślę, że moje włosy naprawdę wyrażają to, kim jestem."
+  },
+  "RNPC.Jun.CycleP14.R2a": {
+    "en": "7f7c61c9",
+    "pl": "Och, nie mogę przecież zdradzić całej tajemnicy, prawda? Musisz użyć wyobraźni, XX, heh."
+  },
+  "RNPC.Jun.CycleP14.R2b": {
+    "en": "9e5be243",
+    "pl": "Każdy jest na swój sposób wyjątkowy. Czy to przez fryzurę, czy przez ulubione jedzenie. W pewnym sensie wszyscy się różnimy. Myślę, że to dlatego świat jest taki niezwykły."
+  },
+  "RNPC.Jun.CycleP15.D": {
+    "en": "3c1b0320",
+    "pl": "Szukam dobrej książki dla dzieci, ale przeczytałem już prawie wszystko, co jest w bibliotece."
+  },
+  "RNPC.Jun.CycleP15.O1": {
+    "en": "26c686c8",
+    "pl": "Może wymyśl własne historie."
+  },
+  "RNPC.Jun.CycleP15.O1a": {
+    "en": "fa7297e5",
+    "pl": "Założę się, że po kilku próbach byłby z ciebie świetny pisarz!"
+  },
+  "RNPC.Jun.CycleP15.O1b": {
+    "en": "f88e95c8",
+    "pl": "Nie musisz mi mówić."
+  },
+  "RNPC.Jun.CycleP15.O2": {
+    "en": "18764924",
+    "pl": "A jakie książki sam lubisz czytać?"
+  },
+  "RNPC.Jun.CycleP15.O2a": {
+    "en": "291e67cb",
+    "pl": "Romanse? No tak, można się było domyślić!"
+  },
+  "RNPC.Jun.CycleP15.O2b": {
+    "en": "71f5a205",
+    "pl": "Romanse? Nie wiem, co w nich fajnego."
+  },
+  "RNPC.Jun.CycleP15.R1": {
+    "en": "ab2b59e0",
+    "pl": "Heh, to twórczy pomysł! Obawiam się jednak, że nie mam takiej wyobraźni jak ty. Próbowałem już opowiadać historie, ale bez zapisanego tekstu nic mi z tego nie wychodzi."
+  },
+  "RNPC.Jun.CycleP15.R1a": {
+    "en": "e2bc3eb0",
+    "pl": "Ach, dzięki! Nie jestem pewien, ale wszystkiego warto chyba porządnie spróbować."
+  },
+  "RNPC.Jun.CycleP15.R1b": {
+    "en": "c1f2d1bb",
+    "pl": "Och... Przepraszam, czy kiedyś zanudziłem cię swoimi historiami? A może... chodzi ci o to, co mówię teraz? Hm."
+  },
+  "RNPC.Jun.CycleP15.R2": {
+    "en": "fbc131d3",
+    "pl": "Trochę mi głupio, ale mam słabość do dobrych romansów. Wystarczy mi cokolwiek z \"i żyli długo i szczęśliwie\"."
+  },
+  "RNPC.Jun.CycleP15.R2a": {
+    "en": "715000a2",
+    "pl": "Czemu tak mówisz? Albo wiesz co, nie odpowiadaj na to pytanie. "
+  },
+  "RNPC.Jun.CycleP15.R2b": {
+    "en": "64cf0070",
+    "pl": "Nie, ani trochę? Szkoda. Mam jeden, który wydawał mi się dla ciebie idealny, ale chyba po prostu oddam go do biblioteki."
+  },
+  "RNPC.Jun.Dating.Accept": {
+    "en": "6b212825",
+    "pl": "Dzięki niebiosom, że wreszcie pytasz! Właściwie sam zbierałem się na odwagę, żeby cię o to zapytać... ale teraz już nie muszę! Z radością będę twoim chłopakiem, XX."
+  },
+  "RNPC.Jun.Dating.Decline": {
+    "en": "279022ad",
+    "pl": "Chodzenie ze sobą to duży krok. Powinniśmy lepiej się poznać, zanim się na to zdecydujemy.[]<i>(Aby Jun zgodził się z tobą chodzić, musisz mieć u niego 10 serc!)</i>"
+  },
+  "RNPC.Jun.GR.Birthday.00": {
+    "en": "465519f9",
+    "pl": "Ojej, XX. Mój prezent urodzinowy zasługuje na trochę więcej namysłu."
+  },
+  "RNPC.Jun.GR.Birthday.01": {
+    "en": "961042a9",
+    "pl": "Dziękuję, XX. To miły prezent na urodziny."
+  },
+  "RNPC.Jun.GR.Birthday.02": {
+    "en": "b45f68e4",
+    "pl": "Widać, że to przemyślany prezent! Idealny na moje urodziny!"
+  },
+  "RNPC.Jun.GR.Birthday.03": {
+    "en": "3c83638b",
+    "pl": "Chyba nikt jeszcze nie dał mi tak idealnego prezentu na urodziny. Dziękuję, XX. Będę go strzec jak skarbu."
+  },
+  "RNPC.Jun.GR.Dislike.00": {
+    "en": "c57b9337",
+    "pl": "Och... Takie rzeczy na nic mi się nie przydadzą, XX."
+  },
+  "RNPC.Jun.GR.Good.00": {
+    "en": "77f4f4b8",
+    "pl": "ITEM? Dla mnie? Dziękuję. To uroczy gest, XX."
+  },
+  "RNPC.Jun.GR.Like.00": {
+    "en": "76581063",
+    "pl": "ITEM. XX, naprawdę coraz lepiej mnie znasz!"
+  },
+  "RNPC.Jun.GR.Love.00": {
+    "en": "16e00a74",
+    "pl": "ITEM. Nie wiem, co powiedzieć. Dziękuję ci bardzo, XX! Nie ma drugiej takiej osoby jak ty. Mówię poważnie."
+  },
+  "RNPC.Jun.GR.Unique.00": {
+    "en": "3985ff1b",
+    "pl": "Ojej, wygląda całkiem smacznie! To dla mnie? Jak cudownie z twojej strony, XX."
+  },
+  "RNPC.Jun.GR.Unique.01": {
+    "en": "9d11225e",
+    "pl": "Ach, właśnie miałem ochotę na sałatkę. Tak dobrze mnie znasz, XX. Mam wielkie szczęście, że cię mam."
+  },
+  "RNPC.Jun.GR.Unique.02": {
+    "en": "028f1221",
+    "pl": "Ach... cóż, to sałatka... chyba? Yyy... dzięki za dobre chęci?"
+  },
+  "RNPC.Jun.GR.Unique.03": {
+    "en": "101ef83a",
+    "pl": "Ach, masz dobre serce, XX, ale zwykle nie przepadam za ciastkami. Za to dzieciom na pewno posmakują."
+  },
+  "RNPC.Jun.GR.Unique.04": {
+    "en": "97d0da0d",
+    "pl": "Zwykle tego nie jadam, ale wygląda bardzo apetycznie... dziękuję, XX!"
+  },
+  "RNPC.Jun.GR.Unique.05": {
+    "en": "6b06637b",
+    "pl": "Hah, zbierałem je w dzieciństwie. Jaki zabawny prezent, podoba mi się!"
+  },
+  "RNPC.Jun.GR.Unique.06": {
+    "en": "0c4b8eab",
+    "pl": "Właśnie potrzebowałem nowej sztalugi! Dziękuję, XX!"
+  },
+  "RNPC.Jun.GR.Unique.07": {
+    "en": "1ff529fd",
+    "pl": "Ach, jabłka to świetna i zdrowa przekąska! Dzięki, że się dzielisz, XX."
+  },
+  "RNPC.Jun.GR.Unique.08": {
+    "en": "6eccf630",
+    "pl": "Hm, to zdobycz ze zbieractwa, prawda? Wygląda przepysznie, dziękuję."
+  },
+  "RNPC.Jun.GR.Unique.09": {
+    "en": "35b53ada",
+    "pl": "Och, dzięki za pamięć... ale węgiel do niczego mi się nie przyda."
+  },
+  "RNPC.Jun.GR.Unique.10": {
+    "en": "8246f8b2",
+    "pl": "To z pokonanego listka? Robi wrażenie, XX. Ale pamiętaj, żeby uważać w walce z potworami!"
+  },
+  "RNPC.Jun.GR.Unique.11": {
+    "en": "c5b8ed74",
+    "pl": "Kłoda? Dam ci radę: warto poświęcić prezentom trochę więcej namysłu, XX."
+  },
+  "RNPC.Jun.GR.Unique.12": {
+    "en": "eabc060e",
+    "pl": "Grzyby to zawsze przysmak. Dziękuję, że się dzielisz!"
+  },
+  "RNPC.Jun.GR.Unique.13": {
+    "en": "dfbbaf5e",
+    "pl": "To pewnie z twojej farmy? A może z kopalni? Miło, że o mnie myślisz, ale nie wiem, co mam zrobić z kamieniem."
+  },
+  "RNPC.Jun.GR.Unique.14": {
+    "en": "160e79b5",
+    "pl": "Ta deska to twoja robota? Nienaganne rzemiosło. Na pewno znajdę dla niej jakieś zastosowanie."
+  },
+  "RNPC.Jun.GR.Unique.15": {
+    "en": "ddb7ff90",
+    "pl": "To pszenica z twojej farmy? Niesamowite! Dziękuję, że się ze mną dzielisz."
+  },
+  "RNPC.Jun.GR.Unique.16": {
+    "en": "67fd47f5",
+    "pl": "Och, yyy, farma jest twoja, pamiętasz? Może zatrzymaj nasiona, żeby mieć co posadzić?"
+  },
+  "RNPC.Jun.GR.Unique.17": {
+    "en": "42be0f00",
+    "pl": "Nigdy jeszcze nie próbowałem zielonego korzenia. Teraz chyba muszę! Dziękuję."
+  },
+  "RNPC.Jun.GR.Unique.18": {
+    "en": "23009f93",
+    "pl": "Ojej, a sądziłem, że mój pamiętnik będzie dla ciebie ważny. Może się myliłem."
+  },
+  "RNPC.Jun.GR.Unique.19": {
+    "en": "37727a0e",
+    "pl": "Czy źle odgadłem twój gust muzyczny? Przepraszam."
+  },
+  "RNPC.Jun.GR.Unique.20": {
+    "en": "913853a4",
+    "pl": "Co to...? Ale ten pierścionek był dla ciebie, XX. Miał zostać u ciebie na zawsze. Może to był błąd, że ci go dałem..."
+  },
+  "RNPC.Jun.GR.Unique.21": {
+    "en": "c196bac0",
+    "pl": "Jaki dziwny kamień, gdzie się takie znajduje-... OOSH'A WIXLIASHA! O'AJ'LOZA, O'AJ'LOZA, <color=#880808>O'AJ'LOZZZAAAAAA</color>!!!! RAAAA!![]...Co?! Gdzie... czemu?! Czy ja... Czy ty? Co się... Ja... Zatrzymam ten kamień, w porządku. Coś w nim jest... Potrzebuję go. Nic mi nie jest. Eee, dziękuję! Do widzenia!"
+  },
+  "RNPC.Jun.GR.Unique.22": {
+    "en": "e420a011",
+    "pl": "Jaki piękny bukiet kwiatów! Tak się cieszę, że to dla mnie, XX!"
+  },
+  "RNPC.Jun.Likes": {
+    "en": "3a7a761a",
+    "pl": "Malowane jajko, sałatka borówkowa, sajgonka, ostry ramen, sezamowa kulka ryżowa, truskawka w mochi, herbata, zupa z kurczakiem i makaronem, babeczka z hortensją, sałatka z marynowanych warzyw, cytrusowa sałatka, jagodowa sałatka, ziemniaczana sałatka, sałatka pomidorowa, lotos, bukiet niebieskich róż i bukiet czerwonych róż"
+  },
+  "RNPC.Jun.MLP": {
+    "en": "46436a2c",
+    "pl": "Mikstura, którą chcesz się ze mną podzielić? Ciekawe, jaki to cudowny wywar![]<i>Jun wypija miksturę... i zapomina o całym waszym związku!</i>[]Jaki dziwny smak... trochę jak... mokre ciastka i pył kredowy? Powinniśmy lepiej się poznać, XX! Nauczę cię, co lubię pić."
+  },
+  "RNPC.Jun.MLP.Married": {
+    "en": "02bc843f",
+    "pl": "Mikstura, którą chcesz się ze mną podzielić? Ciekawe, jaki to cudowny wywar![]<i>Jun wypija miksturę... i zapomina o całym waszym małżeństwie!</i>[]Cóż, nie spodziewałem się <i>takiego</i> smaku. Och? Czemu mam na palcu pierścionek? Wygląda jak obrączka... jakie to dziwne! Jak myślisz, skąd się wzięła?"
+  },
+  "RNPC.Jun.OL.Dating1": {
+    "en": "207aef53",
+    "pl": "Mam dziś sporo pracy, ale przez cały czas będę o tobie myśleć."
+  },
+  "RNPC.Jun.OL.Dating2": {
+    "en": "11e672fe",
+    "pl": "Kiedy zamykam oczy, od razu widzę ciebie. Czy ty też mnie widzisz?"
+  },
+  "RNPC.Jun.OL.Dating3": {
+    "en": "3df69e5d",
+    "pl": "Czy nocą na twojej farmie jest cicho? Chętnie odpocząłbym kiedyś z tobą na polu."
+  },
+  "RNPC.Jun.OL.Dating4": {
+    "en": "59bb9e84",
+    "pl": "Zawsze możesz ze mną porozmawiać. Pamiętaj, że jestem też doradcą."
+  },
+  "RNPC.Jun.OL.Dating5": {
+    "en": "bc9663c6",
+    "pl": "Dobrze myślę o przyszłości Sun Haven. Właściwie to dobrze myślę o wszystkim!"
+  },
+  "RNPC.Jun.OL.Fall1": {
+    "en": "0474bcc2",
+    "pl": "Czasem martwię się o Liama, tyle ma na głowie!"
+  },
+  "RNPC.Jun.OL.Fall2": {
+    "en": "4354e3dd",
+    "pl": "Najlepsze w jesieni jest to, że dzieci wracają do nauki. Na pewno wszystkie się cieszą, że znowu idą do szkoły!"
+  },
+  "RNPC.Jun.OL.Fall3": {
+    "en": "5c6d216e",
+    "pl": "Miska zupy z kurczakiem i makaronem byłaby idealna na taki dzień."
+  },
+  "RNPC.Jun.OL.Fall4": {
+    "en": "13924deb",
+    "pl": "Ronald z karczmy mówi, że mamy taką samą pracę... obaj słuchamy, jak ludzie narzekają!"
+  },
+  "RNPC.Jun.OL.Fall5": {
+    "en": "02c044a8",
+    "pl": "Dam sobie głowę uciąć, że <i>naprawdę</i> widziałem, jak ktoś latał nad Sun Haven. Nikt mi nie wierzy!"
+  },
+  "RNPC.Jun.OL.Intro1": {
+    "en": "cae9f33b",
+    "pl": "Łatwo zadomowisz się w Sun Haven, XX, po prostu to wiem."
+  },
+  "RNPC.Jun.OL.Intro2": {
+    "en": "cc34a98d",
+    "pl": "Mamy szczęście, że tu jesteś, XX."
+  },
+  "RNPC.Jun.OL.MarriedFall1": {
+    "en": "5a1f761c",
+    "pl": "Nie wiem, czy wolę jesień, czy wiosnę... ale wiem, że najbardziej na świecie lubię ciebie, XX."
+  },
+  "RNPC.Jun.OL.MarriedFall2": {
+    "en": "5bf30951",
+    "pl": "Chętnie usiadłbym z tobą i popatrzył, jak liście zmieniają kolory, XX."
+  },
+  "RNPC.Jun.OL.MarriedFall3": {
+    "en": "8f9a5a7e",
+    "pl": "Przyroda zaczyna więdnąć i marnieć, a moja miłość do ciebie dopiero rozkwita."
+  },
+  "RNPC.Jun.OL.MarriedFall4": {
+    "en": "ec1cc587",
+    "pl": "Oboje ciężko pracujemy, prawda? Odpocznijmy razem niedługo... może przy kolacji albo na pikniku?"
+  },
+  "RNPC.Jun.OL.MarriedFall5": {
+    "en": "e23259d7",
+    "pl": "Witaj, XX, moje kochanie! Jak idą jesienne zbiory na farmie?"
+  },
+  "RNPC.Jun.OL.MarriedSpring1": {
+    "en": "7295df66",
+    "pl": "Czy tylko mi się wydaje, czy powietrze jest ostatnio słodsze?"
+  },
+  "RNPC.Jun.OL.MarriedSpring2": {
+    "en": "bdbd2148",
+    "pl": "Zawsze chciałem mieć w życiu kogoś takiego jak ty."
+  },
+  "RNPC.Jun.OL.MarriedSpring3": {
+    "en": "25e928be",
+    "pl": "Do końca życia będę pamiętać dzień naszego ślubu, XX."
+  },
+  "RNPC.Jun.OL.MarriedSpring4": {
+    "en": "f0d2591b",
+    "pl": "Przepraszam za tę zadyszkę... Cały dzień biegam po miasteczku."
+  },
+  "RNPC.Jun.OL.MarriedSpring5": {
+    "en": "54894638",
+    "pl": "Dzieci w klasie zaczęły dziś mówić do mnie \"wujku Junie\". Są takie słodkie!"
+  },
+  "RNPC.Jun.OL.MarriedSpring6": {
+    "en": "54e610c3",
+    "pl": "Czy zawsze tak pięknie wyglądasz, XX? Może to duch wiosny."
+  },
+  "RNPC.Jun.OL.MarriedSpring7": {
+    "en": "e6916aca",
+    "pl": "Ach, przed chwilą dręczyły mnie złe myśli... ale znikły na twój widok, XX."
+  },
+  "RNPC.Jun.OL.MarriedSummer1": {
+    "en": "bb0f4475",
+    "pl": "Ach, XX, moje kochanie. Może pójdziemy razem na spacer po plaży, kiedy zajdzie słońce?"
+  },
+  "RNPC.Jun.OL.MarriedSummer2": {
+    "en": "0ca18bd8",
+    "pl": "Mam wielkie szczęście, że kogoś znalazłem! Jestem niepoprawnym romantykiem... widać to po mnie?"
+  },
+  "RNPC.Jun.OL.MarriedSummer3": {
+    "en": "95d6eae0",
+    "pl": "Zawsze się uśmiecham na twój widok, XX!"
+  },
+  "RNPC.Jun.OL.MarriedSummer4": {
+    "en": "5a6caae9",
+    "pl": "Uczę się gotować nowe rzeczy. Wtedy zawsze będę mógł przygotować nam posiłek!"
+  },
+  "RNPC.Jun.OL.MarriedSummer5": {
+    "en": "4b3d91e3",
+    "pl": "Aha! Dzięki tobie mam natchnienie do następnego obrazu, XX!"
+  },
+  "RNPC.Jun.OL.MarriedWinter1": {
+    "en": "10c20143",
+    "pl": "Jeśli kiedyś zechcesz o czymś porozmawiać, XX, to wiesz, że możesz. Dobrze?"
+  },
+  "RNPC.Jun.OL.MarriedWinter2": {
+    "en": "723802fd",
+    "pl": "Uważaj na Topiego i Poda! Coraz celniej rzucają śnieżkami."
+  },
+  "RNPC.Jun.OL.MarriedWinter3": {
+    "en": "f6e20805",
+    "pl": "Zimą niebezpiecznie jest chodzić samemu, można się poślizgnąć na lodzie i w ogóle. Na dworze powinniśmy trzymać się za ręce, tak na wszelki wypadek."
+  },
+  "RNPC.Jun.OL.MarriedWinter4": {
+    "en": "46deb877",
+    "pl": "Nigdy jeszcze nie wyjeżdżałem z Sun Haven. Może razem odwiedzimy Wielkie Miasto?"
+  },
+  "RNPC.Jun.OL.MarriedWinter5": {
+    "en": "4bb86bf2",
+    "pl": "Zeszłej zimy życzyłem sobie, żeby zjawiła się moja prawdziwa miłość... i kto się tu wprowadził już następnego roku? No właśnie, ty. To chcę powiedzieć."
+  },
+  "RNPC.Jun.OL.Platonic1": {
+    "en": "71ee00fb",
+    "pl": "Wydawało mi się dziś, że ktoś latał po niebie nad Sun Haven. Pewnie mi się przywidziało, prawda?"
+  },
+  "RNPC.Jun.OL.Platonic2": {
+    "en": "3a9460c8",
+    "pl": "Dzieci zaczęły dziś mówić do mnie \"wujku Junie\". Są takie słodkie!"
+  },
+  "RNPC.Jun.OL.Platonic3": {
+    "en": "a0229fea",
+    "pl": "Zjadłem wczoraj za dużo sajgonek i miałem dziwne sny... Tobie też się to zdarza?"
+  },
+  "RNPC.Jun.OL.Platonic4": {
+    "en": "d4032c8a",
+    "pl": "Co za ulga widzieć, że miasteczku wiedzie się ostatnio o wiele lepiej."
+  },
+  "RNPC.Jun.OL.Platonic5": {
+    "en": "05234a63",
+    "pl": "Ciekawe, jakie są inne smoki strażnicy. Rozmowa z obcym smokiem byłaby cenną okazją!"
+  },
+  "RNPC.Jun.OL.Spring1": {
+    "en": "3c00a5df",
+    "pl": "Witaj, XX. Cudownego dnia."
+  },
+  "RNPC.Jun.OL.Spring2": {
+    "en": "8ff6d712",
+    "pl": "Od razu wiem, że to ty. Poznałbym cię na kilometr, XX."
+  },
+  "RNPC.Jun.OL.Spring3": {
+    "en": "460db127",
+    "pl": "Cudownie dziś pachniesz, XX. Och... to nie perfumy?"
+  },
+  "RNPC.Jun.OL.Spring4": {
+    "en": "a3d8caf9",
+    "pl": "Głowa do góry, XX."
+  },
+  "RNPC.Jun.OL.Spring5": {
+    "en": "41811ef8",
+    "pl": "Naprawdę chętnie zostałbym porozmawiać. Niestety muszę już iść."
+  },
+  "RNPC.Jun.OL.Spring6": {
+    "en": "7fbc0fa8",
+    "pl": "Twoje włosy świetnie dziś wyglądają, XX. Może wepniesz w nie świeżą wiosenną stokrotkę, co ty na to?"
+  },
+  "RNPC.Jun.OL.Spring7": {
+    "en": "1ee41bb8",
+    "pl": "Ach, początek nowego roku. Chciałbym, żeby zawsze było tak jak teraz."
+  },
+  "RNPC.Jun.OL.Summer1": {
+    "en": "cea484f4",
+    "pl": "Gotowałem ci już kiedyś sajgonki, XX? Są absolutnie przepyszne!"
+  },
+  "RNPC.Jun.OL.Summer2": {
+    "en": "f8be5e4f",
+    "pl": "Nathaniel chyba nie rozumie, ile warte są rozmowy o uczuciach... ale ma dobre serce."
+  },
+  "RNPC.Jun.OL.Summer3": {
+    "en": "7751ba2b",
+    "pl": "Wiesz, uważam, że uczenie to jeden z najlepszych zawodów na świecie!"
+  },
+  "RNPC.Jun.OL.Summer4": {
+    "en": "618d8cd1",
+    "pl": "Ta stara farma naprawdę odżyła dzięki tobie, XX! Jest teraz taka piękna."
+  },
+  "RNPC.Jun.OL.Summer5": {
+    "en": "8ff87470",
+    "pl": "Uwielbiam oglądać wschód słońca, letnie powietrze jest rano zawsze takie rześkie i świeże."
+  },
+  "RNPC.Jun.OL.Winter1": {
+    "en": "2b445041",
+    "pl": "Pamiętaj, żeby ciepło się ubierać, XX!"
+  },
+  "RNPC.Jun.OL.Winter2": {
+    "en": "66e43faf",
+    "pl": "Zimą nasze miasteczko zawsze jest jak jedna wielka, szczęśliwa rodzina."
+  },
+  "RNPC.Jun.OL.Winter3": {
+    "en": "6b6f113b",
+    "pl": "Wornhardt mówi, że powinienem więcej ćwiczyć. Może ma rację."
+  },
+  "RNPC.Jun.OL.Winter4": {
+    "en": "8f0be392",
+    "pl": "Siedzenie w domu przez całą zimę może naprawdę źle wpłynąć na psychikę. Ale ty tak często wychodzisz, że chyba nie masz się czym martwić!"
+  },
+  "RNPC.Jun.OL.Winter5": {
+    "en": "6843c74b",
+    "pl": "Czy każdy doradca potrzebuje doradcy? Czasem myślę, że przydałby mi się jakiś Jun do rozmowy..."
+  }
+}
