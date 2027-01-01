@@ -77,3 +77,12 @@ Gra dokleja też własne fragmenty. Przykłady:
 
 - Nie znaleźliśmy znaczników płci postaci gracza. Trzeba pisać neutralnie (zobacz [STYL.md](STYL.md)).
 - Część angielskich tekstów jest zapisana na stałe w `SunHaven.Core.dll`, na przykład `Right-Clicking` wstawiane za `KEYBIND`. Podmiana pliku językowego ich nie zmieni.
+
+## Co wyszło w testach w grze (#12)
+
+- Podmiana jednego pliku działa. Polskie litery i znaczniki wyświetlają się poprawnie.
+- W samouczkach gra wstawia spację po nazwie klawisza. Tekst po klawiszu nie może zaczynać się od przecinka: pisz "Naciśnij [klawisz] i otwórz mapę".
+- Przyciski i podsumowanie dnia mają mało miejsca. Krótki tekst jest ważniejszy niż dosłowny, np. "ODBIERZ I ZAMKNIJ", "Dalej: E".
+- Klucz `Chest` to zakładka tułowia w kreatorze postaci, a skrzynia to `Chest.Name`.
+
+Tych napisów nie ma w pliku językowym, więc sama podmiana pliku ich nie zmieni: ekran "Zmień sterowanie", okno zgody przy zmianie języka, "Loading Scenes..", nagłówek "Food Stats", "Chest" w polu nazwy skrzyni, litery dni tygodnia w kalendarzu, przyciski SAME i ALL.
