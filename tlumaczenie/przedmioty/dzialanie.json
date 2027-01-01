@@ -1,0 +1,2502 @@
+{
+  "HardwoodRing.HelpDescription": {
+    "en": "6e5c4b83",
+    "pl": "Co rano daje 8 sztuk twardego drewna."
+  },
+  "MoneyMaker.HelpDescription": {
+    "en": "26814178",
+    "pl": "Zwiększa ilość złota, kul many i biletów ze wszystkich źródeł o 2%."
+  },
+  "BarnAnimal.HelpDescription.01": {
+    "en": "d0e3d2e8",
+    "pl": "Miejsca w oborze: 1"
+  },
+  "BarnAnimal.HelpDescription.02": {
+    "en": "cbfc17ef",
+    "pl": "Miejsca w oborze: 2"
+  },
+  "BarnAnimal.HelpDescription.04": {
+    "en": "a5e2f850",
+    "pl": "Miejsca w oborze: 4"
+  },
+  "BrinyMagesPotion.HelpDescription": {
+    "en": "77d1988f",
+    "pl": "Daje <color=#FFC332><sprite=\"mana_regen_icon\" index=0> +15% regeneracji many</color> na 5 minut."
+  },
+  "HealthySeafarersPotion.HelpDescription": {
+    "en": "7d2d18f0",
+    "pl": "Daje <color=#FFC332><sprite=\"health_regen_icon\" index=0> +15% regeneracji zdrowia</color> na 10 minut."
+  },
+  "OceanicHerosPotion.HelpDescription": {
+    "en": "d3684d0e",
+    "pl": "Daje <color=#FFC332><sprite=\"max_attack_damage_icon\" index=0> +10 obrażeń ataku</color> na 10 minut."
+  },
+  "SeaExplorersPotion.HelpDescription": {
+    "en": "b20e4b9f",
+    "pl": "Daje <color=#FFC332><sprite=\"movement_speed_icon\" index=0> +15% szybkości ruchu</color> na 10 minut."
+  },
+  "WateryProtectorsPotion.HelpDescription": {
+    "en": "02b68b2a",
+    "pl": "Daje <color=#FFC332><sprite=\"max_defense_icon\" index=0> +10 obrony</color> na 10 minut."
+  },
+  "Aftertaste.BuffDescription": {
+    "en": "155b10c8",
+    "pl": "Stopniowo daje doświadczenie"
+  },
+  "Aftertaste.BuffName": {
+    "en": "cdefa003",
+    "pl": "Posmak"
+  },
+  "Defense.Tooltip.MaxStat": {
+    "en": "4263147f",
+    "pl": "<sprite=\"max_defense_icon\" index=0> <color=#FFC332>Obrona</color>"
+  },
+  "EXPFood.BuffDescription.01": {
+    "en": "bac9d15a",
+    "pl": "Otrzymujesz"
+  },
+  "EXPFood.BuffDescription.02": {
+    "en": "bd7c827f",
+    "pl": "doświadczenia</color> co godzinę."
+  },
+  "Fishing.Tooltip.MaxStat": {
+    "en": "c9a48969",
+    "pl": "<sprite=\"fishing_bonus_icon\" index=0> <color=#FFC332>Wolniejsza minigra wędkarska</color>"
+  },
+  "Food.BuffDescription.01": {
+    "en": "e4eb1806",
+    "pl": "Jedzenie"
+  },
+  "Food.BuffDescription.02": {
+    "en": "a69cfa22",
+    "pl": "Jedzenie <color=#39CCFF>na stałe zwiększa też twoje statystyki</color>!\\n\\nPremia <color=#39CCFF>maleje</color> za każdym razem, gdy jesz to samo danie, więc jedz wiele <color=#39CCFF>różnych potraw!</color>"
+  },
+  "Health.Tooltip.MaxStat": {
+    "en": "015ac577",
+    "pl": "<sprite=\"max_health_icon\" index=0> <color=#FFC332>Zdrowie</color>"
+  },
+  "HealthRegen.Tooltip.MaxStat": {
+    "en": "4b0e184d",
+    "pl": "<sprite=\"health_regen_icon\" index=0> <color=#FFC332>Regeneracja zdrowia</color>"
+  },
+  "Mana.Tooltip.MaxStat": {
+    "en": "c8d68485",
+    "pl": "<sprite=\"max_mana_icon\" index=0> <color=#FFC332>Mana</color>"
+  },
+  "ManaRegen.Tooltip.MaxStat": {
+    "en": "faedc966",
+    "pl": "<sprite=\"mana_regen_icon\" index=0> <color=#FFC332>Regeneracja many</color>"
+  },
+  "MiningDmg.Tooltip.MaxStat": {
+    "en": "96b4dbc2",
+    "pl": "<sprite=\"mining_bonus_icon\" index=0> <color=#FFC332>Obrażenia kopania</color>"
+  },
+  "Movement.Tooltip.MaxStat": {
+    "en": "8d429fbe",
+    "pl": "<sprite=\"movement_speed_icon\" index=0> <color=#FFC332>Szybkość ruchu</color>"
+  },
+  "SpellDmg.Tooltip.MaxStat": {
+    "en": "26525194",
+    "pl": "<sprite=\"magic_damage_icon\" index=0> <color=#FFC332>Obrażenia zaklęć</color>"
+  },
+  "SugarRush.Buff": {
+    "en": "98976180",
+    "pl": "Cukrowy szał"
+  },
+  "WellFed.BuffDescription": {
+    "en": "3a512512",
+    "pl": "Zwiększa regenerację many i szybkość ruchu"
+  },
+  "WellFed.BuffName": {
+    "en": "bf041847",
+    "pl": "Najedzenie"
+  },
+  "WGMiningDmg.Tooltip.MaxStat": {
+    "en": "2155b2f9",
+    "pl": "<sprite=\"mining_bonus_icon\" index=0> <color=#FFC332>Obrażenia kopania w Withergate</color>"
+  },
+  "Woodcutting.Tooltip.MaxStat": {
+    "en": "e6ef612d",
+    "pl": "<sprite=\"exploration_bonus_icon\" index=0> <color=#FFC332>Obrażenia rąbania</color>"
+  },
+  "MovementSpeed.Buff.Help.00": {
+    "en": "bed6a0fe",
+    "pl": "Daje <color=#FFC332><sprite=\"movement_speed_icon\" index=0> +5% szybkości ruchu</color> na 5 minut."
+  },
+  "MovementSpeed.Buff.Help.01": {
+    "en": "4716f435",
+    "pl": "Daje <color=#FFC332><sprite=\"movement_speed_icon\" index=0> +10% szybkości ruchu</color> na 5 minut."
+  },
+  "MovementSpeed.Buff.Help.02": {
+    "en": "9512c364",
+    "pl": "Daje <color=#FFC332><sprite=\"movement_speed_icon\" index=0> +12% szybkości ruchu</color> i <color=#FFC332><sprite=\"icon_jump_height\" index=0> +6% wysokości skoku</color> na 10 minut."
+  },
+  "MovementSpeed.Buff.Help.03": {
+    "en": "22bb5ffa",
+    "pl": "Daje <color=#FFC332><sprite=\"movement_speed_icon\" index=0> +15% szybkości ruchu</color> na 5 minut."
+  },
+  "MovementSpeed.Buff.Help.04": {
+    "en": "169da4f3",
+    "pl": "Daje <color=#FFC332><sprite=\"movement_speed_icon\" index=0> +20% szybkości ruchu</color> na 5 minut."
+  },
+  "MovementSpeed.Buff.Help.05": {
+    "en": "6cd0073b",
+    "pl": "Daje <color=#FFC332><sprite=\"movement_speed_icon\" index=0> +25% szybkości ruchu</color> na 5 minut."
+  },
+  "MovementSpeed.Buff.Help.06": {
+    "en": "0c8e8418",
+    "pl": "Daje <color=#FFC332><sprite=\"movement_speed_icon\" index=0> +30% szybkości ruchu</color> na 5 minut."
+  },
+  "MovementSpeed.Buff.Help.07": {
+    "en": "7444a887",
+    "pl": "Daje <color=#FFC332><sprite=\"movement_speed_icon\" index=0> +45% szybkości ruchu</color> na 5 minut."
+  },
+  "MovementSpeed.Buff.Help.08": {
+    "en": "018bba57",
+    "pl": "Daje <color=#FFC332><sprite=\"movement_speed_icon\" index=0> +10% szybkości ruchu</color> na 5 minut."
+  },
+  "MovementSpeed.Buff.Help.09": {
+    "en": "52ad32dd",
+    "pl": "Daje <color=#FFC332><sprite=\"movement_speed_icon\" index=0> +12% szybkości ruchu</color>"
+  },
+  "MovementSpeed.Buff.Help.10": {
+    "en": "c9cab62e",
+    "pl": "Daje <color=#FFC332><sprite=\"movement_speed_icon\" index=0> +15% szybkości ruchu</color> na 5 minut."
+  },
+  "MovementSpeed.Buff.Help.11": {
+    "en": "7f600464",
+    "pl": "Daje <color=#FFC332><sprite=\"movement_speed_icon\" index=0> +15% szybkości ruchu</color> na 5 minut po zjedzeniu."
+  },
+  "MovementSpeed.Buff.Help.12": {
+    "en": "7894d8bb",
+    "pl": "Daje <color=#FFC332><sprite=\"movement_speed_icon\" index=0> +20% szybkości ruchu</color> na 5 minut."
+  },
+  "MovementSpeed.Buff.Help.13": {
+    "en": "2808d716",
+    "pl": "Daje <color=#FFC332><sprite=\"movement_speed_icon\" index=0> +25% szybkości ruchu</color> na 5 minut."
+  },
+  "MovementSpeed.Buff.Help.14": {
+    "en": "4f7c0445",
+    "pl": "Daje <color=#FFC332><sprite=\"movement_speed_icon\" index=0> +30% szybkości ruchu</color> na 5 minut."
+  },
+  "MovementSpeed.Buff.Help.15": {
+    "en": "3acbf507",
+    "pl": "Daje <color=#FFC332><sprite=\"movement_speed_icon\" index=0> +45% szybkości ruchu</color> na 5 minut."
+  },
+  "MovementSpeed.Buff.Help.16": {
+    "en": "f691f117",
+    "pl": "Daje <color=#FFC332><sprite=\"movement_speed_icon\" index=0> +5% szybkości ruchu</color> na 5 minut."
+  },
+  "Barn.HelpDescription": {
+    "en": "1932d619",
+    "pl": "Zwiększa liczbę miejsc dla zwierząt na farmie o <style=Help>8</style>, a po postawieniu daje dostęp do <style=Help>wnętrza obory</style>"
+  },
+  "ChickenCoop.HelpDescription": {
+    "en": "0097926d",
+    "pl": "Zwiększa liczbę miejsc dla zwierząt na farmie o <style=Help>4</style>, a po postawieniu daje dostęp do <style=Help>wnętrza kurnika</style>.\n\nKury w kurniku nigdy nie tracą zadowolenia. \n\nKury w kurniku mają <style=Help>25% szans</style> na dodatkowe jajko. Efekt sumuje się do <style=Help>4</style> razy."
+  },
+  "ElvenBarn.HelpDescription": {
+    "en": "da0b93c5",
+    "pl": "Zwiększa liczbę miejsc dla zwierząt na farmie o <style=Help>8</style>, a po postawieniu daje dostęp do <style=Help>wnętrza obory w Nel'Vari</style>"
+  },
+  "NelVariButterflyGarden.HelpDescription": {
+    "en": "51ae57a7",
+    "pl": "Działa podobnie jak kurnik w Sun Haven: zwiększa plony jedwabnych ciem na twojej farmie, a ich serduszka w środku nigdy nie maleją.\n\nDaje 4 miejsca dla zwierząt."
+  },
+  "Gifting.HelpDescription": {
+    "en": "24da8209",
+    "pl": "Świetny prezent dla osób, z którymi można romansować!"
+  },
+  "MiningPotion.Buff": {
+    "en": "ca0821c3",
+    "pl": "Mikstura górnictwa"
+  },
+  "Plant.UseDescription": {
+    "en": "081e24fe",
+    "pl": "(Lewy przycisk: posadź)"
+  },
+  "AdvancedAttackPotion.HelpDescription": {
+    "en": "63ddc74f",
+    "pl": "Daje <color=#FFC332><sprite=\"max_attack_damage_icon\" index=0> +10 obrażeń ataku</color> na 20 minut."
+  },
+  "AdvancedDefensePotion.HelpDescription": {
+    "en": "91e6f63e",
+    "pl": "Daje <color=#FFC332><sprite=\"max_defense_icon\" index=0> +10 obrony</color> na 20 minut."
+  },
+  "CakePop.HelpDescription": {
+    "en": "d9eb6eae",
+    "pl": "Daje <color=#FFC332><sprite=\"movement_speed_icon\" index=0> +15% szybkości ruchu</color> na 15 minut."
+  },
+  "ChillyFishingBait.HelpDescription": {
+    "en": "a3a6ace3",
+    "pl": "Przez godzinę suwak w minigrze wędkarskiej porusza się o 10% wolniej."
+  },
+  "DefensePotion.HelpDescription": {
+    "en": "a7c42ab8",
+    "pl": "Daje <color=#FFC332><sprite=\"max_defense_icon\" index=0> +10 obrony</color> na 10 minut."
+  },
+  "Dough.HelpDescription": {
+    "en": "af7aae41",
+    "pl": "Wytwarzane na <style=Help>stanowisku piekarza</style>"
+  },
+  "GlassOfPureWater.HelpDescription": {
+    "en": "0c31dd4c",
+    "pl": "Po zjedzeniu zwiększa regenerację zdrowia o 20% na 5 minut."
+  },
+  "GoldenPomegranate.HelpDescription": {
+    "en": "e0870f22",
+    "pl": "<i><color=#BBEAFF>Na stałe daje +2 <sprite=\"max_health_icon\" index=0> <color=#FFC332>zdrowia</color> i +2 <sprite=\"max_mana_icon\" index=0> <color=#FFC332>many</color>.</color></i>"
+  },
+  "GrapeJuice.HelpDescription": {
+    "en": "661db4c9",
+    "pl": "Po zjedzeniu zwiększa regenerację many o 20% na 5 minut."
+  },
+  "HeartyArmorPie.HelpDescription": {
+    "en": "f658d9e1",
+    "pl": "Po zjedzeniu zwiększa obronę o 15 na 15 minut."
+  },
+  "IncredibleAttackPotion.HelpDescription": {
+    "en": "fc159317",
+    "pl": "Daje <color=#FFC332><sprite=\"max_attack_damage_icon\" index=0> +12 obrażeń ataku</color> na 10 minut."
+  },
+  "IncredibleDefensePotion.HelpDescription": {
+    "en": "e211b59f",
+    "pl": "Daje <color=#FFC332><sprite=\"max_defense_icon\" index=0> +12 obrony</color> na 10 minut."
+  },
+  "IncredibleSpellDamagePotion.HelpDescription": {
+    "en": "882cd12d",
+    "pl": "Daje <color=#FFC332><sprite=\"magic_damage_icon\" index=0> +13 obrażeń zaklęć</color> na 10 minut."
+  },
+  "ReallySpicyFishingBait.HelpDescription": {
+    "en": "245264cf",
+    "pl": "Przez godzinę suwak w minigrze wędkarskiej porusza się o 50% szybciej, ale łatwiej złowić rzadkie ryby.\nZwiększa umiejętność wędkarstwa o 25 na godzinę."
+  },
+  "SpeedPotion.HelpDescription": {
+    "en": "fef29a72",
+    "pl": "Daje <color=#FFC332><sprite=\"movement_speed_icon\" index=0> +12% szybkości ruchu</color>\ni <color=#FFC332><sprite=\"icon_jump_height\" index=0> +6% wysokości skoku</color> na 20 minut."
+  },
+  "SpicyFishingBait.HelpDescription": {
+    "en": "0954b67d",
+    "pl": "Przez godzinę suwak w minigrze wędkarskiej porusza się o 25% szybciej, ale łatwiej złowić rzadkie ryby.\nZwiększa umiejętność wędkarstwa o 15 na godzinę."
+  },
+  "Sugar.HelpDescription": {
+    "en": "c0be6043",
+    "pl": "Popularny składnik ze <style=Help>sklepu wielobranżowego."
+  },
+  "WheatGrassJuice.HelpDescription": {
+    "en": "9c92b5f4",
+    "pl": "Po zjedzeniu zwiększa regenerację zdrowia o 35% na 5 minut."
+  },
+  "WithergateMiningPotion.HelpDescription": {
+    "en": "c95761e4",
+    "pl": "Daje <color=#FFC332><sprite=\"mining_bonus_icon\" index=0> +25% obrażeń kilofa w Withergate</color> na 10 minut."
+  },
+  "BirdhouseLampName": {
+    "en": "caa11c23",
+    "pl": "Lampa budka dla ptaków"
+  },
+  "AnnesVanity": {
+    "en": "ab7df416",
+    "pl": "Trochę mała ta toaletka jak na próżność Anne..."
+  },
+  "XylasEndTable": {
+    "en": "6df14cf2",
+    "pl": "Właściwie to bardziej upiorny grobowiec niż stolik."
+  },
+  "CombatTotem.HelpDescription": {
+    "en": "e212b43b",
+    "pl": "Plony zebrane do 5 pól od totemu dają 2 punkty doświadczenia walki."
+  },
+  "ExplorationTotem.HelpDescription": {
+    "en": "96b47c46",
+    "pl": "Plony zebrane do 5 pól od totemu dają 2 punkty doświadczenia eksploracji."
+  },
+  "FallScarecrow.HelpDescription": {
+    "en": "2c4801b3",
+    "pl": "Chroni plony do 5 pól przed kradzieżą przez drakoony."
+  },
+  "FallTotem.HelpDescription": {
+    "en": "543d2a3a",
+    "pl": "Rośliny do 5 pól mają 80% szans, że nie oplączą ich pnącza."
+  },
+  "FarmingTotem.HelpDescription": {
+    "en": "2710513c",
+    "pl": "Plony zebrane do 5 pól od totemu dają 2 punkty doświadczenia uprawy."
+  },
+  "FireFertilizerTotem.HelpDescription": {
+    "en": "4547b5a6",
+    "pl": "Rośliny do 5 pól od totemu rosną o 15% szybciej."
+  },
+  "FishingTotem.HelpDescription": {
+    "en": "f68631ad",
+    "pl": "Plony zebrane do 5 pól od totemu dają 2 punkty doświadczenia wędkarstwa."
+  },
+  "MiningTotem.HelpDescription": {
+    "en": "d7f047c3",
+    "pl": "Plony zebrane do 5 pól od totemu dają 2 punkty doświadczenia górnictwa."
+  },
+  "NelVariTotem.HelpDescription": {
+    "en": "480e2892",
+    "pl": "Do 5 pól od totemu możesz sadzić w Sun Haven rośliny z Nel'Vari."
+  },
+  "RoyalTotem.HelpDescription": {
+    "en": "5b7ccd0f",
+    "pl": "Rośliny do 5 pól od totemu dają codziennie 2 sztuki złota. Zbierz plon z totemu, by odebrać monety!"
+  },
+  "SpringScarecrow.HelpDescription": {
+    "en": "185ea923",
+    "pl": "Chroni plony do 5 pól przed kradzieżą przez smoczątka."
+  },
+  "SpringTotem.HelpDescription": {
+    "en": "2ed24217",
+    "pl": "Rośliny zebrane do 5 pól od totemu mają 4% szans na dodatkowy plon."
+  },
+  "SummerScarecrow.HelpDescription": {
+    "en": "3d7fd489",
+    "pl": "Chroni plony do 5 pól przed kradzieżą przez szopich piratów."
+  },
+  "SummerTotem.HelpDescription": {
+    "en": "d97cf92a",
+    "pl": "Rośliny do 5 pól mają 80% szans, że się nie spalą."
+  },
+  "SunHavenTotem.HelpDescription": {
+    "en": "f7a63a79",
+    "pl": "Do 5 pól od totemu możesz sadzić w Withergate i Nel'Vari rośliny z Sun Haven."
+  },
+  "WateringCanTotem.HelpDescription": {
+    "en": "c7db025f",
+    "pl": "Rośliny do 5 pól od totemu mają 20% szans, że przez noc nie wyschną."
+  },
+  "WinterScarecrow.HelpDescription": {
+    "en": "94d7d52d",
+    "pl": "Chroni plony do 5 pól przed kradzieżą przez zimowe króliki."
+  },
+  "WinterTotem.HelpDescription": {
+    "en": "85ad58e3",
+    "pl": "Rośliny do 5 pól mają 80% szans, że w nocy nie zamarzną."
+  },
+  "WithergateTotem.HelpDescription": {
+    "en": "f7f58f05",
+    "pl": "Do 5 pól od totemu możesz sadzić w Sun Haven rośliny z Withergate."
+  },
+  "AdamantKey.HelpDescription": {
+    "en": "45785298",
+    "pl": "Otwiera bramy na piętrach kopalni od 21 do 30."
+  },
+  "AdvancedEarthFertilizer.HelpDescription": {
+    "en": "5502322e",
+    "pl": "Nawożona roślina ma 25% szans na dodatkowy plon przy zbiorach."
+  },
+  "AdvancedFireFertilizer.HelpDescription": {
+    "en": "8111a02f",
+    "pl": "Nawożona roślina rośnie o 50% szybciej."
+  },
+  "AdvancedMagicFertilizer.HelpDescription": {
+    "en": "8d211ef1",
+    "pl": "Nawożona roślina ma 25% szans na dodatkowy plon, rośnie o 50% szybciej i ma 100% szans, że przez noc nie wyschnie."
+  },
+  "AnimalNameTag.UseDescription": {
+    "en": "68fec185",
+    "pl": "Podejdź do zwierzęcia, by użyć zawieszki. Aby znów zmienić mu imię, musisz kupić nową zawieszkę w sklepie z pupilami."
+  },
+  "AutomaticFeeder.HelpDescription": {
+    "en": "ca3f51cf",
+    "pl": "Gdy jest napełniony paszą, codziennie sam uzupełnia karmniki dla zwierząt."
+  },
+  "CopperKey.HelpDescription": {
+    "en": "64d9c55a",
+    "pl": "Otwiera bramy na piętrach kopalni od 1 do 10."
+  },
+  "CraftedConstructionTable.HelpDescription": {
+    "en": "e787321b",
+    "pl": "Wytwarzane na <style=Help>stole budowlanym</style>"
+  },
+  "CraftedManaInfuser.HelpDescription": {
+    "en": "cc683ef4",
+    "pl": "Wytwarzane w <style=Help>nasycaczu many</style>"
+  },
+  "GloriteKey.HelpDescription": {
+    "en": "0255e6a3",
+    "pl": "Otwiera bramy na piętrach od 1 do 5 w kopalniach gloritu."
+  },
+  "IronKey.HelpDescription": {
+    "en": "65628fe6",
+    "pl": "Otwiera bramy na piętrach kopalni od 11 do 20."
+  },
+  "ManaFertilizer.HelpDescription": {
+    "en": "f5b010aa",
+    "pl": "Rośliny z tym nawozem mają 50% szans, że przez noc pozostaną nasycone maną."
+  },
+  "MemoryLossPotion.HelpDescription": {
+    "en": "b65476a4",
+    "pl": "Podaruj ją ukochanej osobie, a świat zapomni o waszym związku. Wasze rozmowy i relacja zaczną się od zera."
+  },
+  "MiningSkillTome.UseDescription": {
+    "en": "cd93455d",
+    "pl": "(Prawy przycisk: +1 punkt umiejętności górnictwa)"
+  },
+  "MithrilKey.HelpDescription": {
+    "en": "2739dac0",
+    "pl": "Otwiera bramy na piętrach kopalni od 31 do 40."
+  },
+  "SimpleEarthFertilizer.HelpDescription": {
+    "en": "8aabb124",
+    "pl": "Nawożona roślina ma 15% szans na dodatkowy plon przy zbiorach."
+  },
+  "SimpleFireFertilizer.HelpDescription": {
+    "en": "30bc4263",
+    "pl": "Nawożona roślina rośnie o 30% szybciej."
+  },
+  "SimpleMagicFertilizer.HelpDescription": {
+    "en": "4c0e7ceb",
+    "pl": "Nawożona roślina ma 15% szans na dodatkowy plon, rośnie o 30% szybciej i ma 60% szans, że przez noc nie wyschnie."
+  },
+  "SimpleSandFertilizer.HelpDescription": {
+    "en": "84b79c42",
+    "pl": "Nawożona roślina ma 30% szans, że przez noc nie wyschnie."
+  },
+  "SimpleWaterFertilizer.HelpDescription": {
+    "en": "179b4121",
+    "pl": "Nawożona roślina ma 60% szans, że przez noc nie wyschnie."
+  },
+  "SlimeFertilizer.HelpDescription": {
+    "en": "cd0bbd80",
+    "pl": "Rośliny z tym nawozem mają 100% szans, że przez noc nie wyschną, a do tego 5% szans na dodatkowy plon przy zbiorach."
+  },
+  "SuniteKey.HelpDescription": {
+    "en": "4f414948",
+    "pl": "Otwiera bramy na piętrach kopalni od 41 do 50."
+  },
+  "BardUpgrade.HelpDescription": {
+    "en": "0fb8372b",
+    "pl": "Dodaje jeszcze 8 miejsc dla zwierząt!"
+  },
+  "AdvancedWaterFertilizer.HelpDescription": {
+    "en": "50a9c4d8",
+    "pl": "Nawożona roślina ma 100% szans, że przez noc nie wyschnie."
+  },
+  "Worm.HelpDescription": {
+    "en": "6ad43f2d",
+    "pl": "W kompostowniku można z niego zrobić przynętę na ryby."
+  },
+  "Mount.HelpDescription": {
+    "en": "5059a968",
+    "pl": "Zwiększa szybkość ruchu o 30%"
+  },
+  "CeremonialDagger.HelpDescription": {
+    "en": "d86f8973",
+    "pl": "Na stałe zwiększa obrażenia krytyczne o 15%."
+  },
+  "FightersCrest.HelpDescription": {
+    "en": "26420292",
+    "pl": "Na stałe zwiększa obrażenia ataku o 5."
+  },
+  "Floor10DungeonKey.HelpDescription": {
+    "en": "d1d19526",
+    "pl": "Otwiera skrzynie w lochach do 10. piętra"
+  },
+  "Floor15DungeonKey.HelpDescription": {
+    "en": "70fbfc9c",
+    "pl": "Otwiera skrzynie w lochach do 15. piętra"
+  },
+  "Floor1DungeonKey.HelpDescription": {
+    "en": "f88c366b",
+    "pl": "Otwiera skrzynie w lochach do 1. piętra"
+  },
+  "Floor20DungeonKey.HelpDescription": {
+    "en": "66ed9398",
+    "pl": "Otwiera skrzynie w lochach do 20. piętra"
+  },
+  "Floor25DungeonKey.HelpDescription": {
+    "en": "8c19a19f",
+    "pl": "Otwiera skrzynie w lochach do 25. piętra"
+  },
+  "Floor30DungeonKey.HelpDescription": {
+    "en": "40464b54",
+    "pl": "Otwiera skrzynie w lochach do 30. piętra"
+  },
+  "Floor5DungeonKey.HelpDescription": {
+    "en": "c655cc20",
+    "pl": "Otwiera skrzynie w lochach do 5. piętra"
+  },
+  "GoldenStarGear.HelpDescription": {
+    "en": "603cb02b",
+    "pl": "Na stałe zwiększa szybkość ataku o 6%."
+  },
+  "PomegranateOfPower.HelpDescription": {
+    "en": "c79dad5d",
+    "pl": "Na stałe zwiększa doświadczenie walki o 5%."
+  },
+  "RubyWisp.HelpDescription": {
+    "en": "1aa66dd7",
+    "pl": "Na stałe zwiększa zdrowie o 20."
+  },
+  "SapphireWisp.HelpDescription": {
+    "en": "407970f4",
+    "pl": "Na stałe zwiększa obrażenia zaklęć o 6."
+  },
+  "WarriorsPauldron.HelpDescription": {
+    "en": "04ff1502",
+    "pl": "Na stałe zwiększa obronę o 4."
+  },
+  "BlueRoseFlowerSeeds.HelpDescription": {
+    "en": "8d1c61b7",
+    "pl": "Te kwiaty rosną <style=Help>4 dni</style>. Jeśli posadzisz dwanaście takich kwiatów na wszystkich polach wokół ula, pszczoły zbiorą z nich pyłek i zrobią wyjątkowy, kwiatowy miód.\nMożna uprawiać <style=Help>przez cały rok</style>"
+  },
+  "DaisyFlowerSeeds.HelpDescription": {
+    "en": "6d2981da",
+    "pl": "Te kwiaty rosną <style=Help>4 dni</style>. Jeśli posadzisz dwanaście takich kwiatów na wszystkich polach wokół ula, pszczoły zbiorą z nich pyłek i zrobią wyjątkowy, kwiatowy miód.\nMożna uprawiać <style=Help>przez cały rok</style>"
+  },
+  "FruitTreeSeeds.HelpDescription": {
+    "en": "b8fc2f21",
+    "pl": "Drzewa owocowe mają co noc 50% szans na osiągnięcie kolejnej z 4 faz wzrostu (ok. 8 dni).\n\nDają mniej więcej 1 owoc dziennie."
+  },
+  "HibiscusFlowerSeeds.HelpDescription": {
+    "en": "bf81747d",
+    "pl": "Te kwiaty rosną <style=Help>5 dni</style>. Jeśli posadzisz dwanaście takich kwiatów na wszystkich polach wokół ula, pszczoły zbiorą z nich pyłek i zrobią wyjątkowy, kwiatowy miód.\nMożna uprawiać <style=Help>przez cały rok</style>"
+  },
+  "HoneyFlowerSeeds.HelpDescription": {
+    "en": "93ba7410",
+    "pl": "Te kwiaty rosną <style=Help>4 dni</style>. Jeśli posadzisz dwanaście takich kwiatów na wszystkich polach wokół ula, pszczoły zbiorą z nich pyłek i zrobią wyjątkowy, kwiatowy miód.\nMożna uprawiać <style=Help>przez cały rok</style>"
+  },
+  "LavenderFlowerSeeds.HelpDescription": {
+    "en": "fedb0b64",
+    "pl": "Te kwiaty rosną <style=Help>6 dni</style>. Jeśli posadzisz dwanaście takich kwiatów na wszystkich polach wokół ula, pszczoły zbiorą z nich pyłek i zrobią wyjątkowy, kwiatowy miód.\nMożna uprawiać <style=Help>przez cały rok</style>"
+  },
+  "LilyFlowerSeeds.HelpDescription": {
+    "en": "0f836d90",
+    "pl": "Te kwiaty rosną <style=Help>6 dni</style>. Jeśli posadzisz dwanaście takich kwiatów na wszystkich polach wokół ula, pszczoły zbiorą z nich pyłek i zrobią wyjątkowy, kwiatowy miód.\nMożna uprawiać <style=Help>przez cały rok</style>"
+  },
+  "LotusFlowerSeeds.HelpDescription": {
+    "en": "c00f4972",
+    "pl": "Te kwiaty rosną <style=Help>6 dni</style>. Jeśli posadzisz dwanaście takich kwiatów na wszystkich polach wokół ula, pszczoły zbiorą z nich pyłek i zrobią wyjątkowy, kwiatowy miód.\nMożna uprawiać <style=Help>przez cały rok</style>"
+  },
+  "OrchidFlowerSeeds.HelpDescription": {
+    "en": "50402f37",
+    "pl": "Te kwiaty rosną <style=Help>5 dni</style>. Jeśli posadzisz dwanaście takich kwiatów na wszystkich polach wokół ula, pszczoły zbiorą z nich pyłek i zrobią wyjątkowy, kwiatowy miód.\nMożna uprawiać <style=Help>przez cały rok</style>"
+  },
+  "RedRoseFlowersSeeds.HelpDescription": {
+    "en": "245696c7",
+    "pl": "Te kwiaty rosną <style=Help>4 dni</style>. Jeśli posadzisz dwanaście takich kwiatów na wszystkich polach wokół ula, pszczoły zbiorą z nich pyłek i zrobią wyjątkowy, kwiatowy miód.\nMożna uprawiać <style=Help>przez cały rok</style>"
+  },
+  "SunflowerSeeds.HelpDescription": {
+    "en": "cd33b40f",
+    "pl": "Te kwiaty rosną <style=Help>6 dni</style>. Jeśli posadzisz dwanaście takich kwiatów na wszystkich polach wokół ula, pszczoły zbiorą z nich pyłek i zrobią wyjątkowy, kwiatowy miód.\nMożna uprawiać <style=Help>przez cały rok</style>"
+  },
+  "TulipFlowerSeeds.HelpDescription": {
+    "en": "30a7a643",
+    "pl": "Te kwiaty rosną <style=Help>5 dni</style>. Jeśli posadzisz dwanaście takich kwiatów na wszystkich polach wokół ula, pszczoły zbiorą z nich pyłek i zrobią wyjątkowy, kwiatowy miód.\nMożna uprawiać <style=Help>przez cały rok</style>"
+  },
+  "AcornSeeds.HelpDescription": {
+    "en": "9b4134f4",
+    "pl": "Rośnie <style=Help>4 dni</style>, średni plon: <style=Help>1 szt.</style>, cena podstawowa: 7 <sprite=\"orb_icon\" index=0>\nMożna uprawiać <style=Help>przez cały rok</style>"
+  },
+  "ArmoranthSeeds.HelpDescription": {
+    "en": "396a8d3c",
+    "pl": "Rośnie <style=Help>4 dni</style>, średni plon: <style=Help>1 szt.</style>, cena podstawowa: 75 <sprite=\"gold_icon\" index=0>\nMożna uprawiać <style=Help>wiosną</style> i <style=Help>latem</style>"
+  },
+  "BalloonFruitSeeds.HelpDescription": {
+    "en": "3cf17cf0",
+    "pl": "Rośnie <style=Help>8 dni</style>, średni plon: <style=Help>1 szt.</style>, cena podstawowa: 215 <sprite=\"gold_icon\" index=0>\nMożna uprawiać <style=Help>zimą</style>"
+  },
+  "BarleySeeds.HelpDescription": {
+    "en": "dcb3dff0",
+    "pl": "Rośnie <style=Help>6 dni</style>, średni plon: <style=Help>4 szt.</style>, cena podstawowa: 20 <sprite=\"gold_icon\" index=0>\nMożna uprawiać <style=Help>jesienią</style> i <style=Help>zimą</style>"
+  },
+  "BeetSeeds.HelpDescription": {
+    "en": "b0e757bb",
+    "pl": "Rośnie <style=Help>10 dni</style>, średni plon: <style=Help>1 szt.</style>, cena podstawowa: 115 <sprite=\"gold_icon\" index=0>\nMożna uprawiać <style=Help>latem</style> i <style=Help>jesienią</style>"
+  },
+  "BlizzardBerrySeeds.HelpDescription": {
+    "en": "14dd5fd4",
+    "pl": "Rośnie <style=Help>8 dni</style>, średni plon: <style=Help>1 szt.</style>, cena podstawowa: 175 <sprite=\"gold_icon\" index=0>\nMożna uprawiać <style=Help>zimą</style>"
+  },
+  "BlueMoonFruitSeeds.HelpDescription": {
+    "en": "77de8fbb",
+    "pl": "Rośnie <style=Help>14 dni</style>, średni plon: <style=Help>1 szt.</style>, cena podstawowa: 135 <sprite=\"gold_icon\" index=0>\nMożna uprawiać <style=Help>zimą</style>"
+  },
+  "BrrNanaSeeds.HelpDescription": {
+    "en": "d10cf507",
+    "pl": "Rośnie <style=Help>2 dni</style>, średni plon: <style=Help>1 szt.</style>, cena podstawowa: 45 <sprite=\"gold_icon\" index=0>\nMożna uprawiać <style=Help>zimą</style>"
+  },
+  "ButternutSeeds.HelpDescription": {
+    "en": "59dc32a3",
+    "pl": "Rośnie <style=Help>10 dni</style>, średni plon: <style=Help>4 szt.</style>, cena podstawowa: 40 <sprite=\"gold_icon\" index=0>\nMożna uprawiać <style=Help>jesienią</style> i <style=Help>zimą</style>"
+  },
+  "CandyCaneSeeds.HelpDescription": {
+    "en": "79d33634",
+    "pl": "Rośnie <style=Help>7 dni</style>, średni plon: <style=Help>4 szt.</style>, cena podstawowa: 40 <sprite=\"gold_icon\" index=0>\nPo zbiorach odrasta w <style=Help>2 dni</style>\nMożna uprawiać <style=Help>zimą</style>"
+  },
+  "CarrotSeeds.HelpDescription": {
+    "en": "c113f4a2",
+    "pl": "Rośnie <style=Help>6 dni</style>, średni plon: <style=Help>1 szt.</style>, cena podstawowa: 115 <sprite=\"gold_icon\" index=0>\nMożna uprawiać <style=Help>przez cały rok</style>"
+  },
+  "CatTailSeeds.HelpDescription": {
+    "en": "c6f7488f",
+    "pl": "Rośnie <style=Help>7 dni</style>, średni plon: <style=Help>3 szt.</style>, cena podstawowa: 30 <sprite=\"orb_icon\" index=0>\nMożna uprawiać <style=Help>przez cały rok</style>"
+  },
+  "ChocoberrySeeds.HelpDescription": {
+    "en": "6d6997eb",
+    "pl": "Rośnie <style=Help>6 dni</style>, średni plon: <style=Help>3 szt.</style>, cena podstawowa: 12 <sprite=\"gold_icon\" index=0>\nMożna uprawiać <style=Help>wiosną</style> i <style=Help>latem</style>"
+  },
+  "CinnaberrySeeds.HelpDescription": {
+    "en": "dc034785",
+    "pl": "Rośnie <style=Help>7 dni</style>, średni plon: <style=Help>1 szt.</style>, cena podstawowa: 220 <sprite=\"gold_icon\" index=0>\nMożna uprawiać <style=Help>wiosną</style>"
+  },
+  "CloverSeeds.HelpDescription": {
+    "en": "7e50b87c",
+    "pl": "Rośnie <style=Help>3 dni</style>, średni plon: <style=Help>3 szt.</style>, cena podstawowa: 5 <sprite=\"gold_icon\" index=0>\nMożna uprawiać <style=Help>przez cały rok</style>"
+  },
+  "CoffeeBeanSeeds.HelpDescription": {
+    "en": "17c80a77",
+    "pl": "Rośnie <style=Help>7 dni</style>, średni plon: <style=Help>1 szt.</style>, cena podstawowa: 35 <sprite=\"gold_icon\" index=0>\nPo zbiorach odrasta w <style=Help>3 dni</style>\nMożna uprawiać <style=Help>latem</style> i <style=Help>jesienią</style>"
+  },
+  "CornSeeds.HelpDescription": {
+    "en": "e1ffb309",
+    "pl": "Rośnie <style=Help>7 dni</style>, średni plon: <style=Help>2 szt.</style>, cena podstawowa: 55 <sprite=\"gold_icon\" index=0>\nMożna uprawiać <style=Help>przez cały rok</style>"
+  },
+  "CottonSeeds.HelpDescription": {
+    "en": "f9f4cd54",
+    "pl": "Rośnie <style=Help>10 dni</style>, średni plon: <style=Help>3 szt.</style>, cena podstawowa: 15 <sprite=\"gold_icon\" index=0>\nPo zbiorach odrasta w <style=Help>3 dni</style>\nMożna uprawiać <style=Help>latem</style> i <style=Help>jesienią</style>"
+  },
+  "CranberrySeeds.HelpDescription": {
+    "en": "7bfad5b5",
+    "pl": "Rośnie <style=Help>7 dni</style>, średni plon: <style=Help>1 szt.</style>, cena podstawowa: 40 <sprite=\"gold_icon\" index=0>\nPo zbiorach odrasta w <style=Help>2 dni</style>\nMożna uprawiać <style=Help>jesienią</style>"
+  },
+  "DarknessEssenceSeeds.HelpDescription": {
+    "en": "9d126903",
+    "pl": "Rośnie <style=Help>2 dni</style>, średni plon: <style=Help>1 szt.</style>, nie da się tego sprzedać.\nMożna uprawiać <style=Help>przez cały rok</style>"
+  },
+  "DemonSeeds.HelpDescription": {
+    "en": "4d27b28e",
+    "pl": "Rośnie <style=Help>3 dni</style>, średni plon: <style=Help>1 szt.</style>, cena podstawowa: 24 <sprite=\"ticket_icon\" index=0>\nMożna uprawiać <style=Help>przez cały rok</style>"
+  },
+  "DragonFruitSeeds.HelpDescription": {
+    "en": "85acbdf8",
+    "pl": "Rośnie <style=Help>5 dni</style>, średni plon: <style=Help>2 szt.</style>, cena podstawowa: 40 <sprite=\"orb_icon\" index=0>\nMożna uprawiać <style=Help>przez cały rok</style>"
+  },
+  "DurianSeeds.HelpDescription": {
+    "en": "8f9cf09d",
+    "pl": "Rośnie <style=Help>15 dni</style>, średni plon: <style=Help>1 szt.</style>, cena podstawowa: 340 <sprite=\"gold_icon\" index=0>\nMożna uprawiać <style=Help>latem</style> i <style=Help>jesienią</style>"
+  },
+  "EggplantSeeds.HelpDescription": {
+    "en": "ab3cbde6",
+    "pl": "Rośnie <style=Help>4 dni</style>, średni plon: <style=Help>1 szt.</style>, cena podstawowa: 18 <sprite=\"ticket_icon\" index=0>\nMożna uprawiać <style=Help>przez cały rok</style>"
+  },
+  "ElementalSeeds.HelpDescription": {
+    "en": "8d54a888",
+    "pl": "Rośnie <style=Help>6 dni</style>, średni plon: <style=Help>2 szt.</style>, cena podstawowa: 10, 16, lub 20 <sprite=\"orb_icon\" index=0>\nMożna uprawiać <style=Help>przez cały rok</style>"
+  },
+  "FrizzyFruitSeeds.HelpDescription": {
+    "en": "e4edecb2",
+    "pl": "Rośnie <style=Help>7 dni</style>, średni plon: <style=Help>2 szt.</style>, cena podstawowa: 60 <sprite=\"gold_icon\" index=0>\nMożna uprawiać <style=Help>jesienią</style>"
+  },
+  "GarlicSeeds.HelpDescription": {
+    "en": "29161de2",
+    "pl": "Rośnie <style=Help>7 dni</style>, średni plon: <style=Help>1 szt.</style>, cena podstawowa: 115 <sprite=\"gold_icon\" index=0>\nMożna uprawiać <style=Help>latem</style> i <style=Help>jesienią</style>"
+  },
+  "GhostPepperSeeds.HelpDescription": {
+    "en": "b013906e",
+    "pl": "Rośnie <style=Help>14 dni</style>, średni plon: <style=Help>1 szt.</style>, cena podstawowa: 300 <sprite=\"gold_icon\" index=0>\nMożna uprawiać <style=Help>jesienią</style> i <style=Help>zimą</style>"
+  },
+  "GrapeSeeds.HelpDescription": {
+    "en": "ab38f312",
+    "pl": "Rośnie <style=Help>1 dzień</style>, średni plon: <style=Help>1 szt.</style>, cena podstawowa: 75 <sprite=\"gold_icon\" index=0>\nMożna uprawiać <style=Help>przez cały rok</style>"
+  },
+  "GreenBeanSeeds.HelpDescription": {
+    "en": "a569eaf7",
+    "pl": "Rośnie <style=Help>12 dni</style>, średni plon: <style=Help>1 szt.</style>, cena podstawowa: 20 <sprite=\"gold_icon\" index=0>\nPo zbiorach odrasta w <style=Help>1 dzień</style>\nMożna uprawiać <style=Help>wiosną</style>"
+  },
+  "GreenrootSeeds.HelpDescription": {
+    "en": "850f7ff4",
+    "pl": "Rośnie <style=Help>4 dni</style>, średni plon: <style=Help>1 szt.</style>, cena podstawowa: 75 <sprite=\"gold_icon\" index=0>\nMożna uprawiać <style=Help>przez cały rok</style>"
+  },
+  "GuavaBerrySeeds.HelpDescription": {
+    "en": "c35447b3",
+    "pl": "Rośnie <style=Help>8 dni</style>, średni plon: <style=Help>1 szt.</style>, cena podstawowa: 80 <sprite=\"gold_icon\" index=0>\nMożna uprawiać <style=Help>latem</style> i <style=Help>jesienią</style>"
+  },
+  "HeartBerrySeeds.HelpDescription": {
+    "en": "2f115154",
+    "pl": "Rośnie <style=Help>8 dni</style>, średni plon: <style=Help>1 szt.</style>, cena podstawowa: 190 <sprite=\"gold_icon\" index=0>\nMożna uprawiać <style=Help>latem</style> i <style=Help>jesienią</style>"
+  },
+  "HeatFruitSeeds.HelpDescription": {
+    "en": "b246517d",
+    "pl": "Rośnie <style=Help>4 dni</style>, średni plon: <style=Help>1 szt.</style>, cena podstawowa: 90 <sprite=\"gold_icon\" index=0>\nMożna uprawiać <style=Help>jesienią</style> i <style=Help>zimą</style>"
+  },
+  "HexagonBerrySeeds.HelpDescription": {
+    "en": "f68844a5",
+    "pl": "Rośnie <style=Help>6 dni</style>, średni plon: <style=Help>1 szt.</style>, cena podstawowa: 125 <sprite=\"gold_icon\" index=0>\nMożna uprawiać <style=Help>zimą</style>"
+  },
+  "HoneysuckleSeeds.HelpDescription": {
+    "en": "9f7868be",
+    "pl": "Rośnie <style=Help>10 dni</style>, średni plon: <style=Help>2 szt.</style>, cena podstawowa: 35 <sprite=\"gold_icon\" index=0>\nPo zbiorach odrasta w <style=Help>3 dni</style>\nMożna uprawiać <style=Help>latem</style> i <style=Help>jesienią</style>"
+  },
+  "HopsSeeds.HelpDescription": {
+    "en": "e4458390",
+    "pl": "Rośnie <style=Help>12 dni</style>, średni plon: <style=Help>4 szt.</style>, cena podstawowa: 25 <sprite=\"gold_icon\" index=0>\nMożna uprawiać <style=Help>jesienią</style>"
+  },
+  "IndiglowSeeds.HelpDescription": {
+    "en": "06aa9387",
+    "pl": "Rośnie <style=Help>6 dni</style>, średni plon: <style=Help>1 szt.</style>, cena podstawowa: 29 <sprite=\"orb_icon\" index=0>\nMożna uprawiać <style=Help>przez cały rok</style>"
+  },
+  "KaleSeeds.HelpDescription": {
+    "en": "e0dc477b",
+    "pl": "Rośnie <style=Help>9 dni</style>, średni plon: <style=Help>1 szt.</style>, cena podstawowa: 150 <sprite=\"gold_icon\" index=0>\nMożna uprawiać <style=Help>wiosną</style>"
+  },
+  "KiwiBerrySeeds.HelpDescription": {
+    "en": "4748067d",
+    "pl": "Rośnie <style=Help>8 dni</style>, średni plon: <style=Help>1 szt.</style>, cena podstawowa: 40 <sprite=\"gold_icon\" index=0>\nPo zbiorach odrasta w <style=Help>2 dni</style>\nMożna uprawiać <style=Help>wiosną</style>"
+  },
+  "KrakenKaleSeeds.HelpDescription": {
+    "en": "967a487b",
+    "pl": "Rośnie <style=Help>4 dni</style>, średni plon: <style=Help>1 szt.</style>, cena podstawowa: 6 <sprite=\"ticket_icon\" index=0>\nMożna uprawiać <style=Help>przez cały rok</style>"
+  },
+  "LemonSeeds.HelpDescription": {
+    "en": "fe5f93f6",
+    "pl": "Rośnie <style=Help>6 dni</style>, średni plon: <style=Help>1 szt.</style>, cena podstawowa: 80 <sprite=\"gold_icon\" index=0>\nMożna uprawiać <style=Help>wiosną</style> i <style=Help>latem</style>"
+  },
+  "LettuceSeeds.HelpDescription": {
+    "en": "db5ec943",
+    "pl": "Rośnie <style=Help>8 dni</style>, średni plon: <style=Help>1 szt.</style>, cena podstawowa: 165 <sprite=\"gold_icon\" index=0>\nMożna uprawiać <style=Help>wiosną</style>"
+  },
+  "ManaGemSeeds.HelpDescription": {
+    "en": "c17275ca",
+    "pl": "Rośnie <style=Help>8 dni</style>, średni plon: <style=Help>3 szt.</style>, cena podstawowa: 13<sprite=\"orb_icon\" index=0>\nMożna uprawiać <style=Help>przez cały rok</style>"
+  },
+  "MangoSeeds.HelpDescription": {
+    "en": "17217fdd",
+    "pl": "Rośnie <style=Help>11 dni</style>, średni plon: <style=Help>1 szt.</style>, cena podstawowa: 115 <sprite=\"gold_icon\" index=0>\nMożna uprawiać <style=Help>latem</style> i <style=Help>jesienią</style>"
+  },
+  "MarhmellowBeanSeeds.HelpDescription": {
+    "en": "bb4deb0a",
+    "pl": "Rośnie <style=Help>8 dni</style>, średni plon: <style=Help>2 szt.</style>, cena podstawowa: 80 <sprite=\"gold_icon\" index=0>\nMożna uprawiać <style=Help>jesienią</style> i <style=Help>zimą</style>"
+  },
+  "MelonSeeds.HelpDescription": {
+    "en": "b25a2c8e",
+    "pl": "Rośnie <style=Help>14 dni</style>, cena podstawowa: 350 <sprite=\"gold_icon\" index=0>\nMożna uprawiać <style=Help>latem</style>"
+  },
+  "MoonplantSeeds.HelpDescription": {
+    "en": "5b276058",
+    "pl": "Rośnie <style=Help>6 dni</style>, średni plon: <style=Help>1 szt.</style>, cena podstawowa: 11 <sprite=\"ticket_icon\" index=0>\nMożna uprawiać <style=Help>przez cały rok</style>"
+  },
+  "OnionSeeds.HelpDescription": {
+    "en": "23d0d2c0",
+    "pl": "Rośnie <style=Help>6 dni</style>, średni plon: <style=Help>1 szt.</style>, cena podstawowa: 115 <sprite=\"gold_icon\" index=0>\nMożna uprawiać <style=Help>przez cały rok</style>"
+  },
+  "PeaSeeds.HelpDescription": {
+    "en": "c1bd0493",
+    "pl": "Rośnie <style=Help>12 dni</style>, średni plon: <style=Help>1 szt.</style>, cena podstawowa: 75 <sprite=\"gold_icon\" index=0>\nPo zbiorach odrasta w <style=Help>2 dni</style>\nMożna uprawiać <style=Help>wiosną</style>"
+  },
+  "PepperSeeds.HelpDescription": {
+    "en": "1ecc6383",
+    "pl": "Rośnie <style=Help>7 dni</style>, średni plon: <style=Help>1 szt.</style>, cena podstawowa: 225 <sprite=\"gold_icon\" index=0>\nMożna uprawiać <style=Help>wiosną</style> i <style=Help>latem</style>"
+  },
+  "PineappleSeeds.HelpDescription": {
+    "en": "86f136f9",
+    "pl": "Rośnie <style=Help>4 dni</style>, średni plon: <style=Help>1 szt.</style>, cena podstawowa: 90 <sprite=\"gold_icon\" index=0>\nMożna uprawiać <style=Help>latem</style>"
+  },
+  "PotatoSeeds.HelpDescription": {
+    "en": "563d2a19",
+    "pl": "Rośnie <style=Help>5 dni</style>, średni plon: <style=Help>1,5 szt.</style>, cena podstawowa: 85 <sprite=\"gold_icon\" index=0>\nMożna uprawiać <style=Help>przez cały rok</style>"
+  },
+  "PumpkinSeeds.HelpDescription": {
+    "en": "f6a1ac1a",
+    "pl": "Rośnie <style=Help>18 dni</style>, średni plon: <style=Help>1 szt.</style>, cena podstawowa: 575 <sprite=\"gold_icon\" index=0>\nMożna uprawiać <style=Help>jesienią</style>"
+  },
+  "PurpleEggplantSeeds.HelpDescription": {
+    "en": "e8eaa30d",
+    "pl": "Rośnie <style=Help>4 dni</style>, średni plon: <style=Help>1 szt.</style>, cena podstawowa: 120 <sprite=\"gold_icon\" index=0>\nMożna uprawiać <style=Help>jesienią</style> i <style=Help>zimą</style>"
+  },
+  "PythagoreanBerrySeeds.HelpDescription": {
+    "en": "941cafa7",
+    "pl": "Rośnie <style=Help>13 dni</style>, średni plon: <style=Help>1 szt.</style>, cena podstawowa: 512 <sprite=\"gold_icon\" index=0>\nMożna uprawiać <style=Help>zimą</style>"
+  },
+  "RazorStalkSeeds.HelpDescription": {
+    "en": "fb0840fd",
+    "pl": "Rośnie <style=Help>6 dni</style>, średni plon: <style=Help>1 szt.</style>, cena podstawowa: 9 <sprite=\"ticket_icon\" index=0>\nMożna uprawiać <style=Help>przez cały rok</style>"
+  },
+  "RiceSeeds.HelpDescription": {
+    "en": "f78d27cd",
+    "pl": "Rośnie <style=Help>5 dni</style>, średni plon: <style=Help>1 szt.</style>, cena podstawowa: 110 <sprite=\"gold_icon\" index=0>\nMożna uprawiać <style=Help>przez cały rok</style>"
+  },
+  "ShiiwalkiMushroomSeeds.HelpDescription": {
+    "en": "b9f6b526",
+    "pl": "Rośnie <style=Help>5 dni</style>, średni plon: <style=Help>2 szt.</style>, cena podstawowa: 20 <sprite=\"orb_icon\" index=0>\nMożna uprawiać <style=Help>przez cały rok</style>"
+  },
+  "ShimmerootSeeds.HelpDescription": {
+    "en": "096f1b5c",
+    "pl": "Rośnie <style=Help>14 dni</style>, średni plon: <style=Help>1 szt.</style>, cena podstawowa: 525 <sprite=\"gold_icon\" index=0>\nMożna uprawiać <style=Help>wiosną</style> i <style=Help>latem</style>"
+  },
+  "SnappyPlantSeeds.HelpDescription": {
+    "en": "9e3080b1",
+    "pl": "Rośnie <style=Help>7 dni</style>, średni plon: <style=Help>1 szt.</style>, cena podstawowa: 22 <sprite=\"ticket_icon\" index=0>\nMożna uprawiać <style=Help>przez cały rok</style>"
+  },
+  "SnowBallSeeds.HelpDescription": {
+    "en": "93b28809",
+    "pl": "Rośnie <style=Help>10 dni</style>, średni plon: <style=Help>1 szt.</style>, cena podstawowa: 190 <sprite=\"gold_icon\" index=0>\nMożna uprawiać <style=Help>zimą</style>"
+  },
+  "SnowPeaSeeds.HelpDescription": {
+    "en": "b05eb128",
+    "pl": "Rośnie <style=Help>7 dni</style>, średni plon: <style=Help>1 szt.</style>, cena podstawowa: 200 <sprite=\"gold_icon\" index=0>\nMożna uprawiać <style=Help>zimą</style>"
+  },
+  "SodaPopCropSeeds.HelpDescription": {
+    "en": "93bdbf7a",
+    "pl": "Rośnie <style=Help>7 dni</style>, średni plon: <style=Help>2 szt.</style>, cena podstawowa: 60 <sprite=\"gold_icon\" index=0>\nMożna uprawiać <style=Help>jesienią</style>"
+  },
+  "SoulOrbSeeds.HelpDescription": {
+    "en": "4fa05391",
+    "pl": "Rośnie <style=Help>7 dni</style>, cena podstawowa: 300 <sprite=\"gold_icon\" index=0>, 10 <sprite=\"ticket_icon\" index=0>, 5 <sprite=\"orb_icon\" index=0>\nMożna uprawiać <style=Help>przez cały rok</style>"
+  },
+  "StarFruitSeeds.HelpDescription": {
+    "en": "5243cd34",
+    "pl": "Rośnie <style=Help>10 dni</style>, średni plon: <style=Help>1 szt.</style>, cena podstawowa: 190 <sprite=\"gold_icon\" index=0>\nMożna uprawiać <style=Help>zimą</style>"
+  },
+  "StormelonSeeds.HelpDescription": {
+    "en": "da6161a7",
+    "pl": "Rośnie <style=Help>12 dni</style>, średni plon: <style=Help>1 szt.</style>, cena podstawowa: 300 <sprite=\"gold_icon\" index=0>\nMożna uprawiać <style=Help>wiosną</style> i <style=Help>latem</style>"
+  },
+  "SuckerstemSeeds.HelpDescription": {
+    "en": "19862e1a",
+    "pl": "Rośnie <style=Help>6 dni</style>, średni plon: <style=Help>1 szt.</style>, cena podstawowa: 18 <sprite=\"ticket_icon\" index=0>\nMożna uprawiać <style=Help>przez cały rok</style>"
+  },
+  "SugarCaneSeeds.HelpDescription": {
+    "en": "4f6c00f2",
+    "pl": "Rośnie <style=Help>6 dni</style>, średni plon: <style=Help>1 szt.</style>, cena podstawowa: 100 <sprite=\"gold_icon\" index=0>\nMożna uprawiać <style=Help>przez cały rok</style>"
+  },
+  "SunOrbSeeds.HelpDescription": {
+    "en": "0d81c0f8",
+    "pl": "Rośnie <style=Help>5 dni</style>, średni plon: <style=Help>1 szt.</style>, cena podstawowa: 75 <sprite=\"gold_icon\" index=0>, 5 <sprite=\"ticket_icon\" index=0>, 5 <sprite=\"orb_icon\" index=0>\nMożna uprawiać <style=Help>przez cały rok</style>"
+  },
+  "TeaLeafSeeds.HelpDescription": {
+    "en": "73f39487",
+    "pl": "Rośnie <style=Help>4 dni</style>, średni plon: <style=Help>2 szt.</style>, cena podstawowa: 15 <sprite=\"gold_icon\" index=0>\nMożna uprawiać <style=Help>jesienią</style> i <style=Help>zimą</style>"
+  },
+  "TomatoSeeds.HelpDescription": {
+    "en": "9c7d7266",
+    "pl": "Rośnie <style=Help>6 dni</style>, średni plon: <style=Help>1 szt.</style>, cena podstawowa: 115 <sprite=\"gold_icon\" index=0>\nMożna uprawiać <style=Help>przez cały rok</style>"
+  },
+  "TombmelonSeeds.HelpDescription": {
+    "en": "5f8d7c14",
+    "pl": "Rośnie <style=Help>3 dni</style>, średni plon: <style=Help>1 szt.</style>, cena podstawowa: 10 <sprite=\"ticket_icon\" index=0>\nMożna uprawiać <style=Help>przez cały rok</style>"
+  },
+  "TurnipSeeds.HelpDescription": {
+    "en": "daa8b0f9",
+    "pl": "Rośnie <style=Help>6 dni</style>, średni plon: <style=Help>1 szt.</style>, cena podstawowa: 80 <sprite=\"gold_icon\" index=0>\nMożna uprawiać <style=Help>jesienią</style> i <style=Help>zimą</style>"
+  },
+  "WalkChoySeeds.HelpDescription": {
+    "en": "323ad0fd",
+    "pl": "Rośnie <style=Help>3 dni</style>, średni plon: <style=Help>2 szt.</style>, cena podstawowa: 9 <sprite=\"orb_icon\" index=0>\nMożna uprawiać <style=Help>przez cały rok</style>"
+  },
+  "WatermelonVineSeeds.HelpDescription": {
+    "en": "775a45bf",
+    "pl": "Rośnie <style=Help>14 dni</style>, średni plon: <style=Help>1 szt.</style>, cena podstawowa: 190 <sprite=\"gold_icon\" index=0>\nPo zbiorach odrasta w <style=Help>4 dni</style>\nMożna uprawiać <style=Help>wiosną</style> i <style=Help>latem</style>"
+  },
+  "WheatSeeds.HelpDescription": {
+    "en": "9f8f4666",
+    "pl": "Rośnie <style=Help>4 dni</style>, średni plon: <style=Help>1 szt.</style>, cena podstawowa: 55 <sprite=\"gold_icon\" index=0>\nMożna uprawiać <style=Help>przez cały rok</style>"
+  },
+  "WindChimeSeeds.HelpDescription": {
+    "en": "93499682",
+    "pl": "Rośnie <style=Help>7 dni</style>, średni plon: <style=Help>1 szt.</style>, cena podstawowa: 14 <sprite=\"orb_icon\" index=0>\nMożna uprawiać <style=Help>przez cały rok</style>"
+  },
+  "YamSeeds.HelpDescription": {
+    "en": "8121d458",
+    "pl": "Rośnie <style=Help>8 dni</style>, średni plon: <style=Help>1 szt.</style>, cena podstawowa: 120 <sprite=\"gold_icon\" index=0>\nMożna uprawiać <style=Help>jesienią</style> i <style=Help>zimą</style>"
+  },
+  "ElementalTap.HelpDescription": {
+    "en": "6e46f900",
+    "pl": "Kurek żywiołów odnawia się 3 minuty."
+  },
+  "ElvenEyes.HelpDescription": {
+    "en": "65ebd056",
+    "pl": "Elfickie oczy to efekt <color=#39CCFF>pasywny</color>."
+  },
+  "ExpertCrafter.HelpDescription": {
+    "en": "1f0b7853",
+    "pl": "Mistrz rzemiosła to efekt <color=#39CCFF>pasywny</color>."
+  },
+  "MermaidsTouch.HelpDescription": {
+    "en": "b9e0c011",
+    "pl": "Dotyk syreny to efekt <color=#39CCFF>pasywny</color>."
+  },
+  "Miracle.HelpDescription": {
+    "en": "84bb036e",
+    "pl": "Cud odnawia się 3 minuty"
+  },
+  "PrimalNature.HelpDescription": {
+    "en": "b0df6473",
+    "pl": "Pierwotna natura to efekt <color=#39CCFF>pasywny</color>."
+  },
+  "ShadowRush.HelpDescription": {
+    "en": "0f9f182f",
+    "pl": "Zryw cienia odnawia się 3 minuty."
+  },
+  "Spell.Cooldown.10": {
+    "en": "f42f38d7",
+    "pl": "Odnowienie: 10 s"
+  },
+  "Spell.Cooldown.30": {
+    "en": "370567ef",
+    "pl": "Odnowienie: 30 s"
+  },
+  "Spell.Cost": {
+    "en": "764b724c",
+    "pl": "Koszt: 3333 many"
+  },
+  "Spell.Unlearned": {
+    "en": "29925b45",
+    "pl": "<color=#FF8484><i>(Nieznane)</i></color>"
+  },
+  "AttackMining.00": {
+    "en": "414fd8d6",
+    "pl": "<sprite=\"attack_damage_icon\" index=0> 6-10 obrażeń\n<sprite=\"attack_speed_icon\" index=0> 11 szybkości użycia\nZaczarowany: zadaje o <color=#39CCFF>40%</color> większe obrażenia podczas <color=#FFC332>kopania</color> w Nel'Vari!"
+  },
+  "AttackMining.01": {
+    "en": "2ad0b383",
+    "pl": "<sprite=\"attack_damage_icon\" index=0> 7-12 obrażeń\n<sprite=\"attack_speed_icon\" index=0> 12 szybkości użycia\nZaczarowany: zadaje o <color=#39CCFF>40%</color> większe obrażenia podczas <color=#FFC332>kopania</color> w Nel'Vari!"
+  },
+  "AttackMining.02": {
+    "en": "2971941c",
+    "pl": "<sprite=\"attack_damage_icon\" index=0> 9-15 obrażeń\n<sprite=\"attack_speed_icon\" index=0> 13 szybkości użycia\nZaczarowany: zadaje o <color=#39CCFF>40%</color> większe obrażenia podczas <color=#FFC332>kopania</color> w Nel'Vari!"
+  },
+  "AttackMining.03": {
+    "en": "cdcee937",
+    "pl": "<sprite=\"attack_damage_icon\" index=0> 10-17 obrażeń\n<sprite=\"attack_speed_icon\" index=0> 14 szybkości użycia\nZaczarowany: zadaje o <color=#39CCFF>40%</color> większe obrażenia podczas <color=#FFC332>kopania</color> w Nel'Vari!"
+  },
+  "AttackMining.04": {
+    "en": "c4eb880d",
+    "pl": "<sprite=\"attack_damage_icon\" index=0> 17-28 obrażeń\n<sprite=\"attack_speed_icon\" index=0> 16 szybkości użycia\nZaczarowany: zadaje o <color=#39CCFF>40%</color> większe obrażenia podczas <color=#FFC332>kopania</color> w Nel'Vari!"
+  },
+  "AttackMining.05": {
+    "en": "4377d1e8",
+    "pl": "<sprite=\"attack_damage_icon\" index=0> 14-23 obrażeń\n<sprite=\"attack_speed_icon\" index=0> 15 szybkości użycia\nZaczarowany: zadaje o <color=#39CCFF>40%</color> większe obrażenia podczas <color=#FFC332>kopania</color> w Nel'Vari!"
+  },
+  "AttackMining.06": {
+    "en": "65e790f7",
+    "pl": "<sprite=\"attack_damage_icon\" index=0> 6-10 obrażeń\n<sprite=\"attack_speed_icon\" index=0> 11 szybkości użycia\nUlepszony: zadaje o <color=#39CCFF>40%</color> większe obrażenia podczas <color=#FFC332>kopania</color> w Withergate!"
+  },
+  "AttackMining.07": {
+    "en": "21a24e25",
+    "pl": "<sprite=\"attack_damage_icon\" index=0> 7-12 obrażeń\n<sprite=\"attack_speed_icon\" index=0> 12 szybkości użycia\nUlepszony: zadaje o <color=#39CCFF>40%</color> większe obrażenia podczas <color=#FFC332>kopania</color> w Withergate!"
+  },
+  "AttackMining.08": {
+    "en": "2b940449",
+    "pl": "<sprite=\"attack_damage_icon\" index=0> 9-15 obrażeń\n<sprite=\"attack_speed_icon\" index=0> 13 szybkości użycia\nUlepszony: zadaje o <color=#39CCFF>40%</color> większe obrażenia podczas <color=#FFC332>kopania</color> w Withergate!"
+  },
+  "AttackMining.09": {
+    "en": "1eaae5fd",
+    "pl": "<sprite=\"attack_damage_icon\" index=0> 10-17 obrażeń\n<sprite=\"attack_speed_icon\" index=0> 14 szybkości użycia\nUlepszony: zadaje o <color=#39CCFF>40%</color> większe obrażenia podczas <color=#FFC332>kopania</color> w Withergate!"
+  },
+  "AttackMining.10": {
+    "en": "d6954cd1",
+    "pl": "<sprite=\"attack_damage_icon\" index=0> 14-23 obrażeń\n<sprite=\"attack_speed_icon\" index=0> 15 szybkości użycia\nUlepszony: zadaje o <color=#39CCFF>40%</color> większe obrażenia podczas <color=#FFC332>kopania</color> w Withergate!"
+  },
+  "AttackMining.11": {
+    "en": "bc5a714e",
+    "pl": "<sprite=\"attack_damage_icon\" index=0> 17-28 obrażeń\n<sprite=\"attack_speed_icon\" index=0> 16 szybkości użycia\nUlepszony: zadaje o <color=#39CCFF>40%</color> większe obrażenia podczas <color=#FFC332>kopania</color> w Withergate!"
+  },
+  "AttackMining.12": {
+    "en": "2e40de95",
+    "pl": "<sprite=\"attack_damage_icon\" index=0> 6-10 obrażeń\n<sprite=\"attack_speed_icon\" index=0> 13 szybkości użycia\nUdoskonalony: zadaje o <color=#39CCFF>40%</color> większe obrażenia podczas <color=#FFC332>kopania</color> w Withergate i Nel'Vari!"
+  },
+  "AttackMining.13": {
+    "en": "6458035e",
+    "pl": "<sprite=\"attack_damage_icon\" index=0> 7-12 obrażeń\n<sprite=\"attack_speed_icon\" index=0> 14 szybkości użycia\nUdoskonalony: zadaje o <color=#39CCFF>40%</color> większe obrażenia podczas <color=#FFC332>kopania</color> w Withergate i Nel'Vari!"
+  },
+  "AttackMining.14": {
+    "en": "6c9a07ee",
+    "pl": "<sprite=\"attack_damage_icon\" index=0> 9-15 obrażeń\n<sprite=\"attack_speed_icon\" index=0> 15 szybkości użycia\nUdoskonalony: zadaje o <color=#39CCFF>40%</color> większe obrażenia podczas <color=#FFC332>kopania</color> w Withergate i Nel'Vari!"
+  },
+  "AttackMining.15": {
+    "en": "566f696f",
+    "pl": "<sprite=\"attack_damage_icon\" index=0> 10-17 obrażeń\n<sprite=\"attack_speed_icon\" index=0> 16 szybkości użycia\nUdoskonalony: zadaje o <color=#39CCFF>40%</color> większe obrażenia podczas <color=#FFC332>kopania</color> w Withergate i Nel'Vari!"
+  },
+  "AttackMining.16": {
+    "en": "7f024991",
+    "pl": "<sprite=\"attack_damage_icon\" index=0> 14-23 obrażeń\n<sprite=\"attack_speed_icon\" index=0> 17 szybkości użycia\nUdoskonalony: zadaje o <color=#39CCFF>40%</color> większe obrażenia podczas <color=#FFC332>kopania</color> w Withergate i Nel'Vari!"
+  },
+  "AttackMining.17": {
+    "en": "79594bde",
+    "pl": "<sprite=\"attack_damage_icon\" index=0> 17-28 obrażeń\n<sprite=\"attack_speed_icon\" index=0> 18 szybkości użycia\nUdoskonalony: zadaje o <color=#39CCFF>40%</color> większe obrażenia podczas <color=#FFC332>kopania</color> w Withergate i Nel'Vari!"
+  },
+  "AttackWoodcutting.00": {
+    "en": "c50e654e",
+    "pl": "<sprite=\"attack_damage_icon\" index=0> 15-25 obrażeń\n<sprite=\"attack_speed_icon\" index=0> 12 szybkości ataku\nZaczarowany: zadaje o <color=#39CCFF>40%</color> większe obrażenia podczas <color=#FFC332>rąbania</color> w Nel'Vari!"
+  },
+  "AttackWoodcutting.01": {
+    "en": "69cb8bcc",
+    "pl": "<sprite=\"attack_damage_icon\" index=0> 10-17 obrażeń\n<sprite=\"attack_speed_icon\" index=0> 10 szybkości ataku\nZaczarowany: zadaje o <color=#39CCFF>40%</color> większe obrażenia podczas <color=#FFC332>rąbania</color> w Nel'Vari!"
+  },
+  "AttackWoodcutting.02": {
+    "en": "f2c7f0c0",
+    "pl": "<sprite=\"attack_damage_icon\" index=0> 12-20 obrażeń\n<sprite=\"attack_speed_icon\" index=0> 11 szybkości ataku\nZaczarowany: zadaje o <color=#39CCFF>40%</color> większe obrażenia podczas <color=#FFC332>rąbania</color> w Nel'Vari!"
+  },
+  "AttackWoodcutting.03": {
+    "en": "ee557fde",
+    "pl": "<sprite=\"attack_damage_icon\" index=0> 18-31 obrażeń\n<sprite=\"attack_speed_icon\" index=0> 13 szybkości ataku\nZaczarowany: zadaje o <color=#39CCFF>40%</color> większe obrażenia podczas <color=#FFC332>rąbania</color> w Nel'Vari!"
+  },
+  "AttackWoodcutting.04": {
+    "en": "83f618ad",
+    "pl": "<sprite=\"attack_damage_icon\" index=0> 22-37 obrażeń\n<sprite=\"attack_speed_icon\" index=0> 14 szybkości ataku\nZaczarowany: zadaje o <color=#39CCFF>40%</color> większe obrażenia podczas <color=#FFC332>rąbania</color> w Nel'Vari!"
+  },
+  "AttackWoodcutting.05": {
+    "en": "17ba9e91",
+    "pl": "<sprite=\"attack_damage_icon\" index=0> 25-42 obrażeń\n<sprite=\"attack_speed_icon\" index=0> 15 szybkości ataku\nZaczarowany: zadaje o <color=#39CCFF>40%</color> większe obrażenia podczas <color=#FFC332>rąbania</color> w Nel'Vari!"
+  },
+  "AttackWoodcutting.06": {
+    "en": "e13c4e9d",
+    "pl": "<sprite=\"attack_damage_icon\" index=0> 10-17 obrażeń\n<sprite=\"attack_speed_icon\" index=0> 10 szybkości ataku\nUlepszony: zadaje o <color=#39CCFF>40%</color> większe obrażenia podczas <color=#FFC332>rąbania</color> w Withergate!"
+  },
+  "AttackWoodcutting.07": {
+    "en": "3ef8697e",
+    "pl": "<sprite=\"attack_damage_icon\" index=0> 12-20 obrażeń\n<sprite=\"attack_speed_icon\" index=0> 11 szybkości ataku\nUlepszony: zadaje o <color=#39CCFF>40%</color> większe obrażenia podczas <color=#FFC332>rąbania</color> w Withergate!"
+  },
+  "AttackWoodcutting.08": {
+    "en": "4c98b34e",
+    "pl": "<sprite=\"attack_damage_icon\" index=0> 15-25 obrażeń\n<sprite=\"attack_speed_icon\" index=0> 12 szybkości ataku\nUlepszony: zadaje o <color=#39CCFF>40%</color> większe obrażenia podczas <color=#FFC332>rąbania</color> w Withergate!"
+  },
+  "AttackWoodcutting.09": {
+    "en": "b2071767",
+    "pl": "<sprite=\"attack_damage_icon\" index=0> 18-31 obrażeń\n<sprite=\"attack_speed_icon\" index=0> 13 szybkości ataku\nUlepszony: zadaje o <color=#39CCFF>40%</color> większe obrażenia podczas <color=#FFC332>rąbania</color> w Withergate!"
+  },
+  "AttackWoodcutting.10": {
+    "en": "19c228fb",
+    "pl": "<sprite=\"attack_damage_icon\" index=0> 22-37 obrażeń\n<sprite=\"attack_speed_icon\" index=0> 14 szybkości ataku\nUlepszony: zadaje o <color=#39CCFF>40%</color> większe obrażenia podczas <color=#FFC332>rąbania</color> w Withergate!"
+  },
+  "AttackWoodcutting.11": {
+    "en": "97cc1249",
+    "pl": "<sprite=\"attack_damage_icon\" index=0> 25-42 obrażeń\n<sprite=\"attack_speed_icon\" index=0> 15 szybkości ataku\nUlepszony: zadaje o <color=#39CCFF>40%</color> większe obrażenia podczas <color=#FFC332>rąbania</color> w Withergate!"
+  },
+  "AttackWoodcutting.12": {
+    "en": "b2c3c3ce",
+    "pl": "<sprite=\"attack_damage_icon\" index=0> 10-17 obrażeń\n<sprite=\"attack_speed_icon\" index=0> 11 szybkości ataku\nUdoskonalony: zadaje o <color=#39CCFF>40%</color> większe obrażenia podczas <color=#FFC332>rąbania</color> w Withergate i Nel'Vari!"
+  },
+  "AttackWoodcutting.13": {
+    "en": "beaa4af0",
+    "pl": "<sprite=\"attack_damage_icon\" index=0> 12-20 obrażeń\n<sprite=\"attack_speed_icon\" index=0> 12 szybkości ataku\nUdoskonalony: zadaje o <color=#39CCFF>40%</color> większe obrażenia podczas <color=#FFC332>rąbania</color> w Withergate i Nel'Vari!"
+  },
+  "AttackWoodcutting.14": {
+    "en": "5be52dd9",
+    "pl": "<sprite=\"attack_damage_icon\" index=0> 15-25 obrażeń\n<sprite=\"attack_speed_icon\" index=0> 13 szybkości ataku\nUdoskonalony: zadaje o <color=#39CCFF>40%</color> większe obrażenia podczas <color=#FFC332>rąbania</color> w Withergate i Nel'Vari!"
+  },
+  "AttackWoodcutting.15": {
+    "en": "0c72ab03",
+    "pl": "<sprite=\"attack_damage_icon\" index=0> 18-31 obrażeń\n<sprite=\"attack_speed_icon\" index=0> 14 szybkości ataku\nUdoskonalony: zadaje o <color=#39CCFF>40%</color> większe obrażenia podczas <color=#FFC332>rąbania</color> w Withergate i Nel'Vari!"
+  },
+  "AttackWoodcutting.16": {
+    "en": "2226ff46",
+    "pl": "<sprite=\"attack_damage_icon\" index=0> 22-37 obrażeń\n<sprite=\"attack_speed_icon\" index=0> 15 szybkości ataku\nUdoskonalony: zadaje o <color=#39CCFF>40%</color> większe obrażenia podczas <color=#FFC332>rąbania</color> w Withergate i Nel'Vari!"
+  },
+  "AttackWoodcutting.17": {
+    "en": "03a54a2f",
+    "pl": "<sprite=\"attack_damage_icon\" index=0> 25-42 obrażeń\n<sprite=\"attack_speed_icon\" index=0> 16 szybkości ataku\nUdoskonalony: zadaje o <color=#39CCFF>40%</color> większe obrażenia podczas <color=#FFC332>rąbania</color> w Withergate i Nel'Vari!"
+  },
+  "DLC.Help.00": {
+    "en": "ccfd00e0",
+    "pl": "(UWAGA: liczba przedmiotów w środku: 1! Zadbaj, by pobliskie skrzynie miały na nie miejsce!)"
+  },
+  "DLC.Help.01": {
+    "en": "d30e1e98",
+    "pl": "(UWAGA: liczba przedmiotów w środku: 2! Zadbaj, by pobliskie skrzynie miały na nie miejsce!)"
+  },
+  "DLC.Help.02": {
+    "en": "b65be417",
+    "pl": "(UWAGA: liczba przedmiotów w środku: 27! Zadbaj, by pobliskie skrzynie miały na nie miejsce!)"
+  },
+  "DLC.Help.03": {
+    "en": "e45b9d04",
+    "pl": "(UWAGA: liczba przedmiotów w środku: 3! Zadbaj, by pobliskie skrzynie miały na nie miejsce!)"
+  },
+  "DLC.Help.04": {
+    "en": "1a53eb07",
+    "pl": "(UWAGA: liczba przedmiotów w środku: 33! Zadbaj, by pobliskie skrzynie miały na nie miejsce!)"
+  },
+  "DLC.Help.05": {
+    "en": "1c0936e5",
+    "pl": "(UWAGA: liczba przedmiotów w środku: 34! Zadbaj, by pobliskie skrzynie miały na nie miejsce!)"
+  },
+  "DLC.Help.06": {
+    "en": "72cbfcb5",
+    "pl": "(UWAGA: liczba przedmiotów w środku: 35! Zadbaj, by pobliskie skrzynie miały na nie miejsce!)"
+  },
+  "DLC.Help.07": {
+    "en": "e143c649",
+    "pl": "(UWAGA: liczba przedmiotów w środku: 37! Zadbaj, by pobliskie skrzynie miały na nie miejsce!)"
+  },
+  "DLC.Help.08": {
+    "en": "deadd365",
+    "pl": "(UWAGA: liczba przedmiotów w środku: 38! Zadbaj, by pobliskie skrzynie miały na nie miejsce!)"
+  },
+  "DLC.Help.09": {
+    "en": "9a81e6d1",
+    "pl": "(UWAGA: liczba przedmiotów w środku: 4! Zadbaj, by pobliskie skrzynie miały na nie miejsce!)"
+  },
+  "DLC.Help.10": {
+    "en": "c3be058b",
+    "pl": "(UWAGA: liczba przedmiotów w środku: 47! Zadbaj, by pobliskie skrzynie miały na nie miejsce!)"
+  },
+  "DLC.Help.11": {
+    "en": "76f3ee67",
+    "pl": "(UWAGA: liczba przedmiotów w środku: 5! Zadbaj, by pobliskie skrzynie miały na nie miejsce!)"
+  },
+  "DLC.Help.12": {
+    "en": "a394d70e",
+    "pl": "(UWAGA: liczba przedmiotów w środku: 53! Zadbaj, by pobliskie skrzynie miały na nie miejsce!)"
+  },
+  "DLC.Help.13": {
+    "en": "1975d142",
+    "pl": "(UWAGA: liczba przedmiotów w środku: 6! Zadbaj, by pobliskie skrzynie miały na nie miejsce!)"
+  },
+  "DLC.Help.14": {
+    "en": "b528bc41",
+    "pl": "(UWAGA: liczba przedmiotów w środku: 60! Zadbaj, by pobliskie skrzynie miały na nie miejsce!)"
+  },
+  "DLC.Help.15": {
+    "en": "08095fb5",
+    "pl": "(UWAGA: liczba przedmiotów w środku: 63! Zadbaj, by pobliskie skrzynie miały na nie miejsce!)"
+  },
+  "DLC.Help.16": {
+    "en": "8e525735",
+    "pl": "(UWAGA: liczba przedmiotów w środku: 23! Zadbaj, by pobliskie skrzynie miały na nie miejsce!)"
+  },
+  "DLC.Help.17": {
+    "en": "72dd56bb",
+    "pl": "(UWAGA: liczba przedmiotów w środku: 26! Zadbaj, by pobliskie skrzynie miały na nie miejsce!)"
+  },
+  "DLC.Help.18": {
+    "en": "51b25f31",
+    "pl": "(UWAGA: liczba przedmiotów w środku: 50! Zadbaj, by pobliskie skrzynie miały na nie miejsce!)"
+  },
+  "DLC.Help.19": {
+    "en": "8c28633a",
+    "pl": "(UWAGA: liczba przedmiotów w środku: 11! Zadbaj, by pobliskie skrzynie miały na nie miejsce!)"
+  },
+  "DLC.Help.20": {
+    "en": "75c66f54",
+    "pl": "(UWAGA: liczba przedmiotów w środku: 52! Zadbaj, by pobliskie skrzynie miały na nie miejsce!)"
+  },
+  "DLC.Help.21": {
+    "en": "4526e70f",
+    "pl": "(UWAGA: liczba przedmiotów w środku: 32! Zadbaj, by pobliskie skrzynie miały na nie miejsce!)"
+  },
+  "DLC.Help.25": {
+    "en": "d39da070",
+    "pl": "(UWAGA: liczba przedmiotów w środku: 30! Zadbaj, by pobliskie skrzynie miały na nie miejsce!)"
+  },
+  "DLC.Help.26": {
+    "en": "95de1f98",
+    "pl": "(UWAGA: liczba przedmiotów w środku: 28! Zadbaj, by pobliskie skrzynie miały na nie miejsce!)"
+  },
+  "DLC.Help.27": {
+    "en": "ae2afbe1",
+    "pl": "(UWAGA: liczba przedmiotów w środku: 31! Zadbaj, by pobliskie skrzynie miały na nie miejsce!)"
+  },
+  "DLC.Help.28": {
+    "en": "2a1714a8",
+    "pl": "(UWAGA: liczba przedmiotów w środku: 13! Zadbaj, by pobliskie skrzynie miały na nie miejsce!)"
+  },
+  "DLC.Help.29": {
+    "en": "1d784a33",
+    "pl": "(UWAGA: liczba przedmiotów w środku: 44! Zadbaj, by pobliskie skrzynie miały na nie miejsce!)"
+  },
+  "DLC.Help.22": {
+    "en": "25d5c291",
+    "pl": "(UWAGA: liczba przedmiotów w środku: 22! Zadbaj, by pobliskie skrzynie miały na nie miejsce!)"
+  },
+  "DLC.Help.23": {
+    "en": "b9970cbe",
+    "pl": "(UWAGA: liczba przedmiotów w środku: 61! Zadbaj, by pobliskie skrzynie miały na nie miejsce!)"
+  },
+  "Tooltip.Align.SellPrice.Gold": {
+    "en": "580cfcf0",
+    "pl": "<align=right>Cena sprzedaży: {0} <sprite=\"gold_icon\" index=0>"
+  },
+  "Tooltip.Align.SellPrice.ManaOrbs": {
+    "en": "bfc4fc43",
+    "pl": "<align=right>Cena sprzedaży: {0} <sprite=\"orb_icon\" index=0>"
+  },
+  "Tooltip.Align.SellPrice.Tickets": {
+    "en": "6cdfcc09",
+    "pl": "<align=right>Cena sprzedaży: {0} <sprite=\"ticket_icon\" index=0>"
+  },
+  "Tooltip.SellPrice.Gold": {
+    "en": "ace5a5d6",
+    "pl": "Cena sprzedaży: {0} <sprite=\"gold_icon\" index=0>"
+  },
+  "Tooltip.SellPrice.ManaOrbs": {
+    "en": "1a8abc50",
+    "pl": "Cena sprzedaży: {0} <sprite=\"orb_icon\" index=0>"
+  },
+  "Tooltip.SellPrice.Tickets": {
+    "en": "49406fc3",
+    "pl": "Cena sprzedaży: {0} <sprite=\"ticket_icon\" index=0>"
+  },
+  "OakTreeSeeds.HelpDescription": {
+    "en": "47de8831",
+    "pl": "Dęby rosną 10 dni."
+  },
+  "Animal.UseDescription": {
+    "en": "d694c084",
+    "pl": "(Lewy przycisk na farmie: postaw)"
+  },
+  "AnimalFood.UseDescription": {
+    "en": "53daabaa",
+    "pl": "(Trzymaj w ręce, by nakarmić zwierzę)"
+  },
+  "Axe.UseDescription": {
+    "en": "2ae3c779",
+    "pl": "(Lewy przycisk na drzewie: użyj)"
+  },
+  "BarnUpgrade.UseDescription": {
+    "en": "439eab5b",
+    "pl": "(Lewy przycisk na oborze: użyj)"
+  },
+  "Book.UseDescription": {
+    "en": "52be005f",
+    "pl": "(Lewy przycisk: czytaj)"
+  },
+  "Bridge.UseDescription": {
+    "en": "61a38285",
+    "pl": "(Lewy przycisk na moście: użyj)"
+  },
+  "Chest.UseDescription": {
+    "en": "7f58c910",
+    "pl": "(Prawy przycisk: otwórz)"
+  },
+  "CombatSkillTome.UseDescription": {
+    "en": "362e5027",
+    "pl": "(Prawy przycisk: +1 punkt umiejętności walki)"
+  },
+  "Crop.UseDescription": {
+    "en": "dd854941",
+    "pl": "(Lewy przycisk na spulchnionej ziemi: posadź)"
+  },
+  "Crossbow.UseDescription": {
+    "en": "e4b1014b",
+    "pl": "(Lewy przycisk: strzelaj)"
+  },
+  "Decorations.UseDescription": {
+    "en": "cd86c0f9",
+    "pl": "(Lewy przycisk: postaw)"
+  },
+  "DemolitionKit.UseDescription": {
+    "en": "ca779040",
+    "pl": "(Lewy przycisk na domu lub oborze: użyj)"
+  },
+  "DiscardItem.UseDescription": {
+    "en": "1aeaf775",
+    "pl": "(Możesz wyrzucić ten przedmiot)"
+  },
+  "ExplorationSkillTome.UseDescription": {
+    "en": "7b07b2a1",
+    "pl": "(Prawy przycisk: +1 punkt umiejętności eksploracji)"
+  },
+  "FarmingSkillTome.UseDescription": {
+    "en": "5678afce",
+    "pl": "(Prawy przycisk: +1 punkt umiejętności uprawy)"
+  },
+  "Fertilizer.UseDescription": {
+    "en": "3772f77a",
+    "pl": "(Lewy przycisk na roślinie: użyj)"
+  },
+  "FishingNet.UseDescription": {
+    "en": "f94d4034",
+    "pl": "(Lewy przycisk na wodzie: zarzuć)"
+  },
+  "FishingRod.UseDescription": {
+    "en": "5039be09",
+    "pl": "(Przytrzymaj lewy przycisk: zarzuć wędkę)"
+  },
+  "FishingSkillTome.UseDescription": {
+    "en": "eee194c9",
+    "pl": "(Prawy przycisk: +1 punkt umiejętności wędkarstwa)"
+  },
+  "FloorTile.UseDescription": {
+    "en": "e82ee494",
+    "pl": "(Lewy przycisk: połóż ścieżkę na farmie)"
+  },
+  "Fridge.UseDescription": {
+    "en": "c509dfb2",
+    "pl": "(Lewy przycisk: postaw)\n(Tu trzymasz jedzenie!)"
+  },
+  "Hoe.UseDescription": {
+    "en": "050ff556",
+    "pl": "(Lewy przycisk: spulchnij)\n(Prawy przycisk: wyrównaj)"
+  },
+  "HouseCustomization.UseDescription": {
+    "en": "ddafa60a",
+    "pl": "(Lewy przycisk na domu: użyj)"
+  },
+  "Key.UseDescription": {
+    "en": "dd5a1882",
+    "pl": "(Użyj na bramie kopalni, by ją otworzyć)"
+  },
+  "MountWhistle.UseDescription": {
+    "en": "5648f9cd",
+    "pl": "(Lewy przycisk: przywołaj/odwołaj wierzchowca)"
+  },
+  "Permits.UseDescription": {
+    "en": "97dc360a",
+    "pl": "(Prawy przycisk: użyj)"
+  },
+  "Pet.UseDescription": {
+    "en": "86164e0a",
+    "pl": "(Weź smycz, a pupil pójdzie za tobą!)\n(Lewy przycisk w domu lub na farmie: postaw)"
+  },
+  "PetEgg.UseDescription": {
+    "en": "43da661d",
+    "pl": "(Prawy przycisk: wykluj)"
+  },
+  "Pickaxe.UseDescription": {
+    "en": "e0f348d3",
+    "pl": "(Lewy przycisk na skale lub dekoracji: użyj)"
+  },
+  "Record.UseDescription": {
+    "en": "6ef53e65",
+    "pl": "(Użyj na gramofonie, by odtworzyć)"
+  },
+  "Shed.UseDescription": {
+    "en": "bab0eb53",
+    "pl": "(Lewy przycisk na szopie: użyj)"
+  },
+  "TransformationPotions.UseDescription": {
+    "en": "e7d8b66a",
+    "pl": "(Lewy przycisk: przemień się)"
+  },
+  "Wallpaper.UseDescription": {
+    "en": "a107dd26",
+    "pl": "(Użyj na ścianie, by położyć)"
+  },
+  "Wardrobe.UseDescription": {
+    "en": "94132b74",
+    "pl": "(Lewy przycisk: postaw)\n(Tu trzymasz ubrania!)"
+  },
+  "WateringCan.UseDescription": {
+    "en": "f96818ff",
+    "pl": "(Lewy przycisk na spulchnionej ziemi: podlej)\n(Lewy przycisk na wodzie: napełnij)"
+  },
+  "Weapons.UseDescription": {
+    "en": "94900bbf",
+    "pl": "(Lewy przycisk: atakuj)"
+  },
+  "WindOrb.UseDescription": {
+    "en": "9c2abdf8",
+    "pl": "(Użyj na Wietrznej Windzie, by ją uruchomić)"
+  },
+  "Barn.Warning.01": {
+    "en": "b4e8d60d",
+    "pl": "Na pewno postawić tu oborę? Aby ją później przenieść, potrzebny będzie <color=#39CCFF>zestaw do rozbiórki</color> z ratusza. Przeniesiona obora straci całą zawartość i ulepszenia."
+  },
+  "Barn.Warning.02": {
+    "en": "0aa68b32",
+    "pl": "Możesz postawić najwyżej 4 obory!"
+  },
+  "Building.Warning.01": {
+    "en": "bebfe043",
+    "pl": "Możesz postawić najwyżej: 1111 (2222)!"
+  },
+  "Building.Warning.02": {
+    "en": "ab5af8e6",
+    "pl": "Na pewno postawić to tutaj (2222)? Do przeniesienia potrzebny będzie <color=#39CCFF>zestaw do rozbiórki</color> z ratusza. Przeniesiony budynek (2222) straci całą zawartość i ulepszenia."
+  },
+  "FishingNet.Warning": {
+    "en": "719ee302",
+    "pl": "Nie możesz zarzucić więcej sieci!"
+  },
+  "House.Warning.02": {
+    "en": "c263f1de",
+    "pl": "Możesz postawić najwyżej 8 domów!"
+  },
+  "House.Warning.03": {
+    "en": "c09659e8",
+    "pl": "Starych domów nie można przerabiać!"
+  },
+  "HouseDemolitionKit.Warning.01": {
+    "en": "50adc65a",
+    "pl": "Nie można tego zburzyć (1111), gdy w środku są zwierzęta!"
+  },
+  "HouseDemolitionKit.Warning.02": {
+    "en": "9c7f32f3",
+    "pl": "Nie można tego zburzyć (1111), gdy w środku są pupile!"
+  },
+  "MailboxDemolitionKit.Warning": {
+    "en": "7867a894",
+    "pl": "Na farmie musi być jedna skrzynka pocztowa."
+  },
+  "Shed.PlaceWarning": {
+    "en": "2df5c493",
+    "pl": "Na pewno postawić tu szopę? Aby ją później przenieść, potrzebny będzie <color=#39CCFF>zestaw do rozbiórki</color> z ratusza. Przeniesiona szopa straci całą zawartość i ulepszenia."
+  },
+  "Shed.Warning": {
+    "en": "1f3b5dbf",
+    "pl": "Możesz postawić najwyżej 12 szop!"
+  },
+  "Warehouse.PlaceWarning": {
+    "en": "10ab2886",
+    "pl": "Na pewno postawić tu magazyn? Aby go później przenieść, potrzebny będzie <color=#39CCFF>zestaw do rozbiórki</color> z ratusza. Przeniesiony magazyn straci całą zawartość i ulepszenia."
+  },
+  "Warehouse.Warning": {
+    "en": "b7866bcc",
+    "pl": "Możesz postawić najwyżej 4 magazyny!"
+  },
+  "Animal.UseDescription.Controller": {
+    "en": "d694c084",
+    "pl": "(Lewy przycisk na farmie: postaw)"
+  },
+  "Axe.UseDescription.Controller": {
+    "en": "2ae3c779",
+    "pl": "(Lewy przycisk na drzewie: użyj)"
+  },
+  "BarnUpgrade.UseDescription.Controller": {
+    "en": "439eab5b",
+    "pl": "(Lewy przycisk na oborze: użyj)"
+  },
+  "Book.UseDescription.Controller": {
+    "en": "52be005f",
+    "pl": "(Lewy przycisk: czytaj)"
+  },
+  "Bridge.UseDescription.Controller": {
+    "en": "61a38285",
+    "pl": "(Lewy przycisk na moście: użyj)"
+  },
+  "Chest.UseDescription.Controller": {
+    "en": "7f58c910",
+    "pl": "(Prawy przycisk: otwórz)"
+  },
+  "CombatSkillTome.UseDescription.Controller": {
+    "en": "362e5027",
+    "pl": "(Prawy przycisk: +1 punkt umiejętności walki)"
+  },
+  "Crop.UseDescription.Controller": {
+    "en": "dd854941",
+    "pl": "(Lewy przycisk na spulchnionej ziemi: posadź)"
+  },
+  "Crossbow.UseDescription.Controller": {
+    "en": "e4b1014b",
+    "pl": "(Lewy przycisk: strzelaj)"
+  },
+  "Decorations.UseDescription.Controller": {
+    "en": "cd86c0f9",
+    "pl": "(Lewy przycisk: postaw)"
+  },
+  "DemolitionKit.UseDescription.Controller": {
+    "en": "ca779040",
+    "pl": "(Lewy przycisk na domu lub oborze: użyj)"
+  },
+  "ExplorationSkillTome.UseDescription.Controller": {
+    "en": "7b07b2a1",
+    "pl": "(Prawy przycisk: +1 punkt umiejętności eksploracji)"
+  },
+  "FarmingSkillTome.UseDescription.Controller": {
+    "en": "5678afce",
+    "pl": "(Prawy przycisk: +1 punkt umiejętności uprawy)"
+  },
+  "Fertilizer.UseDescription.Controller": {
+    "en": "3772f77a",
+    "pl": "(Lewy przycisk na roślinie: użyj)"
+  },
+  "FishingNet.UseDescription.Controller": {
+    "en": "f94d4034",
+    "pl": "(Lewy przycisk na wodzie: zarzuć)"
+  },
+  "FishingRod.UseDescription.Controller": {
+    "en": "803aaaf3",
+    "pl": "(Przytrzymaj lewy przycisk: zarzuć wędkę)"
+  },
+  "FishingSkillTome.UseDescription.Controller": {
+    "en": "eee194c9",
+    "pl": "(Prawy przycisk: +1 punkt umiejętności wędkarstwa)"
+  },
+  "FloorTile.UseDescription.Controller": {
+    "en": "e82ee494",
+    "pl": "(Lewy przycisk: połóż ścieżkę na farmie)"
+  },
+  "Fridge.UseDescription.Controller": {
+    "en": "c509dfb2",
+    "pl": "(Lewy przycisk: postaw)\n(Tu trzymasz jedzenie!)"
+  },
+  "Hoe.UseDescription.Controller": {
+    "en": "050ff556",
+    "pl": "(Lewy przycisk: spulchnij)\n(Prawy przycisk: wyrównaj)"
+  },
+  "HouseCustomization.UseDescription.Controller": {
+    "en": "ddafa60a",
+    "pl": "(Lewy przycisk na domu: użyj)"
+  },
+  "MountWhistle.UseDescription.Controller": {
+    "en": "5648f9cd",
+    "pl": "(Lewy przycisk: przywołaj/odwołaj wierzchowca)"
+  },
+  "Permits.UseDescription.Controller": {
+    "en": "97dc360a",
+    "pl": "(Prawy przycisk: użyj)"
+  },
+  "Pet.UseDescription.Controller": {
+    "en": "86164e0a",
+    "pl": "(Weź smycz, a pupil pójdzie za tobą!)\n(Lewy przycisk w domu lub na farmie: postaw)"
+  },
+  "PetEgg.UseDescription.Controller": {
+    "en": "43da661d",
+    "pl": "(Prawy przycisk: wykluj)"
+  },
+  "Pickaxe.UseDescription.Controller": {
+    "en": "e0f348d3",
+    "pl": "(Lewy przycisk na skale lub dekoracji: użyj)"
+  },
+  "Shed.UseDescription.Controller": {
+    "en": "bab0eb53",
+    "pl": "(Lewy przycisk na szopie: użyj)"
+  },
+  "TransformationPotions.UseDescription.Controller": {
+    "en": "e7d8b66a",
+    "pl": "(Lewy przycisk: przemień się)"
+  },
+  "Wardrobe.UseDescription.Controller": {
+    "en": "94132b74",
+    "pl": "(Lewy przycisk: postaw)\n(Tu trzymasz ubrania!)"
+  },
+  "WateringCan.UseDescription.Controller": {
+    "en": "f96818ff",
+    "pl": "(Lewy przycisk na spulchnionej ziemi: podlej)\n(Lewy przycisk na wodzie: napełnij)"
+  },
+  "Weapons.UseDescription.Controller": {
+    "en": "94900bbf",
+    "pl": "(Lewy przycisk: atakuj)"
+  },
+  "DLC.Help.24": {
+    "en": "eb30dd18",
+    "pl": "(UWAGA: liczba przedmiotów w środku: 29! Zadbaj, by pobliskie skrzynie miały na nie miejsce!)"
+  },
+  "DLC.Help.30": {
+    "en": "ee8284c2",
+    "pl": "(UWAGA: liczba przedmiotów w środku: 58! Zadbaj, by pobliskie skrzynie miały na nie miejsce!)"
+  },
+  "DLC.Help.31": {
+    "en": "04420ccc",
+    "pl": "(UWAGA: liczba przedmiotów w środku: 36! Zadbaj, by pobliskie skrzynie miały na nie miejsce!)"
+  },
+  "DLC.Help.32": {
+    "en": "4b40aed5",
+    "pl": "(UWAGA: liczba przedmiotów w środku: 39! Zadbaj, by pobliskie skrzynie miały na nie miejsce!)"
+  },
+  "DLC.Help.33": {
+    "en": "2f0d4c4e",
+    "pl": "(UWAGA: liczba przedmiotów w środku: 14! Zadbaj, by pobliskie skrzynie miały na nie miejsce!)"
+  },
+  "Floorpaper.UseDescription": {
+    "en": "34442b80",
+    "pl": "(Użyj na podłodze, by położyć)"
+  },
+  "RadiantRoyaltyChest.NamePlate": {
+    "en": "61061059",
+    "pl": "Napierśnik promiennych władców"
+  },
+  "RadiantRoyaltyChest.DescriptionPlate": {
+    "en": "a8dbf0ba",
+    "pl": "Jesteś tarczą blasku, a zbroja zdecydowanie do tego pasuje."
+  },
+  "DLC.Help.34": {
+    "en": "6748bc72",
+    "pl": "(UWAGA: liczba przedmiotów w środku: 12! Zadbaj, by pobliskie skrzynie miały na nie miejsce!)"
+  },
+  "GreatCityWindow.Descriptions": {
+    "en": "ac535a51",
+    "pl": "Nadaje oknom twojego domu styl Wielkiego Miasta."
+  },
+  "SimpleSpellDamageTome.UseDescription": {
+    "en": "ff4d7048",
+    "pl": "(Prawy przycisk: +0,5 do obrażeń zaklęć)"
+  },
+  "AdvancedSpellDamageTome.UseDescription": {
+    "en": "509eef81",
+    "pl": "(Prawy przycisk: +2 do obrażeń zaklęć)"
+  },
+  "SimpleAttackDamageTome.UseDescription": {
+    "en": "a82ea4f1",
+    "pl": "(Prawy przycisk: +0,5 do obrażeń ataku)"
+  },
+  "AdvancedAttackDamageTome.UseDescription": {
+    "en": "cfc48894",
+    "pl": "(Prawy przycisk: +2 do obrażeń ataku)"
+  },
+  "SimpleHealthTome.UseDescription": {
+    "en": "887c3b4c",
+    "pl": "(Prawy przycisk: +0,5 do zdrowia)"
+  },
+  "AdvancedHealthTome.UseDescription": {
+    "en": "5f64ea5a",
+    "pl": "(Prawy przycisk: +2 do zdrowia)"
+  },
+  "DLC.Help.35": {
+    "en": "c22ba747",
+    "pl": "(UWAGA: liczba przedmiotów w środku: 46! Zadbaj, by pobliskie skrzynie miały na nie miejsce!)"
+  },
+  "DLC.Help.36": {
+    "en": "e9d8dd25",
+    "pl": "(UWAGA: liczba przedmiotów w środku: 9! Zadbaj, by pobliskie skrzynie miały na nie miejsce!)"
+  },
+  "DLC.Help.37": {
+    "en": "48fb8f91",
+    "pl": "(UWAGA: liczba przedmiotów w środku: 18! Zadbaj, by pobliskie skrzynie miały na nie miejsce!)"
+  },
+  "Attack.Buff.Help.01": {
+    "en": "9f18e565",
+    "pl": "Daje <color=#FFC332><sprite=\"max_attack_damage_icon\" index=0> +10 obrażeń ataku</color> na 10 minut."
+  },
+  "SpellDamage.Buff.Help.01": {
+    "en": "50907746",
+    "pl": "Daje <color=#FFC332><sprite=\"magic_damage_icon\" index=0> +10 obrażeń zaklęć</color> na 10 minut."
+  },
+  "MovementSpeed.Buff.Help.17": {
+    "en": "84d729e2",
+    "pl": "Daje <color=#FFC332><sprite=\"movement_speed_icon\" index=0> +5% szybkości ruchu</color> na 15 minut."
+  },
+  "MovementSpeed.Buff.Help.18": {
+    "en": "86bd3e66",
+    "pl": "Daje <color=#FFC332><sprite=\"movement_speed_icon\" index=0> +18% szybkości ruchu</color> i <color=#FFC332><sprite=\"icon_jump_height\" index=0> +8% wysokości skoku</color> na 30 minut."
+  },
+  "MovementSpeed.Buff.Help.19": {
+    "en": "a8bcf0ba",
+    "pl": "Daje <color=#FFC332><sprite=\"movement_speed_icon\" index=0> +10% szybkości ruchu</color> na 10 minut."
+  },
+  "LetterA": {
+    "en": "559aead0",
+    "pl": "A"
+  },
+  "LetterB": {
+    "en": "df7e70e5",
+    "pl": "B"
+  },
+  "LetterC": {
+    "en": "6b23c0d5",
+    "pl": "C"
+  },
+  "LetterD": {
+    "en": "3f39d5c3",
+    "pl": "D"
+  },
+  "LetterE": {
+    "en": "a9f51566",
+    "pl": "E"
+  },
+  "LetterF": {
+    "en": "f67ab10a",
+    "pl": "F"
+  },
+  "LetterG": {
+    "en": "333e0a1e",
+    "pl": "G"
+  },
+  "LetterH": {
+    "en": "44bd7ae6",
+    "pl": "H"
+  },
+  "LetterI": {
+    "en": "a83dd0cc",
+    "pl": "I"
+  },
+  "LetterJ": {
+    "en": "6da43b94",
+    "pl": "J"
+  },
+  "LetterK": {
+    "en": "86be9a55",
+    "pl": "K"
+  },
+  "LetterL": {
+    "en": "72dfcfb0",
+    "pl": "L"
+  },
+  "LetterM": {
+    "en": "08f27188",
+    "pl": "M"
+  },
+  "LetterN": {
+    "en": "8ce86a6a",
+    "pl": "N"
+  },
+  "LetterO": {
+    "en": "c4694f2e",
+    "pl": "O"
+  },
+  "LetterP": {
+    "en": "5c62e091",
+    "pl": "P"
+  },
+  "LetterQ": {
+    "en": "4ae81572",
+    "pl": "Q"
+  },
+  "LetterR": {
+    "en": "8c257489",
+    "pl": "R"
+  },
+  "LetterS": {
+    "en": "8de0b3c4",
+    "pl": "S"
+  },
+  "LetterT": {
+    "en": "e632b709",
+    "pl": "T"
+  },
+  "LetterU": {
+    "en": "a25513c7",
+    "pl": "U"
+  },
+  "LetterV": {
+    "en": "de5a6f78",
+    "pl": "V"
+  },
+  "LetterW": {
+    "en": "fcb5f40d",
+    "pl": "W"
+  },
+  "LetterX": {
+    "en": "4b68ab38",
+    "pl": "X"
+  },
+  "LetterY": {
+    "en": "18f5384d",
+    "pl": "Y"
+  },
+  "LetterZ": {
+    "en": "bbeebd87",
+    "pl": "Z"
+  },
+  "Gloves": {
+    "en": "5c4a86a8",
+    "pl": "Rękawiczki"
+  },
+  "Hat": {
+    "en": "dc34efd4",
+    "pl": "Kapelusz"
+  },
+  "Ring": {
+    "en": "b3f952e8",
+    "pl": "Pierścień"
+  },
+  "ColorBlack": {
+    "en": "c6cfe6e4",
+    "pl": "Czarny"
+  },
+  "ColorBlue": {
+    "en": "ec7d56a0",
+    "pl": "Niebieski"
+  },
+  "ColorBrown": {
+    "en": "18f28559",
+    "pl": "Brązowy"
+  },
+  "ColorDarkBlue": {
+    "en": "a0266c97",
+    "pl": "Ciemnoniebieski"
+  },
+  "ColorDarkPink": {
+    "en": "787864cd",
+    "pl": "Ciemnoróżowy"
+  },
+  "ColorGray": {
+    "en": "0d5adda3",
+    "pl": "Szary"
+  },
+  "ColorGreen": {
+    "en": "d486dfbd",
+    "pl": "Zielony"
+  },
+  "ColorLightPink": {
+    "en": "7ce02e59",
+    "pl": "Jasnoróżowy"
+  },
+  "ColorPink": {
+    "en": "bd38ed77",
+    "pl": "Różowy"
+  },
+  "ColorPurple": {
+    "en": "7d465fb9",
+    "pl": "Fioletowy"
+  },
+  "ColorRed": {
+    "en": "ba19e9c3",
+    "pl": "Czerwony"
+  },
+  "ColorWhite": {
+    "en": "3495e757",
+    "pl": "Biały"
+  },
+  "ColorYellow": {
+    "en": "19dd83f1",
+    "pl": "Żółty"
+  },
+  "ColorSkinTone1": {
+    "en": "e3b9dabc",
+    "pl": "Odcień skóry 1"
+  },
+  "Accept": {
+    "en": "89713b9c",
+    "pl": "Przyjmij"
+  },
+  "Backpack": {
+    "en": "5118f76d",
+    "pl": "Plecak"
+  },
+  "Examine": {
+    "en": "8898b9f2",
+    "pl": "Obejrzyj"
+  },
+  "Rank": {
+    "en": "a4130d7d",
+    "pl": "Poziom"
+  },
+  "Relationships": {
+    "en": "85752a46",
+    "pl": "Relacje"
+  },
+  "DayMonday": {
+    "en": "6a00dfc1",
+    "pl": "Poniedziałek"
+  },
+  "DayTuesday": {
+    "en": "7d8af1de",
+    "pl": "Wtorek"
+  },
+  "DayWednesday": {
+    "en": "c0a6cc82",
+    "pl": "Środa"
+  },
+  "DayThursday": {
+    "en": "fc266206",
+    "pl": "Czwartek"
+  },
+  "DayFriday": {
+    "en": "e21f3f37",
+    "pl": "Piątek"
+  },
+  "DaySaturday": {
+    "en": "dbe35c73",
+    "pl": "Sobota"
+  },
+  "DaySunday": {
+    "en": "873fef76",
+    "pl": "Niedziela"
+  },
+  "DayMon": {
+    "en": "f40d7f51",
+    "pl": "Pon."
+  },
+  "DayTues": {
+    "en": "8eb08c12",
+    "pl": "Wt."
+  },
+  "DayWed": {
+    "en": "58339f45",
+    "pl": "Śr."
+  },
+  "DayFri": {
+    "en": "66dab40c",
+    "pl": "Pt."
+  },
+  "DaySat": {
+    "en": "fdeb71b5",
+    "pl": "Sob."
+  },
+  "DaySun": {
+    "en": "db18f17f",
+    "pl": "Niedz."
+  },
+  "Year": {
+    "en": "89f68325",
+    "pl": "Rok"
+  },
+  "EventHalloween": {
+    "en": "049566b6",
+    "pl": "Halloween"
+  },
+  "EventLanternFestival": {
+    "en": "ffbe9fb9",
+    "pl": "Święto Latarni"
+  },
+  "EventMusicFestival": {
+    "en": "d2fc3c9c",
+    "pl": "Festiwal Muzyki"
+  },
+  "EnterName": {
+    "en": "4538bd81",
+    "pl": "Wpisz imię..."
+  },
+  "EnterText": {
+    "en": "a462b8c5",
+    "pl": "Wpisz tekst..."
+  },
+  "Read": {
+    "en": "9b9a8d05",
+    "pl": "Czytaj"
+  },
+  "Amari": {
+    "en": "7496561d",
+    "pl": "Amari"
+  },
+  "Angel": {
+    "en": "0160733d",
+    "pl": "Anioł"
+  },
+  "Angel1": {
+    "en": "5aa605ce",
+    "pl": "Anioł 1"
+  },
+  "Angel2": {
+    "en": "fec20ab6",
+    "pl": "Anioł 2"
+  },
+  "Audio": {
+    "en": "bc1b8890",
+    "pl": "Dźwięk"
+  },
+  "Back": {
+    "en": "76900f1b",
+    "pl": "Wstecz"
+  },
+  "Body": {
+    "en": "6ccaa641",
+    "pl": "Ciało"
+  },
+  "Buy": {
+    "en": "64e3cb0e",
+    "pl": "Kup"
+  },
+  "ByName": {
+    "en": "b393c1bc",
+    "pl": "Według nazwy"
+  },
+  "ByPrice": {
+    "en": "fb665767",
+    "pl": "Według ceny"
+  },
+  "ByRarity": {
+    "en": "828d1493",
+    "pl": "Według rzadkości"
+  },
+  "Cancel": {
+    "en": "19766ed6",
+    "pl": "Anuluj"
+  },
+  "CancelAll": {
+    "en": "8f563338",
+    "pl": "Anuluj wszystko"
+  },
+  "ChooseBody": {
+    "en": "7dec054e",
+    "pl": "Wybierz ciało"
+  },
+  "ChooseEyes": {
+    "en": "79498eaa",
+    "pl": "Wybierz oczy"
+  },
+  "ChooseFace": {
+    "en": "6dfa4893",
+    "pl": "Wybierz twarz"
+  },
+  "ChooseHead": {
+    "en": "32dcb2ca",
+    "pl": "Wybierz głowę"
+  },
+  "ChooseOutfit": {
+    "en": "9652f7d9",
+    "pl": "Wybierz strój"
+  },
+  "ChooseTail": {
+    "en": "0ea5d82a",
+    "pl": "Wybierz ogon"
+  },
+  "ChooseWings": {
+    "en": "6c3b9cdc",
+    "pl": "Wybierz skrzydła"
+  },
+  "Confirm": {
+    "en": "eebdd24a",
+    "pl": "Zatwierdź"
+  },
+  "Connect": {
+    "en": "1a2303ed",
+    "pl": "Połącz"
+  },
+  "Demon": {
+    "en": "83bd7784",
+    "pl": "Demon"
+  },
+  "Demon1": {
+    "en": "44320a10",
+    "pl": "Demon 1"
+  },
+  "Demon2": {
+    "en": "55bce84a",
+    "pl": "Demon 2"
+  },
+  "Elf": {
+    "en": "698d9ad0",
+    "pl": "Elf"
+  },
+  "Elf1": {
+    "en": "1d2bf21e",
+    "pl": "Elf 1"
+  },
+  "Elf2": {
+    "en": "9a3d9a1c",
+    "pl": "Elf 2"
+  },
+  "Eyes": {
+    "en": "a39e9d98",
+    "pl": "Oczy"
+  },
+  "Race": {
+    "en": "73134ce1",
+    "pl": "Rasa"
+  },
+  "ChooseRace": {
+    "en": "5c96f516",
+    "pl": "Wybierz rasę"
+  },
+  "Face": {
+    "en": "304afc32",
+    "pl": "Twarz"
+  },
+  "Head": {
+    "en": "9bb0aacc",
+    "pl": "Głowa"
+  },
+  "Options": {
+    "en": "d0db8b5e",
+    "pl": "Opcje"
+  },
+  "Gameplay": {
+    "en": "31bcb894",
+    "pl": "Rozgrywka"
+  },
+  "Hair": {
+    "en": "ababed48",
+    "pl": "Włosy"
+  },
+  "Help": {
+    "en": "b79cac92",
+    "pl": "Pomoc"
+  },
+  "Human": {
+    "en": "9ffa865f",
+    "pl": "Człowiek"
+  },
+  "Human1": {
+    "en": "804eafb7",
+    "pl": "Człowiek 1"
+  },
+  "Human2": {
+    "en": "6afb77d7",
+    "pl": "Człowiek 2"
+  },
+  "InviteFriends": {
+    "en": "30461cbd",
+    "pl": "Zaproś znajomych"
+  },
+  "Multiplayer": {
+    "en": "563370a7",
+    "pl": "Tryb wieloosobowy"
+  },
+  "Naga": {
+    "en": "0e6166a9",
+    "pl": "Naga"
+  },
+  "Naga1": {
+    "en": "2a93dba0",
+    "pl": "Naga 1"
+  },
+  "Naga2": {
+    "en": "e02cb486",
+    "pl": "Naga 2"
+  },
+  "NewCharacter": {
+    "en": "5216ca93",
+    "pl": "Nowa postać"
+  },
+  "No": {
+    "en": "1ea442a1",
+    "pl": "Nie"
+  },
+  "Pants": {
+    "en": "e4633585",
+    "pl": "Spodnie"
+  },
+  "Pause": {
+    "en": "858e4ba7",
+    "pl": "Pauza"
+  },
+  "Profession": {
+    "en": "13a150e3",
+    "pl": "Profesja"
+  },
+  "Random": {
+    "en": "67bc4844",
+    "pl": "Losowo"
+  },
+  "RestoreBackup": {
+    "en": "3f593999",
+    "pl": "Przywróć kopię"
+  },
+  "Saves": {
+    "en": "98971626",
+    "pl": "Zapisy"
+  },
+  "Sort": {
+    "en": "bec69036",
+    "pl": "Sortuj"
+  },
+  "SortByName": {
+    "en": "b7255508",
+    "pl": "Sortuj według nazwy"
+  },
+  "SortByRarity": {
+    "en": "393d1406",
+    "pl": "Sortuj według rzadkości"
+  },
+  "SortBySellPrice": {
+    "en": "03ba8391",
+    "pl": "Sortuj według ceny"
+  },
+  "SortChest": {
+    "en": "c44e0128",
+    "pl": "Sortuj skrzynię"
+  },
+  "SortInventory": {
+    "en": "b9966cf5",
+    "pl": "Sortuj ekwipunek"
+  },
+  "SortItems": {
+    "en": "41e38107",
+    "pl": "Sortuj przedmioty"
+  },
+  "StartGame": {
+    "en": "62e0df13",
+    "pl": "Rozpocznij grę"
+  },
+  "Tail": {
+    "en": "ae9c3bd1",
+    "pl": "Ogon"
+  },
+  "Wings": {
+    "en": "d80f7da0",
+    "pl": "Skrzydła"
+  },
+  "Yes": {
+    "en": "85a39ab3",
+    "pl": "Tak"
+  },
+  "Yes.": {
+    "en": "5f9a2b79",
+    "pl": "Tak."
+  },
+  "ChooseHair": {
+    "en": "b45263a2",
+    "pl": "Wybierz włosy"
+  },
+  "ChoosePants": {
+    "en": "d41fad85",
+    "pl": "Wybierz spodnie"
+  },
+  "ChooseProfession": {
+    "en": "11d3d98d",
+    "pl": "Wybierz profesję"
+  },
+  "Emote1": {
+    "en": "7e3dab44",
+    "pl": "Gest 1"
+  },
+  "Emote2": {
+    "en": "f8f8491e",
+    "pl": "Gest 2"
+  },
+  "Emote3": {
+    "en": "7d06fcac",
+    "pl": "Gest 3"
+  },
+  "Emote4": {
+    "en": "aa42ff4c",
+    "pl": "Gest 4"
+  },
+  "Emote5": {
+    "en": "bb2c6fe5",
+    "pl": "Gest 5"
+  },
+  "Emote6": {
+    "en": "1e15dd1f",
+    "pl": "Gest 6"
+  },
+  "Friends": {
+    "en": "bd104d1b",
+    "pl": "Znajomi"
+  },
+  "Fullscreen": {
+    "en": "c461dbb2",
+    "pl": "Pełny ekran"
+  },
+  "Inventory": {
+    "en": "758f487f",
+    "pl": "Ekwipunek"
+  },
+  "Keyboard": {
+    "en": "2316810a",
+    "pl": "Klawiatura"
+  },
+  "Language": {
+    "en": "a4fe6526",
+    "pl": "Język"
+  },
+  "Map": {
+    "en": "be176b00",
+    "pl": "Mapa"
+  },
+  "Money": {
+    "en": "5ccc2e87",
+    "pl": "Pieniądze"
+  },
+  "MusicVolume": {
+    "en": "b3f848c2",
+    "pl": "Głośność muzyki"
+  },
+  "Outfit": {
+    "en": "2fa46a93",
+    "pl": "Strój"
+  },
+  "Player": {
+    "en": "64aee8c6",
+    "pl": "Gracz"
+  },
+  "Quests": {
+    "en": "60d40d9b",
+    "pl": "Zadania"
+  },
+  "Settings": {
+    "en": "74a883a0",
+    "pl": "Ustawienia"
+  },
+  "SkipIntro": {
+    "en": "32ba5101",
+    "pl": "Pomiń wstęp"
+  },
+  "SkipTutorials": {
+    "en": "e443c8e3",
+    "pl": "Pomiń samouczki"
+  },
+  "SoundEffectsVolume": {
+    "en": "5b7610d2",
+    "pl": "Głośność efektów"
+  },
+  "Spell1": {
+    "en": "8d0531f6",
+    "pl": "Zaklęcie 1"
+  },
+  "Spell2": {
+    "en": "c0f10c23",
+    "pl": "Zaklęcie 2"
+  },
+  "Spell3": {
+    "en": "c23328e4",
+    "pl": "Zaklęcie 3"
+  },
+  "Spell4": {
+    "en": "20938e45",
+    "pl": "Zaklęcie 4"
+  },
+  "ZoomLevel": {
+    "en": "066f3e2d",
+    "pl": "Przybliżenie"
+  },
+  "PixelSproutStudios": {
+    "en": "d3682e62",
+    "pl": "- Pixel Sprout Studios"
+  },
+  "PressAnyKey": {
+    "en": "19f3adb5",
+    "pl": "Naciśnij dowolny klawisz..."
+  },
+  "Chinese(Simplified)": {
+    "en": "237635fc",
+    "pl": "Chiński (uproszczony)"
+  },
+  "Chinese(Traditional)": {
+    "en": "086e0a73",
+    "pl": "Chiński (tradycyjny)"
+  },
+  "Danish": {
+    "en": "fe4338ad",
+    "pl": "Duński"
+  },
+  "Dutch": {
+    "en": "45f16144",
+    "pl": "Niderlandzki"
+  },
+  "English": {
+    "en": "ba118bf7",
+    "pl": "Angielski"
+  },
+  "French": {
+    "en": "7458199f",
+    "pl": "Francuski"
+  },
+  "German": {
+    "en": "a659b60d",
+    "pl": "Niemiecki"
+  },
+  "Italian": {
+    "en": "fe1d9c7d",
+    "pl": "Włoski"
+  },
+  "Japanese": {
+    "en": "be4ee906",
+    "pl": "Japoński"
+  },
+  "Korean": {
+    "en": "04656c6f",
+    "pl": "Koreański"
+  },
+  "Portuguese": {
+    "en": "98b01b89",
+    "pl": "Portugalski"
+  },
+  "Russian": {
+    "en": "5bcc40ad",
+    "pl": "Rosyjski"
+  },
+  "Spanish": {
+    "en": "3411059c",
+    "pl": "Hiszpański"
+  },
+  "Swedish": {
+    "en": "a89a9329",
+    "pl": "Szwedzki"
+  },
+  "Ukrainian": {
+    "en": "6f424303",
+    "pl": "Ukraiński"
+  },
+  "Health": {
+    "en": "55898449",
+    "pl": "Zdrowie"
+  },
+  "HP": {
+    "en": "9449a7aa",
+    "pl": "Zdrowie"
+  },
+  "Mana": {
+    "en": "066ffe4a",
+    "pl": "Mana"
+  },
+  "QuickNav": {
+    "en": "9d06730d",
+    "pl": "Szybka nawigacja"
+  },
+  "BirthdayAnne": {
+    "en": "0e6b6346",
+    "pl": "Urodziny: Anne"
+  },
+  "BirthdayCatherine": {
+    "en": "640ff1ec",
+    "pl": "Urodziny: Catherine"
+  },
+  "BirthdayDarius": {
+    "en": "8b876716",
+    "pl": "Urodziny: Dariusa"
+  },
+  "BirthdayDonovan": {
+    "en": "db38f04d",
+    "pl": "Urodziny: Donovana"
+  },
+  "BirthdayIris": {
+    "en": "d74d6dd9",
+    "pl": "Urodziny: Iris"
+  },
+  "BirthdayKai": {
+    "en": "60a1816a",
+    "pl": "Urodziny: Kaia"
+  },
+  "BirthdayKarish": {
+    "en": "416b7d1a",
+    "pl": "Urodziny: Karisha"
+  },
+  "BirthdayKitty": {
+    "en": "20a1d352",
+    "pl": "Urodziny: Kitty"
+  },
+  "BirthdayLiam": {
+    "en": "4e417c44",
+    "pl": "Urodziny: Liama"
+  },
+  "BirthdayLucia": {
+    "en": "c6644924",
+    "pl": "Urodziny: Lucii"
+  },
+  "BirthdayLucius": {
+    "en": "8270a795",
+    "pl": "Urodziny: Luciusa"
+  },
+  "BirthdayLynn": {
+    "en": "9958737d",
+    "pl": "Urodziny: Lynn"
+  },
+  "BirthdayMiyeon": {
+    "en": "333f7063",
+    "pl": "Urodziny: Miyeon"
+  },
+  "BirthdayNathaniel": {
+    "en": "a216dd59",
+    "pl": "Urodziny: Nathaniela"
+  },
+  "BirthdayShang": {
+    "en": "a597156a",
+    "pl": "Urodziny: Shanga"
+  },
+  "BirthdayVaan": {
+    "en": "1cb1baf2",
+    "pl": "Urodziny: Vaana"
+  },
+  "BirthdayVivi": {
+    "en": "ee9441b8",
+    "pl": "Urodziny: Vivi"
+  },
+  "BirthdayWornhardt": {
+    "en": "784fbc49",
+    "pl": "Urodziny: Wornhardta"
+  },
+  "BirthdayXyla": {
+    "en": "41f8bb8f",
+    "pl": "Urodziny: Xyli"
+  },
+  "BirthdayZaria": {
+    "en": "20ba539b",
+    "pl": "Urodziny: Zarii"
+  },
+  "Fall": {
+    "en": "e85a6413",
+    "pl": "Jesień"
+  },
+  "Spring": {
+    "en": "db29e82a",
+    "pl": "Wiosna"
+  },
+  "Summer": {
+    "en": "c0de243c",
+    "pl": "Lato"
+  },
+  "Winter": {
+    "en": "1b17869e",
+    "pl": "Zima"
+  },
+  "General": {
+    "en": "c910d474",
+    "pl": "Ogólne"
+  },
+  "Misc": {
+    "en": "048cb0a3",
+    "pl": "Różne"
+  },
+  "Stats": {
+    "en": "b4a73657",
+    "pl": "Statystyki"
+  }
+}
