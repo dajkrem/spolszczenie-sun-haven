@@ -227,6 +227,23 @@ Imion nie tłumaczymy. Odmieniamy je, jeśli brzmi to naturalnie.
 | Lantern Fest, Music Fest, Furniture Fest | Święto Latarni, Festiwal Muzyki, Festiwal Mebli |
 | Boulder (pies) | Głaz |
 
+## Nazwy z dialogów mieszkańców (PR #45, #48, #49)
+
+| Angielski | Polski |
+|---|---|
+| counselor (Jun) | doradca |
+| Naga, l. mn. | Naga (on), Nagowie, Nagów |
+| Boss (w Głębinach) | Boss |
+| Southern Deeps, Slimelight Deeps | Południowe Głębiny, Głębiny Slimelight |
+| air-sucker | powietrzojad |
+| ocular patdown | oględziny |
+| Eastward Sea | Morze Wschodnie |
+| bulletin board | tablica ogłoszeń |
+| Stinkwort | smrodziec |
+| Order of Engineers | Zakon Inżynierów |
+| apartment building | apartamentowiec |
+| nya, nyan (Kitty) | miau |
+
 ## Reguły z testów w grze
 
 - Tytuł zadania: najwyżej 27 znaków.
