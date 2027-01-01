@@ -10,13 +10,19 @@ const git = (...args) => execFileSync('git', args, {
 });
 const clean = s => JSON.stringify(s ?? '').replaceAll('::', ': :');
 
+// Token jest opcjonalny. Bez niego GitHub pozwala na 60 zapytań na godzinę z jednego adresu IP.
+const token = process.env.GH_TOKEN || process.env.GITHUB_TOKEN;
+const headers = token ? {Authorization:'Bearer ' + token} : {};
+
 async function list(endpoint) {
   const result = [];
   for (let page = 1; ; page++) {
     const addr = new URL('https://api.github.com/repos/' + repo + '/' + endpoint);
     addr.searchParams.set('per_page','100');
     addr.searchParams.set('page',String(page));
-    const r = await fetch(addr, {signal:AbortSignal.timeout(30000)});
+    const r = await fetch(addr, {headers, signal:AbortSignal.timeout(30000)});
+    if (r.headers.get('x-ratelimit-remaining')==='0' && !r.ok)
+      throw Error('Wyczerpany limit zapytań GitHub API. Spróbuj później albo ustaw GH_TOKEN.');
     if (!r.ok) throw Error('GitHub API ' + r.status + ' (' + endpoint + ')');
     const data = await r.json();
     if (!Array.isArray(data)) throw Error('Niepoprawna odpowiedź API');
