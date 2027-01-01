@@ -1,0 +1,1174 @@
+{
+  "PatchNotesHeader": {
+    "en": "34676a7c",
+    "pl": "Zmiany w wersji 3333"
+  },
+  "ClickHereToViewMainMenu": {
+    "en": "99830cbc",
+    "pl": "(Kliknij, aby zobaczyć)"
+  },
+  "DLCShopMainMenu": {
+    "en": "d00aae6b",
+    "pl": "Sklep"
+  },
+  "CheckOutOurDLCMainMenu": {
+    "en": "5c37604f",
+    "pl": "Zobacz dodatki kosmetyczne!"
+  },
+  "OwnedFilterTitle": {
+    "en": "0eb91568",
+    "pl": "Posiadanie:"
+  },
+  "TypeFilter": {
+    "en": "6cc5ad2e",
+    "pl": "Rodzaj:"
+  },
+  "DiscountFilter": {
+    "en": "8a437964",
+    "pl": "Promocja:"
+  },
+  "AllFilter": {
+    "en": "a52ace42",
+    "pl": "Wszystkie"
+  },
+  "OwnedFilter": {
+    "en": "17b760c4",
+    "pl": "Posiadane"
+  },
+  "UnownedFilter": {
+    "en": "f53b1c2d",
+    "pl": "Nieposiadane"
+  },
+  "PetsOnlyFilter": {
+    "en": "e4c531b8",
+    "pl": "Tylko pupile"
+  },
+  "MountsOnlyFilter": {
+    "en": "c9407990",
+    "pl": "Tylko wierzchowce"
+  },
+  "ClothesOnlyFilter": {
+    "en": "55cdadd7",
+    "pl": "Tylko ubrania"
+  },
+  "DiscountedFilter": {
+    "en": "2419029d",
+    "pl": "Przecenione"
+  },
+  "FreeFilter": {
+    "en": "f411a1fb",
+    "pl": "Darmowe"
+  },
+  "FiltersDLCShop": {
+    "en": "546ebb8e",
+    "pl": "Filtry"
+  },
+  "ReturnToMainMenuDLCShop": {
+    "en": "7f32104e",
+    "pl": "Wróć do menu głównego"
+  },
+  "CosmeticsWarning": {
+    "en": "c0c7509c",
+    "pl": "(Dodatki kosmetyczne nie wpływają na rozgrywkę ani zawartość gry.)"
+  },
+  "CosmeticsWarningDLCShop": {
+    "en": "8d8edea9",
+    "pl": "Wszystkie produkty w sklepie są czysto kosmetyczne i NIGDY nie wpłyną na zawartość gry. Dziękujemy za wsparcie w dalszym rozwijaniu Sun Haven!"
+  },
+  "OwnedDLCShop": {
+    "en": "17b760c4",
+    "pl": "Posiadane"
+  },
+  "DLCOwnedWarning": {
+    "en": "e3223838",
+    "pl": "Jeśli masz dany dodatek, dodatkowe egzemplarze jego przedmiotów kupisz, wskakując do portalu handlowego!"
+  },
+  "DLCIfErrorMessage": {
+    "en": "0eefa5cc",
+    "pl": "Pixel Sprout korzysta z nowego systemu dodatków kosmetycznych! Jeśli napotkasz błędy, zgłoś je na naszym <color=#3969ff>Discordzie</color>."
+  },
+  "DLCSteamOverlayNotification": {
+    "en": "ac81925a",
+    "pl": "Upewnij się, że nakładka Steam jest włączona. Inaczej nie pojawi się okno portfela Steam!"
+  },
+  "BloomAndDoomName": {
+    "en": "552663ef",
+    "pl": "Kwiaty i zagłada"
+  },
+  "BloomAndDoomPack": {
+    "en": "80b469a0",
+    "pl": "Dodatek \"Kwiaty i zagłada\""
+  },
+  "BloomAndDoom.PackDescription": {
+    "en": "842450ac",
+    "pl": "Owadzi dodatek. Zawiera 33 ubrania, 9 mebli, 1 wierzchowca i 2 pupile."
+  },
+  "BloomAndDoom.PopUpDescription": {
+    "en": "b30e4c6d",
+    "pl": "Przygotuj siatki na owady! Dodatek \"Kwiaty i zagłada\" to 45 uroczych i pełzających przedmiotów, które wniosą na każdą farmę klimat dżungli.\n\nDodatek zawiera:\n\nMeble z kwiatów śmierci: krzesło, stół, kanapa, szafa, stolik boczny, łóżko, lampa, gramofon i dywan\n\nStrój osy: hełm, napierśnik i nagolenniki\n\nStrój ważki: opaska z czułkami, koszula, spodnie i peleryna ze skrzydeł\n\nMięsożerny strój: mięsożerny czepek, mięsożerna krótka bluzka i mięsożerna spódnica\n\nStrój modliszki: opaska z czułkami i płaszcz\n\nStrój muchołówki: kaptur, szal, spódnica i peleryna\n\nStrój pszczoły: kapelusz z czułkami, napierśnik, peleryna ze skrzydeł i nagolenniki\n\nStrój kwitnącego wojownika: hełm, bluzka, spódnica i peleryna\n\nStrój królewskiego kwiatu: królewska ozdoba do włosów z kwiatów i królewska kwitnąca sukienka\n\nStrój z kwiatów lilii: kapelusz, szata i spodnie\n\nStrój ćmy: opaska z czułkami, napierśnik, nagolenniki i peleryna ze skrzydeł\n\nWierzchowiec: potworna ćma\n\nBeezy Buzz, pupil pszczoła\n\nBingle, pupil krzaczek"
+  },
+  "CelestialName": {
+    "en": "946032a5",
+    "pl": "Niebiosa"
+  },
+  "CelestialPack": {
+    "en": "6306d493",
+    "pl": "Dodatek \"Niebiosa\""
+  },
+  "Celestial.PackDescription": {
+    "en": "3284f0ba",
+    "pl": "Gwiezdny dodatek. Zawiera 10 ubrań, 4 peruki, 10 mebli, 1 wierzchowca i 1 pupila."
+  },
+  "Celestial.PopUpDescription": {
+    "en": "45888e07",
+    "pl": "Miłośnicy kosmosu, łączcie się! Dodatek \"Niebiosa\" to 26 gwiezdnych przedmiotów, które zmienią twoją farmę w kosmiczną krainę czarów.\n\nDodatek zawiera:\n\nNiebiańskie meble: niebiańskie krzesło, pozłacany niebiański stół, astralna kanapa, niebiańska szafa, niebiański stolik boczny z kociołkiem, łóżko niebiańskiego barana, niebiańska lampka nocna, pozłacany niebiański dywan, duży księżycowy globus i pozłacany księżycowy globus\n\nNiebiański strój: niebiańska sukienka, koszula niebiańskiego matadora i spodnie niebiańskiego matadora\n\nKsiężycowy strój: znak księżyca na czole i spinka z księżycowym herbem\n\nStrój z chmur: peruka i aureola\n\nKosmiczny strój: kosmiczna peruka, galaktyczna aureola i galaktyczny kapelusz czarownicy\n\nGwiezdny strój: peruka gwiaździstej nocy, niebiańska peruka z warkoczem, okulary przeciwsłoneczne w gwiazdki i kolczyki gwiazdki\n\nWierzchowiec: niebiański baran\n\nApollo, niebiańska krowa pupil"
+  },
+  "ClawsAndPawsName": {
+    "en": "43727b89",
+    "pl": "Pazury i łapy"
+  },
+  "ClawsAndPawsPack": {
+    "en": "d6ebdc96",
+    "pl": "Dodatek \"Pazury i łapy\""
+  },
+  "ClawsAndPaws.PackDescription": {
+    "en": "fb8a84a4",
+    "pl": "Zwierzęcy dodatek. Zawiera 35 ubrań, 13 mebli, 1 wierzchowca i 1 pupila."
+  },
+  "ClawsAndPaws.PopUpDescription": {
+    "en": "4cd44204",
+    "pl": "Miau! Dodatek \"Pazury i łapy\" to 50 kocich i psich przedmiotów, dzięki którym każda farma stanie się marzeniem miłośnika zwierząt.\n\nDodatek zawiera:\n\nMeble dla pupila: krzesło dla pupila, stół dla pupila, kanapa dla pupila, szafa dla pupila, stolik boczny dla pupila, legowisko, dywan w kształcie psiego ciastka, dywan w kształcie psiego przysmaku, lampa ze skrzynki pocztowej, lampa z budki dla ptaków, pusta miska pupila, pełna miska pupila i drapak\n\nStrój niebieskiego szczeniaka: czapka, kaptur, sukienka swetrowa, koszula, spodnie, łapki i buty\n\nStrój różowego kotka: czapka, kaptur, sukienka swetrowa, koszula, spodnie, łapki i buty\n\nStrój kociej maskotki: głowa i szata\n\nStrój psiej maskotki: głowa i szata\n\nStrój szczeniaka: opaska z uszami, bandana, rękawiczki i spodnie w łapki\n\nStrój kotka: kocia opaska z uszami, kocia bandana, kocie rękawiczki i kocia spódnica w łapki\n\nStrój zabawkowego kota: maska i sukienka\n\nStrój zabawkowego psa: maska, kamizelka i szorty\n\nStrój miłośnika zwierząt: śpiący kapelusz szczeniaka, śpiący koci kapelusz, płaszcz miłośnika zwierząt i spodnie miłośnika zwierząt\n\nWierzchowiec: pluszowy kotek\n\nFido, pupil pluszowy szczeniak"
+  },
+  "CyberpopName": {
+    "en": "57649de0",
+    "pl": "Cyberpop"
+  },
+  "CyberpopPack": {
+    "en": "134c665c",
+    "pl": "Dodatek \"Cyberpop\""
+  },
+  "Cyberpop.PackDescription": {
+    "en": "6b770321",
+    "pl": "Dodatek w stylu cyber. Zawiera 34 ubrania, 5 peruk, 5 pupili i 1 wierzchowca oraz 15 mebli."
+  },
+  "Cyberpop.PopUpDescription": {
+    "en": "82b35120",
+    "pl": "!NADCHODZI CYBERTRANSMISJA! W dodatku \"Cyberpop\" znajdziesz zestaw strojów i gadżetów, które przeniosą cię sto (albo pięćset) lat w przyszłość.\n\nDodatek zawiera:\n\nMeble cyberpop: krzesła, stół, skrzynie, kanapa, szafa, łóżko, dywan i ozdoby\n\nWierzchowiec: latająca deska\n\nS.1.F.E.R, cyberpupil\n\nQU4CK, pupil cyberkaczka\n\nMOUS3, pupil mysz robot\n\nEllis, pupil maskotka\n\nLewey, pupil maskotka\n\n10 strojów cyberpop: 15 kapeluszy i peruk, 11 koszul, 3 pary rękawiczek i 10 par spodni"
+  },
+  "DeepSeaName": {
+    "en": "1418d974",
+    "pl": "Głębiny"
+  },
+  "DeepSeaPack": {
+    "en": "1b078a48",
+    "pl": "Dodatek \"Głębiny\""
+  },
+  "DeepSea.PackDescription": {
+    "en": "3876d314",
+    "pl": "Podwodny dodatek. Zawiera 10 ubrań, 1 perukę, 10 mebli, 1 wierzchowca i 1 pupila."
+  },
+  "DeepSea.PopUpDescription": {
+    "en": "a6e0b09f",
+    "pl": "Zakładaj kamizelkę ratunkową, czas zanurkować w dodatku \"Głębiny\"! Aż 23 podwodne przedmioty zmienią każdą farmę w raj dla miłośników oceanu.\n\nDodatek zawiera:\n\nPodwodne meble: podwodne krzesło z małża, podwodna szafka nocna, podwodny stół, podwodna szafa, podwodne łóżko, dywan z piaskowym dolarem, dywan z rozgwiazdą, lampa meduzy, małż z ukrytą perłą i małe wodorosty\n\nStrój syreny: sukienka i korona\n\nStrój nurka: bluzka z kombinezonu, spodnie z kombinezonu i gogle\n\nStrój meduzy: sukienka i kapelusz\n\nStrój ośmiornicy: sukienka i kapelusz\n\nStrój dzikiej syreny: sukienka i peruka z wodorostów\n\nWierzchowiec: meduza\n\nJiggles, pupil meduza"
+  },
+  "DreamyPetsName": {
+    "en": "e3459069",
+    "pl": "Pupile ze snów"
+  },
+  "DreamyPetsPack": {
+    "en": "edadf981",
+    "pl": "Dodatek \"Pupile ze snów\""
+  },
+  "DreamyPets.PackDescription": {
+    "en": "3bfa1082",
+    "pl": "Zawiera 5 rozkosznych pupili ze snów."
+  },
+  "DreamyPets.PopUpDescription": {
+    "en": "8a6eecfb",
+    "pl": "Oto 5 najbardziej uroczych stworzeń z Sun Haven, Nel'Vari i Withergate. Teraz mogą zostać twoimi pupilami!\n\nSzukasz pastelowych towarzyszy, którzy będą chodzić za tobą po Sun Haven? Te pupile są dla ciebie! W tym wyjątkowym dodatku znajdziesz 5 najbardziej uroczych stworzeń z Sun Haven, Nel'Vari i Withergate! Każdego z 5 pupili ze snów można głaskać i wyprowadzać na smyczy. Z nimi poczujesz się równie świetnie, jak wyglądasz!"
+  },
+  "DreamyRamName": {
+    "en": "6ff26b0b",
+    "pl": "Rozmarzony baran"
+  },
+  "DreamyRamPack": {
+    "en": "d25a5f91",
+    "pl": "Dodatek \"Rozmarzony baran\""
+  },
+  "DreamyRam.PackDescription": {
+    "en": "3a505119",
+    "pl": "Zawiera 1 rozmarzony kapelusz, 1 rozmarzonego wierzchowca i 1 rozmarzonego pupila."
+  },
+  "DreamyRam.PopUpDescription": {
+    "en": "795ec3f9",
+    "pl": "To najsłodsze przedmioty po tej stronie rzeki Sun Haven! W dodatku \"Rozmarzony baran\" znajdziesz przeurocze rozmarzone stworzenia, które będą ci towarzyszyć w przygodach.\n\nDodatek zawiera:\n\nWierzchowiec: rozmarzony baran\n\nSen na jawie, pupil rozmarzony baran\n\nKapelusz rozmarzonego barana"
+  },
+  "EmeraldEleganceName": {
+    "en": "f27d21c9",
+    "pl": "Szmaragdowa elegancja"
+  },
+  "EmeraldElegancePack": {
+    "en": "ee9f3c26",
+    "pl": "Dodatek \"Szmaragdowa elegancja\""
+  },
+  "EmeraldElegance.PackDescription": {
+    "en": "ec3cc9fc",
+    "pl": "Elegancki dodatek. Zawiera 17 ubrań, 4 peruki, 11 mebli, 1 wierzchowca i 2 pupile."
+  },
+  "EmeraldElegance.PopUpDescription": {
+    "en": "7524bd3b",
+    "pl": "Dodatek \"Szmaragdowa elegancja\" zawiera 11 mebli, 17 ubrań, 4 peruki, 1 wierzchowca i 2 pupile.\n\nJeśli zielony to twój ulubiony kolor, ten dodatek jest dla ciebie! Czeka w nim 35 królewskich szmaragdowych strojów i mebli. Możesz nimi przystroić swoją postać, domy, szopy i farmy.\n\nDodatek zawiera:\n\nEleganckie szmaragdowe meble: eleganckie szmaragdowe łóżko, eleganckie szmaragdowe krzesło, elegancka szmaragdowa poduszka, elegancki szmaragdowy stolik boczny, elegancki szmaragdowy wazon, elegancka szmaragdowa pochodnia, elegancka szmaragdowa lampa, elegancka szmaragdowa kanapa, elegancki szmaragdowy stół, elegancki szmaragdowy dywan z liści i elegancka szmaragdowa świecąca roślina\n\nElegancki szmaragdowy strój: elegancki szmaragdowy hełm, elegancka szmaragdowa tunika, eleganckie szmaragdowe spodnie i eleganckie szmaragdowe opancerzone rękawiczki\n\nStrój szmaragdowej wydry: maska szmaragdowej wydry, szmaragdowa szata i buty szmaragdowej wydry\n\nStrój szmaragdowego łowcy nagród: peruka, zbroja, rękawiczki i spodnie\n\nStrój szmaragdowego maga ziemi: peruka, sukienka i rękawiczki\n\nSzmaragdowy ostry strój: szmaragdowa ostra peruka, szmaragdowa ostra szata, szmaragdowe ostre rękawiczki i szmaragdowe ostre spodnie\n\nStrój eleganckiej królowej: peruka, sukienka i rękawiczki\n\nWierzchowiec: szmaragdowa wydra\n\nBertie, pupil szmaragdowa łasica\n\nFozzy, pupil wydra"
+  },
+  "FlamesAndAshesName": {
+    "en": "b923e990",
+    "pl": "Płomienie i popioły"
+  },
+  "FlamesAndAshesPack": {
+    "en": "5191eb36",
+    "pl": "Dodatek \"Płomienie i popioły\""
+  },
+  "FlamesAndAshes.PackDescription": {
+    "en": "fcdc829c",
+    "pl": "Płonący dodatek. Zawiera 9 ubrań, 14 mebli, 1 wierzchowca i 2 pupile."
+  },
+  "FlamesAndAshes.PopUpDescription": {
+    "en": "106cb205",
+    "pl": "Dodatek \"Płomienie i popioły\" zawiera 14 mebli, 9 ubrań, 1 wierzchowca i 2 pupile.\n\nUwaga, Żywiołaki Ognia! W dodatku czeka 26 ognistych strojów i mebli. Możesz nimi przystroić swoją postać, domy, szopy i farmy.\n\nDodatek zawiera:\n\nOgniste meble: magmowe łóżko, żarowa kanapa, magmowa kanapa, węglowa kanapa, krzesło z pożogi, żarowe krzesło, węglowe krzesło, węglowy stół, magmowy stół, magmowy stolik boczny, węglowa szafa, magmowa szafa, węglowy stolik boczny i ognista lampa\n\nStrój ognistego błazna: kapelusz, koszula i spodnie\n\nRozżarzony strój: rozżarzone kolczyki i rozżarzona suknia\n\nStrój z płonących piór: kapelusz z płonących piór, peleryna z płonących piór, płonąca marynarka w prążki i płonące spodnie w prążki\n\nWierzchowiec: płonący koń\n\nFlambé, pupil płomyk\n\nŻar, pupil ognisty lis"
+  },
+  "FunkyMonkeyName": {
+    "en": "15475edd",
+    "pl": "Odlotowa małpa"
+  },
+  "FunkyMonkeyPack": {
+    "en": "01deac47",
+    "pl": "Dodatek \"Odlotowa małpa\""
+  },
+  "FunkyMonkey.PackDescription": {
+    "en": "14cedc65",
+    "pl": "Zawiera 1 bananowy kapelusz, 2 bananowe wierzchowce i 1 bananową małpę pupila."
+  },
+  "FunkyMonkey.PopUpDescription": {
+    "en": "25a46c8b",
+    "pl": "Można dostać małpiego rozumu! W dodatku \"Odlotowa małpa\" znajdziesz rozkoszne bananowe przedmioty, dzięki którym będziesz podróżować po Sun Haven z klasą.\n\nDodatek zawiera:\n\nWierzchowiec: bananowa małpa\n\nWierzchowiec: bananowóz\n\nFunky, pupil bananowa małpa\n\nKapelusz ze skórki od banana"
+  },
+  "MushyName": {
+    "en": "7f7bc346",
+    "pl": "Grzybek"
+  },
+  "MushyPack": {
+    "en": "42a2566e",
+    "pl": "Dodatek \"Grzybek\""
+  },
+  "Mushy.PackDescription": {
+    "en": "3b66e3d5",
+    "pl": "Zawiera zestaw grzybowych mebli, 1 grzybowego wierzchowca, 1 grzybowego pupila i 15 grzybowych strojów."
+  },
+  "Mushy.PopUpDescription": {
+    "en": "9cb0992d",
+    "pl": "Uwaga, miłośnicy przytulnych chatek! Jeśli chcesz, żeby twoja farma wyglądała jak uroczy grzybowy las, ten dodatek jest dla ciebie! W dodatku \"Grzybek\" znajdziesz przedmioty, które zmienią ciebie i twoją farmę w marzenie każdego fana sielskich klimatów!\n\nDodatek zawiera:\n\nGrzybowe meble: stoły, regał na książki, dywan, łóżko i 2 ozdoby\n\nWierzchowiec: grzybowa żabka\n\nPupil Booshroom\n\n15 grzybowych strojów: 3 kapelusze, 11 koszul, 4 sukienki i 6 par spodni"
+  },
+  "OceanShoresName": {
+    "en": "b93bffe7",
+    "pl": "Morskie brzegi"
+  },
+  "OceanShoresPack": {
+    "en": "33ac7685",
+    "pl": "Dodatek \"Morskie brzegi\""
+  },
+  "OceanShores.PackDescription": {
+    "en": "a3200838",
+    "pl": "Zawiera zestaw syrenich mebli, 1 morskiego wierzchowca i 7 plażowych strojów!"
+  },
+  "OceanShores.PopUpDescription": {
+    "en": "b1ec48c6",
+    "pl": "Lubisz plażę? Ten dodatek jest dla ciebie! W dodatku \"Morskie brzegi\" znajdziesz przedmioty, które zmienią ciebie i twoją farmę w nadmorski raj.\n\nDodatek zawiera:\n\nNadmorskie meble: krzesła, stoły, dywany, lampa, skrzynia, szafa i łóżko\n\nWierzchowiec: manat\n\n7 morskich strojów: 2 kapelusze, 3 koszule, 5 sukienek, 1 para rękawiczek i 2 pary spodni"
+  },
+  "PopSensationName": {
+    "en": "e2977c67",
+    "pl": "Gwiazda popu"
+  },
+  "PopSensationPack": {
+    "en": "a408fd9f",
+    "pl": "Dodatek \"Gwiazda popu\""
+  },
+  "PopSensation.PackDescription": {
+    "en": "a645f494",
+    "pl": "Dodatek dla idoli. Zawiera 37 ubrań, 8 peruk, 16 mebli, 1 wierzchowca i 1 pupila."
+  },
+  "PopSensation.PopUpDescription": {
+    "en": "592553be",
+    "pl": "Uwaga, fanki i fani! Jeśli chcesz zostać wschodzącą gwiazdą popu, ten dodatek jest dla ciebie! W dodatku \"Gwiazda popu\" czekają 63 stylowe stroje i luksusowe meble. Ty i twoi znajomi możecie się ubrać i urządzić jak prawdziwi idole, którymi przecież od zawsze jesteście.\n\nDodatek zawiera:\n\nMeble gwiazdy popu: gwiezdne krzesło, krzesło obsady, stół, kanapa narożna, łóżko, reflektor, dywan, stół z garderoby, neonowe światełka, mikrofon, keyboard, mały głośnik, podstawowy głośnik, duży głośnik, wózek z kostiumami i pianka akustyczna\n\nStrój lidera gwiazdy popu: peruka, sweter i spódnica\n\nStrój tancerza gwiazdy popu: peruka, koszula, rękawiczki i spodnie\n\nStrój wokalisty gwiazdy popu: peruka, koszula, rękawiczki, spodnie i okulary\n\nFajny strój gwiazdy popu: fajna peruka, fajna kurtka, fajne rękawiczki, fajne spodnie i fajny kapelusz\n\nSceniczny strój gwiazdy popu: sceniczny mikrofon, sceniczna koszula, sceniczne rękawiczki i sceniczne spodnie\n\nUroczy strój gwiazdy popu: spinka z sercem, uroczy mikrofon, urocza koszula, urocze rękawiczki i urocza spódnica\n\nPoważny strój gwiazdy popu: poważna peruka, poważna sukienka i poważne buty\n\nStrój fana anime gwiazdy popu: peruka, słuchawki, koszula, rękawiczki i spódnica\n\nStrój emo gwiazdy popu: peruka, nakrycie głowy, kurtka, rękawiczki i spodnie\n\nStrój idola gwiazdy popu: peruka, rogi, koszula, rękawiczki, ogon i spodnie\n\nWierzchowiec: auto gwiazdy popu\n\nHarmony, pies pupil gwiazdy popu"
+  },
+  "RockNRollName": {
+    "en": "6f21c08d",
+    "pl": "Rock and roll"
+  },
+  "RockNRollPack": {
+    "en": "210260fc",
+    "pl": "Dodatek \"Rock and roll\""
+  },
+  "RockNRoll.PackDescription": {
+    "en": "28e7786b",
+    "pl": "Zawiera 29 rockowych ubrań, 4 rockowe peruki, 1 punkowego szczura pupila, 1 punkowego konia wierzchowca i 12 mebli."
+  },
+  "RockNRoll.PopUpDescription": {
+    "en": "af00e576",
+    "pl": "Gitary w dłoń i pięści w górę! Dodatek \"Rock and roll\" da ci wszystko, czego trzeba, by wyglądać jak trzeba i przemierzać Sun Haven z potęgą muzyki.\n\nDodatek zawiera:\n\nRockowe meble: stoły, dywany, łóżko, szafa, kanapa, gitary na ścianę i lampy\n\nWierzchowiec: rockandrollowy koń\n\nSlash, pupil punkowy szczur\n\n5 rockowych strojów: 14 kapeluszy, 9 koszul, 1 sukienka i 9 par spodni\n"
+  },
+  "SetSailName": {
+    "en": "5e9fd144",
+    "pl": "Żagle w górę"
+  },
+  "SetSailPack": {
+    "en": "e5b59529",
+    "pl": "Dodatek \"Żagle w górę\""
+  },
+  "SetSail.PackDescription": {
+    "en": "4db9c5de",
+    "pl": "Zawiera zestaw pirackich mebli, 2 pirackie wierzchowce, 3 pirackie pupile i 8 pirackich strojów."
+  },
+  "SetSail.PopUpDescription": {
+    "en": "1d2c8829",
+    "pl": "Arrr, szczurze lądowy! Jeśli chcesz urządzić farmę po piracku, ten dodatek jest dla ciebie! W dodatku \"Żagle w górę\" znajdziesz przedmioty, które zmienią ciebie w prawdziwego pirata, a twoją farmę w piracki okręt!\n\nDodatek zawiera:\n\nPirackie meble: krzesła, stoły, skrzynia, szafa, łóżko i 5 ozdób\n\nWierzchowiec: papuga\n\nWierzchowiec: krab\n\nPupil krab\n\nPupil tukan\n\nPupil małpa\n\n8 pirackich strojów: 8 kapeluszy, 7 koszul, 1 sukienka i 8 par spodni\n"
+  },
+  "SnaccoonCostumeName": {
+    "en": "d5b8c888",
+    "pl": "Kostium snaccoona"
+  },
+  "SnaccoonCostumePack": {
+    "en": "1027da82",
+    "pl": "Dodatek \"Kostium snaccoona\""
+  },
+  "SnaccoonCostume.PackDescription": {
+    "en": "090fea79",
+    "pl": "Zawiera darmowy kostium snaccoona!"
+  },
+  "SnaccoonCostume.PopUpDescription": {
+    "en": "b6d0422b",
+    "pl": "Załóż kostium snaccoona i zwiedzaj Sun Haven z klasą! Jest podejrzanie miękki jak na kostium...\n\nDodatek zawiera:\n\n1 kostium snaccoona: 1 kapelusz, 1 koszula, 1 para spodni, 1 peleryna i 1 para rękawiczek\n"
+  },
+  "SnowDayName": {
+    "en": "1b99dfd9",
+    "pl": "Śnieżny dzień"
+  },
+  "SnowDayPack": {
+    "en": "b6261fac",
+    "pl": "Dodatek \"Śnieżny dzień\""
+  },
+  "SnowDay.PackDescription": {
+    "en": "ab0f7bae",
+    "pl": "Zimowy dodatek. Zawiera 26 ubrań, 2 peruki, 8 mebli, 1 wierzchowca i 1 pupila."
+  },
+  "SnowDay.PopUpDescription": {
+    "en": "e0fd232a",
+    "pl": "Na dworze może być zimno, ale ten dodatek rozgrzeje twoje serce! \"Śnieżny dzień\" to 38 zimowych przedmiotów, które zmienią farmę w prawdziwą zimową krainę czarów.\n\nDodatek zawiera:\n\nŚnieżne meble: śnieżne łóżko, śnieżny regał na książki, śnieżne krzesło, śnieżna lampa, śnieżny stolik boczny, śnieżny dywan, śnieżna kanapa i śnieżny stół\n\nŚnieżne korony: spinka ze śnieżynką i śnieżna tiara piękności\n\nCiepły śnieżny strój: śnieżny długi płaszcz, śnieżne spodnie, śnieżny szal i śnieżne termiczne spodnie\n\nChłodny śnieżny strój: śnieżna rozwiana peruka, lodowy hełm pięści, śnieżna bluza z kapturem i śnieżne luźne spodnie\n\nWygodny śnieżny strój: śnieżna sukienka i śnieżne rękawy\n\nUroczy śnieżny strój: śnieżna krótka bluzka i śnieżna długa spódnica\n\nPrzytulny śnieżny strój: śnieżna czapka, śnieżny kaptur, śnieżny kapelusz z rogami, śnieżna przytulna koszula i śnieżna spódnica na guziki\n\nLodowy strój: lodowa peruka z kokami z kolcami, bluzka śnieżnego ninja, spodnie śnieżnego ninja i szalik śnieżnego ninja\n\nOpatulony śnieżny strój: śnieżny płaszcz w serek, śnieżne rękawiczki z pomponami, śnieżne codzienne spodnie, śnieżna sukienka swetrowa i śnieżna szkolna sukienka\n\nWierzchowiec: pantera śnieżna\n\nGrimble, pupil śnieżny kumpel\n\n"
+  },
+  "SnowYetiName": {
+    "en": "90a49408",
+    "pl": "Śnieżny yeti"
+  },
+  "SnowYetiPack": {
+    "en": "5c362347",
+    "pl": "Dodatek \"Śnieżny yeti\""
+  },
+  "SnowYeti.PackDescription": {
+    "en": "83b16a27",
+    "pl": "Śnieżny dodatek. Zawiera 4 ubrania, 2 peruki, 14 mebli i 2 wierzchowce."
+  },
+  "SnowYeti.PopUpDescription": {
+    "en": "00c38ec8",
+    "pl": "Dodatek \"Śnieżny yeti\" zawiera 14 mebli, 4 ubrania, 2 peruki i 2 wierzchowce.\n\nTo lodowa kolekcja 22 śnieżnych strojów i mebli. Możesz nimi przystroić swoją postać, domy, szopy i farmy.\n\nDodatek zawiera:\n\nMeble niebieskiego yeti: krzesło niebieskiego yeti, lampa niebieskiego yeti, worek do siedzenia niebieskiego yeti, kanapa niebieskiego yeti, leżak niebieskiego yeti, śnieżna kula z niebieskim yeti i lampa niebieskiej śnieżnej kuli\n\nMeble różowego yeti: krzesło różowego yeti, lampa różowego yeti, worek do siedzenia różowego yeti, kanapa różowego yeti, leżak różowego yeti, śnieżna kula z różowym yeti i lampa różowej śnieżnej kuli\n\nStrój niebieskiego yeti: peruka, płaszcz i spodnie\n\nStrój różowego yeti: peruka, płaszcz i spodnie\n\nWierzchowiec: niebieski śnieżny yeti\n\nWierzchowiec: różowy śnieżny yeti"
+  },
+  "SpiritPetalName": {
+    "en": "499e9c25",
+    "pl": "Płatki ducha"
+  },
+  "SpiritPetalPack": {
+    "en": "9f67660d",
+    "pl": "Dodatek \"Płatki ducha\""
+  },
+  "SpiritPetal.PackDescription": {
+    "en": "9ea92d57",
+    "pl": "Zawiera 20 baśniowych ubrań, 4 baśniowe peruki, 1 pupila z płatków ducha, 1 ducha koi wierzchowca i 9 mebli."
+  },
+  "SpiritPetal.PopUpDescription": {
+    "en": "2662155a",
+    "pl": "Za Wschodnim Morzem leży starożytna kraina, w której wrze pierwotna energia żywiołów. Duchy wróżek tańczą i suną przez przesycone maną lasy, niewidoczne dla nikogo poza strażnikami. W dodatku \"Płatki ducha\" znajdziesz skarby, które wniosą na twoją farmę magię wróżek.\n\nDodatek zawiera:\n\nMeble wróżek: stół, dywan, łóżko, szafa, kanapa, krzesła, stoliki boczne, lampy i ozdobna kula\n\nWierzchowiec: duch koi\n\nIxi, pupil duch wróżki\n\n8 strojów wróżek: 8 kapeluszy, 4 peruki, 4 koszule, 4 sukienki, 2 pary spodni, 2 spódnice i 1 para rękawiczek"
+  },
+  "SpookyPetsName": {
+    "en": "8ac587d6",
+    "pl": "Upiorne pupile"
+  },
+  "SpookyPetsPack": {
+    "en": "5dc19a96",
+    "pl": "Dodatek \"Upiorne pupile\""
+  },
+  "SpookyPets.PackDescription": {
+    "en": "1e71da1a",
+    "pl": "Zawiera pięć upiornych pupili."
+  },
+  "SpookyPets.PopUpDescription": {
+    "en": "22c399e8",
+    "pl": "Szukasz upiornych towarzyszy, którzy będą chodzić za tobą po Sun Haven? Te pupile są dla ciebie! W tym wyjątkowym dodatku znajdziesz 5 najbardziej mrożących krew w żyłach stworzeń z Sun Haven, Nel'Vari i Withergate! Każdego z 5 upiornych pupili można głaskać i wyprowadzać na smyczy. Z nimi poczujesz się równie świetnie, jak wyglądasz!"
+  },
+  "SqueakyCleanName": {
+    "en": "597e6bb6",
+    "pl": "Lśniąca czystość"
+  },
+  "SqueakyCleanPack": {
+    "en": "feedde93",
+    "pl": "Dodatek \"Lśniąca czystość\""
+  },
+  "SqueakyClean.PackDescription": {
+    "en": "6a83d9df",
+    "pl": "Łazienkowy dodatek. Zawiera 6 ubrań, 1 perukę, 11 mebli, 1 wierzchowca i 3 pupile."
+  },
+  "SqueakyClean.PopUpDescription": {
+    "en": "2d87cb16",
+    "pl": "Dodatek \"Lśniąca czystość\" zawiera 11 mebli, 6 ubrań, 1 perukę, 1 wierzchowca i 3 pupile.\n\nBierz mydło i wodę, czas na kąpiel! W dodatku czekają 22 łazienkowe stroje i meble. Możesz nimi przystroić swoją postać, domy, szopy i farmy.\n\nDodatek zawiera:\n\nNieskazitelne meble: nieskazitelny zlew, nieskazitelna kąpiel z bąbelkami, wypolerowane łazienkowe lustro, nieskazitelny prysznic, nieskazitelna toaletka, nieskazitelna toaleta, nieskazitelna szczotka toaletowa, ręcznik z mikrofibry, lśniący uchwyt na papier toaletowy, puszysty łazienkowy dywan i szafka na pościel\n\nStrój pełen świeżości: biały szlafrok, różowy szlafrok i peruka na wałkach\n\nStrój po kąpieli: ręcznik do owinięcia i turban z ręcznika\n\nStrój w bąbelki: różowa narzutka w bąbelki i niebieska narzutka w bąbelki\n\nWierzchowiec: gumowa kaczuszka\n\nPan Kaczuszka, pupil gumowa kaczka\n\nSudds, pupil różowa bańka\n\nScrubs, pupil niebieska bańka"
+  },
+  "StarlightName": {
+    "en": "01acc2c3",
+    "pl": "Gwiezdny blask"
+  },
+  "StarlightPack": {
+    "en": "6a89e7ee",
+    "pl": "Dodatek \"Gwiezdny blask\""
+  },
+  "StarlightName.PackDescription": {
+    "en": "f0c4ab22",
+    "pl": "Gwiaździsty dodatek. Zawiera 32 ubrania, 7 peruk, 10 mebli, 1 wierzchowca i 2 pupile."
+  },
+  "StarlightPack.PopUpDescription": {
+    "en": "0f0afff7",
+    "pl": "Marzysz o tym, by strzec gwiazd? Nie szukaj dalej! Dodatek \"Gwiezdny blask\" to niesamowita kolekcja 52 gwiezdnych przedmiotów, dzięki którym na twojej farmie zrobi się naprawdę magicznie!\n\nDodatek zawiera:\n\nMeble gwiezdnego blasku: krzesło, stół, kanapa, szafa, łóżko, pojemna skrzynia, dywan, stolik boczny, lampka nocna i lampa\n\nStrój lidera gwiezdnego blasku: peruka, sukienka, rękawiczki i buty\n\nSzmaragdowy strój gwiezdnego blasku: szmaragdowa peruka, szmaragdowy płaszcz, szmaragdowe rękawiczki i szmaragdowe buty\n\nAmetystowy strój gwiezdnego blasku: ametystowa peruka, ametystowa sukienka, ametystowe rękawiczki i ametystowe spodnie\n\nRubinowy strój gwiezdnego blasku: rubinowa peruka, rubinowa koszula, rubinowe rękawiczki i rubinowe spodnie\n\nStrój mistrza gwiezdnego blasku: skrzydła na głowę, płaszcz mistrza, spodnie mistrza i peleryna mistrza\n\nRóżowy strój gwiezdnego blasku: różowa peruka, skrzydła, różowa sukienka, różowe rękawiczki i różowe buty\n\nLapisowy strój gwiezdnego blasku: lapisowa peruka, lapisowe rękawiczki, lapisowe buty i lapisowy płaszcz\n\nStrój gwiezdnego blasku: tiara, płaszcz, rękawiczki i spodnie\n\nZbroja gwiezdnego blasku: peruka z pasemkiem, pancerny napierśnik i pancerne spodnie\n\nStrój maskotki gwiezdnego blasku: kapelusz, koszula i spodnie\n\nWierzchowiec: motocykl gwiezdnego blasku\n\nCelesti, pupil gwiezdna wróżka\n\nTwinkle, pupil gwiazdka\n"
+  },
+  "SugarRushPack": {
+    "en": "08ccaa1f",
+    "pl": "Dodatek \"Cukrowy szał\""
+  },
+  "SugarRush.PackDescription": {
+    "en": "6b036841",
+    "pl": "Cukrowy dodatek. Zawiera 6 ubrań, 3 peruki, 1 wierzchowca i 1 pupila."
+  },
+  "SugarRush.PopUpDescription": {
+    "en": "5faa508f",
+    "pl": "Dodatek \"Cukrowy szał\" to najsłodsza kolekcja 11 cukierkowych przedmiotów. Aż chciałoby się je schrupać! Tylko uważaj na próchnicę!\n\nDodatek zawiera:\n\nRóżowy lodowy strój: różowa lodowa peruka z dwoma kucykami, różowa lodowa sukienka, różowe lodowe legginsy i lodowe rękawiczki\n\nNiebieski lodowy strój: niebieska lodowa peruka z dwoma kucykami i niebieska lodowa sukienka\n\nStrój z truskawkowego przyjęcia: peruka, sukienka i buty\n\nWierzchowiec: lodowy skuter\n\nSugardrop, pupil żelkowy miś"
+  },
+  "SweetMountsName": {
+    "en": "443b8123",
+    "pl": "Słodkie wierzchowce"
+  },
+  "SweetMountsPack": {
+    "en": "3a4c3bd7",
+    "pl": "Dodatek \"Słodkie wierzchowce\""
+  },
+  "SweetMounts.PackDescription": {
+    "en": "a2de8aa1",
+    "pl": "Zawiera 2 słodkie wierzchowce."
+  },
+  "SweetMounts.PopUpDescription": {
+    "en": "bfea7615",
+    "pl": "Marzysz o tym, by wyglądać w Sun Haven jeszcze słodziej? W tym wyjątkowym dodatku znajdziesz 2 najsłodsze wierzchowce z Sun Haven, Nel'Vari i Withergate! Oba możesz od razu przywołać i dosiąść. Efekt: wyglądasz przesłodko!"
+  },
+  "TeaTempleName": {
+    "en": "d2589c6f",
+    "pl": "Świątynia herbaty"
+  },
+  "TeaTemplePack": {
+    "en": "5b44ebb3",
+    "pl": "Dodatek \"Świątynia herbaty\""
+  },
+  "TeaTemple.PackDescription": {
+    "en": "6fb3283d",
+    "pl": "Świątynny dodatek. Zawiera 11 ubrań, 4 peruki, 43 meble, 1 wierzchowca i 2 pupile."
+  },
+  "TeaTemple.PopUpDescription": {
+    "en": "3e2a4a4b",
+    "pl": "Dodatek \"Świątynia herbaty\" zawiera 43 meble, 11 ubrań, 4 peruki, 1 wierzchowca i 2 pupile.\n\nJeśli marzy ci się życie na farmie w japońskim stylu, ten dodatek jest dla ciebie! Czekają w nim 63 japońskie stroje i meble. Możesz nimi przystroić swoją postać, domy, szopy i farmy.\n\nDodatek zawiera:\n\nMeble do herbaty: zielony stolik do herbaty z bieżnikiem, żółty niski stół do herbaty z bieżnikiem, żółty stolik do herbaty z bieżnikiem, pyszne bento, smaczne bento, biurko z bałaganem, uporządkowane biurko, czarna katana na stojaku, zielona katana na stojaku, niebieska katana na stojaku, stolik boczny w kwiaty sakury, stolik boczny z bonsai, stolik boczny z lampionem, ekstrawagancka bambusowa szafa, dywan ze stawem koi, dywan z używanych mat tatami, dywan z nowych mat tatami, parawan z sakurą, parawan w stokrotki, łóżko we wzór sakury, łóżko z lakierowanego drewna, krzesło z zielonej herbaty, czerwone krzesło do herbaty, niebieska poduszka do herbaty, żółte krzesło do herbaty, piętrowe półki w kratę, piętrowe półki, piętrowa komoda w kratę, tradycyjna latarenka ze świątyni, latarenka z bonsai, nowa latarenka zakochanych, używana latarenka zakochanych, różowa poduszka do herbaty, poduszka do siedzenia z zielonej herbaty, mała żółta poduszka do herbaty, proste kotatsu, prosty biały czajniczek, czajniczek z sakurą, prosty czarny czajniczek, zdobny czarny czajniczek, uporządkowana świątynna szafa i zagracona świątynna szafa\n\nStrój kanmuri: peruka kanmuri, tradycyjna yukata i tradycyjna hakama\n\nStrój kanzashi: peruka z wysokim kokiem kanzashi, peruka z dwoma kokami kanzashi, morskie kimono, kruczoczarne kimono i czarne buty do kimona\n\nStrój tengu: hełm, koszula, spodnie i skrzydła\n\nStrój ducha świątyni: peruka, szata i rękawy\n\nWierzchowiec: tanuki\n\nKappo, pupil kappa\n\nYoki, pupil yokai"
+  },
+  "TistheSeasonName": {
+    "en": "3f8057f3",
+    "pl": "Świąteczny czas"
+  },
+  "TistheSeasonPack": {
+    "en": "17fb22b7",
+    "pl": "Dodatek \"Świąteczny czas\""
+  },
+  "TistheSeason.PackDescription": {
+    "en": "83097e8d",
+    "pl": "Świąteczny dodatek. Zawiera 13 ubrań, 5 peruk, 6 mebli, 6 ozdób, 1 wierzchowca i 2 pupile."
+  },
+  "TistheSeason.PopUpDescription": {
+    "en": "2bffe744",
+    "pl": "Nie masz komina? Żaden problem! Te prezenty przyjdą prosto do skrzynki pocztowej! Dodatek \"Świąteczny czas\" to 33 odświętne przedmioty, dzięki którym na farmie zrobi się jasno i wesoło.\n\nDodatek zawiera:\nŚwiąteczne meble: świąteczne krzesło, świąteczny stół, świąteczna kanapa, świąteczna szafa, świąteczne łóżko i świąteczny dywan\n\nŚwiąteczne ozdoby: stolik boczny z ostrokrzewem, wesoły stolik boczny, lampa z wieńcem, olbrzymia śnieżna kula, latający renifer i stojący renifer\n\nŚwiąteczny strój: peruka z czapką, brzydka sukienka swetrowa, prochowiec, wełniana spódnica, peruka z kokami z ostrokrzewem, sukienka piekarza, świąteczne buty, świąteczna sukienka, kalesony i świąteczne rękawiczki\n\nStrój renifera: peruka, bluzka od ogrodniczek i spodnie od ogrodniczek\n\nElficki strój: elficka peruka z dwoma kucykami, elficka peruka na boba, małe skrzydła, płaszcz głównego elfa i spodnie głównego elfa\n\nWierzchowiec: niedźwiedź polarny\n\nJoe Śnieżek, pupil bałwan\n\nJemioła, pupil elf"
+  },
+  "ToyName": {
+    "en": "276667b6",
+    "pl": "Zabawki"
+  },
+  "ToyPack": {
+    "en": "b0ab11f2",
+    "pl": "Dodatek \"Zabawki\""
+  },
+  "Toy.PackDescription": {
+    "en": "0c05a769",
+    "pl": "Zabawkowy dodatek. Zawiera 18 ubrań, 2 peruki, 13 mebli, 1 wierzchowca i 1 pupila."
+  },
+  "Toy.PopUpDescription": {
+    "en": "612ae5c9",
+    "pl": "Szukasz czegoś, co przywoła dziecięcą radość? Ten dodatek jest dla ciebie! \"Zabawki\" to 35 skarbów i drobiazgów, które zmienią twój dom w wymarzony pokój zabaw.\n\nDodatek zawiera:\n\nZabawkowe meble: krzesło zabawkowego misia, krzesło z klocków, stół z klocka, stół z klocków, kanapa zabawkowego misia, szafa z klocków, zabawkowe łóżko, dywan z puzzli, dywan z paletką, pluszak zabawkowego misia, pluszak kaczuszki, lampa latarka i zegar z zabawkowego zegarka\n\nStrój zabawkowego misia: kapelusz, koszula, rękawiczki i spodnie\n\nStrój zabawkowej myszy: opaska z uszami z kostiumu myszy i szata z kostiumu myszy\n\nStrój zabawkowego robota: hełm, koszula, rękawiczki i buty\n\nStrój ołowianego żołnierzyka: hełm, koszula, rękawiczki i spodnie\n\nStrój ziemniaka: peruka i wąsy oraz kostium\n\nStrój z zabawkowego telefonu: kapelusz i kostium\n\nPeruki lalek: peruka szmacianej lalki i peruka niechlujnej lalki\n\nWierzchowiec: koń na biegunach\n\nFriend Bot 1000, pupil zabawkowy robot\n"
+  },
+  "TrickOrTreatName": {
+    "en": "84f6b6c5",
+    "pl": "Cukierek albo psikus"
+  },
+  "TrickOrTreatPack": {
+    "en": "8ed493c2",
+    "pl": "Dodatek \"Cukierek albo psikus\""
+  },
+  "TrickOrTreat.PackDescription": {
+    "en": "a8c4715c",
+    "pl": "Zawiera 26 upiornych ubrań, 1 ducha pupila, 1 ducha wierzchowca i 9 upiornych mebli."
+  },
+  "TrickOrTreat.PopUpDescription": {
+    "en": "c65a9402",
+    "pl": "BUU! Żartujemy, wcale nie jest tak strasznie! Dodatek \"Cukierek albo psikus\" jest pełen przedmiotów, dzięki którym każdy dzień będzie jak 31 października.\n\nDodatek zawiera:\n\nUpiorne meble: stół, dywan, łóżko, szafa, kanapa, krzesła, stoliki boczne, kociołki i ozdoby z dyń\n\nWierzchowiec: upiorny duch\n\nWill'o, pupil duch\n\n10 upiornych strojów: 12 kapeluszy, 4 koszule, 6 sukienek, 2 pary spodni i 2 pary rękawiczek\n"
+  },
+  "WickedMountsName": {
+    "en": "40b55998",
+    "pl": "Złowieszcze wierzchowce"
+  },
+  "WickedMountsPack": {
+    "en": "b0b66b28",
+    "pl": "Dodatek \"Złowieszcze wierzchowce\""
+  },
+  "WickedMounts.PackDescription": {
+    "en": "dea45aad",
+    "pl": "Zawiera 2 złowieszcze wierzchowce."
+  },
+  "WickedMounts.PopUpDescription": {
+    "en": "dba55411",
+    "pl": "Marzysz o tym, by wyglądać w Sun Haven jeszcze groźniej? W tym wyjątkowym dodatku znajdziesz 2 najbardziej złowieszcze wierzchowce z Sun Haven, Nel'Vari i Withergate! Oba możesz od razu przywołać i dosiąść. Efekt: wyglądasz złowieszczo dobrze!"
+  },
+  "AnneName": {
+    "en": "093ad15a",
+    "pl": "Skarb Anne"
+  },
+  "AnnePack": {
+    "en": "8e03aa9e",
+    "pl": "Dodatek \"Skarb Anne\""
+  },
+  "Anne.PackDescription": {
+    "en": "220d6e3f",
+    "pl": "Zawiera 12 mebli, 17 ubrań, 6 peruk, 1 pluszaka i 1 pupila."
+  },
+  "Anne.PopUpDescription": {
+    "en": "1a675785",
+    "pl": "Chcesz żyć tak jak Anne, twoja ulubiona kupczyni? Ten dodatek jest dla ciebie! Czeka w nim 37 przedmiotów. Możesz nimi przystroić swoją postać, domy, szopy i farmy.\n\nDodatek zawiera:\n\nMeble Anne: kanapa, krzesło, szafa, kandelabr, toaletka, sejf, ekspozytor na biżuterię, dywan, łóżko, szafka nocna, pufa, słodki stół i pluszak\n\nStrój Anne: peruka, peleryna, koszula, spodnie i rękawiczki\n\nFalowany luksusowy strój: falowana luksusowa peruka, falowana luksusowa sukienka i falowane luksusowe rękawy\n\nLuźny falowany strój: peruka z luźnym falowanym kokiem, luźna falowana koszula, luźne falowane spodnie i luźna falowana peleryna\n\nStrój starszego kupca: peruka, koszula, spodnie i peleryna\n\nStrój króla kupców: peruka, koszula i spodnie\n\nProsty strój sprzedawcy: prosta peruka, prosta koszula, prosta peleryna i proste spodnie\n\nVixie, pupil duch lisa"
+  },
+  "CatherineName": {
+    "en": "74c48c36",
+    "pl": "Niezbędnik Catherine"
+  },
+  "CatherinePack": {
+    "en": "436f4d3f",
+    "pl": "Dodatek \"Niezbędnik Catherine\""
+  },
+  "Catherine.PackDescription": {
+    "en": "f78b0a6b",
+    "pl": "Zawiera 11 mebli, 17 ubrań, 5 peruk, 1 pluszaka i 1 pupila."
+  },
+  "Catherine.PopUpDescription": {
+    "en": "6eb9654f",
+    "pl": "Chcesz żyć tak jak Catherine, twoja ulubiona wiedźma Amari? Ten dodatek jest dla ciebie! Czeka w nim 35 przedmiotów. Możesz nimi przystroić swoją postać, domy, szopy i farmy.\n\nDodatek zawiera:\n\nMeble Catherine: krzesło, gablota, stół, kocioł, niski stół, ozdobna gałąź z grzybami, dywan, książka zaklęć, koszyk do zbierania, kanapa, łóżko i pluszak\n\nStrój Catherine: peruka, sukienka, peleryna i buty\n\nStrój wiedźmy natury: peruka z kucykami, sukienka i buty\n\nStrój zimowego królika: kaptur, koszula, spodnie i ogon\n\nStrój księcia natury: fioletowa kręcona peruka, koszula księcia natury, peleryna księcia natury, spodnie księcia natury i rękawiczki księcia natury\n\nZaczarowany strój: zaczarowana peruka z warkoczem, zaczarowana bluzka od ogrodniczek i zaczarowane spodnie od ogrodniczek\n\nStrój Vexxeda: peruka, koszula i spodnie\n\nHerbie, pupil ogrodowy duszek"
+  },
+  "ClaudeName": {
+    "en": "871d4915",
+    "pl": "Utwory Claude'a"
+  },
+  "ClaudePack": {
+    "en": "e08b380d",
+    "pl": "Dodatek \"Utwory Claude'a\""
+  },
+  "Claude.PackDescription": {
+    "en": "69fc3540",
+    "pl": "Zawiera 12 mebli, 15 ubrań, 4 peruki, 1 pluszaka i 1 pupila."
+  },
+  "Claude.PopUpDescription": {
+    "en": "e9902e21",
+    "pl": "Chcesz żyć tak jak Claude, twój ulubiony muzyk? Ten dodatek jest dla ciebie! Czekają w nim 33 przedmioty. Możesz nimi przystroić swoją postać, domy, szopy i farmy.\n\nDodatek zawiera:\n\nMeble Claude'a: krzesło, dywan, biurko, kandelabr, kanapa, pufa, stolik boczny, harfa, stołek, pianino, szafa, łóżko i pluszak\n\nStrój Claude'a: peruka, koszula i spodnie\n\nStrój pierzastego rockmana: nakrycie głowy, koszula i spodnie\n\nStrój skrzypka emo: peruka, koszula i spodnie\n\nStrój słynnego muzyka: peruka i sukienka\n\nStrój mrocznego artysty: wieniec, sukienka i sandały\n\nStrój zagubionego muzyka: peruka z welonem i sukienka\n\nStrój muzycznej pokojówki: nakrycie głowy, sukienka i buty\n\nNoct, pupil muzyczny nietoperz"
+  },
+  "DariusName": {
+    "en": "728f254e",
+    "pl": "Demoniczny skarb Dariusa"
+  },
+  "DariusPack": {
+    "en": "277c567a",
+    "pl": "Dodatek \"Demoniczny skarb Dariusa\""
+  },
+  "Darius.PackDescription": {
+    "en": "bf436912",
+    "pl": "Zawiera 9 mebli, 17 ubrań, 4 peruki, 1 pluszaka i 1 pupila."
+  },
+  "Darius.PopUpDescription": {
+    "en": "ad545c89",
+    "pl": "Chcesz żyć tak jak Darius, twój ulubiony następca tronu? Ten dodatek jest dla ciebie! Czekają w nim 32 przedmioty. Możesz nimi przystroić swoją postać, domy, szopy i farmy.\n\nDodatek zawiera:\n\nMeble Dariusa: krzesło, biurko, pojedyncza róża, łóżko, dywan, kanapa, ekspozytor ze świecą, romantyczne popiersie, szafa i pluszak\n\nStrój Dariusa: peruka Dariusa, płaszcz Dariusa, spodnie Dariusa i kły demona\n\nStrój królowej Withergate: peruka i sukienka\n\nStrój władcy demonów: peruka, koszula, rękawiczki i spodnie\n\nStrój księcia: peruka, peleryna, koszula, rękawiczki i spodnie\n\nStrój widmowego potwora: maska, peleryna, koszula i spodnie\n\nStrój księżniczki z maskarady: maska i sukienka\n\nLeonidas, pupil królewski lew"
+  },
+  "DonovanName": {
+    "en": "14964a3c",
+    "pl": "Rupiecie Donovana"
+  },
+  "DonovanPack": {
+    "en": "cc555a34",
+    "pl": "Dodatek \"Rupiecie Donovana\""
+  },
+  "Donovan.PackDescription": {
+    "en": "a290b860",
+    "pl": "Zawiera 10 mebli, 17 ubrań, 5 peruk, 1 pluszaka i 1 pupila."
+  },
+  "Donovan.PopUpDescription": {
+    "en": "f7a2caa9",
+    "pl": "Chcesz żyć tak jak Donovan, twój ulubiony psi Amari? Ten dodatek jest dla ciebie! Czekają w nim 34 przedmioty. Możesz nimi przystroić swoją postać, domy, szopy i farmy.\n\nDodatek zawiera:\n\nMeble Donovana: łóżko, zepsuty automat, stolik boczny, płonąca beczka, szafki, stół, telewizor, kanapa, krzesło z rupieciami, dywan i pluszak\n\nStrój Donovana: peruka, koszula, rękawiczki, spodnie i ogon\n\nStrój szczeniaka przygody: peruka, koszula, ogon i nogawice\n\nStrój punka z Withergate: peruka, koszula i spodnie\n\nStrój z worka na śmieci: hełm z worka na śmieci, koszula ze śmieci, rękawiczki ze śmieci i spodnie ze śmieci\n\nSzczekający strój: szczekająca peruka z beretem, szczekająca koszula i szczekające buty\n\nStrój Dono-Psa: kostium i spodnie\n\nSpikey, pupil wilczek"
+  },
+  "IrisName": {
+    "en": "f413dd5f",
+    "pl": "Elfickie arcydzieła Iris"
+  },
+  "IrisPack": {
+    "en": "458c681d",
+    "pl": "Dodatek \"Elfickie arcydzieła Iris\""
+  },
+  "Iris.PackDescription": {
+    "en": "fbc83d77",
+    "pl": "Zawiera 10 mebli, 14 ubrań, 6 peruk, 1 pluszaka i 1 pupila."
+  },
+  "Iris.PopUpDescription": {
+    "en": "b8e7a663",
+    "pl": "Chcesz żyć tak jak Iris, twoja ulubiona elfia zaklinaczka? Ten dodatek jest dla ciebie! Czekają w nim 32 przedmioty. Możesz nimi przystroić swoją postać, domy, szopy i farmy.\n\nDodatek zawiera:\n\nMeble Iris: pluszak, krzesło, obraz, lampa, stolik boczny, strzyżony krzew, dywan, ławka, stół, łóżko i szafa\n\nStrój Iris: peruka, koszula i spódnica\n\nStrój porannej rosy: peruka, sukienka i buty\n\nStrój lśniącego kiełka: peruka, koszula i spodnie\n\nStrój elfickiego zaklinacza: peruka, peleryna, krótka bluzka i spodnie\n\nStrój ukrytej magii: peruka z kapturem, bluza z kapturem i szorty\n\nStrój elfickiej zaklinaczki: peruka, koszula, rękawiczki i szorty\n\nSprouty, zaczarowany krzew"
+  },
+  "JunName": {
+    "en": "b7468d40",
+    "pl": "Nowinki Juna"
+  },
+  "JunPack": {
+    "en": "be24c9b9",
+    "pl": "Dodatek \"Nowinki Juna\""
+  },
+  "Jun.PackDescription": {
+    "en": "a7516fc9",
+    "pl": "Zawiera 10 mebli, 12 ubrań, 6 peruk, 1 pluszaka i 1 pupila."
+  },
+  "Jun.PopUpDescription": {
+    "en": "b3e3ced8",
+    "pl": "Chcesz żyć tak jak Jun, twój ulubiony doradca o duszy artysty? Ten dodatek jest dla ciebie! Czeka w nim 30 przedmiotów. Możesz nimi przystroić swoją postać, domy, szopy i farmy.\n\nDodatek zawiera:\n\nMeble Juna: fotel bujany, dywan, model łodzi, kanapa, stół, szafa, skrzynia, lampa, stolik boczny, łóżko i pluszak\n\nStrój Juna: peruka, hanbok i spodnie\n\nStrój powiernika: peruka, hanbok i spodnie\n\nStrój miejskiego artysty: peruka, bluza z kapturem i spodnie\n\nStrój pięknego artysty: peruka, krótka bluzka i dresy\n\nProsty strój: prosta zaczesana peruka, prosta futrzana koszula i proste dresy\n\nStrój nauczyciela: peruka z kucykiem, koszula i spódnica\n\nSztaluga, kotek malarz"
+  },
+  "KaiName": {
+    "en": "d26798d9",
+    "pl": "Osobliwości Kaia"
+  },
+  "KaiPack": {
+    "en": "dd7f4529",
+    "pl": "Dodatek \"Osobliwości Kaia\""
+  },
+  "Kai.PackDescription": {
+    "en": "38d3fd19",
+    "pl": "Zawiera 9 mebli, 13 ubrań, 6 peruk, 1 pluszaka i 1 pupila."
+  },
+  "Kai.PopUpDescription": {
+    "en": "d2fc47a0",
+    "pl": "Chcesz żyć tak jak Kai, twój ulubiony Naga? Ten dodatek jest dla ciebie! Czeka w nim 30 przedmiotów. Możesz nimi przystroić swoją postać, domy, szopy i farmy.\n\nDodatek zawiera:\n\nMeble Kaia: szafa, dywan, pudła, kartograficzny stół, łóżko, pochodnia, stolik boczny, miotła, krzesło i pluszak\n\nStrój Kaia: peruka, wężowa koszula i spodnie\n\nStrój z pustynnej przygody: niebieska peruka z dredami, koszula z pustynnej przygody i spodnie z pustynnej przygody\n\nStrój mieszkańca morskiej pustyni: peruka, koszula i spódnica\n\nStrój władców pustyni: peruka, koszula i spódnica\n\nStrój zakapturzonego podróżnika: peruka, peleryna, koszula i spódnica\n\nPozłacany strój: pozłacana upięta peruka, pozłacane naramienniki i pozłacana spódnica\n\nGoliat, pupil skarabeusz\n"
+  },
+  "KarishName": {
+    "en": "498c458e",
+    "pl": "Pamiątki z przygód Karisha"
+  },
+  "KarishPack": {
+    "en": "09dffd1c",
+    "pl": "Dodatek \"Pamiątki z przygód Karisha\""
+  },
+  "Karish.PackDescription": {
+    "en": "e50b4dc6",
+    "pl": "Zawiera 10 mebli, 11 ubrań, 6 peruk, 1 pluszaka i 1 pupila."
+  },
+  "Karish.PopUpDescription": {
+    "en": "9940127e",
+    "pl": "Chcesz żyć tak jak Karish, twój ulubiony rybi Amari? Ten dodatek jest dla ciebie! Czeka w nim 29 przedmiotów. Możesz nimi przystroić swoją postać, domy, szopy i farmy.\n\nDodatek zawiera:\n\nMeble Karisha: łóżko, akwarium, kanapa, akwarium, krzesło, lampa, kinkiet, stolik boczny, biurko do pisania, dywan z bulajem i pluszak\n\nStrój Karisha: peruka, koszula i szorty\n\nZdobiony morski strój: zdobiona morska peruka i zdobiona morska sukienka\n\nStrój dzikiego podróżnika: dzika wijąca się peruka, płaszcz dzikiego podróżnika i spodnie dzikiego podróżnika\n\nStrój z wybiegu delfina: peruka z okiem krakena, sukienka z ogonem delfina i ogon z wybiegu delfina\n\nStrój podwodnego wojownika: peruka rozdymki, naramienniki podwodnego wojownika i spodnie podwodnego wojownika\n\nStrój królewskiego błazna: peruka, płaszcz i spodnie\n\nPrąd Rozrywający, \"przyjazny\" pupil węgorz"
+  },
+  "KittyName": {
+    "en": "429ccba7",
+    "pl": "Słodkości Kitty"
+  },
+  "KittyPack": {
+    "en": "1f20b43f",
+    "pl": "Dodatek \"Słodkości Kitty\""
+  },
+  "Kitty.PackDescription": {
+    "en": "5c428e7f",
+    "pl": "Zawiera 14 mebli, 13 ubrań, 6 peruk, 1 pluszaka i 1 pupila."
+  },
+  "Kitty.PopUpDescription": {
+    "en": "3ba097e5",
+    "pl": "Chcesz żyć tak jak Kitty, twoja ulubiona kocia Amari? Ten dodatek jest dla ciebie! Czeka w nim 35 przedmiotów. Możesz nimi przystroić swoją postać, domy, szopy i farmy.\n\nDodatek zawiera:\n\nMeble Kitty: szafa Kitty, wygodny fotel Kitty, krzesło Kitty, legowisko Kitty, stół bankietowy Kitty, krzesło Kitty do drzemki, kanapa Kitty do drzemki, toaletka Kitty, łóżko Kitty, stolik boczny Kitty, lampa Kitty, stół Kitty, dywan Kitty w odciski łapek, dywan Kitty: głowa kota i pluszak Kitty\n\nStrój Kitty: peruka, koszula, spódnica i ogon\n\nStrój cheerleaderki retro: peruka, bluzka i spódnica\n\nStrój domowej roboty: własnoręcznie ścięta peruka z kucykiem, bluza z kapturem domowej roboty i spodnie domowej roboty\n\nZmarznięty strój: zmarznięta peruka z kucykami, zmarznięty sweter i zmarznięte rajstopy\n\nStrój miau: peruka, koszula i spodnie\n\nStrój kociego popu: peruka, koszula i spodnie\n\nKiki, urocza chihuahua"
+  },
+  "LiamName": {
+    "en": "d99aa4d3",
+    "pl": "Domowe upominki Liama"
+  },
+  "LiamPack": {
+    "en": "da6c4a55",
+    "pl": "Dodatek \"Domowe upominki Liama\""
+  },
+  "Liam.PackDescription": {
+    "en": "5ffbdf17",
+    "pl": "Zawiera 14 mebli, 12 ubrań, 6 peruk, 1 pluszaka i 1 pupila."
+  },
+  "Liam.PopUpDescription": {
+    "en": "01f62b55",
+    "pl": "Chcesz żyć tak jak Liam, twój ulubiony troskliwy piekarz? Ten dodatek jest dla ciebie! Czekają w nim 34 przedmioty. Możesz nimi przystroić swoją postać, domy, szopy i farmy.\n\nDodatek zawiera:\n\nMeble Liama: krzesło, stół, skrzynia rodzinnych zabawek, szafa, kanapa, dywan, stolik boczny, łóżko, fioletowy stołek, niebieski stołek, paproć, lampa, plakat, fartuch i pluszak\n\nStrój Liama: peruka, koszula i szorty\n\nStrój z falbaniastym fartuszkiem: owinięta peruka piekarza, bluzka z falbaniastym fartuszkiem i spódnica z falbaniastym fartuszkiem\n\nStrój piekarza: peruka z beretem z bagietką, sweter piekarza i spódnica piekarza\n\nStrój ciepłego serca: peruka z kokiem z ciastkami, koszula z szalikiem ciepłego serca i spodnie ciepłego serca\n\nStrój bohaterskiego piekarza: peruka, koszula i szorty\n\nNagradzany strój: nagradzana peruka, nagradzana sukienka i nagradzane spodnie\n\nPoofy, szczeniak piekarz"
+  },
+  "LuciaName": {
+    "en": "c6a7d437",
+    "pl": "Mistyczne stroje Lucii"
+  },
+  "LuciaPack": {
+    "en": "b75c9f47",
+    "pl": "Dodatek \"Mistyczne stroje Lucii\""
+  },
+  "Lucia.PackDescription": {
+    "en": "fbc83d77",
+    "pl": "Zawiera 10 mebli, 14 ubrań, 6 peruk, 1 pluszaka i 1 pupila."
+  },
+  "Lucia.PopUpDescription": {
+    "en": "5a23b5fb",
+    "pl": "Chcesz żyć tak jak Lucia, twoja ulubiona ognista Arcymagini? Ten dodatek jest dla ciebie! Czekają w nim 32 przedmioty. Możesz nimi przystroić swoją postać, domy, szopy i farmy.\n\nDodatek zawiera:\n\nMeble Lucii: biblioteczka Lucii, dywan Lucii, zegar stojący Lucii, krzesło Lucii, stół bankietowy Lucii, wazon Lucii, stolik boczny Lucii, butelka świetlików Lucii, kanapa Lucii, łóżko Lucii i pluszak Lucii\n\nStrój Lucii: peruka, koszula, peleryna i spodnie\n\nStrój maga ognia: peruka, koszula, peleryna i spodnie\n\nStrój ucznia magii: peruka, koszula i spodnie\n\nStrój mistrza magii: peruka, płaszcz i spodnie\n\nStrój pierwszego arcymaga: peruka, szata i spodnie\n\nStrój nauczyciela arcymagów: peruka, koszula i spodnie\n\nMinerva, pupil mądra sowa"
+  },
+  "LuciusName": {
+    "en": "610b4f9e",
+    "pl": "Księżycowe pamiątki Luciusa"
+  },
+  "LuciusPack": {
+    "en": "a8d6e7c2",
+    "pl": "Dodatek \"Księżycowe pamiątki Luciusa\""
+  },
+  "Lucius.PackDescription": {
+    "en": "4c75a405",
+    "pl": "Zawiera 10 mebli, 16 ubrań, 3 peruki, 1 pluszaka i 1 pupila."
+  },
+  "Lucius.PopUpDescription": {
+    "en": "bc8890c0",
+    "pl": "Chcesz żyć tak jak Lucius, twój ulubiony księżycowy Elf? Ten dodatek jest dla ciebie! Czeka w nim 31 przedmiotów. Możesz nimi przystroić swoją postać, domy, szopy i farmy.\n\nDodatek zawiera:\n\nMeble Luciusa: łóżko, krzesło, dywan, lampa, stolik boczny, kanapa, stół, szafa, fontanna z kadzidłem, bonsai i pluszak\n\nStrój Luciusa: peruka, koszula i buty\n\nStrój księżycowego elfa: kapelusz ze sztucznej skóry, sweter i spodnie\n\nElficki kosmiczny strój: elficka kosmiczna peruka z kokiem, elficka kosmiczna koszula i elfickie kosmiczne spodnie\n\nUroczysty elficki strój: uroczysty elficki cylinder, uroczysta elficka kamizelka i uroczyste elfickie spodnie\n\nStrój z księżycowej świątyni: opaska, sukienka i buty\n\nStrój nauczyciela arcymagów: peruka, koszula i spodnie\n\nPrzyjazne Świetliki, pupile robaczki świętojańskie"
+  },
+  "LynnName": {
+    "en": "354a3645",
+    "pl": "Kolekcja Lynn"
+  },
+  "LynnPack": {
+    "en": "80acdb72",
+    "pl": "Dodatek \"Kolekcja Lynn\""
+  },
+  "Lynn.PackDescription": {
+    "en": "03c2c132",
+    "pl": "Zawiera 10 mebli, 18 ubrań, 2 peruki, 1 pluszaka i 1 pupila."
+  },
+  "Lynn.PopUpDescription": {
+    "en": "9f059c4b",
+    "pl": "Chcesz żyć tak jak Lynn, twoja ulubiona uczennica kowala? Ten dodatek jest dla ciebie! Czekają w nim 32 przedmioty. Możesz nimi przystroić swoją postać, domy, szopy i farmy.\n\nDodatek zawiera:\n\nMeble Lynn: pluszak, łóżko, dywan, ozdobna tarcza, świecznik, skrzynia, regał na książki, stół, baner rodzinnej wioski, krzesło i kanapa\n\nStrój Lynn: peruka, koszula i spodnie\n\nKowalski strój: kowalska kwiatowa bandana, kowalska koszula i kowalska spódnica\n\nBrudny kowalski strój: brudna kowalska bandana, brudna kowalska koszula i brudna kowalska spódnica\n\nStrój ze Wschodniego Regionu: kapelusz, kurtka i spodnie\n\nStrój inżyniera: kapelusz inżyniera tyłem do przodu, koszula inżyniera, rękawiczki inżyniera i spodnie inżyniera\n\nCodzienny wschodni strój: codzienna wschodnia peruka, codzienna wschodnia kurtka i codzienne wschodnie spodnie\n\nGrzmot, pupil szczeniak kowala"
+  },
+  "MiyeonName": {
+    "en": "39d15ef9",
+    "pl": "Drobiazgi Miyeon"
+  },
+  "MiyeonPack": {
+    "en": "21bf6f4c",
+    "pl": "Dodatek \"Drobiazgi Miyeon\""
+  },
+  "Miyeon.PackDescription": {
+    "en": "e8863554",
+    "pl": "Zawiera 11 mebli, 33 ubrania, 12 peruk, 1 pluszaka i 1 pupila."
+  },
+  "Miyeon.PopUpDescription": {
+    "en": "c65fc5f8",
+    "pl": "Chcesz żyć tak jak Miyeon, twoja ulubiona anielska uczennica? Ten dodatek jest dla ciebie! Czeka w nim 58 przedmiotów. Możesz nimi przystroić swoją postać, domy, szopy i farmy.\n\nDodatek zawiera:\n\nMeble Miyeon: regał na książki, lampa, komoda, stolik boczny, dywan, krzesło, pluszak żółwia, kompozycja kwiatowa, łóżko, kotatsu, kanapa i pluszak\n\nStrój Miyeon: peruka Miyeon, rozłożone skrzydła, sukienka Miyeon i buty Miyeon\n\nStrój szykownego anioła: peruka, sukienka i buty\n\nStrój spadającej gwiazdy: peruka spadającej gwiazdy, szal spadającej gwiazdy, spódnica spadającej gwiazdy, złożone skrzydła i aureola spadającej gwiazdy\n\nStrój zachodzącego słońca: peruka zachodzącego słońca, sukienka zachodzącego słońca, buty zachodzącego słońca, puszyste pierzaste skrzydła i aureola zachodzącego słońca\n\nStrój wschodzącego słońca: peruka, sukienka, buty i aureola\n\nTradycyjny anielski strój: anielska peruka keun meori i tradycyjna anielska suknia\n\nProsty słoneczny strój: prosta słoneczna peruka, prosty anielski płaszcz, proste anielskie spodnie i prosta słoneczna aureola\n\nAnielski strój: anielska wywinięta peruka, anielska tunika i anielskie spodnie\n\nAnielski hanbok: potargana krótka peruka, opuszczone skrzydła, anielski hanbok i anielskie spodnie od hanboku\n\nSzykowny strój: szykowna peruka, ostre anielskie skrzydła, szykowna sukienka i szykowne spodnie\n\nStrój sędziwego anioła: peruka, sukienka i spodnie\n\nElegancki strój: elegancka fryzura od garnka, elegancka zwiewna bluzka, eleganckie zwiewne spodnie i elegancka aureola\n\nNephie, pupil aniołek"
+  },
+  "NathanielName": {
+    "en": "074c87b2",
+    "pl": "Insygnia kapitana Nathaniela"
+  },
+  "NathanielPack": {
+    "en": "18886f0c",
+    "pl": "Dodatek \"Insygnia kapitana Nathaniela\""
+  },
+  "Nathaniel.PackDescription": {
+    "en": "5fa36c9f",
+    "pl": "Zawiera 10 mebli, 17 ubrań, 2 peruki, 1 pluszaka i 1 pupila."
+  },
+  "Nathaniel.PopUpDescription": {
+    "en": "b7704627",
+    "pl": "Chcesz żyć tak jak Nathaniel, twój ulubiony kapitan straży? Ten dodatek jest dla ciebie! Czeka w nim 31 przedmiotów. Możesz nimi przystroić swoją postać, domy, szopy i farmy.\n\nDodatek zawiera:\n\nMeble Nathaniela: skrzynia, latarenka, dywan, stolik boczny, kanapa, biurko, ścienna latarenka, szafa, łóżko, krzesło i pluszak\n\nStrój Nathaniela: peruka, koszula i spodnie\n\nOpancerzony strój: pancerna przyłbica, opancerzona peleryna, opancerzona bluzka i opancerzone spodnie\n\nStrój księżniczki koszar: tiara, sukienka i buty\n\nStrój księcia koszar: korona, płaszcz i spodnie\n\nStrój walkirii: hełm, sukienka i spodnie\n\nStrój z długą peleryną: rycerska peruka, koszula z długą peleryną i spodnie z długą peleryną\n\nKapitan Chrumek, pupil świnka z Wielkiego Miasta"
+  },
+  "ShangName": {
+    "en": "c54cffb8",
+    "pl": "Kolekcja Shanga"
+  },
+  "ShangPack": {
+    "en": "76ccc90c",
+    "pl": "Dodatek \"Kolekcja Shanga\""
+  },
+  "Shang.PackDescription": {
+    "en": "3cd77752",
+    "pl": "Zawiera 9 mebli, 20 ubrań, 6 peruk, 1 pluszaka i 1 pupila."
+  },
+  "Shang.PopUpDescription": {
+    "en": "f5eeeeb8",
+    "pl": "Chcesz żyć tak jak Shang, twój ulubiony żeglarz ze wschodu? Ten dodatek jest dla ciebie! Czeka w nim 37 przedmiotów. Możesz nimi przystroić swoją postać, domy, szopy i farmy.\n\nDodatek zawiera:\n\nMeble Shanga: szafa, lampa, łóżko, krzesło, kanapa, obraz z tygrysem, stół czasu, dywan, nawigacyjny stół i pluszak\n\nStrój Shanga: peruka, koszula i spodnie\n\nStrój zimowego tygrysa: kurtka, spodnie i ogon\n\nStrój pomarańczowego tygrysa: peruka, koszula, spodnie i ogon\n\nStrój srebrnego tygrysa: peruka, koszula, spodnie i ogon\n\nStrój z pełnego morza: peruka z pętlami, koszula i spódnica\n\nStrój pomarańczowej tygrysicy: peruka, bluzka, spódnica i ogon\n\nStrój srebrnej tygrysicy: peruka, spódnica i ogon\n\nXiao Hu, pupil tygrys wojownik"
+  },
+  "VaanName": {
+    "en": "947945f2",
+    "pl": "Wietrzne czary Vaana"
+  },
+  "VaanPack": {
+    "en": "49c13275",
+    "pl": "Dodatek \"Wietrzne czary Vaana\""
+  },
+  "Vaan.PackDescription": {
+    "en": "4c75a405",
+    "pl": "Zawiera 10 mebli, 16 ubrań, 3 peruki, 1 pluszaka i 1 pupila."
+  },
+  "Vaan.PopUpDescription": {
+    "en": "afceab37",
+    "pl": "Chcesz żyć tak jak Vaan, twój ulubiony Mag Powietrza? Ten dodatek jest dla ciebie! Czeka w nim 31 przedmiotów. Możesz nimi przystroić swoją postać, domy, szopy i farmy.\n\nDodatek zawiera:\n\nMeble Vaana: lampa, stolik boczny, globus, dywan, biurko do tworzenia pogody, beczka balonów, łóżko, krzesło, kanapa, szafa i pluszak\n\nStrój Vaana: peruka, koszula i szorty\n\nStrój dzikiego wiatru: peruka, poncho i sandały\n\nStrój pierzastego lotu: opaska, tunika i spodnie\n\nStrój daru natury: nakrycie głowy daru natury, koszula daru natury, spodnie daru natury i korona z pnączy\n\nStrój maga wiatru: peruka, poncho i spodnie\n\nStrój nelvariańskiej jesieni: pióro, koszula i spódnica\n\nOswojony Zefir, pupil duch wiatru"
+  },
+  "ViviName": {
+    "en": "8f7b5531",
+    "pl": "Dzikie skarby Vivi"
+  },
+  "ViviPack": {
+    "en": "65510f29",
+    "pl": "Dodatek \"Dzikie skarby Vivi\""
+  },
+  "Vivi.PackDescription": {
+    "en": "d172ee87",
+    "pl": "Zawiera 10 mebli, 22 ubrania, 5 peruk, 1 pluszaka i 1 pupila."
+  },
+  "Vivi.PopUpDescription": {
+    "en": "31cc45d8",
+    "pl": "Chcesz żyć tak jak Vivi, twoja ulubiona dzika Amari? Ten dodatek jest dla ciebie! Czeka w nim 39 przedmiotów. Możesz nimi przystroić swoją postać, domy, szopy i farmy.\n\nDodatek zawiera:\n\nMeble Vivi: łóżko Vivi, książki Vivi, pochodnia Vivi, beczka z karmą Vivi, żołędziowa ćma, krzesło Vivi, dywan Vivi, kanapa Vivi, stół Vivi, szafa Vivi i pluszak Vivi\n\nStrój Vivi: peruka, maska, koszula, spodnie i ogon\n\nTreningowy strój: treningowa peruka, treningowa koszula, treningowe spodnie i dziki wiewiórczy ogon\n\nŻołędziowy strój: żołędziowa peruka, żołędziowa koszula, żołędziowe spodnie i gładki wiewiórczy ogon\n\nStrój zabójcy Amari: peruka, maska, peleryna, koszula i spodnie\n\nWełniany zimowy strój: wełniany zimowy kaptur, wełniane zimowe rękawiczki, wełniany zimowy sweter, wełniane zimowe spodnie i krótki wiewiórczy ogon\n\nStrój naturalnej wiewiórki: peruka naturalnej wiewiórki, koszula naturalnej wiewiórki, spodnie naturalnej wiewiórki i kręcony wiewiórczy ogon\n\nOrzechy, pupil dzika wiewiórka"
+  },
+  "WesleyName": {
+    "en": "9ac63915",
+    "pl": "Historyczny zbiór Wesleya"
+  },
+  "WesleyPack": {
+    "en": "f4054486",
+    "pl": "Dodatek \"Historyczny zbiór Wesleya\""
+  },
+  "Wesley.PackDescription": {
+    "en": "87762ab2",
+    "pl": "Zawiera 11 mebli, 16 ubrań, 4 peruki, 1 pluszaka i 1 pupila."
+  },
+  "Wesley.PopUpDescription": {
+    "en": "d388dc09",
+    "pl": "Chcesz żyć tak jak Wesley, twój ulubiony uczeń starszego Elfów? Ten dodatek jest dla ciebie! Czekają w nim 33 przedmioty. Możesz nimi przystroić swoją postać, domy, szopy i farmy.\n\nDodatek zawiera:\n\nMeble Wesleya: krzesło, szafa, obiadowy stół, regał na książki, ekspozytor w kwiaty, grzybowy ekspozytor, łóżko, dywan, lampka stołowa, kwiatowa lampa, kanapa i pluszak\n\nStrój Wesleya: peruka, płaszcz i spodnie\n\nStrój z wełny baranojagody: kapelusz, koszula i spodnie\n\nTradycyjny zimowy strój: tradycyjny zimowy kapelusz, tradycyjne zimowe poncho, tradycyjne zimowe rękawiczki i tradycyjne zimowe spodnie\n\nStrój ucznia na starszego: peruka, płaszcz i spodnie\n\nStrój Wielkiego Drzewa: opaska z pnączy, koszula i spódnica\n\nStrój historyka: peruka, poncho, rękawiczki i spodnie\n\nBriar, pupil naburmuszony drep choi"
+  },
+  "WornhardtName": {
+    "en": "b896c71a",
+    "pl": "Paczka od Wornhardta"
+  },
+  "WornhardtPack": {
+    "en": "df949a13",
+    "pl": "Dodatek \"Paczka od Wornhardta\""
+  },
+  "Wornhardt.PackDescription": {
+    "en": "14234c00",
+    "pl": "Zawiera 11 mebli, 17 ubrań, 6 peruk, 1 pluszaka i 1 pupila."
+  },
+  "Wornhardt.PopUpDescription": {
+    "en": "40086ccb",
+    "pl": "Chcesz żyć tak jak Wornhardt, twój ulubiony życzliwy lekarz? Ten dodatek jest dla ciebie! Czeka w nim 36 przedmiotów. Możesz nimi przystroić swoją postać, domy, szopy i farmy.\n\nDodatek zawiera:\n\nMeble Wornhardta: szafa, krzesło, klatka dla ptaków, obraz, stolik boczny, lampa, stół, zestaw do kawy, łóżko, kanapa, dywan i pluszak\n\nStrój Wornhardta: peruka, koszula, rękawiczki i spodnie\n\nStrój medyka: peruka z dwoma kucykami, koszula, rękawiczki i spodnie\n\nCzysty strój: czysta peruka na jeża, czysta kurtka i czyste spodnie\n\nStrój uzdrawiającego dotyku: peruka, rękawiczki bez palców, sukienka i sandały\n\nStrój medyka polowego: peruka, maska, koszula i spodnie\n\nStrój pielęgniarki: peruka, sukienka, rękawiczki i buty\n\nCharlie, pupil myszka"
+  },
+  "XylaName": {
+    "en": "cd58ac02",
+    "pl": "Dziwactwa Xyli"
+  },
+  "XylaPack": {
+    "en": "a8c1b84c",
+    "pl": "Dodatek \"Dziwactwa Xyli\""
+  },
+  "Xyla.PackDescription": {
+    "en": "461c25f7",
+    "pl": "Zawiera 10 mebli, 19 ubrań, 5 peruk, 1 pluszaka i 1 pupila."
+  },
+  "Xyla.PopUpDescription": {
+    "en": "288f1d9a",
+    "pl": "Chcesz żyć tak jak Xyla, twoja ulubiona potworna architektka? Ten dodatek jest dla ciebie! Czeka w nim 36 przedmiotów. Możesz nimi przystroić swoją postać, domy, szopy i farmy.\n\nDodatek zawiera:\n\nMeble Xyli: pluszak Xyli, krzesło Xyli, kanapa Xyli, dywan Xyli, pufa Xyli, koci pluszak Xyli, stół Xyli, stolik boczny Xyli, lampa w kształcie figury szachowej Xyli, łóżko Xyli i szafa Xyli\n\nStrój Xyli: peruka, koszula, rękawy i spodnie\n\nStrój architekta: peruka, koszula, rękawiczki z ćwiekami, spodnie i ogon\n\nStrój królowej demonów: peruka, sukienka, rękawiczki i pończochy\n\nStrój rady Withergate: peruka, płaszcz, rękawiczki i spodnie\n\nStrój gambitu królowej: rogi, sukienka i spodnie\n\nDesignerski strój: designerska peruka, designerska koszula, designerskie spodnie i designerskie rękawiczki\n\nQueenie, pupil demoniczny kot\n"
+  },
+  "ZariaName": {
+    "en": "4ef644bb",
+    "pl": "Skrzynia skarbów Zarii"
+  },
+  "ZariaPack": {
+    "en": "402d6302",
+    "pl": "Dodatek \"Skrzynia skarbów Zarii\""
+  },
+  "Zaria.PackDescription": {
+    "en": "a7516fc9",
+    "pl": "Zawiera 10 mebli, 12 ubrań, 6 peruk, 1 pluszaka i 1 pupila."
+  },
+  "Zaria.PopUpDescription": {
+    "en": "f4161292",
+    "pl": "Chcesz żyć tak jak Zaria, twoja ulubiona Korsarka Redwash? Ten dodatek jest dla ciebie! Czeka w nim 30 przedmiotów. Możesz nimi przystroić swoją postać, domy, szopy i farmy.\n\nDodatek zawiera:\n\nMeble Zarii: regał na książki, łóżko, lampa, list w butelce, rozgwiazda, stół, krzesło, dywan, kanapa, stolik boczny i pluszak\n\nStrój Zarii: peruka, koszula i spodnie\n\nStrój rybiego pirata: peruka, koszula i spodnie\n\nStrój przemytnika: peruka, płaszcz i spodnie\n\nStrój z wodorostów: peruka pełna muszelek, koszula z wodorostów i spódnica z wodorostów\n\nStrój morskiej piękności: peruka i sukienka\n\nStrój korsarza: peruka, płaszcz, rękawiczki i spodnie\n\nAdmirał Lepik, pupil ośmiornica z armatą"
+  },
+  "ElyssiaName": {
+    "en": "a6293257",
+    "pl": "Ponadczasowy styl Elyssii"
+  },
+  "ElyssiaPack": {
+    "en": "b7680fd5",
+    "pl": "Dodatek \"Ponadczasowy styl Elyssii\""
+  },
+  "Elyssia.PackDescription": {
+    "en": "0eb77bc9",
+    "pl": "Zawiera 10 mebli, 43 ubrania, 6 peruk, 1 pluszaka i 1 pupila."
+  },
+  "Elyssia.PopUpDescription": {
+    "en": "1714f05c",
+    "pl": "Chcesz żyć tak jak Elyssia, twoja ulubiona Magini Czasu? Ten dodatek jest dla ciebie! Czekają w nim 54 przedmioty. Możesz nimi przystroić swoją postać, domy, szopy i farmy.\n\nDodatek zawiera:\n\nMeble Elyssii: lampa, regał na książki, szafa, kanapa, biurko, stolik boczny, stół, krzesło, dywan, łóżko i pluszak\n\nStrój Elyssii: peruka, sukienka i buty\n\nStrój smoczycy: rogi, skrzydła, koszula, ogon i spodnie\n\nPonadczasowy strój: ponadczasowa peruka, ponadczasowe skrzydła, ponadczasowa koszula, ponadczasowy ogon i ponadczasowe spodnie\n\nStrój na czas pracy: peruka, koszula i spodnie\n\nStrój smoczego kombinezonu: kaptur, skrzydła, koszula, rękawiczki, spodnie i ogon\n\nStrój zimowego ciepła: kapelusz, sweter, rękawiczki i spodnie\n\nStrój słonecznej rozkoszy: peruka, płaszcz i spodnie\n\nStrój wielkiego detektywa: peruka, skrzydła, sukienka, spodnie i ogon\n\nStrój ponadczasowego maga: peruka, sukienka, buty i ogon\n\nStrój promienia słońca: opaska z rogami, skrzydła, sukienka, buty i ogon\n\nStrój chroniący łuski: nauszniki chroniące łuski, sweter chroniący łuski i spodnie chroniące łuski\n\nStrój Wielkiej Armii: tiara, płaszcz i spódnica\n\nAlbie, pupil gekon lamparci"
+  },
+  "ThorianName": {
+    "en": "a7cfcaf0",
+    "pl": "Historyczna kolekcja Thoriana"
+  },
+  "ThorianPack": {
+    "en": "6cfd171f",
+    "pl": "Dodatek \"Historyczna kolekcja Thoriana\""
+  },
+  "Thorian.PackDescription": {
+    "en": "76dae912",
+    "pl": "Zawiera 12 mebli, 28 ubrań, 4 peruki, 1 pluszaka i 1 pupila."
+  },
+  "Thorian.PopUpDescription": {
+    "en": "475dd38b",
+    "pl": "Chcesz żyć tak jak Thorian, twój ulubiony profesor? Ten dodatek jest dla ciebie! Czeka w nim 45 przedmiotów. Możesz nimi przystroić swoją postać, domy, szopy i farmy.\n\nDodatek zawiera:\n\nMeble Thoriana: łóżko, kosz zwojów, kanapa, skrzynia, krzesło, biurko, szafa, dywan, lampa, kinkiet, stolik boczny, starożytny wazon i pluszak\n\nStrój Thoriana: peruka, płaszcz i spodnie\n\nStrój historyka: okulary słoneczne, koszula i spodnie\n\nStrój archiwisty: kapelusz, koszula i spodnie\n\nStrój zagubionej sadzonki: peruka, szalik, płaszcz i spodnie\n\nStrój do nurkowania vintage: maska z fajką do nurkowania vintage, bluzka od kostiumu kąpielowego vintage i dół stroju kąpielowego retro\n\nStrój zgodny z epoką: zgodna z epoką peruka, zgodna z epoką koszula i zgodna z epoką spódnica\n\nStrój badacza historii: kapelusz, płaszcz i spódnica\n\nStrój z dawnych lat: kapelusz, koszula i spodnie\n\nStrój zagubionego kwiatu: peruka, szalik, kurtka i spodnie\n\nStrój retro: czapka kąpielowa, krótki strój kąpielowy i szorty kąpielowe\n\nCorvil, pupil stylowy kruk"
+  },
+  "FieryPhoenixName": {
+    "en": "3610cd7e",
+    "pl": "Ognisty feniks"
+  },
+  "FieryPhoenixPack": {
+    "en": "0b66ff7a",
+    "pl": "Dodatek \"Ognisty feniks\""
+  },
+  "FieryPhoenix.PackDescription": {
+    "en": "6ceb920a",
+    "pl": "Zawiera 9 mebli, 32 ubrania, 1 wierzchowca i 2 pupile."
+  },
+  "FieryPhoenix.PopUpDescription": {
+    "en": "3a590d37",
+    "pl": "Odrodź się i pokaż ognistego ducha, zupełnie jak feniks! W dodatku \"Ognisty feniks\" czekają 44 czarujące przedmioty. Możesz nimi przystroić swoją postać, domy, szopy i farmy.\n\nDodatek zawiera:\n\nMeble ognistego feniksa: stół, krzesło, łóżko, skrzynia z witrażem, lampa, kanapa, lampa, szafa i dywan\n\nStrój strażnika feniksa: hełm, napierśnik, peleryna i spodnie\n\nStrój księżniczki feniksa: opaska, sukienka, ogon i buty\n\nStrój opiekuna feniksa: kapelusz, koszula i spodnie\n\nStrój księcia feniksa: korona, koszula i spodnie\n\nStrój odrodzonego feniksa: kaptur, koszula i spodnie\n\nStrój starszego feniksa: nakrycie głowy, koszula, peleryna i spodnie\n\nStrój czarodzieja ognia: kapelusz, koszula i spodnie\n\nStrój zwykłego feniksa: zwykła opaska feniksa, koszula zwykłego feniksa i spodnie zwykłego feniksa\n\nStrój luksusowego feniksa: luksusowa opaska feniksa, koszula luksusowego feniksa i spodnie luksusowego feniksa\n\nStrój królowej feniksów: diadem i sukienka\n\nPyre, pupil czerwony feniks\n\nSmoke, pupil biały feniks\n\nGwizdek wierzchowca: feniks"
+  },
+  "CardboardBoxName": {
+    "en": "0ab6b32d",
+    "pl": "Kartonowe pudło"
+  },
+  "CardboardBoxPack": {
+    "en": "030df275",
+    "pl": "Dodatek \"Kartonowe pudło\""
+  },
+  "CardboardBox.PackDescription": {
+    "en": "257b06ed",
+    "pl": "Zawiera 9 mebli, 3 ubrania, 1 wierzchowca i 1 pupila."
+  },
+  "CardboardBox.PopUpDescription": {
+    "en": "cdd6dc2a",
+    "pl": "Po co się rozpakowywać, skoro można żyć w kartonowej krainie czarów? W dodatku \"Kartonowe pudło\" czeka 14 ekologicznych przedmiotów. Możesz nimi przystroić swoją postać, domy, szopy i farmy.\n\nDodatek zawiera:\n\nKartonowe meble: kartonowy ścienny obraz, kartonowa komoda, kartonowe krzesło, kartonowy stół, kartonowe łóżko, kartonowy dywan, kartonowa skrzynka pocztowa, kartonowy stolik boczny i kartonowa kanapa\n\nKartonowy strój: kartonowy garnitur, kartonowa czapka i kartonowe spodnie\n\nDouglas, pupil kartonowe pudło\n\nGwizdek wierzchowca: tekturowy tyranozaur"
+  },
+  "CyberknightName": {
+    "en": "2726ec33",
+    "pl": "Cyberrycerz"
+  },
+  "CyberknightPack": {
+    "en": "854405c3",
+    "pl": "Dodatek \"Cyberrycerz\""
+  },
+  "Cyberknight.PackDescription": {
+    "en": "de4cfd22",
+    "pl": "Zawiera 10 ubrań, 1 wierzchowca i 1 pupila."
+  },
+  "Cyberknight.PopUpDescription": {
+    "en": "8dcefcd6",
+    "pl": "Jeśli chcesz żyć w przyszłości pełnej techniki, ten dodatek jest dla ciebie! W dodatku \"Cyberrycerz\" czeka 9 futurystycznych strojów dla twojej postaci.\n\nDodatek zawiera:\n\nStrój cyberrycerza: hełm, napierśnik, spodnie, rękawiczki i peleryna\n\nStrój cybernetki: hełm, napierśnik, spodnie, rękawiczki i peleryna\n\nWierzchowiec: ścigacz cyberrycerza\n\nNeon, pupil cyberkot"
+  },
+  "AstralName": {
+    "en": "f3fc0cc1",
+    "pl": "Astralne niebo"
+  },
+  "AstralPack": {
+    "en": "b8d3cf4b",
+    "pl": "Dodatek \"Astralne niebo\""
+  },
+  "Astral.PackDescription": {
+    "en": "0cdb0fc8",
+    "pl": "Zawiera 9 mebli, 1 tapetę, 1 podłogę, 15 ubrań i 5 peruk."
+  },
+  "Astral.PopUpDescription": {
+    "en": "72a917ef",
+    "pl": "Na gwiazdy, kto jest gotów strzec nieba! W dodatku \"Astralne niebo\" czeka 28 kosmicznych strojów i mebli. Możesz nimi przystroić swoją postać, domy, szopy i farmy.\n\nDodatek zawiera:\n\nAstralne meble: astralna tapeta, astralna podłoga, astralne okno, astralny stół, kosmiczny stół, astralna kanapa, kosmiczna kanapa, astralny dywan, astralna laska, kosmiczna laska i astralna lampa\n\nStrój astralnego ucznia: peruka i szaty\n\nStrój kosmicznego demona: peruka z kucykiem, koszula, spodnie i peleryna\n\nStrój astralnego rycerza: hełm, rękawiczki, szaty i spodnie\n\nStrój kosmicznej królowej: peruka, skrzydła i sukienka\n\nStrój kosmicznej księżniczki: peruka kosmicznej księżniczki z kokardą i suknia kosmicznej księżniczki\n\nStrój astralnego demona: peruka i koszula"
+  },
+  "OnceUponATimeName": {
+    "en": "729f2838",
+    "pl": "Dawno, dawno temu"
+  },
+  "OnceUponATimePack": {
+    "en": "62e8f43a",
+    "pl": "Dodatek \"Dawno, dawno temu\""
+  },
+  "OnceUponATime.PackDescription": {
+    "en": "957e09f1",
+    "pl": "Zawiera 7 mebli, 15 ubrań, 8 peruk, 1 wierzchowca i 1 pupila."
+  },
+  "OnceUponATime.PopUpDescription": {
+    "en": "c4fc026d",
+    "pl": "Jeśli chcesz żyć jak w baśni, ten dodatek jest dla ciebie! W dodatku \"Dawno, dawno temu\" czeka 30 baśniowych strojów i mebli. Możesz nimi przystroić swoją postać, domy, szopy i farmy.\n\nDodatek zawiera:\n\nBaśniowe meble: baśniowe łóżko, baśniowa szafa, baśniowa wieczna róża, baśniowy dywan, baśniowa kanapa, mroczna baśniowa szafa i mroczna baśniowa kanapa\n\nStrój księcia: brązowa peruka księcia, peruka jasnowłosego księcia, czerwona koszula księcia, niebieska koszula księcia i urocze spodnie księcia\n\nStrój złotego króla: peruka brązowowłosego króla, koszula złotego króla i spodnie złotego króla\n\nStrój morskiego króla: peruka czarnowłosego króla, koszula morskiego króla i spodnie morskiego króla\n\nStrój złotej księżniczki: peruka, sukienka i rękawiczki\n\nStrój diamentowej księżniczki: peruka, sukienka i rękawiczki\n\nStrój kwarcowej księżniczki: peruka, sukienka i rękawiczki\n\nStrój ametystowej księżniczki: peruka, sukienka i rękawiczki\n\nWierzchowiec: bajkowa karoca\n\nBippity, pupil wróżka"
+  },
+  "MythsAndMusesName": {
+    "en": "6f979de1",
+    "pl": "Mity i muzy"
+  },
+  "MythsAndMusesPack": {
+    "en": "c852a5e6",
+    "pl": "Dodatek \"Mity i muzy\""
+  },
+  "MythsAndMuses.PackDescription": {
+    "en": "fd721f9d",
+    "pl": "Zawiera 11 mebli, 21 ubrań, 4 peruki, 1 wierzchowca i 2 pupile."
+  },
+  "MythsAndMuses.PopUpDescription": {
+    "en": "a9031eea",
+    "pl": "Jeśli chcesz przeżyć na nowo starożytne mity, ten dodatek jest dla ciebie! W dodatku \"Mity i muzy\" czeka 36 mitologicznych strojów i mebli. Możesz nimi przystroić swoją postać, domy, szopy i farmy.\n\nDodatek zawiera:\n\nMeble mitów i muz: dywan, szafa, łóżko, stolik boczny, stół, obraz, wazon, posąg, kandelabr, krzesło i szezlong\n\nStrój posłańca: korona, toga i peleryna\n\nStrój z niewinnych kwiatów: peruka i sukienka\n\nStrój gromkiej mądrości: peruka, toga i sandały\n\nStrój z pocałunkiem: peruka, tiara i sukienka\n\nStrój z pajęczyny: korona, sukienka i buty\n\nStrój przeklętego węża: peruka, toga i buty\n\nStrój zaginionego króla: toga i sandały\n\nStrój bohaterskiego mistrza: napierśnik i sandały\n\nStrój z królewskiej szaty: bluzka i spodnie\n\nStrój ducha wojownika: sukienka ducha wojownika\n\nStrój gladiatora: napierśnik gladiatora\n\nGwizdek wierzchowca: eteryczny pegaz\n\nKimmy, pupil kociątko chimery\n\nAthena, pupil sowa"
+  },
+  "RadiantRoyaltyName": {
+    "en": "0ccb0bfd",
+    "pl": "Promienni władcy"
+  },
+  "RadiantRoyaltyPack": {
+    "en": "187ba5f9",
+    "pl": "Dodatek \"Promienni władcy\""
+  },
+  "RadiantRoyalty.PackDescription": {
+    "en": "8652fd05",
+    "pl": "Zawiera 6 mebli, 1 tapetę, 1 podłogę, 20 ubrań i 4 peruki."
+  },
+  "RadiantRoyalty.PopUpDescription": {
+    "en": "3b8a99da",
+    "pl": "Ktoś taki jak ty musi lśnić, więc ten dodatek jest dla ciebie! W dodatku \"Promienni władcy\" czeka 31 promiennych tęczowych strojów i mebli. Możesz nimi przystroić swoją postać, domy, szopy i farmy.\n\nDodatek zawiera:\n\nMeble promiennych władców: podłoga promiennych władców, tapeta promiennych władców, okno promiennych władców, łóżko promiennych władców, krzesło promiennych władców, promienny stolik boczny z witrażem, stolik boczny promiennych władców i dywan promiennych władców\n\nStrój promiennych władców: hełm, peleryna, rękawiczki, napierśnik i spodnie\n\nStrój z promiennych wstążek: kapelusz, maska, rękawiczki, koszula i spodnie\n\nStrój promiennej królowej: peruka i sukienka\n\nStrój księżniczki promiennych władców: peruka i sukienka\n\nStrój mrocznej władczyni: peruka, skrzydła, rękawiczki, spodnie i sukienka\n\nStrój mrocznej cesarzowej: peruka, bluzka, spodnie i peleryna"
+  },
+  "GearworkGlamourName": {
+    "en": "de03b45e",
+    "pl": "Zębatkowa elegancja"
+  },
+  "GearworkGlamourPack": {
+    "en": "cd5865b2",
+    "pl": "Dodatek \"Zębatkowa elegancja\""
+  },
+  "GearworkGlamour.PackDescription": {
+    "en": "5e4a6309",
+    "pl": "Zawiera 10 mebli, 25 ubrań, 1 wierzchowca i 2 pupile."
+  },
+  "GearworkGlamour.PopUpDescription": {
+    "en": "fbeb9c5d",
+    "pl": "Jeśli chcesz żyć w futurystycznym świecie steampunku, ten dodatek jest dla ciebie! W dodatku \"Zębatkowa elegancja\" czeka 35 steampunkowych strojów i mebli. Możesz nimi przystroić swoją postać, domy, szopy i farmy.\n\nDodatek zawiera:\n\nMeble zębatkowej elegancji: stół, stołek, biurko, lampa, kanapa, łóżko, szafa, dywan, niezwykły wynalazek i zegar\n\nStrój członka Zębatki: kaptur, peleryna, koszula i spodnie\n\nPomysłowy strój: pomysłowy cylinder i pomysłowa sukienka\n\nNagrodzony strój: nagrodzona sukienka i nagrodzone buty\n\nNowo wynaleziony strój: nowo wynalezione gogle, nowo wynaleziona koszula i nowo wynalezione spodnie\n\nStrój mechanika zębatek: maska, napierśnik, rękawiczki i nogawice\n\nStrój mechanicznego pilota: hełm, płaszcz i spodnie\n\nLuksusowy spawany strój: luksusowy spawany cylinder, luksusowa spawana koszula, luksusowe spawane rękawiczki i luksusowe spawane spodnie\n\nSpawany strój: spawane kolczyki, spawana suknia i spawane spodnie\n\nWierzchowiec: latająca żaglówka\n\nB1UBB35, pupil ryba robot\n\nBU1LBEE, pupil świecący żuk\n\n"
+  },
+  "DíadeDelightsName": {
+    "en": "ea451289",
+    "pl": "Día de los Muertos"
+  },
+  "DíadeDelightsPack": {
+    "en": "087b2ee4",
+    "pl": "Dodatek \"Día de los Muertos\""
+  },
+  "DíadeDelights.PackDescription": {
+    "en": "0492b5f1",
+    "pl": "Zawiera 6 ubrań, 1 perukę, 1 wierzchowca i 1 pupila."
+  },
+  "DíadeDelights.PopUpDescription": {
+    "en": "24d5b807",
+    "pl": "Jeśli chcesz podziękować przodkom i uczcić zarówno życie, jak i śmierć, ten dodatek jest dla ciebie! W dodatku \"Día de los Muertos\" czekają 2 odświętne stroje dla twojej postaci.\n\nDodatek zawiera:\n\nStrój życia: peruka, sukienka i buty\n\nStrój umarłych: maska, koszula, rękawice i spodnie\n\nWierzchowiec: alebrije\n\nXochi, pupil upiorna gitara"
+  },
+  "GardenPartyName": {
+    "en": "3d712fe5",
+    "pl": "Przyjęcie w ogrodzie"
+  },
+  "GardenPartyPack": {
+    "en": "71d0ebff",
+    "pl": "Dodatek \"Przyjęcie w ogrodzie\""
+  },
+  "GardenParty.PackDescription": {
+    "en": "8762ece6",
+    "pl": "Zawiera 6 mebli, 7 ubrań, 4 peruki i 1 pupila."
+  },
+  "GardenParty.PopUpDescription": {
+    "en": "dbbbe272",
+    "pl": "Jeśli chcesz urządzić własne przyjęcie w ogrodzie, ten dodatek jest dla ciebie! Czeka w nim 17 ogrodowych strojów i mebli. Możesz nimi przystroić swoją postać, domy, szopy i farmy.\n\nDodatek zawiera:\n\nMeble z przyjęcia w ogrodzie: krzesło z przyjęcia w ogrodzie, piknik w ogrodzie, drzewo w doniczce z przyjęcia w ogrodzie, ogrodowe światełka, latarenka z przyjęcia w ogrodzie i ogrodowa słodka paproć\n\nStrój z przyjęcia w ogrodzie: kapelusz i sukienka\n\nStrój z wytwornych liści: peruka, koszula i spodnie\n\nKwitnący strój: peruka z kwitnącymi lokami, kwitnąca bluzka i kwitnąca spódnica\n\nStrój z plecionego drewna: peruka, koszula i spodnie\n\nFrondella, pupil świetlik"
+  },
+  "CozyCottageName": {
+    "en": "46129fab",
+    "pl": "Przytulna chatka"
+  },
+  "CozyCottagePack": {
+    "en": "32f40130",
+    "pl": "Dodatek \"Przytulna chatka\""
+  },
+  "CozyCottage.PackDescription": {
+    "en": "c3e42292",
+    "pl": "Zawiera 8 ubrań, 4 peruki i 1 wierzchowca."
+  },
+  "CozyCottage.PopUpDescription": {
+    "en": "a6c1315a",
+    "pl": "Jeśli chcesz żyć wśród natury, ten dodatek jest dla ciebie! W dodatku \"Przytulna chatka\" czekają 4 stroje w barwach natury. Możesz nimi przystroić swoją postać, domy, szopy i farmy.\n\nDodatek zawiera:\n\nStrój mleczarki: peruka, sukienka i buty\n\nStrój powrotu do natury: kapelusz, koszula i spodnie\n\nStrój słodkiego życia: peruka, koszula i spódnica\n\nWiklinowy strój: wiklinowa peruka, wiklinowa kamizelka ze swetrem i wiklinowe spodnie\n\nWierzchowiec: motyli wóz"
+  },
+  "SakuraName": {
+    "en": "1568904d",
+    "pl": "Pupile sakury"
+  },
+  "SakuraPack": {
+    "en": "9c629d7e",
+    "pl": "Dodatek \"Pupile sakury\""
+  },
+  "Sakura.PackDescription": {
+    "en": "01110a82",
+    "pl": "Zawiera 5 wiosennych pupili."
+  },
+  "Sakura.PopUpDescription": {
+    "en": "3a7657db",
+    "pl": "Jeśli chcesz żyć wśród wiecznie kwitnącej sakury, ten dodatek jest dla ciebie! W dodatku \"Pupile sakury\" czeka [b]5 pupili w kwiatach sakury[/b]. Zabierz je na przygodę albo pozwól im wędrować po domach, szopach i farmach.\n\nDodatek zawiera:\n\nPióropusz, pupil kwitnący paw\n\nSakura, pupil jagnię z płatków\n\nSykbiskus, pupil wąż\n\nHana, pupil małpa\n\nKohana, pupil ryba"
+  },
+  "SavoryPack": {
+    "en": "6bf7a77a",
+    "pl": "Dodatek \"Pupile przekąski\""
+  },
+  "Savory.PackDescription": {
+    "en": "1f038cfc",
+    "pl": "Zawiera 5 smakowitych pupili."
+  },
+  "Savory.PopUpDescription": {
+    "en": "77033a7c",
+    "pl": "Jeśli chcesz żyć w otoczeniu smakowitych żywych potraw, ten dodatek jest dla ciebie! W dodatku \"Pupile przekąski\" czeka 5 pupili przekąsek. Zabierz je na przygodę albo pozwól im wędrować po domach, szopach i farmach.\n\nDodatek zawiera:\n\nAnchois, pupil pizza\n\nBurber, pupil miś burger\n\nKizzy, pupil krab temaki\n\nYaki, pupil ośmiornica z parówki\n\nScramble, pupil komar z jajek na bekonie"
+  },
+  "SweetName": {
+    "en": "67b0278a",
+    "pl": "Słodkie pupile"
+  },
+  "SweetPack": {
+    "en": "5b4a4e9d",
+    "pl": "Dodatek \"Słodkie pupile\""
+  },
+  "Sweet.PackDescription": {
+    "en": "b60e5b82",
+    "pl": "Zawiera 5 przepysznych pupili."
+  },
+  "Sweet.PopUpDescription": {
+    "en": "8046e392",
+    "pl": "Jeśli chcesz żyć w otoczeniu słodkich żywych deserów, ten dodatek jest dla ciebie! W dodatku \"Słodkie pupile\" czeka [b]5 słodkich deserowych pupili[/b]. Zabierz je na przygodę albo pozwól im wędrować po domach, szopach i farmach.\n\nDodatek zawiera:\n\nPanelope, pupil płaszczka naleśnik\n\nBurry, pupil żaba z truskawek ze śmietaną\n\nKrem, pupil naleśnikowa ryba\n\nBlu, pupil jagodowy bóbr\n\nSheberta, pupil ryba z sorbetu"
+  }
+}
