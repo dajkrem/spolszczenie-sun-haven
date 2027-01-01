@@ -1,0 +1,1666 @@
+{
+  "RNPC.Wesley.AcceptProposal": {
+    "en": "03fdcc0e",
+    "pl": "Ślub? Ty? Ja? Ja... no, tak. Oczywiście, że wezmę z tobą ślub. Co? Skąd ta zdziwiona mina?!?![]Myślisz, że żartuję?! Zajmę się nawet wszystkimi przygotowaniami! I to w Sun Haven! Bądź jutro o 16:00. Tylko się nie spóźnij!"
+  },
+  "RNPC.Wesley.Cycle0.D": {
+    "en": "32dd6b1a",
+    "pl": "Co to? Och, to znowu ty. Starszy Gorwin ci ufa, więc chyba i ja powinienem."
+  },
+  "RNPC.Wesley.Cycle0.O1": {
+    "en": "c9e9315a",
+    "pl": "Dziękuję za powitanie!"
+  },
+  "RNPC.Wesley.Cycle0.O1a": {
+    "en": "89db6ec3",
+    "pl": "Ludzie i tak znajdą jakąś drogę."
+  },
+  "RNPC.Wesley.Cycle0.O1b": {
+    "en": "0c1227e7",
+    "pl": "Trudno cię winić za to, że dbasz o bezpieczeństwo."
+  },
+  "RNPC.Wesley.Cycle0.O2": {
+    "en": "198353db",
+    "pl": "Czyli lubisz być asystentem Starszego?"
+  },
+  "RNPC.Wesley.Cycle0.O2a": {
+    "en": "0ad5d6a2",
+    "pl": "Jakie decyzje?"
+  },
+  "RNPC.Wesley.Cycle0.O2b": {
+    "en": "61670444",
+    "pl": "A Starszy nie pracuje przypadkiem z Nivarą?"
+  },
+  "RNPC.Wesley.Cycle0.R1": {
+    "en": "07b5584f",
+    "pl": "Tak, ale powtarzam, to tylko ze względu na Starszego Gorwina. Gdyby to zależało ode mnie, brama do Nel'Vari zostałaby zamknięta na dobre. Nikt by nie wchodził ani nie wychodził, tylko Elfy."
+  },
+  "RNPC.Wesley.Cycle0.R1a": {
+    "en": "51d9d7fa",
+    "pl": "To żadna wymówka, by narażać się na niepotrzebne zagrożenia. Na przykład na ciebie. Mam cię na oku, XX."
+  },
+  "RNPC.Wesley.Cycle0.R1b": {
+    "en": "11cc387e",
+    "pl": "Hm, masz więcej rozsądku, niż się spodziewałem. Chyba możesz tu być. Ale i tak uważam, że powinniśmy staranniej wybierać, kogo wpuszczamy za bramę."
+  },
+  "RNPC.Wesley.Cycle0.R2": {
+    "en": "df8615ba",
+    "pl": "<i>Ja</i> wolę określenie <i>doradca</i>. Pomagam Starszemu w decyzjach, które kształtują życie wszystkich Elfów w Nel'Vari."
+  },
+  "RNPC.Wesley.Cycle0.R2a": {
+    "en": "42dc544d",
+    "pl": "Och, takie jak gospodarowanie zasobami, dbanie o zdrowie lasu, podtrzymywanie więzi mieszkańców z naszą kulturą...[]Jest tu mnóstwo do zrobienia, a Starszy Gorwin nie jest już, powiedzmy, tak \"rześki\" jak dawniej."
+  },
+  "RNPC.Wesley.Cycle0.R2b": {
+    "en": "66752a52",
+    "pl": "W pewnym sensie tak. Powiedziałbym jednak, że Nivara to raczej nauczycielka niż współpracowniczka. Nie bez powodu nazywa się ją smoczą opiekunką."
+  },
+  "RNPC.Wesley.Cycle00.D": {
+    "en": "80795704",
+    "pl": "Skoro upierasz się tu zostać, stąpaj lekko po naszym wielkim drzewie. Nie jest dla obcych."
+  },
+  "RNPC.Wesley.Cycle00.O1": {
+    "en": "20c09105",
+    "pl": "Czemu mówisz, że jestem kimś obcym?"
+  },
+  "RNPC.Wesley.Cycle00.O1a": {
+    "en": "37937482",
+    "pl": "Masz trochę racji, choć to niegrzeczne."
+  },
+  "RNPC.Wesley.Cycle00.O1b": {
+    "en": "aa3488f7",
+    "pl": "Przecież mam tu farmę!"
+  },
+  "RNPC.Wesley.Cycle00.O2": {
+    "en": "efc37a21",
+    "pl": "Dużo czasu spędzasz w karczmie."
+  },
+  "RNPC.Wesley.Cycle00.O2a": {
+    "en": "f890a916",
+    "pl": "Co w niej takiego miłego?"
+  },
+  "RNPC.Wesley.Cycle00.O2b": {
+    "en": "f607d9a7",
+    "pl": "Ale tu jest taki ruch, jak tu pracować?"
+  },
+  "RNPC.Wesley.Cycle00.R1": {
+    "en": "510f42c4",
+    "pl": "No, przecież nie jesteś <i>z</i> Nel'Vari, prawda? A więc jesteś kimś obcym."
+  },
+  "RNPC.Wesley.Cycle00.R1a": {
+    "en": "27ab5d42",
+    "pl": "Dbam o bezpieczeństwo Nel'Vari i o to, by zachować jego tradycje. Jeśli to \"niegrzeczne\", to nie przepraszam. Ale przynajmniej rozumiesz, o co mi chodzi."
+  },
+  "RNPC.Wesley.Cycle00.R1b": {
+    "en": "9dd288f7",
+    "pl": "Może i masz, ale to nie znaczy, że umiesz zrozumieć czy docenić naszą społeczność. A jeśli nie umiesz jej zrozumieć ani docenić... to jak masz ją szanować?"
+  },
+  "RNPC.Wesley.Cycle00.R2": {
+    "en": "d3cc92de",
+    "pl": "A co w tym złego? Panuje tu miły nastrój do pracy."
+  },
+  "RNPC.Wesley.Cycle00.R2a": {
+    "en": "cb3a0810",
+    "pl": "Rozejrzyj się! Przychodzi się tu bawić całe Nel'Vari. Widuję tu prawie wszystkich. To mi przypomina, dla kogo wykonuję tę pracę."
+  },
+  "RNPC.Wesley.Cycle00.R2b": {
+    "en": "c7360889",
+    "pl": "Oczywiście, że jest ruch! Przychodzi się tu bawić całe Nel'Vari. Widuję tu prawie wszystkich. To mi przypomina, dla kogo wykonuję tę pracę."
+  },
+  "RNPC.Wesley.Cycle01.D": {
+    "en": "d02f3449",
+    "pl": "Witaj, XX. Czy... dobrze ci się żyje w Nel'Vari?"
+  },
+  "RNPC.Wesley.Cycle01.O1": {
+    "en": "a19c5e2a",
+    "pl": "I co, Wes? Ciężko pracujesz... czy ciężko ci pracować?"
+  },
+  "RNPC.Wesley.Cycle01.O1a": {
+    "en": "95be1be6",
+    "pl": "Naucz się trochę wyluzować."
+  },
+  "RNPC.Wesley.Cycle01.O1b": {
+    "en": "eaea4162",
+    "pl": "Wszyscy wiemy, jak ciężko pracujesz."
+  },
+  "RNPC.Wesley.Cycle01.O2": {
+    "en": "ea9ac2ef",
+    "pl": "Cieszysz się, że zostaniesz Starszym?"
+  },
+  "RNPC.Wesley.Cycle01.O2a": {
+    "en": "795ee8fb",
+    "pl": "No tak, gdy Gorwin odejdzie, Starszym będziesz TY! Ale mają szczęście, haha."
+  },
+  "RNPC.Wesley.Cycle01.O2b": {
+    "en": "1aeb5391",
+    "pl": "Ale Gorwin zostawia Nel'Vari w dobrych rękach."
+  },
+  "RNPC.Wesley.Cycle01.R1": {
+    "en": "f3c538d5",
+    "pl": "Wiedz, że ciężko pracuję <i>codziennie</i>! Nie mam czasu na obijanie się, skoro...[]...[]...Ach, rozumiem. To był żart."
+  },
+  "RNPC.Wesley.Cycle01.R1a": {
+    "en": "91a6edd2",
+    "pl": "...Hm, masz rację, XX. Mogłem się domyślić, że to żart. Gdyby usłyszał coś takiego Starszy Gorwin, roześmiałby się...[]Może <i>ja</i> też spróbuję się zaśmiać? -Ekhem-...[]Ho...ho?[]...Popracuję nad tym."
+  },
+  "RNPC.Wesley.Cycle01.R1b": {
+    "en": "1290aa4b",
+    "pl": "Mogłem się domyślić, że to żart. Gdyby usłyszał coś takiego Starszy Gorwin, roześmiałby się...[]Może <i>ja</i> też spróbuję się zaśmiać? -Ekhem-...[]Ho...ho?[]...Popracuję nad tym."
+  },
+  "RNPC.Wesley.Cycle01.R2": {
+    "en": "2a23ab86",
+    "pl": "Czy się cieszę? Cóż, chyba można tak powiedzieć. Chcę po prostu, by nelvariańskie tradycje i sposób życia przetrwały dla przyszłych pokoleń. Odejście Starszego Gorwina... To naprawdę smutny dzień dla Nel'Vari."
+  },
+  "RNPC.Wesley.Cycle01.R2a": {
+    "en": "b78a9023",
+    "pl": "<i>(Wesley mruży oczy i coś mruczy... Chyba żart nie całkiem się udał...)</i>"
+  },
+  "RNPC.Wesley.Cycle01.R2b": {
+    "en": "94b4ba86",
+    "pl": "...Dziękuję, XX. Dobrze wiedzieć, że <i>ktoś</i> tu docenia moją ciężką pracę. Dopilnuję, by naszym mieszkańcom nie zabrakło Starszego."
+  },
+  "RNPC.Wesley.Cycle02.D": {
+    "en": "ec08eccb",
+    "pl": "Hm? Och, przepraszam, XX. Nie zauważyłem cię. A tak przy okazji, znasz już nasz miodowar? Ostatnia partia jest wyjątkowo słodka."
+  },
+  "RNPC.Wesley.Cycle02.O1": {
+    "en": "5bfd4c23",
+    "pl": "Co najbardziej lubisz w karczmie?"
+  },
+  "RNPC.Wesley.Cycle02.O1a": {
+    "en": "559d7df0",
+    "pl": "Dzięki za polecenie."
+  },
+  "RNPC.Wesley.Cycle02.O1b": {
+    "en": "0f20ace8",
+    "pl": "Dla mnie brzmi zbyt słono."
+  },
+  "RNPC.Wesley.Cycle02.O2": {
+    "en": "e75def08",
+    "pl": "Chyba toniesz w pracy."
+  },
+  "RNPC.Wesley.Cycle02.O2a": {
+    "en": "0116f062",
+    "pl": "Skąd tyle obowiązków?"
+  },
+  "RNPC.Wesley.Cycle02.O2b": {
+    "en": "f0c1826c",
+    "pl": "Ale przecież i tak dużo robiłeś."
+  },
+  "RNPC.Wesley.Cycle02.R1": {
+    "en": "e67effb0",
+    "pl": "To znakomite pytanie, XX. I zasługuje na... yyy, na... znakomitą odpowiedź.[]...[]...Przepraszam, próbuję nauczyć się mówić jak Starszy Gorwin. Eee... w każdym razie wolę pieczoną rybę. Piecze się ją w skorupie z soli i ziół. Absolutnie przepyszna."
+  },
+  "RNPC.Wesley.Cycle02.R1a": {
+    "en": "f5b92696",
+    "pl": "Nie ma za co...[]...Tak między nami, XX, to dość miłe uczucie, polecić nelvariańskie danie komuś z zewnątrz. Hm..."
+  },
+  "RNPC.Wesley.Cycle02.R1b": {
+    "en": "99d2554f",
+    "pl": "Hmpf. Najpierw spróbuj, a potem oceniaj... Właściwie chyba tej lekcji nauczyłem się od ciebie...[]Ale i tak! To nie znaczy, że nie musisz słuchać własnych rad, XX."
+  },
+  "RNPC.Wesley.Cycle02.R2": {
+    "en": "1924bea4",
+    "pl": "Aż tak to widać? Myślałem, że poradzę sobie z dodatkową pracą, ale przyznam, że to większe brzemię, niż przypuszczałem."
+  },
+  "RNPC.Wesley.Cycle02.R2ab": {
+    "en": "f1ad6bf2",
+    "pl": "Wyznam, że twoje lekcje u Smoczycy Świata, Nivary, zachęciły mnie, by jeszcze mocniej przyłożyć się do obowiązków. Postanowiłem przejąć część zadań Starszego Gorwina.[]Mam przez to dużo na głowie, ale... nie żałuję. Starszemu Gorwinowi należy się więcej odpoczynku."
+  },
+  "RNPC.Wesley.Cycle03.D": {
+    "en": "a86f4b94",
+    "pl": "Rozmawiałem niedawno z Lily. Miała... <i>mnóstwo</i> do powiedzenia o twojej farmie."
+  },
+  "RNPC.Wesley.Cycle03.O1": {
+    "en": "dd39c2c7",
+    "pl": "Czemu Lily opowiada ci o mojej farmie?"
+  },
+  "RNPC.Wesley.Cycle03.O1a": {
+    "en": "cc9d5ce6",
+    "pl": "Czemu obserwowała moją farmę?"
+  },
+  "RNPC.Wesley.Cycle03.O1b": {
+    "en": "8a1ae78f",
+    "pl": "Dla mnie to dalej brzmi jak szpiegowanie."
+  },
+  "RNPC.Wesley.Cycle03.O2a": {
+    "en": "10ba9142",
+    "pl": "Czyli miało mi iść kiepsko?"
+  },
+  "RNPC.Wesley.Cycle03.R1": {
+    "en": "52b13730",
+    "pl": "Starszy Gorwin chciał mieć oko na twoją farmę, więc zlecił Lily, by mu o niej donosiła. Bez obaw, nie szpiegowała. Po prostu obserwowała. Jest w tym dobra."
+  },
+  "RNPC.Wesley.Cycle03.R1a": {
+    "en": "cfa20d63",
+    "pl": "Starszy Gorwin chciał tylko wiedzieć, jak rozwija się farma. Nie wychodzi już tak często jak dawniej, więc trochę prosi innych, by patrzyli za niego."
+  },
+  "RNPC.Wesley.Cycle03.R1b": {
+    "en": "dc9147cc",
+    "pl": "No cóż, nie tak miało być. Starszy Gorwin nie wychodzi już tak często jak dawniej, więc trochę prosi innych, by patrzyli za niego. To wszystko. Chciał tylko wiedzieć, jak rozwija się farma."
+  },
+  "RNPC.Wesley.Cycle03.R2": {
+    "en": "2503b183",
+    "pl": "Powiedziałbym, że... dowodzisz swojego talentu. W Nel'Vari życie rozkwita łatwo, ale ty masz do tego chyba wrodzony dar. Lily łatwo się ekscytuje, ale raczej nie przesadza. Przyznaję, że pod tym względem na początku źle cię oceniłem."
+  },
+  "RNPC.Wesley.Cycle03.R2a": {
+    "en": "95368e99",
+    "pl": "Ekhem. Cóż, po prostu nie spodziewałem się u ciebie takiego wrodzonego talentu. Tylko tyle miałem na myśli...[]Mam trochę za dużo pracy, by samemu odwiedzić twoją farmę, więc dobrze, że Starszy Gorwin zlecił to Lily."
+  },
+  "RNPC.Wesley.Cycle03.R2b": {
+    "en": "8dc36d91",
+    "pl": "Mam trochę za dużo pracy, by samemu ją odwiedzić, ale Lily opowiedziała mi, i to bardzo szczegółowo, jak świetnie radzisz sobie z uprawą. Jak mówiłem, widzę teraz, że źle cię oceniłem."
+  },
+  "RNPC.Wesley.Cycle04.D": {
+    "en": "cf8a7b3b",
+    "pl": "Chciałem cię o coś zapytać, XX. W Sun Haven też masz farmę, prawda?"
+  },
+  "RNPC.Wesley.Cycle04.O1": {
+    "en": "5824a9d8",
+    "pl": "Tak, w Sun Haven też mam farmę!"
+  },
+  "RNPC.Wesley.Cycle04.O1a": {
+    "en": "df463d25",
+    "pl": "To praca, która daje satysfakcję."
+  },
+  "RNPC.Wesley.Cycle04.O1b": {
+    "en": "e5dc8547",
+    "pl": "Tak, to ciężka praca. Nie macie tu przypadkiem zraszaczy...?"
+  },
+  "RNPC.Wesley.Cycle04.O2": {
+    "en": "f694da37",
+    "pl": "Nie zajmuję się tylko farmą."
+  },
+  "RNPC.Wesley.Cycle04.O2a": {
+    "en": "5f3939e0",
+    "pl": "Obcy są w porządku. Otwórzmy dla nich Nel'Vari!"
+  },
+  "RNPC.Wesley.Cycle04.O2b": {
+    "en": "36e9b8d3",
+    "pl": "Obcy mogą się Nel'Vari przydać."
+  },
+  "RNPC.Wesley.Cycle04.R1": {
+    "en": "95942756",
+    "pl": "I znajdujesz czas i na Sun Haven, <i>i</i> na Nel'Vari? Może... pracujesz nawet ciężej niż ja."
+  },
+  "RNPC.Wesley.Cycle04.R1a": {
+    "en": "eebfdb68",
+    "pl": "Ojciec mawiał, że praca jest nagrodą samą w sobie. Nigdy w to jednak nie wierzyłem. To owoce trudu sprawiają, że warto pracować. Na pewno czujesz to samo."
+  },
+  "RNPC.Wesley.Cycle04.R1b": {
+    "en": "a16db889",
+    "pl": "Zraszaczy? A co to, u licha, jest <i>zraszacz</i>? Hmpf, brzmi dość prostacko, jeśli mnie pytasz.[]Ale rozumiem, jak ciężko musi być na dwóch farmach. Ojciec mawiał, że praca jest nagrodą samą w sobie. Nigdy w to jednak nie wierzyłem. To owoce trudu sprawiają, że warto pracować. Na pewno czujesz to samo."
+  },
+  "RNPC.Wesley.Cycle04.R2": {
+    "en": "fef9e864",
+    "pl": "Widziałem. Zaczynam dostrzegać, że ktoś o takich talentach może być dla Nel'Vari bardzo cenny..."
+  },
+  "RNPC.Wesley.Cycle04.R2a": {
+    "en": "319cf0e6",
+    "pl": "Nie, nie! Nie wyciągajmy pochopnych wniosków! To... o wiele delikatniejsza sprawa. Mogę to rozważyć, ale to bardzo poważny krok. Do takich spraw trzeba podchodzić znacznie wolniej, XX.[]Może kiedyś do tego dojdzie, tyle mogę przyznać. W końcu twoja farma dowodzi, że Sun Haven podziela choć część nelvariańskich wartości."
+  },
+  "RNPC.Wesley.Cycle04.R2b": {
+    "en": "961c75ad",
+    "pl": "Mogę to rozważyć, ale to bardzo poważny krok. Może... może kiedyś. W końcu twoja farma dowodzi, że Sun Haven podziela choć część nelvariańskich wartości."
+  },
+  "RNPC.Wesley.Cycle05.D": {
+    "en": "278e4286",
+    "pl": "Hm, XX. Mam do ciebie pytanie."
+  },
+  "RNPC.Wesley.Cycle05.O1": {
+    "en": "dae72dac",
+    "pl": "O co chodzi, Wesleyu?"
+  },
+  "RNPC.Wesley.Cycle05.O1a": {
+    "en": "df3a2218",
+    "pl": "Plaża jest cudowna."
+  },
+  "RNPC.Wesley.Cycle05.O1b": {
+    "en": "679b0eee",
+    "pl": "Mamy świetną piekarnię."
+  },
+  "RNPC.Wesley.Cycle05.O2": {
+    "en": "30f48c83",
+    "pl": "Hej, to JA mam pytanie do CIEBIE!"
+  },
+  "RNPC.Wesley.Cycle05.O2a": {
+    "en": "61823c96",
+    "pl": "Kogo najbardziej lubisz w Nel'Vari? Oczywiście poza sobą i Gorwinem."
+  },
+  "RNPC.Wesley.Cycle05.O2b": {
+    "en": "0860d5ab",
+    "pl": "Co najbardziej lubisz robić w Nel'Vari?"
+  },
+  "RNPC.Wesley.Cycle05.R1": {
+    "en": "a1c84e68",
+    "pl": "To twoje Sun Haven. Co ci się w nim podoba? Mam na myśli coś, czego nie mamy w Nel'Vari."
+  },
+  "RNPC.Wesley.Cycle05.R1a": {
+    "en": "b1454cd8",
+    "pl": "Plaża? Och... pewnie chodzi ci o piasek na skraju morza. Hmpf. Vaan mówił mi już o niej, gdy po raz kolejny próbował przekonać Starszego Gorwina, by wysłał Nelvarian z powitaniem do Sun Haven.[]Nie zważałem na jego opowieści, ale skoro <i>tobie</i> podoba się ta \"plaża\", to może warto zobaczyć ją na własne oczy..."
+  },
+  "RNPC.Wesley.Cycle05.R1b": {
+    "en": "7772b5e4",
+    "pl": "Piekarnia? Nelvarianie tradycyjnie pieką w swoich domach. Żeby jedna osoba wypiekała dla całego miasteczka... tak... widzę w tym pewien sens.[]Ale jak nazwać kogoś, kto za nas wszystkich piecze? Hmm... och! Aha! Mam! Nazwiemy go PIEKARZEM! To nowe słowo mojego autorstwa."
+  },
+  "RNPC.Wesley.Cycle05.R2": {
+    "en": "1d74604e",
+    "pl": "Doprawdy? Jakie?"
+  },
+  "RNPC.Wesley.Cycle05.R2a": {
+    "en": "27bc8e15",
+    "pl": "Hm. Dziwne pytanie. Gdybym miał kogoś wskazać, to może Slate'a, karczmarza? Słucha moich opowieści i zmartwień, choć podejrzewam, że tylko dlatego, że wspieram jego karczmę.[]Zastanawiam się, co moglibyśmy zrobić, by Nel'Vari w przyszłości się rozwijało. Stąd moje pytanie do ciebie."
+  },
+  "RNPC.Wesley.Cycle05.R2b": {
+    "en": "96ff8389",
+    "pl": "Gdybym miał wybrać coś poza pracą, to picie miodowaru w karczmie. Slate, karczmarz, słucha nawet moich opowieści i zmartwień, choć podejrzewam, że tylko dlatego, że wspieram jego karczmę.[]Zastanawiam się, co moglibyśmy zrobić, by Nel'Vari w przyszłości się rozwijało. Stąd moje pytanie do ciebie."
+  },
+  "RNPC.Wesley.Cycle06.D": {
+    "en": "a5313a82",
+    "pl": "Ekhem. Och. Witaj, XX."
+  },
+  "RNPC.Wesley.Cycle06.O1": {
+    "en": "62d54cc9",
+    "pl": "Czemu jesteś taki skrępowany?"
+  },
+  "RNPC.Wesley.Cycle06.O1a": {
+    "en": "534d061b",
+    "pl": "W porządku, Wes. Po prostu wyluzuj."
+  },
+  "RNPC.Wesley.Cycle06.O1b": {
+    "en": "4a8b9a38",
+    "pl": "Zachowuj się trochę naturalniej."
+  },
+  "RNPC.Wesley.Cycle06.O2": {
+    "en": "b6f75d2c",
+    "pl": "Wesleyu... chodziłeś już kiedyś z kimś?"
+  },
+  "RNPC.Wesley.Cycle06.O2a": {
+    "en": "3600b3e0",
+    "pl": "Przede mną nikogo?"
+  },
+  "RNPC.Wesley.Cycle06.O2b": {
+    "en": "94e1bdae",
+    "pl": "Nawet z... Beeancą?"
+  },
+  "RNPC.Wesley.Cycle06.R1": {
+    "en": "4d48fdee",
+    "pl": "Skrępowany? Ja?! Wcale nie jestem SKRĘPOWANY! Ja, no... po prostu, wiesz. Chodzimy teraz ze sobą. Ale wciąż musimy dbać o pozory! Zwłaszcza ja."
+  },
+  "RNPC.Wesley.Cycle06.R1a": {
+    "en": "e63efeba",
+    "pl": "Hmpf. XX, skoro ma nas łączyć... taki <i>związek</i> jak teraz, to trzeba trzymać się przynajmniej pewnych zasad."
+  },
+  "RNPC.Wesley.Cycle06.R1b": {
+    "en": "dfa5b337",
+    "pl": "Hmpf. Może masz rację. Jeśli dalej będę się tak podejrzanie zachowywał, na pewno zaczną się plotki. Wieści szybko niosą się wśród liści, a jeszcze szybciej wśród Nelvarian. Będę o tym pamiętać."
+  },
+  "RNPC.Wesley.Cycle06.R2": {
+    "en": "ed055a51",
+    "pl": "Co to za pytanie?!?! Skoro musisz wiedzieć, zawsze miałem za dużo pracy, by zajmować się czymś takim jak randki! Poza tym nikt nigdy nie był wart tych resztek czasu, które mógłbym na to poświęcić."
+  },
+  "RNPC.Wesley.Cycle06.R2a": {
+    "en": "84a16732",
+    "pl": "N-no, tak. Właśnie tak."
+  },
+  "RNPC.Wesley.Cycle06.R2b": {
+    "en": "48ec9361",
+    "pl": "C-co?! Nie! Nawet z Beeancą!"
+  },
+  "RNPC.Wesley.Cycle07.D": {
+    "en": "f0f81d3a",
+    "pl": "Wyglądasz dziś... świeżo, XX."
+  },
+  "RNPC.Wesley.Cycle07.O1": {
+    "en": "b5d0df52",
+    "pl": "Jak to \"świeżo\"?"
+  },
+  "RNPC.Wesley.Cycle07.O1a": {
+    "en": "197103c6",
+    "pl": "Ooch, czyli już tego nie nienawidzisz?"
+  },
+  "RNPC.Wesley.Cycle07.O1b": {
+    "en": "a3bd11d5",
+    "pl": "Teraz nienawidzisz tego jeszcze bardziej?"
+  },
+  "RNPC.Wesley.Cycle07.O2": {
+    "en": "6dc8d84b",
+    "pl": "Masz dziś jakąś szczególną pracę, Wesleyu?"
+  },
+  "RNPC.Wesley.Cycle07.O2a": {
+    "en": "baae1d26",
+    "pl": "A czym właściwie JEST Towarzystwo Odnowy?"
+  },
+  "RNPC.Wesley.Cycle07.O2b": {
+    "en": "99fe737e",
+    "pl": "Nie do końca wiem, czym jest Towarzystwo Odnowy."
+  },
+  "RNPC.Wesley.Cycle07.R1": {
+    "en": "f4e18156",
+    "pl": "Po prostu... nie jestem pewien. Jakby twój wzrok sięgał w przyszłość. Trudno to opisać. Ten sam błysk widziałem w twoich oczach, gdy się poznaliśmy. Na początku go nienawidziłem. Ale teraz..."
+  },
+  "RNPC.Wesley.Cycle07.R1a": {
+    "en": "9e46f52c",
+    "pl": "Tak, a nawet więcej... Polubiłem go. Jest dla mnie... natchnieniem? Czy to dobre słowo? Ech..."
+  },
+  "RNPC.Wesley.Cycle07.R1b": {
+    "en": "37085175",
+    "pl": "Nie! Nie o to mi chodziło! To znaczy, polubiłem go. Jest dla mnie... natchnieniem? Czy to dobre słowo? Ech..."
+  },
+  "RNPC.Wesley.Cycle07.R2": {
+    "en": "943f1abf",
+    "pl": "Tylko to, co zwykle. Kilku członków Towarzystwa Odnowy potrzebuje mojej pomocy przy składaniu odłamków many, które niedawno zdobyli.[]Tak w ogóle to ja jestem <i>przewodniczącym</i> Towarzystwa Odnowy. Gdyby nie było to jasne."
+  },
+  "RNPC.Wesley.Cycle07.R2ab": {
+    "en": "86726ac9",
+    "pl": "To organizacja Nelvarian, którzy przysięgli odnawiać i chronić przeszłość. Jej poprzedni przewodniczący, mój ojciec, pracował nad tym z niedoścignionym zapałem.[]Nie obchodziło go, co <i>ktokolwiek</i> myśli o jego niezmordowanej pracy. To naprawdę... \"natchnione\"...[]Ale ty wcale nie jesteś jak on. Ciężko pracujesz, a jednak nie tracisz z oczu przyszłości. Właśnie o to mi chodzi, gdy mówię, że wyglądasz \"świeżo\"."
+  },
+  "RNPC.Wesley.Cycle08.D": {
+    "en": "117b028f",
+    "pl": "Slate pytał mnie niedawno o ciebie, gdy pracowałem. <i>Ech</i>. No i zaczynają się plotki."
+  },
+  "RNPC.Wesley.Cycle08.O1": {
+    "en": "6c32c23b",
+    "pl": "Nad czym pracowałeś?"
+  },
+  "RNPC.Wesley.Cycle08.O1a": {
+    "en": "7b6dc9e6",
+    "pl": "A czy te zajęcia nie są nudne?"
+  },
+  "RNPC.Wesley.Cycle08.O1b": {
+    "en": "ee091690",
+    "pl": "Dzieci nie ciekawią twoje opowieści?"
+  },
+  "RNPC.Wesley.Cycle08.O2": {
+    "en": "be15883c",
+    "pl": "Martwisz się, że o nas plotkują?"
+  },
+  "RNPC.Wesley.Cycle08.O2a": {
+    "en": "8eb79bd7",
+    "pl": "Rób to, co uważasz za słuszne."
+  },
+  "RNPC.Wesley.Cycle08.O2b": {
+    "en": "856a5bf7",
+    "pl": "Nieważne, co kto myśli."
+  },
+  "RNPC.Wesley.Cycle08.R1": {
+    "en": "77dca0f5",
+    "pl": "Właściwie nad zajęciami...[]Co roku prowadzę zajęcia dla dzieci z Nel'Vari. Opowiadam o naszej przeszłości i wartościach, na których budujemy naszą społeczność. To bardzo ważne, choć nie każdy maluch się z tym zgadza..."
+  },
+  "RNPC.Wesley.Cycle08.R1ab": {
+    "en": "3c8e2d11",
+    "pl": "N-nie wiem! <i>Według mnie</i> nie są nudne! Ale mnie nigdy się nie nudziły. Historia i zasady Nel'Vari fascynują mnie od dziecka. Nie wyobrażam sobie, czemu dzisiejsze dzieci nie czują tego samego..."
+  },
+  "RNPC.Wesley.Cycle08.R2": {
+    "en": "4da770d9",
+    "pl": "Nie powiedziałbym, że się <i>martwię</i>. Ale nie chcę, by to zmieniło sposób, w jaki będą mnie widzieć jako Starszego. Czy pomyślą, że porzucam nelvariańskie tradycje? Że godzę się na zmiany? Nie da się tego przewidzieć."
+  },
+  "RNPC.Wesley.Cycle08.R2a": {
+    "en": "9dcd78a0",
+    "pl": "Dziękuję, że to mówisz, XX. Ale to trudne. Muszę to przemyśleć. Na szczęście mam dużo pracy, która zajmie mi głowę czymś... o czym łatwiej się myśli."
+  },
+  "RNPC.Wesley.Cycle08.R2b": {
+    "en": "723461e5",
+    "pl": "Hmpf. Gdyby to było takie proste. <i>Oczywiście</i>, że to ważne, co ludzie myślą. Mam nadzieję, że to rozumiesz, XX. Inaczej ten związek może się nie udać.[]Ale na razie cieszę się, że mam dużo pracy, która zajmie mi głowę czymś... o czym łatwiej się myśli."
+  },
+  "RNPC.Wesley.Cycle09.D": {
+    "en": "7fc280cb",
+    "pl": "Hmpf, co za katastrofa..."
+  },
+  "RNPC.Wesley.Cycle09.O1": {
+    "en": "f33b32bb",
+    "pl": "Co się stało, Wes?"
+  },
+  "RNPC.Wesley.Cycle09.O1a": {
+    "en": "f2aeee71",
+    "pl": "Pomóc ci?"
+  },
+  "RNPC.Wesley.Cycle09.O1b": {
+    "en": "e58d20a0",
+    "pl": "Uff, no to powodzenia!"
+  },
+  "RNPC.Wesley.Cycle09.R1": {
+    "en": "cb86246a",
+    "pl": "Doroczne zajęcia! Są już za kilka dni, a ja wciąż nie jestem przygotowany.[]Zwykle pomagał mi Starszy Gorwin, ale nie chciałem zawracać mu tym głowy...[]Oczywiście i tak je poprowadzę, ale boję się, że wyjdzie z tego coś zupełnie marnego."
+  },
+  "RNPC.Wesley.Cycle09.R1a": {
+    "en": "477bac93",
+    "pl": "Chcesz mi pomóc? Ja... to będzie dla mnie zaszczyt, XX. Postanowione. Spotkajmy się jutro o 12:00 przed moim domem. Tam ci wszystko wyjaśnię. Och... i dziękuję."
+  },
+  "RNPC.Wesley.Cycle09.R1b": {
+    "en": "69cccc5d",
+    "pl": "Hmpf. Chcesz powiedzieć, że robisz tyle niesamowitych rzeczy, a mnie nie możesz pomóc?! No cóż, gdyby zmieniło ci się zdanie, przyjdź jutro o 12:00 pod mój dom. Tam ci wszystko wyjaśnię."
+  },
+  "RNPC.Wesley.Cycle10.D": {
+    "en": "ca7b5972",
+    "pl": "Ach, XX! Właśnie miałem cię szukać!"
+  },
+  "RNPC.Wesley.Cycle10.O1": {
+    "en": "c0443a28",
+    "pl": "Masz niezwykle dobry humor."
+  },
+  "RNPC.Wesley.Cycle10.O1b": {
+    "en": "bd7bd503",
+    "pl": "Dajesz mi... żołędzie?"
+  },
+  "RNPC.Wesley.Cycle10.R1": {
+    "en": "73c18bc7",
+    "pl": "Hmpf. Tak łatwo mnie przejrzeć? A może chodzi o to, że nigdy nie wyglądam na szczęśliwego?[]Ech, nieważne. Chciałem ci tylko powiedzieć, że ze względu na... ostatnie wydarzenia postanowiłem zmienić doroczne zajęcia dla dzieci. Zamiast skupiać się na historii i na tym, jaka jest ważna, robiliśmy... prace ręczne.[]Nie patrz tak na mnie! Tak, powiedziałem \"ROBILIŚMY\". Ja też. Dołączyło do mnie paru tkaczy i razem poprowadziliśmy zajęcia o sztuce nelvariańskiej.[]Niektóre dzieci zapytały mnie nawet, czy wiem, co takiego robią ludzie w Sun Haven. <i>Ciekawe</i>, skąd pomysł, że cokolwiek wiem o Sun Haven![]To były chyba moje najbardziej udane zajęcia. Dzieci śmiały się nawet z mojego żartu! Wiem, że ta zmiana to twoja zasługa, więc... zrobiłem ci to."
+  },
+  "RNPC.Wesley.Cycle10.R1a": {
+    "en": "064403cf",
+    "pl": "To naszyjnik, który uplotłem na zajęciach. Dzieci pomogły mi wybrać żołędzie, więc jest tu po jednym od każdego z nich. W nelvariańskiej kulturze żołędzie oznaczają zmianę. A bardziej powierzchownie, placek z żołędzi.[]Ale zapomnij o placku. Jeśli potrzeba dowodu, że Nel'Vari może się zmienić, to ten naszyjnik nim jest. Ale lepiej go nie noś. Jest zbyt delikatny na biżuterię, za to będzie miłą pamiątką. Zachowasz go, prawda?"
+  },
+  "RNPC.Wesley.Cycle10.R1b": {
+    "en": "ae89602e",
+    "pl": "To naszyjnik, który uplotłem na zajęciach. Dzieci pomogły mi wybrać żołędzie, więc jest tu po jednym od każdego z nich. W nelvariańskiej kulturze żołędzie oznaczają zmianę. A bardziej powierzchownie, placek z żołędzi.[]Ale zapomnij o placku. Jeśli potrzeba dowodu, że Nel'Vari może się zmienić, to ten naszyjnik nim jest. Zachowasz go, prawda?"
+  },
+  "RNPC.Wesley.Cycle11.D": {
+    "en": "993b50cb",
+    "pl": "Do Nel'Vari ściąga ostatnio mnóstwo leśnych stworzeń. Ciekawe dlaczego?"
+  },
+  "RNPC.Wesley.Cycle11.O1": {
+    "en": "638c2708",
+    "pl": "A zwykle nie ma wokół Nel'Vari zwierząt?"
+  },
+  "RNPC.Wesley.Cycle11.O1a": {
+    "en": "c6119721",
+    "pl": "Sadzę ostatnio mnóstwo na mojej farmie w Nel'Vari."
+  },
+  "RNPC.Wesley.Cycle11.O1b": {
+    "en": "598a450b",
+    "pl": "Nie patrz na mnie, na farmie w Nel'Vari prawie nic nie sadzę!"
+  },
+  "RNPC.Wesley.Cycle11.O2": {
+    "en": "97cffed3",
+    "pl": "Jakie jest twoje ulubione zwierzę?"
+  },
+  "RNPC.Wesley.Cycle11.O2a": {
+    "en": "5b93e992",
+    "pl": "Nawet rogowęże i iskrożuki?"
+  },
+  "RNPC.Wesley.Cycle11.O2b": {
+    "en": "a5bb156b",
+    "pl": "Jaaasne, ale które lubisz NAJBARDZIEJ?"
+  },
+  "RNPC.Wesley.Cycle11.R1": {
+    "en": "9685ac81",
+    "pl": "Oczywiście, że są. Tylko że ostatnio jest ich więcej niż zwykle. Muszę przyznać, że to chyba znak, że Nel'Vari kwitnie bardziej niż zwykle."
+  },
+  "RNPC.Wesley.Cycle11.R1a": {
+    "en": "c4b0e250",
+    "pl": "Tak... Pamiętam ten pokaz, gdy Starszy Gorwin dawał ci farmę. Nietrudno mi uwierzyć, że ciężko pracujesz, a twoje uprawy na pewno przyciągają zwierzęta.[]Wygląda na to, że Nel'Vari ma wobec ciebie dług, XX. I ja też."
+  },
+  "RNPC.Wesley.Cycle11.R1b": {
+    "en": "551a551a",
+    "pl": "Co? Nie korzystasz z farmy? Po tamtym pokazie, gdy Starszy Gorwin dawał ci farmę, sądziłem, że szybko się rozwinie.[]Przepraszam. Powinniśmy byli dać ci bardziej odpowiednie miejsce... Może szyb kopalni albo pomost do łowienia ryb? Gdybym tylko mógł cię poznać, <i>zanim</i> trafisz do Nel'Vari, nie doszłoby do tej pomyłki."
+  },
+  "RNPC.Wesley.Cycle11.R2": {
+    "en": "b63f297d",
+    "pl": "Każde zwierzę ma w naturze swoją rolę, a w nelvariańskiej kulturze także głębsze znaczenie. Wiewiórki roznoszą żołędzie, więc są symbolem wzrostu. Motyle przenoszą pyłek między roślinami, więc są... też symbolem wzrostu.[]Dużo tych symboli wzrostu, gdy się tak zastanowić. W każdym razie nie mam ulubionego. Wszystkie są dla mnie równie ważne."
+  },
+  "RNPC.Wesley.Cycle11.R2a": {
+    "en": "a97877e5",
+    "pl": "Nawet takie \"potwory\" mają w naturze ważne miejsce. W pewnym sensie z tobą jest tak samo. W Nel'Vari też przypada ci ważna rola."
+  },
+  "RNPC.Wesley.Cycle11.R2b": {
+    "en": "29804417",
+    "pl": "Co? Nie słyszysz, co mówię?! Hmpf, dobrze. Skoro koniecznie mam wybrać...[]...to powiedziałbym, że dzięcioł zielonoczuby. To gatunek ptaka, który buduje gniazdo ze zwróconych, przeżutych kawałków kory.[]...Nie patrz tak na mnie! Jest BARDZO fascynujący! I zielony! Więc hmpf!"
+  },
+  "RNPC.Wesley.Cycle12.D": {
+    "en": "73b0b33a",
+    "pl": "Przyszłość wydaje się dziwnie jasna. Ale wciąż nie wiem, czy to dobrze, czy nie..."
+  },
+  "RNPC.Wesley.Cycle12.O1": {
+    "en": "a23aa1d5",
+    "pl": "O czym dziś myślisz?"
+  },
+  "RNPC.Wesley.Cycle12.O1a": {
+    "en": "1e257207",
+    "pl": "Coś jak randka?"
+  },
+  "RNPC.Wesley.Cycle12.O1b": {
+    "en": "7bd02c15",
+    "pl": "Chyba mam trochę za dużo pracy..."
+  },
+  "RNPC.Wesley.Cycle12.R1": {
+    "en": "006724ae",
+    "pl": "Po udanych dorocznych zajęciach postanowiłem wziąć trochę wolnego. Chyba wyprzedzam zadania na tę porę roku, więc mogę odrobinę odpocząć. Co za... niezwykłe uczucie.[]Eee, w każdym razie chciałem zapytać, może spędzilibyśmy razem wieczór?"
+  },
+  "RNPC.Wesley.Cycle12.R1a": {
+    "en": "c9da0365",
+    "pl": "Chyba można to tak ująć. Ja tak tego nie ujmę. Chyba że ty tak. A ty tak? Ech, zapomnij. Jeśli chcesz do mnie dołączyć, przyjdź po prostu jutro o 17:00 pod Wielkie Drzewo. Dobrze?"
+  },
+  "RNPC.Wesley.Cycle12.R1b": {
+    "en": "283c85a9",
+    "pl": "Hmpf. Tak, aż za dobrze znam to uczucie. Ech, zapomnij. Jeśli jednak znajdziesz czas, przyjdź po prostu... jutro o 17:00 pod Wielkie Drzewo. Dobrze?"
+  },
+  "RNPC.Wesley.Cycle13.D": {
+    "en": "5d505aae",
+    "pl": "W Nel'Vari wieje nowy wiatr. Czy to wiatr zmian?"
+  },
+  "RNPC.Wesley.Cycle13.O1": {
+    "en": "c4e41fe9",
+    "pl": "Wybierzesz się kiedyś ze mną na przygodę?"
+  },
+  "RNPC.Wesley.Cycle13.O1a": {
+    "en": "65f46401",
+    "pl": "Możemy iść do mrocznych lasów!"
+  },
+  "RNPC.Wesley.Cycle13.O1b": {
+    "en": "48734ab5",
+    "pl": "Możemy wyruszyć na morza!"
+  },
+  "RNPC.Wesley.Cycle13.O2": {
+    "en": "b2e6512c",
+    "pl": "Gorwin przecież chce otworzyć Nel'Vari. Czemu tego nie zrobił?"
+  },
+  "RNPC.Wesley.Cycle13.O2a": {
+    "en": "3448389c",
+    "pl": "Myślę, że cokolwiek wybierzesz, będzie dobrze."
+  },
+  "RNPC.Wesley.Cycle13.O2b": {
+    "en": "7c883fc1",
+    "pl": "Nie możesz zrzec się obowiązków? Niech zdecyduje kto inny."
+  },
+  "RNPC.Wesley.Cycle13.R1": {
+    "en": "c05674f7",
+    "pl": "Na przygodę? Poza Nel'Vari? Hm. Może nawet powinienem. Nierozsądnie byłoby decydować o otwarciu Nel'Vari, gdy niewiele wiem o tym, co jest za naszymi granicami.[]Oczywiście czytałem książki, a Vaan potrafi gadać bez końca o tym, co można znaleźć w dalekich krainach. Ale zobaczyć to na własne oczy... to co innego."
+  },
+  "RNPC.Wesley.Cycle13.R1a": {
+    "en": "5eefffcf",
+    "pl": "Do mrocznych lasów? Nie jestem pewien, czy to najbezpieczniejsze miejsce, ale byłbym jednym z pierwszych Nelvarian, którzy się tam zapuścili... Wyobraź sobie, jaką mógłbym o tym napisać książkę."
+  },
+  "RNPC.Wesley.Cycle13.R1b": {
+    "en": "940fed9e",
+    "pl": "MORZA?! No nie wiem, XX. Miejsce Elfów jest na ziemi! Drzewa, nie woda!"
+  },
+  "RNPC.Wesley.Cycle13.R2": {
+    "en": "cc25336d",
+    "pl": "Gdy byliśmy sami, Starszy Gorwin mówił mi, że otwarcie Nel'Vari jest nieuniknione. W głębi duszy chyba wiedział, że kiedyś u bram naszej wioski staną przyjaciele albo wrogowie.[]Miał nadzieję na przyjaciół, a liczył na mnie, że przygotuję nas na wrogów.[]A co do ostatecznej decyzji o przyszłości Nel'Vari? Wygląda na to, że Starszy Gorwin zostawił ją mnie..."
+  },
+  "RNPC.Wesley.Cycle13.R2a": {
+    "en": "31da9f2e",
+    "pl": "...Dziękuję. Starszy Gorwin zawsze mówił mi to samo, ale brzmiało to jak pobożne życzenie. Gdy ty to mówisz, brzmi prawdziwie. Może masz rację. A przynajmniej mam taką szczerą nadzieję."
+  },
+  "RNPC.Wesley.Cycle13.R2b": {
+    "en": "c82cb81c",
+    "pl": "Hmpf. To... niemożliwe. Jestem jedynym uczniem Starszego Gorwina. Nie wspominając o tym, że nikt inny chyba nawet nie chciał tej pracy. Nie mogę uciec przed odpowiedzialnością, XX. Muszę sam dokonać tego wyboru."
+  },
+  "RNPC.Wesley.Cycle14.D": {
+    "en": "a61e9c9b",
+    "pl": "Poszedłem niedawno zbierać liście. Nie dla pracy, tylko dla przyjemności. Chyba mógłbym przywyknąć do tych... \"zajęć rekreacyjnych\"."
+  },
+  "RNPC.Wesley.Cycle14.O1": {
+    "en": "07ed8dd2",
+    "pl": "I jak, są jakieś ładne liście?"
+  },
+  "RNPC.Wesley.Cycle14.O1a": {
+    "en": "1c334040",
+    "pl": "Nie mogła uwierzyć, że zbierasz liście dla przyjemności?"
+  },
+  "RNPC.Wesley.Cycle14.O1b": {
+    "en": "fac144fc",
+    "pl": "Dosłownie zielono ci w głowie!"
+  },
+  "RNPC.Wesley.Cycle14.O2": {
+    "en": "e08657c1",
+    "pl": "A co oznaczają twoje znaki?"
+  },
+  "RNPC.Wesley.Cycle14.O2a": {
+    "en": "8674ba74",
+    "pl": "Co za wspaniała rodzinna tradycja."
+  },
+  "RNPC.Wesley.Cycle14.O2b": {
+    "en": "653c8885",
+    "pl": "A może coś bardziej oryginalnego?"
+  },
+  "RNPC.Wesley.Cycle14.R1": {
+    "en": "e6517289",
+    "pl": "Owszem. Zajrzałem do Iris, by pokazać jej, co znalazłem. Na mój widok wyglądała na zaniepokojoną i pytała, czy nie przysłał mnie z jakimś zadaniem Starszy Gorwin."
+  },
+  "RNPC.Wesley.Cycle14.R1a": {
+    "en": "85bc38c8",
+    "pl": "Zdaje się, że wyrobiłem sobie w Nel'Vari pewną opinię. Budziłem szacunek, ale teraz widzę, że nie zyskałem tym wielu przyjaciół, ekhem..."
+  },
+  "RNPC.Wesley.Cycle14.R1b": {
+    "en": "50996e93",
+    "pl": "Haha, zielono! Dobrze, rozumiem ten żart. I masz rację. Jestem nowym Elfem. A przynajmniej ulepszoną wersją dawnego siebie."
+  },
+  "RNPC.Wesley.Cycle14.R2": {
+    "en": "0406f530",
+    "pl": "Hę? Och, te na policzkach? To symbole wiosny. Zielone liście, bujne życie i odrodzenie. Właściwie to znak mojej rodziny. Takie same miał mój ojciec, a przed nim jego ojciec."
+  },
+  "RNPC.Wesley.Cycle14.R2a": {
+    "en": "cdc38530",
+    "pl": "Jeśli kiedyś będę miał dzieci, chciałbym, by też trzymały się tej tradycji. Wiem, że nie wszystko musi kręcić się wokół dawnych tradycji... ale tę chciałbym zachować."
+  },
+  "RNPC.Wesley.Cycle14.R2b": {
+    "en": "5eabb0f3",
+    "pl": "W tych znakach chodzi właśnie o to, by <i>nie</i> być oryginalnym! Wiem, że nie wszystko musi kręcić się wokół dawnych tradycji... ale tę chciałbym zachować. Jeśli kiedyś będę miał dzieci, mam nadzieję, że też będą je nosić."
+  },
+  "RNPC.Wesley.Cycle15.D": {
+    "en": "2a6eb0a3",
+    "pl": "Strażnicy drzew są ostatnio jakby żwawsi. Właściwie wszystko jest. Czy to dobra energia naszego związku?"
+  },
+  "RNPC.Wesley.Cycle15.O1": {
+    "en": "14473712",
+    "pl": "Rozmawiałeś ostatnio z Nivarą?"
+  },
+  "RNPC.Wesley.Cycle15.O1a": {
+    "en": "7ab01334",
+    "pl": "Tak, ale czy sam z nią rozmawiałeś?"
+  },
+  "RNPC.Wesley.Cycle15.O1b": {
+    "en": "c329ee6b",
+    "pl": "O czym rozmawiają Nivara i Gorwin?"
+  },
+  "RNPC.Wesley.Cycle15.O2": {
+    "en": "59a42eaf",
+    "pl": "Jak myślisz, co byś robił, gdybyś nie został asystentem Starszego?"
+  },
+  "RNPC.Wesley.Cycle15.O2a": {
+    "en": "1a56c656",
+    "pl": "A może coś ciekawszego, na przykład strażnik leśny?"
+  },
+  "RNPC.Wesley.Cycle15.O2b": {
+    "en": "39c9f683",
+    "pl": "Browarnik? To dopiero niespodzianka."
+  },
+  "RNPC.Wesley.Cycle15.R1": {
+    "en": "bbc37361",
+    "pl": "Jestem w kontakcie ze Smoczycą Świata. Często rozmawia ze Starszym Gorwinem i to ja zwykle przekazuję między nimi wiadomości."
+  },
+  "RNPC.Wesley.Cycle15.R1a": {
+    "en": "a821dd61",
+    "pl": "Oczywiście rozmawiałem z nią. O mojej przyszłości w Nel'Vari i o zmianach u Starszego Gorwina. Na boku sporo ze sobą plotkują. Jako dziecko wiedziałem, że Smoczyca Świata, Nivara, jest mądra i roztropna... ale nie wiedziałem, że tak uwielbia plotki."
+  },
+  "RNPC.Wesley.Cycle15.R1b": {
+    "en": "162112ca",
+    "pl": "Ostatnio... głównie plotkują. Gdy byłem młodym Elfem, widziałem w Nivarze wspaniałą i nieskończenie mądrą istotę. I na pewno taka jest, ale nigdy nie podejrzewałem, że ma taki dryg do plotek."
+  },
+  "RNPC.Wesley.Cycle15.R2": {
+    "en": "6c23432b",
+    "pl": "Myślę, że może spróbowałbym zaklinania. Gdy byłem chłopcem, mówiono mi, że mam do niego talent, ale to sztuka zbyt złożona, by opanować ją bez całkowitego oddania.[]A poza tym... może warzyłbym napoje? Soki z jagód, miodowar, koktajle z żołędzi..."
+  },
+  "RNPC.Wesley.Cycle15.R2a": {
+    "en": "fde97a9b",
+    "pl": "C-co? Browarnik ci nie imponuje? Hmpf. Nie będę przepraszał za szczerą odpowiedź!"
+  },
+  "RNPC.Wesley.Cycle15.R2b": {
+    "en": "b7eae771",
+    "pl": "Kto wie? Starszy Gorwin wrócił do niektórych swoich dawnych zajęć. Może za parę setek lat, na emeryturze, i ja odkryję na nowo swoje."
+  },
+  "RNPC.Wesley.Cycle16.D": {
+    "en": "5f1acabf",
+    "pl": "Dziwnie na mnie patrzysz, XX. Zrobiłem coś nie tak?"
+  },
+  "RNPC.Wesley.Cycle16.O1": {
+    "en": "e30ebe28",
+    "pl": "Po prostu na ciebie patrzę, głuptasie."
+  },
+  "RNPC.Wesley.Cycle16.O1a": {
+    "en": "0ca5c216",
+    "pl": "A czemu chcesz zmienić swoją opinię?"
+  },
+  "RNPC.Wesley.Cycle16.O1b": {
+    "en": "efeacdd9",
+    "pl": "No, trzeba przyznać, że sam na nią zapracowałeś."
+  },
+  "RNPC.Wesley.Cycle16.O2": {
+    "en": "77c6e9ac",
+    "pl": "Wesleyu, jesteś ze mną szczęśliwy?"
+  },
+  "RNPC.Wesley.Cycle16.O2a": {
+    "en": "45d4d493",
+    "pl": "Chętnie zobaczę, jak dalej się zmieniasz."
+  },
+  "RNPC.Wesley.Cycle16.O2b": {
+    "en": "ef95a06f",
+    "pl": "Mnie z tobą też jest dobrze."
+  },
+  "RNPC.Wesley.Cycle16.R1": {
+    "en": "f5218aa5",
+    "pl": "Hmpf. Skoro tak mówisz. Przywykłem do nieufnych spojrzeń w wiosce. Pewnie wszyscy boją się, że zaraz ich za coś skarcę. Ostatnio staram się zmienić tę opinię, ekhem."
+  },
+  "RNPC.Wesley.Cycle16.R1a": {
+    "en": "9f8fd031",
+    "pl": "Zrozumiałem, że jeśli mam być dobrym Starszym, muszę być bardziej lubiany. Moje dawne zwyczaje w tym nie pomagały. Spróbuję być bardziej taki jak ty, XX."
+  },
+  "RNPC.Wesley.Cycle16.R1b": {
+    "en": "049704ea",
+    "pl": "Hmpf. Dziękuję za szczerość, choć doskonale znam fakty. Zrozumiałem, że jeśli mam być dobrym Starszym, muszę być bardziej lubiany. Moje dawne zwyczaje w tym nie pomagały. Spróbuję być bardziej taki jak ty, XX."
+  },
+  "RNPC.Wesley.Cycle16.R2": {
+    "en": "49dd2222",
+    "pl": "Co, boisz się, że nie jestem? Przyznam, że taki związek jak nasz to dla mnie trochę nowość, ale to nie znaczy, że mam jakieś wątpliwości. Jestem z tobą w pełni szczęśliwy, XX. Dzięki tobie widzę świat tak, jak nigdy bym nie przypuszczał."
+  },
+  "RNPC.Wesley.Cycle16.R2a": {
+    "en": "7ae9acd5",
+    "pl": "Hm, no cóż, nasza znajomość na początku wyglądała, delikatnie mówiąc, zupełnie inaczej. Chyba nikt by nie uwierzył, że staniemy się sobie tak bliscy. Wyobraź sobie, gdybyśmy zbliżyli się jeszcze bardziej? Wszyscy straciliby głowy, hah.[]H-hej, znowu dziwnie na mnie patrzysz!"
+  },
+  "RNPC.Wesley.Cycle16.R2b": {
+    "en": "8dfa37c4",
+    "pl": "Nasza znajomość na początku wyglądała, delikatnie mówiąc, zupełnie inaczej. Chyba nikt by nie uwierzył, że staniemy się sobie tak bliscy. Wyobraź sobie, gdybyśmy zbliżyli się jeszcze bardziej? Wszyscy straciliby głowy, hah.[]H-hej, znowu dziwnie na mnie patrzysz!"
+  },
+  "RNPC.Wesley.Cycle17.D": {
+    "en": "4f05b8e5",
+    "pl": "Po naszym ślubie Starszy Gorwin powiedział mi, że zgodnie z tradycją Starszym nie wolno brać ślubu... O mało nie zemdlałem."
+  },
+  "RNPC.Wesley.Cycle17.O1": {
+    "en": "a4c658b5",
+    "pl": "Tylko się z tobą droczył."
+  },
+  "RNPC.Wesley.Cycle17.O1a": {
+    "en": "1a6218f2",
+    "pl": "Musisz nabrać mądrości, młody Wesleyu."
+  },
+  "RNPC.Wesley.Cycle17.O1b": {
+    "en": "c89b2bf3",
+    "pl": "Zrób mu psikusa."
+  },
+  "RNPC.Wesley.Cycle17.O2": {
+    "en": "9e310577",
+    "pl": "Czy tak wyobrażałeś sobie małżeństwo? Z kimś z farmy?"
+  },
+  "RNPC.Wesley.Cycle17.O2a": {
+    "en": "df1f4fda",
+    "pl": "Ale z ciebie szczęściarz."
+  },
+  "RNPC.Wesley.Cycle17.O2b": {
+    "en": "f53c9917",
+    "pl": "Tylko dlatego wziąłeś ze mną ślub?"
+  },
+  "RNPC.Wesley.Cycle17.R1": {
+    "en": "8f4b7acd",
+    "pl": "Hmpf. Zajęło ci to na pewno mniej czasu niż mnie. Nigdy nie widziałem, żeby Starszy Gorwin tak się śmiał. Lata lecą, ale śmiać się wciąż umie."
+  },
+  "RNPC.Wesley.Cycle17.R1a": {
+    "en": "074cc41f",
+    "pl": "Hmpf, i ty też?! Och, ty też się ze mną droczysz, prawda?"
+  },
+  "RNPC.Wesley.Cycle17.R1b": {
+    "en": "c4dec756",
+    "pl": "Psikusa? Starszemu Gorwinowi? Ja?[]...Mógłbym. Muszę się zastanowić, jak to najlepiej zrobić. Może podmienię mu laskę na <i>trochę inną</i> laskę? Zupełnie by się tego nie spodziewał, tak..."
+  },
+  "RNPC.Wesley.Cycle17.R2": {
+    "en": "73a96a3d",
+    "pl": "Z kimś z farmy? Nie farma się liczyła, XX. Wziąłem ślub z kimś, kto umie pogodzić zwaśnionych i nie cofa się przed żadnym wyzwaniem. A że ta osoba ma akurat farmę, to inna sprawa."
+  },
+  "RNPC.Wesley.Cycle17.R2a": {
+    "en": "257811be",
+    "pl": "Tak, z tym się nie będę spierał. Zawsze będę pamiętał dzień, w którym się poznaliśmy, jako najlepszy w życiu. Nawet jeśli wtedy tego nie wiedziałem."
+  },
+  "RNPC.Wesley.Cycle17.R2b": {
+    "en": "ff8cbe62",
+    "pl": "Nie wziąłem z tobą ślubu tylko dlatego, że dobrze ci idą zadania. Naprawdę myślisz, że jestem taki płytki, XX? Szczerze mam nadzieję, że nie."
+  },
+  "RNPC.Wesley.Cycle18.D": {
+    "en": "fe5c64f8",
+    "pl": "Przeszedłem przez elficki las aż do granic Sun Haven. Twoje Sun Haven ma bogate zasoby many. Ciekawe, czy mogłoby tam rosnąć własne Wielkie Drzewo?"
+  },
+  "RNPC.Wesley.Cycle18.O1": {
+    "en": "f9aaee6f",
+    "pl": "Czy Nel'Vari otworzy bramy dla Sun Haven?"
+  },
+  "RNPC.Wesley.Cycle18.O1a": {
+    "en": "fe2e7b69",
+    "pl": "Może?"
+  },
+  "RNPC.Wesley.Cycle18.O1b": {
+    "en": "e148c311",
+    "pl": "No, niech będzie."
+  },
+  "RNPC.Wesley.Cycle18.O2": {
+    "en": "ba8f7d42",
+    "pl": "Ile many ma Sun Haven?"
+  },
+  "RNPC.Wesley.Cycle18.O2a": {
+    "en": "b8f08c0e",
+    "pl": "Jak myślisz, skąd się wzięło Wielkie Drzewo?"
+  },
+  "RNPC.Wesley.Cycle18.O2b": {
+    "en": "a63f7b06",
+    "pl": "Może posadzimy drugie Wielkie Drzewo?"
+  },
+  "RNPC.Wesley.Cycle18.R1": {
+    "en": "a72dd882",
+    "pl": "Wciąż nie jestem całkiem pewien, czy Sun Haven i Nel'Vari mają przed sobą taką wspólną przyszłość, ale zachowam ostrożny optymizm. Może."
+  },
+  "RNPC.Wesley.Cycle18.R1a": {
+    "en": "65491351",
+    "pl": "Tak, \"może\". Zanim Nel'Vari naprawdę się otworzy, trzeba jeszcze wiele zrobić, ale idziemy teraz naprzód wielkimi krokami. To nie jest niemożliwe."
+  },
+  "RNPC.Wesley.Cycle18.R1b": {
+    "en": "0844380a",
+    "pl": "Zanim Sun Haven i Nel'Vari naprawdę połączą pokój i przyjaźń, trzeba jeszcze wiele zrobić, ale idziemy teraz naprzód wielkimi krokami. To nie jest niemożliwe."
+  },
+  "RNPC.Wesley.Cycle18.R2": {
+    "en": "4476d375",
+    "pl": "Dużo. Porównywalnie z samym Nel'Vari... jeśli nie więcej. Wiem, że Sun Haven ma własnego smoczego opiekuna, więc to ma sens. Fascynujące, że w elfickim lesie jest Wielkie Drzewo, a w Sun Haven nie."
+  },
+  "RNPC.Wesley.Cycle18.R2a": {
+    "en": "74bf7dc9",
+    "pl": "Mamy swoje legendy, ale w dawne opowieści nie wierzę bezkrytycznie. Mówi się, że Wielkie Drzewo nie <i>wyrosło</i> w Nel'Vari, lecz tu <i>przybyło</i>.[]To bardzo niedorzeczne, więc Towarzystwo Odnowy bada tajemnice naszej zamierzchłej przeszłości. Jeśli istnieje odpowiedź, kiedyś ją znajdziemy."
+  },
+  "RNPC.Wesley.Cycle18.R2b": {
+    "en": "3befd67e",
+    "pl": "To niesamowity pomysł, choć nie wiem, skąd wziąć nasiona Wielkiego Drzewa. O ile wiemy, nigdy żadnych nie wydało. To drzewo jedyne w swoim rodzaju, i to bardzo delikatnie mówiąc.[]Mówi się, że Wielkie Drzewo nie <i>wyrosło</i> w Nel'Vari, lecz tu <i>przybyło</i>. To bardzo niedorzeczne, więc Towarzystwo Odnowy bada tajemnice naszej zamierzchłej przeszłości. Jeśli istnieje odpowiedź, kiedyś ją znajdziemy."
+  },
+  "RNPC.Wesley.Cycle19.D": {
+    "en": "df2c257c",
+    "pl": "Widziałem się niedawno ze Smoczycą Świata, Nivarą. Właściwie to mnie wezwała."
+  },
+  "RNPC.Wesley.Cycle19.O1": {
+    "en": "58e0e916",
+    "pl": "Czemu Nivara cię wezwała?"
+  },
+  "RNPC.Wesley.Cycle19.O1a": {
+    "en": "edfe3933",
+    "pl": "Rety, dostałeś Błogosławieństwo Nivary?"
+  },
+  "RNPC.Wesley.Cycle19.O1b": {
+    "en": "dfdf819d",
+    "pl": "Hej, witaj w klubie!"
+  },
+  "RNPC.Wesley.Cycle19.O2": {
+    "en": "f09b879c",
+    "pl": "Nivara na pewno dała ci do myślenia."
+  },
+  "RNPC.Wesley.Cycle19.O2a": {
+    "en": "5e7cd8bd",
+    "pl": "Zawsze jestem z tobą, Wesleyu."
+  },
+  "RNPC.Wesley.Cycle19.O2b": {
+    "en": "1fc70075",
+    "pl": "Może nie będziemy razem na zawsze."
+  },
+  "RNPC.Wesley.Cycle19.R1": {
+    "en": "2387bd69",
+    "pl": "Mówiła o wielu różnych rzeczach. Przede wszystkim o tym, jak bardzo dojrzałem. A potem dała mi swoje Błogosławieństwo."
+  },
+  "RNPC.Wesley.Cycle19.R1a": {
+    "en": "e0dd7af8",
+    "pl": "Tak. Przyznam, że było... mniej uroczyście, niż myślałem. Zamknąłem oczy i tyle...[]Ale faktycznie czuję, jak przepływa przeze mnie moc. Nivara powiedziała, że Nel'Vari musi jeszcze dojrzeć, a moim zadaniem jako Starszego będzie pokierować tym wzrostem. Chyba wiem, co ma na myśli, i wierzę, że mam teraz na to dość mocy i mądrości."
+  },
+  "RNPC.Wesley.Cycle19.R1b": {
+    "en": "3a9a683b",
+    "pl": "Muszę przyznać, że było... mniej uroczyście, niż myślałem. Zamknąłem oczy i tyle...[]Ale faktycznie czuję, jak przepływa przeze mnie moc. Nivara powiedziała, że Nel'Vari musi jeszcze dojrzeć, a moim zadaniem jako Starszego będzie pokierować tym wzrostem. Chyba wiem, co ma na myśli, i wierzę, że mam teraz na to dość mocy i mądrości."
+  },
+  "RNPC.Wesley.Cycle19.R2": {
+    "en": "935ecab8",
+    "pl": "Owszem. Zaczynam być pewniejszy przyszłości Nel'Vari. To będzie długa droga i mogą zdarzyć się potknięcia... ale jestem gotów nią iść, z tobą u boku."
+  },
+  "RNPC.Wesley.Cycle19.R2a": {
+    "en": "060c4f38",
+    "pl": "Cieszę się, że to wiem. Wykujemy dla Nel'Vari nową przyszłość, i to razem."
+  },
+  "RNPC.Wesley.Cycle19.R2b": {
+    "en": "f50073d1",
+    "pl": "Wiem, że jest taka możliwość, ale wolę jej <i>nie</i> rozważać. Nie pozwól, by czarne myśli zaćmiły ci osąd, XX. Uwierz mi."
+  },
+  "RNPC.Wesley.CycleP06.D": {
+    "en": "a4d1237e",
+    "pl": "Mam teraz bardzo mało czasu na rozmowę, XX. Jeśli możesz, mów szybko."
+  },
+  "RNPC.Wesley.CycleP06.O1a": {
+    "en": "fc60997c",
+    "pl": "Opieka nad Wielkim Drzewem to musi być udręka."
+  },
+  "RNPC.Wesley.CycleP06.O1b": {
+    "en": "30afed95",
+    "pl": "Brzmi jak mnóstwo pracy!"
+  },
+  "RNPC.Wesley.CycleP06.O2": {
+    "en": "61f80941",
+    "pl": "Opowiesz mi więcej o Wielkim Drzewie?"
+  },
+  "RNPC.Wesley.CycleP06.O2a": {
+    "en": "a0c55faf",
+    "pl": "To duża odpowiedzialność."
+  },
+  "RNPC.Wesley.CycleP06.O2b": {
+    "en": "2ef79575",
+    "pl": "Rety... starsze nawet niż Nivara?"
+  },
+  "RNPC.Wesley.CycleP06.R1": {
+    "en": "5840d8ce",
+    "pl": "Nic się nie \"stało\", po prostu mam pracę. U Wielkiego Drzewa trwa pora soków. Jeśli nie zbierzemy ich do wiader i nie usuniemy, mogą zastygać na korze i narobić wszelkich lepkich kłopotów."
+  },
+  "RNPC.Wesley.CycleP06.R1ab": {
+    "en": "9ebdb9f7",
+    "pl": "Na pewno bywa. Wielkie Drzewo jest jak każde inne: trzeba o nie dbać i się nim zajmować. To jedno z moich głównych zadań."
+  },
+  "RNPC.Wesley.CycleP06.R2": {
+    "en": "5038341c",
+    "pl": "Cóż, chyba mam czas na krótką lekcję historii. Wielkie Drzewo to najstarsza i najważniejsza rzecz w Nel'Vari. Nie chcę umniejszać Smoczycy Ziemi, Nivarze, ale jest <i>starsze nawet od niej</i>.[]My, Nelvarianie, stworzyliśmy stanowisko \"Starszego\", by ktoś przede wszystkim opiekował się Wielkim Drzewem i strzegł tradycji oraz nauk, dzięki którym jest bezpieczne i kwitnie."
+  },
+  "RNPC.Wesley.CycleP06.R2a": {
+    "en": "04574361",
+    "pl": "Otóż to. Może teraz rozumiesz, czemu mam tyle pracy."
+  },
+  "RNPC.Wesley.CycleP06.R2b": {
+    "en": "54ea064b",
+    "pl": "Trudno to sobie wyobrazić, ale są na naszym świecie rzeczy o wiele starsze nawet od potężnych smoczych opiekunów. A teraz wybacz, ale <i>naprawdę</i> mam sporo pracy..."
+  },
+  "RNPC.Wesley.CycleP07.D": {
+    "en": "d3419c61",
+    "pl": "Ach, w tym tygodniu jest comiesięczne zebranie Towarzystwa Odnowy, prawda? Muszę wyjąć ze schowka kapelusz..."
+  },
+  "RNPC.Wesley.CycleP07.O1": {
+    "en": "9b0844c8",
+    "pl": "Co to jest Towarzystwo Odnowy?"
+  },
+  "RNPC.Wesley.CycleP07.O1a": {
+    "en": "03619d05",
+    "pl": "A ty mu przewodniczysz, tak?"
+  },
+  "RNPC.Wesley.CycleP07.O1b": {
+    "en": "bc95c16f",
+    "pl": "Czyli jesteście archeologami?"
+  },
+  "RNPC.Wesley.CycleP07.O2": {
+    "en": "b5ab8d1f",
+    "pl": "Czym się zajmuje Towarzystwo Odnowy?"
+  },
+  "RNPC.Wesley.CycleP07.O2a": {
+    "en": "6a11785b",
+    "pl": "Mana to... pamięć?"
+  },
+  "RNPC.Wesley.CycleP07.O2b": {
+    "en": "d3cf4d93",
+    "pl": "Czyli wspomnienia o tym... jak piec ciasteczka?"
+  },
+  "RNPC.Wesley.CycleP07.R1": {
+    "en": "a695e74d",
+    "pl": "To grupa podobnie myślących Nelvarian, którzy razem szukają śladów dawnej historii Nel'Vari, spisują je i chronią. Elfy bardzo długo żyły, nie zapisując swoich dziejów... Naszym zadaniem jest rozszyfrować nieliczne wskazówki, które nam zostawiły."
+  },
+  "RNPC.Wesley.CycleP07.R1a": {
+    "en": "ada71ad9",
+    "pl": "Zgadza się. Przede mną przewodniczył mu ojciec, a gdy ustąpił, przejąłem jego miejsce. Trudno mu dorównać, a problemy do rozwiązania są jeszcze trudniejsze."
+  },
+  "RNPC.Wesley.CycleP07.R1b": {
+    "en": "a119a112",
+    "pl": "Właściwe określenie to \"Elfeolog\". W starym języku znaczy to \"Poszukiwacz Przeszłości\". Przewodniczę Towarzystwu Odnowy, tak jak przede mną ojciec. Trudno mu dorównać, a problemy do rozwiązania są jeszcze trudniejsze."
+  },
+  "RNPC.Wesley.CycleP07.R2": {
+    "en": "4a55bc68",
+    "pl": "Przede wszystkim szukamy artefaktów i je badamy. Najcenniejsze są odłamki many, które zbieramy z korzeni Wielkiego Drzewa. Odłamki many to pamięć. Są w nich wspomnienia Nelvarian, którzy żyli przed wiekami."
+  },
+  "RNPC.Wesley.CycleP07.R2a": {
+    "en": "945d0145",
+    "pl": "Mana to <i>energia</i>. A energia to po prostu sposób na \"przechowywanie\" wspomnień. Oczywiście o ile umie się je właściwie \"wyciągnąć\" ze stwardniałych kryształów many, w których tkwią."
+  },
+  "RNPC.Wesley.CycleP07.R2b": {
+    "en": "77629ae7",
+    "pl": "No tak. Wspomnienia o najróżniejszych rzeczach. Przepisy, umiejętności, osiągnięcia, wydarzenia i inne ważne sprawy. To wszystko jest w manie. Musimy to tylko znaleźć i ochronić, a przy okazji dowiedzieć się więcej o naszej historii."
+  },
+  "RNPC.Wesley.CycleP08.D": {
+    "en": "63abde02",
+    "pl": "Nie było tu gdzieś Vaana? Mam z nim do pogadania."
+  },
+  "RNPC.Wesley.CycleP08.O1": {
+    "en": "497f6a0f",
+    "pl": "Vaan ma kłopoty?"
+  },
+  "RNPC.Wesley.CycleP08.O1a": {
+    "en": "897827f5",
+    "pl": "Ja? Yyy... nie..."
+  },
+  "RNPC.Wesley.CycleP08.O1b": {
+    "en": "946b5dd1",
+    "pl": "Tak, ciągle lata do Sun Haven."
+  },
+  "RNPC.Wesley.CycleP08.O2": {
+    "en": "792f9c81",
+    "pl": "Kto według ciebie bardziej pomaga Nel'Vari... Iris czy Vaan?"
+  },
+  "RNPC.Wesley.CycleP08.O2a": {
+    "en": "cfb1ef83",
+    "pl": "Brzmi, jakby Vaan niewiele wnosił."
+  },
+  "RNPC.Wesley.CycleP08.O2b": {
+    "en": "2a3c16de",
+    "pl": "Czyli Vaan uchodzi za lenia?"
+  },
+  "RNPC.Wesley.CycleP08.R1": {
+    "en": "c515d3d5",
+    "pl": "Wiem z pewnego źródła, że opuszcza Nel'Vari i zwiedza świat na tej swojej chmurze! Nic przypadkiem o tym nie wiesz, prawda, XX?"
+  },
+  "RNPC.Wesley.CycleP08.R1a": {
+    "en": "ce95bc8e",
+    "pl": "Hmm. Nie kręcisz, XX? ...Hmmm... <i>Wesley mruczy coś pod nosem, ale chyba niczego nie podejrzewa...</i>"
+  },
+  "RNPC.Wesley.CycleP08.R1b": {
+    "en": "187b3ca7",
+    "pl": "Hmpf! Wiedziałem! Powiem mu, co o tym myślę. Jak tylko go znajdę."
+  },
+  "RNPC.Wesley.CycleP08.R2": {
+    "en": "2fea9d07",
+    "pl": "To proste. Iris. Jest całkowicie oddana pracy, dzięki której Nel'Vari zrobiło ogromny krok ku nowoczesnemu życiu. Na Nivarę, przecież ona wymyśliła grzybowe fotele do masażu!"
+  },
+  "RNPC.Wesley.CycleP08.R2a": {
+    "en": "6c8ad89d",
+    "pl": "Nie wnosi. Choć wyznam, że jego jedyny wkład w Nel'Vari to chyba najcenniejsza rzecz, jaką ktokolwiek nam dał. Wspinanie się na Wielkie Drzewo nie byłoby takie samo bez jego wietrznej windy..."
+  },
+  "RNPC.Wesley.CycleP08.R2b": {
+    "en": "c4902264",
+    "pl": "Może nie za \"lenia\", ale nie używa swoich mocy dla dobra Nel'Vari. Choć wyznam, że jego jedyny wkład w Nel'Vari to chyba najcenniejsza rzecz, jaką ktokolwiek nam dał. Wspinanie się na Wielkie Drzewo nie byłoby takie samo bez jego wietrznej windy..."
+  },
+  "RNPC.Wesley.CycleP09.D": {
+    "en": "6bf9b2d5",
+    "pl": "Strażnicy drzew to jeden wielki bałagan. Błąkają się wszędzie i prawie nie zwracają uwagi na las!"
+  },
+  "RNPC.Wesley.CycleP09.O1": {
+    "en": "1b8742e6",
+    "pl": "Wszystko w porządku, Wesleyu?"
+  },
+  "RNPC.Wesley.CycleP09.O1a": {
+    "en": "d8b8dbc8",
+    "pl": "No, nawet strażnicy drzew lubią odpocząć."
+  },
+  "RNPC.Wesley.CycleP09.O1b": {
+    "en": "346ea818",
+    "pl": "A co w tym złego?"
+  },
+  "RNPC.Wesley.CycleP09.O2": {
+    "en": "43032bac",
+    "pl": "Masz ziemię na palcach?"
+  },
+  "RNPC.Wesley.CycleP09.O2a": {
+    "en": "3ede85c5",
+    "pl": "Sadzisz nasiona Wielkiego Drzewa?"
+  },
+  "RNPC.Wesley.CycleP09.R1": {
+    "en": "b773f647",
+    "pl": "Ach, tak. Wybacz moje narzekanie. Ale tak między nami, Starszy Gorwin zupełnie popuścił strażnikom drzew. Mają pilnować lasu, a Starszy Gorwin pozwala im robić, co chcą..."
+  },
+  "RNPC.Wesley.CycleP09.R1ab": {
+    "en": "4dfb0027",
+    "pl": "Hmpf. Problem w tym, że drzewa są POWOLNE. Gdy raz się rozproszą, całe wieki trwa, zanim znów zajmą się obowiązkami. Starszy Gorwin jest za miękki. To ja muszę być twardy."
+  },
+  "RNPC.Wesley.CycleP09.R2": {
+    "en": "dedcd6e2",
+    "pl": "Hę? Och... tak. Chyba nie umyłem porządnie rąk. Właśnie skończyłem sadzić żołędzie Wielkiego Drzewa."
+  },
+  "RNPC.Wesley.CycleP09.R2ab": {
+    "en": "5cb326d1",
+    "pl": "To część pewnego procesu. Nelvarianie od tysięcy lat próbują wyhodować drugie Wielkie Drzewo. Nigdy się nie udało i dziś to już raczej tradycyjny obrzęd niż prawdziwa próba.[]Nasiona oczywiście kiełkują. Ale choć pochodzą z Wielkiego Drzewa, z sadzonek zawsze wyrastają tylko zwykłe drzewa.[]Według mojej teorii oznacza to, że Wielkie Drzewo mogło być kiedyś zwykłym drzewem, a jego... Wielkość to skutek jakiegoś wpływu z zewnątrz. Ale to tylko teoria. Teoria drzewna."
+  },
+  "RNPC.Wesley.CycleP10.D": {
+    "en": "3fba7f41",
+    "pl": "Dzień dobry, XX."
+  },
+  "RNPC.Wesley.CycleP10.O1": {
+    "en": "e99ee285",
+    "pl": "A jak ty układasz włosy?"
+  },
+  "RNPC.Wesley.CycleP10.O1a": {
+    "en": "f8dc0e58",
+    "pl": "Chodzi mi o to, skąd masz taką objętość."
+  },
+  "RNPC.Wesley.CycleP10.O1b": {
+    "en": "8557e8d7",
+    "pl": "Na pewno ich nie farbujesz? Mnie możesz powiedzieć!"
+  },
+  "RNPC.Wesley.CycleP10.O2": {
+    "en": "b5189e16",
+    "pl": "Jakie jest twoje najlepsze wspomnienie z Nel'Vari?"
+  },
+  "RNPC.Wesley.CycleP10.O2a": {
+    "en": "930e057b",
+    "pl": "Była wielka uroczystość?"
+  },
+  "RNPC.Wesley.CycleP10.O2b": {
+    "en": "6bc5ab1f",
+    "pl": "To musiało być coś wielkiego."
+  },
+  "RNPC.Wesley.CycleP10.R1": {
+    "en": "04207ec0",
+    "pl": "Moje włosy? Hę? No, zielony to mój naturalny kolor. Biały też, jeśli o to ci chodzi. Nie wiem, <i>czemu</i> mam takie włosy. Po prostu mam! Ojciec miał takie same. Według mnie są bardzo charakterystyczne!"
+  },
+  "RNPC.Wesley.CycleP10.R1a": {
+    "en": "07323c62",
+    "pl": "...Och. W takim razie to miód liliowy z roztartymi płatkami drzewnych stokrotek. Nel'Vari to skarbnica naturalnych balsamów i <i>kremów</i>."
+  },
+  "RNPC.Wesley.CycleP10.R1b": {
+    "en": "b718bb79",
+    "pl": "Tak! Moje włosy są całkowicie naturalne! Jeśli dalej będziesz bezpodstawnie drążyć temat moich włosów, to w końcu stracę cierpliwość!"
+  },
+  "RNPC.Wesley.CycleP10.R2": {
+    "en": "62c04080",
+    "pl": "Cóż, to na pewno dzień, w którym Starszy Gorwin wybrał mnie na swojego ucznia. To była nie tylko chwila, w której doceniono mój talent i ciężką pracę, ale też początek drogi na resztę życia."
+  },
+  "RNPC.Wesley.CycleP10.R2ab": {
+    "en": "c6034015",
+    "pl": "Nie do końca. Pamiętam, że wezwano mnie do sali rady. Myślałem, że Starszy Gorwin da mi po prostu nowe zadanie... i <i>dał</i>. Tylko nie takie, jakiego się spodziewałem.[]Był tam mój ojciec i kilku innych członków rady. Starszy Gorwin mnie mianował, ja się zgodziłem i... no, to wszystko. Nie wypowiedział nawet żadnych prastarych słów! Gdy ja będę mianował swojego ucznia, zrobię to jak należy."
+  },
+  "RNPC.Wesley.Dating.Accept": {
+    "en": "09d2db0f",
+    "pl": "Związek? Ty i ja? Cóż... faktycznie staliśmy się sobie dość bliscy, prawda? No dobrze. Przyjmuję propozycję."
+  },
+  "RNPC.Wesley.Dating.Decline": {
+    "en": "30a202a7",
+    "pl": "C-co za niedorzeczna propozycja! Łączy nas przyjaźń, ale ledwo cię znam jak na coś takiego![]<i>(Aby Wesley zgodził się z tobą chodzić, musisz mieć u niego 10 serc!)</i>"
+  },
+  "RNPC.Wesley.DeclineProposal.00": {
+    "en": "203a328b",
+    "pl": "Ś-ślub?! Nie mogę jeszcze o czymś takim myśleć! Co za dziwna propozycja."
+  },
+  "RNPC.Wesley.DeclineProposal.01": {
+    "en": "7d7cf935",
+    "pl": "Chcesz wziąć ślub jeszcze raz? Tak się robi w Sun Haven...?"
+  },
+  "RNPC.Wesley.DeclineProposal.02": {
+    "en": "8ec5742f",
+    "pl": "To jakiś dziwny żart?! Wiem, że masz już z kimś ślub!"
+  },
+  "RNPC.Wesley.GR.Birthday.00": {
+    "en": "c734dc30",
+    "pl": "Skąd pomysł, że chcę na urodziny coś <i>takiego</i>? Hmpf."
+  },
+  "RNPC.Wesley.GR.Birthday.01": {
+    "en": "1de34745",
+    "pl": "Nie jest to najlepszy prezent urodzinowy, jaki dostałem, ani najgorszy. Chyba liczą się chęci."
+  },
+  "RNPC.Wesley.GR.Birthday.02": {
+    "en": "76dcee00",
+    "pl": "Dziękuję. Cóż za cudowny prezent, i to dziś, w moje urodziny."
+  },
+  "RNPC.Wesley.GR.Birthday.03": {
+    "en": "9858c3cc",
+    "pl": "Dokładnie tego chciałem, XX! Naprawdę muszę ci podziękować, to najlepsze urodziny w moim życiu!"
+  },
+  "RNPC.Wesley.GR.Dislike.00": {
+    "en": "c75da0ce",
+    "pl": "Czemu dajesz mi coś takiego? Okropne!"
+  },
+  "RNPC.Wesley.GR.Good.00": {
+    "en": "9b331e75",
+    "pl": "Hm. ITEM. Dziękuję."
+  },
+  "RNPC.Wesley.GR.Like.00": {
+    "en": "b511a5de",
+    "pl": "To miły prezent. Dziękuję."
+  },
+  "RNPC.Wesley.GR.Love.00": {
+    "en": "5c9b28bb",
+    "pl": "Hm. To... cudowny prezent. Dziękuję."
+  },
+  "RNPC.Wesley.GR.Unique.00": {
+    "en": "90a29a50",
+    "pl": "Co to za słodki miód?! Muszę go natychmiast skosztować. Dziękuję, XX!"
+  },
+  "RNPC.Wesley.GR.Unique.01": {
+    "en": "a3aae716",
+    "pl": "Miód?? Uwielbiam miód! Eee, ekhem, to znaczy, bardzo dziękuję, hmpf."
+  },
+  "RNPC.Wesley.GR.Unique.02": {
+    "en": "402d6e3b",
+    "pl": "Jabłko w miodzie? Co za niesamowity pomysł! Dziękuję, że się dzielisz."
+  },
+  "RNPC.Wesley.GR.Unique.03": {
+    "en": "245aa829",
+    "pl": "Hmm, wydaje się idealnie wilgotne. Dziękuję."
+  },
+  "RNPC.Wesley.GR.Unique.04": {
+    "en": "bb79134f",
+    "pl": "Ciekawe... mówisz, że to miód? Cóż, dziękuję."
+  },
+  "RNPC.Wesley.GR.Unique.05": {
+    "en": "9e5335ff",
+    "pl": "Drep choi? Bardzo chętnie, skąd wiesz?"
+  },
+  "RNPC.Wesley.GR.Unique.06": {
+    "en": "b9336471",
+    "pl": "Och, kolejny drep choi przywędrował do miasteczka, co? Ja, yyy... zajmę się nim, aż znajdzie porządny dom. <i>(A kto to jest taki śliczniusi drep choi? No kto? Ty? Tak, to ty! Śliczniusi drep choi...)</i> ...Zaraz, wciąż tu jesteś?! Idź sobie!!"
+  },
+  "RNPC.Wesley.GR.Unique.07": {
+    "en": "bee7d1da",
+    "pl": "Naprawdę nie ma to jak dobra filiżanka herbaty. Dziękuję."
+  },
+  "RNPC.Wesley.GR.Unique.08": {
+    "en": "850f124f",
+    "pl": "Smocza herbata? Ulubiona mojego ojca. Chyba odziedziczyłem po nim ten gust. Dziękuję."
+  },
+  "RNPC.Wesley.GR.Unique.09": {
+    "en": "faf8fea8",
+    "pl": "Nigdy nie odmawiam soku winogronowego. Skąd wiesz, XX?"
+  },
+  "RNPC.Wesley.GR.Unique.10": {
+    "en": "766e49d1",
+    "pl": "Po miodzie nie ma nic lepszego niż wiciokrzew. Ten okaz wygląda wyjątkowo zdrowo. Dziękuję."
+  },
+  "RNPC.Wesley.GR.Unique.11": {
+    "en": "8ed5abf6",
+    "pl": "Jaka piękna lilia. Hm, czyżby z twojej własnej uprawy?"
+  },
+  "RNPC.Wesley.GR.Unique.12": {
+    "en": "154df99a",
+    "pl": "Uff! Co ty TAM masz? ...Och, to kompost. Wydaje się wyjątkowo mocny. Zaraz zaniosę go tam, gdzie jest potrzebny, dziękuję."
+  },
+  "RNPC.Wesley.GR.Unique.13": {
+    "en": "55a3fd28",
+    "pl": "Co to za śmieć? Nie możemy budować z takich... nienaturalnych rzeczy. Zabierz to, XX. Albo lepiej sam się tego pozbędę."
+  },
+  "RNPC.Wesley.GR.Unique.14": {
+    "en": "8de42955",
+    "pl": "Glorit? Natychmiast zabierz to z Nel'Vari!! Rozumiesz?!"
+  },
+  "RNPC.Wesley.GR.Unique.15": {
+    "en": "effbb20f",
+    "pl": "Co to jest? Wykute z <i>gloritu</i>? Co za ohyda..."
+  },
+  "RNPC.Wesley.GR.Unique.16": {
+    "en": "3c32b9e5",
+    "pl": "Co to? Nielegalne narzędzie z gloritu? Każę je natychmiast zniszczyć. Hmpf. Jest starożytne nelvariańskie słowo na kilofy z gloritu: <i>\"Fua'uhla\"</i>. Znaczy \"niszczyciel światów\"."
+  },
+  "RNPC.Wesley.GR.Unique.17": {
+    "en": "9cb9f8a7",
+    "pl": "Konewka z gloritu? Każę ją zniszczyć. Natychmiast."
+  },
+  "RNPC.Wesley.GR.Unique.18": {
+    "en": "96c229f8",
+    "pl": "Co za upiorna broń. Nivara powinna wiedzieć, że ktoś wniósł ją do Nel'Vari. Będzie miała powód do niepokoju. Daj mi to."
+  },
+  "RNPC.Wesley.GR.Unique.19": {
+    "en": "da1f6f34",
+    "pl": "Czy masz oczy, XX? Nie widzisz, że w tym naszyjniku tkwi kawałek gloritu? Nie wiem, od kogo go masz, ale zaraz się go pozbędę."
+  },
+  "RNPC.Wesley.GR.Unique.20": {
+    "en": "3afaa303",
+    "pl": "Hę? Oddajesz mi obrączkę? XX, czyżby nie spełniła twoich oczekiwań? Hmpf, może i nie. Jaka szkoda..."
+  },
+  "RNPC.Wesley.GR.Unique.21": {
+    "en": "0d92d8f3",
+    "pl": "Och, czyżby w naszyjniku przybył żołądź od ciebie? Ach, XX, co za wyraz nelvariańskiej tradycji... Zaraz, żołędzi jest dokładnie tyle samo co wtedy, gdy ci go dawałem..."
+  },
+  "RNPC.Wesley.GR.Unique.22": {
+    "en": "f07e0d14",
+    "pl": "Ach... miodowar?! No... jeden mały łyk chyba nie zaszkodzi. Dziękuję!"
+  },
+  "RNPC.Wesley.GR.Unique.23": {
+    "en": "c3ae82dd",
+    "pl": "Co za piękna kompozycja kwiatów. Dziękuję, XX."
+  },
+  "RNPC.Wesley.GR.Unique.24": {
+    "en": "9d4c846d",
+    "pl": "Uff! Co ty TAM masz? ...Och, to nawóz. Wydaje się wyjątkowo mocny. Zaraz zaniosę go tam, gdzie jest potrzebny, dziękuję."
+  },
+  "RNPC.Wesley.GR.Unique.25": {
+    "en": "4326dcfa",
+    "pl": "Hę? Co to za breja? Nie, dziękuję!"
+  },
+  "RNPC.Wesley.GR.Unique.26": {
+    "en": "5a068d4b",
+    "pl": "Fuuj... naprawdę jecie coś takiego w Sun Haven? Nieee, dziękuję!"
+  },
+  "RNPC.Wesley.GR.Unique.27": {
+    "en": "3a0a76e3",
+    "pl": "Hmpf, mam to zjeść? Kto je taki płat mięsa? Zupełne barbarzyństwo."
+  },
+  "RNPC.Wesley.GR.Unique.28": {
+    "en": "83d2908c",
+    "pl": "Skąd w ogóle pomysł, że mogłoby mi się spodobać coś takiego?"
+  },
+  "RNPC.Wesley.GR.Unique.29": {
+    "en": "a55883a4",
+    "pl": "Ależ jaka urocza ryba. Jest cudowna! Hę? Jak to na pewno mi się spodoba, \"bo oboje jesteśmy snobami\"?! Hmpf!"
+  },
+  "RNPC.Wesley.GR.Unique.30": {
+    "en": "e45f9903",
+    "pl": "Winogrona? Dla mnie? Nie trzeba było, XX. Dziękuję."
+  },
+  "RNPC.Wesley.GR.Unique.31": {
+    "en": "59ee4d7b",
+    "pl": "Słucham? Ta płyta była dla CIEBIE, XX. Czyżby nie przypadła ci do gustu? Hmpf."
+  },
+  "RNPC.Wesley.GR.Unique.32": {
+    "en": "ac7a9925",
+    "pl": "Jaki piękny klejnot. Ma tak niezwykły szlif... a jego energia wydaje się niesamowicie znajoma... Hm, Starszy Gorwin na pewno to doceni. Zaraz mu go pokażę!"
+  },
+  "RNPC.Wesley.GR.Unique.33": {
+    "en": "e366ebea",
+    "pl": "C-co tu masz? Czy to... czy to... KSIĘGA ze starożytnymi nelvariańskimi tekstami?![]...Zaraz, nie. To tylko STERTA PUSTYCH KARTEK. Hmpf!"
+  },
+  "RNPC.Wesley.GR.Unique.34": {
+    "en": "9fcda8df",
+    "pl": "Co to? Kamień z rzeźbieniem? Ze starożytnego Nel'Vari? Daj zobac... OOSH'A WIXLIASHA! O'AJ'LOZA, O'AJ'LOZA, <color=#880808>O'AJ'LOZZZAAAAAA</color>!!!! RAAAA!![]...NIE!! T-to na pewno NIE jest z Nel'Vari... to nie... to... Hę? Nie. Zatrzymam go, dziękuję. Jest mi... potrzebny. Zostaw mnie w spokoju."
+  },
+  "RNPC.Wesley.GR.Unique.35": {
+    "en": "d274b9cd",
+    "pl": "Zaraz, co to? Starożytny nelvariański tekst? Chwileczkę... przecież to pismo Starszego Gorwina. Hm. XX, chyba lepiej porozmawiaj o tym ze Starszym.[]Hę? Och, nie, tekst zatrzymam. <i>Udawajmy</i>, że trafi prosto do Starszego Gorwina, dobrze? Znakomicie."
+  },
+  "RNPC.Wesley.Likes": {
+    "en": "f0da5324",
+    "pl": "Miód liliowy, miód, snobfish, winogrona, miód lotosowy, miodowy kwiat, miód lawendowy, miodowar, herbata z indiglowu, wiciokrzew, jagodowa sałatka, smocza herbata, winogronowy sok, bukiet czerwonych róż i bukiet niebieskich róż"
+  },
+  "RNPC.Wesley.MLP": {
+    "en": "d353a110",
+    "pl": "Co to za dziwo, XX? Na pewno nigdy czegoś takiego nie widziałem. Mam to wypić? Hmpf. Nie ufam temu, ale jeśli tego chcesz, to na pewno jest dobry powód.[]<i>Wesley wypija miksturę... i zapomina o całym waszym związku!</i>[]...Czemu wypiłem tę miksturę?"
+  },
+  "RNPC.Wesley.MLP.Married": {
+    "en": "e523aeeb",
+    "pl": "Co to za mikstura, XX? Na pewno nigdy czegoś takiego nie widziałem. Mam to wypić? Hmpf. Nie ufam temu, ale jeśli tego chcesz, to na pewno jest dobry powód.[]<i>Wesley wypija miksturę... i zapomina o całym waszym małżeństwie!</i>[]...Czemu wypiłem tę miksturę? I czemu mam pierścień? To jakiś dziwny psikus, XX? Grr... Czy to Vaan cię na mnie nasłał?"
+  },
+  "RNPC.Wesley.OL.Dating1": {
+    "en": "9eb41244",
+    "pl": "Masz dziś sprawy w Nel'Vari? Wiesz, że wioska zawsze jest dla ciebie otwarta."
+  },
+  "RNPC.Wesley.OL.Dating2": {
+    "en": "447c0df7",
+    "pl": "Spędzaj więcej czasu w Nel'Vari, XX. Z tobą w wiosce jest lepiej."
+  },
+  "RNPC.Wesley.OL.Dating3": {
+    "en": "3086c2f8",
+    "pl": "Nivara ciepło o tobie mówi. Na pewno wie już o naszym związku..."
+  },
+  "RNPC.Wesley.OL.Dating4": {
+    "en": "1648d200",
+    "pl": "Odkąd bywasz w Nel'Vari, kwiaty chyba kwitną piękniej niż kiedykolwiek."
+  },
+  "RNPC.Wesley.OL.Dating5": {
+    "en": "0ea471b0",
+    "pl": "Nie mogę pozbyć się wrażenia, że Nel'Vari się zmienia. Ale zastanawiam się, co to znaczy dla przyszłości."
+  },
+  "RNPC.Wesley.OL.Fall1": {
+    "en": "92ca1011",
+    "pl": "Znajduję na ziemi więcej liści niż zwykle... Co się dzieje?"
+  },
+  "RNPC.Wesley.OL.Fall2": {
+    "en": "ceda7721",
+    "pl": "O tej porze roku wietrzyk ma w sobie pewną rześkość. Niektórzy w Nel'Vari tego nie lubią, ale dla mnie jest orzeźwiający."
+  },
+  "RNPC.Wesley.OL.Fall3": {
+    "en": "5d72eec3",
+    "pl": "Tyle do zrobienia, a zima nadchodzi tak szybko..."
+  },
+  "RNPC.Wesley.OL.Fall4": {
+    "en": "69fa1559",
+    "pl": "Tyle do zrobienia, tyle do zrobienia. Proszę zejść z drogi. Jestem w oficjalnej sprawie, jak zawsze!"
+  },
+  "RNPC.Wesley.OL.Fall5": {
+    "en": "6f9dd3b2",
+    "pl": "W waszym lesie w Sun Haven liście o tej porze usychają i opadają. Nie wyobrażam sobie tak strasznego widoku."
+  },
+  "RNPC.Wesley.OL.MarriedFall1": {
+    "en": "4b839ed6",
+    "pl": "Liście w Nel'Vari nie zmieniają barw tak jak w Sun Haven, ale i w Nel'Vari zachodzą zmiany... Jestem na to dowodem."
+  },
+  "RNPC.Wesley.OL.MarriedFall2": {
+    "en": "ea6ba800",
+    "pl": "Jesienią Nivara drzemie częściej niż zwykle. Nikomu nie mów, że wiesz to ode mnie."
+  },
+  "RNPC.Wesley.OL.MarriedFall3": {
+    "en": "99280196",
+    "pl": "Przyznam, że te czerwienie i pomarańcze w Sun Haven mają o tej porze roku pewien urok. Przynajmniej <i>odrobinę</i> uroku."
+  },
+  "RNPC.Wesley.OL.MarriedFall4": {
+    "en": "b6d895eb",
+    "pl": "Naprawdę muszę dopilnować, by wiewiórki miały dość żołędzi. Nie chcę, by zimą którakolwiek była chuda."
+  },
+  "RNPC.Wesley.OL.MarriedFall5": {
+    "en": "29c2ebf7",
+    "pl": "Słyszę, jak za elfickim lasem spadają liście. Hm? Nie wątp we mnie, XX. Elf taki jak ja ma swoje sposoby..."
+  },
+  "RNPC.Wesley.OL.MarriedSpring1": {
+    "en": "52a9b364",
+    "pl": "Znowu w drodze, kochanie? Zawsze miło na ciebie wpaść."
+  },
+  "RNPC.Wesley.OL.MarriedSpring2": {
+    "en": "1a4c3921",
+    "pl": "Wiosna to pora nowego życia. Odkąd cię znam, moje na pewno jest jak nowe."
+  },
+  "RNPC.Wesley.OL.MarriedSpring3": {
+    "en": "e2c1fe60",
+    "pl": "O tej porze roku wietrzyk jest taki łagodny. To ostatnie tchnienie zimowego gniewu."
+  },
+  "RNPC.Wesley.OL.MarriedSpring4": {
+    "en": "fff892c6",
+    "pl": "Mam nadzieję, że znajdę wieczorem chwilę, to popatrzymy razem na świetliki."
+  },
+  "RNPC.Wesley.OL.MarriedSpring5": {
+    "en": "d8577e86",
+    "pl": "Wybacz, kochanie. Brakuje mi teraz zapasów i jeśli nie masz w kieszeni dwudziestu koszy drzewnych lilii, to chyba nie możesz mi pomóc."
+  },
+  "RNPC.Wesley.OL.MarriedSummer1": {
+    "en": "7da0410d",
+    "pl": "Jak to \"tu jest tak gorąco czy to po prostu ty\"? Och... żart. Rozumiem."
+  },
+  "RNPC.Wesley.OL.MarriedSummer2": {
+    "en": "14cf5035",
+    "pl": "Zatańczę dla ciebie tradycyjny nelvariański taniec letniej miłości. H-hej, dokąd idziesz?! Wracaj i patrz!"
+  },
+  "RNPC.Wesley.OL.MarriedSummer3": {
+    "en": "2221d817",
+    "pl": "O tej porze roku miodowar jest wspaniały. Jeśli mi nie wierzysz, przyjdź dziś wieczorem do karczmy."
+  },
+  "RNPC.Wesley.OL.MarriedSummer4": {
+    "en": "71f62c37",
+    "pl": "Umiesz robić różne rzeczy, prawda, kochanie? Nie możesz... zrobić jakiegoś wachlarza? Czegokolwiek na ten letni upał."
+  },
+  "RNPC.Wesley.OL.MarriedSummer5": {
+    "en": "0c01adeb",
+    "pl": "O tej porze roku w karczmie jest wyjątkowo gwarno. Zaczynam myśleć, że muszę znaleźć sobie inne miejsce do pracy."
+  },
+  "RNPC.Wesley.OL.MarriedWinter1": {
+    "en": "29639a69",
+    "pl": "Gdy noce są wyjątkowo zimne, lubię miodowar z dodatkiem korzeni."
+  },
+  "RNPC.Wesley.OL.MarriedWinter2": {
+    "en": "274fd3e8",
+    "pl": "Nikomu tego nie mówiłem, ale o tej porze roku od chłodu swędzi mnie nos. Hej, tylko nikomu nie powtarzaj!"
+  },
+  "RNPC.Wesley.OL.MarriedWinter3": {
+    "en": "ae1433a7",
+    "pl": "Może gdy spędzisz w Nel'Vari zimę albo dwie, zrozumiesz, czemu nigdy nie chcieliśmy stąd odejść."
+  },
+  "RNPC.Wesley.OL.MarriedWinter4": {
+    "en": "0497d6f6",
+    "pl": "Zimno ci, kochanie? Mogę poprosić tkaczy, by zrobili ci zimowy płaszcz."
+  },
+  "RNPC.Wesley.OL.MarriedWinter5": {
+    "en": "9dd377af",
+    "pl": "Niektóre zwierzęta przesypiają zimę. Ciekawe, czy Elf też by tak umiał..."
+  },
+  "RNPC.Wesley.OL.Platonic1": {
+    "en": "55f8ba60",
+    "pl": "Witaj, XX, to znowu ty. Mam nadzieję, że w Nel'Vari wciąż wszystko ci odpowiada."
+  },
+  "RNPC.Wesley.OL.Platonic2": {
+    "en": "90156844",
+    "pl": "Starszy Gorwin dobrze o tobie mówił, zanim w ogóle cię poznał. Powinienem był bardziej zaufać jego osądowi."
+  },
+  "RNPC.Wesley.OL.Platonic3": {
+    "en": "f792331f",
+    "pl": "Czujesz to? Słodki zapach kwitnących drzew. Ach, właśnie dlatego robię to, co robię."
+  },
+  "RNPC.Wesley.OL.Platonic4": {
+    "en": "c6d7a117",
+    "pl": "Najmocniej przepraszam, ale planuję teraz wspólne grzybobranie. Może innym razem?"
+  },
+  "RNPC.Wesley.OL.Platonic5": {
+    "en": "7c962d62",
+    "pl": "Muszę przyznać, że twoja praca na farmie jest... dla Nel'Vari całkiem korzystna. -ekhem-, Dobra robota."
+  },
+  "RNPC.Wesley.OL.Spring1": {
+    "en": "2980607a",
+    "pl": "Przepraszam, to nie najlepsza pora na rozmowę. Chyba że wiesz coś o prowadzeniu zajęć z bezpiecznej obróbki drewna."
+  },
+  "RNPC.Wesley.OL.Spring2": {
+    "en": "3fc0c313",
+    "pl": "Pomaganie Starszemu daje mi satysfakcję, ale najbardziej lubię stąd widok. Całe Nel'Vari jest pod nami, a las ciągnie się aż po horyzont."
+  },
+  "RNPC.Wesley.OL.Spring3": {
+    "en": "f3a4aac6",
+    "pl": "Nie masz teraz czegoś ważnego do roboty?"
+  },
+  "RNPC.Wesley.OL.Spring4": {
+    "en": "46886d32",
+    "pl": "Godzę się na twoją obecność, ale nie będę cię niańczyć."
+  },
+  "RNPC.Wesley.OL.Spring5": {
+    "en": "75ae5a64",
+    "pl": "Nieźle się tu już urządzasz, co? I to tak szybko."
+  },
+  "RNPC.Wesley.OL.Spring6": {
+    "en": "69daa4d3",
+    "pl": "Wiosna? W Nel'Vari zawsze jest wiosna. Podziękuj za to Smoczycy Świata. Mówię poważnie!"
+  },
+  "RNPC.Wesley.OL.Summer1": {
+    "en": "05ed5cc3",
+    "pl": "O tej porze roku w lesie robi się tak gorąco. Trudno utrzymać porządek, ale to moja praca."
+  },
+  "RNPC.Wesley.OL.Summer2": {
+    "en": "6faa39c8",
+    "pl": "Jedyne, co lubię w lecie? Miód jest wyjątkowo słodki, a z takiego powstaje najlepszy miodowar."
+  },
+  "RNPC.Wesley.OL.Summer3": {
+    "en": "3ee08090",
+    "pl": "Jeśli masz kłopot z poceniem się, polecam garść błota z nelvariańskich strumieni. Latem działa cuda. Co? Nie patrz tak na mnie! To prawda!!"
+  },
+  "RNPC.Wesley.OL.Summer4": {
+    "en": "1c0134c5",
+    "pl": "Mówię ostatni raz, zamówienia na żołędzie idą na ZEWNĄTRZ... Och, to tylko ty. Myślałem, że to ktoś inny."
+  },
+  "RNPC.Wesley.OL.Summer5": {
+    "en": "cc3e661a",
+    "pl": "Hmm. W zeszłym roku Wielkie Drzewo miało 19 432 219 liści... a w tym doliczyłem się tylko 19 432 202... Chyba że źle policzyłem? Ale to niemożliwe! Sprawdzałem <i>trzy razy</i>!"
+  },
+  "RNPC.Wesley.OL.Winter1": {
+    "en": "30efea19",
+    "pl": "Przysięgam, czuję w powietrzu chłód... Większy niż zwykle."
+  },
+  "RNPC.Wesley.OL.Winter2": {
+    "en": "8a04f660",
+    "pl": "Śnieg? To brzmi... okropnie. Jakbym miał za mało problemów na głowie."
+  },
+  "RNPC.Wesley.OL.Winter3": {
+    "en": "c89bee1a",
+    "pl": "W chłodniejsze noce nelvariańskiej zimy miło pracuje się przy ciepłym miodowarze. To darmowa rada, jeśli chcesz."
+  },
+  "RNPC.Wesley.OL.Winter4": {
+    "en": "3bc897bc",
+    "pl": "Nie wiem, jak to jest w Sun Haven, ale w Nel'Vari zimą się nie zwalnia. Wciąż jest mnóstwo do zrobienia."
+  },
+  "RNPC.Wesley.OL.Winter5": {
+    "en": "f6265b25",
+    "pl": "Nivara mówi mi, że zima to piękna i ważna część natury, ale jeszcze nikt mnie do tego nie przekonał."
+  },
+  "RNPC.Wesley.RejectGift.R1": {
+    "en": "5decd478",
+    "pl": "Hę? Nie chcę twoich prezentów!"
+  },
+  "RNPC.Wesley.GR.Unique.36": {
+    "en": "a48e5870",
+    "pl": "Co za cudowny zbiór kwiatów. To zaszczyt, że dzielisz się nimi ze mną, XX."
+  },
+  "RNPC.Wesley.GR.Unique.37": {
+    "en": "35d63d17",
+    "pl": "O rety! Musimy zanieść tę lilię do zaklinacza, i to biegiem!"
+  },
+  "RNPC.Wesley.GR.Unique.38": {
+    "en": "a19acf79",
+    "pl": "Świat jest lepszy bez takich rzeczy, hmpf."
+  }
+}

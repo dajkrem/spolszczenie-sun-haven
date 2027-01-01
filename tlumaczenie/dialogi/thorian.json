@@ -1,0 +1,1522 @@
+{
+  "RNPC.Thorian.Cycle01.D": {
+    "en": "8cf1639d",
+    "pl": "Ach, witaj ponownie, XX. Widzę, że jeszcze nie opuszczasz miasta. Cóż to, czyżby mój widok też był zaskoczeniem?"
+  },
+  "RNPC.Thorian.Cycle01.O1": {
+    "en": "e730ec30",
+    "pl": "Nie powinieneś... uciekać z miasta?"
+  },
+  "RNPC.Thorian.Cycle01.R1": {
+    "en": "168eb1bf",
+    "pl": "Mam tu mnóstwo niedokończonych spraw. A dzięki twojej współpracy z maginią czasu doszło mi ich jeszcze więcej. Oczywiście nie mam ci tego za złe. Jest, jak jest.[]Co do tych, których wysłano, by mnie pojmali... Cóż, schwytania można uniknąć na wiele sposobów: przemykać ukrytymi zaułkami albo trzymać się miejsc, gdzie straż jest najsłabsza. A gdy wszystko inne zawodzi, wystarczy zapłacić strażnikom, by \"niczego nie znaleźli\". Działa cuda.[]Tak, prędzej czy później się przekonasz, że koła tego miasta kręcą się dzięki smarowi zwanemu \"korupcją\"."
+  },
+  "RNPC.Thorian.Cycle01.O1a": {
+    "en": "f59e48ca",
+    "pl": "Bardzo oddajesz się swojej sprawie."
+  },
+  "RNPC.Thorian.Cycle01.R1a": {
+    "en": "56d88f0d",
+    "pl": "Hmhm. W tej kwestii być może znajdziemy wspólny język. Ty też całkowicie oddajesz się temu, co sobie postanowisz. Więcej nas łączy, niż dzieli, przynajmniej pod tym względem."
+  },
+  "RNPC.Thorian.Cycle01.O1b": {
+    "en": "3a351e77",
+    "pl": "Taki złodziejski szubrawiec nie powinien się tu pokazywać."
+  },
+  "RNPC.Thorian.Cycle01.R1b": {
+    "en": "b84fa68a",
+    "pl": "Brak ci jeszcze obycia ze światem, by docenić zawiłości sprawiedliwości, prawda? Szkoda. Mogliśmy nawiązać współpracę korzystną dla obu stron, lecz przy takim nastawieniu być może okaże się to niemożliwe."
+  },
+  "RNPC.Thorian.Cycle01.O2": {
+    "en": "d5069c23",
+    "pl": "Czyli jesteś złodziejem?"
+  },
+  "RNPC.Thorian.Cycle01.R2": {
+    "en": "722a074b",
+    "pl": "\"Złodziej\" to takie nieprzyjemne określenie. Uważam się za kogoś o wiele szlachetniejszego niż chciwy na monety kieszonkowiec. \"Ukradłem\" tylko to, co kustosze sami odebrali prawowitym właścicielom. Te artefakty są już poza miastem i wracają do tych, którym je zabrano."
+  },
+  "RNPC.Thorian.Cycle01.O2a": {
+    "en": "d9451e6c",
+    "pl": "Czyli... \"dżentelmen-włamywacz\"?"
+  },
+  "RNPC.Thorian.Cycle01.R2a": {
+    "en": "759f17ed",
+    "pl": "Niech będzie. Mógłbym chyba dostać gorszy przydomek. W sensie ścisłym, według praw tego miasta, rzeczywiście \"ukradłem\" te artefakty."
+  },
+  "RNPC.Thorian.Cycle01.O2b": {
+    "en": "684cd7ed",
+    "pl": "Kradzieży nic nie usprawiedliwia."
+  },
+  "RNPC.Thorian.Cycle01.R2b": {
+    "en": "b630c20a",
+    "pl": "Otwórz oczy. Masz wielkie możliwości i wiem, że na to akurat cię stać. Wiem to."
+  },
+  "RNPC.Thorian.Cycle02.D": {
+    "en": "b1c65c9e",
+    "pl": "Dzień dobry, XX. Czy możemy już zostawić za sobą przykrą sprawę mojej pracy? Chciałbym się o tobie wiele dowiedzieć."
+  },
+  "RNPC.Thorian.Cycle02.O1": {
+    "en": "8f5edc7a",
+    "pl": "Chcesz dowiedzieć się czegoś o mnie...?"
+  },
+  "RNPC.Thorian.Cycle02.R1": {
+    "en": "16b73178",
+    "pl": "Mówiłem już: twoje umiejętności i chęć pomagania innym uważam za godne najwyższej pochwały. Ciekawa z ciebie osoba. Ktoś, kogo chciałbym lepiej poznać."
+  },
+  "RNPC.Thorian.Cycle02.O1a": {
+    "en": "2732f36a",
+    "pl": "Ja też chcę cię lepiej poznać."
+  },
+  "RNPC.Thorian.Cycle02.R1a": {
+    "en": "f8ebd162",
+    "pl": "Hmhm. Czy zatem darzymy się już wzajemnym szacunkiem? Chętnie zaspokoję nieco twoją ciekawość. Może się to nawet okazać korzystne dla obu stron. Zobaczymy więc, co przyniesie przyszłość?"
+  },
+  "RNPC.Thorian.Cycle02.O1b": {
+    "en": "7f7d327c",
+    "pl": "Zadawanie się z przestępcą to zły pomysł."
+  },
+  "RNPC.Thorian.Cycle02.R1b": {
+    "en": "cbf78fbb",
+    "pl": "Przykro mi to słyszeć. Sądziłem, że masz w sobie dość dojrzałości, by zrozumieć zawiłości moich tak zwanych \"przestępstw\". Być może się myliłem."
+  },
+  "RNPC.Thorian.Cycle02.O2": {
+    "en": "daa6b454",
+    "pl": "Czyli byłeś profesorem, zanim stałeś się..."
+  },
+  "RNPC.Thorian.Cycle02.R2": {
+    "en": "5ad63fd3",
+    "pl": "...poszukiwanym przestępcą, pozbawionym niemal wszystkiego, co miał, który ucieka przed prawem i ukrywa się w najpodlejszej części tego okropnego miasta? Tak. Wcześniej byłem kimś w rodzaju profesora.[]Nie jest to coś, czym chciałbym się chełpić. Wymagała tego postać, którą sobie stworzyłem, i droga do moich prawdziwych celów. Mimo to myślę, że rolę \"profesora\" odgrywałem całkiem dobrze."
+  },
+  "RNPC.Thorian.Cycle02.O2a": {
+    "en": "3959ce6d",
+    "pl": "A czego byłeś profesorem?"
+  },
+  "RNPC.Thorian.Cycle02.R2a": {
+    "en": "a9a28948",
+    "pl": "Historii i sztuk archeologicznych. Szczególnie tych związanych z Elfami i ich społecznościami. Właściwie jestem w tej dziedzinie czołowym znawcą. Zakon Kustoszy doskonale o tym wie, zwłaszcza teraz, gdy mnie zabrakło."
+  },
+  "RNPC.Thorian.Cycle02.O2b": {
+    "en": "fb592851",
+    "pl": "Na pewno wyglądasz jak profesor."
+  },
+  "RNPC.Thorian.Cycle02.R2b": {
+    "en": "fa9325c3",
+    "pl": "Tak sądzisz? Niepozorny mól książkowy, który żyje słowami spisanymi atramentem na papierze? W takim razie moje przebranie było bez skazy.[]Zajmowałem się historią i sztukami archeologicznymi. Szczególnie tymi związanymi z Elfami i ich społecznościami. Właściwie jestem w tej dziedzinie czołowym znawcą. Zakon Kustoszy doskonale o tym wie, zwłaszcza teraz, gdy mnie zabrakło."
+  },
+  "RNPC.Thorian.Cycle03.D": {
+    "en": "ed5d78e1",
+    "pl": "Widziałem w swoim czasie wielu, na których to miasto rzuciło urok. Jak się jednak dowiedziałem od pewnego znajomego, masz już za sobą jeden wyjazd stąd. Zastanawia mnie więc: co cię wtedy stąd wyrwało?"
+  },
+  "RNPC.Thorian.Cycle03.O1": {
+    "en": "e2d20218",
+    "pl": "(Podaj Thorianowi swój powód)"
+  },
+  "RNPC.Thorian.Cycle03.R1": {
+    "en": "1ca222b8",
+    "pl": "...Rozumiem. Czyli ty też czujesz wyższe powołanie? Jakie to zabawne, że ciebie powołanie wyprowadziło <i>z</i> tego miasta, a mnie <i>do</i> niego przywiodło."
+  },
+  "RNPC.Thorian.Cycle03.O1a": {
+    "en": "c69c9aee",
+    "pl": "Nie pochodzisz z tego miasta?"
+  },
+  "RNPC.Thorian.Cycle03.R1a": {
+    "en": "aa2ccfac",
+    "pl": "Nie, nie stąd.[]<i>Thorian milknie i wpatruje się w coś, co chyba tylko on widzi. Nie drążysz tematu.</i>"
+  },
+  "RNPC.Thorian.Cycle03.O1b": {
+    "en": "e14f6889",
+    "pl": "To skąd pochodzisz?"
+  },
+  "RNPC.Thorian.Cycle03.R1b": {
+    "en": "f925a32b",
+    "pl": "...Z innych stron. Dalekich od tego miejsca.[]<i>Thorian milknie i wpatruje się w coś, co chyba tylko on widzi. Nie drążysz tematu.</i>"
+  },
+  "RNPC.Thorian.Cycle03.O2": {
+    "en": "b9c23a28",
+    "pl": "Twierdzisz, że kustosze ukradli swoje artefakty, ale skąd ta pewność?"
+  },
+  "RNPC.Thorian.Cycle03.R2": {
+    "en": "b56da726",
+    "pl": "Starannie prześledziłem dzieje wielu artefaktów kustoszy. Niejeden odebrano komuś siłą podczas bitew w odległej przeszłości. Zakon Kustoszy nie ma żadnych praw do tych skradzionych rzeczy.[]Pracuję nad tym, by naprawić tę niesprawiedliwość. To ani łatwe, ani bezpieczne zadanie. Ale przywykłem do narażania się na niebezpieczeństwo."
+  },
+  "RNPC.Thorian.Cycle03.O2a": {
+    "en": "b54cd564",
+    "pl": "Chyba rozumiem twój punkt widzenia."
+  },
+  "RNPC.Thorian.Cycle03.R2a": {
+    "en": "c3daa09d",
+    "pl": "Aż trudno uwierzyć, jak inaczej wygląda świat, gdy tylko zechce się otworzyć umysł na cudzy punkt widzenia. To, co jeden nazwie \"przestępstwem\", drugi może nazwać \"sprawiedliwością\"."
+  },
+  "RNPC.Thorian.Cycle03.O2b": {
+    "en": "89701f3a",
+    "pl": "A jeśli nie postępujesz słusznie?"
+  },
+  "RNPC.Thorian.Cycle03.R2b": {
+    "en": "6a979aed",
+    "pl": "Naprawdę miałem nadzieję, że akurat ty, ze wszystkich, których tu poznałem, to zrozumiesz. Może zupełnie się pomyliłem."
+  },
+  "RNPC.Thorian.Cycle04.D": {
+    "en": "de872616",
+    "pl": "Skoro już tu jesteś, spróbuj herbaty. Parzy się ją na wodzie prosto ze Zdroju. Okropieństwo, ale gdy wypije się jej dość dużo, naprawdę można się przekonać."
+  },
+  "RNPC.Thorian.Cycle04.O1": {
+    "en": "8d52fcaf",
+    "pl": "Długo już mieszkasz w tym mieście?"
+  },
+  "RNPC.Thorian.Cycle04.R1": {
+    "en": "b1bfabf5",
+    "pl": "Bardzo długo. Dłużej, niż kiedykolwiek bym chciał, ale ten czas był konieczny. Na pewno już się domyślasz, że przybyłem tu, by odzyskać to, co skradziono.[]Prawdę mówiąc, odzyskać <i>wszystkiego</i> się nie da, nawet ja tego nie dokonam. Mimo to naprawić choćby część tej niesprawiedliwości...[]Dość powiedzieć, że spędziłem tu o całe życie za dużo, a wciąż mam wiele do zrobienia."
+  },
+  "RNPC.Thorian.Cycle04.O1a": {
+    "en": "7c76d152",
+    "pl": "Czyli nienawidzisz całego miasta?"
+  },
+  "RNPC.Thorian.Cycle04.R1a": {
+    "en": "b20a44d9",
+    "pl": "Jeśli miałbym wskazać miejsce, które lubię, to właśnie te doki. Nad wodami Zdroju, gdzie słychać odległe wodospady... Ludzie w tej dzielnicy nie są tak zadufani. Próbują po prostu związać koniec z końcem."
+  },
+  "RNPC.Thorian.Cycle04.O1b": {
+    "en": "65e39aec",
+    "pl": "Nie ma w mieście miejsca, które lubisz?"
+  },
+  "RNPC.Thorian.Cycle04.R1b": {
+    "en": "2d5cae41",
+    "pl": "Jeśli miałbym wskazać miejsce, które lubię, to właśnie te doki. Nad wodami Zdroju, gdzie słychać odległe wodospady... Rosną tu drzewa, a ludzie nie są tak zadufani. Próbują po prostu związać koniec z końcem."
+  },
+  "RNPC.Thorian.Cycle04.O2": {
+    "en": "b339e31c",
+    "pl": "Jest w tym mieście miejsce, które jest ci naprawdę bliskie?"
+  },
+  "RNPC.Thorian.Cycle04.R2": {
+    "en": "feeeaef1",
+    "pl": "W tym mieście? Nie. Mam takie miejsce, ale leży daleko za jego murami, w krainie, do której nie mogę dotrzeć.[]...Poza tym lubię słuchać przyrody. Naturalnych, niczym nietłumionych odgłosów świata. To wtedy czuję się najbardziej u siebie i łatwiej mi zebrać myśli, gdy przyćmi je smog tego miasta. Lubię proste rzeczy."
+  },
+  "RNPC.Thorian.Cycle04.O2a": {
+    "en": "251e10f0",
+    "pl": "A jednak ubierasz się tak wytwornie..."
+  },
+  "RNPC.Thorian.Cycle04.R2a": {
+    "en": "10c25bb0",
+    "pl": "Hmpf. Przyznam, że uległem też niektórym wykwintniejszym gustom, jakie oferuje miasto. Liście zmieniają barwy, korzenie pną się na zewnątrz... Nawet ja nie jestem odporny na odrobinę zmian."
+  },
+  "RNPC.Thorian.Cycle04.O2b": {
+    "en": "270c0440",
+    "pl": "Akurat. Spójrz tylko, jak się ubierasz."
+  },
+  "RNPC.Thorian.Cycle04.R2b": {
+    "en": "ce939895",
+    "pl": "Hrumpf! No więc polubiłem niektóre wykwintniejsze rzeczy, jakie oferuje miasto. Jestem tu od dawna, czy nie wolno mi choć trochę się przystosować?"
+  },
+  "RNPC.Thorian.Cycle05.D": {
+    "en": "79056a51",
+    "pl": "Znowu na siebie wpadamy, co? Przypadkiem, a może celowo, hmhm?"
+  },
+  "RNPC.Thorian.Cycle05.O1": {
+    "en": "a4df8233",
+    "pl": "\"Hmhm\"... Twój śmiech jest taki serdeczny, a zarazem powściągliwy..."
+  },
+  "RNPC.Thorian.Cycle05.R1": {
+    "en": "bc37f39a",
+    "pl": "Kiedyś śmiałem się bez umiaru i napełniałem całe izby swoją radością. Taka hałaśliwość nie przystoi jednak w mieście wytwornemu dżentelmenowi. Nauczyłem się więc trzymać swój śmiech w przyzwoitych granicach."
+  },
+  "RNPC.Thorian.Cycle05.O1a": {
+    "en": "255f1c3c",
+    "pl": "Podziwiam twoje opanowanie."
+  },
+  "RNPC.Thorian.Cycle05.R1a": {
+    "en": "d7b83bc5",
+    "pl": "Widzę, że cenisz dobre maniery. Zachowujemy się nie tak, jak chcemy, lecz tak, jak się od nas oczekuje. Takie są pęta \"cywilizowanej kultury\" i taką rolę muszę grać. Na razie."
+  },
+  "RNPC.Thorian.Cycle05.O1b": {
+    "en": "85b892d3",
+    "pl": "Rozluźnij się i śmiej się tak naprawdę."
+  },
+  "RNPC.Thorian.Cycle05.R1b": {
+    "en": "533d7f00",
+    "pl": "Musisz zrozumieć, że dla kogoś w moim... \"położeniu\" wtopienie się w wyższe sfery to klucz do sukcesu. Nie musisz się martwić o to, jak wyrażam siebie."
+  },
+  "RNPC.Thorian.Cycle05.O2": {
+    "en": "9f4f6667",
+    "pl": "Jak ci się teraz żyje jako przestępcy?"
+  },
+  "RNPC.Thorian.Cycle05.R2": {
+    "en": "2cf65985",
+    "pl": "O wiele lepiej, choć trudno w to uwierzyć. Moja kryjówka w Dzielnicy Portowej to wszystko, czego <i>naprawdę</i> mi trzeba. Nie będę tęsknił za domem i sąsiedztwem w Złotych Łanach. W każdym razie nie za bardzo.[]Choć ścigają mnie władze, mogę zajmować się swoimi sprawami o wiele swobodniej. Oczywiście za cenę kilku złotych monet. Za to ciężar idealnego profesora zniknął."
+  },
+  "RNPC.Thorian.Cycle05.O2a": {
+    "en": "29aea026",
+    "pl": "Cieszę się, że w końcu jesteś szczęśliwy."
+  },
+  "RNPC.Thorian.Cycle05.R2a": {
+    "en": "801ab190",
+    "pl": "...Dziękuję. Niewielu kiedykolwiek obchodziło moje szczęście. Cieszę się, że mogę cię do nich zaliczyć."
+  },
+  "RNPC.Thorian.Cycle05.O2b": {
+    "en": "3ac2594b",
+    "pl": "Ogromny dom, mnóstwo pieniędzy... W życiu nie oddam czegoś takiego."
+  },
+  "RNPC.Thorian.Cycle05.R2b": {
+    "en": "7657db55",
+    "pl": "Cóż za dziecinność."
+  },
+  "RNPC.Thorian.Cycle06.D": {
+    "en": "af62475b",
+    "pl": "Straciłem dobrze płatną pracę i wspaniałą willę, a teraz jestem skazany na najbiedniejszą część tego miasta. A jednak zyskałem coś o wiele cenniejszego niż to wszystko."
+  },
+  "RNPC.Thorian.Cycle06.O1": {
+    "en": "069c5692",
+    "pl": "Co takiego zyskałeś?"
+  },
+  "RNPC.Thorian.Cycle06.R1": {
+    "en": "ad593558",
+    "pl": "Ciebie, rzecz jasna. Jedyny promyk światła w tym mieście cieni. Mimo wszystko stajesz się dla mnie kimś bardzo cennym."
+  },
+  "RNPC.Thorian.Cycle06.O1a": {
+    "en": "6f307d39",
+    "pl": "Cieszę się, że dzięki mnie nie tracisz zmysłów."
+  },
+  "RNPC.Thorian.Cycle06.R1a": {
+    "en": "f7078620",
+    "pl": "To znacznie więcej niż zachowanie zmysłów. Byłem sam tak długo... Przyznam, że bardzo potrzebowałem kogoś takiego jak ty."
+  },
+  "RNPC.Thorian.Cycle06.O1b": {
+    "en": "45527a03",
+    "pl": "Może poszukaj sobie innych przyjaciół."
+  },
+  "RNPC.Thorian.Cycle06.R1b": {
+    "en": "32bbd63d",
+    "pl": "Proszę cię, XX. Miej we mnie więcej wiary. Albo choć lepiej zrozum sytuację. W tym mieście mam tylko ciebie. Nie zaczynaj teraz we mnie wątpić."
+  },
+  "RNPC.Thorian.Cycle06.O2": {
+    "en": "dffbb67d",
+    "pl": "Jak ma się udać nasz związek, skoro jesteś poszukiwany?"
+  },
+  "RNPC.Thorian.Cycle06.R2": {
+    "en": "2f0335b2",
+    "pl": "Tym nie musisz się martwić. Póki żyję, to ja będę się martwił. Ty po prostu żyj w spokoju."
+  },
+  "RNPC.Thorian.Cycle06.O2a": {
+    "en": "6a6e7f6b",
+    "pl": "Skąd w tobie taka potrzeba chronienia innych?"
+  },
+  "RNPC.Thorian.Cycle06.R2a": {
+    "en": "29a1b95b",
+    "pl": "Mam to we krwi, taki już jestem. Zanim zostałem profesorem, złodziejem czy kimkolwiek innym... byłem obrońcą."
+  },
+  "RNPC.Thorian.Cycle06.O2b": {
+    "en": "7bc5c114",
+    "pl": "Umiem o siebie zadbać."
+  },
+  "RNPC.Thorian.Cycle06.R2b": {
+    "en": "3a8bfa1e",
+    "pl": "Być może umiesz, ale ja mam to we krwi. Taki już jestem. Zanim zostałem profesorem, złodziejem czy kimkolwiek innym... byłem obrońcą."
+  },
+  "RNPC.Thorian.Cycle07.D": {
+    "en": "e27ae3ef",
+    "pl": "XX, chciałbym cię o coś zapytać."
+  },
+  "RNPC.Thorian.Cycle07.O1": {
+    "en": "4858a1e2",
+    "pl": "O co chodzi, Thorianie?"
+  },
+  "RNPC.Thorian.Cycle07.R1": {
+    "en": "806bbf35",
+    "pl": "Stajemy się sobie bardzo bliscy. Czas, byśmy usiedli i <i>porozmawiali</i>. Ze względu na okoliczności nie mogę oczywiście zaproponować ci niczego wytwornego... Ale może napijesz się ze mną herbaty tu, w dokach?"
+  },
+  "RNPC.Thorian.Cycle07.O1a": {
+    "en": "404cba15",
+    "pl": "Oczywiście."
+  },
+  "RNPC.Thorian.Cycle07.R1a": {
+    "en": "e0b7a237",
+    "pl": "Znakomicie. Spotkajmy się jutro o 16:00 przed moim gabinetem. Tam porozmawiamy dalej."
+  },
+  "RNPC.Thorian.Cycle07.O1b": {
+    "en": "be343e3a",
+    "pl": "Chyba nie mam na to czasu."
+  },
+  "RNPC.Thorian.Cycle07.R1b": {
+    "en": "b647ca12",
+    "pl": "...Jaka szkoda. Gdyby coś się w tej sprawie zmieniło, przyjdź jutro o 16:00 pod mój gabinet, dobrze?"
+  },
+  "RNPC.Thorian.Cycle08.D": {
+    "en": "585a78d3",
+    "pl": "Kochanie, wyglądasz dziś absolutnie olśniewająco. Naprawdę nie dajesz się trudom życia."
+  },
+  "RNPC.Thorian.Cycle08.O1": {
+    "en": "fc8e3254",
+    "pl": "Jakim \"trudom życia\"?"
+  },
+  "RNPC.Thorian.Cycle08.R1": {
+    "en": "23141abd",
+    "pl": "Hm, no wiesz. Stres, strata. Gniew, walka. Wielkie czy małe, to wszystko jest ciągłym \"naporem\" świata. Jedni znoszą go lepiej, inni gorzej."
+  },
+  "RNPC.Thorian.Cycle08.O1a": {
+    "en": "39e04e7b",
+    "pl": "Chyba faktycznie całkiem dobrze to znoszę."
+  },
+  "RNPC.Thorian.Cycle08.R1a": {
+    "en": "5fe02eb7",
+    "pl": "Pamiętaj tylko, że gdy będzie trzeba, zawsze ci pomogę. Nigdy więcej nie będziesz dźwigać swoich ciężarów w samotności. To ci obiecuję."
+  },
+  "RNPC.Thorian.Cycle08.O1b": {
+    "en": "6daf76b3",
+    "pl": "To tylko tak wygląda, ale..."
+  },
+  "RNPC.Thorian.Cycle08.R1b": {
+    "en": "214a3469",
+    "pl": "...Dźwigasz ciężar, którego nie widać. Rozumiem. Nigdy więcej nie będziesz go dźwigać w samotności, to ci obiecuję."
+  },
+  "RNPC.Thorian.Cycle08.O2": {
+    "en": "79e02479",
+    "pl": "Jesteś Elfem. Nie przeszkadza ci, że nosisz tyle mechanicznych błyskotek?"
+  },
+  "RNPC.Thorian.Cycle08.R2": {
+    "en": "55ecaeff",
+    "pl": "Jak wiele rzeczy w tym mieście, do czegoś służą. Nie twierdzę, że je uwielbiam, ale przywykłem do tego, że są przydatne. Czasem trudno na nich nie polegać."
+  },
+  "RNPC.Thorian.Cycle08.O2a": {
+    "en": "0c37bab9",
+    "pl": "Nie ma nic złego w narzędziu, które działa."
+  },
+  "RNPC.Thorian.Cycle08.R2a": {
+    "en": "4f336aca",
+    "pl": "Też tak uważam. Będę używał tych narzędzi, dopóki będą mi potrzebne, a potem zostaną zniszczone. Czy to dobrze, czy źle? Nie wiem, ale nie zaprzątam sobie głowy takimi pytaniami."
+  },
+  "RNPC.Thorian.Cycle08.O2b": {
+    "en": "94ba6a36",
+    "pl": "To brzmi obłudnie. Gdzie twoje zasady?"
+  },
+  "RNPC.Thorian.Cycle08.R2b": {
+    "en": "4ca19582",
+    "pl": "Hm... Może i jestem obłudny. A może po prostu umiem korzystać z narzędzi, które mam pod ręką. Nie spodziewałem się, że wdam się dziś z tobą w tak uciążliwy spór o moralność."
+  },
+  "RNPC.Thorian.Cycle09.D": {
+    "en": "825d9d64",
+    "pl": "Zaraz, chwileczkę, masz coś na twarzy... No już, tylko smużka. Po kłopocie."
+  },
+  "RNPC.Thorian.Cycle09.O1": {
+    "en": "675703ac",
+    "pl": "Bardzo się o mnie troszczysz."
+  },
+  "RNPC.Thorian.Cycle09.R1": {
+    "en": "dc48ec9a",
+    "pl": "Mówiłem ci. Tym właśnie się zajmuję. Kiedyś chroniłem wioski przed tym, co krążyło po mrocznych lasach. Teraz... czuwam nad tobą."
+  },
+  "RNPC.Thorian.Cycle09.O1a": {
+    "en": "206710ff",
+    "pl": "Ach tak? No... a ty masz plamkę na marynarce!"
+  },
+  "RNPC.Thorian.Cycle09.R1a": {
+    "en": "b95bef5d",
+    "pl": "Niezła próba, ale wiem, że moja marynarka jest bez skazy. Sprawdziłem ją dziś rano, zanim wyszedłem."
+  },
+  "RNPC.Thorian.Cycle09.O1b": {
+    "en": "a7219d45",
+    "pl": "Lubię, gdy nade mną czuwasz."
+  },
+  "RNPC.Thorian.Cycle09.R1b": {
+    "en": "52de8047",
+    "pl": "To dobrze. Znacznie ułatwia mi to zadanie."
+  },
+  "RNPC.Thorian.Cycle09.O2": {
+    "en": "6011ad41",
+    "pl": "Jak długo nasz związek ma się kręcić wokół tych twoich kradzieży?"
+  },
+  "RNPC.Thorian.Cycle09.R2": {
+    "en": "fa5cbbd8",
+    "pl": "Po pierwsze, to <i>akcja odzyskiwania</i>... A po drugie, już niedługo, to ci obiecuję.[]Niektórych artefaktów nie udało mi się odzyskać, ale od początku wiedziałem, że raczej nie zdobędę wszystkich. Cieszę się z tego, co udało mi się wynieść. To mi wystarczy, przysięgam."
+  },
+  "RNPC.Thorian.Cycle09.O2a": {
+    "en": "941114ba",
+    "pl": "Będę cię wspierać, aż skończysz swoje dzieło."
+  },
+  "RNPC.Thorian.Cycle09.R2a": {
+    "en": "1cfdb23e",
+    "pl": "Dziękuję. Tyle w tobie wyrozumiałości... Naprawdę to doceniam."
+  },
+  "RNPC.Thorian.Cycle09.O2b": {
+    "en": "f183fbdc",
+    "pl": "Nie możesz zamiast tego myśleć o mnie, Thorianie?"
+  },
+  "RNPC.Thorian.Cycle09.R2b": {
+    "en": "d82dce52",
+    "pl": "Hm... Cóż za dziecinność. Gdy zaczynałem swoją akcję odzyskiwania, nawet cię nie <i>znałem</i>. Ale teraz znam i przysięgam, że jesteś dla mnie na pierwszym miejscu. Potrzebuję tylko jeszcze trochę czasu..."
+  },
+  "RNPC.Thorian.Cycle10.D": {
+    "en": "839b724a",
+    "pl": "Dobrze się czujesz, kochanie? Wyglądasz, jakby ostatnio ciągnęło cię do niepotrzebnych niebezpieczeństw. Mam nadzieję, że to nieprawda."
+  },
+  "RNPC.Thorian.Cycle10.O1": {
+    "en": "ea826edf",
+    "pl": "Z tym chronieniem to nie był żart."
+  },
+  "RNPC.Thorian.Cycle10.R1": {
+    "en": "bf0015ec",
+    "pl": "Mam nadzieję, że to dla ciebie nie za wiele. Po prostu dużo widziałem... Niebezpieczeństw i strat starczyłoby na wiele żyć.[]Słyszysz czasem, jak nocną ciszę rozdziera wycie wojennej bandy Demonów? Widzisz przed oczami szereg nagijskich kopijników, którzy zwierają tarcze w mur? Albo zupełne spustoszenie własnej ojczyzny? Ja tak.[]Jeśli posuwam się za daleko, wiedz, że to tylko dlatego, że chcę cię osłonić przed najgorszym, co jest na świecie."
+  },
+  "RNPC.Thorian.Cycle10.O1a": {
+    "en": "d8b5f217",
+    "pl": "Wiele masz za sobą. Dajmy sobie oboje trochę odetchnąć."
+  },
+  "RNPC.Thorian.Cycle10.R1a": {
+    "en": "86b6fe24",
+    "pl": "...Tak. Lata dają się we znaki takiemu staremu obrońcy jak ja. Może czas pomyśleć o spokojnym życiu i zostawić niebezpieczeństwa za sobą. Ale wtedy myślę o tym, co wciąż jest do stracenia. Czy naprawdę mogę teraz przestać?"
+  },
+  "RNPC.Thorian.Cycle10.O1b": {
+    "en": "a67ca231",
+    "pl": "To jeszcze nic, widuję gorsze rzeczy."
+  },
+  "RNPC.Thorian.Cycle10.R1b": {
+    "en": "60389396",
+    "pl": "Oby nie. A twoja beztroska to skrajna nierozwaga. Ucz się na moim przykładzie, XX. Jeśli nie dla mnie, to dla własnego dobra."
+  },
+  "RNPC.Thorian.Cycle10.O2": {
+    "en": "89ef44c9",
+    "pl": "Czyli... na pewno nienawidzisz ludzi za to, co zrobili."
+  },
+  "RNPC.Thorian.Cycle10.R2": {
+    "en": "2aa61f1a",
+    "pl": "...[]Kiedyś tak. Nienawidziłem ich za chciwość, za bezwzględność. Bywało, że chciałem szukać gorącej zemsty, zburzyć i obrócić w ruinę miasta, które zbudowali ludzie, by i oni poczuli ten straszny chłód, który czułem ja.[]Ale sam się przekonałem, że nie wszyscy ludzie są ulepieni z tej samej gliny. Są niewinne dzieci i niczego nieświadomi postronni. Moim wrogiem nie są ludzie. Są nim kustosze i wszyscy inni, którzy chciwość stawiają ponad wszystko."
+  },
+  "RNPC.Thorian.Cycle10.O2a": {
+    "en": "85cfc973",
+    "pl": "Lata nauczyły cię mądrości."
+  },
+  "RNPC.Thorian.Cycle10.R2a": {
+    "en": "b5aff818",
+    "pl": "Szkoda, że ceną za moją mądrość była tragedia, ale takie już mam życie. Staram się je dobrze wykorzystać i dalej będę to robił. Dla ciebie, XX."
+  },
+  "RNPC.Thorian.Cycle10.O2b": {
+    "en": "863dd6b4",
+    "pl": "Wiele mogę się od ciebie nauczyć."
+  },
+  "RNPC.Thorian.Cycle10.R2b": {
+    "en": "8e721dd1",
+    "pl": "Zaczynam sądzić, że i ja mogę się czegoś nauczyć od ciebie, XX. Może mój punkt widzenia wciąż da się poszerzyć. Hmhm, wygląda na to, że starego psa <i>można</i> jednak nauczyć nowej sztuczki."
+  },
+  "RNPC.Thorian.Cycle11.D": {
+    "en": "8052b814",
+    "pl": "Gdy następnym razem będziesz w lesie, XX, zrób coś dla mnie. Przystań na chwilę i naciesz się tym, gdzie jesteś."
+  },
+  "RNPC.Thorian.Cycle11.O1": {
+    "en": "aed415e7",
+    "pl": "Tęsknisz za lasem, prawda?"
+  },
+  "RNPC.Thorian.Cycle11.R1": {
+    "en": "a6e58f2d",
+    "pl": "Chciałbym, by znów łatwo było mi zobaczyć lasy. Ujrzeć przyrodę nieuwięzioną w kamieniu miasta, gdzie jej opiekunowie starannie decydują, jak ma rosnąć. Może kiedyś, gdy w końcu uporam się z tutejszymi wyzwaniami."
+  },
+  "RNPC.Thorian.Cycle11.O1a": {
+    "en": "1eb62955",
+    "pl": "Nacieszę się lasem za ciebie."
+  },
+  "RNPC.Thorian.Cycle11.R1a": {
+    "en": "e8b1f541",
+    "pl": "Proszę, zrób to. Zanurz się na chwilę w pięknie przyrody. Nie każdy ma taką możliwość."
+  },
+  "RNPC.Thorian.Cycle11.O1b": {
+    "en": "91ddd74a",
+    "pl": "Miasto jest lepsze niż las."
+  },
+  "RNPC.Thorian.Cycle11.R1b": {
+    "en": "38f6b334",
+    "pl": "Masz prawo do własnego zdania, choć smuci mnie, że tak czujesz. Nie wspominając o tym, jak wielu się z tobą zgadza."
+  },
+  "RNPC.Thorian.Cycle11.O2": {
+    "en": "f0bdb359",
+    "pl": "A gdyby sprowadzić do miasta więcej lasu?"
+  },
+  "RNPC.Thorian.Cycle11.R2": {
+    "en": "610daeaf",
+    "pl": "Och. Okropny pomysł. Przyroda ma rosnąć po swojemu, a nie dać się przycinać i zamykać w ramach według życzeń swoich \"opiekunów\"."
+  },
+  "RNPC.Thorian.Cycle11.O2a": {
+    "en": "9e5e8e28",
+    "pl": "Przycięte i w ramach też ma swoje zalety."
+  },
+  "RNPC.Thorian.Cycle11.R2a": {
+    "en": "505fb84c",
+    "pl": "Hmpf. Dżentelmen to zupełnie co innego niż dzika przyroda, nawet jeśli moje serce należy do tej drugiej. Ale zawsze cieszy mnie, gdy dostrzegasz, jak dbam o wygląd."
+  },
+  "RNPC.Thorian.Cycle11.O2b": {
+    "en": "1d3662dd",
+    "pl": "Jak na twój styl życia to trochę obłudne."
+  },
+  "RNPC.Thorian.Cycle11.R2b": {
+    "en": "63e4337c",
+    "pl": "Ach tak, styl życia, który z taką radością wybrałem dla własnej wygody. Może i znajduję nieco przyjemności w świecie, w którym utknąłem, ale to nie znaczy, że pragnę tej pułapki."
+  },
+  "RNPC.Thorian.Cycle12.D": {
+    "en": "6cc914ae",
+    "pl": "Tu jesteś, kochanie. Chciałem cię o coś zapytać."
+  },
+  "RNPC.Thorian.Cycle12.O1": {
+    "en": "ee9fe58b",
+    "pl": "O co chcesz zapytać?"
+  },
+  "RNPC.Thorian.Cycle12.R1": {
+    "en": "b18e0fb1",
+    "pl": "O wyjątkowe miejsca. Mam jedno swoje... A ty? Jakie miejsce na świecie ma nad tobą szczególną władzę?"
+  },
+  "RNPC.Thorian.Cycle12.O1a": {
+    "en": "dd87a92d",
+    "pl": "Sun Haven."
+  },
+  "RNPC.Thorian.Cycle12.R1a": {
+    "en": "8cd860fd",
+    "pl": "Rozumiem. To ma sens, w końcu Sun Haven miało być dla ciebie początkiem nowego życia. Ty znajdujesz w swoim spokój, a ja opuściłem dom, by w swoim wciąż walczyć. Hmm..."
+  },
+  "RNPC.Thorian.Cycle12.O1b": {
+    "en": "0052bfc0",
+    "pl": "Jest gdzieś poza Sun Haven."
+  },
+  "RNPC.Thorian.Cycle12.R1b": {
+    "en": "55e560fa",
+    "pl": "Sądziłem, że najpewniej usłyszę o Sun Haven, ale wiem też, że umiesz zaskakiwać. Wyjątkowe miejsca są ważne, czy to utracona ojczyzna, czy sekretna grota znana tylko tobie. Mam nadzieję, że twoje jest odpowiednio cudowne."
+  },
+  "RNPC.Thorian.Cycle12.O2": {
+    "en": "39bbb34a",
+    "pl": "Mam wrażenie, że nad czymś rozmyślasz."
+  },
+  "RNPC.Thorian.Cycle12.R2": {
+    "en": "c214a891",
+    "pl": "Dużo ostatnio rozmyślałem. Tyle lat spędziłem na odbieraniu tego, co to miasto ukradło. Uświadomiłem sobie, że do niedawna prawie nie myślałem o przyszłości... O tym, co zrobię, gdy moja praca tutaj dobiegnie końca.[]Ale teraz wiem, że chcę być z tobą. Odkąd cię znam, pustka we mnie się wypełniła. To przez twoją odwagę, twoją siłę, twoją wytrwałość. Ale nie tylko przez nie.[]Także przez twój uśmiech, twój śmiech. Przez twój zapach, który zostaje, gdy się dotkniemy, i sprawia, że płonę, by znów cię zobaczyć. Jesteś moim dopełnieniem, XX."
+  },
+  "RNPC.Thorian.Cycle12.O2a": {
+    "en": "a104666a",
+    "pl": "Cieszę się, że tyle dla ciebie znaczę."
+  },
+  "RNPC.Thorian.Cycle12.R2a": {
+    "en": "e983d569",
+    "pl": "Umiesz rzucić urok, XX. Nie byłem przy tobie dość ostrożny, a teraz nie umiem się bez ciebie obejść. To moja wina."
+  },
+  "RNPC.Thorian.Cycle12.O2b": {
+    "en": "a677ec5e",
+    "pl": "Nasz związek nie jest aż tak poważny."
+  },
+  "RNPC.Thorian.Cycle12.R2b": {
+    "en": "17f3d9c7",
+    "pl": "Nie? W takim razie być może zachowałem się jak dziecinny głupiec i rzuciłem się na oślep w coś, na co ty patrzysz inaczej. Jakże to lekkomyślne z mojej strony."
+  },
+  "RNPC.Thorian.Cycle13.D": {
+    "en": "8a4ed040",
+    "pl": "XX... Tu jesteś. Mam dziś wieczorem coś do zrobienia i nie jestem pewien, czy dam radę sam. Powiem wprost: chcę twojej pomocy."
+  },
+  "RNPC.Thorian.Cycle13.O1": {
+    "en": "d6ff5ba0",
+    "pl": "W czym dokładnie mam pomóc?"
+  },
+  "RNPC.Thorian.Cycle13.R1": {
+    "en": "e3e8e44d",
+    "pl": "Zorganizowałem wywóz z miasta łodzią pewnego bardzo dużego i ważnego <i>przedmiotu</i>. Załadują go tutaj, na Zdroju, i wywiozą. Muszę tylko dopilnować, by trafił na pokład i odpłynął. Resztą drogi \"przedmiotu\" zajmą się moi współpracownicy.[]Czuję się jak głupiec, że w ogóle rozważam wciągnięcie cię w coś tak niebezpiecznego i... bezprawnego. Ale potrzebuję kogoś zdolnego, komu mogę całkowicie zaufać. W całym tym mieście całkowicie ufam tylko tobie.[]Dołączysz do mnie?"
+  },
+  "RNPC.Thorian.Cycle13.O1a": {
+    "en": "00b6c1b3",
+    "pl": "Dobrze... Wchodzę w to."
+  },
+  "RNPC.Thorian.Cycle13.R1a": {
+    "en": "87f8c4f1",
+    "pl": "...Naprawdę tak myślisz, XX? Wygląda na to, że nie myliłem się co do tego, jak bardzo się do siebie zbliżyliśmy. Przysięgam, że nigdy nie wykorzystam tej bliskości. Mogę ci tylko ofiarować wieczną wdzięczność. Będę gotów jutro o 20:00, przed moim domem w Dzielnicy Portowej."
+  },
+  "RNPC.Thorian.Cycle13.O1b": {
+    "en": "46150d3f",
+    "pl": "Nie pomogę ci w czymś takim, Thorianie."
+  },
+  "RNPC.Thorian.Cycle13.R1b": {
+    "en": "6958c606",
+    "pl": "...Rozumiem. Głupio było prosić cię o coś tak niebezpiecznego i niezgodnego z prawem. Będę gotów jutro o 20:00, przed moim domem w Dzielnicy Portowej. Zrozumiem, jeśli pójdę sam."
+  },
+  "RNPC.Thorian.Cycle14.D": {
+    "en": "11019a0a",
+    "pl": "Dawniej wierzyłem, że moje życie utknęło w zimie, która nie ma końca. Teraz czuję, że nadchodzi obietnica czegoś innego... Wiosny."
+  },
+  "RNPC.Thorian.Cycle14.O1": {
+    "en": "b6021c91",
+    "pl": "Thorianie, jesteś ze mną szczęśliwy?"
+  },
+  "RNPC.Thorian.Cycle14.R1": {
+    "en": "2c259e0f",
+    "pl": "Szczęśliwy? Przy tobie mój duch na nowo zapłonął. Łapię się na tym, że nie tylko myślę o jutrze, ale i na nie czekam. Gdy śnię, widzę twoją twarz, a gdy się budzę, to za nią tęsknię. Z tobą u boku jestem młodszym Elfem."
+  },
+  "RNPC.Thorian.Cycle14.O1a": {
+    "en": "c21c74d9",
+    "pl": "Czuję do ciebie to samo."
+  },
+  "RNPC.Thorian.Cycle14.R1a": {
+    "en": "032ddb68",
+    "pl": "Wiedziałem. Mimo młodego wieku jest w tobie głęboka studnia mądrości i doświadczenia. Jesteśmy sobie równi.[]A skoro o tym mowa... Gdy porządkowałem graty w gabinecie, natrafiłem na okruch historii. To odznaka z czasów, gdy byłem strażnikiem Nel'Vari.[]Hmhm, doprawdy, aż dziwne, że przetrwała wieki. Trzymałem ją kiedyś, ściskałem w dłoni i przypominałem sobie, o co walczę. Nelvarianie rzadko tworzą z kamienia, powierza mu się tylko najważniejsze rzeczy.[]To znak, że moja powinność nigdy się nie skończy. Wieczna jak kamień. Chcę powierzyć ją tobie, XX. Teraz moją powinnością jesteś ty. Wieczna jak kamień, hmhmhm..."
+  },
+  "RNPC.Thorian.Cycle14.O1b": {
+    "en": "d866d6f8",
+    "pl": "Wydajesz się bardzo pewny."
+  },
+  "RNPC.Thorian.Cycle14.R1b": {
+    "en": "3bce81d5",
+    "pl": "Bo <i>jestem</i> pewny. Nie mam żadnych wątpliwości, ani w myślach, ani w duszy, XX.[]A skoro o tym mowa... Gdy porządkowałem graty w gabinecie, natrafiłem na okruch historii. To odznaka z czasów, gdy byłem strażnikiem Nel'Vari.[]Hmhm, doprawdy, aż dziwne, że przetrwała wieki. Trzymałem ją kiedyś, ściskałem w dłoni i przypominałem sobie, o co walczę. Nelvarianie rzadko tworzą z kamienia, powierza mu się tylko najważniejsze rzeczy.[]To znak, że moja powinność nigdy się nie skończy. Wieczna jak kamień. Chcę powierzyć ją tobie, XX. Teraz moją powinnością jesteś ty. Wieczna jak kamień, hmhmhm..."
+  },
+  "RNPC.Thorian.Cycle15.D": {
+    "en": "b39971e7",
+    "pl": "Wschodzi nowe słońce, a z nim zaczyna się reszta naszego życia."
+  },
+  "RNPC.Thorian.Cycle15.O1": {
+    "en": "327e6d8f",
+    "pl": "Żałujesz, że nie mieliśmy elfickiego ślubu?"
+  },
+  "RNPC.Thorian.Cycle15.R1": {
+    "en": "d6443827",
+    "pl": "Nigdy nie sądziłem, że w ogóle znajdę kogoś do ślubu, więc nie marzyłem o weselu jak z bajki. Nasza uroczystość była skromna i kameralna, i to mnie cieszy. Ale przede wszystkim twój widok był doskonały."
+  },
+  "RNPC.Thorian.Cycle15.O1a": {
+    "en": "812a3438",
+    "pl": "Ty też szykownie wyglądałeś, panie \"leśny Elfie\"."
+  },
+  "RNPC.Thorian.Cycle15.R1a": {
+    "en": "0af842b5",
+    "pl": "Hmhm. Przyznam, że polubiłem wykwintniejsze strony życia. Dawniej miałem wrażenie, że nie jestem ani Elfem, ani człowiekiem. Teraz myślę, że jestem <i>i tym, i tym</i>. Kimś w rodzaju łącznika między kulturami."
+  },
+  "RNPC.Thorian.Cycle15.O1b": {
+    "en": "33c9d2a7",
+    "pl": "To może miodowy miesiąc w lesie?"
+  },
+  "RNPC.Thorian.Cycle15.R1b": {
+    "en": "f9540cac",
+    "pl": "Miodowy miesiąc?! Nie zamęcz staruszka, hmhm. Nacieszmy się najpierw prostym życiem w małżeństwie, zanim zajmiemy się wielkimi przygodami we dwoje."
+  },
+  "RNPC.Thorian.Cycle15.O2": {
+    "en": "a1b9b509",
+    "pl": "Pokażesz kiedyś światu swoje elfickie znaki?"
+  },
+  "RNPC.Thorian.Cycle15.R2": {
+    "en": "c0332f26",
+    "pl": "Moje znaki to część mojego ciała, kultury i dziedzictwa. Kiedyś znów je pokażę, ale na razie chcę dalej działać w przebraniu skromnego profesora z Wielkiego Miasta.[]Albo raczej, po niedawnych wydarzeniach, skromnego profesora, który stał się poszukiwanym przestępcą, hmhm."
+  },
+  "RNPC.Thorian.Cycle15.O2a": {
+    "en": "c71f5a58",
+    "pl": "Nie spiesz się, nie ma pośpiechu."
+  },
+  "RNPC.Thorian.Cycle15.R2a": {
+    "en": "cc3cc815",
+    "pl": "Nie, żadnego. Mamy tyle czasu, ile tylko zechcemy, kochanie. Ty i ja."
+  },
+  "RNPC.Thorian.Cycle15.O2b": {
+    "en": "feee70cc",
+    "pl": "Po ślubie miało być z tobą zabawniej."
+  },
+  "RNPC.Thorian.Cycle15.R2b": {
+    "en": "9951b0b0",
+    "pl": "Jeśli ślub miał być sposobem na to, by całkiem mnie zmienić, to bardzo mnie to rozczarowuje."
+  },
+  "RNPC.Thorian.Cycle16.D": {
+    "en": "1f1a23fb",
+    "pl": "Czuję, że moje sprawy w mieście dobiegają końca. Może niedługo zamknę ten rozdział życia."
+  },
+  "RNPC.Thorian.Cycle16.O1": {
+    "en": "3af295b1",
+    "pl": "Nie będziesz już szukać artefaktów?"
+  },
+  "RNPC.Thorian.Cycle16.R1": {
+    "en": "97ff7d5f",
+    "pl": "Zostało ich jeszcze mnóstwo, ale nie. Nie dość, że mnie zdemaskowano, to... chyba dość się już w tej sprawie nawalczyłem. To do mnie niepodobne, ale czuję, że trochę się zmieniłem. Jestem starszy, jestem zakochany. Czas zająć się czymś innym.[]Przyszło mi właśnie do głowy, że muszę znaleźć sobie hobby. Może zajmę się rzeźbieniem w drewnie. A może hodowlą żab?"
+  },
+  "RNPC.Thorian.Cycle16.O1a": {
+    "en": "f64da3c4",
+    "pl": "Będziesz miły dla wszystkich w Sun Haven, prawda?"
+  },
+  "RNPC.Thorian.Cycle16.R1a": {
+    "en": "2cbdf534",
+    "pl": "Oczywiście, oczywiście. Czasy podstępów mam za sobą. Będę zwykłym, szarym obywatelem. Obiecuję ci to."
+  },
+  "RNPC.Thorian.Cycle16.O1b": {
+    "en": "691d8e6c",
+    "pl": "Bardzo to dorosłe z twojej strony."
+  },
+  "RNPC.Thorian.Cycle16.R1b": {
+    "en": "eb647d48",
+    "pl": "Hmhm, bardzo zabawne. Nawet ja mogę czasem zachować się jak dorosły, co?"
+  },
+  "RNPC.Thorian.Cycle16.O2": {
+    "en": "c2350832",
+    "pl": "Gdybyś przeniósł się do Sun Haven, tęskniłbyś za Wielkim Miastem?"
+  },
+  "RNPC.Thorian.Cycle16.R2": {
+    "en": "38178a20",
+    "pl": "Nie."
+  },
+  "RNPC.Thorian.Cycle16.O2a": {
+    "en": "185e8b20",
+    "pl": "No weź, szczerze."
+  },
+  "RNPC.Thorian.Cycle16.R2a": {
+    "en": "2d751930",
+    "pl": "...[]<i>No dobrze</i>. Za niektórymi rzeczami bym tęsknił. Za jedzeniem i co wykwintniejszymi stronami tutejszej kultury. Nawet za wysokością. To na wskroś zepsute miasto, a jednak leży tak wysoko, że powietrze jest krystalicznie czyste. Poza tym to tutaj poznałem <i>ciebie</i>."
+  },
+  "RNPC.Thorian.Cycle16.O2b": {
+    "en": "0489646c",
+    "pl": "Nie wierzę ci!"
+  },
+  "RNPC.Thorian.Cycle16.R2b": {
+    "en": "2d751930",
+    "pl": "...[]<i>No dobrze</i>. Za niektórymi rzeczami bym tęsknił. Za jedzeniem i co wykwintniejszymi stronami tutejszej kultury. Nawet za wysokością. To na wskroś zepsute miasto, a jednak leży tak wysoko, że powietrze jest krystalicznie czyste. Poza tym to tutaj poznałem <i>ciebie</i>."
+  },
+  "RNPC.Thorian.Cycle17.D": {
+    "en": "7a8c52ef",
+    "pl": "Jak idzie uprawa, kochanie? Choć uwielbiam zieleń, przyznam, że niewiele wiem o tym, jak samemu ją hodować."
+  },
+  "RNPC.Thorian.Cycle17.O1": {
+    "en": "af272ae2",
+    "pl": "Jeśli chcesz się nauczyć, chwyć narzędzia i mi pomóż!"
+  },
+  "RNPC.Thorian.Cycle17.R1": {
+    "en": "d72621f4",
+    "pl": "Tak... Może masz rację. Mamy ślub, a ja nie mam jak zapewnić ci utrzymania. Większość majątku \"profesora Thoriana\" zamrożono albo zajęto, więc obawiam się, że zawodzę cię jako mąż."
+  },
+  "RNPC.Thorian.Cycle17.O1a": {
+    "en": "04f57f5b",
+    "pl": "Wcale mnie nie zawodzisz."
+  },
+  "RNPC.Thorian.Cycle17.R1a": {
+    "en": "e463e3bf",
+    "pl": "Wiem, że cenisz niezależność, ale mimo to chciałbym pomóc ci żyć wygodnie. Może muszę poprzestać na dopingowaniu cię z boku."
+  },
+  "RNPC.Thorian.Cycle17.O1b": {
+    "en": "cdc31eb0",
+    "pl": "No, trochę bardziej mógłbyś się przyłożyć..."
+  },
+  "RNPC.Thorian.Cycle17.R1b": {
+    "en": "3e65117e",
+    "pl": "Hmhm... Nie mówiłem, że nie został mi już żaden majątek, XX. Na najbliższy czas wystarczy dla nas dwojga. Masz tu trochę pieniędzy. Zjedz sobie obiad na mój koszt, dobrze?"
+  },
+  "RNPC.Thorian.Cycle17.O2": {
+    "en": "cd8833e5",
+    "pl": "Elf nie powinien wiedzieć wszystkiego o uprawie?"
+  },
+  "RNPC.Thorian.Cycle17.R2": {
+    "en": "ca544e0c",
+    "pl": "Nie każdy Elf. Ale żeby coś doceniać, nie trzeba tego umieć. Dużo się nauczyłem o docenianiu rzeczy, których nie rozumiem, więc możesz mi wierzyć."
+  },
+  "RNPC.Thorian.Cycle17.O2a": {
+    "en": "f3167bc8",
+    "pl": "No dobrze. Ja uprawiam, ty doceniasz."
+  },
+  "RNPC.Thorian.Cycle17.R2a": {
+    "en": "440a1838",
+    "pl": "Dobry układ, XX, kochanie."
+  },
+  "RNPC.Thorian.Cycle17.O2b": {
+    "en": "9f19036f",
+    "pl": "Elf, który nie umie uprawiać ziemi, to żaden Elf!"
+  },
+  "RNPC.Thorian.Cycle17.R2b": {
+    "en": "70f42fda",
+    "pl": "Czyżby uprzedzenia, skarbie? No, no. Proszę, stać cię na więcej."
+  },
+  "RNPC.Thorian.Cycle18.D": {
+    "en": "7cd9fd98",
+    "pl": "Pąk naszej miłości rozkwitł w cudowny kwiat. Jest jej tak wiele, że jestem gotów podzielić się nią z kimś jeszcze. Co ty na to, kochanie? Założymy razem rodzinę?"
+  },
+  "RNPC.Thorian.Cycle18.O1": {
+    "en": "5eb98f7e",
+    "pl": "Dziecko to fantastyczny pomysł!"
+  },
+  "RNPC.Thorian.Cycle18.R1": {
+    "en": "66b7cad0",
+    "pl": "Fantastycznie. Nasza miłość staje się coraz głębsza i bogatsza, a teraz prowadzi nas ku <i>rodzinie</i>. Przygotuj się spokojnie, bez pośpiechu. Ja będę gotów wtedy, gdy i ty."
+  },
+  "RNPC.Thorian.Cycle18.O1a": {
+    "en": "611b9ab2",
+    "pl": "Hmm... Nie mam pewności."
+  },
+  "RNPC.Thorian.Cycle18.R1a": {
+    "en": "52802b9c",
+    "pl": "W takim razie będziemy tylko ty i ja. Naprawdę nie potrzebuję nikogo poza tobą, XX. Jeśli nie zmienisz zdania, zapomnij o mojej niefortunnej propozycji."
+  },
+  "RNPC.Thorian.CycleP6.D": {
+    "en": "fcbec87f",
+    "pl": "Ach, XX. Cóż porabia dziś osoba, z którą tak dobrze się przyjaźnię?"
+  },
+  "RNPC.Thorian.CycleP6.O1": {
+    "en": "5f71295f",
+    "pl": "Czyli \"dobrze się przyjaźnimy\"?"
+  },
+  "RNPC.Thorian.CycleP6.R1": {
+    "en": "2b270acb",
+    "pl": "Owszem, dzieli nas trochę lat, ale okazujesz się kimś bardzo zaradnym i zdolnym. Znacznie ponad swój wiek, tak jak sądziłem."
+  },
+  "RNPC.Thorian.CycleP6.O1a": {
+    "en": "58c2e32a",
+    "pl": "Też uważam cię za dobrego przyjaciela."
+  },
+  "RNPC.Thorian.CycleP6.R1a": {
+    "en": "792266ad",
+    "pl": "Choć poznaliśmy się w bardzo osobliwych okolicznościach, czuję, że łączy nas więź, jaka może połączyć tylko równych sobie. Wysoko to cenię, jeśli to coś dla ciebie znaczy."
+  },
+  "RNPC.Thorian.CycleP6.O1b": {
+    "en": "a351a7de",
+    "pl": "Mówisz do mnie jak do dziecka. To bardzo zarozumiałe."
+  },
+  "RNPC.Thorian.CycleP6.R1b": {
+    "en": "6df7edc6",
+    "pl": "To nie zarozumiałość, tylko prawda. Przepraszam, jeśli bywałem niegrzeczny, XX. Chyba z góry założyłem, że w takim razie usłyszałbym o tym znacznie wcześniej."
+  },
+  "RNPC.Thorian.CycleP6.O2": {
+    "en": "e122e0f2",
+    "pl": "Za czym najbardziej tęsknisz, odkąd jesteś poszukiwany?"
+  },
+  "RNPC.Thorian.CycleP6.R2": {
+    "en": "b81309c2",
+    "pl": "Za tym, że byłem innym przydatny. Koledzy po fachu często prosili mnie o pomoc i lubiłem im pomagać. Ale przypominam sobie, że o wiele bardziej pomagam, gdy odzyskuję artefakty skradzione innym kulturom.[]Jest jeszcze jedno... pewien napój, który podają w Kawie na Placu. \"Espresso\". Coś absolutnie boskiego, ale sam już nigdy go tam nie kupię. Strażnicy to jedno, a zdenerwowany barista to drugie. Takie życie."
+  },
+  "RNPC.Thorian.CycleP6.O2a": {
+    "en": "3230fde4",
+    "pl": "Zapamiętam tę nazwę..."
+  },
+  "RNPC.Thorian.CycleP6.R2a": {
+    "en": "a4619eb3",
+    "pl": "I słusznie. Kup sobie kiedyś, nie pożałujesz."
+  },
+  "RNPC.Thorian.CycleP6.O2b": {
+    "en": "248631f3",
+    "pl": "No tak, szkoda, że jesteś poszukiwanym przestępcą."
+  },
+  "RNPC.Thorian.CycleP6.R2b": {
+    "en": "cc3746f8",
+    "pl": "Przyjmuję dobre ze złym, jak wszystko w życiu. Umiem walczyć, XX. Poradzę sobie."
+  },
+  "RNPC.Thorian.CycleP7.D": {
+    "en": "179a5339",
+    "pl": "Rozmawiasz czasem z naszą znajomą maginią czasu? Pewnie nie może się doczekać, aż mnie wytropi."
+  },
+  "RNPC.Thorian.CycleP7.O1": {
+    "en": "34ad79fb",
+    "pl": "Co myślisz o Elyssii?"
+  },
+  "RNPC.Thorian.CycleP7.R1": {
+    "en": "69e2b9af",
+    "pl": "To dobre dziecko, po prostu wykonuje swoją pracę. Wiem, że cię oszukała, ale tylko w imię czegoś, co szczerze uważała za słuszne. Nigdy się z nią nie zgodzę, ale nie żywię do niej niechęci."
+  },
+  "RNPC.Thorian.CycleP7.O1a": {
+    "en": "d6d35af7",
+    "pl": "Myślisz, że moglibyście się kiedyś zaprzyjaźnić?"
+  },
+  "RNPC.Thorian.CycleP7.R1a": {
+    "en": "b90792cc",
+    "pl": "Raczej nie. Wartości tego miasta są jej zbyt bliskie. Ale ty jesteś chyba kimś innym. Innym niż wszyscy tutaj. Dlatego się dogadujemy, a z Elyssią nigdy bym się nie zaprzyjaźnił."
+  },
+  "RNPC.Thorian.CycleP7.O1b": {
+    "en": "6c2154a0",
+    "pl": "Boisz się, że cię wytropi?"
+  },
+  "RNPC.Thorian.CycleP7.R1b": {
+    "en": "5cd13d34",
+    "pl": "Wiem już, że przydzielono jej pilniejsze sprawy. Moc tej dziewczyny pomaga rozwiązywać zagadki, a niekoniecznie łapać przestępców na wolności. Ścigają mnie inne siły w mieście, ale Elyssią nie muszę się przejmować."
+  },
+  "RNPC.Thorian.CycleP7.O2": {
+    "en": "9a5b58cd",
+    "pl": "Zawsze byłeś profesorem?"
+  },
+  "RNPC.Thorian.CycleP7.R2": {
+    "en": "803463c8",
+    "pl": "Nie. W młodości imałem się różnych zajęć, ale zanim stałem się \"profesorem Thorianem\", robiłem coś zupełnie... innego."
+  },
+  "RNPC.Thorian.CycleP7.O2a": {
+    "en": "c9e242cf",
+    "pl": "Rozumiem, jeśli nie chcesz o tym mówić."
+  },
+  "RNPC.Thorian.CycleP7.R2a": {
+    "en": "64f8a494",
+    "pl": "Jeszcze raz dziękuję, XX. Jak każdy mam swoje sekrety. Jeśli cię to pocieszy, być może poznasz mnie kiedyś na tyle dobrze, że będę mógł się nimi podzielić."
+  },
+  "RNPC.Thorian.CycleP7.O2b": {
+    "en": "0f75aacb",
+    "pl": "Jesteś mniej szczery niż Elyssia..."
+  },
+  "RNPC.Thorian.CycleP7.R2b": {
+    "en": "ddeb1bc5",
+    "pl": "Mam swoje sekrety, ale nigdy bym cię nie oszukał. To porównanie jest co najmniej niedorzeczne i dość dziecinne."
+  },
+  "RNPC.Thorian.CycleP8.D": {
+    "en": "864126ca",
+    "pl": "Czyżby te stare doki zaczynały ci się podobać? A może wracasz tu tylko dla mnie i moich pięknych wąsów?"
+  },
+  "RNPC.Thorian.CycleP8.O1": {
+    "en": "a5b5f1a0",
+    "pl": "Na pewno nie jest ci łatwo. Co daje ci siłę?"
+  },
+  "RNPC.Thorian.CycleP8.R1": {
+    "en": "26cd5fcb",
+    "pl": "Na pierwszy rzut oka misja odzyskania artefaktów. A głębiej, chcę chronić tych, którzy sami nie mogą się obronić. To takie proste."
+  },
+  "RNPC.Thorian.CycleP8.O1a": {
+    "en": "cc831781",
+    "pl": "To bardzo szlachetny powód."
+  },
+  "RNPC.Thorian.CycleP8.R1a": {
+    "en": "4c061c15",
+    "pl": "Hmhm, czy już ci nie mówiłem, XX? Nie jestem zbyt skomplikowany... Jeśli nie jestem szlachetny, to czym jestem? Pyłem. Niematerialną nicością, rozsianą w pustce. Dobrze więc, że jestem szlachetny, hmhmhm..."
+  },
+  "RNPC.Thorian.CycleP8.O1b": {
+    "en": "0ac387c5",
+    "pl": "Brzmi jak wymówka..."
+  },
+  "RNPC.Thorian.CycleP8.R1b": {
+    "en": "d6b5556c",
+    "pl": "Mówisz z taką pewnością, ale czy na pewno wiesz, o czym mówisz? Ach, ta porywczość młodości..."
+  },
+  "RNPC.Thorian.CycleP8.O2": {
+    "en": "d5d4c2cc",
+    "pl": "Skąd bierzesz czas, by tak elegancko wyglądać?"
+  },
+  "RNPC.Thorian.CycleP8.R2": {
+    "en": "4ab1ed77",
+    "pl": "Niełatwo dbać o siebie tak jak dawniej, odkąd przez ostatnie wydarzenia moje warunki życia są... hm, jak by to ująć, \"całkowicie zrujnowane\".[]Mimo to staram się dobrze prezentować. Z wiekiem zrozumiałem, ile znaczy zachęcający wygląd."
+  },
+  "RNPC.Thorian.CycleP8.O2a": {
+    "en": "01ed506a",
+    "pl": "Nie zawsze byłeś taki elegancki?"
+  },
+  "RNPC.Thorian.CycleP8.R2a": {
+    "en": "98a43e5e",
+    "pl": "Owszem, nie zawsze. W młodości byłem o wiele... jednym słowem, dzikszy. Może mimo wszystko udzieliło mi się trochę cywilizowanych obyczajów tego miasta."
+  },
+  "RNPC.Thorian.CycleP8.O2b": {
+    "en": "160c5130",
+    "pl": "Czyli zależy ci na dobrym wyglądzie?"
+  },
+  "RNPC.Thorian.CycleP8.R2b": {
+    "en": "bb74f7a3",
+    "pl": "Wyznam, że weszło mi to w nawyk. Widzisz, w młodości byłem o wiele... jednym słowem, dzikszy. Może mimo wszystko udzieliło mi się trochę cywilizowanych obyczajów tego miasta."
+  },
+  "RNPC.Thorian.CycleP9.D": {
+    "en": "edc85a55",
+    "pl": "To twoje Sun Haven to, jak rozumiem, magiczne miejsce, nad którym czuwa wielki Smok Strażnik. A jak wygląda tamtejsza okolica?"
+  },
+  "RNPC.Thorian.CycleP9.O1": {
+    "en": "f1381b1b",
+    "pl": "Naszym Smokiem Strażnikiem jest Elios, jest bardzo mądry."
+  },
+  "RNPC.Thorian.CycleP9.R1": {
+    "en": "bf4de649",
+    "pl": "Nie wątpię. Smoki takie jak Elios mają mądrość i moc daleko wykraczające poza to, co istoty takie jak ty czy ja mogą pojąć. Mam nadzieję, że bierzesz sobie jego nauki do serca."
+  },
+  "RNPC.Thorian.CycleP9.O1a": {
+    "en": "1c06db16",
+    "pl": "Dobrze mówisz o Eliosie."
+  },
+  "RNPC.Thorian.CycleP9.R1a": {
+    "en": "86bb6858",
+    "pl": "Bardzo chciałbym zobaczyć Smoka Słońca na własne oczy. Niestety na razie to niemożliwe, ale nadejdzie dzień, gdy opuszczę to miasto i znów ruszę w świat."
+  },
+  "RNPC.Thorian.CycleP9.O1b": {
+    "en": "2fbee828",
+    "pl": "Może pojedź do Sun Haven i zobacz Eliosa osobiście?"
+  },
+  "RNPC.Thorian.CycleP9.R1b": {
+    "en": "fbf89d15",
+    "pl": "To może być trochę trudne, bo nie mogę wsiąść do pociągu, by nie trafić do więziennej celi. Ale kiedyś opuszczę to miasto i może wtedy zobaczę Smoka Słońca na własne oczy."
+  },
+  "RNPC.Thorian.CycleP9.O2": {
+    "en": "1e7a7d5f",
+    "pl": "Czemu ciekawi cię okolica Sun Haven?"
+  },
+  "RNPC.Thorian.CycleP9.R2": {
+    "en": "34e5ad34",
+    "pl": "Jestem ciekawy świata. Dociekliwy umysł i tak dalej. Powiedz mi, czy wielu zapuszcza się w lasy Sun Haven?"
+  },
+  "RNPC.Thorian.CycleP9.O2a": {
+    "en": "bd86ed5b",
+    "pl": "Nie, raczej mało kto tam chodzi. Właściwie tylko ja."
+  },
+  "RNPC.Thorian.CycleP9.R2a": {
+    "en": "5766eae6",
+    "pl": "Rozumiem. Dziękuję, XX. Wiem, że to może być niezrozumiałe, ale to mnie uspokaja."
+  },
+  "RNPC.Thorian.CycleP9.O2b": {
+    "en": "6bfe3754",
+    "pl": "Może sam tam pojedź i zobacz?"
+  },
+  "RNPC.Thorian.CycleP9.R2b": {
+    "en": "89d28dda",
+    "pl": "Powinno być już jasne, że na razie nie mogę tak po prostu wyjechać z miasta i do niego wrócić. Doprawdy, XX, gdzie twój rozum?"
+  },
+  "RNPC.Thorian.CycleP10.D": {
+    "en": "e04ba042",
+    "pl": "XX, co u ciebie?"
+  },
+  "RNPC.Thorian.CycleP10.O1": {
+    "en": "4a8ba5e8",
+    "pl": "A ile właściwie zarobiłeś na tych skradzionych artefaktach?"
+  },
+  "RNPC.Thorian.CycleP10.R1": {
+    "en": "263ede74",
+    "pl": "Ani grosza. Jako kustosz zarobiłem wprawdzie spory majątek, ale większość wydałem na odzyskiwanie artefaktów. Miałem dom w Złotych Łanach, osobisty majątek, stanowisko w Zakonie Kustoszy...[]Takie błahostki łatwo było odrzucić. Cokolwiek myślisz o tym, co zrobiłem, wiedz, że nic z tego nie było dla mojego zysku."
+  },
+  "RNPC.Thorian.CycleP10.O1a": {
+    "en": "86596a8e",
+    "pl": "Wierzę ci."
+  },
+  "RNPC.Thorian.CycleP10.R1a": {
+    "en": "39712d42",
+    "pl": "Dziękuję. Słyszę, co się plotkuje na ulicach. Opowieści o \"szalonym kustoszu\", który \"ukradł miastu artefakty, by sprzedać je temu, kto da najwięcej\". Bzdura. Co do słowa."
+  },
+  "RNPC.Thorian.CycleP10.O1b": {
+    "en": "d267262a",
+    "pl": "Nie kupuję tego."
+  },
+  "RNPC.Thorian.CycleP10.R1b": {
+    "en": "d4981bb9",
+    "pl": "Szkoda. Niemal miałem nadzieję, że ktoś taki jak ty zrozumie mój punkt widzenia. Musisz jeszcze wiele dojrzeć."
+  },
+  "RNPC.Thorian.CycleP10.O2": {
+    "en": "5684d958",
+    "pl": "Masz jeszcze jakichś przyjaciół albo rodzinę?"
+  },
+  "RNPC.Thorian.CycleP10.R2": {
+    "en": "2b25df75",
+    "pl": "Nie w tym mieście. Nie w tym życiu."
+  },
+  "RNPC.Thorian.CycleP10.O2a": {
+    "en": "ab0e6934",
+    "pl": "Rozumiem..."
+  },
+  "RNPC.Thorian.CycleP10.R2a": {
+    "en": "be7b9ebb",
+    "pl": "Dziękuję. Wiem, że odpowiedziałem oschle, ale naprawdę nie mam na ten temat nic więcej do powiedzenia."
+  },
+  "RNPC.Thorian.CycleP10.O2b": {
+    "en": "3b911717",
+    "pl": "I tyle? Opowiedz więcej!"
+  },
+  "RNPC.Thorian.CycleP10.R2b": {
+    "en": "11efd0f2",
+    "pl": "...Wolałbym o tym nie mówić, jeśli to nie dość jasne, XX."
+  },
+  "RNPC.Thorian.Dating.Accept": {
+    "en": "ca6ddcc0",
+    "pl": "Tak na mnie patrzysz, XX? Domyślałem się, że ci się podobam, ale nie sądziłem, że to aż tak poważne.[]Przeczucie bierze górę nad rozsądkiem. Dobrze więc, nawiążmy formalny związek. Od tej chwili ty i ja jesteśmy sobie bliscy."
+  },
+  "RNPC.Thorian.Dating.Decline": {
+    "en": "af0d8b6b",
+    "pl": "Hmm, to tylko szczenięce zauroczenie każe ci działać nierozsądnie. Zrób krok wstecz, nie znasz mnie jeszcze dość dobrze na poważny związek.[]<i>(Aby Thorian zgodził się z tobą chodzić, musisz mieć u niego 10 serc!)</i>"
+  },
+  "RNPC.Thorian.AcceptProposal": {
+    "en": "67e74a5b",
+    "pl": "Małżeństwo, tak? Zrozumiałem, że moje życie nie musi być samotne, i jestem gotów zacząć od nowa. Odpowiedź brzmi: \"tak\".[]Pozwól, że zajmę się wszystkimi przygotowaniami, w tym swoją podróżą z miasta. Oczywiście ślub będzie w Sun Haven. Bądź tam tylko jutro o 16:00. O nic więcej nie proszę."
+  },
+  "RNPC.Thorian.DeclineProposal.00": {
+    "en": "de00ccd1",
+    "pl": "Doceniam, że tak mnie podziwiasz, ale po prostu nie znam cię dość dobrze na coś takiego."
+  },
+  "RNPC.Thorian.DeclineProposal.01": {
+    "en": "6296b8a5",
+    "pl": "Hmhm, większość ludzi bierze chyba ślub tylko raz, prawda? Nie łammy tej zasady, choć twoje oświadczyny są urocze."
+  },
+  "RNPC.Thorian.DeclineProposal.02": {
+    "en": "8abd7f2c",
+    "pl": "Czy to jakiś dziecinny psikus? Masz już z kimś ślub."
+  },
+  "RNPC.Thorian.GR.Birthday.00": {
+    "en": "c7ebc3a9",
+    "pl": "Hmhm, dość rozczarowujący prezent, nie będę kłamał. Czy był w ogóle choć trochę przemyślany, XX?"
+  },
+  "RNPC.Thorian.GR.Birthday.01": {
+    "en": "674ded92",
+    "pl": "Na moje urodziny? Tak, jak to miło z twojej strony. Dziękuję, XX."
+  },
+  "RNPC.Thorian.GR.Birthday.02": {
+    "en": "cab0571e",
+    "pl": "...Nie spodziewałem się niczego na urodziny, skoro uchodzę teraz w mieście za \"poszukiwanego przestępcę\". Dziękuję za niespodziankę, XX. To osobliwość dokładnie w moim guście."
+  },
+  "RNPC.Thorian.GR.Birthday.03": {
+    "en": "7143a604",
+    "pl": "Od wieków nie dostałem wspanialszego prezentu na urodziny! Serdecznie ci dziękuję, XX. Dobrze wiedzieć, że mam w życiu kogoś, na kogo wciąż mogę liczyć."
+  },
+  "RNPC.Thorian.GR.Dislike.00": {
+    "en": "7d183832",
+    "pl": "ITEM? Nie potrzebuję takich niedorzeczności."
+  },
+  "RNPC.Thorian.GR.Good.00": {
+    "en": "2ed7c59a",
+    "pl": "ITEM? Uprzejmie ci dziękuję, XX."
+  },
+  "RNPC.Thorian.GR.Like.00": {
+    "en": "b5c70e44",
+    "pl": "ITEM? No proszę, cóż za przyjemność. Dziękuję, XX."
+  },
+  "RNPC.Thorian.GR.Love.00": {
+    "en": "c0a4594b",
+    "pl": "ITEM? Cóż za uroczy prezent. Dziękuję, że się tym ze mną dzielisz, XX, kochanie."
+  },
+  "RNPC.Thorian.GR.Unique.00": {
+    "en": "1e44bc09",
+    "pl": "Ach, cudownie sycąca grzanka. Zjem ją z myślą o tobie, XX."
+  },
+  "RNPC.Thorian.GR.Unique.01": {
+    "en": "a295b1f4",
+    "pl": "Czyżbym... czuł bruschettę? Z czarmelonem? Ależ tak, z przyjemnością! Dziękuję, XX."
+  },
+  "RNPC.Thorian.GR.Unique.02": {
+    "en": "aa438c9d",
+    "pl": "A już się bałem, że nigdy więcej nie poczuję wykwintnego smaku dobrze obsmażonego homara... Ten wygląda nawet lepiej niż w najlepszych restauracjach Wielkiego Miasta. Bardzo ci dziękuję, XX."
+  },
+  "RNPC.Thorian.GR.Unique.03": {
+    "en": "dde046ae",
+    "pl": "Creme brulee? Karmelowe? Ależ tak, chyba skuszę się na kęs albo dwa. Dziękuję, XX."
+  },
+  "RNPC.Thorian.GR.Unique.04": {
+    "en": "9c6491d1",
+    "pl": "Ekler? Ach, XX, obawiam się, że znasz mnie już aż za dobrze. Dziękuję."
+  },
+  "RNPC.Thorian.GR.Unique.05": {
+    "en": "d8057e2d",
+    "pl": "Co za piękny suflet. Skoro przynosisz mi takie pyszności, chyba nigdy nie zatęsknię za restauracjami Wielkiego Miasta."
+  },
+  "RNPC.Thorian.GR.Unique.06": {
+    "en": "e9f66e75",
+    "pl": "To, co zwiemy tortem różanym, pod inną nazwą równie słodko by wyglądało, hmhm. Dziękuję, że się dzielisz, XX."
+  },
+  "RNPC.Thorian.GR.Unique.07": {
+    "en": "691a1c56",
+    "pl": "Nie masz pojęcia, jak trudno poszukiwanemu przestępcy o dobry napój, XX. Dziękuję, że nie pozwalasz, by zaschło mi w gardle."
+  },
+  "RNPC.Thorian.GR.Unique.08": {
+    "en": "b11ebbff",
+    "pl": "Hmhm. Dobre. Mógłbym przywyknąć do tego, że przynosisz mi to codziennie!"
+  },
+  "RNPC.Thorian.GR.Unique.09": {
+    "en": "88c59a9b",
+    "pl": "Naprawdę nie ma to jak dobra filiżanka herbaty, prawda, XX? Dziękuję."
+  },
+  "RNPC.Thorian.GR.Unique.10": {
+    "en": "55e15eec",
+    "pl": "Mam jeszcze trochę grzanek, wieczorem to na nich rozsmaruję. Dziękuję, XX. Nikt nie dba tak o moje podniebienie jak ty."
+  },
+  "RNPC.Thorian.GR.Unique.11": {
+    "en": "fd929b14",
+    "pl": "Ach, ładne i dojrzałe. W obecnych okolicznościach niełatwo mi takie zdobyć. Dziękuję ci za nie."
+  },
+  "RNPC.Thorian.GR.Unique.12": {
+    "en": "e5c61c51",
+    "pl": "Piękne dzieło sztuki. Znakomicie ożywi mój ponury pokój, dziękuję."
+  },
+  "RNPC.Thorian.GR.Unique.13": {
+    "en": "81998b2c",
+    "pl": "Takie proste piękno, a tak cenne. Będę myślał o tobie, gdy będę się rozkoszował tym zapachem ziemi."
+  },
+  "RNPC.Thorian.GR.Unique.14": {
+    "en": "382bbc73",
+    "pl": "Proste i słodkie, znakomity drobny prezent. Dziękuję, XX."
+  },
+  "RNPC.Thorian.GR.Unique.15": {
+    "en": "a9320216",
+    "pl": "Dobrze, że nie muszę już imponować bogatym znajomym, hmhm. Nigdy by mi nie darowali, że piję coś tak... pospolitego. Dziękuję."
+  },
+  "RNPC.Thorian.GR.Unique.16": {
+    "en": "bbcc6a2f",
+    "pl": "Z porządną szczyptą przypraw, dokładnie tak, jak lubię. Dziękuję ci, XX."
+  },
+  "RNPC.Thorian.GR.Unique.17": {
+    "en": "a2084e02",
+    "pl": "Jakież to żałośnie dziecinne. Na przyszłość proszę, oszczędź mi takich napojów."
+  },
+  "RNPC.Thorian.GR.Unique.18": {
+    "en": "c66e8816",
+    "pl": "Ja... nigdy nie przepadałem za winogronami. Paskudztwo, jeśli mnie pytasz!"
+  },
+  "RNPC.Thorian.GR.Unique.19": {
+    "en": "7323739a",
+    "pl": "Mam bardzo starego przyjaciela, który dawniej nie stronił od soku winogronowego. Nie chcę budzić tych wspomnień i sam go nie tknę, dziękuję."
+  },
+  "RNPC.Thorian.GR.Unique.20": {
+    "en": "7a48dac4",
+    "pl": "Nienaturalne... Fundament pychy i zbytku. Innymi słowy: śmieć."
+  },
+  "RNPC.Thorian.GR.Unique.21": {
+    "en": "2f22927a",
+    "pl": "Odpadki i śmieci nie są mi do niczego potrzebne, XX."
+  },
+  "RNPC.Thorian.GR.Unique.22": {
+    "en": "88b76070",
+    "pl": "Wyznam, że mam słabość do słodyczy, ale to wygląda naprawdę okropnie."
+  },
+  "RNPC.Thorian.GR.Unique.23": {
+    "en": "86e10a58",
+    "pl": "...XX. Ostrożnie podaj mi to godło.[]<i>Thorian wyciąga z kieszeni grubą białą chusteczkę i ostrożnie bierze godło z twojej dłoni. Chowa je do sakiewki u boku i patrzy na ciebie z głębokim zdumieniem i troską.</i>[]Naprawdę nie wiesz, co trzymasz w dłoni? I nic ci nie jest? ...Na przyszłość, XX, nie dotykaj dziwnych, nieznanych ci przedmiotów, dobrze?"
+  },
+  "RNPC.Thorian.GR.Unique.24": {
+    "en": "00edd770",
+    "pl": "Rozumiem. Czyli ta rzeźba nie ma dla ciebie takiej sentymentalnej wartości jak dla mnie. Doceniam, że mi ją zwracasz, a nie wyrzucasz. Za to przynajmniej dziękuję."
+  },
+  "RNPC.Thorian.GR.Unique.25": {
+    "en": "b18c3fc1",
+    "pl": "Hm. Wolałbym coś nieco <i>wykwintniejszego</i>, ale mimo to dziękuję."
+  },
+  "RNPC.Thorian.GR.Unique.26": {
+    "en": "9bb882b0",
+    "pl": "Bryła węgla nie bardzo mi się przyda, ale dziękuję, że się dzielisz."
+  },
+  "RNPC.Thorian.GR.Unique.27": {
+    "en": "ccc7609a",
+    "pl": "To bez wątpienia z listka. Urocze stworzenia, ale przy braku ostrożności mogą przytłoczyć. Nigdy nie dopuść, by z polowania zrobiła się akcja ratunkowa."
+  },
+  "RNPC.Thorian.GR.Unique.28": {
+    "en": "1803f05e",
+    "pl": "Prawdziwa kłoda. Rzadki widok w tym mieście... Choć nie wiem, gdzie ją położę."
+  },
+  "RNPC.Thorian.GR.Unique.29": {
+    "en": "dbfdaa81",
+    "pl": "Ten grzyb raczej nie rósł w mieście, co? Coś takiego rośnie tylko w naturalnych lasach, gdzie energia ziemi jest dojrzała i nietknięta. Dziękuję, że się dzielisz."
+  },
+  "RNPC.Thorian.GR.Unique.30": {
+    "en": "af754646",
+    "pl": "Kamienie nie są mi raczej do niczego potrzebne, XX."
+  },
+  "RNPC.Thorian.GR.Unique.31": {
+    "en": "c376a3b7",
+    "pl": "Hm... Ładnie przycięte, równe i proste. Dobra robota, XX."
+  },
+  "RNPC.Thorian.GR.Unique.32": {
+    "en": "3240fc4c",
+    "pl": "Owoce twojej pracy, XX? Uprawa to jedno z najszlachetniejszych zajęć na świecie."
+  },
+  "RNPC.Thorian.GR.Unique.33": {
+    "en": "807df85b",
+    "pl": "Dziękuję, ale wyznam, że do sztuki uprawy nie mam ani ręki, ani talentu."
+  },
+  "RNPC.Thorian.GR.Unique.34": {
+    "en": "dbc3569a",
+    "pl": "Ach, gałązka zielonego korzenia. Nie miałem go w ustach od... bardzo dawna. Hmpf, pachnie właściwie trochę gorzko."
+  },
+  "RNPC.Thorian.Likes": {
+    "en": "aa0f8b17",
+    "pl": "Tost z awokado, bruschetta z czarmelonem, obsmażony homar, karmelowy crème brûlée, ekler, suflet, ciasto z niebieskiej róży, wytworny winogronowy sok, kawa, herbata bąbelkowa, herbata z dzwonków wietrznych, dżem z klejnotem many, herbata z indiglowu, awokado, marzycielski obraz, owalny obraz z drzewem, mały obraz ze słonecznym dniem, nocny mały obraz, mały obraz zachodu słońca, obraz czarnego kota, obraz ze spokojnym wodospadem, elegancki obraz z toaletką, obraz z dzikimi grzybami, obraz z wirującą nocą, obraz z ponurym kwiatem, upiorny obraz, organiczny obraz, obraz z pieczenią, obraz z polem słoneczników, obraz z polnymi kwiatami, herbata, herbata z brzytwołodygi, smocza herbata, czerwona róża, niebieska róża, orchidea, lawenda, karmel, gorzka woda gazowana, musująca woda gazowana, śmietankowa woda gazowana, korzenne kakao, lotos i lilia"
+  },
+  "RNPC.Thorian.MLP": {
+    "en": "3a24af04",
+    "pl": "Cóż to za mikstura? Mam to wypić? Wygląda podejrzanie, ale... skoro twierdzisz, że jest bezpieczna, to...[]<i>Thorian wypija miksturę... i zapomina o całym waszym związku!</i>[]...Hmpf. Cóż za nieprzyjemne doznanie. Coś tu jest dziwne i nie podoba mi się to. W swoim czasie na pewno dojdę do sedna..."
+  },
+  "RNPC.Thorian.MLP.Married": {
+    "en": "9e15d83f",
+    "pl": "Cóż to za mikstura? Mam to wypić? Wygląda podejrzanie, ale... skoro twierdzisz, że jest bezpieczna, to...[]<i>Thorian wypija miksturę... i zapomina o całym waszym małżeństwie!</i>[]...Hmpf. Cóż za nieprzyjemne doznanie. I czemu noszę obrączkę? Coś tu jest dziwne i nie podoba mi się to. W swoim czasie na pewno dojdę do sedna..."
+  },
+  "RNPC.Thorian.OL.Spring1": {
+    "en": "7132eccf",
+    "pl": "Nie boisz się, że ktoś zobaczy, jak ze mną rozmawiasz, XX?"
+  },
+  "RNPC.Thorian.OL.Spring2": {
+    "en": "3fae7487",
+    "pl": "Czemu zawdzięczam przyjemność tej rozmowy?"
+  },
+  "RNPC.Thorian.OL.Spring3": {
+    "en": "24bd7330",
+    "pl": "W Dzielnicy Portowej uważaj na kałuże. Bruk jest tu ich pełen."
+  },
+  "RNPC.Thorian.OL.Spring4": {
+    "en": "2e628240",
+    "pl": "Przykro mi, ale nie świadczę już usług jako profesor. A może chodzi ci tylko o miłą pogawędkę?"
+  },
+  "RNPC.Thorian.OL.Spring5": {
+    "en": "db884618",
+    "pl": "Czas szybko w tym mieście mija. Jak dla mnie o wiele za szybko."
+  },
+  "RNPC.Thorian.OL.Spring6": {
+    "en": "061ed37b",
+    "pl": "Chcesz o czymś ze mną porozmawiać?"
+  },
+  "RNPC.Thorian.OL.Spring7": {
+    "en": "2c66fdcb",
+    "pl": "Czy umawialiśmy się na herbatę?"
+  },
+  "RNPC.Thorian.OL.Summer1": {
+    "en": "00ec9a38",
+    "pl": "Lato w mieście... Tylko się nie ugotuj, hmhm."
+  },
+  "RNPC.Thorian.OL.Summer2": {
+    "en": "ee7af8b8",
+    "pl": "Aż tutaj czuję to tanie jedzenie od ulicznych sprzedawców. Okropieństwo."
+  },
+  "RNPC.Thorian.OL.Summer3": {
+    "en": "7261910d",
+    "pl": "Ludzkość i jej pycha, żeby budować miasto na szczycie góry... Słońce wręcz parzy."
+  },
+  "RNPC.Thorian.OL.Summer4": {
+    "en": "10b9efbd",
+    "pl": "Stąpaj ostrożnie, XX. Nigdy nie wiadomo, na kogo się trafi."
+  },
+  "RNPC.Thorian.OL.Summer5": {
+    "en": "793d1bd2",
+    "pl": "Taki upał, że na bruku można by upiec kotlet z baraniny. Nie daj się gorącu!"
+  },
+  "RNPC.Thorian.OL.Winter1": {
+    "en": "fc8a7b84",
+    "pl": "W dokach chłód jest jeszcze dotkliwszy niż w reszcie miasta. To zimne powietrze znad Zdroju."
+  },
+  "RNPC.Thorian.OL.Winter2": {
+    "en": "211db06d",
+    "pl": "Nie zmarznij, gdziekolwiek się wybierasz."
+  },
+  "RNPC.Thorian.OL.Winter3": {
+    "en": "60f93346",
+    "pl": "Na pewno będziesz obchodzić świąteczne zwyczaje tej pory roku. W takim razie życzę wszystkiego dobrego."
+  },
+  "RNPC.Thorian.OL.Winter4": {
+    "en": "88ff8b2b",
+    "pl": "Czy ośmielę się powiedzieć, że na miejskim niebie wypatrzyłem płatek śniegu albo dwa?"
+  },
+  "RNPC.Thorian.OL.Winter5": {
+    "en": "b04a9614",
+    "pl": "Zmierzch kolejnego roku. Ciekawe, co przyniesie następna wiosna."
+  },
+  "RNPC.Thorian.OL.Fall1": {
+    "en": "d4a5a387",
+    "pl": "O tej porze roku w tym paskudnym mieście zawsze jest najbardziej ponuro. Tutejsze drzewa nawet nie zmieniają barw same z siebie."
+  },
+  "RNPC.Thorian.OL.Fall2": {
+    "en": "7ddd3b09",
+    "pl": "Hm? Wybacz, trochę się zadumałem."
+  },
+  "RNPC.Thorian.OL.Fall3": {
+    "en": "58278aa4",
+    "pl": "Jak ktokolwiek może żyć szczęśliwie w takim molochu... Zupełnie tego nie pojmuję."
+  },
+  "RNPC.Thorian.OL.Fall4": {
+    "en": "69a6772c",
+    "pl": "Tak myślałem, że to twoje kroki słyszę na bruku."
+  },
+  "RNPC.Thorian.OL.Fall5": {
+    "en": "f4bb8a0a",
+    "pl": "Wody Zdroju zwalniają. Robi się coraz chłodniej."
+  },
+  "RNPC.Thorian.OL.Dating1": {
+    "en": "c0229cd6",
+    "pl": "Słyszałem, że w Sun Haven przebywa teraz pewna kupczyni o przydomku \"Tajfun\". Gdyby przyszło ci ją poznać, radzę trzymać się od niej z daleka."
+  },
+  "RNPC.Thorian.OL.Dating2": {
+    "en": "cbad581b",
+    "pl": "Chciałem kupić ci prezent, ale niestety zamrożono mi wszystkie konta w banku. Pieniądze niewiele mnie obchodzą, ale to był <i>bardzo ładny</i> prezent. Szkoda!"
+  },
+  "RNPC.Thorian.OL.Dating3": {
+    "en": "4ab5f557",
+    "pl": "Gdy stąpasz po tym zmęczonym bruku, chyba nabiera nowego blasku, XX."
+  },
+  "RNPC.Thorian.OL.Dating4": {
+    "en": "31e11e51",
+    "pl": "Znajdziesz chwilę na rozmowę, XX? Przydałaby mi się dziś odrobina radości."
+  },
+  "RNPC.Thorian.OL.Dating5": {
+    "en": "7517bb06",
+    "pl": "Uważasz tam na siebie, prawda?"
+  },
+  "RNPC.Thorian.OL.MarriedSpring1": {
+    "en": "836b0a05",
+    "pl": "XX, kochanie, czy czegoś ci trzeba?"
+  },
+  "RNPC.Thorian.OL.MarriedSpring2": {
+    "en": "f777971d",
+    "pl": "Lasy o tej porze roku są piękne. Wybierzemy się na przechadzkę?"
+  },
+  "RNPC.Thorian.OL.MarriedSpring3": {
+    "en": "86f89e0e",
+    "pl": "Niczego nie pragnę bardziej niż zjeść z tobą coś, co tak znakomicie gotujesz. Oczywiście przy świecach."
+  },
+  "RNPC.Thorian.OL.MarriedSpring4": {
+    "en": "9092a2bf",
+    "pl": "Czyżbym wreszcie zostawiał za sobą plugawe ulice \"Wielkiego\" Miasta?"
+  },
+  "RNPC.Thorian.OL.MarriedSpring5": {
+    "en": "61a43a4d",
+    "pl": "Byłem w życiu wieloma osobami, ale zdecydowanie najbardziej cenię to, że jestem twoim mężem."
+  },
+  "RNPC.Thorian.OL.MarriedSummer1": {
+    "en": "28075a36",
+    "pl": "Żarowi w powietrzu dorównuje tylko płomień w moim sercu. Płonie dla ciebie, XX."
+  },
+  "RNPC.Thorian.OL.MarriedSummer2": {
+    "en": "02807117",
+    "pl": "Czego ode mnie potrzebujesz, kochanie?"
+  },
+  "RNPC.Thorian.OL.MarriedSummer3": {
+    "en": "22e414f0",
+    "pl": "Czy coś się stało, skarbie?"
+  },
+  "RNPC.Thorian.OL.MarriedSummer4": {
+    "en": "e38fa831",
+    "pl": "W blasku słońca wyglądasz doskonale. Prawdziwe dzieło sztuki."
+  },
+  "RNPC.Thorian.OL.MarriedSummer5": {
+    "en": "1efecb75",
+    "pl": "Moje sprawy to zawsze także twoje sprawy, XX. Czego ci trzeba?"
+  },
+  "RNPC.Thorian.OL.MarriedFall1": {
+    "en": "8d2fd8a4",
+    "pl": "Inne Elfy często widzą w jesieni oznakę schyłku i spoczynku. Dla mnie było odwrotnie... Gdy nie ma liści, łatwiej w końcu dostrzec wroga."
+  },
+  "RNPC.Thorian.OL.MarriedFall2": {
+    "en": "a69bf9bd",
+    "pl": "Czy jesienne zbiory już dojrzały, kochanie? Pytam, bo... nie bardzo wiem, jak właściwie działają \"jesienne zbiory\"."
+  },
+  "RNPC.Thorian.OL.MarriedFall3": {
+    "en": "bb8f2061",
+    "pl": "Niemal czuć w powietrzu wiatr zmian. Pory roku mijają, a nasze życie mozolnie idzie naprzód."
+  },
+  "RNPC.Thorian.OL.MarriedFall4": {
+    "en": "34b65435",
+    "pl": "Sto razy oddałbym wszystko, gdybym dzięki temu znów mógł być z tobą, XX."
+  },
+  "RNPC.Thorian.OL.MarriedFall5": {
+    "en": "30eed18a",
+    "pl": "Weź mnie za rękę, jeśli chcesz, kochanie. Dla ciebie zawsze mam czas."
+  },
+  "RNPC.Thorian.OL.MarriedWinter1": {
+    "en": "d40d5eea",
+    "pl": "Nie rób głupstw, kochanie. Ubierz się ciepło."
+  },
+  "RNPC.Thorian.OL.MarriedWinter2": {
+    "en": "78299aa4",
+    "pl": "Twój widok rozgrzewa mój wewnętrzny płomień. Skoro mam w tobie oparcie, stawię czoła wszystkiemu."
+  },
+  "RNPC.Thorian.OL.MarriedWinter3": {
+    "en": "097cf8f2",
+    "pl": "Jedna zaleta miasta... Najwyższej klasy ogrzewanie w każdym budynku, brrr...."
+  },
+  "RNPC.Thorian.OL.MarriedWinter4": {
+    "en": "efbac4f6",
+    "pl": "Może popatrzymy przez chwilę, jak spokojnie pada śnieg, kochanie?"
+  },
+  "RNPC.Thorian.OL.MarriedWinter5": {
+    "en": "fcc02746",
+    "pl": "Napiłbym się czegoś ciepłego. Hmhm, a właściwie to gorącego."
+  },
+  "RNPC.Thorian.OL.Platonic1": {
+    "en": "d22d2a31",
+    "pl": "Znasz już niektóre z moich najgłębszych sekretów. Mam nadzieję, że to wystarczy, by zdobyć twoje zaufanie."
+  },
+  "RNPC.Thorian.OL.Platonic2": {
+    "en": "9616b469",
+    "pl": "Czy moja praca ukazała ci się już we właściwym świetle, XX? Powiedz, że umiesz otworzyć na nią oczy."
+  },
+  "RNPC.Thorian.OL.Platonic3": {
+    "en": "28a00cc6",
+    "pl": "Wiesz o mnie więcej niż ktokolwiek w tym mieście, XX."
+  },
+  "RNPC.Thorian.OL.Platonic5": {
+    "en": "97632048",
+    "pl": "Co teraz postanowisz, XX?"
+  },
+  "RNPC.Thorian.GR.Unique.35": {
+    "en": "c2e852ee",
+    "pl": "Niektóre z tych kwiatów są zupełnie nie na tę porę roku. Taki zbytek musiał sporo kosztować. Dziękuję, XX."
+  },
+  "RNPC.Thorian.GR.Unique.36": {
+    "en": "adae3df4",
+    "pl": "Dałem ci to z całego serca, a ty mi to oddajesz. To boli, XX. Naprawdę boli."
+  },
+  "RNPC.Thorian.GR.Unique.37": {
+    "en": "0b562d3f",
+    "pl": "Ach, oddajesz mi tę piękną pieśń? Chyba nie każdemu przypadnie do gustu."
+  },
+  "RNPC.Thorian.GR.Unique.38": {
+    "en": "7828f77b",
+    "pl": "A ja się miałem za mistrza złodziei... Ktokolwiek zabrał to z mojego gabinetu, jest naprawdę diaboliczny. Dziękuję, że mi je przynosisz, XX."
+  }
+}
