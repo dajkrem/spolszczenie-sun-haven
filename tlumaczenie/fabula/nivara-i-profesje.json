@@ -1,0 +1,1554 @@
+{
+  "CombatLevel30.D1": {
+    "en": "4e0d63cb",
+    "pl": "Dzień dobry, XX. Szukałam cię."
+  },
+  "CombatLevel30.D2": {
+    "en": "ff5deb57",
+    "pl": "Dzięki twojej walce z potworami w Sun Haven jest bezpieczniej niż kiedykolwiek. Nie spodziewałam się, że z farmy wyjdzie ktoś tak biegły w boju. Właśnie dlatego chciałam porozmawiać.[]Do kapitana dotarły meldunki o potencjalnie niebezpiecznym stadzie kolczatków na wschodnim Podejściu.[]Trzeba pokonać <color=#39CCFF>15 kolczatków</color>. Oczywiście za tę robotę należy się nagroda. Mogę na ciebie liczyć, XX?"
+  },
+  "CombatLevel30.D3": {
+    "en": "510a6377",
+    "pl": "I to mi się podoba! Wiedziałam, że masz to w sobie!"
+  },
+  "CombatLevel30.O1": {
+    "en": "3e99af7a",
+    "pl": "Cześć, Roza. Co się dzieje?"
+  },
+  "CombatLevel30.O2": {
+    "en": "d19e0fd6",
+    "pl": "Tak jest!"
+  },
+  "CombatLevel50.D2": {
+    "en": "398983dc",
+    "pl": "Siły przybywa ci z dnia na dzień, a to już coś."
+  },
+  "CombatLevel50.D3": {
+    "en": "8d94bed5",
+    "pl": "Trzeba uporu, żeby dojść w walce do takiego poziomu. Takiego uporu nie widuje się zbyt często... a jednak, oto jesteś.[]Trzeba się z tobą naprawdę liczyć. To imponujące... a właściwie <i>inspirujące</i>.[]Chcę ci to dać, jak wojowniczka komuś równemu sobie. To kapelusz, który noszą mistrzowie walki. Wiem, że w boju mogę ci powierzyć swoje plecy, XX, i bardzo to cenię."
+  },
+  "CombatLevel50.D4": {
+    "en": "a4d41854",
+    "pl": "Heh, no, lubię sprzęt bojowy.[]Gdy patrzę, jak rośniesz w siłę, <i>ja</i>  też chcę być silniejsza. Podwajam treningi, żeby cię dogonić, więc lepiej uważaj, XX! Muszę mocniej przycisnąć Pinta i Calvina, skoro mam wreszcie <i>prawdziwą</i>  konkurencję."
+  },
+  "CombatLevel50.O1": {
+    "en": "97fbd1a5",
+    "pl": "Tobie też dzień dobry, Roza."
+  },
+  "CombatLevel50.O2A": {
+    "en": "496dd58b",
+    "pl": "O, dzięki. A to prosto z łóżka..."
+  },
+  "CombatLevel50.O2B": {
+    "en": "4a2950d7",
+    "pl": "Dzięki, regularnie ćwiczę!"
+  },
+  "CombatLevel50.O3": {
+    "en": "92ed7f60",
+    "pl": "Dzięki, Roza. Chyba znasz się na modzie dla wojowników, co?"
+  },
+  "CombatLevel50.O4A": {
+    "en": "3d0b7a20",
+    "pl": "Lepiej wrócę do treningu w nowym kapeluszu!"
+  },
+  "CombatLevel50.O4B": {
+    "en": "4dade9a8",
+    "pl": "Pinto i Calvin na pewno się ucieszą..."
+  },
+  "ExplorationLevel30.D1": {
+    "en": "8a98e4e6",
+    "pl": "Dzień dobry, XX."
+  },
+  "ExplorationLevel30.D2": {
+    "en": "e7638211",
+    "pl": "Hihi... no więc przeglądałam ostatnio archiwa miasteczka i trafiłam na tę <color=#39CCFF>starą mapę skarbów</color>...[]Chciałam spróbować odnaleźć zaznaczone na niej skarby, ale niestety zwyczajnie brakuje mi czasu."
+  },
+  "ExplorationLevel30.D3": {
+    "en": "f27c4566",
+    "pl": "No, masz do tego odpowiednie umiejętności. Może tobie lepiej się powiedzie...[]W końcu po co komu zaginiony skarb, jeśli nikt go nie szuka? Jeśli chcesz spróbować, skarb jest chyba <color=#39CCFF>na Podejściu, przy drodze na Smoczy Szczyt, obok mostu</color>."
+  },
+  "ExplorationLevel30.D4": {
+    "en": "e6b4896a",
+    "pl": "Wspaniale! Nie mogę się doczekać, aż zobaczę, co znajdziesz!"
+  },
+  "ExplorationLevel30.O1": {
+    "en": "6adb960c",
+    "pl": "Hej, Lucio. Co tu robisz?"
+  },
+  "ExplorationLevel30.O2A": {
+    "en": "c4615121",
+    "pl": "Mogę rzucić okiem na tę mapę?"
+  },
+  "ExplorationLevel30.O2B": {
+    "en": "f12d5369",
+    "pl": "Na pewno znajdę ten skarb!"
+  },
+  "ExplorationLevel30.O3": {
+    "en": "733075d7",
+    "pl": "Dzięki! Życz mi szczęścia!"
+  },
+  "ExplorationLevel50.D1": {
+    "en": "abcaa60c",
+    "pl": "Witaj, XX. Masz na dziś w planach jakieś wielkie przygody?"
+  },
+  "ExplorationLevel50.D2": {
+    "en": "0c36b0a7",
+    "pl": "Tylko się droczę! Całe miasteczko mówi o tym, jak często zapuszczasz się w dzicz... Uchodzisz za osobę, która nie zna strachu.[]Powiedziałabym, że mamy w Sun Haven mistrzostwo odkrywania, XX!"
+  },
+  "ExplorationLevel50.D3": {
+    "en": "c1ae3394",
+    "pl": "Kto by pomyślał, że na naszej farmie mieszka taki talent do odkrywania? Hihi... Prowadzisz niesamowite życie, XX. Dziękuję, że prowadzisz je z nami w Sun Haven.[]Właściwie to chciałam ci coś dać... by uczcić twoje mistrzostwo! Mam nadzieję, że to w twoim stylu, hihi."
+  },
+  "ExplorationLevel50.O1": {
+    "en": "f6781ece",
+    "pl": "O, cześć. Przepraszam, dopiero wstaję..."
+  },
+  "ExplorationLevel50.O2A": {
+    "en": "b1688f17",
+    "pl": "Mistrzostwo odkrywania?"
+  },
+  "ExplorationLevel50.O2B": {
+    "en": "fe4c6e93",
+    "pl": "Uwielbiam dobre przygody!"
+  },
+  "ExplorationLevel50.O3A": {
+    "en": "015f8f26",
+    "pl": "Wygląda niesamowicie, Lucio!"
+  },
+  "ExplorationLevel50.O3B": {
+    "en": "be1148be",
+    "pl": "No pewnie, że mi się należy!"
+  },
+  "FarmingLevel30.D1": {
+    "en": "cdd2d792",
+    "pl": "O, cześć, XX. Właśnie cię szukałam."
+  },
+  "FarmingLevel30.D2": {
+    "en": "22b477a0",
+    "pl": "No, widzę, jak rozrasta się twoja farma! Chyba nikt już nie mówi, że to jakaś tam nowa farma. To po prostu <i>ta</i> farma... jeśli wiesz, co mam na myśli, hihi.[]Masz taką rękę do roślin, że nie da się tego ukryć!"
+  },
+  "FarmingLevel30.D3": {
+    "en": "5037d91f",
+    "pl": "I właśnie dlatego przychodzę. Muszę upiec <color=#39CCFF>ciasto marchewkowe</color>, ale chcę tylko najlepszych marchewek... Zgodzisz się wyhodować dla mnie <color=#39CCFF>25 marchewek</color>?[]Musi wystarczyć na zjazd rodzinny króliczych Amari, hihi. Dobrze zapłacę za twój trud!"
+  },
+  "FarmingLevel30.D4": {
+    "en": "f194c568",
+    "pl": "Wielkie dzięki, XX! Moja dalsza rodzina też będzie wdzięczna, hihi."
+  },
+  "FarmingLevel30.O1": {
+    "en": "2b51ca98",
+    "pl": "O, cześć, Catherine. Czego ci potrzeba?"
+  },
+  "FarmingLevel30.O2A": {
+    "en": "37c67da4",
+    "pl": "Uprawa to ciężka praca, ale ktoś musi to robić!"
+  },
+  "FarmingLevel30.O2B": {
+    "en": "95aef7a1",
+    "pl": "Zwykle mam po prostu ręce całe w ziemi..."
+  },
+  "FarmingLevel30.O3": {
+    "en": "8f423708",
+    "pl": "Jasne, bułka z masłem!"
+  },
+  "FarmingLevel50.D1": {
+    "en": "8d8a222b",
+    "pl": "Dzień dobry mistrzowskiej farmie Sun Haven!"
+  },
+  "FarmingLevel50.D2": {
+    "en": "cb6430a0",
+    "pl": "Bo tak jest, prawda? Jeśli ktoś zasłużył na ten tytuł, to zdecydowanie ty."
+  },
+  "FarmingLevel50.D3": {
+    "en": "2bafba3c",
+    "pl": "Hihi. Może o tym nie wiesz, ale o twojej farmie mówi całe Sun Haven. Ostatnio zamawiałam nasiona w sklepie wielobranżowym i niechcący podsłuchałam rozmowę...[]Coś w stylu: \"<i>jeśli to nie kukurydza od XX, to ja jej nie chcę!</i>\"  Swoją uprawą naprawdę podbijasz serca ludzi!"
+  },
+  "FarmingLevel50.D4": {
+    "en": "78ada82f",
+    "pl": "No pewnie. To NASZA farma! To z niej mieszkańcy miasteczka mają co jeść. Nasze placki, nasze zupy... wszystko to dzięki tobie. Karmisz Sun Haven.[]Chcę ci to dać w podzięce za całą ciężką pracę. To kapelusz, który noszą najwybitniejsi rolnicy! Należy ci się, uwierz mi."
+  },
+  "FarmingLevel50.O1": {
+    "en": "1537f2b8",
+    "pl": "Mistrzowskiej farmie?"
+  },
+  "FarmingLevel50.O2A": {
+    "en": "a56c88a2",
+    "pl": "To zaszczyt."
+  },
+  "FarmingLevel50.O2B": {
+    "en": "14d8fbba",
+    "pl": "Nic dziwnego, nikt tu nie uprawia ziemi lepiej!"
+  },
+  "FarmingLevel50.O3": {
+    "en": "063c4148",
+    "pl": "Aż tak im smakuje?"
+  },
+  "FarmingLevel50.O4A": {
+    "en": "b36e7baa",
+    "pl": "Nie mogę się doczekać pracy w nowym kapeluszu!"
+  },
+  "FarmingLevel50.O4B": {
+    "en": "d652fa4a",
+    "pl": "Dzięki, uprawa to moje prawdziwe powołanie!"
+  },
+  "FishingLevel30.D1": {
+    "en": "d4f2900e",
+    "pl": "Znowu ahoj, XX!"
+  },
+  "FishingLevel30.D2": {
+    "en": "3c5de850",
+    "pl": "Rozmawiałem ze starą przyjaciółką, która pracuje na statku rybackim na morzu. Gdy opowiedziała mi, jakie rzadkie ryby tam łowią, pomyślałem sobie...[]My też moglibyśmy złowić prawdziwe cudeńka! Jeśli ty i ja złowimy po  <color=#39CCFF>5 przytulmątw</color>, będziemy lepsi od nich. No? Podejmujesz wyzwanie?"
+  },
+  "FishingLevel30.D3": {
+    "en": "062fc1ee",
+    "pl": "Przyjaciółka wspomniała, że jeśli dorównamy ich połowom, odkupi od nas ryby po najwyższej cenie!"
+  },
+  "FishingLevel30.D4": {
+    "en": "a0ffa971",
+    "pl": "Heh. Nie mogę się doczekać jej miny, kiedy usłyszy, że wędkarze z Sun Haven łowią rzadkie okazy równie dobrze jak ona![]Nie przeszkadzam, powodzenia!"
+  },
+  "FishingLevel30.O1": {
+    "en": "14db37fa",
+    "pl": "Ahoj, Peter!"
+  },
+  "FishingLevel30.O2": {
+    "en": "5eeea732",
+    "pl": "Hm... a jest jakaś nagroda?"
+  },
+  "FishingLevel30.O3": {
+    "en": "f9d0cec1",
+    "pl": "Wchodzę w to!"
+  },
+  "FishingLevel50.D1": {
+    "en": "f7733251",
+    "pl": "No proszę, toż to XX, postrach ryb!"
+  },
+  "FishingLevel50.D2": {
+    "en": "729151dd",
+    "pl": "Wiesz, pewien mądry rybak powiedział mi kiedyś coś takiego: \"<i>Ludzie</i>  łowią, bo są głodni, a <i>wędkarze</i>  łowią, bo połknęli haczyk\". []Myślę, że masz do łowienia prawie tyle pasji co ja, XX. To się nazywa prawdziwa wędkarska dusza, nie sądzisz?"
+  },
+  "FishingLevel50.D3": {
+    "en": "6b9636e4",
+    "pl": "Ty i ja, mistrzowie wędkarstwa z Sun Haven! O, zanim się rozgadam o rybach... Wpadłem dziś, bo chciałem ci coś dać."
+  },
+  "FishingLevel50.D4": {
+    "en": "d3a5e70b",
+    "pl": "To kapelusz, który noszą tylko mistrzowie wędkarstwa! Zdecydowanie ci się należy, XX. No śmiało, bez wstydu!"
+  },
+  "FishingLevel50.O1": {
+    "en": "f5f9d0d3",
+    "pl": "Dzień dobry, Peter."
+  },
+  "FishingLevel50.O2A": {
+    "en": "83fb7840",
+    "pl": "Chyba tak."
+  },
+  "FishingLevel50.O2B": {
+    "en": "cef7b467",
+    "pl": "Zgadza się, ryby i ja to jedno!"
+  },
+  "FishingLevel50.O4A": {
+    "en": "5b9d056c",
+    "pl": "Nie mogę się doczekać łowienia w tym kapeluszu!"
+  },
+  "FishingLevel50.O4B": {
+    "en": "a5488287",
+    "pl": "O, jasne. Chyba go wezmę. Dziękuję, Peter!"
+  },
+  "GhostWatering.D1": {
+    "en": "de782df0",
+    "pl": "Uuuuu, jaka sucha ziemia. Tak nie moooże być... Dajmy tym kieeełkom się napić...[]<i>Pomocny duch podlewa twoje uprawy i zostawia ci trochę nasion do zasadzenia!</i>"
+  },
+  "GhostWatering.D2": {
+    "en": "d26f89d9",
+    "pl": "Żadnych uuupraw? Trzeba coś zasaaadzić...[]<i>Pomocny duch zostawia ci trochę nasion do zasadzenia!</i>"
+  },
+  "MiningLevel30.D1": {
+    "en": "ce658c24",
+    "pl": "Pewnie szykuje się kolejny dzień w kopalni, co, XX?"
+  },
+  "MiningLevel30.D2": {
+    "en": "b3a54174",
+    "pl": "Często aż z kamieniołomu widzę dym z twojej kuźni. Wcale mnie nie dziwi, że tak rosną twoje umiejętności. Chciałem ci tylko powiedzieć, że to, ehm, <i>świetnie</i> mieć w miasteczku jeszcze jedne zręczne kowalskie ręce."
+  },
+  "MiningLevel30.D3": {
+    "en": "ac9c798d",
+    "pl": "O, yy, słuchaj... Mam spore zamówienie do zrobienia, ale przyjechała moja mama, więc trochę się nie wyrabiam. Pomożesz staremu kowalowi? Moim zdaniem podołasz.[]Potrzebuję <color=#39CCFF>15 sztabek mithrilu</color>, żeby skończyć zamówienie. Oczywiście dostaniesz uczciwą część zapłaty."
+  },
+  "MiningLevel30.D4": {
+    "en": "8b55414c",
+    "pl": "Cieszę się, że mogę na ciebie liczyć! Moja staruszka też będzie wdzięczna."
+  },
+  "MiningLevel30.O1": {
+    "en": "fd7effcc",
+    "pl": "Hej, Solon. Każdy dzień jest dobry na kopanie!"
+  },
+  "MiningLevel30.O2": {
+    "en": "3b840685",
+    "pl": "Łał, Solon. Naprawdę miło, że tak mówisz."
+  },
+  "MiningLevel30.O3": {
+    "en": "38469e60",
+    "pl": "Jasne, pomogę!"
+  },
+  "MiningLevel50.D1": {
+    "en": "2f07744d",
+    "pl": "Dobry, XX."
+  },
+  "MiningLevel50.D2": {
+    "en": "95fe5620",
+    "pl": "Przyszedłem ci pogratulować! Przez ten czas w Sun Haven patrzyłem, jak rodzi się prawdziwe kowalskie mistrzostwo. Aż się człowiekowi..."
+  },
+  "MiningLevel50.D3": {
+    "en": "d304e231",
+    "pl": "Nic takiego! Po prostu coś mi wpadło do oka![]Pamiętam twój pierwszy dzień w Sun Haven, rumiana buzia i ani śladu kopalnianego pyłu! A teraz proszę!"
+  },
+  "MiningLevel50.D4": {
+    "en": "0fec619f",
+    "pl": "Co?! Och... yy, nie! Po prostu dopiero co skończyłem pracę przy miechach.[]Lepiej już pójdę... Chciałem tylko powiedzieć, że, yy, no, jestem z ciebie <i>dumny</i>,  XX. To wszystko.[]Yy... zaraz, właściwie to nie wszystko. Chciałem ci też dać to. Ten kapelusz noszą mistrzowie kowalstwa i górnictwa. Należy ci się."
+  },
+  "MiningLevel50.O1": {
+    "en": "fbd4c73d",
+    "pl": "O, hej, Solon, co cię tu sprowadza?"
+  },
+  "MiningLevel50.O2A": {
+    "en": "46e8d8e7",
+    "pl": "Wszystko w porządku, Solon?"
+  },
+  "MiningLevel50.O2B": {
+    "en": "3e0fab31",
+    "pl": "Czy ty płaczesz?"
+  },
+  "MiningLevel50.O3": {
+    "en": "7a4ac63c",
+    "pl": "Zdecydowanie wyglądasz, jakbyś płakał..."
+  },
+  "MiningLevel50.O4A": {
+    "en": "9abbed90",
+    "pl": "Och, Solon, naprawdę nie trzeba było... Dziękuję!"
+  },
+  "MiningLevel50.O4B": {
+    "en": "f82b1a5c",
+    "pl": "Oj, chodź tu, niech cię uściskam!"
+  },
+  "MiningMuseumReward.D": {
+    "en": "816534ab",
+    "pl": "Wreszcie masz cały <b>złoty zestaw</b> ? No, najwyższa pora."
+  },
+  "NivarasLessonCommonality1.D01": {
+    "en": "9bbb3296",
+    "pl": "Czy możemy zacząć kolejną lekcję, XX?"
+  },
+  "NivarasLessonCommonality1.D02": {
+    "en": "7896569f",
+    "pl": "Każdy patrzy na świat z własnej perspektywy. Jedna perspektywa to tylko jeden sposób widzenia... wiele perspektyw prowadzi do pełniejszego zrozumienia.[]Choćby coś lub ktoś bardzo się od ciebie różnił, zawsze znajdzie się coś, co was łączy, jeśli tylko zechcesz szukać.[]Większość mieszkańców Nel'Vari przyjmuje cię z otwartymi ramionami... ale co z tym, który tego nie robi? Odszukaj go, XX. Wróć do mnie, gdy odkryjesz, co was łączy."
+  },
+  "NivarasLessonCommonality1.D03": {
+    "en": "9fc9ad2a",
+    "pl": "Ach... czy to aż tak oczywiste, że mówiłam o Wesleyu?[]<i>(Nivara lekko mruży oczy, a z jej pyska dobiega ciche prychnięcie... śmiech?)</i>[]...Wiem, jak czasem myśli i co czuje asystent starszego.[]Bez względu na wątpliwości podejdź do Wesleya z gotowością, by ujrzeć jego perspektywę. Przekonasz się, że łączy was więcej, niż oboje sądzicie.[]Teraz powinien być w <i>karczmie w Wielkim Drzewie</i>."
+  },
+  "NivarasLessonCommonality1.O01A": {
+    "en": "aa7e4b5d",
+    "pl": "Możemy zaczynać, Nivaro."
+  },
+  "NivarasLessonCommonality1.O02A": {
+    "en": "5a949489",
+    "pl": "...mówisz o Wesleyu?"
+  },
+  "NivarasLessonCommonality1.O02B": {
+    "en": "e558b0cc",
+    "pl": "Mam znaleźć coś, co łączy mnie z Wesleyem?"
+  },
+  "NivarasLessonCommonality1.O03A": {
+    "en": "13b0f7f2",
+    "pl": "Dobrze, Nivaro."
+  },
+  "NivarasLessonCommonality1.O03B": {
+    "en": "f2aff086",
+    "pl": "Spróbuję."
+  },
+  "NivarasLessonCommonality2.D01": {
+    "en": "35452c8c",
+    "pl": "Hę? Czego ode mnie chcesz?[]... ... ...[]\"Coś, co nas łączy\"? Hę? ...Słuchaj, nie mam czasu na takie rzeczy. A poza tym to i tak zły pomysł.[]Możesz sobie pobierać nauki u Nivary, ile chcesz, ale <i>ja</i>  mam pracę. Hmpf."
+  },
+  "NivarasLessonCommonality2.D02": {
+    "en": "225a787f",
+    "pl": "<i>(Jak widać, Wesley nie zamierza niczego ułatwiać. Może starszy coś doradzi? Pewnie jest w sali rady w Wielkim Drzewie.)</i>"
+  },
+  "NivarasLessonCommonality2.O01A": {
+    "en": "c3cfc0bb",
+    "pl": "Rozumiem."
+  },
+  "NivarasLessonCommonality2.O01B": {
+    "en": "9af97d80",
+    "pl": "Przynajmniej była próba."
+  },
+  "NivarasLessonCommonality3.D01": {
+    "en": "1c7537a8",
+    "pl": "Och? Witaj, XX. Potrzebujesz mnie?"
+  },
+  "NivarasLessonCommonality3.D02": {
+    "en": "3a7556b4",
+    "pl": "Hmm. Nie powiem, żebym się nie spodziewał tej chwili, hoho...[]Wesley ma wiele zmartwień, choć może to tylko wymówka, którą mu znajduję. Przyznaję, że zanim zostanie starszym, musi się jeszcze paru rzeczy nauczyć."
+  },
+  "NivarasLessonCommonality3.D03": {
+    "en": "37e112ce",
+    "pl": "To bardzo słuszne pytanie i to ja powinienem na nie odpowiedzieć...[]Wesleyowi bardzo leżą na sercu nasze nelvariańskie tradycje. Może bardziej niż komukolwiek innemu, także mnie. Ponad wszystko pragnie, by Nel'Vari i jego mieszkańcy rozkwitali.[] Próbuje to jednak osiągnąć przez odwieczne obyczaje. A niektóre z nich, jak się zdaje, źle się zestarzały.[]Gdy wybrałem go na swojego ucznia, był pełen nadziei i zapału, hohoho. Teraz jednak martwię się, że od własnych lęków zgorzkniał.[]Może zabrakło mnie przy nim, gdy potrzebował przewodnika."
+  },
+  "NivarasLessonCommonality3.D04": {
+    "en": "2f03dc1f",
+    "pl": "Owszem, uwierzę, XX. W głębi duszy Wesley jest dobry i wciąż stara się być lepszy dla Nel'Vari.[]I to łączy go z nami wszystkimi.[]...[]XX, to, co wspólne, potrafi zmienić wrogów w przyjaciół, a nawet miasta w sprzymierzeńców.[]Wesley zapamięta tę naukę... i dzięki niej będzie kiedyś dobrym starszym. Mam nadzieję, że i ty ją zapamiętasz."
+  },
+  "NivarasLessonCommonality3.D05": {
+    "en": "e1a36dda",
+    "pl": "Wesley daje się ponieść dumie i poczuciu obowiązku. Nie lubi też przyjmować pomocy. Czy wiesz, że bardzo ciężko pracował, by przygotować dla ciebie farmę?[]Oczywiście, że nie, bo niczego po sobie nie pokazał. Takim zachowaniem nie zyskuje wielu przyjaciół ani wdzięczności za swoją pracę."
+  },
+  "NivarasLessonCommonality3.D06": {
+    "en": "f33da90f",
+    "pl": "Od chwili, gdy powierzyłem mu to zadanie, Wesley dzień w dzień szykował dla ciebie dom i ziemię.[]Porządkował teren, urządzał stary wiejski dom, żeby dało się w nim wygodnie mieszkać...[]Choć chwasty odrastały tak szybko, że miał z nimi niemały kłopot, hoho. Po tym, jak nieuprzejmie się zachowywał, trudno uwierzyć, że choć raz się spocił.[]Może da się okazać Nel'Vari dobrą wolę? Tego, jak sądzę, mój uczeń nigdy by się nie spodziewał, hoho."
+  },
+  "NivarasLessonCommonality3.O01": {
+    "en": "540ab150",
+    "pl": "O co chodzi z tym Wesleyem?"
+  },
+  "NivarasLessonCommonality3.O02A": {
+    "en": "649f60c0",
+    "pl": "Co ty widzisz w Wesleyu?"
+  },
+  "NivarasLessonCommonality3.O02B": {
+    "en": "aead1245",
+    "pl": "Jak ktoś taki jak Wesley może zostać starszym?"
+  },
+  "NivarasLessonCommonality3.O03A": {
+    "en": "47cf10a0",
+    "pl": "To na pewno nie twoja wina."
+  },
+  "NivarasLessonCommonality3.O03B": {
+    "en": "2400c491",
+    "pl": "Wesley chyba musi jeszcze dojrzeć."
+  },
+  "NivarasLessonCommonality3.O04": {
+    "en": "00560c7c",
+    "pl": "Co mam zrobić, żeby dotrzeć do Wesleya?"
+  },
+  "NivarasLessonCommonality3.O05": {
+    "en": "3974acac",
+    "pl": "Jak ciężko pracował nad moją farmą?"
+  },
+  "NivarasLessonCommonality3.O06": {
+    "en": "5af47d7d",
+    "pl": "Spróbuję coś wymyślić. Dzięki, starszy Gorwinie."
+  },
+  "NivarasLessonCommonality4.D01": {
+    "en": "38c449f3",
+    "pl": "Hę? XX? A co <i>ty</i>  robisz przy skrzynce na datki?[]... ... ...[]Ja... co? Wrzucasz tam <i>ile</i>?  Ale dlaczego?[]... ... ...[]Nikt nie musi mi się \"odpłacać\" za pracę na twojej farmie. Robiłem to, bo poprosił mnie o to starszy Gorwin."
+  },
+  "NivarasLessonCommonality4.D02": {
+    "en": "9a94eee7",
+    "pl": "Yy... No tak. Ja też dziękuję..."
+  },
+  "NivarasLessonCommonality4.D03": {
+    "en": "1c304db8",
+    "pl": "Dziękuję za... hojny datek... ale mam o wiele za dużo pracy na takie zabawy."
+  },
+  "NivarasLessonCommonality4.D04": {
+    "en": "3c1effb7",
+    "pl": "Hmpf. Skoro już <i>musisz</i>  wiedzieć: odtwarzam stary wiersz zapisany w pradawnym języku nelvariańskim.[]Tylko ja potrafię się tym zająć, więc nikt mi nie pomaga. Będę zatem wdzięczny, jeśli nie będziesz marnować mojego czasu."
+  },
+  "NivarasLessonCommonality4.D05": {
+    "en": "70ea0285",
+    "pl": "Tak. Zapisano go w dawnej mowie, tak starej, że nawet starszy Gorwin ledwo potrafi w niej mówić i czytać. Chcę przez to powiedzieć, że ktoś taki jak ty w żaden sposób mi nie pomoże."
+  },
+  "NivarasLessonCommonality4.O01": {
+    "en": "f7f031f8",
+    "pl": "Chcę się odwdzięczyć Nel'Vari i podziękować tobie."
+  },
+  "NivarasLessonCommonality4.O02": {
+    "en": "8a090409",
+    "pl": "Czy mogę zrobić dla ciebie coś jeszcze?"
+  },
+  "NivarasLessonCommonality4.O03A": {
+    "en": "5abff00c",
+    "pl": "Co robisz?"
+  },
+  "NivarasLessonCommonality4.O03B": {
+    "en": "e70a246d",
+    "pl": "Niby jaką pracę?"
+  },
+  "NivarasLessonCommonality4.O04": {
+    "en": "f7618f28",
+    "pl": "...Mówisz \"pradawny wiersz\"?"
+  },
+  "NivarasLessonCommonality4.O05A": {
+    "en": "67a66002",
+    "pl": "Mam pomysł. Zaraz wracam."
+  },
+  "NivarasLessonCommonality4.O05B": {
+    "en": "ca0bd634",
+    "pl": "Brzmi jakoś znajomo..."
+  },
+  "NivarasLessonCommonality5.D01": {
+    "en": "c273eaec",
+    "pl": "Dzień dobry, jakimi usługami bibliotecznymi mogę dziś służyć? Może masz ochotę przekartkować nasze rzadkie, jedyne w swoim rodzaju demoniczne podręczniki?[]Co powiesz na <i>Zarób miliony na uprawie: dziś, nie jutro</i> albo <i>Nieskończona mana w pigułce</i>?"
+  },
+  "NivarasLessonCommonality5.D02": {
+    "en": "09d91dcb",
+    "pl": "Chcesz go tylko <i>zobaczyć</i>?"
+  },
+  "NivarasLessonCommonality5.D03": {
+    "en": "9a631f12",
+    "pl": "Aha, rozumiem, żartujesz.[]...[]...Dobra, jednak nie żartujesz. To może powiem tak: nie ma mowy, żeby ten tekst opuścił bibliotekę."
+  },
+  "NivarasLessonCommonality5.D04": {
+    "en": "935fe380",
+    "pl": "Nie ma mowy."
+  },
+  "NivarasLessonCommonality5.D07": {
+    "en": "78341144",
+    "pl": "<i>Nie!!!</i>"
+  },
+  "NivarasLessonCommonality5.D08": {
+    "en": "7f825dc7",
+    "pl": "...Ugh.[]Dobra, słuchaj. Do czego <i>dokładnie</i>  jest ci potrzebny ten wiersz?"
+  },
+  "NivarasLessonCommonality5.D09": {
+    "en": "1423d106",
+    "pl": "Czyli nie potrzebujesz samego tekstu, wystarczy ci kopia? Dobra... może to da się zrobić.[]Pozwolę ci zrobić <i>kopię</i>  tekstu. Jasne? Tylko kopię."
+  },
+  "NivarasLessonCommonality5.D10": {
+    "en": "4c7b9342",
+    "pl": "Tak. Kopię. Po prostu weź kartkę i przepisz tekst ręcznie.[]A co, myślisz, że istnieje jakaś magiczna maszyna do kopiowania kartek?[]Przepisz go, a potem rób sobie z nim, co chcesz, mnie to nie obchodzi."
+  },
+  "NivarasLessonCommonality5.D11": {
+    "en": "b3f96af0",
+    "pl": "Kartkę mogę ci dać, ale moich piór nie dam ci tknąć![]Co, chcesz mi powiedzieć, że nie masz <i>niczego</i>  innego do pisania? No cóż, zamiast porządnego przyboru zawsze możesz zrobić trochę węgla drzewnego."
+  },
+  "NivarasLessonCommonality5.D12": {
+    "en": "e8b8f3fa",
+    "pl": "Po prostu spal kłodę w czymś w rodzaju pieca, aż zmieni się w węgiel drzewny. Naprawdę trzeba ci to tłumaczyć? Prymitywniejszego przyboru do pisania nie ma, ale zadziała."
+  },
+  "NivarasLessonCommonality5.O01": {
+    "en": "45fee67c",
+    "pl": "Nie, dziękuję, chcę tylko znów zobaczyć nelvariański tekst."
+  },
+  "NivarasLessonCommonality5.O02": {
+    "en": "a667843d",
+    "pl": "No, właściwie to chcę go oddać Nel'Vari."
+  },
+  "NivarasLessonCommonality5.O03A": {
+    "en": "322d12de",
+    "pl": "To naprawdę ważne, żeby ten wiersz wrócił do Nel'Vari."
+  },
+  "NivarasLessonCommonality5.O03B": {
+    "en": "5b3010df",
+    "pl": "Słusznie należy się nelvarianom."
+  },
+  "NivarasLessonCommonality5.O04": {
+    "en": "e396ea87",
+    "pl": "Proszę?"
+  },
+  "NivarasLessonCommonality5.O05": {
+    "en": "df4709b7",
+    "pl": "Ładnie proszę?"
+  },
+  "NivarasLessonCommonality5.O06": {
+    "en": "2d10490f",
+    "pl": "Bardzo, bardzo, bardzo ładnie prooooszę???"
+  },
+  "NivarasLessonCommonality5.O08": {
+    "en": "f42e2f5e",
+    "pl": "Chcę oddać Nel'Vari ich dawny wiersz w oryginalnym języku."
+  },
+  "NivarasLessonCommonality5.O09": {
+    "en": "0ad88b75",
+    "pl": "Kopia?"
+  },
+  "NivarasLessonCommonality5.O10": {
+    "en": "fc4122bb",
+    "pl": "Świetnie, masz coś do pisania?"
+  },
+  "NivarasLessonCommonality6.D01": {
+    "en": "b581995a",
+    "pl": "Masz węgiel drzewny? Świetnie. Miejmy to już za sobą."
+  },
+  "NivarasLessonCommonality6.D02": {
+    "en": "b0d189c8",
+    "pl": "<i>Ja</i>  potrzymam książkę w <i>moich</i>  rękawiczkach. Ty przepisujesz, jasne? Tylko szybko, i skończmy z tym wreszcie, dobra?"
+  },
+  "NivarasLessonCommonality6.D03": {
+    "en": "feb24534",
+    "pl": "... ... ...[]Dobra, świetna robota. Możesz już nigdy więcej nie prosić mnie o ten tekst? Proszę?"
+  },
+  "NivarasLessonCommonality6.O01": {
+    "en": "c240269f",
+    "pl": "Mam założyć moje eleganckie delikatne rękawiczki?"
+  },
+  "NivarasLessonCommonality6.O02": {
+    "en": "1976e747",
+    "pl": "Jasne!"
+  },
+  "NivarasLessonCommonality6.O03A": {
+    "en": "cdbee4a2",
+    "pl": "Wielkie dzięki, Amando."
+  },
+  "NivarasLessonCommonality6.O03B": {
+    "en": "647d1237",
+    "pl": "Zobaczymy."
+  },
+  "NivarasLessonCommonality7.D01": {
+    "en": "f689f810",
+    "pl": "Co znowu? Mówiłem ci już, że mam za dużo pracy na..."
+  },
+  "NivarasLessonCommonality7.D02": {
+    "en": "adcb3e75",
+    "pl": "...Co? Ale to? To musi być...[]...[]......[]Skąd to masz?"
+  },
+  "NivarasLessonCommonality7.D03": {
+    "en": "dba4ebce",
+    "pl": "Wiem, co to jest! Chcę wiedzieć, skąd to masz."
+  },
+  "NivarasLessonCommonality7.D04": {
+    "en": "7f795fa0",
+    "pl": "No dobrze, może i masz ten wiersz w oryginale, ale nie ma mowy, żeby dało się go tak po prostu zrozumieć."
+  },
+  "NivarasLessonCommonality7.D05": {
+    "en": "90e13448",
+    "pl": "Hę? To udowodnij."
+  },
+  "NivarasLessonCommonality7.D06": {
+    "en": "000812d1",
+    "pl": "C-co?? To... to niemożliwe...!"
+  },
+  "NivarasLessonCommonality7.D07": {
+    "en": "00020e40",
+    "pl": "Czyli ty... naprawdę..."
+  },
+  "NivarasLessonCommonality7.D08": {
+    "en": "afae2077",
+    "pl": "...[]XX, po co właściwie jesteś w Nel'Vari?"
+  },
+  "NivarasLessonCommonality7.D09": {
+    "en": "0cf772a6",
+    "pl": "A więc z obowiązku? Rozumiem. Spełnianie obowiązków jest ważne.[]...[]No cóż, zdobycie dla mnie tego wiersza musiało cię kosztować mnóstwo pracy."
+  },
+  "NivarasLessonCommonality7.D10": {
+    "en": "8afcd407",
+    "pl": "A więc z chęci poznania wspólnoty? Rozumiem. Skoro takie masz zamiary, może zbyt surowo cię oceniłem. Wspólnota jest bardzo ważna.[]...[]No cóż, zdobycie dla mnie tego wiersza musiało cię kosztować mnóstwo pracy."
+  },
+  "NivarasLessonCommonality7.D11": {
+    "en": "ca9d6db6",
+    "pl": "A więc po mądrość? ...Z tego samego powodu tak bardzo starałem się zostać uczniem starszego. Hmpf.[]...[]No cóż, zdobycie dla mnie tego wiersza musiało cię kosztować mnóstwo pracy."
+  },
+  "NivarasLessonCommonality7.D12": {
+    "en": "13843d71",
+    "pl": "Nikogo innego ten stary wiersz chyba nie obchodził. Nikomu nie przeszkadza, że nasze pradawne obyczaje i historia odchodzą w niepamięć. Muszę naprawdę ciężko pracować, żeby <i>ktoś</i>  o nich pamiętał."
+  },
+  "NivarasLessonCommonality7.D13": {
+    "en": "205c2319",
+    "pl": "...No tak.[]Dzięki, XX.[]Może...[]Może jednak <i>coś nas łączy</i>..."
+  },
+  "NivarasLessonCommonality7.O01": {
+    "en": "6406bab4",
+    "pl": "To dla ciebie, Wesley."
+  },
+  "NivarasLessonCommonality7.O02": {
+    "en": "4a768bbc",
+    "pl": "To ten wiersz, który próbujesz odtworzyć, prawda?"
+  },
+  "NivarasLessonCommonality7.O03A": {
+    "en": "a0a17e36",
+    "pl": "Sun Haven ma oryginał. Nie wolno mi go zabrać, ale mam dla ciebie kopię."
+  },
+  "NivarasLessonCommonality7.O03B": {
+    "en": "ce6ecc9a",
+    "pl": "Zdobycie tego nie było wcale łatwe."
+  },
+  "NivarasLessonCommonality7.O04": {
+    "en": "e02b5e51",
+    "pl": "A założysz się, że rozumiem?"
+  },
+  "NivarasLessonCommonality7.O05": {
+    "en": "8a2cd332",
+    "pl": "W swoim łóżku nasionko złóż, niech w twej głowie sen rośnie już..."
+  },
+  "NivarasLessonCommonality7.O06": {
+    "en": "9c870998",
+    "pl": "...W żyznej ziemi zaśnij, gdy zmrok, listki zwiń i w korę się włóż."
+  },
+  "NivarasLessonCommonality7.O07": {
+    "en": "1e0b1b61",
+    "pl": "Żeby tu dotrzeć, trzeba się wiele dowiedzieć o Nel'Vari."
+  },
+  "NivarasLessonCommonality7.O08A": {
+    "en": "a1e363e4",
+    "pl": "Prosił mnie o to Smok Słońca."
+  },
+  "NivarasLessonCommonality7.O08B": {
+    "en": "3f43b11e",
+    "pl": "Żeby lepiej poznać Elfy, które tu mieszkają."
+  },
+  "NivarasLessonCommonality7.O08C": {
+    "en": "f9ac7509",
+    "pl": "Żeby uczyć się u Nivary."
+  },
+  "NivarasLessonCommonality7.O11A": {
+    "en": "78711607",
+    "pl": "Nie boję się ciężkiej pracy."
+  },
+  "NivarasLessonCommonality7.O11B": {
+    "en": "fffb1abe",
+    "pl": "Ciężka praca się opłaca."
+  },
+  "NivarasLessonCommonality7.O12A": {
+    "en": "d303eb26",
+    "pl": "Cieszę się, że mogę pomóc."
+  },
+  "NivarasLessonCommonality7.O12B": {
+    "en": "2182a4af",
+    "pl": "Wiersz jest teraz bezpieczny w twoich rękach."
+  },
+  "NivarasLessonCommonality8.D01": {
+    "en": "270ad91b",
+    "pl": "Witaj z powrotem, mały kiełku. Czuję, że wiele się wydarzyło, odkąd zaczęła się ta lekcja."
+  },
+  "NivarasLessonCommonality8.D02": {
+    "en": "2f03dc1f",
+    "pl": "Owszem, uwierzę, XX. W głębi duszy Wesley jest dobry i wciąż stara się być lepszy dla Nel'Vari.[]I to łączy go z nami wszystkimi.[]...[]XX, to, co wspólne, potrafi zmienić wrogów w przyjaciół, a nawet miasta w sprzymierzeńców.[]Wesley zapamięta tę naukę... i dzięki niej będzie kiedyś dobrym starszym. Mam nadzieję, że i ty ją zapamiętasz."
+  },
+  "NivarasLessonCommonality8.D03": {
+    "en": "fcbf949b",
+    "pl": "Nawet w obliczu największego wroga pamiętaj, że nie ma przepaści, której nie zdołasz pokonać, szukając tego, co was łączy. Zapamiętaj te słowa, XX, a zaliczysz lekcję."
+  },
+  "NivarasLessonCommonality8.D04": {
+    "en": "67d279c4",
+    "pl": "Zatem druga lekcja dobiegła końca, XX.[]...[]Została już tylko jedna, ostatnia. Gdy zechcesz stawić jej czoła, znów ze mną porozmawiaj."
+  },
+  "NivarasLessonCommonality8.O01": {
+    "en": "f658a346",
+    "pl": "Nie uwierzysz, co powiedział Wesley."
+  },
+  "NivarasLessonCommonality8.O03A": {
+    "en": "5af12671",
+    "pl": "Zapamiętam, Nivaro."
+  },
+  "NivarasLessonCommonality8.O03B": {
+    "en": "9323e7dc",
+    "pl": "Na pewno tego nie zapomnę."
+  },
+  "NivarasLessonGrowth1.D01": {
+    "en": "27ef0906",
+    "pl": "Witaj znów, mały kiełku. Czy to pora na ostatnią lekcję?"
+  },
+  "NivarasLessonGrowth1.D02": {
+    "en": "8d9685e6",
+    "pl": "Długa droga już za tobą, XX. Nic nie ogrzewa mi serca tak jak widok ucznia, który się rozwija.[]Odkąd jesteś z nami, rośniesz chyba każdego dnia."
+  },
+  "NivarasLessonGrowth1.D03": {
+    "en": "a9cefcf7",
+    "pl": "Twoja ostatnia lekcja to... <i>wzrost</i>. Najwspanialsze rzeczy powstają wtedy, gdy wielu łączy siły we wspólnej sprawie. Aby mi to pokazać, wyhoduj coś razem ze mną."
+  },
+  "NivarasLessonGrowth1.D04": {
+    "en": "525f0a16",
+    "pl": "Wiem, że potrafisz troszczyć się o nasiona, by wyrosły z nich plony. Chcę jednak, byśmy wyhodowali coś <i>wyjątkowego</i>.[]Weź, proszę, to <color=#39CCFF>nasiono klejnotu many</color>. Zasadź je na <color=#39CCFF>grządce</color> przede mną. Dbaj o sadzonkę, aż skrystalizuje się w <color=#39CCFF>nelvariański klejnot many</color>."
+  },
+  "NivarasLessonGrowth1.D05": {
+    "en": "546a0914",
+    "pl": "<i>(Oczy Nivary rozbłyskują, a na jej wspaniałym obliczu pojawia się łagodny uśmiech. Kiwa głową.)</i>[]Z tego nasiona wyrośnie kwiat ze skrystalizowanej many. To jedna z najpiękniejszych i najcudowniejszych rzeczy, jakie rodzi ziemia Nel'Vari. Jednak wyhodowanie go wymaga ogromnego wysiłku."
+  },
+  "NivarasLessonGrowth1.O01A": {
+    "en": "19e9fc80",
+    "pl": "Tak, Nivaro. Możemy zaczynać."
+  },
+  "NivarasLessonGrowth1.O03A": {
+    "en": "499a596c",
+    "pl": "Prowadzę farmę, wiem wszystko o uprawie."
+  },
+  "NivarasLessonGrowth1.O04": {
+    "en": "f3df6148",
+    "pl": "Mam wyhodować... kamień?"
+  },
+  "NivarasLessonGrowth1.O05A": {
+    "en": "979ec41e",
+    "pl": "Dam z siebie wszystko."
+  },
+  "NivarasLessonGrowth1.O05B": {
+    "en": "a3f8483f",
+    "pl": "Tak się stanie."
+  },
+  "NivarasLessonGrowth2.D01": {
+    "en": "64c98d35",
+    "pl": "Witaj, XX..."
+  },
+  "NivarasLessonGrowth2.D02": {
+    "en": "e2bdd1b2",
+    "pl": "Twoje nasiono wykiełkowało. Dobrze się nim opiekujesz, teraz jednak potrzebuje <color=#39CCFF>ostatniego nasycenia maną</color>...[]Spotkajmy się w moim sanktuarium."
+  },
+  "NivarasLessonGrowth3.D01": {
+    "en": "4c8c34ed",
+    "pl": "Witaj, XX. Przed tobą ostatnie kroki tej podróży. Iris, a nawet Vaan zgodzili się ci pomóc. Aby w pełni nasycić kryształy, potrzebny będzie wysiłek was wszystkich."
+  },
+  "NivarasLessonGrowth3.D02": {
+    "en": "aca67cc4",
+    "pl": "Pojedyncze drzewo może wyrosnąć silne, ale nie jest lasem. Nawet przy twojej niemałej mocy nasycenie tych kryształów w pojedynkę byłoby tytanicznym zadaniem.[]Nasycanie klejnotów many to w Nel'Vari święta tradycja i można jej dopełnić tylko przy użyciu naprawdę ogromnej ilości many."
+  },
+  "NivarasLessonGrowth3.D03": {
+    "en": "23688994",
+    "pl": "XX, potrzebujesz pożyczyć trochę mięśni? Przyszedłem pomóc. Hah."
+  },
+  "NivarasLessonGrowth3.D04": {
+    "en": "4ab65dc6",
+    "pl": "Nigdy nie przepuściłabym okazji, by wziąć udział w czymś tak wyjątkowym. Z radością ci pomogę, XX."
+  },
+  "NivarasLessonGrowth3.D05": {
+    "en": "3ca37d88",
+    "pl": "Wystarczy, że nasycicie kryształy tak jak wszystko inne. Nie będzie to jednak tylko twoja energia. Będą przy tobie Iris i Vaan.[]Twoja energia nie może przytłoczyć innych ani dać się przytłoczyć. Wszystko musi płynąć razem, w równowadze. Czy wszyscy rozumiecie?"
+  },
+  "NivarasLessonGrowth3.D06": {
+    "en": "67ea8507",
+    "pl": "Panuję nad tym, XX. Po prostu daj z siebie wszystko, dobrze?"
+  },
+  "NivarasLessonGrowth3.D07": {
+    "en": "e8ea428e",
+    "pl": "Tak, myślę, że jesteśmy do tego zdolni."
+  },
+  "NivarasLessonGrowth3.D08": {
+    "en": "99aa6efa",
+    "pl": "Połączcie swoje moce i niech przyniosą wzrost."
+  },
+  "NivarasLessonGrowth3.D09": {
+    "en": "66715187",
+    "pl": "Nasze energie były bardzo bliskie równowagi. Możemy potrzebować więcej pomocy."
+  },
+  "NivarasLessonGrowth3.D10": {
+    "en": "1e84e5c7",
+    "pl": "Witaj, XX... Tak myślałem, że przyda się moja pomoc."
+  },
+  "NivarasLessonGrowth3.D11": {
+    "en": "d027bcd2",
+    "pl": "...Będę...[]...<i>zaszczycony</i>,  mogąc pomóc przy tej ceremonii."
+  },
+  "NivarasLessonGrowth3.D12": {
+    "en": "6f7a64dd",
+    "pl": "Z trojga zrobiło się czworo. Spróbujcie jeszcze raz i nasyćcie kwiat swoją energią."
+  },
+  "NivarasLessonGrowth3.D13": {
+    "en": "b136d458",
+    "pl": "No patrzcie. Udało się nam."
+  },
+  "NivarasLessonGrowth3.D14": {
+    "en": "8aef8b4c",
+    "pl": "Dobra robota, wszyscy.[]Każde z was widzi świat zupełnie inaczej, a jednak razem zdołaliście osiągnąć coś naprawdę niezwykłego."
+  },
+  "NivarasLessonGrowth3.D15": {
+    "en": "d2785e12",
+    "pl": "Chciałeś coś powiedzieć, Wesley?"
+  },
+  "NivarasLessonGrowth3.D16": {
+    "en": "78b1009c",
+    "pl": "...No dobrze.[]Dziękuję, XX. Hodowla kryształów many to ważna część kultury i historii Nel'Vari i...[]...i... dla mnie też jest ważna. Więc dziękuję."
+  },
+  "NivarasLessonGrowth3.D17": {
+    "en": "673645c4",
+    "pl": "Bez was wszystkich nie udałoby się tego dokonać. Gdyby zabrakło choć jednego z was, pozostali ponieśliby porażkę. Dobra robota, jestem z was wszystkich dumna.[]...[]Iris i Vaanie... Dziękuję wam obojgu za pomoc.[]Teraz chciałabym powiedzieć kilka słów Wesleyowi i XX."
+  },
+  "NivarasLessonGrowth3.D18": {
+    "en": "69e2946a",
+    "pl": "Tak, Nivaro. Dziękuję wam wszystkim, dobrze było w tym uczestniczyć."
+  },
+  "NivarasLessonGrowth3.D19": {
+    "en": "257ed379",
+    "pl": "<i>(Vaan nic nie mówi, tylko mruga z uśmieszkiem i cicho odchodzi.)</i>"
+  },
+  "NivarasLessonGrowth3.D20": {
+    "en": "c81afc26",
+    "pl": "XX, w dniu naszego pierwszego spotkania mówiłam ci, że według Eliosa drzemie w tobie niewiarygodny potencjał.[]Myślę, że jego wiara w ciebie znalazła potwierdzenie z nawiązką. Radzisz sobie bardzo, bardzo dobrze i jestem niezwykle dumna."
+  },
+  "NivarasLessonGrowth3.D21": {
+    "en": "998b1e06",
+    "pl": "Wesley, pewnego dnia zostaniesz starszym. Na początku trudno ci było pogodzić się z tym, że w Nel'Vari jest XX."
+  },
+  "NivarasLessonGrowth3.D22": {
+    "en": "5e95a0ed",
+    "pl": "...Tak, Smoczyco Świata, Nivaro..."
+  },
+  "NivarasLessonGrowth3.D23": {
+    "en": "fb34498a",
+    "pl": "Ale bardzo dojrzałeś. Weź to sobie do serca i dalej się rozwijaj. Jeśli tak zrobisz, gdy nadejdzie czas, będziesz wspaniałym starszym."
+  },
+  "NivarasLessonGrowth3.D24": {
+    "en": "6e27093a",
+    "pl": "Rozumiem... dziękuję, Smoczyco Świata, Nivaro.[]I... dziękuję, XX."
+  },
+  "NivarasLessonGrowth3.D25": {
+    "en": "355915b7",
+    "pl": "XX, chcę cię teraz prosić o jeszcze jedno."
+  },
+  "NivarasLessonGrowth3.D26": {
+    "en": "b384decd",
+    "pl": "Zamknij, proszę, oczy i oczyść umysł. Pragnę obdarzyć cię moim błogosławieństwem."
+  },
+  "NivarasLessonGrowth3.D27": {
+    "en": "5fe8b4d9",
+    "pl": "Dokonało się. Elios mówił prawdę, <i>jest</i>  w tobie jakaś energia, dziwna i znajoma...[]...[]Pamiętaj moje lekcje i niech prowadzą cię dalej. Na razie nie mam dla ciebie kolejnych, ale gdy tylko będziesz potrzebować mojej mądrości, przyjdź i porozmawiaj ze mną.[]Powodzenia w dalszych przygodach, XX. Ufam ci i wiem, że nie ma ciemności, której nie zdołasz pokonać."
+  },
+  "NivarasLessonGrowth3.O01A": {
+    "en": "1806f452",
+    "pl": "Co tu robią Iris i Vaan?"
+  },
+  "NivarasLessonGrowth3.O01B": {
+    "en": "ab6c5825",
+    "pl": "Po co tu przyszli?"
+  },
+  "NivarasLessonGrowth3.O04A": {
+    "en": "0ec607c5",
+    "pl": "Co mamy zrobić?"
+  },
+  "NivarasLessonGrowth3.O04B": {
+    "en": "f94cc9c2",
+    "pl": "To jak dokładnie to zadziała?"
+  },
+  "NivarasLessonGrowth3.O07A": {
+    "en": "86453666",
+    "pl": "Dajmy z siebie wszystko."
+  },
+  "NivarasLessonGrowth3.O07B": {
+    "en": "51a0365f",
+    "pl": "Damy radę bez problemu."
+  },
+  "NivarasLessonGrowth3.O08": {
+    "en": "629e62a5",
+    "pl": "Działa?"
+  },
+  "NivarasLessonGrowth3.O09A": {
+    "en": "35c83f85",
+    "pl": "Damy radę, spróbujmy jeszcze raz."
+  },
+  "NivarasLessonGrowth3.O09B": {
+    "en": "3459fd87",
+    "pl": "Kto jeszcze może pomóc?"
+  },
+  "NivarasLessonGrowth3.O10A": {
+    "en": "9827c27e",
+    "pl": "Wesley! Chcesz pomóc?"
+  },
+  "NivarasLessonGrowth3.O10B": {
+    "en": "2e44bcca",
+    "pl": "Przyda się pomoc, chodź tu."
+  },
+  "NivarasLessonGrowth3.O20": {
+    "en": "5bb090cb",
+    "pl": "Dziękuję, Nivaro."
+  },
+  "NivarasLessonGrowth3.O25A": {
+    "en": "67a5340e",
+    "pl": "O co chodzi, Nivaro?"
+  },
+  "NivarasLessonGrowth3.O25B": {
+    "en": "6a629fe7",
+    "pl": "Co teraz?"
+  },
+  "NivarasLessonGrowth3.O27A": {
+    "en": "b74eeee9",
+    "pl": "Dziękuję ci za naukę, Nivaro."
+  },
+  "NivarasLessonHaveIPassed": {
+    "en": "023f44a7",
+    "pl": "Czy to znaczy, że lekcja zaliczona?"
+  },
+  "NivarasLessonPerspective1.D01": {
+    "en": "8ebd0db1",
+    "pl": "Mały kiełku, czy zaczynamy pierwszą lekcję?"
+  },
+  "NivarasLessonPerspective1.D02": {
+    "en": "0be450d7",
+    "pl": "Dobrze więc... w naturze wszystko działa według kilku najważniejszych zasad. Życie to ścieranie się sił, które współdziałają ze sobą i przeciw sobie, ale w końcu zawsze odnajdują równowagę.[]Chcę ci udzielić <color=#39CCFF>trzech lekcji</color>. To będzie pierwsza.[]Nie martw się, XX. W nauce pomoże ci całe Nel'Vari... w lesie żadne drzewo nie rośnie samotnie."
+  },
+  "NivarasLessonPerspective1.D03": {
+    "en": "56373b0a",
+    "pl": "Każda żywa istota ma własną perspektywę, między innymi to ona czyni nas tym, kim jesteśmy.[]Ważne jest, by rozumieć własną, ale równie ważne, by rozumieć cudzą. Dlatego, mały kiełku, pierwszą lekcją równowagi jest <i>perspektywa</i>.[]Na tej zasadzie zbudowano Nel'Vari i wielu jego mieszkańców ją odzwierciedla... tak jak ty, gdy skończymy naszą lekcję."
+  },
+  "NivarasLessonPerspective1.D04": {
+    "en": "6d6df53b",
+    "pl": "<i>(Nivara pochyla głowę w twoją stronę. Nagle czujesz, jakby ogarniała cię fala spokoju.)</i>[]Dobrze to słyszeć, XX. Skoro już tyle rozumiesz, ta lekcja powinna być łatwiejsza.[]...[]W Nel'Vari mieszka dwoje moich najzdolniejszych uczniów. Jedną z nich jest Iris, Zaklinaczka, której zaklęcia tchnęły życie w drzewnych strażników.[]Drugim jest Vaan, Mag Powietrza, którego magia pomogła zbudować Wietrzną Windę.[]Oboje mają własne spojrzenie na świat poza Nel'Vari, choć niemal zupełnie przeciwne.[]Poprosiłam, by każde dało ci zadanie, które ukaże ich perspektywę. Odszukaj ich, wykonaj zadania i poznaj ich spojrzenie."
+  },
+  "NivarasLessonPerspective1.D05": {
+    "en": "22ad0162",
+    "pl": "<i>(Nivara pochyla głowę w twoją stronę. Nagle czujesz, jakby ogarniała cię fala spokoju.)</i>[]Nic nie szkodzi, XX. Wierzę, że pod koniec lekcji w pełni to zrozumiesz.[]...[]W Nel'Vari mieszka dwoje moich najzdolniejszych uczniów. Jedną z nich jest Iris, Zaklinaczka, której zaklęcia tchnęły życie w drzewnych strażników.[]Drugim jest Vaan, Mag Powietrza, którego magia pomogła zbudować Wietrzną Windę.[]Oboje mają własne spojrzenie na świat poza Nel'Vari, choć niemal zupełnie przeciwne.[]Poprosiłam, by każde dało ci zadanie, które ukaże ich perspektywę. Odszukaj ich, wykonaj zadania i poznaj ich spojrzenie."
+  },
+  "NivarasLessonPerspective1.O01": {
+    "en": "fca686fe",
+    "pl": "Możemy zaczynać, Nivaro."
+  },
+  "NivarasLessonPerspective1.O02A": {
+    "en": "5f8f6a73",
+    "pl": "Będzie mnie uczyć Nel'Vari?"
+  },
+  "NivarasLessonPerspective1.O02B": {
+    "en": "0c9c094f",
+    "pl": "Naprawdę potrzebuję pomocy całego Nel'Vari?"
+  },
+  "NivarasLessonPerspective1.O03B": {
+    "en": "096037a8",
+    "pl": "To chyba bardzo szerokie pojęcie."
+  },
+  "NivarasLessonPerspective1.O05A": {
+    "en": "df4108b3",
+    "pl": "Oczywiście, Nivaro."
+  },
+  "NivarasLessonPerspective1.O05B": {
+    "en": "afca25be",
+    "pl": "Da się zrobić."
+  },
+  "NivarasLessonPerspective2.D01": {
+    "en": "2a488b17",
+    "pl": "Witaj z powrotem, XX. Jak minął ci czas z Iris i Vaanem?"
+  },
+  "NivarasLessonPerspective2.D02": {
+    "en": "7a0a84d6",
+    "pl": "<i>(W oczach Smoczycy Świata miga ci chyba cień uśmiechu, choć poza tym zachowuje niewzruszony spokój.)</i>"
+  },
+  "NivarasLessonPerspective2.D03": {
+    "en": "b0489925",
+    "pl": "Najpierw chcę cię zapytać o jeszcze jedno, XX.[]Jaka jest twoja perspektywa? Czy Nel'Vari powinno pozostać nieuchwytne i ukryte, czy otworzyć się na świat?"
+  },
+  "NivarasLessonPerspective2.D04": {
+    "en": "4138b9d3",
+    "pl": "Rozumiem. Kto otwiera się na świat, zyskuje wiele możliwości, ale także ryzykuje.[]Ciekawe, czy odpowiedź byłaby taka sama, gdybym zapytała cię przed tą lekcją.[]Zastanów się, proszę, nad tym, co ci powiedziano w rozmowach. Spróbuj zrozumieć <i>ich</i> perspektywę."
+  },
+  "NivarasLessonPerspective2.D05": {
+    "en": "5ac2c48b",
+    "pl": "Rozumiem. W ukryciu łatwiej zapewnić sobie bezpieczeństwo, ale ważne jest też, by rozumieć, z czego się rezygnuje...[]Ciekawe, czy odpowiedź byłaby taka sama, gdybym zapytała cię przed tą lekcją.[]Zastanów się, proszę, nad tym, co ci powiedziano w rozmowach. Spróbuj zrozumieć <i>ich</i> perspektywę."
+  },
+  "NivarasLessonPerspective2.D06": {
+    "en": "0bab4f9f",
+    "pl": "Dobra robota, mały kiełku, pierwsza lekcja dobiegła końca. Mam nadzieję, że rozumiesz już znaczenie perspektywy.[]Gdy zechcesz zacząć następną, odszukaj mnie."
+  },
+  "NivarasLessonPerspective2.O01": {
+    "en": "6af0af0e",
+    "pl": "Vaan zrobił mi psikusa... ale starszy Gorwin przesyła pozdrowienia."
+  },
+  "NivarasLessonPerspective2.O02B": {
+    "en": "22018782",
+    "pl": "Co mam teraz zrobić?"
+  },
+  "NivarasLessonPerspective2.O03A": {
+    "en": "17e9da90",
+    "pl": "Myślę, że Nel'Vari powinno się otworzyć."
+  },
+  "NivarasLessonPerspective2.O03B": {
+    "en": "521ab849",
+    "pl": "Myślę, że Nel'Vari powinno pozostać w ukryciu."
+  },
+  "NivarasLessonPerspective2.O05": {
+    "en": "7b216b87",
+    "pl": "Chyba rozumiem."
+  },
+  "NivarasLessonYesNivara": {
+    "en": "87f09e10",
+    "pl": "Tak, Nivaro."
+  },
+  "TheWorldDragon1.D01": {
+    "en": "fe312e0f",
+    "pl": "Hmpf. Wciąż jesteś w Nel'Vari? Lepiej patrz pod nogi, XX. To nasze <i>święte</i>  drzewo."
+  },
+  "TheWorldDragon1.D02": {
+    "en": "e1f2f62c",
+    "pl": "Po pierwsze, to <i>starszy</i>  Gorwin. A po drugie, jest teraz na samym szczycie drzewa, w sali rady. Ciężko pracuje i nie wolno mu przeszkadzać."
+  },
+  "TheWorldDragon1.D03": {
+    "en": "94afb90f",
+    "pl": "Szukasz starszego Gorwina, prawda? No więc jest teraz na samym szczycie drzewa, w sali rady. Ciężko pracuje i nie wolno mu przeszkadzać."
+  },
+  "TheWorldDragon1.D04": {
+    "en": "e10fe719",
+    "pl": "Wcale, jasne?! Nie słyszysz, co mówię? Jest na <i>szczycie Wielkiego Drzewa</i>,  w sali rady! <i>Nie ma mowy</i>,  żeby ktoś taki jak ty się tam dostał!!"
+  },
+  "TheWorldDragon1.D05": {
+    "en": "52741653",
+    "pl": "Ależ Wesley, przecież wystarczy Wietrzna Winda..."
+  },
+  "TheWorldDragon1.D06": {
+    "en": "467cdb55",
+    "pl": "Nie, Slate! Nigdy nie czytałem ani nie słyszałem, by Wietrznej Windy używał ktoś obcy. Absolutnie <i>NIE</i>  możemy tak odrzucać wieloletniej tradycji."
+  },
+  "TheWorldDragon1.D07": {
+    "en": "d1348f9d",
+    "pl": "To chyba trochę surowe, nie sądzisz, Wes?"
+  },
+  "TheWorldDragon1.D08": {
+    "en": "0859c344",
+    "pl": "Podtrzymywanie tradycji nie jest \"surowe\". To <i>święte</i>  Wielkie Drzewo Nel'Vari.[]Nieważne, co o tym myślisz, tradycje Nel'Vari zawsze są na pierwszym miejscu! Hmpf!"
+  },
+  "TheWorldDragon1.D10": {
+    "en": "232d26cf",
+    "pl": "Muszę przeprosić, ale niestety nie mogę tak po prostu zignorować życzeń Wesleya."
+  },
+  "TheWorldDragon1.D11": {
+    "en": "b20af16a",
+    "pl": "Bez Wietrznej Windy? Hmm..."
+  },
+  "TheWorldDragon1.D12": {
+    "en": "8236c634",
+    "pl": "No dobrze... skoro tak bardzo ci zależy...[]Jest <i>inna</i>  droga na górę... Ale niebezpieczna."
+  },
+  "TheWorldDragon1.D13": {
+    "en": "5294a4a8",
+    "pl": "Otóż dawno temu, zanim powstała Wietrzna Winda, na drzewo wchodziło się <i>inaczej</i>.  Ale nikt nie korzystał z tej drogi od <i>bardzo dawna</i>.[]Rada kazała zbudować <i>na zewnątrz drzewa</i>  pomosty, po których nelvarianie mogli chodzić do sali rady i z powrotem."
+  },
+  "TheWorldDragon1.D14": {
+    "en": "147ee3a8",
+    "pl": "No cóż, była solidna i bezpieczna. Ale od wielu lat jej nie potrzebujemy.[]Nikt o nią nie dbał i obawiam się, że w większości się rozsypała. Szczerze mówiąc, iść tamtędy byłoby zwyczajnie niebezpiecznie."
+  },
+  "TheWorldDragon1.D15": {
+    "en": "ceb6abe5",
+    "pl": "Jeśli na pewno tego chcesz... drzwi na starą ścieżkę znajdziesz <i>zaraz na górze schodów</i>.[]Tylko spróbuj uważać. Nie bez powodu nikt z niej nie korzystał od setek lat, wiesz?"
+  },
+  "TheWorldDragon1.O01A": {
+    "en": "c95339f9",
+    "pl": "Mam się spotkać z Gorwinem."
+  },
+  "TheWorldDragon1.O01B": {
+    "en": "6dee2d26",
+    "pl": "Wiesz, po co tu jestem."
+  },
+  "TheWorldDragon1.O03": {
+    "en": "2bae7bbd",
+    "pl": "Jak się do niego dostać?"
+  },
+  "TheWorldDragon1.O09": {
+    "en": "65b01983",
+    "pl": "Muszę porozmawiać z Gorwinem. Mogę skorzystać z \"Wietrznej Windy\"?"
+  },
+  "TheWorldDragon1.O10": {
+    "en": "709c7062",
+    "pl": "Czy mogę się dostać do Gorwina w inny sposób?"
+  },
+  "TheWorldDragon1.O11": {
+    "en": "8cd456f4",
+    "pl": "Musi być jakaś inna droga na górę."
+  },
+  "TheWorldDragon1.O12": {
+    "en": "2f82bce3",
+    "pl": "Niebezpieczna?"
+  },
+  "TheWorldDragon1.O13": {
+    "en": "95e496f2",
+    "pl": "I co się z nią stało?"
+  },
+  "TheWorldDragon1.O14": {
+    "en": "7aa76238",
+    "pl": "Gdzie ją znajdę?"
+  },
+  "TheWorldDragon1.O15A": {
+    "en": "f983ec65",
+    "pl": "Dzięki za ostrzeżenie."
+  },
+  "TheWorldDragon2.D01": {
+    "en": "c9cbe505",
+    "pl": "Och? Czy to ty, XX? Dlaczego idziesz starą ścieżką? Czemu nie Wietrzną Windą?"
+  },
+  "TheWorldDragon2.D02": {
+    "en": "4fb59291",
+    "pl": "Rozumiem..."
+  },
+  "TheWorldDragon2.D03": {
+    "en": "876a3bba",
+    "pl": "Starszy Gorwinie!! Przepraszam! Mówiłem XX, że naszej świętej Wietrznej Windy nie wolno używać obcym, a i tak skończyło się wspinaczką po drzewie!"
+  },
+  "TheWorldDragon2.D04": {
+    "en": "1a62e8ac",
+    "pl": "Och, Wesley. XX może korzystać z Wietrznej Windy, kiedy tylko zechce, tak samo jak ty i ja.[]Poza tym zaprosiłem XX już kilka dni temu. Trzeba było o tym pamiętać, mój uczniu."
+  },
+  "TheWorldDragon2.D05": {
+    "en": "5c412999",
+    "pl": "Owszem. Ale jest też moim uczniem. Naprawdę ma dobre chęci, tylko wiele się jeszcze musi nauczyć.[]...Na przykład jak traktować gości i przyjaciół! Od teraz możesz korzystać z Wietrznej Windy, kiedy tylko zechcesz, XX."
+  },
+  "TheWorldDragon2.D06": {
+    "en": "080430be",
+    "pl": "<i>(Mamrot, mamrot...)</i>"
+  },
+  "TheWorldDragon2.D07": {
+    "en": "b8f2d634",
+    "pl": "Mówiłeś coś, Wesley?"
+  },
+  "TheWorldDragon2.D08": {
+    "en": "672a7f37",
+    "pl": "Och... a, nie, starszy Gorwinie!"
+  },
+  "TheWorldDragon2.D09": {
+    "en": "4e1967ad",
+    "pl": "Doskonale! Hoho.[]XX, wiesz na pewno, że nie prosiłem cię tu tylko po to, by mój uczeń rzucał ci kłody pod nogi. Wkrótce spotkasz Nivarę, Smoczycę Świata.[]Taką chwilę warto uczcić, nie sądzisz?"
+  },
+  "TheWorldDragon2.D10": {
+    "en": "f1044f37",
+    "pl": "Cieszę się, że myślimy tak podobnie, hoho.[]Odkąd jestem starszym, nikt z miejsca takiego jak Sun Haven nie rozmawiał z Nivarą. Dla mnie to doniosła chwila, dlatego chcę ci podarować to, XX."
+  },
+  "TheWorldDragon2.D11": {
+    "en": "46f1efca",
+    "pl": "Odkąd jestem starszym, nikt z miejsca takiego jak Sun Haven nie rozmawiał z Nivarą. Dla mnie to doniosła chwila, dlatego chcę ci podarować to, XX."
+  },
+  "TheWorldDragon2.D12": {
+    "en": "3a01b2dd",
+    "pl": "To gałązka zerwana z samej korony naszego Wielkiego Drzewa.[]Niech to będzie coś w rodzaju mojego błogosławieństwa dla ciebie, hoho."
+  },
+  "TheWorldDragon2.D13": {
+    "en": "c1602c55",
+    "pl": "Dzięki tej gałązce Wielkie Drzewo Nel'Vari zawsze będzie z tobą. Niech będzie znakiem mojej przyjaźni.[]Mam nadzieję, że z czasem ta przyjaźń obejmie <i>całe</i>  Nel'Vari. Jestem jednak bardzo stary, a wiek nauczył mnie cierpliwości. Mogę więc poczekać, hoho."
+  },
+  "TheWorldDragon2.D14": {
+    "en": "587fd064",
+    "pl": "No cóż, dziękuję ci za wizytę, XX. Chciałem ci dać tę małą cząstkę Nel'Vari, zanim spotkasz Smoczycę Świata.[]Może to skromny podarunek, ale mam nadzieję, że doda ci trochę hartu podczas pobytu w Nel'Vari... i w każdej dalszej podróży."
+  },
+  "TheWorldDragon2.D15": {
+    "en": "dae61f2d",
+    "pl": "W takim razie, proszę, nie trać czasu, XX! Smoczyca Świata oczekuje cię w swoim sanktuarium na północy!"
+  },
+  "TheWorldDragon2.O01A": {
+    "en": "5f3d87ea",
+    "pl": "Wesley powiedział, że nie wolno mi korzystać z Wietrznej Windy."
+  },
+  "TheWorldDragon2.O01B": {
+    "en": "ad594d19",
+    "pl": "Naszła mnie dziś ochota na przygody."
+  },
+  "TheWorldDragon2.O04": {
+    "en": "4f1fa967",
+    "pl": "Przecież Wesley to twój asystent?"
+  },
+  "TheWorldDragon2.O09A": {
+    "en": "69c0bd5a",
+    "pl": "Też tak sądzę."
+  },
+  "TheWorldDragon2.O09B": {
+    "en": "355a3681",
+    "pl": "Co w niej takiego wyjątkowego?"
+  },
+  "TheWorldDragon2.O12A": {
+    "en": "578f6003",
+    "pl": "To gałązka z Wielkiego Drzewa?"
+  },
+  "TheWorldDragon2.O12B": {
+    "en": "b779ab78",
+    "pl": "Dlaczego mi to dajesz?"
+  },
+  "TheWorldDragon2.O13A": {
+    "en": "2539afc7",
+    "pl": "Też mam taką nadzieję."
+  },
+  "TheWorldDragon2.O13B": {
+    "en": "437ea0e7",
+    "pl": "To może jeszcze długo potrwać."
+  },
+  "TheWorldDragon2.O14A": {
+    "en": "a9c55e3d",
+    "pl": "Dziękuję, starszy Gorwinie."
+  },
+  "TheWorldDragon2.O14B": {
+    "en": "eff9441b",
+    "pl": "Przynajmniej to całkiem fajny patyk."
+  },
+  "TheWorldDragon2.O15": {
+    "en": "55665532",
+    "pl": "Dobrze, idę."
+  },
+  "TheWorldDragon3.D01": {
+    "en": "6ebac813",
+    "pl": "Hmm..."
+  },
+  "TheWorldDragon3.D02": {
+    "en": "0e9a99fe",
+    "pl": "Starszy Gorwin mówi, że Nivara może już zacząć moje szkolenie. Przepuścisz mnie?"
+  },
+  "TheWorldDragon3.D03": {
+    "en": "0da72197",
+    "pl": "Halo?"
+  },
+  "TheWorldDragon3.D04": {
+    "en": "055bc364",
+    "pl": "Możesz mi po prostu zejść z drogi?"
+  },
+  "TheWorldDragon3.D05": {
+    "en": "6682fc41",
+    "pl": "Nie mogę nikogo... wpuścić do Nivary..."
+  },
+  "TheWorldDragon3.D06": {
+    "en": "cc4bf09a",
+    "pl": "Nie mogę... jasno... myśleć..."
+  },
+  "TheWorldDragon3.D07": {
+    "en": "9ee849b6",
+    "pl": "...Iris...[]<i>(Oczy stworzenia lekko przygasają i chyba już cię nie dostrzega. Wypowiedziało imię \"Iris\", może warto zapytać Iris, co mu dolega?)</i>"
+  },
+  "TheWorldDragon3.D08": {
+    "en": "b169c261",
+    "pl": "<i>(Nie wypada tak po prostu przejść obok i nie pomóc. Padło imię \"Iris\", może warto zapytać Iris, co mu dolega?)</i>"
+  },
+  "TheWorldDragon3.D09": {
+    "en": "33c9fa8b",
+    "pl": "Smoczyca Świata potrzebuje jeszcze czasu... wróć... później..."
+  },
+  "TheWorldDragon3.O05": {
+    "en": "8d86bb80",
+    "pl": "Ale starszy powiedział, że mogę się zobaczyć z Nivarą."
+  },
+  "TheWorldDragon4.D01": {
+    "en": "66d25357",
+    "pl": "<i>(Smarujesz Wilta sokiem od stóp do głów. Sok szybko wsiąka w szorstką korę. Gdy tylko większość lepkiej mazi się wchłania, Wilt budzi się i otrząsa.)</i>"
+  },
+  "TheWorldDragon4.D02": {
+    "en": "d354a72e",
+    "pl": "Hmmmmm... Ja dobrze. Czułem duże zmęczenie przez krótką chwilę... Dobrze, że to tylko tydzień... Teraz znowu nie śpię."
+  },
+  "TheWorldDragon4.D03": {
+    "en": "e7de3b61",
+    "pl": "Ja drzewo. Tydzień krótki."
+  },
+  "TheWorldDragon4.D04": {
+    "en": "8e3849b8",
+    "pl": "Czego potrzebujesz?"
+  },
+  "TheWorldDragon4.D05": {
+    "en": "a1f8f42a",
+    "pl": "Mmmmmm... Tak. Nowa nauka u Nivary. Korzenie wszystko mi powiedziały. Teraz możesz przejść."
+  },
+  "TheWorldDragon4.D06": {
+    "en": "0f240f88",
+    "pl": "<i>(Wilt delikatnie i radośnie szeleści, a zaklęty sok całkiem wsiąkł w jego korę. Czy uśpienie strażnika mogło mieć związek z szerzącą się ciemnością?)</i>[]<i>(...Jakakolwiek była przyczyna, Wilt jest teraz chyba w dobrym humorze.)</i>"
+  },
+  "TheWorldDragon4.O00": {
+    "en": "189d3fc3",
+    "pl": "Proszę, Wilt. Mam dla ciebie trochę... pysznego soku."
+  },
+  "TheWorldDragon4.O01": {
+    "en": "5f3d2a52",
+    "pl": "Hej, Wilt. Dobrze się czujesz?"
+  },
+  "TheWorldDragon4.O02": {
+    "en": "80b4832f",
+    "pl": "Tydzień to nie jest \"krótka chwila\", Wilt..."
+  },
+  "TheWorldDragon4.O03A": {
+    "en": "122288bf",
+    "pl": "A, no tak."
+  },
+  "TheWorldDragon4.O03B": {
+    "en": "f02d6a86",
+    "pl": "Przepraszam, mój błąd."
+  },
+  "TheWorldDragon4.O04": {
+    "en": "3404fc9c",
+    "pl": "Idę do Nivary. Starszy Gorwin powiedział, że mogę przejść."
+  },
+  "TheWorldDragon4.O06": {
+    "en": "54fd4beb",
+    "pl": "Na razie, Wilt!"
+  },
+  "TheWorldDragon5.D01": {
+    "en": "194898a7",
+    "pl": "Witaj w moim sanktuarium, XX. Wiele słyszałam o twoich podróżach. Kim jesteś i skąd przybywasz, nie ma dla mnie znaczenia. Jesteś tu i cieszysz się zaufaniem Nel'Vari."
+  },
+  "TheWorldDragon5.D02": {
+    "en": "60b369f9",
+    "pl": "Witaj. Oczekuję cię, odkąd Elios powiadomił mnie o twoim przybyciu. Droga tutaj nie była łatwa, a mimo to jesteś tu bez szwanku. Masz w sobie godny podziwu upór.[]Jestem Nivara, Smoczyca Świata. Mój dom jest tutaj, wśród Elfów z Nel'Vari. To moi przyjaciele, ale uważam ich także za rodzinę.[]Ciebie też mogę za nią uznać, XX, jeśli tylko pozwolisz mi ujrzeć twoje najgłębsze ja."
+  },
+  "TheWorldDragon5.D03": {
+    "en": "607aeb5c",
+    "pl": "Jeśli zechcesz odpowiedzieć, XX."
+  },
+  "TheWorldDragon5.D04": {
+    "en": "38ea6496",
+    "pl": "Dziękuję, XX. Oczyść, proszę, umysł i odpowiedz mi zgodnie z tym, co naprawdę czujesz.[]XX, co cię sprowadza do Nel'Vari?"
+  },
+  "TheWorldDragon5.D05": {
+    "en": "e4a5fb2c",
+    "pl": "Poczucie obowiązku wobec Smoka Słońca, rozumiem. Gotowość, by spełnić czyjąś prośbę... to fundament każdej społeczności i każdej przyjaźni."
+  },
+  "TheWorldDragon5.D06": {
+    "en": "62486c32",
+    "pl": "To najczystsze poczucie obowiązku ze wszystkich, XX.[]Zaczynam rozumieć, dlaczego Elios dostrzegł w tobie taki potencjał."
+  },
+  "TheWorldDragon5.D07": {
+    "en": "91f1f71d",
+    "pl": "Czyny nie muszą być zupełnie bezinteresowne, by przynosiły dobro. Chyba wiesz, że zwycięstwo jednej osoby może być zwycięstwem wszystkich.[]Zaczynam rozumieć, dlaczego Elios dostrzegł w tobie taki potencjał."
+  },
+  "TheWorldDragon5.D08": {
+    "en": "e264ed89",
+    "pl": "Rozumiem. Chęć ujrzenia świata, poznania jego ludów i kultur. W moim długim życiu przekonałam się, że najmądrzejsze bywają umysły otwarte na świat.[]Czy dlatego do nas przybywasz?"
+  },
+  "TheWorldDragon5.D09": {
+    "en": "a9e00bee",
+    "pl": "Niemal nie sposób poznawać świata i nie zapragnąć uczynić lepszymi wszystkich ludzi i miejsc, które się spotyka. Wydaje się, że dobrze to wiesz, XX.[]Zaczynam rozumieć, dlaczego Elios dostrzegł w tobie taki potencjał."
+  },
+  "TheWorldDragon5.D10": {
+    "en": "52817f96",
+    "pl": "Wielu słyszy opowieści o Nel'Vari, a jednak nigdy go nie szuka. Ciebie ciekawość zaprowadziła w nowe miejsce.[]Zaczynam rozumieć, dlaczego Elios dostrzegł w tobie taki potencjał."
+  },
+  "TheWorldDragon5.D11": {
+    "en": "5dd63e1a",
+    "pl": "Rozumiem. Pragniesz wzrastać, jak wszystko, co żyje. Bez względu na to, po co żyjemy, łączy nas coś głębokiego i pierwotnego... pragnienie, by stawać się lepszymi."
+  },
+  "TheWorldDragon5.D12": {
+    "en": "5e0cff03",
+    "pl": "Moc zmieniania świata zaczyna się od mocy zmieniania siebie. Będziesz rosnąć w siłę, a wraz z tym zdołasz czynić świat coraz lepszym.[]Zaczynam rozumieć, dlaczego Elios dostrzegł w tobie taki potencjał."
+  },
+  "TheWorldDragon5.D13": {
+    "en": "51631706",
+    "pl": "Tylko ty możesz dodać sobie sił, XX. Mogę cię prowadzić i pielęgnować twoją rosnącą moc, choć jak dotąd świetnie radzisz sobie bez niczyjej pomocy.[]Zaczynam rozumieć, dlaczego Elios dostrzegł w tobie taki potencjał."
+  },
+  "TheWorldDragon5.D14": {
+    "en": "0a18af8f",
+    "pl": "Podobnie jak Elios widzę w tobie ogromny potencjał.[]Potencjał to nasiono, o które trzeba dbać... Wszystko, co widzisz wokół siebie w Nel'Vari, było niegdyś tylko nasionami, zanim troska pozwoliła im wyrosnąć.[]Jeśli pragniesz moich lekcji, udzielę ci ich. Jak drzewo, które rośnie wielkie i silne, i ty urośniesz, mały kiełku."
+  },
+  "TheWorldDragon5.D15": {
+    "en": "5a1d3fe5",
+    "pl": "We wszystkich swoich uczniach widzę kiełki, które pragną rosnąć i się uczyć."
+  },
+  "TheWorldDragon5.D16": {
+    "en": "b2032906",
+    "pl": "<i>(Przez ułamek chwili wydaje ci się, że kąciki ust Nivary unoszą się w ledwie widocznym uśmiechu. Patrzy na ciebie z góry niemal jak matka.)</i>[]Dobrze więc, porozmawiaj ze mną, gdy zechcesz zacząć lekcje, XX. Zaczniemy, kiedy tylko sobie życzysz."
+  },
+  "TheWorldDragon5.O01A": {
+    "en": "e7a72d6d",
+    "pl": "Witaj, Smoczyco Świata."
+  },
+  "TheWorldDragon5.O01B": {
+    "en": "436811cb",
+    "pl": "Witaj, Nivaro."
+  },
+  "TheWorldDragon5.O02": {
+    "en": "e7c69e0c",
+    "pl": "Będziesz mi zadawać pytania?"
+  },
+  "TheWorldDragon5.O03A": {
+    "en": "cafd51bb",
+    "pl": "Możesz pytać."
+  },
+  "TheWorldDragon5.O03B": {
+    "en": "4de71715",
+    "pl": "Śmiało, pytaj."
+  },
+  "TheWorldDragon5.O04A": {
+    "en": "53e853f3",
+    "pl": "Skierował mnie tu Elios."
+  },
+  "TheWorldDragon5.O04B": {
+    "en": "dbfb2c78",
+    "pl": "Chcę zobaczyć miasto Nel'Vari."
+  },
+  "TheWorldDragon5.O04C": {
+    "en": "1f10f29c",
+    "pl": "Chcę nabrać sił."
+  },
+  "TheWorldDragon5.O05A": {
+    "en": "986bea92",
+    "pl": "Chcę po prostu, żeby świat był lepszy."
+  },
+  "TheWorldDragon5.O05B": {
+    "en": "f95752b2",
+    "pl": "Nie robię czegoś tylko dlatego, że ktoś mnie prosi."
+  },
+  "TheWorldDragon5.O07": {
+    "en": "9dac8ed5",
+    "pl": "Co we mnie widzisz, Nivaro?"
+  },
+  "TheWorldDragon5.O08": {
+    "en": "bac09c6e",
+    "pl": "Podobno Nel'Vari jest pełne niezwykłych rzeczy."
+  },
+  "TheWorldDragon5.O11": {
+    "en": "745e4898",
+    "pl": "Możesz mi dodać sił?"
+  },
+  "TheWorldDragon5.O14": {
+    "en": "e587b4c0",
+    "pl": "Uważasz mnie za kiełek?"
+  },
+  "TheWorldDragon5.O15": {
+    "en": "69680bf5",
+    "pl": "To chyba znaczy, że jestem kiełkiem."
+  },
+  "TheWorldDragon5.O16": {
+    "en": "72abb138",
+    "pl": "Rozumiem, Nivaro."
+  },
+  "WiltMines.D01": {
+    "en": "071b8c20",
+    "pl": "Wesley mówi Wiltowi, że wejść mogą tylko KLUCZOWE OSOBY..."
+  },
+  "WiltMines.D02": {
+    "en": "e3716dd3",
+    "pl": "Kto... tam...?"
+  },
+  "WiltMines.D03": {
+    "en": "259f20cb",
+    "pl": "To głęboka kopalnia... Wesley mówi Wiltowi, że wejść mogą tylko KLUCZOWE OSOBY..."
+  },
+  "WiltMines.D04": {
+    "en": "55892632",
+    "pl": "To chyba znaczy, że jak masz klucz, to wchodzisz..."
+  },
+  "WiltMines.D05": {
+    "en": "b387a902",
+    "pl": "Masz klucz?"
+  },
+  "WiltMines.D06": {
+    "en": "ef88bc85",
+    "pl": "Głęboka kopalnia... biegnie daleko pod Nel'Vari. Korzenie Wielkiego Drzewa ruszają się co dzień... blokują i odblokowują różne miejsca."
+  },
+  "WiltMines.D07": {
+    "en": "b6f75d39",
+    "pl": "Co dzień otwiera się inna kopalnia... <color=#39CCFF>ruiny</color>, <color=#39CCFF>kwiatowa</color>, <color=#39CCFF>grzybowa</color> albo <color=#39CCFF>pszczela</color>.[]Każda ma poziomy trzech rozmiarów... lepszy klucz daje <color=#39CCFF>większą szansę na duży poziom</color>, a tam więcej do wydobycia...[]Jak wyjdziesz, poziom przepadnie. Żeby wejść znowu, trzeba dać Wiltowi nowy klucz..."
+  },
+  "WiltMines.D08": {
+    "en": "5871e40e",
+    "pl": "Hm? Jaki klucz...?"
+  },
+  "WiltMines.D09": {
+    "en": "a87a6f50",
+    "pl": "Hmm. Klucz dobry. Ty kluczowa osoba. Wchodź..."
+  },
+  "WiltMines.D10": {
+    "en": "2ff0fa16",
+    "pl": "Hę? Nie widzę klucza..."
+  },
+  "WiltMines.O03": {
+    "en": "6ce87646",
+    "pl": "Kluczowe osoby?"
+  },
+  "WiltMines.O04": {
+    "en": "6af5199b",
+    "pl": "Wesleyowi chyba nie o to chodziło... ale dobrze!"
+  },
+  "WiltMines.O05A": {
+    "en": "7816e5f8",
+    "pl": "Mam klucz."
+  },
+  "WiltMines.O05B": {
+    "en": "1360372d",
+    "pl": "Opowiedz mi o kopalni."
+  },
+  "WiltMines.O06": {
+    "en": "4f4e9f21",
+    "pl": "Różne miejsca?"
+  },
+  "WiltMines.O07": {
+    "en": "af462237",
+    "pl": "Chyba rozumiem."
+  },
+  "WiltMines.O08A": {
+    "en": "f3fc1677",
+    "pl": "Daj adamantowy klucz."
+  },
+  "WiltMines.O08B": {
+    "en": "8a12c02a",
+    "pl": "Daj mithrilowy klucz."
+  },
+  "WiltMines.O08C": {
+    "en": "02d25abe",
+    "pl": "Daj sunitowy klucz."
+  },
+  "WiltMines.O08D": {
+    "en": "aa55f4c5",
+    "pl": "Przykro mi, dziś bez kluczy."
+  }
+}
