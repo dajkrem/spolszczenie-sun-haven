@@ -1,0 +1,2002 @@
+{
+  "ElixirOfFarming.Description": {
+    "en": "9d642114",
+    "pl": "Eliksir uwarzony z esencji wzrostu i uprawy. Kto go wypije, lepiej rozumie uprawę."
+  },
+  "ElixirOfFishing.Description": {
+    "en": "e7f97784",
+    "pl": "Eliksir uwarzony z esencji cierpliwości i przynęty na ryby. Kto go wypije, lepiej rozumie wędkarstwo."
+  },
+  "ElixirOfMining.Description": {
+    "en": "029bed8d",
+    "pl": "Eliksir uwarzony z esencji głębi ziemi. Kto go wypije, lepiej rozumie górnictwo."
+  },
+  "ElvenBarnPermit.Description": {
+    "en": "e7c269c8",
+    "pl": "Bez niego nie zbudujesz elfickiej obory na elfickim stole rzemieślniczym. Obora to świetne miejsce dla zwierząt!"
+  },
+  "ElvenBarnTier2Upgrade.Description": {
+    "en": "cf685106",
+    "pl": "Powiększa oborę i dodaje jeszcze 8 miejsc dla zwierząt!"
+  },
+  "ElvenBarnTier3Upgrade.Description": {
+    "en": "2b3218c7",
+    "pl": "Powiększa oborę jeszcze bardziej i dodaje jeszcze 8 miejsc dla zwierząt!"
+  },
+  "ElvenHardwood.Description": {
+    "en": "793b39a4",
+    "pl": "Kłoda elfickiego twardego drewna, migocząca maną i gotowa, by pociąć ją na deski."
+  },
+  "ElvenHardwoodPlank.Description": {
+    "en": "27a3d914",
+    "pl": "Zaklęte twarde drewno, teraz w wygodnej postaci deski. Używa się go w zaawansowanym nelvariańskim rzemiośle."
+  },
+  "ElvenHealthBook.Description": {
+    "en": "42d40ce6",
+    "pl": "Starożytna księga z elfickim pismem, która wyjaśnia, jak zwiększyć żywotność."
+  },
+  "ElvenHeavystone.Description": {
+    "en": "db236945",
+    "pl": "Wyjątkowo twardy kamień z kopalni Nel'Vari. Jak wszystko w Nel'Vari, jest trochę magiczny."
+  },
+  "ElvenLog.Description": {
+    "en": "0dc2ca47",
+    "pl": "Kłoda elfickiego drewna, migocząca maną i gotowa, by pociąć ją na deski."
+  },
+  "ElvenPlank.Description": {
+    "en": "cb925688",
+    "pl": "Zaklęte drewno, teraz w wygodnej postaci deski. Używa się go w nelvariańskim rzemiośle."
+  },
+  "ElvenSteelBar.Description": {
+    "en": "8e62a019",
+    "pl": "Niezrównana, z natury magiczna stal, która błyszczy w świetle jak lustro.\n\n\"Nelvarianie zapomnieli, jak przekuwać rudę w stal, ale po co w ogóle się tego nauczyli?\""
+  },
+  "ElvenSteelOre.Description": {
+    "en": "f0160ffd",
+    "pl": "Rzadka odmiana rudy żelaza, którą można znaleźć tylko w Nel'Vari. Przez zakaz kryształów ognia nikt w leśnym mieście nie wie, jak przetopić ją na sztabki.\n\nW starożytnym języku nelvariańskim \"stal\" znaczy mniej więcej \"twardy jak smok\"."
+  },
+  "ElvenStone.Description": {
+    "en": "775d3cf8",
+    "pl": "Kamień z kopalni Nel'Vari. Jak wszystko w Nel'Vari, jest trochę magiczny."
+  },
+  "EnchantedAdamantBar.Description": {
+    "en": "26d0badf",
+    "pl": "Adamantowa sztabka, zaklęta elficką magią."
+  },
+  "EnchantedCopperBar.Description": {
+    "en": "5922e19e",
+    "pl": "Miedziana sztabka, zaklęta elficką magią."
+  },
+  "EnchantedGloriteBar.Description": {
+    "en": "6cfcd14e",
+    "pl": "Gloritowa sztabka, zaklęta elficką magią."
+  },
+  "EnchantedIronBar.Description": {
+    "en": "9095d30b",
+    "pl": "Żelazna sztabka, zaklęta elficką magią."
+  },
+  "EnchantedMithrilBar.Description": {
+    "en": "fdd0e3ff",
+    "pl": "Mithrilowa sztabka, zaklęta elficką magią."
+  },
+  "EnchantedSuniteBar.Description": {
+    "en": "0dae684b",
+    "pl": "Sunitowa sztabka, zaklęta elficką magią."
+  },
+  "EnchantressPotion.Description": {
+    "en": "5dab2ee7",
+    "pl": "Chłodna żółta mikstura. Nawet jak na miksturę lśni od dodatkowych zaklęć."
+  },
+  "EnhancedAdamantBar.Description": {
+    "en": "d5eedc63",
+    "pl": "Adamantowa sztabka, ulepszona betonem z Withergate i mroczną magią."
+  },
+  "EnhancedCopperBar.Description": {
+    "en": "9fe16185",
+    "pl": "Miedziana sztabka, ulepszona betonem z Withergate i mroczną magią."
+  },
+  "EnhancedGloriteBar.Description": {
+    "en": "3742fe06",
+    "pl": "Gloritowa sztabka, ulepszona betonem z Withergate i mroczną magią."
+  },
+  "EnhancedIronBar.Description": {
+    "en": "e3ff45c4",
+    "pl": "Żelazna sztabka, ulepszona betonem z Withergate i mroczną magią."
+  },
+  "EnhancedMithrilBar.Description": {
+    "en": "05168b65",
+    "pl": "Mithrilowa sztabka, ulepszona betonem z Withergate i mroczną magią."
+  },
+  "EnhancedSuniteBar.Description": {
+    "en": "b802d1e1",
+    "pl": "Sunitowa sztabka, ulepszona betonem z Withergate i mroczną magią."
+  },
+  "EntertainmentBar.Description": {
+    "en": "0b98abc8",
+    "pl": "Jedna z zasad życia poza jaskinią: zawsze trzeba być w stanie ugościć innych."
+  },
+  "ExplorationEXP.Description": {
+    "en": "bcec88f5",
+    "pl": "Doświadczenie w umiejętności eksploracji."
+  },
+  "ExplorationSkillTome.Description": {
+    "en": "eebc5cc7",
+    "pl": "Mistyczna księga, nasycona samą esencją eksploracji. Jej lektura daje większą biegłość i doświadczenie w odkrywaniu świata."
+  },
+  "FabledFabric.Description": {
+    "en": "158f0c03",
+    "pl": "Tkanina tak doskonale utkana, że istnieje tylko w legendach, które szepczą sobie nelvariańskie kółka krawieckie."
+  },
+  "FabledSilk.Description": {
+    "en": "06cb9862",
+    "pl": "Jedwab tak delikatny, że według legend nawet nie istnieje... No i proszę, oto on!"
+  },
+  "Fabric.Description": {
+    "en": "fad89a65",
+    "pl": "Nie jest tak miękka jak jedwab, ale bardzo mocna."
+  },
+  "FallTeleportationGem.Description": {
+    "en": "3ad787fa",
+    "pl": "Klejnot, w którym kryje się skrystalizowana esencja zbiorów i przemian, duch jesieni."
+  },
+  "FallToken.Description": {
+    "en": "16dcfc56",
+    "pl": "Żeton jesieni. Można go wymienić na wspaniałe sezonowe nagrody."
+  },
+  "FarmingEXP.Description": {
+    "en": "a48abbd9",
+    "pl": "Doświadczenie w umiejętności uprawy."
+  },
+  "FarmingSkillTome.Description": {
+    "en": "66b4da40",
+    "pl": "Mistyczna księga, nasycona samą esencją uprawy. Jej lektura daje większą biegłość i doświadczenie na roli."
+  },
+  "Feather.Description": {
+    "en": "80c8bc26",
+    "pl": "Pierwsze piórka gryfiątek słyną ze swojej miękkości."
+  },
+  "FeatherPotion.Description": {
+    "en": "10a9d2a4",
+    "pl": "Ziemistobrązowa mikstura, która pachnie trochę jak wnętrze gniazda. A przynajmniej tak, jak można sobie wyobrazić wnętrze gniazda."
+  },
+  "FieryPotion.Description": {
+    "en": "9b177bf7",
+    "pl": "To nie tyle mikstura, co butelka ognia. Wypicie jej może być trochę kłopotliwe."
+  },
+  "FireRune.Description": {
+    "en": "6f6337a6",
+    "pl": "Magiczna runa pieczęci, w której kryje się żywioł ognia."
+  },
+  "FirstClassTicket.Description": {
+    "en": "9c680cfa",
+    "pl": "Bilet na jeden przejazd metrem Withergate. Bilet pierwszej klasy częściej zawiezie cię do średniej lub dużej dzielnicy.\n\n\"Po prostu każemy płacić za metro BILETAMI! Bilety to rozwiązanie wszystkich problemów! Buahaha!\" - Xyla"
+  },
+  "FishingEXP.Description": {
+    "en": "fac903fe",
+    "pl": "Doświadczenie w umiejętności wędkarstwa."
+  },
+  "FishingPermitTier1.Description": {
+    "en": "334f24fa",
+    "pl": "Oficjalny papier, który pozwala zarzucić dodatkowe sieci rybackie. Zwiększa limit sieci o 2."
+  },
+  "FishingPermitTier2.Description": {
+    "en": "792c5704",
+    "pl": "Oficjalny papier, który pozwala zarzucić dodatkowe sieci rybackie. Zwiększa limit sieci o 4."
+  },
+  "FishingPermitTier3.Description": {
+    "en": "ff91e685",
+    "pl": "Oficjalny papier, który pozwala zarzucić dodatkowe sieci rybackie. Zwiększa limit sieci o 6."
+  },
+  "FishingSkillTome.Description": {
+    "en": "291ff9e0",
+    "pl": "Mistyczna księga, nasycona samą esencją wędkarstwa. Jej lektura daje większą biegłość i doświadczenie w łowieniu."
+  },
+  "Fly.Description": {
+    "en": "a7a4d7be",
+    "pl": "Muchy są dość obrzydliwe, ale podobno żaby dają je w prezencie tym, którzy są tego godni. Tylko czego właściwie?"
+  },
+  "FourRegionsThankYouLetter.Description": {
+    "en": "c76fa1a9",
+    "pl": "Oficjalne pismo Poczty Czterech Regionów (PCR) z podziękowaniem za pomoc w doręczaniu przesyłek."
+  },
+  "FunkyMonkeyChest.Description": {
+    "en": "cffc3104",
+    "pl": "Skrzynia ze wszystkimi łupami z dodatku \"Odlotowa małpa\"!"
+  },
+  "FurTuft.Description": {
+    "en": "a9f4b800",
+    "pl": "Kępka brudnego futra, cała w kopalnianym pyle."
+  },
+  "GalaxyPotion.Description": {
+    "en": "658909a1",
+    "pl": "Głęboko ciemna mikstura pełna dalekich, migoczących gwiazd. Choć jest tak ciemna, zdaje się lekko świecić."
+  },
+  "GardenBarrelPotion.Description": {
+    "en": "d55e26ac",
+    "pl": "Wygląda jak zwykła mikstura, ale pachnie jak bukiet świeżo ściętych kwiatów."
+  },
+  "GloriteBar.Description": {
+    "en": "10a41484",
+    "pl": "Sztabka gloritu, gotowa stać się czymś legendarnym."
+  },
+  "GloriteKey.Description": {
+    "en": "ca386ec4",
+    "pl": "Zrobiony z gloritu klucz, który otwiera starożytne zamki w kopalni gloritu króla Minosa."
+  },
+  "GloriteOre.Description": {
+    "en": "8b3de51f",
+    "pl": "Łagodnie pulsujący kryształ rudy gloritu. Ani nie odbija światła, ani go nie pochłania. Do czego mógłby posłużyć?"
+  },
+  "GoldBar.Description": {
+    "en": "f35ff867",
+    "pl": "Sztabka litego złota, dosłownie na wagę złota!"
+  },
+  "GoldBoot.Description": {
+    "en": "2e471e30",
+    "pl": "But z litego złota! Co dla jednego jest skarbem, dla drugiego też jest... skarbem?"
+  },
+  "GoldenEarthRune.Description": {
+    "en": "4c486d73",
+    "pl": "Lśniąca złota runa ziemi. Ten złoty produkt sprzedasz za wysoką cenę."
+  },
+  "GoldenFabledSilk.Description": {
+    "en": "c627d802",
+    "pl": "Lśniący złoty legendarny jedwab. Ten złoty produkt sprzedasz za wysoką cenę."
+  },
+  "GoldenFeather.Description": {
+    "en": "522714af",
+    "pl": "Lite złoto, a nie cięższe od zwykłego pióra. Ten złoty produkt sprzedasz za wysoką cenę."
+  },
+  "GoldenFireRune.Description": {
+    "en": "29eea633",
+    "pl": "Lśniąca złota runa ognia. Ten złoty produkt sprzedasz za wysoką cenę."
+  },
+  "GoldenGlassStatue.Description": {
+    "en": "fedcff98",
+    "pl": "Czy to szkło jest złote? Czy to złoto jest szklane?? Nieważne, bo ten posąg i tak jest superwytworny."
+  },
+  "GoldenGoblet.Description": {
+    "en": "10358d93",
+    "pl": "Najlepiej pić z niego na najwytworniejszym tronie w najbardziej królewskim zamku... ale twój salon też się nada."
+  },
+  "GoldenHardwood.Description": {
+    "en": "1e3d99e9",
+    "pl": "Lśniące złote twarde drewno. Ten złoty produkt sprzedasz za wysoką cenę."
+  },
+  "GoldenHarp.Description": {
+    "en": "1c0e32d9",
+    "pl": "Ta jedyna w swoim rodzaju, bezcenna kolekcjonerska harfa stała u Claude'a bezczynnie, więc pomyślał, że ci się spodoba."
+  },
+  "GoldenLog.Description": {
+    "en": "392fa0da",
+    "pl": "Po co komu złota rączka, gdy ma się złotą kłodę? Ten złoty produkt sprzedasz za wysoką cenę."
+  },
+  "GoldenRecordPlayerChest.Description": {
+    "en": "1b9ee21f",
+    "pl": "Skrzynia ze wszystkimi łupami z dodatku \"Złoty gramofon\"!"
+  },
+  "GoldenSand.Description": {
+    "en": "fb95ae69",
+    "pl": "Lśniący złoty piasek. Ten złoty produkt sprzedasz za wysoką cenę."
+  },
+  "GoldenSandCastle.Description": {
+    "en": "8c9fefae",
+    "pl": "Wytworniejszego zamku z piasku już na pewno nie zbudujesz."
+  },
+  "GoldenSilk.Description": {
+    "en": "3f195006",
+    "pl": "Luksusowy jedwab utkany z czystego złota. Ten złoty produkt sprzedasz za wysoką cenę."
+  },
+  "GoldenSlimeInk.Description": {
+    "en": "cdc10e86",
+    "pl": "Lśniący złoty szlam. Ten złoty produkt sprzedasz za wysoką cenę."
+  },
+  "GoldenSpookySilk.Description": {
+    "en": "57c6c353",
+    "pl": "Lśniący złoty upiorny jedwab. Ten złoty produkt sprzedasz za wysoką cenę."
+  },
+  "GoldenTreeSeedsRecipe.Description": {
+    "en": "80f7a357",
+    "pl": "Odblokowuje wszystkim graczom możliwość robienia nasion złotego drzewa!"
+  },
+  "GoldenWaterRune.Description": {
+    "en": "8d4ee928",
+    "pl": "Lśniąca złota runa wody. Ten złoty produkt sprzedasz za wysoką cenę."
+  },
+  "GoldenWindChimes.Description": {
+    "en": "92116708",
+    "pl": "Złote dzwonki wietrzne, wypolerowane tak, że kołysząc się na wietrze, oślepiają blaskiem."
+  },
+  "GoldenWool.Description": {
+    "en": "d73faa3c",
+    "pl": "Motek czystej złotej wełny. Ten złoty produkt zwierzęcy sprzedasz za wysoką cenę."
+  },
+  "GoldOre.Description": {
+    "en": "2555e528",
+    "pl": "Żyła złota! Można ją przetopić na sztabkę."
+  },
+  "GreenPepperFlakes.Description": {
+    "en": "88b1bc99",
+    "pl": "Suszone papryczki pokruszone na płatki. Przez suszenie są wyjątkowo ostre!"
+  },
+  "HandmadeBobber.Description": {
+    "en": "0392543d",
+    "pl": "Wysłużony spławik, ręcznie zrobiony w dawnym stylu rybaków z Wysp Południowych.\n\nNadałoby się do muzeum!"
+  },
+  "HardwoodBeam.Description": {
+    "en": "175eb0e9",
+    "pl": "Solidna belka z twardego drewna, przydatna w rzemiośle. Prosta, ale z charakterem!"
+  },
+  "HardwoodPlank.Description": {
+    "en": "81e48d2d",
+    "pl": "Deska z twardego drewna. Zgodnie z nazwą jest twarda, a do tego ciężka! Używa się jej w zaawansowanych przepisach."
+  },
+  "HauntedLog.Description": {
+    "en": "fde1dd83",
+    "pl": "Kłoda nawiedzona przez niespokojnego ducha mściwego pniaka."
+  },
+  "Havenite.Description": {
+    "en": "122edb39",
+    "pl": "Tajemniczy i piękny klejnot, który można znaleźć tylko w ziemi pod Sun Haven."
+  },
+  "HealthWovenScarf.Description": {
+    "en": "ad432073",
+    "pl": "Szalik utkany z własnych sił życiowych. Ale metal!"
+  },
+  "HotSauce.Description": {
+    "en": "25e8c166",
+    "pl": "Ukłucie skorpieprza pali żywym ogniem, a wszystko przez ostry jak sos jad. Dobra strona? Nic lepiej nie podkręci smaku posiłku."
+  },
+  "IceCreamPotion.Description": {
+    "en": "c6f11f5d",
+    "pl": "Bardzo gęsta i bardzo różowa. Gdyby nie etykieta, można by ją wziąć za roztopione lody."
+  },
+  "IceCube.Description": {
+    "en": "240c0c6c",
+    "pl": "Straszliwie zimna kostka lodu. Nie topi się nawet w najgorętszy dzień."
+  },
+  "IceCubePotion.Description": {
+    "en": "24ce31ab",
+    "pl": "To butelka z wielką kostką lodu w środku. Przynajmniej nazwa się zgadza."
+  },
+  "IronBar.Description": {
+    "en": "21d9f347",
+    "pl": "Sztabka oczyszczonego żelaza. Twardsza od miedzi, więc wyjdzie z niej znakomity sprzęt."
+  },
+  "IronKey.Description": {
+    "en": "3219210c",
+    "pl": "Żelazny klucz, zrobiony specjalnie do bram w kopalniach."
+  },
+  "KarishTrident.Description": {
+    "en": "3bd611e0",
+    "pl": "To NAJWSPANIALSZA rzecz, jaką mam! Nigdy nikomu jej nie oddam! No, chyba że komuś NAPRAWDĘ wyjątkowemu!"
+  },
+  "KarishWeddingRing.Description": {
+    "en": "5dcf878c",
+    "pl": "Nie wiem, po co nam obrączka, żeby dowieść naszej miłości, ale skoro trzeba obrączki, to będzie obrączka! Kocham cię."
+  },
+  "KeelhaulFin.Description": {
+    "en": "58d9e6d1",
+    "pl": "Kolce ostre jak igły i płetwy ostre jak noże... Ojej!"
+  },
+  "KinglyTicket.Description": {
+    "en": "20df37fe",
+    "pl": "Bilet na jeden przejazd metrem Withergate. Bilet królewski częściej zawiezie cię do dużej dzielnicy.\n\n\"Po prostu każemy płacić za metro BILETAMI! Bilety to rozwiązanie wszystkich problemów! Buahaha!\" - Xyla"
+  },
+  "KingMinossEmblem.Description": {
+    "en": "ded6455f",
+    "pl": "Emblemat z pieczęcią króla Minosa. Daje temu, kto go ma, wstęp na Wyspę Północy."
+  },
+  "KingsLostMineKey.Description": {
+    "en": "fac2b739",
+    "pl": "Starożytny klucz, który należał do króla Astera, ale później zaginął. Skąd wziął się u Dynusa?"
+  },
+  "KnightPotion.Description": {
+    "en": "4654f009",
+    "pl": "Ciemnobrązowa mikstura. Gdyby honor miał zapach, pachniałby pewnie właśnie tak."
+  },
+  "KnittedSocks.Description": {
+    "en": "a3cfde5a",
+    "pl": "Chyba największa klasyka, jaką można zrobić na krośnie... gdyby nie szaliki."
+  },
+  "LampPotion.Description": {
+    "en": "cb8c0f8c",
+    "pl": "Marzy ci się kariera latarni ulicznej? W takim razie mamy miksturę dla ciebie."
+  },
+  "LargeManaTome.Description": {
+    "en": "e6d66510",
+    "pl": "Aż pęka od many!"
+  },
+  "LavaHoney.Description": {
+    "en": "3fd05b4a",
+    "pl": "Słodki jak pyszny miód... i gorący jak płynna lawa..."
+  },
+  "LeafiesLeaf.Description": {
+    "en": "10815c3a",
+    "pl": "Wygląda niewinnie, ale jego brzegi są niebezpiecznie ostre."
+  },
+  "LeafyPotion.Description": {
+    "en": "dd82ccd9",
+    "pl": "Ciemnozielona mikstura w kolorze liści. Pewnie też smakuje jak liście..."
+  },
+  "LegendaryFishBaitRecipe.Description": {
+    "en": "8f47e537",
+    "pl": "Odblokuj wszystkim graczom możliwość robienia legendarnej przynęty na ryby!"
+  },
+  "LightningInABottle.Description": {
+    "en": "3ee544c0",
+    "pl": "Złapać ją było o wiele łatwiej, niż mówią."
+  },
+  "Log.Description": {
+    "en": "2ff57dd7",
+    "pl": "Kawał ściętego drzewa, który tylko czeka, by pociąć go na deski."
+  },
+  "LoveLetter.Description": {
+    "en": "93727812",
+    "pl": "Podaruj go komuś, by zacząć się umawiać."
+  },
+  "LynnsPickaxe.Description": {
+    "en": "b4dd56e0",
+    "pl": "Niezawodny kilof Lynn. Wygląda na to, że Solon dobrze o niego dbał."
+  },
+  "MagmaPotion.Description": {
+    "en": "18802b1d",
+    "pl": "Uff, ta mikstura jest tak gorąca, że ledwo da się ją utrzymać. Podejrzanie przypomina też lawę..."
+  },
+  "MailboxDemolitionKit.Description": {
+    "en": "1fb058ac",
+    "pl": "Nie podoba ci się miejsce skrzynki pocztowej? Po prostu przenieś ją gdzie indziej!"
+  },
+  "ManaBabyBottle.Description": {
+    "en": "eb363dda",
+    "pl": "Wszystkie ludy świata, od nieuchwytnych elfów po demony nie z tej ziemi, najlepiej rosną na odrobinie czystej energii many."
+  },
+  "ManaDrop.Description": {
+    "en": "240c16aa",
+    "pl": "Kropla skrystalizowanej many. Pulsuje, drży i łagodnie świeci."
+  },
+  "ManaFertilizer.Description": {
+    "en": "5487993c",
+    "pl": "Bo w Nel'Vari WSZYSTKO jest nasycone maną."
+  },
+  "ManaInfusedScarf.Description": {
+    "en": "928270c1",
+    "pl": "To, że MOŻESZ nasycić coś maną, nie znaczy, że POWINNO się to robić."
+  },
+  "ManaShard.Description": {
+    "en": "f529b79e",
+    "pl": "Odłamek migoczącej many, który spadł z Wielkiego Drzewa w Nel'Vari. Członkowie Towarzystwa Odnowy bardzo by się nim zainteresowali.\n\n\"W manie jest pamięć. To energia, która zasila całe życie.\" - Nivara"
+  },
+  "ManglerBulb.Description": {
+    "en": "c8b8e81e",
+    "pl": "Słabo świecący wabik, zasilany naturalną magią bioluminescencji."
+  },
+  "MemoryLossPotion.Description": {
+    "en": "b1da1ac2",
+    "pl": "Wygląda nie jak płyn, lecz jak niesamowita mgła... Jak zamęt w głowie, który zaciera wspomnienia i oddaje je zapomnieniu."
+  },
+  "MendedSocks.Description": {
+    "en": "6c30ee43",
+    "pl": "Czyjś pazur zrobił w tej skarpecie dziurę, ale już wszystko dobrze."
+  },
+  "MerchantPotion.Description": {
+    "en": "c281e08e",
+    "pl": "Głęboko fioletowa mikstura. Gdy się nią potrząśnie, brzęczy jak sakiewka."
+  },
+  "MildPinchyPotion.Description": {
+    "en": "3438f465",
+    "pl": "\"Łagodny\" ma sens, ale jak mikstura może \"szczypać\"? Wypij i się przekonaj!"
+  },
+  "MiningEXP.Description": {
+    "en": "4d8bbbb3",
+    "pl": "Doświadczenie w umiejętności górnictwa."
+  },
+  "MiningSkillTome.Description": {
+    "en": "6e6762d9",
+    "pl": "Mistyczna księga, nasycona samą esencją górnictwa. Jej lektura daje większą biegłość i doświadczenie w kopaniu."
+  },
+  "MithrilBar.Description": {
+    "en": "a85dfadb",
+    "pl": "Sztabka oczyszczonego mithrilu. Choć jest piękna, mało co dorówna jej siłą i wytrzymałością."
+  },
+  "MithrilKey.Description": {
+    "en": "7282e5cb",
+    "pl": "Mithrilowy klucz, zrobiony specjalnie do bram w kopalniach."
+  },
+  "MooPotion.Description": {
+    "en": "561a06e6",
+    "pl": "Biała mikstura. A nie, czekaj, to po prostu mleko. Magiczne, miksturowe mleko."
+  },
+  "MushyChest.Description": {
+    "en": "7288e09a",
+    "pl": "Skrzynia ze wszystkimi łupami z dodatku \"Grzybek\"!"
+  },
+  "NyaPotion.Description": {
+    "en": "571ea165",
+    "pl": "Oślepiająco różowa mikstura. Uwaga: wypicie jej wywołuje niepohamowaną potrzebę mówienia \"miau\"."
+  },
+  "OceanShoresChest.Description": {
+    "en": "7926f756",
+    "pl": "Skrzynia ze wszystkimi łupami z dodatku \"Morskie brzegi\"!"
+  },
+  "OldBoot.Description": {
+    "en": "4a458bd1",
+    "pl": "Wygląda, jakby długo leżał w wodzie. Nie da się go już naprawić."
+  },
+  "PeanutPotion.Description": {
+    "en": "34ac8ce9",
+    "pl": "Mikstura w kolorze łupin orzeszków. Nie wiadomo czemu, ale chyba świetnie pasowałaby do paru żołędzi albo orzechów włoskich."
+  },
+  "Peanuts.Description": {
+    "en": "d41ec777",
+    "pl": "Marzenie każdej wiewiórki. Futrzaki często zostawiają te orzeszki w prezencie dla tych, którzy się z nimi zaprzyjaźnią."
+  },
+  "PenguinPotion.Description": {
+    "en": "59c9b229",
+    "pl": "Biało-czarna mikstura, zawsze chłodna w dotyku. Wygląda na całkiem smaczną."
+  },
+  "PetBabyDragonChest.Description": {
+    "en": "f0712109",
+    "pl": "Skrzynia ze wszystkimi łupami z dodatku \"Mały smoczek\"!"
+  },
+  "PetBabyTigerChest.Description": {
+    "en": "2595ecd8",
+    "pl": "Skrzynia ze wszystkimi łupami z dodatku \"Mały tygrysek\"!"
+  },
+  "PetEgg.Description": {
+    "en": "04fdcade",
+    "pl": "Dziwne, egzotyczne jajko. Leciutko drży, jakby zaraz miało się z niego coś wykluć..."
+  },
+  "PetLeash.Description": {
+    "en": "8366faa2",
+    "pl": "Zabierz małego przyjaciela na spacer po farmie albo gdziekolwiek! Pupil na smyczy idzie za tobą."
+  },
+  "PicnicPotion.Description": {
+    "en": "47daa23b",
+    "pl": "Lepiej trzymać z dala od mikstur mrówek."
+  },
+  "PointingPotion.Description": {
+    "en": "bec99ef4",
+    "pl": "Idealna mikstura dla tych, którzy nigdy nie chcą zgubić kierunku w życiu."
+  },
+  "PopSensationChest.Description": {
+    "en": "ffc2f149",
+    "pl": "Skrzynia ze wszystkimi łupami z dodatku \"Gwiazda popu\"!"
+  },
+  "PotionJar.Description": {
+    "en": "1646f503",
+    "pl": "To tylko ozdobna mikstura, nie do picia!"
+  },
+  "PrincePotion.Description": {
+    "en": "4cc1cfa1",
+    "pl": "Królewsko czerwona mikstura. Lśni w świetle jak klejnoty koronne."
+  },
+  "PuppyPotion.Description": {
+    "en": "62bade82",
+    "pl": "Ta mikstura aż trzęsie się w butelce, jakby nie mogła usiedzieć na miejscu. Pachnie... oddechem szczeniaka."
+  },
+  "PurrfectPotion.Description": {
+    "en": "1941b539",
+    "pl": "Olśniewająco biała mikstura, prawie jak mleko. Pachnie lekko tuńczykiem i kocimiętką."
+  },
+  "QueenPotion.Description": {
+    "en": "c677a856",
+    "pl": "Jaskraworóżowa mikstura. To tylko mikstura, a jednak bije od niej aura, przy której można poczuć się kimś gorszym."
+  },
+  "QuestBounty.Description": {
+    "en": "02d461a4",
+    "pl": "Dochód z ukończonych zadań."
+  },
+  "RainbowPotion.Description": {
+    "en": "eb40c23d",
+    "pl": "Iskrząca mikstura, która bez przerwy mieni się wszystkimi kolorami tęczy. Czy smakuje też jak tęcza?"
+  },
+  "RedCarnivalTicket.Description": {
+    "en": "9e50c88f",
+    "pl": "Lśniący bilet, wygrany w wesołym miasteczku Withergate! Można wymieniać go na nagrody."
+  },
+  "RefinedConcrete.Description": {
+    "en": "bc25a002",
+    "pl": "Ważny wynalazek demonów. Po co wykuwać cegły w górach, skoro można zrobić własne?"
+  },
+  "RefinedGlass.Description": {
+    "en": "81311c6b",
+    "pl": "Czy ty w ogóle wiesz, ile szkła będzie potrzebować to miasto? - Xyla"
+  },
+  "RefinedMetal.Description": {
+    "en": "9896c903",
+    "pl": "Trochę złomu, stopionego w jeden metal. Byle jaki, ale działa."
+  },
+  "RefinedPlastic.Description": {
+    "en": "d8873ffc",
+    "pl": "Może najważniejszy wynalazek demonów: \"miękki metal\". Łatwo go formować i wytrzymuje bardzo, bardzo długo."
+  },
+  "RockNRollChest.Description": {
+    "en": "c3133a19",
+    "pl": "Skrzynia ze wszystkimi łupami z dodatku \"Rock and roll\"!"
+  },
+  "RockPotion.Description": {
+    "en": "bace8660",
+    "pl": "Ta mikstura jest TWARDA! Dosłownie. Zamienia cię w skałę. Dlatego nazywa się miksturą skały."
+  },
+  "Ruby.Description": {
+    "en": "035db680",
+    "pl": "Wspaniały czerwony rubin, wydobyty z głębi ziemi."
+  },
+  "SaltwaterPotion.Description": {
+    "en": "9b4b64c1",
+    "pl": "Ciemna i mętna mikstura z chochlą słonej wody. Powodzenia w zapominaniu, jak ONA smakuje!"
+  },
+  "Sand.Description": {
+    "en": "10088676",
+    "pl": "Zwykłe zamki buduje się z kamienia i drewna, ale legendarne zamki buduje się z piasku."
+  },
+  "SandDollar.Description": {
+    "en": "418bdde1",
+    "pl": "Ciekawe, czy ryby płacą tym zamiast pieniędzmi?"
+  },
+  "SandstoneOre.Description": {
+    "en": "4299abd8",
+    "pl": "Zakurzony kawał piaskowca. Lepiej nie upuścić go sobie na palce."
+  },
+  "Sapphire.Description": {
+    "en": "a796555d",
+    "pl": "Lśniący niebieski szafir, wydobyty z głębi ziemi."
+  },
+  "Scarf.Description": {
+    "en": "c12c27f0",
+    "pl": "Taki krawat, tylko o wiele wygodniejszy."
+  },
+  "ScorchedPotion.Description": {
+    "en": "d2a63d69",
+    "pl": "Przy tej skwierczącej, szkarłatnej miksturze blednie nawet najostrzejszy sos."
+  },
+  "ScrapMetal.Description": {
+    "en": "8e8560d3",
+    "pl": "Dziwny metal, jakiego nie ma nigdzie indziej. Wygląda na to, że można go przerobić na coś nowego."
+  },
+  "SetSailChest.Description": {
+    "en": "ab80ee10",
+    "pl": "Skrzynia ze wszystkimi łupami z dodatku \"Żagle w górę\"!"
+  },
+  "SewerBarnAccessKey.Description": {
+    "en": "3e5add52",
+    "pl": "Klucz do pustej budowli w kanałach Withergate."
+  },
+  "SharkPotion.Description": {
+    "en": "28f2d381",
+    "pl": "Szara, trochę ziarnista mikstura. Na pewno zamieni cię w wielkiego, groźnego rekina... a przynajmniej w małego i uroczego."
+  },
+  "SharkskinPotion.Description": {
+    "en": "1cf74fed",
+    "pl": "Wiruje jak woda w oceanie, a jest chropowata jak skóra rekina. No cóż! Do dna!"
+  },
+  "SharpDragonScale.Description": {
+    "en": "56508201",
+    "pl": "Postrzępiona łuska, którą zrzuciło smoczątko. Podobno smocze łuski przydają się w alchemii."
+  },
+  "ShellPiece.Description": {
+    "en": "f426ba6b",
+    "pl": "Mówią, że to muszla, ale w dotyku przypomina raczej lity kamień."
+  },
+  "SideHustles.Description": {
+    "en": "08611281",
+    "pl": "Dochód z umiejętności i zdobyczy."
+  },
+  "Silk.Description": {
+    "en": "3942b923",
+    "pl": "Miękki kawałek jedwabiu, świetny do rzemiosła."
+  },
+  "SilkPotion.Description": {
+    "en": "37ec37f1",
+    "pl": "Mikstura, która wydaje się wyjątkowo jedwabista. W bladym płynie unosi się i opada delikatny proszek."
+  },
+  "SimpleEarthFertilizer.Description": {
+    "en": "2e6b7af4",
+    "pl": "Nawóz bogaty w magię ziemi. Zwiększa plony."
+  },
+  "SimpleFireFertilizer.Description": {
+    "en": "a5470ab1",
+    "pl": "Nawóz bogaty w magię ognia. Rośliny rosną po nim szybciej."
+  },
+  "SimpleMagicFertilizerRecipe.Description": {
+    "en": "13e39283",
+    "pl": "Odblokuj wszystkim graczom możliwość robienia prostego magicznego nawozu!"
+  },
+  "SimpleSandFertilizer.Description": {
+    "en": "3ca8aa44",
+    "pl": "Nawóz, który dzięki starej elfickiej sztuczce zatrzymuje w glebie wilgoć."
+  },
+  "SimpleWaterFertilizer.Description": {
+    "en": "9f91bff3",
+    "pl": "Nawóz bogaty w magię wody. Zwiększa szansę, że rośliny nie wyschną przez noc."
+  },
+  "SlimeFertilizer.Description": {
+    "en": "76e0f2a7",
+    "pl": "Nawóz, który nasyca rośliny... szlamem."
+  },
+  "SlimeGoop.Description": {
+    "en": "cd34384a",
+    "pl": "Ta maź jest oślizgła i lepka, fuj!"
+  },
+  "SlimeInk.Description": {
+    "en": "cb2a5549",
+    "pl": "Lepki szlam, który zostawia ciemną plamę na wszystkim, czego dotknie."
+  },
+  "SlitheryPotion.Description": {
+    "en": "0cc4f3a9",
+    "pl": "Gęsta czarna mikstura z kremowobiałymi pasami. Gdy się nią potrząśnie, wydaje osobliwy syk."
+  },
+  "Sludge.Description": {
+    "en": "9c7e476a",
+    "pl": "Garść obrzydliwej brei z kanałów. Jakaś zabłąkana magia chyba niechcący zamieniła ją w szalejącego potwora."
+  },
+  "SmallGreenPotion.Description": {
+    "en": "eac01612",
+    "pl": "Fiolka z jakąś miksturą. Lepiej nie pić mikstur bez etykiety, więc może niech zostanie jako ozdoba."
+  },
+  "SmallManaTome.Description": {
+    "en": "0d8c760c",
+    "pl": "Pewnie zgubił ją przechodzący czarodziej."
+  },
+  "SmallMoneyBag.Description": {
+    "en": "2eca6379",
+    "pl": "Gdy nim potrząśniesz, brzęczy jak muzyka dla uszu."
+  },
+  "SnaccoonCostumeChest.Description": {
+    "en": "b4ba18d4",
+    "pl": "Skrzynia ze wszystkimi łupami z dodatku \"Kostium snaccoona\"!"
+  },
+  "SnakeOilPotion.Description": {
+    "en": "0e06d0c9",
+    "pl": "Mikstura o głębokiej, groźnej barwie. Trochę gęsta, bardziej jak olej niż mikstura."
+  },
+  "SnowBall.Description": {
+    "en": "4d2cebd9",
+    "pl": "Ulepiona tak mocno, że bardziej przypomina kamień niż śnieg."
+  },
+  "SnowDayChest.Description": {
+    "en": "ebed45db",
+    "pl": "Skrzynia ze wszystkimi łupami z dodatku \"Śnieżny dzień\"!"
+  },
+  "Soot.Description": {
+    "en": "02be79be",
+    "pl": "Tlący się popiół, wciąż dość gorący w dotyku."
+  },
+  "SparklingDragonScale.Description": {
+    "en": "36401fad",
+    "pl": "Migocząca łuska, którą zrzuciło smoczątko. Podobno smocze łuski przydają się w alchemii."
+  },
+  "SparklingDust.Description": {
+    "en": "807d15d0",
+    "pl": "Lśniące drobinki skał i kryształów, które zostawiają po sobie duszki wiatru. Nelvarianie uwielbiają dodawać nimi blasku swoim dziełom."
+  },
+  "SparklingGearChest.Description": {
+    "en": "f2a4b9b3",
+    "pl": "Skrzynia ze wszystkimi łupami z dodatku \"Lśniąca zębatka\"!"
+  },
+  "SpectreSlime.Description": {
+    "en": "abbcc3ba",
+    "pl": "Lepki szlam po zjawie, która (znów) spoczęła w pokoju."
+  },
+  "SpicyPinchyPotion.Description": {
+    "en": "96d1655b",
+    "pl": "Wolisz mikstury przemiany ze szczyptą ostrości?"
+  },
+  "SpiritFoxPotion.Description": {
+    "en": "706a7c20",
+    "pl": "Mikstura w eterycznym błękitnym kolorze. Butelka jest szczelnie zamknięta, a mimo to ulatuje z niej zwiewny dymek."
+  },
+  "SpiritPetalChest.Description": {
+    "en": "f09da4c9",
+    "pl": "Skrzynia ze wszystkimi łupami z dodatku \"Płatki ducha\"!"
+  },
+  "SpookyFabric.Description": {
+    "en": "d07ba49f",
+    "pl": "Czy tkanina naprawdę może być upiorna? Odpowiedź brzmi: tak."
+  },
+  "SpookyPetChest.Description": {
+    "en": "cc1f95ff",
+    "pl": "Skrzynia ze wszystkimi łupami z dodatku \"Upiorne pupile\"!"
+  },
+  "SpookySilk.Description": {
+    "en": "2527950a",
+    "pl": "Równie jedwabisty, co upiorny. A może równie upiorny, co jedwabisty."
+  },
+  "SpookySlimePotion.Description": {
+    "en": "3ead56d7",
+    "pl": "Pomarańczowa i lepka. Najbardziej ze wszystkiego przypomina szlam."
+  },
+  "SpringTeleportationGem.Description": {
+    "en": "12497955",
+    "pl": "Klejnot, w którym kryje się skrystalizowana esencja odrodzenia i odnowy, duch wiosny."
+  },
+  "SpringToken.Description": {
+    "en": "918c983b",
+    "pl": "Żeton wiosny. Można go wymienić na wspaniałe sezonowe nagrody."
+  },
+  "SquashedBanana.Description": {
+    "en": "f210d7ff",
+    "pl": "Są gorsze rzeczy, którymi można oberwać."
+  },
+  "Starfish.Description": {
+    "en": "0144cf41",
+    "pl": "Ani to ryba, ani gwiazda, ale i tak wygląda całkiem fajnie."
+  },
+  "StarlightChest.Description": {
+    "en": "40b752f8",
+    "pl": "Skrzynia ze wszystkimi łupami z dodatku \"Gwiezdny blask\"!"
+  },
+  "StaticPotion.Description": {
+    "en": "c04351b0",
+    "pl": "Mikstura, która... zaraz... co to za dźwięk? Czy to... szum telewizora? Z mikstury? Dziwne."
+  },
+  "StickySap.Description": {
+    "en": "86656e5a",
+    "pl": "Niektórzy używają tej bardzo lepkiej żywicy jako kleju, bo trwale skleja prawie wszystko."
+  },
+  "Stone.Description": {
+    "en": "6f25514b",
+    "pl": "Zwykły kamień. Pewnie da się z niego zrobić coś z kamienia."
+  },
+  "StoolPotion.Description": {
+    "en": "7f87d980",
+    "pl": "\"Lepiej być stołkiem niż matołkiem\". Przynajmniej tak głosi metka."
+  },
+  "StumpPotion.Description": {
+    "en": "2ad58feb",
+    "pl": "Drzewnobrązowa mikstura. Choć jest płynna, jakimś cudem ma fakturę kory."
+  },
+  "SugarRushChest.Description": {
+    "en": "8e975275",
+    "pl": "Skrzynia ze wszystkimi łupami z dodatku \"Cukrowy szał\"!"
+  },
+  "SummerTeleportationGem.Description": {
+    "en": "d1e63922",
+    "pl": "Klejnot, w którym kryje się skrystalizowana esencja pasji i przygody, duch lata."
+  },
+  "SummerToken.Description": {
+    "en": "785c3e13",
+    "pl": "Żeton lata. Można go wymienić na wspaniałe sezonowe nagrody."
+  },
+  "SunHavenQuilt.Description": {
+    "en": "f1888208",
+    "pl": "Pod tą narzutą w Sun Haven zawsze jest słonecznie!"
+  },
+  "SuniteBar.Description": {
+    "en": "e1623992",
+    "pl": "Sztabka oczyszczonego sunitu, z której powstaje sprzęt legendarnej jakości."
+  },
+  "SuniteKey.Description": {
+    "en": "680d7cf1",
+    "pl": "Sunitowy klucz, zrobiony specjalnie do bram w kopalniach. Prowadzi na najgłębsze i najgroźniejsze piętra."
+  },
+  "SuniteOre.Description": {
+    "en": "2f2d4e19",
+    "pl": "Legendarny sunit. Warto spróbować przetopić go na sztabkę."
+  },
+  "SweetMountsChest.Description": {
+    "en": "c402ca42",
+    "pl": "Skrzynia ze wszystkimi łupami z dodatku \"Słodkie wierzchowce\"!"
+  },
+  "SweetSlimePotion.Description": {
+    "en": "65af5328",
+    "pl": "Słodko wyglądająca różowa mikstura. Trochę przypomina szlam, ale o dziwo ani trochę nie odbiera apetytu."
+  },
+  "SwordsmanPotion.Description": {
+    "en": "5f0ea2af",
+    "pl": "Żywopomarańczowa mikstura w czarne pręgi... Pachnie honorem."
+  },
+  "TableclothPotion.Description": {
+    "en": "bebe104b",
+    "pl": "Mikstura z wirujących cieni. Można przysiąc, że przez chwilę z butelki patrzyła para lśniących białych oczu."
+  },
+  "TeacherPotion.Description": {
+    "en": "27d9baaf",
+    "pl": "Migocząca niebieska mikstura. Gdy się nią zakręci, błękit przechodzi w czerń, która dziwnie przypomina blask księżyca."
+  },
+  "TentacrushInk.Description": {
+    "en": "decd87fd",
+    "pl": "Plama lepkiego, zakrzepłego atramentu. Trwale brudzi wszystko, czego dotknie."
+  },
+  "ThrowBlanket.Description": {
+    "en": "5c2dcefa",
+    "pl": "Narzuca się ją na łóżko. Na innych lepiej nie."
+  },
+  "TicketCounterfeiterSchematic.Description": {
+    "en": "e25d9e94",
+    "pl": "Z grubsza narysowane plany i instrukcje budowy maszyny do drukowania biletów."
+  },
+  "Tier2BarnPermit.Description": {
+    "en": "5710b0b4",
+    "pl": "Bez niego nie zrobisz zestawu ulepszenia obory do poziomu 2 na stole budowlanym."
+  },
+  "Tier2ElvenBarnPermit.Description": {
+    "en": "a1fca02c",
+    "pl": "Bez niego nie zrobisz zestawu ulepszenia elfickiej obory do poziomu 2 na elfickim stole rzemieślniczym."
+  },
+  "Tier2HousePermit.Description": {
+    "en": "bbbc0d99",
+    "pl": "Bez niego nie zrobisz zestawu ulepszenia domu do poziomu 2 na stole budowlanym. Sprzedaje je Emmett w ratuszu."
+  },
+  "Tier2HouseUpgrade.Description": {
+    "en": "1dfc0260",
+    "pl": "Powiększa twój dom!\n<color=#6B7DA1>(Lewy przycisk na domu: użyj)</color>"
+  },
+  "Tier2SewerBarnPermit.Description": {
+    "en": "1335d1af",
+    "pl": "To pozwolenie na budowle poziomu 2 w kanałach Withergate, ale czyta się je raczej jak zrzeczenie się roszczeń. Sprzedaje je handlarz obór z Withergate."
+  },
+  "Tier3BarnPermit.Description": {
+    "en": "36381883",
+    "pl": "Bez niego nie zrobisz zestawu ulepszenia obory do poziomu 3 na stole budowlanym."
+  },
+  "Tier3ElvenBarnPermit.Description": {
+    "en": "8ec47abc",
+    "pl": "Bez niego nie zrobisz zestawu ulepszenia elfickiej obory do poziomu 3 na elfickim stole rzemieślniczym."
+  },
+  "Tier3HousePermit.Description": {
+    "en": "f132943a",
+    "pl": "Bez niego nie zrobisz zestawu ulepszenia domu do poziomu 3 na stole budowlanym. Sprzedaje je Emmett w ratuszu."
+  },
+  "Tier3HouseUpgrade.Description": {
+    "en": "16a2c8c1",
+    "pl": "Powiększa twój dom jeszcze bardziej!\n<color=#6B7DA1>(Lewy przycisk na domu: użyj)</color>"
+  },
+  "Tier3SewerBarnPermit.Description": {
+    "en": "820d7397",
+    "pl": "To pozwolenie na budowle poziomu 3 w kanałach Withergate, ale czyta się je raczej jak zrzeczenie się roszczeń. Sprzedaje je handlarz obór z Withergate."
+  },
+  "TinCan.Description": {
+    "en": "38028201",
+    "pl": "Pełna mułu i resztek glonów. Woda to zdecydowanie nie miejsce na takie śmieci, fuj!"
+  },
+  "TinFoil.Description": {
+    "en": "606e283c",
+    "pl": "Dobra na czapeczki."
+  },
+  "TisTheSeasonChest.Description": {
+    "en": "25fa5b94",
+    "pl": "Skrzynia ze wszystkimi łupami z dodatku \"Świąteczny czas\"!"
+  },
+  "TombstonePotion.Description": {
+    "en": "7250e162",
+    "pl": "Ta mikstura wygląda jak roztopiona skała. Gdyby upiorne lasy miały zapach, pachniałyby właśnie tak."
+  },
+  "TornPage.Description": {
+    "en": "4f38d4e0",
+    "pl": "Resztki starożytnej księgi. Strony pokrywają nieczytelne runy."
+  },
+  "TortoPotion.Description": {
+    "en": "fd4368dd",
+    "pl": "Barwę tej mikstury trudno opisać. Płaska i jednolita jak kamień, a zarazem lśniąca, prawie jak skorupa żółwia..."
+  },
+  "ToughDragonScale.Description": {
+    "en": "50502b95",
+    "pl": "Gruba łuska, którą zrzuciło smoczątko. Podobno smocze łuski przydają się w alchemii."
+  },
+  "ToughTinCan.Description": {
+    "en": "7ce51320",
+    "pl": "Potworne śmieci z ulic na górze. Wygląda na to, że mieszkańcy Withergate nie przepadają za recyklingiem."
+  },
+  "ToughTrashBag.Description": {
+    "en": "87a4c340",
+    "pl": "Pusty worek na śmieci z ulic na górze. Jest wyjątkowo mocny i niezły z niego dom dla kraba."
+  },
+  "ToyChest.Description": {
+    "en": "396f6f8f",
+    "pl": "Skrzynia ze wszystkimi łupami z dodatku \"Zabawki\"!"
+  },
+  "TreePotion.Description": {
+    "en": "c288ea4f",
+    "pl": "Gdyby nie etykieta, można by przysiąc, że to sok jabłkowy."
+  },
+  "TrickOrTreatChest.Description": {
+    "en": "85af6bd5",
+    "pl": "Skrzynia ze wszystkimi łupami z dodatku \"Cukierek albo psikus\"!"
+  },
+  "UberSocks.Description": {
+    "en": "cc3c5945",
+    "pl": "Z pary superskarpet mogą wyniknąć rzeczy wielkie i niebywałe."
+  },
+  "UndeadTreePotion.Description": {
+    "en": "dd3edb21",
+    "pl": "Mętna mikstura, w której chyba pływają kawałki gałązek i suche liście. Żeby ją wypić, trzeba odwagi, a przynajmniej zuchwałości."
+  },
+  "VampirePotion.Description": {
+    "en": "d9730632",
+    "pl": "Posępna żółta mikstura. Od samego wpatrywania się w wirujący płyn ma się ochotę usiąść do pianina."
+  },
+  "WaterCrystal.Description": {
+    "en": "f34a7b17",
+    "pl": "Siła żywiołu wody, zastygła w kryształ."
+  },
+  "WaterRune.Description": {
+    "en": "33cdd4a7",
+    "pl": "Magiczna runa pieczęci, w której kryje się żywioł wody."
+  },
+  "WickedMountsChest.Description": {
+    "en": "7f01b488",
+    "pl": "Skrzynia ze wszystkimi łupami z dodatku \"Złowieszcze wierzchowce\"!"
+  },
+  "WildPotion.Description": {
+    "en": "a7acbf32",
+    "pl": "Lekko mętna mikstura, która wiruje i bulgocze w butelce. Pachnie dzikim, nieokiełznanym lasem."
+  },
+  "WindmillPotion.Description": {
+    "en": "4fbbcd10",
+    "pl": "Mikstura w kolorze wyblakłego od słońca drewna. Nawet nietknięta kręci się w butelce w kółko, w kółko i w kółko..."
+  },
+  "WinterTeleportationGem.Description": {
+    "en": "4734148a",
+    "pl": "Klejnot, w którym kryje się skrystalizowana esencja ciszy i tradycji, duch zimy."
+  },
+  "WinterToken.Description": {
+    "en": "57e6b9a4",
+    "pl": "Żeton zimy. Można go wymienić na wspaniałe sezonowe nagrody."
+  },
+  "WitchPotion.Description": {
+    "en": "20df85eb",
+    "pl": "Żywofioletowa mikstura. Coś mówi, że świetnie nadałaby się do podlewania roślin."
+  },
+  "WithergateMaskChest.Description": {
+    "en": "b369ee59",
+    "pl": "Skrzynia ze wszystkimi łupami z dodatku \"Maska z Withergate\"!"
+  },
+  "WithergateQuilt.Description": {
+    "en": "a04c91f4",
+    "pl": "Ogrzeje każdego Potworzyńca w chłodne nawiedzone noce."
+  },
+  "WithergateWorkshopPermit.Description": {
+    "en": "00e70496",
+    "pl": "O, to oficjalne pozwolenie na budowę własnego warsztatu! Podpisał je nawet \"król Menos\". Bardzo wiarygodne!"
+  },
+  "WizardsCraftingTableRecipe.Description": {
+    "en": "c3f9fbc1",
+    "pl": "Odblokuj wszystkim graczom możliwość robienia stołu rzemieślniczego czarodzieja!"
+  },
+  "WoodBeam.Description": {
+    "en": "89db3775",
+    "pl": "Solidna drewniana belka, przydatna w rzemiośle. Prosta, ale z charakterem!"
+  },
+  "WoodPlank.Description": {
+    "en": "66b90c04",
+    "pl": "Można z niej zrobić mnóstwo rzeczy!"
+  },
+  "Wool.Description": {
+    "en": "548a6878",
+    "pl": "Motek czystej wełny. Ten produkt zwierzęcy sprzedasz za uczciwą cenę."
+  },
+  "WoolyBlanket.Description": {
+    "en": "0727b0c2",
+    "pl": "Trochę drapiący koc, który sam się nagrzewa!"
+  },
+  "ZariasDoubloon.Description": {
+    "en": "54a3a416",
+    "pl": "Poleganie na innych przyniosło mi tylko nieszczęście. Od teraz ufam tylko temu, co nie może ode mnie uciec."
+  },
+  "ZariaWeddingRing.Description": {
+    "en": "019fa346",
+    "pl": "Nigdy nie będę gotowa na kolejną stratę... Ale dla ciebie jestem gotowa zaryzykować. Kocham cię."
+  },
+  "AdvancedCompost.Description": {
+    "en": "e7329bb6",
+    "pl": "Najlepsze składniki, przerobione na silny kompost. Nie zmarnuj go!"
+  },
+  "BarnUpgrade.Description": {
+    "en": "1053180a",
+    "pl": "Powiększ swoją oborę! Większa obora pomieści więcej zwierząt."
+  },
+  "Dizzite.Description": {
+    "en": "020ffc20",
+    "pl": "Takich klejnotów zwykle nie ma w Sun Haven. Dizzy pewnie przywiózł go z innej krainy."
+  },
+  "Ore.Description": {
+    "en": "27b3c8a0",
+    "pl": "Można ją przetopić na sztabkę."
+  },
+  "PricklePear.Description": {
+    "en": "15aaed93",
+    "pl": "Kwaśna gruszka pełna ostrych kolców. Nie nadaje się do jedzenia."
+  },
+  "UnrefinedMaterials.Description": {
+    "en": "6b0b480a",
+    "pl": "Nieobrobione materiały budowlane, które mogą się przydać w rzemiośle."
+  },
+  "AdvancedWaterFertilizer.Description": {
+    "en": "8139b8a8",
+    "pl": "Nawóz bogaty w magię wody. Znacznie zwiększa szansę, że rośliny nie wyschną przez noc."
+  },
+  "Worm.Description": {
+    "en": "fed2ce50",
+    "pl": "Dobrze, że to nie pół robaka..."
+  },
+  "BananaMobileMountWhistle.Description": {
+    "en": "2e263fa1",
+    "pl": "Ten gwizdek przywoła twój zwariowany bananowóz."
+  },
+  "BananaMonkeyMountWhistle.Description": {
+    "en": "d431609f",
+    "pl": "Ten gwizdek przywoła twoją odlotową małpę."
+  },
+  "BumblebeeWhistle.Description": {
+    "en": "d21c1e35",
+    "pl": "Ten gwizdek przywoła twojego bzyczącego trzmiela."
+  },
+  "BunnycornWhistle.Description": {
+    "en": "143f515e",
+    "pl": "Ten gwizdek przywoła twojego fantastycznego królikorożca."
+  },
+  "CardboardBoxMountWhistle.Description": {
+    "en": "df4b0bf4",
+    "pl": "Tego wierzchowca napędza najpotężniejsza siła ze wszystkich: twoja wyobraźnia!"
+  },
+  "CelestialRamMountWhistle.Description": {
+    "en": "e019fa16",
+    "pl": "Ten gwizdek przywoła twojego barana, który kroczy między światami."
+  },
+  "CerberusMountWhistle.Description": {
+    "en": "1769b791",
+    "pl": "Ten gwizdek przywoła twojego groźnego cerbera."
+  },
+  "CrabMountWhistle.Description": {
+    "en": "40ab6554",
+    "pl": "Ten gwizdek przywoła twojego drepczącego kraba pustelnika."
+  },
+  "DreamyRamMountWhistle.Description": {
+    "en": "9f620a95",
+    "pl": "Ten gwizdek przywoła twojego rozmarzonego barana."
+  },
+  "FauxUnicornWallMount.Description": {
+    "en": "57726d3a",
+    "pl": "Chcesz się porządnie pośmiać? Powieś na ścianie to fałszywe \"trofeum\" z wypchanego jednorożca."
+  },
+  "FishMountWhistle.Description": {
+    "en": "fa524742",
+    "pl": "Ten gwizdek przywoła mistyczną rybę, która porwie cię w dal."
+  },
+  "HoverboardMountWhistle.Description": {
+    "en": "1279b5b2",
+    "pl": "Ten cybergwizdek cybernetycznie scyberfikuje do ciebie cyberdeskę... podobno."
+  },
+  "IceCreamScooterWhistle.Description": {
+    "en": "3cd61f9e",
+    "pl": "Ten gwizdek przywoła twój mdląco słodki skuter."
+  },
+  "IronDrakeWhistle.Description": {
+    "en": "b6b279a4",
+    "pl": "Ten gwizdek przywoła twojego zakutego w metal smoka."
+  },
+  "JellyfishMountWhistle.Description": {
+    "en": "16c9d9d5",
+    "pl": "Ten gwizdek przywoła twoją wierną, tylko trochę oślizgłą meduzę."
+  },
+  "MagicSleighWhistle.Description": {
+    "en": "dedec444",
+    "pl": "Ten gwizdek przywoła twoje latające sanie."
+  },
+  "ManateeMountWhistle.Description": {
+    "en": "b64e7ec0",
+    "pl": "Ten gwizdek przywoła twojego manata, mistrza głębinowego nurkowania."
+  },
+  "MonsterMothMountWhistle.Description": {
+    "en": "b8ec9d5c",
+    "pl": "Ten gwizdek przywoła twoją potworną ćmę z Iseron."
+  },
+  "MushroomFroggyMountWhistle.Description": {
+    "en": "276c99c4",
+    "pl": "Ten gwizdek przywoła twoją kicającą grzybową żabkę."
+  },
+  "OwlbearWhistle.Description": {
+    "en": "4845abaf",
+    "pl": "Ten gwizdek przywoła twojego wiernego sowoniedźwiedzia."
+  },
+  "ParrotMountWhistle.Description": {
+    "en": "b28f7c6a",
+    "pl": "Ten gwizdek przywoła twoją skrzeczącą piracką papugę."
+  },
+  "PlushKittyMountWhistle.Description": {
+    "en": "1961fc24",
+    "pl": "Ten gwizdek przywoła twojego zaczarowanego pluszowego kotka."
+  },
+  "PolarBearWhistle.Description": {
+    "en": "9a68d205",
+    "pl": "Ten gwizdek przywoła twojego świątecznego niedźwiedzia polarnego."
+  },
+  "PopSensationCarWhistle.Description": {
+    "en": "7cd60860",
+    "pl": "Ten gwizdek przywoła twoją sensacyjną brykę na czterech kołach."
+  },
+  "RockingHorseMountWhistle.Description": {
+    "en": "61d673c4",
+    "pl": "Ten gwizdek przywoła twojego chybotliwego konia na biegunach."
+  },
+  "RockNRollHorseMountWhistle.Description": {
+    "en": "ed67cce2",
+    "pl": "Ten gwizdek zawyje na całe niebiosa i przywoła twojego rockowego konia."
+  },
+  "SnowLeopardWhistle.Description": {
+    "en": "83b84ee2",
+    "pl": "Ten gwizdek przywoła twoją nieuchwytną panterę śnieżną."
+  },
+  "SpiritKoiMountWhistle.Description": {
+    "en": "a9a39812",
+    "pl": "Ten gwizdek przywoła mistycznego ducha koi."
+  },
+  "SpookyGhostMountWhistle.Description": {
+    "en": "0c7a1ead",
+    "pl": "Ten nawiedzony gwizdek wyczaruje twojego wiernego ducha wierzchowca."
+  },
+  "StarlightMotorcycleWhistle.Description": {
+    "en": "2e2e37b9",
+    "pl": "Ten gwizdek przywoła twój niebiański motocykl, który śmiga po galaktyce."
+  },
+  "StrawberryFrostingWhistle.Description": {
+    "en": "a0553bf0",
+    "pl": "Ten gwizdek przywoła twojego czarująco słodkiego kota."
+  },
+  "SurfboardWhistle.Description": {
+    "en": "ca876298",
+    "pl": "Ten gwizdek przywoła twoją odjazdową deskę surfingową."
+  },
+  "UnderworldGoatWhistle.Description": {
+    "en": "e1af4421",
+    "pl": "Ten gwizdek przywoła twojego diabelskiego demonicznego kozła."
+  },
+  "TanukiMountWhistle.Description": {
+    "en": "e4374b14",
+    "pl": "Ten gwizdek przywoła twojego mistycznego tanuki."
+  },
+  "EmeraldEleganceOtterMountWhistle.Description": {
+    "en": "70abbe51",
+    "pl": "Ten gwizdek przywoła twoją elegancką szmaragdową wydrę."
+  },
+  "FlamingHorseMountWhistle.Description": {
+    "en": "ea38bfe1",
+    "pl": "Ten płonący gwizdek przywoła twojego ognistego rumaka."
+  },
+  "BubbleBathRubberDuckyMountWhistle.Description": {
+    "en": "7911372c",
+    "pl": "Ten gwizdek przywoła twoją gumową kaczuszkę z kąpieli z bąbelkami."
+  },
+  "PinkSnowYetiMountWhistle.Description": {
+    "en": "13431cd8",
+    "pl": "Ten gwizdek przywoła twojego straszliwego różowego śnieżnego yeti."
+  },
+  "CardboardT-RexMountWhistle.Description": {
+    "en": "28dadebd",
+    "pl": "Ten gwizdek przywoła twojego pomysłowego tekturowego wierzchowca."
+  },
+  "PhoenixmancerMountWhistle.Description": {
+    "en": "21647990",
+    "pl": "Ten gwizdek przywoła twojego ognistego feniksa."
+  },
+  "BatMountWhistle.Description": {
+    "en": "9c24b406",
+    "pl": "Ten gwizdek przywoła szybującego nietoperza."
+  },
+  "FoxMountWhistle.Description": {
+    "en": "64388ce7",
+    "pl": "Lisy z elfickiego lasu są majestatyczne i mądre. Od dawna to wierni towarzysze i wierzchowce."
+  },
+  "LionMountWhistle.Description": {
+    "en": "2a9a03df",
+    "pl": "Ten gwizdek przywoła twojego odważnego lwa."
+  },
+  "SkateboardWhistle.Description": {
+    "en": "2c915836",
+    "pl": "To na pewno lepsze niż chodzenie."
+  },
+  "ChooChooTrainMountWhistle.Description": {
+    "en": "94ed020a",
+    "pl": "Ten gwizdek przywoła sapiącą ciuchcię."
+  },
+  "WitchBroomWhistle.Description": {
+    "en": "5ca1c8bf",
+    "pl": "Ten gwizdek przywoła twoją niezawodną miotłę."
+  },
+  "AdventureShirt.Description": {
+    "en": "c7ea61a2",
+    "pl": "Uszyta z mocniejszych nici niż zwykłe ubrania, więc dobrze zniesie każdą trudną przygodę."
+  },
+  "AlpineHat.Description": {
+    "en": "510730dd",
+    "pl": "Alpejscy strażnicy to najsłynniejsi odkrywcy Czterech Regionów. Właśnie w takich kapeluszach wędrowali przez wysokie szczyty i pasma górskie."
+  },
+  "AnchorShirt.Description": {
+    "en": "4000378c",
+    "pl": "Podnieść kotwicę, kurs na modę!"
+  },
+  "AngelicDress.Description": {
+    "en": "c5beee0a",
+    "pl": "Błękitne niebo z chmurkami jeszcze nigdy nie wyglądało tak dobrze jak na tobie."
+  },
+  "ArrowHeadband.Description": {
+    "en": "4c09cfcd",
+    "pl": "Ktoś nie trafił w jabłko!"
+  },
+  "AvocadoShirt.Description": {
+    "en": "a6d64e55",
+    "pl": "Niestety nie jesteś awokado od urodzenia, ale ta koszulka to najlepsze, co można z tym zrobić!"
+  },
+  "Bandana.Description": {
+    "en": "f0a5bf43",
+    "pl": "Nakrycie głowy dla poszukiwaczy przygód, dobre nawet na najwyższe fale."
+  },
+  "BarredShirt.Description": {
+    "en": "cbd8d3bf",
+    "pl": "Paski ma, ale bajecznemu wyglądowi nie stawia żadnych barier."
+  },
+  "BaseballHat.Description": {
+    "en": "ce6811bd",
+    "pl": "Zwykła czapka z długim, sztywnym daszkiem. Ochroni oczy przed tym dokuczliwym słońcem."
+  },
+  "BasicSkirt.Description": {
+    "en": "4dadf0fc",
+    "pl": "W Wielkim Mieście często widuje się ludzi w takiej zwykłej spódnicy."
+  },
+  "BatHeadband.Description": {
+    "en": "8c720f21",
+    "pl": "Najlepsza opaska dla tych, którzy chcą mieć nietoperze w głowie. I na głowie."
+  },
+  "Beanie.Description": {
+    "en": "79d5c1bf",
+    "pl": "Puszysta dziergana czapka. Noś ją dla ciepła albo po prostu dla wyglądu. Jak wolisz!"
+  },
+  "BeltedPants.Description": {
+    "en": "4512e6f7",
+    "pl": "W Wielkim Mieście pełno takich na każdym kroku, ale w Sun Haven to rzadki widok."
+  },
+  "BeretHat.Description": {
+    "en": "cee8392b",
+    "pl": "Oklapły i trochę niezwykły jak na kapelusz, a mimo to bardzo modny."
+  },
+  "BowTieShirt.Description": {
+    "en": "923a05e6",
+    "pl": "Nic tak nie spina stylu jak muszka. Ta modna koszula to najlepszy przykład."
+  },
+  "BrightSkirt.Description": {
+    "en": "9466763a",
+    "pl": "Uszyta z jaskrawych nici w wielu kolorach. Na pewno przyciągnie parę spojrzeń."
+  },
+  "BunnyEars.Description": {
+    "en": "db59f0f2",
+    "pl": "Poczuj w sobie króliczka. Bądź króliczkiem."
+  },
+  "BusinessPants.Description": {
+    "en": "ac523b47",
+    "pl": "Dobra, koniec zabawy. Czas na biznesowe spodnie."
+  },
+  "BusinessShirt.Description": {
+    "en": "37c24045",
+    "pl": "Biznes z przodu, biznes z tyłu. Sam biznes, przez cały czas."
+  },
+  "CactusFlowerHat.Description": {
+    "en": "d8327f39",
+    "pl": "Kto by pomyślał, że kłujący kaktus może mieć tak ładny kwiat?"
+  },
+  "CaptainsHat.Description": {
+    "en": "7b483239",
+    "pl": "Każdy statek potrzebuje kapitana, a każdy kapitan szykownego kapelusza."
+  },
+  "CatDress.Description": {
+    "en": "f734b6d0",
+    "pl": "Podczas szycia tej uroczej sukienki nie ucierpiał żaden kot."
+  },
+  "CatHeadphones.Description": {
+    "en": "c8b62259",
+    "pl": "Wybacz, nic nie słyszę przez moje super kocie słuchawki."
+  },
+  "ChefHat.Description": {
+    "en": "0b9dd3c0",
+    "pl": "Obowiązkowe nakrycie głowy każdego szanującego się kucharza."
+  },
+  "ClownWig.Description": {
+    "en": "fe2a44df",
+    "pl": "Żaden szanujący się klaun nie pokaże się bez swojej słynnej fryzury."
+  },
+  "CoolJacket.Description": {
+    "en": "d451b444",
+    "pl": "Co sprawia, że ta kurtka jest taka fajna? Ty. To przez ciebie jest taka fajna."
+  },
+  "CoolPants.Description": {
+    "en": "7d3a7379",
+    "pl": "Idealne spodnie, by być naprawdę na luzie."
+  },
+  "CountryHat.Description": {
+    "en": "f63e73fc",
+    "pl": "Czy naprawdę mieści wiadro wody?"
+  },
+  "Crown(Black).Description": {
+    "en": "ba841332",
+    "pl": "Władaj wszystkim, na co spojrzysz (a przynajmniej tak wyglądaj), w tej królewskiej czarnej koronie."
+  },
+  "Crown(Blue).Description": {
+    "en": "53668b6c",
+    "pl": "Władaj wszystkim, na co spojrzysz (a przynajmniej tak wyglądaj), w tej królewskiej niebieskiej koronie."
+  },
+  "Crown(Brown).Description": {
+    "en": "0d42bda3",
+    "pl": "Władaj wszystkim, na co spojrzysz (a przynajmniej tak wyglądaj), w tej królewskiej brązowej koronie."
+  },
+  "Crown(Gray).Description": {
+    "en": "88b26755",
+    "pl": "Władaj wszystkim, na co spojrzysz (a przynajmniej tak wyglądaj), w tej królewskiej szarej koronie."
+  },
+  "Crown(Green).Description": {
+    "en": "fce83736",
+    "pl": "Władaj wszystkim, na co spojrzysz (a przynajmniej tak wyglądaj), w tej królewskiej zielonej koronie."
+  },
+  "Crown(Orange).Description": {
+    "en": "57f1a7b2",
+    "pl": "Władaj wszystkim, na co spojrzysz (a przynajmniej tak wyglądaj), w tej królewskiej pomarańczowej koronie."
+  },
+  "Crown(Pink).Description": {
+    "en": "ac7c89dd",
+    "pl": "Władaj wszystkim, na co spojrzysz (a przynajmniej tak wyglądaj), w tej królewskiej różowej koronie."
+  },
+  "Crown(Purple).Description": {
+    "en": "14488a02",
+    "pl": "Władaj wszystkim, na co spojrzysz (a przynajmniej tak wyglądaj), w tej królewskiej fioletowej koronie."
+  },
+  "Crown(Red).Description": {
+    "en": "2971367b",
+    "pl": "Władaj wszystkim, na co spojrzysz (a przynajmniej tak wyglądaj), w tej królewskiej czerwonej koronie."
+  },
+  "Crown(White).Description": {
+    "en": "710c5054",
+    "pl": "Władaj wszystkim, na co spojrzysz (a przynajmniej tak wyglądaj), w tej królewskiej białej koronie."
+  },
+  "Crown(Yellow).Description": {
+    "en": "46eef6af",
+    "pl": "Władaj wszystkim, na co spojrzysz (a przynajmniej tak wyglądaj), w tej królewskiej złotej koronie."
+  },
+  "DarkKnightHelmet.Description": {
+    "en": "3beb9a8b",
+    "pl": "Korpus Rycerzy Wielkiej Armii słynie z bohaterskich czynów. Kowale z Withergate, może zachwyceni stylem ich zbroi, zaczęli odtwarzać te metalowe stroje... rzecz jasna z odpowiednio mroczną nutą."
+  },
+  "DinerDress.Description": {
+    "en": "169cbc0d",
+    "pl": "W sam raz dla kogoś, kto podaje najlepsze naleśniki w mieście."
+  },
+  "DoctorsEyePatch.Description": {
+    "en": "13e1077c",
+    "pl": "Paski gazy, z których zrobiono prowizoryczną opaskę na oko."
+  },
+  "EdgyPants.Description": {
+    "en": "04af2039",
+    "pl": "Spodnie jeszcze nigdy nie były tak zadziorne jak te obcisłe legginsy."
+  },
+  "ElegantTiara.Description": {
+    "en": "04e4c550",
+    "pl": "Ludźmi od wieków nie rządzą królowie ani królowe, ale ich elegancki styl niezmiennie się podoba."
+  },
+  "EyePatch.Description": {
+    "en": "4aca7db7",
+    "pl": "Monokl dla piratów."
+  },
+  "FancyPants.Description": {
+    "en": "27a4df2d",
+    "pl": "Owszem, moje spodnie SĄ wytworne. Miło, że ktoś to zauważa."
+  },
+  "FancyVest.Description": {
+    "en": "dbc2f4d2",
+    "pl": "Płaszcza nie potrzeba, dziękuję. Wystarczy kamizelka."
+  },
+  "FeatherCirclet.Description": {
+    "en": "ceada015",
+    "pl": "Opaska z polerowanej skóry ze skromnym klejnotem i kolorowym piórem. Bardzo ładna."
+  },
+  "FishHat.Description": {
+    "en": "64f5c3a3",
+    "pl": "Kto tu ma rybę zamiast głowy?"
+  },
+  "FishShirt.Description": {
+    "en": "5b8451d9",
+    "pl": "Coś w tej koszulce zalatuje rybą..."
+  },
+  "FlowerHeadband.Description": {
+    "en": "a5648e1e",
+    "pl": "Wianek z pnączy pełen świeżych kwiatów. Możesz nosić go we włosach!"
+  },
+  "FlowerShirt.Description": {
+    "en": "67800da9",
+    "pl": "Elfickie nici niezwykle wiernie oddały na tej koszuli kwiat."
+  },
+  "FluffyDress.Description": {
+    "en": "1dbde1d5",
+    "pl": "Z delikatnego puchu. Jest puszysta, miękka i na pewno wygodna."
+  },
+  "FolkShirt.Description": {
+    "en": "3d71b54f",
+    "pl": "Koszula z mocną kamizelką, często noszona w Regionie Północnym."
+  },
+  "FroggyHat.Description": {
+    "en": "4ff2e6f8",
+    "pl": "Kum, kum, ten kapelusz chce do ciebie, i to już."
+  },
+  "FrogPal.Description": {
+    "en": "6531aa35",
+    "pl": "Hej, masz żabę na głowie..."
+  },
+  "GasMask.Description": {
+    "en": "2ee789df",
+    "pl": "Przez trujące gazy trudno było badać bagna Withergate. Dlatego wymyślono te maski, które je filtrują."
+  },
+  "GenericPants.Description": {
+    "en": "5540ebac",
+    "pl": "Zwykłe spodnie, ale bardzo praktyczne. W Wielkim Mieście chętnie je noszą."
+  },
+  "Goggles.Description": {
+    "en": "806e742d",
+    "pl": "Amatorzy szybkiej jazdy na wierzchowcach często noszą takie ciężkie gogle, by pęd powietrza nie szczypał w oczy."
+  },
+  "Hakama.Description": {
+    "en": "8d44be58",
+    "pl": "Tradycyjny strój z krain za Morzem Wschodnim. Noszą go i wybitni szermierze, i dzieci w szkole."
+  },
+  "HeartShirt.Description": {
+    "en": "57b2c682",
+    "pl": "Po co mieć serce na dłoni, skoro można je mieć na całej koszulce?"
+  },
+  "HolidayDress.Description": {
+    "en": "c3c03b92",
+    "pl": "Odświętna sukienka, często noszona podczas świąt."
+  },
+  "Hood.Description": {
+    "en": "5517b114",
+    "pl": "Gruby wełniany kaptur, w którym wyglądasz całkiem złowrogo."
+  },
+  "Hoodie.Description": {
+    "en": "734688c4",
+    "pl": "Gruba wełniana bluza z kapturem, popularna wśród mieszkańców Wielkiego Miasta."
+  },
+  "HornHeadband.Description": {
+    "en": "eaf2f00e",
+    "pl": "Niektórzy zazdroszczą demonom wspaniałych rogów. Stąd takie zabawne opaski."
+  },
+  "IceCreamHat.Description": {
+    "en": "e88c63a9",
+    "pl": "Lody dla ochłody... na głowę!"
+  },
+  "JesterShirt.Description": {
+    "en": "fa716179",
+    "pl": "Przebierz się w nią, by rozbawić przyjaciół (a może po prostu ich zdenerwować)."
+  },
+  "Kimono.Description": {
+    "en": "711c512d",
+    "pl": "Tradycyjny strój z krain za Morzem Wschodnim, noszony przez bardzo dostojne osoby"
+  },
+  "LettermanJacket.Description": {
+    "en": "8877b320",
+    "pl": "Włóż ją i pokaż, że kibicujesz drużynie z Sun Haven!"
+  },
+  "LongSleeveShirt.Description": {
+    "en": "f3dc18d6",
+    "pl": "Dość lekka, by chłodzić w słońcu, a na zimno trochę grzeje. W Wielkim Mieście bardzo popularna."
+  },
+  "LongTuxedo.Description": {
+    "en": "c7a7ae0d",
+    "pl": "Elegancki strój, który pomoże ci stworzyć własny styl."
+  },
+  "MagicCirclet.Description": {
+    "en": "337f2ee0",
+    "pl": "Niemożliwie cienki metal, spleciony we wspaniały diadem. Jak te elfy to robią?"
+  },
+  "MagicShirt.Description": {
+    "en": "1564407a",
+    "pl": "W tobie jest magia, więc czemu nie miałaby być też w twojej koszuli?"
+  },
+  "MagicSkirt.Description": {
+    "en": "0be75a83",
+    "pl": "Niech nikt nie wątpi w twoją mistyczną moc ani w twój niesamowity gust."
+  },
+  "MoonDress.Description": {
+    "en": "36707eb7",
+    "pl": "Gwiazdy na tym stroju to maleńkie klejnoty, które świecą zupełnie jak prawdziwe!"
+  },
+  "MoonShirt.Description": {
+    "en": "a9efa901",
+    "pl": "Zabierz ze sobą wszędzie piękno pełni księżyca. Uwaga: wilczy Amari mogą na jej widok zawyć."
+  },
+  "MushroomHat.Description": {
+    "en": "7e950144",
+    "pl": "Obudź w sobie grzyba w tej grzybowej czapce."
+  },
+  "MusicNoteShirt.Description": {
+    "en": "b6410135",
+    "pl": "Może masz talent do muzyki, a może po prostu uważasz, że nuty są urocze. Tak czy inaczej, to koszulka dla ciebie!"
+  },
+  "PartyHat.Description": {
+    "en": "eb32341a",
+    "pl": "W tej klasycznej czapeczce impreza będzie wszędzie tam, gdzie ty."
+  },
+  "PastelSkirt.Description": {
+    "en": "4c8c949a",
+    "pl": "Sprzedają takie w każdym sklepie Wielkiego Miasta, więc nic dziwnego, że jedna trafiła i do ciebie."
+  },
+  "PatchedPants.Description": {
+    "en": "61494c7d",
+    "pl": "Łaty są tu celowo. Taka moda."
+  },
+  "PawShirt.Description": {
+    "en": "aef4353a",
+    "pl": "Łapka w górę za tak uroczą koszulkę."
+  },
+  "PetalShirt.Description": {
+    "en": "65f1b4d3",
+    "pl": "Koszula magicznie utkana z prawdziwych płatków. Żaden zwykły materiał nie jest tak miękki!"
+  },
+  "PetalSkirt.Description": {
+    "en": "8be31f80",
+    "pl": "O rety, zrobiono ją z prawdziwych płatków kwiatów!"
+  },
+  "PirateDress.Description": {
+    "en": "34901afc",
+    "pl": "Nawet piraci mogą nosić sukienki. Czasem."
+  },
+  "PirateHat.Description": {
+    "en": "e149a9a0",
+    "pl": "Regulaminowe nakrycie głowy każdego wilka morskiego."
+  },
+  "PolkadotShirt.Description": {
+    "en": "89f936cd",
+    "pl": "Ile grochów zmieści się na jednej koszuli? Policz i się przekonaj!"
+  },
+  "PoofyPants.Description": {
+    "en": "ab8d2886",
+    "pl": "Z drogi, prostaku w niebufiastych spodniach."
+  },
+  "PoofyShirt.Description": {
+    "en": "28936379",
+    "pl": "Ta bufiasta koszula wygląda na bardzo wygodną."
+  },
+  "RainbowShirt.Description": {
+    "en": "f28e27bb",
+    "pl": "Z tą kolorową koszulką nie trzeba już czekać na deszcz. Zostań tęczą swoich marzeń!"
+  },
+  "RapunzelShirt.Description": {
+    "en": "9c578cbf",
+    "pl": "W tej koszuli możesz spuścić swe włosy."
+  },
+  "RapunzelSkirt.Description": {
+    "en": "9c766c53",
+    "pl": "Na wzór stroju klasycznej bohaterki z bajki. Długie włosy sprzedawane oddzielnie."
+  },
+  "RippedJeans.Description": {
+    "en": "c2a9f28d",
+    "pl": "Ktoś podarł te dżinsy... ale czemu przez to wyglądają lepiej?!"
+  },
+  "RockNRollWig.Description": {
+    "en": "9c603c18",
+    "pl": "Peruka pokryta specjalną powłoką. Zostanie czysta nawet w najbrudniejszym tłumie pod sceną."
+  },
+  "RoyalDress.Description": {
+    "en": "599ed8ee",
+    "pl": "Sukienka tylko dla królów. A przynajmniej dla rolników, którzy lubią żyć po królewsku."
+  },
+  "SailorShirt.Description": {
+    "en": "c1e911d3",
+    "pl": "Kurs... na modę!"
+  },
+  "SchoolShirt.Description": {
+    "en": "3e9a6358",
+    "pl": "Cały styl szkolnego mundurka, a zero zadań domowych!"
+  },
+  "SheriffHat.Description": {
+    "en": "e1e1162e",
+    "pl": "Ten modny kapelusz postraszy obwiesiów i innych drani."
+  },
+  "SkaterPants.Description": {
+    "en": "e8d7c336",
+    "pl": "Z wyjątkowo mocnej tkaniny, która chroni kolana przy upadku."
+  },
+  "SlashTankTop.Description": {
+    "en": "7193fc33",
+    "pl": "Zbuntuj się przeciw utartym normom mody w tej zadziornej bluzce."
+  },
+  "SlimeHat.Description": {
+    "en": "1fc801c6",
+    "pl": "To grudka szlamu, którą kładziesz sobie na głowie. Czyli technicznie to kapelusz, prawda?"
+  },
+  "SnowflakeShirt.Description": {
+    "en": "c61d9721",
+    "pl": "Na szczęście nie jest ze śnieżynek. Ma tylko jedną na obrazku."
+  },
+  "SnowJacket.Description": {
+    "en": "5440f831",
+    "pl": "W tej ciężkiej kurtce śnieg ci niestraszny."
+  },
+  "SpaceWig.Description": {
+    "en": "b5bad8f7",
+    "pl": "Kosmos jest nieskończony, tak samo jak styl tej nieziemskiej peruki."
+  },
+  "SpookyHairBow.Description": {
+    "en": "4851dd11",
+    "pl": "Co jest tak upiornego w tej uroczej kokardce? Miej OKO otwarte i sprawdź!"
+  },
+  "SpookyTopHat.Description": {
+    "en": "e3a97c3a",
+    "pl": "Ten cylinder też ma cię na OKU."
+  },
+  "SportJersey.Description": {
+    "en": "31a71cec",
+    "pl": "Nie wiadomo, której drużynie kibicujesz, ale do boju!!"
+  },
+  "SpottedDress.Description": {
+    "en": "3c5ca626",
+    "pl": "Gdzie jest sukienka w cętki? A, tutaj."
+  },
+  "SproutHat.Description": {
+    "en": "c3980727",
+    "pl": "To kiełek z egzotycznego materiału, zwanego \"pikselem\"."
+  },
+  "StarShirt.Description": {
+    "en": "9c3fdf4c",
+    "pl": "W tej nieziemskiej koszulce każdy zobaczy, kto tu jest gwiazdą."
+  },
+  "StitchedTop.Description": {
+    "en": "0a420ea5",
+    "pl": "Przytulna bluzka zszyta z kawałków puszystej wełny w różnych kolorach."
+  },
+  "StrawFarmersHat.Description": {
+    "en": "4d6298c9",
+    "pl": "Ludzie nie chcieli być gorsi od swoich elfickich kuzynów i do perfekcji opanowali plecenie ze słomy."
+  },
+  "StreetPants.Description": {
+    "en": "8c194197",
+    "pl": "W tych zgrabnych spodniach stylowo wyjdziesz na ulicę."
+  },
+  "StripedShirt.Description": {
+    "en": "edb98336",
+    "pl": "Ooo, paseczki."
+  },
+  "SunDress.Description": {
+    "en": "f152bd81",
+    "pl": "Zwykła sukienka, popularna wśród mieszkańców Wielkiego Miasta."
+  },
+  "TankTop.Description": {
+    "en": "4a81ac19",
+    "pl": "Poproszę jedną koszulkę, tylko bez rękawów."
+  },
+  "TieDyeShirt.Description": {
+    "en": "bb81e0be",
+    "pl": "Ale ooodlot, stary."
+  },
+  "TopHat.Description": {
+    "en": "08c8f961",
+    "pl": "Kto tu jest elegancki? Ty. I tak trzymaj."
+  },
+  "TornDress.Description": {
+    "en": "d84c07e4",
+    "pl": "Ktoś powie, że podarta sukienka to żadna moda, ale gdy tak świetnie wyglądasz, kogo to obchodzi."
+  },
+  "Tuxedo.Description": {
+    "en": "6a0f57eb",
+    "pl": "Zgrabna marynarka od smokingu, niezbędna każdemu, kto chce uchodzić za szarmanckiego."
+  },
+  "TuxedoPants.Description": {
+    "en": "586f87b9",
+    "pl": "Idealne spodnie do twojego smokingu."
+  },
+  "TVHat.Description": {
+    "en": "48498a6a",
+    "pl": "Mama miała rację! Od ciągłego oglądania telewizji można SIĘ W NIĄ ZAMIENIĆ!! Super."
+  },
+  "UnicornWig.Description": {
+    "en": "0145e85e",
+    "pl": "Bez rogu nie ma jednorożca! To jakieś 50% całego jednorożca."
+  },
+  "UrbanStripeShirt.Description": {
+    "en": "c2fc242b",
+    "pl": "Bardzo nowoczesny wzór, dość popularny wśród mieszkańców miast."
+  },
+  "VampireShirt.Description": {
+    "en": "1568b373",
+    "pl": "Nie musi cię ugryźć wampir, by nosić tę elegancką koszulę."
+  },
+  "WesternHat.Description": {
+    "en": "0980410d",
+    "pl": "Noszą go poganiacze bydła w Regionie Zachodnim."
+  },
+  "WitchHat.Description": {
+    "en": "e6ded5aa",
+    "pl": "W tym klasycznym kapeluszu wiedźmy rzucisz na wszystkich urok (osobisty)."
+  },
+  "WithergateTiara.Description": {
+    "en": "b431fd72",
+    "pl": "Takie nieziemskie kolce można znaleźć w starożytnych ruinach wśród bagien Withergate. Większość mieszkańców ich się boi, ale inni biorą z nich wzór dla swojej mody."
+  },
+  "WrappedDress.Description": {
+    "en": "20e16e7a",
+    "pl": "Raz, dwa i zawinięte! Kopertowa sukienka."
+  },
+  "Audrey.Description": {
+    "en": "d9e53240",
+    "pl": "Nakarm ją!"
+  },
+  "Axie.Description": {
+    "en": "23dd2d64",
+    "pl": "\"Aksolotl\" to nelvariańskie słowo. Znaczy \"dziwnie wyglądająca jaszczurka\"."
+  },
+  "BabyDragon.Description": {
+    "en": "16e2198f",
+    "pl": "Świeżo wykluty smok. Przyjaźni się tylko z tymi, którzy są tego najbardziej godni."
+  },
+  "BabyTiger.Description": {
+    "en": "fec2a4cb",
+    "pl": "Ten maleńki tygrysek nie może się doczekać, aż zostaniecie najlepszymi przyjaciółmi!"
+  },
+  "Bartleby.Description": {
+    "en": "49077610",
+    "pl": "Wyluzowany gość, o ile nie próbujesz wyciągnąć go z doniczki."
+  },
+  "Beelsie.Description": {
+    "en": "6f9fadd4",
+    "pl": "Ten pulchny mały psotnik lubi palącą się siarkę i babeczki."
+  },
+  "BeezyBuzz.Description": {
+    "en": "7ea7d94f",
+    "pl": "Kustosze przywieźli z Iseron wiele żywych okazów. Oswojenie tej wściekłej muszki zupełnie im nie wyszło. Może tobie się uda?"
+  },
+  "Bingle.Description": {
+    "en": "5438d6aa",
+    "pl": "Kustosze zrezygnowali z ustalania, co to za stworzonko. Może tobie się uda, gdy będzie za tobą chodzić?"
+  },
+  "Bloom.Description": {
+    "en": "0a3cbe63",
+    "pl": "Rozkwitająca wiosenna wróżka, która chętnie wyruszy z tobą na przygody."
+  },
+  "Booshroom.Description": {
+    "en": "4af2e771",
+    "pl": "Booshroomy to mądre i urocze stworzenia, które uwielbiają chodzić za tobą, dokądkolwiek pójdziesz."
+  },
+  "Brimmy.Description": {
+    "en": "0b65f53a",
+    "pl": "Impy to dzikie, gryzące stworki, które często chodzą za demonami. Szanują tylko najpotężniejszych opiekunów."
+  },
+  "Brrrry.Description": {
+    "en": "d007292f",
+    "pl": "Misiowo wyluzowany zimowy przyjaciel, który chętnie wyruszy z tobą na przygody."
+  },
+  "Bucky.Description": {
+    "en": "54f953e0",
+    "pl": "Wiaderko pełne przyjaźni! Dosłownie!"
+  },
+  "Buffo.Description": {
+    "en": "2357f9ad",
+    "pl": "Dla leniwych ropucha to świetny pupil. Chce tylko spać i jeść!"
+  },
+  "Celesti.Description": {
+    "en": "61cb10f1",
+    "pl": "Większość niebiańskich stworzeń to pierwotne i gwałtowne bestie. Ale inne, tak jak to, są uroczymi małymi kumplami."
+  },
+  "Chipper.Description": {
+    "en": "663a5ffa",
+    "pl": "Wiewiórkomisie są... no, trochę jak wiewiórki... ale trochę też jak misie... a zresztą, są superurocze!"
+  },
+  "Cornelius.Description": {
+    "en": "199d4a7c",
+    "pl": "Ten cukierek jest do lubienia, a nie do jedzenia."
+  },
+  "Crumble.Description": {
+    "en": "57a0d3f9",
+    "pl": "Gargulce chodzą za demonami od niepamiętnych czasów. Ta chętnie pochodzi za tobą!"
+  },
+  "Darter.Description": {
+    "en": "4e55785d",
+    "pl": "Bez obaw, te żaby nie są trujące. Są jadowite!"
+  },
+  "Daydream.Description": {
+    "en": "e4868461",
+    "pl": "Ten baranek ze snów zgubił drogę do krainy marzeń! Na razie pochodzi za tobą."
+  },
+  "Dean.Description": {
+    "en": "c0f764c7",
+    "pl": "Uroczy mały raptor z Wysp Południowych! Tylko przy nim uważaj na palce u nóg..."
+  },
+  "Dizzlette.Description": {
+    "en": "e78f98a2",
+    "pl": "Ojej, to mały Dizzy. Może przy odrobinie czułości i troski nie wyrośnie na potwora, który wywołuje trzęsienia ziemi."
+  },
+  "Draco.Description": {
+    "en": "bf554aaf",
+    "pl": "Wyrm, czyli taki smok bez nóg. Ten jest dość mały, by zostać pupilem!"
+  },
+  "Ellis.Description": {
+    "en": "aebee5e2",
+    "pl": "Hologram jak żywy, maskotka Technoakademii, głównej rywalki Cyberakademii. DO BOJU, BAJTY!"
+  },
+  "Fangy.Description": {
+    "en": "e9398862",
+    "pl": "Żarożmije nie pochodzą z bagien Withergate, ale gdy król demonów Aster dowiedział się o tym gatunku, szybko kazał sprowadzić setki tych groźnych stworzeń."
+  },
+  "Fido.Description": {
+    "en": "c702e49b",
+    "pl": "Może i nie jest prawdziwym psem, ale i tak jest pełen miłości (i waty)!"
+  },
+  "FriendBot1000.Description": {
+    "en": "24489109",
+    "pl": "PLIK PRZYJAŹNI: ZNALEZIONO. WCZYTYWANIE PROTOKOŁU \"PRZYJACIELE NA ZAWSZE\"."
+  },
+  "Funky.Description": {
+    "en": "a02bd027",
+    "pl": "Kto nie chciałby biegać z małpim kumplem?"
+  },
+  "Gayle.Description": {
+    "en": "319ee80b",
+    "pl": "Nie jest najszybsza, ale zrobi, co w jej mocy."
+  },
+  "Graggle.Description": {
+    "en": "ebcfdf21",
+    "pl": "Ktoś trochę zbyt dosłownie potraktował pomysł z kamieniem jako pupilem."
+  },
+  "Griffith.Description": {
+    "en": "b2ab78b8",
+    "pl": "Gryfy z Regionu Wschodniego słyną z majestatycznych \"łysych\" głów o białych piórach."
+  },
+  "Grimble.Description": {
+    "en": "30ba7629",
+    "pl": "Maleńkie yeti z surowej dziczy Regionu Północnego. Szuka jedzenia, a ty wyglądasz na kogoś, kto wie, gdzie je znaleźć."
+  },
+  "Grimbus.Description": {
+    "en": "91da36cb",
+    "pl": "Nie wszystkie chmurki są wesołe, ale ta i tak jest całkiem urocza!"
+  },
+  "Grimmy.Description": {
+    "en": "225f8196",
+    "pl": "Zaraz... czemu on to ma? I czemu tak na ciebie patrzy?!"
+  },
+  "Grubby.Description": {
+    "en": "c7ca1dd7",
+    "pl": "Ta pulchna larwa uwielbia mieszkać w kamienistym piasku. Twoja farma też jest niczego sobie."
+  },
+  "Grumbles.Description": {
+    "en": "cfc7af60",
+    "pl": "Oj, ten głodny szlam zostawił po sobie mniejszy szlam. I ten chce z tobą zostać. Jak... miło?"
+  },
+  "Gus.Description": {
+    "en": "3705398d",
+    "pl": "Grzyby mają najróżniejsze wspaniałe kształty i rozmiary. Poza Gusem. On ma po prostu kształt Gusa."
+  },
+  "Harmony.Description": {
+    "en": "50065946",
+    "pl": "Każdej popowej grupie potrzebna jest dobra maskotka, a żadna nie jest tak urocza jak ten stylowy szczeniak."
+  },
+  "Hermy.Description": {
+    "en": "2f4823ba",
+    "pl": "O, mała biała... kałamarnica? Nie wiadomo, czy chce cię przytulić, czy zjeść, ale na pewno jest urocza!"
+  },
+  "Hubie.Description": {
+    "en": "702db97c",
+    "pl": "Mieszkańcy Withergate spierają się o kokatryksy: to urocze pupile czy miejskie szkodniki?"
+  },
+  "Ixi.Description": {
+    "en": "2e352052",
+    "pl": "Maleńki duszek fae, który odważył się wejść do świata materii. Na razie będzie trzymać się ciebie."
+  },
+  "Jackie.Description": {
+    "en": "dae96db2",
+    "pl": "Nigdy nie patrz rogatemu zającowi prosto w oczy. Te małe różki nie są tylko na pokaz!"
+  },
+  "Jad.Description": {
+    "en": "bfbe6b61",
+    "pl": "Ciekawostka: ukłucie mantykory sparaliżuje nawet dorosłego smoka. Więc, yyy, po prostu... nie daj się ukłuć."
+  },
+  "Jiggles.Description": {
+    "en": "0024dd90",
+    "pl": "Galareta? Nie. Ryba? Też nie. Przyjaciel? O TAK!"
+  },
+  "JoeSnow.Description": {
+    "en": "1860e806",
+    "pl": "Odrobina zimowej magii (i trochę zwykłej, niezimowej) tchnęła życie w tego małego śnieżnego gościa!"
+  },
+  "Kappy.Description": {
+    "en": "4460f18b",
+    "pl": "Statki zza Morza Wschodniego przywiozły dwóch nieproszonych pasażerów na gapę: szczury... i kappy!"
+  },
+  "Kelsie.Description": {
+    "en": "a16b2233",
+    "pl": "Kelpie to rzeczne duchy, które pojawiają się, zanim opadnie poranna mgła. Ale czy wszystkie są aż TAK urocze?"
+  }
+}
