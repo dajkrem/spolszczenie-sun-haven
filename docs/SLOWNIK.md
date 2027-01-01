@@ -244,6 +244,27 @@ Imion nie tłumaczymy. Odmieniamy je, jeśli brzmi to naturalnie.
 | apartment building | apartamentowiec |
 | nya, nyan (Kitty) | miau |
 
+## Nazwy ze wspólnych wyjść i nocnych scen (PR #51-#54)
+
+| Angielski | Polski |
+|---|---|
+| Masatana, Ba'orai | bez zmian |
+| Restoration Society | Towarzystwo Odnowy |
+| sewer rat (o graczu) | szczur kanałowy, przybłęda |
+| outsider (Xyla o graczu) | obca dusza |
+| mailfish | rybonosz |
+| honeybrew | miodowar |
+| servant of the Moon | sługa Księżyca |
+| domiciles | kwatery |
+| my starlight (Lucius) | Moje Gwiezdne Światełko |
+| cloudberry tea | herbata z moroszki |
+| haberdashery | zakład kapeluszniczy |
+| World's End (ocean) | Kraniec Świata |
+| Boss Jabbu, Demon King | Boss Jabbu, Król Demonów |
+| spouse | druga połówka |
+
+Wołacze: Lucio, Xylo, Elyssio, Zario, Amando, Cordelio, Dariusie, Nathanielu, Luciusie, Vaanie, Thorianie, Eliosie, Gorwinie, Wesleyu, Wornhardcie. Bez zmiany: Anne, Catherine, Iris, Kitty, Lynn, Miyeon, Vivi, Claude, Donovan, Jun, Kai, Karish, Liam, Shang.
+
 ## Reguły z testów w grze
 
 - Tytuł zadania: najwyżej 27 znaków.
