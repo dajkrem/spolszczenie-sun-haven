@@ -155,6 +155,50 @@ Imion nie tłumaczymy. Odmieniamy je, jeśli brzmi to naturalnie.
 | Potion Master | Mistrz Mikstur |
 | Conductor | konduktor |
 
+## Nazwy z fabuły (PR #15-#22)
+
+| Angielski | Polski |
+|---|---|
+| Heavenscape | Niebiosa |
+| Everbeyond | Wieczność |
+| Great Academia | Wielka Akademia |
+| Order of Curators, Great Curator | Zakon Kustoszy, Wielki Kustosz |
+| Archmaster, Archcouncil | Arcymistrzyni (dawniej Arcymistrz), Arcyrada |
+| Chrono Mage | Magini Czasu |
+| Great Station, Great Plaza, Main Plaza | Wielki Dworzec, Wielki Plac, Główny Plac |
+| Mage District, Dock District, Golden Acres | Dzielnica Magów, Dzielnica Portowa, Złote Łany |
+| the Font, Broken Cobbles | Zdrój, Wyszczerbiony Bruk |
+| Great Smithery, Curio Bazaar, Great Vault | Wielka Kuźnia, Bazar Osobliwości, Wielki Skarbiec |
+| Myriad | Miriada |
+| Great Time Keeper, Great Forger, The Wind's Breath | Wielki Czasomierz, Wielki Kowal, Tchnienie Wiatru |
+| Witherstone | kamień uwiądu |
+| the Artifactor | Artefaktor |
+| tentacle-face | mackogębny |
+| bitterbrine | solowar |
+| slime hat, brain slime | szlamowy kapelusz, mózgoszlam |
+| Breath Stone | kamień oddechu |
+| mega urchin | megajeżowiec |
+| Redwash Corsair | Korsarka Redwash |
+| Sacred Grotto | Święta Grota |
+| Switcheroo | Podmianka |
+| Swampfeet, Luciafur | Bagnostopa, Luciafur |
+| Phantom Plate Armor | Widmowa Zbroja Płytowa |
+| altar room | sala ołtarzowa |
+| Witherguard | Straż Withergate |
+| Moon Marked | Naznaczony Księżycem |
+| Pet Race, Mushroom Festival, Garden Festival | Wyścig Pupili, Festiwal Grzybów, Festiwal Ogrodów |
+| Fairy Cow Mother | Krowa Chrzestna |
+| Pumpkin Fields, Witch's Hollow, Candy Woods | Dyniowe Pola, Kotlina Wiedźm, Cukierkowy Las |
+| tavern, inn | karczma |
+| town square | rynek |
+
+## Reguły z testów w grze
+
+- Tytuł zadania: najwyżej 27 znaków.
+- Nazwa w kreatorze postaci: najwyżej 23 znaki.
+- Nigdy dwie spacje obok siebie, także po `</i>`, nawet jeśli tak jest w oryginale.
+- Po nazwie klawisza gra dodaje spację, więc dalszy tekst nie może zaczynać się od przecinka.
+
 ## Do ustalenia
 
 - Monsterfolk: czy zostaje „Potworzyńcy”
