@@ -497,7 +497,7 @@
   },
   "Quest.FirstDateWithNathaniel.Name": {
     "en": "f0c3060d",
-    "pl": "Pierwsza randka z Nathanielem"
+    "pl": "Randka z Nathanielem"
   },
   "Quest.FirstDateWithNathaniel.ProgressRequirements": {
     "en": "62c11fc2",
@@ -557,7 +557,7 @@
   },
   "Quest.FirstDateWithWornhardt.Name": {
     "en": "c91a5e17",
-    "pl": "Pierwsza randka z Wornhardtem"
+    "pl": "Randka z Wornhardtem"
   },
   "Quest.FirstDateWithWornhardt.ProgressRequirements": {
     "en": "7db1b818",
@@ -617,7 +617,7 @@
   },
   "Quest.FriendshipRocks.EndText": {
     "en": "9eed9a14",
-    "pl": "Witaj, XX! Co to takiego? Dar od przywódcy Nel'Vari? Niesamowite! Proszę, pokaż...[]Ojej!! Co za niezwykły klejnot! Naprawdę muszą pragnąć przyjaźni z naszym miasteczkiem![]Po prostu <i>musimy</i>  się odwdzięczyć! Czymś, co naprawdę pokaże naszą dobrą wolę. Hm, co byłoby najbardziej odpowiednie?"
+    "pl": "Witaj, XX! Co to takiego? Dar od przywódcy Nel'Vari? Niesamowite! Proszę, pokaż...[]Ojej!! Co za niezwykły klejnot! Naprawdę muszą pragnąć przyjaźni z naszym miasteczkiem![]Po prostu <i>musimy</i> się odwdzięczyć! Czymś, co naprawdę pokaże naszą dobrą wolę. Hm, co byłoby najbardziej odpowiednie?"
   },
   "Quest.FriendshipRocks.FarewellText": {
     "en": "eae1aa60",
@@ -861,7 +861,7 @@
   },
   "Quest.GrowingAFamilyDay0.Name": {
     "en": "55a98903",
-    "pl": "Powiększamy rodzinę: dzień 0"
+    "pl": "Nasza rodzina: dzień 0"
   },
   "Quest.GrowingAFamilyDay0.OverrideTurnInText": {
     "en": "1ea6fca4",
@@ -877,7 +877,7 @@
   },
   "Quest.GrowingAFamilyDay1.Name": {
     "en": "aae3903b",
-    "pl": "Powiększamy rodzinę: dzień 1"
+    "pl": "Nasza rodzina: dzień 1"
   },
   "Quest.GrowingAFamilyDay2.Description": {
     "en": "e2931dce",
@@ -889,7 +889,7 @@
   },
   "Quest.GrowingAFamilyDay2.Name": {
     "en": "8f5f00ec",
-    "pl": "Powiększamy rodzinę: dzień 2"
+    "pl": "Nasza rodzina: dzień 2"
   },
   "Quest.GrowingAFamilyDay3.Description": {
     "en": "0ceb510d",
@@ -901,7 +901,7 @@
   },
   "Quest.GrowingAFamilyDay3.Name": {
     "en": "72c98764",
-    "pl": "Powiększamy rodzinę: dzień 3"
+    "pl": "Nasza rodzina: dzień 3"
   },
   "Quest.GrowingAFamilyDay4.Description": {
     "en": "684889b2",
@@ -913,7 +913,7 @@
   },
   "Quest.GrowingAFamilyDay4.Name": {
     "en": "f138342a",
-    "pl": "Powiększamy rodzinę: dzień 4"
+    "pl": "Nasza rodzina: dzień 4"
   },
   "Quest.GrowingAFamilyDay5.Description": {
     "en": "665edc90",
@@ -925,7 +925,7 @@
   },
   "Quest.GrowingAFamilyDay5.Name": {
     "en": "2f7d5fc3",
-    "pl": "Powiększamy rodzinę: dzień 5"
+    "pl": "Nasza rodzina: dzień 5"
   },
   "Quest.GrowingAFamilyDay6.Description": {
     "en": "bbd123cd",
@@ -937,7 +937,7 @@
   },
   "Quest.GrowingAFamilyDay6.Name": {
     "en": "f0cfbb65",
-    "pl": "Powiększamy rodzinę: dzień 6"
+    "pl": "Nasza rodzina: dzień 6"
   },
   "Quest.GrowingAFamilyDay7.Description": {
     "en": "bbd123cd",
@@ -949,7 +949,7 @@
   },
   "Quest.GrowingAFamilyDay7.Name": {
     "en": "f3fb2157",
-    "pl": "Powiększamy rodzinę: dzień 7"
+    "pl": "Nasza rodzina: dzień 7"
   },
   "Quest.GrowingAFamilyDay8.Description": {
     "en": "74d8dc2c",
@@ -961,7 +961,7 @@
   },
   "Quest.GrowingAFamilyDay8.Name": {
     "en": "4ecfbbf2",
-    "pl": "Powiększamy rodzinę: dzień 8"
+    "pl": "Nasza rodzina: dzień 8"
   },
   "Quest.GrowingGrapes.Description": {
     "en": "2e45cbfd",
@@ -1005,7 +1005,7 @@
   },
   "Quest.GrowingMoreGrapes.Name": {
     "en": "250ee1ff",
-    "pl": "Uprawa winogron (ciąg dalszy)"
+    "pl": "Uprawa winogron, cz. 2"
   },
   "Quest.GrowInStrength.Description": {
     "en": "70d9c24e",
@@ -1157,7 +1157,7 @@
   },
   "Quest.HeatTheBarracks.Description": {
     "en": "965cfc3f",
-    "pl": "Nathaniel potrzebuje <color=#39CCFF>węgla</color> do ogrzania koszar, bo Pinto wrzucił swój kosz do rzeki. Przynieś mu <color=#39CCFF>10 węgli</color>."
+    "pl": "Nathaniel potrzebuje <color=#39CCFF>węgla</color> do ogrzania koszar, bo Pinto wrzucił swój kosz do rzeki. Przynieś mu <color=#39CCFF>10 brył węgla</color>."
   },
   "Quest.HeatTheBarracks.EndText": {
     "en": "5b3b1e86",
@@ -1181,7 +1181,7 @@
   },
   "Quest.HeatTheBarracks.R2": {
     "en": "e693e71f",
-    "pl": "Żeby było nam dziś ciepło i przytulnie, potrzebujemy <color=#39CCFF>10 węgli</color>. Dasz radę?"
+    "pl": "Żeby było nam dziś ciepło i przytulnie, potrzebujemy <color=#39CCFF>10 brył węgla</color>. Dasz radę?"
   },
   "Quest.HeatTheBarracks.R2a": {
     "en": "744900a5",
@@ -1341,7 +1341,7 @@
   },
   "Quest.HomeImprovement.EndText": {
     "en": "8c11cab5",
-    "pl": "Och, na ciebie zawsze można liczyć! Dziękuję, XX! Bardzo ci dziękuję! Proszę, weź to. Wiem, że to... <i>prawie</i>  nic, ale więcej nie mam! Przyjmij to!"
+    "pl": "Och, na ciebie zawsze można liczyć! Dziękuję, XX! Bardzo ci dziękuję! Proszę, weź to. Wiem, że to... <i>prawie</i> nic, ale więcej nie mam! Przyjmij to!"
   },
   "Quest.HomeImprovement.Name": {
     "en": "1a0942b7",

@@ -165,7 +165,7 @@
   },
   "Quest.IWantToys.EndText": {
     "en": "aca524d2",
-    "pl": "Hę? <i>Kłody</i>?? Nie chcę ich! Wujek Jabbu dał mi nowiutką DROGĄ zabawkę prosto z głupiego Wielkiego Miasta! No, wujek Jabbu zabrał ją jakiemuś frajerowi, który wypadł ze statku... Ale statek PŁYNĄŁ do głupiego Wielkiego Miasta![]Hę? Nagroda? Nieważne! Wzięłam to z sakiewki wujka Jabbu. Możesz zabrać, tylko sobie idź! Ech, czy <i>ktoś</i>  może się pozbyć tych głupich kłód??"
+    "pl": "Hę? <i>Kłody</i>?? Nie chcę ich! Wujek Jabbu dał mi nowiutką DROGĄ zabawkę prosto z głupiego Wielkiego Miasta! No, wujek Jabbu zabrał ją jakiemuś frajerowi, który wypadł ze statku... Ale statek PŁYNĄŁ do głupiego Wielkiego Miasta![]Hę? Nagroda? Nieważne! Wzięłam to z sakiewki wujka Jabbu. Możesz zabrać, tylko sobie idź! Ech, czy <i>ktoś</i> może się pozbyć tych głupich kłód??"
   },
   "Quest.IWantToys.Name": {
     "en": "2f99ee26",
@@ -389,7 +389,7 @@
   },
   "Quest.JustWhatTheDoctorOrdered.Name": {
     "en": "4694bf95",
-    "pl": "Zgodnie z zaleceniem lekarza"
+    "pl": "Z zalecenia lekarza"
   },
   "Quest.JustWhatTheDoctorOrdered.O2a": {
     "en": "c822e97f",
@@ -529,7 +529,7 @@
   },
   "Quest.KarishWantsFriedCarp.Name": {
     "en": "aa1ed1ae",
-    "pl": "Karish chce smażonego karpia!"
+    "pl": "Karish chce karpia!"
   },
   "Quest.KarishWantsFriedCarp.O1": {
     "en": "62cced7d",
@@ -565,7 +565,7 @@
   },
   "Quest.KeelhaulEmAll.EndText": {
     "en": "e9999d9d",
-    "pl": "Czyli węgorzy kilołomców jest coraz mniej? Dobrze! Wyżerają wszystkie ryby, które miałem zjeść <i>ja</i>!  Proszę, to za fatygę."
+    "pl": "Czyli węgorzy kilołomców jest coraz mniej? Dobrze! Wyżerają wszystkie ryby, które miałem zjeść <i>ja</i>! Proszę, to za fatygę."
   },
   "Quest.KeelhaulEmAll.Name": {
     "en": "548f9bc2",
@@ -581,7 +581,7 @@
   },
   "Quest.KeysToSuccess.EndText": {
     "en": "36c501fe",
-    "pl": "Masz klucze, o które prosiłam? Zaraz... To znaczy, że umiesz je <i>robić</i>?  ...Zapamiętam to na następny raz, gdy będę chciała coś otworzyć. Proszę, zasługujesz na to."
+    "pl": "Masz klucze, o które prosiłam? Zaraz... To znaczy, że umiesz je <i>robić</i>? ...Zapamiętam to na następny raz, gdy będę chciała coś otworzyć. Proszę, zasługujesz na to."
   },
   "Quest.KeysToSuccess.Name": {
     "en": "fb7586b0",
@@ -829,11 +829,11 @@
   },
   "Quest.LendASand.BBDescription": {
     "en": "3acfdc71",
-    "pl": "Do wszystkich zdolnych i bohaterskich dusz, które czytają to pismo: znalazłem się w dość niefortunnym położeniu. Otóż zaopatruję w piasek tutejszych warzelników mikstur... Potrzebują go do wyrobu szklanych fiolek, rozumiecie. Niestety <color=#3969ff>piasek</color> zupełnie mi się skończył. Czy ktoś zlituje się nad biednym głowonogiem w potrzebie? Śmiałkom, którzy odpowiedzą na moje wezwanie, powiem, że wystarczy mi <color=#3969ff>15 piasków</color>.\n\nZ dozgonną wdzięcznością,"
+    "pl": "Do wszystkich zdolnych i bohaterskich dusz, które czytają to pismo: znalazłem się w dość niefortunnym położeniu. Otóż zaopatruję w piasek tutejszych warzelników mikstur... Potrzebują go do wyrobu szklanych fiolek, rozumiecie. Niestety <color=#3969ff>piasek</color> zupełnie mi się skończył. Czy ktoś zlituje się nad biednym głowonogiem w potrzebie? Śmiałkom, którzy odpowiedzą na moje wezwanie, powiem, że wystarczy mi <color=#3969ff>15 porcji piasku</color>.\n\nZ dozgonną wdzięcznością,"
   },
   "Quest.LendASand.Description": {
     "en": "1623394a",
-    "pl": "Cole prosi o <color=#3969ff>piasek</color> na butelki do mikstur. Przynieś mu <color=#3969ff>15 piasków</color>."
+    "pl": "Cole prosi o <color=#3969ff>piasek</color> na butelki do mikstur. Przynieś mu <color=#3969ff>15 porcji piasku</color>."
   },
   "Quest.LendASand.EndText": {
     "en": "e55a5542",
@@ -849,7 +849,7 @@
   },
   "Quest.LessonsLearned.EndText": {
     "en": "01c08303",
-    "pl": "Witaj, XX! Dobrze, że cię spotykam. Chciałam zapytać, jak ci poszło z nasycaniem maną. Udało się? [] ... [] Naprawdę? Bardzo mnie to cieszy. Czyli teraz czas na poszukiwanie Nel'Vari? [] ... []  Świetnie. Dobrze, że zdążyłam cię złapać przed wyprawą. [] XX, jeśli to nie kłopot, czy możesz spotkać się ze mną w koszarach, zanim ruszysz do Nel'Vari? [] Nathaniel i ja chcielibyśmy cię pożegnać przed podróżą."
+    "pl": "Witaj, XX! Dobrze, że cię spotykam. Chciałam zapytać, jak ci poszło z nasycaniem maną. Udało się? [] ... [] Naprawdę? Bardzo mnie to cieszy. Czyli teraz czas na poszukiwanie Nel'Vari? [] ... [] Świetnie. Dobrze, że zdążyłam cię złapać przed wyprawą. [] XX, jeśli to nie kłopot, czy możesz spotkać się ze mną w koszarach, zanim ruszysz do Nel'Vari? [] Nathaniel i ja chcielibyśmy cię pożegnać przed podróżą."
   },
   "Quest.LessonsLearned.FarewellText": {
     "en": "c4aa9fa1",
@@ -933,7 +933,7 @@
   },
   "Quest.LiamsInsight.EndText": {
     "en": "97bea85a",
-    "pl": "Hej, XX![]... ... ...[]Ulubiona potrawa Claude'a? No, Claude <i>faktycznie</i>  lubi zamawiać w piekarni coś wyjątkowego. Nazywa się to chleb pomidorowy![]Z przyjemnością upiekę ci bochenek. Potrzebuję tylko soku pomidorowego do ciasta.[]Dobrze się składa, bo moje pomidory są już prawie dojrzałe. Trzeba je jeszcze raz porządnie podlać... chyba.[]Pszenica mi rośnie, ale z resztą upraw nie najlepiej mi idzie. Nigdy nie wiem, kiedy zbierać plony, więc po prostu ciągle podlewam... Jeśli pomożesz mi z podlewaniem, dam pomidory na sok. Może być?"
+    "pl": "Hej, XX![]... ... ...[]Ulubiona potrawa Claude'a? No, Claude <i>faktycznie</i> lubi zamawiać w piekarni coś wyjątkowego. Nazywa się to chleb pomidorowy![]Z przyjemnością upiekę ci bochenek. Potrzebuję tylko soku pomidorowego do ciasta.[]Dobrze się składa, bo moje pomidory są już prawie dojrzałe. Trzeba je jeszcze raz porządnie podlać... chyba.[]Pszenica mi rośnie, ale z resztą upraw nie najlepiej mi idzie. Nigdy nie wiem, kiedy zbierać plony, więc po prostu ciągle podlewam... Jeśli pomożesz mi z podlewaniem, dam pomidory na sok. Może być?"
   },
   "Quest.LiamsInsight.FarewellText.00": {
     "en": "95ccf98f",
@@ -1045,7 +1045,7 @@
   },
   "Quest.LikeFarmerLikeChild.Name": {
     "en": "14bdd902",
-    "pl": "Niedaleko pada jabłko od jabłoni"
+    "pl": "Jaki rodzic, taki rolnik"
   },
   "Quest.LikeFarmerLikeChild.R1": {
     "en": "7d68d61e",
@@ -1117,7 +1117,7 @@
   },
   "Quest.LuciasInsight.EndText": {
     "en": "14cbd54e",
-    "pl": "Dzień dobry, XX. [] ...Och? Smok Słońca powierzył ci odkrycie drogi do Nel'Vari? To... co najmniej niezwykłe! [] Wiem jednak, że jeśli ktoś podoła takiemu zadaniu, to właśnie ty! Innymi słowy, jako Arcymagini i jako przyjaciółka z radością pomogę ci wszystkim, co w mojej mocy. [] Co do księgi, której szukasz: to starożytny artefakt Sun Haven i zwykle nikomu nie wolno jej dotykać. []  Skoro jednak to zadanie od Eliosa, dam ci do niej dostęp. Pod jednym warunkiem. Tekst jest tak stary, a strony tak kruche, że nie można ich dotykać gołymi rękami. [] Aby ich nie uszkodzić, użyj specjalnych, delikatnych rękawiczek z jedwabiu. [] Może to brzmieć niemądrze, ale chodzi tylko o ochronę jednego z najstarszych i najcenniejszych tekstów Sun Haven. [] Spokojnie, bez trudu zrobisz taką parę na krośnie! Gdy pokażesz Amandzie odpowiednie rękawiczki, będziesz móc oglądać księgę z Nel'Vari do woli."
+    "pl": "Dzień dobry, XX. [] ...Och? Smok Słońca powierzył ci odkrycie drogi do Nel'Vari? To... co najmniej niezwykłe! [] Wiem jednak, że jeśli ktoś podoła takiemu zadaniu, to właśnie ty! Innymi słowy, jako Arcymagini i jako przyjaciółka z radością pomogę ci wszystkim, co w mojej mocy. [] Co do księgi, której szukasz: to starożytny artefakt Sun Haven i zwykle nikomu nie wolno jej dotykać. [] Skoro jednak to zadanie od Eliosa, dam ci do niej dostęp. Pod jednym warunkiem. Tekst jest tak stary, a strony tak kruche, że nie można ich dotykać gołymi rękami. [] Aby ich nie uszkodzić, użyj specjalnych, delikatnych rękawiczek z jedwabiu. [] Może to brzmieć niemądrze, ale chodzi tylko o ochronę jednego z najstarszych i najcenniejszych tekstów Sun Haven. [] Spokojnie, bez trudu zrobisz taką parę na krośnie! Gdy pokażesz Amandzie odpowiednie rękawiczki, będziesz móc oglądać księgę z Nel'Vari do woli."
   },
   "Quest.LuciasInsight.FarewellText": {
     "en": "03f7daef",
@@ -1241,7 +1241,7 @@
   },
   "Quest.LuciusWantsPie.R1": {
     "en": "2d4427c1",
-    "pl": "Mam ochotę na coś twojej roboty, moje Gwiezdne Światełko! Może coś z borówkami i z ciastem... Na przykład <color=#3969ff>placek borówkowy</color>? Jeśli brakuje ci czasu, w pełni to rozumiem, ale gdyby się udało... mój brzuszek <i>byłby</i>   bardzo wdzięczny..."
+    "pl": "Mam ochotę na coś twojej roboty, moje Gwiezdne Światełko! Może coś z borówkami i z ciastem... Na przykład <color=#3969ff>placek borówkowy</color>? Jeśli brakuje ci czasu, w pełni to rozumiem, ale gdyby się udało... mój brzuszek <i>byłby</i> bardzo wdzięczny..."
   },
   "Quest.LuciusWantsPie.R1a": {
     "en": "8010db23",
@@ -1333,7 +1333,7 @@
   },
   "Quest.MakeRent.EndText": {
     "en": "02058364",
-    "pl": "Hej, hej! Patrzcie no, kto spłacił cały dług![]Przynajmniej <i>jedno z was</i>  dotrzymało umowy, nie to, co ten kundel...[]Ale umowa to umowa. Mieszkanie jest twoje. Chyba już nie jesteś tu kimś z zewnątrz, co?"
+    "pl": "Hej, hej! Patrzcie no, kto spłacił cały dług![]Przynajmniej <i>jedno z was</i> dotrzymało umowy, nie to, co ten kundel...[]Ale umowa to umowa. Mieszkanie jest twoje. Chyba już nie jesteś tu kimś z zewnątrz, co?"
   },
   "Quest.MakeRent.FarewellText.00": {
     "en": "6e662430",
