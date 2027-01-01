@@ -1,0 +1,1442 @@
+{
+  "Quest.DressCodeCracked.BBDescription": {
+    "en": "57bb6ed5",
+    "pl": "Czy ktoś to w ogóle czyta? Nieważne. Szukam nowej osłony na nogi. Mam dość tej wojskowej. Zapłacę każdemu, kto przyniesie mi <color=#39CCFF>żelazne nogawice</color>. To tyle."
+  },
+  "Quest.DressCodeCracked.Description": {
+    "en": "f68d880d",
+    "pl": "Calvin chce zmienić wygląd. Przynieś mu <color=#39CCFF>1 żelazne nogawice</color>."
+  },
+  "Quest.DressCodeCracked.EndText": {
+    "en": "f26d7c32",
+    "pl": "Hej, wyglądają całkiem nieźle. To twoja robota? Nie ma mowy, na pewno są kradzione albo coś. Nieważne, nie będę pytał. Proszę, oto zapłata."
+  },
+  "Quest.DressCodeCracked.Name": {
+    "en": "32bedaa4",
+    "pl": "Strój na własnych zasadach"
+  },
+  "Quest.DressToImpress.BBDescription": {
+    "en": "4ab51a2d",
+    "pl": "Witajcie. Mam nadzieję, że ktoś znajdzie dla mnie <color=#39CCFF>2 adamantowe sztabki</color>, których użyję do wyrobów. Proszę przynieść je Pintowi do koszar. Dziękuję."
+  },
+  "Quest.DressToImpress.Description": {
+    "en": "b596316d",
+    "pl": "Pinto potrzebuje materiałów rzemieślniczych. Zanieś mu <color=#39CCFF>2 adamantowe sztabki</color> do koszar."
+  },
+  "Quest.DressToImpress.EndText": {
+    "en": "341cf536",
+    "pl": "To w sprawie ogłoszenia na tablicy? Super! Zrobię z nich fajną zbroję. Może wtedy zaimponuję Allison.[]A, zapłata. No tak, eee... wybacz, tylko tyle mam."
+  },
+  "Quest.DressToImpress.Name": {
+    "en": "08918b5a",
+    "pl": "Strój na podryw"
+  },
+  "Quest.EasternBangle.EndText": {
+    "en": "a84c2d4a",
+    "pl": "XX! Nie wierzę, moja bransoletka się znalazła! Ale ze mnie niezdara, muszę bardziej uważać.[]Wielkie dzięki, XX. Ratujesz mnie przed trudną rozmową z mamą!"
+  },
+  "Quest.EerieWelcoming.Description": {
+    "en": "f27ec5fb",
+    "pl": "Ci dziwni goście kazali mi iść do podwodnego miasta. Na farmę mogę wrócić windą. Wir przy farmie zabierze mnie z powrotem do Głębin Brinestone."
+  },
+  "Quest.EerieWelcoming.Name": {
+    "en": "01a322a8",
+    "pl": "Upiorne powitanie"
+  },
+  "Quest.EerieWelcoming.OverrideTurnInText": {
+    "en": "404e6186",
+    "pl": "Idź do miasta"
+  },
+  "Quest.EliossDecision.Description": {
+    "en": "73590add",
+    "pl": "Jestem na Smoczym Szczycie. Czas wysłuchać słów Eliosa."
+  },
+  "Quest.EliossDecision.Name": {
+    "en": "8f002655",
+    "pl": "Decyzja Eliosa"
+  },
+  "Quest.EliossDecision.ProgressRequirements": {
+    "en": "9065df13",
+    "pl": "Wysłuchaj słów Eliosa"
+  },
+  "Quest.EliossJourney.Description": {
+    "en": "f2255ae0",
+    "pl": "Elios powiedział, że wróci za dwa dni. W tym czasie muszę czekać."
+  },
+  "Quest.EliossJourney.Name": {
+    "en": "75f12625",
+    "pl": "Podróż Eliosa"
+  },
+  "Quest.EliossJourney.OverrideTurnInText": {
+    "en": "8a609d75",
+    "pl": "Porozmawiaj z Rozą"
+  },
+  "Quest.EliossJourney.ProgressRequirements": {
+    "en": "59085ae6",
+    "pl": "Poczekaj 2 dni na powrót Eliosa"
+  },
+  "Quest.ElvenAdvice.Description": {
+    "en": "63214960",
+    "pl": "Księgę z Nel'Vari napisano w języku, którego nie rozumiem. Amanda radzi zajrzeć do Edwina w tawernie w Sun Haven. Może on wie, co tam jest napisane."
+  },
+  "Quest.ElvenAdvice.Name": {
+    "en": "d18cc3f6",
+    "pl": "Elfia rada"
+  },
+  "Quest.EmmasDebt.BBDescription": {
+    "en": "60e01336",
+    "pl": "Pomóżcie mi znaleźć <color=#39CCFF>1 piaskowego dolara</color>! Przegrałam w klasy i teraz jestem go winna Elizabeth. Nigdzie nie mogę żadnego znaleźć! Proszę o pomoc!"
+  },
+  "Quest.EmmasDebt.Description": {
+    "en": "9f0ff24b",
+    "pl": "Dług Emmy:\nEmma jest winna Elizabeth <color=#39CCFF>piaskowego dolara</color>. Przynieś Emmie z plaży <color=#39CCFF>1 piaskowego dolara</color>."
+  },
+  "Quest.EmmasDebt.EndText": {
+    "en": "ff5599a7",
+    "pl": "O, nowa farma! Dziękuję, dziękuję! Teraz Elizabeth wreszcie przestanie się przechwalać, że wygrała. Dobrze mieć takie sąsiedztwo!"
+  },
+  "Quest.EmmasDebt.Name": {
+    "en": "be38b095",
+    "pl": "Dług Emmy"
+  },
+  "Quest.EmmasLostToy.EndText": {
+    "en": "a8e6aa57",
+    "pl": "Moja zabawka! Farma znowu ratuje sytuację!! Dziękuję, dziękuję!!"
+  },
+  "Quest.EmmasLostToy.Name": {
+    "en": "9e886a12",
+    "pl": "Zgubiona zabawka Emmy"
+  },
+  "Quest.EmmasSpill.D": {
+    "en": "00a45d0c",
+    "pl": "XX! Proszę, potrzebuję pomocy!"
+  },
+  "Quest.EmmasSpill.Description": {
+    "en": "6b758a19",
+    "pl": "Emma rozsypała <color=#39CCFF>mąkę</color> Liama i chce ją odkupić, żeby się nie martwił. Przynieś jej <color=#39CCFF>5 mąk</color>. <color=#39CCFF>Mąkę</color> zrobisz w młynku do pszenicy."
+  },
+  "Quest.EmmasSpill.EndText": {
+    "en": "01505d6f",
+    "pl": "Liam bardzo się ucieszy! Proszę, weź moją kanapkę. Miałam ją zjeść na obiad, ale teraz chcę, żeby była twoja."
+  },
+  "Quest.EmmasSpill.Name": {
+    "en": "113a72f5",
+    "pl": "Rozsypana mąka"
+  },
+  "Quest.EmmasSpill.O2a": {
+    "en": "4ced16eb",
+    "pl": "Zajmę się tym!"
+  },
+  "Quest.EmmasSpill.R1": {
+    "en": "f9168573",
+    "pl": "Rozsypałam po drodze do domu wielki worek <color=#39CCFF>mąki</color> Liama i teraz musi kupić nową. Tak mi głupio!"
+  },
+  "Quest.EmmasSpill.R2": {
+    "en": "1211fe70",
+    "pl": "Przyniesiesz mi <color=#39CCFF>5 mąk</color>, żebym zrobiła Liamowi niespodziankę? Będę cię lubić najbardziej na świecie!"
+  },
+  "Quest.EmmasSpill.R2a": {
+    "en": "b720940a",
+    "pl": "Hurra, dziękuję, XX!"
+  },
+  "Quest.EmmasSpill.R2b": {
+    "en": "2c9cfdab",
+    "pl": "To kto mi teraz pomoże?"
+  },
+  "Quest.EnjoyTheFestival": {
+    "en": "62bcd93a",
+    "pl": "Baw się dobrze na festiwalu!"
+  },
+  "Quest.Epilogue.Diplomacy.Description": {
+    "en": "1cc675a1",
+    "pl": "Lucia chce już porozmawiać z królem Minosem w Withergate. Muszę dołączyć do niej w zamku."
+  },
+  "Quest.Epilogue.Diplomacy.OverrideTurnInText": {
+    "en": "806880a8",
+    "pl": "Porozmawiaj z Lucią przed salą tronową"
+  },
+  "Quest.EscortToElios.Description": {
+    "en": "f6e4d6bf",
+    "pl": "Elios, Smok Słońca, wzywa mnie na pomoc. Muszę poprosić Rozę o eskortę na górę, by się z nim naradzić."
+  },
+  "Quest.EscortToElios.Name": {
+    "en": "da365bc9",
+    "pl": "Eskorta do Eliosa"
+  },
+  "Quest.EvenMoreQuestions.Description": {
+    "en": "c5131418",
+    "pl": "Karish dał mi listę osób do przesłuchania. Następny jest Larry. Według notatki siedzi na rynku w Głębinach Brinestone."
+  },
+  "Quest.EvenMoreQuestions.Name": {
+    "en": "2be794b7",
+    "pl": "Jeszcze więcej pytań!"
+  },
+  "Quest.EvenMoreQuestions.OverrideTurnInText": {
+    "en": "674dc9c7",
+    "pl": "Porozmawiaj z Larrym"
+  },
+  "Quest.ExoticTastes.BBDescription": {
+    "en": "c28fad96",
+    "pl": "Zastanawiam się ostatnio, czy w Sun Haven można dostać porządne sashimi. Jeśli tak, sowicie wynagrodzę dostawę <color=#39CCFF>sashimi z tuńczyka</color>!"
+  },
+  "Quest.ExoticTastes.Description": {
+    "en": "c0c61739",
+    "pl": "Kai ma ochotę na <color=#39CCFF>sashimi z tuńczyka</color>. Przynieś mu <color=#39CCFF>1 sashimi z tuńczyka</color>!"
+  },
+  "Quest.ExoticTastes.EndText": {
+    "en": "4c519f42",
+    "pl": "Czy to sashimi, o które prosiłem? Cudownie! To niesamowite, że dokądkolwiek się udasz, smaki świata podążają za tobą. Och, i przyjmij to w nagrodę!"
+  },
+  "Quest.ExoticTastes.Name": {
+    "en": "074699c9",
+    "pl": "Egzotyczne smaki"
+  },
+  "Quest.ExplorersTreasure.Description": {
+    "en": "ed10e225",
+    "pl": "Lucia dała mi starą mapę, na której zaznaczono skarb ukryty na Podejściu. Znajdę go w północnej części Podejścia, przy drodze na Smoczy Szczyt."
+  },
+  "Quest.ExplorersTreasure.Name": {
+    "en": "e505645b",
+    "pl": "Skarb odkrywców"
+  },
+  "Quest.ExplorersTreasure.OverrideTurnInText": {
+    "en": "2d721033",
+    "pl": "Otwórz zaginiony skarb"
+  },
+  "Quest.ExplorersTreasure.ProgressRequirements": {
+    "en": "67d196a9",
+    "pl": "Znajdź zaginiony skarb na Podejściu"
+  },
+  "Quest.FallSpice.BBDescription": {
+    "en": "a67d8061",
+    "pl": "Chcę wypróbować jesienną mieszankę przypraw, ale nigdzie nie mogę znaleźć zielonego ziela. Czy ktoś byłby tak miły i przyniósł mi <color=#39CCFF>5 zielonych ziół</color>? Dziękuję!"
+  },
+  "Quest.FallSpice.Description": {
+    "en": "f2042ce7",
+    "pl": "Camila potrzebuje przyprawy do swojej mieszanki. Przynieś jej <color=#39CCFF>5 zielonych ziół</color>."
+  },
+  "Quest.FallSpice.EndText": {
+    "en": "65d7a9e6",
+    "pl": "Och, moje zielone ziele! Bardzo dziękuję za fatygę. Proszę, weź to w nagrodę."
+  },
+  "Quest.FallSpice.Name": {
+    "en": "dbb23f48",
+    "pl": "Jesienna przyprawa"
+  },
+  "Quest.FallSpice.OverrideTurnInText": {
+    "en": "d3c2833c",
+    "pl": "Przynieś Camili 5 zielonych ziół"
+  },
+  "Quest.FamilyFarm.BBDescription": {
+    "en": "3c502096",
+    "pl": "Chcę zrobić farmę, zupełnie jak moi rodzice! Ale, yyy, muszę mieć narzędzia i w ogóle. Zrobię bardzo dobre, jeśli ktoś przyniesie mi dużo patyków! Chyba wystarczy <color=#39CCFF>10 kłód</color>!"
+  },
+  "Quest.FamilyFarm.Description": {
+    "en": "d0ee60e3",
+    "pl": "Twoje dziecko chce zbudować własną farmę. Przynieś mu <color=#39CCFF>10 kłód</color>."
+  },
+  "Quest.FamilyFarm.EndText": {
+    "en": "dfd483d5",
+    "pl": "Łał! Wiadomo, że to ty mi pomożesz, PPP!! Jak urosnę, będę robić to samo co ty i pomagać wszystkim! Yyy, proszę, twoja \"zapłata\"!"
+  },
+  "Quest.FamilyFarm.Name": {
+    "en": "006d7c9a",
+    "pl": "Rodzinna farma"
+  },
+  "Quest.FarmersOrder.Description": {
+    "en": "ae4cfa2b",
+    "pl": "Catherine potrzebuje marchewek na ciasto marchewkowe! Dostarcz jej 25 marchewek."
+  },
+  "Quest.FarmersOrder.EndText": {
+    "en": "94414a37",
+    "pl": "Wyglądają świetnie! Dziękuję, XX. Ciasto marchewkowe będzie z nich fantastyczne."
+  },
+  "Quest.FarmersOrder.FarewellText.01": {
+    "en": "b87bd4a9",
+    "pl": "Dla mnie uprawa to pestka!"
+  },
+  "Quest.FarmersOrder.Name": {
+    "en": "82804319",
+    "pl": "Zamówienie z farmy"
+  },
+  "Quest.FarmersOrder.OverrideTurnInText": {
+    "en": "93c55e41",
+    "pl": "Dostarcz Catherine 25 marchewek"
+  },
+  "Quest.FathomlessAppetite.BBDescription": {
+    "en": "335daf62",
+    "pl": "Hej! Chcę spróbować smaku Głębin, ale potrzebuję małej pomocy... Mam ochotę na <color=#3969ff>dżem z owocu głębin</color>, ale nie umiem robić dżemu! Czy ktoś przyniesie mi <color=#3969ff>1 dżem z owocu głębin</color>? Obiecuję, że to się opłaci!"
+  },
+  "Quest.FathomlessAppetite.Description": {
+    "en": "b44c7955",
+    "pl": "Alina chce skosztować przysmaku z Głębin. Przynieś jej <color=#3969ff>1 dżem z owocu głębin</color>."
+  },
+  "Quest.FathomlessAppetite.EndText": {
+    "en": "f4364125",
+    "pl": "Łał, ten dżem wygląda niesamowicie! Niczego takiego nie znajdziesz na powierzchni! Bardzo dziękuję. Zasługujesz na nagrodę!"
+  },
+  "Quest.FathomlessAppetite.Name": {
+    "en": "5dc5473e",
+    "pl": "Apetyt bez dna"
+  },
+  "Quest.FertileMotivation.BBDescription": {
+    "en": "bac91b06",
+    "pl": "POTRZEBNY: <color=#39CCFF>1 ZIEMNY NAWÓZ</color>\nW tym tygodniu urządzamy w koszarach sztafety i chcę mieć pewność, że żołnierze będą zmotywowani. Z własnej kieszeni płacę za worek <color=#39CCFF>nawozu</color>. Im bardziej śmierdzi, tym lepiej."
+  },
+  "Quest.FertileMotivation.Description": {
+    "en": "e59961d9",
+    "pl": "Roza z jakiegoś powodu potrzebuje worka <color=#39CCFF>ziemnego nawozu</color>, by zmotywować żołnierzy w sztafecie. Zanieś jej <color=#39CCFF>1 ziemny nawóz</color> do koszar."
+  },
+  "Quest.FertileMotivation.EndText": {
+    "en": "5f4f106f",
+    "pl": "Uff, to się nada! Idealny. Wielkie dzięki.[]Och, po co ten nawóz? Przegrany będzie na nim spał zamiast na poduszce. Hehehe..."
+  },
+  "Quest.FertileMotivation.Name": {
+    "en": "8300aa53",
+    "pl": "Żyzna motywacja"
+  },
+  "Quest.FestivalMeetBernard": {
+    "en": "c79dca39",
+    "pl": "Po 12:00 porozmawiaj z Bernardem na rynku."
+  },
+  "Quest.Finale.Description": {
+    "en": "38fe1db0",
+    "pl": "Czas uczcić nową erę przyjaźni między Sun Haven, Withergate i Nel'Vari! Aby rozpocząć ceremonię, muszę porozmawiać z urzędnikiem w ratuszu!"
+  },
+  "Quest.Finale.Name": {
+    "en": "4777b408",
+    "pl": "Finał"
+  },
+  "Quest.Finale.OverrideTurnInText": {
+    "en": "5597aed8",
+    "pl": "Porozmawiaj z urzędnikiem, by rozpocząć finał!"
+  },
+  "Quest.FireCrystalDelivery.BBDescription": {
+    "en": "c70f775c",
+    "pl": "Potrzebuję <color=#39CCFF>kryształu ognia</color>, żeby palenisko nie stygło, gdy pracuję nad zbroją. Dostarczyć do kuźni. Tylko dobrej jakości."
+  },
+  "Quest.FireCrystalDelivery.Description": {
+    "en": "2714c266",
+    "pl": "Zanieś <color=#39CCFF>kryształ ognia</color> Solonowi do kuźni."
+  },
+  "Quest.FireCrystalDelivery.EndText": {
+    "en": "914a4582",
+    "pl": "Najwyższy czas, żeby ktoś się zjawił. Dzięki. Bierz zapłatę."
+  },
+  "Quest.FireCrystalDelivery.Name": {
+    "en": "befe95e9",
+    "pl": "Dostawa kryształu ognia"
+  },
+  "Quest.FirstDateWithAnne.Name": {
+    "en": "f1fed3c9",
+    "pl": "Pierwsza randka z Anne"
+  },
+  "Quest.FirstDateWithCatherine.Name": {
+    "en": "72bad8ef",
+    "pl": "Pierwsza randka z Catherine"
+  },
+  "Quest.FirstDateWithClaude.Description": {
+    "en": "185f2bef",
+    "pl": "Claude chce iść na randkę! Spotkajcie się następnego dnia o 17:00 przy jego domu."
+  },
+  "Quest.FirstDateWithClaude.Name": {
+    "en": "ae380014",
+    "pl": "Pierwsza randka z Claude'em"
+  },
+  "Quest.FirstDateWithClaude.ProgressRequirements": {
+    "en": "33a3dfe9",
+    "pl": "Spotkaj się z Claude'em jutro o 17:00 przy jego domu"
+  },
+  "Quest.FirstDateWithDarius.Description": {
+    "en": "3ee99684",
+    "pl": "Darius chce iść na randkę! Spotkajcie się następnego dnia o 17:00 przy diabelskim młynie."
+  },
+  "Quest.FirstDateWithDarius.Name": {
+    "en": "78c4af57",
+    "pl": "Pierwsza randka z Dariusem"
+  },
+  "Quest.FirstDateWithDarius.ProgressRequirements": {
+    "en": "a96e6b6c",
+    "pl": "Spotkaj się z Dariusem jutro o 17:00 przy diabelskim młynie"
+  },
+  "Quest.FirstDateWithDonovan.Description": {
+    "en": "6890fa6d",
+    "pl": "Donovan chce iść na randkę! Spotkajcie się następnego dnia o 12:00 przed apartamentowcem."
+  },
+  "Quest.FirstDateWithDonovan.Name": {
+    "en": "46825e83",
+    "pl": "Pierwsza randka z Donovanem"
+  },
+  "Quest.FirstDateWithDonovan.ProgressRequirements": {
+    "en": "86ea6c28",
+    "pl": "Spotkaj się z Donovanem jutro o 12:00 przed apartamentowcem"
+  },
+  "Quest.FirstDateWithIris.Description": {
+    "en": "054f2963",
+    "pl": "Iris chce iść na randkę! Spotkajcie się następnego dnia o 12:00 przed jej domem."
+  },
+  "Quest.FirstDateWithIris.Name": {
+    "en": "ccaae23e",
+    "pl": "Pierwsza randka z Iris"
+  },
+  "Quest.FirstDateWithIris.ProgressRequirements": {
+    "en": "2c997dcc",
+    "pl": "Spotkaj się z Iris jutro o 12:00 przed jej domem"
+  },
+  "Quest.FirstDateWithJun.Description": {
+    "en": "d75243d4",
+    "pl": "Jun chce iść na randkę! Spotkajcie się następnego dnia o 10:00 przy jego domu."
+  },
+  "Quest.FirstDateWithJun.Name": {
+    "en": "7ca67825",
+    "pl": "Pierwsza randka z Junem"
+  },
+  "Quest.FirstDateWithJun.ProgressRequirements": {
+    "en": "d5496a60",
+    "pl": "Spotkaj się z Junem jutro o 10:00 przy jego domu"
+  },
+  "Quest.FirstDateWithKai.Description": {
+    "en": "65aae0bd",
+    "pl": "Kai chce iść na randkę! Spotkajcie się następnego dnia o 12:00 przy jego domu."
+  },
+  "Quest.FirstDateWithKai.Name": {
+    "en": "3b0bb8a7",
+    "pl": "Pierwsza randka z Kaiem"
+  },
+  "Quest.FirstDateWithKai.ProgressRequirements": {
+    "en": "2b49ac12",
+    "pl": "Spotkaj się z Kaiem jutro o 12:00 przy jego domu"
+  },
+  "Quest.FirstDateWithKarish.Description": {
+    "en": "8100aa31",
+    "pl": "Karish chce iść na randkę! Spotkajcie się następnego dnia o 17:00 przy jego domu."
+  },
+  "Quest.FirstDateWithKarish.Name": {
+    "en": "4ae1ab28",
+    "pl": "Pierwsza randka z Karishem"
+  },
+  "Quest.FirstDateWithKarish.ProgressRequirements": {
+    "en": "a4f70ee0",
+    "pl": "Spotkaj się z Karishem jutro o 17:00 przy jego domu"
+  },
+  "Quest.FirstDateWithKitty.Description": {
+    "en": "9c5d4f39",
+    "pl": "Kitty chce iść na randkę! Spotkajcie się następnego dnia o 10:00 przy jej domu."
+  },
+  "Quest.FirstDateWithKitty.Name": {
+    "en": "507cecee",
+    "pl": "Pierwsza randka z Kitty"
+  },
+  "Quest.FirstDateWithKitty.ProgressRequirements": {
+    "en": "8b2df89b",
+    "pl": "Spotkaj się z Kitty jutro o 10:00 przy jej domu"
+  },
+  "Quest.FirstDateWithLiam.Description": {
+    "en": "663c0eae",
+    "pl": "Liam chce iść na randkę! Spotkajcie się następnego dnia o 17:00 przy jego piekarni."
+  },
+  "Quest.FirstDateWithLiam.Name": {
+    "en": "5cc49e90",
+    "pl": "Pierwsza randka z Liamem"
+  },
+  "Quest.FirstDateWithLiam.ProgressRequirements": {
+    "en": "16eae482",
+    "pl": "Spotkaj się z Liamem jutro o 17:00 przy jego piekarni"
+  },
+  "Quest.FirstDateWithLucia.Description": {
+    "en": "4f43659b",
+    "pl": "Lucia chce iść na randkę! Spotkajcie się następnego dnia o 17:00 przed ratuszem."
+  },
+  "Quest.FirstDateWithLucia.Name": {
+    "en": "9d2ae533",
+    "pl": "Pierwsza randka z Lucią"
+  },
+  "Quest.FirstDateWithLucia.ProgressRequirements": {
+    "en": "2c0a5488",
+    "pl": "Spotkaj się z Lucią jutro o 17:00 przed ratuszem"
+  },
+  "Quest.FirstDateWithLucius.Description": {
+    "en": "b8232a16",
+    "pl": "Lucius chce iść na randkę! Spotkajcie się następnego dnia o 20:00 przed jego domem."
+  },
+  "Quest.FirstDateWithLucius.Name": {
+    "en": "75d0b7d4",
+    "pl": "Pierwsza randka z Luciusem"
+  },
+  "Quest.FirstDateWithLucius.ProgressRequirements": {
+    "en": "81bde60c",
+    "pl": "Spotkaj się z Luciusem jutro o 20:00 przed jego domem"
+  },
+  "Quest.FirstDateWithLynn.Description": {
+    "en": "53450c28",
+    "pl": "Lynn chce iść na randkę! Spotkajcie się następnego dnia o 10:00 przed jej domem."
+  },
+  "Quest.FirstDateWithLynn.Name": {
+    "en": "3c844e43",
+    "pl": "Pierwsza randka z Lynn"
+  },
+  "Quest.FirstDateWithLynn.ProgressRequirements": {
+    "en": "881d5b96",
+    "pl": "Spotkaj się z Lynn jutro o 10:00 przed jej domem"
+  },
+  "Quest.FirstDateWithMiyeon.Description": {
+    "en": "53b71513",
+    "pl": "Miyeon chce iść na randkę! Spotkajcie się następnego dnia o 17:00 przy jej domu."
+  },
+  "Quest.FirstDateWithMiyeon.Name": {
+    "en": "c10cfb00",
+    "pl": "Pierwsza randka z Miyeon"
+  },
+  "Quest.FirstDateWithMiyeon.ProgressRequirements": {
+    "en": "d11b5f94",
+    "pl": "Spotkaj się z Miyeon jutro o 17:00 przy jej domu"
+  },
+  "Quest.FirstDateWithNathaniel.Description": {
+    "en": "c817a1bd",
+    "pl": "Nathaniel chce iść na randkę! Spotkajcie się następnego dnia o 12:00 w koszarach."
+  },
+  "Quest.FirstDateWithNathaniel.Name": {
+    "en": "f0c3060d",
+    "pl": "Pierwsza randka z Nathanielem"
+  },
+  "Quest.FirstDateWithNathaniel.ProgressRequirements": {
+    "en": "62c11fc2",
+    "pl": "Spotkaj się z Nathanielem jutro o 12:00 w koszarach"
+  },
+  "Quest.FirstDateWithShang.Description": {
+    "en": "e1a0bc1a",
+    "pl": "Shang chce iść na randkę! Spotkajcie się następnego dnia o 10:00 na rynku."
+  },
+  "Quest.FirstDateWithShang.Name": {
+    "en": "dd926a1a",
+    "pl": "Pierwsza randka z Shangiem"
+  },
+  "Quest.FirstDateWithShang.ProgressRequirements": {
+    "en": "59e1214b",
+    "pl": "Spotkaj się z Shangiem jutro o 10:00 na rynku"
+  },
+  "Quest.FirstDateWithVaan.Description": {
+    "en": "da0e4866",
+    "pl": "Vaan chce iść na randkę! Spotkajcie się następnego dnia o 12:00 przed jego domem."
+  },
+  "Quest.FirstDateWithVaan.Name": {
+    "en": "42520a54",
+    "pl": "Pierwsza randka z Vaanem"
+  },
+  "Quest.FirstDateWithVaan.ProgressRequirements": {
+    "en": "9f031555",
+    "pl": "Spotkaj się z Vaanem jutro o 12:00 przed jego domem"
+  },
+  "Quest.FirstDateWithVivi.Description": {
+    "en": "2856a6fa",
+    "pl": "Vivi chce iść na randkę! Spotkajcie się następnego dnia o 12:00 przed jej domem."
+  },
+  "Quest.FirstDateWithVivi.Name": {
+    "en": "6d217b56",
+    "pl": "Pierwsza randka z Vivi"
+  },
+  "Quest.FirstDateWithVivi.ProgressRequirements": {
+    "en": "8fa1668c",
+    "pl": "Spotkaj się z Vivi jutro o 12:00 przed jej domem"
+  },
+  "Quest.FirstDateWithWesley.Description": {
+    "en": "c0047d2b",
+    "pl": "Wesley chce iść na randkę! Spotkajcie się następnego dnia o 12:00 przed jego domem."
+  },
+  "Quest.FirstDateWithWesley.Name": {
+    "en": "491f48a4",
+    "pl": "Pierwsza randka z Wesleyem"
+  },
+  "Quest.FirstDateWithWesley.ProgressRequirements": {
+    "en": "07e1e67b",
+    "pl": "Spotkaj się z Wesleyem jutro o 12:00 przed jego domem"
+  },
+  "Quest.FirstDateWithWornhardt.Description": {
+    "en": "2a539b0a",
+    "pl": "Wornhardt chce iść na randkę! Spotkajcie się następnego dnia o 10:00 przed szpitalem."
+  },
+  "Quest.FirstDateWithWornhardt.Name": {
+    "en": "c91a5e17",
+    "pl": "Pierwsza randka z Wornhardtem"
+  },
+  "Quest.FirstDateWithWornhardt.ProgressRequirements": {
+    "en": "7db1b818",
+    "pl": "Spotkaj się z Wornhardtem jutro o 10:00 przed szpitalem"
+  },
+  "Quest.FirstDateWithZaria.Name": {
+    "en": "2a414bf4",
+    "pl": "Pierwsza randka z Zarią"
+  },
+  "Quest.FlavorSavor.BBDescription": {
+    "en": "201923c8",
+    "pl": "Uwaga, nabór! Chcę poszerzyć nasze menu i dodać przy okazji trochę zieleniny. Zapłacę każdemu, kto przyniesie mi dobrą sałatkę na próbę.\n\nDzięki,"
+  },
+  "Quest.FlavorSavor.Description": {
+    "en": "3c4bd5d0",
+    "pl": "Zanieś Mari do tawerny <color=#39CCFF>1 sałatkę pomidorową</color>."
+  },
+  "Quest.FlavorSavor.EndText": {
+    "en": "e823d3e5",
+    "pl": "Mmm, jaka świeża! Dzięki, XX, ta ma duże szanse!"
+  },
+  "Quest.FlavorSavor.Name": {
+    "en": "f86433aa",
+    "pl": "Próba smaku"
+  },
+  "Quest.FoolsTools.Description": {
+    "en": "d744a693",
+    "pl": "Znajdź zgubioną <color=#39CCFF>skrzynkę z narzędziami</color> Giuseppe nad Rzeką Pszenicznych Pól i mu ją oddaj."
+  },
+  "Quest.FoolsTools.EndText": {
+    "en": "2ac4fc95",
+    "pl": "Całe szczęście! Jestem tu cały dzień i udaję, że pracuję, żeby Tonya się nie dowiedziała, że zgubiłem narzędzia.[]A tak przy okazji, dzięki, że nic jej nie mówisz. Ciągle coś gubię, a ona ciągle się ze mnie śmieje."
+  },
+  "Quest.FoolsTools.Name": {
+    "en": "fa371a01",
+    "pl": "Zguba gapy"
+  },
+  "Quest.ForTheMoon.BBDescription": {
+    "en": "6d6ba456",
+    "pl": "To nie tak, że buduję kapliczkę księżyca czy coś w tym rodzaju, ale gdybym budował, potrzebowałbym <color=#39CCFF>szklanego słoja</color> od Sylviusa. No wiecie, na świetliki. Nie żebym zamówił u Sylviusa <color=#39CCFF>szklany słój</color>, ale gdybym zamówił, ktoś mógłby go dla mnie odebrać. Oczywiście nie zamówiłem."
+  },
+  "Quest.ForTheMoon.Description": {
+    "en": "b903e67a",
+    "pl": "Lucius wcale nie potrzebuje <color=#39CCFF>szklanego słoja</color> od Sylviusa. Ale gdyby potrzebował, można by odebrać <color=#39CCFF>szklany słój</color> od Sylviusa i mu go przynieść."
+  },
+  "Quest.ForTheMoon.EndText": {
+    "en": "901cf713",
+    "pl": "Och, <color=#39CCFF>szklany słój</color>. Nie wiem, skąd pomysł, że go potrzebuję. Nie jest do żadnej kapliczki księżyca. Powtarzam: nie mam pojęcia, czemu mi go przynosisz, ale chętnie zapłacę, żebym mógł go, eee, nie użyć. Dzięki."
+  },
+  "Quest.ForTheMoon.Name": {
+    "en": "ca808c46",
+    "pl": "Dla księżyca!"
+  },
+  "Quest.FriendshipRocks.Description": {
+    "en": "bd2e7e95",
+    "pl": "Gorwin wyrzeźbił niezwykły klejnot w darze dla Sun Haven! Muszę od razu zanieść go Lucii."
+  },
+  "Quest.FriendshipRocks.EndText": {
+    "en": "9eed9a14",
+    "pl": "Witaj, XX! Co to takiego? Dar od przywódcy Nel'Vari? Niesamowite! Proszę, pokaż...[]Ojej!! Co za niezwykły klejnot! Naprawdę muszą pragnąć przyjaźni z naszym miasteczkiem![]Po prostu <i>musimy</i>  się odwdzięczyć! Czymś, co naprawdę pokaże naszą dobrą wolę. Hm, co byłoby najbardziej odpowiednie?"
+  },
+  "Quest.FriendshipRocks.FarewellText": {
+    "en": "eae1aa60",
+    "pl": "Wiesz co, chyba mam idealny pomysł."
+  },
+  "Quest.FriendshipRocks.Name": {
+    "en": "492bff45",
+    "pl": "Przyjaźń jak skała!"
+  },
+  "Quest.FriendshipRocks.OverrideTurnInText": {
+    "en": "cf988dc9",
+    "pl": "Daj Lucii dar Gorwina"
+  },
+  "Quest.FruitDrills.BBDescription": {
+    "en": "90a9c87a",
+    "pl": "Mamy rześką jesień, więc ostatnio dokładam sobie musztry i jestem wykończony. Nie wstydzę się przyznać, że uwielbiam miseczki acai. Taka miseczka postawiłaby mnie na nogi po następnym treningu. Czy ktoś znajdzie dla mnie <color=#39CCFF>1 miseczkę acai</color>?"
+  },
+  "Quest.FruitDrills.Description": {
+    "en": "db6158a7",
+    "pl": "Nathaniel ma ochotę na owoce po musztrze. Przynieś mu <color=#39CCFF>1 miseczkę acai</color>."
+  },
+  "Quest.FruitDrills.EndText": {
+    "en": "2e181e87",
+    "pl": "Hej, moja miseczka acai! Dzięki! Pamiętam, że na szkoleniu podstawowym... uczyli nas, że owoce świetnie pomagają utrzymać formę. Miseczka acai liczy się jako owoce, prawda? Eee, w każdym razie proszę, oto zapłata!"
+  },
+  "Quest.FruitDrills.Name": {
+    "en": "854bc86e",
+    "pl": "Owocna musztra"
+  },
+  "Quest.FruitDrills.OverrideTurnInText": {
+    "en": "ad3a63b9",
+    "pl": "Przynieś Nathanielowi 1 miseczkę acai"
+  },
+  "Quest.FunnyHoney.BBDescription": {
+    "en": "2e68cf58",
+    "pl": "Chcę wypróbować nowy smak miodu, idealny na lato... <i>miód pomarańczowy</i>! Kłopot w tym, że w naszym sadzie nie rosną pomarańcze. Czy ktoś mógłby być tak kochany i przynieść mi <color=#39CCFF>1 pomarańczę</color>?"
+  },
+  "Quest.FunnyHoney.Description": {
+    "en": "5ae72dc3",
+    "pl": "Edna z sadu chce pomarańczę na miód pomarańczowy! Dobrze, że nie prosi o banana. Przynieś jej <color=#39CCFF>1 pomarańczę</color>."
+  },
+  "Quest.FunnyHoney.EndText": {
+    "en": "ac4d9943",
+    "pl": "Ach, moja pomarańcza! Dziękuję, kochanie, dziękuję. Weź to za fatygę."
+  },
+  "Quest.FunnyHoney.Name": {
+    "en": "a0f7f383",
+    "pl": "Zabawny miód"
+  },
+  "Quest.FunnyHoney.OverrideTurnInText": {
+    "en": "acc7853a",
+    "pl": "Przynieś Ednie pomarańczę"
+  },
+  "Quest.FurnaceFire.BBDescription": {
+    "en": "7ac5988d",
+    "pl": "Dzień dobry, Solon kazał mi zebrać drewno do pieca w kuźni. Powiedział, że wiosenne drewno jest najświeższe i najdłużej się pali... tylko że ja nie mam pojęcia, jak się ścina drzewa! Czy ktoś może mi pomóc? Potrzebujemy <color=#39CCFF>8 kłód</color>!"
+  },
+  "Quest.FurnaceFire.Description": {
+    "en": "45dd6036",
+    "pl": "Lynn potrzebuje drewna do pieca w kuźni. Przynieś jej <color=#39CCFF>8 kłód</color>, żeby ogień nie wygasł."
+  },
+  "Quest.FurnaceFire.EndText": {
+    "en": "2c5e29ef",
+    "pl": "Och, kłody do pieca? Dziękuję!! Solon kazał mi iść po drewno, jakbym miała własny topór... Och, i weź to w nagrodę!"
+  },
+  "Quest.FurnaceFire.Name": {
+    "en": "f12b3fdd",
+    "pl": "Ogień w piecu"
+  },
+  "Quest.FurnaceFire.OverrideTurnInText": {
+    "en": "990fc0b5",
+    "pl": "Zanieś Lynn 8 kłód"
+  },
+  "Quest.GearUp.Description": {
+    "en": "698c7457",
+    "pl": "Zaria dała się przekonać i znów mi pomoże. Chce się spotkać w kryjówce Karisha w Głębinach Brinestone."
+  },
+  "Quest.GearUp.Name": {
+    "en": "0b7df8f3",
+    "pl": "Przygotuj sprzęt"
+  },
+  "Quest.GearUp.OverrideTurnInText": {
+    "en": "a405e378",
+    "pl": "Idź do kryjówki Karisha"
+  },
+  "Quest.GetAway.Description": {
+    "en": "549e472c",
+    "pl": "Karish bohatersko zgłosił się na przynętę, dzięki czemu jestem w zamkniętym pokoju w fabryce. Muszę się tu rozejrzeć i poszukać czegoś przydatnego."
+  },
+  "Quest.GetAway.Name": {
+    "en": "0403d80c",
+    "pl": "Ucieczka"
+  },
+  "Quest.GetAway.OverrideTurnInText": {
+    "en": "7d3a70a5",
+    "pl": "Poszukaj pieczęci w zamkniętym pokoju"
+  },
+  "Quest.GetThatPaper.BBDescription": {
+    "en": "14f76ced",
+    "pl": "Pakuję prezenty dla wszystkich i... skończył mi się papier. Zdarza się, prawda? Wpadłem jednak na sprytne rozwiązanie. Użyję tapety! Czy ktoś przyniesie mi <color=#39CCFF>1 kwiecistą tapetę</color>? Myślę, że w zupełności wystarczy."
+  },
+  "Quest.GetThatPaper.Description": {
+    "en": "20ab87a1",
+    "pl": "Giuseppe potrzebuje tapety do zapakowania prezentów. Przynieś mu <color=#39CCFF>1 kwiecistą tapetę</color>."
+  },
+  "Quest.GetThatPaper.EndText": {
+    "en": "c6f9ae66",
+    "pl": "Hej, to ta tapeta? Wiem, że jest na ściany, ale skoro jest dość dobra dla ściany, to i dla prezentu się nada! ...Co? Ach, nieważne. Proszę, to za fatygę."
+  },
+  "Quest.GetThatPaper.Name": {
+    "en": "e26a0712",
+    "pl": "Papierowa misja"
+  },
+  "Quest.GetThatPaper.OverrideTurnInText": {
+    "en": "755066b9",
+    "pl": "Przynieś Giuseppe 1 kwiecistą tapetę"
+  },
+  "Quest.GetTheSpaghettiReady.Description": {
+    "en": "603fe816",
+    "pl": "Pod podpowiada, że jego mama lubi spaghetti. Muszę przynieść Karze talerz spaghetti na kolację."
+  },
+  "Quest.GetTheSpaghettiReady.ItemRequirements": {
+    "en": "a23ba4c8",
+    "pl": "Przynieś Karze spaghetti na kolację"
+  },
+  "Quest.GetTheSpaghettiReady.Name": {
+    "en": "3200e302",
+    "pl": "Spaghetti na stół"
+  },
+  "Quest.GetTheSpaghettiReady.OverrideTurnInText": {
+    "en": "a0af761c",
+    "pl": "Porozmawiaj z Karą w jej domu"
+  },
+  "Quest.GiveMeRibs.BBDescription": {
+    "en": "98ee9cdb",
+    "pl": "Zjadłam wszystkie żołędzie z kryjówki i teraz mam ochotę na coś soczystego! Zapłacę każdemu, kto przyniesie mi żeberka! A właściwie jestem superekstragłodna... lepiej niech będą <color=#39CCFF>2 krótkie żeberka</color>!"
+  },
+  "Quest.GiveMeRibs.Description": {
+    "en": "ba51331e",
+    "pl": "Vivi chce żeberek! Przynieś jej <color=#39CCFF>2 krótkie żeberka</color>, zanim zrobi się zła z głodu!"
+  },
+  "Quest.GiveMeRibs.EndText": {
+    "en": "c3323d11",
+    "pl": "<i>*Niuch, niuch*</i>... Hej! Czy to zapach żeberek? Wolę bardziej surowe, ale te też się nadadzą! Masz, weź to na wymianę."
+  },
+  "Quest.GiveMeRibs.Name": {
+    "en": "f99920f6",
+    "pl": "Dajcie mi żeberka!"
+  },
+  "Quest.GloriteMining.Description": {
+    "en": "973f79d3",
+    "pl": "Minos, Król Demonów z Withergate, kazał mi zdobyć 10 kryształów gloritu na dowód wierności. Muszę ruszyć do lasów Withergate i ich poszukać."
+  },
+  "Quest.GloriteMining.Name": {
+    "en": "affd1490",
+    "pl": "Wydobycie gloritu"
+  },
+  "Quest.GloriteMining.ProgressRequirements": {
+    "en": "746b3114",
+    "pl": "Zbadaj las na południe od Withergate"
+  },
+  "Quest.GoingNanners.BBDescription": {
+    "en": "d76733eb",
+    "pl": "Owoce w Sun Haven są w porządku, ale chimchucki znajdują gdzieś przepyszne banany! Też chcę! Zapłacę każdemu, kto przyniesie mi <color=#39CCFF>5 zgniecionych bananów</color>!"
+  },
+  "Quest.GoingNanners.Description": {
+    "en": "f81615d0",
+    "pl": "Vivi chce skosztować bananów. Przynieś jej <color=#39CCFF>5 zgniecionych bananów</color>!"
+  },
+  "Quest.GoingNanners.EndText": {
+    "en": "145ad316",
+    "pl": "Hę? Przecież one są ZGNIECIONE! Grrr, nieważne! Może następnym razem. Obiecałam, więc oto moja część umowy."
+  },
+  "Quest.GoingNanners.Name": {
+    "en": "24b6a67d",
+    "pl": "Bananowe szaleństwo"
+  },
+  "Quest.GooberEats.BBDescription": {
+    "en": "5b64cb76",
+    "pl": "Mam dziś ochotę na coś słodkiego! Czy ktoś przyniesie mi <color=#39CCFF>5 lizakołodyg</color>? Właśnie tego mi trzeba!"
+  },
+  "Quest.GooberEats.Description": {
+    "en": "df05526c",
+    "pl": "Wyatt jest głodny! Przynieś mu <color=#39CCFF>5 lizakołodyg</color>."
+  },
+  "Quest.GooberEats.EndText": {
+    "en": "aa4111b9",
+    "pl": "Lizakołodygi? Super! Skąd wiesz?[]A, no tak, moje ogłoszenie. Wielkie dzięki!"
+  },
+  "Quest.GooberEats.Name": {
+    "en": "6649df49",
+    "pl": "Słodka dostawa"
+  },
+  "Quest.GorwinsAdvice.Description": {
+    "en": "d4478bc3",
+    "pl": "Wesley nie chce nawet ze mną rozmawiać. Może Gorwin mi pomoże. Znajdę go w sali rady w Wielkim Drzewie."
+  },
+  "Quest.GorwinsAdvice.Name": {
+    "en": "3f3d5bad",
+    "pl": "Rada Gorwina"
+  },
+  "Quest.GorwinsAdvice.OverrideTurnInText": {
+    "en": "9a8a11eb",
+    "pl": "Porozmawiaj z Gorwinem o Wesleyu"
+  },
+  "Quest.GottaGrotto.Description": {
+    "en": "7028da56",
+    "pl": "Karish chce się spotkać przy wejściu do Świętej Groty w Głębinach Brinestone. Muszę tam iść."
+  },
+  "Quest.GottaGrotto.Name": {
+    "en": "77247b04",
+    "pl": "Grota czeka"
+  },
+  "Quest.GottaGrotto.OverrideTurnInText": {
+    "en": "0f04f9fc",
+    "pl": "Idź do Świętej Groty"
+  },
+  "Quest.GriffonsGottaEat.BBDescription": {
+    "en": "744ade2b",
+    "pl": "Czy ktoś ma pojęcie, ile je gryf? Otóż je <i>mnóstwo</i>. Niech ktoś pomoże mi przygotować dla niego dzisiejszy posiłek. Myślę, że wystarczą <color=#39CCFF>3 korowe ryby</color>. Proszę je tylko przynieść, resztą zajmę się sam."
+  },
+  "Quest.GriffonsGottaEat.Description": {
+    "en": "79659998",
+    "pl": "Wesley potrzebuje <color=#39CCFF>3 korowych ryb</color>, by nakarmić gryfa na twojej farmie. Przynieś mu <color=#39CCFF>3 korowe ryby</color>, żeby gryf mógł się najeść."
+  },
+  "Quest.GriffonsGottaEat.EndText": {
+    "en": "50650d94",
+    "pl": "Hm? Och, XX. Masz ryby, o które prosiłem? Doskonale, oto zapłata.[]Coś jeszcze? Nie? Dobrze."
+  },
+  "Quest.GriffonsGottaEat.Name": {
+    "en": "c632dae9",
+    "pl": "Gryf też musi jeść"
+  },
+  "Quest.GrimeCoveredMagicCharm.EndText": {
+    "en": "3168c479",
+    "pl": "Och, mój pyk-talizman! Nazywam go tak, bo ciągle znika z tego wymiaru i do niego wraca: pyk i pyk. Dzięki, że udało ci się go wytropić!"
+  },
+  "Quest.GrowingAFamily.BringItemsToBaby": {
+    "en": "0db953d7",
+    "pl": "Przynieś maleństwu potrzebne rzeczy"
+  },
+  "Quest.GrowingAFamilyDay0.Name": {
+    "en": "55a98903",
+    "pl": "Powiększamy rodzinę: dzień 0"
+  },
+  "Quest.GrowingAFamilyDay0.OverrideTurnInText": {
+    "en": "1ea6fca4",
+    "pl": "Chcę mieć dziecko!"
+  },
+  "Quest.GrowingAFamilyDay1.Description": {
+    "en": "03a5dab7",
+    "pl": "<i>Trzeba zająć się twoim maleństwem! Potrzebuje 6 <color=#3969ff>butelek dla niemowląt</color> i 6 <color=#3969ff>pieluch</color>!"
+  },
+  "Quest.GrowingAFamilyDay1.EndText": {
+    "en": "565669eb",
+    "pl": "<i>Na dziś twoje maleństwo ma wszystko! Jutro jednak znów trzeba będzie się nim zająć. Przewidujesz, że będzie potrzebować 10 <color=#3969ff>butelek dla niemowląt</color> i 10 <color=#3969ff>pieluch</color>! Zrób zapasy!</i>"
+  },
+  "Quest.GrowingAFamilyDay1.Name": {
+    "en": "aae3903b",
+    "pl": "Powiększamy rodzinę: dzień 1"
+  },
+  "Quest.GrowingAFamilyDay2.Description": {
+    "en": "e2931dce",
+    "pl": "<i>Trzeba zająć się twoim maleństwem! Potrzebuje 10 <color=#3969ff>butelek dla niemowląt</color> i 10 <color=#3969ff>pieluch</color>!"
+  },
+  "Quest.GrowingAFamilyDay2.EndText": {
+    "en": "56552e31",
+    "pl": "<i>Na dziś twoje maleństwo ma wszystko! Jutro jednak znów trzeba będzie się nim zająć. Przewidujesz, że będzie potrzebować 1 <color=#3969ff>smoczka</color>, 1 <color=#3969ff>pluszowego snaccoona</color>, 1 <color=#3969ff>kocyka</color> i 12 <color=#3969ff>pieluch</color>!</i>"
+  },
+  "Quest.GrowingAFamilyDay2.Name": {
+    "en": "8f5f00ec",
+    "pl": "Powiększamy rodzinę: dzień 2"
+  },
+  "Quest.GrowingAFamilyDay3.Description": {
+    "en": "0ceb510d",
+    "pl": "<i>Trzeba zająć się twoim maleństwem! Potrzebuje 1 <color=#3969ff>smoczka</color>, 1 <color=#3969ff>pluszowego snaccoona</color>, 1 <color=#3969ff>kocyka</color> i 12 <color=#3969ff>pieluch</color>!</i>"
+  },
+  "Quest.GrowingAFamilyDay3.EndText": {
+    "en": "cef0a15c",
+    "pl": "<i>Na dziś twoje maleństwo ma wszystko! Jutro jednak znów trzeba będzie się nim zająć. Przewidujesz, że będzie potrzebować 16 <color=#3969ff>porcji jedzenia dla niemowląt</color> i 16 <color=#3969ff>pieluch</color>!"
+  },
+  "Quest.GrowingAFamilyDay3.Name": {
+    "en": "72c98764",
+    "pl": "Powiększamy rodzinę: dzień 3"
+  },
+  "Quest.GrowingAFamilyDay4.Description": {
+    "en": "684889b2",
+    "pl": "<i>Trzeba zająć się twoim maleństwem! Potrzebuje 16 <color=#3969ff>porcji jedzenia dla niemowląt</color> i 16 <color=#3969ff>pieluch</color>!"
+  },
+  "Quest.GrowingAFamilyDay4.EndText": {
+    "en": "decf4e63",
+    "pl": "<i>Na dziś twoje maleństwo ma wszystko! Jutro jednak znów trzeba będzie się nim zająć. Przewidujesz, że będzie potrzebować 1 <color=#3969ff>grzechotki</color>, 1 <color=#3969ff>pluszowego misia</color>, 1 <color=#3969ff>zabawkowego pociągu</color> i 16 <color=#3969ff>pieluch</color>!"
+  },
+  "Quest.GrowingAFamilyDay4.Name": {
+    "en": "f138342a",
+    "pl": "Powiększamy rodzinę: dzień 4"
+  },
+  "Quest.GrowingAFamilyDay5.Description": {
+    "en": "665edc90",
+    "pl": "<i>Trzeba zająć się twoim maleństwem! Potrzebuje 1 <color=#3969ff>grzechotki</color>, 1 <color=#3969ff>pluszowego misia</color>, 1 <color=#3969ff>zabawkowego pociągu</color> i 16 <color=#3969ff>pieluch</color>!"
+  },
+  "Quest.GrowingAFamilyDay5.EndText": {
+    "en": "7489485a",
+    "pl": "<i>Na dziś twoje maleństwo ma wszystko! Jutro jednak znów trzeba będzie się nim zająć. Przewidujesz, że będzie potrzebować 16 <color=#3969ff>porcji jedzenia dla niemowląt</color>, 16 <color=#3969ff>pieluch</color> i 24 <color=#3969ff>butelek z maną</color>!"
+  },
+  "Quest.GrowingAFamilyDay5.Name": {
+    "en": "2f7d5fc3",
+    "pl": "Powiększamy rodzinę: dzień 5"
+  },
+  "Quest.GrowingAFamilyDay6.Description": {
+    "en": "bbd123cd",
+    "pl": "<i>Trzeba zająć się twoim maleństwem! Potrzebuje 16 <color=#3969ff>porcji jedzenia dla niemowląt</color>, 16 <color=#3969ff>pieluch</color> i 24 <color=#3969ff>butelek z maną</color>!"
+  },
+  "Quest.GrowingAFamilyDay6.EndText": {
+    "en": "7489485a",
+    "pl": "<i>Na dziś twoje maleństwo ma wszystko! Jutro jednak znów trzeba będzie się nim zająć. Przewidujesz, że będzie potrzebować 16 <color=#3969ff>porcji jedzenia dla niemowląt</color>, 16 <color=#3969ff>pieluch</color> i 24 <color=#3969ff>butelek z maną</color>!"
+  },
+  "Quest.GrowingAFamilyDay6.Name": {
+    "en": "f0cfbb65",
+    "pl": "Powiększamy rodzinę: dzień 6"
+  },
+  "Quest.GrowingAFamilyDay7.Description": {
+    "en": "bbd123cd",
+    "pl": "<i>Trzeba zająć się twoim maleństwem! Potrzebuje 16 <color=#3969ff>porcji jedzenia dla niemowląt</color>, 16 <color=#3969ff>pieluch</color> i 24 <color=#3969ff>butelek z maną</color>!"
+  },
+  "Quest.GrowingAFamilyDay7.EndText": {
+    "en": "ce023d8c",
+    "pl": "<i>Na dziś twoje maleństwo ma wszystko! Jutro jednak znów trzeba będzie się nim zająć. Przewidujesz, że będzie potrzebować 16 <color=#3969ff>pieluch</color>, 40 <color=#3969ff>butelek z maną</color> i 1 <color=#3969ff>pamiątki z przygód</color>!"
+  },
+  "Quest.GrowingAFamilyDay7.Name": {
+    "en": "f3fb2157",
+    "pl": "Powiększamy rodzinę: dzień 7"
+  },
+  "Quest.GrowingAFamilyDay8.Description": {
+    "en": "74d8dc2c",
+    "pl": "<i>Trzeba zająć się twoim maleństwem! Potrzebuje 16 <color=#3969ff>pieluch</color>, 40 <color=#3969ff>butelek z maną</color> i 1 <color=#3969ff>pamiątki z przygód</color>!"
+  },
+  "Quest.GrowingAFamilyDay8.EndText": {
+    "en": "e991b59a",
+    "pl": "<i>Twoje maleństwo jest szczęśliwe, zdrowe i silne, a w jego maleńkim sercu zapłonęła iskra przygody...</i>[]<i>Teraz musi trochę odpocząć... Ale koniecznie zajrzyj do niego jutro!</i>"
+  },
+  "Quest.GrowingAFamilyDay8.Name": {
+    "en": "4ecfbbf2",
+    "pl": "Powiększamy rodzinę: dzień 8"
+  },
+  "Quest.GrowingGrapes.Description": {
+    "en": "2e45cbfd",
+    "pl": "Mam od Edwina paczkę nasion elfich winogron. Muszę je wszystkie posadzić, podlać i zostawić na noc. Dodatkowe kupię w sklepie rolniczym!"
+  },
+  "Quest.GrowingGrapes.Name": {
+    "en": "66616bec",
+    "pl": "Uprawa winogron"
+  },
+  "Quest.GrowingGrapes.Plant": {
+    "en": "2bf1d634",
+    "pl": "Posadź 40 nasion winogron"
+  },
+  "Quest.GrowingGrapes.Water": {
+    "en": "4f3e6261",
+    "pl": "Podlej 40 nasion winogron"
+  },
+  "Quest.GrowingMagicBeans.Description": {
+    "en": "282d8d1d",
+    "pl": "Magiczne fasolki są podlane. Poczekam i zobaczę, co wyrośnie."
+  },
+  "Quest.GrowingMagicBeans.Name": {
+    "en": "56d8b1cb",
+    "pl": "Uprawa magicznych fasolek"
+  },
+  "Quest.GrowingMagicBeans.OverrideTurnInText": {
+    "en": "048169dd",
+    "pl": "Poczekaj, aż magiczne fasolki wyrosną"
+  },
+  "Quest.GrowingMagicBeans.ProgressRequirements": {
+    "en": "a2d9c33e",
+    "pl": "Poczekaj, aż magiczne fasolki wyrosną"
+  },
+  "Quest.GrowingMoreGrapes.Description": {
+    "en": "dc1cc901",
+    "pl": "Tym razem przy sadzeniu winogron trzeba nasycić nasiona maną, żeby dobrze rosły. Na farmie muszę każde z nich posadzić, podlać i nasycić. Dodatkowe kupię w sklepie rolniczym!"
+  },
+  "Quest.GrowingMoreGrapes.Infuse": {
+    "en": "be110e51",
+    "pl": "Nasyć maną 40 nasion winogron"
+  },
+  "Quest.GrowingMoreGrapes.Name": {
+    "en": "250ee1ff",
+    "pl": "Uprawa winogron (ciąg dalszy)"
+  },
+  "Quest.GrowInStrength.Description": {
+    "en": "70d9c24e",
+    "pl": "Elios mówi, że muszę urosnąć w siłę, zanim spełni się moje przeznaczenie. Kiedy osiągnę poziom 15 w dowolnej profesji, wrócę do niego na Smoczy Szczyt."
+  },
+  "Quest.GrowInStrength.Name": {
+    "en": "3b0f7238",
+    "pl": "Rośnij w siłę"
+  },
+  "Quest.GrowInStrength.ProgressRequirements": {
+    "en": "7427c8b2",
+    "pl": "Osiągnij poziom 15 w dowolnej umiejętności"
+  },
+  "Quest.Growth.Description": {
+    "en": "bd693ffa",
+    "pl": "Dwie pierwsze lekcje Nivary już za mną. Aby rozpocząć ostatnią, muszę porozmawiać z nią w sanktuarium."
+  },
+  "Quest.Growth.Name": {
+    "en": "66b06e99",
+    "pl": "Wzrost"
+  },
+  "Quest.Growth.OverrideTurnInText": {
+    "en": "c866519d",
+    "pl": "Porozmawiaj z Nivarą, by zacząć ostatnią lekcję"
+  },
+  "Quest.GrowthsEnd.Description": {
+    "en": "d8b4bdb3",
+    "pl": "Nivara mówi, że moje nasiono wykiełkowało, ale zanim \"rozkwitnie\", trzeba je jeszcze raz nasycić maną. Muszę iść do jej sanktuarium i się tym zająć."
+  },
+  "Quest.GrowthsEnd.Name": {
+    "en": "c9c4a0fd",
+    "pl": "Koniec lekcji o wzroście"
+  },
+  "Quest.GrowthsEnd.OverrideTurnInText": {
+    "en": "52ff750e",
+    "pl": "Wróć do sanktuarium Nivary, by kwiat Nel'Vari rozkwitł"
+  },
+  "Quest.GrubHogs.BBDescription": {
+    "en": "bbf1c64a",
+    "pl": "Te przeklęte rogowęże wyjadają wszystkie dobre larwy w lesie! Ktoś musi je nauczyć, że lasem trzeba się dzielić. Dam kule many każdemu, kto da im nauczkę. Na dowód przynieście mi 5 <color=#39CCFF>poroży</color>. To im pokaże."
+  },
+  "Quest.GrubHogs.Description": {
+    "en": "c9bf4c1c",
+    "pl": "Gren złości się, że rogowęże wyjadają wszystkie larwy w lesie. Pokonaj je i na dowód przynieś Grenowi 5 <color=#39CCFF>poroży</color>."
+  },
+  "Quest.GrubHogs.EndText": {
+    "en": "375eee76",
+    "pl": "To <color=#39CCFF>poroża</color> rogowęży? HA! Czyli udało się? Może to je oduczy panoszenia się po lesie, jakby był ich.[]Weź to, XX. I dzięki za pomoc!"
+  },
+  "Quest.GrubHogs.Name": {
+    "en": "ecad5746",
+    "pl": "Larwowe żarłoki"
+  },
+  "Quest.Gulp.BBDescription": {
+    "en": "001769e9",
+    "pl": "Gdy wczoraj w nocy rozmyślałam w świetle księżyca, dotarło do mnie, że nigdy nie próbowałam <color=#39CCFF>smoczego połykacza</color>. Byłoby cudownie, gdyby ktoś przyniósł mi dziś <color=#39CCFF>smoczego połykacza</color> na spróbowanie. I oczywiście wynagrodzę trud, bo w wodach Nel'Vari niełatwo się łowi!"
+  },
+  "Quest.Gulp.Description": {
+    "en": "b96f897e",
+    "pl": "Opal nigdy nie próbowała <color=#39CCFF>smoczego połykacza</color>. Złów w wodach Nel'Vari 1 <color=#39CCFF>smoczego połykacza</color> i jej go przynieś."
+  },
+  "Quest.Gulp.EndText": {
+    "en": "fabd8230",
+    "pl": "Ach, piękny <color=#39CCFF>smoczy połykacz</color>. I jaki okaz![]Dziękuję, XX. Mam nadzieję, że to nie był zbyt wielki kłopot. Proszę, przyjmij ten drobny wyraz wdzięczności."
+  },
+  "Quest.Gulp.Name": {
+    "en": "8e35c6b1",
+    "pl": "...Gul!"
+  },
+  "Quest.HailKingAster.BBDescription": {
+    "en": "56d11ce0",
+    "pl": "Och, niech mi ktoś pomoże! Chcę zrobić sztandar, by okazać oddanie Królowi Demonów Asterowi, ale nie wiem, gdzie znaleźć <color=#39CCFF>jedwab</color>. Proszę, przynieście mi <color=#39CCFF>5 jedwabiów</color>. Król Aster na pewno będzie zachwycony naszą pracą!"
+  },
+  "Quest.HailKingAster.Description": {
+    "en": "da9b58ba",
+    "pl": "Caspera chce zrobić sztandar i potrzebuje <color=#39CCFF>jedwabiu</color>. Przynieś jej <color=#39CCFF>5 jedwabiów</color> na sztandar króla Astera."
+  },
+  "Quest.HailKingAster.EndText": {
+    "en": "6c95d776",
+    "pl": "Och, dziękuję. Tylko po co mi tyle jedwabiu? Jakoś nie mogę sobie przypomnieć."
+  },
+  "Quest.HailKingAster.Name": {
+    "en": "e849ff04",
+    "pl": "Niech żyje król Aster"
+  },
+  "Quest.HappyToHelp": {
+    "en": "91cbc688",
+    "pl": "Chętnie pomogę!"
+  },
+  "Quest.HardChoices.Description": {
+    "en": "e9146f8e",
+    "pl": "Z Shangiem dzieje się coś niedobrego. Pójdę na jego okręt i zobaczę, co postanowił."
+  },
+  "Quest.HardChoices.Name": {
+    "en": "c1c2c459",
+    "pl": "Trudne wybory"
+  },
+  "Quest.HardChoices.OverrideTurnInText": {
+    "en": "ea9d9f44",
+    "pl": "Spotkaj się z Shangiem na jego statku"
+  },
+  "Quest.HayIsForHorses.BBDescription": {
+    "en": "eb23ef6b",
+    "pl": "Panu Ronaldowi i pani Mari kończy się sianko dla koników, które mieszkają w ich stajni. Chcę im pomóc, ale nie wiem, skąd się bierze sianko. Czy ktoś pomoże mi pomóc konikom? Chyba wystarczy <color=#39CCFF>25 pszenic</color>..."
+  },
+  "Quest.HayIsForHorses.Description": {
+    "en": "f7e1deaf",
+    "pl": "Twoje dziecko chce nakarmić konie z tawerny. Przynieś mu <color=#39CCFF>25 pszenic</color>."
+  },
+  "Quest.HayIsForHorses.EndText": {
+    "en": "3202369a",
+    "pl": "Hurra, PPP! Mamy całe jedzonko dla koników! Yyy, spokojnie, powiem panu Ronaldowi i pani Mari, że to dzięki tobie. Dali mi nagrodę za pomoc, ale podzielę się nią z tobą!"
+  },
+  "Quest.HayIsForHorses.Name": {
+    "en": "f99fc271",
+    "pl": "Sianko dla koników"
+  },
+  "Quest.HeadacheCure.BBDescription": {
+    "en": "a372ea88",
+    "pl": "Dzień dobry, pierwszy raz korzystam z tej tablicy. Szukam <color=#39CCFF>kryształu wody</color>. W koszarach chyba nikt nie ma. Uderzyłem się rano w głowę i boli mnie cały dzień. Proszę szybko przynieść <color=#39CCFF>1 kryształ wody</color>."
+  },
+  "Quest.HeadacheCure.Description": {
+    "en": "98a81cc1",
+    "pl": "Pinto uderzył się w głowę i potrzebuje ulgi w bólu. Znajdź <color=#39CCFF>1 kryształ wody</color> i zanieś mu go do koszar."
+  },
+  "Quest.HeadacheCure.EndText": {
+    "en": "ed29e87c",
+    "pl": "Och, dziękuję, XX. Naprawdę tego potrzebowałem, głowa mi pęka. Proszę, weź to w podzięce."
+  },
+  "Quest.HeadacheCure.Name": {
+    "en": "bb47b3e4",
+    "pl": "Lek na ból głowy"
+  },
+  "Quest.HeartToHeart.Description": {
+    "en": "1bf12e62",
+    "pl": "Liam chętnie upiecze ulubiony chleb Claude'a, a nawet da na niego pomidory, jeśli pomogę mu w podlewaniu. Spotkamy się przy jego krzakach pomidorów."
+  },
+  "Quest.HeartToHeart.Name": {
+    "en": "5051cd84",
+    "pl": "Od serca"
+  },
+  "Quest.HeartToHeart.ProgressRequirements": {
+    "en": "9161aed9",
+    "pl": "Spotkaj się z Liamem przy jego pomidorach"
+  },
+  "Quest.HeatTheBarracks.D": {
+    "en": "ac450d18",
+    "pl": "Cześć, XX. Zawsze zjawiasz się w idealnym momencie. Dzięki niezdarności Pinta mam dla ciebie robotę."
+  },
+  "Quest.HeatTheBarracks.Description": {
+    "en": "965cfc3f",
+    "pl": "Nathaniel potrzebuje <color=#39CCFF>węgla</color> do ogrzania koszar, bo Pinto wrzucił swój kosz do rzeki. Przynieś mu <color=#39CCFF>10 węgli</color>."
+  },
+  "Quest.HeatTheBarracks.EndText": {
+    "en": "5b3b1e86",
+    "pl": "Żołnierze będą wdzięczni. Jeszcze raz dziękuję, XX."
+  },
+  "Quest.HeatTheBarracks.Name": {
+    "en": "8e22ab19",
+    "pl": "Ogrzej koszary"
+  },
+  "Quest.HeatTheBarracks.O1": {
+    "en": "d78ab507",
+    "pl": "Co zrobił Pinto?"
+  },
+  "Quest.HeatTheBarracks.O2a": {
+    "en": "f8a649af",
+    "pl": "Już się tym zajmuję!"
+  },
+  "Quest.HeatTheBarracks.R1": {
+    "en": "fd647b18",
+    "pl": "Pinto miał zebrać węgiel do nocnego ogrzewania koszar, ale w drodze powrotnej wrzucił cały kosz do rzeki. [] Zdaje się, że była w to zamieszana pszczoła. Wyglądał na zawstydzonego, więc nie pytałem."
+  },
+  "Quest.HeatTheBarracks.R2": {
+    "en": "e693e71f",
+    "pl": "Żeby było nam dziś ciepło i przytulnie, potrzebujemy <color=#39CCFF>10 węgli</color>. Dasz radę?"
+  },
+  "Quest.HeatTheBarracks.R2a": {
+    "en": "744900a5",
+    "pl": "Fantastycznie! Sun Haven może być z ciebie dumne, XX. Węgiel przynieś prosto do mnie."
+  },
+  "Quest.HeatTheBarracks.R2b": {
+    "en": "f30663c8",
+    "pl": "Naprawdę? Szkoda. To będzie w koszarach zimna noc."
+  },
+  "Quest.HeftyHarvest.Complete": {
+    "en": "486d3ca1",
+    "pl": "<i>I mamy 40 pszenic! Zobaczymy, co Anne na to powie!</i>"
+  },
+  "Quest.HeftyHarvest.Description": {
+    "en": "e73ecc0a",
+    "pl": "Zbierz na farmie <color=#39CCFF>40 pszenic</color>!"
+  },
+  "Quest.HeftyHarvest.Name": {
+    "en": "a8a6bf54",
+    "pl": "Wielkie żniwa"
+  },
+  "Quest.HeftyHarvest.OverrideTurnInText": {
+    "en": "9004e7a0",
+    "pl": "Żniwa zakończone"
+  },
+  "Quest.HeftyHarvest.ProgressRequirements": {
+    "en": "cf1e33fa",
+    "pl": "Zebrana pszenica"
+  },
+  "Quest.HelpfulHalitosis.D": {
+    "en": "5c2f990c",
+    "pl": "Hej, jak mi pachnie z ust? Hm, nawet się nie krzywisz. Nie, to się nie uda."
+  },
+  "Quest.HelpfulHalitosis.Description": {
+    "en": "51ad208f",
+    "pl": "Anne cieszy się ostatnio w tawernie zbyt dużym zainteresowaniem, ale ma na to sposób. Przynieś jej <color=#39CCFF>1 rybną tempurę</color>, żeby śmierdziało jej z ust!"
+  },
+  "Quest.HelpfulHalitosis.EndText": {
+    "en": "c6098840",
+    "pl": "<i>*niuch*</i> Aaa, to jest to! Dziś nikt nie będzie chciał gadać z kobietą o rybim oddechu. Może wreszcie będę miała chwilę dla siebie.[]Dzięki, XX, oto trochę złota za fatygę."
+  },
+  "Quest.HelpfulHalitosis.Name": {
+    "en": "2c440554",
+    "pl": "Pomocny smrodek"
+  },
+  "Quest.HelpfulHalitosis.O2a": {
+    "en": "a13899bb",
+    "pl": "Dobrze, zajmę się tym."
+  },
+  "Quest.HelpfulHalitosis.R1": {
+    "en": "247dedee",
+    "pl": "Chcę, żeby brzydko mi pachniało z ust. Wtedy nikt nie będzie mnie zagadywał w tawernie. Mam ostatnio zbyt wielu natrętnych adoratorów, więc wymyśliłam ten sprytny plan!"
+  },
+  "Quest.HelpfulHalitosis.R2": {
+    "en": "3eaff9bb",
+    "pl": "No, najwyraźniej mój oddech nie jest dość śmierdzący. Ugotujesz mi coś z ryby? <color=#39CCFF>Rybna tempura</color> powinna załatwić sprawę."
+  },
+  "Quest.HelpfulHalitosis.R2a": {
+    "en": "5e06f7a8",
+    "pl": "Świetnie, tylko przynieś ją szybko! Oczywiście zapłacę."
+  },
+  "Quest.HelpfulHalitosis.R2b": {
+    "en": "4c7a4fca",
+    "pl": "No dobra. Może zbiorę się na odwagę i poproszę Petera..."
+  },
+  "Quest.HeresTheNextQuest": {
+    "en": "2b2aa6f2",
+    "pl": "Oto następne zadanie"
+  },
+  "Quest.HeroesNeverDie.BBDescription": {
+    "en": "6c894136",
+    "pl": "Kończy mi się barwnik. Przygotuję własny, jeśli ktoś zbierze dla mnie składniki. Dla koloru potrzebuję <color=#39CCFF>borówek</color>, a oprócz tego nasycam barwniki maną. Jeśli ktoś przyniesie mi <color=#39CCFF>6 borówek</color> i <color=#39CCFF>1 małą księgę many</color>, docenię jego trud i go wynagrodzę."
+  },
+  "Quest.HeroesNeverDie.Description": {
+    "en": "d975c99d",
+    "pl": "Tornn potrzebuje do barwnika <color=#39CCFF>borówek</color> i <color=#39CCFF>małej księgi many</color>. Zdobądź <color=#39CCFF>6 borówek</color> i <color=#39CCFF>1 małą księgę many</color>, by mógł go przygotować."
+  },
+  "Quest.HeroesNeverDie.EndText": {
+    "en": "92d71c95",
+    "pl": "To rzeczy, o które prosiłem? Bardzo dziękuję. Oto zapłata, zgodnie z umową."
+  },
+  "Quest.HeroesNeverDie.Name": {
+    "en": "ef463b91",
+    "pl": "Barwy bohaterów"
+  },
+  "Quest.HeroMeeting.Description": {
+    "en": "2bc02d72",
+    "pl": "Karish zaprosił mnie na tajne spotkanie w swojej tajnej kryjówce. Jest w południowo-zachodnim rogu miasta. Wejdę i zobaczę, co ma do powiedzenia."
+  },
+  "Quest.HeroMeeting.Name": {
+    "en": "08c01b04",
+    "pl": "Spotkanie bohaterów"
+  },
+  "Quest.HeroMeeting.OverrideTurnInText": {
+    "en": "8b9fabf7",
+    "pl": "Wejdź do kryjówki Karisha"
+  },
+  "Quest.HerosHarvest.Description": {
+    "en": "af8a354f",
+    "pl": "Całe Sun Haven pomogło mi zebrać wszystko, czego potrzebuję dla Bernarda! Muszę mu to zanieść do ratusza."
+  },
+  "Quest.HerosHarvest.Name": {
+    "en": "4fa28a1c",
+    "pl": "Bohaterskie żniwa"
+  },
+  "Quest.HerosHarvest.OverrideTurnInText": {
+    "en": "a26fd04a",
+    "pl": "Wróć do Bernarda"
+  },
+  "Quest.HeyAmanda.Description": {
+    "en": "ab56f0b6",
+    "pl": "Lucia uważa, że powinniśmy znaleźć odpowiedni dar dla Nel'Vari. Utnę sobie pogawędkę z Amandą w bibliotece..."
+  },
+  "Quest.HeyAmanda.Name": {
+    "en": "f796568c",
+    "pl": "Hej, Amando..."
+  },
+  "Quest.HoldACandle.BBDescription": {
+    "en": "5acc5246",
+    "pl": "Slobert mówił, że robi w domu świece i że zrobi mi lawendową. Miał ją dostarczyć, ale ostatnio go nie widuję. Mam nadzieję, że ktoś go znajdzie i przyniesie mi <color=#39CCFF>lawendową świecę</color>. Z góry bardzo dziękuję!"
+  },
+  "Quest.HoldACandle.Description": {
+    "en": "5cd0c6f1",
+    "pl": "Świeca Cassii:\ndostarcz Cassii <color=#39CCFF>lawendową świecę</color> od Sloberta."
+  },
+  "Quest.HoldACandle.DialogueOverride": {
+    "en": "ef5b3c5f",
+    "pl": "Hę? A, no tak, świeca. Chyba zapomniałem. No nic, proszę."
+  },
+  "Quest.HoldACandle.EndText": {
+    "en": "5e185e3d",
+    "pl": "O rany, pachnie zupełnie jak pola w mojej wiosce! To naprawdę pomoże mi na tęsknotę za domem. Dziękuję, XX, to wiele dla mnie znaczy. Proszę, mam nadzieję, że to ci się przyda."
+  },
+  "Quest.HoldACandle.Name": {
+    "en": "6b479ecc",
+    "pl": "Świeca dla Cassii"
+  },
+  "Quest.HolidaySoup.Description": {
+    "en": "9ac9904d",
+    "pl": "Bernard prosi mnie o pomoc w zebraniu składników na tegoroczną zupę festiwalową. Kocioł stoi w pobliżu ratusza, tam mogę je wrzucić."
+  },
+  "Quest.HolidaySoup.EndText": {
+    "en": "f6d38a5b",
+    "pl": "Doskonale! Na tegoroczną zupę powinno wystarczyć. Znów naprawdę nas ratujesz, XX."
+  },
+  "Quest.HolidaySoup.Name": {
+    "en": "43355fcc",
+    "pl": "Świąteczna zupa"
+  },
+  "Quest.HolidaySoup.OverrideTurnInText": {
+    "en": "f76bf269",
+    "pl": "Zbierz składniki na festiwalową zupę"
+  },
+  "Quest.HomeImprovement.Description": {
+    "en": "aa3511a8",
+    "pl": "Kai potrzebuje pomocy przy remoncie jaskini. Muszę mu przynieść <color=#3969ff>15 kłód</color>."
+  },
+  "Quest.HomeImprovement.EndText": {
+    "en": "8c11cab5",
+    "pl": "Och, na ciebie zawsze można liczyć! Dziękuję, XX! Bardzo ci dziękuję! Proszę, weź to. Wiem, że to... <i>prawie</i>  nic, ale więcej nie mam! Przyjmij to!"
+  },
+  "Quest.HomeImprovement.Name": {
+    "en": "1a0942b7",
+    "pl": "Dom po remoncie"
+  },
+  "Quest.HomesForBees.BBDescription": {
+    "en": "3498f3d5",
+    "pl": "Przepraszam, piszę, bo nasza pasieka potrzebuje dodatkowych uli. Zamawiam <color=#39CCFF>10 drewnianych desek</color> i <color=#39CCFF>2 kryształy ognia</color>, żeby przygotować nowy. Oczywiście zapłacę. Znajdziecie mnie na polu z ulami."
+  },
+  "Quest.HomesForBees.BBDescription.PS": {
+    "en": "05923572",
+    "pl": "Z sadu w Sun Haven"
+  },
+  "Quest.HomesForBees.Description": {
+    "en": "04f95870",
+    "pl": "Alfie potrzebuje materiałów na nowe ule. Przynieś mu <color=#39CCFF>10 drewnianych desek</color> i <color=#39CCFF>2 kryształy ognia</color>."
+  },
+  "Quest.HomesForBees.EndText": {
+    "en": "c054e43e",
+    "pl": "Ach, dziękuję za materiały. Poproszę Bensona, żeby od razu zabrał się do budowy ula. Oto zapłata."
+  },
+  "Quest.HomesForBees.Name": {
+    "en": "0a35a90b",
+    "pl": "Domy dla pszczół"
+  },
+  "Quest.HomesForBees.OverrideTurnInText": {
+    "en": "e1eb58ce",
+    "pl": "Przynieś Alfiemu 10 drewnianych desek i 2 kryształy ognia"
+  },
+  "Quest.HumanFood.BBDescription": {
+    "en": "ab05cc52",
+    "pl": "Pozdrowienia, drogie potwory. Jedzenie w ludzkich miastach jest tak podłe i obrzydliwe, że chcę go dostać, by zobaczyć, jakie jest okropne. Słyszałam, że absolutnie najgorsze, co tam podają, to <color=#39CCFF>tłuczone ziemniaki</color>. Jeśli ktoś mi je przyniesie, z chęcią sprawdzę, jak bardzo są wstrętne i ohydne."
+  },
+  "Quest.HumanFood.Description": {
+    "en": "ac4da96f",
+    "pl": "Zachcianka Phoebe:\nPhoebe prosi o <color=#39CCFF>tłuczone ziemniaki</color>. Chce tylko sprawdzić, jakie są ohydne. Na pewno."
+  },
+  "Quest.HumanFood.EndText": {
+    "en": "3c046fbb",
+    "pl": "Mniam... Eee, to znaczy, fuj! Jakie wstrętne jedzenie jedzą ci Ludzie! Pójdę tam w kąt i sprawdzę, jakie jest ohydne. Hm? A, no tak, twoja zapłata!"
+  },
+  "Quest.HumanFood.Name": {
+    "en": "cc1155e0",
+    "pl": "Ludzkie jedzenie"
+  },
+  "Quest.HungryRoadblock.Description": {
+    "en": "54d79e39",
+    "pl": "Na drodze do północnego lasu drzemie snaccoon. Obudzi się, jeśli nakarmię go 10 <color=#39CCFF>pszenicami</color> i 10 <color=#39CCFF>ziemniakami</color>."
+  },
+  "Quest.HungryRoadblock.Name": {
+    "en": "7b3e61b8",
+    "pl": "Głodna blokada"
+  },
+  "Quest.HungryRoadblock.ProgressRequirements": {
+    "en": "88befebf",
+    "pl": "Nakarm snaccoona na północ od Sun Haven"
+  },
+  "Quest.IfTheShirtFits.BBDescription": {
+    "en": "050c0bed",
+    "pl": "Muszę odebrać <color=#39CCFF>zacerowaną koszulę</color> ze sklepu Arianelli, ale jestem strasznie zajęty! Dbanie o formę to praca na cały etat! Czy ktoś może odebrać moją koszulę od Arianelli i mi ją dostarczyć? Byłoby super!"
+  },
+  "Quest.IfTheShirtFits.Description": {
+    "en": "c8ec4fe1",
+    "pl": "Koszula Arnolda:\nodbierz od Arianelli <color=#39CCFF>zacerowaną koszulę</color> Arnolda i szybko mu ją dostarcz."
+  },
+  "Quest.IfTheShirtFits.EndText": {
+    "en": "274d853b",
+    "pl": "Łał, moja <color=#39CCFF>zacerowana koszula</color>! Czyli ktoś przeczytał moje ogłoszenie? Super! Wielkie dzięki, XX. Masz tu trochę biletów!"
+  },
+  "Quest.IfTheShirtFits.Name": {
+    "en": "07ac7a2d",
+    "pl": "Koszula na miarę"
+  },
+  "Quest.IKnowAGuy.Description": {
+    "en": "6952c699",
+    "pl": "Straż Withergate nie chce wpuścić Lucii do miasta! Zobaczę, czy Donovan zna jakiś sposób."
+  },
+  "Quest.IKnowAGuy.EndText": {
+    "en": "f824bf8a",
+    "pl": "Hę? O, hej, to ty! Jak leci? Co? Och, twoja przyjaciółka z Sun Haven chce zwiedzić miasto? Jasne, że pomogę! Wracaj do niej, a ja zaraz do was dołączę."
+  },
+  "Quest.IKnowAGuy.FarewellText.00": {
+    "en": "591cfd16",
+    "pl": "Dziękuję, Donovanie."
+  },
+  "Quest.IKnowAGuy.FarewellText.01": {
+    "en": "6e4824f0",
+    "pl": "Swój chłop!"
+  },
+  "Quest.IKnowAGuy.Name": {
+    "en": "7835c484",
+    "pl": "Znam takiego jednego..."
+  },
+  "Quest.IKnowAGuy.OverrideTurnInText": {
+    "en": "0abc678d",
+    "pl": "Porozmawiaj z Donovanem"
+  }
+}
