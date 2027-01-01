@@ -16,6 +16,13 @@ Zaczniemy od menu głównego, jednego dialogu i opisu przedmiotu. Sprawdzimy, cz
 - [ ] Opracować słownik nazw i przetłumaczyć interfejs, przedmioty, umiejętności, zadania oraz dialogi.
 - [ ] Sprawdzić kompletność tłumaczenia i przygotować paczkę z instrukcją instalacji.
 
+## Dokumentacja
+
+- [Jak gra wczytuje teksty](docs/USTALENIA.md)
+- [Zasady tłumaczenia](docs/STYL.md)
+- [Słownik](docs/SLOWNIK.md)
+- [Narzędzia i test w grze](narzedzia/README.md)
+
 ## Jak pomóc
 
 Błędy tłumaczenia można zgłaszać w [Issues](https://github.com/dajkrem/spolszczenie-sun-haven/issues). W zgłoszeniu podaj wersję gry, miejsce wystąpienia tekstu, obecną treść i proponowaną poprawkę. Pomiń dane osobowe, zapisy rozgrywki i pliki gry.
