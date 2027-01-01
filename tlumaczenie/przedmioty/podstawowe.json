@@ -1,0 +1,102 @@
+{
+  "JamMaker.Description": {
+    "en": "3eb8c426",
+    "pl": "Wszystko, czego potrzeba do robienia pysznych dżemów, które dają dodatkowe PD umiejętności. Każdy smak rozwija inną umiejętność."
+  },
+  "JamMaker.Name": {
+    "en": "5fa9b26f",
+    "pl": "Dżemiarka"
+  },
+  "SeedMaker.Description": {
+    "en": "e329b265",
+    "pl": "Specjalne urządzenie, które wydobywa z plonów Sun Haven dodatkowe nasiona. Pomnaża zyski i pozwala żyć z owoców własnej pracy!"
+  },
+  "SeedMaker.Name": {
+    "en": "b1b0177c",
+    "pl": "Nasieniarka"
+  },
+  "Potato.Description": {
+    "en": "a7cc6cad",
+    "pl": "Ziemniaki to warzywa bogate w skrobię, idealne do potraw, które wzmacniają ciało."
+  },
+  "Potato.Name": {
+    "en": "6d61374d",
+    "pl": "Ziemniak"
+  },
+  "Wheat.Description": {
+    "en": "3049ee46",
+    "pl": "Nadaje się do wszystkiego: można ją zmielić na mąkę dla ludzi albo przerobić na paszę dla zwierząt."
+  },
+  "Wheat.Name": {
+    "en": "cca303e9",
+    "pl": "Pszenica"
+  },
+  "AnimalFood.Description": {
+    "en": "150dd8da",
+    "pl": "Specjalna mieszanka dla wszystkich zwierząt gospodarskich."
+  },
+  "AnimalFood.Name": {
+    "en": "3eddb3df",
+    "pl": "Pasza dla zwierząt"
+  },
+  "CommunityToken.Description": {
+    "en": "674a3130",
+    "pl": "Żeton, który poświadcza twój wkład w życie Sun Haven. W ratuszu Bernard wymienia je na najróżniejsze wspaniałości."
+  },
+  "CommunityToken.Name": {
+    "en": "1ccfc974",
+    "pl": "Żeton społeczności"
+  },
+  "FireCrystal.Description": {
+    "en": "70fc7a40",
+    "pl": "Żywioł ognia zaklęty w krysztale."
+  },
+  "FireCrystal.Name": {
+    "en": "2d00b294",
+    "pl": "Kryształ ognia"
+  },
+  "Hardwood.Description": {
+    "en": "fdaf4822",
+    "pl": "Ociosana kłoda twardego drewna, znacznie trwalszego od zwykłego. Tylko czeka, by pociąć ją na deski."
+  },
+  "Hardwood.Name": {
+    "en": "7d540a95",
+    "pl": "Twarde drewno"
+  },
+  "Heavystone.Description": {
+    "en": "4cc6458d",
+    "pl": "Bryła wyjątkowo twardej skały, przydatna w zaawansowanej kamieniarce."
+  },
+  "Heavystone.Name": {
+    "en": "5a17ec63",
+    "pl": "Ciężki kamień"
+  },
+  "RustyKey.Description": {
+    "en": "fe86126e",
+    "pl": "Stary, zardzewiały klucz. Wygląda na to, że otwiera bramy w kopalni."
+  },
+  "RustyKey.Name": {
+    "en": "150b3b1d",
+    "pl": "Zardzewiały klucz"
+  },
+  "CopperOre.Name": {
+    "en": "f4afba87",
+    "pl": "Ruda miedzi"
+  },
+  "Hoe.Description": {
+    "en": "ba297b86",
+    "pl": "Spulchnia ziemię i zmienia trawę w glebę pod uprawy."
+  },
+  "CopperPickaxe.Name": {
+    "en": "9fcc314b",
+    "pl": "Miedziany kilof"
+  },
+  "Pickaxe.Description": {
+    "en": "2e0712a3",
+    "pl": "Idealne narzędzie do rozbijania skał i rud. Przydaje się też do podnoszenia dekoracji."
+  },
+  "WateringCan.Description": {
+    "en": "79fce625",
+    "pl": "Mieści mnóstwo wody dla spragnionych roślin."
+  }
+}
