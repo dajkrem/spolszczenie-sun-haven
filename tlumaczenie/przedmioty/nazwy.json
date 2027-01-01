@@ -9961,7 +9961,7 @@
   },
   "CarnivalBalloons.Name": {
     "en": "9d676ae3",
-    "pl": "Karnawałowe balony"
+    "pl": "Balony z wesołego miasteczka"
   },
   "CarnivalFlier.Name": {
     "en": "dbf4b4bf",
@@ -12357,7 +12357,7 @@
   },
   "RetroCarnivalTV.Name": {
     "en": "6820d60c",
-    "pl": "Karnawałowy telewizor retro"
+    "pl": "Telewizor retro z wesołego miasteczka"
   },
   "RetroPenguinRecordCover.Name": {
     "en": "5f6bac0f",
@@ -13517,7 +13517,7 @@
   },
   "WoodenCatTree.Name": {
     "en": "a0961927",
-    "pl": "Drewniane kocie drzewo"
+    "pl": "Drewniane drzewko dla kota"
   },
   "WoodenChickenSculpture.Name": {
     "en": "68a95624",
@@ -13581,7 +13581,7 @@
   },
   "WoolCrate.Name": {
     "en": "bad45052",
-    "pl": "Wełniana skrzynka"
+    "pl": "Skrzynka wełny"
   },
   "WorkshopFloorTile.Name": {
     "en": "431ac47f",
@@ -13673,7 +13673,7 @@
   },
   "YuleLogs.Name": {
     "en": "488b2bcf",
-    "pl": "Świąteczne rolady"
+    "pl": "Świąteczne polana"
   },
   "ZanderPlant.Name": {
     "en": "82cce72a",
@@ -14169,11 +14169,11 @@
   },
   "CatherinesSpellBook.Name": {
     "en": "63ceccaf",
-    "pl": "Książka zaklęć Catherine"
+    "pl": "Księga zaklęć Catherine"
   },
   "CatherinesGatheringBasket.Name": {
     "en": "575d8aae",
-    "pl": "Koszyk do zbierania Catherine"
+    "pl": "Kosz zbieracki Catherine"
   },
   "CatherinesCouch.Name": {
     "en": "43f0d607",
@@ -16345,23 +16345,23 @@
   },
   "BlueTiledDoor.Name": {
     "en": "4037c8d6",
-    "pl": "Niebieskie drzwi z dachówką"
+    "pl": "Niebieskie drzwi z płytek"
   },
   "BlueTiledPatio.Name": {
     "en": "7ea253ad",
-    "pl": "Niebieski taras z dachówką"
+    "pl": "Niebieski taras z płytek"
   },
   "BlueTiledRoof.Name": {
     "en": "9607f464",
-    "pl": "Niebieski dach z dachówką"
+    "pl": "Niebieski dach z dachówki"
   },
   "BlueTiledWalls.Name": {
     "en": "155a340f",
-    "pl": "Niebieskie ściany z dachówką"
+    "pl": "Niebieskie ściany z płytek"
   },
   "BlueTiledWindows.Name": {
     "en": "2430487e",
-    "pl": "Niebieskie okna z dachówką"
+    "pl": "Niebieskie okna z płytek"
   },
   "BrownCobblestoneDoor.Name": {
     "en": "e38ef669",
@@ -16909,23 +16909,23 @@
   },
   "OrangeTiledDoor.Name": {
     "en": "130d215c",
-    "pl": "Pomarańczowe drzwi z dachówką"
+    "pl": "Pomarańczowe drzwi z płytek"
   },
   "OrangeTiledPatio.Name": {
     "en": "e43eb4f2",
-    "pl": "Pomarańczowy taras z dachówką"
+    "pl": "Pomarańczowy taras z płytek"
   },
   "OrangeTiledRoof.Name": {
     "en": "4cfc9c54",
-    "pl": "Pomarańczowy dach z dachówką"
+    "pl": "Pomarańczowy dach z dachówki"
   },
   "OrangeTiledWalls.Name": {
     "en": "7fb522c5",
-    "pl": "Pomarańczowe ściany z dachówką"
+    "pl": "Pomarańczowe ściany z płytek"
   },
   "OrangeTiledWindows.Name": {
     "en": "08ed178d",
-    "pl": "Pomarańczowe okna z dachówką"
+    "pl": "Pomarańczowe okna z płytek"
   },
   "PurplePolkaDotDoor.Name": {
     "en": "98d16b1d",
@@ -17841,7 +17841,7 @@
   },
   "ElvenHealthBook.Name": {
     "en": "d82b6916",
-    "pl": "Elficka książka zdrowia"
+    "pl": "Elficka księga zdrowia"
   },
   "ElvenHeavystone.Name": {
     "en": "7f7aa19a",
@@ -17861,7 +17861,7 @@
   },
   "ElvenSteelOre.Name": {
     "en": "d0efe67c",
-    "pl": "Ruda z elfickiej stali"
+    "pl": "Ruda elfickiej stali"
   },
   "ElvenStone.Name": {
     "en": "2c9f3240",
@@ -18029,7 +18029,7 @@
   },
   "GloriteOre.Name": {
     "en": "d4d5a02d",
-    "pl": "Gloritowa ruda"
+    "pl": "Ruda gloritu"
   },
   "GoldBoot.Name": {
     "en": "693189b5",
@@ -18113,7 +18113,7 @@
   },
   "GoldOre.Name": {
     "en": "5db7cc42",
-    "pl": "Złota ruda"
+    "pl": "Ruda złota"
   },
   "HandmadeBobber.Name": {
     "en": "e37d1140",
@@ -18233,7 +18233,7 @@
   },
   "ManglerBulb.Name": {
     "en": "e3b730ba",
-    "pl": "Cebula kaleczyciela"
+    "pl": "Świecący wabik szarpaczki"
   },
   "MemoryLossPotion.Name": {
     "en": "f78a5063",
@@ -18465,7 +18465,7 @@
   },
   "Sludge.Name": {
     "en": "800ec96f",
-    "pl": "Sludge"
+    "pl": "Kanałowa breja"
   },
   "SmallGreenPotion.Name": {
     "en": "0dfd91a1",
@@ -18485,7 +18485,7 @@
   },
   "SnowBall.Name": {
     "en": "1de3a85b",
-    "pl": "Śnieżna kula"
+    "pl": "Śnieżka"
   },
   "SnowDayChest.Name": {
     "en": "624b279b",
@@ -18493,7 +18493,7 @@
   },
   "Soot.Name": {
     "en": "6dba225c",
-    "pl": "Soot"
+    "pl": "Sadza"
   },
   "SparklingDragonScale.Name": {
     "en": "7c1a1f3f",
@@ -18589,7 +18589,7 @@
   },
   "SuniteOre.Name": {
     "en": "94b2474a",
-    "pl": "Sunitowa ruda"
+    "pl": "Ruda sunitu"
   },
   "SweetMountsChest.Name": {
     "en": "afd9b035",
@@ -18613,7 +18613,7 @@
   },
   "TentacrushInk.Name": {
     "en": "ee54129f",
-    "pl": "Atrament macek"
+    "pl": "Atrament mackomiażdża"
   },
   "ThrowBlanket.Name": {
     "en": "4a5a5934",
@@ -27713,23 +27713,23 @@
   },
   "CarnivalCouch.Name": {
     "en": "438a2c7f",
-    "pl": "Karnawałowa kanapa"
+    "pl": "Kanapa z wesołego miasteczka"
   },
   "CarnivalTable.Name": {
     "en": "73ae06ce",
-    "pl": "Karnawałowy stół"
+    "pl": "Stół z wesołego miasteczka"
   },
   "CarnivalLamp.Name": {
     "en": "b87f5719",
-    "pl": "Karnawałowa lampa"
+    "pl": "Lampa z wesołego miasteczka"
   },
   "CarnivalWardrobe.Name": {
     "en": "43919521",
-    "pl": "Karnawałowa szafa"
+    "pl": "Szafa z wesołego miasteczka"
   },
   "CarnivalBed.Name": {
     "en": "7f3c32b7",
-    "pl": "Karnawałowe łóżko"
+    "pl": "Łóżko z wesołego miasteczka"
   },
   "MonsterPoolTable.Name": {
     "en": "17d8222f",
@@ -27737,7 +27737,7 @@
   },
   "CarnivalRug.Name": {
     "en": "9ca9722e",
-    "pl": "Karnawałowy dywan"
+    "pl": "Dywan z wesołego miasteczka"
   },
   "DeadwoodVanity.Name": {
     "en": "a9cdac50",
