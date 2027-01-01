@@ -1,0 +1,358 @@
+{
+  "PetFest.AnneWonEvent.OL": {
+    "en": "a30ef5fa",
+    "pl": "Mówcie mi królowa wyścigów. Może za rok dopisze ci szczęście, XX!"
+  },
+  "PetFest.JunWonEvent.OL": {
+    "en": "add60b51",
+    "pl": "Oczywiście nie chodzi o wygraną... Ale wygrać jest bardzo przyjemnie!"
+  },
+  "PetFest.LuciaWonEvent.OL": {
+    "en": "98d8ead2",
+    "pl": "Oczywiście brawa dla wszystkich. Ale to JA wygrałam, hihi!"
+  },
+  "PetFest.Merchant.Clothing.OL": {
+    "en": "da151dae",
+    "pl": "Twoi mali towarzysze też potrzebują mebli! Zobacz, co dla nich mam."
+  },
+  "PetFest.Merchant.Food.OL": {
+    "en": "3e173e87",
+    "pl": "Od oglądania wyścigu robi się człowiek głodny, co? Na pewno mam coś, co doda ci energii."
+  },
+  "PetFest.Merchant.Furniture.OL": {
+    "en": "019493e5",
+    "pl": "Lato jest gorące, ale moje meble też! Starczy ci luzu, żeby zabrać któryś do domu?"
+  },
+  "PetFest.Merchant.PetFurniture.OL": {
+    "en": "7222770c",
+    "pl": "Trzeba ciężko trenować każdego dnia! Mam stroje, które zrobią z ciebie mistrza!"
+  },
+  "PetFest.Merchant.PetFurniture.Shop.Name": {
+    "en": "a0761539",
+    "pl": "Meble dla pupili"
+  },
+  "PetFest.Merchant.PetFurniture.Vendor.Name": {
+    "en": "96f0161c",
+    "pl": "Sprzedawca mebli dla pupili"
+  },
+  "PetFest.PostEvent.Anne.OL": {
+    "en": "9e724c07",
+    "pl": "Łupy należą do zwycięzców. Brawo, XX."
+  },
+  "PetFest.PostEvent.Catherine.OL": {
+    "en": "c69acafe",
+    "pl": "Ale emocje! Jakie urocze stworzonka brały udział w tym wyścigu!"
+  },
+  "PetFest.PostEvent.Claude.OL": {
+    "en": "2a82e43f",
+    "pl": "Heh, one <i>są</i> całkiem słodkie, co?"
+  },
+  "PetFest.PostEvent.Darius.OL": {
+    "en": "f945f37a",
+    "pl": "Spodziewałem się czegoś o wiele bardziej zaciekłego. Zatrzymajcie sobie te \"słodkie\" zwierzaczki, ba!"
+  },
+  "PetFest.PostEvent.Donovan.OL": {
+    "en": "5cc8da2c",
+    "pl": "Tak! Dawajcie, maluchy, dawajcie! Ale czemu tylko jeden wyścig? Zróbmy jeszcze... z dziesięć!"
+  },
+  "PetFest.PostEvent.Elizabeth.OL": {
+    "en": "9bb3e4df",
+    "pl": "Lepiej dobrze dbaj o swojego wyścigowego pupila! Jest taki słodki, mały i szybki!"
+  },
+  "PetFest.PostEvent.Elyssia.OL": {
+    "en": "473a36d6",
+    "pl": "Jakie urocze małe wydarzenie! Sun Haven to prawdziwa perełka."
+  },
+  "PetFest.PostEvent.Emma.OL": {
+    "en": "87245593",
+    "pl": "Eeee, hej, XX... Czy mogę może dostać twojego wyścigowego pupila? Proszę, proszę, proszę, proszę?? Och... No dobra..."
+  },
+  "PetFest.PostEvent.Emmett.OL": {
+    "en": "f6130e7e",
+    "pl": "Cieszę się tylko, że nie stłukłem żadnego jajka. Zawsze się tym stresuję."
+  },
+  "PetFest.PostEvent.Giuseppe.OL": {
+    "en": "b3beff8e",
+    "pl": "Topi jest taki podekscytowany. Liczy lata, aż będzie mógł sam wystartować w wyścigu."
+  },
+  "PetFest.PostEvent.Iris.OL": {
+    "en": "c74a7448",
+    "pl": "Jakie niesamowite małe stworzenia. Pomysłowość natury naprawdę nie ma granic, prawda?"
+  },
+  "PetFest.PostEvent.Jun.OL": {
+    "en": "5c6040d9",
+    "pl": "To był dobry wyścig, XX. Cieszę się, że mogłem dzielić go z tobą, nawet jeśli nie wygrałem!"
+  },
+  "PetFest.PostEvent.Kai.OL": {
+    "en": "c2837d1a",
+    "pl": "Ale zabawa! Nie mogłem się zdecydować, komu kibicować, więc kibicowałem wszystkim!"
+  },
+  "PetFest.PostEvent.Kara.OL": {
+    "en": "49344934",
+    "pl": "Śmigały tak szybko, że prawie nic nie widziałam! Ale i tak były emocje. Brawo, wszyscy."
+  },
+  "PetFest.PostEvent.Karish.OL": {
+    "en": "bf841219",
+    "pl": "Ale te maluchy były szybkie! Niesamowite zawody! Tak się cieszę, że mogłem tu przyjść i zobaczyć to na własne oczy!"
+  },
+  "PetFest.PostEvent.Kitty.OL": {
+    "en": "220b5186",
+    "pl": "Ooch, ale który był najsłodszy? Nie mogę się zdecydować, nyan!!"
+  },
+  "PetFest.PostEvent.Liam.OL": {
+    "en": "c91e4d38",
+    "pl": "Och, XX, może nie pokazuj dziewczynkom swojego nowego pupila? Będą błagać, żeby zabrać go do domu..."
+  },
+  "PetFest.PostEvent.Lucia.OL": {
+    "en": "e2caa6c8",
+    "pl": "Co za błyskawiczny wyścig, XX! Dobra robota! Zasługujesz na pierwsze miejsce."
+  },
+  "PetFest.PostEvent.Lucius.OL": {
+    "en": "232bd4e8",
+    "pl": "Przyznam, że to było dużo lepsze niż wyścig szopów. Ciekawe, JAK sprawić, żeby szopy się ścigały, zamiast gryźć? W czym tkwi sekret?"
+  },
+  "PetFest.PostEvent.Lynn.OL": {
+    "en": "660cbe3d",
+    "pl": "Co za zabawny mały wyścig, i do tego uroczy. Już wiem, na który festiwal będę za rok czekać najbardziej!"
+  },
+  "PetFest.PostEvent.Miyeon.OL": {
+    "en": "e1cdfabe",
+    "pl": "Ledwo nadążałam za tym wyścigiem! Mam nadzieję, że dobrze się bawicie, XX."
+  },
+  "PetFest.PostEvent.Nathaniel.OL": {
+    "en": "4d858410",
+    "pl": "Słodkie maluchy, co? I takie diablo szybkie!"
+  },
+  "PetFest.PostEvent.Peter.OL": {
+    "en": "ea0d200c",
+    "pl": "Widziałem już szybsze płotki! Za rok powinniśmy zrobić wyścig ryb. To by dopiero były emocje."
+  },
+  "PetFest.PostEvent.Pod.OL": {
+    "en": "2a53ec7a",
+    "pl": "Jej! Wyścigi są super!"
+  },
+  "PetFest.PostEvent.Shang.OL": {
+    "en": "fd48c933",
+    "pl": "Widząc ich zwinność w działaniu, zastanawiam się... Może miałyby jakieś zastosowanie, na przykład jako posłańcy?"
+  },
+  "PetFest.PostEvent.Solon.OL": {
+    "en": "39763e93",
+    "pl": "Dobry wyścig."
+  },
+  "PetFest.PostEvent.Thorian.OL": {
+    "en": "638f55c9",
+    "pl": "Te maluchy dały dobry pokaz. A teraz postąp słusznie i puść je wolno."
+  },
+  "PetFest.PostEvent.Tonya.OL": {
+    "en": "7bb4e505",
+    "pl": "Teraz już wiesz, co mówiłam o rytmie?"
+  },
+  "PetFest.PostEvent.Topi.OL": {
+    "en": "5909434e",
+    "pl": "Myślisz, że za rok będę mógł wybrać zawodnika? Byłoby super!"
+  },
+  "PetFest.PostEvent.Vaan.OL": {
+    "en": "5ee6cc4e",
+    "pl": "Te stworzonka były takie szybkie, że ledwo za nimi nadążałem. A twój pokaz, jak zwykle, wspaniały."
+  },
+  "PetFest.PostEvent.Vivi.OL": {
+    "en": "28dc8a52",
+    "pl": "Nieźle, jak na nudny wyścig. Ale założę się, że pokonałabym te wszystkie szczurki! Zróbmy wyścig, ja przeciwko nim wszystkim! No dalej!"
+  },
+  "PetFest.PostEvent.Wesley.OL": {
+    "en": "9397810d",
+    "pl": "Ten wyścig był trochę za szybki jak na mój gust. Może za rok urządzicie wyścig wolniejszych stworzeń? Gąsienic, a może wiewiórek karłowatych?"
+  },
+  "PetFest.PostEvent.Wornhardt.OL": {
+    "en": "d0af2515",
+    "pl": "Uff, teraz, kiedy widzę zawodników, myślę, że lepiej, by Charlie nie startował. Biedaczek nie miałby szans!"
+  },
+  "PetFest.PostEvent.Xyla.OL": {
+    "en": "1e69c22b",
+    "pl": "Co za nudne widowisko. Ale Darius nieźle się zdenerwował, a to dość zabawne."
+  },
+  "PetFest.PostEvent.Zaria.OL": {
+    "en": "37dc00b6",
+    "pl": "Tak, są słodkie. I co z tego? No, mogę pogłaskać twojego, jeśli chcesz. Ale musisz poprosić. Co? \"Nie trzeba\"? Grr, no to nie!"
+  },
+  "PetFest.PreEvent.Anne.OL": {
+    "en": "75df3f8c",
+    "pl": "Oczywiście, że wystartuję w wyścigu. I wybiorę zwycięzcę! Chyba nie myślisz o tym, żeby też wystartować?"
+  },
+  "PetFest.PreEvent.Catherine.OL": {
+    "en": "2f8dfdee",
+    "pl": "Chciałabym wystartować, ale boję się, że przyjdę ostatnia. Hehe, jestem beznadziejna w wyścigach pupili!"
+  },
+  "PetFest.PreEvent.Claude.OL": {
+    "en": "18182170",
+    "pl": "Myślisz o tym, żeby wystartować? Anne od rana przechwala się, że wygra."
+  },
+  "PetFest.PreEvent.Darius.OL": {
+    "en": "99781143",
+    "pl": "Chodźmy, zobaczmy to widowisko! Przybyłem tu, by zobaczyć jakąś akcję!"
+  },
+  "PetFest.PreEvent.Donovan.OL": {
+    "en": "0ceb6c62",
+    "pl": "Ten wyścig na pewno będzie ekscytujący! Dużo lepszy niż wyścigi ślimaków w Withergate."
+  },
+  "PetFest.PreEvent.Elizabeth.OL": {
+    "en": "159320f0",
+    "pl": "Czemu nie mogę zatrzymać pupili po wyścigu? Naprawdę świetnie bym o nie dbała! Obiecuję!"
+  },
+  "PetFest.PreEvent.Elyssia.OL": {
+    "en": "53ea116c",
+    "pl": "Mogłabym po prostu zajrzeć w przyszłość i sprawdzić, kto wygra... Ale to byłoby całkowicie sprzeczne z duchem rywalizacji."
+  },
+  "PetFest.PreEvent.Emma.OL": {
+    "en": "5b10da3b",
+    "pl": "Wow, wow! Szkoda, że Liam nie startuje, ale za bardzo się boi!"
+  },
+  "PetFest.PreEvent.Emmett.OL": {
+    "en": "a0f48ad0",
+    "pl": "Wszystkie jajka dotarły na miejsce całe i zdrowe. O nic się nie martw. Teraz zajmie się nimi Solon."
+  },
+  "PetFest.PreEvent.Giuseppe.OL": {
+    "en": "898851c8",
+    "pl": "Topi zawsze nie może się doczekać wyścigu. Pewnie jak podrośnie, sam w nim wystartuje!"
+  },
+  "PetFest.PreEvent.Iris.OL": {
+    "en": "e8d0cff0",
+    "pl": "Z początku myślałam, że zmuszanie zwierzaków do wyścigów jest okrutne, ale podobno wybiera się tylko urodzonych biegaczy. Dzięki temu dużo lepiej myślę o tym festiwalu."
+  },
+  "PetFest.PreEvent.Jun.OL": {
+    "en": "cef8d1e5",
+    "pl": "Też wystartujesz w wyścigu? Pamiętaj, żeby dobrze się bawić! To się liczy. I nie przemęczaj za bardzo tego biednego maleństwa, dobrze?"
+  },
+  "PetFest.PreEvent.Kai.OL": {
+    "en": "00c023df",
+    "pl": "Wyścigi pupili to uroczy pomysł na sport. Nie mogę się doczekać, aż zobaczę je na żywo!"
+  },
+  "PetFest.PreEvent.Kara.OL": {
+    "en": "34266e7b",
+    "pl": "Wystartujesz w tym roku w wyścigu, XX? Mam nadzieję, że wybierzesz szybkiego pupila!"
+  },
+  "PetFest.PreEvent.Karish.OL": {
+    "en": "99c922a4",
+    "pl": "Myślałem, że będziemy się ścigać między sobą, nie wiedziałem, że chodzi o pupile! Lipa, ale ich wyścig na pewno będzie się fajnie oglądać."
+  },
+  "PetFest.PreEvent.Kitty.OL": {
+    "en": "fa02b3f8",
+    "pl": "Nie obchodzi mnie, który pupil wygra, chcę tylko zobaczyć, jakie są SŁODKIE, nya!"
+  },
+  "PetFest.PreEvent.Liam.OL": {
+    "en": "44d347bc",
+    "pl": "Mam nadzieję, że jak to się skończy, Emma i Elizabeth nie będą mnie błagać o \"słodkiego pupila\", heheh..."
+  },
+  "PetFest.PreEvent.Lucia.OL": {
+    "en": "60ef2597",
+    "pl": "Pamiętaj, żeby porozmawiać z Bernardem o ważnych szczegółach wyścigu, XX! On wszystko wyjaśni... Och, i wiedz, że ja też zamierzam wystartować!"
+  },
+  "PetFest.PreEvent.Lucius.OL": {
+    "en": "ed7aec09",
+    "pl": "Ten wyścig pupili jest naprawdę ekscytujący! I całkiem podobny do \"wyścigów szopów\", które urządzam po nocach, choć podejrzewam, że te pupile dużo łatwiej namówić do biegania. Szopy głównie gryzą."
+  },
+  "PetFest.PreEvent.Lynn.OL": {
+    "en": "572a3980",
+    "pl": "Solon przez cały tydzień dmie w miechy, żeby ogrzewać jajka. Ciągle narzeka, ale za każdym razem, gdy proponuję, że go zastąpię, odmawia.[]Chyba <i>lubi</i> ogrzewać te jajka... Ale nie mów mu, że to powiedziałam!"
+  },
+  "PetFest.PreEvent.Miyeon.OL": {
+    "en": "8076e867",
+    "pl": "Pupile na wyścig wyklują się z tych jajek, które ogrzewa kowal. Jajka są takie ładne, że mogę sobie tylko wyobrazić, jakie słodkie będą pupile!"
+  },
+  "PetFest.PreEvent.Nathaniel.OL": {
+    "en": "ad6cc0f0",
+    "pl": "Te jajka są do wyklucia, a nie do jedzenia! Do wyklucia. Jasne?"
+  },
+  "PetFest.PreEvent.Peter.OL": {
+    "en": "83accd1b",
+    "pl": "No dalej, zobaczmy, który dziwny zwierzak pobiegnie najszybciej!"
+  },
+  "PetFest.PreEvent.Pod.OL": {
+    "en": "0939a3ba",
+    "pl": "Jak myślisz, który pupil wygra? O, czekaj, przecież jeszcze się nie wykluły, prawda?"
+  },
+  "PetFest.PreEvent.Shang.OL": {
+    "en": "39741cbd",
+    "pl": "Hm. Będzie to bezcelowy pokaz umiejętności. Jaki pożytek z gromadki małych zwierzątek, choćby najszybszych?"
+  },
+  "PetFest.PreEvent.Solon.OL": {
+    "en": "6dd086e5",
+    "pl": "Nie teraz. Muszę trzymać jajka w równej temperaturze."
+  },
+  "PetFest.PreEvent.Thorian.OL": {
+    "en": "607a1035",
+    "pl": "Widziałem, jak ludzie stawiają fortuny na podrzędne widowiska, takie jak to. Chciwość niektórych naprawdę nie zna granic."
+  },
+  "PetFest.PreEvent.Tonya.OL": {
+    "en": "2127dc75",
+    "pl": "W szybkości nie chodzi tylko o to, jak szybko się biega. Trzeba się skupić i trzymać rytm. Wierz mi!"
+  },
+  "PetFest.PreEvent.Topi.OL": {
+    "en": "a8c13157",
+    "pl": "Wow, wystartujesz w wyścigu pupili? Twój pupil na pewno będzie superszybki!"
+  },
+  "PetFest.PreEvent.Vaan.OL": {
+    "en": "e707c807",
+    "pl": "Chcesz usiąść ze mną na mojej chmurze, XX? Obejrzymy wyścig razem. A może wolisz w nim wystartować?"
+  },
+  "PetFest.PreEvent.Vivi.OL": {
+    "en": "75361d9c",
+    "pl": "Tak! Właśnie!!! Walka na ŚMIERĆ!! Juhuu!![]...Zaraz, oni nie walczą? Oni się tylko... <i>ścigają</i>?? To jest... Boleśnie słabe. Wow."
+  },
+  "PetFest.PreEvent.Wesley.OL": {
+    "en": "b35661cb",
+    "pl": "Mam nadzieję zobaczyć zapał u każdego z zawodników."
+  },
+  "PetFest.PreEvent.Wornhardt.OL": {
+    "en": "d9470826",
+    "pl": "Chciałbym zgłosić Charliego do wyścigu, ale podobno startować mogą tylko pupile wyklute z tych jajek."
+  },
+  "PetFest.PreEvent.Xyla.OL": {
+    "en": "c6a9cd38",
+    "pl": "Darius uparł się, żebyśmy przyjechali do Sun Haven na ten głupi wyścig gryzoni. Lepiej, żeby to było dobre widowisko."
+  },
+  "PetFest.PreEvent.Zaria.OL": {
+    "en": "e74c8420",
+    "pl": "Eh, te pupile na pewno są słodkie i tak dalej, ale wolałabym zobaczyć prawdziwą akcję."
+  },
+  "PetFest.TNPC.Amy.Name": {
+    "en": "6410ef0d",
+    "pl": "Amy"
+  },
+  "PetFest.TNPC.Amy.OL": {
+    "en": "16bc5ae7",
+    "pl": "Mama mówi, że jak podrosnę, też będę mogła ścigać się z pupilem!"
+  },
+  "PetFest.TNPC.Carlie.Name": {
+    "en": "a40f1bec",
+    "pl": "Carlie"
+  },
+  "PetFest.TNPC.Carlie.OL": {
+    "en": "2c74e96c",
+    "pl": "Ten łysy gość mówił, żebym posmarowała się kremem na słońce... Ale... Nie posłuchałam..."
+  },
+  "PetFest.TNPC.Darren.Name": {
+    "en": "0e32a320",
+    "pl": "Darren"
+  },
+  "PetFest.TNPC.Darren.OL": {
+    "en": "33e2c38d",
+    "pl": "Hę? Nie, to moje lody... Kup sobie własne!"
+  },
+  "PetFest.TNPC.Kelli.Name": {
+    "en": "37098696",
+    "pl": "Kelli"
+  },
+  "PetFest.TNPC.Kelli.OL": {
+    "en": "071dca91",
+    "pl": "Gorąco tu czy tylko mnie się tak wydaje?"
+  },
+  "PetFest.TNPC.Levi.Name": {
+    "en": "8b49a459",
+    "pl": "Levi"
+  },
+  "PetFest.TNPC.Levi.OL": {
+    "en": "5b1af749",
+    "pl": "Ale skwar, co? Nie spal się!"
+  }
+}

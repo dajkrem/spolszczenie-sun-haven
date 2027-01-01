@@ -1,0 +1,478 @@
+{
+  "MusicFest.Albert.OL1": {
+    "en": "1186c32e",
+    "pl": "Ach, taka muzyka naprawdę przenosi mnie z powrotem do młodości. Mógłbym przytupywać do niej cały dzień![]...To znaczy, gdyby Judith mi pozwoliła."
+  },
+  "MusicFest.Allison.OL1": {
+    "en": "c2705d82",
+    "pl": "Wow, Raimi naprawdę umie się ruszać! Myślałam, że to straszny sztywniak, a tu proszę!"
+  },
+  "MusicFest.Anne.OL1": {
+    "en": "9048c50a",
+    "pl": "Za rok muszę pamiętać, żeby wcześniej zamówić kapelusze. Kapelusze przeciwsłoneczne sprzedawałyby się teraz jak szalone!"
+  },
+  "MusicFest.Anne.OL2": {
+    "en": "7c8b8039",
+    "pl": "Za rok muszę pamiętać, żeby wcześniej zamówić kapelusze. Kapelusze przeciwsłoneczne sprzedawałyby się teraz jak szalone!"
+  },
+  "MusicFest.Anne.OL3": {
+    "en": "1cdfdaa3",
+    "pl": "Piękny występ Claude'a. Nie do końca moja muzyka, ale i tak dobra."
+  },
+  "MusicFest.AttendEvent.D1": {
+    "en": "5f005bca",
+    "pl": "Witaj, XX. Festiwal Muzyki zaraz się zacznie. Chcesz wziąć w nim udział w tym roku? Na widowni zawsze znajdzie się jeszcze jedno miejsce!"
+  },
+  "MusicFest.AttendEvent.D2": {
+    "en": "655c6f5d",
+    "pl": "Festiwal Muzyki to doroczny zjazd miejscowych muzyków. To święto muzyki i wyrażania siebie, choć tak naprawdę to jedna wielka impreza! Ściąga gości z całej okolicy, co jest też świetne dla miasteczka.[]Przyjdź, weź coś do jedzenia na stoiskach i posłuchaj na żywo najzdolniejszych mieszkańców Sun Haven!"
+  },
+  "MusicFest.AttendEvent.O1": {
+    "en": "d77ff715",
+    "pl": "Co to jest Festiwal Muzyki?"
+  },
+  "MusicFest.Camila.OL1": {
+    "en": "65cb2f99",
+    "pl": "Przyszłam głównie po prażoną kukurydzę z karmelem."
+  },
+  "MusicFest.Camila.OL2": {
+    "en": "8f141250",
+    "pl": "TEN. WYSTĘP. BYŁ. NIESAMOWITY. Myślisz, że Kitty i jej przyjaciele mogliby mi coś podpisać?? Książkę albo coś? Kartkę papieru? Ooch, muszę mieć <i>coś</i>, na czym daliby mi autograf..."
+  },
+  "MusicFest.Camila.OL3": {
+    "en": "c279493e",
+    "pl": "Nie tego się spodziewałam po piosence Claude'a, ale całkiem mi się podobała."
+  },
+  "MusicFest.Catherine.OL1": {
+    "en": "43209387",
+    "pl": "To najlepszy czas na odkrywanie nowej muzyki. Muszę zajrzeć na stoisko z płytami!"
+  },
+  "MusicFest.Catherine.OL2": {
+    "en": "2dd2592c",
+    "pl": "To najlepszy czas na odkrywanie nowej muzyki."
+  },
+  "MusicFest.Catherine.OL3": {
+    "en": "85413be2",
+    "pl": "Jeśli coś można powiedzieć o Claude'u, to że tworzy piękną muzykę. Przyznaję."
+  },
+  "MusicFest.Claude.D1": {
+    "en": "f4db075f",
+    "pl": "Hm? Szykuję się właśnie do wyjścia na scenę."
+  },
+  "MusicFest.Claude.D2": {
+    "en": "2cab236d",
+    "pl": "Aż tak cię to dziwi? Lucia mnie poprosiła, a ja nie widzę powodu, żeby odmówić. Zagram więc jeden ze starych utworów. Nic szczególnego."
+  },
+  "MusicFest.Claude.O1A": {
+    "en": "2d3c6b0a",
+    "pl": "Naprawdę wychodzisz na scenę?"
+  },
+  "MusicFest.Claude.O1B": {
+    "en": "aaa0c0bc",
+    "pl": "Zagrasz dla nas?"
+  },
+  "MusicFest.Claude.O2A": {
+    "en": "01b6b1b5",
+    "pl": "Nie mogę się doczekać."
+  },
+  "MusicFest.Claude.O2B": {
+    "en": "0ad4d2b4",
+    "pl": "Mam nadzieję, że to dobry utwór."
+  },
+  "MusicFest.Claude.OL1": {
+    "en": "41571d0b",
+    "pl": "Hm? Dziwi cię, że wyszedłem z domu? Szkoda byłoby nie posłuchać chociaż tegorocznych talentów. Nigdy nie wiadomo, skąd przyjdzie natchnienie."
+  },
+  "MusicFest.Claude.OL3": {
+    "en": "34b86cf2",
+    "pl": "Chyba ludziom podobał się występ. Widać wciąż to mam."
+  },
+  "MusicFest.ClaudeConcert.D1": {
+    "en": "9d036d0f",
+    "pl": "Czy to CLAUDE tam, na górze? Będzie grał?"
+  },
+  "MusicFest.ClaudeConcert.D2": {
+    "en": "35bb914b",
+    "pl": "Mam nadzieję, że podobał się wam pierwszy występ! Ileż w nim było życia![]Następny nie będzie tak efektowny, ale zapewniam, że równie niezapomniany! Powitajcie, proszę, naszego utalentowanego kompozytora, Claude'a!"
+  },
+  "MusicFest.ClaudeConcert.D3": {
+    "en": "29457496",
+    "pl": "Napisałem to dawno temu. Uznałem, że teraz jest równie dobra chwila, jak każda inna, żeby to zagrać.[]...Cóż, nie umiem mówić. No to zaczynam."
+  },
+  "MusicFest.ClaudeConcert.D4": {
+    "en": "31a97712",
+    "pl": "Dziwny ten utwór... Myślałem, że Claude pisze ELEGANCKĄ muzykę?"
+  },
+  "MusicFest.ClaudeConcert.D5": {
+    "en": "1602b92f",
+    "pl": "Hehe... Mnie się podoba!!"
+  },
+  "MusicFest.ClaudeConcert.D6": {
+    "en": "d01bea8b",
+    "pl": "<i>Klaszczesz, choć jeśli Claude cię słyszy, nie daje tego po sobie poznać. Jest całkowicie skupiony na swojej sztuce.</i>"
+  },
+  "MusicFest.ClaudeConcert.O6a": {
+    "en": "f757bd6b",
+    "pl": "(wiwatuj na cześć Claude'a)"
+  },
+  "MusicFest.Darius.OL1": {
+    "en": "9bcaf8eb",
+    "pl": "Na nic lepszego was nie stać? W porównaniu z orkiestrą Withergate to nic!"
+  },
+  "MusicFest.Darius.OL3": {
+    "en": "91925339",
+    "pl": "Hm, dobry występ. Jak zawsze."
+  },
+  "MusicFest.Donovan.OL1": {
+    "en": "2ab5a1f5",
+    "pl": "Słyszałem, że pierwsza występuje ta kocia Amari. Mam nadzieję, że jest dobra."
+  },
+  "MusicFest.Donovan.OL2": {
+    "en": "0c8219f1",
+    "pl": "Całkiem niezły występ! Myślisz, że potrzebują jeszcze kogoś do zespołu? ...Eh, nieważne. Nie umiem tańczyć."
+  },
+  "MusicFest.Donovan.OL3": {
+    "en": "eb35af09",
+    "pl": "Eh, to nie moja muzyka. Za sztywna, za mało <i>kopa</i>."
+  },
+  "MusicFest.Elyssia.OL1": {
+    "en": "2b913150",
+    "pl": "Do Sun Haven przyjeżdżają naprawdę utalentowani muzycy! Musimy ich ściągnąć do Wielkiego Miasta."
+  },
+  "MusicFest.Elyssia.OL2": {
+    "en": "5b4405f3",
+    "pl": "Wszyscy zachowują się, jakby nigdy nie słyszeli takiej muzyki. W Wielkim Mieście to coś zupełnie zwyczajnego!"
+  },
+  "MusicFest.Elyssia.OL3": {
+    "en": "08407313",
+    "pl": "Claude to prawdziwy muzyk. W Wielkim Mieście rozkwitłby, gdyby tylko zdecydował się tam przenieść."
+  },
+  "MusicFest.Emmett.OL": {
+    "en": "c93aa540",
+    "pl": "To najdroższe rzeczy, jakie kiedykolwiek sprzedawałem. Nie stać mnie na to, żeby przez pomyłkę coś stłuc!"
+  },
+  "MusicFest.EndEvent.D1": {
+    "en": "d0329b13",
+    "pl": "Wspaniały występ! Po prostu wspaniały! Ach, chcesz już opuścić Festiwal Muzyki, XX?"
+  },
+  "MusicFest.Guiseppe.D1": {
+    "en": "016f5d3b",
+    "pl": "Nie przejmuj się mną, kończę właśnie scenę.[]Co? Zaczynamy już pierwszy występ?"
+  },
+  "MusicFest.Guiseppe.D2": {
+    "en": "3846f6b3",
+    "pl": "Eh, lepsza ta scena i tak już nie będzie! Jedziemy!"
+  },
+  "MusicFest.Guiseppe.O2": {
+    "en": "a3b5562e",
+    "pl": "Pracuj dalej, wielkoludzie."
+  },
+  "MusicFest.Guiseppe.OL2": {
+    "en": "d6d21abd",
+    "pl": "Hej, jak na bandę dzieciaków nie są wcale tacy źli!"
+  },
+  "MusicFest.Iris.OL1": {
+    "en": "425f5880",
+    "pl": "Zawsze interesowałam się muzyką. Może po tym festiwalu sama spróbuję coś napisać."
+  },
+  "MusicFest.Judith.OL1": {
+    "en": "7fe6208c",
+    "pl": "Co za hałas! Co za kakofonia! Co roku te same muzyczne brednie!"
+  },
+  "MusicFest.Jun.OL1": {
+    "en": "679450a0",
+    "pl": "Ach, Festiwal Muzyki. Zawsze mam po nim ochotę nauczyć się na czymś grać... Może za rok dam własny występ!"
+  },
+  "MusicFest.Jun.OL2": {
+    "en": "2bc0e63d",
+    "pl": "Ojej, kto by pomyślał, że Kitty ma taki talent do tańca! Naprawdę nie miałem pojęcia."
+  },
+  "MusicFest.Jun.OL3": {
+    "en": "d798ada6",
+    "pl": "Brawo, Claude! Brawo!"
+  },
+  "MusicFest.Kai.OL1": {
+    "en": "4c3c5545",
+    "pl": "Niesamowity festiwal! Szkoda, że jest tylko raz w roku."
+  },
+  "MusicFest.Kai.OL2": {
+    "en": "dcc19186",
+    "pl": "Dziwny występ, ale ileż w nim było życia! Wciąż czuję w sobie ten rytm."
+  },
+  "MusicFest.Kai.OL3": {
+    "en": "92ec2b9a",
+    "pl": "Wiesz... Tak między nami, muzyka Claude'a dziwnie przypomina to, co słyszałem w wykonaniu wampirzych bardów. Dziwne, prawda?"
+  },
+  "MusicFest.Kara.OL1": {
+    "en": "0628aae2",
+    "pl": "Pod naprawdę się w tym roku postarał. Jestem taka dumna z mojego małego Poda!"
+  },
+  "MusicFest.Karish.OL1": {
+    "en": "703a160b",
+    "pl": "Ciekawe, jaką niesamowitą muzykę usłyszymy najpierw! Popatrz tylko na tę scenę, jest OGROMNA!"
+  },
+  "MusicFest.Karish.OL2": {
+    "en": "173ee259",
+    "pl": "Nie będę kłamać. Ostatni występ był <i>dziwny</i>."
+  },
+  "MusicFest.Karish.OL3": {
+    "en": "57264695",
+    "pl": "Ostatni utwór prawie mnie uśpił. No dalej, kiedy zacznie się coś EMOCJONUJĄCEGO?"
+  },
+  "MusicFest.Kitty.D1": {
+    "en": "1189edda",
+    "pl": "Nya, cieszysz się, XX? Nie mogę się doczekać, aż zobaczysz nasz występ!"
+  },
+  "MusicFest.Kitty.D2": {
+    "en": "8d1bc353",
+    "pl": "Zanim przyjechałam do Sun Haven, byłam w grupie tanecznej, nya! Jeździliśmy wszęęędzie i występowaliśmy dla ludzi![]Moja dawna grupa jest w miasteczku i damy pokaz TAŃCA! Uwierz mi, czegoś takiego jeszcze nie było, nya!"
+  },
+  "MusicFest.Kitty.O1a": {
+    "en": "e6d5d341",
+    "pl": "Co to będzie za występ?"
+  },
+  "MusicFest.Kitty.O2a": {
+    "en": "d096a48b",
+    "pl": "Nie mogę się doczekać, Kitty."
+  },
+  "MusicFest.Kitty.O2b": {
+    "en": "fc07cabc",
+    "pl": "Eh, niezbyt mnie to ciekawi."
+  },
+  "MusicFest.Kitty.OL2": {
+    "en": "73d77b3a",
+    "pl": "Jak ci się podoba nasz występ, XX? Tylko szczerze, nya! Najlepsza rzecz na świecie, prawda?"
+  },
+  "MusicFest.KittyConcert.D1": {
+    "en": "99d6451c",
+    "pl": "Panie i panowie! Chłopcy i dziewczęta! Mam zaszczyt przedstawić naszą Kitty wraz z jej taneczną trupą! Przed wami... <i>(ekhem, jak to się nazywało?)</i>[]<i>A, tak...</i> ...Kitty i \"XBK: Jedna szansa na miłość\"!"
+  },
+  "MusicFest.KittyConcert.D2": {
+    "en": "e3d97b34",
+    "pl": "Dziękujemy, że przyszliście na nasz występ k-popowy, nya! ZACZYNAMY!"
+  },
+  "MusicFest.KittyConcert.D3": {
+    "en": "415f1464",
+    "pl": "Co za osobliwa nazwa. Nie... Rozumiem. Ci młodzi i ich nazwy..."
+  },
+  "MusicFest.KittyConcert.D4": {
+    "en": "8bf2637d",
+    "pl": "J-ja nie wiem, co to jest... ale <i>UWIELBIAM</i> to!!"
+  },
+  "MusicFest.KittyConcert.D5": {
+    "en": "93912b3a",
+    "pl": "<i>Kibicujesz Kitty! Zauważa to i puszcza do ciebie oko, nie gubiąc ani jednego kroku. To prawdziwa gwiazda estrady!</i>"
+  },
+  "MusicFest.KittyConcert.O5A": {
+    "en": "ece80a83",
+    "pl": "(kibicuj Kitty)"
+  },
+  "MusicFest.KittyConcert.O5B": {
+    "en": "35c0791f",
+    "pl": "(przestań oglądać występ)"
+  },
+  "MusicFest.Liam.OL1": {
+    "en": "de79bec1",
+    "pl": "Cieszę się, że dziewczynki lubią muzykę, ale nie czekam z utęsknieniem na hałas, jakiego narobią... Eee, nie mów im, że to powiedziałem!"
+  },
+  "MusicFest.Lucia.OL1": {
+    "en": "777b31d1",
+    "pl": "Masz ochotę na występ, XX?"
+  },
+  "MusicFest.Lucia.OL2": {
+    "en": "395061f8",
+    "pl": "Myślę, że następny wykonawca ci się spodoba, XX. Udało mi się go namówić, hehe."
+  },
+  "MusicFest.Lucia.OL3": {
+    "en": "31d9b9f9",
+    "pl": "Tak się cieszę, że udało mi się namówić Claude'a na występ na festiwalu. Bez niego czegoś by brakowało."
+  },
+  "MusicFest.Lucius.OL1": {
+    "en": "31358f4a",
+    "pl": "Tyle różnych rodzajów muzyki! Mam nadzieję, że zdążę posłuchać wszystkich."
+  },
+  "MusicFest.Lucius.OL2": {
+    "en": "671ccf7f",
+    "pl": "Nie wiem, co <i>to</i> był za występ, ale chcę słuchać tego więcej!"
+  },
+  "MusicFest.Lucius.OL3": {
+    "en": "de6435a8",
+    "pl": "Jak na mój gust ten występ był trochę suchy. Muzyka powinna być ekscytująca!"
+  },
+  "MusicFest.Lynn.OL1": {
+    "en": "20d72e01",
+    "pl": "W mojej dawnej wiosce nigdy nie było czegoś takiego. Tyle się dzieje, że trochę mnie to przytłacza!"
+  },
+  "MusicFest.Lynn.OL3": {
+    "en": "d51ec3c4",
+    "pl": "Ojej, co za piękny utwór. Czy Claude napisał go, kiedy było mu źle?"
+  },
+  "MusicFest.Miyeon.OL1": {
+    "en": "62b6437d",
+    "pl": "Wszyscy wykonawcy są tacy utalentowani. Ile musieli ćwiczyć, żeby grać tak dobrze?"
+  },
+  "MusicFest.Miyeon.OL2": {
+    "en": "9c2d4ebe",
+    "pl": "W-widać to było? Byli absolutnie niesamowici! Grupa Kitty to chyba jedna z moich ulubionych grup k-popowych."
+  },
+  "MusicFest.Miyeon.OL3": {
+    "en": "424495b2",
+    "pl": "Muzyczny geniusz, a taki młody... Wygląda nawet młodziej ode mnie. To onieśmielające..."
+  },
+  "MusicFest.Nathaniel.OL1": {
+    "en": "0bf3a54c",
+    "pl": "Nareszcie, cały rok czekałem, żeby zaszaleć! Co? Uwielbiam tańczyć! W koszarach szkoleniowych byłem najlepszym tancerzem w oddziale."
+  },
+  "MusicFest.Nathaniel.OL3": {
+    "en": "2c4ee25f",
+    "pl": "Eee, występ Kitty chyba podobał mi się bardziej."
+  },
+  "MusicFest.Peter.OL1": {
+    "en": "8008186c",
+    "pl": "Wszystko mi jedno, czego słucham, byle dało się do tego poruszać!"
+  },
+  "MusicFest.Peter.OL3": {
+    "en": "4cb8ca7a",
+    "pl": "Do tego ostatniego kawałka w ogóle nie dało się tańczyć. Rany, ale popsuł nastrój."
+  },
+  "MusicFest.Raimi.OL1": {
+    "en": "d10fed7d",
+    "pl": "Nie miałem zamiaru tańczyć, ale kiedy usłyszałem tego gościa z gitarą, cóż, nie mogę się powstrzymać!"
+  },
+  "MusicFest.Rex.OL1": {
+    "en": "6d7cf5e8",
+    "pl": "Podobno niektórzy z tych muzyków przyjechali aż z Wielkiego Miasta. W tak niespokojnych czasach taka podróż wiele mówi o ich oddaniu sztuce."
+  },
+  "MusicFest.Ronald.OL": {
+    "en": "349ac8a6",
+    "pl": "Czym jest muzyka bez przekąsek, co? Co ci podać?"
+  },
+  "MusicFest.Roza.OL1": {
+    "en": "cd67d22e",
+    "pl": "Ten festiwal zawsze rozluźnia atmosferę. Nawet ja prawie zapomniałam, że jestem na służbie!"
+  },
+  "MusicFest.Roza.OL3": {
+    "en": "03c4482c",
+    "pl": "Hm, Claude byłby nieocenionym nabytkiem, gdyby dał się namówić na wstąpienie do korpusu muzyków Wielkiej Armii."
+  },
+  "MusicFest.Scott.OL1": {
+    "en": "9d3ccbe4",
+    "pl": "Próbujesz już tutejszego jedzenia? Nie wiem, jak oni to robią, że wygląda tak... muzycznie!"
+  },
+  "MusicFest.Scott.OL3": {
+    "en": "17e58f9f",
+    "pl": "Próbujesz już tutejszego jedzenia? Nie wiem, jak oni to robią, że wygląda tak... muzycznie!"
+  },
+  "MusicFest.Shang.OL1": {
+    "en": "cc77392e",
+    "pl": "Festiwale i muzyka naturalnie idą w parze. Nie dziwi mnie, że jest festiwal poświęcony wyłącznie muzyce."
+  },
+  "MusicFest.Shang.OL2": {
+    "en": "e2ded22a",
+    "pl": "Co za nieznośny występ. Ta piosenka będzie mi chodzić po głowie tygodniami..."
+  },
+  "MusicFest.Shang.OL3": {
+    "en": "2049e1e5",
+    "pl": "Ten kompozytor ma wielki talent. Chętnie posłucham kiedyś więcej jego muzyki."
+  },
+  "MusicFest.Solon.OL1": {
+    "en": "648dac21",
+    "pl": "Zobaczmy, co za muzykę mają w tym roku."
+  },
+  "MusicFest.Solon.OL3": {
+    "en": "8131adb1",
+    "pl": "Eh? Utwór Claude'a był w porządku."
+  },
+  "MusicFest.Sophie.OL1": {
+    "en": "c02d0f1d",
+    "pl": "Nie wiedziałam, że na fortepianie da się grać muzykę do tańca! Słyszałam na nim tylko nudne rzeczy..."
+  },
+  "MusicFest.StartClaude.D1": {
+    "en": "de4e99b0",
+    "pl": "Cóż to było za fantastyczne widowisko! Wygląda na to, że następny występ to... Och, to przecież Claude. Zagra dla nas solo. Mogę go poprosić na scenę, jeśli chcesz już obejrzeć występ."
+  },
+  "MusicFest.StartEvent.D1": {
+    "en": "eae77c07",
+    "pl": "Witaj na Festiwalu Muzyki, XX. Idź ulicą w górę, tam zaczyna się właściwa zabawa. Pierwszy występ będzie lada chwila! Giuseppe pomaga nam i kończy scenę do tańca... Czy możesz sprawdzić, jak mu idzie?"
+  },
+  "MusicFest.StartEvent.D2": {
+    "en": "2209a260",
+    "pl": "Dziękuję, XX. Kiedy go ostatnio widziałem, zbijał scenę do tańca."
+  },
+  "MusicFest.StartEvent.O1": {
+    "en": "291327a6",
+    "pl": "Jasne, sprawdzę, co u Giuseppe."
+  },
+  "MusicFest.Thorian.OL1": {
+    "en": "3d6628e4",
+    "pl": "Dżentelmen nie tańczy na ulicy, proszę o wybaczenie."
+  },
+  "MusicFest.Thorian.OL2": {
+    "en": "b6557486",
+    "pl": "Ekhem, cóż za niemądry występ. Naprawdę trudno było na nim wysiedzieć. Naprawdę. Tak jest. Ekhem."
+  },
+  "MusicFest.Thorian.OL3": {
+    "en": "6ed07524",
+    "pl": "Ten chłopak to bez wątpienia znakomity muzyk. Jak na kogoś, kto wygląda tak młodo, opanował muzykę w stopniu, na który trzeba całego życia."
+  },
+  "MusicFest.Tonya.OL1": {
+    "en": "30496fc0",
+    "pl": "Podobno pierwsza występuje Kitty. Ciekawe, co przygotowała."
+  },
+  "MusicFest.Tonya.OL2": {
+    "en": "a9ac65dd",
+    "pl": "Nie tego się spodziewałam... Choć właściwie nie wiem, czego się spodziewałam. W każdym razie była to dobra zabawa. Topiemu chyba się podobało."
+  },
+  "MusicFest.Vaan.OL1": {
+    "en": "c72fec92",
+    "pl": "Nie ma nic bardziej romantycznego niż muzyka."
+  },
+  "MusicFest.Vivi.OL1": {
+    "en": "6f905897",
+    "pl": "Ale GŁOŚNY ten festiwal! Uwielbiam to!"
+  },
+  "MusicFest.Vivi.OL2": {
+    "en": "0f3f540e",
+    "pl": "O rany... Ten występ był <i>niesamowity</i>.[]Eee, to znaczy... Do bani! Totalnie!"
+  },
+  "MusicFest.Vivi.OL3": {
+    "en": "ee8facb3",
+    "pl": "Nie wiem, co jest takiego wspaniałego w muzyce tego gościa. Poza tym nie pachnie jak żaden Człowiek, którego w życiu wąchałam!"
+  },
+  "MusicFest.Wesley.OL1": {
+    "en": "32d9fab8",
+    "pl": "Ta muzyka w niczym nie przypomina tego, co tradycyjnie gra się w Nel'Vari. Nie mówię, że jest <i>zła</i>, po prostu nie mówię, że jest <i>świetna</i>."
+  },
+  "MusicFest.Wesley.OL2": {
+    "en": "50b8bdeb",
+    "pl": "I co z tego, że w Nel'Vari nie ma tak bajecznych występów! Hmph! Nie potrzebujemy ich."
+  },
+  "MusicFest.Wesley.OL3": {
+    "en": "4a38c76a",
+    "pl": "Ten ostatni muzyk chyba naprawdę zna się na strunach... Ciekawe, czy grzybowi bardowie mogliby się czegoś od niego nauczyć."
+  },
+  "MusicFest.Wornhardt.OL1": {
+    "en": "b1ff00df",
+    "pl": "Nie mogę się zdecydować, kto podoba mi się najbardziej."
+  },
+  "MusicFest.Wornhardt.OL3": {
+    "en": "f7dfa2d6",
+    "pl": "Hej, wiedziałem, że Claude jest podobno dobry, ale to było <i>naprawdę</i> dobre!"
+  },
+  "MusicFest.Xyla.OL1": {
+    "en": "4e85d944",
+    "pl": "Gdzie są bębny? Najlepszą muzykę gra się na bębnach."
+  },
+  "MusicFest.Zaria.OL1": {
+    "en": "e4b6ff38",
+    "pl": "Muzyka, której <i>nie</i> gra się pod wodą? Tego muszę posłuchać."
+  },
+  "MusicFest.Zaria.OL2": {
+    "en": "7434dbce",
+    "pl": "Po tym ostatnim występie żałuję, że nie jestem pod wodą."
+  },
+  "MusicFest.Zaria.OL3": {
+    "en": "86d57b9a",
+    "pl": "Ten dzieciak ze skrzypcami był niezły. Ale to nie moja muzyka."
+  }
+}
