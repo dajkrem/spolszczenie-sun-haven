@@ -1,0 +1,1366 @@
+{
+  "Quest.TheAltarRoom.Description": {
+    "en": "74d14e64",
+    "pl": "Król Demonów postanowił przepuścić mnie do Dynusa. Nadszedł czas, by stawić czoła Smokowi Księżyca! Do jego leża prowadzi wejście w zamku Withergate"
+  },
+  "Quest.TheAltarRoom.Name": {
+    "en": "ff757aad",
+    "pl": "Sala ołtarzowa"
+  },
+  "Quest.TheAltarRoom.ProgressRequirements": {
+    "en": "2a4b55ea",
+    "pl": "Wejdź do sali ołtarzowej Dynusa"
+  },
+  "Quest.TheAssistant.Description": {
+    "en": "bea78f07",
+    "pl": "Nivara poprosiła mnie o rozmowę z Wesleyem i znalezienie z nim wspólnego języka, co łatwiej powiedzieć, niż zrobić. Muszę porozmawiać z Wesleyem w karczmie w Wielkim Drzewie."
+  },
+  "Quest.TheAssistant.Name": {
+    "en": "b4b6f65e",
+    "pl": "Asystent"
+  },
+  "Quest.TheAssistant.OverrideTurnInText": {
+    "en": "7cb8becd",
+    "pl": "Porozmawiaj z Wesleyem i spróbuj znaleźć wspólny język"
+  },
+  "Quest.TheCounselor.Description": {
+    "en": "7ef08113",
+    "pl": "Lucia podpowiedziała mi, żeby zapytać Juna, jak skłonić Claude'a do rozmowy o przeszłości. Muszę z nim porozmawiać."
+  },
+  "Quest.TheCounselor.EndText": {
+    "en": "f70aa87c",
+    "pl": "Witaj, XX! Świetnie wyglądasz, czy to przez te wszystkie przygody?[]... ... ...[]Och? Claude? Elios? Lucia? Miasto potworów? ... <i>Ekhem</i>. Rozumiem.[]Nigdy zbyt wiele nie rozmawiałem z Claude'em. Chyba żyjemy w innych godzinach. Zawsze gdy szykuję się do snu, on dopiero zaczyna dzień.[]Nic w tym złego, ale na pewno trzyma się na uboczu, i ma do tego pełne prawo![]Moja rada: spróbuj z prezentem. Przemyślany podarunek czasem wystarcza, by przełamać między dwojgiem ludzi lody i zbudować głębsze zaufanie.[]Może jakaś potrawa, którą Claude szczególnie lubi? Widuję go czasem w piekarni Liama. Może Liam wie coś więcej?"
+  },
+  "Quest.TheCounselor.FarewellText.00": {
+    "en": "abb9eb8b",
+    "pl": "Dzięki, Jun!"
+  },
+  "Quest.TheCounselor.FarewellText.01": {
+    "en": "d3ecd873",
+    "pl": "Brzmi to jak przekupstwo jedzeniem, ale niech będzie..."
+  },
+  "Quest.TheCounselor.OverrideTurnInText": {
+    "en": "9cae718b",
+    "pl": "Porozmawiaj z Junem"
+  },
+  "Quest.TheDoctorsBrew.BBDescription": {
+    "en": "009385ab",
+    "pl": "Uwaga, wszyscy rolnicy: pilnie potrzebuję <color=#39CCFF>krakeniego jarmużu</color>! Na pewno doda mojemu najnowszemu wywarowi dokładnie tego, czego mu trzeba, ale moje łapy okropnie radzą sobie z kopaniem, a o konewkach nie mam pojęcia. I tu wkraczacie wy. Szacuję, że <color=#39CCFF>6 krakenich jarmużów</color> wystarczy."
+  },
+  "Quest.TheDoctorsBrew.Description": {
+    "en": "97ef8ee5",
+    "pl": "Doktor Hopsan Barley potrzebuje <color=#39CCFF>krakeniego jarmużu</color> do najnowszego wywaru. Przynieś mu <color=#39CCFF>6 krakenich jarmużów</color>, by mógł uwarzyć swoje arcydzieło."
+  },
+  "Quest.TheDoctorsBrew.EndText": {
+    "en": "992ca1be",
+    "pl": "Och! Racja! ... Zupełnie zapomniałem, że to w ogóle wywiesiłem. No nic, straciłem cierpliwość i zacząłem warzyć bez niego, hehe. Może po prostu sobie go podjem?[]Ee, po namyśle: wygląda obrzydliwie. No cóż, oto zapłata!"
+  },
+  "Quest.TheDoctorsBrew.Name": {
+    "en": "876c1664",
+    "pl": "Wywar doktora"
+  },
+  "Quest.TheElder.Description": {
+    "en": "f52fed9d",
+    "pl": "Nivara poprosiła mnie, żeby porozmawiać z Gorwinem i przyjąć od niego zadanie. Znajdę go w sali rady w Wielkim Drzewie."
+  },
+  "Quest.TheElder.EndText": {
+    "en": "2e976e2e",
+    "pl": "Ach, witaj, XX. Jak idzie szkolenie u Nivary?[]... ... ...[]Och?! Wybacz, XX. Nie spodziewałem się, że będę częścią twojej lekcji![]...Vaan jak zwykle uwielbia swoje psoty, hoho.[]Ale skoro już tu jesteś, to coś ci powiem, XX. W Nel'Vari mieszka wielu i każdy czuje po swojemu. Każde z tych odczuć jest dla mnie tak samo ważne.[]Jedni cenią sobie ukrycie przed światem i szanuję ich powody. Inni chcą poznać świat i zmierzyć się z zagrożeniami, które czekają na zewnątrz. Ich także nie zniechęcam.[]Jestem starszym, więc muszę nie tylko znać wszystkie punkty widzenia, ale też je uznawać.[]Mój młody uczeń Wesley ma z tym trudności, ale wciąż pamiętam, jak sam byłem młody. Wierzę, że potrafi zrozumieć wartość innych perspektyw, i wierzę też w ciebie.[]A twoje \"specjalne zadanie\"? Hm, no to może tak... wróć do Nivary i przekaż jej ode mnie pozdrowienia, hohoho."
+  },
+  "Quest.TheElder.FarewellText.00": {
+    "en": "29de964c",
+    "pl": "Załatwione, Gorwinie."
+  },
+  "Quest.TheElder.FarewellText.01": {
+    "en": "bb9e885e",
+    "pl": "...Nie cierpię psot."
+  },
+  "Quest.TheElder.Name": {
+    "en": "ca3280d3",
+    "pl": "Starszy"
+  },
+  "Quest.TheElder.OverrideTurnInText": {
+    "en": "69303983",
+    "pl": "Porozmawiaj z Gorwinem"
+  },
+  "Quest.TheElvenForest.Description": {
+    "en": "c7a9186d",
+    "pl": "Przede mną piękny elfi las. Muszę iść przez niego dalej na zachód i znaleźć drogę do Nel'Vari."
+  },
+  "Quest.TheElvenForest.Name": {
+    "en": "30f7ec23",
+    "pl": "Elfi las"
+  },
+  "Quest.TheElvenForest.ProgressRequirements": {
+    "en": "42ad783c",
+    "pl": "Idź dalej przez bujny elfi las i znajdź Nel'Vari"
+  },
+  "Quest.TheEnchantress.Description": {
+    "en": "b4caebd2",
+    "pl": "Nivara poprosiła mnie, żeby poznać punkt widzenia dwojga jej najlepszych uczniów. Pierwsza jest Iris, Zaklinaczka. Muszę ją znaleźć i z nią porozmawiać."
+  },
+  "Quest.TheEnchantress.EndText": {
+    "en": "78b1d24a",
+    "pl": "Witaj, XX. Nivara mówiła, że będziesz mnie szukać. Zaufaj mi, wiele się od niej nauczysz.[]...W ramach jej lekcji chcę cię o coś poprosić. Pozwól, że wyjaśnię...[]Nel'Vari rozkwita najlepiej, gdy pozostaje w ukryciu. Tak jest dla nas bezpieczniej: otwieramy się tylko na tych, którzy okazali się przyjaciółmi, tak jak ty.[]Nel'Vari ukrywa potężne zaklęcie ochronne, zasilane przez przewodniki many rozmieszczone w całym mieście. Dzięki nasycaniu ich maną zaklęcie nie słabnie.[]Czy odwiedzisz każdy przewodnik i nasycisz go maną, by Nel'Vari pozostało ukryte?"
+  },
+  "Quest.TheEnchantress.FarewellText": {
+    "en": "b44c5f87",
+    "pl": "Zrobię to."
+  },
+  "Quest.TheEnchantress.Name": {
+    "en": "302eb65f",
+    "pl": "Zaklinaczka"
+  },
+  "Quest.TheEnchantress.OverrideTurnInText": {
+    "en": "56255558",
+    "pl": "Porozmawiaj z Iris i posłuchaj, co ma do powiedzenia"
+  },
+  "Quest.TheFogPuzzle.Description": {
+    "en": "ad5d68fa",
+    "pl": "Bariera zniknęła, czas znaleźć drogę przez las i dotrzeć do Withergate. Muszę ruszyć dalej na północ."
+  },
+  "Quest.TheFogPuzzle.Name": {
+    "en": "0e2bb26e",
+    "pl": "Mglista łamigłówka"
+  },
+  "Quest.TheFogPuzzle.ProgressRequirements": {
+    "en": "b34dd81d",
+    "pl": "Znajdź drogę przez mgłę"
+  },
+  "Quest.TheGeneralStore.Description": {
+    "en": "fdef71fb",
+    "pl": "Oto sklep wielobranżowy. Wejdę i zobaczę, co tu mają."
+  },
+  "Quest.TheGeneralStore.Name": {
+    "en": "903290d9",
+    "pl": "Sklep wielobranżowy"
+  },
+  "Quest.TheGrandTree.Description": {
+    "en": "95f5f4df",
+    "pl": "Nivara potrzebuje czasu, by przygotować się do naszej rozmowy. Muszę odczekać dwa dni, a potem spotkać się z Gorwinem w Wielkim Drzewie."
+  },
+  "Quest.TheGrandTree.EndText": {
+    "en": "39f68b14",
+    "pl": "Hej, XX! Starszy i Nivara są już chyba gotowi, nie sądzisz? Idź do Wielkiego Drzewa i zobacz, co i jak! To zaraz na północ od wioski."
+  },
+  "Quest.TheGrandTree.FarewellText": {
+    "en": "20295a51",
+    "pl": "Na północ? Jasne."
+  },
+  "Quest.TheGrandTree.Name": {
+    "en": "fea327c5",
+    "pl": "Wielkie Drzewo"
+  },
+  "Quest.TheGrandTree.OverrideTurnInText": {
+    "en": "f943028a",
+    "pl": "Idź na północ Nel'Vari i znajdź Gorwina w Wielkim Drzewie"
+  },
+  "Quest.TheGrandTree.ProgressRequirements": {
+    "en": "3fe6605d",
+    "pl": "Zadomów się w Nel'Vari, zanim Nivara przygotuje się do spotkania"
+  },
+  "Quest.TheGriffon.Description": {
+    "en": "775ffe29",
+    "pl": "Zaprzyjaźnij się z gryfem"
+  },
+  "Quest.TheGriffon.Name": {
+    "en": "8c7d5683",
+    "pl": "Gryf"
+  },
+  "Quest.TheGriffon.OverrideTurnInText": {
+    "en": "00638ff1",
+    "pl": "Dowiedz się, czego chce gryf"
+  },
+  "Quest.TheGriffon.ProgressRequirements": {
+    "en": "409f4126",
+    "pl": "Gryf zaprzyjaźniony"
+  },
+  "Quest.TheJoyOfWalkChoy.BBDescription": {
+    "en": "eb8e7399",
+    "pl": "Chcę zrobić orzeźwiającą sałatkę, żeby zachować jasność umysłu. Mało kto wie, że liście <color=#39CCFF>drep choi</color> świetnie się do tego nadają. Czy ktoś może mi dostarczyć <color=#39CCFF>3 drep choi</color>?"
+  },
+  "Quest.TheJoyOfWalkChoy.Description": {
+    "en": "af1ec7a9",
+    "pl": "Wesley chce <color=#39CCFF>drep choi</color>! Przynieś mu <color=#39CCFF>3 drep choi</color>"
+  },
+  "Quest.TheJoyOfWalkChoy.EndText": {
+    "en": "4efb6d81",
+    "pl": "Hm, wydają się odpowiedniej jakości. Dziękuję za trud i proszę, przyjmij to jako zapłatę."
+  },
+  "Quest.TheJoyOfWalkChoy.Name": {
+    "en": "6a8a6617",
+    "pl": "Radość z drep choi"
+  },
+  "Quest.TheKingsLostPet.Description": {
+    "en": "0739935e",
+    "pl": "Charon mówi, że coś blokuje dalszą drogę. Muszę to zbadać i jakoś usunąć przeszkodę. Charon cumuje przy mojej farmie, jeśli będę potrzebować powrotu."
+  },
+  "Quest.TheKingsLostPet.Name": {
+    "en": "d21a3249",
+    "pl": "Zagubiony pupil króla"
+  },
+  "Quest.TheKingsLostPet.ProgressRequirements": {
+    "en": "841a15c9",
+    "pl": "Pokonaj żarożmiję"
+  },
+  "Quest.TheKnightsShoe.BBDescription": {
+    "en": "b87aae3a",
+    "pl": "Witajcie! Czy znajdzie się odważna dusza, która przyniesie mi <color=#39CCFF>podkowę</color>? Mojemu koniowi brakuje tylko jednej! Cayde powinien już mieć gotową do odbioru. Serdecznie dziękuję za pomoc, opłatę za dostawę uiszczę na miejscu."
+  },
+  "Quest.TheKnightsShoe.Description": {
+    "en": "b78063f4",
+    "pl": "Podkowa dla Widmowego Rycerza:\nOdbierz <color=#39CCFF>podkowę</color> od Cayde'a w sklepie z pupilami i zanieś ją Widmowemu Rycerzowi."
+  },
+  "Quest.TheKnightsShoe.EndText": {
+    "en": "d66fbc57",
+    "pl": "Aha, właśnie tego mi trzeba! Dziękuję, XX. Teraz muszę już tylko znaleźć konia![]Proszę, przyjmij za przysługę trochę biletów."
+  },
+  "Quest.TheKnightsShoe.Name": {
+    "en": "2ab8ded8",
+    "pl": "Rycerska podkowa"
+  },
+  "Quest.TheManaConduits.Description": {
+    "en": "e545ba3a",
+    "pl": "Iris poprosiła mnie o nasycenie maną przewodników many w Nel'Vari. Każdy muszę nasycić przynajmniej raz, a potem znów z nią porozmawiać. Pierwszy stoi przy ścieżce prowadzącej z wioski na moją farmę. Drugi jest obok zagród dla zwierząt. Trzeci na placu, niedaleko miejsca, gdzie lubi wylegiwać się Caspain. Ostatni stoi przy Wielkim Drzewie."
+  },
+  "Quest.TheManaConduits.EndText": {
+    "en": "3cd71d1b",
+    "pl": "Dziękuję, XX... Dawno temu nasz sposób życia, a nawet samo nasze istnienie, były poważnie zagrożone. Nie chcę o tym mówić, ale nie chcę też, by coś takiego kiedykolwiek się powtórzyło.[]Dlatego najlepiej, żeby Nel'Vari pozostało w ukryciu. Nie wiem, czy się ze mną zgodzisz, ale i tak dziękuję za pomoc.[]Nivara jest znakomitą nauczycielką, więc bierz sobie do serca wszystko, co ci mówi."
+  },
+  "Quest.TheManaConduits.FarewellText.00": {
+    "en": "9b0ab5bc",
+    "pl": "Dzięki, Iris."
+  },
+  "Quest.TheManaConduits.FarewellText.01": {
+    "en": "9df1da09",
+    "pl": "Idę szukać Vaana."
+  },
+  "Quest.TheManaConduits.Name": {
+    "en": "b4f70c86",
+    "pl": "Przewodniki many"
+  },
+  "Quest.TheManaConduits.OverrideTurnInText": {
+    "en": "ee7fffd3",
+    "pl": "Wróć do Iris"
+  },
+  "Quest.TheManaConduits.ProgressRequirements": {
+    "en": "6b04211c",
+    "pl": "Nasyć każdy przewodnik co najmniej 10 punktami many"
+  },
+  "Quest.TheMilkmanCometh.BBDescription": {
+    "en": "dff001d3",
+    "pl": "Kawiarnia potrzebuje pomocy!\nW tym tygodniu nie dotarła jedna z dostaw i szybko kończy nam się <color=#39CCFF>mleko</color>. Potrzebujemy 5 butelek <color=#39CCFF>mleka</color>, żeby dotrwać do następnej. Prosimy jak najszybciej!"
+  },
+  "Quest.TheMilkmanCometh.Description": {
+    "en": "1e33fc27",
+    "pl": "W kawiarni kończy się <color=#39CCFF>mleko</color>, bo nie dotarła dostawa. Przynieś Heather do kawiarni 5 butelek <color=#39CCFF>mleka</color>."
+  },
+  "Quest.TheMilkmanCometh.EndText": {
+    "en": "d1e96fb8",
+    "pl": "Uff! Naprawdę ratujesz mi skórę. Nie mogę zapłacić złotem, ale masz kawę na koszt firmy."
+  },
+  "Quest.TheMilkmanCometh.Name": {
+    "en": "3d194c62",
+    "pl": "Mleko na progu"
+  },
+  "Quest.TheMoonDragon.Description": {
+    "en": "76923e81",
+    "pl": "Dynus przebywa zaraz za salą ołtarzową. Nadszedł czas, by stawić czoła Smokowi Księżyca!"
+  },
+  "Quest.TheMoonDragon.Name": {
+    "en": "cde6b710",
+    "pl": "Smok Księżyca"
+  },
+  "Quest.TheMoonDragon.ProgressRequirements.": {
+    "en": "89981878",
+    "pl": "Staw czoła Dynusowi, Smokowi Księżyca"
+  },
+  "Quest.TheMusicalProdigy.Description": {
+    "en": "4cd20e46",
+    "pl": "Elios powiedział mi, że o barierze z mgły może coś wiedzieć Claude, muzyczny geniusz. Muszę go znaleźć i zapytać, czy podzieli się swoją wiedzą."
+  },
+  "Quest.TheMusicalProdigy.EndText": {
+    "en": "2f2cf602",
+    "pl": "Hm? Czego chcesz?[]... ... ...[]Elios?[]... ... ...[]Och. Słuchaj, to brzmi poważnie, ale chyba nie mogę ci w tym pomóc.[]A tak właściwie, <i>co</i> powiedział ci Elios?[]...Albo nie, nieważne.[]Przykro mi, ale lepiej zapomnij o tym, co mówił Elios.[]<i>Wygląda na to, że Claude nie jest gotów mówić o tym, co wie. Może Lucia, która rządzi miasteczkiem, wie o nim coś więcej?</i>"
+  },
+  "Quest.TheMusicalProdigy.FarewellText.00": {
+    "en": "9f66fb96",
+    "pl": "Och. No to przepraszam za kłopot..."
+  },
+  "Quest.TheMusicalProdigy.FarewellText.01": {
+    "en": "5b024a54",
+    "pl": "Dobra, zachowaj swoje sekrety."
+  },
+  "Quest.TheMusicalProdigy.OverrideTurnInText": {
+    "en": "662630bd",
+    "pl": "Porozmawiaj z Claude'em"
+  },
+  "Quest.ThePathEnds.Description": {
+    "en": "18314bb1",
+    "pl": "Salix wspominał, że jego przyjaciel jest uśpiony i nie ma many. Ciekawe, czy nasycenie maną go obudzi."
+  },
+  "Quest.ThePathEnds.Name": {
+    "en": "198f99c2",
+    "pl": "Koniec ścieżki"
+  },
+  "Quest.ThePathEnds.tProgressRequirements": {
+    "en": "80eb978b",
+    "pl": "Nasyć maną przyjaciela Salixa"
+  },
+  "Quest.ThePoemsSecrets.Description": {
+    "en": "ea49a500",
+    "pl": "Kamień Języków przetłumaczył tekst i okazało się, że to jakiś elfi wiersz. Nie mam pojęcia, co znaczy, ale może Edwin w karczmie coś mi podpowie."
+  },
+  "Quest.ThePoemsSecrets.EndText": {
+    "en": "6a0db465",
+    "pl": "Hm? To znowu ty? <i>*hik*</i>. Co takiego? Wiesz już, co jest w tym tekście z Nel'Vari, hę? No i co tam stoi?[]...[]...Heh. No więc ten twój \"tajemniczy tekst z Nel'Vari\" to nic innego jak zwykła elfia kołysanka. Mamusia i tatko śpiewali mi ją co wieczór do snu, heh.[]Mógłbym ci powiedzieć, co według mnie znaczy, ale to będzie kosztować... Powiedzmy tak... Mam u Mari otwarty rachunek za trunki. Ostatnio suszy mi głowę, żebym go spłacił.[]Ty spłacisz za mnie rachunek, a ja ci wszystko wyjaśnię. Proste, nie? <i>*hik*</i> Heh..."
+  },
+  "Quest.ThePoemsSecrets.FarewellText": {
+    "en": "d853c85a",
+    "pl": "Umowa stoi."
+  },
+  "Quest.ThePoemsSecrets.Name": {
+    "en": "7e0b9a7c",
+    "pl": "Sekrety wiersza"
+  },
+  "Quest.ThePoemsSecrets.OverrideTurnInText": {
+    "en": "e0d1f82d",
+    "pl": "Porozmawiaj z Edwinem w karczmie"
+  },
+  "Quest.TheRedwashCorsair.Description": {
+    "en": "9cc2f760",
+    "pl": "Żeby wejść do Świętej Groty, potrzebujemy specjalnej pieczęci. Może być przechowywana w fabryce na skraju Głębin Brinestone. Karish uważa, że miejscowy korsarz mógłby nas tam przemycić. Muszę porozmawiać z korsarzem w karczmie w Brinestone."
+  },
+  "Quest.TheSunDragon.Description": {
+    "en": "e392e4a5",
+    "pl": "Muszę porozmawiać z Eliosem, Smokiem Słońca, i go wysłuchać. Na Smoczy Szczyt może mnie zaprowadzić Roza z koszar."
+  },
+  "Quest.TheSunDragon.Name": {
+    "en": "9ce5e1a9",
+    "pl": "Smok Słońca"
+  },
+  "Quest.TheSunDragon.ProgressRequirements": {
+    "en": "f8a6dba0",
+    "pl": "Porozmawiaj z Eliosem"
+  },
+  "Quest.TheSunDragonsProtection.D1": {
+    "en": "dd063a15",
+    "pl": "No dobrze, wiesz, jak to działa, XX. Daj mi znać, gdy porozmawiasz z Eliosem, i wrócimy do miasteczka."
+  },
+  "Quest.TheSunDragonsProtection.D2": {
+    "en": "34f26242",
+    "pl": "Znowu eskorta do Eliosa? No dobrze, w końcu to mój obowiązek. Chodźmy."
+  },
+  "Quest.TheSunDragonsProtection.D3": {
+    "en": "92d8f7fc",
+    "pl": "Elios już z tobą rozmawiał? A może chcesz już wracać?"
+  },
+  "Quest.TheSunDragonsProtection.D4": {
+    "en": "890dccc9",
+    "pl": "Witaj. Wybierasz się na Smoczy Szczyt?"
+  },
+  "Quest.TheSunDragonsProtection.D5": {
+    "en": "a22ccd5f",
+    "pl": "No, jesteśmy na miejscu. Porozmawiasz ze Smokiem Słońca? Czy ciągniesz mnie tu na górę bez powodu?"
+  },
+  "Quest.TheSunDragonsProtection.D6": {
+    "en": "9de16b11",
+    "pl": "Co takiego? Znowu potrzebujesz eskorty na Smoczy Szczyt? Dobrze. Za mną."
+  },
+  "Quest.TheSunDragonsProtection.D7": {
+    "en": "2f547c24",
+    "pl": "Ty pierwsza, Rozo."
+  },
+  "Quest.TheSunDragonsProtection.D8": {
+    "en": "aacd0d24",
+    "pl": "Potrzebuję eskorty na Smoczy Szczyt."
+  },
+  "Quest.TheSunDragonsProtection.D9": {
+    "en": "7addce88",
+    "pl": "Dzięki, prowadź!"
+  },
+  "Quest.TheTab.Description": {
+    "en": "f3ef3257",
+    "pl": "Edwin zgodził się powiedzieć mi coś więcej o zagadkowym nelvariańskim wierszu. Wystarczy spłacić jego rachunek za trunki, więc muszę porozmawiać o tym z Mari w karczmie."
+  },
+  "Quest.TheTab.Name": {
+    "en": "027fe4e6",
+    "pl": "Rachunek"
+  },
+  "Quest.TheTab.OverrideTurnInText": {
+    "en": "0a499915",
+    "pl": "Porozmawiaj z Mari o spłacie rachunku Edwina"
+  },
+  "Quest.TheThreeCities.Description": {
+    "en": "ca271ec5",
+    "pl": "Lucia kazała mi porozmawiać z Bernardem w ratuszu i dowiedzieć się, czego potrzebujemy do ceremonii pokojowej z Nel'Vari i Withergate. Muszę porozmawiać z Bernardem!"
+  },
+  "Quest.TheThreeCities.Name": {
+    "en": "49c3bc2b",
+    "pl": "Trzy miasta"
+  },
+  "Quest.TheThreeCities.OverrideTurnInText": {
+    "en": "e2aafe03",
+    "pl": "Porozmawiaj z Bernardem"
+  },
+  "Quest.TheTrap.Description": {
+    "en": "1044bb0d",
+    "pl": "Solon zamówił w sklepie wielobranżowym \"pułapkę na smoka\". Muszę ją odebrać i przynieść do kamieniołomu."
+  },
+  "Quest.TheTrap.EndText": {
+    "en": "0ae82c98",
+    "pl": "Po zamówienie Solona? Dobra, chwileczkę.[]... ... ...[]Proszę, oto i ona! ...Jak to \"to tylko pusta skrzynia\"? Złapie tego smoka bez problemu, zaufaj mi!"
+  },
+  "Quest.TheTrap.Name": {
+    "en": "06441e14",
+    "pl": "Pułapka"
+  },
+  "Quest.TheWearyHunter.BBDescription": {
+    "en": "55995101",
+    "pl": "Nie mogę spać, potrzebna pomoc!\nPodobno w sklepie z płytami mają dobrą płytę, przy której zasnę. Czy ktoś mógłby przynieść mi <color=#39CCFF>płytę z kołysanką</color>? Od wieków porządnie nie spałem, więc będę bardzo wdzięczny!"
+  },
+  "Quest.TheWearyHunter.Description": {
+    "en": "39fd573d",
+    "pl": "Raimi ma kłopoty ze snem. Przynieś mu <color=#39CCFF>płytę z kołysanką</color> ze sklepu z płytami."
+  },
+  "Quest.TheWearyHunter.EndTex": {
+    "en": "67e8a6b0",
+    "pl": "Dzięki niebiosom, że ktoś się zgłosił. Nie wiem, co by się ze mną stało po kolejnej nieprzespanej nocy.[]Proszę, to powinno pokryć koszt płyty z nawiązką. Wielkie dzięki!"
+  },
+  "Quest.TheWearyHunter.Name": {
+    "en": "98589824",
+    "pl": "Niewyspany łowca"
+  },
+  "Quest.TheWhirlpool.Description": {
+    "en": "6ad52bdb",
+    "pl": "Na mojej farmie powstał dziwny wir, a przy nim kręci się jakiś rybolud. Muszę zdobyć się na odwagę, wejść do wiru i zbadać sprawę osobiście."
+  },
+  "Quest.TheWhirlpool.Name": {
+    "en": "4d5715cd",
+    "pl": "Wir"
+  },
+  "Quest.TheWhirlpool.OverrideTurnInText": {
+    "en": "c0397bc5",
+    "pl": "Wejdź do wiru"
+  },
+  "Quest.TheWorldDragon.Description": {
+    "en": "a1ff74b2",
+    "pl": "Nadszedł czas, by wreszcie spotkać Smoczycę Świata. Do jej sanktuarium prowadzi droga na północ od Wielkiego Drzewa w Nel'Vari."
+  },
+  "Quest.TheWorldDragon.Name": {
+    "en": "c65e2c94",
+    "pl": "Smoczyca Świata"
+  },
+  "Quest.TheWorldDragon.OverrideTurnInText": {
+    "en": "16521ad5",
+    "pl": "Spotkaj się ze Smoczycą Świata na północ od Wielkiego Drzewa"
+  },
+  "Quest.ThievesOfTheDeep.BBDescription": {
+    "en": "8ff17791",
+    "pl": "Przeklęci złodzieje! Co noc przychodzą pod mój dom i kradną mi wszystkie koralowe kwiaty. A wiecie, one wcale nie rosną tak łatwo. Rozwiesiłem <color=#3969ff>sieci rybackie</color>, żeby złapać złodziei, ale ledwo skończyłem... sam w nie jakoś przez pomyłkę wszedłem. Teraz potrzebuję nowych. <color=#3969ff>3 duże sieci rybackie</color> załatwią sprawę!"
+  },
+  "Quest.ThievesOfTheDeep.Description": {
+    "en": "e4369407",
+    "pl": "Maurie próbuje złapać złodziei w <color=#3969ff>sieci rybackie</color>. Przynieś mu <color=#3969ff>3 duże sieci rybackie</color>, by mógł zastawić swoją genialną pułapkę."
+  },
+  "Quest.ThievesOfTheDeep.EndText": {
+    "en": "9715d957",
+    "pl": "O, te sieci wyglądają na naprawdę porządne i mocne. Od razu je rozwieszę i, yyy... postaram się w nie nie zaplątać. Ale jeśli <i>jednak</i>, to po prostu poproszę cię o nowe! Zawsze to jakaś pociecha, nie?"
+  },
+  "Quest.ThievesOfTheDeep.Name": {
+    "en": "09b47f45",
+    "pl": "Złodzieje z głębin"
+  },
+  "Quest.TimeToRelax.Description": {
+    "en": "61a0d65b",
+    "pl": "Sprawa psotnego smoczątka załatwiona, a Solon ma nawet nowego przyjaciela. Do końca dnia należy mi się odpoczynek."
+  },
+  "Quest.TimeToRelax.Name": {
+    "en": "e69966d9",
+    "pl": "Pora na odpoczynek"
+  },
+  "Quest.TimeToRelax.OverrideTurnInText": {
+    "en": "997b3b27",
+    "pl": "Ciesz się wolnym do końca dnia"
+  },
+  "Quest.ToastInNeed.BBDescription": {
+    "en": "303c67b7",
+    "pl": "Jesień to idealna pora roku. W jesienne poranki zawsze jem tosty z dżemem, tylko że dżem mi się skończył. Zapłacę temu, kto przyniesie mi <color=#39CCFF>1 dżem borówkowy</color>."
+  },
+  "Quest.ToastInNeed.Description": {
+    "en": "15c36461",
+    "pl": "Amanda chce dżemu do porannych tostów. Przynieś jej <color=#39CCFF>1 dżem borówkowy</color>."
+  },
+  "Quest.ToastInNeed.EndText": {
+    "en": "d9d480bd",
+    "pl": "Czy to dżem borówkowy? Nigdy bym nie pomyślała, że robisz dżemy, ale zdarzało mi się już mylić. Rzadko. Dzięki, a to zapłata."
+  },
+  "Quest.ToastInNeed.Name": {
+    "en": "52d1ec02",
+    "pl": "Tost w potrzebie"
+  },
+  "Quest.ToastInNeed.OverrideTurnInText": {
+    "en": "1c51857e",
+    "pl": "Przynieś Amandzie 1 dżem borówkowy"
+  },
+  "Quest.Todder.O1": {
+    "en": "bbff7b98",
+    "pl": "O co chodzi?"
+  },
+  "Quest.Toddler.D": {
+    "en": "8a2441e8",
+    "pl": "Hej, PPP, pomożesz mi?"
+  },
+  "Quest.Toddler.O1a": {
+    "en": "c6226eb2",
+    "pl": "Już się robi, skarbie!"
+  },
+  "Quest.Toddler.O1b": {
+    "en": "9f63baa7",
+    "pl": "Hmm... Może jak trochę podrośniesz."
+  },
+  "Quest.ToDragonsMeet.Description": {
+    "en": "0d93244d",
+    "pl": "Muszę spotkać się z Eliosem. W koszarach znajdę Rozę i poproszę ją o eskortę na Smoczy Szczyt."
+  },
+  "Quest.ToDragonsMeet.EndText": {
+    "en": "961bedd2",
+    "pl": "Spocznij, XX.[]... ... ...[]Hę? Potrzebujesz eskorty na Smoczy Szczyt?[]Przykro mi, ale nie mogę tego zrobić. Teraz każdy żołnierz musi być gotowy bronić Sun Haven przed atakiem.[]W zasadzie <i>mogłabym</i> oddać ci Pinta, ale... tylko by cię spowalniał. Szczerze mówiąc, nie sądzę, żeby eskorta była ci jeszcze potrzebna.[]Idź przez wschodnią dzicz, a potem na północ, na Smoczy Szczyt. Tylko uważaj na kaktusy, żołnierzu."
+  },
+  "Quest.ToDragonsMeet.FarewellText.01": {
+    "en": "deddb2f8",
+    "pl": "Kaktusy...?"
+  },
+  "Quest.ToDragonsMeet.Name": {
+    "en": "6670878b",
+    "pl": "Na Smoczy Szczyt"
+  },
+  "Quest.ToDragonsMeet.OverrideTurnInText": {
+    "en": "9ca3a76f",
+    "pl": "Porozmawiaj z Rozą o eskorcie na Smoczy Szczyt"
+  },
+  "Quest.TomatoesAndSugar.Description": {
+    "en": "7d80716d",
+    "pl": "Liam potrzebuje soku pomidorowego, żeby upiec chleb pomidorowy dla Claude'a. Muszę przyrządzić sok w garnku i zanieść go Liamowi."
+  },
+  "Quest.TomatoesAndSugar.EndText": {
+    "en": "c29dcd0a",
+    "pl": "To ten sok pomidorowy? Świetnie, chleb Claude'a będzie gotowy jutro z samego rana!"
+  },
+  "Quest.TomatoesAndSugar.FarewellText.00": {
+    "en": "63803426",
+    "pl": "Do jutra, Liam!"
+  },
+  "Quest.TomatoesAndSugar.FarewellText.01": {
+    "en": "d43e6ad2",
+    "pl": "Ech, ale ja nie chcę czekać!"
+  },
+  "Quest.TomatoesAndSugar.ItemRequirements": {
+    "en": "d89aa693",
+    "pl": "Przyrządź w garnku 1 sok pomidorowy"
+  },
+  "Quest.TomatoesAndSugar.Name": {
+    "en": "fb8ed073",
+    "pl": "Pomidory i cukier"
+  },
+  "Quest.TomatoesAndSugar.OverrideTurnInText": {
+    "en": "85394763",
+    "pl": "Zanieś sok pomidorowy Liamowi"
+  },
+  "Quest.TopisStudies.Description": {
+    "en": "b49554d0",
+    "pl": "Znajdź <color=#39CCFF>zeszyt Topiego</color> gdzieś w Sun Haven i nikomu o tym nie mów!"
+  },
+  "Quest.TopisStudies.Dialogue": {
+    "en": "253b04c9",
+    "pl": "Hej, XX! Potrzebuję pomocy, ale musisz dochować tajemnicy. Obiecujesz, że nikomu nie powiesz?"
+  },
+  "Quest.TopisStudies.EndText": {
+    "en": "7a4fca9a",
+    "pl": "Dziękuję, XX! Mam u ciebie wielki dług! Weź to, to wszystkie moje oszczędności!"
+  },
+  "Quest.TopisStudies.Name": {
+    "en": "54202a62",
+    "pl": "Nauka Topiego"
+  },
+  "Quest.TopisStudies.O2": {
+    "en": "3395aca9",
+    "pl": "Dobrze, obiecuję. Jak mogę pomóc?"
+  },
+  "Quest.TopisStudies.O2a": {
+    "en": "f06b92df",
+    "pl": "Znajdę twój zeszyt, Topi."
+  },
+  "Quest.TopisStudies.O2b": {
+    "en": "df76f576",
+    "pl": "Przepraszam, teraz nie mogę pomóc."
+  },
+  "Quest.TopisStudies.R1": {
+    "en": "172bf1df",
+    "pl": "Przepraszam, ale musisz mi obiecać, że nie powiesz, bo mogę mieć kłopoty."
+  },
+  "Quest.TopisStudies.R2": {
+    "en": "2c439165",
+    "pl": "Rodzice ciągle mi ostatnio mówią, że mam być bardziej odpowiedzialny, a ja co? Zgubiłem zeszyt! Mam w nim wszystko ze szkoły. Znajdziesz go dla mnie?"
+  },
+  "Quest.TopisStudies.R2a": {
+    "en": "b7918bad",
+    "pl": "Ale ulga. Ratujesz mi życie, XX."
+  },
+  "Quest.TopisStudies.R2b": {
+    "en": "87a02d5d",
+    "pl": "Oj... Tata miał rację, jestem nieodpowiedzialny. Chyba lepiej zacznę robić lekcje od nowa."
+  },
+  "Quest.TouchSand.BBDescription": {
+    "en": "5ddd517c",
+    "pl": "Buduję największy zamek z piasku NA ŚWIECIE, ale potrzebuję bardzo, bardzo dużo piasku!! Czy ktoś mi pomoże? Myślę, że <color=#39CCFF>15 porcji piasku</color> wystarczy... Chyba."
+  },
+  "Quest.TouchSand.Description": {
+    "en": "fe002624",
+    "pl": "Twoje dziecko chce zbudować olbrzymi zamek z piasku. Przynieś mu <color=#39CCFF>15 porcji piasku</color>."
+  },
+  "Quest.TouchSand.EndText": {
+    "en": "616f3386",
+    "pl": "Dziękuję, PPP! Jesteś naj-naj-najlepszym skarbem na świecie. Tylko... Yyy, jak ja uniosę ten cały piasek? No trudno, zbuduję zamek tutaj! Aha, a to dla ciebie za pomoc!"
+  },
+  "Quest.TouchSand.Name": {
+    "en": "4e03e66c",
+    "pl": "Zamek z piasku"
+  },
+  "Quest.ToutThatTrout.BBDescription": {
+    "en": "b0c81a09",
+    "pl": "Szukam pstrąga!\nTak dawno nie jadłem dobrego pstrąga, że nie pamiętam już, jak smakuje. Bardzo się ucieszę, jeśli ktoś przyniesie mi <color=#39CCFF>1 pstrąga tęczowego</color>."
+  },
+  "Quest.ToutThatTrout.Description": {
+    "en": "b64fc176",
+    "pl": "Lester ma ochotę na rybę. Przynieś mu <color=#39CCFF>1 pstrąga tęczowego</color>."
+  },
+  "Quest.ToutThatTrout.EndText": {
+    "en": "3f98f2a0",
+    "pl": "O, hej. Zaraz, naprawdę masz dla mnie pstrąga? Jak miło![]Wielkie dzięki, pozwól, że się odwdzięczę. Proszę, weź to."
+  },
+  "Quest.ToutThatTrout.Name": {
+    "en": "cdf2b340",
+    "pl": "Pstrąg pierwsza klasa"
+  },
+  "Quest.TownPanic.Description": {
+    "en": "6312f4c5",
+    "pl": "Mam wiele do omówienia z władzami miasteczka w sprawie Withergate. Muszę spotkać się z Lucią na naradzie w ratuszu. Oby nic nie poszło źle..."
+  },
+  "Quest.TownPanic.Name": {
+    "en": "7662744d",
+    "pl": "Panika w miasteczku"
+  },
+  "Quest.TownPanic.OverrideTurnInText": {
+    "en": "3ef34ec8",
+    "pl": "Spotkaj się jutro z Lucią w ratuszu"
+  },
+  "Quest.TreasureHunt.Description": {
+    "en": "7ccc8533",
+    "pl": "Anne wspaniałomyślnie zgodziła się pożyczyć mi Kamień Języków. Muszę tylko wykopać jej skarby ukryte w lesie. Przeszukam lasy na zachód od Sun Haven i rozejrzę się za niepozornymi kopczykami ziemi."
+  },
+  "Quest.TreasureHunt.EndText": {
+    "en": "385022aa",
+    "pl": "Łał, całkiem szybko ci poszło, jak na takie zadanie. Dobra, XX, umowa to umowa. Możesz na razie pożyczyć mój kamień.[]A przy okazji daj mi znać, jak działa. Obiecywano mi, że tłumaczy <i>każdy</i> język. Nie żeby akurat mnie na coś się to przydało.[]W podróżach poznałam mnóstwo języków. I wiesz co? Pieniądze mówią same za siebie... ale umiejętność targowania się też."
+  },
+  "Quest.TreasureHunt.FarewellText.00": {
+    "en": "e9fefa14",
+    "pl": "Wielkie dzięki, Anne!"
+  },
+  "Quest.TreasureHunt.FarewellText.01": {
+    "en": "b28b4e59",
+    "pl": "Na pewno oddam ci kamień."
+  },
+  "Quest.TreasureHunt.Name": {
+    "en": "f9488b73",
+    "pl": "Poszukiwanie skarbów"
+  },
+  "Quest.TreasureHunt.OverrideTurnInText": {
+    "en": "34e8ea9a",
+    "pl": "Przytargaj Anne wszystkie jej łupy"
+  },
+  "Quest.TreasureHunt.ProgressRequirements": {
+    "en": "e9cf80ec",
+    "pl": "Wykop worki ze skarbami Anne"
+  },
+  "Quest.TreatsToEat.BBDescription": {
+    "en": "b0aecff8",
+    "pl": "Witajcie. Mały Jabbu poprosił mnie o całą górę słodkości! Z chęcią mu je zrobię, ale żeby nasycić tego młodzieńca, potrzebuję sporo składników. Czy ktoś ulituje się nad starymi kośćmi i przyniesie mi <color=#3969ff>20 worków mąki</color>? Nie szkodzi, jeśli będzie całkiem mokra, w końcu jesteśmy w Głębinach!"
+  },
+  "Quest.TreatsToEat.Description": {
+    "en": "628dedad",
+    "pl": "Odie ma upiec smakołyki dla Jabbu. Potrzebuje do tego <color=#3969ff>20 worków mąki</color>."
+  },
+  "Quest.TreatsToEat.EndText": {
+    "en": "a6c61c5d",
+    "pl": "Tyle mąki wystarczy na mnóstwo smakołyków dla małego Jabbu! Jaki to przystojny chłopiec, z każdym dniem większy! Dziękuję, złociutkie. Proszę, to za fatygę."
+  },
+  "Quest.TreatsToEat.Name": {
+    "en": "373daa75",
+    "pl": "Coś na ząb"
+  },
+  "Quest.Treeclimbing.Description": {
+    "en": "34c1cd1b",
+    "pl": "Stara ścieżka na Wielkie Drzewo zaczyna się zaraz za drzwiami na pierwszym piętrze. Lepiej nie spaść podczas wspinaczki."
+  },
+  "Quest.Treeclimbing.Name": {
+    "en": "085cf095",
+    "pl": "Wspinaczka na drzewo"
+  },
+  "Quest.Treeclimbing.OverrideTurnInText": {
+    "en": "89849189",
+    "pl": "Wespnij się na Wielkie Drzewo"
+  },
+  "Quest.TroublingNews.Name": {
+    "en": "cb22d226",
+    "pl": "Niepokojące wieści"
+  },
+  "Quest.TrySomethingNew.BBDescription": {
+    "en": "4d6edf55",
+    "pl": "Cześć! Próbuję znaleźć sobie nowe hobby i szukam <color=#39CCFF>krosna</color>. Jeśli ktoś ma zbędne krosno, chętnie się na coś wymienię!"
+  },
+  "Quest.TrySomethingNew.Description": {
+    "en": "4dbf34d7",
+    "pl": "Giuseppe szuka nowego hobby. Przynieś mu na początek <color=#39CCFF>1 krosno</color>."
+  },
+  "Quest.TrySomethingNew.EndText": {
+    "en": "f91d0f57",
+    "pl": "No i super, będzie zabawa! Naprawdę można na ciebie liczyć. Proszę, weź to w zamian. Nie wiem, ile jest warte, ale włożyłem w to całe serce."
+  },
+  "Quest.TrySomethingNew.Name": {
+    "en": "b4b635df",
+    "pl": "Coś nowego"
+  },
+  "Quest.TurnInToYourKid": {
+    "en": "17cf6c5a",
+    "pl": "Wróć do swojego dziecka"
+  },
+  "Quest.TurnUpTheHeat.BBDescription": {
+    "en": "ba3b23af",
+    "pl": "Hej! Dziś wieczorem na specjalną okazję chcę zrobić moje superostre burgery. Problem w tym, że potrzebuję więcej ostrego, naprawdę ostrego sosu! Wystarczy <color=#39CCFF>1 ostry sos</color>!"
+  },
+  "Quest.TurnUpTheHeat.BBDescription.PS": {
+    "en": "1053d74f",
+    "pl": "A, przy okazji: podobno pierwszorzędny <color=#39CCFF>ostry sos</color> można zdobyć ze skorpieprzy na <color=#39CCFF>plaży</color>!"
+  },
+  "Quest.TurnUpTheHeat.Description": {
+    "en": "d0658468",
+    "pl": "Ronald chce zrobić superostre burgery. Przynieś mu <color=#39CCFF>1 ostry sos</color>, żeby mógł zacząć gotować."
+  },
+  "Quest.TurnUpTheHeat.EndText": {
+    "en": "147134ec",
+    "pl": "Ekstra! Wygląda dokładnie na to, czego mi trzeba. Wielkie dzięki! Weź to w nagrodę."
+  },
+  "Quest.TurnUpTheHeat.Name": {
+    "en": "f1374e13",
+    "pl": "Podkręć ogień"
+  },
+  "Quest.TurnUpTheHeat.OverrideTurnInText": {
+    "en": "f616dd4a",
+    "pl": "Przynieś Ronaldowi ostry sos"
+  },
+  "Quest.TurtlelyAwesome.BBDescription": {
+    "en": "e1922dd5",
+    "pl": "Moje żółwie uwielbiają jeść warzywa, ale matka i ojciec mówią, że zimą trudno o świeże. Czytałem encyklopedię ojca i natrafiłem na odpowiednią zimową roślinę, która uszczęśliwi moje żółwie. Czy ktoś może mi przynieść <color=#3969ff>8 balonowych owoców</color>? Mam nagrodę dla tego, kto mi pomoże."
+  },
+  "Quest.TurtlelyAwesome.Description": {
+    "en": "e73ae16c",
+    "pl": "Minji chce zimowego pokarmu dla swoich żółwi. Przynieś mu <color=#39CCFF>8 balonowych owoców</color>."
+  },
+  "Quest.TurtlelyAwesome.EndText": {
+    "en": "df7da96a",
+    "pl": "Ach, balonowe owoce, które zamówiłem. Tak... Wydają się odpowiedniej jakości. W imieniu moich żółwi: oto twoja nagroda."
+  },
+  "Quest.TurtlelyAwesome.Name": {
+    "en": "9a775862",
+    "pl": "Żółwiowo wspaniale"
+  },
+  "Quest.UnburiedTreasure.BBDescription": {
+    "en": "5dc2bdce",
+    "pl": "Mam wielką skrzynię rzeczy, które chcę zakopać z całkowicie normalnych powodów. Problem w tym, że zgubiłem łopatę! Może wystarczy <color=#3969ff>motyka</color>? <color=#3969ff>1 żelazna motyka</color> załatwi sprawę."
+  },
+  "Quest.UnburiedTreasure.Description": {
+    "en": "f076fc5b",
+    "pl": "Steve potrzebuje czegoś w rodzaju łopaty, by zakopać skrzynię \"rzeczy\". Przynieś mu <color=#3969ff>1 żelazną motykę</color>, żeby mógł zacząć kopać."
+  },
+  "Quest.UnburiedTreasure.EndText": {
+    "en": "5b85c655",
+    "pl": "Dzięki, lądowcu. Idę zakopać mój kradziony skarb... Yyy, to znaczy moje <i>rzeczy</i>. Masz, jak ci to dam, łatwiej ci będzie trzymać język za zębami?"
+  },
+  "Quest.UnburiedTreasure.Name": {
+    "en": "e68a3c5c",
+    "pl": "Niezakopany skarb"
+  },
+  "Quest.UndercoverArchmage.Description": {
+    "en": "c2b3a9fc",
+    "pl": "Donovan nie zawiódł! Wprowadzi Lucię do miasta. Muszę wrócić do niej pod Withergate i przekazać dobre wieści."
+  },
+  "Quest.UndercoverArchmage.Name": {
+    "en": "83a126f6",
+    "pl": "Arcymagini pod przykrywką"
+  },
+  "Quest.UnderwaterFashion.BBDescription": {
+    "en": "6a45a5cf",
+    "pl": "Och, to wszystkie wodorosty, o które prosiłam? Hehe, przyznam się: poprosiłam o trochę więcej, żeby zrobić sobie nowy kapelusz! Należy ci się ta nagroda i moje podziękowania!"
+  },
+  "Quest.UnderwaterFashion.Description": {
+    "en": "76543b8b",
+    "pl": "Elmira prosi o <color=#3969ff>wodorosty</color> do naprawy podartej sukni. Przynieś Elmirze <color=#3969ff>10 wodorostów</color>, żeby mogła ją załatać."
+  },
+  "Quest.UnderwaterFashion.EndText": {
+    "en": "879bdb8f",
+    "pl": "Witajcie! Podarłam suknię podczas zwiedzania raf koralowych i byłoby okropnie, gdyby ktoś mnie w takiej zobaczył! Gdyby ktoś przyniósł mi <color=#3969ff>10 wodorostów</color>, naprawiłabym ją tak, że byłaby jak nowa! Spokojnie, oczywiście czeka nagroda."
+  },
+  "Quest.UnderwaterFashion.Name": {
+    "en": "9fb6c33f",
+    "pl": "Podwodna moda"
+  },
+  "Quest.UnwelcomeGuest.Description": {
+    "en": "b9dfef40",
+    "pl": "Czas zobaczyć Withergate na własne oczy. Muszę wejść po drabinie z kanałów do miasta. Charon cumuje przy mojej farmie i w razie potrzeby zabierze mnie z powrotem do Withergate."
+  },
+  "Quest.UnwelcomeGuest.Name": {
+    "en": "7e8cf8b1",
+    "pl": "Nieproszony gość"
+  },
+  "Quest.UnwelcomeGuest.ProgressRequirements": {
+    "en": "6e85e8f3",
+    "pl": "Wejdź do Withergate"
+  },
+  "Quest.UrgentSummons.Name": {
+    "en": "67867fa2",
+    "pl": "Pilne wezwanie"
+  },
+  "Quest.UrgentSummons1A.Description": {
+    "en": "d9732dad",
+    "pl": "Na moją farmę przyszła Tonya. Lepiej sprawdzę, czego potrzebuje!"
+  },
+  "Quest.UrgentSummons1A.EndText": {
+    "en": "db6cae38",
+    "pl": "No cześć! Roznosiłam akurat pocztę, kiedy zatrzymała mnie sama Arcymagini. Podobno mam ci przekazać, że od razu czeka na ciebie w <color=#39CCFF>ratuszu</color>.[]Wyglądało na pilne... była, delikatnie mówiąc, roztrzęsiona. To znaczy podekscytowana. Mówiła sto słów na sekundę! A zwykle jest taka oficjalna i opanowana.[]Cokolwiek chce ci powiedzieć, na twoim miejscu poszłabym tam jak najszybciej."
+  },
+  "Quest.UrgentSummons1A.OverrideTurnInText": {
+    "en": "61647289",
+    "pl": "Spotkaj się z Tonyą na swojej farmie"
+  },
+  "Quest.UrgentSummons1B.Description": {
+    "en": "6cfcffba",
+    "pl": "Tonya przyszła na moją farmę z pilnym wezwaniem od Lucii. Ciekawe, o co chodzi? Muszę jak najszybciej spotkać się z Lucią w ratuszu."
+  },
+  "Quest.VaanHasAGift": {
+    "en": "2caad112",
+    "pl": "Vaan ma prezent!"
+  },
+  "Quest.VaanMarriage.Description": {
+    "en": "54c94145",
+    "pl": "Bierzesz ślub z Vaanem! O 16:00 spotkaj się na rynku z Bernardem, by wziąć udział w ceremonii."
+  },
+  "Quest.VaanMarriage.Name": {
+    "en": "e0903dcd",
+    "pl": "Ślub z Vaanem"
+  },
+  "Quest.VaansTreasure.Description": {
+    "en": "9a6d69f3",
+    "pl": "Muszę znaleźć to, co Vaan \"ukrył\" na południe od Nel'Vari, i do niego wrócić."
+  },
+  "Quest.VaansTreasure.EndText": {
+    "en": "58c9b8a9",
+    "pl": "Już to masz, co? Heh. A myślałem, że dobrze to ukryłem.[]Cóż, XX, wygląda na to, że moja próba zaliczona, brawo.[]Na pożegnanie powiem ci jeszcze: Nivara mówiła, że Gorwin przygotował dla ciebie \"specjalne zadanie\". Powodzenia na lekcjach i w zmądrzeniu!"
+  },
+  "Quest.VaansTreasure.FarewellText.00": {
+    "en": "5c03e645",
+    "pl": "Dzięki za informację."
+  },
+  "Quest.VaansTreasure.FarewellText.01": {
+    "en": "96a8ef0e",
+    "pl": "Idę do starszego."
+  },
+  "Quest.VaansTreasure.FarewellText.02": {
+    "en": "bc489d7a",
+    "pl": "...w \"zmądrzeniu\"?"
+  },
+  "Quest.VaansTreasure.Name": {
+    "en": "420fb7f7",
+    "pl": "Skarb Vaana"
+  },
+  "Quest.VaansTreasure.OverrideTurnInText": {
+    "en": "109c6450",
+    "pl": "Wróć do Vaana"
+  },
+  "Quest.VaansTreasure.ProgressRequirements": {
+    "en": "83a8f09f",
+    "pl": "Znajdź przedmiot ukryty przez Vaana"
+  },
+  "Quest.VaanWantsCrystals.D": {
+    "en": "34af4a4b",
+    "pl": "XX, mój skarbie, mogę cię o coś prosić?"
+  },
+  "Quest.VaanWantsCrystals.Description": {
+    "en": "0ba4e005",
+    "pl": "Mój drogi mąż Vaan chce kryształów wody. Muszę mu przynieść <color=#39CCFF>3 kryształy wody</color>!"
+  },
+  "Quest.VaanWantsCrystals.EndText": {
+    "en": "314ddc63",
+    "pl": "Ach, moje kryształy! Masz oko do dobrych kryształów wody, moje najmilsze kochanie. Dzięki ci po wieczność."
+  },
+  "Quest.VaanWantsCrystals.ItemRequirements": {
+    "en": "fe7ca98d",
+    "pl": "Zdobądź dla Vaana kryształy wody!"
+  },
+  "Quest.VaanWantsCrystals.Name": {
+    "en": "2e7bd15b",
+    "pl": "Vaan chce kryształów!"
+  },
+  "Quest.VaanWantsCrystals.O1": {
+    "en": "766f3c62",
+    "pl": "Czego potrzebujesz, Vaan?"
+  },
+  "Quest.VaanWantsCrystals.O1a": {
+    "en": "dd860708",
+    "pl": "Przyniosę ci, co tylko chcesz, kochanie."
+  },
+  "Quest.VaanWantsCrystals.O1b": {
+    "en": "600253fa",
+    "pl": "Nie mam teraz czasu szukać kryształów."
+  },
+  "Quest.VaanWantsCrystals.OverrideTurnInText": {
+    "en": "4e2e5d12",
+    "pl": "Przynieś Vaanowi kryształy wody!"
+  },
+  "Quest.VaanWantsCrystals.R1": {
+    "en": "0624bedc",
+    "pl": "Potrzebuję kryształów wody do nowej chmury, którą przywołuję. Przyniesiesz mi, powiedzmy, <color=#39CCFF>3 kryształy wody</color>?"
+  },
+  "Quest.VaanWantsCrystals.R1a": {
+    "en": "aa5fa0ca",
+    "pl": "Ach, czym sobie zasłużyłem na kogoś tak kochanego? Dziękuję!"
+  },
+  "Quest.VaanWantsCrystals.R1b": {
+    "en": "2699a1b2",
+    "pl": "Ach, masz dużo pracy? Proszę, zapomnij, że pytałem."
+  },
+  "Quest.ValueOfADollar.BBDescription": {
+    "en": "d94483a4",
+    "pl": "Handluję z gromadą wodnych żywiołków, co to mieszkają w ciemniejszej części Głębin. Szczegóły moich interesów to nie wasza rzecz, wiedzcie tylko, że trza mi <color=#3969ff>10 piaskowych dolarów</color>. Kto mi je przyniesie, dostanie działkę z łupu."
+  },
+  "Quest.ValueOfADollar.Description": {
+    "en": "4617e092",
+    "pl": "Kap'tan Blackfin potrzebuje <color=#3969ff>piaskowych dolarów</color> do pewnej wymiany. Przynieś mu <color=#3969ff>10 piaskowych dolarów</color>, żeby mógł dobić targu."
+  },
+  "Quest.ValueOfADollar.EndText": {
+    "en": "7376c4df",
+    "pl": "Hmm, to ci dopiero prawdziwe piaskowe dolary, bez dwóch zdań. Dobra, oto twoja działka."
+  },
+  "Quest.ValueOfADollar.Name": {
+    "en": "794151e8",
+    "pl": "Wartość dolara"
+  },
+  "Quest.VisitGeneralStore": {
+    "en": "0f56b163",
+    "pl": "Odwiedź sklep wielobranżowy"
+  },
+  "Quest.VisitTheLibrary.Description": {
+    "en": "adda1407",
+    "pl": "Muszę znaleźć drogę do pradawnej elfiej osady Nel'Vari. Może pomoże mi w tym Amanda z biblioteki w Sun Haven."
+  },
+  "Quest.VisitTheLibrary.EndText": {
+    "en": "46a79687",
+    "pl": "Naprawdę potrzebujesz mojej pomocy w znalezieniu książki? Zabawne, nigdy bym nie pomyślała, że lubisz czytać, no ale cóż. Jakiej książki szukasz?[]...Zaraz, serio? To nie żart, prawda? Chcesz książkę o... Nel'Vari?[]No dobrze, skoro pytasz, to chyba muszę cię poinformować, że mamy jedną książkę na ten temat, ale należy do strzeżonych ksiąg Sun Haven.[]To znaczy, że zanim w ogóle wyjmę ją ze skarbca, potrzebujesz wyraźnej zgody władz miasteczka.[]Krótko mówiąc: jeśli Lucia się zgodzi, zobaczysz książkę... tak to przynajmniej działa w teorii."
+  },
+  "Quest.VisitTheLibrary.FarewellText": {
+    "en": "ef0811ad",
+    "pl": "Wrócę, jak porozmawiam z Lucią."
+  },
+  "Quest.VisitTheLibrary.Name": {
+    "en": "c0830ac8",
+    "pl": "Wizyta w bibliotece"
+  },
+  "Quest.VisitTheLibrary.OverrideTurnInText": {
+    "en": "15ce287d",
+    "pl": "Porozmawiaj z Amandą w bibliotece"
+  },
+  "Quest.ViviHasAGift": {
+    "en": "be877545",
+    "pl": "Vivi ma prezent!"
+  },
+  "Quest.ViviMarriage.Description": {
+    "en": "2233b4ea",
+    "pl": "Bierzesz ślub z Vivi! O 16:00 spotkaj się na rynku z Bernardem, by wziąć udział w ceremonii."
+  },
+  "Quest.ViviMarriage.Name": {
+    "en": "9fb1a143",
+    "pl": "Ślub z Vivi"
+  },
+  "Quest.ViviWantsAcornMilk.D": {
+    "en": "45231d00",
+    "pl": "Hej! Możesz coś dla mnie zrobić? Proszę, proszę??"
+  },
+  "Quest.ViviWantsAcornMilk.Description": {
+    "en": "3765883c",
+    "pl": "Moja droga żona Vivi chce <color=#3969ff>mleka żołędziowego</color>! Muszę jej przynieść <color=#3969ff>1 mleko żołędziowe</color>."
+  },
+  "Quest.ViviWantsAcornMilk.EndText": {
+    "en": "c19b2398",
+    "pl": "Taaaaak!!! Mleeeekooo żołędziowe! Kocham cię, XX!"
+  },
+  "Quest.ViviWantsAcornMilk.ItemRequirements": {
+    "en": "1dc32e5f",
+    "pl": "Zdobądź dla Vivi mleko żołędziowe!"
+  },
+  "Quest.ViviWantsAcornMilk.Name": {
+    "en": "2fc21edf",
+    "pl": "Vivi chce mleka!"
+  },
+  "Quest.ViviWantsAcornMilk.O1": {
+    "en": "1332730f",
+    "pl": "Czego potrzebujesz, Vivi?"
+  },
+  "Quest.ViviWantsAcornMilk.O1a": {
+    "en": "9444b6ad",
+    "pl": "Oczywiście, Vivi. Wszystko, żebyś była szczęśliwa i... nie była wściekła."
+  },
+  "Quest.ViviWantsAcornMilk.O1b": {
+    "en": "3b744ba5",
+    "pl": "Nie mam czasu."
+  },
+  "Quest.ViviWantsAcornMilk.OverrideTurnInText": {
+    "en": "278f156f",
+    "pl": "Przynieś Vivi mleko żołędziowe!"
+  },
+  "Quest.ViviWantsAcornMilk.R1": {
+    "en": "58c04a79",
+    "pl": "Tak sobie myślałam, skoro umiesz zdobyć dosłownie wszystko, to może załatwisz mi... <color=#3969ff>mleko żołędziowe</color>? Może?"
+  },
+  "Quest.ViviWantsAcornMilk.R1a": {
+    "en": "4f2443aa",
+    "pl": "Hehe, mądrości masz tyle co uroku, kochanie!"
+  },
+  "Quest.ViviWantsAcornMilk.R1b": {
+    "en": "e6d40577",
+    "pl": "Grr!! Dobra! Sama znajdę żołędzie i sama zrobię WŁASNE mleko żołędziowe! Chociaż... nie mam pojęcia, jak się je robi..."
+  },
+  "Quest.WallRepair.BBDescription": {
+    "en": "aa9d2a41",
+    "pl": "Mury obronne Sun Haven czekają na coroczny wiosenny przegląd, ale w koszarach brakuje materiałów. Wielka Armia zatwierdziła na naprawy zamówienie na <color=#39CCFF>6 desek</color> i <color=#39CCFF>2 miedziane sztabki</color>. Kto je dostarczy, otrzyma odpowiednią zapłatę."
+  },
+  "Quest.WallRepair.Description": {
+    "en": "1b3eb76a",
+    "pl": "Roza z koszar prosi o materiały do naprawy murów obronnych Sun Haven. Przynieś jej <color=#39CCFF>6 desek</color> i <color=#39CCFF>2 miedziane sztabki</color>, by prace mogły ruszyć."
+  },
+  "Quest.WallRepair.EndText": {
+    "en": "8e462462",
+    "pl": "To materiały na nasze mury? Dobra robota. Oto twoja zapłata i dziękuję, że pomagasz dbać o bezpieczeństwo Sun Haven."
+  },
+  "Quest.WallRepair.Name": {
+    "en": "3c90acde",
+    "pl": "Naprawa murów"
+  },
+  "Quest.WallRepair.OverrideTurnInText": {
+    "en": "6acf6b8a",
+    "pl": "Daj Rozie 6 desek i 2 miedziane sztabki"
+  },
+  "Quest.WantedWorms.BBDescription": {
+    "en": "bd4cd016",
+    "pl": "Mam na oku robotę, ale będę potrzebować czegoś nietypowego. Chodzi o <color=#3969ff>robaki</color>. Nie pytajcie po co. Przynieście mi <color=#3969ff>20 robaków</color>, a postaram się, żeby się to wam opłaciło. I serio, nie pytajcie po co."
+  },
+  "Quest.WantedWorms.Description": {
+    "en": "2f23fd93",
+    "pl": "Zaria potrzebuje <color=#3969ff>robaków</color> do jednej ze swoich robót. Przynieś jej <color=#3969ff>20 robaków</color>, żeby mogła z nimi zrobić... cokolwiek zamierza z nimi zrobić."
+  },
+  "Quest.WantedWorms.EndText": {
+    "en": "afe9c8d5",
+    "pl": "XX jak zawsze nie zawodzi, i to z najbardziej egzotycznym łupem w karierze: wielkim workiem robaków. Heh... Tylko się droczę. Dzięki za robaki. ...Nie, <i>nie</i> powiem ci, po co mi one! Nie umiesz czytać?!"
+  },
+  "Quest.WantedWorms.Name": {
+    "en": "ae57eff4",
+    "pl": "Poszukiwane: robaki!"
+  },
+  "Quest.WarmAndFuzzy.BBDescription": {
+    "en": "68a0446e",
+    "pl": "W koszarach brakuje zimowych ubrań dla żołnierzy. Potrafimy uszyć je sami, ale potrzebujemy materiałów. Prosimy o dostarczenie <color=#39CCFF>3 sztuk wełny</color>. Zapłata jak zawsze przy odbiorze."
+  },
+  "Quest.WarmAndFuzzy.Description": {
+    "en": "bc61da02",
+    "pl": "Roza potrzebuje wełny, żeby żołnierze z koszar mogli uszyć zimowe ubrania. Przynieś jej <color=#39CCFF>3 sztuki wełny</color>."
+  },
+  "Quest.WarmAndFuzzy.EndText": {
+    "en": "c53ee99e",
+    "pl": "To ta wełna? Tak, widzę, że można na ciebie liczyć. Wielkie dzięki, oto twoja należność."
+  },
+  "Quest.WarmAndFuzzy.Name": {
+    "en": "d137298b",
+    "pl": "Ciepło i puchato"
+  },
+  "Quest.WarmAndFuzzy.OverrideTurnInText": {
+    "en": "d018d236",
+    "pl": "Przynieś Rozie 3 sztuki wełny"
+  },
+  "Quest.WarmTheAnimals.BBDescription": {
+    "en": "239d39fa",
+    "pl": "Miau! Zwierzątkom w sklepie Kitty jest zimą tak zimno! Na pewno umiałabym im zrobić ciepłe kocyki, gdybym miała z czego. Czy ktoś przyniesie mi <color=#39CCFF>6 sztuk jedwabiu</color>? Wtedy wszystkim zwierzątkom będzie ciepło, miau!"
+  },
+  "Quest.WarmTheAnimals.Description": {
+    "en": "38ea0191",
+    "pl": "Kitty chce, żeby jej zwierzętom było tej zimy ciepło. Przynieś jej <color=#39CCFF>6 sztuk jedwabiu</color>."
+  },
+  "Quest.WarmTheAnimals.EndText": {
+    "en": "b84289f7",
+    "pl": "Czy to jedwab, o który prosiłam? Och, dziękuję, miau! Wystarczy, żeby każde zwierzątko miało własny ciepły kocyk, miau!! Proszę, to dla ciebie! Bierz!"
+  },
+  "Quest.WarmTheAnimals.Name": {
+    "en": "09d4687b",
+    "pl": "Ogrzej zwierzątka"
+  },
+  "Quest.WarmTheAnimals.OverrideTurnInText": {
+    "en": "88b6c40b",
+    "pl": "Przynieś Kitty jedwab"
+  },
+  "Quest.WarriorsRequest.Description": {
+    "en": "8810f6bc",
+    "pl": "Na Podejściu gromadzą się kolczatki. Roza poprosiła mnie, żeby pokonać 15 z nich."
+  },
+  "Quest.WarriorsRequest.EndText": {
+    "en": "24d2d11f",
+    "pl": "Dobra robota, XX. Wiedziałam, że mogę na ciebie liczyć."
+  },
+  "Quest.WarriorsRequest.FarewellText.00": {
+    "en": "5e29c7eb",
+    "pl": "Cała przyjemność po mojej stronie."
+  },
+  "Quest.WarriorsRequest.FarewellText.01": {
+    "en": "f24a0a19",
+    "pl": "Dla wojownika to chleb powszedni!"
+  },
+  "Quest.WarriorsRequest.Name": {
+    "en": "4b5172e3",
+    "pl": "Prośba wojowniczki"
+  },
+  "Quest.WarriorsRequest.OverrideTurnInText": {
+    "en": "0d3d40d3",
+    "pl": "Wróć do Rozy"
+  },
+  "Quest.WatchItGrow.Name": {
+    "en": "d5ad4b48",
+    "pl": "Patrz, jak rośnie"
+  },
+  "Quest.WaterloggedHelmet.EndText": {
+    "en": "1f54c8ff",
+    "pl": "Czy to mój hełm? Lepiej go wyczyszczę, zanim Roza zobaczy... Dzięki, XX."
+  },
+  "Quest.WellEarnedRest.Description": {
+    "en": "0c9cfc4b",
+    "pl": "Zawieranie przyjaźni to ciężka praca! Należy mi się wolne do końca dnia."
+  },
+  "Quest.WellEarnedRest.Name": {
+    "en": "49162748",
+    "pl": "Zasłużony odpoczynek"
+  },
+  "Quest.WellEarnedRest.OverrideTurnInText": {
+    "en": "330ff553",
+    "pl": "Zrób sobie wolne do końca dnia!"
+  },
+  "Quest.WesleyHasAGift": {
+    "en": "8f18d3bd",
+    "pl": "Wesley ma prezent!"
+  },
+  "Quest.WesleyMarriage.Description": {
+    "en": "dae338cc",
+    "pl": "Bierzesz ślub z Wesleyem! O 16:00 spotkaj się na rynku z Bernardem, by wziąć udział w ceremonii."
+  },
+  "Quest.WesleyMarriage.Name": {
+    "en": "8457c421",
+    "pl": "Ślub z Wesleyem"
+  },
+  "Quest.WesleysEmergency.BBDescription": {
+    "en": "77b11964",
+    "pl": "Starszy musi do końca dnia odprawić ceremonię duchowego wyciszenia, ale brakuje mu jednego składnika: <color=#39CCFF>ptasiego gniazda</color>. Jeśli ktoś znajdzie <color=#39CCFF>ptasie gniazdo</color>, niech bez wahania mi je przyniesie! Gdybym miał zgadywać, gdzie szukać, radziłbym zajrzeć do Salixa na południe od wioski. Na pewno ma gdzieś jakieś gniazdo."
+  },
+  "Quest.WesleysEmergency.Description": {
+    "en": "539d3cb8",
+    "pl": "Wesley prosi o <color=#39CCFF>ptasie gniazdo</color> do ceremonii duchowego wyciszenia starszego. Zapytaj o <color=#39CCFF>ptasie gniazdo</color> Salixa, zaraz na południe od wioski, i zanieś je Wesleyowi do Wielkiego Drzewa."
+  },
+  "Quest.WesleysEmergency.DialogueOverride": {
+    "en": "e22a70d9",
+    "pl": "Wesley mówi, że mam <color=#39CCFF>ptasie gniazdo</color>? Ale ja nie mam żadnego <color=#39CCFF>ptasiego gniazda</color>.[]Czekaj, zajrzę w koronę...[]Hej! <color=#39CCFF>Ptasie gniazdo</color>! Wygląda na stare. Od kiedy ono tam jest?[]Możesz je wziąć, XX. Nie potrzebuję go."
+  },
+  "Quest.WesleysEmergency.EndText": {
+    "en": "d4fb3520",
+    "pl": "Dzięki niebiosom, masz <color=#39CCFF>ptasie gniazdo</color>![]Tak, świetnie się nada. XX, dzięki tobie starszego ominie straszliwe rozchwianie duchowe. W podzięce proszę przyjąć te kule many."
+  },
+  "Quest.WesleysEmergency.Name": {
+    "en": "dce09546",
+    "pl": "Nagła potrzeba Wesleya"
+  },
+  "Quest.WesleyWantsEggs.Description": {
+    "en": "3112ad43",
+    "pl": "Mój drogi mąż Wesley chce <color=#39CCFF>jajek</color> dla gryfów z Nel'Vari! Muszę mu przynieść <color=#39CCFF>12 jajek</color>."
+  },
+  "Quest.WesleyWantsEggs.Dialogue.Dialogue": {
+    "en": "3ded69cf",
+    "pl": "Potrzebuję twojej pomocy w pewnej sprawie, XX..."
+  },
+  "Quest.WesleyWantsEggs.Dialogue.Option1": {
+    "en": "887f7938",
+    "pl": "Co mogę dla ciebie zrobić, kochanie?"
+  },
+  "Quest.WesleyWantsEggs.Dialogue.Option1a": {
+    "en": "19c11c9d",
+    "pl": "Jajka dla gryfów? Licz na mnie."
+  },
+  "Quest.WesleyWantsEggs.Dialogue.Option1b": {
+    "en": "8909b8bb",
+    "pl": "Przepraszam, nie mam czasu na jajka."
+  },
+  "Quest.WesleyWantsEggs.Dialogue.Response1": {
+    "en": "f1c51c49",
+    "pl": "Gryfy z Nel'Vari potrzebują dodatkowych składników odżywczych. Pomyślałem, że dobre byłyby jajka, które można dostać w Sun Haven... jeśli zechcesz mi pomóc."
+  },
+  "Quest.WesleyWantsEggs.Dialogue.Response1a": {
+    "en": "bb64d5a1",
+    "pl": "Wspaniale. Wiedziałem, że mogę na ciebie liczyć, kochanie."
+  },
+  "Quest.WesleyWantsEggs.Dialogue.Response1b": {
+    "en": "a0527bd0",
+    "pl": "Hmpf. Rozumiem, że masz za dużo na głowie. Szkoda jednak, że nie możesz pomóc."
+  },
+  "Quest.WesleyWantsEggs.EndText": {
+    "en": "3fc7c6e5",
+    "pl": "Wspaniale, świetnie się nadadzą. Są z Sun Haven, prawda? Muszą mieć mnóstwo składników odżywczych. Dziękuję, XX. Gryfy na pewno też będą wdzięczne."
+  },
+  "Quest.WesleyWantsEggs.ItemRequirements": {
+    "en": "c32dceff",
+    "pl": "Zdobądź dla Wesleya jajka!"
+  },
+  "Quest.WesleyWantsEggs.Name": {
+    "en": "2acbcffc",
+    "pl": "Wesley chce jajek!"
+  },
+  "Quest.WesleyWantsEggs.OverrideTurnInText": {
+    "en": "b2ce78d2",
+    "pl": "Przynieś Wesleyowi jajka!"
+  },
+  "Quest.WhatDoINeedToDo": {
+    "en": "2aabd0f5",
+    "pl": "Co mam zrobić?"
+  },
+  "Quest.WhatWentWrong.Description": {
+    "en": "83d9424b",
+    "pl": "Z winogronami coś poszło nie tak i przez noc pędy uschły. Edwin z karczmy powinien wiedzieć, co się stało."
+  },
+  "Quest.WhatWentWrong.Name": {
+    "en": "37362fff",
+    "pl": "Co poszło nie tak?"
+  },
+  "Quest.WheatWonders.Description": {
+    "en": "eb18e7ce",
+    "pl": "Porozmawiaj z Anne i pochwal się dobrą robotą!"
+  },
+  "Quest.WheatWonders.EndText": {
+    "en": "bf22c3c5",
+    "pl": "Hm? <i>Naprawdę</i> chciało ci się zebrać całą tę pszenicę? Ja tylko żartowałam, kiedy ci to zleciłam, ale widzę, że z tym rolniczym interesem to u ciebie na poważnie.[]Skoro mowa o interesach, mam do załatwienia własne, więc daruję sobie długie gratulacje. Ale zaglądaj czasem. Może kiedyś zrobimy coś razem, co?"
+  },
+  "Quest.WheatWonders.Name": {
+    "en": "7659359a",
+    "pl": "Pszeniczne cuda"
+  },
+  "Quest.WheatWonders.OverrideTurnInText": {
+    "en": "8bee6dcc",
+    "pl": "Porozmawiaj z Anne"
+  },
+  "Quest.WheelinNDealin.Description": {
+    "en": "61fe3cf2",
+    "pl": "Mam już koło do wozu Clive'a. Teraz muszę mu je oddać."
+  },
+  "Quest.WheelinNDealin.Name": {
+    "en": "79a7b2ef",
+    "pl": "Interes się kręci"
+  },
+  "Quest.WheelinNDealin.OverrideTurnInText": {
+    "en": "96e2d25d",
+    "pl": "Oddaj koło Clive'owi"
+  },
+  "Quest.WheelRepair.Description": {
+    "en": "4c65ba29",
+    "pl": "Clive potrzebuje żelaznej sztabki, żeby naprawić koło. Potem będę mieć do dyspozycji jego taksówkę."
+  },
+  "Quest.WheelRepair.Name": {
+    "en": "13b4b430",
+    "pl": "Naprawa koła"
+  },
+  "Quest.WheelRepair.OverrideTurnInText": {
+    "en": "402fdd5d",
+    "pl": "Przynieś Clive'owi żelazną sztabkę"
+  },
+  "Quest.WhereItsWetter.Description": {
+    "en": "c905d4c7",
+    "pl": "Mam zaproszenie na rozmowę z przywódcą Głębin Brinestone. Karish ostrzega, żeby nikomu tam nie ufać. Muszę iść na północ miasta i wejść do siedziby przywódcy."
+  },
+  "Quest.WhereItsWetter.Name": {
+    "en": "f8837856",
+    "pl": "Tam, gdzie mokro"
+  },
+  "Quest.WhereItsWetter.OverrideTurnInText": {
+    "en": "9fe36ab1",
+    "pl": "Porozmawiaj z przywódcą miasta"
+  },
+  "Quest.WhereLoyaltyLies.Description": {
+    "en": "0337d4d7",
+    "pl": "Król ma już kryształy, o które prosił. Teraz muszę wysłuchać jego dekretu."
+  },
+  "Quest.WhereLoyaltyLies.Name": {
+    "en": "879f5e7e",
+    "pl": "Komu wierność"
+  },
+  "Quest.WhereLoyaltyLies.ProgressRequirements": {
+    "en": "c35c938e",
+    "pl": "Wysłuchaj dekretu króla"
+  },
+  "Quest.WheresKarish.Description": {
+    "en": "15dd4fdc",
+    "pl": "Karisha zamknięto gdzieś w Głębinach Brinestone. Może karczmarz wie coś więcej? Muszę z nim porozmawiać w karczmie w Brinestone."
+  },
+  "Quest.WheresKarish.Name": {
+    "en": "b09afe4e",
+    "pl": "Gdzie jest Karish?"
+  },
+  "Quest.WhichWitch.Description": {
+    "en": "ebf91283",
+    "pl": "Claude powiedział mi, że do rozproszenia bariery z mgły potrzeba chyba mocy czarownicy. Muszę poprosić o pomoc Catherine."
+  },
+  "Quest.WhichWitch.EndText": {
+    "en": "dd60ee8b",
+    "pl": "No cześć, XX. [] ... ... ... [] \"Magiczna mgła\"? [] ... ... ... [] Hm, ciekawe. <i>Chyba</i> wiem, o czym mówisz. Daj mi trochę czasu na poszukiwania, dobrze? Wpadnij za parę dni, a powiem ci, czego się dowiedziałam."
+  },
+  "Quest.WhichWitch.FarewellText.00": {
+    "en": "71659e9e",
+    "pl": "Nie spiesz się."
+  },
+  "Quest.WhichWitch.FarewellText.01": {
+    "en": "738f43b3",
+    "pl": "Tak, tak, do roboty."
+  },
+  "Quest.WhichWitch.Name": {
+    "en": "54731269",
+    "pl": "Czary-mary, ale czyje?"
+  },
+  "Quest.WhichWitch.OverrideTurnInText": {
+    "en": "f83cb77a",
+    "pl": "Zapytaj Catherine o mgłę"
+  },
+  "Quest.WillOfIron.BBDescription": {
+    "en": "843c78dd",
+    "pl": "Mam prośbę w imieniu mojej siostry Emmy. Właśnie usłyszała o <color=#39CCFF>rudzie żelaza</color> i strasznie ją to ciekawi... nie wiedzieć czemu. Chce ją po prostu zobaczyć. Czy ktoś mógłby przynieść <color=#39CCFF>5 sztuk rudy żelaza</color>? Dajcie ją prosto Emmie, na pewno się ucieszy. Dzięki!"
+  },
+  "Quest.WillOfIron.Description": {
+    "en": "65c98514",
+    "pl": "Emmę ciekawi <color=#39CCFF>ruda żelaza</color>. Zanieś <color=#39CCFF>5 sztuk rudy żelaza</color> prosto do niej."
+  },
+  "Quest.WillOfIron.EndText": {
+    "en": "bdf0bd23",
+    "pl": "Łał, ruda żelaza! Skąd wiesz??[]Proszę, zapłacę ci tym!"
+  },
+  "Quest.WillOfIron.Name": {
+    "en": "677ca9aa",
+    "pl": "Żelazna wola"
+  }
+}
