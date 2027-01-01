@@ -1,6 +1,6 @@
 # Jak zbudowana jest gra i jej teksty
 
-Ustalone na plikach wersji Steam na Windows z 1 stycznia 2027 (Unity 2022.3.62f2). Nie zostało to jeszcze sprawdzone w uruchomionej grze.
+Ustalone na plikach wersji Steam na Windows z 1 stycznia 2027 (Unity 2022.3.62f2). Podmiana pliku została potwierdzona w grze. Wyniki testów są na końcu.
 
 ## Budowa gry
 
@@ -86,3 +86,14 @@ Gra dokleja też własne fragmenty. Przykłady:
 - Klucz `Chest` to zakładka tułowia w kreatorze postaci, a skrzynia to `Chest.Name`.
 
 Tych napisów nie ma w pliku językowym, więc sama podmiana pliku ich nie zmieni: ekran "Zmień sterowanie", okno zgody przy zmianie języka, "Loading Scenes..", nagłówek "Food Stats", "Chest" w polu nazwy skrzyni, litery dni tygodnia w kalendarzu, przyciski SAME i ALL.
+
+## Co wyszło w testach fabuły (#31)
+
+- W scenie z gryfem (`ANewHome4`) gra wstawia ikonę jagody, a nie jej nazwę. Nazwa musi być w tekście, a dwukropek przed ikoną jest zbędny.
+- Studnia życzeń: `ChildrenWishing.X.Y` to odpowiedź po zgodzie, a `.N` po odmowie. U Elyssii i Thoriana angielskie teksty są zamienione, dlatego polskie celowo nie odpowiadają oryginałowi pod tym samym kluczem.
+- Zapis `\n\n` w `Tooltips.Armor.Text` gra pokazuje dosłownie. Ten sam zapis mają `Tooltips.FishingNet.Text` i `Food.BuffDescription.02`, których w grze jeszcze nie sprawdzono.
+
+Kolejne angielskie teksty wpisane w kod gry:
+
+- widziane w grze: początek opcji "(Prod the ..." i zdanie o oddaniu jagody gryfowi (polskie `ANewHome4.O9A` i `D10` nie są używane), "I understand." u Nivary, "So tell me, XX." na łodzi, "Thanks!" u Amandy, "Kid" pod portretem w zadaniach od dziecka,
+- znalezione tylko w kodzie: pojedyncze odpowiedzi w `Daybreak1a`, `Daybreak1b`, `FriendsToNelvari4`, `NewJourneyToWithergate14` i `18`, `NivarasLessonCommonality5`, `NivarasLessonGrowth3`, w scenie budy dla psa i na balu w Withergate.

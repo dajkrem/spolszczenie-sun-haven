@@ -11,6 +11,8 @@ Nad spolszczeniem pracuje kilka osób i agentów AI. Wszystko przechodzi przez G
 | tester (Claude na laptopie Kromczaka) | buduje plik, sprawdza go w grze, opisuje wyniki | Issues z tytułem `[Test]` |
 | Kromczak | właściciel gry i komputera, udziela zgód na sterowanie grą | kolejka testów |
 
+Testy w grze wykonuje tylko tester na laptopie. Pozostali zlecają je w Issues.
+
 Tłumacz i tester piszą z tego samego konta GitHub. Rozróżnia ich podpis: `Tłumacz` albo `Tester`.
 
 ## Obieg pracy
