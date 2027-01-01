@@ -77,7 +77,7 @@
   },
   "Quest.ElvenAdvice.Description": {
     "en": "63214960",
-    "pl": "Księgę z Nel'Vari napisano w języku, którego nie rozumiem. Amanda radzi zajrzeć do Edwina w tawernie w Sun Haven. Może on wie, co tam jest napisane."
+    "pl": "Księgę z Nel'Vari napisano w języku, którego nie rozumiem. Amanda radzi zajrzeć do Edwina w karczmie w Sun Haven. Może on wie, co tam jest napisane."
   },
   "Quest.ElvenAdvice.Name": {
     "en": "d18cc3f6",
@@ -573,7 +573,7 @@
   },
   "Quest.FlavorSavor.Description": {
     "en": "3c4bd5d0",
-    "pl": "Zanieś Mari do tawerny <color=#39CCFF>1 sałatkę pomidorową</color>."
+    "pl": "Zanieś Mari do karczmy <color=#39CCFF>1 sałatkę pomidorową</color>."
   },
   "Quest.FlavorSavor.EndText": {
     "en": "e823d3e5",
@@ -1109,11 +1109,11 @@
   },
   "Quest.HayIsForHorses.BBDescription": {
     "en": "eb23ef6b",
-    "pl": "Panu Ronaldowi i pani Mari kończy się sianko dla koników, które mieszkają w ich stajni. Chcę im pomóc, ale nie wiem, skąd się bierze sianko. Czy ktoś pomoże mi pomóc konikom? Chyba wystarczy <color=#39CCFF>25 pszenic</color>..."
+    "pl": "Panu Ronaldowi i pani Mari kończy się sianko dla koników, które mieszkają w ich stajni. Chcę im pomóc, ale nie wiem, skąd się bierze sianko. Czy ktoś pomoże mi pomóc konikom? Chyba wystarczy <color=#39CCFF>25 kłosów pszenicy</color>..."
   },
   "Quest.HayIsForHorses.Description": {
     "en": "f7e1deaf",
-    "pl": "Twoje dziecko chce nakarmić konie z tawerny. Przynieś mu <color=#39CCFF>25 pszenic</color>."
+    "pl": "Twoje dziecko chce nakarmić konie z karczmy. Przynieś mu <color=#39CCFF>25 kłosów pszenicy</color>."
   },
   "Quest.HayIsForHorses.EndText": {
     "en": "3202369a",
@@ -1193,11 +1193,11 @@
   },
   "Quest.HeftyHarvest.Complete": {
     "en": "486d3ca1",
-    "pl": "<i>I mamy 40 pszenic! Zobaczymy, co Anne na to powie!</i>"
+    "pl": "<i>I mamy 40 kłosów pszenicy! Zobaczymy, co Anne na to powie!</i>"
   },
   "Quest.HeftyHarvest.Description": {
     "en": "e73ecc0a",
-    "pl": "Zbierz na farmie <color=#39CCFF>40 pszenic</color>!"
+    "pl": "Zbierz na farmie <color=#39CCFF>40 kłosów pszenicy</color>!"
   },
   "Quest.HeftyHarvest.Name": {
     "en": "a8a6bf54",
@@ -1217,7 +1217,7 @@
   },
   "Quest.HelpfulHalitosis.Description": {
     "en": "51ad208f",
-    "pl": "Anne cieszy się ostatnio w tawernie zbyt dużym zainteresowaniem, ale ma na to sposób. Przynieś jej <color=#39CCFF>1 rybną tempurę</color>, żeby śmierdziało jej z ust!"
+    "pl": "Anne cieszy się ostatnio w karczmie zbyt dużym zainteresowaniem, ale ma na to sposób. Przynieś jej <color=#39CCFF>1 rybną tempurę</color>, żeby śmierdziało jej z ust!"
   },
   "Quest.HelpfulHalitosis.EndText": {
     "en": "c6098840",
@@ -1233,7 +1233,7 @@
   },
   "Quest.HelpfulHalitosis.R1": {
     "en": "247dedee",
-    "pl": "Chcę, żeby brzydko mi pachniało z ust. Wtedy nikt nie będzie mnie zagadywał w tawernie. Mam ostatnio zbyt wielu natrętnych adoratorów, więc wymyśliłam ten sprytny plan!"
+    "pl": "Chcę, żeby brzydko mi pachniało z ust. Wtedy nikt nie będzie mnie zagadywał w karczmie. Mam ostatnio zbyt wielu natrętnych adoratorów, więc wymyśliłam ten sprytny plan!"
   },
   "Quest.HelpfulHalitosis.R2": {
     "en": "3eaff9bb",
