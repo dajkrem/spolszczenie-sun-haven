@@ -25,3 +25,18 @@ pip install -r narzedzia/requirements.txt
 4. Uruchom grę i wybierz język polski.
 
 Nieprzetłumaczone wpisy zachowują dotychczasowe polskie brzmienie. Aby wrócić do oryginału, przywróć kopię albo sprawdź spójność plików gry w Steam.
+
+## Automatyczny test wszystkich tekstów
+
+`autotest.py` porównuje zbudowany plik z oryginałem, także stare teksty, których nie ma jeszcze w repozytorium. Szuka zgubionych znaczników i liczb, cudzej treści, powtórzeń, angielskich zdań, męskich form wobec gracza i długich nazw.
+
+```
+python narzedzia/sunhaven.py buduj --gra "D:\...\Sun Haven"
+python narzedzia/autotest.py . "D:\...\Sun Haven" local/stan.json > local/wynik.md
+```
+
+Folder `local/` utwórz wcześniej. Git go pomija, bo wynik i plik stanu zawierają fragmenty oryginału. Z plikiem stanu następny przebieg pokazuje tylko nowe problemy. Wyniki to podejrzenia, więc sprawdź je przed poprawką.
+
+## Konsola twórców jednym klawiszem
+
+`konsola/Konsola Sun Haven.cmd` (Windows) zastępuje skrót włączający konsolę. Uruchom go i zostaw okno otwarte, otwórz ustawienia w grze i przytrzymaj F8 przez około pół sekundy. Działa tylko, gdy okno gry jest na wierzchu, i nie zmienia plików gry. Konsoli używaj tylko na postaci testowej.
