@@ -825,7 +825,7 @@
   },
   "Quest.CommonGround.Description": {
     "en": "885fc900",
-    "pl": "Kopia nelvariańskiej księgi jest gotowa. Teraz muszę zwrócić ją Wesleyowi w tawernie Wielkiego Drzewa w Nel'Vari."
+    "pl": "Kopia nelvariańskiej księgi jest gotowa. Teraz muszę zwrócić ją Wesleyowi w karczmie Wielkiego Drzewa w Nel'Vari."
   },
   "Quest.CommonGround.Name": {
     "en": "912df7bb",
@@ -925,7 +925,7 @@
   },
   "Quest.CornTribute.Description": {
     "en": "b77056fa",
-    "pl": "W ogrodzie za tawerną w Sun Haven stoi dziwna kapliczka, która kazała mi przynieść jej kukurydzę. Chyba muszę zdobyć 50 kolb..."
+    "pl": "W ogrodzie za karczmą w Sun Haven stoi dziwna kapliczka, która kazała mi przynieść jej kukurydzę. Chyba muszę zdobyć 50 kolb..."
   },
   "Quest.CornTribute.ItemRequirements": {
     "en": "799e40f7",
@@ -1245,7 +1245,7 @@
   },
   "Quest.DinnerOnRonald.Description": {
     "en": "ab52cc2c",
-    "pl": "Ronald zaprosił mnie na darmowy posiłek w tawernie w Sun Haven. Warto skorzystać i tam zajrzeć."
+    "pl": "Ronald zaprosił mnie na darmowy posiłek w karczmie w Sun Haven. Warto skorzystać i tam zajrzeć."
   },
   "Quest.DinnerOnRonald.EndText": {
     "en": "b8cc3c7a",
@@ -1257,7 +1257,7 @@
   },
   "Quest.DinnerOnRonald.OverrideTurnInText": {
     "en": "2e52d04c",
-    "pl": "Idź do tawerny na darmowy posiłek"
+    "pl": "Idź do karczmy na darmowy posiłek"
   },
   "Quest.Diplomacy.Description": {
     "en": "007afb00",
