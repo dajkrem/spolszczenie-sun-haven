@@ -1,0 +1,2086 @@
+{
+  "Aegis.Description": {
+    "en": "47f08a3d",
+    "pl": "Zwiększa pancerz wszystkich graczy na tej samej mapie i stopniowo ich leczy."
+  },
+  "Aegis.Name": {
+    "en": "969850e5",
+    "pl": "Egida"
+  },
+  "Aegis.SpellInfo": {
+    "en": "3491e6e9",
+    "pl": "Egida trwa 5 minut, zwiększa pancerz o 1111 i leczy o 0.2222 PŻ na sekundę"
+  },
+  "BubbleNet.Description": {
+    "en": "ae8cac67",
+    "pl": "Tworzy bąbel powietrza, który sunie naprzód i magicznie łapie napotkane ryby."
+  },
+  "BubbleNet.Name": {
+    "en": "46238888",
+    "pl": "Bąbelkowa sieć"
+  },
+  "BubbleNet.SpellInfo": {
+    "en": "2d0a8fad",
+    "pl": "Bąbelkowa sieć pokonuje 1111 pól na sekundę"
+  },
+  "Cataclysm.Description": {
+    "en": "843523c5",
+    "pl": "Zmienia cię w wirującą kulę, która pędzi z ogromną szybkością i ciężko rani wszystkich potrąconych wrogów."
+  },
+  "Cataclysm.Name": {
+    "en": "ae044cb9",
+    "pl": "Kataklizm"
+  },
+  "Cataclysm.SpellInfo": {
+    "en": "2585ccf5",
+    "pl": "Kataklizm zadaje 1111 obrażeń"
+  },
+  "ChainLightning.Description": {
+    "en": "0ab94b23",
+    "pl": "Razi wroga piorunem, który przeskakuje potem na kolejnych wrogów w pobliżu."
+  },
+  "ChainLightning.Name": {
+    "en": "36951c67",
+    "pl": "Łańcuch błyskawic"
+  },
+  "ChainLightning.SpellInfo": {
+    "en": "9a2d7b78",
+    "pl": "Łańcuch błyskawic zadaje 1111 obrażeń"
+  },
+  "Earthquake.Description": {
+    "en": "920ee09a",
+    "pl": "Wstrząsa gruntem i od razu spulchnia ziemię wokół ciebie."
+  },
+  "Earthquake.Name": {
+    "en": "7f65878d",
+    "pl": "Trzęsienie ziemi"
+  },
+  "Earthquake.SpellInfo": {
+    "en": "c934eb69",
+    "pl": "Trzęsienie ziemi spulchnia kwadrat 25 pól"
+  },
+  "EtheralAxe.SpellInfo": {
+    "en": "99bb2cc9",
+    "pl": "Eteryczny topór zadaje 1111 obrażeń"
+  },
+  "EtherealAxe.Description": {
+    "en": "a8a3c531",
+    "pl": "Przywołuje olbrzymi magiczny topór, który zatacza przed tobą szeroki łuk i rani drzewa."
+  },
+  "EtherealAxe.Name": {
+    "en": "db39c811",
+    "pl": "Eteryczny topór"
+  },
+  "Fireball.Cost": {
+    "en": "414d203e",
+    "pl": "Koszt: 3 many"
+  },
+  "Fireball.Description": {
+    "en": "d9fd3f98",
+    "pl": "Miota płomienie, które ranią i podpalają wrogów."
+  },
+  "Fireball.Name": {
+    "en": "cc173df6",
+    "pl": "Kula ognia"
+  },
+  "Fireball.SpellInfo": {
+    "en": "938f3d15",
+    "pl": "Kula ognia zadaje 1111 obrażeń i podpala cel na 2222 s"
+  },
+  "Firebeam.SpellInfo": {
+    "en": "6d92e908",
+    "pl": "Ognisty promień raz po raz zadaje 1111 obrażeń"
+  },
+  "RainCloud.Description": {
+    "en": "a275b322",
+    "pl": "Przywołuje chmurę, która podlewa uprawy na swojej drodze."
+  },
+  "RainCloud.Name": {
+    "en": "c244b21b",
+    "pl": "Deszczowa chmura"
+  },
+  "Raincloud.SpellInfo": {
+    "en": "59101bc7",
+    "pl": "Deszczowa chmura ma 5 pól szerokości i pokonuje 10 pól"
+  },
+  "Vacuumulus.Description": {
+    "en": "cf3fdbe6",
+    "pl": "Wysyła wokół ciebie potężną falę uderzeniową, która rani pobliskich wrogów i kruszy skały."
+  },
+  "Vacuumulus.Name": {
+    "en": "7aa3c341",
+    "pl": "Vacuumulus"
+  },
+  "Vacuumulus.SpellInfo": {
+    "en": "8e74575d",
+    "pl": "Vacuumulus zadaje 1111 obrażeń"
+  },
+  "TeleportationSpell.Name": {
+    "en": "e68b3b94",
+    "pl": "Teleportacja"
+  },
+  "TeleportationSpell.Description": {
+    "en": "3d955d47",
+    "pl": "Zużywa dużo many i przenosi cię prosto do odwiedzonego wcześniej miasta."
+  },
+  "TeleportationSpell.SpellInfo": {
+    "en": "c3d8085c",
+    "pl": "Nowe miejsca teleportacji odblokujesz, wykonując zadania fabularne\nKoszt many: 3333"
+  },
+  "Combat.Description": {
+    "en": "5d51de08",
+    "pl": "Każdy poziom daje 1 punkt umiejętności walki."
+  },
+  "Crossbows": {
+    "en": "806891f5",
+    "pl": "Kusze"
+  },
+  "Crossbows.Description": {
+    "en": "690c0cdb",
+    "pl": "Pokonuj wrogów z daleka z niezrównaną precyzją."
+  },
+  "Exploration.Description": {
+    "en": "559b67e8",
+    "pl": "Każdy poziom daje 1 punkt umiejętności odkrywania."
+  },
+  "Farming.Description": {
+    "en": "8a771978",
+    "pl": "Każdy poziom daje 1 punkt umiejętności rolnictwa."
+  },
+  "Fishing.Description": {
+    "en": "10371769",
+    "pl": "Każdy poziom daje 1 punkt umiejętności wędkarstwa."
+  },
+  "Foraging": {
+    "en": "a4966b4b",
+    "pl": "Zbieractwo"
+  },
+  "Foraging.Description": {
+    "en": "d0fd3f47",
+    "pl": "Korzystaj w pełni z hojnych darów natury."
+  },
+  "Magic": {
+    "en": "ed1a5a81",
+    "pl": "Magia"
+  },
+  "Magic.Description": {
+    "en": "de75f443",
+    "pl": "Ujarzmij moc żywiołów i pokonaj wrogów magią."
+  },
+  "Mining.Description": {
+    "en": "c1f6c904",
+    "pl": "Każdy poziom daje 1 punkt umiejętności górnictwa."
+  },
+  "Mobility": {
+    "en": "e8f000ee",
+    "pl": "Mobilność"
+  },
+  "Mobility.Description": {
+    "en": "debd0db5",
+    "pl": "Pokonuj dzikie i nieznane krainy szybko i zwinnie."
+  },
+  "Pacifism": {
+    "en": "1bc17ad1",
+    "pl": "Pacyfizm"
+  },
+  "Pacifism.Description": {
+    "en": "61f01d62",
+    "pl": "Przemoc nie zawsze jest rozwiązaniem!"
+  },
+  "Swords": {
+    "en": "5919dcd4",
+    "pl": "Miecze"
+  },
+  "Swords.Description": {
+    "en": "0682f2b8",
+    "pl": "Staw czoła wrogom w chwalebnej walce wręcz."
+  },
+  "Woodcutting": {
+    "en": "a2d4071c",
+    "pl": "Ścinanie drzew"
+  },
+  "Woodcutting.Description": {
+    "en": "9126662b",
+    "pl": "Ujarzmij drzewa i rośliny, by kształtować naturę według własnych pragnień."
+  },
+  "Skills.Adrenaline": {
+    "en": "26087292",
+    "pl": "Adrenalina"
+  },
+  "Skills.Adrenaline.Info": {
+    "en": "363a3e41",
+    "pl": "Po otrzymaniu obrażeń zwiększa szybkość ruchu o {ITEM1}/{ITEM2}%. Efekt słabnie przez 4 sekundy."
+  },
+  "Skills.AdvancedCookbook": {
+    "en": "8fa96073",
+    "pl": "Zaawansowana książka kucharska"
+  },
+  "Skills.AdvancedCookbook.Info": {
+    "en": "d83dc2bc",
+    "pl": "Odblokowuje kolejne wyjątkowe przepisy kulinarne: ITEM1/ITEM2/ITEM3. Można je zdobyć tylko dzięki tej umiejętności."
+  },
+  "Skills.AdvancedFishMapping": {
+    "en": "39d3a3d5",
+    "pl": "Zaawansowane mapy łowisk"
+  },
+  "Skills.AdvancedFishMapping.Info": {
+    "en": "c98f28bb",
+    "pl": "Zwiększa częstość pojawiania się legendarnych ryb o ITEM1/ITEM2/ITEM3%."
+  },
+  "Skills.AdventurersCookbook": {
+    "en": "d337476a",
+    "pl": "Książka kucharska podróżnika"
+  },
+  "Skills.AdventurersCookbook.Info": {
+    "en": "33b1de57",
+    "pl": "Odblokowuje wyjątkowe przepisy kulinarne: ITEM1/ITEM2/ITEM3. Można je zdobyć tylko dzięki tej umiejętności. Wszystkie wymagają darów natury."
+  },
+  "Skills.Agility": {
+    "en": "49796694",
+    "pl": "Zwinność"
+  },
+  "Skills.Agility.Info": {
+    "en": "f9f32302",
+    "pl": "Zwiększa szybkość ataku mieczami i narzędziami o ITEM1/ITEM2/ITEM3%."
+  },
+  "Skills.AirSkip": {
+    "en": "a0969081",
+    "pl": "Powietrzny zryw"
+  },
+  "Skills.AirSkip.Info": {
+    "en": "50f42cca",
+    "pl": "Odblokowuje zaklęcie Powietrzny zryw. Skocz ponownie w powietrzu, aby szybko pomknąć naprzód. Niezbędne do sprawnego podróżowania po świecie.\nKoszt many: ITEM1/ITEM2/ITEM3, bez odnowienia"
+  },
+  "Skills.AlchemyTable": {
+    "en": "e7259e2b",
+    "pl": "Odblokowuje recepturę: ITEM1. Stół alchemiczny pozwala warzyć mikstury dające tymczasowe premie, a także wydobywać magię ze sztabek metalu."
+  },
+  "Skills.Appreciation": {
+    "en": "106a0f38",
+    "pl": "Wdzięczność"
+  },
+  "Skills.Appreciation.Info": {
+    "en": "e06fd839",
+    "pl": "Każdego dnia daje ITEM1/ITEM2/ITEM3 szt. złota za każde serce zdobyte u wszystkich postaci.\n(Maks. +1000 szt. złota dziennie)"
+  },
+  "Skills.ArcaneMastery": {
+    "en": "b9cc3fc8",
+    "pl": "Mistrzostwo tajemne"
+  },
+  "Skills.ArcaneMastery.Info": {
+    "en": "b62e1033",
+    "pl": "Zwiększa maksymalną manę o ITEM1/ITEM2/ITEM3%. Po zużyciu many odzyskujesz ITEM4/ITEM5/ITEM6% wydanej ilości."
+  },
+  "Skills.ArcaneMight": {
+    "en": "962785fa",
+    "pl": "Tajemna potęga"
+  },
+  "Skills.ArcaneMight.Info": {
+    "en": "31fbff41",
+    "pl": "Trafienia krytyczne zaklęciami zadają łącznie ITEM1/ITEM2/ITEM3% obrażeń."
+  },
+  "Skills.Architect": {
+    "en": "861eea32",
+    "pl": "Architektura"
+  },
+  "Skills.Architect.Info": {
+    "en": "46b4bf33",
+    "pl": "Zwiększa szybkość ruchu o ITEM1/ITEM2/ITEM3% na ścieżkach ułożonych na twojej farmie."
+  },
+  "Skills.ArmorSmith": {
+    "en": "0de0281e",
+    "pl": "Płatnerstwo"
+  },
+  "Skills.ArmorSmith.Info": {
+    "en": "12ded8ba",
+    "pl": "Zwiększa cenę sprzedaży zbroi i biżuterii o ITEM1/ITEM2/ITEM3%."
+  },
+  "Skills.ArrowStorm": {
+    "en": "78fdf6fd",
+    "pl": "Burza strzał"
+  },
+  "Skills.ArrowStorm.Info": {
+    "en": "6ed5126e",
+    "pl": "Odblokowuje atak Burza strzał (KEYBIND), dostępny z dowolną kuszą. Zsyła deszcz magicznych strzał: ITEM1/ITEM2/ITEM3.\nKoszt many: ITEM4/ITEM5/ITEM6, bez odnowienia"
+  },
+  "Skills.ArtisanBatches": {
+    "en": "9c521c02",
+    "pl": "Hojne porcje"
+  },
+  "Skills.ArtisanBatches.Info": {
+    "en": "e839b232",
+    "pl": "Daje ITEM1/ITEM2/ITEM3% szans na dodatkowy produkt z dżemiarek, uli i beczek"
+  },
+  "Skills.ArtisanryMaster": {
+    "en": "6eeda667",
+    "pl": "Mistrzostwo rzemiosła"
+  },
+  "Skills.ArtisanryMaster.Info": {
+    "en": "b050f43a",
+    "pl": "Dodatkowo zwiększa szybkość wytwarzania przy wszystkich stołach o ITEM1/ITEM2/ITEM3%"
+  },
+  "Skills.Automation": {
+    "en": "d909750b",
+    "pl": "Automatyzacja"
+  },
+  "Skills.Automation.Info": {
+    "en": "b4211ed6",
+    "pl": "Sieci rybackie tworzone na krośnie wymagają o ITEM1/ITEM2/ITEM3% mniej drewna i kamienia."
+  },
+  "Skills.Beekeeper": {
+    "en": "1ae9836c",
+    "pl": "Pszczelarstwo"
+  },
+  "Skills.Beekeeper.Info": {
+    "en": "ab633948",
+    "pl": "Odblokowuje recepturę przy stole rzemieślniczym: UNLOCK. Ul otoczony 12 w pełni rozkwitniętymi kwiatami wytwarza miód, który przywraca dużo zdrowia i many.\nPonadto ule wytwarzają miód co ITEM1/ITEM2 dni."
+  },
+  "Skills.BeginnerCookbook": {
+    "en": "a1a308d8",
+    "pl": "Książka kucharska dla początkujących"
+  },
+  "Skills.BeginnerCookbook.Info": {
+    "en": "a3c189ee",
+    "pl": "Odblokowuje wyjątkowe przepisy kulinarne: ITEM1/ITEM2/ITEM3. Można je zdobyć tylko dzięki tej umiejętności."
+  },
+  "Skills.Berserker": {
+    "en": "143f40fd",
+    "pl": "Szał bitewny"
+  },
+  "Skills.Berserker.Info": {
+    "en": "c432c0d2",
+    "pl": "Zwiększa zadawane obrażenia o ITEM1/ITEM2/ITEM3% za każde brakujące 10% maksymalnego zdrowia.\n(Maks. 30% dodatkowych obrażeń przy 30% zdrowia)"
+  },
+  "Skills.BiggerHook": {
+    "en": "111b9c65",
+    "pl": "Większy haczyk"
+  },
+  "Skills.BiggerHook.Info": {
+    "en": "94d61990",
+    "pl": "Powiększa strefę sukcesu w minigrze wędkarskiej o ITEM1/ITEM2/ITEM3%."
+  },
+  "Skills.BlastMining": {
+    "en": "3db86529",
+    "pl": "Górnictwo wybuchowe"
+  },
+  "Skills.BlastMining.Info": {
+    "en": "1c8c89f1",
+    "pl": "Złoża rudy mają ITEM1/ITEM2/ITEM3% szans na 3 dodatkowe rudy."
+  },
+  "Skills.BlastSmithing": {
+    "en": "95811f03",
+    "pl": "Wybuchowe kowalstwo"
+  },
+  "Skills.BlastSmithing.Info": {
+    "en": "e1dd01b2",
+    "pl": "Zwiększa szybkość wytwarzania na kowadłach i w piecach o ITEM1/ITEM2/ITEM3%."
+  },
+  "Skills.BondingExperience": {
+    "en": "38e86437",
+    "pl": "Wspólne chwile"
+  },
+  "Skills.BondingExperience.Info": {
+    "en": "9593d2c6",
+    "pl": "Zwiększa doświadczenie w wędkarstwie za złowione ryby o ITEM1/ITEM2/ITEM3."
+  },
+  "Skills.BossHunter": {
+    "en": "c42cbe5c",
+    "pl": "Łowy na bossów"
+  },
+  "Skills.BossHunter.Info": {
+    "en": "335cbaf2",
+    "pl": "Każdy kolejny cios mieczem w ten sam cel zadaje o ITEM1/ITEM2 więcej obrażeń. Efekt kumuluje się do 5 razy."
+  },
+  "Skills.BountifulHarvest": {
+    "en": "70d84264",
+    "pl": "Obfity połów"
+  },
+  "Skills.BountifulHarvest.Info": {
+    "en": "5ae4446c",
+    "pl": "Każdy przedmiot wyjęty z sieci rybackiej daje dodatkowo ITEM1/ITEM2/ITEM3 szt. złota."
+  },
+  "Skills.BountyHunter": {
+    "en": "c26c4c53",
+    "pl": "Łowy dla nagród"
+  },
+  "Skills.BountyHunter.Info": {
+    "en": "218e57c6",
+    "pl": "Pokonani wrogowie mają ITEM1/ITEM2/ITEM3% szans na upuszczenie trzykrotnie większej ilości złota."
+  },
+  "Skills.Brawler": {
+    "en": "cb7bccf5",
+    "pl": "Zaprawa w boju"
+  },
+  "Skills.Brawler.Info": {
+    "en": "42626a51",
+    "pl": "Zwiększa obrażenia zadawane mieczami o ITEM1/ITEM2/ITEM3%, a po trafieniu wroga mieczem daje na 6 sekund premię do pancerza: ITEM4/ITEM5/ITEM6."
+  },
+  "Skills.BubbleNet.Info": {
+    "en": "558d2965",
+    "pl": "Odblokowuje zaklęcie Bąbelkowa sieć. Tworzy magiczne bąble, które suną naprzód z szybkością ITEM1/ITEM2/ITEM3 pól na sekundę i łapią napotkane ryby.\nKoszt many: ITEM4/ITEM5/ITEM6, bez odnowienia"
+  },
+  "Skills.Cataclysm.Info": {
+    "en": "69d1616a",
+    "pl": "Odblokowuje zaklęcie Kataklizm. Zmienia cię w wirującą kulę, która pędzi z ogromną szybkością i ciężko rani wszystkich potrąconych wrogów. Kataklizm zadaje 100 obrażeń na sekundę i trwa ITEM1/ITEM2/ITEM3 s.\nKoszt many: ITEM4/ITEM5/ITEM6, odnowienie: 30 s"
+  },
+  "Skills.CelebrateSuccess": {
+    "en": "d3a7703f",
+    "pl": "Radość z sukcesu"
+  },
+  "Skills.CelebrateSuccess.Info": {
+    "en": "e8d92e35",
+    "pl": "Złowienie ryby zwiększa szybkość ruchu o ITEM1/ITEM2/ITEM3%. Efekt słabnie przez 8 sekund."
+  },
+  "Skills.ChainLightning.Info": {
+    "en": "d66680a9",
+    "pl": "Odblokowuje zaklęcie Łańcuch błyskawic. Razi wroga piorunem, który zadaje ITEM1/ITEM2/ITEM3 obrażeń, a potem przeskakuje na kolejnych wrogów w pobliżu.\nKoszt many: ITEM4/ITEM5/ITEM6, bez odnowienia"
+  },
+  "Skills.CoalMiner": {
+    "en": "a77aceae",
+    "pl": "Górnictwo węglowe"
+  },
+  "Skills.CoalMiner.Info": {
+    "en": "6ec667cb",
+    "pl": "Skały mają ITEM1/ITEM2/ITEM3% szans na upuszczenie węgla."
+  },
+  "Skills.Combat": {
+    "en": "49fcf2c7",
+    "pl": "Walka"
+  },
+  "Skills.CombatEXPTitle": {
+    "en": "615071a5",
+    "pl": "PD walki"
+  },
+  "Skills.CombatInsight": {
+    "en": "4553494a",
+    "pl": "Bitewna mądrość"
+  },
+  "Skills.CombatInsight.Info": {
+    "en": "09a66e7a",
+    "pl": "Zwiększa doświadczenie w walce za pokonane potwory o ITEM1/ITEM2/ITEM3."
+  },
+  "Skills.Connection": {
+    "en": "639a40e8",
+    "pl": "Więź"
+  },
+  "Skills.Connection.Info": {
+    "en": "4227f466",
+    "pl": "Każde serce zdobyte u postaci, z którą można nawiązać romans, daje ITEM1/ITEM2/ITEM3 pkt. maksymalnej many.\n(Maks. +50 many)"
+  },
+  "Skills.CrushingBlow": {
+    "en": "0f946f95",
+    "pl": "Miażdżący cios"
+  },
+  "Skills.CrushingBlow.Info": {
+    "en": "d5764d36",
+    "pl": "Daje ITEM1/ITEM2/ITEM3% szans, że kilof zada ITEM4/ITEM5/ITEM6% obrażeń także pobliskim skałom i złożom."
+  },
+  "Skills.CrystalCollector": {
+    "en": "779d65b5",
+    "pl": "Zbiór kryształów"
+  },
+  "Skills.CrystalCollector.Info": {
+    "en": "468970e2",
+    "pl": "Wrogowie pokonani w kopalni mają 25% szans na upuszczenie kryształu ognia.\n(Maks. kryształów dziennie: ITEM1/ITEM2/ITEM3)"
+  },
+  "Skills.CrystalEssence": {
+    "en": "ba39720c",
+    "pl": "Esencja kryształów"
+  },
+  "Skills.CrystalEssence.Info": {
+    "en": "3400b1c7",
+    "pl": "Rozbicie złoża klejnotów kilofem przywraca ITEM1/ITEM2/ITEM3 many."
+  },
+  "Skills.CuisineMaster": {
+    "en": "cad440ce",
+    "pl": "Mistrzostwo kuchni"
+  },
+  "Skills.CuisineMaster.Info": {
+    "en": "f6c08fec",
+    "pl": "Wszystkie trwałe premie do statystyk z jedzenia są większe o ITEM1/ITEM2/ITEM3%.\n(Dotyczy też potraw zjedzonych wcześniej!)"
+  },
+  "Skills.CulinaryMastery": {
+    "en": "d76e2031",
+    "pl": "Kulinarny kunszt"
+  },
+  "Skills.CulinaryMastery.Info": {
+    "en": "bf12e9b3",
+    "pl": "Następne porcje (ITEM1/ITEM2/ITEM3) każdej ugotowanej potrawy sprzedasz o 20% drożej.\n\n(Każda potrawa w grze liczy się osobno!) "
+  },
+  "Skills.DashStrike": {
+    "en": "44a64d86",
+    "pl": "Szarża"
+  },
+  "Skills.DashStrike.Info": {
+    "en": "63c92ef6",
+    "pl": "Odblokowuje atak Szarża (KEYBIND), dostępny z dowolnym mieczem. Ruszasz naprzód i trafiasz wszystkich wrogów na drodze, zadając ITEM1/ITEM2/ITEM3% zwykłych obrażeń.\nKoszt many: ITEM4/ITEM5/ITEM6, bez odnowienia"
+  },
+  "Skills.DeepSleep": {
+    "en": "7e027eb9",
+    "pl": "Głęboki sen"
+  },
+  "Skills.DeepSleep.Info": {
+    "en": "ca4d23c7",
+    "pl": "Sen przywraca o ITEM1/ITEM2/ITEM3% więcej zdrowia i many."
+  },
+  "Skills.DeliciousExperience": {
+    "en": "e4492f01",
+    "pl": "Smaczne doświadczenie"
+  },
+  "Skills.DeliciousExperience.Info": {
+    "en": "f77f4bf0",
+    "pl": "Zwiększa doświadczenie za jedzenie dżemów o ITEM1/ITEM2/ITEM3%."
+  },
+  "Skills.DoubleShot": {
+    "en": "16513f6d",
+    "pl": "Podwójny strzał"
+  },
+  "Skills.DoubleShot.TripleShot.Info": {
+    "en": "74c9b653",
+    "pl": "Każdy strzał wypuszcza o 1 strzałę więcej, a wszystkie pociski lecą o ITEM1/ITEM2/ITEM3% szybciej."
+  },
+  "Skills.DoubleSkip": {
+    "en": "cc1806e0",
+    "pl": "Podwójny zryw"
+  },
+  "Skills.DoubleSkip.Info": {
+    "en": "bddb3080",
+    "pl": "Podczas jednego skoku możesz użyć Powietrznego zrywu dwa razy. Drugi zryw kosztuje dodatkową manę.\nKoszt many: ITEM1/ITEM2/ITEM3"
+  },
+  "Skills.DoubleStrike": {
+    "en": "f6148c61",
+    "pl": "Podwójne uderzenie"
+  },
+  "Skills.DoubleStrike.Info": {
+    "en": "c22585ec",
+    "pl": "Wszystkie ataki trafiają po raz drugi. Drugie uderzenie zadaje ITEM1/ITEM2/ITEM3% obrażeń.\n(ITEM4/ITEM5/ITEM6% dla ataków dystansowych i zaklęć)"
+  },
+  "Skills.DoubleTake": {
+    "en": "e295b929",
+    "pl": "Podwójna zdobycz"
+  },
+  "Skills.DoubleTake.Info": {
+    "en": "db7c6d26",
+    "pl": "Przy zbieraniu darów natury masz ITEM1/ITEM2/ITEM3% szans na dodatkowy przedmiot."
+  },
+  "Skills.Duelist": {
+    "en": "96850b2f",
+    "pl": "Sztuka pojedynku"
+  },
+  "Skills.Duelist.Info": {
+    "en": "19e5d0f4",
+    "pl": "Trafienia krytyczne mieczem zadają łącznie ITEM1/ITEM2/ITEM3% obrażeń.\n(Domyślnie trafienie krytyczne zadaje 150% obrażeń)"
+  },
+  "Skills.Dungeoneer": {
+    "en": "d80f994d",
+    "pl": "Zgłębianie podziemi"
+  },
+  "Skills.Dungeoneer.Info": {
+    "en": "50c4c21b",
+    "pl": "Wrogowie pokonani w kopalni dają dodatkowo ITEM1/ITEM2/ITEM3 doświadczenia w górnictwie."
+  },
+  "Skills.EagleEye": {
+    "en": "7ccef267",
+    "pl": "Sokole oko"
+  },
+  "Skills.EagleEye.Info": {
+    "en": "8d91800b",
+    "pl": "Zwiększa szansę na trafienie krytyczne o ITEM1/ITEM2/ITEM3%, a celność obrażeń o ITEM4/ITEM5/ITEM6%."
+  },
+  "Skills.Earthquake.Info": {
+    "en": "52a71786",
+    "pl": "Odblokowuje zaklęcie Trzęsienie ziemi. Wstrząsa gruntem i od razu spulchnia kwadrat 25 pól na farmie.\nKoszt many: ITEM1/ITEM2/ITEM3, bez odnowienia"
+  },
+  "Skills.EfficientSmith": {
+    "en": "4f8ef36c",
+    "pl": "Oszczędne kowalstwo"
+  },
+  "Skills.EfficientSmith.Info": {
+    "en": "518f4cdc",
+    "pl": "Zmniejsza koszt wytwarzania przedmiotów na kowadle o ITEM1/ITEM2/ITEM3%."
+  },
+  "Skills.Efishiency": {
+    "en": "a3520a46",
+    "pl": "Rybna wydajność"
+  },
+  "Skills.Efishiency.Info": {
+    "en": "105e621a",
+    "pl": "Duże sieci rybackie łowią teraz ryby w ITEM1 zamiast w 3."
+  },
+  "Skills.Efishiency.InfoItem": {
+    "en": "ec13178b",
+    "pl": "2 dni"
+  },
+  "Skills.EtherealAxe.Info": {
+    "en": "129b21d4",
+    "pl": "Odblokowuje zaklęcie Eteryczny topór. Przywołuje olbrzymi magiczny topór, który zatacza przed tobą szeroki łuk i zadaje drzewom ITEM1/ITEM2/ITEM3 obrażeń.\nKoszt many: ITEM4/ITEM5/ITEM6, bez odnowienia\n<alpha=#CC><size=70%><line-height=80%>(Obrażenia zależą od siły ataku i zaklęć)"
+  },
+  "Skills.ExpensiveYield": {
+    "en": "f78ae596",
+    "pl": "Cenne plony"
+  },
+  "Skills.ExpensiveYield.Info": {
+    "en": "187117ef",
+    "pl": "Wszystkie plony mają 25% szans, że przy zbiorze dadzą kule many lub bilety: ITEM1/ITEM2/ITEM3."
+  },
+  "Skills.ExperiencedArtisan": {
+    "en": "b3172e8d",
+    "pl": "Doświadczone rzemiosło"
+  },
+  "Skills.ExperiencedArtisan.Info": {
+    "en": "45fba53b",
+    "pl": "Zjedzenie dżemu daje dodatkowo ITEM1/ITEM2/ITEM3 doświadczenia co godzinę do końca dnia. Rodzaj doświadczenia zależy od ostatnio zjedzonego dżemu."
+  },
+  "Skills.ExpertChef": {
+    "en": "cf3587b3",
+    "pl": "Wprawa w kuchni"
+  },
+  "Skills.ExpertChef.Info": {
+    "en": "4f08b1f9",
+    "pl": "Skraca czas przygotowania potraw i mikstur o ITEM1/ITEM2/ITEM3%."
+  },
+  "Skills.Exploration": {
+    "en": "f08e7f4a",
+    "pl": "Odkrywanie"
+  },
+  "Skills.ExplorationEXPTitle": {
+    "en": "f3e1fbcc",
+    "pl": "PD odkrywania"
+  },
+  "Skills.ExtraPlating": {
+    "en": "d244329b",
+    "pl": "Dodatkowe płyty"
+  },
+  "Skills.ExtraPlating.Info": {
+    "en": "1561f574",
+    "pl": "Zwiększa pancerz o ITEM1/ITEM2/ITEM3."
+  },
+  "Skills.FamiliarWaters": {
+    "en": "758eb2eb",
+    "pl": "Znajome wody"
+  },
+  "Skills.FamiliarWaters.Info": {
+    "en": "fbf320eb",
+    "pl": "Zwiększa częstość pojawiania się rzadkich, epickich i legendarnych ryb o ITEM1/ITEM2/ITEM3%."
+  },
+  "Skills.Farming": {
+    "en": "a61abd5d",
+    "pl": "Rolnictwo"
+  },
+  "Skills.FarmingEXPTitle": {
+    "en": "bfc10f9e",
+    "pl": "PD rolnictwa"
+  },
+  "Skills.FengShInfo": {
+    "en": "aa185c5d",
+    "pl": "Każdej nocy daje 4 szt. złota za każdą dekorację w domu. Limit dekoracji: ITEM1/ITEM2/ITEM3, czyli ITEM4/ITEM5/ITEM6 szt. złota na noc."
+  },
+  "Skills.FengShName": {
+    "en": "0041af1a",
+    "pl": "Feng shui"
+  },
+  "Skills.Ferocity": {
+    "en": "48684768",
+    "pl": "Zaciekłość"
+  },
+  "Skills.Ferocity.Info": {
+    "en": "65a55994",
+    "pl": "Każde trafienie krytyczne zwiększa obrażenia krytyczne o ITEM1/ITEM2%. Efekt kumuluje się do 6 razy."
+  },
+  "Skills.FertileLand": {
+    "en": "9fbed834",
+    "pl": "Żyzna ziemia"
+  },
+  "Skills.FertileLand.Info": {
+    "en": "90fbb3f8",
+    "pl": "Daje ITEM1/ITEM2/ITEM3% szans na dodatkowy plon przy zbiorze nawożonych roślin."
+  },
+  "Skills.Fervor": {
+    "en": "8e7e9a85",
+    "pl": "Zapał"
+  },
+  "Skills.Fervor.Info": {
+    "en": "f02dc9de",
+    "pl": "Ataki mają 5% szans na przywrócenie ITEM1/ITEM2/ITEM3 zdrowia.\n(ITEM4/ITEM5/ITEM6 dla ataków dystansowych)"
+  },
+  "Skills.Fireball.Info": {
+    "en": "6db4038e",
+    "pl": "Odblokowuje zaklęcie Kula ognia. Miota płomienie, które zadają ITEM1/ITEM2/ITEM3 obrażeń i podpalają wrogów na ITEM4/ITEM5/ITEM6 s.\nKoszt many: 3, bez odnowienia"
+  },
+  "Skills.Firebeam": {
+    "en": "b987177e",
+    "pl": "Ognisty promień"
+  },
+  "Skills.Firebeam.Info": {
+    "en": "dadbadef",
+    "pl": "Odblokowuje zaklęcie Ognisty promień. Wystrzeliwuje niszczycielski promień ognia, który raz po raz zadaje ITEM1/ITEM2/ITEM3 obrażeń.\nKoszt many: ITEM4/ITEM5/ITEM6, odnowienie: 10 s"
+  },
+  "Skills.FirmHand": {
+    "en": "a492e13c",
+    "pl": "Mocny chwyt"
+  },
+  "Skills.FirmHand.Info": {
+    "en": "ec6c7e82",
+    "pl": "Zmniejsza trudność minigry wędkarskiej o ITEM1/ITEM2/ITEM3%."
+  },
+  "Skills.FirstCatchOfTheDay": {
+    "en": "3b64e258",
+    "pl": "Pierwszy połów dnia"
+  },
+  "Skills.FirstCatchOfTheDay.Info": {
+    "en": "3af218a0",
+    "pl": "Pierwsza ryba złowiona każdego dnia daje też złoto równe ITEM1/ITEM2/ITEM3% jej ceny sprzedaży."
+  },
+  "Skills.Fishing": {
+    "en": "79cea8ff",
+    "pl": "Wędkarstwo"
+  },
+  "Skills.FishingEXPTitle": {
+    "en": "5eef6b1a",
+    "pl": "PD wędkarstwa"
+  },
+  "Skills.FlowerFarm": {
+    "en": "02b25432",
+    "pl": "Kwiatowa farma"
+  },
+  "Skills.FlowerFarm.Info": {
+    "en": "1dae7f0b",
+    "pl": "W każdy wtorek sklep rolniczy przysyła ci pocztą nasiona niebieskiej róży: ITEM1/ITEM2/ITEM3."
+  },
+  "Skills.FoodDelivery": {
+    "en": "f48a9aaa",
+    "pl": "Dostawa karmy"
+  },
+  "Skills.FoodDelivery.Info": {
+    "en": "cffbce91",
+    "pl": "W każdą niedzielę Kitty przysyła ci pocztą darmową paszę dla zwierząt: ITEM1/ITEM2/ITEM3."
+  },
+  "Skills.ForTheAnimals": {
+    "en": "f1e85cd5",
+    "pl": "Dla zwierząt"
+  },
+  "Skills.ForTheAnimals.Info": {
+    "en": "ddbd7c80",
+    "pl": "Zwierzęta gospodarskie są teraz bardzo szczęśliwe! Nie daje to żadnych korzyści w grze."
+  },
+  "Skills.Fortified": {
+    "en": "12331c49",
+    "pl": "Umocnienie"
+  },
+  "Skills.Fortified.Info": {
+    "en": "b22dbc69",
+    "pl": "Zwiększa pancerz o 3 oraz o kolejne ITEM1/ITEM2/ITEM3 za każdego pobliskiego wroga."
+  },
+  "Skills.FreshlyCaught": {
+    "en": "417c7c0d",
+    "pl": "Świeżo złowione"
+  },
+  "Skills.FreshlyCaught.Info": {
+    "en": "9bcb6a00",
+    "pl": "Zwiększa cenę sprzedaży wszystkich ryb o ITEM1/ITEM2/ITEM3 szt. złota."
+  },
+  "Skills.FriendOfTheForest": {
+    "en": "5181e6ce",
+    "pl": "Przyjaźń z lasem"
+  },
+  "Skills.FriendOfTheForest.Info": {
+    "en": "40853c49",
+    "pl": "Otrzymasz pocztą ITEM1/ITEM2/ITEM3 list od wyjątkowego stworzenia."
+  },
+  "Skills.FriendOfTheForest.Item.00": {
+    "en": "a7937b64",
+    "pl": "pierwszy"
+  },
+  "Skills.FriendOfTheForest.Item.01": {
+    "en": "16367aac",
+    "pl": "drugi"
+  },
+  "Skills.FriendOfTheForest.Item.02": {
+    "en": "b1e99324",
+    "pl": "trzeci"
+  },
+  "Skills.FruitsOfMidas": {
+    "en": "605803c3",
+    "pl": "Owoce Midasa"
+  },
+  "Skills.FruitsOfMidas.Info": {
+    "en": "3c4f5de3",
+    "pl": "Drzewa owocowe mają ITEM1/ITEM2/ITEM3% szans na wydanie złotego owocu."
+  },
+  "Skills.FullHouse": {
+    "en": "5a991303",
+    "pl": "Pełna chata"
+  },
+  "Skills.FullHouse.Info": {
+    "en": "e374362b",
+    "pl": "Zwiększa maksymalną liczbę zwierząt na farmie o ITEM1/ITEM2/ITEM3."
+  },
+  "Skills.FurnitureCrafting": {
+    "en": "b684078b",
+    "pl": "Meblarstwo"
+  },
+  "Skills.FurnitureCrafting.Info": {
+    "en": "21bf64b4",
+    "pl": "Odblokowuje przy stole rzemieślniczym recepturę: UNLOCK, a także wszystkie receptury tego stołu.\nPonadto zmniejsza ich koszt o ITEM1/ITEM2/ITEM3%."
+  },
+  "Skills.FurnitureCrafting.SingleItem": {
+    "en": "f66af588",
+    "pl": "Stół do zaawansowanych mebli"
+  },
+  "Skills.GoldenHeart": {
+    "en": "480e85d4",
+    "pl": "Złote serce"
+  },
+  "Skills.GoldenHeart.Info": {
+    "en": "0f5d9348",
+    "pl": "Serca zwierząt mogą przekroczyć maksimum i odsłonić pasek złotego serca. Zwierzęta ze złotymi sercami mają ITEM1/ITEM2/ITEM3% szans na złoty produkt."
+  },
+  "Skills.GoodNeighbor": {
+    "en": "eff90391",
+    "pl": "Dobre sąsiedztwo"
+  },
+  "Skills.GoodNeighbor.Info": {
+    "en": "ab704070",
+    "pl": "Każde zadanie z tablicy ogłoszeń daje dodatkowe żetony społeczności: ITEM1/ITEM2."
+  },
+  "Skills.Gratuity": {
+    "en": "0a5e9d2d",
+    "pl": "Dowód uznania"
+  },
+  "Skills.Gratuity.Info": {
+    "en": "f8679d1f",
+    "pl": "Każde ukończone zadanie z tablicy ogłoszeń daje odtąd 10 szt. złota dziennie.\n(Maks. ITEM1/ITEM2/ITEM3 szt. złota dziennie)"
+  },
+  "Skills.Grit": {
+    "en": "8c0b6cce",
+    "pl": "Hart ducha"
+  },
+  "Skills.Grit.Info": {
+    "en": "e8ef60cf",
+    "pl": "Wydłuża chwilową nietykalność po otrzymaniu obrażeń o ITEM1/ITEM2/ITEM3%."
+  },
+  "Skills.HappyAnimals": {
+    "en": "13e56a11",
+    "pl": "Szczęśliwe zwierzęta"
+  },
+  "Skills.HappyAnimals.Info": {
+    "en": "08e0483b",
+    "pl": "Zwierzęta na farmie mają ITEM1/ITEM2/ITEM3% szans na dodatkowy produkt."
+  },
+  "Skills.HeartfeltPromise": {
+    "en": "d73433ca",
+    "pl": "Obietnica z głębi serca"
+  },
+  "Skills.HeartfeltPromise.Info": {
+    "en": "571604b4",
+    "pl": "Zwiększa działanie twojej obrączki o ITEM1/ITEM2/ITEM3%."
+  },
+  "Skills.HeavyHanded": {
+    "en": "056e44f2",
+    "pl": "Ciężka ręka"
+  },
+  "Skills.HeavyHanded.Info": {
+    "en": "ccd37781",
+    "pl": "Zwiększa obrażenia zadawane pniakom o ITEM1/ITEM2/ITEM3%."
+  },
+  "Skills.HeavyHitter": {
+    "en": "c73d01c7",
+    "pl": "Potężne uderzenia"
+  },
+  "Skills.HeavyHitter.Info": {
+    "en": "e199c902",
+    "pl": "Zwiększa obrażenia wszystkich ataków o ITEM1/ITEM2/ITEM3."
+  },
+  "Skills.HiddenGems": {
+    "en": "2682957a",
+    "pl": "Ukryte klejnoty"
+  },
+  "Skills.HiddenGems.Info": {
+    "en": "a4335d1b",
+    "pl": "Skały mają 25% szans na upuszczenie szafiru.\n(Maks. szafirów dziennie: ITEM1/ITEM2/ITEM3)"
+  },
+  "Skills.HighJump": {
+    "en": "f28f1fa5",
+    "pl": "Wysoki skok"
+  },
+  "Skills.HighJump.Info": {
+    "en": "f083a9a3",
+    "pl": "Zwiększa wysokość skoku o ITEM1/ITEM2/ITEM3%."
+  },
+  "Skills.HornOfPlenty": {
+    "en": "97fd09d1",
+    "pl": "Róg obfitości"
+  },
+  "Skills.HornOfPlenty.Info": {
+    "en": "5b0688a2",
+    "pl": "Mnoży liczbę owoców z drzew owocowych: ITEM1x/ITEM2x."
+  },
+  "Skills.HotShot": {
+    "en": "8f000137",
+    "pl": "Gorący strzał"
+  },
+  "Skills.HotShot.Info": {
+    "en": "0d2a0fc9",
+    "pl": "Kusza strzela teraz płonącymi strzałami, które zadają o ITEM1/ITEM2/ITEM3 więcej obrażeń i podpalają cel na ITEM4/ITEM5/ITEM6 s."
+  },
+  "Skills.Hustle": {
+    "en": "ffafaee5",
+    "pl": "Pośpiech"
+  },
+  "Skills.Hustle.Info": {
+    "en": "d986c8e1",
+    "pl": "Zwiększa szybkość ruchu o ITEM1/ITEM2/ITEM3%."
+  },
+  "Skills.IceCreamMaker": {
+    "en": "b23611c9",
+    "pl": "Lodziarnia"
+  },
+  "Skills.IceCreamMaker.Info": {
+    "en": "f1eeca50",
+    "pl": "Odblokowuje przy stole rzemieślniczym maszynę (ITEM1) oraz wyjątkowe przepisy na lody."
+  },
+  "Skills.Industrial": {
+    "en": "b60cae53",
+    "pl": "Przemysł"
+  },
+  "Skills.Industrial.Info": {
+    "en": "eea21807",
+    "pl": "Wytworzenie dowolnego przedmiotu daje dodatkowo ITEM1/ITEM2/ITEM3 szt. złota.\n\n(Receptury dające więcej niż 1 przedmiot liczą się raz)"
+  },
+  "Skills.Intellect": {
+    "en": "add76191",
+    "pl": "Intelekt"
+  },
+  "Skills.Intellect.Info": {
+    "en": "99364859",
+    "pl": "Zwiększa obrażenia zaklęć o ITEM1/ITEM2/ITEM3 za każde 10 pkt. maksymalnej many.\n(Maks. +30 obrażeń zaklęć)"
+  },
+  "Skills.InYourElement": {
+    "en": "896608d2",
+    "pl": "W swoim żywiole"
+  },
+  "Skills.InYourElement.Info": {
+    "en": "39221b9f",
+    "pl": "W lesie i w dziczy zwiększa regenerację many o ITEM1/ITEM2/ITEM3 na sekundę.\n(Dotyczy to całego Nel'Vari)"
+  },
+  "Skills.JamMaker.Info": {
+    "en": "98365849",
+    "pl": "Odblokowuje recepturę przy stole rzemieślniczym: UNLOCK. W dżemiarce robi się dżemy, które dają doświadczenie we wszystkich profesjach.\nZmniejsza też koszt many dżemów o ITEM1/ITEM2/ITEM3."
+  },
+  "Skills.JewelCrafter": {
+    "en": "c86921b6",
+    "pl": "Jubilerstwo"
+  },
+  "Skills.JewelCrafter.Info": {
+    "en": "513b8f1e",
+    "pl": "Odblokowuje recepturę przy stole rzemieślniczym: ITEM1. Na stole jubilerskim tworzy się pierścienie i amulety."
+  },
+  "Skills.JewelCrafter.Item": {
+    "en": "e5b4bc44",
+    "pl": "stół jubilerski"
+  },
+  "Skills.KeenEye": {
+    "en": "638cadb3",
+    "pl": "Bystre oko"
+  },
+  "Skills.KeenEye.Info": {
+    "en": "eae3d476",
+    "pl": "Sylwetki rzadkich, epickich i legendarnych ryb połyskują teraz w wodzie."
+  },
+  "Skills.Leadership": {
+    "en": "ec75f790",
+    "pl": "Przywództwo"
+  },
+  "Skills.Leadership.Info": {
+    "en": "8c9cd8a5",
+    "pl": "Odblokowuje zaklęcie Egida. Zwiększa pancerz wszystkich graczy na tej samej mapie o ITEM1/ITEM2/ITEM3 i leczy ich o ITEM4/ITEM5/ITEM6 PŻ na sekundę.\nEgida trwa 5 minut, koszt many: ITEMA/ITEMB/ITEMC"
+  },
+  "Skills.Leftovers": {
+    "en": "c0d10b7d",
+    "pl": "Dokładka"
+  },
+  "Skills.Leftovers.Info": {
+    "en": "c71622ac",
+    "pl": "Podczas gotowania masz ITEM1/ITEM2/ITEM3% szans na dodatkową porcję."
+  },
+  "Skills.Level": {
+    "en": "06ed7c0b",
+    "pl": "Poziom {0}"
+  },
+  "Skills.LongArm": {
+    "en": "5d48a88c",
+    "pl": "Długie ręce"
+  },
+  "Skills.LongArm.Info": {
+    "en": "d3513ec0",
+    "pl": "Zwiększa zasięg podnoszenia przedmiotów o ITEM1/ITEM2%."
+  },
+  "Skills.LootersFortune": {
+    "en": "efac595e",
+    "pl": "Szczęście szabrownika"
+  },
+  "Skills.LootersFortune.Info": {
+    "en": "af45a1d2",
+    "pl": "Przedmioty, które można zniszczyć w kopalni, mają ITEM1/ITEM2/ITEM3% szans na dodatkowy łup i dają ITEM4/ITEM5/ITEM6 doświadczenia w górnictwie."
+  },
+  "Skills.LostBooty": {
+    "en": "3e1e84b2",
+    "pl": "Zaginiony łup"
+  },
+  "Skills.LostBooty.Info": {
+    "en": "9972947e",
+    "pl": "Podczas łowienia wędką masz ITEM1/ITEM2/ITEM3% szans na wyłowienie skrzyni ze skarbem."
+  },
+  "Skills.LostTreasures": {
+    "en": "e95e8fb3",
+    "pl": "Zaginione skarby"
+  },
+  "Skills.LostTreasures.Info": {
+    "en": "2a10af7b",
+    "pl": "Duże sieci rybackie mają ITEM1/ITEM2/ITEM3% szans na złapanie skrzyni ze skarbem."
+  },
+  "Skills.LumberjacksLuck": {
+    "en": "1136215c",
+    "pl": "Szczęście drwala"
+  },
+  "Skills.LumberjacksLuck.Info": {
+    "en": "aafcb5a2",
+    "pl": "W pełni wyrośnięte drzewa mają ITEM1/ITEM2/ITEM3% szans na dodatkowe rzadkie materiały."
+  },
+  "Skills.LungingStrikes": {
+    "en": "22599b42",
+    "pl": "Ciosy z doskoku"
+  },
+  "Skills.LungingStrikes.Info": {
+    "en": "2d603c0a",
+    "pl": "Po skoku, zrywie lub Powietrznym zrywie obrażenia zadawane mieczami i kuszami rosną na 1 sekundę o ITEM1/ITEM2/ITEM3%."
+  },
+  "Skills.MagicMeals": {
+    "en": "9a78f5a8",
+    "pl": "Magiczne potrawy"
+  },
+  "Skills.MagicMeals.Info": {
+    "en": "41db799a",
+    "pl": "Ugotowane potrawy dają dodatkowo 0,5 pkt. maksymalnej many.\n(Maks. +ITEM1/ITEM2/ITEM3 many)"
+  },
+  "Skills.ManaConduit": {
+    "en": "b3b851b5",
+    "pl": "Przewodnik many"
+  },
+  "Skills.ManaConduit.Info": {
+    "en": "894a25e3",
+    "pl": "Pokonanie wroga przywraca 1% całej many.\n(Co najmniej ITEM1/ITEM2/ITEM3 many)"
+  },
+  "Skills.ManaRecovery": {
+    "en": "d4d78379",
+    "pl": "Odzyskiwanie many"
+  },
+  "Skills.ManaRecovery.Info": {
+    "en": "e1518305",
+    "pl": "Wytworzenie dowolnego przedmiotu ma 50% szans na przywrócenie ITEM1/ITEM2/ITEM3 many."
+  },
+  "Skills.MasterArmorer": {
+    "en": "95bd7553",
+    "pl": "Mistrzostwo płatnerskie"
+  },
+  "Skills.MasterArmorer.Info": {
+    "en": "128f9e86",
+    "pl": "Każda wytworzona zbroja daje dodatkowo ITEM1/ITEM2/ITEM3 obrażeń ataku albo ITEM4/ITEM5/ITEM6 obrażeń zaklęć, zależnie od rodzaju."
+  },
+  "Skills.MasterCraftsman": {
+    "en": "6e6e9c93",
+    "pl": "Mistrzowski wyrób"
+  },
+  "Skills.MasterCraftsman.Info": {
+    "en": "d26231ff",
+    "pl": "Wytworzona zbroja zyskuje dodatkowo 1 z 4 potężnych premii."
+  },
+  "Skills.Meditation": {
+    "en": "5f2d6f60",
+    "pl": "Medytacja"
+  },
+  "Skills.Meditation.Info": {
+    "en": "4fcd378f",
+    "pl": "Przywraca ITEM1/ITEM2/ITEM3 zdrowia na sekundę."
+  },
+  "Skills.MentalFocus": {
+    "en": "d0e87347",
+    "pl": "Skupienie"
+  },
+  "Skills.MentalFocus.Info": {
+    "en": "e757027b",
+    "pl": "Zwiększa maksymalną manę o ITEM1/ITEM2/ITEM3."
+  },
+  "Skills.MinersLuck": {
+    "en": "54586639",
+    "pl": "Górnicze szczęście"
+  },
+  "Skills.MinersLuck.Info": {
+    "en": "585322e4",
+    "pl": "Każdego dnia otrzymujesz 1 z 5 potężnych premii, która działa w kopalni. Siła premii: ITEM1/ITEM2/ITEM3%."
+  },
+  "Skills.Mining": {
+    "en": "bf94ba9e",
+    "pl": "Górnictwo"
+  },
+  "Skills.MiningEXPTitle": {
+    "en": "f31912ae",
+    "pl": "PD górnictwa"
+  },
+  "Skills.MonsterHunter": {
+    "en": "1614b61c",
+    "pl": "Łowy na potwory"
+  },
+  "Skills.MonsterHunter.Info": {
+    "en": "8cf235d9",
+    "pl": "Zwiększa obrażenia zadawane potworom w kopalni o ITEM1/ITEM2/ITEM3%."
+  },
+  "Skills.MountMastery": {
+    "en": "b9b675e6",
+    "pl": "Mistrzostwo jazdy"
+  },
+  "Skills.MountMastery.Info": {
+    "en": "af459cb8",
+    "pl": "Zwiększa szybkość jazdy na wierzchowcu o ITEM1/ITEM2/ITEM3%."
+  },
+  "Skills.MysticMiner": {
+    "en": "74f04d3e",
+    "pl": "Mistyczne górnictwo"
+  },
+  "Skills.MysticMiner.Info": {
+    "en": "6e23580a",
+    "pl": "Rozbicie skały kilofem przywraca ITEM1/ITEM2/ITEM3 many."
+  },
+  "Skills.NetPositive": {
+    "en": "4a54386d",
+    "pl": "Sieć korzyści"
+  },
+  "Skills.NetPositive.Info": {
+    "en": "4ffbee0a",
+    "pl": "Duże sieci rybackie mają ITEM1/ITEM2/ITEM3% szans na złapanie dodatkowej małej ryby."
+  },
+  "Skills.NewFriends": {
+    "en": "5a44334f",
+    "pl": "Nowi przyjaciele"
+  },
+  "Skills.NewFriends.Info": {
+    "en": "cd641890",
+    "pl": "Odblokowuje nowe zwierzęta w sklepie ze zwierzętami w Sun Haven: ITEM1/ITEM2."
+  },
+  "Skills.NewFriends.Item.01": {
+    "en": "672939b4",
+    "pl": "owce i świnie"
+  },
+  "Skills.Nourishment": {
+    "en": "b3dbf313",
+    "pl": "Pożywienie"
+  },
+  "Skills.Nourishment.Info": {
+    "en": "35f1679b",
+    "pl": "Zjedzenie ugotowanej potrawy przywraca dodatkowo ITEM1/ITEM2/ITEM3 many."
+  },
+  "Skills.OnTheRun": {
+    "en": "1dc680ef",
+    "pl": "W biegu"
+  },
+  "Skills.OnTheRun.Info": {
+    "en": "c517b489",
+    "pl": "Zebranie daru natury lub zniszczenie przedmiotu zwiększa szybkość ruchu o ITEM1/ITEM2/ITEM3% na 3 sekundy."
+  },
+  "Skills.Organic": {
+    "en": "89b8cb68",
+    "pl": "Ekologicznie"
+  },
+  "Skills.Organic.Info": {
+    "en": "cf257239",
+    "pl": "Zwiększa cenę sprzedaży wszystkich owoców o ITEM1/ITEM2/ITEM3%."
+  },
+  "Skills.Outdoorsman": {
+    "en": "ed2f2040",
+    "pl": "Życie na łonie natury"
+  },
+  "Skills.Outdoorsman.Info": {
+    "en": "57450fb2",
+    "pl": "Zjedzenie ryby daje na 5 minut premię Sytość, która zwiększa regenerację many i szybkość ruchu. Siła premii: ITEM1/ITEM2/ITEM3%."
+  },
+  "Skills.Outfitter": {
+    "en": "6e754fea",
+    "pl": "Rynsztunek"
+  },
+  "Skills.Outfitter.Info": {
+    "en": "82423941",
+    "pl": "Odblokowuje przy kowadle: ITEM1/ITEM2."
+  },
+  "Skills.Outfitter.InfoItem.00": {
+    "en": "40aaab2a",
+    "pl": "zbroja łucznika"
+  },
+  "Skills.Outfitter.InfoItem.01": {
+    "en": "1c268884",
+    "pl": "zbroja łucznika i maga"
+  },
+  "Skills.PenPals": {
+    "en": "61006dfa",
+    "pl": "Korespondencja"
+  },
+  "Skills.PenPals.Info": {
+    "en": "3be607ca",
+    "pl": "Zapisz się do wymiany listów w Sun Haven. W każdą niedzielę otrzymasz list od kogoś z miasteczka. Liczba tygodni: ITEM1/ITEM2/ITEM3."
+  },
+  "Skills.PerfectBalance": {
+    "en": "32c9b643",
+    "pl": "Doskonała równowaga"
+  },
+  "Skills.PerfectBalance.Info": {
+    "en": "2155a009",
+    "pl": "Możesz używać narzędzi na wierzchowcu. Szybkość działania na wierzchowcu: ITEM1/ITEM2/ITEM3% zwykłej."
+  },
+  "Skills.PerfectCast": {
+    "en": "b38e7423",
+    "pl": "Doskonały rzut"
+  },
+  "Skills.PerfectCast.Info": {
+    "en": "182dc1e1",
+    "pl": "Zwiększa zasięg rzutu wędką o ITEM1/ITEM2/ITEM3%."
+  },
+  "Skills.Popularity": {
+    "en": "fe60d851",
+    "pl": "Popularność"
+  },
+  "Skills.Popularity.Info": {
+    "en": "1e7a29fe",
+    "pl": "Gdy zdobędziesz 10 serc u dowolnej postaci, z którą można nawiązać romans, co rano otrzymujesz dodatkowe żetony społeczności: ITEM1/ITEM2/ITEM3."
+  },
+  "Skills.PortalCrafter": {
+    "en": "e157f2c3",
+    "pl": "Budowa portali"
+  },
+  "Skills.PortalCrafter.Info": {
+    "en": "0f01a7bb",
+    "pl": "Odblokowuje recepturę przy kowadle: ITEM1."
+  },
+  "Skills.PreciousStones": {
+    "en": "b07a91f2",
+    "pl": "Drogocenne kamienie"
+  },
+  "Skills.PreciousStones.Info": {
+    "en": "6b652477",
+    "pl": "Zwiększa cenę sprzedaży wszystkich klejnotów o ITEM1/ITEM2/ITEM3%."
+  },
+  "Skills.PreciseAxe": {
+    "en": "dbfe54f7",
+    "pl": "Precyzyjny topór"
+  },
+  "Skills.PreciseAxe.Info": {
+    "en": "3a133500",
+    "pl": "Zwiększa szansę na trafienie krytyczne w drzewo o ITEM1/ITEM2/ITEM3%."
+  },
+  "Skills.PremiumPermit": {
+    "en": "9aff6554",
+    "pl": "Pozwolenie premium"
+  },
+  "Skills.PremiumPermit.Info": {
+    "en": "2509d655",
+    "pl": "Zwiększa maksymalną liczbę sieci rybackich na farmie o ITEM1/ITEM2/ITEM3."
+  },
+  "Skills.Promenade": {
+    "en": "544a24c5",
+    "pl": "Przechadzka"
+  },
+  "Skills.Promenade.Info": {
+    "en": "dab92c7f",
+    "pl": "Spacer z pupilem na smyczy zwiększa szybkość ruchu o ITEM1/ITEM2/ITEM3%. Co godzinę w grze daje też ITEM4/ITEM5/ITEM6 doświadczenia w odkrywaniu."
+  },
+  "Skills.Propagation": {
+    "en": "70723ab6",
+    "pl": "Rozkrzewianie"
+  },
+  "Skills.Propagation.Info": {
+    "en": "41223625",
+    "pl": "Daje ITEM1/ITEM2/ITEM3% szans na dodatkowy plon przy zbiorach."
+  },
+  "Skills.QualityCatch": {
+    "en": "79eef629",
+    "pl": "Połów wysokiej jakości"
+  },
+  "Skills.QualityCatch.Info": {
+    "en": "6b33d449",
+    "pl": "Ryby sprzedajesz o ITEM1/ITEM2/ITEM3% drożej"
+  },
+  "Skills.QuickCast": {
+    "en": "20d8d287",
+    "pl": "Szybki rzut"
+  },
+  "Skills.QuickCast.Info": {
+    "en": "a162b47b",
+    "pl": "Zwiększa szybkość rzutu wędką o ITEM1/ITEM2/ITEM3%."
+  },
+  "Skills.QuickEscape": {
+    "en": "6de0fee8",
+    "pl": "Szybka ucieczka"
+  },
+  "Skills.QuickEscape.Info": {
+    "en": "52c1b068",
+    "pl": "Wrogowie pokonani w kopalni mają ITEM1/ITEM2/ITEM3% szans na upuszczenie zardzewiałego klucza."
+  },
+  "Skills.RainCloud.Info": {
+    "en": "a171eb8f",
+    "pl": "Odblokowuje zaklęcie Deszczowa chmura. Przywołuje chmurę, która podlewa uprawy na swojej drodze. Ma 5 pól szerokości i pokonuje 10 pól.\nKoszt many: ITEM1/ITEM2/ITEM3, bez odnowienia"
+  },
+  "Skills.RareFinds": {
+    "en": "711e1c7d",
+    "pl": "Rzadkie znaleziska"
+  },
+  "Skills.RareFinds.Info": {
+    "en": "59cbf337",
+    "pl": "Zwiększa cenę sprzedaży wszystkich darów natury o ITEM1/ITEM2/ITEM3%."
+  },
+  "Skills.ReinforcedArmor": {
+    "en": "ece71967",
+    "pl": "Wzmocniony pancerz"
+  },
+  "Skills.ReinforcedArmor.Info": {
+    "en": "1877b274",
+    "pl": "Zmniejsza obrażenia otrzymywane od wrogów o ITEM1/ITEM2%."
+  },
+  "Skills.RendingShots": {
+    "en": "b70b11e3",
+    "pl": "Rozrywające strzały"
+  },
+  "Skills.RendingShots.Info": {
+    "en": "a05e0961",
+    "pl": "6 kolejnych ataków dystansowych w ten sam cel rozrywa go i zadaje dodatkowo ITEM1/ITEM2/ITEM3 obrażeń."
+  },
+  "Skills.Replenishment": {
+    "en": "312a118a",
+    "pl": "Odnowa"
+  },
+  "Skills.Replenishment.Info": {
+    "en": "2cdaeb8f",
+    "pl": "Zebranie daru natury lub zniszczenie przedmiotu przywraca ITEM1/ITEM2/ITEM3 zdrowia i ITEM4/ITEM5/ITEM6 many."
+  },
+  "Skills.Resourceful": {
+    "en": "f7dd1743",
+    "pl": "Zaradność"
+  },
+  "Skills.Resourceful.Info": {
+    "en": "fe49830d",
+    "pl": "Zwiększa premie pieniężne i ich limity z drzewka górnictwa o ITEM1/ITEM2/ITEM3%."
+  },
+  "Skills.RetainingSoil": {
+    "en": "f9021fe9",
+    "pl": "Wilgotna gleba"
+  },
+  "Skills.RetainingSoil.Info": {
+    "en": "00e965bf",
+    "pl": "Zwiększa szansę, że uprawy pozostaną podlane przez noc, o ITEM1/ITEM2/ITEM3%."
+  },
+  "Skills.RichDeposits": {
+    "en": "f0c43134",
+    "pl": "Bogate złoża"
+  },
+  "Skills.RichDeposits.Info": {
+    "en": "0db9f097",
+    "pl": "Złoża rudy mają ITEM1/ITEM2/ITEM3% szans na 1 dodatkową rudę."
+  },
+  "Skills.Salvage": {
+    "en": "75f34b26",
+    "pl": "Odzysk"
+  },
+  "Skills.Salvage.Info": {
+    "en": "60b39610",
+    "pl": "Sieci rybackie mają ITEM1/ITEM2/ITEM3% szans na złapanie oprócz ryb także materiałów rzemieślniczych."
+  },
+  "Skills.SapSucker": {
+    "en": "6eaa35f6",
+    "pl": "Życiodajne soki"
+  },
+  "Skills.SapSucker.Info": {
+    "en": "055cedf3",
+    "pl": "Ścięcie drzewa przywraca ITEM1/ITEM2/ITEM3 many."
+  },
+  "Skills.Savings": {
+    "en": "ed462180",
+    "pl": "Oszczędności"
+  },
+  "Skills.Savings.Info": {
+    "en": "fd6c0478",
+    "pl": "Każdego dnia otrzymujesz dodatkowo ITEM1/ITEM2/ITEM3 szt. złota."
+  },
+  "Skills.ScavengerHunt": {
+    "en": "ede8a84d",
+    "pl": "Poszukiwanie skarbów"
+  },
+  "Skills.ScavengerHunt.Info": {
+    "en": "d67bfc8d",
+    "pl": "Każdego dnia w Sun Haven pojawiają się złote granaty: ITEM1/ITEM2/ITEM3. Gdy zbierzesz jeden, pozostałe znikną. Zjedzenie złotego granatu zwiększa maksymalne zdrowie i manę o 2 oraz daje 200 szt. złota."
+  },
+  "Skills.SecretCompartment": {
+    "en": "b55df9c1",
+    "pl": "Tajna skrytka"
+  },
+  "Skills.SecretCompartment.Info": {
+    "en": "d44682ed",
+    "pl": "Wszystkie skrzynie ze skarbami i sakiewki dają o ITEM1/ITEM2/ITEM3 szt. złota więcej."
+  },
+  "Skills.SeedMaker.Info": {
+    "en": "139ed8ed",
+    "pl": "Odblokowuje recepturę przy stole rzemieślniczym: UNLOCK. Nasieniarka przerabia plony na nasiona. \nMa ITEM1/ITEM2/ITEM3% szans na 1 dodatkowe nasiono."
+  },
+  "Skills.SelfSustaining": {
+    "en": "16597e47",
+    "pl": "Samowystarczalność"
+  },
+  "Skills.SelfSustaining.Info": {
+    "en": "ef9b1682",
+    "pl": "Złowienie dowolnej ryby przywraca ITEM1/ITEM2/ITEM3 many."
+  },
+  "Skills.SellingPortal": {
+    "en": "c0a0ab4e",
+    "pl": "portale handlowe"
+  },
+  "Skills.SharpAxe": {
+    "en": "b7ef9ef4",
+    "pl": "Ostry topór"
+  },
+  "Skills.SharpAxe.Info": {
+    "en": "44eaa327",
+    "pl": "Zwiększa obrażenia zadawane drzewom o ITEM1/ITEM2/ITEM3%."
+  },
+  "Skills.SharpShooter": {
+    "en": "9fa14a92",
+    "pl": "Celne oko"
+  },
+  "Skills.SharpShooter.Info": {
+    "en": "bfece93d",
+    "pl": "Zwiększa obrażenia wszystkich ataków o ITEM1/ITEM2."
+  },
+  "Skills.Sidestep": {
+    "en": "f7178c97",
+    "pl": "Unik"
+  },
+  "Skills.Sidestep.Info": {
+    "en": "8371e4f7",
+    "pl": "Daje ITEM1/ITEM2/ITEM3% szans na uniknięcie ataku wroga."
+  },
+  "Skills.SilkSaver": {
+    "en": "874315ee",
+    "pl": "Cenny jedwab"
+  },
+  "Skills.SilkSaver.Info": {
+    "en": "311de5eb",
+    "pl": "Daje ITEM1/ITEM2/ITEM3% szans na dodatkowy jedwab przy zbieraniu pajęczyn."
+  },
+  "Skills.SkillPoints": {
+    "en": "f418206f",
+    "pl": "Punkty umiejętności"
+  },
+  "Skills.SmartInvestor": {
+    "en": "530fe82c",
+    "pl": "Mądre inwestycje"
+  },
+  "Skills.SmartInvestor.Info": {
+    "en": "2370f6f5",
+    "pl": "Każdej nocy otrzymujesz premię równą 2% posiadanego złota.\n(Maks. ITEM1/ITEM2/ITEM3 szt. złota na noc)"
+  },
+  "Skills.SmeltingMastery": {
+    "en": "51a70632",
+    "pl": "Mistrzostwo wytopu"
+  },
+  "Skills.SmeltingMastery.Info": {
+    "en": "0b82e6a2",
+    "pl": "Daje ITEM1/ITEM2/ITEM3% szans na wytopienie w piecu dodatkowej sztabki."
+  },
+  "Skills.SoulFood": {
+    "en": "59965ea9",
+    "pl": "Pokarm dla duszy"
+  },
+  "Skills.SoulFood.Info": {
+    "en": "432bb671",
+    "pl": "Zjedzenie daru natury zwiększa maksymalną manę o 0,25.\n(Maks. +ITEM1/ITEM2/ITEM3 maksymalnej many)"
+  },
+  "Skills.SpawningSeason": {
+    "en": "5f1349ee",
+    "pl": "Sezon tarła"
+  },
+  "Skills.SpawningSeason.Info": {
+    "en": "46edaef9",
+    "pl": "Zwiększa częstość pojawiania się wszystkich ryb o ITEM1/ITEM2/ITEM3%."
+  },
+  "Skills.SpellHaste": {
+    "en": "bd718dee",
+    "pl": "Szybkie zaklęcia"
+  },
+  "Skills.SpellHaste.Info": {
+    "en": "a89194e9",
+    "pl": "Zaklęcia bojowe rzucasz o ITEM1/ITEM2/ITEM3% szybciej."
+  },
+  "Skills.SteadyHand": {
+    "en": "f44dbb7a",
+    "pl": "Pewna ręka"
+  },
+  "Skills.SteadyHand.Info": {
+    "en": "a5cad22f",
+    "pl": "Ścięcie drzewa daje 0,1 pkt. ataku i 0,1 pkt. obrażeń zaklęć.\n(Maks. +ITEM1/ITEM2/ITEM3 ataku i obrażeń zaklęć)"
+  },
+  "Skills.SteadyMind": {
+    "en": "1ae578b8",
+    "pl": "Spokojny umysł"
+  },
+  "Skills.SteadyMind.Info": {
+    "en": "53ffd821",
+    "pl": "Ścięcie drzewa daje 0,1 pkt. maksymalnej many.\n(Maks. +ITEM1/ITEM2/ITEM3 many)"
+  },
+  "Skills.StickTheLanding": {
+    "en": "3d6b62c4",
+    "pl": "Idealne trafienie"
+  },
+  "Skills.StickTheLanding.Info": {
+    "en": "50cd7016",
+    "pl": "Powiększa strefę idealnego połowu w minigrze wędkarskiej o ITEM1/ITEM2/ITEM3%."
+  },
+  "Skills.StoneCrusher": {
+    "en": "61a8f142",
+    "pl": "Kruszenie skał"
+  },
+  "Skills.StoneCrusher.Info": {
+    "en": "96f2f610",
+    "pl": "Zwiększa obrażenia zadawane skałom oraz złożom rud i klejnotów o ITEM1/ITEM2/ITEM3%."
+  },
+  "Skills.StoneSplitter": {
+    "en": "c89b7869",
+    "pl": "Łupanie kamieni"
+  },
+  "Skills.StoneSplitter.Info": {
+    "en": "7cf300cf",
+    "pl": "Skały mają 30% szans na dodatkowe kamienie: ITEM1/ITEM2/ITEM3."
+  },
+  "Skills.TakingNotes": {
+    "en": "7b8fb9b6",
+    "pl": "Notatki z połowów"
+  },
+  "Skills.TakingNotes.Info": {
+    "en": "00d69376",
+    "pl": "Zwiększa doświadczenie za każdą rybę wyjętą z sieci o ITEM1/ITEM2/ITEM3."
+  },
+  "Skills.ThankfulNeighbors": {
+    "en": "5eb3c964",
+    "pl": "Wdzięczni sąsiedzi"
+  },
+  "Skills.ThankfulNeighbors.Info": {
+    "en": "377a0981",
+    "pl": "Za prezent dla postaci, z którą można nawiązać romans, otrzymujesz dodatkowe żetony społeczności, maksymalnie ITEM1/ITEM2/ITEM3.\n(Im lepszy prezent, tym więcej żetonów)"
+  },
+  "Skills.Thornmail": {
+    "en": "f35a68ca",
+    "pl": "Kolczasty pancerz"
+  },
+  "Skills.Thornmail.Info": {
+    "en": "2e24e3d5",
+    "pl": "Po otrzymaniu obrażeń odbijasz ITEM1/ITEM2/ITEM3% z nich we wroga."
+  },
+  "Skills.ThriftHunter": {
+    "en": "4ba4e6ec",
+    "pl": "Łowy na okazje"
+  },
+  "Skills.ThriftHunter.Info": {
+    "en": "04af1963",
+    "pl": "Nasiona na stoiskach z przecenami w sklepie wielobranżowym są tańsze o dodatkowe ITEM1/ITEM2/ITEM3%."
+  },
+  "Skills.TillersTip": {
+    "en": "e4073d61",
+    "pl": "Premia rolnicza"
+  },
+  "Skills.TillersTip.Info": {
+    "en": "22681c89",
+    "pl": "Zwiększa cenę sprzedaży każdego plonu o ITEM1/ITEM2/ITEM3 szt. złota."
+  },
+  "Skills.TokenCitizen": {
+    "en": "aeb9601b",
+    "pl": "Wzór obywatelstwa"
+  },
+  "Skills.TokenCitizen.Info": {
+    "en": "42a33dae",
+    "pl": "Każde zadanie z tablicy ogłoszeń daje dodatkowo ITEM1/ITEM2 doświadczenia w odkrywaniu."
+  },
+  "Skills.TomesOfMana": {
+    "en": "229068e8",
+    "pl": "Księgi many"
+  },
+  "Skills.TomesOfMana.Info": {
+    "en": "7e3e9f8e",
+    "pl": "Pozwala tworzyć na kowadle księgi many. Ponadto ich receptury kosztują o ITEM1/ITEM2/ITEM3% mniej."
+  },
+  "Skills.TomesOfSkill": {
+    "en": "c4c16101",
+    "pl": "Księgi umiejętności"
+  },
+  "Skills.TomesOfSkill.Info": {
+    "en": "bbb0cf92",
+    "pl": "Odblokowuje na kowadle księgi umiejętności. Każda daje 1 punkt umiejętności w dowolnej profesji. Ponadto ich receptury kosztują o ITEM1/ITEM2/ITEM3% mniej."
+  },
+  "Skills.ToolMastery": {
+    "en": "2c9d2b95",
+    "pl": "Mistrzostwo narzędzi"
+  },
+  "Skills.ToolMastery.Info": {
+    "en": "b8b1e016",
+    "pl": "Zwiększa szybkość wszystkich narzędzi o ITEM1/ITEM2/ITEM3%."
+  },
+  "Skills.TopShelf": {
+    "en": "afa229b3",
+    "pl": "Najwyższa półka"
+  },
+  "Skills.TopShelf.Info": {
+    "en": "00e7bdf4",
+    "pl": "Zwiększa cenę sprzedaży produktów zwierzęcych o ITEM1/ITEM2/ITEM3%."
+  },
+  "Skills.TownSpirit": {
+    "en": "713f1447",
+    "pl": "Duch miasteczka"
+  },
+  "Skills.TownSpirit.Info": {
+    "en": "c63b2e1e",
+    "pl": "Każde zadanie z tablicy ogłoszeń zwiększa maksymalną manę o 1.\n(Maks. +ITEM1/ITEM2/ITEM3 many)"
+  },
+  "Skills.TranquilFarm": {
+    "en": "af4e5669",
+    "pl": "Spokojna farma"
+  },
+  "Skills.TranquilFarm.Info": {
+    "en": "3cd663a4",
+    "pl": "Na twojej farmie zwiększa regenerację many o ITEM1/ITEM2/ITEM3 na sekundę."
+  },
+  "Skills.TreasureHunter": {
+    "en": "391b4e14",
+    "pl": "Łowy na skarby"
+  },
+  "Skills.TreasureHunter.Info": {
+    "en": "c78225b6",
+    "pl": "Skrzynie ze skarbami w kopalni odnawiają się ITEM1x/ITEM2x/ITEM3x częściej. Otwarcie dowolnej skrzyni na stałe zwiększa maks. PŻ o 1."
+  },
+  "Skills.TripleShot": {
+    "en": "103a99a0",
+    "pl": "Potrójny strzał"
+  },
+  "Skills.TwinHooks": {
+    "en": "a90a0576",
+    "pl": "Bliźniacze haczyki"
+  },
+  "Skills.TwinHooks.Info": {
+    "en": "cf4d3977",
+    "pl": "Daje ITEM1/ITEM2/ITEM3% szans na złowienie drugiej ryby za jednym razem."
+  },
+  "Skills.Uniformity": {
+    "en": "167a6613",
+    "pl": "Do kompletu"
+  },
+  "Skills.Uniformity.Info": {
+    "en": "c87863b0",
+    "pl": "Noszenie pełnego kompletu tej samej zbroi zwiększa zadawane obrażenia o ITEM1/ITEM2/ITEM3%."
+  },
+  "Skills.UpgradedLure": {
+    "en": "65f5a4e1",
+    "pl": "Ulepszona przynęta"
+  },
+  "Skills.UpgradedLure.Info": {
+    "en": "d7b51e1a",
+    "pl": "Zwiększa zasięg wabienia haczyka o ITEM1/ITEM2/ITEM3%. Ponadto ryby szybciej płyną w jego stronę."
+  },
+  "Skills.Vacuumulus.Info": {
+    "en": "6b5edc5a",
+    "pl": "Odblokowuje zaklęcie Vacuumulus. Wysyła wokół ciebie potężną falę uderzeniową, która zadaje pobliskim wrogom i skałom ITEM1/ITEM2/ITEM3 obrażeń.\nKoszt many: ITEM4/ITEM5/ITEM6, bez odnowienia\n<alpha=#CC><size=70%><line-height=80%>(Obrażenia zależą od siły ataku i zaklęć)"
+  },
+  "Skills.WeakSpot": {
+    "en": "7a476083",
+    "pl": "Słaby punkt"
+  },
+  "Skills.WeakSpot.Info": {
+    "en": "f0d471ae",
+    "pl": "Zwiększa szansę na trafienie krytyczne podczas kopania o ITEM1/ITEM2/ITEM3%."
+  },
+  "Skills.WellRested": {
+    "en": "8907b3c0",
+    "pl": "Dobry wypoczynek"
+  },
+  "Skills.WellRested.Info": {
+    "en": "07c795ea",
+    "pl": "Na początku każdego dnia otrzymujesz 1 z 6 potężnych premii do odkrywania. Czas działania: ITEM1/ITEM2/ITEM3."
+  },
+  "Skills.WellRested.Item.00": {
+    "en": "4105ae3b",
+    "pl": "6 godzin"
+  },
+  "Skills.WellRested.Item.01": {
+    "en": "ff627200",
+    "pl": "12 godzin"
+  },
+  "Skills.WellRested.Item.02": {
+    "en": "77f6e0af",
+    "pl": "cały dzień"
+  },
+  "Skills.WellwovenNet": {
+    "en": "0f3f544c",
+    "pl": "Solidnie tkana sieć"
+  },
+  "Skills.WellwovenNet.Info": {
+    "en": "29451a59",
+    "pl": "Sieci rybackie mają ITEM1/ITEM2/ITEM3% szans na wyłowienie dodatkowo żetonu społeczności"
+  },
+  "Skills.WideSwing": {
+    "en": "e71b2d6f",
+    "pl": "Szeroki zamach"
+  },
+  "Skills.WideSwing.Info": {
+    "en": "7a6513cb",
+    "pl": "Zwiększa zasięg zamachu kilofem o ITEM1/ITEM2/ITEM3%."
+  },
+  "Skills.WizardsWeave": {
+    "en": "e6403590",
+    "pl": "Splot czarodzieja"
+  },
+  "Skills.WizardsWeave.Info": {
+    "en": "b9e2aa83",
+    "pl": "Wyjęcie ryb z sieci rybackiej daje ITEM1/ITEM2/ITEM3 many."
+  },
+  "Skills.WoodenKeg": {
+    "en": "9585d978",
+    "pl": "Drewniana beczka"
+  },
+  "Skills.WoodenKeg.Info": {
+    "en": "edac4b47",
+    "pl": "Odblokowuje recepturę przy stole rzemieślniczym: ITEM1. W beczce z własnych plonów uwarzysz wiele wspaniałych napojów."
+  },
+  "Skills.WoodenKeg.Item": {
+    "en": "7776e3cc",
+    "pl": "beczka"
+  },
+  "Skills.WoodSplitter": {
+    "en": "372c4e12",
+    "pl": "Rąbanie drewna"
+  },
+  "Skills.WoodSplitter.Info": {
+    "en": "cf73b69f",
+    "pl": "Zwiększa liczbę kłód z drzew o ITEM1/ITEM2/ITEM3."
+  },
+  "Skills.WorthwhileRestoration": {
+    "en": "647fd620",
+    "pl": "Opłacalna odnowa"
+  },
+  "Skills.WorthwhileRestoration.Info": {
+    "en": "27afb938",
+    "pl": "Otrzymujesz 3 szt. złota za każde ITEM1/ITEM2/ITEM3 przywróconej many."
+  },
+  "Skills.Zookeeper": {
+    "en": "2dc0f356",
+    "pl": "Własne zoo"
+  },
+  "Skills.Zookeeper.Info": {
+    "en": "74952777",
+    "pl": "Każde zwierzę gospodarskie i każdy pupil daje dodatkowo ITEM1/ITEM2/ITEM3 szt. złota dziennie."
+  },
+  "Stats.Accuracy": {
+    "en": "ac991dd3",
+    "pl": "Celność"
+  },
+  "Stats.AttackDamage": {
+    "en": "5b9519bd",
+    "pl": "Obrażenia ataku"
+  },
+  "Stats.CriticalChance": {
+    "en": "a16d9dcc",
+    "pl": "Szansa na trafienie krytyczne"
+  },
+  "Stats.Defense": {
+    "en": "6d3b491c",
+    "pl": "Obrona"
+  },
+  "Stats.MiningDamage": {
+    "en": "89b83e5b",
+    "pl": "Obrażenia kopania"
+  },
+  "Stats.MovementSpeed": {
+    "en": "7912f291",
+    "pl": "Szybkość ruchu"
+  },
+  "Stats.SpellDamage": {
+    "en": "2bb0f441",
+    "pl": "Obrażenia zaklęć"
+  },
+  "Stats.Stat": {
+    "en": "b5e4c6f6",
+    "pl": "Obrażenia krytyczne"
+  },
+  "UI.Stats.HPRegen": {
+    "en": "a5b703be",
+    "pl": "Regeneracja PŻ/s"
+  },
+  "UI.Stats.ManaRegen": {
+    "en": "c6ee196e",
+    "pl": "Regeneracja many/s"
+  },
+  "Stats.ReducedFishingMinigameSpeed": {
+    "en": "7527c8e2",
+    "pl": "Wolniejsza minigra wędkarska"
+  },
+  "Stats.WithergateMiningDamage": {
+    "en": "8b96882d",
+    "pl": "Obrażenia kopania w Withergate"
+  },
+  "Stats.WoodcuttingDamage": {
+    "en": "31cd84e6",
+    "pl": "Obrażenia ścinania drzew"
+  },
+  "Stats.JumpHeight": {
+    "en": "db1578e5",
+    "pl": "Wysokość skoku"
+  },
+  "Stats.TotalLevel": {
+    "en": "465cde8e",
+    "pl": "Łączny poziom"
+  },
+  "Stats.ExplorationLevel": {
+    "en": "c812487b",
+    "pl": "Poziom odkrywania"
+  },
+  "Stats.FarmingLevel": {
+    "en": "6bfcacc2",
+    "pl": "Poziom rolnictwa"
+  },
+  "Stats.MiningLevel": {
+    "en": "348f1fa1",
+    "pl": "Poziom górnictwa"
+  },
+  "Stats.CombatLevel": {
+    "en": "7a106731",
+    "pl": "Poziom walki"
+  },
+  "Stats.FishingLevel": {
+    "en": "77080a90",
+    "pl": "Poziom wędkarstwa"
+  },
+  "Stats.QuestsComplete": {
+    "en": "7f545d60",
+    "pl": "Ukończone zadania"
+  },
+  "Stats.TimesJumped": {
+    "en": "0a9653b7",
+    "pl": "Liczba skoków"
+  },
+  "Stats.GoldCollected": {
+    "en": "55c5d656",
+    "pl": "Zebrane złoto"
+  },
+  "Stats.OrbsCollected": {
+    "en": "e0217b60",
+    "pl": "Zebrane kule many"
+  },
+  "Stats.TicketsCollected": {
+    "en": "55377eb9",
+    "pl": "Zebrane bilety"
+  },
+  "AttackSpeed": {
+    "en": "736e26ef",
+    "pl": "Szybkość ataku"
+  },
+  "HPSec": {
+    "en": "3501c2ed",
+    "pl": "PŻ/s"
+  },
+  "ManaSec": {
+    "en": "650a9096",
+    "pl": "Mana/s"
+  },
+  "Movespeed": {
+    "en": "6b9c1373",
+    "pl": "Szybkość ruchu"
+  },
+  "Lifesteal": {
+    "en": "3fa7fb78",
+    "pl": "Kradzież życia"
+  },
+  "DamageToAllAttacks": {
+    "en": "e37e2a15",
+    "pl": "Obrażenia wszystkich ataków"
+  },
+  "GoldPerDay": {
+    "en": "19b31ee0",
+    "pl": "Złoto na dzień"
+  },
+  "RomanceBonus": {
+    "en": "94c7509d",
+    "pl": "Premia do relacji"
+  },
+  "BonusFarmingEXP": {
+    "en": "399f4bca",
+    "pl": "Dodatkowe PD rolnictwa"
+  },
+  "BonusFishingEXP": {
+    "en": "85b5937e",
+    "pl": "Dodatkowe PD wędkarstwa"
+  },
+  "BonusCombatEXP": {
+    "en": "a27b0be2",
+    "pl": "Dodatkowe PD walki"
+  },
+  "BonusMiningEXP": {
+    "en": "4f128b41",
+    "pl": "Dodatkowe PD górnictwa"
+  },
+  "BonusCraftingEXP": {
+    "en": "3af23f51",
+    "pl": "Dodatkowe PD rzemiosła"
+  },
+  "ChanceToSun": {
+    "en": "7191a883",
+    "pl": "Szansa na ogłuszenie"
+  },
+  "SmithingSkill": {
+    "en": "c8b21e80",
+    "pl": "Umiejętność kowalstwa"
+  },
+  "FarmingSkill": {
+    "en": "dca71ede",
+    "pl": "Umiejętność rolnictwa"
+  },
+  "MiningSkill": {
+    "en": "967b25de",
+    "pl": "Umiejętność górnictwa"
+  },
+  "WoodcuttingSkill": {
+    "en": "0d658084",
+    "pl": "Umiejętność ścinania drzew"
+  },
+  "FishingSkill": {
+    "en": "96eda731",
+    "pl": "Umiejętność wędkarstwa"
+  },
+  "DamageReduction": {
+    "en": "71cc2b3b",
+    "pl": "Redukcja obrażeń"
+  },
+  "GoldPerCraft": {
+    "en": "474266d0",
+    "pl": "Złoto za wytworzenie"
+  },
+  "BonusExperience": {
+    "en": "5bc08f91",
+    "pl": "Dodatkowe doświadczenie"
+  },
+  "IncreaseGoldOrbsTickets": {
+    "en": "6a503818",
+    "pl": "Więcej złota, kul many i biletów ze wszystkich źródeł"
+  },
+  "ChanceForAirskip": {
+    "en": "1696cd0e",
+    "pl": "Szansa na darmowy Powietrzny zryw"
+  },
+  "Skills.SHTeleport": {
+    "en": "83fbb823",
+    "pl": "Znasz już zaklęcie teleportacji do Sun Haven! Możesz teraz przenieść się prosto na swoją farmę w Sun Haven."
+  },
+  "Skills.NVTeleport": {
+    "en": "de662e59",
+    "pl": "Znasz już zaklęcie teleportacji do Nel'Vari! Możesz teraz przenieść się prosto na swoją farmę w Nel'Vari."
+  },
+  "Skills.WGTeleport": {
+    "en": "5a247ad7",
+    "pl": "Znasz już zaklęcie teleportacji do Withergate! Możesz teraz przenieść się prosto na swoją farmę w Withergate."
+  },
+  "Skills.BSDTeleport": {
+    "en": "20d307a7",
+    "pl": "Znasz już zaklęcie teleportacji do Brinestone! Możesz teraz przenieść się prosto na rynek w Brinestone."
+  },
+  "Skills.Crops.Description": {
+    "en": "911f4819",
+    "pl": "Zadbaj o jak największą wydajność i plony swojej farmy."
+  },
+  "Skills.Cooking": {
+    "en": "d3bdb65e",
+    "pl": "Gotowanie"
+  },
+  "Skills.Cooking.Description": {
+    "en": "73d61b61",
+    "pl": "Przyrządzaj pokrzepiające posiłki dla siebie i sąsiadów."
+  },
+  "Skills.Artisanry": {
+    "en": "1ab4abb0",
+    "pl": "Rękodzieło"
+  },
+  "Skills.Artisanry.Description": {
+    "en": "953e2cfe",
+    "pl": "Zmieniaj surowce w wysokiej jakości towary."
+  },
+  "Skills.Ranching": {
+    "en": "f53c579f",
+    "pl": "Hodowla"
+  },
+  "Skills.Ranching.Description": {
+    "en": "12fa0f54",
+    "pl": "Zadbaj o zwierzęta, a one zadbają o ciebie."
+  },
+  "Skills.Social": {
+    "en": "f1b7505a",
+    "pl": "Kontakty"
+  },
+  "Skills.Social.Description": {
+    "en": "6d8afbef",
+    "pl": "Doskonal umiejętność obcowania z ludźmi."
+  },
+  "Skills.Mining.Description": {
+    "en": "1c85854d",
+    "pl": "Zejdź pod ziemię i szukaj rud oraz rzadkich klejnotów."
+  },
+  "Skills.Smithing": {
+    "en": "8eecc11b",
+    "pl": "Kowalstwo"
+  },
+  "Skills.Smithing.Description": {
+    "en": "3af451b0",
+    "pl": "Opanuj sztukę wytopu i kucia metali."
+  },
+  "Skills.Resources.Description": {
+    "en": "db87fad3",
+    "pl": "Wykorzystaj każdą okazję, by zdobyć złoto lub manę."
+  },
+  "Skills.Dungeoneering": {
+    "en": "899360ee",
+    "pl": "Podziemia"
+  },
+  "Skills.Dungeoneering.Description": {
+    "en": "43bcb517",
+    "pl": "Odkryj wszystkie skarby ukryte w najgłębszych jaskiniach."
+  },
+  "Skills.Catches": {
+    "en": "02fb3565",
+    "pl": "Połowy"
+  },
+  "Skills.Catches.Description": {
+    "en": "5316b1e8",
+    "pl": "Wyławiaj dary morza: od ryb po zatopione skarby."
+  },
+  "Skills.Mastery": {
+    "en": "280e3d53",
+    "pl": "Mistrzostwo"
+  },
+  "Skills.Mastery.Description": {
+    "en": "1702ab48",
+    "pl": "Opanuj sztukę wędkarstwa, by łatwiej łowić i częściej trafiać na ryby."
+  },
+  "Skills.FishingNets": {
+    "en": "d1cff273",
+    "pl": "Sieci rybackie"
+  },
+  "Skills.FishingNets.Description": {
+    "en": "a1a4160d",
+    "pl": "Poznaj sztukę tkania sieci i czerp z fal wszystko, co mają do zaoferowania."
+  },
+  "Skills.GCTeleport": {
+    "en": "be958dff",
+    "pl": "Znasz już zaklęcie teleportacji do Wielkiego Miasta! Możesz teraz przenieść się prosto do gospody Pozłacany Spoczynek."
+  },
+  "WellRestedBonusFarmingEXP": {
+    "en": "0770496c",
+    "pl": "15% dodatkowego doświadczenia w rolnictwie."
+  }
+}
