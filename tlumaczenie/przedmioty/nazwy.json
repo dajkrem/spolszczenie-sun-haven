@@ -225,11 +225,11 @@
   },
   "CapeOfExploration.Name": {
     "en": "2a916a6f",
-    "pl": "Peleryna eksploracji"
+    "pl": "Peleryna odkrywania"
   },
   "CapeOfFarming.Name": {
     "en": "7c02abd9",
-    "pl": "Peleryna uprawy"
+    "pl": "Peleryna rolnictwa"
   },
   "CapeOfMining.Name": {
     "en": "1de6d684",
@@ -2013,7 +2013,7 @@
   },
   "AncientAngelQuill.Name": {
     "en": "428b8f6b",
-    "pl": "Starożytne pióro anioła"
+    "pl": "Starożytne pióro Anioła"
   },
   "AncientElvenHeaddress.Name": {
     "en": "131824bc",
@@ -2813,11 +2813,11 @@
   },
   "TistheSeasonTopElfCoat.Name": {
     "en": "25556773",
-    "pl": "Świąteczny płaszcz głównego elfa"
+    "pl": "Świąteczny płaszcz głównego Elfa"
   },
   "TistheSeasonTopElfPants.Name": {
     "en": "d03f8847",
-    "pl": "Świąteczne spodnie głównego elfa"
+    "pl": "Świąteczne spodnie głównego Elfa"
   },
   "TistheSeasonTrenchCoat.Name": {
     "en": "81ab957a",
@@ -4285,19 +4285,19 @@
   },
   "DemonLordWig.Name": {
     "en": "c0236914",
-    "pl": "Peruka władcy demonów"
+    "pl": "Peruka władcy Demonów"
   },
   "DemonLordShirt.Name": {
     "en": "954538ca",
-    "pl": "Koszula władcy demonów"
+    "pl": "Koszula władcy Demonów"
   },
   "DemonLordGloves.Name": {
     "en": "361ba132",
-    "pl": "Rękawiczki władcy demonów"
+    "pl": "Rękawiczki władcy Demonów"
   },
   "DemonLordPants.Name": {
     "en": "df7ec8d5",
-    "pl": "Spodnie władcy demonów"
+    "pl": "Spodnie władcy Demonów"
   },
   "PrinceWig.Name": {
     "en": "511a8a39",
@@ -4305,7 +4305,7 @@
   },
   "DemonFangs.Name": {
     "en": "19b4b976",
-    "pl": "Kły demona"
+    "pl": "Kły Demona"
   },
   "PrinceCape.Name": {
     "en": "6260c8bb",
@@ -5041,15 +5041,15 @@
   },
   "MoonElfPleatherHat.Name": {
     "en": "1acc8552",
-    "pl": "Kapelusz ze sztucznej skóry księżycowego elfa"
+    "pl": "Kapelusz ze sztucznej skóry księżycowego Elfa"
   },
   "MoonElfSweater.Name": {
     "en": "89696527",
-    "pl": "Sweter księżycowego elfa"
+    "pl": "Sweter księżycowego Elfa"
   },
   "MoonElfPants.Name": {
     "en": "f15933ce",
-    "pl": "Spodnie księżycowego elfa"
+    "pl": "Spodnie księżycowego Elfa"
   },
   "ElvenSpaceBunWig.Name": {
     "en": "b8761e65",
@@ -5113,7 +5113,7 @@
   },
   "EasternRegionHat.Name": {
     "en": "aa4f1eb7",
-    "pl": "Kapelusz z Regionu Wschodniego"
+    "pl": "Kapelusz ze Wschodniego Regionu"
   },
   "EasternRegionJacket.Name": {
     "en": "f600adf9",
@@ -5185,15 +5185,15 @@
   },
   "ClassyAngelicWig.Name": {
     "en": "3725ea6d",
-    "pl": "Peruka szykownego anioła"
+    "pl": "Peruka szykownego Anioła"
   },
   "ClassyAngelicDress.Name": {
     "en": "d1d6773f",
-    "pl": "Sukienka szykownego anioła"
+    "pl": "Sukienka szykownego Anioła"
   },
   "ClassyAngelicShoes.Name": {
     "en": "0b91aaa5",
-    "pl": "Buty szykownego anioła"
+    "pl": "Buty szykownego Anioła"
   },
   "ShootingStarWig.Name": {
     "en": "7e1d7790",
@@ -5305,15 +5305,15 @@
   },
   "AgedAngelWig.Name": {
     "en": "118c64ac",
-    "pl": "Peruka sędziwego anioła"
+    "pl": "Peruka sędziwego Anioła"
   },
   "AgedAngelDress.Name": {
     "en": "0e5f9546",
-    "pl": "Sukienka sędziwego anioła"
+    "pl": "Sukienka sędziwego Anioła"
   },
   "AgedAngelPants.Name": {
     "en": "f67b537f",
-    "pl": "Spodnie sędziwego anioła"
+    "pl": "Spodnie sędziwego Anioła"
   },
   "ElegantBowlCut.Name": {
     "en": "dfab45f6",
@@ -5865,19 +5865,19 @@
   },
   "DemonQueenWig.Name": {
     "en": "5e5bd98f",
-    "pl": "Peruka królowej demonów"
+    "pl": "Peruka królowej Demonów"
   },
   "DemonQueenDress.Name": {
     "en": "e81d2a6c",
-    "pl": "Sukienka królowej demonów"
+    "pl": "Sukienka królowej Demonów"
   },
   "DemonQueenGloves.Name": {
     "en": "ecdec2d6",
-    "pl": "Rękawiczki królowej demonów"
+    "pl": "Rękawiczki królowej Demonów"
   },
   "DemonQueenStockings.Name": {
     "en": "db6d668d",
-    "pl": "Pończochy królowej demonów"
+    "pl": "Pończochy królowej Demonów"
   },
   "XylaWig.Name": {
     "en": "7fbc5375",
@@ -7597,7 +7597,7 @@
   },
   "DemonDrink.Name": {
     "en": "051c1232",
-    "pl": "Napój demona"
+    "pl": "Napój Demona"
   },
   "DemonEnergyJuice.Name": {
     "en": "8b96dc65",
@@ -7605,7 +7605,7 @@
   },
   "DemonsoulLatte.Name": {
     "en": "ab0787e8",
-    "pl": "Latte z duszą demona"
+    "pl": "Latte z duszą Demona"
   },
   "DevilDonut.Name": {
     "en": "ddd25e0b",
@@ -9961,7 +9961,7 @@
   },
   "CarnivalBalloons.Name": {
     "en": "9d676ae3",
-    "pl": "Karnawałowe balony"
+    "pl": "Balony z wesołego miasteczka"
   },
   "CarnivalFlier.Name": {
     "en": "dbf4b4bf",
@@ -11249,11 +11249,11 @@
   },
   "LEDBatBanner.Name": {
     "en": "01eb1338",
-    "pl": "Nietoperzowy baner LED"
+    "pl": "Baner LED z nietoperzem"
   },
   "LEDSkullBanner.Name": {
     "en": "88d9e7da",
-    "pl": "Baner z czaszką LED"
+    "pl": "Baner LED z czaszką"
   },
   "LightBlueRug.Name": {
     "en": "7da27928",
@@ -11261,11 +11261,11 @@
   },
   "LightGrayDiamondCouch.Name": {
     "en": "53ae18d7",
-    "pl": "Jasnoszara diamentowa kanapa"
+    "pl": "Jasnoszara kanapa w romby"
   },
   "LightGreenLinedWoodenTable.Name": {
     "en": "6188426b",
-    "pl": "Jasnozielony listwowy drewniany stół"
+    "pl": "Drewniany stół z jasnozieloną listwą"
   },
   "LimitedEditionDynusPlushie.Name": {
     "en": "f18b32f2",
@@ -11637,7 +11637,7 @@
   },
   "NeonPinkLDesk.Name": {
     "en": "c92c5e5d",
-    "pl": "Neonowe różowe biurko narożny"
+    "pl": "Neonoworóżowe biurko narożne"
   },
   "NeonSign.Name": {
     "en": "fd1516e9",
@@ -11717,7 +11717,7 @@
   },
   "OrangeBatWallLantern.Name": {
     "en": "e366b413",
-    "pl": "Pomarańczowa nietoperzowa ścienna latarenka"
+    "pl": "Pomarańczowa latarenka z nietoperzem"
   },
   "OrangesFilledWheelbarrow.Name": {
     "en": "0567669a",
@@ -11917,7 +11917,7 @@
   },
   "PinkLotusFlower.Name": {
     "en": "5c6cca28",
-    "pl": "Różowy kwiat z lotosem"
+    "pl": "Różowy kwiat lotosu"
   },
   "PinkMatDesk.Name": {
     "en": "85e097df",
@@ -12037,7 +12037,7 @@
   },
   "PopSensationLCouch.Name": {
     "en": "70cf0707",
-    "pl": "Kanapa narożny gwiazdy popu"
+    "pl": "Kanapa narożna gwiazdy popu"
   },
   "PopSensationMicrophone.Name": {
     "en": "13c6896c",
@@ -12145,7 +12145,7 @@
   },
   "PurpleBatRug.Name": {
     "en": "505a378a",
-    "pl": "Fioletowy nietoperzowy dywan"
+    "pl": "Fioletowy dywan z nietoperzem"
   },
   "PurpleBook.Name": {
     "en": "2d4daf85",
@@ -12245,7 +12245,7 @@
   },
   "RainbowCloudWallLamp.Name": {
     "en": "1304f4a0",
-    "pl": "Tęczowy kinkiet z chmur"
+    "pl": "Tęczowy kinkiet z chmurką"
   },
   "RainbowJars.Name": {
     "en": "b0ae1e64",
@@ -12269,7 +12269,7 @@
   },
   "RedBarnPainting.Name": {
     "en": "2a367b0c",
-    "pl": "Czerwony obraz ze stodoły"
+    "pl": "Obraz z czerwoną stodołą"
   },
   "RedBarStool.Name": {
     "en": "aa1e10cc",
@@ -12325,7 +12325,7 @@
   },
   "RedRoseBouquet.Name": {
     "en": "514b5fb6",
-    "pl": "Bukiet z czerwonej róży"
+    "pl": "Bukiet czerwonych róż"
   },
   "RedRoseBouquetRecipe.Name": {
     "en": "47aaa0f2",
@@ -12333,7 +12333,7 @@
   },
   "RedRoseVase.Name": {
     "en": "62ba554c",
-    "pl": "Wazon z czerwonej róży"
+    "pl": "Wazon z czerwoną różą"
   },
   "RedRug.Name": {
     "en": "69f73343",
@@ -12357,7 +12357,7 @@
   },
   "RetroCarnivalTV.Name": {
     "en": "6820d60c",
-    "pl": "Karnawałowy telewizor retro"
+    "pl": "Telewizor retro z wesołego miasteczka"
   },
   "RetroPenguinRecordCover.Name": {
     "en": "5f6bac0f",
@@ -12497,7 +12497,7 @@
   },
   "SandwichSign.Name": {
     "en": "bb7fb54a",
-    "pl": "Szyld z kanapką"
+    "pl": "Stojąca tablica na kredę"
   },
   "SassyPlant.Name": {
     "en": "b36205ab",
@@ -12517,11 +12517,11 @@
   },
   "ScuzzyPlushie.Name": {
     "en": "71adb57d",
-    "pl": "Niechlujny pluszak"
+    "pl": "Pluszak Scuzzy"
   },
   "SeaBunnyPlushie.Name": {
     "en": "68d4e346",
-    "pl": "Morski króliczy pluszak"
+    "pl": "Pluszak morskiego króliczka"
   },
   "SeasideBed.Name": {
     "en": "9274af1b",
@@ -12649,7 +12649,7 @@
   },
   "SmallRedVanityMirror.Name": {
     "en": "793bf542",
-    "pl": "Małe czerwone lustro z toaletką"
+    "pl": "Małe czerwone lustro do toaletki"
   },
   "SmallSack.Name": {
     "en": "5b07ab58",
@@ -12785,7 +12785,7 @@
   },
   "SpiderPlushie.Name": {
     "en": "21acfa35",
-    "pl": "Pajęczy pluszak"
+    "pl": "Pluszowy pająk"
   },
   "SpiderwebPainting.Name": {
     "en": "e615420b",
@@ -12889,7 +12889,7 @@
   },
   "SprinklesPlushie.Name": {
     "en": "42efc1e5",
-    "pl": "Pluszak w posypce"
+    "pl": "Pluszak Sprinkles"
   },
   "SproutingPlant.Name": {
     "en": "5f7fc47d",
@@ -12901,7 +12901,7 @@
   },
   "SquidMonsterStatue.Name": {
     "en": "0bd58f75",
-    "pl": "Potworny posąg kałamarnicy"
+    "pl": "Posąg potwornej kałamarnicy"
   },
   "SquidPlushie.Name": {
     "en": "bfb3e1e1",
@@ -12917,7 +12917,7 @@
   },
   "StandeeFilledHay.Name": {
     "en": "f3c56839",
-    "pl": "Siano ze stojakiem"
+    "pl": "Siano z figurkami"
   },
   "StandingCoffin.Name": {
     "en": "344a6a99",
@@ -12977,7 +12977,7 @@
   },
   "StaticTV.Name": {
     "en": "0f5d3a00",
-    "pl": "Statyczny telewizor"
+    "pl": "Śnieżący telewizor"
   },
   "SteppingStones.Name": {
     "en": "fe98406a",
@@ -13069,7 +13069,7 @@
   },
   "TailorStoreModel.Name": {
     "en": "5f3f74db",
-    "pl": "Manekin krawiecki"
+    "pl": "Model sklepu krawieckiego"
   },
   "TallCandelabra.Name": {
     "en": "0c9dcf08",
@@ -13197,7 +13197,7 @@
   },
   "ToyCubeTable.Name": {
     "en": "2ea9f411",
-    "pl": "Stół z klocka"
+    "pl": "Stół z kostki logicznej"
   },
   "ToyDuckPlushie.Name": {
     "en": "17ba3704",
@@ -13517,7 +13517,7 @@
   },
   "WoodenCatTree.Name": {
     "en": "a0961927",
-    "pl": "Drewniane kocie drzewo"
+    "pl": "Drewniane drzewko dla kota"
   },
   "WoodenChickenSculpture.Name": {
     "en": "68a95624",
@@ -13581,7 +13581,7 @@
   },
   "WoolCrate.Name": {
     "en": "bad45052",
-    "pl": "Wełniana skrzynka"
+    "pl": "Skrzynka wełny"
   },
   "WorkshopFloorTile.Name": {
     "en": "431ac47f",
@@ -13673,7 +13673,7 @@
   },
   "YuleLogs.Name": {
     "en": "488b2bcf",
-    "pl": "Świąteczne rolady"
+    "pl": "Świąteczne polana"
   },
   "ZanderPlant.Name": {
     "en": "82cce72a",
@@ -14169,11 +14169,11 @@
   },
   "CatherinesSpellBook.Name": {
     "en": "63ceccaf",
-    "pl": "Książka zaklęć Catherine"
+    "pl": "Księga zaklęć Catherine"
   },
   "CatherinesGatheringBasket.Name": {
     "en": "575d8aae",
-    "pl": "Koszyk do zbierania Catherine"
+    "pl": "Kosz zbieracki Catherine"
   },
   "CatherinesCouch.Name": {
     "en": "43f0d607",
@@ -16145,7 +16145,7 @@
   },
   "ExplorationTotem.Name": {
     "en": "8e96db85",
-    "pl": "Totem eksploracji"
+    "pl": "Totem odkrywania"
   },
   "FallScarecrow.Name": {
     "en": "aec1811f",
@@ -16345,23 +16345,23 @@
   },
   "BlueTiledDoor.Name": {
     "en": "4037c8d6",
-    "pl": "Niebieskie drzwi z dachówką"
+    "pl": "Niebieskie drzwi z płytek"
   },
   "BlueTiledPatio.Name": {
     "en": "7ea253ad",
-    "pl": "Niebieski taras z dachówką"
+    "pl": "Niebieski taras z płytek"
   },
   "BlueTiledRoof.Name": {
     "en": "9607f464",
-    "pl": "Niebieski dach z dachówką"
+    "pl": "Niebieski dach z dachówki"
   },
   "BlueTiledWalls.Name": {
     "en": "155a340f",
-    "pl": "Niebieskie ściany z dachówką"
+    "pl": "Niebieskie ściany z płytek"
   },
   "BlueTiledWindows.Name": {
     "en": "2430487e",
-    "pl": "Niebieskie okna z dachówką"
+    "pl": "Niebieskie okna z płytek"
   },
   "BrownCobblestoneDoor.Name": {
     "en": "e38ef669",
@@ -16909,23 +16909,23 @@
   },
   "OrangeTiledDoor.Name": {
     "en": "130d215c",
-    "pl": "Pomarańczowe drzwi z dachówką"
+    "pl": "Pomarańczowe drzwi z płytek"
   },
   "OrangeTiledPatio.Name": {
     "en": "e43eb4f2",
-    "pl": "Pomarańczowy taras z dachówką"
+    "pl": "Pomarańczowy taras z płytek"
   },
   "OrangeTiledRoof.Name": {
     "en": "4cfc9c54",
-    "pl": "Pomarańczowy dach z dachówką"
+    "pl": "Pomarańczowy dach z dachówki"
   },
   "OrangeTiledWalls.Name": {
     "en": "7fb522c5",
-    "pl": "Pomarańczowe ściany z dachówką"
+    "pl": "Pomarańczowe ściany z płytek"
   },
   "OrangeTiledWindows.Name": {
     "en": "08ed178d",
-    "pl": "Pomarańczowe okna z dachówką"
+    "pl": "Pomarańczowe okna z płytek"
   },
   "PurplePolkaDotDoor.Name": {
     "en": "98d16b1d",
@@ -17805,11 +17805,11 @@
   },
   "ElixirOfExploration.Name": {
     "en": "ed272941",
-    "pl": "Eliksir eksploracji"
+    "pl": "Eliksir odkrywania"
   },
   "ElixirOfFarming.Name": {
     "en": "50586c63",
-    "pl": "Eliksir uprawy"
+    "pl": "Eliksir rolnictwa"
   },
   "ElixirOfFishing.Name": {
     "en": "b43789b5",
@@ -17841,7 +17841,7 @@
   },
   "ElvenHealthBook.Name": {
     "en": "d82b6916",
-    "pl": "Elficka książka zdrowia"
+    "pl": "Elficka księga zdrowia"
   },
   "ElvenHeavystone.Name": {
     "en": "7f7aa19a",
@@ -17861,7 +17861,7 @@
   },
   "ElvenSteelOre.Name": {
     "en": "d0efe67c",
-    "pl": "Ruda z elfickiej stali"
+    "pl": "Ruda elfickiej stali"
   },
   "ElvenStone.Name": {
     "en": "2c9f3240",
@@ -17925,11 +17925,11 @@
   },
   "ExplorationEXP.Name": {
     "en": "f3e1fbcc",
-    "pl": "PD eksploracji"
+    "pl": "PD odkrywania"
   },
   "ExplorationSkillTome.Name": {
     "en": "f240daf6",
-    "pl": "Księga umiejętności eksploracji"
+    "pl": "Księga umiejętności odkrywania"
   },
   "FabledFabric.Name": {
     "en": "4b38a4e8",
@@ -17949,11 +17949,11 @@
   },
   "FarmingEXP.Name": {
     "en": "bfc10f9e",
-    "pl": "PD uprawy"
+    "pl": "PD rolnictwa"
   },
   "FarmingSkillTome.Name": {
     "en": "72630563",
-    "pl": "Księga umiejętności uprawy"
+    "pl": "Księga umiejętności rolnictwa"
   },
   "Feather.Name": {
     "en": "b6898405",
@@ -18029,7 +18029,7 @@
   },
   "GloriteOre.Name": {
     "en": "d4d5a02d",
-    "pl": "Gloritowa ruda"
+    "pl": "Ruda gloritu"
   },
   "GoldBoot.Name": {
     "en": "693189b5",
@@ -18113,7 +18113,7 @@
   },
   "GoldOre.Name": {
     "en": "5db7cc42",
-    "pl": "Złota ruda"
+    "pl": "Ruda złota"
   },
   "HandmadeBobber.Name": {
     "en": "e37d1140",
@@ -18233,7 +18233,7 @@
   },
   "ManglerBulb.Name": {
     "en": "e3b730ba",
-    "pl": "Cebula kaleczyciela"
+    "pl": "Świecący wabik szarpaczki"
   },
   "MemoryLossPotion.Name": {
     "en": "f78a5063",
@@ -18465,7 +18465,7 @@
   },
   "Sludge.Name": {
     "en": "800ec96f",
-    "pl": "Sludge"
+    "pl": "Kanałowa breja"
   },
   "SmallGreenPotion.Name": {
     "en": "0dfd91a1",
@@ -18485,7 +18485,7 @@
   },
   "SnowBall.Name": {
     "en": "1de3a85b",
-    "pl": "Śnieżna kula"
+    "pl": "Śnieżka"
   },
   "SnowDayChest.Name": {
     "en": "624b279b",
@@ -18493,7 +18493,7 @@
   },
   "Soot.Name": {
     "en": "6dba225c",
-    "pl": "Soot"
+    "pl": "Sadza"
   },
   "SparklingDragonScale.Name": {
     "en": "7c1a1f3f",
@@ -18589,7 +18589,7 @@
   },
   "SuniteOre.Name": {
     "en": "94b2474a",
-    "pl": "Sunitowa ruda"
+    "pl": "Ruda sunitu"
   },
   "SweetMountsChest.Name": {
     "en": "afd9b035",
@@ -18613,7 +18613,7 @@
   },
   "TentacrushInk.Name": {
     "en": "ee54129f",
-    "pl": "Atrament macek"
+    "pl": "Atrament mackomiażdża"
   },
   "ThrowBlanket.Name": {
     "en": "4a5a5934",
@@ -24949,7 +24949,7 @@
   },
   "Scrubs.Name": {
     "en": "b753752b",
-    "pl": "Strój medyczny"
+    "pl": "Bąbelek"
   },
   "Vixie.Name": {
     "en": "6e252a28",
@@ -24989,7 +24989,7 @@
   },
   "Riptide.Name": {
     "en": "2b816cd3",
-    "pl": "Prąd rozrywający"
+    "pl": "Rwący Prąd"
   },
   "Kiki.Name": {
     "en": "a536f500",
@@ -25029,7 +25029,7 @@
   },
   "Nuts.Name": {
     "en": "5370ee86",
-    "pl": "Orzechy"
+    "pl": "Orzeszka"
   },
   "Briar.Name": {
     "en": "95037e32",
@@ -25393,7 +25393,7 @@
   },
   "BurlapGift.Name": {
     "en": "54fddb3e",
-    "pl": "Jutowy prezent"
+    "pl": "Prezent w jutowym worku"
   },
   "CaskOfElvenGrapeJuice.Name": {
     "en": "fb7bc9d8",
@@ -25401,7 +25401,7 @@
   },
   "CelestialRunesGift.Name": {
     "en": "98a8c964",
-    "pl": "Prezent z niebiańskimi runami"
+    "pl": "Prezent w niebiańskie runy"
   },
   "CeremonialDagger.Name": {
     "en": "632cf347",
@@ -25449,7 +25449,7 @@
   },
   "FireboltGift.Name": {
     "en": "1696c2ab",
-    "pl": "Prezent ognistego pocisku"
+    "pl": "Prezent w kule ognia"
   },
   "Floor10DungeonKey.Name": {
     "en": "cb8286da",
@@ -25521,7 +25521,7 @@
   },
   "LeafGift.Name": {
     "en": "a410b83b",
-    "pl": "Prezent z liści"
+    "pl": "Prezent w liściu"
   },
   "LetterFromLucia.Name": {
     "en": "c0f5c3c2",
@@ -25529,7 +25529,7 @@
   },
   "LittleGirlsGift.Name": {
     "en": "e82c4d6f",
-    "pl": "Prezent małej dziewczynki"
+    "pl": "Prezent w dziecięcym papierze"
   },
   "LostCartWheel.Name": {
     "en": "77593a2f",
@@ -25557,11 +25557,11 @@
   },
   "MusicNoteGift.Name": {
     "en": "419bd4f8",
-    "pl": "Prezent z nutką"
+    "pl": "Prezent w nutki"
   },
   "NewspaperGift.Name": {
     "en": "99b3e1e0",
-    "pl": "Prezent z gazet"
+    "pl": "Prezent w gazecie"
   },
   "PaintedGift.Name": {
     "en": "844cae78",
@@ -25589,7 +25589,7 @@
   },
   "RedWrappedGift.Name": {
     "en": "ea98b597",
-    "pl": "Czerwony owinięty prezent"
+    "pl": "Prezent w czerwonym papierze"
   },
   "RexsCap.Name": {
     "en": "7b084639",
@@ -25613,7 +25613,7 @@
   },
   "SeaweedWrappedGift.Name": {
     "en": "b535c12b",
-    "pl": "Owinięty prezent z wodorostów"
+    "pl": "Prezent w wodorostach"
   },
   "SolonOrderForm.Name": {
     "en": "8e6546b8",
@@ -25853,7 +25853,7 @@
   },
   "CatTailSeeds.Name": {
     "en": "2711b683",
-    "pl": "Nasiona pałki wodnej"
+    "pl": "Nasiona kociego ogona"
   },
   "ChocoberrySeeds.Name": {
     "en": "adfb43b1",
@@ -25965,7 +25965,7 @@
   },
   "KrakenKaleSeeds.Name": {
     "en": "842ee8e0",
-    "pl": "Nasiona z jarmużu z krakena"
+    "pl": "Nasiona krakeniego jarmużu"
   },
   "LavenderSeeds.Name": {
     "en": "0696aa46",
@@ -26069,7 +26069,7 @@
   },
   "SnowBallSeeds.Name": {
     "en": "ad7087ae",
-    "pl": "Nasiona śnieżnej kuli"
+    "pl": "Nasiona śnieżki"
   },
   "SnowPeaSeeds.Name": {
     "en": "5e585c14",
@@ -26109,7 +26109,7 @@
   },
   "TeaLeafSeeds.Name": {
     "en": "da94fb43",
-    "pl": "Nasiona z liści do herbaty"
+    "pl": "Nasiona herbaty"
   },
   "TomatoSeeds.Name": {
     "en": "4c8e9dce",
@@ -26677,7 +26677,7 @@
   },
   "CandyCornFruitTreeSeeds.Name": {
     "en": "40e11963",
-    "pl": "Nasiona kukurydzianego cukierka"
+    "pl": "Nasiona kukurydzianego cukierkowca"
   },
   "FairyCherryTreeSeeds.Name": {
     "en": "ef31d625",
@@ -26749,7 +26749,7 @@
   },
   "BlueDiamondWallpaper.Name": {
     "en": "e6c5363c",
-    "pl": "Niebieska diamentowa tapeta"
+    "pl": "Niebieska tapeta w romby"
   },
   "BunnyWallpaper.Name": {
     "en": "9b81e054",
@@ -26929,7 +26929,7 @@
   },
   "StainedEmeraldRug.Name": {
     "en": "80184278",
-    "pl": "Witrażowy szmaragdowy dywan"
+    "pl": "Barwiony szmaragdowy dywan"
   },
   "BasketofFruit.Name": {
     "en": "6f8c5a45",
@@ -26961,7 +26961,7 @@
   },
   "RoyalSnailPlushie.Name": {
     "en": "95bdbeb1",
-    "pl": "Królewski pluszak ślimaka"
+    "pl": "Pluszak królewskiego ślimaka"
   },
   "SockKites.Name": {
     "en": "0035eff4",
@@ -27665,11 +27665,11 @@
   },
   "PirateLifeAnchorRug.Name": {
     "en": "8c246a29",
-    "pl": "Dywan z kotwicą pirackiego życia"
+    "pl": "Piracki dywan z kotwicą"
   },
   "PirateLifeFlagRug.Name": {
     "en": "c73df3ce",
-    "pl": "Dywan z flagą pirackiego życia"
+    "pl": "Piracki dywan z flagą"
   },
   "PirateLifeLamp.Name": {
     "en": "d6e06db9",
@@ -27713,31 +27713,31 @@
   },
   "CarnivalCouch.Name": {
     "en": "438a2c7f",
-    "pl": "Karnawałowa kanapa"
+    "pl": "Kanapa z wesołego miasteczka"
   },
   "CarnivalTable.Name": {
     "en": "73ae06ce",
-    "pl": "Karnawałowy stół"
+    "pl": "Stół z wesołego miasteczka"
   },
   "CarnivalLamp.Name": {
     "en": "b87f5719",
-    "pl": "Karnawałowa lampa"
+    "pl": "Lampa z wesołego miasteczka"
   },
   "CarnivalWardrobe.Name": {
     "en": "43919521",
-    "pl": "Karnawałowa szafa"
+    "pl": "Szafa z wesołego miasteczka"
   },
   "CarnivalBed.Name": {
     "en": "7f3c32b7",
-    "pl": "Karnawałowe łóżko"
+    "pl": "Łóżko z wesołego miasteczka"
   },
   "MonsterPoolTable.Name": {
     "en": "17d8222f",
-    "pl": "Stół do potwornego basenu"
+    "pl": "Potworny stół bilardowy"
   },
   "CarnivalRug.Name": {
     "en": "9ca9722e",
-    "pl": "Karnawałowy dywan"
+    "pl": "Dywan z wesołego miasteczka"
   },
   "DeadwoodVanity.Name": {
     "en": "a9cdac50",
@@ -27977,7 +27977,7 @@
   },
   "BlueTiledWallpaper.Name": {
     "en": "a660bed6",
-    "pl": "Niebieska tapeta z dachówką"
+    "pl": "Niebieska tapeta w płytki"
   },
   "ArcadeWallpaper.Name": {
     "en": "cc7ea174",
@@ -28201,7 +28201,7 @@
   },
   "DolphinRunwayTail.Name": {
     "en": "8bf8ef48",
-    "pl": "Ogon z wybiegu delfina"
+    "pl": "Ogon delfina"
   },
   "LuciaCape.Name": {
     "en": "9c08b7c6",
@@ -28317,7 +28317,7 @@
   },
   "ViviChest.Name": {
     "en": "5bf522ec",
-    "pl": "Skrzynia z dzikimi skarbami Vivi"
+    "pl": "Skrzynia dzikorodnych skarbów Vivi"
   },
   "WesleyChest.Name": {
     "en": "02086caa",
@@ -28357,11 +28357,11 @@
   },
   "BakersPretzelStool.Name": {
     "en": "dfd7d1f7",
-    "pl": "Stołek z preclem piekarza"
+    "pl": "Piekarski stołek z preclem"
   },
   "BakersPieTable.Name": {
     "en": "9abc88ca",
-    "pl": "Stół z plackiem piekarza"
+    "pl": "Piekarski stół z plackiem"
   },
   "BakersMealBoard.Name": {
     "en": "16461de7",
@@ -28369,15 +28369,15 @@
   },
   "WitchyRoseRug.Name": {
     "en": "2159df2a",
-    "pl": "Dywan z różą czarownicy"
+    "pl": "Wiedźmi dywan z różą"
   },
   "WitchyBugDisplay.Name": {
     "en": "e0c841d8",
-    "pl": "Ekspozytor z robakiem czarownicy"
+    "pl": "Wiedźmia gablota z motylami"
   },
   "WitchyPotionBookStand.Name": {
     "en": "dd13cdbc",
-    "pl": "Stojak na księgę mikstur czarownicy"
+    "pl": "Wiedźmi stojak na księgę mikstur"
   },
   "UnagingPainting.Name": {
     "en": "c9aab539",
@@ -28457,15 +28457,15 @@
   },
   "DeepRug.Name": {
     "en": "ee08e892",
-    "pl": "Głęboki dywan"
+    "pl": "Głębinowy dywan"
   },
   "DeepConspiracyBoard.Name": {
     "en": "805cf41b",
-    "pl": "Tablica głębokich spisków"
+    "pl": "Głębinowa tablica spisków"
   },
   "DeepSharkPlush.Name": {
     "en": "fc256213",
-    "pl": "Głęboki pluszak z rekinem"
+    "pl": "Głębinowy pluszak rekina"
   },
   "CuteBunnyPicture.Name": {
     "en": "691b8d79",
@@ -28485,7 +28485,7 @@
   },
   "FireMageOwlStatue.Name": {
     "en": "7218aaea",
-    "pl": "Posąg z sową maga ognia"
+    "pl": "Posąg sowy maga ognia"
   },
   "FireMageCouch.Name": {
     "en": "59ffedc9",
@@ -28509,11 +28509,11 @@
   },
   "Blacksmith'sShieldDisplay.Name": {
     "en": "dc8d7996",
-    "pl": "Ekspozytor z tarczą kowala"
+    "pl": "Kowalska tarcza na pokaz"
   },
   "Blacksmith'sSwordDisplay.Name": {
     "en": "c3ebe8ac",
-    "pl": "Ekspozytor z mieczem kowala"
+    "pl": "Kowalski miecz na pokaz"
   },
   "AngelicTurtlePlush.Name": {
     "en": "3e05bdca",
@@ -28521,7 +28521,7 @@
   },
   "AngelicWingPlush.Name": {
     "en": "5b6a73ab",
-    "pl": "Anielski pluszak ze skrzydeł"
+    "pl": "Pluszowe anielskie skrzydła"
   },
   "AngelicStool.Name": {
     "en": "78965da3",
@@ -28581,7 +28581,7 @@
   },
   "NuttyFrogDisplay.Name": {
     "en": "69d01580",
-    "pl": "Orzechowy ekspozytor żaby"
+    "pl": "Orzechowy słój z żabą"
   },
   "TraditionalElvenFern.Name": {
     "en": "e9332c11",
@@ -28657,7 +28657,7 @@
   },
   "DeepSeaTavernRecord.Name": {
     "en": "8c459af2",
-    "pl": "Głębinowa płyta z karczmy"
+    "pl": "Płyta z głębinowej karczmy"
   },
   "SunHavenFarmingRecord.Name": {
     "en": "70f31b2a",
@@ -28741,7 +28741,7 @@
   },
   "GardenFestivalArmChair.Name": {
     "en": "4c995f14",
-    "pl": "Krzesło na ramię z Festiwalu Ogrodów"
+    "pl": "Fotel z Festiwalu Ogrodów"
   },
   "GardenFestivalRug.Name": {
     "en": "53323ec2",
@@ -28925,7 +28925,7 @@
   },
   "SeahorsePlushie.Name": {
     "en": "24514393",
-    "pl": "Pluszak z konikiem morskim"
+    "pl": "Pluszak konika morskiego"
   },
   "PetFestivalSnaccoonPlushie.Name": {
     "en": "4e57bbf6",
@@ -29105,7 +29105,7 @@
   },
   "SweetDreamsPetHouse.Name": {
     "en": "e2469252",
-    "pl": "Domek dla pupila słodkich snów"
+    "pl": "Domek dla pupila: słodkie sny"
   },
   "ColorfulCatTower.Name": {
     "en": "691674ad",
@@ -29153,7 +29153,7 @@
   },
   "PatchedPumpkinPlushie.Name": {
     "en": "18d57810",
-    "pl": "Pluszak z łataną dynią"
+    "pl": "Pluszowa łatana dynia"
   },
   "AcornPlushie.Name": {
     "en": "6506a163",
@@ -29245,7 +29245,7 @@
   },
   "PatchedBucketHat.Name": {
     "en": "500b031e",
-    "pl": "Łatany kapelusz wędkarski"
+    "pl": "Łatany kapelusz rybacki"
   },
   "AutumnStripedShirt.Name": {
     "en": "1feaf5c1",
@@ -29317,7 +29317,7 @@
   },
   "GiantPolarBearPlushie.Name": {
     "en": "3f5ea04a",
-    "pl": "Pluszak z olbrzymim niedźwiedziem polarnym"
+    "pl": "Olbrzymi pluszowy niedźwiedź polarny"
   },
   "SnowmanPlushie.Name": {
     "en": "21a646f9",
@@ -29513,23 +29513,23 @@
   },
   "AncientDemonShirt.Name": {
     "en": "3c89ec4c",
-    "pl": "Koszula pradawnego demona"
+    "pl": "Koszula pradawnego Demona"
   },
   "AncientDemonPants.Name": {
     "en": "15dcccb1",
-    "pl": "Spodnie pradawnego demona"
+    "pl": "Spodnie pradawnego Demona"
   },
   "ModDemonShirtGreen.Name": {
     "en": "a504ad28",
-    "pl": "Koszula demona w stylu mod (zielona)"
+    "pl": "Koszula Demona w stylu mod (zielona)"
   },
   "ModDemonPants.Name": {
     "en": "0a190fd3",
-    "pl": "Spodnie demona w stylu mod"
+    "pl": "Spodnie Demona w stylu mod"
   },
   "ModDemonShirtBlue.Name": {
     "en": "64821c10",
-    "pl": "Koszula demona w stylu mod (niebieska)"
+    "pl": "Koszula Demona w stylu mod (niebieska)"
   },
   "CrossedOutMask.Name": {
     "en": "3fff3a9a",
@@ -29605,7 +29605,7 @@
   },
   "WithergateBallGlowingBobaTea.Name": {
     "en": "ad7eaf98",
-    "pl": "Herbata świecąca boba z balu Withergate"
+    "pl": "Świecąca herbata boba z balu Withergate"
   },
   "WithergateBallSweetCreamPie.Name": {
     "en": "c77f6ebd",
@@ -29625,7 +29625,7 @@
   },
   "DonutPlushie.Name": {
     "en": "e04b1810",
-    "pl": "Pluszak z pączka"
+    "pl": "Pluszowy pączek"
   },
   "ClassicWithergateJesterPlushie.Name": {
     "en": "01810e7c",
@@ -29633,7 +29633,7 @@
   },
   "DemonRisingPainting.Name": {
     "en": "a3856503",
-    "pl": "Obraz z powstającym demonem"
+    "pl": "Obraz z powstającym Demonem"
   },
   "ChaoticPainting.Name": {
     "en": "0287d3fd",
@@ -29729,19 +29729,19 @@
   },
   "AncientDemonWigBlack.Name": {
     "en": "05a6b53a",
-    "pl": "Peruka pradawnego demona (czarna)"
+    "pl": "Peruka pradawnego Demona (czarna)"
   },
   "AncientDemonWigOrange.Name": {
     "en": "21dc7f6c",
-    "pl": "Peruka pradawnego demona (pomarańczowa)"
+    "pl": "Peruka pradawnego Demona (pomarańczowa)"
   },
   "ModDemonWigGreen.Name": {
     "en": "844f180f",
-    "pl": "Peruka demona w stylu mod (zielona)"
+    "pl": "Peruka Demona w stylu mod (zielona)"
   },
   "ModDemonWigBlue.Name": {
     "en": "d3441d6c",
-    "pl": "Peruka demona w stylu mod (niebieska)"
+    "pl": "Peruka Demona w stylu mod (niebieska)"
   },
   "NeonPunkWig.Name": {
     "en": "af42a6d8",
@@ -29757,11 +29757,11 @@
   },
   "WithergateBraidsWig.Name": {
     "en": "fb9f0bf1",
-    "pl": "Peruka z opaską z kolcami"
+    "pl": "Peruka z warkoczami i kolcami z Withergate"
   },
   "DemonSpikesWig.Name": {
     "en": "9377e46e",
-    "pl": "Peruka z kolcami demona"
+    "pl": "Peruka z kolcami Demona"
   },
   "SnaccoonRiderBlouse.Name": {
     "en": "f07d0bf7",
@@ -29781,7 +29781,7 @@
   },
   "SnaccoonPalPants.Name": {
     "en": "fd67c665",
-    "pl": "Spodnie przyjaciela snaccoona"
+    "pl": "Spodnie kumpla snaccoona"
   },
   "SnaccoonPalTail.Name": {
     "en": "d9390a45",
@@ -29865,7 +29865,7 @@
   },
   "SleepySnaccoonRug.Name": {
     "en": "5f92b9a3",
-    "pl": "Śpiący dywan snaccoona"
+    "pl": "Dywan śpiącego snaccoona"
   },
   "SnaccoonFestivalRug.Name": {
     "en": "ce7e316d",
@@ -29945,7 +29945,7 @@
   },
   "PrinceCharmingPants.Name": {
     "en": "ce960ebf",
-    "pl": "Urocze spodnie księcia"
+    "pl": "Spodnie księcia z bajki"
   },
   "BrownKingWig.Name": {
     "en": "1780e6c2",
@@ -30109,7 +30109,7 @@
   },
   "WoodenHoneycombFlooring.Name": {
     "en": "deb51a47",
-    "pl": "Drewniana podłoga z plastra miodu"
+    "pl": "Drewniana podłoga w plastry miodu"
   },
   "BlackandWhiteMarbleTileFlooring.Name": {
     "en": "3cd1600c",
@@ -30149,7 +30149,7 @@
   },
   "ThinChevronWoodenFlooring.Name": {
     "en": "7790c9d0",
-    "pl": "Cienka drewniana podłoga w jodełkę"
+    "pl": "Drewniana podłoga w cienką jodełkę"
   },
   "CheckeredFakeGrassFlooring.Name": {
     "en": "82254be5",
@@ -30161,7 +30161,7 @@
   },
   "SmallMarbleTileFlooring.Name": {
     "en": "21ed1611",
-    "pl": "Mała podłoga z marmurowych płytek"
+    "pl": "Podłoga z małych marmurowych płytek"
   },
   "TealCarpetFlooring.Name": {
     "en": "6c6abe37",
@@ -30205,7 +30205,7 @@
   },
   "ThickChevronWoodenFlooring.Name": {
     "en": "1839faf1",
-    "pl": "Gruba drewniana podłoga w jodełkę"
+    "pl": "Drewniana podłoga w grubą jodełkę"
   },
   "WovenWoodenFlooring.Name": {
     "en": "f56b572b",
@@ -30257,7 +30257,7 @@
   },
   "OceanFlooring.Name": {
     "en": "9280c0de",
-    "pl": "Podłoga oceanu"
+    "pl": "Podłoga z dna oceanu"
   },
   "RedWoodenFlooring.Name": {
     "en": "b931c373",
@@ -30305,7 +30305,7 @@
   },
   "PurpleFluffyTiledFlooring.Name": {
     "en": "b3f6475f",
-    "pl": "Fioletowa puszysta podłoga z dachówką"
+    "pl": "Fioletowa puszysta podłoga w płytki"
   },
   "PurpleScaleFlooring.Name": {
     "en": "946e1d3b",
@@ -30317,7 +30317,7 @@
   },
   "FallLeavesRug.Name": {
     "en": "4f1eff01",
-    "pl": "Dywan jesiennych liści"
+    "pl": "Dywan z jesiennych liści"
   },
   "FoldedUmbrella.Name": {
     "en": "7f84051f",
@@ -30485,7 +30485,7 @@
   },
   "ArtistSupplyBookshelf.Name": {
     "en": "7c5dac97",
-    "pl": "Regał na książki na przybory malarskie"
+    "pl": "Regał z przyborami malarskimi"
   },
   "CabinBookshelf.Name": {
     "en": "377e4719",
@@ -30525,11 +30525,11 @@
   },
   "MoonElfRug.Name": {
     "en": "284854a4",
-    "pl": "Dywan księżycowego elfa"
+    "pl": "Dywan księżycowej Elfki"
   },
   "SpaceOctopusRug.Name": {
     "en": "7879d7d7",
-    "pl": "Kosmiczny dywan ośmiornicy"
+    "pl": "Dywan z kosmiczną ośmiornicą"
   },
   "PinkHeartsRug.Name": {
     "en": "17293a25",
@@ -30545,7 +30545,7 @@
   },
   "SleepyMoonRug.Name": {
     "en": "8bf2e8d1",
-    "pl": "Śpiący księżycowy dywan"
+    "pl": "Dywan z sennym księżycem"
   },
   "CloudyDayWardrobe.Name": {
     "en": "de4272e4",
@@ -30617,7 +30617,7 @@
   },
   "TallCandlestickLamp.Name": {
     "en": "ce0e14c1",
-    "pl": "Wysoka lampa"
+    "pl": "Wysoka lampa ze świecą"
   },
   "GoldenVanity.Name": {
     "en": "9036495e",
@@ -30717,7 +30717,7 @@
   },
   "HeroicChampionChest.Name": {
     "en": "3941c132",
-    "pl": "Skrzynia bohaterskiego mistrza"
+    "pl": "Napierśnik bohaterskiego mistrza"
   },
   "HeroicChampionSandals.Name": {
     "en": "d1eb7e14",
@@ -30725,7 +30725,7 @@
   },
   "Gladiator'sChest.Name": {
     "en": "d7db615c",
-    "pl": "Skrzynia gladiatora"
+    "pl": "Napierśnik gladiatora"
   },
   "MessengerCrown.Name": {
     "en": "c5b83492",
@@ -30885,19 +30885,19 @@
   },
   "SpaceDemonPonytailWig.Name": {
     "en": "3884c014",
-    "pl": "Peruka z kucykiem kosmicznego demona"
+    "pl": "Peruka z kucykiem kosmicznego Demona"
   },
   "SpaceDemonCape.Name": {
     "en": "7e0b1dda",
-    "pl": "Peleryna kosmicznego demona"
+    "pl": "Peleryna kosmicznego Demona"
   },
   "SpaceDemonShirt.Name": {
     "en": "09dbf268",
-    "pl": "Koszula kosmicznego demona"
+    "pl": "Koszula kosmicznego Demona"
   },
   "SpaceDemonPants.Name": {
     "en": "1d149057",
-    "pl": "Spodnie kosmicznego demona"
+    "pl": "Spodnie kosmicznego Demona"
   },
   "AstralKnightHelm.Name": {
     "en": "8fb21f71",
@@ -30925,19 +30925,19 @@
   },
   "SpacePrincessSkirt.Name": {
     "en": "b8945779",
-    "pl": "Kosmiczna spódnica księżniczki"
+    "pl": "Spódnica kosmicznej księżniczki"
   },
   "AstralDemonWig.Name": {
     "en": "eef558f6",
-    "pl": "Peruka astralnego demona"
+    "pl": "Peruka astralnego Demona"
   },
   "AstralDemonDress.Name": {
     "en": "3a7be4e8",
-    "pl": "Sukienka astralnego demona"
+    "pl": "Sukienka astralnego Demona"
   },
   "AstralDemonPants.Name": {
     "en": "cae56bba",
-    "pl": "Spodnie astralnego demona"
+    "pl": "Spodnie astralnego Demona"
   },
   "SpaceQueenWig.Name": {
     "en": "759bbc8b",
@@ -31085,7 +31085,7 @@
   },
   "AstralDemonShirt.Name": {
     "en": "ff8195e4",
-    "pl": "Koszula astralnego demona"
+    "pl": "Koszula astralnego Demona"
   },
   "MythsAndMusesChest.Name": {
     "en": "d2cdead6",
@@ -31197,7 +31197,7 @@
   },
   "BronzeInventorsFlooring.Name": {
     "en": "eb30e66f",
-    "pl": "Podłoga wynalazcy z brązu"
+    "pl": "Brązowa podłoga wynalazcy"
   },
   "ContemporaryFlooring.Name": {
     "en": "307a40e2",
@@ -31213,7 +31213,7 @@
   },
   "GreatCityWindow.Name": {
     "en": "aabba17a",
-    "pl": "Okna z Wielkiego Miasta"
+    "pl": "Okno z Wielkiego Miasta"
   },
   "GreatCityDoor.Name": {
     "en": "ac9ff7a5",
@@ -31241,7 +31241,7 @@
   },
   "SimpleChrysanthemumPot.Name": {
     "en": "79e447a9",
-    "pl": "Prosta doniczka w chryzantemy"
+    "pl": "Prosta doniczka z chryzantemą"
   },
   "WoodenPotofRoses.Name": {
     "en": "1d8cd4a2",
@@ -31417,7 +31417,7 @@
   },
   "MultiplateChest.Name": {
     "en": "8e5b1700",
-    "pl": "Wielopłytowa skrzynia"
+    "pl": "Wielopłytowy napierśnik"
   },
   "MultiplatePants.Name": {
     "en": "fcf4ba4e",
@@ -31549,7 +31549,7 @@
   },
   "WiltingFeatherTopHat.Name": {
     "en": "02b94db9",
-    "pl": "Cylinder więdnącego pióra"
+    "pl": "Cylinder z więdnącym piórem"
   },
   "GearMaidenWig.Name": {
     "en": "b9b284a6",
@@ -31557,11 +31557,11 @@
   },
   "SimpleSpellDamageTome.Name": {
     "en": "0f767acc",
-    "pl": "Prosta księga obrażeń zaklęć"
+    "pl": "Prosta księga zaklęć"
   },
   "AdvancedSpellDamageTome.Name": {
     "en": "9335d89a",
-    "pl": "Zaawansowana księga obrażeń zaklęć"
+    "pl": "Zaawansowana księga zaklęć"
   },
   "SimpleAttackDamageTome.Name": {
     "en": "3c557e8b",
@@ -31593,7 +31593,7 @@
   },
   "AmazingElixirofFarming.Name": {
     "en": "fd3fea18",
-    "pl": "Niesamowity eliksir uprawy"
+    "pl": "Niesamowity eliksir rolnictwa"
   },
   "AmazingElixirofMining.Name": {
     "en": "edf7b453",
@@ -31653,7 +31653,7 @@
   },
   "MagesManaBrew.Name": {
     "en": "3490ff91",
-    "pl": "Wywar many maga"
+    "pl": "Wywar many magów"
   },
   "ChippedJavaBlast.Name": {
     "en": "2e2235c9",
@@ -31821,7 +31821,7 @@
   },
   "CrystalFruitEnergyBar.Name": {
     "en": "6f480966",
-    "pl": "Sztabka energetyczny z kryształowego owocu"
+    "pl": "Batonik energetyczny z kryształowego owocu"
   },
   "SpellberryTartlets.Name": {
     "en": "7d1891b6",
@@ -32065,7 +32065,7 @@
   },
   "WindUpKey.Name": {
     "en": "13eadb51",
-    "pl": "Nakręcany klucz"
+    "pl": "Klucz do nakręcania"
   },
   "EmptyHusk.Name": {
     "en": "888dbfdc",
@@ -32137,7 +32137,7 @@
   },
   "OrnatelyWrappedGift.Name": {
     "en": "ee0620a5",
-    "pl": "Zdobnie zapakowany prezent"
+    "pl": "Ozdobnie zapakowany prezent"
   },
   "GreatCityTeleportation.Name": {
     "en": "9668821c",
@@ -32445,7 +32445,7 @@
   },
   "WickerSweaterVest.Name": {
     "en": "287cdb26",
-    "pl": "Wiklinowa kamizelka ze swetrem"
+    "pl": "Wiklinowa kamizelka"
   },
   "WickerPants.Name": {
     "en": "e36fca0e",
@@ -32545,7 +32545,7 @@
   },
   "ClockedInWig.Name": {
     "en": "8359700e",
-    "pl": "Peruka na czas pracy"
+    "pl": "Robocza peruka"
   },
   "ClockedInShirt.Name": {
     "en": "b860762c",
@@ -32677,15 +32677,15 @@
   },
   "ScaleProtectingEarmuffs.Name": {
     "en": "78b7c1a6",
-    "pl": "Nauszniki chroniące łuski"
+    "pl": "Nauszniki do ochrony łusek"
   },
   "ScaleProtectingSweater.Name": {
     "en": "50445a2f",
-    "pl": "Sweter chroniący łuski"
+    "pl": "Sweter do ochrony łusek"
   },
   "ScaleProtectingPants.Name": {
     "en": "0946b1c0",
-    "pl": "Spodnie chroniące łuski"
+    "pl": "Spodnie do ochrony łusek"
   },
   "TiaraoftheGreatArmy.Name": {
     "en": "269c6e6f",
@@ -32801,11 +32801,11 @@
   },
   "LostSeedlingCoat.Name": {
     "en": "c0991aaa",
-    "pl": "Płaszcz zagubionej sadzonki"
+    "pl": "Płaszcz zagubionego listka"
   },
   "LostSeedlingPants.Name": {
     "en": "64408cf0",
-    "pl": "Spodnie zagubionej sadzonki"
+    "pl": "Spodnie zagubionego listka"
   },
   "VintageSnorkelMask.Name": {
     "en": "8519c9d6",
@@ -32897,7 +32897,7 @@
   },
   "DiaDeDelightsChest.Name": {
     "en": "692897cf",
-    "pl": "Skrzynia día de los muertos"
+    "pl": "Skrzynia Día de los Muertos"
   },
   "CozyCottageChest.Name": {
     "en": "6c0f3062",
@@ -32925,7 +32925,7 @@
   },
   "HistoricArtifactNecklace.Name": {
     "en": "ddf40276",
-    "pl": "Naszyjnik z zabytkami"
+    "pl": "Zabytkowy naszyjnik"
   },
   "TimelessCityscapePainting.Name": {
     "en": "bced8fa0",
@@ -33217,15 +33217,15 @@
   },
   "SakuraPetChest.Name": {
     "en": "96c3aa72",
-    "pl": "Skrzynia dla pupila z sakurą"
+    "pl": "Skrzynia pupili sakury"
   },
   "SweetPetChest.Name": {
     "en": "7d6f97f9",
-    "pl": "Słodka skrzynia dla pupila"
+    "pl": "Skrzynia słodkich pupili"
   },
   "SavoryPetChest.Name": {
     "en": "2b7d2ee2",
-    "pl": "Skrzynia dla pupila z przekąskami"
+    "pl": "Skrzynia pupili przekąsek"
   },
   "MountStable.Name": {
     "en": "e332540a",
