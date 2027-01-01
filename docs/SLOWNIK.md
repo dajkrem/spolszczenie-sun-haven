@@ -63,6 +63,22 @@ Propozycje do zatwierdzenia. Jeśli zmieniasz termin, popraw go też w istnieją
 | Keg | beczka |
 | buff | premia |
 
+## Przedmioty i istoty z grą słów
+
+| Angielski | Polski |
+|---|---|
+| Armoranth | pancerant |
+| Cuddlefish | przytulmątwa |
+| Cinnaberry | cynamonówka |
+| Heart Berry | serduszkowa jagoda |
+| Trenchnut | orzech głębinowy |
+| Greenroot | zielony korzeń |
+| honeybrew | miodowar |
+| heatviper | żarożmija |
+| elementi | żywiołek |
+| Dragon's Meet | Smoczy Szczyt |
+| Stone of Tongues | Kamień Języków |
+
 ## Zaklęcia
 
 | Angielski | Polski |

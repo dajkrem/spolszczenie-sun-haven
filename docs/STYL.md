@@ -13,6 +13,8 @@ Gra nie mówi nam, jakiej płci jest postać. Nie pisz `zrobiłeś`, `zrobiłaś
 
 To samo dotyczy kwestii wypowiadanych przez gracza (klucze `.O1`, `.O2a` itd.). Postacie niezależne mają swoją płeć: sprawdź ją w [słowniku](SLOWNIK.md).
 
+Opisy zadań gracz czyta jako własne notatki. Pisz je w czasie teraźniejszym albo bezosobowo: `Muszę wrócić do Lucii`, `Czas ruszać`, a nie `Powinienem wrócić`.
+
 ## Język
 
 - Pisz tak, jak mówią Polacy. Nie przekładaj słowo w słowo.

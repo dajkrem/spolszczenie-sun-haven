@@ -61,6 +61,7 @@ Czcionka **nie ma** znaków: `„` `”` `–` `—` `…` `’` `♥` `™`. Ko
 |---|---|
 | `[]` | następna strona dialogu |
 | `XX` | imię postaci gracza |
+| `PPP` | „mama” albo „tata”, gdy do gracza mówi jego dziecko |
 | `1111`, `2222`, `3333`, `4444` | wartości wstawiane przez grę |
 | `ITEM1`, `ITEMA`, `UNLOCK`, `KEYBIND` | wartości w opisach umiejętności |
 | `{0}`, `{1}` | wartości wstawiane przez grę |

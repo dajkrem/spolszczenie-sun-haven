@@ -32,7 +32,7 @@ BRAK_W_CZCIONCE = "„”–—…’‘“♥™\u00a0"
 ZNACZNIKI = re.compile(
     r"\[\]|</?(?:color|style|i|b|size|alpha|line-height|align|sprite)\b[^>]*>"
     r"|</?(?:temp|perm|item|count)_?\w*>|<STALL>"
-    r"|\{\w+\}|(?-i:\bXX\b|ITEM(?:\d|[ABC])|\bKEYBIND\b|\bUNLOCK\b)"
+    r"|\{\w+\}|(?-i:\bXX\b|\bPPP\b|ITEM(?:\d|[ABC])|\bKEYBIND\b|\bUNLOCK\b)"
     r"|(?:1111|2222|3333|4444)|\n|\\n",
     re.IGNORECASE,
 )
