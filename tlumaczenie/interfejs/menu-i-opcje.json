@@ -1,0 +1,1650 @@
+{
+  "Warning.BarnAnimals.01": {
+    "en": "5c1a2073",
+    "pl": "Farma potrzebuje więcej miejsca dla tego zwierzęcia!"
+  },
+  "Warning.BarnAnimals.02": {
+    "en": "547e4682",
+    "pl": "Nie można tu umieścić zwierzęcia gospodarskiego!"
+  },
+  "Gloves": {
+    "en": "5c4a86a8",
+    "pl": "Rękawice"
+  },
+  "Hat": {
+    "en": "dc34efd4",
+    "pl": "Kapelusz"
+  },
+  "Ring": {
+    "en": "b3f952e8",
+    "pl": "Pierścień"
+  },
+  "ColorBlack": {
+    "en": "c6cfe6e4",
+    "pl": "Czarny"
+  },
+  "ColorBlue": {
+    "en": "ec7d56a0",
+    "pl": "Niebieski"
+  },
+  "ColorBrown": {
+    "en": "18f28559",
+    "pl": "Brązowy"
+  },
+  "ColorDarkBlue": {
+    "en": "a0266c97",
+    "pl": "Ciemnoniebieski"
+  },
+  "ColorDarkPink": {
+    "en": "787864cd",
+    "pl": "Ciemnoróżowy"
+  },
+  "ColorGray": {
+    "en": "0d5adda3",
+    "pl": "Szary"
+  },
+  "ColorGreen": {
+    "en": "d486dfbd",
+    "pl": "Zielony"
+  },
+  "ColorHazel": {
+    "en": "d996414c",
+    "pl": "Piwny"
+  },
+  "ColorLightPink": {
+    "en": "7ce02e59",
+    "pl": "Jasnoróżowy"
+  },
+  "ColorPink": {
+    "en": "bd38ed77",
+    "pl": "Różowy"
+  },
+  "ColorPurple": {
+    "en": "7d465fb9",
+    "pl": "Fioletowy"
+  },
+  "ColorRed": {
+    "en": "ba19e9c3",
+    "pl": "Czerwony"
+  },
+  "ColorWhite": {
+    "en": "3495e757",
+    "pl": "Biały"
+  },
+  "ColorYellow": {
+    "en": "19dd83f1",
+    "pl": "Żółty"
+  },
+  "ColorSkinTone1": {
+    "en": "e3b9dabc",
+    "pl": "Odcień skóry 1"
+  },
+  "ColorSkinTone10": {
+    "en": "f116ac07",
+    "pl": "Odcień skóry 10"
+  },
+  "ColorSkinTone11": {
+    "en": "bbbef392",
+    "pl": "Odcień skóry 11"
+  },
+  "ColorSkinTone12": {
+    "en": "01d6ecd2",
+    "pl": "Odcień skóry 12"
+  },
+  "ColorSkinTone2": {
+    "en": "d7fb89e3",
+    "pl": "Odcień skóry 2"
+  },
+  "ColorSkinTone3": {
+    "en": "12711af7",
+    "pl": "Odcień skóry 3"
+  },
+  "ColorSkinTone4": {
+    "en": "9e898e80",
+    "pl": "Odcień skóry 4"
+  },
+  "ColorSkinTone5": {
+    "en": "3a90bbe3",
+    "pl": "Odcień skóry 5"
+  },
+  "ColorSkinTone6": {
+    "en": "3305148f",
+    "pl": "Odcień skóry 6"
+  },
+  "ColorSkinTone7": {
+    "en": "af9434db",
+    "pl": "Odcień skóry 7"
+  },
+  "ColorSkinTone8": {
+    "en": "27cbe5b1",
+    "pl": "Odcień skóry 8"
+  },
+  "ColorSkinTone9": {
+    "en": "c9e43f0b",
+    "pl": "Odcień skóry 9"
+  },
+  "Accept": {
+    "en": "89713b9c",
+    "pl": "Przyjmij"
+  },
+  "Backpack": {
+    "en": "5118f76d",
+    "pl": "Plecak"
+  },
+  "Examine": {
+    "en": "8898b9f2",
+    "pl": "Zbadaj"
+  },
+  "Inspect": {
+    "en": "e0723a86",
+    "pl": "Obejrzyj"
+  },
+  "Pet": {
+    "en": "8f0d1b30",
+    "pl": "Pogłaszcz"
+  },
+  "Pick": {
+    "en": "831a9d52",
+    "pl": "Zerwij"
+  },
+  "Pickup": {
+    "en": "b685076a",
+    "pl": "Podnieś"
+  },
+  "QuestIconLetsGo": {
+    "en": "a563b664",
+    "pl": "<sprite=\"quest_assets\" index=0> Chodźmy!"
+  },
+  "Rank": {
+    "en": "a4130d7d",
+    "pl": "Ranga"
+  },
+  "Relationships": {
+    "en": "85752a46",
+    "pl": "Relacje"
+  },
+  "RemoveRocks": {
+    "en": "983ace9e",
+    "pl": "Usuń kamienie"
+  },
+  "SorryExcited": {
+    "en": "9317a84b",
+    "pl": "Przepraszam!"
+  },
+  "Talk": {
+    "en": "449f5a77",
+    "pl": "Porozmawiaj"
+  },
+  "TurnInTo": {
+    "en": "1b7b948e",
+    "pl": "Odbiorca:"
+  },
+  "DeleteSaveConfirmation": {
+    "en": "3a57bb9f",
+    "pl": "Czy na pewno chcesz usunąć zapis:"
+  },
+  "Tickets": {
+    "en": "3d131368",
+    "pl": "Bilety"
+  },
+  "TicketsLowerCase": {
+    "en": "45a5c622",
+    "pl": "bilety"
+  },
+  "DayMonday": {
+    "en": "6a00dfc1",
+    "pl": "Poniedziałek"
+  },
+  "DayTuesday": {
+    "en": "7d8af1de",
+    "pl": "Wtorek"
+  },
+  "DayWednesday": {
+    "en": "c0a6cc82",
+    "pl": "Środa"
+  },
+  "DayThursday": {
+    "en": "fc266206",
+    "pl": "Czwartek"
+  },
+  "DayFriday": {
+    "en": "e21f3f37",
+    "pl": "Piątek"
+  },
+  "DaySaturday": {
+    "en": "dbe35c73",
+    "pl": "Sobota"
+  },
+  "DaySunday": {
+    "en": "873fef76",
+    "pl": "Niedziela"
+  },
+  "DayMon": {
+    "en": "f40d7f51",
+    "pl": "Pon."
+  },
+  "DayTues": {
+    "en": "8eb08c12",
+    "pl": "Wt."
+  },
+  "DayWed": {
+    "en": "58339f45",
+    "pl": "Śr."
+  },
+  "DayThur": {
+    "en": "c151eb9d",
+    "pl": "Czw."
+  },
+  "DayFri": {
+    "en": "66dab40c",
+    "pl": "Pt."
+  },
+  "DaySat": {
+    "en": "fdeb71b5",
+    "pl": "Sob."
+  },
+  "DaySun": {
+    "en": "db18f17f",
+    "pl": "Niedz."
+  },
+  "Year": {
+    "en": "89f68325",
+    "pl": "Rok"
+  },
+  "EventHalloween": {
+    "en": "049566b6",
+    "pl": "Halloween"
+  },
+  "EventLanternFestival": {
+    "en": "ffbe9fb9",
+    "pl": "Święto Latarni"
+  },
+  "EventMusicFestival": {
+    "en": "d2fc3c9c",
+    "pl": "Festiwal Muzyki"
+  },
+  "EventSummerBBQ": {
+    "en": "8281625f",
+    "pl": "Letni grill"
+  },
+  "EventWinterFestival": {
+    "en": "51b482be",
+    "pl": "Festiwal Zimowy"
+  },
+  "Minigames.Fishing.Text01": {
+    "en": "c73bc42c",
+    "pl": "Złowiono:"
+  },
+  "Minigames.Fishing.Text02": {
+    "en": "befe4824",
+    "pl": "Złowiono:"
+  },
+  "Minigames.Fishing.Text03": {
+    "en": "c9486bc4",
+    "pl": "Złowiono <color=#39CCFF>puszkę</color>..."
+  },
+  "Minigames.Fishing.Text04": {
+    "en": "9cc346d5",
+    "pl": "Znaleziono też:"
+  },
+  "Minigames.Fishing.Text05": {
+    "en": "0c38001b",
+    "pl": "! Może muzeum się tym zainteresuje?"
+  },
+  "PlaceJunFlower": {
+    "en": "e80a63a6",
+    "pl": "Połóż kwiat od Juna"
+  },
+  "InGameMenu.PlayerStats": {
+    "en": "565c28d9",
+    "pl": "Zdrowie\nMana\nObrona\nAtak\nZaklęcia"
+  },
+  "EnterName": {
+    "en": "4538bd81",
+    "pl": "Wpisz imię..."
+  },
+  "EnterText": {
+    "en": "a462b8c5",
+    "pl": "Wpisz tekst..."
+  },
+  "Read": {
+    "en": "9b9a8d05",
+    "pl": "Przeczytaj"
+  },
+  "Huge": {
+    "en": "5e580eee",
+    "pl": "ogromna"
+  },
+  "Large": {
+    "en": "d35c416a",
+    "pl": "duża"
+  },
+  "Moderate": {
+    "en": "dff22754",
+    "pl": "umiarkowana"
+  },
+  "Small": {
+    "en": "81db8ebb",
+    "pl": "mała"
+  },
+  "VerySmall": {
+    "en": "477c544d",
+    "pl": "bardzo mała"
+  },
+  "Warning.MailBox": {
+    "en": "abeceb7f",
+    "pl": "Nie ma teraz żadnej poczty."
+  },
+  "Amari": {
+    "en": "7496561d",
+    "pl": "Amari"
+  },
+  "Amari.Bird1": {
+    "en": "c0414d8d",
+    "pl": "Amari ptak 1"
+  },
+  "Amari.Bird2": {
+    "en": "ff1eb306",
+    "pl": "Amari ptak 2"
+  },
+  "Amari.Cat1": {
+    "en": "6563d346",
+    "pl": "Amari kot 1"
+  },
+  "Amari.Cat2": {
+    "en": "aedd3c22",
+    "pl": "Amari kot 2"
+  },
+  "Amari.Dog1": {
+    "en": "385d8f81",
+    "pl": "Amari pies 1"
+  },
+  "Amari.Dog2": {
+    "en": "d1f86385",
+    "pl": "Amari pies 2"
+  },
+  "Amari.Fish1": {
+    "en": "8609edaa",
+    "pl": "Amari ryba 1"
+  },
+  "Amari.Fish2": {
+    "en": "8e387746",
+    "pl": "Amari ryba 2"
+  },
+  "Amari.Lizard1": {
+    "en": "698cad15",
+    "pl": "Amari jaszczurka 1"
+  },
+  "Amari.Lizard2": {
+    "en": "e3b35488",
+    "pl": "Amari jaszczurka 2"
+  },
+  "Angel": {
+    "en": "0160733d",
+    "pl": "Anioł"
+  },
+  "Angel1": {
+    "en": "5aa605ce",
+    "pl": "Anioł 1"
+  },
+  "Angel2": {
+    "en": "fec20ab6",
+    "pl": "Anioł 2"
+  },
+  "Angler": {
+    "en": "27400998",
+    "pl": "Wędkarstwo"
+  },
+  "Audio": {
+    "en": "bc1b8890",
+    "pl": "Audio"
+  },
+  "Back": {
+    "en": "76900f1b",
+    "pl": "Wstecz"
+  },
+  "Baker": {
+    "en": "b7b9be5f",
+    "pl": "Piekarstwo"
+  },
+  "Body": {
+    "en": "6ccaa641",
+    "pl": "Ciało"
+  },
+  "Buy": {
+    "en": "64e3cb0e",
+    "pl": "Kup"
+  },
+  "ByName": {
+    "en": "b393c1bc",
+    "pl": "Według nazwy"
+  },
+  "ByPlayerInventory": {
+    "en": "1028d0eb",
+    "pl": "Według zawartości ekwipunku"
+  },
+  "ByPrice": {
+    "en": "fb665767",
+    "pl": "Według ceny"
+  },
+  "ByRarity": {
+    "en": "828d1493",
+    "pl": "Według rzadkości"
+  },
+  "ByRestoration": {
+    "en": "72465bd7",
+    "pl": "Według regeneracji"
+  },
+  "Cancel": {
+    "en": "19766ed6",
+    "pl": "Anuluj"
+  },
+  "CancelAll": {
+    "en": "8f563338",
+    "pl": "Anuluj wszystko"
+  },
+  "ChooseBody": {
+    "en": "7dec054e",
+    "pl": "Wybierz ciało"
+  },
+  "ChooseChest": {
+    "en": "a91e5264",
+    "pl": "Wybierz tułów"
+  },
+  "ChooseEyes": {
+    "en": "79498eaa",
+    "pl": "Wybierz oczy"
+  },
+  "ChooseFace": {
+    "en": "6dfa4893",
+    "pl": "Wybierz twarz"
+  },
+  "ChooseHead": {
+    "en": "32dcb2ca",
+    "pl": "Wybierz głowę"
+  },
+  "ChooseOutfit": {
+    "en": "9652f7d9",
+    "pl": "Wybierz strój"
+  },
+  "ChooseTail": {
+    "en": "0ea5d82a",
+    "pl": "Wybierz ogon"
+  },
+  "ChooseWings": {
+    "en": "6c3b9cdc",
+    "pl": "Wybierz skrzydła"
+  },
+  "Confirm": {
+    "en": "eebdd24a",
+    "pl": "Potwierdź"
+  },
+  "ConfirmCharacter": {
+    "en": "7179d21a",
+    "pl": "Zatwierdź postać"
+  },
+  "ConfirmKid": {
+    "en": "ac1e2a85",
+    "pl": "Zatwierdź dziecko"
+  },
+  "Connect": {
+    "en": "1a2303ed",
+    "pl": "Połącz"
+  },
+  "Connnected": {
+    "en": "0c23cb49",
+    "pl": "Połączono!"
+  },
+  "Default": {
+    "en": "21b111cb",
+    "pl": "Domyślne"
+  },
+  "Demon": {
+    "en": "83bd7784",
+    "pl": "Demon"
+  },
+  "Demon1": {
+    "en": "44320a10",
+    "pl": "Demon 1"
+  },
+  "Demon2": {
+    "en": "55bce84a",
+    "pl": "Demon 2"
+  },
+  "Display": {
+    "en": "34e108c0",
+    "pl": "Obraz"
+  },
+  "EditKeybinds": {
+    "en": "4615ef63",
+    "pl": "Zmień sterowanie"
+  },
+  "Elemental": {
+    "en": "4309e83a",
+    "pl": "Żywiołak"
+  },
+  "Elf": {
+    "en": "698d9ad0",
+    "pl": "Elf"
+  },
+  "Elf1": {
+    "en": "1d2bf21e",
+    "pl": "Elf 1"
+  },
+  "Elf2": {
+    "en": "9a3d9a1c",
+    "pl": "Elf 2"
+  },
+  "ExitGame": {
+    "en": "d4623351",
+    "pl": "Zapisz i wyjdź"
+  },
+  "Exit": {
+    "en": "d17d84a6",
+    "pl": "Wyjdź"
+  },
+  "Explorer": {
+    "en": "c39d646f",
+    "pl": "Odkrywanie"
+  },
+  "Eyes": {
+    "en": "a39e9d98",
+    "pl": "Oczy"
+  },
+  "Race": {
+    "en": "73134ce1",
+    "pl": "Rasa"
+  },
+  "ChooseRace": {
+    "en": "5c96f516",
+    "pl": "Wybierz rasę"
+  },
+  "Face": {
+    "en": "304afc32",
+    "pl": "Twarz"
+  },
+  "Head": {
+    "en": "9bb0aacc",
+    "pl": "Głowa"
+  },
+  "Farmer": {
+    "en": "dc01da54",
+    "pl": "Rolnictwo"
+  },
+  "FireElemental1": {
+    "en": "8e43e47f",
+    "pl": "Żywiołak 1"
+  },
+  "FireElemental2": {
+    "en": "67286e93",
+    "pl": "Żywiołak 2"
+  },
+  "Options": {
+    "en": "d0db8b5e",
+    "pl": "Opcje"
+  },
+  "Gameplay": {
+    "en": "31bcb894",
+    "pl": "Rozgrywka"
+  },
+  "Hair": {
+    "en": "ababed48",
+    "pl": "Włosy"
+  },
+  "HasMaterials": {
+    "en": "8a06d69f",
+    "pl": "Są materiały"
+  },
+  "HaveMaterials": {
+    "en": "cb43dd64",
+    "pl": "Mam materiały"
+  },
+  "Help": {
+    "en": "b79cac92",
+    "pl": "Pomoc"
+  },
+  "HighToLow": {
+    "en": "f4a8cef8",
+    "pl": "Malejąco"
+  },
+  "Host": {
+    "en": "4a823118",
+    "pl": "Załóż grę"
+  },
+  "HostAndPlay": {
+    "en": "60210ca5",
+    "pl": "Załóż i graj"
+  },
+  "Human": {
+    "en": "9ffa865f",
+    "pl": "Człowiek"
+  },
+  "Human1": {
+    "en": "804eafb7",
+    "pl": "Człowiek 1"
+  },
+  "Human2": {
+    "en": "6afb77d7",
+    "pl": "Człowiek 2"
+  },
+  "InviteFriends": {
+    "en": "30461cbd",
+    "pl": "Zaproś przyjaciół"
+  },
+  "LOAD": {
+    "en": "d438686e",
+    "pl": "WCZYTAJ"
+  },
+  "LoadCharacter": {
+    "en": "deb74cd3",
+    "pl": "Wczytaj postać"
+  },
+  "SortByLocation": {
+    "en": "478c3bfb",
+    "pl": "MIEJSCE:"
+  },
+  "LowToHigh": {
+    "en": "a453835c",
+    "pl": "Rosnąco"
+  },
+  "Multiplayer": {
+    "en": "563370a7",
+    "pl": "Gra wieloosobowa"
+  },
+  "Naga": {
+    "en": "0e6166a9",
+    "pl": "Naga"
+  },
+  "Naga1": {
+    "en": "2a93dba0",
+    "pl": "Naga 1"
+  },
+  "Naga2": {
+    "en": "e02cb486",
+    "pl": "Naga 2"
+  },
+  "NewCharacter": {
+    "en": "5216ca93",
+    "pl": "Nowa postać"
+  },
+  "No": {
+    "en": "1ea442a1",
+    "pl": "Nie"
+  },
+  "No.": {
+    "en": "38178a20",
+    "pl": "Nie."
+  },
+  "Orchardist": {
+    "en": "1d92e9d8",
+    "pl": "Sadownictwo"
+  },
+  "Pants": {
+    "en": "e4633585",
+    "pl": "Spodnie"
+  },
+  "PatchNotes": {
+    "en": "e851faa6",
+    "pl": "Lista zmian"
+  },
+  "Pause": {
+    "en": "858e4ba7",
+    "pl": "Pauza"
+  },
+  "Presets": {
+    "en": "954f93fe",
+    "pl": "Gotowe zestawy"
+  },
+  "Profession": {
+    "en": "13a150e3",
+    "pl": "Profesja"
+  },
+  "Rancher": {
+    "en": "2f6b66ef",
+    "pl": "Hodowla"
+  },
+  "Random": {
+    "en": "67bc4844",
+    "pl": "Losuj"
+  },
+  "RestoreBackup": {
+    "en": "3f593999",
+    "pl": "Przywróć kopię zapasową"
+  },
+  "RestoreDefaults": {
+    "en": "33a3925b",
+    "pl": "Przywróć domyślne"
+  },
+  "Royalty": {
+    "en": "a843fa0b",
+    "pl": "Arystokracja"
+  },
+  "Saves": {
+    "en": "98971626",
+    "pl": "Zapisy"
+  },
+  "SortBySeason": {
+    "en": "298daec8",
+    "pl": "PORA ROKU:"
+  },
+  "Singleplayer": {
+    "en": "c2dd7913",
+    "pl": "Jeden gracz"
+  },
+  "Sort": {
+    "en": "bec69036",
+    "pl": "Sortuj"
+  },
+  "SortByName": {
+    "en": "b7255508",
+    "pl": "Sortuj według nazwy"
+  },
+  "SortByRarity": {
+    "en": "393d1406",
+    "pl": "Sortuj według rzadkości"
+  },
+  "SortBySellPrice": {
+    "en": "03ba8391",
+    "pl": "Sortuj według ceny sprzedaży"
+  },
+  "SortChest": {
+    "en": "c44e0128",
+    "pl": "Sortuj skrzynię"
+  },
+  "SortFoods": {
+    "en": "accdb0a9",
+    "pl": "Sortuj jedzenie"
+  },
+  "SortInventory": {
+    "en": "b9966cf5",
+    "pl": "Sortuj ekwipunek"
+  },
+  "SortItems": {
+    "en": "41e38107",
+    "pl": "Sortuj przedmioty"
+  },
+  "SortItemsCap": {
+    "en": "477edefd",
+    "pl": "SORTUJ PRZEDMIOTY"
+  },
+  "SortRecipes": {
+    "en": "ece76ca8",
+    "pl": "Sortuj receptury"
+  },
+  "Spellcaster": {
+    "en": "18e70325",
+    "pl": "Czarowanie"
+  },
+  "Start": {
+    "en": "e4bb9f1e",
+    "pl": "Rozpocznij"
+  },
+  "StartGame": {
+    "en": "62e0df13",
+    "pl": "Rozpocznij grę"
+  },
+  "Play": {
+    "en": "436e6101",
+    "pl": "Graj"
+  },
+  "Tail": {
+    "en": "ae9c3bd1",
+    "pl": "Ogon"
+  },
+  "ToolMaster": {
+    "en": "d5c42d2b",
+    "pl": "Majsterkowanie"
+  },
+  "WaterElemental1": {
+    "en": "d4784ba4",
+    "pl": "Żywiołak 3"
+  },
+  "WaterElemental2": {
+    "en": "25be0733",
+    "pl": "Żywiołak 4"
+  },
+  "Wings": {
+    "en": "d80f7da0",
+    "pl": "Skrzydła"
+  },
+  "Yes": {
+    "en": "85a39ab3",
+    "pl": "Tak"
+  },
+  "Yes.": {
+    "en": "5f9a2b79",
+    "pl": "Tak."
+  },
+  "AmbienceVolume": {
+    "en": "59a4a3f7",
+    "pl": "Głośność otoczenia"
+  },
+  "AmbientVolume": {
+    "en": "37dbcad4",
+    "pl": "Głośność otoczenia"
+  },
+  "Choose": {
+    "en": "3b653968",
+    "pl": "Wybierz: {0}"
+  },
+  "ChooseBirthday": {
+    "en": "5e9d560c",
+    "pl": "Wybierz datę urodzin"
+  },
+  "ChooseHair": {
+    "en": "b45263a2",
+    "pl": "Wybierz fryzurę"
+  },
+  "ChoosePants": {
+    "en": "d41fad85",
+    "pl": "Wybierz spodnie"
+  },
+  "ChooseProfession": {
+    "en": "11d3d98d",
+    "pl": "Wybierz profesję"
+  },
+  "Commands": {
+    "en": "b269dc4e",
+    "pl": "Polecenia"
+  },
+  "CustomizeKid": {
+    "en": "8f8d16b3",
+    "pl": "Zmień wygląd dziecka"
+  },
+  "DaySpeed": {
+    "en": "7db134df",
+    "pl": "Długość dnia"
+  },
+  "DisableCropDoneParticles": {
+    "en": "acb2fa4a",
+    "pl": "Wyłącz iskrzenie plonów"
+  },
+  "DisableHelpTips": {
+    "en": "9314a73b",
+    "pl": "Wyłącz wskazówki"
+  },
+  "DisableSeasonalParticles": {
+    "en": "ad546bfc",
+    "pl": "Wyłącz cząsteczki sezonowe"
+  },
+  "DisableShadows": {
+    "en": "6e5bfb41",
+    "pl": "Wyłącz cienie"
+  },
+  "Down": {
+    "en": "b86d11af",
+    "pl": "W dół"
+  },
+  "Emote1": {
+    "en": "7e3dab44",
+    "pl": "Emotka 1"
+  },
+  "Emote2": {
+    "en": "f8f8491e",
+    "pl": "Emotka 2"
+  },
+  "Emote3": {
+    "en": "7d06fcac",
+    "pl": "Emotka 3"
+  },
+  "Emote4": {
+    "en": "aa42ff4c",
+    "pl": "Emotka 4"
+  },
+  "Emote5": {
+    "en": "bb2c6fe5",
+    "pl": "Emotka 5"
+  },
+  "Emote6": {
+    "en": "1e15dd1f",
+    "pl": "Emotka 6"
+  },
+  "Friends": {
+    "en": "bd104d1b",
+    "pl": "Przyjaciele"
+  },
+  "Fullscreen": {
+    "en": "c461dbb2",
+    "pl": "Pełny ekran"
+  },
+  "Interact": {
+    "en": "04adda4a",
+    "pl": "Interakcja"
+  },
+  "Inventory": {
+    "en": "758f487f",
+    "pl": "Ekwipunek"
+  },
+  "Invincible": {
+    "en": "7aa17b13",
+    "pl": "Nieśmiertelność"
+  },
+  "Jump": {
+    "en": "9ee0ca3e",
+    "pl": "Skok"
+  },
+  "Keybinds": {
+    "en": "799c2691",
+    "pl": "Sterowanie"
+  },
+  "Keyboard": {
+    "en": "2316810a",
+    "pl": "Klawiatura"
+  },
+  "Language": {
+    "en": "a4fe6526",
+    "pl": "Język"
+  },
+  "Left": {
+    "en": "58eb9032",
+    "pl": "W lewo"
+  },
+  "LobbySettings": {
+    "en": "a56e1736",
+    "pl": "Ustawienia poczekalni"
+  },
+  "LobbyType": {
+    "en": "e23feb83",
+    "pl": "Rodzaj poczekalni"
+  },
+  "Map": {
+    "en": "be176b00",
+    "pl": "Mapa"
+  },
+  "MasterVolume": {
+    "en": "682377ad",
+    "pl": "Głośność ogólna"
+  },
+  "MaxPlayers": {
+    "en": "d6271860",
+    "pl": "Maks. liczba graczy"
+  },
+  "Money": {
+    "en": "5ccc2e87",
+    "pl": "Pieniądze"
+  },
+  "Move": {
+    "en": "515d8683",
+    "pl": "- Ruch"
+  },
+  "MusicVolume": {
+    "en": "b3f848c2",
+    "pl": "Głośność muzyki"
+  },
+  "Name": {
+    "en": "54976f08",
+    "pl": "NAZWA:"
+  },
+  "NameBaby": {
+    "en": "910b8420",
+    "pl": "Nadaj dziecku imię"
+  },
+  "Name...": {
+    "en": "ecb07054",
+    "pl": "Imię..."
+  },
+  "OptionalPresets": {
+    "en": "43742add",
+    "pl": "Opcjonalne zestawy"
+  },
+  "Outfit": {
+    "en": "2fa46a93",
+    "pl": "Strój"
+  },
+  "PauseDuringDialogue": {
+    "en": "b57fae78",
+    "pl": "Pauza podczas dialogów"
+  },
+  "Player": {
+    "en": "64aee8c6",
+    "pl": "Gracz"
+  },
+  "Private": {
+    "en": "c63eb672",
+    "pl": "Prywatna"
+  },
+  "Quests": {
+    "en": "60d40d9b",
+    "pl": "Zadania"
+  },
+  "Screen Resolution": {
+    "en": "34bceb1e",
+    "pl": "Rozdzielczość ekranu"
+  },
+  "Right": {
+    "en": "883361d5",
+    "pl": "W prawo"
+  },
+  "Rotate": {
+    "en": "c3613b17",
+    "pl": "Obróć"
+  },
+  "RunInBackground": {
+    "en": "57e0ff2a",
+    "pl": "Działanie w tle"
+  },
+  "SeasonalCropEffects": {
+    "en": "d939a1bd",
+    "pl": "Sezonowe zagrożenia upraw"
+  },
+  "SeasonalPests": {
+    "en": "d29966e6",
+    "pl": "Sezonowe szkodniki"
+  },
+  "SeasonalBosses": {
+    "en": "c24a81c1",
+    "pl": "Sezonowi bossowie"
+  },
+  "Settings": {
+    "en": "74a883a0",
+    "pl": "Ustawienia"
+  },
+  "Shared": {
+    "en": "e3c4b39d",
+    "pl": "Wspólne"
+  },
+  "Skills": {
+    "en": "66d0f523",
+    "pl": "Umiejętności"
+  },
+  "SkipIntro": {
+    "en": "32ba5101",
+    "pl": "Pomiń wprowadzenie"
+  },
+  "SkipTutorials": {
+    "en": "e443c8e3",
+    "pl": "Pomiń samouczki"
+  },
+  "SoundEffectsVolume": {
+    "en": "5b7610d2",
+    "pl": "Głośność efektów dźwiękowych"
+  },
+  "SpecialSwing": {
+    "en": "60596c98",
+    "pl": "Zamach specjalny"
+  },
+  "Spell1": {
+    "en": "8d0531f6",
+    "pl": "Zaklęcie 1"
+  },
+  "Spell2": {
+    "en": "c0f10c23",
+    "pl": "Zaklęcie 2"
+  },
+  "Spell3": {
+    "en": "c23328e4",
+    "pl": "Zaklęcie 3"
+  },
+  "Spell4": {
+    "en": "20938e45",
+    "pl": "Zaklęcie 4"
+  },
+  "Split": {
+    "en": "32afaa78",
+    "pl": "Podziel"
+  },
+  "Swing": {
+    "en": "816f0656",
+    "pl": "Zamach"
+  },
+  "Up": {
+    "en": "55490a4b",
+    "pl": "W górę"
+  },
+  "WeatherOverlays": {
+    "en": "08197b48",
+    "pl": "Efekty pogody na ekranie"
+  },
+  "ZoomLevel": {
+    "en": "066f3e2d",
+    "pl": "Poziom powiększenia"
+  },
+  "Amari.Description": {
+    "en": "1803d15d",
+    "pl": "Pochodzenie Amari znamy tylko z niepotwierdzonych legend. <i>Wiadomo</i> jednak, że Amari są silnie związani ze swoimi pierwotnymi duchami. Dzięki temu są lojalnymi sojusznikami, którzy świetnie rozumieją dziką naturę."
+  },
+  "Amari.PerkDescription": {
+    "en": "b78b35a4",
+    "pl": "Zaczynasz grę z efektem <color=#39CCFF>Pierwotna natura</color>. Dzięki zwierzęcym instynktom twoje ataki mają niewielką szansę przywrócić ci <color=#39CCFF>zdrowie</color>."
+  },
+  "Angel.Description": {
+    "en": "11920372",
+    "pl": "Pełni niezrównanej gracji Anioły są latarniami światła na najmroczniejszym niebie. Czuwają nad światem i spisują dzieje wszystkiego, co widzą. Nie każdy Anioł wyznaje te same zasady, ale każdy podąża wybraną ścieżką z pełnym oddaniem."
+  },
+  "Angel.PerkDescription": {
+    "en": "d3ff9d29",
+    "pl": "Zaczynasz grę z zaklęciem <color=#39CCFF>Cud</color>. Przywołuje ono anielski cud, który przywraca <color=#39CCFF>zdrowie</color> tobie i pobliskim graczom."
+  },
+  "CharacterBirthdayMsg": {
+    "en": "60e3d00a",
+    "pl": "Ustaw datę urodzin!"
+  },
+  "CharacterSelectBirthday": {
+    "en": "d4422cbc",
+    "pl": "Wybierz datę urodzin!"
+  },
+  "CustomizeKidMessage": {
+    "en": "6f8fee16",
+    "pl": "Chcesz zmienić wygląd swojego dziecka?"
+  },
+  "DemonDescription": {
+    "en": "0b6dcf42",
+    "pl": "Przebiegłe i zaradne Demony są istotami ciemności. Rozkwitają w mroku nocy, a napędza je żądza siły. Bo jaki jest cel życia, jeśli nie utrzymanie władzy? Oto credo Demonów."
+  },
+  "DemonPerkDescription": {
+    "en": "409d50f7",
+    "pl": "Zaczynasz grę z zaklęciem <color=#39CCFF>Cienisty pęd</color>. Budzi ono w tobie demoniczną dzikość i na krótko zwiększa <color=#39CCFF>szybkość ruchu</color>."
+  },
+  "ElementalDescription": {
+    "en": "2e0a4772",
+    "pl": "Żywiołaki to najstarsza ze wszystkich ras: eteryczne istoty o ciałach ze smagających płomieni lub płynącej wody. Wiadomo o nich tylko tyle, że powstały z chaotycznych żywiołów natury zmieszanych z dziwną i potężną magią. Podobno żyjące dziś Żywiołaki istnieją od zarania dziejów, bo najwyraźniej się nie starzeją."
+  },
+  "ElementalPerkDescription": {
+    "en": "7ae59236",
+    "pl": "Zaczynasz grę z zaklęciem <color=#39CCFF>Dotyk żywiołu</color>. Naturalna więź z żywiołami pozwala ci przywracać <color=#39CCFF>manę</color> sobie i pobliskim graczom."
+  },
+  "ElfDescription": {
+    "en": "87d1b11e",
+    "pl": "Elfy to jedna z najstarszych ras świata, mistycznie zestrojona z płynącą wokół energią życia. Przyjaźnią się ze wszystkimi roślinami i zwierzętami, a najlepiej czują się w lasach. Młodsi przedstawiciele tej rasy ruszają jednak w świat i zakładają wioski tam, gdzie nigdy wcześniej nie widziano Elfów."
+  },
+  "ElfPerkDescription": {
+    "en": "9079075f",
+    "pl": "Zaczynasz grę z efektem <color=#39CCFF>Elfie oczy</color>. Bystry elfi wzrok bezbłędnie wychwytuje ruch, co zwiększa obrażenia zadawane <color=#39CCFF>kuszami</color>."
+  },
+  "HumanDescription": {
+    "en": "f73c2ecb",
+    "pl": "Zaradni i ambitni Ludzie ciężką pracą stali się jedną z najważniejszych ras świata. Ta pracowita rasa od pokoleń działa wbrew przeciwnościom i pokonuje każdą przeszkodę. Ludzie mają w sobie niezwykłą potrzebę, by nie tylko spełniać oczekiwania, ale je przerastać."
+  },
+  "HumanPerkDescription": {
+    "en": "4c5ef3da",
+    "pl": "Zaczynasz grę z efektem <color=#39CCFF>Mistrzowskie rzemiosło</color>. Masz wrodzony talent do rzemiosła, który zwiększa <color=#39CCFF>szybkość wytwarzania</color> u ciebie i innych graczy."
+  },
+  "NagaDescription": {
+    "en": "0312bb6d",
+    "pl": "Nagi to skryta rasa, która od pokoleń żyje pod ziemią, by chronić swoją kulturę przed wpływami z zewnątrz. Tak długo kryły się przed powierzchnią, że o życiu w podziemiach wiedzą niemal wszystko. Fundamentem ich kultury jest przetrwanie."
+  },
+  "NagaPerkDescription": {
+    "en": "954189b7",
+    "pl": "Zaczynasz grę z efektem <color=#39CCFF>Dotyk syreny</color>. Nagi z natury znają zwyczaje morskich stworzeń, co powiększa <color=#39CCFF>idealną strefę</color> podczas łowienia."
+  },
+  "NameCharacterMsg": {
+    "en": "4553f4d3",
+    "pl": "Wpisz imię!"
+  },
+  "PixelSproutStudios": {
+    "en": "d3682e62",
+    "pl": "- Pixel Sprout Studios"
+  },
+  "ProfessionInfo": {
+    "en": "b7020b8d",
+    "pl": "Na początku gry otrzymujesz:"
+  },
+  "PressAnyKey": {
+    "en": "19f3adb5",
+    "pl": "Naciśnij dowolny klawisz..."
+  },
+  "Chinese(Simplified)": {
+    "en": "237635fc",
+    "pl": "Chiński (uproszczony)"
+  },
+  "Chinese(Traditional)": {
+    "en": "086e0a73",
+    "pl": "Chiński (tradycyjny)"
+  },
+  "Danish": {
+    "en": "fe4338ad",
+    "pl": "Duński"
+  },
+  "Dutch": {
+    "en": "45f16144",
+    "pl": "Holenderski"
+  },
+  "English": {
+    "en": "ba118bf7",
+    "pl": "Angielski"
+  },
+  "French": {
+    "en": "7458199f",
+    "pl": "Francuski"
+  },
+  "German": {
+    "en": "a659b60d",
+    "pl": "Niemiecki"
+  },
+  "Italian": {
+    "en": "fe1d9c7d",
+    "pl": "Włoski"
+  },
+  "Japanese": {
+    "en": "be4ee906",
+    "pl": "Japoński"
+  },
+  "Korean": {
+    "en": "04656c6f",
+    "pl": "Koreański"
+  },
+  "Portuguese": {
+    "en": "98b01b89",
+    "pl": "Portugalski"
+  },
+  "Russian": {
+    "en": "5bcc40ad",
+    "pl": "Rosyjski"
+  },
+  "Spanish": {
+    "en": "3411059c",
+    "pl": "Hiszpański"
+  },
+  "Swedish": {
+    "en": "a89a9329",
+    "pl": "Szwedzki"
+  },
+  "Ukrainian": {
+    "en": "6f424303",
+    "pl": "Ukraiński"
+  },
+  "Health": {
+    "en": "55898449",
+    "pl": "Zdrowie"
+  },
+  "HP": {
+    "en": "9449a7aa",
+    "pl": "PŻ"
+  },
+  "Mana": {
+    "en": "066ffe4a",
+    "pl": "Mana"
+  },
+  "AmbientVolumeInfo": {
+    "en": "bf83e468",
+    "pl": "Ustaw głośność otoczenia w Sun Haven.\n\nDotyczy dźwięków tła (śpiewu ptaków, deszczu itp.)."
+  },
+  "DaySpeedInfo": {
+    "en": "2db6476a",
+    "pl": "Ustaw długość dnia w Sun Haven (w prawdziwych minutach).\n\nIm dłuższe dni, tym wolniej mijają pory roku, ale masz więcej czasu na uprawę roślin typowych dla każdej z nich."
+  },
+  "DisableCropDoneParticlesInfo": {
+    "en": "fc6b55d4",
+    "pl": "Wyłącza iskrzenie roślin, które dojrzały i są gotowe do zbioru."
+  },
+  "DisableHelpTipsInfo": {
+    "en": "a249763f",
+    "pl": "Wyłącz wszystkie <color=#39CCFF>wskazówki</color>.\n\nZalecane tylko dla doświadczonych graczy."
+  },
+  "DisableSeasonalParticlesInfo": {
+    "en": "9593da45",
+    "pl": "Wyłącza to, co zależnie od pory roku sypie się z nieba (np. spadające liście czy śnieg)."
+  },
+  "DisableShadowsInfo": {
+    "en": "78431927",
+    "pl": "Wyłącza cienie postaci i otoczenia.\n\nMoże to poprawić płynność gry."
+  },
+  "EditKeyBindsInfo": {
+    "en": "430ddcff",
+    "pl": "Zmień sterowanie! (Ustawienia klawiszy są wspólne dla wszystkich postaci na tym urządzeniu)."
+  },
+  "ExitGameInfo": {
+    "en": "aaed5c7f",
+    "pl": "Wyjdź z Sun Haven do ekranu tytułowego.\n\nGra zapisze się automatycznie, a po powrocie znów trafisz na swoją farmę."
+  },
+  "FullscreenInfo": {
+    "en": "1c203759",
+    "pl": "Po włączeniu Sun Haven rozciągnie się na cały ekran.\n\nAch, jak dobrze się przeciągnąć!"
+  },
+  "InvincibleInfo": {
+    "en": "6a6269a8",
+    "pl": "Wyłącza obrażenia od ataków wrogów, wpadnięcia do wody lub przepaści oraz te zadawane w dialogach.\n\nWalka jest straszna, chyba że wrogowie nie mogą cię zranić. Wtedy jest tylko troszkę straszna."
+  },
+  "InviteFriendsInfo": {
+    "en": "20f78124",
+    "pl": "Graj w Sun Haven nawet z 8 przyjaciółmi!\n\nW kupie raźniej."
+  },
+  "LanguageInfo": {
+    "en": "6c508ee7",
+    "pl": "Wybierz język gry."
+  },
+  "MasterVolumeInfo": {
+    "en": "6ae64d10",
+    "pl": "Ustaw ogólną głośność Sun Haven.\n\nWpływa na głośność wszystkich pozostałych dźwięków."
+  },
+  "MusicVolumeInfo": {
+    "en": "68e946d3",
+    "pl": "Ustaw głośność muzyki w Sun Haven.\n\nDotyczy muzyki w tle."
+  },
+  "PauseDuringDialogueInfo": {
+    "en": "668cce2c",
+    "pl": "Ta opcja <color=#39CCFF>zatrzymuje</color> czas w grze podczas rozmów z postaciami.\n\nNie działa w grze wieloosobowej."
+  },
+  "ResolutionInfo": {
+    "en": "4981f8e5",
+    "pl": "Zmień rozdzielczość Sun Haven.\n\nRozdzielczość daje ci się we znaki? Rozwiązanie jest właśnie tutaj."
+  },
+  "RunInBackgroundInfo": {
+    "en": "1d307c81",
+    "pl": "Dzięki tej opcji Sun Haven nie zatrzyma się, gdy działa w tle.\n\nCzas będzie płynął, a komputer nadal będzie obsługiwał grę, nawet gdy przełączysz się na inne okno."
+  },
+  "SeasonalBossesInfo": {
+    "en": "07f7432d",
+    "pl": "Wyłącza ataki bossów na twoją farmę w Sun Haven.\n\nFarma miała służyć do uprawy pszenicy, a nie do walki z olbrzymimi potworami? Pamiętaj tylko: unikając bossa, nie zdobędziesz jego wyjątkowych łupów!"
+  },
+  "SeasonalCropEffectsInfo": {
+    "en": "85ad6785",
+    "pl": "Wyłącza sezonowe efekty, które szkodzą uprawom w Sun Haven.\n\nMasz dość płonącej sałaty? Szkoda ci czasu na rozmrażanie warzyw? Oszczędź sobie kłopotu!"
+  },
+  "SeasonalPestsInfo": {
+    "en": "6bf034ef",
+    "pl": "Włącza szkodniki, które mogą kraść plony z twojej farmy.\n\nUtrudnij sobie trochę grę i pozwól tym nieznośnym rabusiom plądrować pola."
+  },
+  "SoundEffectsVolumeInfo": {
+    "en": "542753e8",
+    "pl": "Ustaw głośność efektów dźwiękowych w Sun Haven.\n\nDotyczy odgłosów zaklęć, narzędzi itp."
+  },
+  "WeatherOverlaysInfo": {
+    "en": "04d5875c",
+    "pl": "Wyłącza efekty pogody na ekranie.\n\nIdź, deszczu, idź, z ekranu mi znikaj!"
+  },
+  "ZoomLevelInfo": {
+    "en": "37d4bd26",
+    "pl": "Ustaw przybliżenie kamery.\n\nWiększe (x4) przybliża kamerę do postaci, mniejsze (x2) ją oddala."
+  },
+  "QuickNav": {
+    "en": "9d06730d",
+    "pl": "Szybka nawigacja"
+  },
+  "YouAreDating": {
+    "en": "44d4bc40",
+    "pl": "Chodzisz z:"
+  },
+  "YouAreMarriedTo": {
+    "en": "b01b996e",
+    "pl": "Małżeństwo z:"
+  },
+  "Restore": {
+    "en": "565be3f8",
+    "pl": "PRZYWRÓĆ"
+  },
+  "BirthdayAnne": {
+    "en": "0e6b6346",
+    "pl": "Urodziny Anne"
+  },
+  "BirthdayCatherine": {
+    "en": "640ff1ec",
+    "pl": "Urodziny Catherine"
+  },
+  "BirthdayClaude": {
+    "en": "ae19ca88",
+    "pl": "Urodziny Claude'a"
+  },
+  "BirthdayDarius": {
+    "en": "8b876716",
+    "pl": "Urodziny Dariusa"
+  },
+  "BirthdayDonovan": {
+    "en": "db38f04d",
+    "pl": "Urodziny Donovana"
+  },
+  "BirthdayIris": {
+    "en": "d74d6dd9",
+    "pl": "Urodziny Iris"
+  },
+  "BirthdayJun": {
+    "en": "64a5843d",
+    "pl": "Urodziny Juna"
+  },
+  "BirthdayKai": {
+    "en": "60a1816a",
+    "pl": "Urodziny Kaia"
+  },
+  "BirthdayKarish": {
+    "en": "416b7d1a",
+    "pl": "Urodziny Karisha"
+  },
+  "BirthdayKitty": {
+    "en": "20a1d352",
+    "pl": "Urodziny Kitty"
+  },
+  "BirthdayLiam": {
+    "en": "4e417c44",
+    "pl": "Urodziny Liama"
+  },
+  "BirthdayLucia": {
+    "en": "c6644924",
+    "pl": "Urodziny Lucii"
+  },
+  "BirthdayLucius": {
+    "en": "8270a795",
+    "pl": "Urodziny Luciusa"
+  },
+  "BirthdayLynn": {
+    "en": "9958737d",
+    "pl": "Urodziny Lynn"
+  },
+  "BirthdayMiyeon": {
+    "en": "333f7063",
+    "pl": "Urodziny Miyeon"
+  },
+  "BirthdayNathaniel": {
+    "en": "a216dd59",
+    "pl": "Urodziny Nathaniela"
+  },
+  "BirthdayShang": {
+    "en": "a597156a",
+    "pl": "Urodziny Shanga"
+  },
+  "BirthdayVaan": {
+    "en": "1cb1baf2",
+    "pl": "Urodziny Vaana"
+  },
+  "BirthdayVivi": {
+    "en": "ee9441b8",
+    "pl": "Urodziny Vivi"
+  },
+  "BirthdayWesley": {
+    "en": "ae15aebd",
+    "pl": "Urodziny Wesleya"
+  },
+  "BirthdayWornhardt": {
+    "en": "784fbc49",
+    "pl": "Urodziny Wornhardta"
+  },
+  "BirthdayXyla": {
+    "en": "41f8bb8f",
+    "pl": "Urodziny Xyli"
+  },
+  "BirthdayZaria": {
+    "en": "20ba539b",
+    "pl": "Urodziny Zarii"
+  },
+  "Fall": {
+    "en": "e85a6413",
+    "pl": "Jesień"
+  },
+  "Spring": {
+    "en": "db29e82a",
+    "pl": "Wiosna"
+  },
+  "Summer": {
+    "en": "c0de243c",
+    "pl": "Lato"
+  },
+  "Winter": {
+    "en": "1b17869e",
+    "pl": "Zima"
+  },
+  "SleepRequest": {
+    "en": "edd2d995",
+    "pl": "Chcesz iść spać?"
+  },
+  "General": {
+    "en": "c910d474",
+    "pl": "Ogólne"
+  },
+  "Misc": {
+    "en": "048cb0a3",
+    "pl": "Różne"
+  },
+  "Professions": {
+    "en": "56dfcde1",
+    "pl": "Profesje"
+  },
+  "Stats": {
+    "en": "b4a73657",
+    "pl": "Statystyki"
+  },
+  "GeneralStore": {
+    "en": "3473523f",
+    "pl": "Sklep wielobranżowy"
+  },
+  "Keybinds.AssignController": {
+    "en": "de789816",
+    "pl": "Przypisz kontroler"
+  },
+  "Keybinds.AssignedControllers": {
+    "en": "c14b2691",
+    "pl": "Przypisane kontrolery:"
+  },
+  "Keybinds.Button": {
+    "en": "707eab0c",
+    "pl": "Przycisk"
+  },
+  "Keybinds.Calibrate": {
+    "en": "9604ba0c",
+    "pl": "Kalibruj"
+  },
+  "Keybinds.Calibration.DeadZone": {
+    "en": "82da6970",
+    "pl": "Martwa strefa:"
+  },
+  "Keybinds.Calibration.Done": {
+    "en": "11a6767d",
+    "pl": "Gotowe"
+  },
+  "Keybinds.Calibration.Invert": {
+    "en": "7e04f2ff",
+    "pl": "Odwróć"
+  },
+  "Keybinds.Calibration.Sensitivitiy": {
+    "en": "ddea500d",
+    "pl": "Czułość:"
+  },
+  "Keybinds.Calibration.Zero": {
+    "en": "dcbbb57e",
+    "pl": "Zero:"
+  },
+  "Keybinds.Categories": {
+    "en": "977ebee6",
+    "pl": "Kategorie:"
+  },
+  "Keybinds.Controller": {
+    "en": "31df66dc",
+    "pl": "Kontroler"
+  },
+  "Keybinds.Players": {
+    "en": "981bc21a",
+    "pl": "Gracze:"
+  },
+  "Keybinds.Remove": {
+    "en": "c3812fc4",
+    "pl": "Usuń"
+  },
+  "Settings.Keybinds.Controller.00": {
+    "en": "4a44df8e",
+    "pl": "Krzyżak w dół"
+  },
+  "Settings.Keybinds.Controller.01": {
+    "en": "2fa8595b",
+    "pl": "Krzyżak w lewo"
+  },
+  "Settings.Keybinds.Controller.02": {
+    "en": "32ebfd19",
+    "pl": "Krzyżak w prawo"
+  },
+  "Settings.Keybinds.Controller.03": {
+    "en": "f66e269b",
+    "pl": "Krzyżak w górę"
+  },
+  "Settings.Keybinds.Controller.04": {
+    "en": "50afb7b9",
+    "pl": "Dolny przycisk"
+  },
+  "Settings.Keybinds.Controller.05": {
+    "en": "30085995",
+    "pl": "Lewy przycisk"
+  },
+  "Settings.Keybinds.Controller.06": {
+    "en": "748684c9",
+    "pl": "Lewy bumper"
+  },
+  "Settings.Keybinds.Controller.07": {
+    "en": "3ba65231",
+    "pl": "Lewy spust"
+  },
+  "Settings.Keybinds.Controller.08": {
+    "en": "6477ec4c",
+    "pl": "Prawy przycisk"
+  },
+  "Settings.Keybinds.Controller.09": {
+    "en": "b9107dbe",
+    "pl": "Prawy bumper"
+  },
+  "Settings.Keybinds.Controller.10": {
+    "en": "eb516802",
+    "pl": "Prawy spust"
+  },
+  "Settings.Keybinds.Controller.11": {
+    "en": "1b2f4eaa",
+    "pl": "Górny przycisk"
+  },
+  "Settings.Video.UIScale": {
+    "en": "a329184e",
+    "pl": "Skala interfejsu"
+  },
+  "Backups": {
+    "en": "3334fee2",
+    "pl": "Kopie zapasowe"
+  },
+  "MainMenu.LobbySettings.Friends": {
+    "en": "bd104d1b",
+    "pl": "Znajomi"
+  },
+  "Public": {
+    "en": "591935b1",
+    "pl": "Publiczna"
+  },
+  "AllItems": {
+    "en": "477730fc",
+    "pl": "Wszystkie przedmioty"
+  },
+  "JumpIn": {
+    "en": "92c9e36f",
+    "pl": "Wskakuj..."
+  },
+  "LoadingWorld": {
+    "en": "7c534794",
+    "pl": "Wczytywanie świata"
+  },
+  "LoadingWorldFromHost": {
+    "en": "58953cef",
+    "pl": "Wczytywanie świata od gospodarza"
+  },
+  "ResetKid": {
+    "en": "6d74524e",
+    "pl": "Zresetuj dziecko"
+  },
+  "Windowed": {
+    "en": "3f26603a",
+    "pl": "W oknie"
+  },
+  "MaximizedWindowed": {
+    "en": "d7f20e3d",
+    "pl": "Zmaksymalizowane okno"
+  },
+  "FullScreenWindowed": {
+    "en": "f20de79d",
+    "pl": "Pełny ekran w oknie"
+  },
+  "ExclusiveFullscreen": {
+    "en": "ec3171fb",
+    "pl": "Wyłączny pełny ekran"
+  }
+}

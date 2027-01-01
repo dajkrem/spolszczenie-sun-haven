@@ -1,0 +1,806 @@
+{
+  "AbandonedFactory": {
+    "en": "74360289",
+    "pl": "Opuszczona fabryka"
+  },
+  "AbandonedFactory.Description": {
+    "en": "7be054e1",
+    "pl": "Dziwna fabryka, postawiona naprędce na pustej działce w mieście. Nikt nie wie, do czego właściwie służy, ale o każdej porze trzęsie się i bulgocze, a z jej kominów bucha gęsta ciemność. Cokolwiek tu powstaje, raczej nie wróży nic dobrego."
+  },
+  "AbandonedFactory.Map": {
+    "en": "23ada996",
+    "pl": "Dziwna fabryka!"
+  },
+  "BrinestoneArmorStore": {
+    "en": "1b441a7b",
+    "pl": "Sklep ze zbrojami"
+  },
+  "BrinestoneArmorStore.Description": {
+    "en": "11194161",
+    "pl": "Dno morskie przesycone jest swobodnie płynącą pierwotną energią many. Wnika ona w okoliczne rośliny i zwierzęta, a powstałe z nich surowce są z natury nasycone potężną magią. Mieszkańcy Głębin oczywiście nauczyli się korzystać z tej mocy."
+  },
+  "BrinestoneArmorStore.Map": {
+    "en": "f59d5749",
+    "pl": "Zaklęte zbroje dla magów!"
+  },
+  "BrinestoneBulletinBoard.Description": {
+    "en": "62beddee",
+    "pl": "Życie w Głębinach jest ciężkie, ale pełne okazji (i nagród) dla tych, którzy mają dość siły, by doprowadzić robotę do końca."
+  },
+  "BrinestoneBulletinBoard.Map": {
+    "en": "2491b1ca",
+    "pl": "Pomagaj społeczności Brinestone i zdobywaj nagrody!"
+  },
+  "BrinestoneDeepsTavern.Description": {
+    "en": "871c8e25",
+    "pl": "Każde miasto potrzebuje miejsca, gdzie można się napić, i Brinestone nie jest wyjątkiem. Tawerna serwuje najbardziej słone i najmocniejsze trunki po obu stronach fal. To dobre miejsce, by powspominać przeszłość... albo, jak większość bywalców, na próżno próbować o niej zapomnieć."
+  },
+  "BrinestoneDeepsTavern.Map": {
+    "en": "775568ab",
+    "pl": "Zamów tu słone trunki!"
+  },
+  "BrinestoneGeneralStore.Description": {
+    "en": "665aedfb",
+    "pl": "Przez Głębiny dryfuje mnóstwo różnych rzeczy, a pracowita roślinna Amari o imieniu Lisa zbiera je wszystkie i sprzedaje w swoim skromnym sklepie. Wyhoduj własne owoce Brinestone, nadaj domowi morski charakter i nie tylko!"
+  },
+  "BrinestoneGeneralStore.Map": {
+    "en": "819b4770",
+    "pl": "Nasiona podwodnych owoców, elementy domu i dekoracje!"
+  },
+  "BrinestoneMansion": {
+    "en": "01a46521",
+    "pl": "Pałac Jabbu"
+  },
+  "BrinestoneMansion.Description": {
+    "en": "bfa95f14",
+    "pl": "Wspaniały pałac z koralowego kamienia wzniósł jeden z poprzednich Bossów Brinestone. Nikogo nie zdziwiło, że gdy Jabbu objął to stanowisko, urządził tu swoją siedzibę. Pałac ocieka luksusem, ale uwaga: nie każdy wchodzi przez jego okazałe wrota jako gość."
+  },
+  "BrinestoneMansion.Map": {
+    "en": "9558a2de",
+    "pl": "Siedziba Bossa Jabbu!"
+  },
+  "BrinestonePetStall": {
+    "en": "1244f4bd",
+    "pl": "Stragan z pupilami"
+  },
+  "BrinestonePetStall.Description": {
+    "en": "d02cea7c",
+    "pl": "Morze jest wielkie i szerokie. Większość mieszkańców Głębin świetnie radzi sobie w pojedynkę, ale po co ich naśladować? Wpadnij i wybierz morskiego przyjaciela, który wyruszy z tobą w drogę."
+  },
+  "BrinestonePetStall.Map": {
+    "en": "e309d8f8",
+    "pl": "Podwodne pupile i akcesoria!"
+  },
+  "BrinestonePotionStall": {
+    "en": "567c6a49",
+    "pl": "Stragan z miksturami"
+  },
+  "BrinestonePotionStall.Description": {
+    "en": "390460c2",
+    "pl": "Mikstury warzone pod naporem oceanu nabierają dziwnych właściwości. Mało kto z powierzchni ma okazję spróbować potężnej mikstury z głębin... a jeszcze mniej osób potrafi znieść jej skutki."
+  },
+  "BrinestonePotionStall.Map": {
+    "en": "3e0ef4b4",
+    "pl": "Magiczne mikstury!"
+  },
+  "BrinestoneSavoryFoodStall": {
+    "en": "469e0a54",
+    "pl": "Stragan ze słonymi przekąskami"
+  },
+  "BrinestoneSavoryFoodStall.Description": {
+    "en": "121e927e",
+    "pl": "Mieszkańcy Głębin żyją w słonym mroku, ale gustu im nie brakuje! Przeciwnie: typowy mieszkaniec głębin ceni złożony smak wytrawnej przekąski."
+  },
+  "BrinestoneSavoryFoodStall.Map": {
+    "en": "0083969b",
+    "pl": "Wytrawne smaki głębin!"
+  },
+  "BrinestoneStaffStore": {
+    "en": "cace9090",
+    "pl": "Sklep z kosturami"
+  },
+  "BrinestoneStaffStore.Description": {
+    "en": "7a4e51fa",
+    "pl": "Na powierzchni magowie, od uczniów po doświadczonych arcymagów, skupiają moc za pomocą małych drewnianych różdżek. W Głębinach znaleziono na to znacznie skuteczniejszy sposób: ciężkie kostury zwieńczone totemami, które wzmacniają magię. To szczyt czarodziejskiego oręża."
+  },
+  "BrinestoneStaffStore.Map": {
+    "en": "562805d7",
+    "pl": "Zaklęte kostury dla magów!"
+  },
+  "BrinestoneSweetFoodStall": {
+    "en": "f6d7621b",
+    "pl": "Stragan ze słodyczami"
+  },
+  "BrinestoneSweetFoodStall.Description": {
+    "en": "9ab61983",
+    "pl": "Z cukrem wszystko jest lepsze, nawet w mrocznych, słonych głębinach. Za ladą stoi poczciwy stary Odie i niewiele (może poza inwazją mózgoszlamów) zdołałoby przerwać dostawy słodkości z tej podmorskiej piekarni."
+  },
+  "BrinestoneSweetFoodStall.Map": {
+    "en": "3eb3925d",
+    "pl": "Słodkości spod fal!"
+  },
+  "KarishsHideout": {
+    "en": "541c8c4c",
+    "pl": "Kryjówka Karisha"
+  },
+  "KarishsHideout.Description": {
+    "en": "99e7bb92",
+    "pl": "Ustronna podwodna jaskinia, którą Karish zamienił w prowizoryczną zbrojownię. Gromadzi tu rozmaity \"bohaterski\" ekwipunek."
+  },
+  "KarishsHideout.Map": {
+    "en": "a3e7e37d",
+    "pl": "Prywatna kryjówka Karisha!"
+  },
+  "KarishsHouse": {
+    "en": "f28bec0e",
+    "pl": "Dom Karisha"
+  },
+  "KarishsHouse.Description": {
+    "en": "730f4e24",
+    "pl": "Dom miejscowego kandydata na bohatera. Kiedyś mieszkała tu cała rodzina, a dziś to cichy dom jednej osoby. Karish wie, co znaczy strata, i być może właśnie dlatego tak bardzo chce pomagać innym."
+  },
+  "KarishsHouse.Map": {
+    "en": "71f5363b",
+    "pl": "Tu mieszka Karish!"
+  },
+  "OutskirtsWhirlpool": {
+    "en": "49ca66d5",
+    "pl": "Wir na obrzeżach"
+  },
+  "OutskirtsWhirlpool.Description": {
+    "en": "355682e7",
+    "pl": "U wybrzeży twojej farmy powstał dziwny wir. Nie wiadomo dlaczego, ale masz wrażenie, że coś go do ciebie przyciąga... Jakież to tajemnicze!"
+  },
+  "OutskirtsWhirlpool.Map": {
+    "en": "546a9275",
+    "pl": "Wróć wirem do Sun Haven!"
+  },
+  "ZariasHouse": {
+    "en": "29ecba06",
+    "pl": "Dom Zarii"
+  },
+  "ZariasHouse.Description": {
+    "en": "067ec92b",
+    "pl": "Korsarka z Redwash nie planowała zostać w Brinestone na długo. To miała być szybka robota: wejść i wyjść. Ale sprawy nie zawsze układają się po myśli korsarzy. Zaria zostanie tu, dopóki nie wyciągnie od kogoś zapłaty za swój trud."
+  },
+  "ZariasHouse.Map": {
+    "en": "38637bdb",
+    "pl": "Tu mieszka Zaria!"
+  },
+  "Brinestone": {
+    "en": "fc430491",
+    "pl": "Brinestone"
+  },
+  "LuciusHouse": {
+    "en": "94eab51a",
+    "pl": "Dom Luciusa"
+  },
+  "Museum.Map": {
+    "en": "b599fc53",
+    "pl": "Relikty, historia i nagrody!"
+  },
+  "Nelvari": {
+    "en": "65e1c88c",
+    "pl": "Nel'Vari"
+  },
+  "Nivara": {
+    "en": "f9270ac0",
+    "pl": "Nivara"
+  },
+  "SunHaven": {
+    "en": "5e989a8c",
+    "pl": "Sun Haven"
+  },
+  "TopisHome,Map": {
+    "en": "399097b3",
+    "pl": "Dom Topiego"
+  },
+  "Withergate": {
+    "en": "550c53fb",
+    "pl": "Withergate"
+  },
+  "AmorphasPotions": {
+    "en": "fc51b937",
+    "pl": "Mikstury Amorphy"
+  },
+  "AmorphasPotions.Description": {
+    "en": "eddd0ea8",
+    "pl": "Wymień czerwone bilety na mikstury przemiany!"
+  },
+  "AnnesHouse": {
+    "en": "db43f3ea",
+    "pl": "Dom Anne"
+  },
+  "AnnesHouse.Description": {
+    "en": "a6aa4183",
+    "pl": "Tu mieszka Anne!"
+  },
+  "ArcadeTent": {
+    "en": "2b1a0554",
+    "pl": "Namiot z nagrodami"
+  },
+  "ArcadeTent.Description": {
+    "en": "6bfd4018",
+    "pl": "Wymień czerwone bilety na nagrody!"
+  },
+  "Bakery": {
+    "en": "75ddaf84",
+    "pl": "Piekarnia"
+  },
+  "Bakery.Description": {
+    "en": "1eb2fda4",
+    "pl": "Chleb i mąka, a na górze mieszka Liam!"
+  },
+  "BulletinBoard": {
+    "en": "b04f593a",
+    "pl": "Tablica ogłoszeń"
+  },
+  "BulletinBoard.Description": {
+    "en": "297a7b68",
+    "pl": "Pomagaj społeczności i zdobywaj nagrody!"
+  },
+  "BulletinBoard.NV.Description": {
+    "en": "fa23974a",
+    "pl": "Wykonuj codzienne zadania dla Nel'Vari!"
+  },
+  "BulletinBoard.WG.Description": {
+    "en": "d2d20298",
+    "pl": "Pomagaj społeczności Withergate i zdobywaj nagrody!"
+  },
+  "Cafe": {
+    "en": "73473dcc",
+    "pl": "Kawiarnia"
+  },
+  "Cafe.Description": {
+    "en": "ccc2e53c",
+    "pl": "Miejscowa kawiarnia w Sun Haven!"
+  },
+  "CapeStore": {
+    "en": "420881ba",
+    "pl": "Sklep z pelerynami"
+  },
+  "CapeStore.Description": {
+    "en": "44c30923",
+    "pl": "Peleryny, płaszcze i wszystko pomiędzy!"
+  },
+  "CatherinesHouse": {
+    "en": "b5b11d6a",
+    "pl": "Dom Catherine"
+  },
+  "CatherinesHouse.Description": {
+    "en": "8dae707c",
+    "pl": "Tu mieszka Catherine!"
+  },
+  "ChestersChance": {
+    "en": "ace7a839",
+    "pl": "Szansa Chestera"
+  },
+  "ChestersChance.Description": {
+    "en": "72ff9df0",
+    "pl": "Zakręć kołem i zdobądź nagrody!"
+  },
+  "ChristinesSeedStall": {
+    "en": "b28a0a76",
+    "pl": "Stragan z nasionami Christine"
+  },
+  "ChristinesSeedStall.Description": {
+    "en": "ee842ca6",
+    "pl": "Kup nasiona niezwykłych roślin!"
+  },
+  "ClaudesHouse": {
+    "en": "6e697683",
+    "pl": "Dom Claude'a"
+  },
+  "ClaudesHouse.Description": {
+    "en": "72743958",
+    "pl": "Tu mieszka Claude! Ale wielki dom!"
+  },
+  "ClothingStore": {
+    "en": "3c3187c5",
+    "pl": "Sklep odzieżowy"
+  },
+  "ClothingStore.Description": {
+    "en": "c1db9a8e",
+    "pl": "Ubrania i kapelusze!"
+  },
+  "ClothingStore.NV.Description": {
+    "en": "e84dfd6a",
+    "pl": "Elfie ubrania i kapelusze!"
+  },
+  "CrossbowStore": {
+    "en": "4018f39e",
+    "pl": "Sklep z kuszami"
+  },
+  "CrossbowStore.Description": {
+    "en": "d08817d8",
+    "pl": "Kusze!"
+  },
+  "DonovansSewer": {
+    "en": "0563d511",
+    "pl": "Kanał Donovana"
+  },
+  "DonovansSewer.Description": {
+    "en": "dff1dc77",
+    "pl": "Donovan mieszka w kanałach! Wystarczy zejść schodami!"
+  },
+  "DugansDeadeye": {
+    "en": "d8dbeb40",
+    "pl": "Strzelnica Dugana"
+  },
+  "DugansDeadeye.Description": {
+    "en": "6eeed1f8",
+    "pl": "Traf w tarcze i wygraj czerwone bilety!"
+  },
+  "DynussLair": {
+    "en": "7764bfe1",
+    "pl": "Leże Dynusa"
+  },
+  "DynussLair.Description": {
+    "en": "8fdbaede",
+    "pl": "Leże Smoka Księżyca!"
+  },
+  "ElvenMerchants": {
+    "en": "cf7ea16f",
+    "pl": "Elfi kupcy"
+  },
+  "ElvenMerchants.Description": {
+    "en": "a6c81afd",
+    "pl": "Sklep Sylvii i Sylviusa!"
+  },
+  "ExitStairs": {
+    "en": "a2721899",
+    "pl": "Schody wyjściowe"
+  },
+  "ExitStairs.Description": {
+    "en": "896418e7",
+    "pl": "Wyjście do miasta!"
+  },
+  "FarmAnimalStore": {
+    "en": "d9c6c1d4",
+    "pl": "Sklep ze zwierzętami gospodarskimi"
+  },
+  "FarmAnimalStore.Description": {
+    "en": "4513ccb2",
+    "pl": "Elfie zwierzęta na twoją farmę!"
+  },
+  "FarmingStore": {
+    "en": "c3581029",
+    "pl": "Sklep rolniczy"
+  },
+  "FarmingStore.Description": {
+    "en": "2d639c60",
+    "pl": "Wyjątkowe nasiona i narzędzia!"
+  },
+  "FerrisWheel": {
+    "en": "544859c4",
+    "pl": "Diabelski młyn"
+  },
+  "FerrisWheel.Description": {
+    "en": "ce4b84c8",
+    "pl": "Przejedź się i zobacz miasto!"
+  },
+  "FortuneTeller": {
+    "en": "9375ae80",
+    "pl": "Wróżbita"
+  },
+  "FortuneTeller.Description": {
+    "en": "0c9264e8",
+    "pl": "Poznaj swój los i przyszłość!"
+  },
+  "FriedFoodStall": {
+    "en": "3b36e328",
+    "pl": "Stragan ze smażonymi przekąskami"
+  },
+  "FriedFoodStall.Description": {
+    "en": "f9b49c38",
+    "pl": "Wymień czerwone bilety na smażone przysmaki!"
+  },
+  "GeneralStore.Description": {
+    "en": "83438dc9",
+    "pl": "Nasiona, podstawowe artykuły i meble!"
+  },
+  "GeneralStore.NV.Description": {
+    "en": "15d74922",
+    "pl": "Elfie nasiona, meble i podstawowe artykuły!"
+  },
+  "GrandTree": {
+    "en": "87988ec1",
+    "pl": "Wielkie Drzewo"
+  },
+  "GrandTree.Description": {
+    "en": "679cd926",
+    "pl": "Tawerna, sala rzemiosła i sala rady!"
+  },
+  "HardwareStore": {
+    "en": "e144be22",
+    "pl": "Sklep budowlany"
+  },
+  "HardwareStore.Description": {
+    "en": "7e9cc0d9",
+    "pl": "Elementy domu i budynki na farmę!"
+  },
+  "Hospital": {
+    "en": "97e96236",
+    "pl": "Szpital"
+  },
+  "Hospital.Description": {
+    "en": "467498ff",
+    "pl": "Trafisz tu, gdy stracisz przytomność!"
+  },
+  "IrissHouse": {
+    "en": "3de7abb4",
+    "pl": "Dom Iris"
+  },
+  "IrissHouse.Description": {
+    "en": "ae21bfbe",
+    "pl": "Tu mieszka Iris!"
+  },
+  "JellybeanJamboree": {
+    "en": "539a756c",
+    "pl": "Żelkowe szaleństwo"
+  },
+  "JellybeanJamboree.Description": {
+    "en": "f794111f",
+    "pl": "Policz żelki i wygraj czerwone bilety!"
+  },
+  "JunsHouse": {
+    "en": "c81f0f51",
+    "pl": "Dom Juna"
+  },
+  "JunsHouse.Description": {
+    "en": "f8a4fe3b",
+    "pl": "Tu mieszka Jun!"
+  },
+  "KaisHome": {
+    "en": "52ee2dff",
+    "pl": "Dom Kaia"
+  },
+  "KaisHome.Description": {
+    "en": "5301f5b7",
+    "pl": "Tu mieszka Kai!"
+  },
+  "KittysHouse": {
+    "en": "1ce4a689",
+    "pl": "Dom Kitty"
+  },
+  "KittysHouse.Description": {
+    "en": "eb5c54fc",
+    "pl": "Tu mieszka Kitty! Miau!"
+  },
+  "Library": {
+    "en": "dc20b3d5",
+    "pl": "Biblioteka"
+  },
+  "Library.Description": {
+    "en": "3346306d",
+    "pl": "Wielka biblioteka Sun Haven!"
+  },
+  "LuciasHouse": {
+    "en": "d44cb379",
+    "pl": "Dom Lucii"
+  },
+  "LuciasHouse.Description": {
+    "en": "73f52b74",
+    "pl": "Tu mieszka Lucia!"
+  },
+  "LuciusHouse.Description": {
+    "en": "ec7102fa",
+    "pl": "Świątynia Księżyca, tu mieszka Lucius!"
+  },
+  "LynnsHouse": {
+    "en": "962190bb",
+    "pl": "Dom Lynn"
+  },
+  "LynnsHouse.Description": {
+    "en": "0bfe0704",
+    "pl": "Tu mieszka Lynn!"
+  },
+  "MemoryMatch": {
+    "en": "6e445a09",
+    "pl": "Gra w pary"
+  },
+  "MemoryMatch.Description": {
+    "en": "be813037",
+    "pl": "Dobierz karty w pary i wygraj czerwone bilety!"
+  },
+  "MiyeonsHouse": {
+    "en": "c23f0ecb",
+    "pl": "Dom Miyeon"
+  },
+  "MiyeonsHouse.Description": {
+    "en": "df61a67d",
+    "pl": "Tu mieszka Miyeon z rodziną!"
+  },
+  "MountStore": {
+    "en": "bd0cd6f0",
+    "pl": "Sklep z wierzchowcami"
+  },
+  "MountStore.Description": {
+    "en": "d80cb5f2",
+    "pl": "Tu kupisz wierzchowce!"
+  },
+  "Museum": {
+    "en": "9d16dbea",
+    "pl": "Muzeum"
+  },
+  "NelVariMines": {
+    "en": "6635b365",
+    "pl": "Kopalnia Nel'Vari"
+  },
+  "NelVariMines.Description": {
+    "en": "42becd8e",
+    "pl": "Oddaj klucz i wejdź do pradawnej elfiej kopalni!"
+  },
+  "Nivara.Description": {
+    "en": "6b70a1b8",
+    "pl": "Sanktuarium Smoczycy Świata!"
+  },
+  "PetersFishingStore": {
+    "en": "6ca15429",
+    "pl": "Sklep wędkarski Petera"
+  },
+  "PetersFishingStore.Description": {
+    "en": "8b9dc4ab",
+    "pl": "Sprzęt wędkarski!"
+  },
+  "PetStore": {
+    "en": "62ec953b",
+    "pl": "Sklep dla pupili"
+  },
+  "PetStore.Description": {
+    "en": "e89e5e4b",
+    "pl": "Pupile i akcesoria!"
+  },
+  "PetStore.NV.Description": {
+    "en": "df34befc",
+    "pl": "Elfie pupile i akcesoria!"
+  },
+  "PodsHome": {
+    "en": "2cb69408",
+    "pl": "Dom Poda"
+  },
+  "PodsHome.Description": {
+    "en": "1f11ea7e",
+    "pl": "Tu mieszka Pod z mamą!"
+  },
+  "PumpkinPatch": {
+    "en": "bd8affa9",
+    "pl": "Dyniowe poletko"
+  },
+  "PumpkinPatch.Description": {
+    "en": "c5ca35d1",
+    "pl": "Dyniowe dekoracje do domu!"
+  },
+  "RecordStore": {
+    "en": "009c80e9",
+    "pl": "Sklep z płytami"
+  },
+  "RecordStore.Description": {
+    "en": "a57026df",
+    "pl": "Płyty z muzyką!"
+  },
+  "RomanceStall": {
+    "en": "69733ca6",
+    "pl": "Stragan dla zakochanych"
+  },
+  "RomanceStall.Description": {
+    "en": "8e84935d",
+    "pl": "Pluszaki i biżuteria!"
+  },
+  "Salon": {
+    "en": "4e353fad",
+    "pl": "Salon fryzjerski"
+  },
+  "Salon.Description": {
+    "en": "ecb109c9",
+    "pl": "Zmień fryzurę!"
+  },
+  "Sewers": {
+    "en": "c36fa487",
+    "pl": "Kanały"
+  },
+  "Sewers.Description": {
+    "en": "06d3fdca",
+    "pl": "Przejście z Sun Haven!"
+  },
+  "ShangsBoat": {
+    "en": "64819134",
+    "pl": "Statek Shanga"
+  },
+  "ShangsBoat.Description": {
+    "en": "8576a7f7",
+    "pl": "Tu mieszka Shang ze swoją wierną załogą!"
+  },
+  "SolonsSmithery": {
+    "en": "47e86f4f",
+    "pl": "Kuźnia Solona"
+  },
+  "SolonsSmithery.Description": {
+    "en": "f75613d3",
+    "pl": "Kilofy, topory, sztabki metalu i sprzęt rolniczy!"
+  },
+  "SunHavenBarracks": {
+    "en": "c0926134",
+    "pl": "Koszary Sun Haven"
+  },
+  "SunHavenBarracks.Description": {
+    "en": "38735476",
+    "pl": "Tu mieszka Nathaniel i straż miejska!"
+  },
+  "SunHavenMarket": {
+    "en": "77a524ae",
+    "pl": "Targ w Sun Haven"
+  },
+  "SunHavenMarket.Description": {
+    "en": "ebfbbe9a",
+    "pl": "Rudy, klejnoty i sprzęt bojowy!"
+  },
+  "SunHavenMines": {
+    "en": "efc15512",
+    "pl": "Kopalnia Sun Haven"
+  },
+  "SunHavenMines.Description": {
+    "en": "a6ba096d",
+    "pl": "Wskocz do wagonika i zjedź do kopalni!"
+  },
+  "SweetsStall": {
+    "en": "e5bf2bbc",
+    "pl": "Stragan ze słodyczami"
+  },
+  "SweetsStall.Description": {
+    "en": "fc3151a8",
+    "pl": "Wymień czerwone bilety na słodycze!"
+  },
+  "Switcheroo": {
+    "en": "bc97ea8b",
+    "pl": "Trzy kapelusze"
+  },
+  "Switcheroo.Description": {
+    "en": "8d3eaae3",
+    "pl": "Nie spuszczaj wzroku z nagrody i wygraj czerwone bilety!"
+  },
+  "Tavern": {
+    "en": "255a70fd",
+    "pl": "Tawerna"
+  },
+  "Tavern.Description": {
+    "en": "c1051ab9",
+    "pl": "Jedzenie, napoje i przyjaciele!"
+  },
+  "TestOfStrength": {
+    "en": "c31b467a",
+    "pl": "Próba siły"
+  },
+  "TestOfStrength.Description": {
+    "en": "acd6d4cc",
+    "pl": "Sprawdź swoją siłę i wygraj czerwone bilety!"
+  },
+  "TopisHome": {
+    "en": "9ea0154d",
+    "pl": "Tu mieszka Topi z rodzicami!"
+  },
+  "TownHall": {
+    "en": "d9cadfcd",
+    "pl": "Ratusz"
+  },
+  "TownHall.Description": {
+    "en": "b1b48f74",
+    "pl": "Ulepsz farmę albo zdobądź obrączkę!"
+  },
+  "VaansHouse": {
+    "en": "0e3e4f00",
+    "pl": "Dom Vaana"
+  },
+  "VaansHouse.Description": {
+    "en": "9ff1c4be",
+    "pl": "Tu mieszka Vaan! Uważaj na pierwszy stopień!"
+  },
+  "VivisHome": {
+    "en": "558e8092",
+    "pl": "Dom Vivi"
+  },
+  "VivisHome.Description": {
+    "en": "0fbdc443",
+    "pl": "Tu mieszka Vivi!"
+  },
+  "WesleysHouse": {
+    "en": "3573d6e6",
+    "pl": "Dom Wesleya"
+  },
+  "WesleysHouse.Description": {
+    "en": "70ec4706",
+    "pl": "Tu mieszka Wesley!"
+  },
+  "WithergateAltarRoom": {
+    "en": "2d98cd02",
+    "pl": "Sala ołtarzy w Withergate"
+  },
+  "WithergateAltarRoom.Description": {
+    "en": "3342e98d",
+    "pl": "Złóż dary wielkiemu Dynusowi!"
+  },
+  "WithergateApartments": {
+    "en": "86b0b867",
+    "pl": "Apartamenty w Withergate"
+  },
+  "WithergateApartments.Description": {
+    "en": "a59cd04c",
+    "pl": "Tu mieszka Xyla, a i ty możesz, razem z farmą na dachu!"
+  },
+  "WithergateCastle": {
+    "en": "7df8cf9e",
+    "pl": "Zamek Withergate"
+  },
+  "WithergateCastle.Description": {
+    "en": "c27dc6be",
+    "pl": "Tu mieszka Król Demonów Minos z księciem Dariusem!"
+  },
+  "WithergateGeneralStore": {
+    "en": "8b9e9c6b",
+    "pl": "Sklep wielobranżowy w Withergate"
+  },
+  "WithergateGeneralStore.Description": {
+    "en": "3d100b05",
+    "pl": "Meble i podstawowe artykuły w demonicznym stylu!"
+  },
+  "WithergateHatShop": {
+    "en": "efc7b62d",
+    "pl": "Sklep z kapeluszami w Withergate"
+  },
+  "WithergateHatShop.Description": {
+    "en": "a3ccaf1d",
+    "pl": "Ogrzej głowę potwornym kapeluszem!"
+  },
+  "WithergateMines": {
+    "en": "eecd3d6b",
+    "pl": "Kopalnia Withergate"
+  },
+  "WithergateMines.Description": {
+    "en": "82e07d09",
+    "pl": "Kup bilet i jedź pociągiem do kopalni potworów!"
+  },
+  "WithergatePetShop.": {
+    "en": "a49ad445",
+    "pl": "Sklep z pupilami w Withergate"
+  },
+  "WithergatePetShop.Description": {
+    "en": "80f0bd38",
+    "pl": "Potworne pupile i akcesoria!"
+  },
+  "WithergateSeamstress.": {
+    "en": "a145eb99",
+    "pl": "Krawcowa z Withergate"
+  },
+  "WithergateSeamstress.Description": {
+    "en": "eb0e21c1",
+    "pl": "Wpadnij po nowe ciuchy!"
+  },
+  "WornhardtsHouse": {
+    "en": "3b7ef4c1",
+    "pl": "Dom Wornhardta"
+  },
+  "WornhardtsHouse.Description": {
+    "en": "6e9ae4dd",
+    "pl": "Tu mieszka Wornhardt!"
+  },
+  "YourFarm": {
+    "en": "837b4ef8",
+    "pl": "Twoja farma"
+  },
+  "YourFarm.Description": {
+    "en": "8fc8e157",
+    "pl": "Wszędzie dobrze, ale w domu najlepiej!"
+  },
+  "YourFarm.NV.Description": {
+    "en": "439fe8fc",
+    "pl": "Twoja farma w Nel'Vari!"
+  },
+  "Sewer": {
+    "en": "e98a0e95",
+    "pl": "Kanały"
+  },
+  "Sewer.Description": {
+    "en": "95592f15",
+    "pl": "Wejście do podejrzanych kanałów..."
+  }
+}
