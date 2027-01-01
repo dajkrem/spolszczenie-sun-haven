@@ -93,7 +93,7 @@
   },
   "Tooltips.Gifting.Text05": {
     "en": "a97abb7c",
-    "pl": ", aby go wręczyć!"
+    "pl": "i gotowe!"
   },
   "Tooltips.Gifting.Title": {
     "en": "6e70f33a",
@@ -129,7 +129,7 @@
   },
   "Tooltips.Jumping.Text02": {
     "en": "b9de66d7",
-    "pl": ", aby skoczyć!"
+    "pl": "i skocz!"
   },
   "Tooltips.Jumping.Title": {
     "en": "8f0127c9",
@@ -149,7 +149,7 @@
   },
   "Tooltips.Map.Text03": {
     "en": "ae343b6b",
-    "pl": ", aby otworzyć mapę, gdy się zgubisz albo szukasz przyjaciół."
+    "pl": "i otwórz mapę, gdy się zgubisz albo szukasz przyjaciół."
   },
   "Tooltips.Move.Text01": {
     "en": "0ae4ca0a",
@@ -233,7 +233,7 @@
   },
   "Tooltips.Quests.Text05": {
     "en": "e32df60c",
-    "pl": ", aby zobaczyć zadania!"
+    "pl": "i otwórz dziennik zadań!"
   },
   "Tooltips.Rest.Text": {
     "en": "3c6fc73f",
@@ -261,7 +261,7 @@
   },
   "Tooltips.SkillTree.Text": {
     "en": "1f877e2d",
-    "pl": ", aby zobaczyć umiejętności i wydać punkty umiejętności!"
+    "pl": "i otwórz umiejętności, by wydać na nie punkty!"
   },
   "Tooltips.SkillTree.Title": {
     "en": "530099fe",
@@ -281,15 +281,15 @@
   },
   "Tooltips.Spells.Text02": {
     "en": "9fad9aaf",
-    "pl": "zaklęcie, aby je przypisać, i naciśnij"
+    "pl": "zaklęcie, aby je przypisać. Użyjesz go klawiszem"
   },
   "Tooltips.Spells.Text03": {
     "en": "53a6e5de",
-    "pl": ", aby go użyć."
+    "pl": "w dowolnej chwili."
   },
   "Tooltips.Spells.Text04": {
     "en": "ab4dcd31",
-    "pl": "Naciśnij kręgi zaklęć nad paskiem skrótów, aby zobaczyć poznane zaklęcia, a potem wybierz jedno z nich, aby je przypisać, i naciśnij"
+    "pl": "Naciśnij kręgi zaklęć nad paskiem skrótów, aby zobaczyć poznane zaklęcia, a potem wybierz jedno z nich, aby je przypisać. Użyjesz go klawiszem"
   },
   "Tooltips.Spells.Text05": {
     "en": "e6d73610",
@@ -333,7 +333,7 @@
   },
   "ToolTips.UnspentSkillPoints.Text03": {
     "en": "a4f63b22",
-    "pl": ", aby otworzyć drzewko umiejętności!"
+    "pl": "i otwórz drzewko umiejętności!"
   },
   "Tooltips.WaterTheCrops": {
     "en": "704ec924",
@@ -345,7 +345,7 @@
   },
   "Tooltips.WeedItOut.Text02": {
     "en": "056c1831",
-    "pl": ", aby machnąć wybraną kosą."
+    "pl": "i machnij wybraną kosą."
   },
   "Tooltips.WeedItOut.Text03": {
     "en": "da1a5a89",
@@ -389,7 +389,7 @@
   },
   "Tooltips.Inventory.04": {
     "en": "d7b93aa2",
-    "pl": ", aby otworzyć ekwipunek!"
+    "pl": "i otwórz ekwipunek!"
   },
   "Tooltips.Inventory.05": {
     "en": "65b3a920",
@@ -617,7 +617,7 @@
   },
   "EndOfDay.Continue": {
     "en": "d520f918",
-    "pl": "Naciśnij E, aby kontynuować"
+    "pl": "Dalej: E"
   },
   "EndOfDay.Gold": {
     "en": "f117dd6b",
@@ -1109,7 +1109,7 @@
   },
   "Day": {
     "en": "8f2364e1",
-    "pl": "Dzień"
+    "pl": "dz."
   },
   "A.M.": {
     "en": "9c76dbe8",
@@ -1197,7 +1197,7 @@
   },
   "EOD.Continue": {
     "en": "1e744976",
-    "pl": "Naciśnij 1111, aby kontynuować"
+    "pl": "Dalej: 1111"
   },
   "EOD.Summary": {
     "en": "8e76a94a",
