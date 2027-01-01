@@ -6,6 +6,8 @@ on:
 
 permissions:
   contents: read
+  issues: read
+  pull-requests: read
 
 concurrency:
   group: zakresy-${{ github.event.pull_request.number || github.ref }}
@@ -24,8 +26,12 @@ jobs:
       - run: node narzedzia/zakresy.test.mjs
       - if: github.event_name == 'pull_request'
         run: node narzedzia/zakresy.mjs --pr "${{ github.event.pull_request.number }}"
+        env:
+          GH_TOKEN: ${{ github.token }}
       - if: github.event_name == 'workflow_dispatch'
         run: node narzedzia/zakresy.mjs
+        env:
+          GH_TOKEN: ${{ github.token }}
       - name: Kontrola tłumaczeń po dodaniu narzędzia z PR 1
         if: hashFiles('narzedzia/sunhaven.py') != ''
         run: python3 narzedzia/sunhaven.py sprawdz
