@@ -1,0 +1,262 @@
+{
+  "DelicateGloves.Name": {
+    "en": "25442ca8",
+    "pl": "Delikatne rękawiczki"
+  },
+  "CopperHelmet.Name": {
+    "en": "5157c4fe",
+    "pl": "Miedziany hełm"
+  },
+  "MithrilHelmet.Name": {
+    "en": "3a0464e9",
+    "pl": "Mithrilowy hełm"
+  },
+  "Armoranth.Name": {
+    "en": "052d45e7",
+    "pl": "Pancerant"
+  },
+  "Carrot.Name": {
+    "en": "9e87ba4d",
+    "pl": "Marchewka"
+  },
+  "Cinnaberry.Name": {
+    "en": "469adf41",
+    "pl": "Cynamonówka"
+  },
+  "Clover.Name": {
+    "en": "a740edd9",
+    "pl": "Koniczynka"
+  },
+  "Greenroot.Name": {
+    "en": "3543cd3f",
+    "pl": "Zielony korzeń"
+  },
+  "HeartBerry.Name": {
+    "en": "fb602c15",
+    "pl": "Serduszkowa jagoda"
+  },
+  "Indiglow.Name": {
+    "en": "12c20db8",
+    "pl": "Indiglow"
+  },
+  "BloomingBass.Name": {
+    "en": "15e4b739",
+    "pl": "Kwitnący okoń"
+  },
+  "BonemouthBass.Name": {
+    "en": "3482adee",
+    "pl": "Kościopyski okoń"
+  },
+  "Cuddlefish.Name": {
+    "en": "1bf5c2b6",
+    "pl": "Przytulmątwa"
+  },
+  "SeaBass.Name": {
+    "en": "89b6d85f",
+    "pl": "Okoń morski"
+  },
+  "AppleCider.Name": {
+    "en": "b6191967",
+    "pl": "Cydr jabłkowy"
+  },
+  "BlueberrySalad.Name": {
+    "en": "9a46765e",
+    "pl": "Sałatka borówkowa"
+  },
+  "Cheese.Name": {
+    "en": "6e5a59d4",
+    "pl": "Ser"
+  },
+  "CinnaberryJam.Name": {
+    "en": "bb4fa8e7",
+    "pl": "Dżem z cynamonówki"
+  },
+  "Coffee.Name": {
+    "en": "b0e1f06c",
+    "pl": "Kawa"
+  },
+  "Honey.Name": {
+    "en": "ebcf9836",
+    "pl": "Miód"
+  },
+  "IndiglowTea.Name": {
+    "en": "9889fa54",
+    "pl": "Herbata z indiglowu"
+  },
+  "Meat.Name": {
+    "en": "ba4c9e95",
+    "pl": "Mięso"
+  },
+  "MoonCreamPie.Name": {
+    "en": "7f35d30d",
+    "pl": "Księżycowe ciasto z kremem"
+  },
+  "Mushroom.Name": {
+    "en": "f067a8ba",
+    "pl": "Grzyb"
+  },
+  "Raspberry.Name": {
+    "en": "6b9e1f86",
+    "pl": "Malina"
+  },
+  "Seaweed.Name": {
+    "en": "1cd2cbab",
+    "pl": "Wodorosty"
+  },
+  "Sugar.Name": {
+    "en": "36ae8256",
+    "pl": "Cukier"
+  },
+  "TomatoSoup.Name": {
+    "en": "3835dc79",
+    "pl": "Zupa pomidorowa"
+  },
+  "ChocolateCake.Name": {
+    "en": "b2fbace5",
+    "pl": "Ciasto czekoladowe"
+  },
+  "Cheesecake.Name": {
+    "en": "17328f58",
+    "pl": "Sernik"
+  },
+  "WoodenTorch.Name": {
+    "en": "b2d241af",
+    "pl": "Drewniana pochodnia"
+  },
+  "Amethyst.Name": {
+    "en": "12b9b4fa",
+    "pl": "Ametyst"
+  },
+  "Coal.Name": {
+    "en": "4cc1d6e9",
+    "pl": "Węgiel"
+  },
+  "CombatSkillTome.Name": {
+    "en": "f76d90fd",
+    "pl": "Księga umiejętności walki"
+  },
+  "CopperBar.Name": {
+    "en": "3b1d6f46",
+    "pl": "Miedziana sztabka"
+  },
+  "DarknessEssence.Name": {
+    "en": "a0c0bef9",
+    "pl": "Esencja ciemności"
+  },
+  "Diamond.Name": {
+    "en": "b639c243",
+    "pl": "Diament"
+  },
+  "EarthCrystal.Name": {
+    "en": "f8497e79",
+    "pl": "Kryształ ziemi"
+  },
+  "Fabric.Name": {
+    "en": "de7b2b83",
+    "pl": "Tkanina"
+  },
+  "HardwoodPlank.Name": {
+    "en": "0be16373",
+    "pl": "Deska z twardego drewna"
+  },
+  "IronBar.Name": {
+    "en": "e47d442a",
+    "pl": "Żelazna sztabka"
+  },
+  "Log.Name": {
+    "en": "21e49eb2",
+    "pl": "Kłoda"
+  },
+  "MithrilBar.Name": {
+    "en": "2a7d7c1a",
+    "pl": "Sztabka mithrilu"
+  },
+  "Peanuts.Name": {
+    "en": "7a52c884",
+    "pl": "Orzeszki ziemne"
+  },
+  "SandDollar.Name": {
+    "en": "bf055773",
+    "pl": "Piaskowy dolar"
+  },
+  "Stone.Name": {
+    "en": "6ffa6b8b",
+    "pl": "Kamień"
+  },
+  "WaterCrystal.Name": {
+    "en": "eafd3941",
+    "pl": "Kryształ wody"
+  },
+  "WoodBeam.Name": {
+    "en": "77977098",
+    "pl": "Drewniana belka"
+  },
+  "WoodPlank.Name": {
+    "en": "ee5f4c6c",
+    "pl": "Drewniana deska"
+  },
+  "MithrilOre.Name": {
+    "en": "116469a2",
+    "pl": "Ruda mithrilu"
+  },
+  "AlbertsSword.Name": {
+    "en": "bdedec24",
+    "pl": "Miecz Alberta"
+  },
+  "Cushion.Name": {
+    "en": "bb5bb45b",
+    "pl": "Poduszka"
+  },
+  "JokeBook.Name": {
+    "en": "8236b45a",
+    "pl": "Księga dowcipów"
+  },
+  "Ribbon.Name": {
+    "en": "ed5a4ba1",
+    "pl": "Wstążka"
+  },
+  "StoneOfTongues.Name": {
+    "en": "faa7c274",
+    "pl": "Kamień Języków"
+  },
+  "WaltzRecord.Name": {
+    "en": "011a77c0",
+    "pl": "Płyta z walcem"
+  },
+  "ArmoranthSeeds.Name": {
+    "en": "8b4c1afd",
+    "pl": "Nasiona pancerantu"
+  },
+  "CinnaberrySeeds.Name": {
+    "en": "b45c12b1",
+    "pl": "Nasiona cynamonówki"
+  },
+  "GrapeSeeds.Name": {
+    "en": "72267a0b",
+    "pl": "Nasiona winogron"
+  },
+  "GreenrootSeeds.Name": {
+    "en": "da08b5ef",
+    "pl": "Nasiona zielonego korzenia"
+  },
+  "IndiglowSeeds.Name": {
+    "en": "36333d72",
+    "pl": "Nasiona indiglowu"
+  },
+  "IronAxe.Name": {
+    "en": "ac4a0986",
+    "pl": "Żelazny topór"
+  },
+  "IronPickaxe.Name": {
+    "en": "ff96df93",
+    "pl": "Żelazny kilof"
+  },
+  "IronSword.Name": {
+    "en": "2ca8837b",
+    "pl": "Żelazny miecz"
+  },
+  "MithrilSword.Name": {
+    "en": "b34724d7",
+    "pl": "Mithrilowy miecz"
+  }
+}

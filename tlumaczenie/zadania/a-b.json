@@ -1,0 +1,1314 @@
+{
+  "Quest.ABarrelOfFun.Description": {
+    "en": "7d28cb55",
+    "pl": "Zaria zgodziła się pomóc. Mamy się spotkać w kryjówce Karisha, a ona zajmie się przemytem. Czas ruszać do Zarii i Karisha, do kryjówki w Głębinach Brinestone."
+  },
+  "Quest.ABarrelOfFun.Name": {
+    "en": "f14d7f7a",
+    "pl": "Beczka śmiechu"
+  },
+  "Quest.ABarrelOfFun.OverrideTurnInText": {
+    "en": "b3384cb5",
+    "pl": "Idź do kryjówki Karisha"
+  },
+  "Quest.ACheesyTask.BBDescription": {
+    "en": "de7271b3",
+    "pl": "PILNIE POTRZEBNY SER\n\nPrzepraszam za pośpiech, ale Emma i Elizabeth nie przestają mówić o tym przepisie! Z tego, co rozumiem, to po prostu chleb zapiekany z serem... ale mniejsza z tym. Potrzebuję <color=#39CCFF>3</color> kawałków <color=#39CCFF>sera</color>, żeby starczyło dla nas wszystkich. Wielkie dzięki!"
+  },
+  "Quest.ACheesyTask.Description": {
+    "en": "acc2ffb0",
+    "pl": "Liam pilnie potrzebuje <color=#39CCFF>sera</color>. Przynieś mu jak najszybciej <color=#39CCFF>3</color> kawałki <color=#39CCFF>sera</color>."
+  },
+  "Quest.ACheesyTask.EndText": {
+    "en": "748d8d80",
+    "pl": "Całe szczęście, masz ser! Myślałem, że dziewczynki już nigdy się nie uspokoją, ale teraz mogę zrobić to serowe chlebowe... coś. Dziękuję![]Przyjmij zapłatę. No już, należy ci się!"
+  },
+  "Quest.ACheesyTask.Name": {
+    "en": "6436f2b5",
+    "pl": "Serowe zadanie"
+  },
+  "Quest.Action.Description": {
+    "en": "5bb1d8b0",
+    "pl": "Ostatnia osoba z listy Karisha jest już przesłuchana. Czas wrócić do kryjówki i opowiedzieć mu o wynikach."
+  },
+  "Quest.Action.Name": {
+    "en": "e4084018",
+    "pl": "Akcja!"
+  },
+  "Quest.Action.OverrideTurnInText": {
+    "en": "a29d0abe",
+    "pl": "Wróć do kryjówki Karisha"
+  },
+  "Quest.ADarkStory.Description": {
+    "en": "50d8bfde",
+    "pl": "Nieznośna żarożmija pokonana, więc droga do Withergate stoi otworem. Muszę porozmawiać z Charonem i ruszyć dalej. Jego łódź cumuje przy mojej farmie i w razie potrzeby zabierze mnie do Withergate."
+  },
+  "Quest.ADarkStory.Name": {
+    "en": "8caab25f",
+    "pl": "Mroczna historia"
+  },
+  "Quest.ADarkStory.ProgressRequirements": {
+    "en": "8ec428d5",
+    "pl": "Rusz do Withergate"
+  },
+  "Quest.ADeviousPlot.Description": {
+    "en": "a1748c9c",
+    "pl": "Amanda nie chce mi dać pradawnej księgi z Nel'Vari. Co za niespodzianka. Ale mam przebiegły plan... Muszę poszukać w koszu na śmieci w bibliotece czegoś przydatnego."
+  },
+  "Quest.ADeviousPlot.Name": {
+    "en": "30378d7a",
+    "pl": "Przebiegły plan"
+  },
+  "Quest.ADeviousPlot.OverrideTurnInText": {
+    "en": "072e60f3",
+    "pl": "Sprawdź kosz na śmieci w bibliotece"
+  },
+  "Quest.AGiftForClaude.Description": {
+    "en": "5c97188c",
+    "pl": "Mam chleb pomidorowy. Teraz muszę iść do domu Claude'a i mu go podarować."
+  },
+  "Quest.AGiftForClaude.EndText": {
+    "en": "0ac85672",
+    "pl": "Znowu ty, XX. Co? Masz coś dla mnie...?[]To dlatego... że Jun powiedział...?[]Liam ci pomógł?[]Ja...[]Ty nie odpuścisz, co, XX?[]...No dobrze... posłuchaj. Spotkajmy się w moim ogrodzie. Jest tuż za domem. Odpowiem na twoje pytania.[]Och. I dziękuję za chleb."
+  },
+  "Quest.AGiftForClaude.Name": {
+    "en": "05be76be",
+    "pl": "Prezent dla Claude'a"
+  },
+  "Quest.AGiftForClaude.OverrideTurnInText": {
+    "en": "fed74814",
+    "pl": "Idź na północ, do domu Claude'a"
+  },
+  "Quest.AGiftForGorwin.Description": {
+    "en": "63632a45",
+    "pl": "Amanda była tak miła, że pozwoliła mi wziąć księgę z Nel'Vari! No, mniej więcej. Teraz muszę zanieść ją Gorwinowi do sali rady w Wielkim Drzewie i wręczyć mu prezent."
+  },
+  "Quest.AGiftForGorwin.Name": {
+    "en": "6f7458b7",
+    "pl": "Prezent dla Gorwina"
+  },
+  "Quest.AGiftForGorwin.OverrideTurnInText": {
+    "en": "c242788e",
+    "pl": "Daj Gorwinowi prezent"
+  },
+  "Quest.AGiftForYou.Anne.01": {
+    "en": "a01a3837",
+    "pl": "Proszę, kochanie. No co? Uwielbiam obsypywać pieniędzmi moją ulubioną osobę. Nie ma lepszego języka miłości."
+  },
+  "Quest.AGiftForYou.Anne.02": {
+    "en": "3d9b0e45",
+    "pl": "Czas na kieszonkowe, skarbie. Hej, lubię, gdy masz pełny i ciężki portfel!"
+  },
+  "Quest.AGiftForYou.Anne.03": {
+    "en": "e162d76f",
+    "pl": "Byłam ostatnio na zakupach i ten ametyst przypomniał mi o tobie. Wiesz, na Wyspach Południowych uważają go za kamień miłości."
+  },
+  "Quest.AGiftForYou.Anne.04": {
+    "en": "7abb9b27",
+    "pl": "Zamówiłam suflet z piekarni. Jest pyszny, musisz spróbować."
+  },
+  "Quest.AGiftForYou.Catherine.01": {
+    "en": "d7e19f4c",
+    "pl": "Zrobiłam nam sok na śniadanie! Sok to najlepszy początek dnia, zwłaszcza marchewkowy, hihi."
+  },
+  "Quest.AGiftForYou.Catherine.02": {
+    "en": "f7291352",
+    "pl": "Nie chcę, żeby dokuczał ci dziś głód. Weź to na wypadek, gdyby naszła cię ochota na przekąskę."
+  },
+  "Quest.AGiftForYou.Catherine.03": {
+    "en": "579ba15c",
+    "pl": "O tej porze roku grzyby są takie pyszne. Zebrałam jednego dla ciebie na przekąskę!"
+  },
+  "Quest.AGiftForYou.Catherine.04": {
+    "en": "eb80eb23",
+    "pl": "Odkąd jestem żoną, mam ochotę ciągle piec... więc upiekłam ci placek!"
+  },
+  "Quest.AGiftForYou.Claude.01": {
+    "en": "5fd3a431",
+    "pl": "Zrobiłem ci dziś spaghetti. Hę? Nie, nie zamówiłem go, sam zrobiłem. Lubię gotować, zwłaszcza dla ciebie."
+  },
+  "Quest.AGiftForYou.Claude.02": {
+    "en": "8e16fdd7",
+    "pl": "Jakiś kupiec miał ostatnio na wyprzedaży świeże pomidory. Wziąłem jeden dla ciebie."
+  },
+  "Quest.AGiftForYou.Claude.03": {
+    "en": "1b205828",
+    "pl": "Miałem ochotę na zupę i chciałem ci coś ugotować. Zrobiłem więc pomidorową. Proszę, poczęstuj się."
+  },
+  "Quest.AGiftForYou.Claude.04": {
+    "en": "02111ea4",
+    "pl": "Weź dziś ze sobą sok, na wypadek gdyby chciało ci się pić. Trzeba dbać o nawodnienie."
+  },
+  "Quest.AGiftForYou.Darius.01": {
+    "en": "bf166347",
+    "pl": "Kazałem królewskiemu kucharzowi przyrządzić ci posiłek. Dla ciebie tylko najlepszy kawałek mięsa, kochanie."
+  },
+  "Quest.AGiftForYou.Darius.02": {
+    "en": "141d7833",
+    "pl": "Podobno ostre potrawy dodają sił. Rośnij ze mną w siłę, kochanie, aż przyćmimy i słońce, i księżyc."
+  },
+  "Quest.AGiftForYou.Darius.03": {
+    "en": "015d44af",
+    "pl": "To przysmak z Withergate. Kazałem słudze dostarczyć go nocą, specjalnie dla ciebie."
+  },
+  "Quest.AGiftForYou.Darius.04": {
+    "en": "dc722353",
+    "pl": "Ten kwiat wyrósł ze spalonej ziemi przed zamkiem Withergate. To na pewno znak, że jesteśmy sobie pisani."
+  },
+  "Quest.AGiftForYou.Donovan.01": {
+    "en": "301498fb",
+    "pl": "Zamówiłem pizzę! Spokojnie, dla ciebie też jedną wziąłem."
+  },
+  "Quest.AGiftForYou.Donovan.02": {
+    "en": "648146ce",
+    "pl": "Rany, ten gość z tawerny robi niesamowite burgery. Musiałem ci wczoraj jednego przynieść, tylko zapomniałem ci go dać... heh, ups. Proszę."
+  },
+  "Quest.AGiftForYou.Donovan.03": {
+    "en": "2a572ecd",
+    "pl": "Hej, wiesz, że robią teraz wodę w kryształach? Niesamowite, musisz spróbować!"
+  },
+  "Quest.AGiftForYou.Donovan.04": {
+    "en": "4ee24522",
+    "pl": "Patrz, co znalazłem! Paskudny stary but! Wiesz, ile można z takim zrobić? Są świetne!"
+  },
+  "Quest.AGiftForYou.FarewellText": {
+    "en": "e9299a09",
+    "pl": "Dziękuję, kochanie."
+  },
+  "Quest.AGiftForYou.Iris.01": {
+    "en": "fc8cd4dc",
+    "pl": "Przez noc wyhodowałam winogrona. Mam nadzieję, że są tak słodkie, na jakie wyglądają, bo rosły specjalnie dla ciebie!"
+  },
+  "Quest.AGiftForYou.Iris.02": {
+    "en": "13a4027b",
+    "pl": "Uwielbiam koktajle, więc zrobiłam nam po jednym na śniadanie. Bo cię kocham."
+  },
+  "Quest.AGiftForYou.Iris.03": {
+    "en": "fd3479f0",
+    "pl": "Wyhodowałam ostatnio idealną małą jagódkę. Przypomniała mi o tobie. Proszę, spójrz!"
+  },
+  "Quest.AGiftForYou.Iris.04": {
+    "en": "471f2717",
+    "pl": "Zostało mi kilka kryształów ziemi. Proszę, użyj ich, jeśli będą ci potrzebne, dobrze?"
+  },
+  "Quest.AGiftForYou.Jun.01": {
+    "en": "efb81642",
+    "pl": "Chcę, żeby nie brakowało ci sił, więc zrobiłem zupę! Obiecaj, że ją zjesz, dobrze?"
+  },
+  "Quest.AGiftForYou.Jun.02": {
+    "en": "94be6f27",
+    "pl": "Gdybym mógł, dałbym ci słońce, kochanie... ale to niemożliwe! Weź więc słonecznik, heh."
+  },
+  "Quest.AGiftForYou.Jun.03": {
+    "en": "8d43f331",
+    "pl": "Parzyłem rano herbatę i myślałem o tobie. Lubię wierzyć, że te myśli jakoś w nią przenikają i czynią ją wyjątkową."
+  },
+  "Quest.AGiftForYou.Jun.04": {
+    "en": "7a27f866",
+    "pl": "Spróbowałem rano zrobić kulki ryżowe. Poczęstujesz się? Mam nadzieję, że ci posmakują!"
+  },
+  "Quest.AGiftForYou.Kai.01": {
+    "en": "68789bc3",
+    "pl": "Siostry Liama zrobiły lemoniadę! Dały mi jej... dużo, więc mam się czym z tobą podzielić!"
+  },
+  "Quest.AGiftForYou.Kai.02": {
+    "en": "c5a698c5",
+    "pl": "Przygotowałem ci wybornego grillowanego kraba, kochanie. Powiesz mi, jak smakuje?"
+  },
+  "Quest.AGiftForYou.Kai.03": {
+    "en": "b7af96e2",
+    "pl": "Wczoraj wieczorem chyba dokuczał ci głód, serce moje. Na śniadanie ugrillowałem tuńczyka!"
+  },
+  "Quest.AGiftForYou.Kai.04": {
+    "en": "cace8e58",
+    "pl": "Próbuję sił w robieniu roladek z węgorza. Spróbujesz i powiesz, jak mi poszło? Dziękuję, kochanie."
+  },
+  "Quest.AGiftForYou.Kitty.01": {
+    "en": "3050cf5b",
+    "pl": "Weź to, XX. Chciałam pomóc, żeby zwierzątka były dziś najedzone i zadowolone, miau."
+  },
+  "Quest.AGiftForYou.Kitty.02": {
+    "en": "72b96757",
+    "pl": "Zrobiłam TEMPURRRĘ! Wiem, jak lubisz rybki na ciepło, miau."
+  },
+  "Quest.AGiftForYou.Kitty.03": {
+    "en": "18a40ac9",
+    "pl": "Zamówiłam mochi, XX! Chciałam się z tobą podzielić, bo jesteś moją ulubioną osobą."
+  },
+  "Quest.AGiftForYou.Kitty.04": {
+    "en": "307b87db",
+    "pl": "Patrz, co upolowałam dla miłości mojego życia, miau! To ładny, tłusty karp!"
+  },
+  "Quest.AGiftForYou.Liam.01": {
+    "en": "e88e1ac9",
+    "pl": "Upiekłem ci rano chleb. Zaraz, jak to \"no jasne, że upiekłem\"?!"
+  },
+  "Quest.AGiftForYou.Liam.02": {
+    "en": "9c296261",
+    "pl": "Chciałem jakoś pokazać, że cię kocham, więc upiekłem ciasteczka. Dziewczynki będą zachwycone, heh."
+  },
+  "Quest.AGiftForYou.Liam.03": {
+    "en": "70f946e0",
+    "pl": "W piekarni nigdy nie mam okazji robić świeżych gofrów. Jak dobrze, że wreszcie mogę je zrobić dla ciebie!"
+  },
+  "Quest.AGiftForYou.Liam.04": {
+    "en": "dfb25b28",
+    "pl": "Zaparzyłem rano więcej kawy. Masz ochotę na filiżankę?"
+  },
+  "Quest.AGiftForYou.Lucia.01": {
+    "en": "92959d3e",
+    "pl": "Nie mogę pozwolić, żeby było ci zimno, skarbie. Weź to."
+  },
+  "Quest.AGiftForYou.Lucia.02": {
+    "en": "c438a6ba",
+    "pl": "Zrobiłam ci herbatę, skarbie. Może do śniadania, a może na później, gdy będziesz jej dziś potrzebować!"
+  },
+  "Quest.AGiftForYou.Lucia.03": {
+    "en": "00cd5459",
+    "pl": "Nie chcę, żeby zabrakło ci tam energii. Weź to, dobrze?"
+  },
+  "Quest.AGiftForYou.Lucia.04": {
+    "en": "bc2fe72c",
+    "pl": "Chciałam zrobić ci niespodziankę i przygotowałam koktajl. Daj znać, czy się udał!"
+  },
+  "Quest.AGiftForYou.Lucius.01": {
+    "en": "9bc7c4fd",
+    "pl": "Kocham cię jak jagody kochają las, hehe. Więc, eee, weź trochę jagód!"
+  },
+  "Quest.AGiftForYou.Lucius.02": {
+    "en": "02b41947",
+    "pl": "Moje Gwiezdne Światełko! Znalazłem wczoraj w nocy świeże borówki. Oczywiście sporo ci zostawiłem."
+  },
+  "Quest.AGiftForYou.Lucius.03": {
+    "en": "4dae019b",
+    "pl": "Spróbowałem zrobić koktajl borówkowy... I jak smakuje?"
+  },
+  "Quest.AGiftForYou.Lucius.04": {
+    "en": "4e21df1e",
+    "pl": "Jesteś moją gwiazdą, moim Gwiezdnym Światełkiem. A to gwiezdne owoce. Są dla ciebie! ...Łapiesz?"
+  },
+  "Quest.AGiftForYou.Lynn.01": {
+    "en": "3925672a",
+    "pl": "Chciałam ci dziś zrobić śniadanie. Takie, jakie robi moja mama... Mam nadzieję, że nie zepsułam jej przepisu."
+  },
+  "Quest.AGiftForYou.Lynn.02": {
+    "en": "b79fe11a",
+    "pl": "Kułam żelazne sztabki i pomyślałam o nas. Nasza miłość jest mocna jak żelazo, prawda?"
+  },
+  "Quest.AGiftForYou.Lynn.03": {
+    "en": "8f01309b",
+    "pl": "Byłam rano u krów Kitty, żeby na dobry początek dnia było dla ciebie świeże mleko."
+  },
+  "Quest.AGiftForYou.Lynn.04": {
+    "en": "c32a78b0",
+    "pl": "Wytopiłam ostatnio idealne miedziane sztabki... Przypomniały mi o tobie. Proszę, są twoje!"
+  },
+  "Quest.AGiftForYou.Miyeon.01": {
+    "en": "19f23d8a",
+    "pl": "Przyniosłam ci mleko żołędziowe na dobry początek dnia! N-nie, nie dziękuj! No, może buziakiem, hehe..."
+  },
+  "Quest.AGiftForYou.Miyeon.02": {
+    "en": "37fde826",
+    "pl": "Zro... zrobiłam ciasteczkowe lizaki! Spróbujesz i powiesz, co o nich myślisz?"
+  },
+  "Quest.AGiftForYou.Miyeon.03": {
+    "en": "8674f5bc",
+    "pl": "Zgadnij, kto ma ciasteczka z piekarni! Hehe, ja!"
+  },
+  "Quest.AGiftForYou.Miyeon.04": {
+    "en": "f800e6a1",
+    "pl": "Mleko jest bardzo ważne, XX... W-więc przyniosłam nam trochę, truskawkowego!"
+  },
+  "Quest.AGiftForYou.Name": {
+    "en": "62c54735",
+    "pl": "Prezent dla ciebie!"
+  },
+  "Quest.AGiftForYou.Nathaniel.01": {
+    "en": "3279a669",
+    "pl": "Zamówiłem jedzenie z tawerny! Uwierzysz, że Ronald smaży ryby na ŚNIADANIE?"
+  },
+  "Quest.AGiftForYou.Nathaniel.02": {
+    "en": "8d35dff2",
+    "pl": "Zerwałem rano pancerant. Przypomniał mi o tobie i o mojej obietnicy, że będę cię chronić."
+  },
+  "Quest.AGiftForYou.Nathaniel.03": {
+    "en": "68130839",
+    "pl": "Hej, zrobiłem zupę pomidorową! Gotowanie jest proste, wystarczyło rozgnieść w garnku parę pomidorów. Spróbuj!"
+  },
+  "Quest.AGiftForYou.Nathaniel.04": {
+    "en": "862e6c01",
+    "pl": "Wczoraj w koszarach była zapiekanka mięsna. Miałem zjeść całą sam, ale pomyślałem, że tobie też by smakowała."
+  },
+  "Quest.AGiftForYou.Shang.01": {
+    "en": "2a1b7de2",
+    "pl": "XX, to może ci się przydać. Nie daj się pokonać drobnym ranom, rozumiesz? Kocham cię."
+  },
+  "Quest.AGiftForYou.Shang.02": {
+    "en": "90d299d7",
+    "pl": "Chcę mieć pewność, że trafisz w cel. Zdobyłem to dla ciebie. Weź, proszę."
+  },
+  "Quest.AGiftForYou.Shang.03": {
+    "en": "c4f00923",
+    "pl": "Hm. Masz wielu wrogów. Weź to, może ci się przydać."
+  },
+  "Quest.AGiftForYou.Shang.04": {
+    "en": "ae678589",
+    "pl": "Dbaj o siły, XX. Zdobyłem to, żeby ci pomóc. Nie dziękuj, tylko w razie potrzeby tego użyj, dobrze?"
+  },
+  "Quest.AGiftForYou.Vaan.01": {
+    "en": "3520e7f9",
+    "pl": "Podczas porannego lotu znalazłem koniczynę. W Nel'Vari to symbol miłości i szczęścia... więc naturalnie daję ją tobie, mój skarbie."
+  },
+  "Quest.AGiftForYou.Vaan.02": {
+    "en": "3b46e4d7",
+    "pl": "Spotkałem kupca, który sprzedawał flan. To zabawne, bo brzmi trochę jak moje imię! Flan, Vaan. Flan, Vaan. Och, dla ciebie też wziąłem."
+  },
+  "Quest.AGiftForYou.Vaan.03": {
+    "en": "6539a7a3",
+    "pl": "Mówiłem ci, że trochę bawiłem się warzeniem napojów? Przygotowałem świeżą porcję, specjalnie dla ciebie."
+  },
+  "Quest.AGiftForYou.Vaan.04": {
+    "en": "5c177d9a",
+    "pl": "Dostrzegłem z nieba ten miodowy kwiat i po prostu musiałem zanurkować, by go zerwać. Przypomniał mi o tobie, słodyczy moja."
+  },
+  "Quest.AGiftForYou.Vivi.01": {
+    "en": "bad0001e",
+    "pl": "Hej, zrobiłam nam jedzenie! To nic wielkiego, ale doda ci energii."
+  },
+  "Quest.AGiftForYou.Vivi.02": {
+    "en": "450f878d",
+    "pl": "Ciągle pakujesz się w bójki, zupełnie jak ja! Mam dla nas leczące mikstury na wszelki wypadek."
+  },
+  "Quest.AGiftForYou.Vivi.03": {
+    "en": "e1014527",
+    "pl": "Masz szybko rozprawiać się z wrogami, XX! To ci pomoże, więc bierz, dobra?"
+  },
+  "Quest.AGiftForYou.Vivi.04": {
+    "en": "1720e8cf",
+    "pl": "Och, kocha~nie, zrobiłam nam koktajle! Dałam EKSTRA dużo borówek!!"
+  },
+  "Quest.AGiftForYou.Wesley.01": {
+    "en": "93379438",
+    "pl": "Zaparzyłem rano herbatę, kochanie. Naszło mnie natchnienie i zrobiłem ją z indiglowu! Proszę, spróbuj."
+  },
+  "Quest.AGiftForYou.Wesley.02": {
+    "en": "43de22a4",
+    "pl": "Gdy rano brakuje ci czasu na porządne śniadanie, miód jest znakomitym zamiennikiem. Spróbuj, XX."
+  },
+  "Quest.AGiftForYou.Wesley.03": {
+    "en": "b775d336",
+    "pl": "Lily zebrała ostatnio za dużo jagód, więc z reszty zrobiłem nam obiad, kochanie."
+  },
+  "Quest.AGiftForYou.Wesley.04": {
+    "en": "0d0fdbe9",
+    "pl": "Może filiżankę herbaty na dobry początek dnia, kochanie?"
+  },
+  "Quest.AGiftForYou.Wornhardt.01": {
+    "en": "3f05804c",
+    "pl": "Jedno jabłko dziennie nie utrzyma mnie z dala od ciebie, ale to zdrowa przekąska."
+  },
+  "Quest.AGiftForYou.Wornhardt.02": {
+    "en": "23d59ade",
+    "pl": "Zjadłem dziś rano przepyszną babeczkę. Hej, spokojnie, oczywiście dla ciebie też mam!"
+  },
+  "Quest.AGiftForYou.Wornhardt.03": {
+    "en": "364fa6ea",
+    "pl": "Wypij sok do śniadania. Jest bardzo zdrowy i świetnie smakuje! Spróbuj."
+  },
+  "Quest.AGiftForYou.Wornhardt.4": {
+    "en": "59d60f7d",
+    "pl": "Sałatki nie są zbyt porywające, ale oboje powinniśmy jeść ich więcej. Zrobiłem nam borówkową na spółkę. Proszę, to twoja część!"
+  },
+  "Quest.AGiftForYou.Xyla.01": {
+    "en": "0322759b",
+    "pl": "Pewien piekarz w Withergate robi najlepsze babeczki. Mówił, że nie dowozi do Sun Haven, ale parę machnięć moich szponów zmieniło jego zdanie. No dalej, spróbuj."
+  },
+  "Quest.AGiftForYou.Xyla.02": {
+    "en": "c8b1eddc",
+    "pl": "Kupiłam belę najlepszego jedwabiu, jaki w życiu widziałam. Chyba utkał go jakiś Elf przytulający drzewa. Zrobisz mi z niego coś pięknego, prawda?"
+  },
+  "Quest.AGiftForYou.Xyla.03": {
+    "en": "d40465c7",
+    "pl": "W tym mieście tak trudno o dobry materiał. To niewiele, ale wiem, że zrobisz mi z niego coś wspaniałego... <i>prawda</i>?"
+  },
+  "Quest.AGiftForYou.Xyla.04": {
+    "en": "f095eeb5",
+    "pl": "Nie przepadam za błyszczącymi kamykami, ale rubiny przypominają mi krew. A krew przypomina mi o tym, co kocham. A to przypomina mi o tobie."
+  },
+  "Quest.AlbertsKeepsake.D": {
+    "en": "55e08166",
+    "pl": "Przepraszam! Masz chwilę? Zgubiłem coś, co jest mi bardzo drogie: miecz z czasów, gdy byłem młodym rycerzem."
+  },
+  "Quest.AlbertsKeepsake.Description": {
+    "en": "de41b992",
+    "pl": "Znajdź <color=#39CCFF>miecz Alberta</color> we wschodnim lesie i zwróć go właścicielowi."
+  },
+  "Quest.AlbertsKeepsake.EndText": {
+    "en": "e77fb554",
+    "pl": "Mój miecz! Och, dziękuję. Nawet nie wiesz, jakie to dla mnie ważne. Gdy go trzymam, wracam do czasów, gdy byłem młodym, dzielnym rycerzem."
+  },
+  "Quest.AlbertsKeepsake.Name": {
+    "en": "b478032d",
+    "pl": "Pamiątka Alberta"
+  },
+  "Quest.AlbertsKeepsake.O1": {
+    "en": "970cad00",
+    "pl": "Pamiętasz, gdzie ostatnio go miałeś?"
+  },
+  "Quest.AlbertsKeepsake.O2": {
+    "en": "e03a01c9",
+    "pl": "Jak mogę pomóc?"
+  },
+  "Quest.AlbertsKeepsake.R1": {
+    "en": "ab398d39",
+    "pl": "Jasne, jasne. Niech pomyślę... Poszedłem na spacer do lasu... do wschodniego lasu... i wziąłem miecz dla obrony... z krzaków wyskoczył potwór i mnie przestraszył, więc pobiegłem z powrotem do miasteczka. [] Pewnie odpiął mi się od pasa, gdy uciekałem."
+  },
+  "Quest.AlbertsKeepsake.R2": {
+    "en": "c69569e9",
+    "pl": "Jeśli zechcesz przeszukać wschodni las i znaleźć mój stary miecz, będę ci bardzo wdzięczny."
+  },
+  "Quest.AlbertsKeepsake.R2a": {
+    "en": "82197027",
+    "pl": "Och, wspaniale, dziękuję ci, młoda krwi! Będę czekał."
+  },
+  "Quest.AlbertsPastime.BBDescription": {
+    "en": "3d02a345",
+    "pl": "Tęsknię za dawnymi czasami rycerstwa. Czy ktoś pomoże mi wrócić do dni chwały? Chcę tylko znów założyć <color=#39CCFF>mithrilowy hełm</color>. To dla mnie wiele znaczy i zapłacę więcej, niż jest wart!"
+  },
+  "Quest.AlbertsPastime.Description": {
+    "en": "33ada560",
+    "pl": "Albert chce znów poczuć się jak rycerz. Przynieś mu <color=#39CCFF>mithrilowy hełm</color>, by przypomnieć mu dni chwały. <color=#39CCFF>Mithrilowy hełm</color> możesz wykuć na kowadle ze <color=#39CCFF>sztabek mithrilu</color>."
+  },
+  "Quest.AlbertsPastime.EndText": {
+    "en": "6db1d85e",
+    "pl": "Ojej, co za przepiękny hełm! Wygląda zupełnie jak ten, który nosiłem w boju tyle lat temu... Dziękuję."
+  },
+  "Quest.AlbertsPastime.Name": {
+    "en": "c7391472",
+    "pl": "Rozrywka Alberta"
+  },
+  "Quest.ALittleHeart.BBDescription": {
+    "en": "dbeff941",
+    "pl": "Trafiłam na przepis na napój z serduszkowych jagód. Uwielbiam je i od zawsze chciałam czegoś takiego spróbować, więc wywieszam ogłoszenie! Czy ktoś mógłby mi przynieść trochę serduszkowych jagód? Myślę, że <color=#39CCFF>4 serduszkowe jagody</color> wystarczą w sam raz!"
+  },
+  "Quest.ALittleHeart.Description": {
+    "en": "ec12fb0f",
+    "pl": "Allison chce spróbować napoju z serduszkowych jagód. Przynieś jej <color=#39CCFF>4 serduszkowe jagody</color>."
+  },
+  "Quest.ALittleHeart.EndText": {
+    "en": "90e6ec0d",
+    "pl": "Ojej, dziękuję za serduszkowe jagody! Są takie urocze! Proszę, zasługujesz na to!"
+  },
+  "Quest.ALittleHeart.Name": {
+    "en": "19522dc1",
+    "pl": "Małe serduszko"
+  },
+  "Quest.ALittleHeart.OverrideTurnInText": {
+    "en": "23211aaa",
+    "pl": "Przynieś Allison 4 serduszkowe jagody"
+  },
+  "Quest.AllNighter.BBDescription": {
+    "en": "fbfa4716",
+    "pl": "POTRZEBNY: ktoś, kto dostarczy Calvinowi <color=#39CCFF>kawę</color>. Zbyt często przyłapuję go na drzemce podczas służby, więc wyraźnie jej potrzebuje. Pokaż mu to ogłoszenie, a zapłaci za fatygę. DO CALVINA: ZAPŁAĆ 200 SZT. ZŁOTA ZA <color=#39CCFF>KAWĘ</color>, TO ROZKAZ."
+  },
+  "Quest.AllNighter.Description": {
+    "en": "03237e74",
+    "pl": "Przynieś Calvinowi filiżankę <color=#39CCFF>kawy</color>."
+  },
+  "Quest.AllNighter.EndText": {
+    "en": "9fa981c2",
+    "pl": "<color=#39CCFF>Kawa</color>, dla mnie? Pokaż to ogłoszenie... drzemka... mam ci zapłacić!? Roza... No cóż, chyba muszę ci zapłacić. Wielkie dzięki."
+  },
+  "Quest.AllNighter.Name": {
+    "en": "df0defc9",
+    "pl": "Zarwana noc"
+  },
+  "Quest.AmandasBook.D": {
+    "en": "d6aca511",
+    "pl": "Hej, idziesz może w stronę biblioteki?"
+  },
+  "Quest.AmandasBook.Description": {
+    "en": "1a8a828a",
+    "pl": "Amanda zostawiła u Petera <color=#39CCFF>książkę</color>. Zwróć jej <color=#39CCFF>książkę</color> w bibliotece."
+  },
+  "Quest.AmandasBook.EndText": {
+    "en": "a75f79d2",
+    "pl": "O nie, Peter prosił cię, żeby mi to oddać? Ten człowiek nie ma pojęcia o dyskrecji... Proszę, mam nadzieję, że to zapewni mi <i>twoją</i>  dyskrecję."
+  },
+  "Quest.AmandasBook.O1": {
+    "en": "00d590aa",
+    "pl": "Dlaczego pytasz?"
+  },
+  "Quest.AmandasBook.R1": {
+    "en": "6788ebe7",
+    "pl": "Amanda zostawiła wczoraj w nocy <color=#39CCFF>książkę</color> w mojej łodzi. Nie mam dziś czasu jej oddać, a wiem, jak bardzo ją uwielbia."
+  },
+  "Quest.AmandasBook.R2": {
+    "en": "9d800328",
+    "pl": "Liczyłem, że oddasz za mnie <color=#39CCFF>książkę</color> Amandy. Powinna być w bibliotece, jak zawsze."
+  },
+  "Quest.AmandasBook.R2a": {
+    "en": "44438e4d",
+    "pl": "Naprawdę to doceniam, XX. I wiem, że Amanda też!"
+  },
+  "Quest.AmandasBook.R2b": {
+    "en": "22cddef5",
+    "pl": "O rany, szkoda."
+  },
+  "Quest.AmateurDentistry.BBDescription": {
+    "en": "7e3f21d2",
+    "pl": "Strasznie boli mnie ząb! Spokojnie, my, rekini Amari, mamy MNÓSTWO zębów. Muszę się tylko pozbyć tego, który mi dokucza, a na jego miejscu wyrośnie nowy! Kłopot w tym, że waliłem w niego już wszystkim... Koralem, kamieniami, olbrzymią kałamarnicą... Nic go nie rusza! Chyba potrzebuję czegoś naprawdę twardego, na przykład <color=#3969ff>diamentu</color>! Tak, przynieście mi <color=#3969ff>1 diament</color>, proszę!"
+  },
+  "Quest.AmateurDentistry.Description": {
+    "en": "b320c02f",
+    "pl": "Karisha boli ząb. Przynieś mu <color=#3969ff>1 diament</color>, żeby mógł zabawić się w dentystę..."
+  },
+  "Quest.AmateurDentistry.EndText": {
+    "en": "dacbd9ed",
+    "pl": "Ładny kawał diamentu! Powinien od razu wybić ten kłopotliwy ząb! No to jazda![]...HI-JA! <i>*łup!*</i>.[]Widzisz! A nie mówiłem? Eee... Zaraz. To nie ten ząb. Sekundka![]HI-JA! <i>*łup!*</i>.[]No i proszę! Masz, weź to za pomoc!"
+  },
+  "Quest.AmateurDentistry.Name": {
+    "en": "acc4b078",
+    "pl": "Dentysta amator"
+  },
+  "Quest.AMinorMiner.Description": {
+    "en": "64040c53",
+    "pl": "Twoje dziecko chce spróbować swoich małych sił w górnictwie, ale potrzebuje kilofa. Przynieś mu <color=#3969ff>1 miedziany kilof</color>."
+  },
+  "Quest.AMinorMiner.EndText": {
+    "en": "3e9c623d",
+    "pl": "Uff, kilofy są strasznie, strasznie ciężkie! Może Topi pomoże mi w coś walnąć? Eee... to znaczy... w <i>kamienie</i>... Yyy, dzięki, PPP!!"
+  },
+  "Quest.AMinorMiner.Name": {
+    "en": "3107423e",
+    "pl": "Mały górnik"
+  },
+  "Quest.AMinorMiner.R1": {
+    "en": "8c1455b2",
+    "pl": "Chcę szukać rudy metalu, żeby nauczyć się robić zbroje! Ale, yyy, chyba potrzebuję czegoś do rozbijania kamieni? Chcę <color=#3969ff>1 miedziany kilof</color>! Prooooszę, PPP!"
+  },
+  "Quest.AmmoResupply.BBDescription": {
+    "en": "9be9fc77",
+    "pl": "Umówiłam się z klientem na dostawę kul armatnich. Kłopot w tym, że nie mam żadnych kul, ale mogę je zrobić z <color=#3969ff>ciężkiego kamienia</color>. Podzielę się zapłatą z tym, kto przyniesie mi <color=#3969ff>20 ciężkich kamieni</color>."
+  },
+  "Quest.AmmoResupply.Description": {
+    "en": "581bcb7d",
+    "pl": "Zaria potrzebuje <color=#3969ff>ciężkiego kamienia</color>, by wyciosać kule armatnie. Przynieś jej <color=#3969ff>20 ciężkich kamieni</color>."
+  },
+  "Quest.AmmoResupply.EndText": {
+    "en": "d47017e0",
+    "pl": "To ten ciężki kamień? Dobrze. Wyciosam z niego kule i klient będzie zadowolony. Oto twoja połowa zapłaty, XX."
+  },
+  "Quest.AmmoResupplyQuest.Name": {
+    "en": "2af789e5",
+    "pl": "Uzupełnienie amunicji"
+  },
+  "Quest.AnAlternatePath.Description": {
+    "en": "676fc37e",
+    "pl": "Wygląda na to, że do Withergate można się dostać tylko przez kanały. Muszę więc... przejść kanałami... chyba. Wejście znajdę w pobliżu przystani Charona na obrzeżach Withergate."
+  },
+  "Quest.AnAlternatePath.Name": {
+    "en": "473ee461",
+    "pl": "Inna... droga"
+  },
+  "Quest.AnAlternatePath.ProgressRequirements": {
+    "en": "20699c3d",
+    "pl": "Przejdź przez kanały"
+  },
+  "Quest.AnchorsAWeigh.BBDescription": {
+    "en": "69ce5f45",
+    "pl": "Moja stara kotwica do podnoszenia jest już za lekka! Chyba zrobiłem się dla niej za silny. Potrzebuję nowej, ale musi być superekstrawielka! Przynieście mi tylko <color=#3969ff>20 żelaznych sztabek</color>, a ja sam je pięściami uformuję w kotwicę! Dzięki!"
+  },
+  "Quest.AnchorsAWeigh.Description": {
+    "en": "83a1741e",
+    "pl": "Karish potrzebuje <color=#3969ff>żelaznych sztabek</color>, by zrobić kotwicę do podnoszenia ciężarów. Przynieś mu <color=#3969ff>20 żelaznych sztabek</color>, żeby mógł... uformować je pięściami w kotwicę?..."
+  },
+  "Quest.AnchorsAWeigh.EndText": {
+    "en": "1dfdca3d",
+    "pl": "Tak! XX, nie ma lepszych od ciebie! To szalona ilość żelaza, akurat tyle, ile trzeba na największą kotwicę świata! Jak zacznę ją podnosić, będę NAPAKOWANY jak nigdy! Proszę, znalazłem coś dla ciebie. No wiesz, w nagrodę!"
+  },
+  "Quest.AnchorsAWeigh.Name": {
+    "en": "ccabb309",
+    "pl": "Kotwica w górę"
+  },
+  "Quest.ANeighborsAid01.Description": {
+    "en": "c9c905e3",
+    "pl": "Jakiś wredny chwastowy potwór zaśmieca mi farmę chwastami i żąda, żeby się z nim bawić. Może Lucia będzie wiedziała, co robić?"
+  },
+  "Quest.ANeighborsAid01.EndText": {
+    "en": "798c2a00",
+    "pl": "Dzień dobry, XX. Jak życie na farmie?[]... ... ...[]Chwastowy potwór? I chce, żeby pograć z nim w <i>skakankę</i>?  Och, ekhem, rozumiem...[]Ciekawe. To chyba chwastowy żywiołek... Zwykle to przyjazne stworzenia, ale wszyscy żyjemy teraz w dziwnych czasach. Czyżby to ciemność tak go rozdrażniła? Zastanawiam się...[]...Ale zostawmy to na razie. Zwykła zabawa skakanką to niewielkie żądanie. Choć sama nie skakałam od dziecka... hmm...[]Znasz już naszego piekarza, Liama? Jego piekarnia jest tuż na północ od twojej farmy![]Ma dwie młodsze siostry, które uwielbiają skakać na skakance. Na pewno z radością ci pomogą!"
+  },
+  "Quest.ANeighborsAid01.FarewellText.00": {
+    "en": "bd0059d4",
+    "pl": "Dzięki za radę, Lucio."
+  },
+  "Quest.ANeighborsAid01.FarewellText.01": {
+    "en": "bb3c9c47",
+    "pl": "Małe dzieci kontra olbrzymi potwór? Nie widzę problemu!"
+  },
+  "Quest.ANeighborsAid01.Name": {
+    "en": "fd3e46cb",
+    "pl": "Sąsiedzka pomoc (1/2)"
+  },
+  "Quest.ANeighborsAid01.OverrideTurnInText": {
+    "en": "31387072",
+    "pl": "Znajdź Lucię"
+  },
+  "Quest.ANeighborsAid02.Description": {
+    "en": "35d4b107",
+    "pl": "Lucia mówi, że piekarz Liam ma dwie młodsze siostry, które uwielbiają skakać na skakance. Zajrzę do piekarni i zapytam, czy mi pomogą."
+  },
+  "Quest.ANeighborsAid02.Name": {
+    "en": "b3fca059",
+    "pl": "Sąsiedzka pomoc (2/2)"
+  },
+  "Quest.ANeighborsAid02.OverrideTurnInText": {
+    "en": "f960b785",
+    "pl": "Idź do piekarni na północ od farmy"
+  },
+  "Quest.AnglersBet.Description": {
+    "en": "f8e3aac1",
+    "pl": "Peter uważa, że możemy łowić lepsze ryby niż jakikolwiek statek rybacki. Chce, żeby przynieść mu 5 przytulmątw."
+  },
+  "Quest.AnglersBet.EndText": {
+    "en": "e8b28f09",
+    "pl": "A niech mnie, XX! Szybciej, niż myślałem! I patrz tylko, każda jest idealna! Świetna robota, konkurencjo."
+  },
+  "Quest.AnglersBet.FarewellText.00": {
+    "en": "a5e9c299",
+    "pl": "Nie ma sprawy, Peter."
+  },
+  "Quest.AnglersBet.FarewellText.01": {
+    "en": "4943edc1",
+    "pl": "Takie rzadkie ryby mogę łowić cały dzień!"
+  },
+  "Quest.AnglersBet.ItemRequirements": {
+    "en": "ba509bf8",
+    "pl": "Przynieś Peterowi przytulmątwy"
+  },
+  "Quest.AnglersBet.Name": {
+    "en": "666e20a4",
+    "pl": "Zakład wędkarzy"
+  },
+  "Quest.AnneHasAGift": {
+    "en": "4c6ad80c",
+    "pl": "Anne ma prezent!"
+  },
+  "Quest.AnneMarriage.Description": {
+    "en": "95524354",
+    "pl": "Bierzesz ślub z Anne! O 16:00 spotkaj się na rynku z Bernardem, by wziąć udział w ceremonii."
+  },
+  "Quest.AnneMarriage.Name": {
+    "en": "5172c593",
+    "pl": "Ślub z Anne"
+  },
+  "Quest.AnneWantsCheesecake.D": {
+    "en": "965bf582",
+    "pl": "XX, rozpaczliwie potrzebuję pomocy!"
+  },
+  "Quest.AnneWantsCheesecake.Description": {
+    "en": "52b134e1",
+    "pl": "Moja droga żona Anne chce wyjątkowego <color=#39CCFF>sernika</color> mojej roboty! Muszę jej przynieść <color=#39CCFF>sernik</color>."
+  },
+  "Quest.AnneWantsCheesecake.EndText": {
+    "en": "35b71448",
+    "pl": "Tak! Dziękuję, XX! Naprawdę to dla mnie własnoręcznie upieczone? Będę WIEDZIEĆ, jeśli jest kupione!![]Heh, żartuję. Wiem, że nie <i>kupisz</i>  sernika, żeby potem mi wmawiać, że to twoje dzieło.[]<i>A może jednak?</i>[]No nic. Dzięki, skarbie!"
+  },
+  "Quest.AnneWantsCheesecake.ItemRequirements": {
+    "en": "0059f2f5",
+    "pl": "Upiecz (albo kup...) Anne sernik"
+  },
+  "Quest.AnneWantsCheesecake.Name": {
+    "en": "5f888990",
+    "pl": "Anne chce sernika!"
+  },
+  "Quest.AnneWantsCheesecake.O1": {
+    "en": "0a1a4723",
+    "pl": "Czym mogę służyć, moja pani?"
+  },
+  "Quest.AnneWantsCheesecake.O1a": {
+    "en": "f19a656e",
+    "pl": "Szef kuchni XX uratuje sytuację!"
+  },
+  "Quest.AnneWantsCheesecake.O1b": {
+    "en": "e2f34ee6",
+    "pl": "Nie mam teraz czasu na pieczenie sernika."
+  },
+  "Quest.AnneWantsCheesecake.OverrideTurnInText": {
+    "en": "0b88e15f",
+    "pl": "Przynieś Anne sernik!"
+  },
+  "Quest.AnneWantsCheesecake.R1": {
+    "en": "fd9fd0ea",
+    "pl": "<i>Umieram</i>  z ochoty na <color=#39CCFF>sernik</color>! Czy moja kochana druga połówka może mi jakiś upiec? Ekstrawyjątkowy?"
+  },
+  "Quest.AnneWantsCheesecake.R1a": {
+    "en": "391215e8",
+    "pl": "Ooo, wiedziałam, za co cię kocham! Wielkie dzięki, skarbie! Nie mogę się doczekać, aż go spróbuję!"
+  },
+  "Quest.AnneWantsCheesecake.R1b": {
+    "en": "45cfc2d1",
+    "pl": "Ech. Chyba rozumiem. Dobra, zamówię z kawiarni. Chciałam tylko <i>wyjątkowy</i>,  od ciebie, wiesz?"
+  },
+  "Quest.ArchmagesAdvice.Description": {
+    "en": "a81d5388",
+    "pl": "Solon postanowił, że pomogę mu z jego smoczym problemem, i prosi, żeby porozmawiać w ratuszu z Lucią. Czas tam pójść i opowiedzieć jej, w czym rzecz."
+  },
+  "Quest.ArchmagesAdvice.Name": {
+    "en": "4e2cb219",
+    "pl": "Rada Arcymagini"
+  },
+  "Quest.ArchmagesAdvice.OverrideTurnInText": {
+    "en": "588951bf",
+    "pl": "Porozmawiaj z Lucią w ratuszu"
+  },
+  "Quest.ArchmagesGift.Description": {
+    "en": "fe946117",
+    "pl": "Lucia prosi o spotkanie, zanim wyruszę na poszukiwanie Nel'Vari. Znajdę ją w koszarach Sun Haven."
+  },
+  "Quest.ArchmagesGift.Name": {
+    "en": "5458910e",
+    "pl": "Dar Arcymagini"
+  },
+  "Quest.ArchmagesGift.OverrideTurnInText": {
+    "en": "01d77841",
+    "pl": "Spotkaj się z Lucią w koszarach Sun Haven"
+  },
+  "Quest.AskingPod.Description": {
+    "en": "2c25a83c",
+    "pl": "Pod napisał w liście, że jego mama, Kara, cały czas ciężko pracuje. Myśli, że byłoby miło, gdyby ktoś choć raz zrobił jej obiad. Zapytam Poda, co jego mama chciałaby zjeść."
+  },
+  "Quest.AskingPod.Name": {
+    "en": "8a818e11",
+    "pl": "Zapytaj Poda"
+  },
+  "Quest.AskingPod.OverrideTurnInText": {
+    "en": "10b5c847",
+    "pl": "Porozmawiaj z Podem w jego domu"
+  },
+  "Quest.ASmallDonation.Description": {
+    "en": "25e6f7a0",
+    "pl": "Podobno Wesley bardzo się napracował, żeby przygotować dla mnie farmę w Nel'Vari. Wypada zrobić coś miłego dla wszystkich i okazać wdzięczność. Dobrym pomysłem będzie datek: 1000 kul many do skrzynki na datki na środku Nel'Vari, obok tablicy ogłoszeń."
+  },
+  "Quest.ASmallDonation.Name": {
+    "en": "409f56cc",
+    "pl": "Drobny datek"
+  },
+  "Quest.ASmallDonation.OverrideTurnInText": {
+    "en": "3c7ef940",
+    "pl": "Wrzuć 1000 kul many do skrzynki na datki"
+  },
+  "Quest.ASmallDonation.ProgressRequirements": {
+    "en": "0f9604ac",
+    "pl": "Wrzuć kule many do skrzynki na datki na środku Nel'Vari"
+  },
+  "Quest.ASpecialFish.Description": {
+    "en": "b1cf7b7a",
+    "pl": "Muszę złowić wyjątkowo soczystą rybę na przynętę dla smoczątka. Porozmawiam z Peterem w dokach Sun Haven, żeby dowiedzieć się, jak to zrobić."
+  },
+  "Quest.ASpecialFish.Name": {
+    "en": "3db5985e",
+    "pl": "Wyjątkowa \"ryba\""
+  },
+  "Quest.ASpecialFish.OverrideTurnInText": {
+    "en": "2502db02",
+    "pl": "Spotkaj się z Peterem w południowych dokach"
+  },
+  "Quest.AStoreNearYou.Description": {
+    "en": "099379cb",
+    "pl": "Anne wskazała mi drogę do sklepu wielobranżowego. Sprawdzę na mapie, gdzie jest, i zobaczę, co ma do zaoferowania."
+  },
+  "Quest.AStoreNearYou.Name": {
+    "en": "69f60a71",
+    "pl": "Sklep w okolicy"
+  },
+  "Quest.AStoreNearYou.OverrideTurnInText": {
+    "en": "03f80dc7",
+    "pl": "Znajdź sklep wielobranżowy na mapie"
+  },
+  "Quest.AStrangerInTown.Description": {
+    "en": "fa788b17",
+    "pl": "Na plażę w Sun Haven fale wyrzuciły przystojnego Nagę. Odpłynął w morze, zanim udało mi się czegoś o nim dowiedzieć. Muszę poszukać go na plaży."
+  },
+  "Quest.AStrangerInTown.Name": {
+    "en": "923766fe",
+    "pl": "Obcy w mieście"
+  },
+  "Quest.AStrangerInTown.OverrideTurnInText": {
+    "en": "15156733",
+    "pl": "Poszukaj nieznajomego na plaży"
+  },
+  "Quest.ATadRusty.BBDescription": {
+    "en": "50b6342d",
+    "pl": "Miałem podkraść trochę koralu, ale mój kilof znowu całkiem zardzewiał. Zanim zacznę kopać, potrzebuję nowego. Wystarczy <color=#3969ff>1 żelazny kilof</color>. No, dopóki nie zmieni się w kupkę rdzy."
+  },
+  "Quest.ATadRusty.Description": {
+    "en": "05ed44dd",
+    "pl": "Leroy potrzebuje do kopania nowego <color=#3969ff>kilofa</color>. Przynieś mu <color=#3969ff>1 żelazny kilof</color>."
+  },
+  "Quest.ATadRusty.EndText": {
+    "en": "d97a1c79",
+    "pl": "O rany, ale piękny kilof! Nie mogę się doczekać, aż złapię go w szczypce!! Proszę, weź to w nagrodę!"
+  },
+  "Quest.ATadRusty.Name": {
+    "en": "71121c4e",
+    "pl": "Trochę zardzewiały"
+  },
+  "Quest.ATimeOfNeed.Name": {
+    "en": "7f416788",
+    "pl": "W potrzebie"
+  },
+  "Quest.ATimeOfNeed.OverrideTurnInText": {
+    "en": "756aabc0",
+    "pl": "Porozmawiaj z Eliosem"
+  },
+  "Quest.ATreeInNeed.Description": {
+    "en": "c7a12be0",
+    "pl": "Nadszedł czas, by wreszcie spotkać Smoczycę Świata. Do jej sanktuarium prowadzi droga na północ od Wielkiego Drzewa w Nel'Vari."
+  },
+  "Quest.ATreeInNeed.Name": {
+    "en": "c97ab6d8",
+    "pl": "Drzewo w potrzebie"
+  },
+  "Quest.ATreeInNeed.OverrideTurnInText": {
+    "en": "ff19c78d",
+    "pl": "Spotkaj się z Nivarą w sanktuarium na północ od Wielkiego Drzewa"
+  },
+  "Quest.AttendTheBeachBarbecue.EndText": {
+    "en": "f3658dab",
+    "pl": "Zaraz zacznie się grill na plaży! Chcesz już iść na zabawę, XX? Prawie czuję stąd zapach tych potraw..."
+  },
+  "Quest.AttendTheBeachBarbecue.Name": {
+    "en": "ad81d10e",
+    "pl": "Idź na grilla na plaży"
+  },
+  "Quest.AttendTheBeachBarbecue.OverrideTurnInText": {
+    "en": "a3a5db8b",
+    "pl": "Grill na plaży już jutro!"
+  },
+  "Quest.AttendTheBeachBarbecue1.Description": {
+    "en": "316e83d3",
+    "pl": "Jutro grill na plaży! Nie spóźnij się, zaczyna się po 12:00. Aby rozpocząć zabawę, znajdź Bernarda na rynku (przed ratuszem)."
+  },
+  "Quest.AttendTheBeachBarbecue2.Description": {
+    "en": "c0960a6b",
+    "pl": "Dzisiaj grill na plaży! Nie spóźnij się, zaczyna się po 12:00. Aby rozpocząć zabawę, znajdź Bernarda na rynku (przed ratuszem)."
+  },
+  "Quest.AttendTheHalloweenFestival.Name": {
+    "en": "5dd248f7",
+    "pl": "Idź na festiwal Halloween"
+  },
+  "Quest.AttendTheHalloweenFestival.OverrideTurnInText": {
+    "en": "de6f7501",
+    "pl": "Festiwal Halloween już jutro!"
+  },
+  "Quest.AttendTheHalloweenFestival1.Description": {
+    "en": "aeb7b1e6",
+    "pl": "Jutro festiwal Halloween! Nie spóźnij się, zaczyna się po 12:00. Aby rozpocząć zabawę, znajdź Bernarda na rynku (przed ratuszem)."
+  },
+  "Quest.AttendTheHalloweenFestival2.Description": {
+    "en": "6b6138d6",
+    "pl": "Dzisiaj festiwal Halloween! Nie spóźnij się, zaczyna się po 12:00. Aby rozpocząć zabawę, znajdź Bernarda na rynku (przed ratuszem)."
+  },
+  "Quest.AttendTheLanternFestival.2OverrideTurnInText": {
+    "en": "04635cd6",
+    "pl": "Po 19:00 porozmawiaj z Lucią na rynku."
+  },
+  "Quest.AttendTheLanternFestival.EndText": {
+    "en": "8a2fc24f",
+    "pl": "Cudownie, właśnie wybieram się na święto i możemy pójść razem! Chcesz już iść, XX?"
+  },
+  "Quest.AttendTheLanternFestival.Name": {
+    "en": "f7889ea4",
+    "pl": "Idź na Święto Latarni"
+  },
+  "Quest.AttendTheLanternFestival1.Description": {
+    "en": "7cf34917",
+    "pl": "Jutro Święto Latarni! Nie spóźnij się, zaczyna się po 19:00. Aby rozpocząć święto, znajdź Lucię na rynku (przed ratuszem)."
+  },
+  "Quest.AttendTheLanternFestival1.OverrideTurnInText": {
+    "en": "74582a1c",
+    "pl": "Święto Latarni już jutro!"
+  },
+  "Quest.AttendTheLanternFestival2.Description": {
+    "en": "13fb10fd",
+    "pl": "Dzisiaj Święto Latarni! Nie spóźnij się, zaczyna się po 19:00. Aby rozpocząć święto, znajdź Lucię na rynku (przed ratuszem)."
+  },
+  "Quest.AttendTheMusicFestival.2Description": {
+    "en": "9ef21636",
+    "pl": "Dzisiaj Festiwal Muzyki! Nie spóźnij się, zaczyna się po 12:00. Aby rozpocząć zabawę, znajdź Bernarda na rynku (przed ratuszem)."
+  },
+  "Quest.AttendTheMusicFestival.EndText": {
+    "en": "5f005bca",
+    "pl": "Witaj, XX. Festiwal Muzyki zaraz się zacznie. Chcesz wziąć w nim udział w tym roku? Na widowni zawsze znajdzie się jeszcze jedno miejsce!"
+  },
+  "Quest.AttendTheMusicFestival.Name": {
+    "en": "ab2a5ac9",
+    "pl": "Idź na Festiwal Muzyki"
+  },
+  "Quest.AttendTheMusicFestival.OverrideTurnInText": {
+    "en": "2b2269ba",
+    "pl": "Festiwal Muzyki już jutro!"
+  },
+  "Quest.AttendTheMusicFestival1.Description": {
+    "en": "1648f2b4",
+    "pl": "Jutro Festiwal Muzyki! Nie spóźnij się, zaczyna się po 12:00. Aby rozpocząć zabawę, znajdź Bernarda na rynku (przed ratuszem)."
+  },
+  "Quest.AttendTheWinterFestival.EndText": {
+    "en": "d77a565f",
+    "pl": "Wesołej zimy, XX! Idziemy na Festiwal Zimowy?"
+  },
+  "Quest.AttendTheWinterFestival.Name": {
+    "en": "de8237e4",
+    "pl": "Idź na Festiwal Zimowy"
+  },
+  "Quest.AttendTheWinterFestival.OverrideTurnInText": {
+    "en": "498fbdd3",
+    "pl": "Festiwal Zimowy już jutro!"
+  },
+  "Quest.AttendTheWinterFestival1.Description": {
+    "en": "ca073abd",
+    "pl": "Jutro Festiwal Zimowy! Nie spóźnij się, zaczyna się po 12:00. Aby rozpocząć zabawę, znajdź Bernarda na rynku (przed ratuszem)."
+  },
+  "Quest.AttendTheWinterFestival2.Description": {
+    "en": "e6e9b06c",
+    "pl": "Dzisiaj Festiwal Zimowy! Nie spóźnij się, zaczyna się po 12:00. Aby rozpocząć zabawę, znajdź Bernarda na rynku (przed ratuszem)."
+  },
+  "Quest.AWarmWelcome.Name": {
+    "en": "becd9a33",
+    "pl": "Ciepłe powitanie"
+  },
+  "Quest.AWheelyBigProblem.Description": {
+    "en": "861f71e3",
+    "pl": "W dziczy stoi dziwny człowiek. Mówi, że będę móc korzystać z jego taksówki, jeśli znajdę do niej koło."
+  },
+  "Quest.AWheelyBigProblem.Name": {
+    "en": "73327032",
+    "pl": "Problem kołem się toczy"
+  },
+  "Quest.AWheelyBigProblem.OverrideTurnInText": {
+    "en": "3824792d",
+    "pl": "Znajdź zgubione koło na wschodzie"
+  },
+  "Quest.AwNuts.BBDescription": {
+    "en": "e114ec4b",
+    "pl": "Ostatnio eksperymentuję i robię kusze z różnych materiałów. Okazuje się, że olej z <color=#39CCFF>orzeszków ziemnych</color> świetnie poleruje świeżo ciosane drewno. Sam bym po nie poszedł, ale dokucza mi chore kolano. Kto przyniesie mi <color=#39CCFF>5 orzeszków ziemnych</color>, dostanie godziwą zapłatę."
+  },
+  "Quest.AwNuts.Description": {
+    "en": "3f744783",
+    "pl": "Rel'Tar potrzebuje <color=#39CCFF>orzeszków ziemnych</color> do polerowania kusz! Przynieś mu <color=#39CCFF>5 orzeszków ziemnych</color>."
+  },
+  "Quest.AwNuts.EndText": {
+    "en": "e0b70288",
+    "pl": "O, to ty! Jednak można na tobie polegać, co? Wielkie dzięki, przyjmij to za fatygę."
+  },
+  "Quest.AwNuts.Name": {
+    "en": "66a2b886",
+    "pl": "Twardy orzech"
+  },
+  "Quest.AwTrenchNuts.BBDescription": {
+    "en": "87f471db",
+    "pl": "Wiecie, na co miałbym teraz ochotę? Żeby ktoś przyniósł mi <color=#3969ff>orzechy głębinowe</color>! Nie będę zachłanny, wystarczy <color=#3969ff>5 orzechów głębinowych</color>. W zamian moja dozgonna wdzięczność i mała nagroda!"
+  },
+  "Quest.AwTrenchNuts.Description": {
+    "en": "c0882a1a",
+    "pl": "Trent ma ochotę na <color=#3969ff>orzechy głębinowe</color>. Przynieś mu <color=#3969ff>5 orzechów głębinowych</color>."
+  },
+  "Quest.AwTrenchNuts.EndText": {
+    "en": "7b2f147a",
+    "pl": "To orzechy głębinowe? Nie mogę się doczekać, aż je rozłupię i przekąszę! Należy ci się nagroda!"
+  },
+  "Quest.AwTrenchNuts.Name": {
+    "en": "13f8c81a",
+    "pl": "Głębinowy orzech do zgryzienia"
+  },
+  "Quest.AxingAFavor.BBDescription": {
+    "en": "a45e100d",
+    "pl": "No więc... mój topór do drewna trochę się popsuł... Jesienią rąbię go po prostu tak dużo! Naprawdę potrzebuję nowego. Czy ktoś może mi przynieść <color=#39CCFF>1 żelazny topór</color>? Bardzo proszę i dziękuję!"
+  },
+  "Quest.AxingAFavor.Description": {
+    "en": "18b97a07",
+    "pl": "Liam potrzebuje topora do rąbania drewna! Przynieś mu <color=#39CCFF>1 żelazny topór</color>."
+  },
+  "Quest.AxingAFavor.EndText": {
+    "en": "73c0f9cc",
+    "pl": "O, nowy topór. Wielkie dzięki, powinien wytrzymać... przynajmniej chwilę. Oczywiście oto zapłata."
+  },
+  "Quest.AxingAFavor.Name": {
+    "en": "7c6b507f",
+    "pl": "Przysługa z topora"
+  },
+  "Quest.AxingAFavor.OverrideTurnInText": {
+    "en": "54121f79",
+    "pl": "Przynieś Liamowi 1 żelazny topór"
+  },
+  "Quest.BabyDragonChow.Description": {
+    "en": "c6be9132",
+    "pl": "Kitty prosiła, żeby zajrzeć do niej jutro po karmę dla smoka. Muszę ją znowu znaleźć i z nią porozmawiać."
+  },
+  "Quest.BabyDragonChow.EndText": {
+    "en": "97c30bdf",
+    "pl": "Wracasz po karmę dla smoka, miau? Dobrze, że pamiętasz, bo twoje smoczątko ją pokooocha, miau! Proszę!"
+  },
+  "Quest.BabyDragonChow.FarewellText.00": {
+    "en": "1fafca32",
+    "pl": "Dziękuję, Kitty!"
+  },
+  "Quest.BabyDragonChow.FarewellText.01": {
+    "en": "36210bbc",
+    "pl": "Papka z ryby... pycha..."
+  },
+  "Quest.BabyDragonChow.Name": {
+    "en": "8279ee87",
+    "pl": "Karma dla smoczątka"
+  },
+  "Quest.BabyDragonChow.OverrideTurnInText": {
+    "en": "0212fd5c",
+    "pl": "Wróć do Kitty po karmę dla smoka"
+  },
+  "Quest.BabyDragonChow.ProgressRequirements": {
+    "en": "ca9ab4fc",
+    "pl": "Zajrzyj jutro do Kitty"
+  },
+  "Quest.BackScratching.Description": {
+    "en": "93544f9b",
+    "pl": "Mari mówi, że Edwin nie jest jej winien pieniędzy, tylko elfie winogrona. Muszę porozmawiać z Edwinem i dowiedzieć się o nich więcej."
+  },
+  "Quest.BackScratching.EndText": {
+    "en": "ae44d680",
+    "pl": "Heheh <i>*hik*</i>. Mari to dobra kobieta, ale Ludzie potrafią być naiwni.[]Pewnie, że obiecałem wyhodować jej elfie winogrona... Zapomniałem tylko wspomnieć, że nie wiem, jak to się robi. To była zwykła pomyłka, <i>*hik*</i> naprawdę![]Ty znasz się na uprawie, co nie? No to zobaczmy, czy sobie z tym poradzisz! Heh. W mojej rodzinnej wiosce my, Elfy, mieliśmy takie powiedzenie...[]W przekładzie na wspólną mowę brzmi ono: \"Ręka rękę myje\". Co ty na to? <i>*hik*</i>. Weź po prostu te <color=#39CCFF>nasiona winogron</color> i posadź je na farmie.[]Spokojnie. To magiczne elfie winogrona, rosną <i>zaledwie jedną noc</i>, heh."
+  },
+  "Quest.BackScratching.FarewellText.00": {
+    "en": "eef5f89b",
+    "pl": "Pokaż więc te nasiona."
+  },
+  "Quest.BackScratching.FarewellText.01": {
+    "en": "281ec650",
+    "pl": "Dobrze, spróbuję."
+  },
+  "Quest.BackScratching.Name": {
+    "en": "3e12dfd3",
+    "pl": "Ręka rękę myje"
+  },
+  "Quest.BackScratching.OverrideTurnInText": {
+    "en": "9d5424f4",
+    "pl": "Porozmawiaj z Edwinem o winogronach"
+  },
+  "Quest.BackToAmanda.Description": {
+    "en": "8716f104",
+    "pl": "Edwin z tawerny nie zna nelvariańskiego i nie przetłumaczy księgi. Wrócę do Amandy w bibliotece i zapytam, czy ma jakiś inny pomysł."
+  },
+  "Quest.BackToAmanda.EndText": {
+    "en": "b395c256",
+    "pl": "Czyli ten facet to był niewypał, co? No cóż, przynajmniej warto było spróbować.[]...Co? Nie patrz tak na mnie! Pomogłam, jak umiałam![]...[]...No dobra. Jeśli <i>naprawdę</i> chcesz się dowiedzieć, co tam jest napisane, przychodzi mi do głowy jeszcze tylko jedna rzecz.[]Oczywiście nie licz na to, że zadziała ani że to w ogóle możliwe. Ale podobno istnieje legendarny artefakt zwany <color=#39CCFF>Kamieniem Języków</color>.[]To zaczarowany kamień, dzięki któremu jego posiadacz rozumie każdy język. Dla mnie brzmi to śmiesznie, ale to chyba twoja najlepsza szansa.[]Jeśli ktoś wie o nim coś więcej, to tylko <i>ktoś, kto zjeździł cały świat i dobrze zna się na rzadkich albo <b>drogich</b> reliktach</i>.[]Może któryś z kupców. Tylko nie rób sobie nadziei. Nawet jeśli kamień istnieje, jakie są szanse, że ktoś w Sun Haven coś o nim wie?"
+  },
+  "Quest.BackToAmanda.FarewellText": {
+    "en": "5c9d6eb8",
+    "pl": "Właściwie to chyba znam kogoś takiego."
+  },
+  "Quest.BackToAmanda.Name": {
+    "en": "4f87f7f0",
+    "pl": "Z powrotem do Amandy"
+  },
+  "Quest.BackToTheLibrary.Description": {
+    "en": "d9ea6ba8",
+    "pl": "Mam Kamień Języków, więc czas sprawdzić, czy da się przetłumaczyć nelvariańską księgę. Muszę wrócić do Amandy i jeszcze raz obejrzeć tekst."
+  },
+  "Quest.BackToTheLibrary.Name": {
+    "en": "6a43b31d",
+    "pl": "Z powrotem do biblioteki"
+  },
+  "Quest.BackToTheLibrary.OverrideTurnInText": {
+    "en": "f51c7f9d",
+    "pl": "Wróć do Amandy w bibliotece."
+  },
+  "Quest.BadWingDay.BBDescription": {
+    "en": "d973fb40",
+    "pl": "Mam okropny kłopot. Od suchego powietrza w Sun Haven pióra na moich skrzydłach robią się kruche. Słyszałam, że doskonale pomagają na to maliny. Czy ktoś mógłby mi przynieść <color=#3969ff>12 malin</color>? Obiecuję, że to się opłaci."
+  },
+  "Quest.BadWingDay.Description": {
+    "en": "f0e3fc16",
+    "pl": "Miyeon potrzebuje malin do pielęgnacji skrzydeł. Przynieś jej <color=#39CCFF>12 malin</color>."
+  },
+  "Quest.BadWingDay.EndText": {
+    "en": "0853d198",
+    "pl": "O-och, masz dla mnie maliny! Bardzo ci dziękuję, XX... moje skrzydła znów będą <i>idealne</i>.  ... Proszę, weź to. Zasługujesz na to."
+  },
+  "Quest.BadWingDay.Name": {
+    "en": "90c59edb",
+    "pl": "Zły dzień na skrzydła"
+  },
+  "Quest.BagOfKittenNip.EndText": {
+    "en": "6b503145",
+    "pl": "Dla Kitty, miau?[]CHWILA! Nawet nie wiedziałam, że to zgubiłam!! Bardzo, bardzo dziękuję, XX! Kitty używa tego czasem w nocy, żeby lepiej zasnąć, miau."
+  },
+  "Quest.BakerAtWork.Description": {
+    "en": "dd658c72",
+    "pl": "Liam upiecze dla Claude'a pyszny chleb pomidorowy. Zajrzę do niego jutro i odbiorę gotowy bochenek."
+  },
+  "Quest.BakerAtWork.EndText": {
+    "en": "61a1aa0e",
+    "pl": "Proszę bardzo. Świeżutki, prosto z porannego wypieku! I jeden z moich najlepszych. Chleb pomidorowy zwykle robi się z odrobiną oleju czosnkowego, ale Claude zawsze prosi, żeby go pominąć. Mówi, że tak jest lepszy.[]... No cóż. Nie będę mówił klientowi, jaki chleb ma lubić.[]Ale zanieś mu go od razu! Widziałem, że Claude szedł <color=#39CCFF>do domu</color>. Może dostarczysz mu go pod same drzwi?"
+  },
+  "Quest.BakerAtWork.FarewellText.00": {
+    "en": "60954603",
+    "pl": "Zaniosę mu go prosto do domu!"
+  },
+  "Quest.BakerAtWork.FarewellText.01": {
+    "en": "974132e4",
+    "pl": "Chleb pomidorowy. Dziwne."
+  },
+  "Quest.BakerAtWork.Name": {
+    "en": "4f492ecf",
+    "pl": "Piekarz przy pracy"
+  },
+  "Quest.BakerAtWork.OverrideTurnInText": {
+    "en": "028e720b",
+    "pl": "Odbierz od Liama chleb dla Claude'a"
+  },
+  "Quest.BakerAtWork.ProgressRequirements": {
+    "en": "966aa88f",
+    "pl": "Zajrzyj jutro do Liama"
+  },
+  "Quest.BarracksHelmetShortage.BBDescription": {
+    "en": "210f4a6b",
+    "pl": "POTRZEBNE: <color=#39CCFF>5</color> solidnie wykonanych <color=#39CCFF>miedzianych hełmów</color> do szkoleń. Proszę dostarczyć Rozie w koszarach."
+  },
+  "Quest.BarracksHelmetShortage.Description": {
+    "en": "3d482f55",
+    "pl": "Wykuj <color=#39CCFF>5 miedzianych hełmów</color> i zanieś je Rozie do koszar."
+  },
+  "Quest.BarracksHelmetShortage.EndText": {
+    "en": "bc4dfb41",
+    "pl": "To hełmy, o które prosiłam? Wspaniale, oto zapłata.[]Hej, są naprawdę porządnie zrobione! Na pewno będziemy jeszcze potrzebować zaopatrzenia, więc zaglądaj tu od czasu do czasu. Czasem wywieszam też ogłoszenia na tablicy."
+  },
+  "Quest.BarracksHelmetShortage.Name": {
+    "en": "4db1c253",
+    "pl": "Koszary: brak hełmów"
+  },
+  "Quest.BarracksSwordShortage.BBDescription": {
+    "en": "4915affa",
+    "pl": "Pilnie potrzebne: <color=#39CCFF>3 żelazne miecze</color> do szkolenia nowych rekrutów. Po zapłatę proszę zgłosić się do Rozy w koszarach."
+  },
+  "Quest.BarracksSwordShortage.Description": {
+    "en": "42576b39",
+    "pl": "Wykuj <color=#39CCFF>3 żelazne miecze</color> i zanieś je Rozie do koszar."
+  },
+  "Quest.BarracksSwordShortage.EndText": {
+    "en": "b38a8f9b",
+    "pl": "Dobra robota. Widzę, że można na tobie polegać. To dla ciebie za fatygę."
+  },
+  "Quest.BarracksSwordShortage.Name": {
+    "en": "9f41c22a",
+    "pl": "Koszary: brak mieczy"
+  },
+  "Quest.BassBase.BBDescription": {
+    "en": "a65f92c1",
+    "pl": "Ja i Topi budujemy zamek, ale chcemy mieć potwora w fosie. Yyy, <color=#39CCFF>kwitnący okoń</color> byłby dość strasznym potworem, ale ja i Topi nie umiemy łowić! Czy ktoś może nam przynieść <color=#39CCFF>1 kwitnącego okonia</color>?"
+  },
+  "Quest.BassBase.Description": {
+    "en": "61e0b990",
+    "pl": "Twoje dziecko potrzebuje potwora do zamkowej fosy. Przynieś mu <color=#39CCFF>1 kwitnącego okonia</color>."
+  },
+  "Quest.BassBase.EndText": {
+    "en": "7a30c01a",
+    "pl": "Łooo, ale WIELKA ryba!! Mam nadzieję, że ja i Topi zrobiliśmy dość dużą fosę! Dzięki za pomoc, PPP! Proszę, to nagroda specjalnie dla ciebie!"
+  },
+  "Quest.BassBase.Name": {
+    "en": "a419f3ad",
+    "pl": "Okoniowa twierdza"
+  },
+  "Quest.BeamMeUp.BBDescription": {
+    "en": "cc66caf3",
+    "pl": "Jak wielu z was zapewne wie, nasz ratusz jest dość stary. To solidny budynek, ale w letnim upale niektóre stare belki zaczynają się kruszyć. Czy ktoś o odpowiednich umiejętnościach mógłby przynieść mi <color=#39CCFF>4 drewniane belki</color>, abyśmy mogli zacząć naprawy? Serdecznie dziękuję."
+  },
+  "Quest.BeamMeUp.Description": {
+    "en": "d9fde30e",
+    "pl": "Bernard potrzebuje nowych drewnianych belek do naprawy ratusza. Przynieś mu <color=#39CCFF>4 drewniane belki</color>."
+  },
+  "Quest.BeamMeUp.EndText": {
+    "en": "6e56d7f2",
+    "pl": "Ach, XX! Masz belki, o które prosiłem! Znakomicie, znakomicie! Zaraz poproszę Emmetta, by wymienił te kłopotliwe. A tobie, jak sądzę, należy się zapłata."
+  },
+  "Quest.BeamMeUp.Name": {
+    "en": "aba166e2",
+    "pl": "Belka do belki"
+  },
+  "Quest.BeamMeUp.OverrideTurnInText": {
+    "en": "56447af9",
+    "pl": "Przynieś Bernardowi 4 drewniane belki"
+  },
+  "Quest.BeansTheMagicalFruit.Description": {
+    "en": "606e4f2f",
+    "pl": "W mojej skrzynce pojawił się tajemniczy list z prośbą, by znaleźć i podlać jakieś magiczne fasolki. Rosną na samym skraju miasteczka, przy ulicy biegnącej w prawo od ratusza."
+  },
+  "Quest.BeansTheMagicalFruit.Name": {
+    "en": "c50f4e28",
+    "pl": "Magiczne fasolki"
+  },
+  "Quest.BeansTheMagicalFruit.OverrideTurnInText": {
+    "en": "3dfecbab",
+    "pl": "Idź drogą na północny wschód od ratusza"
+  },
+  "Quest.BeesKnees.BBDescription": {
+    "en": "9db97c41",
+    "pl": "Witaj, Sun Haven! Szukam świeżego <color=#39CCFF>miodu</color> do herbaty. Jeśli ktoś z sąsiadów będzie tak miły i mi go przyniesie, chętnie się odwdzięczę. Dziękuję!"
+  },
+  "Quest.BeesKnees.Description": {
+    "en": "57345f7d",
+    "pl": "Jun prosi o świeży <color=#39CCFF>miód</color> do herbaty. Przynieś mu <color=#39CCFF>miód</color>."
+  },
+  "Quest.BeesKnees.EndText": {
+    "en": "e6ff66bd",
+    "pl": "Och, wygląda pysznie. Mam nadzieję, że to nie był dla ciebie kłopot, XX![]W każdym razie bardzo dziękuję. Przyjmij drobiazg za pomoc."
+  },
+  "Quest.BeesKnees.Name": {
+    "en": "873a86d8",
+    "pl": "Miód w uszach"
+  },
+  "Quest.AGiftForYou.Zaria.01": {
+    "en": "fb726be5",
+    "pl": "Heh. Znalazłam dziś rano na drzewie cytrynę. Przypomniała mi o tobie, XX."
+  },
+  "Quest.AGiftForYou.Zaria.02": {
+    "en": "6765b623",
+    "pl": "Lepiej dużo pij, XX. Nie chcesz się tam wysuszyć na wiór, rozumiesz?"
+  },
+  "Quest.AGiftForYou.Zaria.03": {
+    "en": "13265c31",
+    "pl": "Zaparzyłam rano herbatę... A potem zauważyłam, że nie zrobiłam jej dla ciebie. Więc... dla ciebie też zaparzyłam. Proszę!"
+  },
+  "Quest.AGiftForYou.Karish.01": {
+    "en": "3d068574",
+    "pl": "Hej, widziałem, że często łowisz ryby! Znalazłem niesamowitą przynętę, przyda ci się, ha!"
+  },
+  "Quest.AGiftForYou.Karish.02": {
+    "en": "0676baed",
+    "pl": "XX... Wiesz, że jak zaniesiesz rybę tej pani z tawerny, to jej mąż ją GOTUJE?? Patrz na to!"
+  },
+  "Quest.AGiftForYou.Elyssia.01": {
+    "en": "594c7f5c",
+    "pl": "Zamówiłam jedzenie z dostawą! Opłata z miasta była zabójcza, ale warto. Uwierz mi!"
+  },
+  "Quest.AGiftForYou.Elyssia.02": {
+    "en": "5317a7d9",
+    "pl": "Próbowałam zrobić gofry na śniadanie... Mam nadzieję, że się udały, heheh..."
+  },
+  "Quest.AGiftForYou.Elyssia.03": {
+    "en": "791f9617",
+    "pl": "Och, patrz, co znalazłam ostatnio w mieście! Przyda ci się coś takiego, prawda? Elyssia dobrze się spisała?"
+  },
+  "Quest.AGiftForYou.Elyssia.04": {
+    "en": "548f476e",
+    "pl": "Piekarz z miasta dał mi pudełko babeczek, bo pomogłam rozwiązać zagadkę przestępstwa w jego piekarni. Kilka zostawiłam dla ciebie!"
+  },
+  "Quest.AGiftForYou.Thorian.01": {
+    "en": "dbad2e92",
+    "pl": "Zacznij dzień z siłą, XX. Potrzebujesz energii."
+  },
+  "Quest.AGiftForYou.Thorian.02": {
+    "en": "d1b37995",
+    "pl": "Proszę, kwiat dla ciebie, kochanie. Świeży jak moja miłość do ciebie, bez względu na upływ dni."
+  }
+}
