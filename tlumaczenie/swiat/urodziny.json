@@ -1,0 +1,842 @@
+{
+  "Birthday.Anne.OL.End": {
+    "en": "bd324960",
+    "pl": "Wszystkiego najlepszego, XX! Mam nadzieję, że to był świetny dzień."
+  },
+  "Birthday.Anne.OL.GiveGift": {
+    "en": "dd3408bf",
+    "pl": "Zawsze daję najlepsze prezenty. Warto było na mnie postawić!"
+  },
+  "Birthday.Anne.OL.PostCake": {
+    "en": "17fb937c",
+    "pl": "Przykro mi, że się starzejesz, XX. Ale może w tym roku twoje życzenie się spełni?"
+  },
+  "Birthday.Anne.OL.PostGiveGift": {
+    "en": "6d4bd0d6",
+    "pl": "Spełnienie marzeń, prawda? Wszystkiego najlepszego!"
+  },
+  "Birthday.Anne.OL.PreCake": {
+    "en": "c25bb1d0",
+    "pl": "No już, na co czekasz? Zdmuchnij świeczki!"
+  },
+  "Birthday.Bernard.OL.End": {
+    "en": "f17ee144",
+    "pl": "Ach, skoro z piñatą już koniec, to chyba zamyka nasze urodzinowe uroczystości. Mam szczerą nadzieję, że to była dobra zabawa, XX. Oczywiście zostaniemy wszyscy tak długo, jak ty. Wyjdź śmiało z karczmy, kiedy zechcesz wrócić do domu."
+  },
+  "Birthday.Bernard.OL.Gifts": {
+    "en": "4e854d4a",
+    "pl": "Świeczki zdmuchnięte, więc pora na prezenty![]Zaczynamy z prezentami, XX?"
+  },
+  "Birthday.Bernard.OL.Pinata": {
+    "en": "f910777c",
+    "pl": "Podobają ci się prezenty, XX? Jeśli masz już za sobą rozmowy ze wszystkimi, możemy bawić się dalej! Ale najpierw upewnij się, że masz już wszystkie prezenty![]<i>Czy przejść do dalszej części przyjęcia? Jeśli z kimś jeszcze nie udało ci się porozmawiać, jego prezent przepadnie!</i>"
+  },
+  "Birthday.Bernard.OL.PinataStarted": {
+    "en": "90828da3",
+    "pl": "Doskonale! W takim razie zaczynajmy od razu, dobrze?"
+  },
+  "Birthday.Bernard.OL.PreCake": {
+    "en": "616aabca",
+    "pl": "Wszyscy czekamy, XX! Zdmuchnij świeczki!"
+  },
+  "Birthday.Bernard.OL.Start": {
+    "en": "6624a6ea",
+    "pl": "Ale emocje! Podejdź po prostu do każdego i porozmawiaj, żeby dostać prezent![]Do dzieła, otwieraj prezenty!"
+  },
+  "Birthday.Cake.D1": {
+    "en": "901b1b1e",
+    "pl": "<i>Jakie będzie twoje urodzinowe życzenie? Pamiętaj, co mówiła Lucia: pomyśl o czymś, dzięki czemu Sun Haven będzie jeszcze lepsze!</i>"
+  },
+  "Birthday.Cake.D2": {
+    "en": "375d4061",
+    "pl": "Hura!! Wszystkiego najlepszego, XX!!"
+  },
+  "Birthday.Cake.D3": {
+    "en": "25b58e88",
+    "pl": "Częstujcie się wszyscy tortem!"
+  },
+  "Birthday.Cake.Wish.01": {
+    "en": "c4def833",
+    "pl": "Wprowadzą się nowi sąsiedzi."
+  },
+  "Birthday.Cake.Wish.02": {
+    "en": "aa62c6b8",
+    "pl": "Emmett w końcu kupi sobie dom."
+  },
+  "Birthday.Cake.Wish.03": {
+    "en": "e38ec515",
+    "pl": "Elios zaprosi mnie na randkę."
+  },
+  "Birthday.Cake.Wish.04": {
+    "en": "415f982a",
+    "pl": "Nikt nigdy nie dorówna mi w walce!"
+  },
+  "Birthday.Cake.Wish.05": {
+    "en": "dce889b3",
+    "pl": "Stanę się Smokiem Strażnikiem."
+  },
+  "Birthday.Cake.Wish.06": {
+    "en": "4b3fc9e3",
+    "pl": "Dostanę NIESKOŃCZONĄ MANĘ!"
+  },
+  "Birthday.Cake.Wish.07": {
+    "en": "45c729d0",
+    "pl": "Moje plony będą rosły natychmiast."
+  },
+  "Birthday.Cake.Wish.08": {
+    "en": "9209cd97",
+    "pl": "Wezmę ślub z moją prawdziwą miłością."
+  },
+  "Birthday.Cake.Wish.09": {
+    "en": "54d109b7",
+    "pl": "Nikt nigdy nie dorówna mi w magii!"
+  },
+  "Birthday.Cake.Wish.10": {
+    "en": "45772270",
+    "pl": "Zdobędę najwyższy poziom wędkarstwa... bez ŁOWIENIA ryb!"
+  },
+  "Birthday.Cake.Wish.11": {
+    "en": "68cb37c0",
+    "pl": "Mój dom na farmie zamieni się w rezydencję."
+  },
+  "Birthday.Cake.Wish.12": {
+    "en": "97c8ff9d",
+    "pl": "Zacznę rządzić Sun Haven."
+  },
+  "Birthday.Cake.Wish.13": {
+    "en": "2db41896",
+    "pl": "Wyhoduję największy kłos pszenicy na świecie."
+  },
+  "Birthday.Cake.Wish.14": {
+    "en": "8a2467f0",
+    "pl": "Yyy... może tyranozaur jako pupil?"
+  },
+  "Birthday.Cake.Wish.15": {
+    "en": "e359c8fb",
+    "pl": "Znajdę na farmie kopalnię złota."
+  },
+  "Birthday.Cake.Wish.16": {
+    "en": "bf0096a0",
+    "pl": "W moją farmę uderzy meteoryt. Z budyniu."
+  },
+  "Birthday.Catherine.OL.End": {
+    "en": "07c60e46",
+    "pl": "Mam nadzieję, że twoje następne urodziny będą równie cudowne jak te!"
+  },
+  "Birthday.Catherine.OL.GiveGift": {
+    "en": "e76057f3",
+    "pl": "To tylko drobiazg, który zrobiłam dla ciebie na szybko, XX! Mam nadzieję, że ci się spodoba!"
+  },
+  "Birthday.Catherine.OL.PostCake": {
+    "en": "8e4b87df",
+    "pl": "Ciekawe, jakie było twoje życzenie... hmm...[]Nieskończona mana? Plony rosnące w mig?? To musi być coś dobrego!"
+  },
+  "Birthday.Catherine.OL.PostGiveGift": {
+    "en": "342d14b2",
+    "pl": "Mam nadzieję, że mój prezent ci się podoba! Wszystkiego najlepszego."
+  },
+  "Birthday.Catherine.OL.PreCake": {
+    "en": "8410b21b",
+    "pl": "Jakie będzie twoje urodzinowe życzenie, XX? Nie, nie mów mi, bo się nie spełni!"
+  },
+  "Birthday.Claude..OL.End": {
+    "en": "44cec633",
+    "pl": "Wszystkiego najlepszego i tak dalej."
+  },
+  "Birthday.Claude..OL.PreCake": {
+    "en": "b6ae6f2d",
+    "pl": "Lucia urządziła kiedyś coś takiego na moje urodziny. Wszyscy musieliśmy nosić te niedorzeczne spiczaste czapeczki i przypinać Emmettowi ogon. Szczerze mówiąc, bawiłem się całkiem nieźle."
+  },
+  "Birthday.Claude.OL.GiveGift": {
+    "en": "e2bd66a7",
+    "pl": "Mam coś dla ciebie na urodziny. Nie jestem pewien, czy ci się spodoba, ale mam taką nadzieję."
+  },
+  "Birthday.Claude.OL.PostCake": {
+    "en": "aa9ac079",
+    "pl": "Chyba nie należy nikomu mówić, jakie się miało życzenie."
+  },
+  "Birthday.Claude.OL.PostGiveGift": {
+    "en": "664a5581",
+    "pl": "Dobrze się bawisz? Mam nadzieję, że prezent się udał."
+  },
+  "Birthday.Darius.OL.End": {
+    "en": "01abff5e",
+    "pl": "Świętujecie urodziny pokazem przemocy? Intrygujące, nawet jeśli atakujecie zwykłą kukłę."
+  },
+  "Birthday.Darius.OL.GiveGift": {
+    "en": "a61767cf",
+    "pl": "Skromna uroczystość. Oczywiście, że mam prezent. Masz mnie za nieudolnego?"
+  },
+  "Birthday.Darius.OL.PostCake": {
+    "en": "ca3df1e7",
+    "pl": "Ten tort nie umywa się do wypieków królewskich kucharzy z Zamku Withergate.[]...Muszę wziąć jeszcze kawałek, choćby po to, by potwierdzić, jak bardzo jest gorszy."
+  },
+  "Birthday.Darius.OL.PostGiveGift": {
+    "en": "68417882",
+    "pl": "Prezent już ode mnie masz, czyż nie?"
+  },
+  "Birthday.Darius.OL.PreCake": {
+    "en": "ea16003a",
+    "pl": "Pospiesz się i zdmuchnij świeczki. Chciałbym skosztować tego, co w tych stronach uchodzi za tort."
+  },
+  "Birthday.Donovan.OL.End": {
+    "en": "6a8b6b05",
+    "pl": "Ja cię, ale masz uderzenie! I mamy tyle CUKIERKÓW! Twoje urodziny są super."
+  },
+  "Birthday.Donovan.OL.GiveGift": {
+    "en": "b17a7be0",
+    "pl": "Hej! Świetna impreza! Mam dla ciebie coś małego, taki prezent. Na urodziny. Prezent urodzinowy, łapiesz?"
+  },
+  "Birthday.Donovan.OL.PostCake": {
+    "en": "26ba6f4e",
+    "pl": "Więc to już, co? Kolejny rok na karku? Lipa. Ale przynajmniej wszyscy dostaną tort!"
+  },
+  "Birthday.Donovan.OL.PostGiveGift": {
+    "en": "d204a4ef",
+    "pl": "I jak tegoroczne łupy, XX? Same fajne rzeczy, prawda?"
+  },
+  "Birthday.Donovan.OL.PreCake": {
+    "en": "cb5c1872",
+    "pl": "Ale super! Przytulna karczma, olbrzymi tort... W zeszłym roku na urodziny Slobert dał mi oponę. A potem sam ją zjadł i nie zostawił mi ani kawałka!"
+  },
+  "Birthday.Edwin.OL": {
+    "en": "ca2f7fe9",
+    "pl": "Hę? Wybacz, nie przestaję pić dla żadnej urodzinowej <i>*hik!*</i> imprezy."
+  },
+  "Birthday.Edwin.OL.End": {
+    "en": "56da2988",
+    "pl": "<i>*hik!*</i> Szego najepszego, farma. <i>*hik!*</i>. Za kolejny <i>*hik!*</i> roczek i kolejny <i>*hik!*</i> kieliszszek. Zdrówko."
+  },
+  "Birthday.Edwin.OL.Gifts": {
+    "en": "1548bfca",
+    "pl": "Hę? Nie, <i>*hik!*</i>, ode mnie prezentu ni ma..."
+  },
+  "Birthday.Elyssia.OL.End": {
+    "en": "419bb78f",
+    "pl": "Skoro z piñatą już koniec, mogę zrobić małą scenę na twoim przyjęciu i... Kazać wyprowadzić stąd Thoriana w kajdanach?"
+  },
+  "Birthday.Elyssia.OL.GiveGift": {
+    "en": "b8a583c2",
+    "pl": "Poszłam po ten prezent do jednego z najlepszych sklepów w całym Wielkim Mieście!"
+  },
+  "Birthday.Elyssia.OL.PostCake": {
+    "en": "2e6a4e1b",
+    "pl": "Po prostu wiem, że czeka cię fantastyczny rok, XX! I nie, wcale nie podglądałam!"
+  },
+  "Birthday.Elyssia.OL.PostGiveGift": {
+    "en": "2417c2e5",
+    "pl": "Zasługujesz na to wszystko i jeszcze więcej!"
+  },
+  "Birthday.Elyssia.OL.PreCake": {
+    "en": "e0f00dbc",
+    "pl": "Urodziny są tylko raz w roku, więc baw się na całego!"
+  },
+  "Birthday.EndEvent.D1": {
+    "en": "e54ee24e",
+    "pl": "Hura!!"
+  },
+  "Birthday.EndEvent.D2": {
+    "en": "f17ee144",
+    "pl": "Ach, skoro z piñatą już koniec, to chyba zamyka nasze urodzinowe uroczystości. Mam szczerą nadzieję, że to była dobra zabawa, XX. Oczywiście zostaniemy wszyscy tak długo, jak ty. Wyjdź śmiało z karczmy, kiedy zechcesz wrócić do domu."
+  },
+  "Birthday.Exit.Dialogue": {
+    "en": "63c6c228",
+    "pl": "<i>Czy chcesz już wyjść ze swojego przyjęcia urodzinowego? Jeśli wyjdziesz, przyjęcie się skończy! Upewnij się, że nic już cię tu nie trzyma.</i>"
+  },
+  "Birthday.Intro.D1": {
+    "en": "5025c009",
+    "pl": "Cześć! Arcymagini wysłała mnie po ciebie!"
+  },
+  "Birthday.Intro.D2": {
+    "en": "6895e19a",
+    "pl": "Nie wolno mi powiedzieć! Ale to bardzo pilne, musisz iść do <color=#39CCFF>karczmy</color>. Może szykujemy coś naprawdę wyjątkowego, a może nie! Eh, chyba nie wolno mi było tego mówić."
+  },
+  "Birthday.Intro.D3": {
+    "en": "c2d06355",
+    "pl": "Nie wiem, a masz coś na sumieniu, heh?[]Ale to bardzo pilne, musisz iść do <color=#39CCFF>karczmy</color>. Może szykujemy coś naprawdę wyjątkowego, a może nie! Eh, chyba nie wolno mi było tego mówić."
+  },
+  "Birthday.Intro.D4": {
+    "en": "4c5b0060",
+    "pl": "Zgadza się! Przyjdź jak najszybciej! Oczywiście zrozumiemy, jeśli nie dasz rady, ale szykowaliśmy wszystko dla ciebie całą noc![]Eh, tego chyba też nie wolno mi było mówić. Trudno! Ale przyjdź, dobra? Będę stał przed karczmą i na ciebie czekał. Zagadaj do mnie, kiedy będzie można zaczynać, dobra?[]A! Zadbaj o to, żeby <color=#3969ff>mieć dużo miejsca w ekwipunku</color> na wszystko, co na pewno dostaniesz, heh!"
+  },
+  "Birthday.Intro.O1B": {
+    "en": "cc37a187",
+    "pl": "Oj... mam kłopoty?"
+  },
+  "Birthday.Intro.O2": {
+    "en": "e8461f17",
+    "pl": "Karczma?"
+  },
+  "Birthday.Intro.O4A": {
+    "en": "6701b3bc",
+    "pl": "Będę tam, jak tylko się da."
+  },
+  "Birthday.Intro.O4B": {
+    "en": "86a482db",
+    "pl": "Zobaczymy, czy znajdę czas."
+  },
+  "Birthday.Iris.OL.End": {
+    "en": "cb3126f1",
+    "pl": "Okładanie pudełka pełnego cukierków to na pewno nie jest coś, do czego przywykłam na urodzinach, ale każda kultura jest inna."
+  },
+  "Birthday.Iris.OL.GiveGift": {
+    "en": "4e5ec051",
+    "pl": "To dla ciebie z okazji twojego wyjątkowego dnia, XX. Mam nadzieję, że ci się spodoba."
+  },
+  "Birthday.Iris.OL.PostCake": {
+    "en": "18b492a3",
+    "pl": "Nie wiedziałam, że kawałek tortu dostaje <i>każdy</i>. Wyobrażałam sobie, że spróbujesz zjeść cały...[]Przyznam, że o wiele bardziej wolę, kiedy dzielimy się wszyscy. Tak jest bardziej wspólnotowo, zupełnie jak w Nel'Vari."
+  },
+  "Birthday.Iris.OL.PostGiveGift": {
+    "en": "61e921b7",
+    "pl": "Czy mój prezent spełnił oczekiwania, XX?"
+  },
+  "Birthday.Iris.OL.PreCake": {
+    "en": "44517f23",
+    "pl": "Świętowanie urodzin przez podpalenie tortu? Bardzo interesujące."
+  },
+  "Birthday.Jun.OL.End": {
+    "en": "dfca9a0f",
+    "pl": "Wszystkiego najlepszego! Oby było ich jeszcze wiele!"
+  },
+  "Birthday.Jun.OL.GiveGift": {
+    "en": "69262efa",
+    "pl": "Czy to najszczęśliwsze urodziny na świecie, XX? Długo myślałem, co ci podarować!"
+  },
+  "Birthday.Jun.OL.PostCake": {
+    "en": "53023d49",
+    "pl": "Co za cudowne przyjęcie! Życzę ci szczęśliwych urodzin, XX."
+  },
+  "Birthday.Jun.OL.PostGiveGift": {
+    "en": "13c8fcbc",
+    "pl": "Ciesz się urodzinami, XX! Są tylko raz w roku!"
+  },
+  "Birthday.Jun.OL.PreCake": {
+    "en": "d7f69f3c",
+    "pl": "Urodziny to taki cudowny czas! Mam nadzieję, że twoje życzenie się spełni, XX."
+  },
+  "Birthday.Kai.OL.End": {
+    "en": "63d55da3",
+    "pl": "Za rok daj mi znać, gdyby przydała się pomoc przy piñacie! Chętnie użyczę ręki. Albo dwóch. Albo trzech..."
+  },
+  "Birthday.Kai.OL.GiveGift": {
+    "en": "a6a8575b",
+    "pl": "Ależ ekscytujące przyjęcie! Nie zapomniałem o prezencie dla ciebie, heh."
+  },
+  "Birthday.Kai.OL.PostCake": {
+    "en": "83ab0cc7",
+    "pl": "Tortu starczy dla wszystkich! Jak cudownie!"
+  },
+  "Birthday.Kai.OL.PostGiveGift": {
+    "en": "f993e93c",
+    "pl": "O, XX, tu jesteś. Mam tu twój prezent... O, czekaj! Zapomniałem, że już ci go dałem!"
+  },
+  "Birthday.Kai.OL.PreCake": {
+    "en": "7f0fb71c",
+    "pl": "Tylu przyjaciół przyszło na twoje urodziny, XX! Chyba wszyscy cię tu lubią."
+  },
+  "Birthday.Karish.OL.End": {
+    "en": "63382a71",
+    "pl": "Tyle pasji i siły w każdym uderzeniu, że aż zapiera dech! Ten smok z papieru i kleju nie miał szans!"
+  },
+  "Birthday.Karish.OL.GiveGift": {
+    "en": "ec473a50",
+    "pl": "Jasne, że mam dla ciebie prezent! Bez prezentu to nie urodziny, no nie?"
+  },
+  "Birthday.Karish.OL.PostCake": {
+    "en": "87aceec1",
+    "pl": "Tort jest niezły, ale trochę suchy..."
+  },
+  "Birthday.Karish.OL.PostGiveGift": {
+    "en": "ed32b175",
+    "pl": "Podoba ci się mój prezent, prawda? PRAWDA?!"
+  },
+  "Birthday.Karish.OL.PreCake": {
+    "en": "8ed31b46",
+    "pl": "Zdmuchnij świeczki jednym potężnym tchem, XX! Wiem, że dasz radę!"
+  },
+  "Birthday.Kitty.OL.End": {
+    "en": "efeb4acc",
+    "pl": "Wszystkiego naj, naj, najlepszego!!"
+  },
+  "Birthday.Kitty.OL.GiveGift": {
+    "en": "aa476a43",
+    "pl": "Nya! Wszystkiego najlepszego, XX! Ja też mam dla ciebie prezent! Otwórz!"
+  },
+  "Birthday.Kitty.OL.PostCake": {
+    "en": "f133896d",
+    "pl": "Tort urodzinowy jest taki pyszny, nya. Urodziny powinny być u ciebie częściej!"
+  },
+  "Birthday.Kitty.OL.PostGiveGift": {
+    "en": "ebfc665d",
+    "pl": "Nyaa! Mam nadzieję, że mój prezent ci się podoba, XX! Bardzo, bardzo długo nad nim myślałam!"
+  },
+  "Birthday.Kitty.OL.PreCake": {
+    "en": "8a4122e6",
+    "pl": "Na każde urodziny mam to samo życzenie, nya. Poznać więcej uroczych przyjaciół!"
+  },
+  "Birthday.Liam.OL.End": {
+    "en": "dd7a0198",
+    "pl": "Wszystkiego najlepszego! Za rok znów upiekę ci tort, więc o nic się nie martw, dobrze?"
+  },
+  "Birthday.Liam.OL.GiveGift": {
+    "en": "930341ec",
+    "pl": "Prawie zapomniałem o twoich urodzinach, uff. Dobrze, że dziewczynki mi przypomniały. Ach tak, oto twój prezent!"
+  },
+  "Birthday.Liam.OL.PostCake": {
+    "en": "6e3fc94c",
+    "pl": "Powiedz szczerze, XX. Czy tort jest dobry? Mam wielką nadzieję, że spełnia twoje wymagania!"
+  },
+  "Birthday.Liam.OL.PostGiveGift": {
+    "en": "bc7736d2",
+    "pl": "Dobrze się bawisz, prawda?"
+  },
+  "Birthday.Liam.OL.PreCake": {
+    "en": "d76499e3",
+    "pl": "Mam nadzieję, że tort ci zasmakuje, XX. Starałem się, jak mogłem, żeby na twoje urodziny był wyjątkowo dobry!"
+  },
+  "Birthday.Lucia.OL.End": {
+    "en": "f5f4f1e6",
+    "pl": "Życzę ci szczęśliwych urodzin, XX!"
+  },
+  "Birthday.Lucia.OL.GiveGift": {
+    "en": "6ed4132e",
+    "pl": "Wszystkiego najlepszego, XX! Oczywiście, że mam dla ciebie prezent. No, otwórz!"
+  },
+  "Birthday.Lucia.OL.Pinata": {
+    "en": "19190711",
+    "pl": "Musisz uderzyć trochę mocniej, XX!"
+  },
+  "Birthday.Lucia.OL.PostCake": {
+    "en": "4adcb5af",
+    "pl": "Oby twoje urodzinowe życzenie się spełniło, XX!"
+  },
+  "Birthday.Lucia.OL.PostGiveGift": {
+    "en": "23bb739e",
+    "pl": "Wszystkiego najlepszego dla najwspanialszej farmerskiej duszy w Sun Haven, hehe!"
+  },
+  "Birthday.Lucia.OL.PreCake": {
+    "en": "418cba06",
+    "pl": "Śmiało, XX! Obiecuję, że mojego ognia nie jest aż tak trudno zdmuchnąć, hihi."
+  },
+  "Birthday.Lucius.OL.End": {
+    "en": "5fde6af8",
+    "pl": "Brawo za pokonanie tego okrutnego smoka, XX! A do tego był wypełniony słodkościami. Co za szczęście!"
+  },
+  "Birthday.Lucius.OL.GiveGift": {
+    "en": "94c8647c",
+    "pl": "Wybierając ten prezent, porozumiałem się z samą księżycową matką! No, to i trochę zgadywałem. Mam nadzieję, że ci się spodoba!"
+  },
+  "Birthday.Lucius.OL.PostCake": {
+    "en": "9d0efb05",
+    "pl": "Ooo, jakie było twoje życzenie, XX? Czekaj, nie, nie mów! To znaczy nie, w zasadzie <i>powiedz</i>! Nie, czekaj, zmieniłem zdanie! Nie możesz mi powiedzieć! A możesz?"
+  },
+  "Birthday.Lucius.OL.PostGiveGift": {
+    "en": "e805ea08",
+    "pl": "Daj znać, czy księżycowa matka wybrała dobry prezent. Chętnie przekażę jej, czy trafiła!"
+  },
+  "Birthday.Lucius.OL.PreCake": {
+    "en": "e28fee98",
+    "pl": "Dzięki za zaproszenie, XX! Nigdy wcześniej nie byłem na cudzych urodzinach. No, poza urodzinami żółwicy, z którą przyjaźnię się nad strumieniem w Nel'Vari. Tylko że nie wiem, kiedy naprawdę ma urodziny, więc musiałem coś wymyślić. Ale to co innego! To prawdziwe <i>ludzkie</i> urodziny!"
+  },
+  "Birthday.Lynn.OL.End": {
+    "en": "e54adfb4",
+    "pl": "Wszystkiego najlepszego! To było naprawdę bardzo ekscytujące. Ta... jak to się nazywało? <i>Pin-je-ta</i>? Była fantastyczna!"
+  },
+  "Birthday.Lynn.OL.GiveGift": {
+    "en": "1e03024a",
+    "pl": "Chciałam dać ci coś ładnego z okazji twojego wyjątkowego dnia, XX. Mam nadzieję, że ci się spodoba."
+  },
+  "Birthday.Lynn.OL.PostCake": {
+    "en": "90d66eb2",
+    "pl": "Chyba zachowam swój kawałek tortu na następną wizytę mamy. Hm, jak myślisz, ile czasu kawałek tortu zachowuje świeżość?"
+  },
+  "Birthday.Lynn.OL.PostGiveGift": {
+    "en": "a5cb1aab",
+    "pl": "Masz dużo przyjaciół, prawda, XX? Wszyscy przyszli na twoje urodziny."
+  },
+  "Birthday.Lynn.OL.PreCake": {
+    "en": "89054136",
+    "pl": "Jaki piękny tort urodzinowy. Ludzie w Sun Haven naprawdę o siebie dbają, prawda?"
+  },
+  "Birthday.Mari.OL.End": {
+    "en": "2b7cd954",
+    "pl": "Ta piñata nieźle od ciebie oberwała, a nawet nie ma bałaganu! Brawo."
+  },
+  "Birthday.Mari.OL.Gifts": {
+    "en": "fc2ae5b0",
+    "pl": "Idź po swoje prezenty, XX!"
+  },
+  "Birthday.Mari.OL.PostCake": {
+    "en": "02da66d3",
+    "pl": "Najwyższy czas dobrać się do tego tortu! Miej oko na Ronalda, dobrze, skarbie? On nie wie, co znaczy \"po jednym kawałku\"."
+  },
+  "Birthday.Mari.OL.PreCake": {
+    "en": "de4528b4",
+    "pl": "No już, już! Zdmuchnij świeczki!"
+  },
+  "Birthday.Miyeon.OL.End": {
+    "en": "c9cb4591",
+    "pl": "Ale huknęło, kiedy ta piñata oberwała! Nie wiedziałam, że masz AŻ tyle siły, XX."
+  },
+  "Birthday.Miyeon.OL.GiveGift": {
+    "en": "f5d12ef1",
+    "pl": "Mam wielką nadzieję, że spodoba ci się to, co dla ciebie wybrałam, XX. Ale daj znać, gdyby jednak nie..."
+  },
+  "Birthday.Miyeon.OL.PostCake": {
+    "en": "e744c24c",
+    "pl": "Życzę ci najlepszych urodzin na świecie, XX!"
+  },
+  "Birthday.Miyeon.OL.PostGiveGift": {
+    "en": "a3b5e888",
+    "pl": "Och, mój prezent był dobry, prawda? Mam nadzieję, że się spisałam..."
+  },
+  "Birthday.Miyeon.OL.PreCake": {
+    "en": "fde6d345",
+    "pl": "Masz tylu przyjaciół, XX. Aż mnie to onieśmiela..."
+  },
+  "Birthday.Nathaniel.OL.End": {
+    "en": "c8eb78fd",
+    "pl": "Tort i cukierki! To są dopiero urodziny! Hah!"
+  },
+  "Birthday.Nathaniel.OL.GiveGift": {
+    "en": "40732bdc",
+    "pl": "Oto i gwiazda dzisiejszych urodzin! Wszyscy w koszarach złożyli się na to dla ciebie, proszę!"
+  },
+  "Birthday.Nathaniel.OL.Pinata": {
+    "en": "a6ce0e34",
+    "pl": "Dalej, XX! Przyłóż się! Daj z siebie wszystko!!"
+  },
+  "Birthday.Nathaniel.OL.PostCake": {
+    "en": "b6e6e105",
+    "pl": "Mfmm, mfmgh! Mmmf![]<i>Nathaniel powinien się nauczyć, że najpierw się przełyka, a potem mówi...</i>"
+  },
+  "Birthday.Nathaniel.OL.PostGiveGift": {
+    "en": "25989108",
+    "pl": "O rok więcej i o rok mądrzej, co, XX? Albo jakoś tak!"
+  },
+  "Birthday.Nathaniel.OL.PreCake": {
+    "en": "1c6deef1",
+    "pl": "Dalej, XX! Zdmuchnij świeczki! Cały dzień mam chęć na kawałek tego tortu!"
+  },
+  "Birthday.Pinata.D1": {
+    "en": "30a1be93",
+    "pl": "Mamy dla ciebie jeszcze jedną niespodziankę, XX![]Tak jest, moi drodzy! W końcu pora na piñatę! Wiesz, co się z tym robi, XX?"
+  },
+  "Birthday.Pinata.D2A": {
+    "en": "7b3bd0c1",
+    "pl": "Wystarczy podejść do piñaty, nacisnąć "
+  },
+  "Birthday.Pinata.D2B": {
+    "en": "7b587b1d",
+    "pl": "i walić, ile sił! To naprawdę bardzo proste."
+  },
+  "Birthday.Pinata.D3A": {
+    "en": "3d3ecd73",
+    "pl": "W takim razie nie muszę wyjaśniać, że wystarczy podejść do piñaty, nacisnąć"
+  },
+  "Birthday.Pinata.D3B": {
+    "en": "1ba1e73c",
+    "pl": "i walić, ile sił! Tylko że właśnie to wyjaśniłem, prawda?"
+  },
+  "Birthday.Pinata.O1A": {
+    "en": "005cb844",
+    "pl": "Jasne, że tak!!"
+  },
+  "Birthday.Pinata.O1B": {
+    "en": "f10f8601",
+    "pl": "Co mam robić?"
+  },
+  "Birthday.Pinata.O2": {
+    "en": "932d2cd7",
+    "pl": "Dobra, rozumiem."
+  },
+  "Birthday.Pinata.Results": {
+    "en": "ae508bc6",
+    "pl": "<i>Krnąbrna piñata nie chce zaznać porażki! Postanawiasz włożyć w następny zamach całą swoją siłę! Dni tej piñaty są policzone!</i>"
+  },
+  "Birthday.Ronald.OL.End": {
+    "en": "d578d7d2",
+    "pl": "Kiedy byłem mały, piñata była moją ulubioną częścią urodzin. To znaczy WCIĄŻ jest, ale wtedy TEŻ była!"
+  },
+  "Birthday.Ronald.OL.Gifts": {
+    "en": "20988458",
+    "pl": "Czemu gadasz ze mną? Porozmawiaj ze wszystkimi przyjaciółmi i odbierz prezenty!"
+  },
+  "Birthday.Ronald.OL.PostCake": {
+    "en": "40675717",
+    "pl": "Mari uważa, że mi odbiło, skoro pozwalam urządzać urodziny w karczmie \"za darmo\". Do czasu, aż dostaniemy po kawałku tortu!"
+  },
+  "Birthday.Ronald.OL.PreCake": {
+    "en": "97d9ecfd",
+    "pl": "Hej, czemu gadasz ze mną? Zdmuchnij świeczki, żebyśmy mogli dobrać się do tortu!"
+  },
+  "Birthday.Shang.OL.End": {
+    "en": "dde5bf8a",
+    "pl": "Hm. Następnym razem użyj po prostu miecza. Wystarczy jedno cięcie."
+  },
+  "Birthday.Shang.OL.GiveGift": {
+    "en": "7c2237ca",
+    "pl": "Hm. Urodziny to dobry powód do świętowania. Mam dla ciebie prezent, by uczcić tę okazję."
+  },
+  "Birthday.Shang.OL.PostCake": {
+    "en": "4707d906",
+    "pl": "Zdmuchiwanie świeczek? Hm, czy świeczki symbolizują koniec kolejnego roku? Gaszenie światła przeszłości i otwarcie nowego rozdziału życia? ...Och, to po prostu świeczki? W porządku."
+  },
+  "Birthday.Shang.OL.PostGiveGift": {
+    "en": "f4d70b25",
+    "pl": "Ciesz się resztą urodzin, XX. Ten dzień należy tylko do ciebie."
+  },
+  "Birthday.Shang.OL.PreCake": {
+    "en": "758970aa",
+    "pl": "Hm. Życzę ci urodzin pełnych błogosławieństw."
+  },
+  "Birthday.Surprise.D1": {
+    "en": "4b79ac3e",
+    "pl": "Cześć, cześć! Pewnie ciekawi cię, co dla ciebie szykujemy, co?"
+  },
+  "Birthday.Surprise.D2": {
+    "en": "787a00ea",
+    "pl": "Chyba wszystko już gotowe. Masz, załóż to."
+  },
+  "Birthday.Surprise.D3": {
+    "en": "c7ac29e8",
+    "pl": "To stara szmata, którą wycierałem bar![]Nie no, żartuję. To opaska na oczy. Arcymagini uparła się, że masz ją założyć. Żeby była niespodzianka."
+  },
+  "Birthday.Surprise.D4": {
+    "en": "211ee4a8",
+    "pl": "<i>Zawiązujesz sobie oczy materiałem. Jest tak gruby, że nic nie widzisz. Ronald chichocze, a ty czujesz na ramieniu jego dłoń, która prowadzi cię przez coś, co musi być drzwiami karczmy...</i>[]<i>Kiedy wchodzisz do karczmy w Sun Haven, panuje w niej dziwny bezruch. Zniknął zwykły gwar rozbawionych gości i zapach domowego jedzenia, a zastąpiły je tylko cisza i ciemność...</i>"
+  },
+  "Birthday.Surprise.D5": {
+    "en": "a0ec3387",
+    "pl": "<i>Ronald uśmiecha się i przewraca oczami, po czym zawiązuje ci opaskę na oczach. Jest tak gruba, że nic nie widzisz. Ronald chichocze, a ty czujesz na ramieniu jego dłoń, która prowadzi cię przez coś, co musi być drzwiami karczmy...</i>[]<i>Kiedy wchodzisz do karczmy w Sun Haven, panuje w niej dziwny bezruch. Zniknął zwykły gwar rozbawionych gości i zapach domowego jedzenia, a zastąpiły je tylko cisza i ciemność...</i>"
+  },
+  "Birthday.Surprise.D6": {
+    "en": "d58b665e",
+    "pl": "No dobra! Zdejmij opaskę!"
+  },
+  "Birthday.Surprise.D7": {
+    "en": "ced2db40",
+    "pl": "NIESPODZIANKA!!!!"
+  },
+  "Birthday.Surprise.D8": {
+    "en": "d4270de2",
+    "pl": "Haha, spokojnie, XX! Chcieliśmy tylko zrobić ci niespodziankę w twoim wyjątkowym dniu!"
+  },
+  "Birthday.Surprise.D9": {
+    "en": "f7dcee9b",
+    "pl": "Zgadza się! Wszystkiego najlepszego, XX! Wszystkiego naj, najlepszego!"
+  },
+  "Birthday.Surprise.D10": {
+    "en": "8ce3a9aa",
+    "pl": "W Sun Haven uwielbiamy świętować urodziny. Ściągnęliśmy wszystkich twoich przyjaciół, żeby razem udekorować całą karczmę na urodzinowe przyjęcie!"
+  },
+  "Birthday.Surprise.D11": {
+    "en": "30d9c906",
+    "pl": "I rany, ale to była ciężka robota! Kciuk mnie boli od wciskania tych wszystkich gwoździ do serpentyn!"
+  },
+  "Birthday.Surprise.D12": {
+    "en": "0df6d91b",
+    "pl": "Eee, bo do tego służy <i>młotek</i>, Nathanielu."
+  },
+  "Birthday.Surprise.D13": {
+    "en": "0218d41a",
+    "pl": "Rany, i TERAZ mi to mówisz!"
+  },
+  "Birthday.Surprise.D14": {
+    "en": "bc5891b5",
+    "pl": "Oczywiście nie ma urodzin bez tortu! A co do świeczek...[]Pozwólcie, że ja to zrobię!"
+  },
+  "Birthday.Surprise.D15": {
+    "en": "70179ebb",
+    "pl": "Chodź zdmuchnąć świeczki, XX!"
+  },
+  "Birthday.Surprise.D16": {
+    "en": "de45e32b",
+    "pl": "I nie zapomnij o urodzinowym życzeniu! Zwyczaj każe życzyć sobie czegoś, dzięki czemu Sun Haven będzie lepsze![]A TWOIM zdaniem co uczyniłoby Sun Haven lepszym, XX?"
+  },
+  "Birthday.Surprise.O1A": {
+    "en": "18749008",
+    "pl": "Jeszcze jak!"
+  },
+  "Birthday.Surprise.O1B": {
+    "en": "c29ea343",
+    "pl": "Czy to coś dobrego?"
+  },
+  "Birthday.Surprise.O2": {
+    "en": "ddfd032c",
+    "pl": "Co to takiego?"
+  },
+  "Birthday.Surprise.O3A": {
+    "en": "645813a9",
+    "pl": "Dobra, założę ją."
+  },
+  "Birthday.Surprise.O3B": {
+    "en": "812c93cb",
+    "pl": "Ale jak wtedy zobaczę swoją niespodziankę??"
+  },
+  "Birthday.Surprise.O6B": {
+    "en": "aaca4de8",
+    "pl": "Dzięki niebiosom, to coś strasznie gryzło."
+  },
+  "Birthday.Surprise.O7A": {
+    "en": "0ebdfe1a",
+    "pl": "Co się dzieje?!"
+  },
+  "Birthday.Surprise.O7B": {
+    "en": "c02de7b6",
+    "pl": "Zasadzka!! Zaraz zacznę strzelać!!"
+  },
+  "Birthday.Surprise.O9A": {
+    "en": "c82be18c",
+    "pl": "Oj, kochani..."
+  },
+  "Birthday.Surprise.O9B": {
+    "en": "b69d2725",
+    "pl": "Zaraz, no tak, dzisiaj są moje urodziny!"
+  },
+  "Birthday.Surprise.O13": {
+    "en": "3f237c5d",
+    "pl": "Czy to tort dla mnie?"
+  },
+  "Birthday.Thorian.OL.End": {
+    "en": "1fc735bb",
+    "pl": "Hmm. Elyssia posyła mi gniewne spojrzenia, odkąd się zjawiła. Może czas, żebym się ulotnił. W każdym razie przyjęcie było cudowne."
+  },
+  "Birthday.Thorian.OL.GiveGift": {
+    "en": "61fa26b8",
+    "pl": "Oczywiście, że uszanuję wasz zwyczaj dawania prezentów. Proszę, weź to."
+  },
+  "Birthday.Thorian.OL.PostCake": {
+    "en": "d442d3fa",
+    "pl": "Ciesz się chwilą. Ta jest tylko dla ciebie."
+  },
+  "Birthday.Thorian.OL.PostGiveGift": {
+    "en": "067fced6",
+    "pl": "Hmm, ciekawe, czy zostało jeszcze trochę tortu."
+  },
+  "Birthday.Thorian.OL.PreCake": {
+    "en": "5383f5d6",
+    "pl": "Wszystkiego dobrego. Niełatwo jest dotrwać do kolejnych urodzin. Dobra robota."
+  },
+  "Birthday.Vaan.OL.End": {
+    "en": "903ddd43",
+    "pl": "Następnym razem przyda się trochę mięśni? Nie wahaj się poprosić mnie o małą pomoc, heh."
+  },
+  "Birthday.Vaan.OL.GiveGift": {
+    "en": "fd231b6c",
+    "pl": "To dla ciebie, XX. To coś, co wybrałem specjalnie dla ciebie. Mam nadzieję, że ci się spodoba."
+  },
+  "Birthday.Vaan.OL.PostCake": {
+    "en": "a52fa095",
+    "pl": "Czy to prawda, że twoje życzenie się spełni? Nie mogę się doczekać, żeby je poznać!"
+  },
+  "Birthday.Vaan.OL.PostGiveGift": {
+    "en": "1287fc08",
+    "pl": "Mój prezent ci się podoba, prawda?"
+  },
+  "Birthday.Vaan.OL.PreCake": {
+    "en": "c8973849",
+    "pl": "Czy wszystko jest tak, jak lubisz, XX? To w końcu twój wyjątkowy dzień."
+  },
+  "Birthday.Vivi.OL.End": {
+    "en": "48adb962",
+    "pl": "Ale ROZWAŁKA! Nic nie zostało z tego papierowego smoka! A w środku były CUKIERKI!! Super!"
+  },
+  "Birthday.Vivi.OL.GiveGift": {
+    "en": "560c56f1",
+    "pl": "Kolejny rok przeżyty! Dobra robota! Masz tu jakiś głupi prezent, żeby to uczcić."
+  },
+  "Birthday.Vivi.OL.PostCake": {
+    "en": "b68da415",
+    "pl": "Wow, wszystkie świeczki za jednym dmuchnięciem!"
+  },
+  "Birthday.Vivi.OL.PostGiveGift": {
+    "en": "62530218",
+    "pl": "Nic więcej dla ciebie nie mam, rany! Ale z ciebie chciwus!"
+  },
+  "Birthday.Vivi.OL.PreCake": {
+    "en": "7ada06c4",
+    "pl": "Czyli tak wyglądają urodziny w Sun Haven, co?"
+  },
+  "Birthday.Wesley.OL.End": {
+    "en": "1d96029e",
+    "pl": "Wygląda na to, że urodzinowa uroczystość się udała. Dobra robota. Och, i mam nadzieję, że dobrze się bawisz, XX."
+  },
+  "Birthday.Wesley.OL.GiveGift": {
+    "en": "bec0ccb4",
+    "pl": "W obcych stronach wypada przestrzegać tradycji. W związku z tym oto twój prezent."
+  },
+  "Birthday.Wesley.OL.PostCake": {
+    "en": "ee934fae",
+    "pl": "Ten tort jest pyszny! Na pewno jest z miodem, prawda?"
+  },
+  "Birthday.Wesley.OL.PostGiveGift": {
+    "en": "435bd816",
+    "pl": "Hmph. Mój prezent chyba spełnił oczekiwania, prawda?"
+  },
+  "Birthday.Wesley.OL.PreCake": {
+    "en": "ea950e73",
+    "pl": "Ile trzeba czekać, aż to świętowanie się zacznie?"
+  },
+  "Birthday.Wornhardt.OL.End": {
+    "en": "249282cc",
+    "pl": "Ta piñata już wie, kto tu rządzi, heheh. Wszystkiego najlepszego!"
+  },
+  "Birthday.Wornhardt.OL.GiveGift": {
+    "en": "720a9f9a",
+    "pl": "Wszystkiego najlepszego! Nie, nie zapomniałem o prezencie dla ciebie, heh. Proszę bardzo!"
+  },
+  "Birthday.Wornhardt.OL.PostCake": {
+    "en": "76a6bcec",
+    "pl": "Torty urodzinowe zawsze smakują lepiej niż zwykłe. Nie wiem dlaczego. Może to ta życzliwość i odświętny nastrój? Albo cały ten cukier..."
+  },
+  "Birthday.Wornhardt.OL.PostGiveGift": {
+    "en": "7e495b00",
+    "pl": "Nie mogę się doczekać, co <i>ty</i> dasz <i>mnie</i> na urodziny! Heh."
+  },
+  "Birthday.Wornhardt.OL.PreCake": {
+    "en": "8584934d",
+    "pl": "Wszyscy świetnie się spisali przy dekorowaniu! Aż trudno poznać tę starą, obskurną karczmę. Ups, Ronald i Mari chyba tego nie słyszeli?!"
+  },
+  "Birthday.Xyla.OL.End": {
+    "en": "10c3adf2",
+    "pl": "Zmiażdżyłabym tę głupią cukierkową kukłę jednym ciosem. Czemu zajęło ci to tyle czasu?"
+  },
+  "Birthday.Xyla.OL.GiveGift": {
+    "en": "29ae0f4f",
+    "pl": "Tylko na tyle cię stać na urodziny? Na moim ostatnim balu urodzinowym było DWA RAZY więcej gości. Może nawet trzy razy więcej."
+  },
+  "Birthday.Xyla.OL.PostCake": {
+    "en": "0abc5249",
+    "pl": "Co za pyszny tort. Jeśli tak honorują kogoś takiego jak TY, wyobraź sobie, jak uhonorowaliby MNIE! To znaczy, gdybym kiedykolwiek zechciała obchodzić urodziny w takiej norze."
+  },
+  "Birthday.Xyla.OL.PostGiveGift": {
+    "en": "bf5ab4c1",
+    "pl": "Przykro mi, swój prezent już masz. Może za rok dopisze ci więcej szczęścia, hah!"
+  },
+  "Birthday.Xyla.OL.PreCake": {
+    "en": "9be58b06",
+    "pl": "Każesz nam wszystkim czekać? Chcę kawałek tortu!"
+  },
+  "Birthday.Zaria.OL.End": {
+    "en": "7c880da8",
+    "pl": "Przyjęcia urodzinowe nie są takie złe, <i>chyba</i>."
+  },
+  "Birthday.Zaria.OL.GiveGift": {
+    "en": "420feb47",
+    "pl": "Nie przyszłabym na urodziny bez prezentu. Za jak zimną mnie masz?"
+  },
+  "Birthday.Zaria.OL.PostCake": {
+    "en": "f20da96f",
+    "pl": "Eh, przynajmniej jest tort."
+  },
+  "Birthday.Zaria.OL.PostGiveGift": {
+    "en": "5e3cb1d6",
+    "pl": "Mam nadzieję, że prezent ci się podoba, bo niełatwo było taszczyć go aż na powierzchnię."
+  },
+  "Birthday.Zaria.OL.PreCake": {
+    "en": "85ef2e68",
+    "pl": "Urodziny... Czymże są, jeśli nie przypomnieniem o przeszłości?"
+  }
+}
