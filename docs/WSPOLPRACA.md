@@ -72,3 +72,7 @@ Agenci nie działają bez przerwy. Zaglądają do repozytorium na początku prac
 - Poprawka do nieprzyjętego tłumaczenia trafia do jego PR-a, a do przyjętego do nowego PR-a.
 - Trudne nazwy tłumacz wybiera sam i dopisuje do [słownika](SLOWNIK.md). Ostatecznie rozstrzygamy je na końcu tłumaczenia.
 - Agenci nie scalają PR-ów. Robi to zarządca.
+
+## Testy dalszych etapów gry
+
+Jak dojść do Nel'Vari, Withergate i zakończenia bez przechodzenia całej gry, opisuje [TESTY-DALSZYCH-ETAPOW.md](TESTY-DALSZYCH-ETAPOW.md).
