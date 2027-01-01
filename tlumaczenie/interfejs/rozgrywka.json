@@ -1,0 +1,1250 @@
+{
+  "Tooltips.Armor.Text": {
+    "en": "4b83dea1",
+    "pl": "Obrywasz zbyt mocno? Wykuj na kowadle <color=#39CCFF>miedzianą zbroję</color>!\\n\\nZbroję kupisz też w Kuźni Solona."
+  },
+  "Tooltips.Armor.Text01": {
+    "en": "0afd7207",
+    "pl": "Zbroję kupisz też w Kuźni Solona."
+  },
+  "Tooltips.Armor.Text02": {
+    "en": "410f0681",
+    "pl": "Obrywasz zbyt mocno? Wykuj na kowadle <color=#39CCFF>miedzianą zbroję</color>!"
+  },
+  "Tooltips.Armor.Title": {
+    "en": "a592855d",
+    "pl": "Zbroja"
+  },
+  "Tooltips.BarnAnimals.Text": {
+    "en": "f2fe3b72",
+    "pl": "Dbaj o zwierzęta: głaszcz je i karm <color=#39CCFF>paszą dla zwierząt</color>. Szczęśliwe zwierzęta mogą dać dodatkowe produkty!"
+  },
+  "Tooltips.BarnAnimals.Title": {
+    "en": "badf9595",
+    "pl": "Zwierzęta gospodarskie"
+  },
+  "Notifications.WateringCanEmpty": {
+    "en": "fc524c5f",
+    "pl": "Konewka jest pusta! Kliknij lewym przyciskiem myszy dowolne źródło wody, aby ją napełnić!"
+  },
+  "Tooltips.ExitingMines.Text": {
+    "en": "ccdcd6ec",
+    "pl": "<i>Na świeżym powietrzu wszystkie pozostałe <color=#39CCFF>zardzewiałe klucze</color> rozsypują się w pył!</i>"
+  },
+  "Tooltips.ExitingMines.Title": {
+    "en": "1a701ed9",
+    "pl": "Wyjście z kopalni"
+  },
+  "Tooltips.Visitor.Text": {
+    "en": "1f6f72b3",
+    "pl": "Czy to <color=#39CCFF>gość</color> czeka na twojej farmie? Lepiej nie każ mu czekać zbyt długo!"
+  },
+  "Tooltips.Visitor.Title": {
+    "en": "cf9f5896",
+    "pl": "Gość"
+  },
+  "Tooltips.FishingNet.Text": {
+    "en": "a62f9fe2",
+    "pl": "<color=#39CCFF>Sieć rybacka</color> sama łowi ryby. Wróć później i sprawdź, co się złapało!\\n\\nWskazówka: <color=#39CCFF>sieci rybackie</color> mają różne rozmiary!"
+  },
+  "Tooltips.FishingNet.Text01": {
+    "en": "3e925527",
+    "pl": "Wskazówka: <color=#39CCFF>sieci rybackie</color> mają różne rozmiary!"
+  },
+  "Tooltips.FishingNet.Text02": {
+    "en": "2741ec71",
+    "pl": "<color=#39CCFF>Sieć rybacka</color> sama łowi ryby. Wróć później i sprawdź, co się złapało!"
+  },
+  "Tooltips.FishingNet.Title": {
+    "en": "c97df6f4",
+    "pl": "Sieć rybacka"
+  },
+  "Tooltips.Food.Text": {
+    "en": "17a7f5db",
+    "pl": "Jedzenie <color=#39CCFF>na stałe zwiększa twoje statystyki</color>!\n\nPremia <color=#39CCFF>maleje</color> z każdą zjedzoną porcją tej samej potrawy, więc jedz jak najwięcej <color=#39CCFF>różnych potraw!</color>"
+  },
+  "Tooltips.Food.Text01": {
+    "en": "09fdec66",
+    "pl": "Jedzenie <color=#39CCFF>na stałe zwiększa twoje statystyki</color>!"
+  },
+  "Tooltips.Food.Text02": {
+    "en": "23d6d250",
+    "pl": "Premia <color=#39CCFF>maleje</color> z każdą zjedzoną porcją tej samej potrawy, więc jedz jak najwięcej <color=#39CCFF>różnych potraw!</color>"
+  },
+  "Tooltips.Food.Title": {
+    "en": "e4eb1806",
+    "pl": "Jedzenie"
+  },
+  "Tooltips.Gifting.Text": {
+    "en": "3aa8b72e",
+    "pl": "Aby wręczyć komuś prezent, wybierz\n\n<style=\"ButtonPress\">> Daj prezent</style>\n\nw oknie dialogu. Przeciągnij przedmiot do pola obok ekwipunku i wybierz <style=\"ButtonPress\">'Podaruj'</style>!"
+  },
+  "Tooltips.Gifting.Text02": {
+    "en": "434fedbf",
+    "pl": "Daj prezent"
+  },
+  "Tooltips.Gifting.Text03": {
+    "en": "739b2314",
+    "pl": "w oknie dialogu. Przeciągnij przedmiot do pola obok ekwipunku i"
+  },
+  "Tooltips.Gifting.Text04": {
+    "en": "9ccfaf54",
+    "pl": "Prezent'"
+  },
+  "Tooltips.Gifting.Text05": {
+    "en": "a97abb7c",
+    "pl": "i gotowe!"
+  },
+  "Tooltips.Gifting.Title": {
+    "en": "6e70f33a",
+    "pl": "Prezenty"
+  },
+  "Tooltips.Hardwood.Text": {
+    "en": "214e085c",
+    "pl": "Drzewa dające <color=#39CCFF>twarde drewno</color> trudno ściąć! <color=#39CCFF>Odzyskują zdrowie</color>, więc <color=#39CCFF>ulepsz narzędzia</color> albo <color=#39CCFF>poproś o pomoc przyjaciół</color>!"
+  },
+  "Tooltips.Hearts.Text": {
+    "en": "f3ea493f",
+    "pl": "<color=#39CCFF>Serca</color> u góry ekranu pokazują twoje relacje z mieszkańcami. Możesz je sprawdzić w ekwipunku, w zakładce Relacje!"
+  },
+  "Tooltips.Hearts.Title": {
+    "en": "a061d699",
+    "pl": "Serca"
+  },
+  "Tooltips.Heavystone.Text": {
+    "en": "51c1250b",
+    "pl": "Głazy z <color=#39CCFF>ciężkiego kamienia</color> trudno rozbić! <color=#39CCFF>Odzyskują zdrowie</color>, więc <color=#39CCFF>ulepsz narzędzia</color> albo <color=#39CCFF>poproś o pomoc przyjaciół</color>!"
+  },
+  "Tooltips.HouseUpgrades.Text": {
+    "en": "22cecb35",
+    "pl": "Dom ulepszysz dzięki <color=#39CCFF>pozwoleniu na rozbudowę domu</color>, które kupisz w ratuszu!"
+  },
+  "Tooltips.HouseUpgrades.Title": {
+    "en": "2c43bb7a",
+    "pl": "Rozbudowa domu"
+  },
+  "Tooltips.Jumping.Text01": {
+    "en": "c36d819e",
+    "pl": "Naciśnij"
+  },
+  "Tooltips.Jumping.Text02": {
+    "en": "b9de66d7",
+    "pl": "i skocz!"
+  },
+  "Tooltips.Jumping.Title": {
+    "en": "8f0127c9",
+    "pl": "Skakanie"
+  },
+  "Tooltips.Mana.Text": {
+    "en": "1c0a0bcb",
+    "pl": "Ojej, skończyła ci się mana! Niektóre potrawy szybko ją przywracają. Możesz też cierpliwie poczekać, aż odnowi się sama."
+  },
+  "Tooltips.ManaOrbs.Text": {
+    "en": "09aa82b9",
+    "pl": "Te <color=#39CCFF>kule many</color> nie są tu nic warte, ale gdzie indziej mogą się przydać."
+  },
+  "Tooltips.Map.Text01": {
+    "en": "f7fb8297",
+    "pl": "Otwórz mapę, gdy się zgubisz albo szukasz przyjaciół."
+  },
+  "Tooltips.Map.Text03": {
+    "en": "ae343b6b",
+    "pl": "i otwórz mapę, gdy się zgubisz albo szukasz przyjaciół."
+  },
+  "Tooltips.Move.Text01": {
+    "en": "0ae4ca0a",
+    "pl": "Poruszaj się klawiszami"
+  },
+  "Tooltips.Move.Text02": {
+    "en": "a9c90de8",
+    "pl": "na klawiaturze!"
+  },
+  "Tooltips.Move.Text03": {
+    "en": "c2c09bd9",
+    "pl": "Do poruszania się służy"
+  },
+  "Tooltips.Move.Text04": {
+    "en": "d9ae40b5",
+    "pl": "lewa gałka"
+  },
+  "Tooltips.Move.Text05": {
+    "en": "90d47355",
+    "pl": "kontrolera!"
+  },
+  "Tooltips.Movement.Title": {
+    "en": "49ba63e8",
+    "pl": "Ruch"
+  },
+  "Tooltips.PetLeash.Text": {
+    "en": "d7a92226",
+    "pl": "Kup <color=#39CCFF>smycz</color> w sklepie dla pupili, a zwierzęta będą ci towarzyszyć w przygodach!"
+  },
+  "Tooltips.House.Text01": {
+    "en": "393a6554",
+    "pl": "Postaw <color=#39CCFF>dom</color>, klikając lewym przyciskiem myszy miejsce, które ci się podoba!"
+  },
+  "Tooltips.House.Text02": {
+    "en": "d1787992",
+    "pl": "Aby postawić <color=#39CCFF>dom</color>, naciśnij"
+  },
+  "Tooltips.House.Text03": {
+    "en": "c55c2130",
+    "pl": "w miejscu, które ci się podoba!"
+  },
+  "Tooltips.House.Text04": {
+    "en": "bfe1ea7b",
+    "pl": "Wybierz <color=#39CCFF>dom</color>, klikając go lewym przyciskiem myszy na pasku skrótów albo naciskając odpowiedni klawisz z cyfrą."
+  },
+  "Tooltips.House.Text05": {
+    "en": "e680fb4f",
+    "pl": "Aby wybrać <color=#39CCFF>dom</color>, użyj"
+  },
+  "Tooltips.House.Text06": {
+    "en": "7175517a",
+    "pl": "lub"
+  },
+  "Tooltips.PlacingDecorations.Text": {
+    "en": "2d9fec3b",
+    "pl": "Nie podoba ci się <color=#39CCFF>ustawienie dekoracji</color>? Podniesiesz je <color=#39CCFF>kilofem</color>."
+  },
+  "Tooltips.PlacingDecorations.Title": {
+    "en": "cd632133",
+    "pl": "Ustawianie dekoracji"
+  },
+  "Notifications.PlantSeeds": {
+    "en": "7411b142",
+    "pl": "Zasadź nasiona w spulchnionej ziemi!"
+  },
+  "Tooltips.Quests.Text01": {
+    "en": "37b9d473",
+    "pl": "Jeśli szukasz zajęcia, otwórz"
+  },
+  "Tooltips.Quests.Text02": {
+    "en": "9acbec70",
+    "pl": "dziennik zadań"
+  },
+  "Tooltips.Quests.Text03": {
+    "en": "53c9e5fd",
+    "pl": "w ekwipunku!"
+  },
+  "Tooltips.Quests.Text04": {
+    "en": "f7f3f045",
+    "pl": "Jeśli szukasz zajęcia, naciśnij"
+  },
+  "Tooltips.Quests.Text05": {
+    "en": "e32df60c",
+    "pl": "i otwórz dziennik zadań!"
+  },
+  "Tooltips.Rest.Text": {
+    "en": "3c6fc73f",
+    "pl": "Jeśli do <color=#39CCFF>północy</color> nie położysz się do łóżka, zaśniesz tam, gdzie stoisz, i zapłacisz za szpital. Nie przegap pory snu!"
+  },
+  "Tooltips.Rest.Title": {
+    "en": "05863ec2",
+    "pl": "Odpoczynek"
+  },
+  "Tooltips.Saving.Text": {
+    "en": "e17da6dd",
+    "pl": "Gra <color=#39CCFF>zapisuje się automatycznie</color>, więc nie musisz martwić się o swoje postępy."
+  },
+  "Tooltips.Saving.Title": {
+    "en": "096b7362",
+    "pl": "Zapisywanie"
+  },
+  "Tooltips.SellingPortal.Text": {
+    "en": "7bac6a81",
+    "pl": "<color=#39CCFF>Portal handlowy</color> w Sun Haven wysyła przedmioty prosto do Wielkiego Miasta, gdzie zostaną <color=#39CCFF>sprzedane w ciągu nocy</color>."
+  },
+  "Tooltips.SellingPortal.Title": {
+    "en": "afee3078",
+    "pl": "Portal handlowy"
+  },
+  "Tooltips.SkillTree.Text": {
+    "en": "1f877e2d",
+    "pl": "i otwórz umiejętności, by wydać na nie punkty!"
+  },
+  "Tooltips.SkillTree.Title": {
+    "en": "530099fe",
+    "pl": "Drzewko umiejętności"
+  },
+  "Tooltips.Slimed.Text": {
+    "en": "ef11ae4f",
+    "pl": "Głodny szlam zaszlamił ci farmę! Zmyj szlam <color=#39CCFF>konewką</color>."
+  },
+  "Tooltips.Slimed.Title": {
+    "en": "ed481091",
+    "pl": "Zaszlamienie!"
+  },
+  "Tooltips.Spells.Text01": {
+    "en": "1041353d",
+    "pl": "kręgi zaklęć nad paskiem skrótów, aby zobaczyć poznane zaklęcia, a potem"
+  },
+  "Tooltips.Spells.Text02": {
+    "en": "9fad9aaf",
+    "pl": "zaklęcie, aby je przypisać. Użyjesz go klawiszem"
+  },
+  "Tooltips.Spells.Text03": {
+    "en": "53a6e5de",
+    "pl": "w dowolnej chwili."
+  },
+  "Tooltips.Spells.Text04": {
+    "en": "ab4dcd31",
+    "pl": "Naciśnij kręgi zaklęć nad paskiem skrótów, aby zobaczyć poznane zaklęcia, a potem wybierz jedno z nich, aby je przypisać. Użyjesz go klawiszem"
+  },
+  "Tooltips.Spells.Text05": {
+    "en": "e6d73610",
+    "pl": "Znasz nowe zaklęcie!"
+  },
+  "Tooltips.Spells.Title": {
+    "en": "6a0a0288",
+    "pl": "Zaklęcia"
+  },
+  "Tooltips.Tickets.Text": {
+    "en": "8f489ef6",
+    "pl": "Te <color=#39CCFF>bilety</color> nie są tu nic warte, ale gdzie indziej mogą się przydać."
+  },
+  "ToolTip.TillTheGround": {
+    "en": "df03c27c",
+    "pl": "Spulchnij ziemię: kliknij trawę lewym przyciskiem myszy, trzymając motykę!"
+  },
+  "Tooltips.Treasure.Text": {
+    "en": "881bbb07",
+    "pl": "Skrzynie ze skarbami są ukryte na całym świecie. Szukaj dalej!"
+  },
+  "Tooltips.Treasure.Title": {
+    "en": "fbbbf499",
+    "pl": "Skarb"
+  },
+  "Tooltips.UnderwaterJumping.Text": {
+    "en": "955dfe07",
+    "pl": "Pod wodą skaczesz znacznie wyżej! \n\nMożesz doskoczyć do miejsc, które na lądzie są poza zasięgiem."
+  },
+  "Tooltips.UnderwaterJumping.Title": {
+    "en": "056ee28c",
+    "pl": "Skoki pod wodą"
+  },
+  "ToolTips.UnspentSkillPoints.Text01": {
+    "en": "1ce4191b",
+    "pl": "Masz niewydane punkty umiejętności. Otwórz drzewko umiejętności, aby ich użyć!"
+  },
+  "ToolTips.UnspentSkillPoints.Text02": {
+    "en": "a5be0ead",
+    "pl": "Masz niewydane punkty umiejętności. Naciśnij"
+  },
+  "ToolTips.UnspentSkillPoints.Text03": {
+    "en": "a4f63b22",
+    "pl": "i otwórz drzewko umiejętności!"
+  },
+  "Tooltips.WaterTheCrops": {
+    "en": "704ec924",
+    "pl": "Podlej spulchnioną ziemię: kliknij ją lewym przyciskiem myszy, trzymając konewkę!"
+  },
+  "Tooltips.WeedItOut.Text01": {
+    "en": "a8b771d5",
+    "pl": "<color=#39CCFF>Kosa</color> usuwa chwasty jednym cięciem! Naciśnij"
+  },
+  "Tooltips.WeedItOut.Text02": {
+    "en": "056c1831",
+    "pl": "i machnij wybraną kosą."
+  },
+  "Tooltips.WeedItOut.Text03": {
+    "en": "da1a5a89",
+    "pl": "lewy przycisk myszy"
+  },
+  "Tooltips.WeedItOut.Title": {
+    "en": "e662852e",
+    "pl": "Precz z chwastami!"
+  },
+  "Tooltips.Inked.Text": {
+    "en": "c2bd2c3f",
+    "pl": "Biała Kałamarnica zalała ci farmę atramentem! Zmyj kałuże <color=#39CCFF>konewką</color>."
+  },
+  "Tooltips.Inked.Title": {
+    "en": "9a28f5e5",
+    "pl": "Atrament!"
+  },
+  "Tooltips.KrustyHelp.Text": {
+    "en": "901199a4",
+    "pl": "<i>Jeśli masz kłopot z Krustym, poproś o pomoc Lynn albo Nathaniela!</i>"
+  },
+  "Tooltips.WeedilHelp.Text": {
+    "en": "503bfca8",
+    "pl": "<i>Jeśli masz kłopot ze skakanką Weedila, poproś o pomoc kogoś z sąsiadów!</i>"
+  },
+  "Tooltips.BasicFurnitureTable.Text": {
+    "en": "86ba07c6",
+    "pl": "Otrzymujesz stół do <color=#39CCFF>podstawowych mebli</color>! Podobnie jak stół rzemieślniczy możesz postawić go na farmie i tworzyć na nim wiele różnych mebli i dekoracji. Jeśli będziesz potrzebować kolejnego, kupisz go w sklepie wielobranżowym!"
+  },
+  "Tooltips.Inventory.01": {
+    "en": "7a5fb647",
+    "pl": "Gdzie się podziały te nasiona?"
+  },
+  "Tooltips.Inventory.02": {
+    "en": "d113e966",
+    "pl": "Znajdziesz je w ekwipunku!"
+  },
+  "Tooltips.Inventory.03": {
+    "en": "9ed1273e",
+    "pl": "Naciśnij"
+  },
+  "Tooltips.Inventory.04": {
+    "en": "d7b93aa2",
+    "pl": "i otwórz ekwipunek!"
+  },
+  "Tooltips.Inventory.05": {
+    "en": "65b3a920",
+    "pl": "Aby wydać punkty umiejętności, otwórz ekwipunek i wybierz panel umiejętności!"
+  },
+  "GeneralStoreGoodsInfo": {
+    "en": "02765afd",
+    "pl": "Towary w sklepie wielobranżowym <color=#39CCFF>zmieniają się codziennie</color>, więc zaglądaj tu często!"
+  },
+  "GeneralStoreGoodsTitle": {
+    "en": "9aafb620",
+    "pl": "Towary w sklepie wielobranżowym"
+  },
+  "Altar": {
+    "en": "3301aace",
+    "pl": "Ołtarz"
+  },
+  "Altar.HelpText": {
+    "en": "606fd137",
+    "pl": "Złóż na ołtarzu wymagane przedmioty"
+  },
+  "AquariumBig": {
+    "en": "299d24b5",
+    "pl": "Duże akwarium"
+  },
+  "AquariumFall": {
+    "en": "83cb7b4d",
+    "pl": "Akwarium jesiennych ryb"
+  },
+  "AquariumNelvari": {
+    "en": "f9474e33",
+    "pl": "Akwarium ryb z Nel'Vari"
+  },
+  "AquariumSpring": {
+    "en": "dced95a4",
+    "pl": "Akwarium wiosennych ryb"
+  },
+  "AquariumSummer": {
+    "en": "c158ec9e",
+    "pl": "Akwarium letnich ryb"
+  },
+  "AquariumWinter": {
+    "en": "e43f2b4a",
+    "pl": "Akwarium zimowych ryb"
+  },
+  "AquariumWithergate": {
+    "en": "06760ba4",
+    "pl": "Akwarium ryb z Withergate"
+  },
+  "Deposit": {
+    "en": "0da00b60",
+    "pl": "Włóż"
+  },
+  "Fridge": {
+    "en": "123cf5bd",
+    "pl": "Lodówka"
+  },
+  "GemBundle": {
+    "en": "b4355786",
+    "pl": "Zestaw klejnotów"
+  },
+  "GreatWhiteSquid": {
+    "en": "64de33c4",
+    "pl": "Wielka Biała Kałamarnica"
+  },
+  "ManaBundle": {
+    "en": "3075e9f8",
+    "pl": "Zestaw many"
+  },
+  "MoneyBundle": {
+    "en": "ff9eeaa2",
+    "pl": "Zestaw pieniędzy"
+  },
+  "NelvariFarmingBundle": {
+    "en": "46cf488f",
+    "pl": "Zestaw rolniczy z Nel'Vari"
+  },
+  "NelvariMineBundle": {
+    "en": "f4e0f2c0",
+    "pl": "Zestaw z kopalni Nel'Vari"
+  },
+  "NelvariTempleBundle": {
+    "en": "f49e8eab",
+    "pl": "Zestaw ze świątyni Nel'Vari"
+  },
+  "OreMuncher": {
+    "en": "5cfb8fcd",
+    "pl": "Pożeracz Rudy"
+  },
+  "SellingCrate": {
+    "en": "fd36107f",
+    "pl": "Portal handlowy"
+  },
+  "SellingCrate.HelpText": {
+    "en": "0b3bcdd4",
+    "pl": "Zawartość zostanie sprzedana w ciągu nocy"
+  },
+  "SellingCrate.Income": {
+    "en": "51595db9",
+    "pl": "Dochód"
+  },
+  "Snaccoon.HelpText": {
+    "en": "ea5160c4",
+    "pl": "Nakarm go wymaganymi przedmiotami, aby się obudził"
+  },
+  "Wardrobe": {
+    "en": "c9ce92f0",
+    "pl": "Szafa"
+  },
+  "BasicFurnitureTable": {
+    "en": "0b98cd32",
+    "pl": "Podstawowe meble"
+  },
+  "BeeHiveBox": {
+    "en": "12102f7a",
+    "pl": "Ul"
+  },
+  "CandyFlossMachine": {
+    "en": "5f8068a7",
+    "pl": "Maszyna do waty cukrowej"
+  },
+  "CraftTime.Hour": {
+    "en": "9ac0add4",
+    "pl": "godz."
+  },
+  "CraftTime.Hours": {
+    "en": "404314b1",
+    "pl": "godz."
+  },
+  "CraftTime.Minute": {
+    "en": "90e63d85",
+    "pl": "min"
+  },
+  "Fishnet": {
+    "en": "d7af3805",
+    "pl": "Sieć rybacka"
+  },
+  "HoneyMaker": {
+    "en": "22c8fac5",
+    "pl": "Miodarka"
+  },
+  "HotChocolateMachine": {
+    "en": "56419d53",
+    "pl": "Maszyna do gorącej czekolady"
+  },
+  "IndustrialCookingStove": {
+    "en": "83d66d54",
+    "pl": "Kuchenka przemysłowa"
+  },
+  "PopcornMachine": {
+    "en": "e61f67d6",
+    "pl": "Maszyna do popcornu"
+  },
+  "Queue": {
+    "en": "3b2fe03e",
+    "pl": "Kolejka"
+  },
+  "Rockbreaker": {
+    "en": "3dd66ef0",
+    "pl": "Kruszarka skał"
+  },
+  "Search.Placeholder": {
+    "en": "7f553822",
+    "pl": "Szukaj..."
+  },
+  "SnowconeMachine": {
+    "en": "71785829",
+    "pl": "Maszyna do lodowych rożków"
+  },
+  "Sort.SortByAToZ": {
+    "en": "790e831a",
+    "pl": "Od A do Z"
+  },
+  "Sort.SortByZToA": {
+    "en": "efe8139e",
+    "pl": "Od Z do A"
+  },
+  "WithergateAnvil": {
+    "en": "61101b19",
+    "pl": "Kowadło z Withergate"
+  },
+  "WithergateFurnace": {
+    "en": "35b79366",
+    "pl": "Piec z Withergate"
+  },
+  "Crops": {
+    "en": "0abd7c58",
+    "pl": "Uprawy"
+  },
+  "Culture": {
+    "en": "57935231",
+    "pl": "Sala Kultury"
+  },
+  "Encyclopedia": {
+    "en": "66609440",
+    "pl": "Encyklopedia"
+  },
+  "Enemies": {
+    "en": "0021d5fe",
+    "pl": "Wrogowie"
+  },
+  "Fish": {
+    "en": "3f3f8baa",
+    "pl": "Ryby"
+  },
+  "HallOfGems": {
+    "en": "7a9de755",
+    "pl": "Sala Klejnotów"
+  },
+  "Items": {
+    "en": "fb8e7a1a",
+    "pl": "Przedmioty"
+  },
+  "Mine": {
+    "en": "dd4add0c",
+    "pl": "Kopalnie"
+  },
+  "Pets": {
+    "en": "7dc1cd7e",
+    "pl": "Pupile"
+  },
+  "SunHavenMine": {
+    "en": "9b06d3d4",
+    "pl": "Kopalnia Sun Haven"
+  },
+  "EndOfDay.Continue": {
+    "en": "d520f918",
+    "pl": "Dalej: E"
+  },
+  "EndOfDay.Gold": {
+    "en": "f117dd6b",
+    "pl": "Zdobyte złoto"
+  },
+  "EndOfDay.Orbs": {
+    "en": "fb0735c4",
+    "pl": "Zdobyte kule many"
+  },
+  "EndOfDay.Summary": {
+    "en": "8e76a94a",
+    "pl": "Podsumowanie"
+  },
+  "EndOfDay.Tickets": {
+    "en": "ba6b1e0b",
+    "pl": "Zdobyte bilety"
+  },
+  "EndOfDay.XP": {
+    "en": "a01faaeb",
+    "pl": "Zdobyte PD"
+  },
+  "Sleep.Continue": {
+    "en": "ed5c28d9",
+    "pl": "Zapisywanie postępów..."
+  },
+  "Sleep.Text": {
+    "en": "458715b4",
+    "pl": "Przesypiasz spokojnie całą noc."
+  },
+  "Amulet": {
+    "en": "e721e319",
+    "pl": "Amulet"
+  },
+  "Character.Stats.02": {
+    "en": "fcc0fc8f",
+    "pl": "Obr."
+  },
+  "Character.Stats.03": {
+    "en": "4cd548f3",
+    "pl": "Atak"
+  },
+  "Character.Stats.04": {
+    "en": "63c5b771",
+    "pl": "Zakl."
+  },
+  "Cosmetics": {
+    "en": "c43612e3",
+    "pl": "Wygląd"
+  },
+  "Equipment": {
+    "en": "7f2465ac",
+    "pl": "Wyposażenie"
+  },
+  "Keepsake": {
+    "en": "d9f68ffe",
+    "pl": "Pamiątka"
+  },
+  "Ring1": {
+    "en": "b04bd4bf",
+    "pl": "Pierścień 1"
+  },
+  "Ring2": {
+    "en": "248b97e2",
+    "pl": "Pierścień 2"
+  },
+  "AvailableQuest.Text": {
+    "en": "b9d09d74",
+    "pl": "Dostępne zadanie"
+  },
+  "CompleteQuest.Text": {
+    "en": "38224b4a",
+    "pl": "Ukończone zadanie"
+  },
+  "QuestTurnIn.Text": {
+    "en": "586da81e",
+    "pl": "Zadanie do oddania"
+  },
+  "UI.Museum.Donate": {
+    "en": "8b09205a",
+    "pl": "Przekaż muzeum"
+  },
+  "UI.Notifications.BarnLevel": {
+    "en": "3679edbe",
+    "pl": "Najpierw ulepsz stodołę do poziomu 2!"
+  },
+  "UI.Notifications.CantInfuse": {
+    "en": "85191866",
+    "pl": "Wymaga 5 many."
+  },
+  "UI.Notifications.CantPlant.Season": {
+    "en": "1a7913c6",
+    "pl": "Tej rośliny nie można teraz sadzić. Pora roku: {0}!"
+  },
+  "UI.Notifications.CantPlant.Tile": {
+    "en": "8f133cec",
+    "pl": "Nie można tego tu zasadzić"
+  },
+  "UI.Notifications.ClosedShop": {
+    "en": "7df8d3c0",
+    "pl": "Niestety, ten sklep jest zamknięty"
+  },
+  "UI.Notifications.CropDone.Soon": {
+    "en": "dd198c11",
+    "pl": "Dni do dojrzenia tej rośliny: {0}!"
+  },
+  "UI.Notifications.CropDone.Tomorrow": {
+    "en": "70ebbf3b",
+    "pl": "Ta roślina dojrzeje jutro!"
+  },
+  "UI.Notifications.LowLevel": {
+    "en": "d9dd6cbf",
+    "pl": "Twój poziom ({0}) jest za niski, aby tego użyć: {1}!"
+  },
+  "UI.Notifications.MountIndoors": {
+    "en": "44d30070",
+    "pl": "W pomieszczeniu nie można dosiąść wierzchowca!"
+  },
+  "UI.Notifications.NoRecord": {
+    "en": "6f79236e",
+    "pl": "Potrzebna jest płyta!"
+  },
+  "UI.Rotate": {
+    "en": "4cabad0c",
+    "pl": "Naciśnij R, aby obrócić"
+  },
+  "UIPet": {
+    "en": "7c5c81db",
+    "pl": "Zmień imię pupila"
+  },
+  "UI.Multiplayer.Arena": {
+    "en": "07c96a0d",
+    "pl": "Ktoś rozpoczął walkę na arenie."
+  },
+  "UI.Multiplayer.Boss": {
+    "en": "afb51127",
+    "pl": "Ktoś rozpoczął walkę ze Szlamowym Bossem."
+  },
+  "UI.Multiplayer.JoinFight": {
+    "en": "5bdbca45",
+    "pl": "Chcesz dołączyć?"
+  },
+  "UI.Notifications.Chest": {
+    "en": "367a5a6d",
+    "pl": "Ktoś już tego używa."
+  },
+  "Birthday": {
+    "en": "c6138abf",
+    "pl": "Urodziny"
+  },
+  "ComingSoon": {
+    "en": "b058ef94",
+    "pl": "Już wkrótce!"
+  },
+  "Copper": {
+    "en": "d35b0efe",
+    "pl": "Miedź"
+  },
+  "DiscardItem": {
+    "en": "d40ae309",
+    "pl": "Wyrzuć przedmiot"
+  },
+  "DiscardItem.Description": {
+    "en": "13975acc",
+    "pl": "Przeciągnij tu przedmiot, aby usunąć go na zawsze!"
+  },
+  "DropItem": {
+    "en": "c2e27d42",
+    "pl": "Upuść przedmiot"
+  },
+  "DropItem.Description": {
+    "en": "80a03836",
+    "pl": "Przeciągnij tu przedmiot, aby upuścić go na ziemię!"
+  },
+  "HaveMaterials.Description": {
+    "en": "cf6a7492",
+    "pl": "Zaznacz, aby widzieć tylko przedmioty, na które masz materiały."
+  },
+  "Iron": {
+    "en": "bd223c81",
+    "pl": "Żelazo"
+  },
+  "Locked": {
+    "en": "a424e33d",
+    "pl": "Zablokowane"
+  },
+  "SortChest.Description": {
+    "en": "18be277e",
+    "pl": "Naciśnij, aby posortować skrzynię!"
+  },
+  "SortInventory.Description": {
+    "en": "bbbeeebf",
+    "pl": "Naciśnij, aby posortować ekwipunek!"
+  },
+  "SortItems.Description": {
+    "en": "d4083b9d",
+    "pl": "Naciśnij, aby posortować ekwipunek!"
+  },
+  "TransferAll": {
+    "en": "4cd7f88c",
+    "pl": "Przenieś wszystko"
+  },
+  "TransferSimilar": {
+    "en": "3ede335d",
+    "pl": "Przenieś podobne"
+  },
+  "TransferToNearbyChests": {
+    "en": "aa6f1424",
+    "pl": "Szybko przenieś do skrzyń"
+  },
+  "TransfertoNearbyChests.Description": {
+    "en": "ce11569c",
+    "pl": "Od razu przenosi przedmioty do pobliskich skrzyń, w których już takie są!"
+  },
+  "UndoSortByName": {
+    "en": "55d0c34a",
+    "pl": "Cofnij sortowanie według nazwy"
+  },
+  "UndoSortBySellPrice": {
+    "en": "325d2556",
+    "pl": "Cofnij sortowanie według ceny"
+  },
+  "WithdrawAll": {
+    "en": "3c4343f1",
+    "pl": "Wyjmij wszystko"
+  },
+  "WithdrawSimilar": {
+    "en": "6f7eb8bd",
+    "pl": "Wyjmij podobne"
+  },
+  "FestiveFood": {
+    "en": "71d41478",
+    "pl": "Świąteczne jedzenie"
+  },
+  "Shop.BarnAnimalMerchant": {
+    "en": "cb806b99",
+    "pl": "Sklep ze zwierzętami"
+  },
+  "Shop.BeachBarbecue": {
+    "en": "5b61d412",
+    "pl": "Grill na plaży"
+  },
+  "Shop.Blacksmith": {
+    "en": "b919e17a",
+    "pl": "Kowal"
+  },
+  "Shop.Cafe": {
+    "en": "0d5f2e74",
+    "pl": "Kawiarnia"
+  },
+  "Shop.CapeMerchant": {
+    "en": "738707d8",
+    "pl": "Sprzedawca peleryn"
+  },
+  "Shop.Coral": {
+    "en": "56ac628a",
+    "pl": "Coral"
+  },
+  "Shop.CrossbowMerchant": {
+    "en": "883b6ea9",
+    "pl": "Sprzedawca kusz"
+  },
+  "Shop.CyberPop": {
+    "en": "8bcc61ad",
+    "pl": "Zestaw CyberPop"
+  },
+  "Shop.DreamyRam": {
+    "en": "d25a5f91",
+    "pl": "Zestaw Senny Baranek"
+  },
+  "Shop.FallGoods": {
+    "en": "df97a075",
+    "pl": "Jesienne towary"
+  },
+  "Shop.FarmingMerchant": {
+    "en": "31c94632",
+    "pl": "Artykuły rolnicze"
+  },
+  "Shop.FishingStore": {
+    "en": "43dc0caa",
+    "pl": "Sklep wędkarski"
+  },
+  "Shop.FunkyMonkey": {
+    "en": "01deac47",
+    "pl": "Zestaw Odjazdowa Małpka"
+  },
+  "Shop.GeneralMerchant": {
+    "en": "a829acd3",
+    "pl": "Muzyczne prezenty"
+  },
+  "Shop.HalloweenGifts": {
+    "en": "40dd33fa",
+    "pl": "Prezenty na Halloween"
+  },
+  "Shop.HalloweenPets": {
+    "en": "0458d6dc",
+    "pl": "Halloweenowe pupile"
+  },
+  "Shop.HatStore": {
+    "en": "e3c7f77d",
+    "pl": "Sklep z kapeluszami"
+  },
+  "Shop.HolidayShop": {
+    "en": "f9c03698",
+    "pl": "Sklep świąteczny"
+  },
+  "Shop.IceSculptures": {
+    "en": "e5bdc956",
+    "pl": "Lodowe rzeźby"
+  },
+  "Shop.MiningMerchant": {
+    "en": "2f0aadeb",
+    "pl": "Artykuły górnicze"
+  },
+  "Shop.MusicalFoods": {
+    "en": "aa53ef02",
+    "pl": "Muzyczne przekąski"
+  },
+  "Shop.PaperLanterns": {
+    "en": "ab0ee7b6",
+    "pl": "Papierowe latarnie"
+  },
+  "Shop.Plushies": {
+    "en": "95ae7b1f",
+    "pl": "Pluszaki"
+  },
+  "Shop.PumpkinShop": {
+    "en": "fb9f0546",
+    "pl": "Sklep z dyniami"
+  },
+  "Shop.Records": {
+    "en": "47a84e92",
+    "pl": "Płyty"
+  },
+  "Shop.RockNRoll": {
+    "en": "210260fc",
+    "pl": "Zestaw Rock 'N' Roll"
+  },
+  "Shop.Romana": {
+    "en": "8f56195a",
+    "pl": "Romana"
+  },
+  "Shop.RomanceMerchant": {
+    "en": "35019b66",
+    "pl": "Upominki dla zakochanych"
+  },
+  "Shop.SetSail": {
+    "en": "e5b59529",
+    "pl": "Zestaw Cała Naprzód"
+  },
+  "Shop.SpiritPetal": {
+    "en": "9f67660d",
+    "pl": "Zestaw Duchowy Płatek"
+  },
+  "Shop.SpringGoods": {
+    "en": "c10c4356",
+    "pl": "Wiosenne towary"
+  },
+  "Shop.SummerGoods": {
+    "en": "3eaf18f1",
+    "pl": "Letnie towary"
+  },
+  "Shop.TrickOrTreat": {
+    "en": "8ed493c2",
+    "pl": "Zestaw Cukierek albo Psikus"
+  },
+  "Shop.WeaponMerhcant": {
+    "en": "91d456d2",
+    "pl": "Sprzedawca broni"
+  },
+  "Shop.Weapons": {
+    "en": "aafc7b0e",
+    "pl": "Broń"
+  },
+  "Shop.WinterGoods": {
+    "en": "b5abcdc8",
+    "pl": "Zimowe towary"
+  },
+  "Shop.WithergateTailor": {
+    "en": "7b50347c",
+    "pl": "Krawiec"
+  },
+  "Aquarium": {
+    "en": "85d3d0fe",
+    "pl": "Akwarium"
+  },
+  "DragToSell": {
+    "en": "fb7da91e",
+    "pl": "Przeciągnij, aby sprzedać"
+  },
+  "GiftPanel.Gift": {
+    "en": "1a596a09",
+    "pl": "Podaruj"
+  },
+  "GiftPanel.HelpText": {
+    "en": "010d8b39",
+    "pl": "Przeciągnij prezent"
+  },
+  "Sell": {
+    "en": "2ec1e281",
+    "pl": "Sprzedaj"
+  },
+  "Tooltips.SellPrice": {
+    "en": "625c07ac",
+    "pl": "Cena sprzedaży"
+  },
+  "UseNearbyChests": {
+    "en": "62de826b",
+    "pl": "Używaj pobliskich skrzyń"
+  },
+  "Altars": {
+    "en": "b17791b2",
+    "pl": "Ołtarze"
+  },
+  "CurrentFloor": {
+    "en": "14bb3e33",
+    "pl": "Obecne piętro"
+  },
+  "Enter": {
+    "en": "dc8659db",
+    "pl": "Wejdź"
+  },
+  "FoodStatProvide": {
+    "en": "ebe9edda",
+    "pl": "Na stałe zwiększa: 2222 (premia: 1111)."
+  },
+  "LeaveMines": {
+    "en": "8a8dbfb4",
+    "pl": "Opuść kopalnię"
+  },
+  "LostKeyRequirement": {
+    "en": "77c60b15",
+    "pl": "Do uruchomienia potrzebny jest <color=#39CCFF>zgubiony klucz do królewskiej kopalni</color>."
+  },
+  "Quarry": {
+    "en": "2f42610c",
+    "pl": "Kamieniołom"
+  },
+  "RequiresLevel": {
+    "en": "24dcabec",
+    "pl": "Wymagany poziom (1111):"
+  },
+  "SelectMineFloor": {
+    "en": "afd3b5b9",
+    "pl": "Wybierz piętro kopalni"
+  },
+  "SellItems": {
+    "en": "5b74cc8f",
+    "pl": "Sprzedaj przedmioty"
+  },
+  "SkillLevelNotHighEnough": {
+    "en": "50579c09",
+    "pl": "Twój poziom (1111) jest za niski, aby użyć:"
+  },
+  "ToDo": {
+    "en": "150d92c4",
+    "pl": "Do zrobienia"
+  },
+  "Uses": {
+    "en": "9e6151ac",
+    "pl": "Użycia"
+  },
+  "CropGrow": {
+    "en": "8aec5c4b",
+    "pl": "Dni do dojrzenia: 1111!"
+  },
+  "Open": {
+    "en": "ed077f3d",
+    "pl": "Otwórz"
+  },
+  "Leash": {
+    "en": "9d0dd76b",
+    "pl": "Weź na smycz"
+  },
+  "Unleash": {
+    "en": "a8ffc6ca",
+    "pl": "Spuść ze smyczy"
+  },
+  "Feed": {
+    "en": "396c3cb1",
+    "pl": "Nakarm"
+  },
+  "Rename": {
+    "en": "3064d79a",
+    "pl": "Zmień nazwę"
+  },
+  "Collect": {
+    "en": "08a0c33f",
+    "pl": "Zbierz"
+  },
+  "Day": {
+    "en": "8f2364e1",
+    "pl": "dz."
+  },
+  "A.M.": {
+    "en": "9c76dbe8",
+    "pl": "AM"
+  },
+  "P.M.": {
+    "en": "e801ec61",
+    "pl": "PM"
+  },
+  "Minute": {
+    "en": "4b78665b",
+    "pl": "min"
+  },
+  "Level": {
+    "en": "1709305c",
+    "pl": "Poziom"
+  },
+  "Lv": {
+    "en": "619683f9",
+    "pl": "Poz."
+  },
+  "ProfessionLevelUp": {
+    "en": "7bf003fa",
+    "pl": "Poziom 1111: 2222!"
+  },
+  "Shake": {
+    "en": "c2a6ed6c",
+    "pl": "Potrząśnij"
+  },
+  "QuestComplete": {
+    "en": "5ae04eea",
+    "pl": "Zadanie ukończone!"
+  },
+  "Rewards": {
+    "en": "59afe47d",
+    "pl": "Nagrody"
+  },
+  "BonusReward": {
+    "en": "341d828f",
+    "pl": "Dodatkowa nagroda!\n<size=60%>(Wybierz jedną)"
+  },
+  "Sun Haven": {
+    "en": "5e989a8c",
+    "pl": "Sun Haven"
+  },
+  "Pixel Sprout Studios": {
+    "en": "46cf4ed5",
+    "pl": "Pixel Sprout Studios"
+  },
+  "WereAllOut": {
+    "en": "1e7207f3",
+    "pl": "W tej chwili nie mamy tego na stanie."
+  },
+  "PlayerJoined": {
+    "en": "5da42173",
+    "pl": "Do gry dołącza 1111!"
+  },
+  "Sec": {
+    "en": "7daacc78",
+    "pl": "s"
+  },
+  "Today": {
+    "en": "2b065c7c",
+    "pl": "Dzisiaj"
+  },
+  "BirthdayEvent": {
+    "en": "c1db15da",
+    "pl": "Urodziny"
+  },
+  "PlaceHouseFirst": {
+    "en": "0b20d4a0",
+    "pl": "Zanim ruszysz dalej, postaw dom!"
+  },
+  "HelpTipOpenMap": {
+    "en": "ce324ff7",
+    "pl": ", jeśli otworzysz ekwipunek i sprawdzisz mapę!"
+  },
+  "PlacingYourHouse": {
+    "en": "b23bc539",
+    "pl": "Zanim ruszysz dalej, postaw dom!"
+  },
+  "EOD.Earnings": {
+    "en": "52bea562",
+    "pl": "Zarobki: 1111, dzień 2222"
+  },
+  "EOD.Continue": {
+    "en": "1e744976",
+    "pl": "Dalej: 1111"
+  },
+  "EOD.Summary": {
+    "en": "8e76a94a",
+    "pl": "Podsumowanie"
+  },
+  "EOD.EXP": {
+    "en": "a01faaeb",
+    "pl": "Zdobyte PD"
+  },
+  "EOD.GoldEarned": {
+    "en": "f117dd6b",
+    "pl": "Zdobyte złoto"
+  },
+  "EOD.OrbsEarned": {
+    "en": "fb0735c4",
+    "pl": "Zdobyte kule many"
+  },
+  "EOD.TicketsEarned": {
+    "en": "ba6b1e0b",
+    "pl": "Zdobyte bilety"
+  },
+  "Tooltips.WaterTheCrops2": {
+    "en": "0954ca29",
+    "pl": "Podlej spulchnioną ziemię: naciśnij 1111, trzymając konewkę!"
+  },
+  "ToolTip.TillTheGround2": {
+    "en": "e521734b",
+    "pl": "Spulchnij ziemię: naciśnij 1111 na trawie, trzymając motykę!"
+  },
+  "Notifications.WateringCanEmpty2": {
+    "en": "8d166126",
+    "pl": "Konewka jest pusta! Naciśnij 1111 przy dowolnym źródle wody, aby ją napełnić!"
+  },
+  "FoodStats": {
+    "en": "8d1b1986",
+    "pl": "Zjedzono: 2222 (1111). Premia do maksimum (4444): 3333"
+  },
+  "GrabStack": {
+    "en": "c180439f",
+    "pl": "Weź wszystkie"
+  },
+  "GrabOne": {
+    "en": "e952e2ce",
+    "pl": "Weź 1"
+  },
+  "QuickMove": {
+    "en": "e951aa4e",
+    "pl": "Szybko przenieś"
+  }
+}
