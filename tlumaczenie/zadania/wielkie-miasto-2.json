@@ -1,0 +1,358 @@
+{
+  "Quest.AMsGemmettQuest.Description": {
+    "en": "2a6d3b88",
+    "pl": "Mam list zaadresowany do kuzynki Emmetta, Gemmett. Muszę od razu porozmawiać z Tonyą i go jej przekazać."
+  },
+  "Quest.AMsGemmettQuest.Name": {
+    "en": "c189f4eb",
+    "pl": "Niejaka pani Gemmett"
+  },
+  "Quest.AMsGemmettQuest.OverrideTurnInText": {
+    "en": "16686f47",
+    "pl": "Porozmawiaj z Tonyą"
+  },
+  "Quest.BackToTheBazaarQuest.Description": {
+    "en": "bf8f5420",
+    "pl": "Gemmett powinna lada dzień dotrzeć do Bazaru Osobliwości. Muszę tam wrócić i przekazać sklepikarzowi dobre wieści."
+  },
+  "Quest.BackToTheBazaarQuest.Name": {
+    "en": "344e8397",
+    "pl": "Z powrotem na Bazar"
+  },
+  "Quest.BackToTheBazaarQuest.OverrideTurnInText": {
+    "en": "5e057953",
+    "pl": "Wróć do sklepikarza z Bazaru Osobliwości"
+  },
+  "Quest.OnceMoreToElyssiaQuest.Description": {
+    "en": "aa1107d0",
+    "pl": "Kolejny problem w Wielkim Mieście rozwiązany. Teraz muszę wrócić do Dzielnicy Portowej i naradzić się z Elyssią."
+  },
+  "Quest.OnceMoreToElyssiaQuest.Name": {
+    "en": "4b79e840",
+    "pl": "Jeszcze raz do Elyssii"
+  },
+  "Quest.OnceMoreToElyssiaQuest.OverrideTurnInText": {
+    "en": "4cb40d80",
+    "pl": "Spotkaj się z Elyssią w Dzielnicy Portowej"
+  },
+  "Quest.ToElyssiaRightAwayQuest.Description": {
+    "en": "1b297df9",
+    "pl": "Mam za sobą bardzo dziwne spotkanie z profesorem Thorianem... Coś tu nie gra. Muszę natychmiast porozmawiać z Elyssią w Dzielnicy Portowej."
+  },
+  "Quest.ToElyssiaRightAwayQuest.Name": {
+    "en": "d7283957",
+    "pl": "Natychmiast do Elyssii"
+  },
+  "Quest.ThoriansVaultQuest.Description": {
+    "en": "48f700ed",
+    "pl": "Profesor Thorian jest teraz głównym podejrzanym Elyssii. Prosi mnie, by znaleźć wszystkie anomalie w skarbcu Thoriana w Miriadzie.\n\nAby wrócić do Miriady, mogę porozmawiać z magiem Cristusem w Dzielnicy Portowej Wielkiego Miasta."
+  },
+  "Quest.ThoriansVaultQuest.Name": {
+    "en": "280b0b10",
+    "pl": "Skarbiec Thoriana"
+  },
+  "Quest.GettingWarmerQuest.Description": {
+    "en": "f099fdcd",
+    "pl": "Mam już wszystkie anomalie ze skarbca Thoriana w Miriadzie. Muszę znów porozmawiać z Elyssią."
+  },
+  "Quest.GettingWarmerQuest.Name": {
+    "en": "8cb4965f",
+    "pl": "Ciepło, cieplej..."
+  },
+  "Quest.HelloPotionSellerQuest.Description": {
+    "en": "730f37fc",
+    "pl": "Elyssia ma dla mnie kolejne zadanie: pomoc jednemu z poszkodowanych zakładów Wielkiego Miasta. Tym razem muszę wesprzeć Mistrza Mikstur z tutejszego sklepu. Pójdę do sklepu z miksturami i z nim porozmawiam."
+  },
+  "Quest.HelloPotionSellerQuest.Name": {
+    "en": "398c4269",
+    "pl": "Witaj, sprzedawco mikstur"
+  },
+  "Quest.HelloPotionSellerQuest.OverrideTurnInText": {
+    "en": "27f0405f",
+    "pl": "Porozmawiaj z Mistrzem Mikstur"
+  },
+  "Quest.CatherinesKnowledgeQuest.Description": {
+    "en": "f59f00d3",
+    "pl": "Catherine może znać rozwiązanie problemu sklepu z miksturami w Wielkim Mieście. Muszę wrócić do Sun Haven i z nią porozmawiać."
+  },
+  "Quest.CatherinesKnowledgeQuest.Name": {
+    "en": "088f6974",
+    "pl": "Wiedza Catherine"
+  },
+  "Quest.CatherinesKnowledgeQuest.EndText": {
+    "en": "1f6f237d",
+    "pl": "Och, łał! Sklep z miksturami w Wielkim Mieście potrzebuje pomocy? Zabawne... Właśnie myślałam o napisaniu księgi o warzeniu mikstur. Z radością podzielę się w niej moją wiedzą![]Eee, tylko że potrzebuję materiałów... Czegoś trwałego do pisania, co długo przetrwa. Może <color=#3969ff>tkaniny</color>? A, i na atrament będę potrzebować więcej <color=#3969ff>niebieskich róż</color>! Zdobędziesz je dla mnie, prawda?"
+  },
+  "Quest.CatherinesKnowledgeQuest.FarewellText": {
+    "en": "74dc9890",
+    "pl": "Dobrze, już się robi."
+  },
+  "Quest.WritingTheBookQuest.Description": {
+    "en": "f0221aa7",
+    "pl": "Muszę zdobyć trochę materiałów, żeby pomóc Catherine napisać księgę o warzeniu mikstur. Zbiorę je i z nią porozmawiam."
+  },
+  "Quest.WritingTheBookQuest.Name": {
+    "en": "f7fb5aa7",
+    "pl": "Pisanie księgi"
+  },
+  "Quest.WritingTheBookQuest.OverrideTurnInText": {
+    "en": "1405e4b6",
+    "pl": "Porozmawiaj z Catherine"
+  },
+  "Quest.WritingTheBookQuest.EndText": {
+    "en": "b954e9f8",
+    "pl": "Świetnie, właśnie tego mi trzeba![]<i>Catherine bierze materiały i na twoich oczach tworzy swoje debiutanckie dzieło: <color=#3969ff>Przewodnik czarownicy po miksturach</color>! Chowasz ciężkie tomiszcze do kieszeni, która szczęśliwie ma kształt tomiszcza.</i>[]Napisałam własny podręcznik warzenia mikstur, ale emocje! Mam nadzieję, że ci pomoże, XX!"
+  },
+  "Quest.WritingTheBookQuest.FarewellText": {
+    "en": "14703da9",
+    "pl": "Łał! Wielkie dzięki, Catherine!"
+  },
+  "Quest.RequiredReadingQuest.Description": {
+    "en": "5d4adf7e",
+    "pl": "Catherine napisała całą księgę o warzeniu mikstur! Muszę od razu zanieść ją Mistrzowi Mikstur do sklepu w Wielkim Mieście!\n\nAby wrócić do Wielkiego Miasta, mogę porozmawiać z konduktorem przed stacją kolejową w Sun Haven."
+  },
+  "Quest.RequiredReadingQuest.Name": {
+    "en": "e079de9b",
+    "pl": "Lektura obowiązkowa"
+  },
+  "Quest.PotioncraftQuest.Description": {
+    "en": "f9b1fcee",
+    "pl": "Mistrz Mikstur nieufnie patrzy na używanie czarów przy warzeniu mikstur. Może pozbędzie się obaw, jeśli uwarzę miksturę według księgi Catherine. Muszę do niej zajrzeć i sprawdzić, jak to się robi."
+  },
+  "Quest.PotioncraftQuest.Name": {
+    "en": "19f0c93e",
+    "pl": "Warzenie mikstur"
+  },
+  "Quest.PotioncraftQuest.OverrideTurnInText": {
+    "en": "cd02c100",
+    "pl": "Uwarz miksturę czarownicy"
+  },
+  "Quest.TheFinalSceneQuest.Description": {
+    "en": "e6b63a4e",
+    "pl": "Mistrz Mikstur nabrał zaufania do magii czarownic. Czas wrócić do Elyssii, choć mam przeczucie, że zaraz wydarzy się coś bardzo ważnego. Muszę porozmawiać z nią w Dzielnicy Portowej w Wielkim Mieście."
+  },
+  "Quest.TheFinalSceneQuest.Name": {
+    "en": "d2616949",
+    "pl": "Ostatnia scena"
+  },
+  "Quest.FirstDateWithElyssia.Description": {
+    "en": "56509c63",
+    "pl": "Elyssia chce iść na randkę! Spotkajcie się następnego dnia o 17:00 przed kwaterami magów."
+  },
+  "Quest.FirstDateWithElyssia.Name": {
+    "en": "f0cdf297",
+    "pl": "Pierwsza randka z Elyssią"
+  },
+  "Quest.FirstDateWithElyssia.ProgressRequirements": {
+    "en": "8bbd1dfb",
+    "pl": "Spotkaj się z Elyssią jutro o 17:00 przed kwaterami magów"
+  },
+  "Quest.SecondDateWithElyssia.Description": {
+    "en": "75c46892",
+    "pl": "Elyssia chce iść na randkę! Spotkajcie się następnego dnia o 10:00 przed jej domem."
+  },
+  "Quest.SecondDateWithElyssia.Name": {
+    "en": "86ff826f",
+    "pl": "Druga randka z Elyssią"
+  },
+  "Quest.SecondDateWithElyssia.ProgressRequirements": {
+    "en": "9c098f9b",
+    "pl": "Spotkaj się z Elyssią jutro o 10:00 przed jej domem"
+  },
+  "Quest.FirstDateWithThorian.Description": {
+    "en": "4222fc38",
+    "pl": "Thorian chce iść na randkę! Spotkajcie się następnego dnia o 16:00 przed jego gabinetem."
+  },
+  "Quest.FirstDateWithThorian.Name": {
+    "en": "e7339d55",
+    "pl": "Pierwsza randka z Thorianem"
+  },
+  "Quest.FirstDateWithThorian.ProgressRequirements": {
+    "en": "577ff985",
+    "pl": "Spotkaj się z Thorianem jutro o 16:00 przed jego gabinetem"
+  },
+  "Quest.SecondDateWithThorian.Description": {
+    "en": "751790ef",
+    "pl": "Thorian chce iść na randkę! Spotkajcie się następnego dnia o 20:00 przed jego gabinetem."
+  },
+  "Quest.SecondDateWithThorian.Name": {
+    "en": "82f67763",
+    "pl": "Druga randka z Thorianem"
+  },
+  "Quest.SecondDateWithThorian.ProgressRequirements": {
+    "en": "79a3bafa",
+    "pl": "Spotkaj się z Thorianem jutro o 20:00 przed jego gabinetem"
+  },
+  "Quest.ThoriansTreatQuest.Description": {
+    "en": "4cf67df4",
+    "pl": "Thorian dał do zrozumienia, że chętnie napiłby się <color=#3969ff>espresso</color> z Kawy na Placu, z Głównego Placu Wielkiego Miasta."
+  },
+  "Quest.ThoriansTreatQuest.EndText": {
+    "en": "dd7964a6",
+    "pl": "Ojej, XX... Czy to espresso z miejskiej kawiarni? Hmhm, nie przywykłem, by ktoś spełniał takie moje prośby. Zwykle to ja odwalam całą robotę. Serdecznie ci dziękuję za ten napój.[]...Hmhm, a teraz, jeśli wybaczysz..."
+  },
+  "Quest.ThoriansTreatQuest.Name": {
+    "en": "ff3b9c3b",
+    "pl": "Przyjemność dla Thoriana"
+  },
+  "Quest.ElyssiaMarriage.Description": {
+    "en": "a122c7a5",
+    "pl": "Bierzesz ślub z Elyssią! O 16:00 spotkaj się na rynku z Bernardem, by wziąć udział w ceremonii."
+  },
+  "Quest.ElyssiaMarriage.Name": {
+    "en": "fbc7ba63",
+    "pl": "Ślub z Elyssią"
+  },
+  "Quest.ThorianMarriage.Description": {
+    "en": "bc08ab4e",
+    "pl": "Bierzesz ślub z Thorianem! O 16:00 spotkaj się na rynku z Bernardem, by wziąć udział w ceremonii."
+  },
+  "Quest.ThorianMarriage.Name": {
+    "en": "83298865",
+    "pl": "Ślub z Thorianem"
+  },
+  "Quest.ElyssiaHasAGift": {
+    "en": "70b92fb2",
+    "pl": "Elyssia ma prezent!"
+  },
+  "Quest.ThorianHasAGift": {
+    "en": "b4752192",
+    "pl": "Thorian ma prezent!"
+  },
+  "Quest.ElyssiaWantsSand.Description": {
+    "en": "3752d0eb",
+    "pl": "Moja droga żona Elyssia chce piasku. Muszę jej przynieść <color=#39CCFF>10 piasków</color>!"
+  },
+  "Quest.ElyssiaWantsSand.EndText": {
+    "en": "6e67e73d",
+    "pl": "Ten piasek jest niesamowitej jakości! Powstanie z niego przepiękne szkło. Wiedziałam, że znajdziesz najlepszy, XX. Może troszkę podejrzałam przyszłość, żeby to sprawdzić, hehe..."
+  },
+  "Quest.ElyssiaWantsSand.ItemRequirements": {
+    "en": "8735c670",
+    "pl": "Zdobądź dla Elyssii piasek"
+  },
+  "Quest.ElyssiaWantsSand.Name": {
+    "en": "4f786d91",
+    "pl": "Elyssia chce piasku!"
+  },
+  "Quest.ElyssiaWantsSand.D": {
+    "en": "ea025f08",
+    "pl": "XX, mogę cię o coś prosić? Masz chwilę dla swojej drogiej żony, prawda?"
+  },
+  "Quest.ElyssiaWantsSand.O1": {
+    "en": "33ea2ce8",
+    "pl": "Dla ciebie mam same chwile, najdroższa Elyssio."
+  },
+  "Quest.ElyssiaWantsSand.R1": {
+    "en": "2b5927d6",
+    "pl": "No więc... Skoro, niestety, wciąż nie udaje nam się schwytać Thoriana i odzyskać skradzionych artefaktów, pomagam miastu zbudować całkiem nowy zegar, który zastąpi Wielki Czasomierz.[]Potrzebujemy <i>mnóstwa</i>  piasku, by wytopić z niego szkło na tarczę. Przyniesiesz mi <color=#39CCFF>10 piasków</color>?"
+  },
+  "Quest.ElyssiaWantsSand.O1a": {
+    "en": "a8004a5d",
+    "pl": "Jak piasek w klepsydrze... Zajmę się tym."
+  },
+  "Quest.ElyssiaWantsSand.R1a": {
+    "en": "dbda49d4",
+    "pl": "Jakim cudem los podarował mi kogoś, kto tak mnie rozśmiesza? Dziękuję, kochanie."
+  },
+  "Quest.ElyssiaWantsSand.O1b": {
+    "en": "b735afbc",
+    "pl": "Może innym razem, Elyssio."
+  },
+  "Quest.ElyssiaWantsSand.R1b": {
+    "en": "1e7b9e9e",
+    "pl": "Rozumiem. Masz dość pracy i bez mojego marudzenia o piasek."
+  },
+  "Quest.ElyssiaWantsSand.OverrideTurnInText": {
+    "en": "561516c8",
+    "pl": "Przynieś Elyssii piasek!"
+  },
+  "Quest.ThorianWantsLavaBrew.Description": {
+    "en": "1e66a54b",
+    "pl": "Mój drogi mąż Thorian chce <color=#39CCFF>lawowej kawy</color>! Muszę mu przynieść <color=#39CCFF>1 lawową kawę</color> z kawiarni w Wielkim Mieście."
+  },
+  "Quest.ThorianWantsLavaBrew.EndText": {
+    "en": "8d3d9fd8",
+    "pl": "Wspaniale! Właśnie za tym tęskniłem. I och, wciąż jest piekielnie gorąca! Bardzo ci dziękuję, kochanie. Bez ciebie byłbym kimś mniejszym, i to nie tylko z powodu braku kawy."
+  },
+  "Quest.ThorianWantsLavaBrew.ItemRequirements": {
+    "en": "157a07c2",
+    "pl": "Zdobądź dla Thoriana lawową kawę!"
+  },
+  "Quest.ThorianWantsLavaBrew.Name": {
+    "en": "758e2da3",
+    "pl": "Thorian chce lawowej kawy!"
+  },
+  "Quest.ThorianWantsLavaBrew.D": {
+    "en": "4cb1a61c",
+    "pl": "Ach, tu jesteś, mój skarbie. Ogarnęła mnie rzewna tęsknota za pewnym napojem i miałem nadzieję, że mi pomożesz..."
+  },
+  "Quest.ThorianWantsLavaBrew.O1": {
+    "en": "c6c4a210",
+    "pl": "O co chodzi, kochanie?"
+  },
+  "Quest.ThorianWantsLavaBrew.R1": {
+    "en": "a8f8f6e4",
+    "pl": "Podają go w kawiarni w Wielkim Mieście... Nazywa się chyba \"<color=#39CCFF>lawowa kawa</color>\"?"
+  },
+  "Quest.ThorianWantsLavaBrew.O1a": {
+    "en": "a55491cd",
+    "pl": "Wiem, że sam już jej nie zamówisz. Kupię ci ją."
+  },
+  "Quest.ThorianWantsLavaBrew.R1a": {
+    "en": "58865ea2",
+    "pl": "Ach, choć tyle w życiu straciłem, śpię spokojnie, bo w tobie znalazłem skarb, mój skarbie XX. Dziękuję, że spełniasz moje dziecinne zachcianki."
+  },
+  "Quest.ThorianWantsLavaBrew.O1b": {
+    "en": "b3a5620b",
+    "pl": "Następnym razem nie zostawaj poszukiwanym zbiegiem."
+  },
+  "Quest.ThorianWantsLavaBrew.R1b": {
+    "en": "9839c3e6",
+    "pl": "Ja... Hrm, tu mnie masz. Rozumiem, nie wypadało mi o to prosić. Muszę żyć z konsekwencjami swoich czynów."
+  },
+  "Quest.ThorianWantsLavaBrew.OverrideTurnInText": {
+    "en": "fc1e1217",
+    "pl": "Przynieś Thorianowi lawową kawę!"
+  },
+  "Quest.DrinksRun.OverrideTurnInText": {
+    "en": "411cc1be",
+    "pl": "Odwiedź Kawę na Placu"
+  },
+  "Quest.NowToBusiness.OverrideTurnInText": {
+    "en": "1ad3a48e",
+    "pl": "Porozmawiaj z Elyssią w Dzielnicy Portowej"
+  },
+  "Quest.QuestioningTheLocals.OverrideTurnInText": {
+    "en": "fc1e5aa9",
+    "pl": "Porównaj ustalenia z Thorianem"
+  },
+  "Quest.QuestioningTheLocals.Progress": {
+    "en": "47137afb",
+    "pl": "Poszukaj w porcie podejrzanych osób"
+  },
+  "Quest.AMsGemmettQuest.EndText": {
+    "en": "3f9042ab",
+    "pl": "List do kuzynki Emmetta? Jasne, zaraz go wyślę. Możesz śmiało iść i przekazać temu sklepikarzowi z Wielkiego Miasta, że pomoc jest w drodze!"
+  },
+  "Quest.AMsGemmettQuest.FarewellText01": {
+    "en": "3d9f3ec8",
+    "pl": "Dzięki, Tonyo."
+  },
+  "Quest.AMsGemmettQuest.FarewellText02": {
+    "en": "90f925fc",
+    "pl": "No to z powrotem..."
+  },
+  "Quest.ThoriansVault.Progress": {
+    "en": "6aad8935",
+    "pl": "Zbadaj Miriadę"
+  },
+  "Quest.RequiredReading.OverrideTurnInText": {
+    "en": "233884fc",
+    "pl": "Porozmawiaj z Mistrzem Mikstur"
+  },
+  "Quest.TheFinalScene.OverrideTurnInText": {
+    "en": "006396cc",
+    "pl": "Znajdź Elyssię w Dzielnicy Portowej"
+  }
+}

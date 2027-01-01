@@ -1,0 +1,398 @@
+{
+  "CopperChestPlate.Name": {
+    "en": "795cf783",
+    "pl": "Miedziany napierśnik"
+  },
+  "CopperLegs.Name": {
+    "en": "f837c4ce",
+    "pl": "Miedziane nogawice"
+  },
+  "Loom.Name": {
+    "en": "33d0fa88",
+    "pl": "Krosno"
+  },
+  "BalloonFruit.Name": {
+    "en": "e9e81024",
+    "pl": "Balonowy owoc"
+  },
+  "BlueRose.Name": {
+    "en": "f30369e8",
+    "pl": "Niebieska róża"
+  },
+  "BrrNana.Name": {
+    "en": "d8485b80",
+    "pl": "Brr-nan"
+  },
+  "Daisy.Name": {
+    "en": "3711c817",
+    "pl": "Stokrotka"
+  },
+  "KrakenKale.Name": {
+    "en": "59a0d230",
+    "pl": "Krakeni jarmuż"
+  },
+  "Onion.Name": {
+    "en": "cc278ed6",
+    "pl": "Cebula"
+  },
+  "Peas.Name": {
+    "en": "3e28e93d",
+    "pl": "Groszek"
+  },
+  "Pepper.Name": {
+    "en": "d9538cf9",
+    "pl": "Papryka"
+  },
+  "Pumpkin.Name": {
+    "en": "c6c5211a",
+    "pl": "Dynia"
+  },
+  "SnappyPlant.Name": {
+    "en": "57728d2d",
+    "pl": "Kłapiąca roślina"
+  },
+  "Tomato.Name": {
+    "en": "8289a984",
+    "pl": "Pomidor"
+  },
+  "WalkChoy.Name": {
+    "en": "b44f80e6",
+    "pl": "Drep choi"
+  },
+  "DeadeyeShrimp.Name": {
+    "en": "882da7b5",
+    "pl": "Celnooka krewetka"
+  },
+  "Eel.Name": {
+    "en": "a5d4daa1",
+    "pl": "Węgorz"
+  },
+  "Pufferfish.Name": {
+    "en": "ef5a9ffa",
+    "pl": "Rozdymka"
+  },
+  "RainbowTrout.Name": {
+    "en": "eecff8bf",
+    "pl": "Pstrąg tęczowy"
+  },
+  "AcornMilk.Name": {
+    "en": "13ae1734",
+    "pl": "Mleko żołędziowe"
+  },
+  "Apple.Name": {
+    "en": "f223faa9",
+    "pl": "Jabłko"
+  },
+  "AppleJam.Name": {
+    "en": "df77126e",
+    "pl": "Dżem jabłkowy"
+  },
+  "AppleSauce.Name": {
+    "en": "46e7294f",
+    "pl": "Mus jabłkowy"
+  },
+  "BlueberryJam.Name": {
+    "en": "98e942c2",
+    "pl": "Dżem borówkowy"
+  },
+  "BrineBerry.Name": {
+    "en": "a2c6f28a",
+    "pl": "Słonojagoda"
+  },
+  "BrineBerryJam.Name": {
+    "en": "d210cb07",
+    "pl": "Dżem ze słonojagód"
+  },
+  "BrineBerrySalad.Name": {
+    "en": "ca9801cb",
+    "pl": "Sałatka ze słonojagód"
+  },
+  "BrineBerrySorbet.Name": {
+    "en": "c1512634",
+    "pl": "Sorbet ze słonojagód"
+  },
+  "BrrnanaSmoothie.Name": {
+    "en": "3696be8c",
+    "pl": "Koktajl z brr-nanów"
+  },
+  "CakePop.Name": {
+    "en": "d85a39ee",
+    "pl": "Ciastkowy lizak"
+  },
+  "Cheeseburger.Name": {
+    "en": "7f7e64a2",
+    "pl": "Cheeseburger"
+  },
+  "CitrusStarFruit.Name": {
+    "en": "02abc9d8",
+    "pl": "Cytrusowa gwiazdka"
+  },
+  "CitrusStarJam.Name": {
+    "en": "7b9ee261",
+    "pl": "Dżem z cytrusowych gwiazdek"
+  },
+  "CitrusStarJuice.Name": {
+    "en": "876a54c3",
+    "pl": "Sok z cytrusowych gwiazdek"
+  },
+  "CitrusStarSoup.Name": {
+    "en": "19500e84",
+    "pl": "Zupa z cytrusowych gwiazdek"
+  },
+  "CitrusStarTart.Name": {
+    "en": "ae1c5927",
+    "pl": "Tarta z cytrusowymi gwiazdkami"
+  },
+  "EnergySmoothie.Name": {
+    "en": "652e2fae",
+    "pl": "Koktajl energetyczny"
+  },
+  "Milk.Name": {
+    "en": "8189b840",
+    "pl": "Mleko"
+  },
+  "NectarineSmoothie.Name": {
+    "en": "f2f0af78",
+    "pl": "Koktajl nektar-ynkowy"
+  },
+  "Noodles.Name": {
+    "en": "9d9157d1",
+    "pl": "Makaron"
+  },
+  "Pizza.Name": {
+    "en": "f1295881",
+    "pl": "Pizza"
+  },
+  "RaspberryJam.Name": {
+    "en": "744a5048",
+    "pl": "Dżem malinowy"
+  },
+  "RaspberrySmoothie.Name": {
+    "en": "78656be5",
+    "pl": "Koktajl malinowy"
+  },
+  "ScallopapayaSmoothie.Name": {
+    "en": "2a17f99d",
+    "pl": "Koktajl z muszlopapai"
+  },
+  "SesameRiceBall.Name": {
+    "en": "65cd1337",
+    "pl": "Sezamowa kulka ryżowa"
+  },
+  "Spaghetti.Name": {
+    "en": "dd81cff2",
+    "pl": "Spaghetti"
+  },
+  "Strawberry.Name": {
+    "en": "8b08b70b",
+    "pl": "Truskawka"
+  },
+  "SugarPlum.Name": {
+    "en": "d3946208",
+    "pl": "Cukrowa śliwka"
+  },
+  "SwordfishSashimi.Name": {
+    "en": "f0e5802f",
+    "pl": "Sashimi z miecznika"
+  },
+  "TomatoJuice.Name": {
+    "en": "87957534",
+    "pl": "Sok pomidorowy"
+  },
+  "LemonCake.Name": {
+    "en": "9bba103a",
+    "pl": "Ciasto cytrynowe"
+  },
+  "StrawberryCake.Name": {
+    "en": "ce1572f0",
+    "pl": "Ciasto truskawkowe"
+  },
+  "HeartyPie.Name": {
+    "en": "115785d6",
+    "pl": "Pożywny placek"
+  },
+  "LargeFishingNet.Name": {
+    "en": "4e2eb8ff",
+    "pl": "Duża sieć rybacka"
+  },
+  "WoodenTable.Name": {
+    "en": "00634121",
+    "pl": "Drewniany stół"
+  },
+  "WoodFloorTile.Name": {
+    "en": "5e269d47",
+    "pl": "Drewniana płytka podłogowa"
+  },
+  "GreenPepperFlakes.Name": {
+    "en": "15fb7aba",
+    "pl": "Zielone płatki papryki"
+  },
+  "HotSauce.Name": {
+    "en": "da6333d2",
+    "pl": "Ostry sos"
+  },
+  "LeafiesLeaf.Name": {
+    "en": "9a7b9523",
+    "pl": "Liść Listka"
+  },
+  "OrangePepperFlakes.Name": {
+    "en": "e6a6e244",
+    "pl": "Pomarańczowe płatki papryki"
+  },
+  "RefinedConcrete.Name": {
+    "en": "fa92d52c",
+    "pl": "Oczyszczony beton"
+  },
+  "SandstoneOre.Name": {
+    "en": "70bd6100",
+    "pl": "Ruda piaskowca"
+  },
+  "Wool.Name": {
+    "en": "5f91efa4",
+    "pl": "Wełna"
+  },
+  "AdamantOre.Name": {
+    "en": "fe5fc404",
+    "pl": "Ruda adamantu"
+  },
+  "IronOre.Name": {
+    "en": "34694871",
+    "pl": "Ruda żelaza"
+  },
+  "UnrefinedConcrete.Name": {
+    "en": "9c7b7e63",
+    "pl": "Nieoczyszczony beton"
+  },
+  "Worm.Name": {
+    "en": "cb1c3d23",
+    "pl": "Robak"
+  },
+  "AllergyMedication.Name": {
+    "en": "9d601824",
+    "pl": "Lek na alergię"
+  },
+  "BackScratcher.Name": {
+    "en": "ca825419",
+    "pl": "Drapaczka do pleców"
+  },
+  "BirdsNest.Name": {
+    "en": "d91eaed5",
+    "pl": "Ptasie gniazdo"
+  },
+  "CitrusRub.Name": {
+    "en": "e57d7225",
+    "pl": "Cytrusowa marynata"
+  },
+  "EnchantedSoulSap.Name": {
+    "en": "91fc867f",
+    "pl": "Zaklęty duszosok"
+  },
+  "HandMirror.Name": {
+    "en": "91f5fe71",
+    "pl": "Lusterko"
+  },
+  "HoofPolish.Name": {
+    "en": "627e3532",
+    "pl": "Pasta do kopyt"
+  },
+  "Horseshoe.Name": {
+    "en": "4e46d8b1",
+    "pl": "Podkowa"
+  },
+  "IllusoryTonic.Name": {
+    "en": "e50b7e25",
+    "pl": "Tonik iluzji"
+  },
+  "LukesStylinHoney.Name": {
+    "en": "a4400f1f",
+    "pl": "Miód do włosów Luke'a"
+  },
+  "MoonsightPotion.Name": {
+    "en": "08a33c6e",
+    "pl": "Mikstura księżycowego wzroku"
+  },
+  "NutrientSalve.Name": {
+    "en": "7e88c3ef",
+    "pl": "Odżywcza maść"
+  },
+  "Pollen.Name": {
+    "en": "076d13b3",
+    "pl": "Pyłek"
+  },
+  "ReadingGlasses.Name": {
+    "en": "c2e81303",
+    "pl": "Okulary do czytania"
+  },
+  "SoulSap.Name": {
+    "en": "dcbe6074",
+    "pl": "Duszosok"
+  },
+  "Tape.Name": {
+    "en": "0d7b89bd",
+    "pl": "Taśma"
+  },
+  "TrustyCompass.Name": {
+    "en": "f8290e9d",
+    "pl": "Niezawodny kompas"
+  },
+  "LullabyRecord.Name": {
+    "en": "1ccec37c",
+    "pl": "Płyta z kołysanką"
+  },
+  "IronHoe.Name": {
+    "en": "436752f2",
+    "pl": "Żelazna motyka"
+  },
+  "LavaBrew.Name": {
+    "en": "d144ed1d",
+    "pl": "Lawowa kawa"
+  },
+  "Espresso.Name": {
+    "en": "e25dc476",
+    "pl": "Espresso"
+  },
+  "Alchemyjack.Name": {
+    "en": "2043d16b",
+    "pl": "Alchemiczny karanks"
+  },
+  "Archerfish.Name": {
+    "en": "34e08a79",
+    "pl": "Strzelczyk"
+  },
+  "Conjurmelon.Name": {
+    "en": "65b5e7a7",
+    "pl": "Czarmelon"
+  },
+  "Hexfruit.Name": {
+    "en": "37ca3663",
+    "pl": "Heksowoc"
+  },
+  "CrystalFruit.Name": {
+    "en": "b8daad70",
+    "pl": "Kryształowy owoc"
+  },
+  "Spellberry.Name": {
+    "en": "22cd92af",
+    "pl": "Czarojagoda"
+  },
+  "Avocado.Name": {
+    "en": "d22c09bc",
+    "pl": "Awokado"
+  },
+  "HexfruitWizardsBowl.Name": {
+    "en": "e52be6d3",
+    "pl": "Czarodziejska miseczka z heksowocem"
+  },
+  "SpellberryGlazedDorado.Name": {
+    "en": "29bcf45f",
+    "pl": "Koryfena w glazurze z czarojagód"
+  },
+  "SugarAppleBruleewithIceCream.Name": {
+    "en": "1b9cb40a",
+    "pl": "Cukrowe jabłko brulee z lodami"
+  },
+  "AWitchsGuideToPotioncraft.Name": {
+    "en": "a1197e9f",
+    "pl": "Przewodnik czarownicy po miksturach"
+  }
+}
