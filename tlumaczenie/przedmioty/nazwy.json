@@ -2857,7 +2857,7 @@
   },
   "BloomingWarriorCrest.Name": {
     "en": "79773bb2",
-    "pl": "Grzebień kwitnącego wojownika"
+    "pl": "Hełm kwitnącego wojownika"
   },
   "BloomingWarriorSkirt.Name": {
     "en": "357f6360",
@@ -4853,11 +4853,11 @@
   },
   "KittysPawPrintRug.Name": {
     "en": "eeeb8d15",
-    "pl": "Dywan w odciski łapek Kitty"
+    "pl": "Dywan Kitty w odciski łapek"
   },
   "KittysCatHeadRug.Name": {
     "en": "71c206fc",
-    "pl": "Dywan w kształcie głowy kota Kitty"
+    "pl": "Dywan Kitty: głowa kota"
   },
   "KittyPlushie.Name": {
     "en": "300a8dc7",
@@ -5113,7 +5113,7 @@
   },
   "EasternRegionHat.Name": {
     "en": "aa4f1eb7",
-    "pl": "Kapelusz ze Wschodniego Regionu"
+    "pl": "Kapelusz z Regionu Wschodniego"
   },
   "EasternRegionJacket.Name": {
     "en": "f600adf9",
@@ -5329,7 +5329,7 @@
   },
   "ArmoredCrest.Name": {
     "en": "a4ffb41e",
-    "pl": "Opancerzony grzebień"
+    "pl": "Pancerna przyłbica"
   },
   "ArmoredCape.Name": {
     "en": "0b229ce0",
@@ -5989,7 +5989,7 @@
   },
   "ShelltasticWig.Name": {
     "en": "4f8814df",
-    "pl": "Peruka pełen muszelek"
+    "pl": "Peruka pełna muszelek"
   },
   "SeaweedShirt.Name": {
     "en": "468fee8d",
@@ -6133,7 +6133,7 @@
   },
   "SimplePhoenixHeadband.Name": {
     "en": "5cd5b37a",
-    "pl": "Opaska zwykłego feniksa"
+    "pl": "Zwykła opaska feniksa"
   },
   "SimplePhoenixShirt.Name": {
     "en": "02076705",
@@ -6145,7 +6145,7 @@
   },
   "DeluxePhoenixHeadband.Name": {
     "en": "a29064f3",
-    "pl": "Opaska luksusowego feniksa"
+    "pl": "Luksusowa opaska feniksa"
   },
   "DeluxePhoenixShirt.Name": {
     "en": "e4636fb5",
@@ -6157,11 +6157,11 @@
   },
   "PhoenixQueenCrest.Name": {
     "en": "7a9b004c",
-    "pl": "Grzebień królowej feniksa"
+    "pl": "Diadem królowej feniksów"
   },
   "PhoenixQueenDress.Name": {
     "en": "c2b63aa9",
-    "pl": "Sukienka królowej feniksa"
+    "pl": "Sukienka królowej feniksów"
   },
   "SunRisingHalo.Name": {
     "en": "d148579f",
@@ -6773,7 +6773,7 @@
   },
   "BrainJelly.Name": {
     "en": "49c901f4",
-    "pl": "Mózgogalaretka"
+    "pl": "Mózgomeduza"
   },
   "Bubblefish.Name": {
     "en": "d82b4601",
@@ -7029,7 +7029,7 @@
   },
   "PiratePerch.Name": {
     "en": "19ed0248",
-    "pl": "Piracka grzęda"
+    "pl": "Piracki okoń"
   },
   "PopeyeGoldfish.Name": {
     "en": "2a9bc257",
@@ -7041,7 +7041,7 @@
   },
   "PumpkinJelly.Name": {
     "en": "4ae4e8d1",
-    "pl": "Galaretka z dyni"
+    "pl": "Dyniowa meduza"
   },
   "Purrmaid.Name": {
     "en": "2e861ca1",
@@ -7289,7 +7289,7 @@
   },
   "BananaPeelPie.Name": {
     "en": "215079a9",
-    "pl": "Placek ze skórki banana"
+    "pl": "Placek ze skórką banana"
   },
   "BerryFruitSalad.Name": {
     "en": "1375f1d9",
@@ -7341,7 +7341,7 @@
   },
   "BrainJellySalad.Name": {
     "en": "bef663bb",
-    "pl": "Sałatka z mózgogalaretki"
+    "pl": "Sałatka z mózgomeduzy"
   },
   "Bread.Name": {
     "en": "e882154b",
@@ -7357,7 +7357,7 @@
   },
   "BubbleTea.Name": {
     "en": "06e42068",
-    "pl": "Herbata z bąbelków"
+    "pl": "Herbata bąbelkowa"
   },
   "BucketfishSashimi.Name": {
     "en": "c807af1c",
@@ -7377,7 +7377,7 @@
   },
   "CandyApple.Name": {
     "en": "946afb0d",
-    "pl": "Cukierkowe jabłko"
+    "pl": "Jabłko w cukrze"
   },
   "CandyCornFruit.Name": {
     "en": "6e2267e8",
@@ -7385,7 +7385,7 @@
   },
   "CandyCornFruitSmoothie.Name": {
     "en": "d521b7a9",
-    "pl": "Owocowy koktajl z kukurydzianych cukierków"
+    "pl": "Koktajl z kukurydzianego cukierkowca"
   },
   "CandycornPopcorn.Name": {
     "en": "fc40372c",
@@ -7549,7 +7549,7 @@
   },
   "CottonCandy.Name": {
     "en": "a8a8d2fa",
-    "pl": "Bawełniany cukierek"
+    "pl": "Wata cukrowa"
   },
   "CrabRoll.Name": {
     "en": "e1cb2bbe",
@@ -7625,7 +7625,7 @@
   },
   "Dough.Name": {
     "en": "1702fb06",
-    "pl": "Ciasto surowe"
+    "pl": "Surowe ciasto"
   },
   "DragonFruitJam.Name": {
     "en": "a7cbb5e7",
