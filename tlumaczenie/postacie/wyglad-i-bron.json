@@ -1,0 +1,2482 @@
+{
+  "Academic.MenuName": {
+    "en": "20a41b5b",
+    "pl": "Akademik"
+  },
+  "AcademicFlat.MenuName": {
+    "en": "a1cc818d",
+    "pl": "Gładki akademik"
+  },
+  "AdventureSwept.MenuName": {
+    "en": "4f2b5297",
+    "pl": "Poszukiwacz przygód"
+  },
+  "Albatross.MenuName": {
+    "en": "3337de76",
+    "pl": "Albatros"
+  },
+  "AmariWarPaint.MenuName": {
+    "en": "13e3d996",
+    "pl": "Barwy wojenne Amari"
+  },
+  "AnemoneCurls.MenuName": {
+    "en": "294c5dcc",
+    "pl": "Loki ukwiału"
+  },
+  "AngelHalo3.MenuName": {
+    "en": "41c86f4c",
+    "pl": "Anielska aureola 3"
+  },
+  "AngelHalo4.MenuName": {
+    "en": "f97ed3c2",
+    "pl": "Anielska aureola 4"
+  },
+  "AngelHalo5.MenuName": {
+    "en": "1503e481",
+    "pl": "Anielska aureola 5"
+  },
+  "AnkleLength.MenuName": {
+    "en": "70fbde7b",
+    "pl": "Do kostek"
+  },
+  "AquaticAmari.MenuName": {
+    "en": "1e761771",
+    "pl": "Amari ryba"
+  },
+  "ArcingWoad.MenuName": {
+    "en": "99374bcf",
+    "pl": "Łukowate znaki"
+  },
+  "Astute.MenuName": {
+    "en": "afd64019",
+    "pl": "Bystre"
+  },
+  "AutumnsTouch.MenuName": {
+    "en": "27ecc2b5",
+    "pl": "Dotyk jesieni"
+  },
+  "AvatarFlushed.MenuName": {
+    "en": "451d55dc",
+    "pl": "Awatar zarumieniony"
+  },
+  "AvatarMajestic.MenuName": {
+    "en": "4cebb64b",
+    "pl": "Awatar majestatyczny"
+  },
+  "AvatarPoised.MenuName": {
+    "en": "60a2d59c",
+    "pl": "Awatar opanowany"
+  },
+  "AvianWings.MenuName": {
+    "en": "84b40576",
+    "pl": "Ptasie skrzydła"
+  },
+  "AwokenThirdEye.MenuName": {
+    "en": "8f4bda5e",
+    "pl": "Przebudzone trzecie oko"
+  },
+  "Bald.MenuName": {
+    "en": "eec0754e",
+    "pl": "Łysina"
+  },
+  "Barefaced.MenuName": {
+    "en": "340efd67",
+    "pl": "Gładka twarz"
+  },
+  "BarelyTamed.MenuName": {
+    "en": "213a5d55",
+    "pl": "Ledwo okiełznane"
+  },
+  "Bartholomew.MenuName": {
+    "en": "5edfbd16",
+    "pl": "Bartłomiej"
+  },
+  "BasicSkirt.MenuName": {
+    "en": "a012d0e7",
+    "pl": "Prosta spódnica"
+  },
+  "Basset.MenuName": {
+    "en": "6722d3c8",
+    "pl": "Basset"
+  },
+  "Bat.MenuName": {
+    "en": "f2813a52",
+    "pl": "Nietoperz"
+  },
+  "BattleTattered.MenuName": {
+    "en": "74c76003",
+    "pl": "Postrzępione w boju"
+  },
+  "BayouCritter.MenuName": {
+    "en": "763d5576",
+    "pl": "Stwór z rozlewisk"
+  },
+  "Bedhead.MenuName": {
+    "en": "1ad006b7",
+    "pl": "Prosto z łóżka"
+  },
+  "BeltedPants.MenuName": {
+    "en": "e4e3c0d8",
+    "pl": "Spodnie z paskiem"
+  },
+  "BeretHat.MenuName": {
+    "en": "c2c7a755",
+    "pl": "Beret"
+  },
+  "BirdAmari.MenuName": {
+    "en": "74ce7087",
+    "pl": "Amari ptak"
+  },
+  "BirdBuddy.MenuName": {
+    "en": "c0d4bbf2",
+    "pl": "Ptasi kumpel"
+  },
+  "BladedReapers.MenuName": {
+    "en": "1c535ae6",
+    "pl": "Ostrza żniwiarza"
+  },
+  "BlindWatcher.MenuName": {
+    "en": "41852a33",
+    "pl": "Ślepy strażnik"
+  },
+  "BlushBands.MenuName": {
+    "en": "8098fbd7",
+    "pl": "Pasma rumieńca"
+  },
+  "BoobooBandage.MenuName": {
+    "en": "ba62eda5",
+    "pl": "Plaster na kuku"
+  },
+  "BrackenFrills.MenuName": {
+    "en": "9e1c4079",
+    "pl": "Falbany z paproci"
+  },
+  "BraidTrussed.MenuName": {
+    "en": "616afa44",
+    "pl": "Splecione warkocze"
+  },
+  "Brawny.MenuName": {
+    "en": "eb40404d",
+    "pl": "Krzepkie"
+  },
+  "Bright.MenuName": {
+    "en": "e4378e9c",
+    "pl": "Jasne"
+  },
+  "BrimstoneImp.MenuName": {
+    "en": "695bf2af",
+    "pl": "Siarkowy imp"
+  },
+  "Bristled.MenuName": {
+    "en": "a21c30b3",
+    "pl": "Najeżone"
+  },
+  "BrushedBehindEar.MenuName": {
+    "en": "dbbbef5e",
+    "pl": "Zaczesane za ucho"
+  },
+  "Bushy.MenuName": {
+    "en": "6c33418b",
+    "pl": "Krzaczaste"
+  },
+  "BushyMustache.MenuName": {
+    "en": "c36dcaa4",
+    "pl": "Krzaczasty wąs"
+  },
+  "BushyTerrier.MenuName": {
+    "en": "76ca3734",
+    "pl": "Kudłaty terier"
+  },
+  "ButterflyWoad.MenuName": {
+    "en": "dd6b04cb",
+    "pl": "Znaki motyla"
+  },
+  "BuzzcutBlack.MenuName": {
+    "en": "c5596100",
+    "pl": "Na jeża (czarny)"
+  },
+  "BuzzcutBlue.MenuName": {
+    "en": "d1c7dca4",
+    "pl": "Na jeża (niebieski)"
+  },
+  "BuzzcutBrown.MenuName": {
+    "en": "4497081d",
+    "pl": "Na jeża (brązowy)"
+  },
+  "BuzzcutDarkPink.MenuName": {
+    "en": "f29faa44",
+    "pl": "Na jeża (ciemnoróżowy)"
+  },
+  "BuzzcutGray.MenuName": {
+    "en": "a0bd1c1a",
+    "pl": "Na jeża (szary)"
+  },
+  "BuzzcutGreen.MenuName": {
+    "en": "1025da3b",
+    "pl": "Na jeża (zielony)"
+  },
+  "BuzzcutOrange.MenuName": {
+    "en": "298e28db",
+    "pl": "Na jeża (pomarańczowy)"
+  },
+  "BuzzcutPink.MenuName": {
+    "en": "6da32db7",
+    "pl": "Na jeża (różowy)"
+  },
+  "BuzzcutPurple.MenuName": {
+    "en": "a2b52b28",
+    "pl": "Na jeża (fioletowy)"
+  },
+  "BuzzcutRed.MenuName": {
+    "en": "89743172",
+    "pl": "Na jeża (czerwony)"
+  },
+  "BuzzcutWhite.MenuName": {
+    "en": "1d27e7c9",
+    "pl": "Na jeża (biały)"
+  },
+  "BuzzcutYellow.MenuName": {
+    "en": "f5687ba4",
+    "pl": "Na jeża (żółty)"
+  },
+  "CandlelightBuns.MenuName": {
+    "en": "5da44386",
+    "pl": "Koki w blasku świec"
+  },
+  "CarefreeNobility.MenuName": {
+    "en": "c63013dd",
+    "pl": "Beztroska szlachta"
+  },
+  "Cartoony.MenuName": {
+    "en": "5ddd0d9d",
+    "pl": "Jak z kreskówki"
+  },
+  "CatAmari.MenuName": {
+    "en": "aa840b66",
+    "pl": "Amari kot"
+  },
+  "CatDress.MenuName": {
+    "en": "aa63b39c",
+    "pl": "Kocia sukienka"
+  },
+  "CatEyes.MenuName": {
+    "en": "9a3af063",
+    "pl": "Kocie oczy"
+  },
+  "CelestialGlade.MenuName": {
+    "en": "001e6a19",
+    "pl": "Niebiańska polana"
+  },
+  "CelestialSigils.MenuName": {
+    "en": "a5a4a707",
+    "pl": "Niebiańskie pieczęcie"
+  },
+  "Chameleon.MenuName": {
+    "en": "986370a7",
+    "pl": "Kameleon"
+  },
+  "CheekButtonMarks.MenuName": {
+    "en": "817bd11b",
+    "pl": "Kropki na policzkach"
+  },
+  "ChefHat.MenuName": {
+    "en": "c88174c0",
+    "pl": "Czapka kucharska"
+  },
+  "ChippedAntlers.MenuName": {
+    "en": "83a94bae",
+    "pl": "Wyszczerbione poroże"
+  },
+  "Chompers.MenuName": {
+    "en": "002ea2a1",
+    "pl": "Kły"
+  },
+  "ChoppyTousles.MenuName": {
+    "en": "338ca9ad",
+    "pl": "Postrzępiona czupryna"
+  },
+  "Chromatic.MenuName": {
+    "en": "89f2330d",
+    "pl": "Barwne"
+  },
+  "ChunkyShiba.MenuName": {
+    "en": "8b3796e0",
+    "pl": "Pulchna shiba"
+  },
+  "CircularScales.MenuName": {
+    "en": "8b145e40",
+    "pl": "Okrągłe łuski"
+  },
+  "Cityslicker.MenuName": {
+    "en": "9d15d693",
+    "pl": "Elegancik z miasta"
+  },
+  "ClassyMopTop.MenuName": {
+    "en": "3b4d051b",
+    "pl": "Elegancki mop"
+  },
+  "CleanShaved.MenuName": {
+    "en": "eea9e326",
+    "pl": "Gładko ogolone"
+  },
+  "ClothMask.MenuName": {
+    "en": "61eac218",
+    "pl": "Materiałowa maska"
+  },
+  "Clubbed.MenuName": {
+    "en": "e164e76d",
+    "pl": "Maczuga"
+  },
+  "Cobra.MenuName": {
+    "en": "4d76f7d3",
+    "pl": "Kobra!"
+  },
+  "CobraCover.MenuName": {
+    "en": "42608cf4",
+    "pl": "Kaptur kobry"
+  },
+  "CoiledTail.MenuName": {
+    "en": "b10ce771",
+    "pl": "Zwinięty ogon"
+  },
+  "ColoredCheeks.MenuName": {
+    "en": "02a74db5",
+    "pl": "Kolorowe policzki"
+  },
+  "CoolJacket.MenuName": {
+    "en": "a5e3adf0",
+    "pl": "Fajna kurtka"
+  },
+  "Coralcrusher.MenuName": {
+    "en": "ffc6e3c6",
+    "pl": "Kruszyciel koralu"
+  },
+  "CoralMottle.MenuName": {
+    "en": "2e9cd569",
+    "pl": "Koralowe cętki"
+  },
+  "CourtlyCurls.MenuName": {
+    "en": "dd0dfcf2",
+    "pl": "Dworskie loki"
+  },
+  "Crescent.MenuName": {
+    "en": "f6567829",
+    "pl": "Półksiężyc"
+  },
+  "CrescentCrown.MenuName": {
+    "en": "c265d54a",
+    "pl": "Korona półksiężyca"
+  },
+  "CrestedBrow.MenuName": {
+    "en": "868fb19a",
+    "pl": "Grzebieniaste czoło"
+  },
+  "CrocTail.MenuName": {
+    "en": "2942c6af",
+    "pl": "Krokodyli ogon"
+  },
+  "CroppedFlow.MenuName": {
+    "en": "c8c4077c",
+    "pl": "Krótka fala"
+  },
+  "CrownOfHorns.MenuName": {
+    "en": "fef3e2e4",
+    "pl": "Korona z rogów"
+  },
+  "Curious.MenuName": {
+    "en": "bcbd76ed",
+    "pl": "Ciekawskie"
+  },
+  "CurledBob.MenuName": {
+    "en": "885a5021",
+    "pl": "Kręcony bob"
+  },
+  "Curlicue.MenuName": {
+    "en": "1f20ef4f",
+    "pl": "Zakrętas"
+  },
+  "CurlyBun.MenuName": {
+    "en": "6e74007d",
+    "pl": "Kręcony kok"
+  },
+  "CurlyBuns.MenuName": {
+    "en": "e69990c8",
+    "pl": "Kręcone koki"
+  },
+  "CuteLilBow.MenuName": {
+    "en": "084696b2",
+    "pl": "Urocza kokardka"
+  },
+  "CutieCurl.MenuName": {
+    "en": "c36ffd1c",
+    "pl": "Słodki loczek"
+  },
+  "DaisyOfTheGlade.MenuName": {
+    "en": "10a09202",
+    "pl": "Stokrotka z polany"
+  },
+  "Darter.MenuName": {
+    "en": "ef022267",
+    "pl": "Śmigacz"
+  },
+  "Dashing.MenuName": {
+    "en": "330c8025",
+    "pl": "Szarmanckie"
+  },
+  "DebutanteCurls.MenuName": {
+    "en": "e3abc2fe",
+    "pl": "Loki debiutantki"
+  },
+  "DeepForestMystic.MenuName": {
+    "en": "bdb8565e",
+    "pl": "Mistyk z głębi lasu"
+  },
+  "DeepPools.MenuName": {
+    "en": "34175dde",
+    "pl": "Głębokie tonie"
+  },
+  "DelicateWoad.MenuName": {
+    "en": "9d014fbc",
+    "pl": "Delikatne znaki"
+  },
+  "DemonicTyrant.MenuName": {
+    "en": "7ecc5de6",
+    "pl": "Demoniczny tyran"
+  },
+  "DemonTail6.MenuName": {
+    "en": "d4338599",
+    "pl": "Ogon demona 6"
+  },
+  "DesertAsp.MenuName": {
+    "en": "3fe68358",
+    "pl": "Pustynna żmija"
+  },
+  "Devilish.MenuName": {
+    "en": "88dcec3d",
+    "pl": "Diabelskie"
+  },
+  "Dignified.MenuName": {
+    "en": "7c33b361",
+    "pl": "Dostojne"
+  },
+  "Distant.MenuName": {
+    "en": "18f20b00",
+    "pl": "Nieobecne"
+  },
+  "DistinguishedStache.MenuName": {
+    "en": "69f1f543",
+    "pl": "Wytworny wąs"
+  },
+  "DogAmari.MenuName": {
+    "en": "78560c0a",
+    "pl": "Amari pies"
+  },
+  "Dolphin.MenuName": {
+    "en": "1af9db1e",
+    "pl": "Delfin"
+  },
+  "DoubleBunned.MenuName": {
+    "en": "e75702dd",
+    "pl": "Dwa koki"
+  },
+  "Dovetailed.MenuName": {
+    "en": "4f1ef1c5",
+    "pl": "Gołębi ogon"
+  },
+  "DovetailPerked.MenuName": {
+    "en": "a1d8d2f2",
+    "pl": "Uniesiony gołębi ogon"
+  },
+  "Downturned.MenuName": {
+    "en": "13faa357",
+    "pl": "Opadające"
+  },
+  "Drake.MenuName": {
+    "en": "6aed8812",
+    "pl": "Kaczor"
+  },
+  "DreadedWaters.MenuName": {
+    "en": "ab365fac",
+    "pl": "Wodne dredy"
+  },
+  "DrowsyFlames.MenuName": {
+    "en": "b7c54748",
+    "pl": "Senne płomienie"
+  },
+  "DrowsyPools.MenuName": {
+    "en": "3466f2e3",
+    "pl": "Senne tonie"
+  },
+  "DruidicBraids.MenuName": {
+    "en": "5c0a563c",
+    "pl": "Druidyczne warkocze"
+  },
+  "DruidicWoad.MenuName": {
+    "en": "3a22ec9d",
+    "pl": "Druidyczne znaki"
+  },
+  "DuneslitherHood.MenuName": {
+    "en": "3e6aeb92",
+    "pl": "Kaptur pełzacza"
+  },
+  "DuneslitherTail.MenuName": {
+    "en": "2e235ca3",
+    "pl": "Ogon wydmowego pełzacza"
+  },
+  "EarWhiskers.MenuName": {
+    "en": "a0138f4f",
+    "pl": "Wąsy przy uszach"
+  },
+  "EasternRegionBraids.MenuName": {
+    "en": "5fd40bef",
+    "pl": "Wschodnie warkocze"
+  },
+  "EasyBreezy.MenuName": {
+    "en": "cea2e096",
+    "pl": "Lekko i zwiewnie"
+  },
+  "EdgyPants.MenuName": {
+    "en": "fed84773",
+    "pl": "Zadziorne spodnie"
+  },
+  "EdgyRocker.MenuName": {
+    "en": "f51388dc",
+    "pl": "Zadziorny rockman"
+  },
+  "ElderwoodAntlers.MenuName": {
+    "en": "c069ed74",
+    "pl": "Poroże z pradrzewa"
+  },
+  "ElegantWoad.MenuName": {
+    "en": "d399130a",
+    "pl": "Eleganckie znaki"
+  },
+  "ElementalTests.MenuName": {
+    "en": "67c60db2",
+    "pl": "Testy żywiołaka"
+  },
+  "ElfWings2.MenuName": {
+    "en": "75d33931",
+    "pl": "Skrzydła elfa 2"
+  },
+  "ElvenShadows.MenuName": {
+    "en": "c05883e3",
+    "pl": "Elfie cienie"
+  },
+  "ElvishBob.MenuName": {
+    "en": "807cc7df",
+    "pl": "Elfi bob"
+  },
+  "EveningWisp.MenuName": {
+    "en": "91238c53",
+    "pl": "Wieczorny ognik"
+  },
+  "EyeShadow.MenuName": {
+    "en": "a8632b2f",
+    "pl": "Cień do powiek"
+  },
+  "FadingLight.MenuName": {
+    "en": "2cc834d4",
+    "pl": "Gasnące światło"
+  },
+  "Fairyfeathered.MenuName": {
+    "en": "d794d7b6",
+    "pl": "Pióra wróżki"
+  },
+  "FairySparkles.MenuName": {
+    "en": "b70adc68",
+    "pl": "Iskierki wróżki"
+  },
+  "FallenAngel.MenuName": {
+    "en": "4ee4c930",
+    "pl": "Upadły anioł"
+  },
+  "FangedGrin.MenuName": {
+    "en": "daa7aad2",
+    "pl": "Zębaty uśmiech"
+  },
+  "FeatherDuster.MenuName": {
+    "en": "0555ed38",
+    "pl": "Miotełka z piór"
+  },
+  "FelfireWick.MenuName": {
+    "en": "06257164",
+    "pl": "Knot z czarciego ognia"
+  },
+  "FelineInverse.MenuName": {
+    "en": "87d3e961",
+    "pl": "Koci na opak"
+  },
+  "FelineTail.MenuName": {
+    "en": "6e0f706d",
+    "pl": "Koci ogon"
+  },
+  "Fennic.MenuName": {
+    "en": "a3125b6e",
+    "pl": "Fenek"
+  },
+  "FestoonedLilies.MenuName": {
+    "en": "3bd2a90e",
+    "pl": "Girlandy lilii"
+  },
+  "FiendishCurl.MenuName": {
+    "en": "d387e368",
+    "pl": "Czarci lok"
+  },
+  "FieryAstute.MenuName": {
+    "en": "593c803a",
+    "pl": "Ogniste bystre"
+  },
+  "FieryBright.MenuName": {
+    "en": "2545d860",
+    "pl": "Ogniste jasne"
+  },
+  "FieryCatEyes.MenuName": {
+    "en": "4991f941",
+    "pl": "Ogniste kocie"
+  },
+  "FieryDistant.MenuName": {
+    "en": "de34ed20",
+    "pl": "Ogniste nieobecne"
+  },
+  "FieryIntense.MenuName": {
+    "en": "605235f7",
+    "pl": "Ogniste przenikliwe"
+  },
+  "FieryLonging.MenuName": {
+    "en": "c9d9c85d",
+    "pl": "Ogniste tęskne"
+  },
+  "FieryStarry.MenuName": {
+    "en": "85ae3d20",
+    "pl": "Ogniste rozgwieżdżone"
+  },
+  "FieryTranquil.MenuName": {
+    "en": "45859073",
+    "pl": "Ogniste spokojne"
+  },
+  "FieryUnimpressed.MenuName": {
+    "en": "89a41f9d",
+    "pl": "Ogniste znudzone"
+  },
+  "FieryVexed.MenuName": {
+    "en": "f80ce6e2",
+    "pl": "Ogniste rozdrażnione"
+  },
+  "FieryWingedLashes.MenuName": {
+    "en": "39afc42f",
+    "pl": "Skrzydła z ognia"
+  },
+  "FireElemental.MenuName": {
+    "en": "bac6742c",
+    "pl": "Żywiołak ognia"
+  },
+  "FireyDistant.MenuName": {
+    "en": "cbc39c9e",
+    "pl": "Ogniste nieobecne"
+  },
+  "FishEars1.MenuName": {
+    "en": "2c4017d6",
+    "pl": "Rybie uszy 1"
+  },
+  "FlameLicked.MenuName": {
+    "en": "8107e52f",
+    "pl": "Muśnięte płomieniem"
+  },
+  "Flatscales.MenuName": {
+    "en": "b2eb392b",
+    "pl": "Płaskie łuski"
+  },
+  "FlightFeathers.MenuName": {
+    "en": "fa4fd884",
+    "pl": "Lotki"
+  },
+  "FloppyShort.MenuName": {
+    "en": "2c9fa441",
+    "pl": "Krótkie oklapnięte"
+  },
+  "FloppyTall.MenuName": {
+    "en": "29f73d28",
+    "pl": "Długie oklapnięte"
+  },
+  "FlowingUndertow.MenuName": {
+    "en": "db831584",
+    "pl": "Prąd wsteczny"
+  },
+  "FocusingJewel.MenuName": {
+    "en": "22e0f2f2",
+    "pl": "Klejnot skupienia"
+  },
+  "ForeheadProtector.MenuName": {
+    "en": "0b5ea271",
+    "pl": "Ochraniacz na czoło"
+  },
+  "ForestLord.MenuName": {
+    "en": "c17651df",
+    "pl": "Władca lasu"
+  },
+  "ForestSage.MenuName": {
+    "en": "b1d12ec3",
+    "pl": "Leśny mędrzec"
+  },
+  "ForestStag.MenuName": {
+    "en": "734731bf",
+    "pl": "Leśny jeleń"
+  },
+  "Foxtail.MenuName": {
+    "en": "a0428e24",
+    "pl": "Lisi ogon"
+  },
+  "FracturedLight.MenuName": {
+    "en": "faca1ee4",
+    "pl": "Rozszczepione światło"
+  },
+  "FriendToFungus.MenuName": {
+    "en": "403b02ee",
+    "pl": "Przyjaciel grzybów"
+  },
+  "FrilledHood.MenuName": {
+    "en": "7735d169",
+    "pl": "Kaptur z falbaną"
+  },
+  "FrillsOfTheDeep.MenuName": {
+    "en": "2993a7a8",
+    "pl": "Falbany z głębin"
+  },
+  "FullChinBeard.MenuName": {
+    "en": "d8beca56",
+    "pl": "Pełna broda"
+  },
+  "Galeriders.MenuName": {
+    "en": "f413265d",
+    "pl": "Jeźdźcy wichru"
+  },
+  "GauzeEyePatch.MenuName": {
+    "en": "c543c2a9",
+    "pl": "Opaska z gazy na oko"
+  },
+  "Gecko.MenuName": {
+    "en": "32d166f9",
+    "pl": "Gekon"
+  },
+  "GemstoneCrown.MenuName": {
+    "en": "f736a3a9",
+    "pl": "Korona z klejnotami"
+  },
+  "GenericPants.MenuName": {
+    "en": "9d543b83",
+    "pl": "Zwykłe spodnie"
+  },
+  "GentlemanAngler.MenuName": {
+    "en": "3e2383f9",
+    "pl": "Dżentelmen wędkarz"
+  },
+  "Gila.MenuName": {
+    "en": "1ee4cc3a",
+    "pl": "Helodermia"
+  },
+  "GladeSprite.MenuName": {
+    "en": "47f4ab9f",
+    "pl": "Duszek z polany"
+  },
+  "Gliders.MenuName": {
+    "en": "861f906d",
+    "pl": "Szybowce"
+  },
+  "GoateeBeard.MenuName": {
+    "en": "63072adf",
+    "pl": "Kozia bródka"
+  },
+  "GoldenFeatherCirclet.MenuName": {
+    "en": "218e5d6c",
+    "pl": "Diadem ze złotych piór"
+  },
+  "GrandCrescent.MenuName": {
+    "en": "595e168c",
+    "pl": "Wielki półksiężyc"
+  },
+  "GrandSeraph.MenuName": {
+    "en": "249cecb2",
+    "pl": "Wielki serafin"
+  },
+  "GrassStalkTail.MenuName": {
+    "en": "9188fa0a",
+    "pl": "Ogon z trawy"
+  },
+  "GreatArmyBuzz.MenuName": {
+    "en": "b544398c",
+    "pl": "Na rekruta"
+  },
+  "GroomedMustache.MenuName": {
+    "en": "ed0c0601",
+    "pl": "Zadbany wąs"
+  },
+  "GroomedMuzzle.MenuName": {
+    "en": "9f6250a5",
+    "pl": "Zadbany pysk"
+  },
+  "Gull.MenuName": {
+    "en": "da1da290",
+    "pl": "Mewa"
+  },
+  "HalfmoonWoad.MenuName": {
+    "en": "3c53a71a",
+    "pl": "Znaki półksiężyca"
+  },
+  "Halo.MenuName": {
+    "en": "4e86512d",
+    "pl": "Aureola"
+  },
+  "Hammerhair.MenuName": {
+    "en": "25b44b97",
+    "pl": "Włosy młotowate"
+  },
+  "Hawk.MenuName": {
+    "en": "c03a7ef3",
+    "pl": "Jastrząb"
+  },
+  "HeartStamps.MenuName": {
+    "en": "5ea28cd7",
+    "pl": "Serduszka"
+  },
+  "Helix.MenuName": {
+    "en": "c4a77c79",
+    "pl": "Spirala"
+  },
+  "HelmetHair.MenuName": {
+    "en": "9f14657c",
+    "pl": "Spod hełmu"
+  },
+  "Honed.MenuName": {
+    "en": "d3883a64",
+    "pl": "Wyostrzone"
+  },
+  "Hoodie.MenuName": {
+    "en": "84e05c9a",
+    "pl": "Bluza z kapturem"
+  },
+  "Hoodless.MenuName": {
+    "en": "c3d4c130",
+    "pl": "Bez kaptura"
+  },
+  "HookedCurl.MenuName": {
+    "en": "d4600a21",
+    "pl": "Zakręcony lok"
+  },
+  "HornCrown.MenuName": {
+    "en": "e1da6ccb",
+    "pl": "Rogata korona"
+  },
+  "HoundTail.MenuName": {
+    "en": "14b7aa06",
+    "pl": "Ogon ogara"
+  },
+  "HumanMuzzle.MenuName": {
+    "en": "76b435e6",
+    "pl": "Ludzka twarz"
+  },
+  "Iguana.MenuName": {
+    "en": "125ee505",
+    "pl": "Iguana"
+  },
+  "Incinerated.MenuName": {
+    "en": "5412828c",
+    "pl": "Spopielone"
+  },
+  "Intense.MenuName": {
+    "en": "9039bc6c",
+    "pl": "Przenikliwe"
+  },
+  "JinglyRibbon.MenuName": {
+    "en": "653797a0",
+    "pl": "Dzwoniąca wstążka"
+  },
+  "JudicatorsRing.MenuName": {
+    "en": "afd5af0c",
+    "pl": "Pierścień sędziego"
+  },
+  "Kappa.MenuName": {
+    "en": "4c9a2776",
+    "pl": "Kappa"
+  },
+  "KelpTop.MenuName": {
+    "en": "5e0bcfe8",
+    "pl": "Czupryna z wodorostów"
+  },
+  "KeptBeard.MenuName": {
+    "en": "9203c655",
+    "pl": "Utrzymana broda"
+  },
+  "KitsuneWoad.MenuName": {
+    "en": "1a2ab0c5",
+    "pl": "Znaki kitsune"
+  },
+  "KittyBeard.MenuName": {
+    "en": "ce988621",
+    "pl": "Kocia broda"
+  },
+  "KittyChops.MenuName": {
+    "en": "ced802e8",
+    "pl": "Kocie bokobrody"
+  },
+  "KittyFullBeard.MenuName": {
+    "en": "c76571be",
+    "pl": "Kocia pełna broda"
+  },
+  "KittyGoatee.MenuName": {
+    "en": "a78f0b6b",
+    "pl": "Kocia bródka"
+  },
+  "KittyMischevious.MenuName": {
+    "en": "714f0ee0",
+    "pl": "Koci psotnik"
+  },
+  "KittyMuzzle.MenuName": {
+    "en": "3d2b6bea",
+    "pl": "Koci pyszczek"
+  },
+  "KittyRegal.MenuName": {
+    "en": "e1fe573a",
+    "pl": "Kocia dostojność"
+  },
+  "KittyTeefs.MenuName": {
+    "en": "519144a7",
+    "pl": "Kocie ząbki"
+  },
+  "KittyWhiskers.MenuName": {
+    "en": "ef7a6921",
+    "pl": "Kocie wąsy"
+  },
+  "KittyWhiskersLight.MenuName": {
+    "en": "4e8cc82a",
+    "pl": "Jasne kocie wąsy"
+  },
+  "Kiwi.MenuName": {
+    "en": "fccd93ed",
+    "pl": "Kiwi"
+  },
+  "Lashes.MenuName": {
+    "en": "aaf42280",
+    "pl": "Rzęsy"
+  },
+  "LavaLashes.MenuName": {
+    "en": "deff5222",
+    "pl": "Lawowe rzęsy"
+  },
+  "LayeredLong.MenuName": {
+    "en": "3616d94a",
+    "pl": "Długie cieniowane"
+  },
+  "LeaffannedTail.MenuName": {
+    "en": "4c7bcebb",
+    "pl": "Ogon z wachlarzem liści"
+  },
+  "LettermanJacket.MenuName": {
+    "en": "007d4f45",
+    "pl": "Kurtka uniwersytecka"
+  },
+  "LibrarianGlasses.MenuName": {
+    "en": "7ba532b3",
+    "pl": "Okulary bibliotekarki"
+  },
+  "LiftedFlair.MenuName": {
+    "en": "823edf00",
+    "pl": "Uniesiony szyk"
+  },
+  "Lightborne.MenuName": {
+    "en": "3e72a131",
+    "pl": "Zrodzone ze światła"
+  },
+  "LightborneWild.MenuName": {
+    "en": "8d3c0a8e",
+    "pl": "Dzikie światło"
+  },
+  "Lightfyre.MenuName": {
+    "en": "c9a00da6",
+    "pl": "Świetlisty ogień"
+  },
+  "Lightwreathed.MenuName": {
+    "en": "f369d01b",
+    "pl": "Spowite światłem"
+  },
+  "Lipstick.MenuName": {
+    "en": "d82f2dad",
+    "pl": "Szminka"
+  },
+  "LizardMuzzle.MenuName": {
+    "en": "916bc37f",
+    "pl": "Jaszczurzy pysk"
+  },
+  "LoneWolf.MenuName": {
+    "en": "ffb4e008",
+    "pl": "Samotny wilk"
+  },
+  "LongAndFlowing.MenuName": {
+    "en": "76316b55",
+    "pl": "Długie i falujące"
+  },
+  "LongBill.MenuName": {
+    "en": "572471d2",
+    "pl": "Długi dziób"
+  },
+  "Longing.MenuName": {
+    "en": "7c27f619",
+    "pl": "Tęskne"
+  },
+  "LongNarrow.MenuName": {
+    "en": "728e4da7",
+    "pl": "Długie wąskie"
+  },
+  "LongSleeveShirt.MenuName": {
+    "en": "e0d5115d",
+    "pl": "Długi rękaw"
+  },
+  "LongTails.MenuName": {
+    "en": "3fb30598",
+    "pl": "Długie ogony"
+  },
+  "LooseWaves.MenuName": {
+    "en": "dc764bdc",
+    "pl": "Luźne fale"
+  },
+  "LoveydoveyGlasses.MenuName": {
+    "en": "eb5a64ad",
+    "pl": "Okulary zakochanych"
+  },
+  "MaelstromBob.MenuName": {
+    "en": "d0239466",
+    "pl": "Wirowy bob"
+  },
+  "MagesMarkings.MenuName": {
+    "en": "e4672973",
+    "pl": "Znaki maga"
+  },
+  "MagicCirclet.MenuName": {
+    "en": "8a44f791",
+    "pl": "Magiczny diadem"
+  },
+  "MagicShirt.MenuName": {
+    "en": "307a42aa",
+    "pl": "Magiczna koszula"
+  },
+  "Manta.MenuName": {
+    "en": "c397787f",
+    "pl": "Manta"
+  },
+  "MerfolkFrills.MenuName": {
+    "en": "42d126ed",
+    "pl": "Falbany morskiego ludu"
+  },
+  "MerfolkHood.MenuName": {
+    "en": "0ace7e8d",
+    "pl": "Kaptur morskiego ludu"
+  },
+  "Mermaid.MenuName": {
+    "en": "1356a57a",
+    "pl": "Syrena"
+  },
+  "MetalPixie.MenuName": {
+    "en": "4d9b48dc",
+    "pl": "Metalowy chochlik"
+  },
+  "MiddlePart.MenuName": {
+    "en": "7aa4bb74",
+    "pl": "Przedziałek na środku"
+  },
+  "Midnight.MenuName": {
+    "en": "aa996cf2",
+    "pl": "Północ"
+  },
+  "Minotaur.MenuName": {
+    "en": "8b60504d",
+    "pl": "Minotaur"
+  },
+  "MohawkTail.MenuName": {
+    "en": "09a91b09",
+    "pl": "Ogon z irokezem"
+  },
+  "Monarch.MenuName": {
+    "en": "62ef506c",
+    "pl": "Monarcha"
+  },
+  "MoonShirt.MenuName": {
+    "en": "4c6b1753",
+    "pl": "Koszula z księżycem"
+  },
+  "MottledScales.MenuName": {
+    "en": "c88f36cf",
+    "pl": "Cętkowane łuski"
+  },
+  "MountainOfCurls.MenuName": {
+    "en": "e17513dd",
+    "pl": "Góra loków"
+  },
+  "NagaTest.MenuName": {
+    "en": "c3e1ed2a",
+    "pl": "Test nagi"
+  },
+  "NewFishTail12.MenuName": {
+    "en": "f2a8953b",
+    "pl": "Nowy rybi ogon 12"
+  },
+  "NewFishTail7.MenuName": {
+    "en": "a834f7e8",
+    "pl": "Nowy rybi ogon 7"
+  },
+  "NewHalo1OLD.MenuName": {
+    "en": "01c5b6c8",
+    "pl": "Nowa aureola 1 STARA"
+  },
+  "NewMisc4.MenuName": {
+    "en": "4a6866a2",
+    "pl": "Nowe różne 4"
+  },
+  "NewNagaTail2.MenuName": {
+    "en": "e247325c",
+    "pl": "Nowy ogon nagi 2"
+  },
+  "NewNagaTail3.MenuName": {
+    "en": "fcfc164b",
+    "pl": "Nowy ogon nagi 3"
+  },
+  "NewNagaTail4.MenuName": {
+    "en": "99516910",
+    "pl": "Nowy ogon nagi 4"
+  },
+  "NewNagaTail5.MenuName": {
+    "en": "4784efb1",
+    "pl": "Nowy ogon nagi 5"
+  },
+  "NewNagaTail6.MenuName": {
+    "en": "87195a8e",
+    "pl": "Nowy ogon nagi 6"
+  },
+  "Newt.MenuName": {
+    "en": "c666eff8",
+    "pl": "Traszka"
+  },
+  "NewTail1.MenuName": {
+    "en": "f0cff760",
+    "pl": "Nowy ogon 1"
+  },
+  "NiceAndSpiky.MenuName": {
+    "en": "4bb40c7d",
+    "pl": "Ładnie nastroszone"
+  },
+  "Nightflyer.MenuName": {
+    "en": "63c02663",
+    "pl": "Nocny lotnik"
+  },
+  "None.MenuName": {
+    "en": "dc937b59",
+    "pl": "Brak"
+  },
+  "Normal.MenuName": {
+    "en": "a7248eeb",
+    "pl": "Zwykłe"
+  },
+  "NorthernBraids.MenuName": {
+    "en": "e9660ece",
+    "pl": "Północne warkocze"
+  },
+  "Nubbies.MenuName": {
+    "en": "8b32bd72",
+    "pl": "Guziczki"
+  },
+  "Nyan.MenuName": {
+    "en": "3a9a6441",
+    "pl": "Miau..."
+  },
+  "Octodo.MenuName": {
+    "en": "28219868",
+    "pl": "Ośmiorniczy kok"
+  },
+  "OctofolkTail.MenuName": {
+    "en": "e9eb5540",
+    "pl": "Ogon ośmiornicoluda"
+  },
+  "OneLilFeather.MenuName": {
+    "en": "835c618b",
+    "pl": "Jedno piórko"
+  },
+  "OneWinged.MenuName": {
+    "en": "b2a8e387",
+    "pl": "Jedno skrzydło"
+  },
+  "OutlineMarkings.MenuName": {
+    "en": "a204beba",
+    "pl": "Znaki konturowe"
+  },
+  "Parrot.MenuName": {
+    "en": "21957106",
+    "pl": "Papuga"
+  },
+  "PartedBangs.MenuName": {
+    "en": "232d3798",
+    "pl": "Rozdzielona grzywka"
+  },
+  "PartedCrest.MenuName": {
+    "en": "e519bdb7",
+    "pl": "Rozdzielony grzebień"
+  },
+  "PastelSkirt.MenuName": {
+    "en": "13e36d5f",
+    "pl": "Pastelowa spódnica"
+  },
+  "Perked.MenuName": {
+    "en": "2cb65c25",
+    "pl": "Nastawione"
+  },
+  "PermedAfro.MenuName": {
+    "en": "85c3eb79",
+    "pl": "Afro z trwałą"
+  },
+  "PerpetualDrowse.MenuName": {
+    "en": "af46563e",
+    "pl": "Wieczna senność"
+  },
+  "PetalCroppedShirt.MenuName": {
+    "en": "7c11ac7c",
+    "pl": "Krótka bluzka z płatków"
+  },
+  "PetalSkirt.MenuName": {
+    "en": "adf2932d",
+    "pl": "Spódnica z płatków"
+  },
+  "PharaohHood.MenuName": {
+    "en": "dc7651f1",
+    "pl": "Kaptur faraona"
+  },
+  "Pigtails.MenuName": {
+    "en": "3eff207e",
+    "pl": "Kucyki"
+  },
+  "Plucked.MenuName": {
+    "en": "86829fdb",
+    "pl": "Oskubane"
+  },
+  "PoetsSidePart.MenuName": {
+    "en": "ff07344e",
+    "pl": "Przedziałek poety"
+  },
+  "PointedCrest.MenuName": {
+    "en": "8b08ed45",
+    "pl": "Spiczasty grzebień"
+  },
+  "Pompadour.MenuName": {
+    "en": "4211d9ae",
+    "pl": "Pompadour"
+  },
+  "Poofyfloofy.MenuName": {
+    "en": "ce86c400",
+    "pl": "Puchate"
+  },
+  "Poppy.MenuName": {
+    "en": "652eb3ac",
+    "pl": "Sterczące"
+  },
+  "PorpoiseChompers.MenuName": {
+    "en": "7b09f73f",
+    "pl": "Zęby morświna"
+  },
+  "Predator.MenuName": {
+    "en": "7b486498",
+    "pl": "Drapieżnik"
+  },
+  "Preened.MenuName": {
+    "en": "43a9618e",
+    "pl": "Przygładzone"
+  },
+  "PulledBackBangs.MenuName": {
+    "en": "e5e7bb55",
+    "pl": "Zaczesana grzywka"
+  },
+  "Puppy.MenuName": {
+    "en": "75822bc4",
+    "pl": "Szczeniak"
+  },
+  "PuppyTeefs.MenuName": {
+    "en": "99d74322",
+    "pl": "Szczenięce ząbki"
+  },
+  "Quacker.MenuName": {
+    "en": "3127c70d",
+    "pl": "Kwakacz"
+  },
+  "Quail.MenuName": {
+    "en": "26987c82",
+    "pl": "Przepiórka"
+  },
+  "RangersShades.MenuName": {
+    "en": "f6a257e4",
+    "pl": "Okulary strażnika"
+  },
+  "RapunzelShirt.MenuName": {
+    "en": "5052a121",
+    "pl": "Bluzka Roszpunki"
+  },
+  "RapunzelSkirt.MenuName": {
+    "en": "ac0054e8",
+    "pl": "Spódnica Roszpunki"
+  },
+  "ReefFrills.MenuName": {
+    "en": "14cd4b7e",
+    "pl": "Falbany z rafy"
+  },
+  "Regal.MenuName": {
+    "en": "a0a5b7ba",
+    "pl": "Królewskie"
+  },
+  "RegalBob.MenuName": {
+    "en": "e5342eea",
+    "pl": "Królewski bob"
+  },
+  "ReptileAmari.MenuName": {
+    "en": "0afa5f57",
+    "pl": "Amari gad"
+  },
+  "RidgedBrow.MenuName": {
+    "en": "d50932ad",
+    "pl": "Żłobione czoło"
+  },
+  "RidgedTail.MenuName": {
+    "en": "17cb8b89",
+    "pl": "Żłobiony ogon"
+  },
+  "RimlessGlasses.MenuName": {
+    "en": "6ec17063",
+    "pl": "Okulary bez oprawek"
+  },
+  "RoguesScarf.MenuName": {
+    "en": "cc63d2e2",
+    "pl": "Szal łotrzyka"
+  },
+  "Roosterrunner.MenuName": {
+    "en": "5c88a099",
+    "pl": "Koguci biegacz"
+  },
+  "RoundGlasses.MenuName": {
+    "en": "5b491c86",
+    "pl": "Okrągłe okulary"
+  },
+  "Ruffled.MenuName": {
+    "en": "085d9164",
+    "pl": "Potargane"
+  },
+  "RuffledAdventurer.MenuName": {
+    "en": "04156135",
+    "pl": "Potargany podróżnik"
+  },
+  "RuffledRanger.MenuName": {
+    "en": "43b78bbd",
+    "pl": "Potargany łowca"
+  },
+  "RuffRuff.MenuName": {
+    "en": "04aba367",
+    "pl": "Hau hau"
+  },
+  "SalamanderJaws.MenuName": {
+    "en": "d4b53cd9",
+    "pl": "Szczęki salamandry"
+  },
+  "SandsweptHood.MenuName": {
+    "en": "035076e4",
+    "pl": "Kaptur z piasków"
+  },
+  "Scaled.MenuName": {
+    "en": "24e0a1c8",
+    "pl": "Łuskowate"
+  },
+  "ScaledCheekbones.MenuName": {
+    "en": "bc165bf1",
+    "pl": "Łuski na policzkach"
+  },
+  "ScaledScalp.MenuName": {
+    "en": "6af490b2",
+    "pl": "Łuskowata głowa"
+  },
+  "ScarredSinew.MenuName": {
+    "en": "c9f39189",
+    "pl": "Blizny i ścięgna"
+  },
+  "ScholarsMonocle.MenuName": {
+    "en": "e35126a9",
+    "pl": "Monokl uczonego"
+  },
+  "ScholarsMop.MenuName": {
+    "en": "639edb07",
+    "pl": "Czupryna uczonego"
+  },
+  "Scrapper.MenuName": {
+    "en": "2c82d9b7",
+    "pl": "Zabijaka"
+  },
+  "SeashellCoil.MenuName": {
+    "en": "9f1cc21b",
+    "pl": "Muszla"
+  },
+  "SeaSnake.MenuName": {
+    "en": "d6ec987e",
+    "pl": "Wąż morski"
+  },
+  "SeastarTail.MenuName": {
+    "en": "4a76cfd2",
+    "pl": "Ogon rozgwiazdy"
+  },
+  "Seraphic.MenuName": {
+    "en": "0a46244f",
+    "pl": "Anielskie"
+  },
+  "Serious.MenuName": {
+    "en": "c173da2c",
+    "pl": "Poważne"
+  },
+  "Serpentine.MenuName": {
+    "en": "89f3589c",
+    "pl": "Wężowe"
+  },
+  "SerpentSkintone1.MenuName": {
+    "en": "b619188e",
+    "pl": "Wężowy odcień skóry 1"
+  },
+  "SerpentSkintone10.MenuName": {
+    "en": "39910f1e",
+    "pl": "Wężowy odcień skóry 10"
+  },
+  "SerpentSkintone11.MenuName": {
+    "en": "81fc1ddd",
+    "pl": "Wężowy odcień skóry 11"
+  },
+  "SerpentSkintone12.MenuName": {
+    "en": "888c562a",
+    "pl": "Wężowy odcień skóry 12"
+  },
+  "SerpentSkintone2.MenuName": {
+    "en": "d02a3948",
+    "pl": "Wężowy odcień skóry 2"
+  },
+  "SerpentSkintone3.MenuName": {
+    "en": "0c625c09",
+    "pl": "Wężowy odcień skóry 3"
+  },
+  "SerpentSkintone4.MenuName": {
+    "en": "92f4edc1",
+    "pl": "Wężowy odcień skóry 4"
+  },
+  "SerpentSkintone5.MenuName": {
+    "en": "dd10e6c5",
+    "pl": "Wężowy odcień skóry 5"
+  },
+  "SerpentSkintone6.MenuName": {
+    "en": "5f765f6f",
+    "pl": "Wężowy odcień skóry 6"
+  },
+  "SerpentSkintone7.MenuName": {
+    "en": "237f41e8",
+    "pl": "Wężowy odcień skóry 7"
+  },
+  "SerpentSkintone8.MenuName": {
+    "en": "ffff1816",
+    "pl": "Wężowy odcień skóry 8"
+  },
+  "SerpentSkintone9.MenuName": {
+    "en": "085f7d7a",
+    "pl": "Wężowy odcień skóry 9"
+  },
+  "ShaggyCut.MenuName": {
+    "en": "b284ddb8",
+    "pl": "Kudłate"
+  },
+  "SharkyGills.MenuName": {
+    "en": "913e314a",
+    "pl": "Rekinie skrzela"
+  },
+  "SharpNPointy.MenuName": {
+    "en": "db63ade3",
+    "pl": "Ostre i spiczaste"
+  },
+  "SheepHerder.MenuName": {
+    "en": "5b20f28b",
+    "pl": "Pasterz owiec"
+  },
+  "Shepherd.MenuName": {
+    "en": "fe806cf1",
+    "pl": "Owczarek"
+  },
+  "ShimmeringFins.MenuName": {
+    "en": "7d6b83db",
+    "pl": "Migotliwe płetwy"
+  },
+  "Shoebilled.MenuName": {
+    "en": "dc588d00",
+    "pl": "Trzewikodziób"
+  },
+  "ShornFlat.MenuName": {
+    "en": "9c7aa137",
+    "pl": "Ścięte na płasko"
+  },
+  "ShortBeak.MenuName": {
+    "en": "f535ff8c",
+    "pl": "Krótki dziób"
+  },
+  "ShortFishWhiskers.MenuName": {
+    "en": "92683a0a",
+    "pl": "Krótkie rybie wąsy"
+  },
+  "Shortie.MenuName": {
+    "en": "71d8869b",
+    "pl": "Krótkie"
+  },
+  "ShortMuzzle.MenuName": {
+    "en": "51366e68",
+    "pl": "Krótki pysk"
+  },
+  "ShortNarrow.MenuName": {
+    "en": "b32fa597",
+    "pl": "Krótkie wąskie"
+  },
+  "ShortTail.MenuName": {
+    "en": "31a95bfc",
+    "pl": "Krótki ogon"
+  },
+  "SideSpines.MenuName": {
+    "en": "2413f2cd",
+    "pl": "Kolce po bokach"
+  },
+  "SidesweptDreads.MenuName": {
+    "en": "9221bcfd",
+    "pl": "Dredy na bok"
+  },
+  "SidesweptFeathers.MenuName": {
+    "en": "fe8afc83",
+    "pl": "Pióra na bok"
+  },
+  "SilverFeatherCirclet.MenuName": {
+    "en": "d244d5b8",
+    "pl": "Diadem ze srebra"
+  },
+  "Skintone1.MenuName": {
+    "en": "907e06a5",
+    "pl": "Odcień skóry 1"
+  },
+  "Skintone10.MenuName": {
+    "en": "5cff9b92",
+    "pl": "Odcień skóry 10"
+  },
+  "Skintone11.MenuName": {
+    "en": "c88d51b6",
+    "pl": "Odcień skóry 11"
+  },
+  "Skintone12.MenuName": {
+    "en": "f52ded2c",
+    "pl": "Odcień skóry 12"
+  },
+  "Skintone2.MenuName": {
+    "en": "c54313d9",
+    "pl": "Odcień skóry 2"
+  },
+  "Skintone3.MenuName": {
+    "en": "087339a3",
+    "pl": "Odcień skóry 3"
+  },
+  "Skintone4.MenuName": {
+    "en": "d3302ab5",
+    "pl": "Odcień skóry 4"
+  },
+  "Skintone5.MenuName": {
+    "en": "bf96126d",
+    "pl": "Odcień skóry 5"
+  },
+  "Skintone6.MenuName": {
+    "en": "e04d4bd8",
+    "pl": "Odcień skóry 6"
+  },
+  "Skintone7.MenuName": {
+    "en": "57b36db1",
+    "pl": "Odcień skóry 7"
+  },
+  "Skintone8.MenuName": {
+    "en": "a7a7f8bb",
+    "pl": "Odcień skóry 8"
+  },
+  "Skintone9.MenuName": {
+    "en": "c713723b",
+    "pl": "Odcień skóry 9"
+  },
+  "Slitted.MenuName": {
+    "en": "53a94971",
+    "pl": "Nacięte"
+  },
+  "SmolderingGaze.MenuName": {
+    "en": "fae426fe",
+    "pl": "Płomienne spojrzenie"
+  },
+  "SmoothBrow.MenuName": {
+    "en": "d7c73410",
+    "pl": "Gładkie czoło"
+  },
+  "SmoothedWhiskers.MenuName": {
+    "en": "1c1535f7",
+    "pl": "Przygładzone wąsy"
+  },
+  "Snake.MenuName": {
+    "en": "aaa73ac7",
+    "pl": "Wąż"
+  },
+  "SnippedShort.MenuName": {
+    "en": "87934026",
+    "pl": "Krótko przycięte"
+  },
+  "SoftWillow.MenuName": {
+    "en": "279fd7dd",
+    "pl": "Miękka wierzba"
+  },
+  "Songbird.MenuName": {
+    "en": "ca3047c0",
+    "pl": "Ptak śpiewający"
+  },
+  "SouthernIsleBraids.MenuName": {
+    "en": "7ab861c3",
+    "pl": "Południowe warkocze"
+  },
+  "SouthernIslesBands.MenuName": {
+    "en": "1530b4d0",
+    "pl": "Południowe opaski"
+  },
+  "SouthernIsSouthernIsleBraidsandBraids.MenuName": {
+    "en": "84462b1c",
+    "pl": "Południowe warkocze"
+  },
+  "Spiked.MenuName": {
+    "en": "0c67fc7f",
+    "pl": "Kolczaste"
+  },
+  "SpikedBangsClean.MenuName": {
+    "en": "5a0a2363",
+    "pl": "Gładka grzywka"
+  },
+  "SpikedBangsMessy.MenuName": {
+    "en": "bded45eb",
+    "pl": "Potargana grzywka"
+  },
+  "SpikedScaled.MenuName": {
+    "en": "6e9d5245",
+    "pl": "Kolce i łuski"
+  },
+  "SpinalTail.MenuName": {
+    "en": "3726d9a6",
+    "pl": "Kręgosłup"
+  },
+  "SpinedFins.MenuName": {
+    "en": "52820f4c",
+    "pl": "Kolczaste płetwy"
+  },
+  "SpinedGills.MenuName": {
+    "en": "28ef3912",
+    "pl": "Kolczaste skrzela"
+  },
+  "SpinyMaw.MenuName": {
+    "en": "0a9d9f12",
+    "pl": "Kolczasta paszcza"
+  },
+  "Splayed.MenuName": {
+    "en": "0ccaa1dd",
+    "pl": "Rozłożone"
+  },
+  "SplayedCrest.MenuName": {
+    "en": "cdac75f0",
+    "pl": "Rozłożony grzebień"
+  },
+  "SpottedShell.MenuName": {
+    "en": "645cd815",
+    "pl": "Nakrapiana skorupa"
+  },
+  "SpreadTail.MenuName": {
+    "en": "ecd8f2fe",
+    "pl": "Rozłożony ogon"
+  },
+  "SpringNubs.MenuName": {
+    "en": "0b5fca5c",
+    "pl": "Wiosenne różki"
+  },
+  "Squidlydo.MenuName": {
+    "en": "8cde587b",
+    "pl": "Kałamarniczy kok"
+  },
+  "Starry.MenuName": {
+    "en": "500d1c6b",
+    "pl": "Rozgwieżdżone"
+  },
+  "StarsAligned.MenuName": {
+    "en": "02db8bb8",
+    "pl": "Układ gwiazd"
+  },
+  "Stinger.MenuName": {
+    "en": "999b4025",
+    "pl": "Żądło"
+  },
+  "StingerLithe.MenuName": {
+    "en": "27f0792f",
+    "pl": "Smukłe żądło"
+  },
+  "Stoic.MenuName": {
+    "en": "4f25dd16",
+    "pl": "Stoickie"
+  },
+  "Stork.MenuName": {
+    "en": "31379585",
+    "pl": "Bocian"
+  },
+  "Stormtorn.MenuName": {
+    "en": "0a7954c2",
+    "pl": "Rozwiane burzą"
+  },
+  "Straightedge.MenuName": {
+    "en": "83d749b9",
+    "pl": "Od linijki"
+  },
+  "Straightened.MenuName": {
+    "en": "a94e501c",
+    "pl": "Wyprostowane"
+  },
+  "StreetPants.MenuName": {
+    "en": "8bc5e48a",
+    "pl": "Miejskie spodnie"
+  },
+  "StripedShirt2.MenuName": {
+    "en": "3d06c417",
+    "pl": "Koszulka w paski 2"
+  },
+  "StubbornStrand.MenuName": {
+    "en": "849b0d95",
+    "pl": "Uparty kosmyk"
+  },
+  "StyledChaos.MenuName": {
+    "en": "a0ebbf4a",
+    "pl": "Stylowy chaos"
+  },
+  "StyledVortex.MenuName": {
+    "en": "cbc1fa50",
+    "pl": "Stylowy wir"
+  },
+  "SunAndMoonWoad.MenuName": {
+    "en": "575487e4",
+    "pl": "Znaki słońca i księżyca"
+  },
+  "SunDress.MenuName": {
+    "en": "78670680",
+    "pl": "Letnia sukienka"
+  },
+  "SwampFrills.MenuName": {
+    "en": "c37088ff",
+    "pl": "Bagienne falbany"
+  },
+  "SwampShag.MenuName": {
+    "en": "6253d084",
+    "pl": "Bagienne kudły"
+  },
+  "SweptCurls.MenuName": {
+    "en": "050e6127",
+    "pl": "Zaczesane loki"
+  },
+  "SweptDebonair.MenuName": {
+    "en": "6b6fca4a",
+    "pl": "Zaczesana elegancja"
+  },
+  "SweptUp.MenuName": {
+    "en": "3c579e68",
+    "pl": "Zaczesane w górę"
+  },
+  "Tabby.MenuName": {
+    "en": "26316681",
+    "pl": "Pręgowane"
+  },
+  "Tailfin.MenuName": {
+    "en": "0751d331",
+    "pl": "Płetwa ogonowa"
+  },
+  "TailStrut.MenuName": {
+    "en": "4679aa62",
+    "pl": "Dumny ogon"
+  },
+  "TamedBlaze.MenuName": {
+    "en": "b4e672c9",
+    "pl": "Okiełznany płomień"
+  },
+  "TheBlackGoat.MenuName": {
+    "en": "1f90d056",
+    "pl": "Czarny kozioł"
+  },
+  "TheBowl.MenuName": {
+    "en": "e96a7fc5",
+    "pl": "Od garnka"
+  },
+  "TheCatfish.MenuName": {
+    "en": "2ccd46f4",
+    "pl": "Sum"
+  },
+  "TheChops.MenuName": {
+    "en": "48c8372d",
+    "pl": "Bokobrody"
+  },
+  "TheFlaps.MenuName": {
+    "en": "8af790de",
+    "pl": "Klapki"
+  },
+  "TheHonestAbe.MenuName": {
+    "en": "cefa9c55",
+    "pl": "Uczciwy Abe"
+  },
+  "TheMedusa.MenuName": {
+    "en": "07bb7dfb",
+    "pl": "Meduza"
+  },
+  "ThePeacock.MenuName": {
+    "en": "a863fcba",
+    "pl": "Paw"
+  },
+  "TheScorpion.MenuName": {
+    "en": "a4e75095",
+    "pl": "Skorpion"
+  },
+  "TheUrchin.MenuName": {
+    "en": "0c60e378",
+    "pl": "Jeżowiec"
+  },
+  "TheVulture.MenuName": {
+    "en": "c7132b1d",
+    "pl": "Sęp"
+  },
+  "TheWires.MenuName": {
+    "en": "0d1db7cc",
+    "pl": "Druty"
+  },
+  "TheX.MenuName": {
+    "en": "6993dfb0",
+    "pl": "X"
+  },
+  "ThickShades.MenuName": {
+    "en": "0b82f983",
+    "pl": "Grube okulary"
+  },
+  "ThinLipstick.MenuName": {
+    "en": "1ef619ea",
+    "pl": "Cienka szminka"
+  },
+  "Tideflyers.MenuName": {
+    "en": "3e407c3e",
+    "pl": "Lotnicy przypływu"
+  },
+  "TiderunnerHood.MenuName": {
+    "en": "a853d3f8",
+    "pl": "Kaptur biegacza fal"
+  },
+  "Tidesplitters.MenuName": {
+    "en": "f2c66d53",
+    "pl": "Rozpruwacze fal"
+  },
+  "TiedBackDreads.MenuName": {
+    "en": "ad2bdbf9",
+    "pl": "Związane dredy"
+  },
+  "TiedBeard.MenuName": {
+    "en": "42f4b026",
+    "pl": "Związana broda"
+  },
+  "TiedFire.MenuName": {
+    "en": "c8f03d61",
+    "pl": "Związany ogień"
+  },
+  "TightCurl.MenuName": {
+    "en": "05278c7c",
+    "pl": "Ciasny lok"
+  },
+  "TightCurls.MenuName": {
+    "en": "9c143332",
+    "pl": "Ciasne loki"
+  },
+  "TightWaves.MenuName": {
+    "en": "7dc92029",
+    "pl": "Drobne fale"
+  },
+  "Toothy.MenuName": {
+    "en": "b6183f5a",
+    "pl": "Zębate"
+  },
+  "Topknot.MenuName": {
+    "en": "53030f67",
+    "pl": "Kok na czubku"
+  },
+  "Torn.MenuName": {
+    "en": "c1d24c35",
+    "pl": "Rozdarte"
+  },
+  "TornDress.MenuName": {
+    "en": "9d985358",
+    "pl": "Podarta sukienka"
+  },
+  "TouchOfTheWild.MenuName": {
+    "en": "2cda9c12",
+    "pl": "Zew dziczy"
+  },
+  "TrackerHound.MenuName": {
+    "en": "3d84a01f",
+    "pl": "Pies tropiący"
+  },
+  "TrailingFlame.MenuName": {
+    "en": "29e7f322",
+    "pl": "Smuga płomieni"
+  },
+  "Tranquil.MenuName": {
+    "en": "6adaa43e",
+    "pl": "Spokojne"
+  },
+  "TribalWoad.MenuName": {
+    "en": "d810d5fb",
+    "pl": "Plemienne znaki"
+  },
+  "TrimmedMuzzle.MenuName": {
+    "en": "46626038",
+    "pl": "Przystrzyżony pysk"
+  },
+  "TurkeyPoof.MenuName": {
+    "en": "23bffe69",
+    "pl": "Indyczy puch"
+  },
+  "TurtleBeak.MenuName": {
+    "en": "f4f871b3",
+    "pl": "Żółwi dziób"
+  },
+  "Tusks.MenuName": {
+    "en": "eb08e291",
+    "pl": "Kły dzika"
+  },
+  "TwinCurls.MenuName": {
+    "en": "b372e68e",
+    "pl": "Bliźniacze loki"
+  },
+  "TwinFalls.MenuName": {
+    "en": "0acc151e",
+    "pl": "Bliźniacze kaskady"
+  },
+  "TwinFins.MenuName": {
+    "en": "fd5be797",
+    "pl": "Bliźniacze płetwy"
+  },
+  "TypeI.MenuName": {
+    "en": "eb9c6c58",
+    "pl": "Typ I"
+  },
+  "TypeJ.MenuName": {
+    "en": "89bebea5",
+    "pl": "Typ J"
+  },
+  "TyrantHorns.MenuName": {
+    "en": "b6ff4caa",
+    "pl": "Rogi tyrana"
+  },
+  "Unadorned.MenuName": {
+    "en": "0507267c",
+    "pl": "Bez ozdób"
+  },
+  "Unimpressed.MenuName": {
+    "en": "0456069c",
+    "pl": "Znudzone"
+  },
+  "UnshavenBeard.MenuName": {
+    "en": "0a684e1f",
+    "pl": "Zarost"
+  },
+  "UntamedShortTail.MenuName": {
+    "en": "2ec1fd38",
+    "pl": "Niesforny krótki ogon"
+  },
+  "V.MenuName": {
+    "en": "4c94485e",
+    "pl": "v"
+  },
+  "VampirePants.MenuName": {
+    "en": "fe1e10f6",
+    "pl": "Spodnie wampira"
+  },
+  "VampireShirt.MenuName": {
+    "en": "b7a34cd9",
+    "pl": "Koszula wampira"
+  },
+  "Vexed.MenuName": {
+    "en": "ddc5c322",
+    "pl": "Rozdrażnione"
+  },
+  "Voluminous.MenuName": {
+    "en": "13674bcc",
+    "pl": "Pełne objętości"
+  },
+  "Wagger.MenuName": {
+    "en": "6371fad1",
+    "pl": "Merdający"
+  },
+  "WaistLengthWavy.MenuName": {
+    "en": "99b7e266",
+    "pl": "Falowane do pasa"
+  },
+  "WardenWoad.MenuName": {
+    "en": "98fbcbd1",
+    "pl": "Znaki strażnika"
+  },
+  "WarRaptor.MenuName": {
+    "en": "f42d8511",
+    "pl": "Bojowy raptor"
+  },
+  "WarriorsMarkings.MenuName": {
+    "en": "778f2a12",
+    "pl": "Znaki wojownika"
+  },
+  "Wastewinder.MenuName": {
+    "en": "3d4a53f4",
+    "pl": "Pustynny wąż"
+  },
+  "WatchDog.MenuName": {
+    "en": "b41d8337",
+    "pl": "Pies stróżujący"
+  },
+  "WatchersBand.MenuName": {
+    "en": "41e25283",
+    "pl": "Opaska strażnika"
+  },
+  "WaterElemental.MenuName": {
+    "en": "2d0174b5",
+    "pl": "Żywiołak wody"
+  },
+  "Waterfall.MenuName": {
+    "en": "6b53bc22",
+    "pl": "Wodospad"
+  },
+  "WateryAstute.MenuName": {
+    "en": "76d4e45c",
+    "pl": "Wodniste bystre"
+  },
+  "WateryBright.MenuName": {
+    "en": "0fe2371d",
+    "pl": "Wodniste jasne"
+  },
+  "WateryCatEyes.MenuName": {
+    "en": "2b483bec",
+    "pl": "Wodniste kocie"
+  },
+  "WateryDistant.MenuName": {
+    "en": "7f7298e8",
+    "pl": "Wodniste nieobecne"
+  },
+  "WateryEyes.MenuName": {
+    "en": "90ef352a",
+    "pl": "Wodniste oczy"
+  },
+  "WateryGaze.MenuName": {
+    "en": "85ca1865",
+    "pl": "Wodniste spojrzenie"
+  },
+  "WateryIntense.MenuName": {
+    "en": "d346b60c",
+    "pl": "Wodniste przenikliwe"
+  },
+  "WateryLashes.MenuName": {
+    "en": "42ccdb9b",
+    "pl": "Wodniste rzęsy"
+  },
+  "WateryLonging.MenuName": {
+    "en": "38712eb3",
+    "pl": "Wodniste tęskne"
+  },
+  "WateryStarry.MenuName": {
+    "en": "04f05aef",
+    "pl": "Wodniste rozgwieżdżone"
+  },
+  "WateryTranquil.MenuName": {
+    "en": "775e69eb",
+    "pl": "Wodniste spokojne"
+  },
+  "WateryUnimpressed.MenuName": {
+    "en": "a0252573",
+    "pl": "Wodniste znudzone"
+  },
+  "WateryVexed.MenuName": {
+    "en": "1cc4b592",
+    "pl": "Wodniste rozdrażnione"
+  },
+  "WavedGills.MenuName": {
+    "en": "f278e663",
+    "pl": "Faliste skrzela"
+  },
+  "Waveswept.MenuName": {
+    "en": "984f1028",
+    "pl": "Porwane falą"
+  },
+  "WavyCurls.MenuName": {
+    "en": "b3b0ce5d",
+    "pl": "Falujące loki"
+  },
+  "WearyWanderer.MenuName": {
+    "en": "26909037",
+    "pl": "Znużony wędrowiec"
+  },
+  "WearyWandererFlat.MenuName": {
+    "en": "e4659872",
+    "pl": "Gładki wędrowiec"
+  },
+  "WellGroomed.MenuName": {
+    "en": "d16cfbbc",
+    "pl": "Zadbane"
+  },
+  "WesternHat.MenuName": {
+    "en": "f099301c",
+    "pl": "Kowbojski kapelusz"
+  },
+  "WetNose.MenuName": {
+    "en": "ff37c3b6",
+    "pl": "Mokry nos"
+  },
+  "WhippedFlame.MenuName": {
+    "en": "1b9be39c",
+    "pl": "Smagany płomień"
+  },
+  "WhiskerTattoos.MenuName": {
+    "en": "029c13ba",
+    "pl": "Tatuaże wąsów"
+  },
+  "Wicked.MenuName": {
+    "en": "df5a6c56",
+    "pl": "Niegodziwe"
+  },
+  "WildBushy.MenuName": {
+    "en": "4ae2ff3b",
+    "pl": "Dziko krzaczaste"
+  },
+  "WildCat.MenuName": {
+    "en": "7f1bbe0f",
+    "pl": "Dziki kot"
+  },
+  "WildFire.MenuName": {
+    "en": "649ed266",
+    "pl": "Dziki ogień"
+  },
+  "WildSwept.MenuName": {
+    "en": "839c1332",
+    "pl": "Dziko zaczesane"
+  },
+  "WildValkyrie.MenuName": {
+    "en": "5079ea9e",
+    "pl": "Dzika walkiria"
+  },
+  "Windswept.MenuName": {
+    "en": "1b3d0ba5",
+    "pl": "Rozwiane wiatrem"
+  },
+  "WingedLashes.MenuName": {
+    "en": "55efed16",
+    "pl": "Skrzydlate rzęsy"
+  },
+  "Wingettes.MenuName": {
+    "en": "0492b949",
+    "pl": "Skrzydełka"
+  },
+  "Wingless.MenuName": {
+    "en": "cc18f8c2",
+    "pl": "Bez skrzydeł"
+  },
+  "WoadOfBattle.MenuName": {
+    "en": "b74389b9",
+    "pl": "Znaki bitwy"
+  },
+  "WoadTears.MenuName": {
+    "en": "e029e020",
+    "pl": "Znaki łez"
+  },
+  "WoadWarrior.MenuName": {
+    "en": "689991e1",
+    "pl": "Znaki wojny"
+  },
+  "WoadWhiskers.MenuName": {
+    "en": "e866f549",
+    "pl": "Znaki wąsów"
+  },
+  "AttackDamage.Help.00": {
+    "en": "257a53a5",
+    "pl": "<sprite=\"attack_damage_icon\" index=0> Obrażenia: 2-3\n<sprite=\"attack_speed_icon\" index=0> Szybkość użycia: 9"
+  },
+  "AttackDamage.Help.01": {
+    "en": "362b646d",
+    "pl": "<sprite=\"attack_damage_icon\" index=0> Obrażenia: 3-5\n<sprite=\"attack_speed_icon\" index=0> Szybkość użycia: 9.5"
+  },
+  "AttackDamage.Help.02": {
+    "en": "1d556b16",
+    "pl": "<sprite=\"attack_damage_icon\" index=0> Obrażenia: 5-7\n<sprite=\"attack_speed_icon\" index=0> Szybkość ataku: 11"
+  },
+  "AttackDamage.Help.03": {
+    "en": "83598fb0",
+    "pl": "<sprite=\"attack_damage_icon\" index=0> Obrażenia: 5-8\n<sprite=\"attack_speed_icon\" index=0> Szybkość użycia: 10"
+  },
+  "AttackDamage.Help.04": {
+    "en": "c7217f7b",
+    "pl": "<sprite=\"attack_damage_icon\" index=0> Obrażenia: 6-10"
+  },
+  "AttackDamage.Help.05": {
+    "en": "7282c658",
+    "pl": "<sprite=\"attack_damage_icon\" index=0> Obrażenia: 7-11\n<sprite=\"attack_speed_icon\" index=0> Szybkość użycia: 11"
+  },
+  "AttackDamage.Help.06": {
+    "en": "74110f0c",
+    "pl": "<sprite=\"attack_damage_icon\" index=0> Obrażenia: 7-12"
+  },
+  "AttackDamage.Help.07": {
+    "en": "21648d77",
+    "pl": "<sprite=\"attack_damage_icon\" index=0> Obrażenia: 8-11\n<sprite=\"attack_speed_icon\" index=0> Szybkość ataku: 12"
+  },
+  "AttackDamage.Help.08": {
+    "en": "5ec28118",
+    "pl": "<sprite=\"attack_damage_icon\" index=0> Obrażenia: 8-13\n<sprite=\"attack_speed_icon\" index=0> Szybkość ataku: 9"
+  },
+  "AttackDamage.Help.09": {
+    "en": "97ade220",
+    "pl": "<sprite=\"attack_damage_icon\" index=0> Obrażenia: 9-15"
+  },
+  "AttackDamage.Help.10": {
+    "en": "09b9022a",
+    "pl": "<sprite=\"attack_damage_icon\" index=0> Obrażenia: 9-16\n<sprite=\"attack_speed_icon\" index=0> Szybkość ataku: 10"
+  },
+  "AttackDamage.Help.11": {
+    "en": "f044e289",
+    "pl": "<sprite=\"attack_damage_icon\" index=0> Obrażenia: 10-12\n<sprite=\"attack_speed_icon\" index=0> Szybkość ataku: 10"
+  },
+  "AttackDamage.Help.12": {
+    "en": "97e70696",
+    "pl": "<sprite=\"attack_damage_icon\" index=0> Obrażenia: 10-16\n<sprite=\"attack_speed_icon\" index=0> Szybkość użycia: 15"
+  },
+  "AttackDamage.Help.13": {
+    "en": "d9561b05",
+    "pl": "<sprite=\"attack_damage_icon\" index=0> Obrażenia: 10-17"
+  },
+  "AttackDamage.Help.14": {
+    "en": "064f6e15",
+    "pl": "<sprite=\"attack_damage_icon\" index=0> Obrażenia: 11-13\n<sprite=\"attack_speed_icon\" index=0> Szybkość ataku: 18"
+  },
+  "AttackDamage.Help.15": {
+    "en": "2c15a5b3",
+    "pl": "<sprite=\"attack_damage_icon\" index=0> Obrażenia: 12-15\n<sprite=\"attack_speed_icon\" index=0> Szybkość ataku: 12"
+  },
+  "AttackDamage.Help.16": {
+    "en": "76772b81",
+    "pl": "<sprite=\"attack_damage_icon\" index=0> Obrażenia: 12-20\n<sprite=\"attack_speed_icon\" index=0> Szybkość ataku: 11"
+  },
+  "AttackDamage.Help.17": {
+    "en": "d34bd31c",
+    "pl": "<sprite=\"attack_damage_icon\" index=0> Obrażenia: 13-21\n<sprite=\"attack_speed_icon\" index=0> Szybkość użycia: 14"
+  },
+  "AttackDamage.Help.18": {
+    "en": "e3a932b8",
+    "pl": "<sprite=\"attack_damage_icon\" index=0> Obrażenia: 13-22\n<sprite=\"attack_speed_icon\" index=0> Szybkość ataku: 12"
+  },
+  "AttackDamage.Help.19": {
+    "en": "9e78ced7",
+    "pl": "<sprite=\"attack_damage_icon\" index=0> Obrażenia: 14-17\n<sprite=\"attack_speed_icon\" index=0> Szybkość ataku: 15"
+  },
+  "AttackDamage.Help.20": {
+    "en": "e57df40b",
+    "pl": "<sprite=\"attack_damage_icon\" index=0> Obrażenia: 14-23"
+  },
+  "AttackDamage.Help.21": {
+    "en": "896475c4",
+    "pl": "<sprite=\"attack_damage_icon\" index=0> Obrażenia: 15-25"
+  },
+  "AttackDamage.Help.22": {
+    "en": "6fd6697d",
+    "pl": "<sprite=\"attack_damage_icon\" index=0> Obrażenia: 16-27\n<sprite=\"attack_speed_icon\" index=0> Szybkość użycia: 14"
+  },
+  "AttackDamage.Help.23": {
+    "en": "670ccc7c",
+    "pl": "<sprite=\"attack_damage_icon\" index=0> Obrażenia: 17-28\n<sprite=\"attack_speed_icon\" index=0> Szybkość ataku: 13"
+  },
+  "AttackDamage.Help.24": {
+    "en": "28f3a568",
+    "pl": "<sprite=\"attack_damage_icon\" index=0> Obrażenia: 18-24\n<sprite=\"attack_speed_icon\" index=0> Szybkość ataku: 13"
+  },
+  "AttackDamage.Help.25": {
+    "en": "ad926f41",
+    "pl": "<sprite=\"attack_damage_icon\" index=0> Obrażenia: 18-31"
+  },
+  "AttackDamage.Help.26": {
+    "en": "ca746eeb",
+    "pl": "<sprite=\"attack_damage_icon\" index=0> Obrażenia: 19-25\n<sprite=\"attack_speed_icon\" index=0> Szybkość ataku: 12"
+  },
+  "AttackDamage.Help.27": {
+    "en": "37ec7df0",
+    "pl": "<sprite=\"attack_damage_icon\" index=0> Obrażenia: 21-35"
+  },
+  "AttackDamage.Help.28": {
+    "en": "fc65b555",
+    "pl": "<sprite=\"attack_damage_icon\" index=0> Obrażenia: 22-24\n<sprite=\"attack_speed_icon\" index=0> Szybkość ataku: 13"
+  },
+  "AttackDamage.Help.29": {
+    "en": "55dd3c66",
+    "pl": "<sprite=\"attack_damage_icon\" index=0> Obrażenia: 22-37"
+  },
+  "AttackDamage.Help.30": {
+    "en": "89a46b76",
+    "pl": "<sprite=\"attack_damage_icon\" index=0> Obrażenia: 24-40\n<sprite=\"attack_speed_icon\" index=0> Szybkość ataku: 15"
+  },
+  "AttackDamage.Help.31": {
+    "en": "7cecc017",
+    "pl": "<sprite=\"attack_damage_icon\" index=0> Obrażenia: 25-42"
+  },
+  "AttackDamage.Help.32": {
+    "en": "52aa2224",
+    "pl": "<sprite=\"attack_damage_icon\" index=0> Obrażenia: 26-34\n<sprite=\"attack_speed_icon\" index=0> Szybkość ataku: 14"
+  },
+  "AttackDamage.Help.33": {
+    "en": "bbb5d7b6",
+    "pl": "<sprite=\"attack_damage_icon\" index=0> Obrażenia: 28-30\n<sprite=\"attack_speed_icon\" index=0> Szybkość ataku: 15"
+  },
+  "AttackDamage.Help.34": {
+    "en": "8e65b465",
+    "pl": "<sprite=\"attack_damage_icon\" index=0> Obrażenia: 42-50\n<sprite=\"attack_speed_icon\" index=0> Szybkość ataku: 15"
+  },
+  "AttackDamage.Help.35": {
+    "en": "b4d9eece",
+    "pl": "<sprite=\"attack_damage_icon\" index=0> Obrażenia: 50-60\n<sprite=\"attack_speed_icon\" index=0> Szybkość ataku: 16"
+  },
+  "AttackDamage.Help.36": {
+    "en": "48faaa50",
+    "pl": "<sprite=\"attack_damage_icon\" index=0> Obrażenia: 2-3\n<sprite=\"attack_speed_icon\" index=0> Szybkość ataku: 13"
+  },
+  "AttackDamage.Help.37": {
+    "en": "e380e6c0",
+    "pl": "<sprite=\"attack_damage_icon\" index=0> Obrażenia: 13-22\n<sprite=\"attack_speed_icon\" index=0> Szybkość użycia: 13"
+  },
+  "AttackDamage.Help.38": {
+    "en": "70985e41",
+    "pl": "<sprite=\"attack_damage_icon\" index=0> Obrażenia: 10-16\n<sprite=\"attack_speed_icon\" index=0> Szybkość użycia: 12"
+  },
+  "AttackSpeed.Help.00": {
+    "en": "f6cf1d33",
+    "pl": "<sprite=\"attack_speed_icon\" index=0> Szybkość użycia: 8"
+  },
+  "AttackSpeed.Help.01": {
+    "en": "f78a2c88",
+    "pl": "<sprite=\"attack_speed_icon\" index=0> Szybkość użycia: 17"
+  },
+  "AttackSpeed.Help.03": {
+    "en": "d8d87dfc",
+    "pl": "<sprite=\"attack_speed_icon\" index=0> Szybkość użycia: 10"
+  },
+  "AttackSpeed.Help.05": {
+    "en": "f6af5a2b",
+    "pl": "<sprite=\"attack_speed_icon\" index=0> Szybkość użycia: 11"
+  },
+  "AttackSpeed.Help.12": {
+    "en": "2e6e28e3",
+    "pl": "<sprite=\"attack_speed_icon\" index=0> Szybkość użycia: 14"
+  },
+  "AttackSpeed.Help.14": {
+    "en": "66916074",
+    "pl": "<sprite=\"attack_speed_icon\" index=0> Szybkość użycia: 15"
+  },
+  "AttackSpeed.Help.15": {
+    "en": "a1253b0c",
+    "pl": "<sprite=\"attack_speed_icon\" index=0> Szybkość użycia: 15.5"
+  },
+  "AttackSpeed.Help.21": {
+    "en": "5e8acf30",
+    "pl": "<sprite=\"attack_speed_icon\" index=0> Szybkość użycia: 19"
+  },
+  "AttackSpeed.Help.22": {
+    "en": "6e0d4629",
+    "pl": "<sprite=\"attack_speed_icon\" index=0> Szybkość użycia: 22"
+  },
+  "AttackSpeed.Help.24": {
+    "en": "d4f51573",
+    "pl": "<sprite=\"attack_speed_icon\" index=0> Szybkość użycia: 8.5"
+  },
+  "AttackSpeed.Help.26": {
+    "en": "f6749662",
+    "pl": "<sprite=\"attack_speed_icon\" index=0> Szybkość użycia: 9.5"
+  },
+  "AttackSpeed.Help.27": {
+    "en": "bcfa4522",
+    "pl": "<sprite=\"attack_speed_icon\" index=0> Szybkość użycia: 7.5"
+  },
+  "AttackSpeed.Help.28": {
+    "en": "3bf8b292",
+    "pl": "<sprite=\"attack_damage_icon\" index=0> Obrażenia: 5-8\n<sprite=\"attack_speed_icon\" index=0> Szybkość ataku: 11"
+  },
+  "AttackSpeed.Help.09": {
+    "en": "d162b862",
+    "pl": "<sprite=\"attack_speed_icon\" index=0> Szybkość użycia: 9"
+  },
+  "AttackDamage.Help.39": {
+    "en": "02370e68",
+    "pl": "<sprite=\"attack_damage_icon\" index=0> Obrażenia: 10-15\n<sprite=\"attack_speed_icon\" index=0> Szybkość ataku: 6"
+  },
+  "AttackDamage.Help.40": {
+    "en": "b7db30ba",
+    "pl": "<sprite=\"attack_damage_icon\" index=0> Obrażenia: 17-21\n<sprite=\"attack_speed_icon\" index=0> Szybkość ataku: 7"
+  },
+  "AttackDamage.Help.41": {
+    "en": "e252ee2e",
+    "pl": "<sprite=\"attack_damage_icon\" index=0> Obrażenia: 22-30\n<sprite=\"attack_speed_icon\" index=0> Szybkość ataku: 8"
+  },
+  "AttackDamage.Help.42": {
+    "en": "1be91871",
+    "pl": "<sprite=\"attack_damage_icon\" index=0> Obrażenia: 32-39\n<sprite=\"attack_speed_icon\" index=0> Szybkość ataku: 8"
+  },
+  "AttackDamage.Help.43": {
+    "en": "b617359d",
+    "pl": "<sprite=\"attack_damage_icon\" index=0> Obrażenia: 45-52\n<sprite=\"attack_speed_icon\" index=0> Szybkość ataku: 8"
+  },
+  "AttackDamage.Help.44": {
+    "en": "c094a530",
+    "pl": "<sprite=\"attack_damage_icon\" index=0> Obrażenia: 12-18\n<sprite=\"attack_speed_icon\" index=0> Szybkość ataku: 5"
+  },
+  "AttackDamage.Help.45": {
+    "en": "5756d93c",
+    "pl": "<sprite=\"attack_damage_icon\" index=0> Obrażenia: 20-26\n<sprite=\"attack_speed_icon\" index=0> Szybkość ataku: 6"
+  },
+  "AttackDamage.Help.46": {
+    "en": "40367e7b",
+    "pl": "<sprite=\"attack_damage_icon\" index=0> Obrażenia: 28-32\n<sprite=\"attack_speed_icon\" index=0> Szybkość ataku: 7"
+  },
+  "AttackDamage.Help.47": {
+    "en": "a7126353",
+    "pl": "<sprite=\"attack_damage_icon\" index=0> Obrażenia: 35-41\n<sprite=\"attack_speed_icon\" index=0> Szybkość ataku: 7"
+  },
+  "AttackDamage.Help.48": {
+    "en": "68bbd6c0",
+    "pl": "<sprite=\"attack_damage_icon\" index=0> Obrażenia: 50-60\n<sprite=\"attack_speed_icon\" index=0> Szybkość ataku: 7"
+  },
+  "AttackDamage.Help.49": {
+    "en": "bc6a705b",
+    "pl": "<sprite=\"attack_damage_icon\" index=0> Obrażenia: 28-35\n<sprite=\"attack_speed_icon\" index=0> Szybkość ataku: 8"
+  },
+  "AttackDamage.Help.50": {
+    "en": "8786ce2b",
+    "pl": "<sprite=\"attack_damage_icon\" index=0> Obrażenia: 21-28\n<sprite=\"attack_speed_icon\" index=0> Szybkość ataku: 8"
+  },
+  "AttackDamage.Help.51": {
+    "en": "5aa26f74",
+    "pl": "<sprite=\"attack_damage_icon\" index=0> Obrażenia: 55-65\n<sprite=\"attack_speed_icon\" index=0> Szybkość ataku: 8"
+  },
+  "AttackDamage.Help.52": {
+    "en": "73548fd4",
+    "pl": "<sprite=\"attack_damage_icon\" index=0> Obrażenia: 25-31\n<sprite=\"attack_speed_icon\" index=0> Szybkość ataku: 6"
+  },
+  "AttackDamage.Help.53": {
+    "en": "908061db",
+    "pl": "<sprite=\"attack_damage_icon\" index=0> Obrażenia: 30-36\n<sprite=\"attack_speed_icon\" index=0> Szybkość ataku: 7"
+  },
+  "AttackDamage.Help.54": {
+    "en": "9de4e19b",
+    "pl": "<sprite=\"attack_damage_icon\" index=0> Obrażenia: 70-80\n<sprite=\"attack_speed_icon\" index=0> Szybkość ataku: 7"
+  },
+  "PoutyPuppy.MenuName": {
+    "en": "4ab73d4b",
+    "pl": "Naburmuszony szczeniak"
+  }
+}

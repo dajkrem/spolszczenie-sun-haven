@@ -1,0 +1,802 @@
+{
+  "EatingFruitMana": {
+    "en": "67bf3bc5",
+    "pl": "Zjedzenie dowolnego owocu przywraca dodatkowo 1111 many"
+  },
+  "DodgeChance": {
+    "en": "a368c65e",
+    "pl": "Szansa na unik"
+  },
+  "TicketsPerDay": {
+    "en": "67dc19bd",
+    "pl": "Bilety na dzień"
+  },
+  "OrbsPerDay": {
+    "en": "863eab62",
+    "pl": "Kule many na dzień"
+  },
+  "WinAreaLarger": {
+    "en": "8137a767",
+    "pl": "Strefa sukcesu przy łowieniu większa o 1111%"
+  },
+  "SweetSpotLarger": {
+    "en": "a5d8cc47",
+    "pl": "Idealna strefa przy łowieniu większa o 1111%"
+  },
+  "ChanceForExtraForageable": {
+    "en": "bf69841a",
+    "pl": "szans na dodatkowy dar natury"
+  },
+  "ChanceForExtraCrop": {
+    "en": "c90244b0",
+    "pl": "szans na dodatkowy plon"
+  },
+  "ExtraPickupRange": {
+    "en": "b058e9cc",
+    "pl": "do zasięgu podnoszenia"
+  },
+  "TripleGoldChance": {
+    "en": "2a1082ff",
+    "pl": "Dodatkowa szansa na trzykrotnie więcej złota za pokonanie potwora"
+  },
+  "IncreaseMonsterGold": {
+    "en": "152ae920",
+    "pl": "Więcej złota z potworów"
+  },
+  "BlackRockGemChance": {
+    "en": "2f0f7216",
+    "pl": "Szansa na czarny klejnot ze skał"
+  },
+  "IncreasedCraftingSpeed": {
+    "en": "69e227db",
+    "pl": "Większa szybkość wytwarzania"
+  },
+  "Chest": {
+    "en": "378d8380",
+    "pl": "Tułów"
+  },
+  "NPCLikes": {
+    "en": "d025d627",
+    "pl": "1111: ulubione rzeczy"
+  },
+  "PickupItems": {
+    "en": "01180c1d",
+    "pl": "Podnieś przedmioty"
+  },
+  "ProvidesStatPermanently": {
+    "en": "5e6d9660",
+    "pl": "Na stałe daje 1111 2222."
+  },
+  "RecordShop": {
+    "en": "1fb8fbce",
+    "pl": "Sklep z płytami"
+  },
+  "TownHallShop": {
+    "en": "54a896c8",
+    "pl": "Sklep w ratuszu"
+  },
+  "FallGoodies": {
+    "en": "4e70180d",
+    "pl": "Jesienne smakołyki"
+  },
+  "SpringGoodies": {
+    "en": "54e94b1e",
+    "pl": "Wiosenne smakołyki"
+  },
+  "SummerGoodies": {
+    "en": "873b286a",
+    "pl": "Letnie smakołyki"
+  },
+  "WinterGoodies": {
+    "en": "8177abff",
+    "pl": "Zimowe smakołyki"
+  },
+  "RomanceShop": {
+    "en": "0ad890ac",
+    "pl": "Sklep dla zakochanych"
+  },
+  "SunHavenClothes": {
+    "en": "a0f57695",
+    "pl": "Ubrania z Sun Haven"
+  },
+  "FishingShop": {
+    "en": "5c959504",
+    "pl": "Sklep wędkarski"
+  },
+  "GeneralShop": {
+    "en": "6ef3c2fc",
+    "pl": "Sklep wielobranżowy"
+  },
+  "PermitShop": {
+    "en": "f07f6b4c",
+    "pl": "Pozwolenia"
+  },
+  "FarmingShop": {
+    "en": "6848f25a",
+    "pl": "Sklep rolniczy"
+  },
+  "BarnAnimalShop": {
+    "en": "1a3c2b73",
+    "pl": "Sklep ze zwierzętami gospodarskimi"
+  },
+  "PremiumJunk": {
+    "en": "aac8d6ff",
+    "pl": "Rupiecie premium"
+  },
+  "AnimalProducts": {
+    "en": "e49ab796",
+    "pl": "Produkty zwierzęce"
+  },
+  "CustomizationShop": {
+    "en": "96185678",
+    "pl": "Elementy domu"
+  },
+  "SunHavenPets": {
+    "en": "05a9adda",
+    "pl": "Pupile z Sun Haven"
+  },
+  "MiningShop": {
+    "en": "5e5629cc",
+    "pl": "Sklep górniczy"
+  },
+  "HoneysAndJams": {
+    "en": "08740b54",
+    "pl": "Miody i dżemy"
+  },
+  "TavernFood": {
+    "en": "f82746e3",
+    "pl": "Dania z karczmy"
+  },
+  "WeaponShop": {
+    "en": "1e66ab37",
+    "pl": "Sklep z bronią"
+  },
+  "Smithery": {
+    "en": "0c2fb474",
+    "pl": "Kuźnia"
+  },
+  "DarkCuriosities": {
+    "en": "b42e29fa",
+    "pl": "Mroczne osobliwości"
+  },
+  "ScuzzysShop": {
+    "en": "540bf96e",
+    "pl": "Sklep Scuzzy'ego"
+  },
+  "CaspurrsGoods": {
+    "en": "1a48ef7b",
+    "pl": "Towary Caspurra"
+  },
+  "EyansGoods": {
+    "en": "46117e3f",
+    "pl": "Towary Eyana"
+  },
+  "PauliesDeals": {
+    "en": "8855e170",
+    "pl": "\"Okazje\"... Pauliego"
+  },
+  "ViktorsGoods": {
+    "en": "c1f21a86",
+    "pl": "Towary Viktora"
+  },
+  "ElvenShop": {
+    "en": "7d195ef5",
+    "pl": "Elfi sklep"
+  },
+  "AlfonzosShop": {
+    "en": "28626dfa",
+    "pl": "Sklep Alfonza"
+  },
+  "ElvenClothing": {
+    "en": "ee91d020",
+    "pl": "Elfie ubrania"
+  },
+  "RelTarsRange": {
+    "en": "c5f1d076",
+    "pl": "Strzelnica Rel'Tara"
+  },
+  "ElvenDrinks": {
+    "en": "d0e2ee6d",
+    "pl": "Elfie napoje"
+  },
+  "ElvenFashion": {
+    "en": "1d0f7466",
+    "pl": "Elfia moda"
+  },
+  "ElvenPotions": {
+    "en": "9bc2bd0f",
+    "pl": "Elfie mikstury"
+  },
+  "ElevenCapes": {
+    "en": "58c44936",
+    "pl": "Elfie peleryny"
+  },
+  "ElvenSmithery": {
+    "en": "62987c8d",
+    "pl": "Elfia kuźnia"
+  },
+  "LeafwardsEmporium": {
+    "en": "a15f9f84",
+    "pl": "Magazyn Leafwarda"
+  },
+  "MonsterClothes": {
+    "en": "3f94384e",
+    "pl": "Potworne ubrania"
+  },
+  "MonsterPets": {
+    "en": "ed85f250",
+    "pl": "Potworne pupile"
+  },
+  "MonsterSeeds": {
+    "en": "a9c5a107",
+    "pl": "Potworne nasiona"
+  },
+  "WithergateShop": {
+    "en": "77912bf1",
+    "pl": "Sklep w Withergate"
+  },
+  "MonsterHats": {
+    "en": "ba32f77c",
+    "pl": "Potworne kapelusze"
+  },
+  "LegitimateShop": {
+    "en": "31eca015",
+    "pl": "Całkiem legalny sklep!"
+  },
+  "MonsterTreats": {
+    "en": "31acb5e4",
+    "pl": "Potworne smakołyki"
+  },
+  "FriedDelights": {
+    "en": "8bd168c2",
+    "pl": "Smażone rozkosze"
+  },
+  "PrizeShop": {
+    "en": "0f594803",
+    "pl": "Sklep z nagrodami"
+  },
+  "PumpkinPrizes": {
+    "en": "cc9ac5f5",
+    "pl": "Dyniowe nagrody"
+  },
+  "MonsterPotions": {
+    "en": "838981f2",
+    "pl": "Potworne mikstury"
+  },
+  "MonsterSmithery": {
+    "en": "c323c758",
+    "pl": "Potworna kuźnia"
+  },
+  "MonsterMineShop": {
+    "en": "ee8d5757",
+    "pl": "Sklep w kopalni potworów"
+  },
+  "BrinedArmor": {
+    "en": "83edb978",
+    "pl": "Zbroje z solanki"
+  },
+  "StavesShop": {
+    "en": "19a4d367",
+    "pl": "Sklep z kosturami"
+  },
+  "BrinedShop": {
+    "en": "d51adc08",
+    "pl": "Sklep w solance"
+  },
+  "UnderseaPets": {
+    "en": "7883001e",
+    "pl": "Podmorskie pupile"
+  },
+  "UnderseaTreats": {
+    "en": "ed5de9ae",
+    "pl": "Podmorskie smakołyki"
+  },
+  "UnderseaSweets": {
+    "en": "c7c71ca1",
+    "pl": "Podmorskie słodycze"
+  },
+  "UndersteaPotions": {
+    "en": "4ad7310a",
+    "pl": "Podmorskie mikstury"
+  },
+  "CoinConverter": {
+    "en": "307e434d",
+    "pl": "Wymiana monet"
+  },
+  "UnderseaHats": {
+    "en": "1c53bb23",
+    "pl": "Podmorskie kapelusze"
+  },
+  "UnderseaDrinks": {
+    "en": "4814b033",
+    "pl": "Podmorskie napoje"
+  },
+  "HalloweenShop": {
+    "en": "8e46d06b",
+    "pl": "Sklep halloweenowy"
+  },
+  "HalloweenPets": {
+    "en": "0458d6dc",
+    "pl": "Halloweenowe pupile"
+  },
+  "FestivalGifts": {
+    "en": "1639298f",
+    "pl": "Festiwalowe prezenty"
+  },
+  "FestivalPlushies": {
+    "en": "76eba4cb",
+    "pl": "Festiwalowe pluszaki"
+  },
+  "FestivalFood": {
+    "en": "6908a882",
+    "pl": "Festiwalowe jedzenie"
+  },
+  "FestivalPets": {
+    "en": "1c68eddb",
+    "pl": "Festiwalowe pupile"
+  },
+  "MusicFestShop": {
+    "en": "4901a8fd",
+    "pl": "Sklep Festiwalu Muzyki"
+  },
+  "MusicFestFood": {
+    "en": "ff0caffc",
+    "pl": "Jedzenie na Festiwalu Muzyki"
+  },
+  "HonestTunes": {
+    "en": "71fc6e59",
+    "pl": "Uczciwe melodie"
+  },
+  "PartyEssentials": {
+    "en": "6406ddb9",
+    "pl": "Wszystko na imprezę"
+  },
+  "BBQPit": {
+    "en": "61d0d100",
+    "pl": "Grill"
+  },
+  "SculptureShop": {
+    "en": "5f59f1d3",
+    "pl": "Sklep z rzeźbami"
+  },
+  "ShopOfJoy": {
+    "en": "be4df529",
+    "pl": "Sklep Radości"
+  },
+  "ShouldIBuyLeft": {
+    "en": "759367bb",
+    "pl": "Kupić 1111 za 2222? Zostało: 3333."
+  },
+  "Buy1": {
+    "en": "9ec34569",
+    "pl": "Kup 1 (1111)"
+  },
+  "Buy5": {
+    "en": "1688540b",
+    "pl": "Kup 5 (1111)"
+  },
+  "BuyAll": {
+    "en": "d37f00e3",
+    "pl": "Kup wszystko (1111)"
+  },
+  "Discount": {
+    "en": "ad2fe4b4",
+    "pl": "Wygląda na to, że coś dziś przeceniono."
+  },
+  "LastOne": {
+    "en": "c3b46668",
+    "pl": "Wygląda na to, że to była ostatnia sztuka!"
+  },
+  "Sleep": {
+    "en": "d466bcf5",
+    "pl": "Śpij"
+  },
+  "SleepRequestSpouse": {
+    "en": "a15e5f4e",
+    "pl": "Chcesz spać razem ze swoją drugą połówką?"
+  },
+  "TooEarlyToSleep": {
+    "en": "fd7cd951",
+    "pl": "Za wcześnie na sen!"
+  },
+  "Eaten": {
+    "en": "69c694c6",
+    "pl": "Zjedzono"
+  },
+  "AnimalCapacity": {
+    "en": "b199b15b",
+    "pl": "1111 zajmuje na farmie tyle miejsc: 2222."
+  },
+  "YouPassedOut": {
+    "en": "d8c0e17a",
+    "pl": "Padasz ze zmęczenia!"
+  },
+  "ShouldIBuy": {
+    "en": "f5fbd58b",
+    "pl": "Kupić 1111 za 2222?"
+  },
+  "QuestStart": {
+    "en": "52a15687",
+    "pl": "Nowe zadanie"
+  },
+  "RequiresCombatLevel": {
+    "en": "385d8a44",
+    "pl": "Wymagany poziom walki:"
+  },
+  "RequiresKeyToOpen": {
+    "en": "26ed3832",
+    "pl": "Do otwarcia potrzeba: 1111."
+  },
+  "Spouse Bed": {
+    "en": "db4ac13f",
+    "pl": "W tym łóżku możesz spać tylko po ślubie! Właściciel łóżka: 1111"
+  },
+  "Event": {
+    "en": "4e1f49a9",
+    "pl": "Wydarzenie"
+  },
+  "Stop": {
+    "en": "cae7d57b",
+    "pl": "Stop"
+  },
+  "UseRockBreaker": {
+    "en": "f56b0090",
+    "pl": "Użyj kruszarki skał"
+  },
+  "QuestDayLeft": {
+    "en": "6ef3e0e2",
+    "pl": "(został 1111 dzień)"
+  },
+  "QuestDaysLeft": {
+    "en": "6d634b2a",
+    "pl": "(zostało dni: 1111)"
+  },
+  "QuestLastDay": {
+    "en": "78a8472b",
+    "pl": "(ostatni dzień)"
+  },
+  "Gift": {
+    "en": "1a596a09",
+    "pl": "Podaruj"
+  },
+  "DragToGift": {
+    "en": "010d8b39",
+    "pl": "Przeciągnij prezent"
+  },
+  "UI.Notifications.MustPlaceHouse": {
+    "en": "0b20d4a0",
+    "pl": "Zanim ruszysz dalej, postaw dom!"
+  },
+  "Settings.Video.UIScale.Info": {
+    "en": "31fd1bde",
+    "pl": "Zmień rozmiar interfejsu Sun Haven.\n\nPrzy większym rozmiarze niektóre elementy mogą na siebie nachodzić."
+  },
+  "MerchantUI.Remaining": {
+    "en": "b7adb0e7",
+    "pl": "Zostało:"
+  },
+  "PickupHoney": {
+    "en": "fe3e576b",
+    "pl": "Zbierz miód"
+  },
+  "UI.Notifications.ConfirmLangauge": {
+    "en": "37288ca7",
+    "pl": "Zmiana języka zapisze postępy i wróci do menu głównego. Kontynuować?"
+  },
+  "Tooltips.Single.Hardwood.Text": {
+    "en": "7d90b272",
+    "pl": "Drzewa dające <color=#39CCFF>twarde drewno</color> trudno ściąć! <color=#39CCFF>Odzyskują zdrowie</color>, więc najpierw <color=#39CCFF>ulepsz narzędzia</color>!"
+  },
+  "Tooltips.Single.Heavystone.Text": {
+    "en": "ba7f4e11",
+    "pl": "Głazy z <color=#39CCFF>ciężkiego kamienia</color> trudno rozbić! <color=#39CCFF>Odzyskują zdrowie</color>, więc najpierw <color=#39CCFF>ulepsz narzędzia</color>!"
+  },
+  "Continue": {
+    "en": "31fbef16",
+    "pl": "Kontynuuj"
+  },
+  "ControlsGuide.Tutorial": {
+    "en": "5c625a30",
+    "pl": "Samouczek sterowania"
+  },
+  "ControlsGuide.Inventory": {
+    "en": "799c2691",
+    "pl": "Sterowanie"
+  },
+  "ControlsGuide.ToMove": {
+    "en": "464d2416",
+    "pl": "- ruch"
+  },
+  "ControlsGuide.ToJump": {
+    "en": "f2d7230f",
+    "pl": "- skok"
+  },
+  "ControlsGuide.Or": {
+    "en": "7175517a",
+    "pl": "lub"
+  },
+  "ControlsGuide.ToSwap": {
+    "en": "c3ee604f",
+    "pl": "- zmiana przedmiotu"
+  },
+  "ControlsGuide.ToUse": {
+    "en": "1e935a51",
+    "pl": "- użycie przedmiotu"
+  },
+  "ControlsGuide.ToExitMenus": {
+    "en": "a7a76fde",
+    "pl": "- wyjście z menu"
+  },
+  "Tooltips.Single.UIScale": {
+    "en": "82bd8e94",
+    "pl": "Tekst jest za mały? Zmień skalę interfejsu w ustawieniach!"
+  },
+  "SaveGame": {
+    "en": "d64f623d",
+    "pl": "Zapisz grę"
+  },
+  "UI.InGameLoading": {
+    "en": "d0d57bc1",
+    "pl": "Wczytywanie zawartości..."
+  },
+  "UI.InGameSaving": {
+    "en": "dc85af8f",
+    "pl": "Zapisywanie..."
+  },
+  "Tooltips.Auction": {
+    "en": "8425690c",
+    "pl": "Wygrana na aukcji! Przedmiot będzie czekał w twojej skrzynce pocztowej. Nie zapomnij go odebrać po festiwalu!"
+  },
+  "Tooltips.Auction.Title": {
+    "en": "94c736fd",
+    "pl": "Sprzedane!"
+  },
+  "EventFurnitureFestival": {
+    "en": "ccae1aab",
+    "pl": "Festiwal Mebli"
+  },
+  "EventGardenFest": {
+    "en": "fdc6f8ad",
+    "pl": "Festiwal Ogrodów"
+  },
+  "EventMushroomFest": {
+    "en": "ef836162",
+    "pl": "Festiwal Grzybów"
+  },
+  "EventPetFest": {
+    "en": "5a51a75c",
+    "pl": "Wyścig pupili"
+  },
+  "EventSnowFest": {
+    "en": "cd22fb58",
+    "pl": "Bitwa na śnieżki"
+  },
+  "QuestUI.LevelUpAnySkill": {
+    "en": "7e1ab47d",
+    "pl": "Zdobądź poziom w dowolnej umiejętności"
+  },
+  "QuestUI.Tomorrow": {
+    "en": "bafd151a",
+    "pl": "jutro"
+  },
+  "QuestUI.Defeated": {
+    "en": "3f876bf2",
+    "pl": "pokonano"
+  },
+  "Shop.ArmorMerhcant": {
+    "en": "86a7c1cd",
+    "pl": "Sprzedawca zbroi"
+  },
+  "EventWitherballFestival": {
+    "en": "146b9bec",
+    "pl": "Witherball"
+  },
+  "EventSnaccoonFestival": {
+    "en": "6cc6683c",
+    "pl": "Festiwal Snaccoonów"
+  },
+  "GreatCity": {
+    "en": "b0118b8f",
+    "pl": "Wielkie Miasto"
+  },
+  "BirthdayElyssia": {
+    "en": "7858b992",
+    "pl": "Urodziny Elyssii"
+  },
+  "BirthdayThorian": {
+    "en": "1a1c53be",
+    "pl": "Urodziny Thoriana"
+  },
+  "Current": {
+    "en": "e0d1b682",
+    "pl": "Obecne"
+  },
+  "DayAgo": {
+    "en": "961f4ea2",
+    "pl": "wczoraj"
+  },
+  "DaysAgo": {
+    "en": "17b81f9b",
+    "pl": "Dni temu: 1111"
+  },
+  "Return": {
+    "en": "6b0143d0",
+    "pl": "Powrót"
+  },
+  "Perfect": {
+    "en": "bd57f3b9",
+    "pl": "Idealnie!"
+  },
+  "ExpertSwordsman": {
+    "en": "6da746fb",
+    "pl": "Mistrzostwo miecza"
+  },
+  "IncreaseDefense": {
+    "en": "1c3f00e9",
+    "pl": "Zwiększa obronę o 1111"
+  },
+  "IncreaseCriticalStrike": {
+    "en": "e7119223",
+    "pl": "Zwiększa obrażenia krytyczne o 1111%"
+  },
+  "IncreaseWeaponDamage": {
+    "en": "463b6729",
+    "pl": "Zwiększa obrażenia zadawane mieczami i kuszami o 1111"
+  },
+  "IncreaseDamage": {
+    "en": "1c3f00e9",
+    "pl": "Zwiększa obronę o 1111"
+  },
+  "BonusTreeDamage": {
+    "en": "f1889ac9",
+    "pl": "O 20% większe obrażenia zadawane drzewom."
+  },
+  "IncreaseAttackDamage": {
+    "en": "1ba55bb7",
+    "pl": "Zwiększa obrażenia ataku o 10"
+  },
+  "SlowFishGameSlider": {
+    "en": "22ee0d05",
+    "pl": "Suwak podczas łowienia ryb wolniejszy o 20%."
+  },
+  "BonusRockDamage": {
+    "en": "a45268bc",
+    "pl": "O 20% większe obrażenia zadawane skałom."
+  },
+  "BonusForageable": {
+    "en": "666272ae",
+    "pl": "O 20% większa szansa na dodatkowy dar natury."
+  },
+  "BonusMovement": {
+    "en": "ece8f1b7",
+    "pl": "O 8% większa szybkość ruchu."
+  },
+  "BonusPickaxeDamageInMines": {
+    "en": "bc289559",
+    "pl": "W kopalni kilof zadaje skałom o 1111% więcej obrażeń."
+  },
+  "LessFallDamageInMines": {
+    "en": "81d432d5",
+    "pl": "W kopalni upadek zadaje o 1111% mniej obrażeń."
+  },
+  "IncreaseJumpHeightInMines": {
+    "en": "e0adf4ea",
+    "pl": "W kopalni skaczesz o 1111% wyżej."
+  },
+  "IncreaseMoveSpeedInMines": {
+    "en": "02ff5596",
+    "pl": "Po rozbiciu skały w kopalni poruszasz się o 1111% szybciej przez 2,5 sekundy."
+  },
+  "IncreaseAttackDamageInMines": {
+    "en": "9283e46a",
+    "pl": "W kopalni zadajesz o 1111 więcej obrażeń ataku."
+  },
+  "CritDamage": {
+    "en": "b5e4c6f6",
+    "pl": "Obrażenia krytyczne"
+  },
+  "Map.QuestAvailableFromNPC": {
+    "en": "2bc97b04",
+    "pl": "Zadanie <temp_quest></temp_quest>: porozmawiaj z postacią <temp_npc_name></temp_npc_name> w miejscu <temp_location></temp_location>"
+  },
+  "Map.TurnInQuestToNPC": {
+    "en": "c6838140",
+    "pl": "Oddaj zadanie <temp_quest></temp_quest>: odbiorca <temp_npc_name></temp_npc_name>, miejsce: <temp_locatoin></temp_location>"
+  },
+  "Map.Roaming": {
+    "en": "ae30dab2",
+    "pl": "Wędruje po okolicy"
+  },
+  "Map.Strolling": {
+    "en": "57792c78",
+    "pl": "Spaceruje: "
+  },
+  "Map.CurrentlyIn": {
+    "en": "703044f3",
+    "pl": "Obecnie tutaj: "
+  },
+  "Map.OutAndAbout": {
+    "en": "5a6cbeb8",
+    "pl": "Załatwia sprawy: "
+  },
+  "Map.Relaxing": {
+    "en": "2b5b39a6",
+    "pl": "Odpoczywa: "
+  },
+  "Map.GettingLost": {
+    "en": "8fc04075",
+    "pl": "Błąka się: "
+  },
+  "Teleport.PickLocation": {
+    "en": "54d1e4e5",
+    "pl": "Wybierz miejsce"
+  },
+  "Teleport.SunHaven": {
+    "en": "e1ee6687",
+    "pl": "Farma w Sun Haven"
+  },
+  "Teleport.Withergate": {
+    "en": "32b0cbc6",
+    "pl": "Farma w Withergate"
+  },
+  "Teleport.Nelvari": {
+    "en": "858945c6",
+    "pl": "Farma w Nel'Vari"
+  },
+  "Teleport.GreatCity": {
+    "en": "b0118b8f",
+    "pl": "Wielkie Miasto"
+  },
+  "Teleport.BrinestoneDeeps": {
+    "en": "f820831e",
+    "pl": "Miasto Głębiny Brinestone"
+  },
+  "DisplayMount.RemoveMount": {
+    "en": "a25ec517",
+    "pl": "Zabierz wierzchowca"
+  },
+  "DisplayMount.DisplayMount": {
+    "en": "6fcf45cd",
+    "pl": "Wystaw wierzchowca"
+  },
+  "DisplayMount.Warning1": {
+    "en": "807dc094",
+    "pl": "Tego wierzchowca nie można wystawić."
+  },
+  "DisplayMount.Warning2": {
+    "en": "b645caea",
+    "pl": "To nie jest gwizdek na wierzchowca."
+  },
+  "DisplayMount.Display": {
+    "en": "34e108c0",
+    "pl": "Wystaw"
+  },
+  "DisplayMount.AssignMount": {
+    "en": "d9bbcdf9",
+    "pl": "Przypisz wierzchowca"
+  },
+  "SpellCasting.Cooldown": {
+    "en": "d6c90dcb",
+    "pl": "1111: trwa odnowienie."
+  },
+  "SpellCasting.CataclysmActive": {
+    "en": "95575a17",
+    "pl": "Kataklizm już trwa."
+  },
+  "SpellCasting.CataclysmCantCast": {
+    "en": "df68d4b5",
+    "pl": "Nie można teraz użyć Kataklizmu."
+  },
+  "SpellCasting.Controller.NoEnemyInRange": {
+    "en": "cb04106e",
+    "pl": "Brak wroga w zasięgu. Wyceluj we wroga prawą gałką."
+  },
+  "SpellCasting.NoEnemyInRange": {
+    "en": "91b76de0",
+    "pl": "Brak wroga w zasięgu. Wyceluj we wroga myszą."
+  },
+  "Credits": {
+    "en": "2a6b24ad",
+    "pl": "Twórcy"
+  }
+}

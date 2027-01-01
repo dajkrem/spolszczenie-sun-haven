@@ -1,0 +1,1490 @@
+{
+  "ANewHome1.D02": {
+    "en": "e8e1caed",
+    "pl": "Hoho, masz na myśli Nivarę, prawda?[]...Ależ oczywiście. To przecież jedyna Smoczyca Świata, hoho.[] Nie wybiegajmy jednak za bardzo naprzód, młoda duszo. Pozwól, że się przedstawię."
+  },
+  "ANewHome1.D03": {
+    "en": "2150c4cb",
+    "pl": "Hohoho, trzeba czegoś więcej niż pośpiech w podróży, by należały się przeprosiny.[]Niczego nie musisz wyjaśniać. Znamy twoje zamiary i wiemy, że są czyste. Prawda jest taka, że spodziewaliśmy się ciebie."
+  },
+  "ANewHome1.D04": {
+    "en": "055bd8ed",
+    "pl": "Hoho, ten młodzieńczy zapał. Cieszę się, że wciąż tak mi się udziela.[] Już niedługo zobaczysz Nivarę, młoda duszo. Prawda jest taka, że spodziewaliśmy się ciebie."
+  },
+  "ANewHome1.D05": {
+    "en": "64b276d9",
+    "pl": "Tak, o twoim przybyciu powiadomił nas Smok Słońca. Nie co dzień zjawia się Smok Strażnik, by oznajmić, że mamy oczekiwać gościa z miasteczka ludzi...[]...Dość niespodziewane, doprawdy. Ale nie zamierzałem spierać się ze smokiem, hoho.[]...[]Przyznam, że nie wiedzieliśmy, <i>kogo</i> oczekiwać, teraz jednak jest dla mnie jasne, że zasługujesz na miano przyjaciela Nel'Vari."
+  },
+  "ANewHome1.D06": {
+    "en": "56e3971b",
+    "pl": "Słuszne pytanie i jak najbardziej zasługuje na odpowiedź. Jestem Gorwin, starszy elfów. Przewodzę mieszkańcom Nel'Vari."
+  },
+  "ANewHome1.D07": {
+    "en": "927277fc",
+    "pl": "Z farmy?[]Rozumiem, rozumiem. Dla nas w Nel'Vari uprawa ziemi to bardzo szlachetne zajęcie. To sposób, by pielęgnować życie i manę... Cieszę się, że wyrastasz z tak zacnych korzeni.[]...XX, droga do naszego ukrytego miasta na pewno była długa. Nivara czeka na ciebie niedaleko za Wielkim Drzewem. Jeśli jednak zechcesz sprawić radość staremu Elfowi...[]Proszę, chodź za mną. Chciałbym ci coś dać."
+  },
+  "ANewHome1.D08": {
+    "en": "38698d64",
+    "pl": "Hoho, niech to będzie prezent powitalny. Proszę, chodź za mną."
+  },
+  "ANewHome1.D09": {
+    "en": "50386d64",
+    "pl": "Czy wszystko gotowe dla naszego gościa, Wesley?"
+  },
+  "ANewHome1.D10": {
+    "en": "98382a07",
+    "pl": "Oczywiście, starszy Gorwinie. Przygotowałem wszystko dokładnie według twoich wskazówek.[]Choć zastanawiam się, czy to rozsądne, by oddawać to wszystko komuś... obcemu."
+  },
+  "ANewHome1.D11": {
+    "en": "317bf06f",
+    "pl": "To nie jest \"ktoś obcy\", Wesley. To nasz gość i godny zaufania sprzymierzeniec lasu. Wiesz, kto uzdrowił Ulmusa?"
+  },
+  "ANewHome1.D12": {
+    "en": "fe9a9041",
+    "pl": "Ja... co?! Ależ starszy Gorwinie, nawet nasi najlepsi zaklinacze nie zdołali...[]Hmpf. No dobrze. To faktycznie imponujący wyczyn."
+  },
+  "ANewHome1.D13": {
+    "en": "6e0f023b",
+    "pl": "Przepraszam, starszy, chodzi o tego rannego strażnika? Tego uśpionego?"
+  },
+  "ANewHome1.D14": {
+    "en": "a76d5f6a",
+    "pl": "Zgadza się. Niewielu z nas potrafiłoby tak nasycić go maną. Było z nim już tak źle, że chciałem prosić samą Iris, by uleczyła Ulmusa.[]Tymczasem XX świetnie sobie z tym radzi, a nasza Zaklinaczka oszczędza cenny czas."
+  },
+  "ANewHome1.D15": {
+    "en": "026fbbd2",
+    "pl": "Łał, robi wrażenie! XX rządzi!!"
+  },
+  "ANewHome1.D16": {
+    "en": "b481d547",
+    "pl": "Właściwie to jeszcze ci za to porządnie nie podziękowałem. Uczynię to więc teraz. Dziękuję, XX. Nigdy nie zapomnę tej przysługi."
+  },
+  "ANewHome1.D17": {
+    "en": "1b46532c",
+    "pl": "Tak... dzięki za to."
+  },
+  "ANewHome1.D18": {
+    "en": "fda82e80",
+    "pl": "Hoho, cieszę się, że moje podziękowania zostały docenione."
+  },
+  "ANewHome1.D20": {
+    "en": "6762422c",
+    "pl": "No dobrze, zanim pójdziemy dalej, może przedstawię pozostałych? XX, to jest Wesley. Jest moim asystentem i oddaje Nel'Vari nieocenione usługi.[]To jemu powierzyłem przygotowanie dla ciebie farmy.[]A to Lily. Wygląda na to, że sama zaprosiła się na to wydarzenie, hoho."
+  },
+  "ANewHome1.D21": {
+    "en": "4a866c5a",
+    "pl": "Hihi! Cześć, XX!"
+  },
+  "ANewHome1.D22": {
+    "en": "01195e03",
+    "pl": "...Witaj."
+  },
+  "ANewHome1.D23": {
+    "en": "b48eb05d",
+    "pl": "Może trochę przyspieszymy, nie sądzicie?[]XX, ta farma i dom, który na niej stoi, są teraz twoje. Możesz je urządzić według własnych upodobań.[]Niech będzie to miejsce, w którym będziesz się rozwijać i rosnąć w siłę, pobierając nauki u Nivary."
+  },
+  "ANewHome1.D24": {
+    "en": "889b711a",
+    "pl": "W miasteczku ludzi też masz farmę, prawda? Ale będzie fajnie zobaczyć, co zrobisz z tym miejscem!"
+  },
+  "ANewHome1.D25": {
+    "en": "39b39253",
+    "pl": "Przynajmniej tyle możesz zrobić, zważywszy, ile pracy włożyliśmy w przygotowanie tej ziemi."
+  },
+  "ANewHome1.D26": {
+    "en": "6d2c9b38",
+    "pl": "Nie masz się czym martwić, Wesley. Na pewno tak się stanie. Oczywiście niczego nie da się wyhodować bez nasion! Proszę, XX, weź je."
+  },
+  "ANewHome1.D27": {
+    "en": "6dc518c1",
+    "pl": "Pokaż nam swój talent do uprawy ziemi, dobrze? Zasadź te żołędzie i zadbaj o nie, a wyrosną z nich plony."
+  },
+  "ANewHome1.D28": {
+    "en": "a4ae6f1b",
+    "pl": "Gdyby czegoś ci brakowało, przy domu stoi skrzynia pełna starych narzędzi rolniczych! Może nie są najlepsze, ale wystarczą, jeśli nie masz nic lepszego."
+  },
+  "ANewHome1.O01": {
+    "en": "9d54a91b",
+    "pl": "Dzień dobry. Szukam Smoczycy Świata."
+  },
+  "ANewHome1.O02A": {
+    "en": "b38a8f0e",
+    "pl": "Przepraszam, to nie miało być niegrzeczne."
+  },
+  "ANewHome1.O02B": {
+    "en": "98caae2b",
+    "pl": "Proszę bardzo."
+  },
+  "ANewHome1.O05": {
+    "en": "2abbf7e7",
+    "pl": "A kim ty właściwie jesteś?"
+  },
+  "ANewHome1.O06": {
+    "en": "13ca7e3a",
+    "pl": "Mam na imię XX i prowadzę farmę w Sun Haven."
+  },
+  "ANewHome1.O08": {
+    "en": "dbcc9268",
+    "pl": "Dobrze... prowadź."
+  },
+  "ANewHome1.O17A": {
+    "en": "18f6400a",
+    "pl": "Nie ma za co, starszy."
+  },
+  "ANewHome1.O28": {
+    "en": "79dd9977",
+    "pl": "Dobrze, do pracy."
+  },
+  "ANewHome1.Race.Amari": {
+    "en": "f92d7f90",
+    "pl": "Witaj. Oto Nel'Vari, dom wielu Amari, takich jak ty."
+  },
+  "ANewHome1.Race.Angel": {
+    "en": "423afd6c",
+    "pl": "Witaj w Nel'Vari. Mam nadzieję, że uznasz je za równie piękne jak twój świat w przestworzach, anielska duszo."
+  },
+  "ANewHome1.Race.Demon": {
+    "en": "9718dc31",
+    "pl": "Witaj w Nel'Vari. Nasza przeszłość z Demonami nie zawsze była łatwa, ale bez obaw, nikt nie będzie cię tu osądzać."
+  },
+  "ANewHome1.Race.Elemental": {
+    "en": "9ac80b4c",
+    "pl": "Witaj w Nel'Vari. Jak odbierają energię naszej wioski twoje zmysły Żywiołaka?"
+  },
+  "ANewHome1.Race.Elven": {
+    "en": "c3ece0ef",
+    "pl": "Witaj w Nel'Vari. Zawsze dobrze zobaczyć elfią krew spoza wioski."
+  },
+  "ANewHome1.Race.Human": {
+    "en": "59fd73a6",
+    "pl": "Witaj w Nel'Vari. Dawno już żaden Człowiek nie postawił stopy w tych lasach."
+  },
+  "ANewHome1.Race.Naga": {
+    "en": "e841a690",
+    "pl": "Witaj w Nel'Vari. Rzadko się zdarza, by po uliczkach naszej wioski sunęła Naga, ale jesteś tu mile widzianym gościem!"
+  },
+  "ANewHome2.D1": {
+    "en": "ca0a94b7",
+    "pl": "Świetny pokaz, XX! Muszę przyznać, że od samego patrzenia nieźle się spociłem, hoho. W imieniu nas wszystkich w Nel'Vari proszę, korzystaj z tej farmy, jak uznasz za stosowne. Nie mogę się doczekać, aż zobaczę, co zrobisz z tym lasem, gdy się tu zadomowisz."
+  },
+  "ANewHome2.D2": {
+    "en": "ad95c802",
+    "pl": "Ale ciekawie patrzeć, jak ktoś spoza Nel'Vari uprawia ziemię! XX działa tak szybko! Mmm!"
+  },
+  "ANewHome2.D3": {
+    "en": "f1b7263c",
+    "pl": "Wszystko w porządku, Wesley?"
+  },
+  "ANewHome2.D4": {
+    "en": "804b8bc5",
+    "pl": "Tak, starszy..."
+  },
+  "ANewHome2.D5": {
+    "en": "61292633",
+    "pl": "Doskonale! Na razie więc zostawię cię na nowej farmie, oswój się z nią. XX, wiem, że spieszno ci do Nivary, ale bez obaw, drzewni strażnicy już ją powiadomili o twoim przybyciu. Na razie możesz się spokojnie urządzić.[]A gdy zechcesz, przyjdź do mnie na szczyt Wielkiego Drzewa na północnym krańcu wioski. Wesley oczywiście z radością cię przyjmie i wskaże ci drogę do Smoczycy Świata."
+  },
+  "ANewHome2.D6": {
+    "en": "09637c8e",
+    "pl": "Wesley, na pewno wszystko w porządku?"
+  },
+  "ANewHome2.D7": {
+    "en": "557f15c3",
+    "pl": "Tak... starszy. Nic mi nie jest."
+  },
+  "ANewHome2.D8": {
+    "en": "b9625c29",
+    "pl": "Znowu doskonale! XX, Lily pokaże ci twoją nową farmę. Tak się składa, że zna się na bardzo wielu rzeczach, takich jak uprawa, zwierzęta gospodarskie, wierzchowce, stworzenia, rzemiosło, sztuka...[]...górnictwo, wędkarstwo, peleryny, kusze, lekarstwa, wiewiórki, duszki żywiołów, grzyby, smoki, a nawet stonogąsienice.[]Hoho... Ale na razie poświęć kilka dni, by w pełni poznać swój nowy dom w Nel'Vari. My z Wesleyem mamy mnóstwo pracy, musimy pomóc Smoczycy Świata przygotować się do twojego szkolenia.[]Chodź, Wesley, robota czeka!"
+  },
+  "ANewHome3.D1": {
+    "en": "4a37b7f1",
+    "pl": "XX, obejrzyjmy twoją nową farmę! Pewnie trochę się różni od tej w Sun Haven, mmm!"
+  },
+  "ANewHome3.D10": {
+    "en": "f5976d93",
+    "pl": "No to bym chciała zobaczyć! Wesley był pewien, że gryfa nie da się ruszyć z miejsca, ale mam przeczucie, że możesz mu udowodnić, że się myli."
+  },
+  "ANewHome3.D2": {
+    "en": "903b2be3",
+    "pl": "Smok Słońca powiedział Nivarze i starszemu, że odwiedzi nas ktoś z Sun Haven. O Sun Haven wiem tylko tyle, że to miasteczko ludzi, więc musi się bardzo różnić od Nel'Vari!"
+  },
+  "ANewHome3.D3": {
+    "en": "9849ed4b",
+    "pl": "O Sun Haven wiem tylko tyle, że to miasteczko ludzi, więc musi się bardzo różnić od Nel'Vari!"
+  },
+  "ANewHome3.D4": {
+    "en": "e9775ae4",
+    "pl": "Jak mówił starszy, ziemia w Nel'Vari jest wyjątkowo żyzna i uprawiamy tu fantastyczne rośliny, których nie znajdziesz nigdzie indziej. A właściwie <b>nasiona z innych stron w ogóle tu nie wyrosną</b>!"
+  },
+  "ANewHome3.D5": {
+    "en": "59ab9570",
+    "pl": "Leśna ziemia jest pełna energii many. Gdyby zasadzić tu cokolwiek innego, mana praktycznie by to utopiła. Zupełnie jak wtedy, gdy podlewa się za dużo.[]Ale bez obaw. I tak możesz tu wyhodować mnóstwo rzeczy. I każda będzie pełna many, a ta świetnie służy wszystkiemu, co żyje! Chodź za mną."
+  },
+  "ANewHome3.D6": {
+    "en": "2340933c",
+    "pl": "Widzisz tę zagrodę? Wszystkie leśne zwierzęta przyjaźnią się z Nel'Vari. Chyba jest tak, że <i>jeśli wyhodujesz roślinę, którą lubi jakieś zwierzę</i>, to takie zwierzęta <i>przyjdą do jednej z zagród</i>.[]Im więcej ich ulubionej rośliny, tym więcej ich przyjdzie, mmm! Jeśli więc chcesz mieć dużo zwierząt, sadź dużo tego, co lubią.[]Pamiętaj tylko, że nie każda roślina przyciąga zwierzęta, dobrze? Aha, i jeśli <i>zbierzesz plony, zwierzęta uciekną z powrotem do lasu</i>! Jeśli zostawisz rośliny w ziemi, to zostaną!"
+  },
+  "ANewHome3.D7": {
+    "en": "2284651d",
+    "pl": "Hihi, no, sama trochę próbowałam uprawiać ziemię. Nigdy nie udało mi się wyhodować nic poza żołędziami, ale gdy wyrosły, odwiedziły mnie wiewiórki, mmm![]Ciekawe, kogo ty przyciągniesz na farmę.[]A skoro mowa o zwierzętach, możesz też kupić zwierzęta gospodarskie i je tu trzymać. Sprzedaje je w wiosce pewien Elf. Jak tam pójdziesz, rozejrzyj się za Elfem w śmiesznym kapeluszu i tymi wszystkimi uroczymi zwierzątkami... na pewno ich nie przegapisz!"
+  },
+  "ANewHome3.D8": {
+    "en": "be3ffd2f",
+    "pl": "Co do gryfa, to nie jestem pewna. Był tu już, kiedy zaczynaliśmy szykować dla ciebie farmę. Wesley próbował go przegonić, ale gryf chyba nawet tego nie zauważył.[]Gryfy bywają bardzo uparte, ale ten przynajmniej nikomu nie wadzi, mm..."
+  },
+  "ANewHome3.D9": {
+    "en": "a6d4bb11",
+    "pl": "Słyszałam, że gryfy są bardzo dumne. Jeśli zaskarbisz sobie łaskę gryfa, będzie twoim przyjacielem na całe życie. Wesley próbował już chyba wszystkiego, ale gryf nigdy nie zwracał na niego uwagi."
+  },
+  "ANewHome3.O10": {
+    "en": "263a012e",
+    "pl": "Jest tylko jeden sposób, by się przekonać."
+  },
+  "ANewHome3.O1A": {
+    "en": "9753c275",
+    "pl": "Skąd wiesz, że mieszkam w Sun Haven?"
+  },
+  "ANewHome3.O1B": {
+    "en": "ce0cf6da",
+    "pl": "Chyba aż tak bardzo się nie różni."
+  },
+  "ANewHome3.O4": {
+    "en": "0a6f8ebe",
+    "pl": "Dlaczego nie wyrosną?"
+  },
+  "ANewHome3.O6": {
+    "en": "444f9c39",
+    "pl": "Jak to wszystko odkryliście?"
+  },
+  "ANewHome3.O7": {
+    "en": "ce66325e",
+    "pl": "A ten wielki gryf, o tam?"
+  },
+  "ANewHome3.O8": {
+    "en": "ce49ae78",
+    "pl": "Dlaczego gryfy są takie uparte?"
+  },
+  "ANewHome3.O9": {
+    "en": "b93a6667",
+    "pl": "Może spróbuję zwrócić jego uwagę."
+  },
+  "ANewHome4.D1": {
+    "en": "4374d9db",
+    "pl": "<i>(Gryf zupełnie cię ignoruje, rzuca ci tylko przelotne spojrzenie. Na pewno jednak wie, że tu jesteś.)</i>"
+  },
+  "ANewHome4.D10": {
+    "en": "4b8b2eec",
+    "pl": "<i>(Pochylasz głowę i wpatrujesz się w ziemię. Nie widzisz gryfa, ale po kilku niepewnych chwilach czujesz wreszcie, jak delikatnie bierze jagodę z twojej dłoni.)</i>"
+  },
+  "ANewHome4.D11A": {
+    "en": "07f34262",
+    "pl": "<i>(Lily cicho wzdycha ze zdumienia, gdy gryf przeżuwa przysmak:"
+  },
+  "ANewHome4.D11B": {
+    "en": "40d14b15",
+    "pl": ". Podnosisz głowę i napotykasz spojrzenie gryfa, który wyraźnie darzy cię teraz uwagą.)</i>"
+  },
+  "ANewHome4.D12": {
+    "en": "4ab8b45b",
+    "pl": "Łał, XX. Czyli żeby przekonać do siebie gryfa, trzeba mu okazać szacunek! Ktoś naprawdę powinien powiedzieć o tym Wesleyowi, mmm!![]A... może on po prostu lubi jagody... mmm?![]...[]Wygląda na to, że gryf naprawdę cię teraz zauważa. Ciekawe, czy to już przyjaźń?"
+  },
+  "ANewHome4.D13": {
+    "en": "a244390b",
+    "pl": "<i>Hej, to stół rzemieślniczy! Wygląda na dzieło Elfów z Nel'Vari. Pewnie kryje mnóstwo ciekawych elfich przepisów na rzeczy z tutejszych materiałów! Zajrzyj tu kiedyś!</i>"
+  },
+  "ANewHome4.D2": {
+    "en": "a1983d4d",
+    "pl": "<i>(Kłaniasz się gryfowi głęboko, niemal dotykając czołem ziemi. Prostujesz się, ale gryf nie wydaje się przejęty tym wyrazem szacunku.)</i>"
+  },
+  "ANewHome4.D3": {
+    "en": "df6d718b",
+    "pl": "<i>(Dłubiesz w nosie, ale gryfa chyba to nie obchodzi. Lily patrzy na to ze zdumieniem i czeka, czy coś z tego wyniknie.)</i>"
+  },
+  "ANewHome4.D4": {
+    "en": "8ff7ead5",
+    "pl": "<i>(Wyciągasz rękę, by pogłaskać gryfa po pierzastej głowie, ale on nie reaguje. Czujesz, że nie podoba mu się dotykanie, więc cofasz dłoń.)</i>"
+  },
+  "ANewHome4.D5": {
+    "en": "d189b99d",
+    "pl": "<i>(Przedstawiasz się gryfowi, mówisz mu, jak ci na imię i skąd jesteś. Gryf chyba nie rozumie twojego języka i cię ignoruje.)</i>"
+  },
+  "ANewHome4.D6A": {
+    "en": "f4b68e81",
+    "pl": "<i>(Żonglujesz. Masz tylko jedną sztukę:"
+  },
+  "ANewHome4.D6B": {
+    "en": "8b4c2f70",
+    "pl": ", więc to raczej podrzucanie i łapanie niż żonglerka. Gryfa zupełnie to nie interesuje.)</i>"
+  },
+  "ANewHome4.D7": {
+    "en": "f96565dd",
+    "pl": "<i>(Gryf prycha lekceważąco i odwraca od ciebie głowę. Lepiej spróbuj spokojniej.)</i>"
+  },
+  "ANewHome4.D8": {
+    "en": "cc4b04fa",
+    "pl": "<i>(Posyłasz mu szeroki, radosny uśmiech. Gryf prycha. Może uznał to za groźbę? Tak czy inaczej, przynajmniej jakoś zareagował.)</i>"
+  },
+  "ANewHome4.D9A": {
+    "en": "1134994b",
+    "pl": "<i>(Zrywasz dojrzałą jagodę z pobliskiego drzewa i podajesz ją gryfowi. Gryf obwąchuje jagodę"
+  },
+  "ANewHome4.D9B": {
+    "en": "ec53a678",
+    "pl": "z zaciekawieniem, ale chyba waha się, czy ją wziąć.)</i>"
+  },
+  "ANewHome4.O1": {
+    "en": "ed3e7548",
+    "pl": "(Ukłoń się gryfowi)"
+  },
+  "ANewHome4.O10": {
+    "en": "e1595f57",
+    "pl": "Cieszę się, że w końcu mnie zauważa."
+  },
+  "ANewHome4.O2": {
+    "en": "36ea9f22",
+    "pl": "(Uśmiechnij się do gryfa szeroko i przyjaźnie)"
+  },
+  "ANewHome4.O3": {
+    "en": "13d48d85",
+    "pl": "(Podłub w nosie)"
+  },
+  "ANewHome4.O4": {
+    "en": "578574fc",
+    "pl": "(Spróbuj pogłaskać gryfa)"
+  },
+  "ANewHome4.O5": {
+    "en": "9353775c",
+    "pl": "(Przedstaw się)"
+  },
+  "ANewHome4.O6": {
+    "en": "4449190c",
+    "pl": "(Zaproponuj gryfowi coś do jedzenia)"
+  },
+  "ANewHome4.O7": {
+    "en": "6b481f34",
+    "pl": "(Pożongluj, masz:"
+  },
+  "ANewHome4.O8A": {
+    "en": "d1a35950",
+    "pl": "(Pochyl głowę i podaj:"
+  },
+  "ANewHome4.O8B": {
+    "en": "3e1af2d5",
+    "pl": "gryfowi)"
+  },
+  "ANewHome4.O9A": {
+    "en": "bdea4409",
+    "pl": "(Podsuń:"
+  },
+  "ANewHome4.O9B": {
+    "en": "d762412e",
+    "pl": "pod dziób gryfa)"
+  },
+  "AnnouceSackOfLetters": {
+    "en": "57211986",
+    "pl": "<i>Czy to cały WOREK listów?! Chyba nie wszystkie są do ciebie, co? Lepiej to sprawdź!</i>"
+  },
+  "AnnouceShangArrival": {
+    "en": "561d68ab",
+    "pl": "<i>Ach, kolejny piękny poranek... Zaraz, co to? Jakiś głos na wietrze?...</i>[]Statek na horyzoncie!!! I to jaki duży! Rany, chłopie![]<i>Czy to był... <color=#3969ff>głos rybaka Petera</color>? Brzmiał, jakby dochodził <color=#3969ff>z portu na plaży</color>. Może warto to sprawdzić? To może być niebezpieczeństwo... albo cukierki, albo coś równie fajnego!</i>"
+  },
+  "ClearingTheRoad1.D1": {
+    "en": "f40d7a4e",
+    "pl": "Kapitanie! Co zrobimy z tą wielką szkaradą? Myśli pan, że chce najechać Sun Haven?!"
+  },
+  "ClearingTheRoad1.D2": {
+    "en": "8b2e4d8d",
+    "pl": "Ostatnio pełno tego wszędzie. Ale na wszelki wypadek miej to na oku, a ja złożę raport."
+  },
+  "ClearingTheRoad1.D3": {
+    "en": "7e69d628",
+    "pl": "Tak jest!"
+  },
+  "ClearingTheRoad1.D4": {
+    "en": "f73e4b52",
+    "pl": "O, to ty, XX! Drogę blokuje olbrzymi śpiący potwór...[]Wygląda na niegroźnego, przynajmniej na razie. Panujemy nad sytuacją, ale może wiesz, co z tym zrobić? Heh, zostawiam to tobie."
+  },
+  "ClearingTheRoad1.O4A": {
+    "en": "4c917e77",
+    "pl": "Zajmę się tym."
+  },
+  "ClearingTheRoad1.O4B": {
+    "en": "8514bdf1",
+    "pl": "Pozwól, że się przyjrzę."
+  },
+  "ClearingTheRoad2.D1": {
+    "en": "2f7b2463",
+    "pl": "Rety, ale ta bestia ma apetyt!"
+  },
+  "ClearingTheRoad2.D2": {
+    "en": "d34315c4",
+    "pl": "To znaczy, że się obudziła? Szybko, trzeba powiedzieć kapitanowi!"
+  },
+  "CliveBrokenTaxi1.D1": {
+    "en": "c9fd9b4d",
+    "pl": "Dobry."
+  },
+  "CliveBrokenTaxi1.D2": {
+    "en": "7cf7fc12",
+    "pl": "Jestem Clive, taksówkarz. A to moja taksówka. Clive wozi nią ludzi."
+  },
+  "CliveBrokenTaxi1.D3": {
+    "en": "cef474b3",
+    "pl": "Ano."
+  },
+  "CliveBrokenTaxi1.D4": {
+    "en": "5b1de33c",
+    "pl": "Nie mogę."
+  },
+  "CliveBrokenTaxi1.D5": {
+    "en": "1417c67e",
+    "pl": "Zgubiło się. Gdzieś <color=#39CCFF>na wschód stąd<color=#39CCFF>, tak mi się widzi."
+  },
+  "CliveBrokenTaxi1.D6": {
+    "en": "e3b488c4",
+    "pl": "Ech, czemu by nie."
+  },
+  "CliveBrokenTaxi1.D7": {
+    "en": "37639aa9",
+    "pl": "Będę tu."
+  },
+  "CliveBrokenTaxi1.O1A": {
+    "en": "a2742476",
+    "pl": "Dobry! Co tu robisz?"
+  },
+  "CliveBrokenTaxi1.O1B": {
+    "en": "87a7e44d",
+    "pl": "Yyy... co ty tu robisz?"
+  },
+  "CliveBrokenTaxi1.O2": {
+    "en": "04a655ac",
+    "pl": "Twojemu wozowi chyba brakuje koła..."
+  },
+  "CliveBrokenTaxi1.O3": {
+    "en": "37718bf8",
+    "pl": "Jak wozisz ludzi bez koła?"
+  },
+  "CliveBrokenTaxi1.O4": {
+    "en": "3f6bed5c",
+    "pl": "No to gdzie się podziało to koło?"
+  },
+  "CliveBrokenTaxi1.O5": {
+    "en": "b011717f",
+    "pl": "Jeśli znajdę koło, będę móc korzystać z taksówki?"
+  },
+  "CliveBrokenTaxi1.O6": {
+    "en": "3e3ed6e6",
+    "pl": "Super, zaraz wracam!"
+  },
+  "CliveBrokenTaxi2.D1": {
+    "en": "b85749c3",
+    "pl": "Hę?"
+  },
+  "CliveBrokenTaxi2.D2": {
+    "en": "f5c2164b",
+    "pl": "Hm. Rzeczywiście."
+  },
+  "CliveBrokenTaxi2.D3": {
+    "en": "6751a26b",
+    "pl": "Hmm...[]...Nie."
+  },
+  "CliveBrokenTaxi2.D4": {
+    "en": "7b729eda",
+    "pl": "Koło potrzebuje nowej piasty. Z metalu."
+  },
+  "CliveBrokenTaxi2.D5": {
+    "en": "d0ce1dd8",
+    "pl": "To część koła. Stara była z miedzi. Myślę, że nowa powinna być z <color=#39CCFF>żelaza</color>."
+  },
+  "CliveBrokenTaxi2.D6": {
+    "en": "1d8b6fef",
+    "pl": "Przynieś mi <color=#39CCFF>1 żelazną sztabkę</color>. Resztę Clive zrobi sam."
+  },
+  "CliveBrokenTaxi2.O1A": {
+    "en": "ac0341eb",
+    "pl": "Mam twoje koło!"
+  },
+  "CliveBrokenTaxi2.O1B": {
+    "en": "220559ab",
+    "pl": "Proszę, oto twoje koło."
+  },
+  "CliveBrokenTaxi2.O2": {
+    "en": "f039a05d",
+    "pl": "To co, mogę już skorzystać z taksówki?"
+  },
+  "CliveBrokenTaxi2.O4": {
+    "en": "18cf914a",
+    "pl": "Piasty?"
+  },
+  "CliveBrokenTaxi2.O5": {
+    "en": "5585f9ee",
+    "pl": "Dobrze, czego potrzebujesz?"
+  },
+  "CliveBrokenTaxi2.O6B": {
+    "en": "ce152970",
+    "pl": "No dooobra. Zaraz wracam."
+  },
+  "CliveBrokenTaxi3.D01": {
+    "en": "b4eff799",
+    "pl": "Hm?"
+  },
+  "CliveBrokenTaxi3.D02": {
+    "en": "9e2ac419",
+    "pl": "Ano. To żelazo. Powinno być dobre."
+  },
+  "CliveBrokenTaxi3.D03": {
+    "en": "9a8225a3",
+    "pl": "Daj Clive'owi minutkę."
+  },
+  "CliveBrokenTaxi3.D04": {
+    "en": "7a50c22e",
+    "pl": "Dobra. Robota skończona. Koło jak nowe."
+  },
+  "CliveBrokenTaxi3.D05": {
+    "en": "effc3975",
+    "pl": "Taksówka chyba na chodzie."
+  },
+  "CliveBrokenTaxi3.D06": {
+    "en": "965e7ea2",
+    "pl": "Do Sun Haven. Albo tutaj."
+  },
+  "CliveBrokenTaxi3.D08": {
+    "en": "36cb4705",
+    "pl": "No trudno."
+  },
+  "CliveBrokenTaxi3.D09": {
+    "en": "3b105fe5",
+    "pl": "To co, jedziesz do Sun Haven?"
+  },
+  "CliveBrokenTaxi3.D10": {
+    "en": "4a3800d2",
+    "pl": "Wsiadaj na wóz. Uważaj na jajko."
+  },
+  "CliveBrokenTaxi3.D11": {
+    "en": "87e63cc1",
+    "pl": "Clive'owi pasuje."
+  },
+  "CliveBrokenTaxi3.O01A": {
+    "en": "2dd6b46f",
+    "pl": "Proszę, żelazna sztabka."
+  },
+  "CliveBrokenTaxi3.O01B": {
+    "en": "eb195262",
+    "pl": "Mam twoją sztabkę."
+  },
+  "CliveBrokenTaxi3.O02": {
+    "en": "f4d3ac7e",
+    "pl": "No więc... taksówka."
+  },
+  "CliveBrokenTaxi3.O04": {
+    "en": "f880d04e",
+    "pl": "To taksówka już działa?"
+  },
+  "CliveBrokenTaxi3.O05": {
+    "en": "8a66c832",
+    "pl": "Dokąd mnie zawiezie?"
+  },
+  "CliveBrokenTaxi3.O06A": {
+    "en": "1ce40443",
+    "pl": "Ekstra!"
+  },
+  "CliveBrokenTaxi3.O06B": {
+    "en": "ed84a4bc",
+    "pl": "Tylko tutaj albo do Sun Haven? Mało ekscytujące."
+  },
+  "CliveBrokenTaxi3.O09A": {
+    "en": "2fa98e4d",
+    "pl": "Tak, poproszę."
+  },
+  "CropCircle.D1": {
+    "en": "32aa794c",
+    "pl": "Władza należy do tych, którzy po nią sięgają. Im szybciej się z tym pogodzisz, tym prędzej osiągniesz prawdziwą wielkość.[]<i>Przelatujący smok upuszcza połyskującą <color=#3969ff>smoczą łuskę</color>!</i>"
+  },
+  "DealingWithADragon1.D01": {
+    "en": "5eb7ab65",
+    "pl": "Tak... Dopóki granice Sun Haven są bezpieczne, możemy dalej pilnować stacji kolejowej. Droga do <color=#39CCFF>północnego lasu</color> powinna pozostać zamknięta dla mieszkańców, dla ich własnego bezpieczeństwa."
+  },
+  "DealingWithADragon1.D02": {
+    "en": "5b7aaf0f",
+    "pl": "W północnym lesie musi być teraz dość niebezpiecznie. Kapitanie, czy na pewno pańscy żołnierze są bezpieczni?"
+  },
+  "DealingWithADragon1.D03": {
+    "en": "4258bfc3",
+    "pl": "Oczywiście, mamy wszystko pod kontrolą. Sun Haven ma tyle czasu, ile trzeba, by zdecydować, co dalej."
+  },
+  "DealingWithADragon1.D04": {
+    "en": "72b3954c",
+    "pl": "O, XX! Co cię sprowadza do ratusza?"
+  },
+  "DealingWithADragon1.D05": {
+    "en": "2f0b910c",
+    "pl": "Doprawdy? Właśnie kończyłam krótką naradę z Bernardem i Nathanielem, więc chyba mogę pomóc. Chwileczkę."
+  },
+  "DealingWithADragon1.D06": {
+    "en": "331bf222",
+    "pl": "Wróćmy do tej sprawy później, dobrze?"
+  },
+  "DealingWithADragon1.D07": {
+    "en": "61dc91b7",
+    "pl": "Czego ci potrzeba, XX?"
+  },
+  "DealingWithADragon1.D08": {
+    "en": "f4abe3cf",
+    "pl": "Ojej, ten mały smok wciąż wywołuje osuwiska? Mieliśmy nadzieję, że Solon, taki gburowaty, zdoła go odstraszyć. Ale z jakiegoś powodu on ciągle wraca...[]Hmm...[]Myślę, że moglibyśmy zwabić smoka na ziemię, schwytać go i przenieść gdzie indziej. Ale będziemy potrzebować jakiejś <color=#39CCFF>przynęty</color>..."
+  },
+  "DealingWithADragon1.D09": {
+    "en": "18e85d77",
+    "pl": "Niechcący podsłuchałam, miau! Czy to wy macie kłopot z małym smoczątkiem?"
+  },
+  "DealingWithADragon1.D10": {
+    "en": "f17d2813",
+    "pl": "Ani trochę, miau, miau! Przyszłam odnowić licencję na sklep z pupilami, ale okazuje się, że trzeba to zrobić dopiero w <i>następnym</i> miesiącu, miau...[]Ale nic nie szkodzi! Bo teraz chyba mogę pomóc z <i>waszym</i> kocłopotem!"
+  },
+  "DealingWithADragon1.D11": {
+    "en": "b0792b31",
+    "pl": "Och, naprawdę, Kitty? Cudownie to słyszeć![]XX, poznaj Kitty. Sprzedaje zwierzęta gospodarskie tu, w Sun Haven. <color=#39CCFF>Zezwolenia</color> na stodoły kupisz w ratuszu, ale po zwierzęta musisz wpaść do sklepu Kitty!"
+  },
+  "DealingWithADragon1.D12": {
+    "en": "772c8751",
+    "pl": "Miau! Miło cię poznać![]No więc, co do tego smoczątka... O smoczątkach nie wiem zbyyyt wiele, ale <i>wiem</i>, że uwielbiają jeść ryby, zupełnie jak Kitty, miau![]Gdyby Kitty była smoczątkiem, założyłaby gniazdo w kamieniołomie, bo stamtąd jest tak blisko do oceanu! <i>(tyle pysznych rybek w oceanie, miau!)</i>[]Na pewno dobrą, soczystą rybą dałoby się je zwabić prosto na ziemię!"
+  },
+  "DealingWithADragon1.D13": {
+    "en": "6e166e18",
+    "pl": "Hmm, powiedziałabym, że do zwabienia smoczątka trzeba <color=#39CCFF>superhipersoczystej ryby</color>. Tak na wszelki wypadek, miau!"
+  },
+  "DealingWithADragon1.D14": {
+    "en": "9f5af48a",
+    "pl": "Ten plan jest trochę zaimprowizowany... ale może się udać![]Myślę, że odpowiednią rybę pomoże ci złowić Peter, nasz miejscowy rybak. Pewnie jest teraz w <color=#39CCFF>porcie na południu</color>."
+  },
+  "DealingWithADragon1.D15": {
+    "en": "6c0bc795",
+    "pl": "Hihi, przynieś mi porządną rybę, a ja zajmę się resztą, miau!"
+  },
+  "DealingWithADragon1.O04": {
+    "en": "e57c1b13",
+    "pl": "Właśnie ciebie szukam, Lucio."
+  },
+  "DealingWithADragon1.O07": {
+    "en": "872a328c",
+    "pl": "Smoczątko robi kłopoty w kamieniołomie."
+  },
+  "DealingWithADragon1.O09": {
+    "en": "9b7cc11d",
+    "pl": "Zgadza się. Przepraszamy, jeśli nasza rozmowa ci przeszkodziła."
+  },
+  "DealingWithADragon1.O12": {
+    "en": "aff92fd2",
+    "pl": "Czyli potrzebuję tylko ryby?"
+  },
+  "DealingWithADragon1.O15A": {
+    "en": "03a7c958",
+    "pl": "Sprawdzę na mapie."
+  },
+  "DealingWithADragon1.O15B": {
+    "en": "96aa153a",
+    "pl": "Brzmi jak dobry plan... \"miau\"!"
+  },
+  "DealingWithADragon2.D01": {
+    "en": "dbe34b9f",
+    "pl": "Ahoj. Hę? Wyglądasz, jakby czegoś ci było ode mnie trzeba. No, o co chodzi?"
+  },
+  "DealingWithADragon2.D02": {
+    "en": "f03acac3",
+    "pl": "Ach tak? A o jakiej \"specjalnej\" rybie mówimy?"
+  },
+  "DealingWithADragon2.D03": {
+    "en": "7fcb9c49",
+    "pl": "<i>Pokrótce opowiadasz o wszystkim Peterowi, który słucha z lekkim uśmieszkiem i kiwa głową.</i>"
+  },
+  "DealingWithADragon2.D04": {
+    "en": "530898f6",
+    "pl": "Ach tak? To czemu nie złowisz tej ryby po swojemu?"
+  },
+  "DealingWithADragon2.D05": {
+    "en": "a920d14d",
+    "pl": "To znaczy, że nie masz <color=#39CCFF>wędki</color>? Do licha, weź moją starą! Łowienie jest naprawdę proste, używaj wędki jak każdego innego narzędzia. Kiedy wypatrzysz w wodzie kształty ryb, zarzuć wędkę![]Ryby są płochliwe, więc poczekaj, aż <color=#39CCFF>poczujesz mocne branie</color>, a potem pociągnij wędkę i zatnij. Dalej już tylko od ciebie zależy, czy wyciągniesz rybę."
+  },
+  "DealingWithADragon2.D06": {
+    "en": "328e2dd4",
+    "pl": "Chyba nie mamy czasu do stracenia. Ja się tym zajmę, a ty stań z boku i odpocznij, dobra?"
+  },
+  "DealingWithADragon2.D07": {
+    "en": "71be695f",
+    "pl": "A teraz patrz uważnie, bo pokażę ci pradawną sztukę rybaków...[]...Zakładania robaka...[]...Na haczyk!"
+  },
+  "DealingWithADragon2.D08": {
+    "en": "ad99f086",
+    "pl": "Dobra, haczyk gotowy. Zaraz będziesz mieć swoją rybę, bez obaw."
+  },
+  "DealingWithADragon2.D09": {
+    "en": "ff3d8bcf",
+    "pl": "Hę?! Znowu <i>ten</i>?! Wcale cię nie łowiłem, puszczaj żyłkę![]Przepraszam, XX. Ten jest chyba trochę <i>zbyt</i> \"duży i soczysty\" jak na jedno smoczątko..."
+  },
+  "DealingWithADragon2.D10": {
+    "en": "bac7bea8",
+    "pl": "Dobra, dobra! Spokojnie, bez rybnej paniki!"
+  },
+  "DealingWithADragon2.D11": {
+    "en": "900574ad",
+    "pl": "Spróbujmy jeszcze raz..."
+  },
+  "DealingWithADragon2.D12": {
+    "en": "3fd7b665",
+    "pl": "Jest! Te <color=#39CCFF>tłuste graniki</color> są mięsiste i sycące. Ludziom raczej nie smakują, ale twoje smoczątko na pewno się nie oprze, choćby chciało! Proszę bardzo."
+  },
+  "DealingWithADragon2.O01": {
+    "en": "db5ede01",
+    "pl": "Potrzebuję pomocy w złowieniu specjalnej ryby."
+  },
+  "DealingWithADragon2.O04A": {
+    "en": "9ce91823",
+    "pl": "Nie mam wędki..."
+  },
+  "DealingWithADragon2.O04B": {
+    "en": "92e2ec6f",
+    "pl": "Boję się ryb."
+  },
+  "DealingWithADragon2.O05": {
+    "en": "838b6f4c",
+    "pl": "Łał, dzięki za wędkę! Mogę już złowić tę rybę?"
+  },
+  "DealingWithADragon2.O06A": {
+    "en": "82e715d2",
+    "pl": "Yyy, Peter?"
+  },
+  "DealingWithADragon2.O07A": {
+    "en": "8c0fe261",
+    "pl": "Fascynujące."
+  },
+  "DealingWithADragon2.O07B": {
+    "en": "56ee9903",
+    "pl": "Fuj."
+  },
+  "DealingWithADragon2.O08A": {
+    "en": "d2a22b5b",
+    "pl": "Dasz radę, Peter."
+  },
+  "DealingWithADragon2.O08B": {
+    "en": "d580918b",
+    "pl": "Może być."
+  },
+  "DealingWithADragon2.O09": {
+    "en": "e9f7d50d",
+    "pl": "Wyrzuć to, wyrzuć!!"
+  },
+  "DealingWithADragon2.O12": {
+    "en": "42949dbe",
+    "pl": "Wielkie dzięki!"
+  },
+  "DealingWithADragon5.D1": {
+    "en": "13908781",
+    "pl": "O, wracasz! To znaczy, że masz to, czego potrzebujemy na tę nieznośną jaszczurkę?"
+  },
+  "DealingWithADragon5.D2": {
+    "en": "d508b424",
+    "pl": "Świetnie, pokaż.[]... .... ...[]Zaraz, co to jest? ...Fuj![]Ale powinna to być doskonała przynęta na smoka, dobra robota.[]Kiedy zajmowały cię ryby, złożyłem w sklepie wielobranżowym zamówienie na <color=#39CCFF>pułapkę na smoka</color>. Idź tam i ją odbierz, a złapiemy tego szkodnika, zanim narobi więcej szkód."
+  },
+  "DealingWithADragon5.O1": {
+    "en": "be81bdd4",
+    "pl": "Tak, proszę."
+  },
+  "DealingWithADragon5.O2A": {
+    "en": "bcc039e8",
+    "pl": "Już się robi."
+  },
+  "DealingWithADragon5.O2B": {
+    "en": "cb220d36",
+    "pl": "Dobra... to zaraz wracam."
+  },
+  "DealingWithADragon6.D1": {
+    "en": "12e4a531",
+    "pl": "Po zamówienie Solona?"
+  },
+  "DealingWithADragon6.D2": {
+    "en": "861ffe3a",
+    "pl": "Dobra, chwileczkę."
+  },
+  "DealingWithADragon6.D3": {
+    "en": "cda0a90b",
+    "pl": "Proszę, oto i ona!"
+  },
+  "DealingWithADragon6.D4": {
+    "en": "a7b9ded2",
+    "pl": "...Jak to \"to tylko pusta skrzynia\"? Złapie tego smoka bez problemu, zaufaj mi!"
+  },
+  "DealingWithADragon6.O4": {
+    "en": "4b27475b",
+    "pl": "No, skoro tak mówisz."
+  },
+  "DealingWithADragon7.D01": {
+    "en": "93f62f1f",
+    "pl": "Masz tę pułapkę?"
+  },
+  "DealingWithADragon7.D02": {
+    "en": "1364db33",
+    "pl": "Nieważne szczegóły! Szybko, zastawmy pułapkę, zanim ten smok wróci."
+  },
+  "DealingWithADragon7.D03": {
+    "en": "39013cbf",
+    "pl": "To powinno wystarczyć.[]Szybko, za mną. Schowajmy się i poczekajmy, aż smok się pokaże."
+  },
+  "DealingWithADragon7.D04": {
+    "en": "6ac44598",
+    "pl": "Jest! Głowa w dół! Chyba idzie prosto do przynęty!"
+  },
+  "DealingWithADragon7.D05": {
+    "en": "edd51e6c",
+    "pl": "Niech to! Chyba nie rusza przynęty."
+  },
+  "DealingWithADragon7.D06": {
+    "en": "b548de62",
+    "pl": "Mam inny pomysł. Zostań tutaj."
+  },
+  "DealingWithADragon7.D07": {
+    "en": "fdc0156f",
+    "pl": "<i>Solon wyciąga z kieszeni fartucha nadgryziony barani udziec.</i>"
+  },
+  "DealingWithADragon7.D08": {
+    "en": "81ff2f65",
+    "pl": "<i>Przynajmniej WYDAJE ci się, że to baranina... Trzyma ją tak, że wygląda raczej jak maczuga...</i>"
+  },
+  "DealingWithADragon7.D09": {
+    "en": "728acaf2",
+    "pl": "Trzymałem to na obiad, ale powinno być dość ciężkie, żeby ogłuszyć drania..."
+  },
+  "DealingWithADragon7.D10": {
+    "en": "212cfdb4",
+    "pl": "Nie zamierzam mu zrobić <i>krzywdy</i>, tylko... stuknę go w łeb i ogłuszę.[]A potem możesz go bezpiecznie i na dobre wynieść z Sun Haven."
+  },
+  "DealingWithADragon7.D11": {
+    "en": "0def3111",
+    "pl": "Nie ruszaj się, ty mały..."
+  },
+  "DealingWithADragon7.D12": {
+    "en": "e2dbe30d",
+    "pl": "Co?! Już prawie mam tę jaszczurkę dokładnie tam, gdzie chcę!"
+  },
+  "DealingWithADragon7.D14": {
+    "en": "b241eb8e",
+    "pl": "Przykro mi. Ale jeśli nie zrobimy tego porządnie, znowu wróci. Robię to."
+  },
+  "DealingWithADragon7.D15": {
+    "en": "6589a7ad",
+    "pl": "Przykro mi. Ale to się kończy tutaj. Nie będziemy tracić czasu na tandetne pułapki. Robię to."
+  },
+  "DealingWithADragon7.D16": {
+    "en": "326c3bd9",
+    "pl": "Daj spokój z baraniną. To się kończy tutaj. Robię to."
+  },
+  "DealingWithADragon7.D17": {
+    "en": "4a97c9d9",
+    "pl": "Nie zbliżaj się, mała bestio! Ani kroku dalej!"
+  },
+  "DealingWithADragon7.D18": {
+    "en": "d8915f21",
+    "pl": "S-stój spokojnie! Mówię poważnie!"
+  },
+  "DealingWithADragon7.D19": {
+    "en": "e58e8406",
+    "pl": "No weź! Idź sobie! Sio! Wynocha stąd, grr!"
+  },
+  "DealingWithADragon7.D20": {
+    "en": "41f09a4f",
+    "pl": "Ostrzegam cię...!"
+  },
+  "DealingWithADragon7.D21": {
+    "en": "0d46f37e",
+    "pl": "...[]... ...[]...Grrr..."
+  },
+  "DealingWithADragon7.D22": {
+    "en": "8baacbd8",
+    "pl": "No i co my teraz mamy zrobić?!"
+  },
+  "DealingWithADragon7.D23": {
+    "en": "03a4cd7a",
+    "pl": "Hmpf. Czemu musisz wszystko niszczyć?"
+  },
+  "DealingWithADragon7.D24": {
+    "en": "843a63ef",
+    "pl": "Co za głupoty! To się nigdy nie uda."
+  },
+  "DealingWithADragon7.D25": {
+    "en": "f83a3bd6",
+    "pl": "Nie, nie obchodzi mnie, jaki jesteś słodki! Nie możesz zostać! Masz sobie <i>iść</i>!"
+  },
+  "DealingWithADragon7.D26": {
+    "en": "73a3c141",
+    "pl": "M-mówię poważnie...!"
+  },
+  "DealingWithADragon7.D27": {
+    "en": "2a3c0f46",
+    "pl": "...[]Grrr...[]...[]..."
+  },
+  "DealingWithADragon7.D28": {
+    "en": "710bde29",
+    "pl": "No dobra. Ale TYLKO dopóki nie podrośniesz na tyle, żeby radzić sobie sam. I koniec z rozrabianiem![]Mówię poważnie!"
+  },
+  "DealingWithADragon7.D29": {
+    "en": "b230cfe0",
+    "pl": "<i>Solon mruczy pod nosem i kopie kamień, który przelatuje przez cały kamieniołom.</i>"
+  },
+  "DealingWithADragon7.D30": {
+    "en": "1183bed7",
+    "pl": "<i>Smoczątko tuli się do nogi Solona i wygląda na całkiem zadowolone. Solon mamrocze do siebie.</i>"
+  },
+  "DealingWithADragon7.O01A": {
+    "en": "732b0b4c",
+    "pl": "Jasne. Jedna... yyy, \"pułapka na smoka klasy premium\", proszę bardzo."
+  },
+  "DealingWithADragon7.O01B": {
+    "en": "32806019",
+    "pl": "To dosłownie zwykła drewniana skrzynia, ale tak, mam."
+  },
+  "DealingWithADragon7.O02A": {
+    "en": "d4662c16",
+    "pl": "Jasna sprawa."
+  },
+  "DealingWithADragon7.O02B": {
+    "en": "b5456f8e",
+    "pl": "Rany, ale ktoś tu się rządzi..."
+  },
+  "DealingWithADragon7.O04A": {
+    "en": "cf6fe000",
+    "pl": "Idzie."
+  },
+  "DealingWithADragon7.O04B": {
+    "en": "ff29e113",
+    "pl": "Au, depczesz mi po ogonie!"
+  },
+  "DealingWithADragon7.O04C": {
+    "en": "62656843",
+    "pl": "Au, depczesz mi po stopie!"
+  },
+  "DealingWithADragon7.O05A": {
+    "en": "d246ea58",
+    "pl": "Co teraz robimy?"
+  },
+  "DealingWithADragon7.O05B": {
+    "en": "c8410263",
+    "pl": "No i? Masz jakieś genialne pomysły?"
+  },
+  "DealingWithADragon7.O06": {
+    "en": "4a3e7649",
+    "pl": "Jaki pomysł?"
+  },
+  "DealingWithADragon7.O09": {
+    "en": "c174e969",
+    "pl": "Co ty robisz?!"
+  },
+  "DealingWithADragon7.O11": {
+    "en": "6f458e9e",
+    "pl": "Czekaj, stój!"
+  },
+  "DealingWithADragon7.O12": {
+    "en": "372f2fda",
+    "pl": "Solon, nie możesz tak po prostu <i>PACNĄĆ</i> smoczątka!"
+  },
+  "DealingWithADragon7.O13A": {
+    "en": "17b45bdc",
+    "pl": "To niewinny mały smok."
+  },
+  "DealingWithADragon7.O13B": {
+    "en": "8dd26c8b",
+    "pl": "Możemy spróbować innej pułapki."
+  },
+  "DealingWithADragon7.O13C": {
+    "en": "7998e603",
+    "pl": "Zmarnujesz całkiem dobry obiad."
+  },
+  "DealingWithADragon7.O22A": {
+    "en": "56014800",
+    "pl": "Chyba cię lubi."
+  },
+  "DealingWithADragon7.O22B": {
+    "en": "df98cb5a",
+    "pl": "Wygląda przyjaźnie."
+  },
+  "DealingWithADragon7.O23A": {
+    "en": "b34d7153",
+    "pl": "Chyba chce się z tobą zaprzyjaźnić."
+  },
+  "DealingWithADragon7.O23B": {
+    "en": "a938bed5",
+    "pl": "Myślisz, że da się go oswoić?"
+  },
+  "DealingWithADragon7.O26": {
+    "en": "0295615d",
+    "pl": "A tylko na chwilkę?"
+  },
+  "DealingWithADragon7.O27": {
+    "en": "ab84e273",
+    "pl": "Solon?"
+  },
+  "DealingWithADragon7.O30A": {
+    "en": "9abeb6f9",
+    "pl": "Cieszę się, że mogę pomóc."
+  },
+  "DealingWithADragon7.O30B": {
+    "en": "0e1b59f3",
+    "pl": "Cieszę się, że smoczątko jest całe i zdrowe."
+  },
+  "DeliveryDragon": {
+    "en": "622d94fa",
+    "pl": "Smok dostawczy"
+  },
+  "DeliveryDragon.D1": {
+    "en": "4ce51e2e",
+    "pl": "No cześć, mam tu paczkę... Napisano, że dla \"Arcymaga Sun Haven\". Nie chcę, żeby to głupio zabrzmiało, ale trudno mi was, maluchów, odróżnić. Wiesz, kto jest Arcymagiem?"
+  },
+  "DeliveryDragon.D2": {
+    "en": "7c9fafc6",
+    "pl": "No cześć, mam tu paczkę... Napisano, że dla \"doktora z Sun Haven\". Nie chcę, żeby to głupio zabrzmiało, ale trudno mi was, maluchów, odróżnić. Wiesz, kto jest doktorem?"
+  },
+  "DeliveryDragon.D3": {
+    "en": "1d546c23",
+    "pl": "No cześć, mam tu paczkę... Napisano, że dla \"kowala z Sun Haven\". Nie chcę, żeby to głupio zabrzmiało, ale trudno mi was, maluchów, odróżnić. Wiesz, kto jest kowalem?"
+  },
+  "DeliveryDragon.D4": {
+    "en": "32ba9104",
+    "pl": "Hę? Dobra, jasne. Migiem zaniosę paczkę pod ten adres. Dzięki za pomoc, dzieciaku."
+  },
+  "DeliveryDragon.D5": {
+    "en": "ab57451c",
+    "pl": "<i>Dzięki tobie smok dostawczy doręczył paczkę! W podzięce Poczta Czterech Regionów przesyła ci przydatną nagrodę!</i>"
+  },
+  "DeliveryDragon.D6": {
+    "en": "2852ca5f",
+    "pl": "<i>Smokowi dostawczemu nie udało się doręczyć paczki! Szukał kogoś, kto nazywa się"
+  },
+  "DeliveryDragon.D7": {
+    "en": "5866fcc4",
+    "pl": "! Oby ten, kto dostanie jego paczkę, wiedział, co zrobić z dwiema tonami węgla...</i>"
+  },
+  "DeliveryDragon.O1A": {
+    "en": "b55ee186",
+    "pl": "Szukasz Lucii."
+  },
+  "DeliveryDragon.O1B": {
+    "en": "0352b409",
+    "pl": "Szukasz Catherine."
+  },
+  "DeliveryDragon.O1C": {
+    "en": "af92a933",
+    "pl": "Szukasz Eliosa."
+  },
+  "DeliveryDragon.O1D": {
+    "en": "07ba4454",
+    "pl": "Szukasz... czy ja wiem? Emmetta?"
+  },
+  "DeliveryDragon.O2A": {
+    "en": "0b785d8e",
+    "pl": "Szukasz Juna."
+  },
+  "DeliveryDragon.O2B": {
+    "en": "978ca5ae",
+    "pl": "Szukasz Liama."
+  },
+  "DeliveryDragon.O2C": {
+    "en": "a6f2736f",
+    "pl": "Szukasz Wornhardta."
+  },
+  "DeliveryDragon.O2D": {
+    "en": "81bc76cd",
+    "pl": "Szukasz Bernarda."
+  },
+  "DeliveryDragon.O3A": {
+    "en": "51470b21",
+    "pl": "Szukasz Nathaniela."
+  },
+  "DeliveryDragon.O3B": {
+    "en": "7e0c5a3a",
+    "pl": "Szukasz Petera."
+  },
+  "DeliveryDragon.O3C": {
+    "en": "c4a04f9f",
+    "pl": "Szukasz Rexa."
+  },
+  "DeliveryDragon.O3D": {
+    "en": "dd18b880",
+    "pl": "Szukasz Solona."
+  },
+  "DinnerForKara1.D1": {
+    "en": "7563a49c",
+    "pl": "Cześć.[]...[]Hę? Chcesz mnie o coś zapytać?"
+  },
+  "DinnerForKara1.D2": {
+    "en": "40524f8d",
+    "pl": "O łał! Naprawdę masz mój list korespondencyjny? I chcesz zrobić mamie kolację? Łał, ale super!!"
+  },
+  "DinnerForKara1.D3": {
+    "en": "b6c2e64d",
+    "pl": "A no tak. To znaczy, yyy...[]<i>Pod chyba przez chwilę się zastanawia, wydając przy tym przesadne \"hmmm\".</i>[]... ... ...[]Hmm... <color=#39CCFF>Spaghetti</color>! Tak, spaghetti! To ulubione danie mamy!"
+  },
+  "DinnerForKara1.O1": {
+    "en": "32d04f22",
+    "pl": "Mam twój list, Pod. Co zrobimy twojej mamie na kolację?"
+  },
+  "DinnerForKara1.O2": {
+    "en": "6d96f1c8",
+    "pl": "Zgadza się. Co mamy jej zrobić?"
+  },
+  "DinnerForKara1.O3": {
+    "en": "10ea2962",
+    "pl": "Dobrze, Pod! Niech będzie spaghetti."
+  },
+  "DinnerForKara2.D1": {
+    "en": "ba98855c",
+    "pl": "Och? Masz coś dla mnie, XX?"
+  },
+  "DinnerForKara2.D2": {
+    "en": "6d49d34e",
+    "pl": "Och! Dziękuję ci, XX. Yyy, a z jakiej to okazji, jeśli mogę spytać?[]... ... ...[]Ach, rozumiem. List od Poda?[]... ... ...[]Powiedział ci, że to <i>moje</i> ulubione danie?[]Spaghetti to ulubione danie <i>Poda</i>! Och, Pod... zawsze próbuje mi pomagać. To naprawdę dobry chłopiec...[]<i>Kara spogląda na spaghetti i zdaje ci się, że w jej oczach coś delikatnie błyszczy... ale tylko przez chwilę, bo zaraz odzyskuje spokój.</i>[]Och, Pod, jesteś za mały, żeby się tak o mnie martwić... Tak szybko rośniesz...[]Wszystko będzie dobrze...[]...Ale nieważne, XX. Możemy się tym z Podem podzielić, i tak zwykle jemy jedną kolację na pół. Na pewno się ucieszy. ...Wygląda przepysznie, to twoje własne dzieło?"
+  },
+  "DinnerForKara2.D3": {
+    "en": "b88726de",
+    "pl": "Hihi... no cóż, jeszcze raz dziękuję, XX. To bardzo miłe z twojej strony."
+  },
+  "DinnerForKara2.O1": {
+    "en": "be547beb",
+    "pl": "Hej, Kara, mam dla ciebie spaghetti na kolację."
+  },
+  "DinnerForKara2.O2A": {
+    "en": "62d3f904",
+    "pl": "Składniki są prosto z mojej farmy."
+  },
+  "DinnerForKara2.O2B": {
+    "en": "fd27d815",
+    "pl": "To nie było dużo pracy, nie ma o czym mówić!"
+  },
+  "FareWellXX": {
+    "en": "f3c36a9c",
+    "pl": "W takim razie żegnaj, XX, do następnego razu."
+  },
+  "FurnitureTable.D01": {
+    "en": "2ee42a84",
+    "pl": "<i>Hej, kto tam idzie drogą na twoją farmę? O nie, to znowu ta kupczyni!</i>"
+  },
+  "FurnitureTable.D02": {
+    "en": "7e03b113",
+    "pl": "No już, bez takich min, XX. Przyszłam tu dzisiaj, żeby ci coś dać."
+  },
+  "FurnitureTable.D03": {
+    "en": "6677148f",
+    "pl": "Cześć, XX. Spokojnie, bez nerwów. Wpadłam tylko, żeby ci dać mały drobiazg."
+  },
+  "FurnitureTable.D04": {
+    "en": "2495ab76",
+    "pl": "Może nasza znajomość źle się zaczęła. Przyznaję, że czasem aż za bardzo zależy mi na sprzedaży."
+  },
+  "FurnitureTable.D05": {
+    "en": "4de71d69",
+    "pl": "Hej, powiedziałam, że za bardzo mi <i>zależy</i> na sprzedaży. Nie, że sprzedaję <i>buble</i>."
+  },
+  "FurnitureTable.D06": {
+    "en": "af11912e",
+    "pl": "Dobra. Może źle zaczęła się nasza znajomość. Przyznaję, że czasem aż za bardzo zależy mi na sprzedaży. No, <i>tak</i> lepiej?"
+  },
+  "FurnitureTable.D07": {
+    "en": "972b26aa",
+    "pl": "Pozwól, że to naprawię. Chcę ci dać ten stół do <color=#39CCFF>podstawowych mebli</color>. Jest taki jak twój stół rzemieślniczy, tylko służy specjalnie do robienia, jak pewnie zgadujesz, mebli."
+  },
+  "FurnitureTable.D08": {
+    "en": "a0675b1c",
+    "pl": "Nie dziękuj. Wiem, że ten stół meblarski trafia do kogoś, kto umie z niego korzystać. Pamiętaj tylko, że <color=#39CCFF>zrobienie mebli przy tym stole jest trochę droższe niż kupienie ich w sklepie wielobranżowym</color>.[]Ale taka jest cena wygody![]Uznaj ten mały prezent za początek pięknej przyjaźni, dobrze?"
+  },
+  "FurnitureTable.O01A": {
+    "en": "e9dca2d1",
+    "pl": "No i znowu się zaczyna."
+  },
+  "FurnitureTable.O01B": {
+    "en": "859c10e6",
+    "pl": "O, yyy, cześć, Anne..."
+  },
+  "FurnitureTable.O03": {
+    "en": "04f6bc1c",
+    "pl": "Naprawdę? Co takiego?"
+  },
+  "FurnitureTable.O04A": {
+    "en": "227c50ec",
+    "pl": "Nie przejmuj się, Anne. Te narzędzia były mi potrzebne."
+  },
+  "FurnitureTable.O04B": {
+    "en": "56c21ddf",
+    "pl": "No, nie da się ukryć."
+  },
+  "FurnitureTable.O05": {
+    "en": "f8abef08",
+    "pl": "No dobra, niech będzie."
+  },
+  "FurnitureTable.O06": {
+    "en": "c781909c",
+    "pl": "Szczerze? Trochę."
+  },
+  "FurnitureTable.O07A": {
+    "en": "59136e6a",
+    "pl": "O, łał. Dziękuję, Anne!"
+  },
+  "FurnitureTable.O07B": {
+    "en": "9b4f87a7",
+    "pl": "No dobra, dzięki."
+  },
+  "FurnitureTable.O08A": {
+    "en": "1f1db916",
+    "pl": "Może tak zrobię."
+  },
+  "FurnitureTable.O08B": {
+    "en": "37a3b42d",
+    "pl": "Tak, tak. Już ja cię znam."
+  },
+  "InjuredFighter.D": {
+    "en": "1fb3f571",
+    "pl": "Mówisz, że w lesie leży ktoś ranny? Dzięki, że mi mówisz, XX. Już tam idę!"
+  },
+  "LiamWheat.D01": {
+    "en": "c018ee62",
+    "pl": "To ty? Myślałem, że to jakiś bandyta![]Nie wiem, jak to jest w twoich stronach, ale w Sun Haven nie zabieramy niczego z pól sąsiadów."
+  },
+  "LiamWheat.D02": {
+    "en": "0cc31466",
+    "pl": "Dzięki, naprawdę chcę, żeby dobrze się nam mieszkało po sąsiedzku."
+  },
+  "LiamWheat.D03": {
+    "en": "2d36a3d1",
+    "pl": "Jeśli to się powtórzy, będę musiał wezwać straż."
+  },
+  "LiamWheat.D04": {
+    "en": "97d345a7",
+    "pl": "Znowu ty? Mówiłem, że wezwę straż, jeśli znów cię przyłapię na podbieraniu pszenicy."
+  },
+  "LiamWheat.D05": {
+    "en": "18bf984f",
+    "pl": "STRAŻ!!"
+  },
+  "LiamWheat.D06": {
+    "en": "bea48a90",
+    "pl": "W czym problem?"
+  },
+  "LiamWheat.D07": {
+    "en": "451b42df",
+    "pl": "Przyłapałem XX na kradzieży pszenicy z mojego pola."
+  },
+  "LiamWheat.D08": {
+    "en": "428a3a0f",
+    "pl": "Ja się tym zajmę.[]Idziemy, złodziejska duszo, pora za kratki."
+  },
+  "LiamWheat.D09": {
+    "en": "8c9e2846",
+    "pl": "Ja się tym zajmę.[]Idziemy, złodziejska duszo, trafisz do paki."
+  },
+  "LiamWheat.D10": {
+    "en": "20060467",
+    "pl": "Ja się tym zajmę.[]Idziemy, złodziejska duszo, prosto do więzienia."
+  },
+  "LiamWheat.D11": {
+    "en": "702722f5",
+    "pl": "Ja się tym zajmę.[]Idziemy, złodziejska duszo, trafisz pod klucz."
+  },
+  "LiamWheat.D12": {
+    "en": "07510bad",
+    "pl": "Ja się tym zajmę.[]Idziemy, złodziejska duszo, trafisz do schroniska dla zwierząt."
+  },
+  "LiamWheat.O01A": {
+    "en": "9495996f",
+    "pl": "Bardzo przepraszam, to się nie powtórzy."
+  },
+  "LiamWheat.O01B": {
+    "en": "28ac2e63",
+    "pl": "I co mi zrobisz?"
+  },
+  "LiamWheat.O4A": {
+    "en": "bdaa1ffa",
+    "pl": "Ojej, ale się boję."
+  },
+  "LiamWheat.O4B": {
+    "en": "925e08f1",
+    "pl": "No to proszę, wzywaj."
+  },
+  "QuarryOrderA.D1": {
+    "en": "b48b81b3",
+    "pl": "No proszę, to pewnie o tych zalotach z nowej farmy Lynn tak trajkotała..."
+  },
+  "QuarryOrderA.D2": {
+    "en": "8dde3c05",
+    "pl": "Nie tracę czasu na uczniów, którzy nie traktują pracy poważnie, a ta już teraz jest lepsza od poprzedniego.[]Lepiej jej nie rozpraszaj. Słyszysz, co mówię?"
+  },
+  "QuarryOrderA.D3": {
+    "en": "b4d64a78",
+    "pl": "Solon, kowal z Sun Haven. Lynn to moja uczennica, więc lepiej uważaj tu na siebie, jasne?"
+  },
+  "QuarryOrderA.D4": {
+    "en": "c77b3cac",
+    "pl": "Gah! To znowu ten nieznośny mały smok!"
+  },
+  "QuarryOrderA.D5": {
+    "en": "8ab08bfc",
+    "pl": "...Do licha! Uważaj!!"
+  },
+  "QuarryOrderA.D6": {
+    "en": "9b82f5f0",
+    "pl": "Ta przeklęta jaszczurka wywołała osuwisko! Nic ci nie jest?"
+  },
+  "QuarryOrderA.D7": {
+    "en": "f6fea677",
+    "pl": "Dobra, to uprzątnijmy te głazy. Pomożesz mi?"
+  },
+  "QuarryOrderA.D8": {
+    "en": "5b432ed7",
+    "pl": "Dobra, to uprzątnijmy te głazy. Pomożesz mi?[]Masz, na wypadek gdyby ci brakowało... łap!"
+  },
+  "QuarryOrderA.D9": {
+    "en": "347b7163",
+    "pl": "No nie stój tak, robota czeka."
+  },
+  "QuarryOrderA.HelpNotification": {
+    "en": "895737e3",
+    "pl": "Pomóż Solonowi rozbić głazy"
+  },
+  "QuarryOrderA.O1A": {
+    "en": "e21acabb",
+    "pl": "Zalotach?"
+  },
+  "QuarryOrderA.O1B": {
+    "en": "b73c4957",
+    "pl": "Mam na imię XX. Miło mi."
+  },
+  "QuarryOrderA.O6A": {
+    "en": "91662f7c",
+    "pl": "Nic mi nie jest."
+  },
+  "QuarryOrderA.O6B": {
+    "en": "f7113e49",
+    "pl": "Auu, chyba zmiażdżyło mi palec u nogi! Zaraz, przecież ja nie mam palców u nóg."
+  },
+  "QuarryOrderA.O6C": {
+    "en": "5698d4d1",
+    "pl": "Auu, chyba zmiażdżyło mi palec u nogi! Zaraz, jednak nie."
+  },
+  "QuarryOrderB.D1": {
+    "en": "8ccdb374",
+    "pl": "Dobra, wystarczy. Dzięki za pomoc.[]Może trochę za szybko cię oceniłem."
+  },
+  "QuarryOrderB.D2": {
+    "en": "df888a93",
+    "pl": "Uwił sobie gniazdo wśród ciepłych skał w kamieniołomie. Pewnie lubi, jak jest gorąco.[]Niechby i został, ale gagatek chyba nie zna własnej siły. Jedno machnięcie skrzydłami i lecą głazy."
+  },
+  "QuarryOrderB.D3": {
+    "en": "9f644bca",
+    "pl": "Jeśli o mnie chodzi, te dwa miedziane hełmy z zamówienia dla koszar same się nie wykują. A <i>twoje</i> zlecenie to chyba rozmowa z Arcymagini Lucią.[]Każdy ma tu coś do zrobienia, a ja nie będę targał starych kości do miasteczka, kiedy kuźnia gorąca."
+  },
+  "QuarryOrderB.O1": {
+    "en": "f25204db",
+    "pl": "A co w ogóle robiło tam to smoczątko?"
+  },
+  "QuarryOrderB.O2": {
+    "en": "7857f0fc",
+    "pl": "Co mamy zrobić?"
+  },
+  "QuarryOrderB.O3": {
+    "en": "65952649",
+    "pl": "Do ratusza. Jasne."
+  },
+  "QuarryOrderB.Solon.OL": {
+    "en": "488f5a0d",
+    "pl": "Hej! Chyba nie pójdziesz sobie, zanim uprzątniemy te głazy, co?"
+  },
+  "RonaldsMeal.D01": {
+    "en": "4d3a9ef5",
+    "pl": "Ech, o. To ty. Co cię do mnie sprowadza?"
+  },
+  "RonaldsMeal.D02": {
+    "en": "b67fa1d4",
+    "pl": "Ach, więc dotarł do ciebie mój list? Zastanawiałem się, czy ktoś go w ogóle przeczyta, heh... Zaraz, nic nie mów. Chodzi o ten darmowy posiłek, prawda?"
+  },
+  "RonaldsMeal.D03": {
+    "en": "b5b25a7e",
+    "pl": "Haha, trafiasz pod właściwy adres. Szczerze mówiąc, pisanie tego listu było całkiem fajne. Nie sądziłem, że coś z tego wyjdzie, ale już samo to, że mogłem podzielić się myślami z kimś nieznajomym, było wyzwalające.[]Żadnego przymusu podtrzymywania rozmowy, po prostu zapisujesz, co ci chodzi po głowie, żeby ktoś to przeczytał. Heh, może kiedyś zostanę pisarzem, co ty na to?"
+  },
+  "RonaldsMeal.D04": {
+    "en": "7854127a",
+    "pl": "Hej, pewnie masz rację. Nie takie rzeczy się zdarzały, co? Ale pewnie burczy ci w brzuchu. No to gotujemy!"
+  },
+  "RonaldsMeal.D05": {
+    "en": "7533d0b1",
+    "pl": "Ktoś tu chyba jest głodny, co?! No to gotujemy!"
+  },
+  "RonaldsMeal.D06": {
+    "en": "747ad3b0",
+    "pl": "<i>Ronald zabiera się do gotowania tradycyjnego karczemnego posiłku i w powietrzu unosi się zapach pysznego jedzenia. Podczas gotowania dalej sobie gawędzicie.</i>[]<i>Podchodzi chwiejnym krokiem Edwin i próbuje opowiedzieć dowcip, ale zapomina puenty. Ronald śmieje się i podaje Elfowi kolejny trunek.</i>[]<i>Podchodzi też Mari i zaprasza cię, by wpadać częściej, bo twoje monety zawsze są tu mile widziane. Ronald szybko daje ci znak, by nie wspominać o cenie posiłku.</i>[]<i>Wreszcie Ronald stawia przed tobą danie, gorące, prosto z patelni. Kto by pomyślał, że tak świetnie gotuje. Gdy łapczywie je pochłaniasz, goście przy jednym ze stołów intonują karczemną pieśń.</i>"
+  },
+  "RonaldsMeal.D07": {
+    "en": "6906b233",
+    "pl": "Już po wszystkim? No i jak ci smakowało?"
+  },
+  "RonaldsMeal.D08": {
+    "en": "83fbd824",
+    "pl": "Hehe. Potraktuj to jako podziękowanie za to, że mój list nie trafił do kosza. W prowadzeniu karczmy najbardziej lubię to uczucie, kiedy wszyscy się schodzą i razem weselą.[]A na drugim miejscu jest <i>dzielenie się</i> tym uczuciem.[]Aha, a kiedy trwał posiłek, zapakowałem ci resztki. Wielkie dzięki za wspaniały wieczór."
+  },
+  "RonaldsMeal.O01": {
+    "en": "20cfaf04",
+    "pl": "Cześć. Mam twój list."
+  },
+  "RonaldsMeal.O02A": {
+    "en": "49616ca2",
+    "pl": "Czemu by nie spróbować."
+  },
+  "RonaldsMeal.O02B": {
+    "en": "40106e62",
+    "pl": "To twoja propozycja!"
+  },
+  "RonaldsMeal.O03A": {
+    "en": "fceee6f3",
+    "pl": "Zdecydowanie."
+  },
+  "RonaldsMeal.O03B": {
+    "en": "013d4e4b",
+    "pl": "Tak, ale co z tym darmowym posiłkiem..."
+  },
+  "RonaldsMeal.O07A": {
+    "en": "0bb99b91",
+    "pl": "Pyszności!"
+  },
+  "RonaldsMeal.O07B": {
+    "en": "1abd713b",
+    "pl": "Nieźle, mój przyjacielu."
+  },
+  "RonaldsMeal.O08A": {
+    "en": "1a795f87",
+    "pl": "Cała przyjemność po mojej stronie, Ronald."
+  },
+  "RonaldsMeal.O08B": {
+    "en": "073957bd",
+    "pl": "Polecam się."
+  },
+  "InjuredTravler.Name": {
+    "en": "07087f67",
+    "pl": "Ranny wojownik"
+  },
+  "InjuredTraveler.D1": {
+    "en": "78834ee9",
+    "pl": "Hm? Kto tam? Och, dzień dobry... Mówienie sprawia mi ból. Masz coś wspólnego z medycyną? Naprawdę przydałaby mi się pomoc."
+  },
+  "InjuredTraveler.O1": {
+    "en": "1e910db8",
+    "pl": "Pójdę po pomoc."
+  },
+  "InjuredTraveler.O2": {
+    "en": "070897a6",
+    "pl": "Radź sobie bez mojej pomocy..."
+  },
+  "ANewHome.Gorwin.OL": {
+    "en": "3962c417",
+    "pl": "No śmiało, XX. Bez wstydu! Traktuj to miejsce jak swoją farmę w domu. Nel'Vari to teraz twój drugi dom!"
+  },
+  "ANewHome.Wesley.OL": {
+    "en": "d7a9db51",
+    "pl": "Rozumiemy, że na uprawie ziemi znasz się jak nikt. Pospiesz się i zrób, o co prosi starszy, dobrze?"
+  },
+  "ANewHome.Lily.OL": {
+    "en": "95142c6f",
+    "pl": "Pokaż nam, jak uprawia się ziemię w Sun Haven, XX!"
+  }
+}

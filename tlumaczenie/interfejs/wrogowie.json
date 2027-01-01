@@ -1,0 +1,342 @@
+{
+  "Enemy.Arcbug": {
+    "en": "72a39b08",
+    "pl": "Iskrożuk"
+  },
+  "Enemy.BeeCleric": {
+    "en": "05f3e308",
+    "pl": "Pszczeli kapłan"
+  },
+  "Enemy.BeeWarrior": {
+    "en": "6ef52e97",
+    "pl": "Pszczeli wojownik"
+  },
+  "Enemy.CanCrab": {
+    "en": "798e6eb5",
+    "pl": "Puszkokrab"
+  },
+  "Enemy.CandyBucket": {
+    "en": "f534f4ae",
+    "pl": "Cukierkowe wiaderko"
+  },
+  "Enemy.CandySlime": {
+    "en": "96740f44",
+    "pl": "Cukierkowy szlam"
+  },
+  "Enemy.CardboardCrab": {
+    "en": "9026339d",
+    "pl": "Kartonokrab"
+  },
+  "Enemy.Centipillar": {
+    "en": "240c8e0d",
+    "pl": "Stonogąsienica"
+  },
+  "Enemy.Chimchuck": {
+    "en": "bb8578af",
+    "pl": "Chimchuck"
+  },
+  "Enemy.ConeCrab": {
+    "en": "398b94f3",
+    "pl": "Pachołkokrab"
+  },
+  "Enemy.CrabKnight": {
+    "en": "118ca2df",
+    "pl": "Krabi rycerz"
+  },
+  "Enemy.CrystalBug": {
+    "en": "72e8a6e1",
+    "pl": "Kryształowy żuk"
+  },
+  "Enemy.CrystalGoblin": {
+    "en": "b77a4a7c",
+    "pl": "Kryształowy goblin"
+  },
+  "Enemy.DarknessBug": {
+    "en": "c89dd480",
+    "pl": "Żuk ciemności"
+  },
+  "Enemy.DarknessSnake": {
+    "en": "a9905318",
+    "pl": "Wąż ciemności"
+  },
+  "Enemy.DarknessWolf": {
+    "en": "e0c81374",
+    "pl": "Wilk ciemności"
+  },
+  "Enemy.Dizzy": {
+    "en": "1a216279",
+    "pl": "Dizzy"
+  },
+  "Enemy.EliteHornsnake": {
+    "en": "4d5f5d26",
+    "pl": "Elitarny rogowąż"
+  },
+  "Enemy.EliteLeafie": {
+    "en": "04152ed0",
+    "pl": "Elitarny listek"
+  },
+  "Enemy.EliteScorpepper": {
+    "en": "b5e88413",
+    "pl": "Elitarny skorpieprz"
+  },
+  "Enemy.EliteShadeclaw": {
+    "en": "c0ce39f9",
+    "pl": "Elitarny cienioszpon"
+  },
+  "Enemy.EvilApple": {
+    "en": "06c7a324",
+    "pl": "Złowrogie jabłko"
+  },
+  "Enemy.FirePumpkin": {
+    "en": "b1070850",
+    "pl": "Ognista dynia"
+  },
+  "Enemy.FlameImp": {
+    "en": "6092e8a6",
+    "pl": "Płomienny chochlik"
+  },
+  "Enemy.FlameImpBoss": {
+    "en": "87a89335",
+    "pl": "Boss: Płomienny chochlik"
+  },
+  "Enemy.FloatyCrab": {
+    "en": "30f17034",
+    "pl": "Kołokrab"
+  },
+  "Enemy.Freezipede": {
+    "en": "56592595",
+    "pl": "Mrozonoga"
+  },
+  "Enemy.FrostWasp": {
+    "en": "f99e298f",
+    "pl": "Mroźna osa"
+  },
+  "Enemy.HatCrab": {
+    "en": "984ca19b",
+    "pl": "Kapelusznik krab"
+  },
+  "Enemy.Hornsnake": {
+    "en": "643e27d0",
+    "pl": "Rogowąż"
+  },
+  "Enemy.HornsnakeBoss": {
+    "en": "ec47d9a0",
+    "pl": "Boss: Rogowąż"
+  },
+  "Enemy.JawbreakerBeetle": {
+    "en": "83aabf94",
+    "pl": "Landrynkowy chrząszcz"
+  },
+  "Enemy.Krusty": {
+    "en": "087ce159",
+    "pl": "Krusty"
+  },
+  "Enemy.Lashtoad": {
+    "en": "6496df08",
+    "pl": "Biczoropucha"
+  },
+  "Enemy.Leaf": {
+    "en": "b83382a9",
+    "pl": "Liść"
+  },
+  "Enemy.Leafie": {
+    "en": "fc28382a",
+    "pl": "Listek"
+  },
+  "Enemy.LeafieBoss": {
+    "en": "d37bd09e",
+    "pl": "Boss: Listek"
+  },
+  "Enemy.MagmaBug": {
+    "en": "c58e1873",
+    "pl": "Magmowy żuk"
+  },
+  "Enemy.Peppinch": {
+    "en": "6f61c887",
+    "pl": "Szczypieprz"
+  },
+  "Enemy.PeppinchBoss": {
+    "en": "1a801c80",
+    "pl": "Boss: Szczypieprz"
+  },
+  "Enemy.Phantome": {
+    "en": "8d9a0818",
+    "pl": "Widmotom"
+  },
+  "Enemy.PigBat": {
+    "en": "5fced1f5",
+    "pl": "Świniotoperz"
+  },
+  "Enemy.PigBatBoss": {
+    "en": "ccada87c",
+    "pl": "Boss: Świniotoperz"
+  },
+  "Enemy.PitcherPlant": {
+    "en": "f28e0f0e",
+    "pl": "Dzbanecznik"
+  },
+  "Enemy.PollenSpitter": {
+    "en": "449728a7",
+    "pl": "Pyłkoplujka"
+  },
+  "Enemy.Pricklepop": {
+    "en": "1a2a8056",
+    "pl": "Kolcostrzał"
+  },
+  "Enemy.Prickletot": {
+    "en": "2a20d4cf",
+    "pl": "Kolczatek"
+  },
+  "Enemy.PumpkinHead": {
+    "en": "8e775fc5",
+    "pl": "Dyniogłowy"
+  },
+  "Enemy.RockCandyBeetle": {
+    "en": "3f80662a",
+    "pl": "Lizakowy chrząszcz"
+  },
+  "Enemy.RootSlasher": {
+    "en": "7f97d6b7",
+    "pl": "Korzeniosiek"
+  },
+  "Enemy.Rootwalker": {
+    "en": "7694cb07",
+    "pl": "Korzeniochód"
+  },
+  "Enemy.Scorpepper": {
+    "en": "891da3c9",
+    "pl": "Skorpieprz"
+  },
+  "Enemy.ScorpepperBoss": {
+    "en": "71d5711b",
+    "pl": "Boss: Skorpieprz"
+  },
+  "Enemy.Shadeclaw": {
+    "en": "cf4a1829",
+    "pl": "Cienioszpon"
+  },
+  "Enemy.Slime": {
+    "en": "ae3f7c93",
+    "pl": "Szlam"
+  },
+  "Enemy.SludgeMonster": {
+    "en": "83a66a63",
+    "pl": "Potwór z mułu"
+  },
+  "Enemy.StainedGlassBook": {
+    "en": "e9004f54",
+    "pl": "Witrażowa księga"
+  },
+  "Enemy.StainedGlassGolem": {
+    "en": "9124b452",
+    "pl": "Witrażowy golem"
+  },
+  "Enemy.SteelSlug": {
+    "en": "11147ad5",
+    "pl": "Stalowy ślimak"
+  },
+  "Enemy.Torto": {
+    "en": "5f673f74",
+    "pl": "Torto"
+  },
+  "Enemy.TortoBoss": {
+    "en": "ae279fc4",
+    "pl": "Boss: Torto"
+  },
+  "Enemy.ToxicMushroom": {
+    "en": "71cb372b",
+    "pl": "Trujący grzyb"
+  },
+  "Enemy.Trapweed": {
+    "en": "8ca71987",
+    "pl": "Sidłochwast"
+  },
+  "Enemy.TrapweedBoss": {
+    "en": "e31b9064",
+    "pl": "Boss: Sidłochwast"
+  },
+  "Enemy.TrashCrab": {
+    "en": "86d1a4f7",
+    "pl": "Śmieciokrab"
+  },
+  "Enemy.TrashCroc": {
+    "en": "bf9df6fb",
+    "pl": "Śmieciodyl"
+  },
+  "Enemy.UmbrellaCrab": {
+    "en": "f70d71de",
+    "pl": "Parasolokrab"
+  },
+  "Enemy.Weedil": {
+    "en": "6132f646",
+    "pl": "Weedil"
+  },
+  "Enemy.WildernessShade": {
+    "en": "45bad5cb",
+    "pl": "Cień dziczy"
+  },
+  "Enemy.WitchHatShade": {
+    "en": "2f1c771b",
+    "pl": "Cień w kapeluszu wiedźmy"
+  },
+  "Enemy.Arturo": {
+    "en": "41d9fef4",
+    "pl": "Arturo"
+  },
+  "Enemy.Herman": {
+    "en": "48bb4b33",
+    "pl": "Herman"
+  },
+  "Enemy.Advisor": {
+    "en": "28da8c1f",
+    "pl": "Doradca"
+  },
+  "Enemy.Frankie": {
+    "en": "29571296",
+    "pl": "Frankie"
+  },
+  "Enemy.KeelhaulEel": {
+    "en": "abf29d44",
+    "pl": "Węgorz kilołomca"
+  },
+  "Enemy.ManglerFish": {
+    "en": "ec11d64c",
+    "pl": "Żabnica szarpaczka"
+  },
+  "Enemy.Tentacrush": {
+    "en": "61e9891c",
+    "pl": "Mackomiażdż"
+  },
+  "Enemy.Tyrantviper": {
+    "en": "35a9ba08",
+    "pl": "Żmija tyranka"
+  },
+  "Enemy.OakGuardian": {
+    "en": "27076ded",
+    "pl": "Dębowy strażnik"
+  },
+  "Enemy.HeatBelcherMkIII": {
+    "en": "13440c8c",
+    "pl": "Żarobuch Mk III"
+  },
+  "Enemy.AntiAirKiwibot": {
+    "en": "d29951bf",
+    "pl": "Przeciwlotniczy kiwibot"
+  },
+  "Enemy.ThreatNullifier": {
+    "en": "e3489059",
+    "pl": "Niwelator zagrożeń"
+  },
+  "Enemy.Mechacrab": {
+    "en": "f0668db2",
+    "pl": "Mechakrab"
+  },
+  "Enemy.BarkstagBettle": {
+    "en": "d1ed9441",
+    "pl": "Koronożuk"
+  },
+  "Enemy.Qwizlothra": {
+    "en": "b2ae1b6d",
+    "pl": "Qwiz'lothra"
+  }
+}

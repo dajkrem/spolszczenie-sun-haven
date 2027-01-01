@@ -1,0 +1,1682 @@
+{
+  "MushroomFest.Event.Starting.O1": {
+    "en": "6a3a5db2",
+    "pl": "Niech polowanie się zacznie!"
+  },
+  "MushroomFest.Event.Starting.D3": {
+    "en": "96c0e494",
+    "pl": "<i>(Na pewno chcesz przejść dalej bez poznania zasad minigry?)</i>"
+  },
+  "MushroomFest.Event.Starting.O3A": {
+    "en": "ad0f3ad5",
+    "pl": "Na pewno!"
+  },
+  "MushroomFest.Event.Starting.O3B": {
+    "en": "14e68e77",
+    "pl": "Właściwie to najpierw posłucham Cordi."
+  },
+  "MushroomFest.Event.Results.D1": {
+    "en": "18b260b1",
+    "pl": "To już wszystko, moi drodzy!! Czas minął! Odłożyć grzyby! Wracajmy na teren festiwalu i ustalmy, kto wygrał!"
+  },
+  "MushroomFest.Event.Results.D2": {
+    "en": "b24ad6d0",
+    "pl": "Niesamowite, niesamowite! Cóż za niesamowity talent do polowania na grzyby! Jestem dumna ze wszystkich uczestników! Ale NAJBARDZIEJ z naszych ZWYCIĘZCÓW![]Podliczmy punkty, dobrze?"
+  },
+  "MushroomFest.Event.Results.D3": {
+    "en": "e3149b52",
+    "pl": "Z grzybowym wynikiem 1111... Catherine!!!"
+  },
+  "MushroomFest.Event.Results.D4": {
+    "en": "4a3ac482",
+    "pl": "Ojej, całkiem dobrze mi poszło, prawda? Może nie dość dobrze, ale dałam z siebie wszystko!"
+  },
+  "MushroomFest.Event.Results.D5": {
+    "en": "99472999",
+    "pl": "Tylko obiecaj, że nie rzucisz na mnie uroku! Hehe, żartuję, czarowniczko! Grzybowy lud jest odporny na zaklęcia, nawet na czary!"
+  },
+  "MushroomFest.Event.Results.D6": {
+    "en": "364a1855",
+    "pl": "W każdym razie dalej, z grzybowym wynikiem 1111... Iris!!!"
+  },
+  "MushroomFest.Event.Results.D7": {
+    "en": "b2503a3f",
+    "pl": "Ojej, nie wygrałam? Konkurencja była silniejsza, niż myślałam! Ciekawe, kto mnie pokonał?"
+  },
+  "MushroomFest.Event.Results.D8": {
+    "en": "69bd3847",
+    "pl": "Naprawdę? Zwykle wygrywają tu Elfy! Komu mogło pójść lepiej niż Elfce?! Zaraz się dowiemy!!"
+  },
+  "MushroomFest.Event.Results.D9": {
+    "en": "f58dd6ee",
+    "pl": "Z grzybowym wynikiem 1111... Claude?!"
+  },
+  "MushroomFest.Event.Results.D10": {
+    "en": "4e717a8f",
+    "pl": "Hm? Och. Chyba całkiem nieźle mi poszło, co?"
+  },
+  "MushroomFest.Event.Results.D11": {
+    "en": "7a57f384",
+    "pl": "Łał! Nie oceniajcie książki po okładce, moi drodzy!"
+  },
+  "MushroomFest.Event.Results.D12": {
+    "en": "99951969",
+    "pl": "Z grzybowym wynikiem 1111... XX!!! Nieźle, wcale nieźle! Ale to jeszcze nie pierwsze miejsce! Zobaczmy, kto był lepszy!"
+  },
+  "MushroomFest.Event.Results.D13": {
+    "en": "f6b510b4",
+    "pl": "I wreszcie, z NIESAMOWITYM grzybowym wynikiem 1111... XX!! Mamy zwycięstwo! Główna nagroda, główna nagroda! Hura, hura![]Baw się dobrze ze swoją nagrodą!"
+  },
+  "PetFest.Invite.D1": {
+    "en": "cc4ac8ef",
+    "pl": "<i>(O, na twoją farmę wturlało się zgubione jajko! Skąd mogło się tu wziąć?)</i>"
+  },
+  "PetFest.Invite.D2": {
+    "en": "a1cec547",
+    "pl": "Hopla! Tu jest!"
+  },
+  "PetFest.Invite.O2": {
+    "en": "4f6c5278",
+    "pl": "O, cześć."
+  },
+  "PetFest.Invite.D3": {
+    "en": "3f8decb4",
+    "pl": "Hę? O, cześć. Wybacz... Ciągnąłem wózek pełen jajek i koło trafiło na kamień. To jajeczko sturlało się aż na twoją farmę."
+  },
+  "PetFest.Invite.O3A": {
+    "en": "027321e4",
+    "pl": "A po co jest to jajko?"
+  },
+  "PetFest.Invite.O3B": {
+    "en": "72b1d3d1",
+    "pl": "Robisz omlet?"
+  },
+  "PetFest.Invite.D4": {
+    "en": "4b428a86",
+    "pl": "Ach, jest na doroczny <color=#3969ff>Wyścig Pupili</color>. To taka fajna imprezka, którą co roku urządzają Lucia i Bernard."
+  },
+  "PetFest.Invite.O4": {
+    "en": "32afb49a",
+    "pl": "Łał! Brzmi super!"
+  },
+  "PetFest.Invite.D5": {
+    "en": "67a5cd83",
+    "pl": "Heh, prawda? Lepiej odniosę to jajko do reszty. Jeśli masz ochotę, też możesz wziąć udział. To 7. dnia tego miesiąca.[]Przyjdź po prostu 7. na <color=#3969ff>rynek</color>, a Bernard zabierze cię na miejsce."
+  },
+  "PetFest.Invite.O5": {
+    "en": "cc02fdfb",
+    "pl": "Może skorzystam z tej propozycji, Emmett."
+  },
+  "PetFest.Invite.D6": {
+    "en": "6dfefa9c",
+    "pl": "No to do zobaczenia na miejscu.[]Pozwól tylko, że zabiorę tego malucha..."
+  },
+  "PetFest.Attend.D1": {
+    "en": "2941a56d",
+    "pl": "Witaj, XX! Czy dobrze rozumiem, że chcesz wziąć udział w dorocznym <color=#3969ff>Wyścigu Pupili</color>?"
+  },
+  "PetFest.Attend.O1": {
+    "en": "cb8505d0",
+    "pl": "Kocham prędkość!"
+  },
+  "PetFest.Event.Info.D1": {
+    "en": "d18664ed",
+    "pl": "Witaj, XX! Zastanawiasz się nad udziałem w wyścigu pupili? Chętnie powiem ci wszystko, co trzeba wiedzieć."
+  },
+  "PetFest.Event.Info.O1A": {
+    "en": "3319c030",
+    "pl": "Na czym polega wyścig?"
+  },
+  "PetFest.Event.Info.O1B": {
+    "en": "cd481ec5",
+    "pl": "Bez gadania, od razu się ścigajmy."
+  },
+  "PetFest.Event.Info.D2": {
+    "en": "be3d9825",
+    "pl": "Każdy zawodnik losuje najpierw z kapelusza numer od 1 do 4. To on zdecyduje o kolejności wyboru! Potem według wylosowanych numerów zawodnicy wybierają jedno z jajek, którymi opiekuje się Solon.[]Urocze stworzenie, które się wykluje, zostaje pupilem danego zawodnika![]A potem nie pozostaje już nic innego, jak się ścigać!"
+  },
+  "PetFest.Event.Info.O2A": {
+    "en": "93310388",
+    "pl": "Łał! Mogę się zapisać na wyścig?"
+  },
+  "PetFest.Event.Info.O2B": {
+    "en": "595a8119",
+    "pl": "Możesz to powtórzyć?"
+  },
+  "PetFest.Event.Info.D3": {
+    "en": "04d3958b",
+    "pl": "Tak się składa, że mamy jeszcze jedno wolne miejsce. Serdecznie zapraszamy, XX. Zaczynamy?"
+  },
+  "PetFest.Event.Info.O3": {
+    "en": "5b4b2960",
+    "pl": "Do wyścigu!"
+  },
+  "PetFest.Event.Info.D4": {
+    "en": "39c1a4cc",
+    "pl": "Oczywiście, XX! Każdy zawodnik losuje najpierw z kapelusza numer od 1 do 4. To on zdecyduje o kolejności wyboru! Potem według wylosowanych numerów zawodnicy wybierają jedno z jajek, którymi opiekuje się Solon.[]Urocze stworzenie, które się wykluje, zostaje pupilem danego zawodnika![]A potem nie pozostaje już nic innego, jak się ścigać!"
+  },
+  "PetFest.Event.Info.D5": {
+    "en": "5eed00c2",
+    "pl": "Wspaniale! Proszę wszystkich o uwagę, mamy już komplet zawodników! Podejdźcie bliżej!"
+  },
+  "PetFest.Event.Info.O6A": {
+    "en": "19c96227",
+    "pl": "Wiem, jak to działa."
+  },
+  "PetFest.Event.Info.O6B": {
+    "en": "ba7bfc82",
+    "pl": "Czekaj, chcę poznać zasady."
+  },
+  "PetFest.Event.Starting.D1": {
+    "en": "bae92dcd",
+    "pl": "Zanim zaczniemy wybierać jajka, wylosujemy numery z kapelusza. Czy zawodnicy zechcą podejść?"
+  },
+  "PetFest.Event.Starting.D2": {
+    "en": "90adc333",
+    "pl": "Jakie macie numery, zawodnicy?"
+  },
+  "PetFest.Event.Starting.O2": {
+    "en": "23215c06",
+    "pl": "Mam 1!"
+  },
+  "PetFest.Event.Starting.D3": {
+    "en": "97c1ef94",
+    "pl": "1? Co za szczęście, XX! Wybierasz na samym początku! A pozostali?"
+  },
+  "PetFest.Event.Starting.D4": {
+    "en": "4f05d94d",
+    "pl": "Ja mam 2."
+  },
+  "PetFest.Event.Starting.D5": {
+    "en": "14c200b3",
+    "pl": "A ja 3."
+  },
+  "PetFest.Event.Starting.D6": {
+    "en": "bd9301eb",
+    "pl": "Czyli dla mnie zostaje 4. Niestety wybieram na końcu."
+  },
+  "PetFest.Event.Starting.D7": {
+    "en": "e30e2507",
+    "pl": "Los tak chciał, moi drodzy![]XX, masz numer 1. Zechcesz wybrać jajko?"
+  },
+  "PetFest.Event.Starting.O7": {
+    "en": "3cd82e50",
+    "pl": "No to idę!"
+  },
+  "PetFest.Event.Starting.Egg1": {
+    "en": "83886115",
+    "pl": "<i>(Skorupka tego jajka wydaje się dziwnie gruba, ale gdy w nią stukasz, słyszysz ze środka wyraźne trajkotanie, jakby coś próbowało się wydostać. Czy to twoje jajko?)</i>"
+  },
+  "PetFest.Event.Starting.Egg2": {
+    "en": "8ab063c3",
+    "pl": "<i>(Skorupka tego jajka jest zimna w dotyku, choć jeszcze przed chwilą mocno je grzano. Lekko się porusza od ciepła twojej dłoni. Czy to twoje jajko?)</i>"
+  },
+  "PetFest.Event.Starting.Egg3": {
+    "en": "13597281",
+    "pl": "<i>(Skorupka tego jajka dziwnie przypomina skórę, jakby pochodziło z miejsca, gdzie często panuje upał. Słyszysz ze środka drapanie. Czy to twoje jajko?)</i>"
+  },
+  "PetFest.Event.Starting.Egg4": {
+    "en": "0171efee",
+    "pl": "<i>(Skorupka tego jajka nie przypomina żadnej zwyczajnej skorupki. Wyraźnie bije od niej mana, a jajko co jakiś czas drży. Czy to twoje jajko?)</i>"
+  },
+  "PetFest.Event.Starting.Egg.OA": {
+    "en": "f1b6d60d",
+    "pl": "Biorę to."
+  },
+  "PetFest.Event.Starting.Egg.OB": {
+    "en": "c7f9b449",
+    "pl": "Nie to."
+  },
+  "PetFest.Event.Starting.D8": {
+    "en": "56b864e3",
+    "pl": "XX ma już swoje jajko! Anne, teraz ty?"
+  },
+  "PetFest.Event.Starting.D9": {
+    "en": "8bc42b84",
+    "pl": "<i>(Jajka wybierają Anne, Jun i na końcu Lucia... Choć biednej Lucii nie zostaje wielki wybór.)</i>[]<i>(Ledwie jajka trafiają do rąk, pękają i coś się z nich wykluwa!!)</i>"
+  },
+  "PetFest.Event.Starting.D10": {
+    "en": "70dc00b9",
+    "pl": "Ojej, jajka pękają! Chodźmy na tor wyścigowy!"
+  },
+  "PetFest.Event.Starting.D11": {
+    "en": "8d9d8a84",
+    "pl": "Witamy na niesamowitym Wyścigu Pupili![]Aby doprowadzić pupila do mety, musicie działać zgodnie. Dokładne polecenia sprawią, że pupil pobiegnie do mety najszybciej, jak umie. Ale wystarczy błąd, a może stanąć jak wryty.[]Pozostali zawodnicy będą ci deptać po piętach, więc pędź, ile sił! Możemy zaczynać?!"
+  },
+  "PetFest.Event.Results.D1": {
+    "en": "fb94dde9",
+    "pl": "Niesamowity finisz i... XX na pierwszym miejscu!! XX wygrywa wielki Wyścig Pupili!"
+  },
+  "PetFest.Event.Results.D2": {
+    "en": "90b42dd2",
+    "pl": "Niesamowity finisz i... Anne na pierwszym miejscu!! Anne wygrywa wielki Wyścig Pupili!"
+  },
+  "PetFest.Event.Results.D3": {
+    "en": "4cabc706",
+    "pl": "Niesamowity finisz i... Jun na pierwszym miejscu!! Jun wygrywa wielki Wyścig Pupili!"
+  },
+  "PetFest.Event.Results.D4": {
+    "en": "0fb57de7",
+    "pl": "Niesamowity finisz i... Lucia na pierwszym miejscu!! Lucia wygrywa wielki Wyścig Pupili!"
+  },
+  "PetFest.Event.Results.D5": {
+    "en": "c021a503",
+    "pl": "Wspaniały wyścig, XX! Masz pierwsze miejsce! Ty i twój pupil tworzycie niezły duet."
+  },
+  "PetFest.Event.Results.D6": {
+    "en": "e0171d1f",
+    "pl": "Dziękuję wszystkim za przybycie, a szczególnie zawodnikom za godny podziwu pokaz i Solonowi za to, że znów łaskawie zgodził się ogrzać jajka! Hip, hip, hura![]I oczywiście wybrany w wyścigu pupil zostaje z tobą!"
+  },
+  "PetFest.Event.Results.O6": {
+    "en": "6c6dfc05",
+    "pl": "Hura, to ja!"
+  },
+  "PetFest.Event.Results.D7": {
+    "en": "26aa208c",
+    "pl": "Wspaniały wyścig, moi drodzy! Choć nie masz pierwszego miejsca, XX, to i tak był niesamowity pokaz! "
+  },
+  "GardenFest.Invite.D1": {
+    "en": "4d554835",
+    "pl": "Och! Mam nadzieję, że masz chwilę... Koniecznie muszę cię o coś poprosić."
+  },
+  "GardenFest.Invite.O1A": {
+    "en": "bbff7b98",
+    "pl": "O co chodzi?"
+  },
+  "GardenFest.Invite.O1B": {
+    "en": "0ccf575c",
+    "pl": "Znowu coś mam zrobić?"
+  },
+  "GardenFest.Invite.D2": {
+    "en": "cb7fbc83",
+    "pl": "Hihi. To nic takiego, obiecuję![]Zbliża się doroczny <color=#3969ff>Festiwal Ogrodów</color>. To wielkie święto wszystkiego, co wiąże się z uprawą roślin! Masz farmę, więc na pewno to rozumiesz."
+  },
+  "GardenFest.Invite.O2A": {
+    "en": "ebc11038",
+    "pl": "Oczywiście!"
+  },
+  "GardenFest.Invite.O2B": {
+    "en": "c612c68d",
+    "pl": "Ech... \"Uprawa\" to tak tylko zawodowo."
+  },
+  "GardenFest.Invite.D3": {
+    "en": "5b951abe",
+    "pl": "To świetnie! Bo, szczerze mówiąc, bardzo przydałaby mi się twoja pomoc!"
+  },
+  "GardenFest.Invite.D4": {
+    "en": "bcf4dfb8",
+    "pl": "Och, naprawdę? Ale na pewno i tak dobrze ci to idzie, prawda? Bo, szczerze mówiąc, bardzo przydałaby mi się twoja pomoc!"
+  },
+  "GardenFest.Invite.D5": {
+    "en": "c9e2a7c6",
+    "pl": "Od paru lat organizuję <color=#3969ff>Festiwal Ogrodów</color>, ale co roku, no cóż... Mamy mały kłopot ze szkodnikami.[]Zgadza się, ze szkodnikami! Napadają na festiwal i niszczą go, zanim zdąży się zacząć. Co roku jedna katastrofa goni drugą. STARAMY SIĘ je powstrzymać, ale niestety nie udaje nam się uchronić przed nimi naszego ślicznego festiwalu...[]...No, BYŁBY śliczny, gdyby nie był zniszczony..."
+  },
+  "GardenFest.Invite.O5": {
+    "en": "1168336f",
+    "pl": "Rozumiem..."
+  },
+  "GardenFest.Invite.D6": {
+    "en": "fc2e5a2b",
+    "pl": "Festiwal Ogrodów odbędzie się <color=#3969ff>14. dnia tego miesiąca</color>. Gdybyś tylko... Czy zechcesz użyczyć nam swoich talentów? Ktoś z twoim doświadczeniem na pewno pomoże nam zdusić kłopot ze szkodnikami w zarodku.[]Nie musisz odpowiadać od razu! W dniu festiwalu będę czekać na <color=#3969ff>rynku</color>. Jeśli zechcesz pomóc, porozmawiaj wtedy ze mną, a gdy uporamy się ze szkodnikami, Festiwal Ogrodów od razu się zacznie!"
+  },
+  "GardenFest.Invite.O6": {
+    "en": "9e4a9c9b",
+    "pl": "Będę o tym pamiętać."
+  },
+  "GardenFest.Invite.D7": {
+    "en": "8ca703ce",
+    "pl": "Dziękuję za poświęcony czas! Mam nadzieję, że zobaczymy się 14.! Na razie do widzenia!"
+  },
+  "GardenFest.Attend.D1": {
+    "en": "778a0985",
+    "pl": "Jesteś! Czy to znaczy, że pomożesz nam, by Festiwal Ogrodów rozkwitł?"
+  },
+  "GardenFest.Married.Invite.D1": {
+    "en": "285056eb",
+    "pl": "XX, kochanie! Mam nadzieję, że masz chwilę... Koniecznie muszę cię o coś poprosić."
+  },
+  "GardenFest.Married.Invite.D2": {
+    "en": "ad4efe65",
+    "pl": "Hihi. Tylko o przysługę dla żony, i tyle![]Zbliża się doroczny <color=#3969ff>Festiwal Ogrodów</color>. To wielkie święto wszystkiego, co wiąże się z uprawą roślin! Masz farmę, więc na pewno to rozumiesz."
+  },
+  "GardenFest.Married.Invite.D3": {
+    "en": "ab37ff6b",
+    "pl": "Dziękuję za poświęcony czas, kochanie! Mam nadzieję, że zobaczymy się 14.! Na razie do widzenia!"
+  },
+  "GardenFest.Welcome.D1": {
+    "en": "d4f4f546",
+    "pl": "No, jesteśmy na miejscu! Wiem, że na razie nie ma na co patrzeć... Ale będzie cudownie, gdy wszystko zostanie przygotowane![]Nie przejmuj się dekoracjami, zaprzęgłam do nich Emmetta i Bernarda! Ty zajmij się szkodnikami!"
+  },
+  "GardenFest.Welcome.O1": {
+    "en": "ee97ac03",
+    "pl": "Zaraz, \"szkodnikami\"?"
+  },
+  "GardenFest.Welcome.D2": {
+    "en": "fa27c21d",
+    "pl": "Hura! Widzisz tam naszego łowczego Raimiego? Po prostu z nim porozmawiaj... Wszystko ci wyjaśni!"
+  },
+  "GardenFest.Welcome.D3": {
+    "en": "4c4ac547",
+    "pl": "Och, yyy, tak. W tym właśnie masz pomóc, nie pamiętasz? Widzisz tam naszego łowczego Raimiego? Po prostu z nim porozmawiaj... Wszystko ci wyjaśni!"
+  },
+  "GardenFest.Welcome.Catherine.OL": {
+    "en": "820da69d",
+    "pl": "Ojej... Te szkodniki zawsze tak pustoszą grządki. Mam nadzieję, że dasz sobie z nimi radę..."
+  },
+  "GardenFest.Welcome.Bernard.OL": {
+    "en": "c23a7ade",
+    "pl": "Ojej, ojej... Obiecałem Raimiemu, że pomogę mu zastawić pułapki na szkodniki, ale obawiam się, że nie mam bladego pojęcia, jak działa to przeklęte ustrojstwo!"
+  },
+  "GardenFest.Welcome.Emmett.OL": {
+    "en": "ae2c4d79",
+    "pl": "Ty... HNNNG... Pomóż tylko Raimiemu ze szkodnikami. Ja... HNNNG... poustawiam wszystko na miejsce, raz-dwa."
+  },
+  "GardenFest.Event.Starting.D1": {
+    "en": "9d4b97a1",
+    "pl": "O, to ty."
+  },
+  "GardenFest.Event.Starting.O1": {
+    "en": "d0d4e51a",
+    "pl": "Hej. Podobno mam z tobą porozmawiać?"
+  },
+  "GardenFest.Event.Starting.D2": {
+    "en": "8131d3c4",
+    "pl": "Zgadza się. I nie mamy chwili do stracenia. Jak ci idzie tłuczenie szkodników?"
+  },
+  "GardenFest.Event.Starting.O2A": {
+    "en": "3bb8d552",
+    "pl": "Tłuczenie szkodników?"
+  },
+  "GardenFest.Event.Starting.O2B": {
+    "en": "e274f1d9",
+    "pl": "Bez gadania, od razu do tłuczenia szkodników!"
+  },
+  "GardenFest.Event.Starting.O3B": {
+    "en": "875433fd",
+    "pl": "Czekaj, chcę jeszcze pogadać z Raimim."
+  },
+  "GardenFest.Event.Starting.D4": {
+    "en": "1e0f3063",
+    "pl": "Tak, tak, tak. No więc, jak mówiłem, nie mamy chwili do stracenia. Szkodniki obsiądą nas lada moment. Trzeba być w pogotowiu i wbijać je z powrotem w ziemię!"
+  },
+  "GardenFest.Event.Starting.O4": {
+    "en": "f10f8601",
+    "pl": "Co mam robić?"
+  },
+  "GardenFest.Event.Starting.D5": {
+    "en": "33ae5b21",
+    "pl": "Widzisz te wszystkie grządki? Catherine posiała w nich nasiona, a gdy festiwal będzie gotowy, użyje czarów, by wyrosły z nich rośliny. O ile ochronisz je przed szkodnikami![]Daj znać, kiedy zaczynamy, a odsuniemy się i zostawimy cię przy pracy. Gdy szkodniki pojawią się na grządkach, przepędzaj je szybkim ciosem. Kosa powinna się nadać."
+  },
+  "GardenFest.Event.Starting.O5": {
+    "en": "3fd1ec6b",
+    "pl": "To brzmi dość prosto."
+  },
+  "GardenFest.Event.Starting.D6": {
+    "en": "a580b573",
+    "pl": "Walisz szkodniki kosą. Łatwizna.[]MASZ kosę, prawda?"
+  },
+  "GardenFest.Event.Starting.O6A": {
+    "en": "09bb8614",
+    "pl": "No, na sto procent!"
+  },
+  "GardenFest.Event.Starting.O6B": {
+    "en": "8a192401",
+    "pl": "Właściwie to nie wiem..."
+  },
+  "GardenFest.Event.Starting.D7": {
+    "en": "2363c65a",
+    "pl": "W razie czego Catherine przyniosła zapasową. Dam ci ją, kiedy zechcesz zacząć."
+  },
+  "GardenFest.Event.Starting.O7": {
+    "en": "904a6d43",
+    "pl": "Jasne!"
+  },
+  "GardenFest.Event.Starting.D8": {
+    "en": "3d4c8b71",
+    "pl": "No to jak, możesz już stawić czoła szkodnikom?"
+  },
+  "GardenFest.Event.Starting.O8A": {
+    "en": "0ca29975",
+    "pl": "Do dzieła."
+  },
+  "GardenFest.Event.Starting.O8B": {
+    "en": "2de6c541",
+    "pl": "Jeszcze chwilkę."
+  },
+  "GardenFest.Event.Starting.D9": {
+    "en": "1db86d88",
+    "pl": "Możesz już stawić czoła szkodnikom?"
+  },
+  "GardenFest.Event.Starting.D10": {
+    "en": "85f19265",
+    "pl": "Skup się! Waży się los festiwalu!"
+  },
+  "GardenFest.Event.Starting.D11": {
+    "en": "2fc7b387",
+    "pl": "<i>(Szkodniki atakują grządki Catherine!)</i>[]<i>(Gdy na grządce pojawi się szkodnik, walnij go kosą!)</i>[]<i>(Za każdego trafionego szkodnika dostaniesz punkt. Zdobądź dość punktów, by ocalić festiwal!!)</i>"
+  },
+  "PetFest.Event.Results.D8": {
+    "en": "f08e48da",
+    "pl": "Ojej! Wygląda na to, że XX i pupil nie dotarli do mety. Nic nie szkodzi, zakończmy wyścig na dziś, dobrze?"
+  },
+  "PetFest.Event.Info.D6": {
+    "en": "007fb8e3",
+    "pl": "<i>(Na pewno chcesz przejść dalej bez poznania zasad minigry?)</i>"
+  },
+  "PetFest.Event.Starting.D12": {
+    "en": "5b14d1a0",
+    "pl": "Możemy zaczynać wyścig?"
+  },
+  "PetFest.Event.Starting.O12": {
+    "en": "2971511a",
+    "pl": "Daj mi znać, kiedy zechcesz zacząć."
+  },
+  "GardenFest.Married.Invite.O1": {
+    "en": "c6c4a210",
+    "pl": "O co chodzi, kochanie?"
+  },
+  "GardenFest.Event.Starting.D12": {
+    "en": "958ee1f4",
+    "pl": "Duma nie przeszkodzi mi przyznać, że są trochę za szybkie na moją rękę, ale po takiej pracy na farmie ty na pewno masz niezły zamach."
+  },
+  "GardenFest.Event.Starting.O12A": {
+    "en": "457d8792",
+    "pl": "Chyba całkiem nieźle macham kijem."
+  },
+  "GardenFest.Event.Starting.O12B": {
+    "en": "5cebd010",
+    "pl": "No, nie chcę się CHWALIĆ, ale..."
+  },
+  "GardenFest.Event.Results.D1": {
+    "en": "56b6baac",
+    "pl": "Hura!! Festiwal Ogrodów będzie miał swój ogród!"
+  },
+  "GardenFest.Event.Results.O1": {
+    "en": "8c462e3a",
+    "pl": "Oj tam, to nic takiego."
+  },
+  "GardenFest.Event.Results.D2": {
+    "en": "f7b3f472",
+    "pl": "Nie \"nic takiego\", tylko coś niesamowitego! Bez ciebie by się nie udało!"
+  },
+  "GardenFest.Event.Results.D3": {
+    "en": "3c1c9ea9",
+    "pl": "Tak, świetna robota!"
+  },
+  "GardenFest.Event.Results.D4": {
+    "en": "5e9fcc1e",
+    "pl": "Prawdziwy duch łowcy."
+  },
+  "GardenFest.Event.Results.D5": {
+    "en": "58d89869",
+    "pl": "Dobrze, moi drodzy, to chyba już wszystkie ostatnie drobiazgi. Urządzimy najwspanialszy Festiwal Ogrodów, jaki widziało Sun Haven?!"
+  },
+  "GardenFest.Event.Results.D6": {
+    "en": "991ca92b",
+    "pl": "Szybko przygotuję zaklęcie wzrostu...[]...I gotowe! Bernardzie, wpuść wszystkich!"
+  },
+  "GardenFest.Event.Results.D7": {
+    "en": "8d477546",
+    "pl": "Nie...! O nie, o nie... Zostało o wiele za mało nasion..."
+  },
+  "GardenFest.Event.Results.O7": {
+    "en": "31a7492c",
+    "pl": "Yyy... Ups..."
+  },
+  "GardenFest.Event.Results.D8": {
+    "en": "2390189d",
+    "pl": "Wygląda na to, że ten festiwal też będzie klapą... No trudno. Czy chociaż reszta jest gotowa...?"
+  },
+  "GardenFest.Event.Results.D9": {
+    "en": "95a34d4e",
+    "pl": "Ojej, Bernardzie, nie otwieraj jeszcze bram. Chyba najpierw trochę sobie popłaczę..."
+  },
+  "GardenFest.Event.Reward.OL": {
+    "en": "c551e538",
+    "pl": "Tak bardzo, bardzo, bardzo ci dziękuję! Bez ciebie ten festiwal nie byłby taki wspaniały![]Przyjmij te kwiaty w podziękowaniu."
+  },
+  "GardenFest.Event.Results.D10": {
+    "en": "64f503c4",
+    "pl": "<i>Trafione szkodniki: 1111. Przetrwało mnóstwo nasion i Festiwal Ogrodów jest uratowany!</i>"
+  },
+  "GardenFest.Event.Results.D11": {
+    "en": "f4f65967",
+    "pl": "<i>Trafione szkodniki: 1111. Mimo twoich dzielnych starań przetrwało za mało nasion. W tym roku nie będzie kwiatów.</i>"
+  },
+  "GardenFest.Event.Results.D12": {
+    "en": "64106594",
+    "pl": "Szybko przygotuję zaklęcie wzrostu..."
+  },
+  "GardenFest.Event.Results.D13": {
+    "en": "b5ff0cd7",
+    "pl": "...I gotowe! Bernardzie, wpuść wszystkich!"
+  },
+  "Witherball.Donovan.Cutscene.D1": {
+    "en": "e61c6268",
+    "pl": "<i>(Zaraz... Ktoś się chowa za zasłoną!)</i>"
+  },
+  "Witherball.Donovan.Cutscene.D2": {
+    "en": "69a82a51",
+    "pl": "Hej, hej, XX! Też się tu zakradasz? Odwróć się! Nie wydaj mnie!"
+  },
+  "Witherball.Donovan.Cutscene.R2": {
+    "en": "cb376fe6",
+    "pl": "Donovan? Co robisz?"
+  },
+  "Witherball.Donovan.Cutscene.D3": {
+    "en": "546f4f53",
+    "pl": "Wycinam numer tym z pałacu, a co innego? Ale nikt nie może mnie zobaczyć!"
+  },
+  "Witherball.Donovan.Cutscene.R3": {
+    "en": "47cdb766",
+    "pl": "Co planujesz?"
+  },
+  "Witherball.Donovan.Cutscene.D4": {
+    "en": "b35120f8",
+    "pl": "Dobra, dobra, zdradzę ci plan. Spodoba ci się![]No więc za każdym razem na tym głupim balu odstawiają taką szopkę, że niby koronują Dariusa na księcia. Ale w tym roku <i>ukradnę</i> koronę! Nie ma korony, nie ma ceremonii! To będzie totalna KATASTROFA![]A wiesz co? Ja tak jakby utknąłem za tą zasłoną... Ale ty? Ty możesz się kręcić na widoku! Przydałaby mi się twoja pomoc. Szczerze mówiąc, cały numer od niej zależy."
+  },
+  "Witherball.Donovan.Cutscene.R4B": {
+    "en": "3628e442",
+    "pl": "Nie mieszam się w to."
+  },
+  "Witherball.Donovan.Cutscene.R4C": {
+    "en": "937f74f6",
+    "pl": "(Wydaj Donovana!)"
+  },
+  "Witherball.Donovan.Cutscene.R4D": {
+    "en": "bfdbb4fe",
+    "pl": "Może później."
+  },
+  "Witherball.Donovan.Cutscene.D5": {
+    "en": "c398b609",
+    "pl": "Super! No to słuchaj, co masz zrobić..."
+  },
+  "Witherball.Donovan.Cutscene.D6": {
+    "en": "768bc265",
+    "pl": "<i>Na pewno? Ominie cię minigra i nagroda, którą można w niej zdobyć.</i>"
+  },
+  "Witherball.Donovan.Cutscene.D7": {
+    "en": "524fc605",
+    "pl": "Oj, no weź! Nie każ mi czekać, XX."
+  },
+  "Witherball.Donovan.Cutscene.D8": {
+    "en": "97417694",
+    "pl": "Oj, serio?! To wcale nie jest fajne, XX!"
+  },
+  "Witherball.Donovan.Cutscene.D9": {
+    "en": "84adfa31",
+    "pl": "A wiesz co? Ja tak jakby utknąłem za tą zasłoną... Ale ty? Ty możesz się kręcić na widoku! Przydałaby mi się twoja pomoc. Szczerze mówiąc, cały numer od niej zależy."
+  },
+  "Witherball.Donovan.Cutscene.D10": {
+    "en": "3acc84f0",
+    "pl": "Ech, nieważne. Numer może chyba poczekać do przyszłego roku."
+  },
+  "Witherball.Donovan.Cutscene.R10A": {
+    "en": "0bc1d2fd",
+    "pl": "Takie żarty nie są miłe."
+  },
+  "Witherball.Donovan.Cutscene.R10B": {
+    "en": "f80171c2",
+    "pl": "Przepraszam, Donovan..."
+  },
+  "Witherball.Donovan.Cutscene.D11": {
+    "en": "b53bf902",
+    "pl": "Oj, no weź, zabaw się trochę, XX."
+  },
+  "Witherball.Donovan.Cutscene.D12": {
+    "en": "9b1095ea",
+    "pl": "E tam, nic się nie stało. Następnym razem mi pomożesz, co?"
+  },
+  "Witherball.Donovan.Cutscene.D13": {
+    "en": "48284a60",
+    "pl": "<i>Jesteś w komnacie Dariusa! Przeszukaj miejsca, w których może być jego korona. Ale nie daj się przyłapać!</i>"
+  },
+  "Witherball.Results.Cutscene.D1": {
+    "en": "7268fd85",
+    "pl": "<i>Szybko rozglądasz się za koroną... i jest! Wymykasz się z komnaty, zanim ktokolwiek cię zauważy.</i>"
+  },
+  "Witherball.Results.Cutscene.D2": {
+    "en": "67e155c0",
+    "pl": "<i>Pędzisz z powrotem do sali balowej i pokazujesz Donovanowi zdobycz. Ledwo powstrzymuje śmiech, gdy bierze koronę i ją chowa.</i>[]<i>Już po chwili wpada rozwścieczony Darius. Nazwać tę ceremonię \"katastrofą\" to mało powiedziane...</i>"
+  },
+  "Witherball.Results.Cutscene.D3": {
+    "en": "f95b5490",
+    "pl": "<i>Gratulacje, królewski bal zepsuty! W nagrodę dostajesz jedną z <color=#3969ff>zapasowych koron</color> Dariusa!</i>"
+  },
+  "Witherball.Results.Cutscene.D4": {
+    "en": "ffff84e6",
+    "pl": "Co ty sobie wyobrażasz? Osobiście zaciągnąłbym cię do lochu, gdyby nie pilniejsze sprawy! Wynocha, już!"
+  },
+  "Witherball.Results.Cutscene.D5": {
+    "en": "1ed9ae11",
+    "pl": "Co ty robisz, XX? Ta noc jest zbyt ważna, żebym się teraz tobą zajmował. Precz!"
+  },
+  "Witherball.Results.Cutscene.D6": {
+    "en": "c3fc9a72",
+    "pl": "No proszę, mały kanałowy szczur szuka skarbów. Bądź mądrym szczurkiem i zmykaj, zanim pożałujesz, że w ogóle chciało ci się dziś wstać!"
+  },
+  "Witherball.Results.Cutscene.D7": {
+    "en": "724fa262",
+    "pl": "Próbujesz wymknąć się z koroną? Buahaha! Uwielbiam to! Niestety muszę zachować pozory i cię odesłać. To nic osobistego, moja miłości."
+  },
+  "Witherball.Results.Cutscene.D8": {
+    "en": "53a1c06a",
+    "pl": "<i>(Wpadka na gorącym uczynku! Chyba najlepiej wrócić na bal... Bardzo, bardzo szybko...)</i>[]<i>(Zaraz po tobie wraca Darius i ceremonia koronacji przebiega dokładnie zgodnie z planem.)</i>"
+  },
+  "Witherball.StartDance.Cutscene.D1": {
+    "en": "001f4704",
+    "pl": "A ty dokąd?! Bal nie może się skończyć bez ostatniego tańca."
+  },
+  "Witherball.StartDance.Cutscene.D2": {
+    "en": "9aad951a",
+    "pl": "<i>Chcesz zacząć ostatni taniec? To zakończy Witherball.</i>"
+  },
+  "Witherball.StartDance.Cutscene.R2A": {
+    "en": "4b76c0f6",
+    "pl": "Zatańczmy!"
+  },
+  "Witherball.StartDance.Cutscene.R2B": {
+    "en": "e5eecfcb",
+    "pl": "Jeszcze nie teraz."
+  },
+  "Witherball.StartDance.Cutscene.D3": {
+    "en": "5b514ef0",
+    "pl": "A z kim zatańczysz?"
+  },
+  "Witherball.StartDance.Cutscene.R3A": {
+    "en": "579977c4",
+    "pl": "Zatańczę z Dariusem."
+  },
+  "Witherball.StartDance.Cutscene.R3B": {
+    "en": "8af1f69f",
+    "pl": "Zatańczę z Xylą."
+  },
+  "Witherball.StartDance.Cutscene.R3C": {
+    "en": "ff100a0a",
+    "pl": "Zatańczę z Donovanem."
+  },
+  "Witherball.StartDance.Cutscene.R3D": {
+    "en": "2681f582",
+    "pl": "Dziś tańczę solo."
+  },
+  "Witherball.StartDance.Cutscene.D4": {
+    "en": "25ffdfc5",
+    "pl": "Chodź, moja słodyczy. Zawładnijmy razem parkietem."
+  },
+  "Witherball.StartDance.Cutscene.D5": {
+    "en": "cebbd779",
+    "pl": "Śmiały wybór, prosić do tańca księcia. Nagrodzę taką śmiałość... Przynajmniej tym razem."
+  },
+  "Witherball.StartDance.Cutscene.D6": {
+    "en": "e27c0042",
+    "pl": "Myślisz, że zwykły taniec odwróci moją uwagę od tego, co się dziś stało? Odegram swoją rolę dla dobra Witherballu, ale <i>dowiem się</i>, kto ukradł moją koronę. Zapamiętaj te słowa."
+  },
+  "Witherball.StartDance.Cutscene.D7": {
+    "en": "aced74fc",
+    "pl": "No pewnie! I tak nudzi mi się to chowanie. Chodź, zatańczmy, zanim wyrzuci nas Straż Withergate!"
+  },
+  "Witherball.StartDance.Cutscene.D8": {
+    "en": "6b840eb4",
+    "pl": "Nie możesz przepuścić okazji, by pokazać się ze swoją piękną żoną, co? Niech ci nadęci głupcy zzielenieją z zazdrości!"
+  },
+  "Witherball.StartDance.Cutscene.D9": {
+    "en": "171bf2c1",
+    "pl": "Możesz ze mną zatańczyć, ale masz dotrzymywać mi kroku. Zwolnisz, to może zaboleć, jasne?"
+  },
+  "Witherball.Leave.Cutscene.D1": {
+    "en": "f32ea23b",
+    "pl": "<i>Król Minos gardłowo warczy na znak, że zabawa już go dostatecznie nudzi. Bal dobiega końca i goście szybko się rozchodzą. Masz dość rozumu, by wiedzieć, że pora iść...</i>"
+  },
+  "Witherball.Donovan.Cutscene.D14": {
+    "en": "3bed27e3",
+    "pl": "Łoo!! Nieładnie, XX! Muszę spadać!"
+  },
+  "Witherball.Invite.D1": {
+    "en": "28d29d2e",
+    "pl": "Szybko, Linusie! Jeśli nie dostarczymy Xyli <color=#3969ff>zaproszenia na Witherball</color>, będziesz miał WIELKIE kłopoty!"
+  },
+  "Witherball.Invite.D2": {
+    "en": "5ec3fe9c",
+    "pl": "<i>(uff, uff)</i>... C-czekaj, Rastusie! Nie biegnij tak szybko..."
+  },
+  "Witherball.Invite.D3": {
+    "en": "cac37947",
+    "pl": "Nie jęcz! Dawaj zaproszenie pani Xyli, zanim zrobi z naszych głów podstawki pod kufle! Sam zaniosę je pod jej drzwi!"
+  },
+  "Witherball.Invite.D4": {
+    "en": "a14ea57c",
+    "pl": "Gotowe! A teraz chodź, Linusie!"
+  },
+  "Witherball.Invite.D5": {
+    "en": "af037dbe",
+    "pl": "Czekaj, Rastusie! Upuściłeś <color=#3969ff>zaproszenie na Witherball</color>!"
+  },
+  "Witherball.Invite.D6": {
+    "en": "e9f8d305",
+    "pl": "Mniej gadania, więcej biegania! Mamy jeszcze całą stertę tego do rozdania!"
+  },
+  "Witherball.Invite.D7": {
+    "en": "485f7af9",
+    "pl": "Yyy... No, skoro tak mówisz! Mam tylko nadzieję, że nikt nie podniesie tego <color=#3969ff>zaproszenia na Witherball</color>!"
+  },
+  "Witherball.Invite.D8": {
+    "en": "bdc9a119",
+    "pl": "<i>Chyba ktoś coś upuścił na korytarzu twojego apartamentowca! Może warto to sprawdzić?</i>"
+  },
+  "Witherball.Attend.D1": {
+    "en": "148c045d",
+    "pl": "Co taki plebs robi na dziedzińcu zamku? Każę Straży Withergate wyrzucić cię na...[]Och! Masz <color=#3969ff>zaproszenie na Witherball</color>?! Najmocniej przepraszam! Tyle nieokrzesanej hołoty próbuje się ostatnio wepchnąć do zamku, że ostrożności nigdy za wiele.[]Proszę, jeśli chcesz już iść na Witherball, zaprowadzę cię."
+  },
+  "Witherball.Attend.D2": {
+    "en": "141530c9",
+    "pl": "Ach, oto ukochana osoba księcia Dariusa. I oczywiście z <color=#3969ff>zaproszeniem na Witherball</color>. Proszę, jeśli chcesz już iść na Witherball, zaprowadzę cię."
+  },
+  "Witherball.Attend.R1a": {
+    "en": "81dd0b06",
+    "pl": "Prowadź."
+  },
+  "Witherball.Attend.R1b": {
+    "en": "46438371",
+    "pl": "Jeszcze nie."
+  },
+  "Witherball.Attend.D3": {
+    "en": "fe9417b5",
+    "pl": "Tędy, proszę."
+  },
+  "Witherball.Attend.D4": {
+    "en": "e20162a5",
+    "pl": "To po co zawracasz mi głowę, skoro jeszcze nie chcesz iść na bal?! Phi... Odezwij się, gdy zechcesz wejść!"
+  },
+  "Witherball.Attend.D5": {
+    "en": "f088acd9",
+    "pl": "<i>Przechodzisz przez potężne bramy zamku Withergate, a potem długimi korytarzami z czarnego kamienia i krwistoczerwonego marmuru. W końcu sługa cię zatrzymuje.</i>"
+  },
+  "Witherball.Attend.D6": {
+    "en": "4929ac21",
+    "pl": "Chwila, masz maskę, prawda? Witherball to maskarada! Phi, nieważne. Mam tu kilka masek, powiedz tylko, w jakim stylu chcesz się dziś pokazać!"
+  },
+  "Witherball.Attend.R6a": {
+    "en": "95865be1",
+    "pl": "W przerażającym."
+  },
+  "Witherball.Attend.R6b": {
+    "en": "79bb081a",
+    "pl": "W potężnym."
+  },
+  "Witherball.Attend.R6c": {
+    "en": "69a71dcc",
+    "pl": "W uwodzicielskim."
+  },
+  "Witherball.Attend.R6d": {
+    "en": "016cf901",
+    "pl": "(Więcej)"
+  },
+  "Witherball.Attend.R6e": {
+    "en": "e8bf0d81",
+    "pl": "W prostym."
+  },
+  "Witherball.Attend.R6f": {
+    "en": "b6ad8249",
+    "pl": "W błyszczącym."
+  },
+  "Witherball.Attend.R6g": {
+    "en": "5a255e0c",
+    "pl": "W pokręconym."
+  },
+  "Witherball.Attend.R6h": {
+    "en": "998f646a",
+    "pl": "(Wstecz)"
+  },
+  "Witherball.Attend.D7": {
+    "en": "06a92f94",
+    "pl": "Nie mamy całej nocy. Wybieraj wreszcie styl!"
+  },
+  "Witherball.Attend.D8": {
+    "en": "a45ac1e4",
+    "pl": "Zegar tyka. Wybieraj!"
+  },
+  "PetFest.Event.Starting.D0": {
+    "en": "06496e2e",
+    "pl": "(Bernard prosi wszystkich o uwagę, a jego głos niesie się ponad festynowym gwarem. Zawodnicy gromadzą się przy stoisku z jajkami i udziela im się podniosły nastrój ceremonii.)"
+  },
+  "SnaccoonFest.Event.Starting.D1": {
+    "en": "3e67db57",
+    "pl": "Ach, jesteś, XX! Wiedziałem, że bez trudu znajdziesz krainę snaccoonów.[]Zebrane snaccoony liczą, że przygotujesz im wielką ucztę. Na pewno nie chcesz im odmówić.[]Jeśli masz już za sobą rozmowy ze wszystkimi, to może pora zebrać jedzenie?"
+  },
+  "SnaccoonFest.Event.Starting.R1a": {
+    "en": "850fdb49",
+    "pl": "Czemu to ja mam zbierać jedzenie?"
+  },
+  "SnaccoonFest.Event.Starting.D2": {
+    "en": "4e772234",
+    "pl": "Snaccoony bardzo się cieszą, że to ty przygotujesz ich ucztę! Podobno uważają, że jak mało kto umiesz zbierać smakołyki i frykasy. Jeśli zechcesz sprawić im przyjemność, wiem, jak zdobyć mnóstwo jedzenia.[]Widzisz tu drzewa? W krainie snaccoonów są zawsze pełne dojrzałych owoców, które sypią się z nich całymi garściami! Po prostu łap je, gdy spadają z gałęzi![]To jak, możemy zaczynać?"
+  },
+  "SnaccoonFest.Event.Starting.D3": {
+    "en": "1290fe2d",
+    "pl": "Rozumiem. Nie spiesz się. Snaccoonom chyba nigdzie nie pilno."
+  },
+  "SnaccoonFest.Event.Starting.R2": {
+    "en": "fc47029a",
+    "pl": "Dobra, zróbmy to."
+  },
+  "SnaccoonFest.Event.Starting.D4": {
+    "en": "ec4b1b25",
+    "pl": "Mam tu dla ciebie kosz, XX. Szybko, chodźmy!"
+  },
+  "SnaccoonFest.Event.Starting.D5": {
+    "en": "60ebd624",
+    "pl": "Zebrane snaccoony liczą, że przygotujesz im wielką ucztę. Na pewno nie chcesz im odmówić.[]Jeśli masz już za sobą rozmowy ze wszystkimi, to może pora zebrać jedzenie?"
+  },
+  "SnaccoonFest.Event.Info.D1": {
+    "en": "20d812d6",
+    "pl": "<i>(Łap spadające owoce! Liczba punktów za owoc zależy od jego koloru. Gdy czas się skończy, dostaniesz nagrodę zależną od zdobytych punktów!)</i>"
+  },
+  "SnaccoonFest.Event.Results.D1": {
+    "en": "a4e7a8ba",
+    "pl": "Ojej, XX... Niewiele tych owoców, prawda? Cóż, taki zbiór musi wystarczyć. Snaccoony na pewno i tak będą wdzięczne!"
+  },
+  "SnaccoonFest.Event.Results.D2": {
+    "en": "69a41dbc",
+    "pl": "Przyzwoita ilość owoców i niezłe widowisko! Snaccoony na pewno okażą ci wdzięczność."
+  },
+  "SnaccoonFest.Event.Results.D3": {
+    "en": "cfb2d28c",
+    "pl": "Hoho! Ile owoców, XX! Świetnie ci poszło i wiem, że snaccoony godnie cię wynagrodzą za te niesamowite zbiory."
+  },
+  "SnaccoonFest.Event.Results.D4": {
+    "en": "5e59faf5",
+    "pl": "Hohoho!! Przez całe swoje długie życie nie widziałem, żeby ktoś się tak poruszał! Nasi gospodarze, snaccoony, mają dzięki tobie zatrzęsienie owoców. Nie mogę się doczekać twojej nagrody!"
+  },
+  "SnaccoonFest.Event.Results.D5": {
+    "en": "b731ecee",
+    "pl": "<i>(Snaccoony są zadowolone z darów i wyczarowują nagrodę godną twoich zbiorów!)</i>"
+  },
+  "SnaccoonFest.Invite.D1": {
+    "en": "107355a0",
+    "pl": "Ooo, cześć, XX! Gorwin przysłał mnie, żebym zaprowadziła cię do magicznej <color=#3969ff>Krainy Snaccoonów</color>! Możemy już iść, prawda?"
+  },
+  "SnaccoonFest.Invite.R1a": {
+    "en": "8815dd55",
+    "pl": "Możemy!"
+  },
+  "SnaccoonFest.Invite.R1b": {
+    "en": "95b6d761",
+    "pl": "Nie teraz."
+  },
+  "SnaccoonFest.Invite.D2": {
+    "en": "eb50e3c1",
+    "pl": "Hura! Chodźmy, XX! Za mną!"
+  },
+  "SnaccoonFest.Invite.D3": {
+    "en": "e752dd49",
+    "pl": "Ooo? Masz teraz coś do zrobienia? To ja tu poczekam, aż skończysz, dobrze?"
+  },
+  "SnaccoonFest.Invite.D4": {
+    "en": "592505a5",
+    "pl": "No! Jesteśmy na miejscu!"
+  },
+  "SnaccoonFest.Invite.R4a": {
+    "en": "d7274bd9",
+    "pl": "...To jest \"kraina snaccoonów\"?"
+  },
+  "SnaccoonFest.Invite.R4b": {
+    "en": "4397bc14",
+    "pl": "To sam środek Nel'Vari, Lily."
+  },
+  "SnaccoonFest.Invite.D5": {
+    "en": "a49fd34e",
+    "pl": "Mmm, no tak... Ale to tylko dlatego, że nie było jeszcze żadnej MAGII!"
+  },
+  "SnaccoonFest.Invite.R5a": {
+    "en": "40336e2f",
+    "pl": "A jak się robi tę magię?"
+  },
+  "SnaccoonFest.Invite.D6": {
+    "en": "2668ac81",
+    "pl": "Gorwin mówił, że to proste... Trzeba tylko \"myśleć jak snaccoon\". Yyy, ale o czym myśli snaccoon?"
+  },
+  "SnaccoonFest.Invite.D7": {
+    "en": "982d4291",
+    "pl": "<i>(Zamykasz oczy i wyobrażasz sobie... jedzenie! Całe góry świeżo upieczonego chleba, parujących zup, soczystych marchewek...)</i>[]<i>(Czujesz, jak coś dziwnie ciągnie za magiczną cząstkę twojej istoty... Czyżby działało?! Teraz wyobrażasz sobie... Zupełnie nic! Wyobrażasz sobie najgłębszy, najbardziej błogi sen... Tylko sen i nic więcej...)</i>"
+  },
+  "SnaccoonFest.Invite.D8": {
+    "en": "98dd18d6",
+    "pl": "<i>(...Hej! Udało się! Oto magiczna kraina snaccoonów!)</i>"
+  },
+  "SnaccoonFest.Event.Info.R1": {
+    "en": "797cee66",
+    "pl": "Łapmy owoce!"
+  },
+  "MonsterFurnitureTable.D1": {
+    "en": "d5f24ee3",
+    "pl": "<i>Czy to Xyla? Wygląda na to, że chce z tobą porozmawiać...</i>"
+  },
+  "MonsterFurnitureTable.R1": {
+    "en": "4d95c6d3",
+    "pl": "Cześć, sąsiadko."
+  },
+  "MonsterFurnitureTable.D2": {
+    "en": "87b7e771",
+    "pl": "No, no, kogo my tu mamy, pracowity kanałowy szczurek. Znowu cały dzień będziesz zasmradzać Withergate zapaszkiem ludzkiego miasteczka?"
+  },
+  "MonsterFurnitureTable.R2a": {
+    "en": "177533f9",
+    "pl": "Naprawdę śmierdzę?"
+  },
+  "MonsterFurnitureTable.R2b": {
+    "en": "1b6f0b38",
+    "pl": "Tak się składa, że owszem."
+  },
+  "MonsterFurnitureTable.D3": {
+    "en": "e081c45d",
+    "pl": "Oczywiście. Przynajmniej dla mnie. Ale nawet jak na Demona mam wyjątkowo czuły nos. Mam szczęście, że mieszkam obok śmierdzącego kanałowego szczura."
+  },
+  "MonsterFurnitureTable.D4": {
+    "en": "127c19c7",
+    "pl": "Och, co za pewność siebie. Jakie to urocze. Nawet jak na Demona mam wyjątkowo czuły nos. Mam szczęście, że mieszkam obok śmierdzącego kanałowego szczura."
+  },
+  "MonsterFurnitureTable.R3R4": {
+    "en": "12a109e7",
+    "pl": "Co mogę dla ciebie zrobić?"
+  },
+  "MonsterFurnitureTable.D5": {
+    "en": "23630836",
+    "pl": "Wyglądasz na kogoś zaradnego, więc pomyślałam, że trochę ci pomogę. Nie wzdrygaj się, kanałowy szczurze! To nie podstęp.[]Skoro już jesteś w Withergate, chciałam ci powiedzieć o <color=#39CCFF>potwornym stole meblarskim</color>. Jest bardzo podobny do stołu, którego używasz w tym swoim małym Sun Haven, tylko <i>lepszy</i>."
+  },
+  "MonsterFurnitureTable.R5": {
+    "en": "5444f5a2",
+    "pl": "Pod jakim względem lepszy?"
+  },
+  "MonsterFurnitureTable.D6": {
+    "en": "30ed11d5",
+    "pl": "Zakładam, że masz jakiś gust. Na potwornym stole meblarskim zrobisz inne rzeczy niż na tym swoim <i>zwyczajnym</i> podstawowym stole meblarskim z Sun Haven.[]Oczywiście potworne przepisy wymagają materiałów z Withergate. Możesz je wytworzyć albo znaleźć tu, na dachu, lub w mieście.[]I tak zachowujesz się, jakby dach należał do ciebie, więc równie dobrze możesz zastawić go warsztatami."
+  },
+  "MonsterFurnitureTable.R6": {
+    "en": "85501690",
+    "pl": "Och, nie chcę nikomu zabierać dachu..."
+  },
+  "MonsterFurnitureTable.D7": {
+    "en": "60624902",
+    "pl": "To nie była krytyka, kanałowy szczurze. Brać to, czego się chce, to świetny sposób, by tu pasować. Tak trzymaj, a może nawet poradzisz sobie w tym mieście. Choć nie postawiłabym na to biletów.[]Czau, kanałowy szczurze."
+  },
+  "MonsterFurnitureTable.R7": {
+    "en": "708b59f9",
+    "pl": "Nie mówi się \"ciao\"...?"
+  },
+  "ElvenFurnitureTable.D1": {
+    "en": "9ac3af5e",
+    "pl": "<i>Oj... Ktoś chyba idzie. I nie wygląda na zadowolonego.</i>"
+  },
+  "ElvenFurnitureTable.R1": {
+    "en": "204235e0",
+    "pl": "Och, dzień dobry..."
+  },
+  "ElvenFurnitureTable.D2": {
+    "en": "b1e30122",
+    "pl": "Hmf! Dzień dobry. Starszy Gorwin przysłał mnie, bym ci coś przekazał."
+  },
+  "ElvenFurnitureTable.R2": {
+    "en": "6243976f",
+    "pl": "I musiał przysłać akurat CIEBIE?"
+  },
+  "ElvenFurnitureTable.D3": {
+    "en": "22c57fe6",
+    "pl": "Załatwmy to szybko. Skoro jesteś już w Nel'Vari, starszy Gorwin prosi, by powiedzieć ci o <color=#39CCFF>elfickim stole meblarskim</color>."
+  },
+  "ElvenFurnitureTable.R3a": {
+    "en": "38f93738",
+    "pl": "O elfickim stole meblarskim?"
+  },
+  "ElvenFurnitureTable.R3b": {
+    "en": "2317d545",
+    "pl": "Czyli to zwykły stół meblarski... tylko z Elfami?"
+  },
+  "ElvenFurnitureTable.D4": {
+    "en": "f9a0bb12",
+    "pl": "My, Nelvarianie, od dawna budujemy naszą społeczność za pomocą bardzo wyspecjalizowanych narzędzi! Więc tak, elficki stół meblarski![]Ten stół wymaga <color=#3969ff>elfickich składników</color>, które znajdziesz lub wyhodujesz tu, w Nel'Vari. Na wschód od wioski są <color=#3969ff>kopalnie</color>, choć nie powinno się tam węszyć![]Gdyby to zależało ode mnie, nie dzielilibyśmy się sekretami z nikim obcym. Ale nie zależy, więc jest, jak jest."
+  },
+  "ElvenFurnitureTable.R4a": {
+    "en": "97a22419",
+    "pl": "Dziękuję za wiadomość."
+  },
+  "ElvenFurnitureTable.R4b": {
+    "en": "a12c8554",
+    "pl": "Dobrze, że to nie zależy od ciebie!"
+  },
+  "DrWornhardtPatientKara.D1": {
+    "en": "17b1a168",
+    "pl": "<i>(Ślady stóp w kurzu. Chyba szły tędy dwie osoby, a jeden ze śladów jest nierówny, jakby ktoś kulał...)</i>"
+  },
+  "DrWornhardtPatientKara.D2": {
+    "en": "b1674897",
+    "pl": "Ojej..."
+  },
+  "DrWornhardtPatientKara.D3": {
+    "en": "8fc8e170",
+    "pl": "Spokojnie. Oprzyj się na mnie, ile tylko trzeba."
+  },
+  "DrWornhardtPatientKara.D4": {
+    "en": "9dabf9de",
+    "pl": "Bardzo przepraszam za to, doktorze."
+  },
+  "DrWornhardtPatientKara.D5": {
+    "en": "617ca89e",
+    "pl": "Nie ma za co przepraszać. No, może poza tym, że tak się przemęczasz! Mówiłem, żebyś się oszczędzała. Od tego naprawdę zależy twoje zdrowie."
+  },
+  "DrWornhardtPatientKara.D6": {
+    "en": "1dcd9089",
+    "pl": "Wiem, doktorze, ale... Pod z każdym dniem jest szybszy i silniejszy i zawsze gdzieś go niesie. Tonya i Giuseppe mi pomagają, ale czuję, że zbyt często na nich polegam...[]Stałam się ciężarem."
+  },
+  "DrWornhardtPatientKara.D7": {
+    "en": "3287fa26",
+    "pl": "Nie stałaś się ciężarem. Właściwie to jeśli już..."
+  },
+  "DrWornhardtPatientKara.D8": {
+    "en": "ba788c51",
+    "pl": "<i>Wornhardt urywa. Po czole spływa mu nagle kropelka potu, ale zaraz odzyskuje panowanie nad sobą.</i>"
+  },
+  "DrWornhardtPatientKara.D9": {
+    "en": "2e502434",
+    "pl": "...To <i>moje</i> zadanie, żeby w pełni cię wyleczyć. Uwierz mi, że po to właśnie żyję."
+  },
+  "DrWornhardtPatientKara.D10": {
+    "en": "b8d1e3d4",
+    "pl": "Wierzę, ale naprawdę muszę być lepszą pacjentką. Zawodzę wszystkich."
+  },
+  "DrWornhardtPatientKara.D11": {
+    "en": "7992840b",
+    "pl": "To bzdura. Jesteś <i>moją</i> pacjentką. To nie ty zawodzisz."
+  },
+  "DrWornhardtPatientKara.D12": {
+    "en": "91fe45da",
+    "pl": "Uff... uff...."
+  },
+  "DrWornhardtPatientKara.D13": {
+    "en": "ce664cd7",
+    "pl": "Ojej. Może zostaniesz dziś u mnie na noc, żebyśmy mieli oko na twój stan."
+  },
+  "DrWornhardtPatientKara.D14": {
+    "en": "bf4b987b",
+    "pl": "I ile narobiłam kłopotu..."
+  },
+  "DrWornhardtPatientKara.D15": {
+    "en": "a74ce6d9",
+    "pl": "Kłopotu? No proszę cię, dobrze wiesz, że to nieprawda! W Sun Haven dbamy o siebie nawzajem. To nie tylko moja praca, to sprawa nas wszystkich."
+  },
+  "DrWornhardtPatientKara.D16": {
+    "en": "7a101e03",
+    "pl": "Po prostu... To moje nieszczęsne serce..."
+  },
+  "DrWornhardtPatientKara.D17": {
+    "en": "7854dcc4",
+    "pl": "Twój stan jest na razie stabilny, i to się liczy. "
+  },
+  "DrWornhardtPatientKara.D18": {
+    "en": "6a9736e6",
+    "pl": "...Masz rację. Spróbujmy jeszcze parę kroków..."
+  },
+  "DrWornhardtPatientKara.D19": {
+    "en": "9c91348e",
+    "pl": "Proszę, ty pierwsza."
+  },
+  "DrWornhardtPatientKara.D20": {
+    "en": "56f1db36",
+    "pl": "Dziękuję, doktorze."
+  },
+  "DrWornhardtPatientKara.D21": {
+    "en": "8980405b",
+    "pl": "Wyzdrowiejesz. Przysięgam."
+  },
+  "DrWornhardtPatientKara.D22": {
+    "en": "92443b1a",
+    "pl": "<i>(Wygląda na to, że dobry doktor robi dla swoich pacjentów więcej, niż musi.)</i>"
+  },
+  "WithergateRoyalMeeting.D1": {
+    "en": "0aab8038",
+    "pl": "<i>(Porzucona kartka papieru. To plan oficjalnego zebrania w sali tronowej...)</i>"
+  },
+  "WithergateRoyalMeeting.D2": {
+    "en": "c5ee744c",
+    "pl": "Hmm. I co jeszcze zostało w planie?"
+  },
+  "WithergateRoyalMeeting.D3": {
+    "en": "a0f63150",
+    "pl": "<i>Miałeś</i> zatwierdzić budowę nowych kanałów! Mówię ci o tym od <i>tygodni</i>. Po co w ogóle te śmieszne zebrania, skoro nie załatwiamy na nich nic ważnego?"
+  },
+  "WithergateRoyalMeeting.D4": {
+    "en": "9b8da191",
+    "pl": "<i>(prych)</i> Jeszcze więcej kanałów? Ba! Nie dość już grzebaliśmy się w błocie? A co z rozbudową zamku, którą nakazałem?"
+  },
+  "WithergateRoyalMeeting.D5": {
+    "en": "e059fba8",
+    "pl": "Nie możemy go rozbudować, dopóki nie wykopiemy kanałów!!"
+  },
+  "WithergateRoyalMeeting.D6": {
+    "en": "b2066d55",
+    "pl": "Uważaj na ton, gdy mówisz do króla, Xylo."
+  },
+  "WithergateRoyalMeeting.D7": {
+    "en": "053bfa87",
+    "pl": "Książę nie musi się martwić kłopotami króla, synu. Sam rozmówię się z architektką."
+  },
+  "WithergateRoyalMeeting.D8": {
+    "en": "f2494049",
+    "pl": "Mam obowiązek przypomnieć królowi, że książę pragnie jedynie bronić świętości tronu. Zwłaszcza przed brakiem szacunku ze strony tak nisko urodzonej Demonicy."
+  },
+  "WithergateRoyalMeeting.D9": {
+    "en": "71849ce8",
+    "pl": "Ha! I mówisz to ty, mała lizuska..."
+  },
+  "WithergateRoyalMeeting.D10": {
+    "en": "4f380925",
+    "pl": "Dość tych swarów!! Może przyda się trochę rozrywki, by zebranie wróciło na właściwe tory.[]RASTUSIE!!!"
+  },
+  "WithergateRoyalMeeting.D11": {
+    "en": "55c921c0",
+    "pl": "Tak, królu Minosie!"
+  },
+  "WithergateRoyalMeeting.D12": {
+    "en": "d0382a7f",
+    "pl": "Zamknij się!"
+  },
+  "WithergateRoyalMeeting.D13": {
+    "en": "662f2945",
+    "pl": "Yyy... Tak, królu Minosie...!"
+  },
+  "WithergateRoyalMeeting.D14": {
+    "en": "f1d52fbd",
+    "pl": "To był zaszczyt służyyyyć...!!"
+  },
+  "WithergateRoyalMeeting.D15": {
+    "en": "3fb602f8",
+    "pl": "<i>(Królewskie zebrania nie wyglądają na zbyt owocne...)</i>"
+  },
+  "NathanielTrainingCamp.D1": {
+    "en": "bf69c2cd",
+    "pl": "<i>(Ziemia jest tu rozkopana, pewnie po ćwiczeniach miejscowych żołnierzy...)</i>"
+  },
+  "NathanielTrainingCamp.D2": {
+    "en": "a4133688",
+    "pl": "Stało się to, czego obawiali się nasi przełożeni z Wielkiej Armii! Najgorsze, co mogło być: zagrożone jest bezpieczeństwo Sun Haven![]Dlatego podwajamy wysiłki na wszystkich frontach! Dziś zaczyna się szkolenie zaawansowane! Przysięgaliśmy strzec Sun Haven."
+  },
+  "NathanielTrainingCamp.D3": {
+    "en": "b845e16e",
+    "pl": "Yyy, kapitanie. Skoro jest tak poważnie, to czemu Wielka Armia nie przyśle nam posiłków?"
+  },
+  "NathanielTrainingCamp.D4": {
+    "en": "96536bd0",
+    "pl": "Wielka Armia ma zobowiązania w całych Czterech Regionach, więc nie liczcie teraz na większe posiłki."
+  },
+  "NathanielTrainingCamp.D5": {
+    "en": "8b61df38",
+    "pl": "No nie, serio? A jeśli na miasteczko napadnie armia Potworzyńców?! Mamy wygrać zupełnie sami?"
+  },
+  "NathanielTrainingCamp.D6": {
+    "en": "1902a9b5",
+    "pl": "Skoro pociągi na razie nie jeżdżą, i tak nie ma co liczyć, że dotrze do nas wsparcie. Ale w porządku! Wiedziałem, jak ważne jest Sun Haven, kiedy przyjmowałem stanowisko kapitana.[]Dopóki sprawa się nie wyjaśni i nie wróci pokój, wszyscy robimy nadgodziny. Rozo, może poprowadzisz z żołnierzami parę musztr? Ja wyruszę na wcześniejszy patrol."
+  },
+  "NathanielTrainingCamp.D7": {
+    "en": "1118e066",
+    "pl": "Tak jest, kapitanie."
+  },
+  "NathanielTrainingCamp.D8": {
+    "en": "235949db",
+    "pl": "Oj, no weź, Rozo. Naprawdę znowu musztra?"
+  },
+  "NathanielTrainingCamp.D9": {
+    "en": "6b510d8c",
+    "pl": "Nie zachowuj się jak dziecko. Nigdy się nie zastanawiałeś, czemu w Sun Haven stacjonuje Arcymagini?[]Phi. Gdyby dziadek Lucii miał kręgosłup, wykonałby rozkaz i lata temu usunął zagrożenie ze strony Potworzyńców. Ale tego nie zrobił i teraz miasteczko przez to cierpi."
+  },
+  "NathanielTrainingCamp.D10": {
+    "en": "528f2213",
+    "pl": "Czyli jeśli nie zrobimy, co do nas należy, to Lucia będzie musiała..."
+  },
+  "NathanielTrainingCamp.D11": {
+    "en": "4a6db96a",
+    "pl": "Hmm. Może to i Potworzyńcy, ale to dość ponura myśl."
+  },
+  "NathanielTrainingCamp.D12": {
+    "en": "dcbbbbbf",
+    "pl": "Więc przestańcie marnować powietrze i zabierajcie się do musztry. Inaczej Lucia będzie musiała wziąć sprawy w swoje ręce. Myślicie, że kapitan o tym nie wie? Albo sama Lucia? Że nie ciąży im to każdego dnia?"
+  },
+  "NathanielTrainingCamp.D13": {
+    "en": "f134e8cd",
+    "pl": "Oj... No dobra!! Za Lucię!"
+  },
+  "NathanielTrainingCamp.D14": {
+    "en": "29882c99",
+    "pl": "Za Lucię!"
+  },
+  "NathanielTrainingCamp.D15": {
+    "en": "f32f2352",
+    "pl": "No to do roboty!"
+  },
+  "JunAndGiuseppePainting.D1": {
+    "en": "2517aa5b",
+    "pl": "<i>(Ktoś po sobie nie posprzątał! Jaka kryje się za tym historia?)</i>"
+  },
+  "JunAndGiuseppePainting.D2": {
+    "en": "ebf7627f",
+    "pl": "Giuseppe! Jak się dziś miewasz, przyjacielu? Widzę, że postanowiłeś pomalować."
+  },
+  "JunAndGiuseppePainting.D3": {
+    "en": "f89127a2",
+    "pl": "Tak, ale za każdym razem, gdy maluję, przypomina mi się, czemu wolę inne dziedziny sztuki, heh..."
+  },
+  "JunAndGiuseppePainting.D4": {
+    "en": "f1705be8",
+    "pl": "Ach, nie ograniczaj się tak! Jeśli umiesz o czymś marzyć, umiesz to też stworzyć.[]Przynajmniej dzień jest piękny, prawda?"
+  },
+  "JunAndGiuseppePainting.D5": {
+    "en": "86d4fc8b",
+    "pl": "No, ale w Sun Haven prawie każdy dzień jest piękny."
+  },
+  "JunAndGiuseppePainting.D6": {
+    "en": "22224c0f",
+    "pl": "To prawda. Rozumiem, czemu rodzice postanowili przenieść się do tego miasteczka, choć czasem się zastanawiam, jakie były strony, które zostawili. Czy też tak masz ze swoim Wschodnim Regionem?"
+  },
+  "JunAndGiuseppePainting.D7": {
+    "en": "98595eac",
+    "pl": "Hmm, czasami. Byłem dość mały, kiedy przyjechałem do Sun Haven, ale od czasu do czasu myślę o falistych żółtych wzgórzach z dzieciństwa."
+  },
+  "JunAndGiuseppePainting.D8": {
+    "en": "40e15ae8",
+    "pl": "Ach tak, zgadza się. Mieszkasz tu od małego. Sun Haven to w gruncie rzeczy takie małe miasteczko, a przecież przyjeżdżają tu ludzie z najdalszych zakątków świata. Nasze miasteczko to naprawdę wyjątkowe miejsce."
+  },
+  "JunAndGiuseppePainting.D9": {
+    "en": "7503427e",
+    "pl": "Do Wielkiego Miasta też przeprowadzają się ludzie zewsząd... Choć tam jest <i>wszystko</i>."
+  },
+  "JunAndGiuseppePainting.D10": {
+    "en": "ce625386",
+    "pl": "Och, byłeś już w Wielkim Mieście?"
+  },
+  "JunAndGiuseppePainting.D11": {
+    "en": "d5b2970e",
+    "pl": "Parę razy na przestrzeni lat. Podobno z tego miasta jest ktoś z nowej farmy."
+  },
+  "JunAndGiuseppePainting.D12": {
+    "en": "5b402b2b",
+    "pl": "Też tak słyszałem! Ciekawi mnie, jak wypada Sun Haven w porównaniu z dawnym życiem w mieście."
+  },
+  "JunAndGiuseppePainting.D13": {
+    "en": "d7ef4bfa",
+    "pl": "Ech, nam się tu całkiem spodobało. Tam na farmie na pewno też się spodoba."
+  },
+  "JunAndGiuseppePainting.D14": {
+    "en": "2f421c7f",
+    "pl": "Ups! ...Przepraszam, tato."
+  },
+  "JunAndGiuseppePainting.D15": {
+    "en": "93179550",
+    "pl": "Kolejny bałagan do sprzątania. Mam szczęście..."
+  },
+  "JunAndGiuseppePainting.D16": {
+    "en": "c8fa1bf7",
+    "pl": "Hehe. Powiedziałbym, że zła chwila w Sun Haven jest lepsza niż najlepsza gdziekolwiek indziej, co?"
+  },
+  "JunAndGiuseppePainting.D17": {
+    "en": "35d0e56a",
+    "pl": "Czasem chciałbym mieć twój niekończący się optymizm, Jun."
+  },
+  "JunAndGiuseppePainting.D18": {
+    "en": "0992a526",
+    "pl": "Haha...!"
+  },
+  "ClaudeAndCatherineTalk.D1": {
+    "en": "e7c21b41",
+    "pl": "<i>(Konewka, wciąż prawie pełna wody. Wygląda, jakby ktoś upuścił ją w pośpiechu...)</i>"
+  },
+  "ClaudeAndCatherineTalk.D2": {
+    "en": "efac54ef",
+    "pl": "Ups! Przepraszam."
+  },
+  "ClaudeAndCatherineTalk.D3": {
+    "en": "6e72d95c",
+    "pl": "Hm."
+  },
+  "ClaudeAndCatherineTalk.D4": {
+    "en": "c73f4445",
+    "pl": "Hmf, przecież przeprosiłam."
+  },
+  "ClaudeAndCatherineTalk.D5": {
+    "en": "22ca27bb",
+    "pl": "Zejdę ci z drogi."
+  },
+  "ClaudeAndCatherineTalk.D6": {
+    "en": "17f0b6c9",
+    "pl": "Nie, nie. To <i>ja</i> zejdę z drogi <i>tobie</i>."
+  },
+  "ClaudeAndCatherineTalk.D7": {
+    "en": "9cbb3ef5",
+    "pl": "Jak chcesz."
+  },
+  "ClaudeAndCatherineTalk.D8": {
+    "en": "04bce96f",
+    "pl": "Do widzenia."
+  },
+  "ClaudeAndCatherineTalk.D9": {
+    "en": "64355f62",
+    "pl": "Wciąż udajesz czarownicę?"
+  },
+  "ClaudeAndCatherineTalk.D10": {
+    "en": "0aaafd70",
+    "pl": "Słucham? Niczego nie \"udaję\"."
+  },
+  "ClaudeAndCatherineTalk.D11": {
+    "en": "e3339fe5",
+    "pl": "W najlepszym razie to hobby. Dla prawdziwej czarownicy czary to sposób życia. To twoje zabawianie się nimi jest po prostu trochę obraźliwe, i tyle.[]Sam nie jestem czarownicą, więc... co mnie to właściwie obchodzi?"
+  },
+  "ClaudeAndCatherineTalk.D12": {
+    "en": "36804316",
+    "pl": "Właśnie, co cię to obchodzi? Albo raczej: co ty możesz o tym wiedzieć?"
+  },
+  "ClaudeAndCatherineTalk.D13": {
+    "en": "c7e485f4",
+    "pl": "<i>Catherine rzuca konewkę na ziemię, aż rozlega się głuchy łomot.</i>"
+  },
+  "ClaudeAndCatherineTalk.D14": {
+    "en": "2291755d",
+    "pl": "JESTEM czarownicą, czy ci się to podoba, czy nie. Odkąd przyjechałeś do Sun Haven, ciągle jesteś na nie. Aż się zastanawiam, po co w ogóle się tu przeprowadziłeś."
+  },
+  "ClaudeAndCatherineTalk.D15": {
+    "en": "4ba66a62",
+    "pl": "Chyba upuściłaś konewkę."
+  },
+  "ClaudeAndCatherineTalk.D16": {
+    "en": "a9077eef",
+    "pl": "Nie <i>upuściłam</i> jej..."
+  },
+  "ClaudeAndCatherineTalk.D17": {
+    "en": "96a4ce45",
+    "pl": "Ja... nią <i>rzuciłam</i>. "
+  },
+  "ClaudeAndCatherineTalk.D18": {
+    "en": "cc85b175",
+    "pl": "To i tak bez znaczenia. Nie powinienem był nic mówić... Po prostu o tym zapomnij."
+  },
+  "ClaudeAndCatherineTalk.D19": {
+    "en": "9dbcdfb3",
+    "pl": "...Hmf. "
+  },
+  "ClaudeAndCatherineTalk.D20": {
+    "en": "0f5b72b2",
+    "pl": "Nigdy nie zrozumiem, o co temu człowiekowi chodzi. Niektórzy ludzie..."
+  },
+  "ClaudeAndCatherineTalk.D21": {
+    "en": "e4e92e71",
+    "pl": "<i>(Konewka jest trochę wgnieciona, ale poza tym w dobrym stanie.)</i>"
+  },
+  "CatherineAndKittyAmari.D1": {
+    "en": "9a141c85",
+    "pl": "<i>(Wygląda na to, że ktoś płoszył ptaki. Wszędzie leżą pióra! Kto by gonił ptaki?)</i>"
+  },
+  "CatherineAndKittyAmari.D2": {
+    "en": "523772cd",
+    "pl": "Kitty! Musisz przestać gonić ptaki."
+  },
+  "CatherineAndKittyAmari.D3": {
+    "en": "049f4f2c",
+    "pl": "Ojej, ale ja nie robię ptaszkom <i>krzywdy</i>. Chcę je tylko gonić, miau."
+  },
+  "CatherineAndKittyAmari.D4": {
+    "en": "baac4e92",
+    "pl": "Gonienie ptaków nie jest <i>miłe</i>, i cywilizowani ludzie tego nie robią."
+  },
+  "CatherineAndKittyAmari.D5": {
+    "en": "49c556f2",
+    "pl": "Hmm, może i nie, miau. Ale ty i ja nie jesteśmy cywilizowanymi ludźmi! Jesteśmy Amari, miau!"
+  },
+  "CatherineAndKittyAmari.D6": {
+    "en": "d80a6c23",
+    "pl": "Tak, ale żyjemy w cywilizowanym społeczeństwie. Powinnyśmy przestrzegać zasad miejsca, w którym mieszkamy."
+  },
+  "CatherineAndKittyAmari.D7": {
+    "en": "e8ab3f27",
+    "pl": "Oj, ale czy ty nigdy nie masz ochoty tak po prostu pobiegać po trawie, miau? Lubię mój dom i sukienki, ale łażenie po drzewach i łapanie pysznych ryb też jest fajne, miau!"
+  },
+  "CatherineAndKittyAmari.D8": {
+    "en": "5e92ffe3",
+    "pl": "No proszę cię, Kitty. Nie bądź niemądra. Takie rzeczy były fajne, gdy byłam mała, ale pora dorosnąć i być normalną dorosłą osobą. Nie rozumiesz?[]Ludzie zbudowali wygodne miasta i domy. Tak jest przyjemniej."
+  },
+  "CatherineAndKittyAmari.D9": {
+    "en": "df599ae6",
+    "pl": "Hmm...[]Nie, miau. Nie rozumiem, czemu Amari miałaby przestać słuchać instynktu. To jakieś niemądre."
+  },
+  "CatherineAndKittyAmari.D10": {
+    "en": "554266ec",
+    "pl": "Po prostu...[]No wiesz... Po prostu tak trzeba!"
+  },
+  "CatherineAndKittyAmari.D11": {
+    "en": "3a9a6441",
+    "pl": "Miau..."
+  },
+  "CatherineAndKittyAmari.D12": {
+    "en": "6ca4b70d",
+    "pl": "No dooobrze, spróbuję od teraz zostawić ptaszki w spokoju."
+  },
+  "CatherineAndKittyAmari.D13": {
+    "en": "211c60a5",
+    "pl": "Są po prostu takie słodkie, słodkie, słodkie!"
+  },
+  "CatherineAndKittyAmari.D14": {
+    "en": "1b77f644",
+    "pl": "No to podziwiaj je z daleka, dobrze?"
+  },
+  "CatherineAndKittyAmari.D15": {
+    "en": "258165db",
+    "pl": "Dobrze, miau... "
+  },
+  "CatherineAndKittyAmari.D16": {
+    "en": "40dea1b1",
+    "pl": "Ja po prostu nie rozumiem, czemu Amari mają powstrzymywać swoje zwierzęce pragnienia, miau..."
+  },
+  "CatherineAndKittyAmari.D17": {
+    "en": "e61f41da",
+    "pl": "<i>(Widać każdy inaczej rozumie cywilizowane życie...)</i>"
+  },
+  "OverworkedLiam.D1": {
+    "en": "4cc5014f",
+    "pl": "<i>(Ktoś się tu bawił, ale nie pozbierał zabawek. Pewnie miał pełne ręce roboty.)</i>"
+  },
+  "OverworkedLiam.D2": {
+    "en": "0b1dad5d",
+    "pl": "Dobrze, dziewczyny, trzeba polukrować ciasto, które zamówiła Anne. Emmett przyjdzie po nie lada chwila..."
+  },
+  "OverworkedLiam.D3": {
+    "en": "3f7606bc",
+    "pl": "Oj, ale braciszku, nawet nie skończyliśmy naszego podwieczorku!"
+  },
+  "OverworkedLiam.D4": {
+    "en": "3ebc822c",
+    "pl": "Wiem, ale..."
+  },
+  "OverworkedLiam.D5": {
+    "en": "447d0154",
+    "pl": "Obiecałeś <i>cały</i> podwieczorek!"
+  },
+  "OverworkedLiam.D6": {
+    "en": "f2c977ca",
+    "pl": "...No dobrze, ale musimy szybko go skończyć, zgoda?"
+  },
+  "OverworkedLiam.D7": {
+    "en": "303fcf24",
+    "pl": "Hura!!"
+  },
+  "OverworkedLiam.D8": {
+    "en": "f498975b",
+    "pl": "Ja zaparzę herbatę. Emma, ty i braciszek zróbcie ciastka."
+  },
+  "OverworkedLiam.D9": {
+    "en": "11d14b26",
+    "pl": "Ciastka?"
+  },
+  "OverworkedLiam.D10": {
+    "en": "4a22c953",
+    "pl": "Robimy CYTRYNOWE CIASTKA!! Ale trzeba je zrobić z błota. Tylko że ja nie chcę dotykać błota. Więc ty musisz to zrobić, braciszku! Zrób cytrynowe ciastka z błota!"
+  },
+  "OverworkedLiam.D11": {
+    "en": "1bbc7612",
+    "pl": "Och, dziewczyny, możemy poprzestać na herbacie? Mam na głowie <i>prawdziwe</i> ciasto, muszę zagnieść chleb, a mąka wciąż niezmielona i..."
+  },
+  "OverworkedLiam.D12": {
+    "en": "b86ea477",
+    "pl": "Hej, hej! Przyszedłem odebrać ciasto. Wie ktoś, gdzie jest?"
+  },
+  "OverworkedLiam.D13": {
+    "en": "1ea99429",
+    "pl": "Och! Emmett, przepraszam, daj mi chwilę. Dziewczyny, naprawdę muszę..."
+  },
+  "OverworkedLiam.D14": {
+    "en": "b9316739",
+    "pl": "Ale braciszku! Cytrynowe ciastka...!"
+  },
+  "OverworkedLiam.D15": {
+    "en": "3e8ab601",
+    "pl": "Cytrynowe? Nie, Anne zamówiła chyba <i>malinowe</i>."
+  },
+  "OverworkedLiam.D16": {
+    "en": "3c84f612",
+    "pl": "Emma, <i>naprawdę</i> nie mogę teraz robić ciastek z błota..."
+  },
+  "OverworkedLiam.D17": {
+    "en": "4cc2a24d",
+    "pl": "Z BŁOTA?!"
+  },
+  "OverworkedLiam.D18": {
+    "en": "e09521c0",
+    "pl": "Nie, nie... Nie dla Anne. Ja i dziewczyny tylko się bawiliśmy i..."
+  },
+  "OverworkedLiam.D19": {
+    "en": "de80ba7d",
+    "pl": "<i>(Z piekarni dobiega głos.)</i>"
+  },
+  "OverworkedLiam.D20": {
+    "en": "5ce4cbd5",
+    "pl": "Yyy, Liam, wiesz, że palą ci się precle?"
+  },
+  "OverworkedLiam.D21": {
+    "en": "1d9fe07b",
+    "pl": "<i>Co</i> takiego?! Dziewczyny, nie ruszajcie się stąd, muszę..."
+  },
+  "OverworkedLiam.D22": {
+    "en": "fc21545c",
+    "pl": "Oj, czyli koniec podwieczorku?"
+  },
+  "OverworkedLiam.D23": {
+    "en": "92336627",
+    "pl": "Yyy, a co z ciastem Anne? Powinienem już u niej być!"
+  },
+  "OverworkedLiam.D24": {
+    "en": "5d81d878",
+    "pl": "No... Ja tylko... Muszę..."
+  },
+  "OverworkedLiam.D25": {
+    "en": "879cd53d",
+    "pl": "...O rany..."
+  },
+  "LuciaAndBernardTea.D1": {
+    "en": "dac3710c",
+    "pl": "<i>(Jedna z filiżanek Lucii. Arcymagini najgłębsze przemyślenia snuje pewnie nad skromną filiżanką herbaty...)</i>"
+  },
+  "LuciaAndBernardTea.D2": {
+    "en": "a0f013bb",
+    "pl": "Przepraszam, Arcymagini. Pomyślałem, że przyda się świeża filiżanka herbaty."
+  },
+  "LuciaAndBernardTea.D3": {
+    "en": "9e6c187b",
+    "pl": "Och, Bernardzie! Tak, dziękuję."
+  },
+  "LuciaAndBernardTea.D4": {
+    "en": "a3970711",
+    "pl": "Ostatnio pracuje pani wyjątkowo ciężko. To zrozumiałe, zważywszy na niedawne wydarzenia. Mam jednak nadzieję, że nie zapomni pani o własnym zdrowiu ani o szczęściu."
+  },
+  "LuciaAndBernardTea.D5": {
+    "en": "40892109",
+    "pl": "Tak, wiem... Jakkolwiek szybko bym pracowała, na wszystko zawsze brakuje czasu.[]Szkoda, że nie znam sekretu Emmetta! Wszystko byłoby dużo łatwiejsze, hihi."
+  },
+  "LuciaAndBernardTea.D6": {
+    "en": "6074c198",
+    "pl": "Wiem, jak wielki ciężar na pani spoczywa. Strata pani dziadka była ciosem dla nas wszystkich."
+  },
+  "LuciaAndBernardTea.D7": {
+    "en": "78380f0f",
+    "pl": "Może kiedyś jeszcze wróci. Jeśli taki los mnie czeka, chcę go powitać w Sun Haven, z którego będzie mógł być dumny."
+  },
+  "LuciaAndBernardTea.D8": {
+    "en": "ca1b907c",
+    "pl": "Jego decyzje nie przysporzyły mu popularności, ale utrzymał w Sun Haven pokój.[]Gdziekolwiek jest, wiem, że byłby dumny, iż mimo nacisków Wielkiej Armii <i>i</i> Arcyrady jego wnuczka <i>utrzymała</i> pokój, o który tak zaciekle walczył.[]Nawet teraz, gdy jest tak źle..."
+  },
+  "LuciaAndBernardTea.D9": {
+    "en": "1948ae72",
+    "pl": "Tak. Czarna mgła czy nie, nie skrzywdzę Potworzyńców.[]...Nawet jeśli stracę przez to poparcie Arcyrady. Wszyscy będziemy ciężko pracować, żeby Sun Haven znów było piękne. To prawdziwe błogosławieństwo mieć nie tylko Eliosa, ale i tylu wspaniałych ludzi, którzy trwają z nami w tej burzy."
+  },
+  "LuciaAndBernardTea.D10": {
+    "en": "fe41c9ab",
+    "pl": "Bernardzie? Czy coś się stało."
+  },
+  "LuciaAndBernardTea.D11": {
+    "en": "f7727d59",
+    "pl": "Och, to nic... Po prostu coś mi wpadło do oka."
+  },
+  "LuciaAndBernardTea.D12": {
+    "en": "a80c5c21",
+    "pl": "Tobie też bardzo wiele zawdzięczam, Bernardzie. Nie poradziłabym sobie z miasteczkiem bez kogoś tak oddanego jak ty."
+  },
+  "LuciaAndBernardTea.D13": {
+    "en": "acbcdd91",
+    "pl": "To dla mnie zaszczyt, Arcymagini. Jest pani wnuczką samego Luciana i jego uczennicą. Był najlepszym Arcymagiem, jakiego znało to miasteczko, oczywiście zaraz po pani.[]Nie zawiedzie go pani. Czuję to w kościach."
+  },
+  "LuciaAndBernardTea.D14": {
+    "en": "4a3562e6",
+    "pl": "...Dziękuję, Bernardzie."
+  },
+  "LuciaAndBernardTea.D15": {
+    "en": "60e86332",
+    "pl": "Proszę wybaczyć, Arcymagini. Czekają na mnie sprawy papierkowe."
+  },
+  "LuciaAndBernardTea.D16": {
+    "en": "4688af23",
+    "pl": "W takim razie możesz odejść, hihi."
+  },
+  "LuciaAndBernardTea.D17": {
+    "en": "f8986c8e",
+    "pl": "<i>Każda filiżanka ma swoją historię, co?</i>"
+  },
+  "LynnAndSolonPepTalk.D1": {
+    "en": "5467e52b",
+    "pl": "<i>(W piachu leży porzucony hełm... Wygląda jak nowy! Skąd mógł się tu wziąć?...)</i>"
+  },
+  "LynnAndSolonPepTalk.D2": {
+    "en": "bfa913a6",
+    "pl": "Świetny masz tym razem wybór, Solonie. Pierwszorzędna robota. Po twój sprzęt zawsze warto jechać do Sun Haven, ale tym razem jest wyjątkowy!"
+  },
+  "LynnAndSolonPepTalk.D3": {
+    "en": "f43d7f34",
+    "pl": "Poznałeś moją nową czeladniczkę, co? Musi się jeszcze mnóstwo nauczyć, ale pomogła mi przy twoim zamówieniu. I dobrze się spisała. Prawda, Lynn?"
+  },
+  "LynnAndSolonPepTalk.D4": {
+    "en": "1bd18d68",
+    "pl": "Och, no, nie wiem, czy moja pomoc była <i>potrzebna</i>..."
+  },
+  "LynnAndSolonPepTalk.D5": {
+    "en": "ba133299",
+    "pl": "Solonie! Nie uprzedziłeś, że tę zbroję robiła... jakaś <i>dziewczynka</i>! Mam zapłacić zwykłą cenę za coś, co wyszło z takich delikatnych rączek?"
+  },
+  "LynnAndSolonPepTalk.D6": {
+    "en": "0d5d75ce",
+    "pl": "Hę? W mojej kuźni uważaj trochę na słowa."
+  },
+  "LynnAndSolonPepTalk.D7": {
+    "en": "9f9b175c",
+    "pl": "Spokojnie, spokojnie! Nie chciałem nikogo urazić, po prostu uważam, że należy mi się zniżka... Skoro to wszystko robota twojej <i>uczennicy</i>. No spójrz na nią! Nie wygląda mi na kogoś, kto umie kuć porządny metal![]Powinna uczyć się piec albo ćwiczyć pisanie. Tylko doradzam! W mojej branży spotykam mnóstwo ludzi, więc chyba umiem ocenić, kto ma jaki talent. Powinieneś..."
+  },
+  "LynnAndSolonPepTalk.D8": {
+    "en": "37724b00",
+    "pl": "Pora na ciebie."
+  },
+  "LynnAndSolonPepTalk.D9": {
+    "en": "47dbf7aa",
+    "pl": "Słucham?! Jestem klientem! Zapłaciłem za zamówienie!"
+  }
+}

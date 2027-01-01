@@ -1,0 +1,22 @@
+name: Zlecenie testu w grze
+description: Poproś o sprawdzenie czegoś w uruchomionej grze
+title: "[Test do zrobienia] "
+body:
+  - type: textarea
+    id: co
+    attributes:
+      label: Co sprawdzić
+      placeholder: Czy nazwy umiejętności mieszczą się w drzewku.
+    validations:
+      required: true
+  - type: textarea
+    id: wersja
+    attributes:
+      label: Jaką wersję
+      description: Numery PR-ów albo main. Puste oznacza main i wszystkie otwarte PR-y.
+      placeholder: "PR #3"
+  - type: textarea
+    id: kroki
+    attributes:
+      label: Jak tam dojść
+      description: Miejsce w grze i kroki, jeśli je znasz.

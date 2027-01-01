@@ -1,0 +1,638 @@
+{
+  "AmorphasPotions.Description.Mao": {
+    "en": "f93946cf",
+    "pl": "Mikstury przemiany to najmodniejsza rozrywka w Withergate, a Amorpha z radością dba o stałe dostawy miksturowych pyszności."
+  },
+  "AnnesHouse.Map": {
+    "en": "90afd217",
+    "pl": "Dom Anne to olbrzymi wóz wypełniony jej rzeczami i towarami, który podróżuje razem z nią... bo jeśli chcesz podążać za pieniędzmi, to lepiej mieć dom na kołach. Słynna kupczyni postanowiła na razie osiąść w Sun Haven i sprawdzić, jaką fortunę może jej przynieść to miasteczko. Duke, jej wierny juczny jaszczur, na pewno nie narzeka: nareszcie może odpocząć od ciągnięcia coraz cięższego dobytku."
+  },
+  "ArcadeTent.Map": {
+    "en": "6a8c4789",
+    "pl": "W wesołym miasteczku w Withergate na zręcznych zbieraczy biletów czeka mnóstwo bajecznych nagród. Czy można lepiej zakończyć dzień pełen zabawy niż z naręczem łupów?"
+  },
+  "Bakery.Map": {
+    "en": "622c872c",
+    "pl": "Po przyjeździe do Sun Haven Liam przejął miejscową piekarnię i w niej zamieszkał. Ciężko pracuje, by zadbać o siostry i zapełnić półki, ale wszyscy troje znaleźli w Sun Haven dokładnie to, czego szukali... wygodne i spokojne życie."
+  },
+  "BulletinBoard.Map": {
+    "en": "241ed4a2",
+    "pl": "Lucia, Arcymagini Sun Haven, chciała zbliżyć mieszkańców do siebie i wpadła na pomysł tablicy, na której każdy może wywiesić ogłoszenie. Sąsiedzi pomagają tu sąsiadom, a ci, którzy chętnie przyłożą rękę do pracy, zmieniają Sun Haven na lepsze... i przy okazji trochę zarabiają."
+  },
+  "BulletinBoard.NV.Map": {
+    "en": "97de7b66",
+    "pl": "Nel'Vari to zżyta społeczność, w której wieści rozchodzą się szybko i daleko. Jeśli chcesz zyskać przychylność miejscowych, zajrzyj tu i daj im temat do rozmów."
+  },
+  "BulletinBoard.WG.Map": {
+    "en": "85a556eb",
+    "pl": "W Withergate zawsze ktoś czegoś szuka. Jeśli chcesz zyskać dobre imię i przy okazji parę biletów, zacznij właśnie tutaj."
+  },
+  "Caf.Description": {
+    "en": "8901bb64",
+    "pl": "Kawiarnia w Sun Haven była kiedyś przytulnym miejscem, w którym można było dobrze zjeść i napić się czegoś orzeźwiającego. Nieszczęście wydarzyło się w dniu, gdy w kuchni wybuchł pożar. Od tamtej pory opuszczone zgliszcza niszczeją. Może znajdzie się ktoś, kto naprawi szkody..."
+  },
+  "CapeStore.Map": {
+    "en": "fa9e81c4",
+    "pl": "Tornn, twórca peleryn, nie lubi mówić o sobie. Stoicki Elf woli opowiadać o swoich płaszczach: tkanych dziełach sztuki, równie pięknych, co trwałych. Tornn uważa bowiem, że bez względu na to, kim jesteś i co nosisz, żaden strój nie jest kompletny bez porządnej, długiej peleryny."
+  },
+  "CatherinesHouse.Map": {
+    "en": "88cca7f9",
+    "pl": "Niektórzy nazwaliby zieleń pokrywającą dom Catherine \"chaszczami\", ale dla wiedźmy Amari to po prostu harmonia natury i cywilizacji. Catherine dorastała w domu, w którym brakowało miejsca, więc z radością dzieli się swoim z całą dziką roślinnością Sun Haven."
+  },
+  "ChestersChance.Map": {
+    "en": "8c03c95e",
+    "pl": "Brakuje ci zręczności do gier zręcznościowych? Zdaj się na czysty przypadek! Zaryzykuj i zakręć kołem Chestera. Co złego może się stać?"
+  },
+  "ChristinesSeedStall.Map": {
+    "en": "9a1901cb",
+    "pl": "Christine, roślinna Amari, od zawsze interesuje się egzotycznymi roślinami. Choć kocha słońce, przyciągnęła ją ciemność Withergate, gdzie w blasku księżyca kwitną najdziwniejsze okazy. Całymi dniami (a raczej wiecznymi nocami) bada tutejszą florę i utrzymuje się ze sprzedaży nasion."
+  },
+  "ClaudesHouse.Map": {
+    "en": "0fe6a0df",
+    "pl": "Jedynym mieszkańcem tej przestronnej i eleganckiej posiadłości na samym skraju Sun Haven jest kompozytor i samotnik Claude. Mało kto został tu kiedykolwiek zaproszony, więc o wnętrzach (i o samym gospodarzu) krążą plotki i domysły. Jeśli podejdziesz dość blisko, może usłyszysz ciche dźwięki fortepianu, który jakby nigdy nie milknie, niczym pieśń, której nie da się ukończyć."
+  },
+  "ClothingStore.Map": {
+    "en": "fb9d45c1",
+    "pl": "Emmett stoi za ladą sklepu odzieżowego w Sun Haven, gdzie znajdziesz najnowszą modę z różnych regionów. Nikt nie wie na pewno, kto pracuje na mocno zużytym krośnie, ale wygląda na to, że Emmett to jedyny pracownik..."
+  },
+  "ClothingStore.NV.Map": {
+    "en": "78e3c467",
+    "pl": "Tkacze z Nel'Vari znacznie różnią się od tych z Sun Haven i właściwie zewsząd. Kimi, tutejsza krawcowa, biegle zna pradawną sztukę elfiego tkactwa. Podtrzymuje tradycję, wplatając w tkaniny zaklęte rośliny i haftując wzory przekazywane w jej rodzinie od pokoleń. Krótko mówiąc: bardziej rzemieślniczo się nie da."
+  },
+  "CrossbowStore.Map": {
+    "en": "8ed3d340",
+    "pl": "Elfy z Nel'Vari nie słyną z szorstkości, ale Rel'Tar dowodzi, że od każdej reguły są wyjątki. Ten postawny Elf utrzymuje się z projektowania i sprzedaży kusz. Jest w swoim fachu taką legendą, że nikt już nie pamięta jego prawdziwego imienia. Został tylko przydomek \"Rel'Tar\", co w dawnym języku Nel'Vari znaczy \"miotacz bełtów\"."
+  },
+  "DonovansSewer.Map": {
+    "en": "5165c90b",
+    "pl": "Gdy przed laty budowano kanały, ich przepastne komory wypełniały mazista bagienna woda i inne ścieki. Mokradła wokół miasta już jednak osuszono, więc część górnych komór jest teraz zupełnie sucha i (co najlepsze) nie trzeba płacić czynszu. Donovan świetnie się czuje w swoim skromnym podziemnym domu."
+  },
+  "DynussLair.Map": {
+    "en": "e443b9d8",
+    "pl": "W tym leżu mieszka Dynus, Smok Księżyca i Strażnik Withergate. Rodzina królewska złożyła mu przysięgę. W zamian za jej wierność i dary Dynus smoczą magią spowija okolicę gęstą ciemnością. Podobno Smok Księżyca naprawdę szanuje tylko dwie rzeczy: hołd i siłę."
+  },
+  "ElvenMerchants.Description,Map": {
+    "en": "c15ce2ab",
+    "pl": "Sylvia i jej brat Sylvius prowadzą rodzinny interes i sprzedają w całym Nel'Vari towary wysokiej jakości. Ich ciężki kupiecki wóz, ciągnięty przez pracowitego jelenia, przejeżdża jakoś nawet przez najgęstszy las. Może to elfia magia, a może rodzeństwo po prostu wyjątkowo dobrze powozi."
+  },
+  "ExitStairs.Map": {
+    "en": "d013b773",
+    "pl": "Pora wracać po nocy w wesołym miasteczku? Tymi schodami trafisz do zamku Withergate."
+  },
+  "FarmAnimalStore.Map": {
+    "en": "067135be",
+    "pl": "Alfonse, dla przyjaciół Fonzo, od dziecka kochał mistyczne stworzenia, które dotrzymywały mu towarzystwa w lasach Nel'Vari. Gdy dorósł, zmienił dziecięcą pasję w zawód. Hoduje zwierzęta i opiekuje się nimi, a potem chętnie oddaje je w ręce godnych zaufania właścicieli, którzy zadbają o jego leśnych przyjaciół."
+  },
+  "FarmingStore.Map": {
+    "en": "77198227",
+    "pl": "Sklep rolniczy w Sun Haven należy do Catherine. Z niewielką pomocą Emmetta oferuje ona starannie dobrane narzędzia wysokiej jakości i rzadkie nasiona. Choć w Sun Haven od lat nie było nikogo na farmie, Catherine nie zamykała sklepu z myślą o każdym, kto ma rękę do roślin. Teraz, gdy farma znów ożyła, być może nadszedł czas, by ten mały sklepik wreszcie zabłysnął."
+  },
+  "FerrisWheel.Map": {
+    "en": "61ef343c",
+    "pl": "Cud inżynierii i arcydzieło projektowania: jedno z wielu największych osiągnięć Xyli. Z zewnątrz robi wrażenie, ale prawdziwe piękno olbrzymiego koła odkryjesz dopiero w jego wagonikach. Wysoko nad miastem masz czas, by podziwiać świat albo powspominać przeszłość."
+  },
+  "FortuneTeller.Map": {
+    "en": "2ec69901",
+    "pl": "Jasnowidz losu, czytający z gwiazd, znawca nieznanego... takimi tytułami obdarzył sam siebie wielki wróżbita \"Sombasu\". Jeśli wierzysz w takie rzeczy albo po prostu lubisz się zabawić, wielki znawca przeznaczenia zdradzi ci, co szykuje los... oczywiście za drobną opłatą w biletach."
+  },
+  "FriedFoodStall.Map": {
+    "en": "1d197caa",
+    "pl": "Bywalcy wesołego miasteczka w Withergate mawiają: cokolwiek to jest, da się to usmażyć. Ten stragan jest wierny tej zasadzie i oferuje cały bufet chrupiących przysmaków z głębokiego oleju."
+  },
+  "GeneralStore.Map": {
+    "en": "c2e898bc",
+    "pl": "W sklepie wielobranżowym Sun Haven, w którym zawsze zastaniesz Emmetta, jest duży wybór nasion, niezbędne drobiazgi oraz wciąż zmieniająca się oferta mebli i dekoracji. To najlepsze miejsce dla każdego, kto chce urządzić idealny dom albo kwitnącą farmę."
+  },
+  "GeneralStore.NV.Map": {
+    "en": "65cee6ee",
+    "pl": "Jeden z kilku sklepów, które prowadzi Clemmett, największy pracuś w Nel'Vari. Sprzedaje tu magiczne elfie nasiona każdemu, komu marzy się farma albo ogród. Za kule many kupisz tu też meble i artykuły domowe wykonane przez zdolnych elfich rzemieślników."
+  },
+  "GrandTree.Map": {
+    "en": "d019894e",
+    "pl": "Trudno przeoczyć Wielkie Drzewo w Nel'Vari, bo to w końcu największe drzewo w lesie. Rośnie tu od niepamiętnych czasów, ale mało kto w Nel'Vari zastanawia się nad jego historią. To serce społeczności: miejsce spotkań, odpoczynku przy dobrym miodowarze i doskonalenia umiejętności w wielkiej sali rzemiosła."
+  },
+  "HardwareStore.Map": {
+    "en": "42f17b10",
+    "pl": "Chcesz, by twoja farma się wyróżniała? Lewis ma to, czego potrzebujesz. W sklepie budowlanym znajdziesz niezwykłe elementy domu i budynków gospodarczych, dzięki którym twój dom będzie jedyny w swoim rodzaju."
+  },
+  "Hospital.Map": {
+    "en": "ad4df338",
+    "pl": "W szpitalu doktor Wornhardt dba o to, by mieszkańcy Sun Haven cieszyli się dobrym zdrowiem. Gdyby ktoś z farmy oberwał zbyt mocno albo padł z wycieńczenia, zawsze może liczyć na wolne łóżko, w którym obudzi się cały i zdrowy."
+  },
+  "IrissHouse.Map": {
+    "en": "df88a760",
+    "pl": "Iris jest bardzo dumna (choć by tego nie pokazała), że sama zbudowała swój dom... a właściwie, że go <i>wyhodowała</i>. Zaczęła od jednego nasionka, o które dbała z czułością i które wzmacniała zaklęciami, aż wyrosła z niego potężna tykwa. Gdy wydrążyła ją, by zebrać nasiona do przyszłych prac, i stanęła w przestronnej skorupie, przyszła jej do głowy zabawna myśl. A może ktoś mógłby... w niej zamieszkać!"
+  },
+  "JellybeanJamboree.Map": {
+    "en": "85a6b5a8",
+    "pl": "Co jest pyszniejsze od żelków? Może żelki w szlamie? No dobrze, pewnie nie. Ale jeśli dobrze policzysz wszystkie żelki, możesz wygrać mnóstwo czerwonych biletów."
+  },
+  "JunsHouse.Map": {
+    "en": "89825c4b",
+    "pl": "Dom Juna ma jak na Sun Haven dość nietypową architekturę, ale Jun bardzo lubi swoje małe gniazdko, zwłaszcza odkąd sam je pomalował, by oddawało spokój wewnętrzny. Świat bywa trudny, więc ten dom służy jako schronienie, gdy ktoś potrzebuje odpoczynku i ciszy."
+  },
+  "KaisHome.Map": {
+    "en": "df930054",
+    "pl": "W tej wilgotnej nadmorskiej jaskini mieszkańcy Sun Haven od dawna trzymali zapasowy sprzęt wędkarski. Kai, przybysz z rasy Naga, szybko nazwał ją domem. Nie jest to najwspanialsza siedziba, ale wystarcza mu w zupełności i służy za bazę wypadową, gdy poznaje Sun Haven."
+  },
+  "KittysHouse.Map": {
+    "en": "68adf93e",
+    "pl": "Na obrzeżach Sun Haven stała kiedyś opuszczona i zrujnowana szopa. Dla Kitty, która dopiero tu przyjechała, była idealna. Nikt nie wie, jak ta żwawa Amari poradziła sobie z tym zupełnie sama, ale po serii remontów stara szopa zmieniła się w chatkę w sam raz dla kotki... i wszystkich jej zwierząt."
+  },
+  "Library.Map": {
+    "en": "d03984d1",
+    "pl": "Nie licząc ratusza, biblioteka jest najstarszym zachowanym budynkiem w Sun Haven. Zbudowano ją ze starego kamienia wydobytego w kopalni, a władze miasta nie żałują pieniędzy na remonty tego przybytku wiedzy. Bibliotekarką jest Amanda, choć niektórzy twierdzą, że znacznie bardziej od sąsiadów ceni towarzystwo książek."
+  },
+  "LuciasHouse.Map": {
+    "en": "e18d2262",
+    "pl": "Odkąd sam Elios obdarzył Lucię błogosławieństwem, ma ona szczególny talent do magii ognia. To moc niszczycielska i trudna do opanowania, więc młoda arcymagini musiała przekroczyć własne granice, by nad nią zapanować. Willa należy do jej rodziny od pokoleń. To, że Lucia w niej mieszka, wynika nie tylko z sentymentu do domu przodków. To także dowód, jak dobrze panuje nad swoją ognistą magią."
+  },
+  "LuciusHouse.Map": {
+    "en": "29361a7b",
+    "pl": "Na skraju Nel'Vari, w głębi mrocznego lasu, do którego nigdy nie dociera słońce, stoi kamienna świątynia poświęcona księżycowi. Mieszkają i pracują w niej słudzy księżyca, którzy w ciszy pełnią nocne obowiązki. Mało kto z zewnątrz odwiedza tę ponurą polanę, a wielu mieszkańców elfiej wioski uważa to miejsce za upiorne. Dla takich sług jak Lucius otaczające cienie i migotliwe światełka są jednak znajomym, przytulnym domem."
+  },
+  "LynnsHouse.Map": {
+    "en": "be75fa86",
+    "pl": "Lynn przyjechała do Sun Haven, by doskonalić się w rzemiośle, i zamieszkała w \"oszczędnej chatce\" zbudowanej dla przyjezdnych uczniów kuźni. Nie ma w niej zbyt wiele miejsca, ale Lynn jest wdzięczna za to, co dostała. Po długim dniu przy kowadłach i piecach w Kuźni Solona ta mała chatka sprawdza się znakomicie."
+  },
+  "MemoryMatch.Map": {
+    "en": "4129bd3e",
+    "pl": "Jeśli chcesz poradzić sobie w takim miejscu jak Withergate, musisz mieć dobrą pamięć. Duch Benny wymyślił grę w dobieranie kart, idealną do ćwiczenia pamięci."
+  },
+  "MiyeonsHouse.Map": {
+    "en": "2ae45f49",
+    "pl": "Anioły chętnie budują domy na chmurach, skąd mogą szybować po niebie i podziwiać piękno świata w dole. Rodzinny dom Miyeon stoi na ogromnej chmurze, która dryfuje nad Sun Haven. To zupełnie zwyczajny dom ze zwyczajnym ogrodem pełnym kwiatów i ozdobnych fontann. Po prostu unosi się półtora kilometra nad ziemią!"
+  },
+  "MountStore.Map": {
+    "en": "8d19f03b",
+    "pl": "Jeden z kilku sklepów, które prowadzi Clemmett, największy pracuś w Nel'Vari. Clemmett dobrze zna elfie lasy, w których żyją majestatyczne i mądre bestie. Elfy z Nel'Vari przyjaźnią się z tymi niezwykłymi stworzeniami od tysięcy lat, a niektóre z nich pozwoliły się nawet oswoić. Clemmett sumiennie opiekuje się wierzchowcami, które czekają na godnego jeźdźca."
+  },
+  "NelVariMines.Map": {
+    "en": "8b3354cd",
+    "pl": "Pradawne komnaty głęboko pod wioską Nel'Vari, pełne starożytnych elfich artefaktów i mistycznych krain. Oddaj klucz, by wejść, wydobywaj elfie kamienie, zbieraj odłamki pradawnej many Wielkiego Drzewa i odkrywaj zaginione skarby Elfów!"
+  },
+  "Nivara.Map": {
+    "en": "6b799987",
+    "pl": "Bujny, tętniący życiem ogród to idealny dom dla Nivary, Smoczycy Świata. Mądra i spokojna Smoczyca Strażniczka zawsze chętnie udzieli rady swoim uczniom albo po prostu opowie jakąś historię. Sanktuarium uchodzi za najświętsze miejsce w Nel'Vari i wszyscy mieszkańcy elfiego miasta otaczają je czcią."
+  },
+  "PetersFishingStore.Map": {
+    "en": "c37c2d56",
+    "pl": "Sklep wędkarski od pokoleń jest fundamentem morskiego handlu Sun Haven. To tutaj małe statki kupieckie płynące wzdłuż wybrzeża uzupełniają zapasy. Kiedyś prowadził go stary wyga Rupert, a kilka lat temu przejął go Peter i sklep nadal jest ważną częścią miejscowej gospodarki. Olbrzymi krab na dachu to już zupełnie inna historia..."
+  },
+  "PetStore.Map": {
+    "en": "6152b973",
+    "pl": "Sklep należy do Kitty, której pomaga Nim. Znajdziesz tu wszystko, czego potrzebują zdrowe i szczęśliwe pupile. Pamiętaj: jeśli kiedyś poczujesz się samotnie na tym wielkim świecie, w sklepie dla pupili zawsze czeka na ciebie nowy przyjaciel!"
+  },
+  "PetStore.NV.Map": {
+    "en": "3619de53",
+    "pl": "Jeden z kilku sklepów, które prowadzi Clemmett, ulubiony pracowity Amari wszystkich w Nel'Vari. Leśni przyjaciele mają różne rozmiary: od fantastycznych bestii, które z siłą i gracją przemierzają zarośla, po maleńkie pupile, które chcą się tylko zaprzyjaźnić! Clemmett pilnuje tych figlarnych elfich stworzonek, dopóki każde nie znajdzie kochającego domu. To spore wyzwanie, więc im szybciej się uda, tym lepiej."
+  },
+  "PodsHome.Map": {
+    "en": "01dc1a6d",
+    "pl": "Sun Haven jest małe, ale pełne życzliwych twarzy i wspólnotowego ducha. Karze odpowiada to znacznie bardziej niż zgiełk większych miast. W tym spokojnym miasteczku ona i jej syn Pod mogą żyć bez pośpiechu, we własnym tempie."
+  },
+  "PumpkinPatch.Description,Map": {
+    "en": "5e5f59e3",
+    "pl": "W Sun Haven dynia to tylko składnik ciasta, ale w Withergate jest symbolem wysokiej mody. Wymień ciężko zdobyte czerwone bilety na dyniowy wystrój domu i dołącz do świata wyrafinowanego gustu."
+  },
+  "RecordStore.Description,Map": {
+    "en": "a8be84e1",
+    "pl": "Ilu kupców może się pochwalić, że sprzedaje samą muzykę? Dla Arvela, właściciela sklepu z płytami w Sun Haven, to wystarczający powód, by prowadzić taki interes. To nie metalowe narzędzia ani wymyślne meble, ale sklep z płytami wnosi do miasteczka odrobinę duszy."
+  },
+  "RomanceStall.Description,Map": {
+    "en": "fd24d3d7",
+    "pl": "Jeśli chodzi o kilometry przejechane wozem, Cynthia jako jedyna mogłaby rywalizować nawet z Anne. \"Kupczyni miłości\" stoi na rynku w Sun Haven, zawsze gotowa do sprzedaży, i szerzy romantyzm, gdziekolwiek się pojawi... a złote monety też są całkiem miłe."
+  },
+  "Salon.Description,Map": {
+    "en": "b05d6b06",
+    "pl": "Salon w Sun Haven od dawna stoi opuszczony i niszczeje. Ktoś byłby skłonny go przejąć, ale przed otwarciem budynek trzeba wyremontować. Może znajdzie się ktoś, kto naprawi szkody..."
+  },
+  "Sewers.Description,Map": {
+    "en": "f482a91c",
+    "pl": "Withergate to rozległa metropolia zbudowana na bagnach, które nie nadawały się do zamieszkania. Aby je osuszyć i postawić miasto, wydrążono ogromną sieć kanałów, które odprowadzają muł i brud. Teoretycznie ktoś z zewnątrz mógłby przemknąć nimi obok strażników i dostać się do miasta, ale kto przy zdrowych zmysłach zrobiłby coś takiego?"
+  },
+  "ShangsBoat.Description,Map": {
+    "en": "85157a2a",
+    "pl": "Na tym potężnym okręcie wojennym Shang i jego najwierniejsi ludzie przepłynęli cały Wschodni Ocean. To nie bajeczny zamek ani luksusowa rezydencja, ale Shang i jego załoga mają gdzie złożyć głowy po długich dniach pracy, treningów i jedzenia ryb."
+  },
+  "SolonsSmithery.Description,Map": {
+    "en": "2bd7f8f5",
+    "pl": "Kuźnię Sun Haven wykuto prosto w skalistym zboczu góry. W środku pracuje Solon, jej szorstki właściciel, i jego młoda, pełna zapału uczennica Lynn. Od rana do wieczora rytmiczne uderzenia młotów mieszają się tu z zapachem roztopionego metalu."
+  },
+  "SunHavenBarracks.Description,Map": {
+    "en": "4ab53518",
+    "pl": "Sun Haven rzadko potrzebowało wojska, ale ostatnie pogłoski o miastach potworów i rozszerzającej się ciemności zagroziły spokojowi miasteczka. By zadbać o porządek, Wielka Armia zbudowała koszary na jego północnym krańcu. Ich kapitanem jest Nathaniel, który sumiennie szkoli siebie i swoich wiernych żołnierzy, by chronić Sun Haven przed każdym niebezpieczeństwem."
+  },
+  "SunHavenMarket.Description,Map": {
+    "en": "92fe1249",
+    "pl": "Targ w Sun Haven to idealne miejsce, by tacy kupcy jak Scott i Rex mogli ustawić wozy i sprzedawać swoje towary. W ostatnich latach ruch trochę zmalał, ale wciąż wiele dobrych rzeczy czeka tu na nowych właścicieli."
+  },
+  "SunHavenMines.Description,Map": {
+    "en": "055af3ed",
+    "pl": "Zanim powstało Sun Haven, były tu kopalnie. Wykuto je w ziemi przed wiekami, jeszcze zanim przybył wielki Smok Strażnik Elios. Nikt nie wie, jakie niebezpieczeństwa i cuda kryją się za pradawnymi, zamkniętymi bramami strzegącymi najgłębszych komnat..."
+  },
+  "SweetsStall.Description,Map": {
+    "en": "d44206d9",
+    "pl": "Cukiernicy i mistrzowie czekolady z Withergate nie cofnęli się przed niczym, by stworzyć najśmielsze i najpyszniejsze słodkości w całej krainie. Możesz uwierzyć nam na słowo albo użyć ust i przekonać się na własnym języku."
+  },
+  "Switcheroo.Description,Map": {
+    "en": "89f927a9",
+    "pl": "Masz bystre oko? Jet zaczarowuje trzy zwykłe cylindry, by z oszałamiającą szybkością zamieniały się miejscami. Wystarczy, że nie spuścisz wzroku z tego, pod którym jest laleczka! Proste, prawda? Prawda...?"
+  },
+  "Tavern.Description,Map": {
+    "en": "a3c27b9a",
+    "pl": "Mari, właścicielka karczmy, i jej mąż Ronald pracują od świtu do zmierzchu, by ulubione miejsce spotkań Sun Haven działało jak należy. Lubią je i miejscowi, i przejezdni, a każdy mieszkaniec miasteczka skieruje tu głodnego wędrowca."
+  },
+  "TestOfStrength.Description,Map": {
+    "en": "6d23745d",
+    "pl": "Chcesz zmierzyć swoją siłę? P.A.M z radością ugości każdego, kto zechce się sprawdzić. W końcu właśnie do tego została zaprogramowana P.A.M."
+  },
+  "TopisHome.Description": {
+    "en": "4874cf93",
+    "pl": "Mieszkają tu Tonya, pracowita listonoszka, i Giuseppe, artysta i tata na pełen etat. Przez chwilę myśleli o przeprowadzce do Wielkiego Miasta, ale szczęśliwa para uznała w końcu, że Sun Haven będzie idealnym miejscem do wychowania syna. Topi jest z tej decyzji bardzo zadowolony."
+  },
+  "TownHall.Description,Map": {
+    "en": "4b78a529",
+    "pl": "W siedzibie władz miasta często można spotkać Lucię albo Bernarda, którzy po godzinach pracują nad sprawami mieszkańców. To pierwszy budynek wzniesiony w Sun Haven, więc kolejne pokolenia dbają, by zachował się w jak najlepszym stanie."
+  },
+  "VaansHouse.Description,Map": {
+    "en": "e1b71a10",
+    "pl": "Kto by chciał mieszkać na ziemi? Gdy nadszedł czas, by Vaan zaczął życie na własny rachunek, ani myślał o grzybowych chatkach i domkach z pni, w których mieszkają inni w Nel'Vari. Młody uczeń Nivary podszedł do wielkiego drzewa rosnącego z dala od innych i zdecydował, że to tu powstanie jego nowy dom. Wielu wątpiło, czy to bezpieczne, ale Gorwin, elfi Starszy Nel'Vari, był rozbawiony i wspierał śmiałe ambicje młodego Elfa. Dziś Vaana co dzień budzą chłodny poranny wiatr i kołyszące się gałęzie. Dla niego to ideał."
+  },
+  "VivisHome.Description,Map": {
+    "en": "69f2ed3d",
+    "pl": "Vivi mieszka w namiocie koczowników, który pewnej nocy po prostu pojawił się w Sun Haven. Mało kto wie, po co przyjechała ta przebiegła Amari, ale Sun Haven zawsze chętnie wita nowych sąsiadów... nawet jeśli to niedoszli zabójcy."
+  },
+  "WesleysHouse.Description,Map": {
+    "en": "7a78e441",
+    "pl": "Wesley nigdy nie mieszkał zbyt daleko od Wielkiego Drzewa i zawsze odpowiadało mu mieszkanie tak blisko najświętszego drzewa Nel'Vari. Mało kogo zaprosił w odwiedziny, bo przyszłego Starszego rzadko interesuje coś tak trywialnego jak podejmowanie gości."
+  },
+  "WithergateAltarRoom.Description,Map": {
+    "en": "66a7aa81",
+    "pl": "Gdy Smok Księżyca został Strażnikiem Withergate, najpierw wyczarował smocze ołtarze, by poddani mogli składać mu dary. Dynus pragnie wszystkiego, co oferuje życie, a mało kto w Withergate potrafi dać potężnemu smokowi coś więcej niż od czasu do czasu bryłkę rudy gloritu. Dynus niecierpliwie czeka w swoim leżu na hołd godny Smoka Księżyca."
+  },
+  "WithergateApartments.Description,Map": {
+    "en": "1db42fd7",
+    "pl": "Z perspektywy czasu nie ma się czemu dziwić, ale w początkach Withergate nikt nie przypuszczał, że tak wiele potworów zechce zamieszkać w nowym mieście. Xyla znalazła genialne rozwiązanie: wielkie budynki pełne luksusowych apartamentów. Pomysł okazał się strzałem w dziesiątkę i nawet sama Xyla zajęła jeden z nich."
+  },
+  "WithergateCastle.Description,Map": {
+    "en": "a4d4bc8c",
+    "pl": "Po części królewski pałac, po części potężna twierdza. Zamek Withergate jest koroną Miasta Ciemności. Dawny Król Demonów Aster i Minos, wówczas książę, wydźwignęli go prosto z ziemi potężną magią. Dziś jest wiecznym świadectwem potęgi Demonów."
+  },
+  "WithergateGeneralStore.Description,Map": {
+    "en": "07746aa9",
+    "pl": "Withergate to miasto niezwykłych świateł i nowoczesnej kultury, więc w tutejszym sklepie wielobranżowym znajdziesz oczywiście najbardziej niezwykłe i nowoczesne meble. Prowadzi go Flemmett (kiedy akurat nie zarządza apartamentowcem...). Sklep jest otwarty całą noc, więc możesz zabrać do domu odrobinę stylu Withergate... o ile masz dość biletów."
+  },
+  "WithergateHatShop.Description,Map": {
+    "en": "1fec79b4",
+    "pl": "Co trzy głowy, to nie jedna. Tak przynajmniej powie ci Triberius, trójgłowy właściciel sklepu z kapeluszami w Withergate. Niełatwo sprzedawać nakrycia, które pasują na głowy, rogi, węże i maź tutejszych potworów, ale co trzy głowy, to nie jedna."
+  },
+  "WithergateMines.Description,Map": {
+    "en": "ed76dc91",
+    "pl": "Podziemny pociąg między Withergate a krainą Potworzyńców! To cud inżynierii i być może największe osiągnięcie Xyli. Porozmawiaj z widmowym konduktorem, rusz w drogę, wydobywaj niezwykłe potworne skały i zdobywaj cukierkowe klejnoty!"
+  },
+  "WithergatePetShop.Map": {
+    "en": "f2a01209",
+    "pl": "Szczeniaki i kotki sprzedają się same, ale potworne pupile? Niekoniecznie. Stworzenia ze sklepu w Withergate nie są może zbyt typowe jak na standardy Sun Haven, ale jeśli przymkniesz oko na ich dziwactwa, zyskasz pupila równie radosnego i wiernego jak każdy inny."
+  },
+  "WithergateSeamstress.Map": {
+    "en": "aab0228c",
+    "pl": "Podobno moda rodzi się w Wielkim Mieście. Może to i prawda, ale to w Withergate moda naprawdę <i>żyje</i>. Nikt w mieście nie tworzy nowych ubrań lepiej niż Arianella, choć trzeba przyznać, że trudno prześcignąć pająka w przędzeniu jedwabiu. Jeśli chcesz zmienić styl i spróbować potwornej mody, wskakuj na sieć Arianelli i wpadaj do środka. Spokojnie, nie klei się!"
+  },
+  "WornhardtsHouse.Map": {
+    "en": "24170538",
+    "pl": "Dom Wornhardta nazywają \"drugim szpitalem\" Sun Haven i każdy może do niego zajrzeć. Jedyny lekarz w mieście ma sporo na głowie. Jeśli czyjeś zdrowie wymaga wizyty domowej u samego doktora, na Wornhardta zawsze można liczyć."
+  },
+  "YourFarm.Map": {
+    "en": "c58aec18",
+    "pl": "Starsi mieszkańcy powiedzą ci, że farma w Sun Haven tętniła kiedyś życiem i świetnie prosperowała. Młodsi, że odkąd pamiętają, było tu puste pole. Cokolwiek z niej zrobisz, na pewno całe miasteczko będzie o tym mówić."
+  },
+  "YourFarm.NV.Map": {
+    "en": "c5891610",
+    "pl": "Cała gleba w elfim lesie jest bogata i służy roślinom, ale ten skrawek ziemi zawsze wydawał się wyjątkowo żyzny. Przez wiele pokoleń była tu farma, lecz ostatnio nikt w Nel'Vari nie chciał jej prowadzić. I tu zaczyna się twoja rola!"
+  },
+  "Museum.Description": {
+    "en": "54e9b7fa",
+    "pl": "Sun Haven istnieje od wielu lat i właśnie tutaj gromadzi historię 4 Regionów! Trójka pełnych pasji kustoszy zjeździła świat wzdłuż i wszerz, by muzeum rozkwitło. Jest tylko jeden kłopot. Ich zbiory mogą być niekompletne i przyda się pomoc, by przywrócić im dawną świetność."
+  },
+  "Sewer.Map": {
+    "en": "ae955140",
+    "pl": "Sun Haven zbudowano nad setkami kilometrów podziemnych tuneli, które wykopali pierwsi osadnicy. Dziś służą jako wygodna kanalizacja, a ludziom o mniej czystych rękach... jako miejsce, w którym mogą robić podejrzane interesy z dala od oczu władz."
+  },
+  "DugansDeadeye.Map": {
+    "en": "6c17ef24",
+    "pl": "Elfy słyną z sokolego wzroku i precyzji. Potwory z kolei zawsze chętnie pokazywały światu, kto naprawdę umie strzelać. Sprawdź swoją celność i udowodnij, że nikt ci nie dorówna!"
+  },
+  "TheCurioBazaar": {
+    "en": "f3de5faa",
+    "pl": "Bazar Osobliwości"
+  },
+  "TheCurioBazaar.Description": {
+    "en": "a1878c79",
+    "pl": "Towary z całego świata trafiają w ręce kupców Wielkiego Miasta, którzy sprzedają te egzotyczne cuda we wszystkich dzielnicach. Wiele z nich ląduje potem na zapchanych półkach trafnie nazwanego Bazaru Osobliwości, gdzie czekają na odsprzedaż. Oczywiście ze skromnym zyskiem."
+  },
+  "TheCurioBazaar.Map": {
+    "en": "2dd4cc57",
+    "pl": "Sklep wielobranżowy Wielkiego Miasta!"
+  },
+  "TheFinestThreads": {
+    "en": "f20c2584",
+    "pl": "Najlepsze Nici"
+  },
+  "TheFinestThreads.Description": {
+    "en": "ac2f8618",
+    "pl": "Mieszkańcy Wielkiego Miasta nie odmawiają sobie żadnych przyjemności, a zwłaszcza eleganckich ubrań. Najlepsze Nici wyznaczają kierunek w modzie, projektowaniu i nowoczesnym krawiectwie. Znajdziesz tu wszystko, co najgorętsze i najświeższe. W końcu Wielkie Miasto nie podąża za trendami, tylko je tworzy."
+  },
+  "TheFinestThreads.Map": {
+    "en": "9a1a151b",
+    "pl": "Najlepsze ubrania w okolicy!"
+  },
+  "TheGreatBoutique": {
+    "en": "6a1de326",
+    "pl": "Wielki Butik"
+  },
+  "TheGreatBoutique.Description": {
+    "en": "2d6b7c0d",
+    "pl": "W Wielkim Mieście kwiaty są towarem pożądanym przez tych, którzy chcą pochwalić się zamożnością albo po prostu ożywić dom odrobiną naturalnych barw. Sklep tak zasłynął ze sztuki układania kwiatów, że mieszkańcy nazwali go \"Wielkim Butikiem\" i stawiają na równi z największymi potęgami miasta."
+  },
+  "TheGreatBoutique.Map": {
+    "en": "fdf50f93",
+    "pl": "Wszystko, co kwitnie!"
+  },
+  "EndlessCuriosities": {
+    "en": "27067ed1",
+    "pl": "Niekończące się Ciekawostki"
+  },
+  "EndlessCuriosities.Description": {
+    "en": "cc892149",
+    "pl": "\"A co się stanie, jeśli zrobię to...?\" Te słowa przypisuje się pierwszym ludziom, którzy budowali cywilizację, jaką znamy dzisiaj. Zabawki i gry mogą wydawać się dziecinadą, ale sprytni mistrzowie zabawek wiedzą, że płomień ciekawości płonie najjaśniej, gdy się go podsyca."
+  },
+  "EndlessCuriosities.Map": {
+    "en": "54b77742",
+    "pl": "Zabawki, które budzą ciekawość!"
+  },
+  "TheGreatPotionShop": {
+    "en": "7ca75f2c",
+    "pl": "Wielki Sklep z Miksturami"
+  },
+  "TheGreatPotionShop.Description": {
+    "en": "68f941ea",
+    "pl": "Ludzie opanowali sztukę magii, by zbudować swoje cudowne miasto w chmurach, a dziś zbierają jej owoce w postaci wygodnych i łatwych w użyciu mikstur. Doświadczony mistrz eliksirów miesza je codziennie na świeżo. Ten jeden sklep zaspokaja większość magicznych potrzeb miasta."
+  },
+  "TheGreatPotionShop.Map": {
+    "en": "3e0ef4b4",
+    "pl": "Magiczne mikstury!"
+  },
+  "TheGreatSmithery": {
+    "en": "42884d4f",
+    "pl": "Wielka Kuźnia"
+  },
+  "TheGreatSmithery.Description": {
+    "en": "2fad5925",
+    "pl": "Podkowy, belki do wież, kute słupy latarni. Wszystko, czego potrzebuje miasto, powstaje tu przez całą dobę w nieustannym huku młotów o kowadła. Wielka Kuźnia jest dla miasta niezastąpiona. Gdyby kiedykolwiek musiała przerwać pracę, skończyłoby się to katastrofą."
+  },
+  "TheGreatSmithery.Map": {
+    "en": "7e7b2f63",
+    "pl": "Zbroje i broń najwyższej jakości!"
+  },
+  "HotBuns": {
+    "en": "d0050761",
+    "pl": "Gorące Bułeczki"
+  },
+  "HotBuns.Description": {
+    "en": "1e0d9f67",
+    "pl": "Mieszkańcy miasta są zajęci... i głodni. W natłoku spraw mogą szybko coś przekąsić dzięki niestrudzonym sprzedawcom z ruchomych wózków. Uwierz nam: jeśli w Wielkim Mieście coś da się zjeść, to na pewno jest na to wózek."
+  },
+  "HotBuns.Map": {
+    "en": "6e1e0325",
+    "pl": "Hot dogi dla wyluzowanych!"
+  },
+  "DapperDogs": {
+    "en": "bdb167a2",
+    "pl": "Eleganckie Hot Dogi"
+  },
+  "DapperDogs.Description": {
+    "en": "833d93c8",
+    "pl": "Uliczne jedzenie stało się nieodłączną częścią Wielkiego Miasta. Przy tak wielu ludziach z tak różnych środowisk było tylko kwestią czasu, aż jakiś przedsiębiorczy kucharz zaoferuje hot dogi dla bardziej wytwornych podniebień."
+  },
+  "DapperDogs.Map": {
+    "en": "3160be96",
+    "pl": "Dla tych, którzy mają droższy gust."
+  },
+  "GildedDogs": {
+    "en": "b3f5699e",
+    "pl": "Złocone Hot Dogi"
+  },
+  "GildedDogs.Description": {
+    "en": "3e64aa71",
+    "pl": "Klasy nie można kupić, ale bardzo wykwintne hot dogi JUŻ TAK. Bez względu na to, jak wysoko wycenisz smak, w tym mieście zawsze znajdzie się ktoś, kto tyle zapłaci."
+  },
+  "GildedDogs.Map": {
+    "en": "5f489170",
+    "pl": "Najwykwintniejszy hot dog twojego życia!"
+  },
+  "TeacupCafe": {
+    "en": "4b3133be",
+    "pl": "Kawiarnia Filiżanka"
+  },
+  "TeacupCafe.Description": {
+    "en": "9d96cc8d",
+    "pl": "Stylowa i zawsze gotowa obsłużyć spragnionych klientów Wielkiego Miasta. Choć mieści się w Dzielnicy Portowej, w tej uroczej kawiarni powstają jedne z najlepszych kofeinowych kompozycji w całym mieście."
+  },
+  "TeacupCafe.Map": {
+    "en": "78146384",
+    "pl": "Kawka na wynos!"
+  },
+  "TheGreatPetStore": {
+    "en": "6b762429",
+    "pl": "Wielki Sklep z Pupilami"
+  },
+  "TheGreatPetStore.Description": {
+    "en": "d075d908",
+    "pl": "Ludzie kochają urocze pupile. To takie proste. Słynny Wielki Sklep z Pupilami przeczesał świat w poszukiwaniu najsłodszych (i najlepiej się sprzedających) małych przyjaciół, których możesz zabrać do domu. Wszystko opiera się na jednej prostej i uniwersalnej prawdzie: kochasz urocze pupile."
+  },
+  "TheGreatPetStore.Map": {
+    "en": "fd2db634",
+    "pl": "Pupile z Wielkiego Miasta!"
+  },
+  "TheGreatBestiary": {
+    "en": "fa31daa9",
+    "pl": "Wielki Bestiariusz"
+  },
+  "TheGreatBestiary.Description": {
+    "en": "51ee0a44",
+    "pl": "Wielkie Miasto jest ogromne i mało kto ma ochotę przemierzać jego niekończące się ulice pieszo. Wielu mieszkańcom wystarcza transport publiczny. Ci, którzy mają pieniądze i żyłkę przygody, wolą jednak dosiąść wierzchowca wyhodowanego w Wielkim Mieście albo ulepszonego cudami techniki i potęgą magii."
+  },
+  "TheGreatBestiary.Map": {
+    "en": "e64e0abe",
+    "pl": "Wierzchowce z Wielkiego Miasta!"
+  },
+  "PlazaCoffee": {
+    "en": "b9c9ce81",
+    "pl": "Kawa na Placu"
+  },
+  "PlazaCoffee.Description": {
+    "en": "8cb25b0c",
+    "pl": "Nie ma mikstury bardziej magicznej niż kawa. Tak przynajmniej mówią mieszkańcy Wielkiego Miasta. Ten cenny napar rzadko sprzedaje się tu bez najlepszych śmietanek, aromatów i słodzików, a żaden sklep w mieście nie słynie z tego tak jak Kawa na Placu, która stoi w samym sercu słynnego Głównego Placu."
+  },
+  "PlazaCoffee.Map": {
+    "en": "11ce47ae",
+    "pl": "Kawa i jedzenie!"
+  },
+  "AbandonedOffice": {
+    "en": "dda977a7",
+    "pl": "Opuszczone biuro"
+  },
+  "AbandonedOffice.Description": {
+    "en": "c515099b",
+    "pl": "Stare biuro nad wodą, w którym chyba nikogo nie ma. Jeszcze jedna pamiątka po kurczącym się sektorze finansowym Dzielnicy Portowej."
+  },
+  "AbandonedOffice.Map": {
+    "en": "8ef1e1bb",
+    "pl": "Opuszczony biurowiec w dokach."
+  },
+  "ElyssiasApartment": {
+    "en": "ebee65db",
+    "pl": "Mieszkanie Elyssii"
+  },
+  "ElyssiasApartment.Description": {
+    "en": "539c2c6a",
+    "pl": "Jako absolwentka Wielkiej Akademii i członkini Zakonu Magów Elyssia ma darmowy pokój w domu akademickim. Magini Czasu ma ważniejsze ambicje niż własny dom, więc taki układ zupełnie jej odpowiada."
+  },
+  "ElyssiasApartment.Map": {
+    "en": "f9bb4278",
+    "pl": "Tu mieszka Elyssia!"
+  },
+  "TheGreatBookery": {
+    "en": "a5cac83a",
+    "pl": "Wielka Księgarnia"
+  },
+  "TheGreatBookery.Description": {
+    "en": "f411bbd8",
+    "pl": "Skrybowie z Wielkiego Miasta opanowali sztukę zaklinania mocy w słowach. Całą dobę tworzą księgi o niezwykłej potędze, które przekazują ogromną wiedzę i umiejętności rzemieślnikom i budowniczym miasta."
+  },
+  "TheGreatBookery.Map": {
+    "en": "bbb957e0",
+    "pl": "Księgi z Wielkiego Miasta!"
+  },
+  "BlazingBurger": {
+    "en": "75db7518",
+    "pl": "Płonący Burger"
+  },
+  "BlazingBurger.Description": {
+    "en": "9d779df7",
+    "pl": "Gdy Wielkie Miasto było zaledwie zbiorem kamiennych chat i drewnianych palisad, rodzącą się cywilizację trzymały przy życiu proste posiłki z mięsa i chleba. Dziś to metropolia na szczycie góry i pomnik zwycięstwa jej założycieli. A jednak wciąż można tu dostać \"prosty\" posiłek z mięsa i chleba. Dzisiejsi kucharze z każdym kotletem rzuconym na ruszt podtrzymują wielowiekową tradycję."
+  },
+  "BlazingBurger.Map": {
+    "en": "ab97f865",
+    "pl": "Burgery!"
+  },
+  "HatTasticHeadwear": {
+    "en": "6a5e3b32",
+    "pl": "Kapelusznikowo"
+  },
+  "HatTasticHeadwear.Description": {
+    "en": "35e8a261",
+    "pl": "Kapelusze są NA CZASIE. Ciekawe i intrygujące nakrycie głowy to kropka nad i w każdej stylizacji, a kapelusznicy z Wielkiego Miasta z dumą prezentują najnowsze dzieła w tym, co bez wątpienia uznasz za symulator kapeluszy nr 1 w wielkomiejskim klimacie."
+  },
+  "HatTasticHeadwear.Map": {
+    "en": "bea5d806",
+    "pl": "Kapelusze i nakrycia głowy!"
+  },
+  "ConesAndCream": {
+    "en": "fbab8096",
+    "pl": "Rożki i Lody"
+  },
+  "ConesAndCream.Description": {
+    "en": "55020823",
+    "pl": "Tworząc najpyszniejsze lody, mieszkańcy Wielkiego Miasta zrozumieli, że NIE MOŻE zabraknąć wafli: rożka, miseczki albo nawet rzadkiego rożka cukrowego. Dlatego Swirl, Chip i CeCe co rano zwijają świeże, idealne rożki, by lody smakowały wyśmienicie."
+  },
+  "ConesAndCream.Map": {
+    "en": "fc770d71",
+    "pl": "Proste i słodkie lody."
+  },
+  "ManaMadeCreamery": {
+    "en": "70e522fa",
+    "pl": "Lodziarnia z Many"
+  },
+  "ManaMadeCreamery.Description": {
+    "en": "16b8b0bc",
+    "pl": "Nasycanie jedzenia maną to dość nowy rozdział w sztuce kulinarnej. Mistrzowie lodów z Wielkiego Miasta odważnie wkroczyli na tę ścieżkę i zmienili klasyczne receptury w nasycone maną desery, które nadają nowe znaczenie słowu \"pyszne\"."
+  },
+  "ManaMadeCreamery.Map": {
+    "en": "f567de6b",
+    "pl": "Lody w wersji luksusowej!"
+  },
+  "GildedRestInn": {
+    "en": "ef303624",
+    "pl": "Gospoda Pozłacany Spoczynek"
+  },
+  "GildedRestInn.Description": {
+    "en": "71a2eca7",
+    "pl": "Ta niepozorna gospoda przy zabytkowym Głównym Placu Wielkiego Miasta działa od pokoleń. Ze względu na położenie i niską cenę Zakon Magów wynajął ci tu własny pokój, z którego możesz korzystać do woli. I to wszystko na ich koszt!"
+  },
+  "GildedRestInn.Map": {
+    "en": "bbe342a3",
+    "pl": "Twój dom w mieście!"
+  },
+  "GCBulletinBoard.Description": {
+    "en": "667a7243",
+    "pl": "W Wielkim Mieście jest mnóstwo ludzi, a to znaczy, że jest też mnóstwo osób, którym można pomóc! Najlepiej zacząć od tablicy ogłoszeń."
+  },
+  "GCBulletinBoard.Map": {
+    "en": "831894c2",
+    "pl": "Pomagaj mieszkańcom miasta i zdobywaj nagrody!"
+  },
+  "Teleporter": {
+    "en": "8b3e3428",
+    "pl": "Teleporter"
+  },
+  "Teleporter.Description": {
+    "en": "b716f141",
+    "pl": "Wielkie Miasto to rozległa metropolia, zbyt duża, by obejść ją pieszo. Aby ułatwić podróżowanie, Zakon Magów stworzył terminale teleportacyjne, które w mgnieniu oka przenoszą mieszkańców między dzielnicami."
+  },
+  "Teleporter.Map": {
+    "en": "e70298a8",
+    "pl": "Teleportuj się po Wielkim Mieście!"
+  },
+  "ThoriansOffice": {
+    "en": "8722f136",
+    "pl": "Biuro Thoriana"
+  },
+  "ThoriansOffice.Description": {
+    "en": "c0352633",
+    "pl": "Thorian przywykł do wygód Wielkiego Miasta, ale świetnie daje sobie radę także na brudnych ulicach Dzielnicy Portowej. Odkąd wyszło na jaw, że to on kradł artefakty, zostało mu tylko skromne biuro. Jemu i jego ostatecznym celom to jednak w zupełności wystarcza."
+  },
+  "ThoriansOffice.Map": {
+    "en": "6e5c7324",
+    "pl": "Tu mieszka Thorian!"
+  },
+  "ChipsChips": {
+    "en": "66a20b5f",
+    "pl": "Czekoladki Chipa"
+  },
+  "ChipsChips.Description": {
+    "en": "d82728f6",
+    "pl": "Dodatki zatopione w lodach były rewolucją: odrobina słodyczy w każdym kęsie! Kto mógł wpaść na tak genialny pomysł? Oczywiście magowie z Wielkiego Miasta, którzy latami pracowali nad czekoladą idealnie rozpływającą się w ustach! Dziś dodatki i polewy to standard, ale jeszcze niedawno były smakiem, jakiego nikt wcześniej nie znał."
+  },
+  "ChipsChips.Map": {
+    "en": "637dfb76",
+    "pl": "Lody z najlepszymi dodatkami."
+  },
+  "SwirlsAndTwirls": {
+    "en": "63343afc",
+    "pl": "Zakrętasy i Zawijasy"
+  },
+  "SwirlsAndTwirls.Description": {
+    "en": "e9462676",
+    "pl": "Mało kto wie, że ludzie wynaleźli maszyny do zamrażania wody w dużej mierze po to, by szybko i wygodnie robić świeże lody. Choć technologię tę wykorzystano w wielu dziedzinach, produkcja lodów do dziś pozostaje jednym z głównych zastosowań lodu z takich maszyn."
+  },
+  "SwirlsAndTwirls.Map": {
+    "en": "e411c3b9",
+    "pl": "Idealnie zakręcone lody."
+  },
+  "ScholarsDormitories .Map": {
+    "en": "ba45a109",
+    "pl": "Dom akademicki"
+  }
+}

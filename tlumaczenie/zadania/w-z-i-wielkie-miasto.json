@@ -1,0 +1,1234 @@
+{
+  "Quest.WiltsMedicine.Description": {
+    "en": "94fa3edb",
+    "pl": "Iris zaklęła duszosok, który ode mnie dostała. Mogę już \"nałożyć\" go na Wilta, co powinno rozwiązać jego problem. Muszę do niego iść i mu pomóc."
+  },
+  "Quest.WiltsMedicine.Name": {
+    "en": "a9eb60f3",
+    "pl": "Lekarstwo dla Wilta"
+  },
+  "Quest.WiltsMedicine.OverrideTurnInText": {
+    "en": "c2d5636c",
+    "pl": "Zanieś Wiltowi zaklęty duszosok"
+  },
+  "Quest.WindmillRepair.BBDescription": {
+    "en": "b92df5c7",
+    "pl": "O tej porze roku wiatraki wokół Sun Haven wymagają drobnej konserwacji. To chyba jesienne wiatry tak dają im w kość. Naprawą zajmę się sam, potrzebuję tylko, żeby ktoś przyniósł mi <color=#39CCFF>10 drewnianych desek</color>."
+  },
+  "Quest.WindmillRepair.Description": {
+    "en": "03365a7c",
+    "pl": "Wornhardt chce zakonserwować miejscowe wiatraki. Przynieś mu <color=#39CCFF>10 drewnianych desek</color>."
+  },
+  "Quest.WindmillRepair.EndText": {
+    "en": "c7dc2dd2",
+    "pl": "O! Deski, o które prosiłem? Dziękuję! Heh... nie, naprawa wiatraków zupełnie mi nie przeszkadza. Ktoś musi to robić, prawda? Oto zapłata, należy ci się."
+  },
+  "Quest.WindmillRepair.Name": {
+    "en": "9b1093e0",
+    "pl": "Naprawa wiatraków"
+  },
+  "Quest.WindmillRepair.OverrideTurnInText": {
+    "en": "8afa0141",
+    "pl": "Przynieś Wornhardtowi 10 drewnianych desek"
+  },
+  "Quest.WinterDessert.BBDescription": {
+    "en": "c25c178c",
+    "pl": "Obiecałam Podowi, że zrobię jego ulubiony zimowy deser. Uwielbia pudding bananowy, ale tylko taki z brr-nanów! Czy mogę kogoś prosić o przyniesienie <color=#39CCFF>4 brr-nanów</color>? Oczywiście zapłacę."
+  },
+  "Quest.WinterDessert.Description": {
+    "en": "5226e774",
+    "pl": "Kara chce zrobić Podowi jego ulubiony zimowy deser. Potrzebuje <color=#39CCFF>4 brr-nanów</color>."
+  },
+  "Quest.WinterDessert.EndText": {
+    "en": "ce3b14d8",
+    "pl": "Czy to brr-nany, o które prosiłam? Dziękuję! Powiem Podowi, że to dzięki tobie ma swój deser. Proszę, oto zapłata."
+  },
+  "Quest.WinterDessert.Name": {
+    "en": "7ab2dbcf",
+    "pl": "Zimowy deser"
+  },
+  "Quest.WinterDessert.OverrideTurnInText": {
+    "en": "750131ae",
+    "pl": "Przynieś Karze 4 brr-nany"
+  },
+  "Quest.WitchyRecipe.BBDescription": {
+    "en": "2194a62d",
+    "pl": "PILNIE PROSZĘ O: <color=#39CCFF>2 liście Listka</color> do nowego przepisu na miksturę."
+  },
+  "Quest.WitchyRecipe.Description": {
+    "en": "0878c009",
+    "pl": "Zbierz <color=#39CCFF>2 liście Listka</color> do nowego przepisu Catherine na miksturę."
+  },
+  "Quest.WitchyRecipe.EndText": {
+    "en": "8154d868",
+    "pl": "Świetnie się nadadzą, dziękuję, XX. Proszę, weź to za pomoc. Naprawdę to doceniam!"
+  },
+  "Quest.WitchyRecipe.Name": {
+    "en": "46024bd7",
+    "pl": "Przepis czarownicy"
+  },
+  "Quest.WoodYouHelp.BBDescription": {
+    "en": "fa077ed8",
+    "pl": "Kończy mi się <color=#3969ff>twarde drewno</color> na kostury! Chcę utrzymać produkcję, ale do tego potrzebuję <color=#3969ff>20 sztuk twardego drewna</color>. Zapłata przy odbiorze towaru."
+  },
+  "Quest.WoodYouHelp.Description": {
+    "en": "72a0dff3",
+    "pl": "Lana potrzebuje <color=#3969ff>twardego drewna</color> na kostury. Przynieś jej <color=#3969ff>20 sztuk twardego drewna</color>."
+  },
+  "Quest.WoodYouHelp.EndText": {
+    "en": "c26ea288",
+    "pl": "Doskonale! Kosturów na sprzedaż mi teraz nie zabraknie. Dziękuję i proszę, weź to w nagrodę."
+  },
+  "Quest.WoodYouHelp.Name": {
+    "en": "0d45d153",
+    "pl": "Pomocne drewno"
+  },
+  "Quest.WoopWoop.BBDescription": {
+    "en": "92218511",
+    "pl": "Przyjaciele! Potrzebuję pomocy! Pupile w moim sklepie gryzą wszystkie meble. Chcę im dać coś, w co mogą wbić zęby, ale żeby mój fotel nie skończył jako pogryzione strzępy. Gdybym miał trochę <color=#3969ff>wełny</color>, zrobiłbym ładne kocyki do żucia! <color=#3969ff>15 sztuk wełny</color> wystarczy, tylko skąd wziąć wełnę pod wodą?!"
+  },
+  "Quest.WoopWoop.Description": {
+    "en": "794d5420",
+    "pl": "Pan Woopers potrzebuje <color=#3969ff>wełny</color> na kocyki do żucia dla pupili w swoim sklepie. Przynieś mu <color=#3969ff>15 sztuk wełny</color>, żeby mógł je zrobić."
+  },
+  "Quest.WoopWoop.EndText": {
+    "en": "e64f485f",
+    "pl": "Hurra! Mam wełnę! Teraz mogę zrobić pupilom kocyki do żucia! Tylko... Jak się robi z wełny szmatki do żucia? Hmm... No trudno! Weź to w podzięce za tę piękną wełnę!"
+  },
+  "Quest.WoopWoop.Name": {
+    "en": "769b6eba",
+    "pl": "Łup łup"
+  },
+  "Quest.WornhardtHasAGift": {
+    "en": "3fb1ad96",
+    "pl": "Wornhardt ma prezent!"
+  },
+  "Quest.WornhardtMarriage.Description": {
+    "en": "89f9039d",
+    "pl": "Bierzesz ślub z Wornhardtem! O 16:00 spotkaj się na rynku z Bernardem, by wziąć udział w ceremonii."
+  },
+  "Quest.WornhardtMarriage.Name": {
+    "en": "3fe265a2",
+    "pl": "Ślub z Wornhardtem"
+  },
+  "Quest.WornhardtsPaperweights.BBDescription": {
+    "en": "2e698975",
+    "pl": "Jeśli ktoś ma czas, przydałaby mi się pomoc w utrzymaniu porządku w gabinecie. Uwielbiam pracować przy otwartym oknie, ale wiatr ciągle zdmuchuje mi papiery na podłogę. Czy ktoś mógłby przynieść mi <color=#39CCFF>5 kamieni</color>, żeby je przycisnąć? Byłoby super!"
+  },
+  "Quest.WornhardtsPaperweights.Description": {
+    "en": "65e6a0f2",
+    "pl": "Doktor Wornhardt potrzebuje pomocy w utrzymaniu porządku w gabinecie. Przynieś mu <color=#39CCFF>5 kamieni</color>, żeby wiatr nie rozwiewał mu papierów. Kamienie znajdziesz w kopalni."
+  },
+  "Quest.WornhardtsPaperweights.EndText": {
+    "en": "166e035d",
+    "pl": "Hej, moje <color=#39CCFF>kamienie</color>! Wielkie dzięki. To się nazywa dobre sąsiedztwo."
+  },
+  "Quest.WornhardtsPaperweights.Name": {
+    "en": "ee664b52",
+    "pl": "Przyciski do papieru"
+  },
+  "Quest.WornhardtsSupplies.BBDescription": {
+    "en": "d670a192",
+    "pl": "Szpital potrzebuje waszej pomocy!\nJeśli ktoś ma wolną chwilę, bardzo przyda mi się pomoc z zaopatrzeniem. W szpitalu prawie całkiem skończyły się szpatułki do gardła. Jeśli ktoś dostarczy mi <color=#39CCFF>25 kłód</color>, już nigdy mi ich nie zabraknie! Z góry dziękuję!"
+  },
+  "Quest.WornhardtsSupplies.Description": {
+    "en": "7560dbbf",
+    "pl": "W szpitalu brakuje szpatułek do gardła. Przynieś doktorowi Wornhardtowi <color=#39CCFF>25 kłód</color>, by nigdy więcej się nie skończyły."
+  },
+  "Quest.WornhardtsSupplies.EndText": {
+    "en": "08c67c98",
+    "pl": "Czy to kłody, których potrzebowałem? Teraz szpitalowi już nigdy nie zabraknie szpatułek! Prawdę mówiąc, chyba trochę przesadziłem z liczbą tych kłód...[]No nic, dzięki, że można na ciebie liczyć!"
+  },
+  "Quest.WornhardtsSupplies.Name": {
+    "en": "24df65d1",
+    "pl": "Zapasy dla Wornhardta"
+  },
+  "Quest.WornhardtWantsCheese.D": {
+    "en": "1aaab44f",
+    "pl": "Hej, kochanie! Przepraszam, że zawracam głowę, ale mam prośbę. A właściwie to <i>Charlie</i> ma prośbę!"
+  },
+  "Quest.WornhardtWantsCheese.Description": {
+    "en": "bb72aab8",
+    "pl": "Mój drogi mąż Wornhardt chce <color=#39CCFF>sera</color> dla Charliego. Muszę mu trochę przynieść!"
+  },
+  "Quest.WornhardtWantsCheese.EndText": {
+    "en": "f2606b04",
+    "pl": "Mało kto zrobiłby prezent myszy. Jesteś naprawdę cudowną osobą, XX. Kocham cię!"
+  },
+  "Quest.WornhardtWantsCheese.ItemRequirements": {
+    "en": "ffe98baa",
+    "pl": "Zdobądź dla Wornhardta ser!"
+  },
+  "Quest.WornhardtWantsCheese.Name": {
+    "en": "d937ef54",
+    "pl": "Wornhardt chce sera!"
+  },
+  "Quest.WornhardtWantsCheese.O1": {
+    "en": "de4a7bc4",
+    "pl": "Mysz Charlie?"
+  },
+  "Quest.WornhardtWantsCheese.O1a": {
+    "en": "b461d6aa",
+    "pl": "No, skoro to dla Charliego..."
+  },
+  "Quest.WornhardtWantsCheese.O1b": {
+    "en": "83c3520c",
+    "pl": "Nie mam czasu na szukanie sera."
+  },
+  "Quest.WornhardtWantsCheese.OverrideTurnInText": {
+    "en": "86467129",
+    "pl": "Przynieś Wornhardtowi ser!"
+  },
+  "Quest.WornhardtWantsCheese.R1": {
+    "en": "8b7f3f7c",
+    "pl": "Heh, zgadza się. Chciałem zrobić Charliemu przyjemność, więc zastanawiałem się, czy pomożesz mi zdobyć dla niego kawałek <color=#39CCFF>sera</color>?"
+  },
+  "Quest.WornhardtWantsCheese.R1a": {
+    "en": "ade31dd5",
+    "pl": "Heh, dzięki, że spełniasz moją zachciankę. No i Charlie będzie cię kochał do końca życia, zupełnie jak ja!"
+  },
+  "Quest.WornhardtWantsCheese.R1b": {
+    "en": "7e7c8091",
+    "pl": "Ach, nic nie szkodzi. Wymyślę dla Charliego coś innego."
+  },
+  "Quest.Xyla": {
+    "en": "c659e545",
+    "pl": "Xyla ma prezent!"
+  },
+  "Quest.XylaMarriage.Description": {
+    "en": "71a1c851",
+    "pl": "Bierzesz ślub z Xylą! O 16:00 spotkaj się na rynku z Bernardem, by wziąć udział w ceremonii."
+  },
+  "Quest.XylaMarriage.Name": {
+    "en": "75d46853",
+    "pl": "Ślub z Xylą"
+  },
+  "Quest.XylaWantsConcrete.D": {
+    "en": "e5bf875a",
+    "pl": "O, tu jesteś, XX..."
+  },
+  "Quest.XylaWantsConcrete.Description": {
+    "en": "1db4bdba",
+    "pl": "Moja droga żona Xyla chce betonu. Muszę jej przynieść <color=#39CCFF>3 oczyszczone betony</color>!"
+  },
+  "Quest.XylaWantsConcrete.EndText": {
+    "en": "a90cfd8c",
+    "pl": "Ach, i to beton wysokiej jakości. Dzięki, że to dla mnie załatwiasz, skarbie. Naprawdę tego potrzebowałam."
+  },
+  "Quest.XylaWantsConcrete.ItemRequirements": {
+    "en": "65c0bd9a",
+    "pl": "Zdobądź dla Xyli beton!"
+  },
+  "Quest.XylaWantsConcrete.Name": {
+    "en": "df2ffe26",
+    "pl": "Xyla chce betonu!"
+  },
+  "Quest.XylaWantsConcrete.O1": {
+    "en": "d1a3000b",
+    "pl": "C-czemu tak na mnie patrzysz?"
+  },
+  "Quest.XylaWantsConcrete.O1a": {
+    "en": "cb2b7bfe",
+    "pl": "Dobrze, już dobrze. Idę."
+  },
+  "Quest.XylaWantsConcrete.O1b": {
+    "en": "bd7a6510",
+    "pl": "Nie, dzięki, mam za dużo pracy."
+  },
+  "Quest.XylaWantsConcrete.OverrideTurnInText": {
+    "en": "a5fd99a6",
+    "pl": "Przynieś Xyli beton!"
+  },
+  "Quest.XylaWantsConcrete.R1": {
+    "en": "d0a02628",
+    "pl": "Bo potrzebuję od ciebie drobnej przysługi. Będziesz dla mnie tak miłym skarbem i przyniesiesz mi beton? W Sun Haven nigdzie go nie ma.[]Tylko 3 <color=#39CCFF>oczyszczone betony</color>, mój pieszczoszku."
+  },
+  "Quest.XylaWantsConcrete.R1a": {
+    "en": "faf641d6",
+    "pl": "Jakie to posłuszne! Właśnie to UWIELBIAM!"
+  },
+  "Quest.XylaWantsConcrete.R1b": {
+    "en": "2cc0708e",
+    "pl": "Ech. Każesz mi czekać? Powinnam cię za to ugryźć."
+  },
+  "Quest.YourEndOfTheDeal.Description": {
+    "en": "11ea1c8c",
+    "pl": "Winogrona wyrosły, więc muszę zebrać 40 sztuk, wrócić do karczmy i porozmawiać z Edwinem o jego rachunku."
+  },
+  "Quest.YourEndOfTheDeal.ItemRequirements": {
+    "en": "0a051a7e",
+    "pl": "Zbierz winogrona"
+  },
+  "Quest.YourEndOfTheDeal.Name": {
+    "en": "370bfbe4",
+    "pl": "Umowa to umowa"
+  },
+  "Quest.YourEndOfTheDeal.OverrideTurnInText": {
+    "en": "833c8125",
+    "pl": "Przynieś winogrona Edwinowi"
+  },
+  "Quest.YourNewFarm.Name": {
+    "en": "2f769d18",
+    "pl": "Twoja nowa farma"
+  },
+  "Quest.YourNewFarm.OverrideTurnInText": {
+    "en": "d6be1d44",
+    "pl": "Porozmawiaj z Gorwinem, starszym elfów"
+  },
+  "Quest.YourNewFarm.ProgressRequirements": {
+    "en": "9d8676e0",
+    "pl": "Zasadź 10 nasion żołędzi"
+  },
+  "Quest.YouScratchMyBack.BBDescription": {
+    "en": "00a742f6",
+    "pl": "Ratunku! Rozpaczliwie potrzebuję <color=#39CCFF>drapaczki do pleców</color>! Trudno mi samej podrapać się po skrzydłach, ale Fidget mówi, że ma do swoich <color=#39CCFF>drapaczkę do pleców</color>. Proszę, odbierzcie od niego tę drapaczkę i szybko mi ją przynieście!"
+  },
+  "Quest.YouScratchMyBack.Description": {
+    "en": "feed62a0",
+    "pl": "Drapaczka dla Faeyon:\nOdbierz od Fidgeta <color=#39CCFF>drapaczkę do pleców</color> i zanieś ją Faeyon, by podrapała się po skrzydłach."
+  },
+  "Quest.YouScratchMyBack.DialogueOverride": {
+    "en": "a4093be4",
+    "pl": "No nareszcie! Szukam Faeyon, ale nigdzie jej nie słyszę! Proszę, to drapaczka, której potrzebuje. Dzięki, że ją zaniesiesz!"
+  },
+  "Quest.YouScratchMyBack.EndText": {
+    "en": "10c5822a",
+    "pl": "Och, dzięki niebiosom, <color=#39CCFF>drapaczka do pleców</color>, o której mówił Fidget![]Och, co za ulga...[]Proszę, XX, przyjmij nagrodę za fatygę. Zaufaj mi, to było warte każdego biletu."
+  },
+  "Quest.YouScratchMyBack.Name": {
+    "en": "ec5f221d",
+    "pl": "Ręka rękę drapie..."
+  },
+  "Quest.Zaria": {
+    "en": "f315d549",
+    "pl": "Zaria ma prezent!"
+  },
+  "Quest.ZariaMarriage.Description": {
+    "en": "7458394c",
+    "pl": "Bierzesz ślub z Zarią! O 16:00 spotkaj się na rynku z Bernardem, by wziąć udział w ceremonii."
+  },
+  "Quest.ZariaMarriage.Name": {
+    "en": "460f0f1a",
+    "pl": "Ślub z Zarią"
+  },
+  "Quest.ZariaWantsEggs.Description": {
+    "en": "be019c5c",
+    "pl": "Moja droga żona Zaria ma ochotę na <color=#3969ff>ciasto cytrynowe</color>. Muszę jej takie upiec."
+  },
+  "Quest.ZariaWantsEggs.Dialogue.Dialogue": {
+    "en": "c3497c31",
+    "pl": "Hej... XX. Mogę cię o coś prosić?"
+  },
+  "Quest.ZariaWantsEggs.Dialogue.Option1": {
+    "en": "535693c5",
+    "pl": "Możesz mnie prosić, o co chcesz."
+  },
+  "Quest.ZariaWantsEggs.Dialogue.Option1a": {
+    "en": "9b436258",
+    "pl": "Jasne, przyniosę ci ciasto cytrynowe."
+  },
+  "Quest.ZariaWantsEggs.Dialogue.Option1b": {
+    "en": "b07a6d43",
+    "pl": "Mam ważniejsze sprawy niż ciasto, przepraszam."
+  },
+  "Quest.ZariaWantsEggs.Dialogue.Response1": {
+    "en": "d5527bbe",
+    "pl": "Heh, trochę trudno mi uwierzyć, że dosłownie o <i>wszystko</i>, ale nie będę narzekać na taki zapał do pomocy. Jeśli to nie puste słowa, to może załatwisz mi <color=#3969ff>ciasto cytrynowe</color>? No co? Po prostu mam ochotę na ciasto cytrynowe. Co w tym śmiesznego? Grr..."
+  },
+  "Quest.ZariaWantsEggs.Dialogue.Response1a": {
+    "en": "1d4df7b9",
+    "pl": "Czyli wystarczyło poprosić, hę? Mogłam się domyślić, że chętnie mi pomożesz."
+  },
+  "Quest.ZariaWantsEggs.Dialogue.Response1b": {
+    "en": "3202ec4c",
+    "pl": "Jasne. To tylko ciasto, przecież to nic ważnego. Zapomnij."
+  },
+  "Quest.ZariaWantsEggs.EndText": {
+    "en": "a1bbe49f",
+    "pl": "Czyżbym czuła ciasto cytrynowe? Nie wiem czemu, ale było mi głupio prosić cię o ciasto. Tak długo byłam zdana tylko na siebie... Mieć kogoś, kogo mogę poprosić o pomoc, to...[]...Ech, zapomnij. Dziękuję za ciasto, XX. Kocham cię."
+  },
+  "Quest.ZariaWantsEggs.ItemRequirements": {
+    "en": "6426330b",
+    "pl": "Zdobądź dla Zarii ciasto cytrynowe!"
+  },
+  "Quest.ZariaWantsEggs.Name": {
+    "en": "e152d35f",
+    "pl": "Zaria chce ciasta!"
+  },
+  "Quest.ZariaWantsEggs.OverrideTurnInText": {
+    "en": "d14d19fb",
+    "pl": "Przynieś Zarii ciasto cytrynowe!"
+  },
+  "Quest.FurnitureFestival.Spring": {
+    "en": "b9fac9a2",
+    "pl": "Festiwal Mebli (wiosna)"
+  },
+  "Quest.FurnitureFestival.Summer": {
+    "en": "92d40797",
+    "pl": "Festiwal Mebli (lato)"
+  },
+  "Quest.FurnitureFestival.Fall": {
+    "en": "d02b7723",
+    "pl": "Festiwal Mebli (jesień)"
+  },
+  "Quest.FurnitureFestival.Winter": {
+    "en": "bb259181",
+    "pl": "Festiwal Mebli (zima)"
+  },
+  "Quest.FurnitureFest.Dialogue": {
+    "en": "e7c48418",
+    "pl": "Witaj, XX! Wybierasz się na nasz wspaniały <color=#39CCFF>Festiwal Mebli</color>? Będzie MNÓSTWO sprzedawców, a nawet aukcja na żywo! Zanim pójdziesz, sprawdź, czy masz przy sobie dużo pieniędzy!"
+  },
+  "Quest.FurnitureFest.Dialogue2": {
+    "en": "4ba2df9e",
+    "pl": "Doskonale! No to w drogę, XX."
+  },
+  "Quest.FurnitureFest.Dialogue4": {
+    "en": "ea1652f3",
+    "pl": "Wróć do mnie, gdy zechcesz iść, XX."
+  },
+  "Quest.PreFurnitureFestival1.Description": {
+    "en": "344cc5c8",
+    "pl": "Jutro Festiwal Mebli! Nie spóźnij się, zaczyna się o 12:00. Aby rozpocząć zabawę, znajdź Bernarda na rynku (przed ratuszem)."
+  },
+  "Quest.AttendFurnitureFestival.OverrideTurnInText": {
+    "en": "46a09bdd",
+    "pl": "Festiwal Mebli już jutro!"
+  },
+  "Quest.PreFurnitureFestival2.Description": {
+    "en": "97b38818",
+    "pl": "Dzisiaj Festiwal Mebli! Nie spóźnij się, zaczyna się po 12:00. Aby rozpocząć zabawę, znajdź Bernarda na rynku (przed ratuszem)."
+  },
+  "Quest.SnowFestival": {
+    "en": "6794bad9",
+    "pl": "Idź na bitwę na śnieżki"
+  },
+  "Quest.SnowFestival.Description": {
+    "en": "e4f08aa0",
+    "pl": "Dzisiaj wielka bitwa na śnieżki! Nie spóźnij się, zaczyna się po 12:00. Aby rozpocząć zabawę, znajdź Bernarda na rynku (przed ratuszem)."
+  },
+  "Quest.MushroomFestival.Name": {
+    "en": "bcaf1a4e",
+    "pl": "Idź na Festiwal Grzybów"
+  },
+  "Quest.MushroomFestival1.Description": {
+    "en": "219bb65d",
+    "pl": "Jutro Festiwal Grzybów! Nie spóźnij się, zaczyna się po 12:00. Aby rozpocząć zabawę, znajdź Cordi na rynku (przed ratuszem)."
+  },
+  "Quest.MushroomFestival1.OverrideTurnInText": {
+    "en": "bca70bd4",
+    "pl": "Festiwal Grzybów już jutro!"
+  },
+  "Quest.MushroomFestival2.Description": {
+    "en": "0fc4b1b8",
+    "pl": "Dzisiaj Festiwal Grzybów! Nie spóźnij się, zaczyna się po 12:00. Aby rozpocząć zabawę, znajdź Cordi na rynku (przed ratuszem)."
+  },
+  "Quest.MushroomFestival2.OverrideTurnInText": {
+    "en": "3cfbc8ed",
+    "pl": "Po 12:00 porozmawiaj z Cordi na rynku."
+  },
+  "Quest.PetFestival.Name": {
+    "en": "34c97577",
+    "pl": "Idź na wyścig pupili"
+  },
+  "Quest.PetFestival1.Description": {
+    "en": "965ecd19",
+    "pl": "Jutro wyścig pupili! Nie spóźnij się, zaczyna się po 12:00. Aby rozpocząć zabawę, znajdź Bernarda na rynku (przed ratuszem)."
+  },
+  "Quest.PetFestival.OverrideTurnInText": {
+    "en": "02d25ce0",
+    "pl": "Wyścig pupili już jutro!"
+  },
+  "Quest.PetFestival2.Description": {
+    "en": "aed6d33b",
+    "pl": "Dzisiaj wyścig pupili! Nie spóźnij się, zaczyna się po 12:00. Aby rozpocząć zabawę, znajdź Bernarda na rynku (przed ratuszem)."
+  },
+  "Quest.GardenFestival.Name": {
+    "en": "9ea3c978",
+    "pl": "Idź na Festiwal Ogrodów"
+  },
+  "Quest.GardenFestival1.Description": {
+    "en": "9ad20626",
+    "pl": "Jutro Festiwal Ogrodów! Nie spóźnij się, zaczyna się po 12:00. Aby rozpocząć zabawę, znajdź Catherine na rynku (przed ratuszem)."
+  },
+  "Quest.GardenFestival1.OverrideTurnInText": {
+    "en": "b876d9e1",
+    "pl": "Festiwal Ogrodów już jutro!"
+  },
+  "Quest.GardenFestival2.Description": {
+    "en": "d75a5be4",
+    "pl": "Dzisiaj Festiwal Ogrodów! Nie spóźnij się, zaczyna się po 12:00. Aby rozpocząć zabawę, znajdź Catherine na rynku (przed ratuszem)."
+  },
+  "Quest.GardenFestival2OverrideTurnInText": {
+    "en": "1caa4b20",
+    "pl": "Po 12:00 porozmawiaj z Catherine na rynku."
+  },
+  "Quest.Witherball.Name": {
+    "en": "f4534bc0",
+    "pl": "Idź na Witherball"
+  },
+  "Quest.Witherball1.Description": {
+    "en": "89af2c40",
+    "pl": "Jutro Witherball! Nie spóźnij się, zaczyna się po 18:00. Idź do zamku Withergate i znajdź zamkowego służącego."
+  },
+  "Quest.Witherball1.OverrideTurnInText": {
+    "en": "31830ff3",
+    "pl": "Witherball już jutro!"
+  },
+  "Quest.Witherball2.Description": {
+    "en": "6c4975e5",
+    "pl": "Dzisiaj Witherball! Nie spóźnij się, zaczyna się po 18:00. Idź do zamku Withergate i znajdź zamkowego służącego."
+  },
+  "Quest.Witherball2OverrideTurnInText": {
+    "en": "3508bed1",
+    "pl": "Po 18:00 porozmawiaj z zamkowym służącym przed zamkiem Withergate."
+  },
+  "Quest.Witherball3OverrideTurnInText": {
+    "en": "db866b6c",
+    "pl": "Baw się dobrze na Witherballu!"
+  },
+  "Quest.Witherball0.Name": {
+    "en": "a26fef6f",
+    "pl": "Zbliża się Witherball!"
+  },
+  "Quest.Witherball0.Description": {
+    "en": "c31f4aaf",
+    "pl": "Witherball odbywa się 7. dnia jesieni po 18:00. Przyjdź wtedy do zamku Withergate i porozmawiaj z zamkowym służącym."
+  },
+  "Quest.SnaccoonFestival.Name": {
+    "en": "2eb5ed25",
+    "pl": "Idź na Festiwal Snaccoonów"
+  },
+  "Quest.SnaccoonFestival1.Description": {
+    "en": "ea867520",
+    "pl": "Jutro Festiwal Snaccoonów! Nie spóźnij się, zaczyna się po 12:00. Lily będzie czekać na ciebie na farmie w Nel'Vari i zaprowadzi cię na miejsce."
+  },
+  "Quest.SnaccoonFestival1.OverrideTurnInText": {
+    "en": "04012784",
+    "pl": "Festiwal Snaccoonów już jutro!"
+  },
+  "Quest.SnaccoonFestival2.Description": {
+    "en": "c9ca5d9e",
+    "pl": "Dzisiaj Festiwal Snaccoonów! Nie spóźnij się, zaczyna się po 12:00. Lily będzie czekać na ciebie na farmie w Nel'Vari i zaprowadzi cię na miejsce."
+  },
+  "Quest.SnaccoonFestival2OverrideTurnInText": {
+    "en": "7cc19247",
+    "pl": "Po 12:00 porozmawiaj z Lily na swojej farmie w Nel'Vari."
+  },
+  "Quest.SnaccoonFestival0.Name": {
+    "en": "0b07e016",
+    "pl": "Nadchodzi święto snaccoonów"
+  },
+  "Quest.SnaccoonFestival0.Description": {
+    "en": "1ac557cd",
+    "pl": "Festiwal Snaccoonów odbywa się 7. dnia zimy po 12:00. Lily będzie czekać na ciebie na farmie w Nel'Vari i zaprowadzi cię na miejsce."
+  },
+  "Quest.ZariaHasAGift": {
+    "en": "f315d549",
+    "pl": "Zaria ma prezent!"
+  },
+  "Quest.KarishHasAGift": {
+    "en": "d3905f0e",
+    "pl": "Karish ma prezent!"
+  },
+  "Quest.ASistersGift.BBDescription": {
+    "en": "deb36f43",
+    "pl": "Moja siostra Elyandra robi prezent dla mojej drugiej siostry, Alyandry. Obiecałam pomóc, ale gdy Elyandra powiedziała, że potrzebuje na niego <color=#3969ff>jedwabiu</color> i <color=#3969ff>tkanin</color>, zrozumiałam, że sama ich nie zdobędę. Czy jakaś dobra dusza przyniesie mi <color=#3969ff>10 sztuk jedwabiu</color> i <color=#3969ff>10 tkanin</color>?"
+  },
+  "Quest.ASistersGift.Description": {
+    "en": "0a4f503b",
+    "pl": "Ilyandra prosi o pomoc w zdobyciu <color=#3969ff>jedwabiu</color> i <color=#3969ff>tkanin</color>. Przynieś jej <color=#3969ff>10 sztuk jedwabiu</color> i <color=#3969ff>10 tkanin</color>... O ile połapiesz się, która siostra jest która!"
+  },
+  "Quest.ASistersGift.EndText": {
+    "en": "a43447a0",
+    "pl": "Jak cudownie! Zaraz zaniosę to mojej siostrze Alyandrze! ...A może to Elyandra robiła prezent? Ojej... No nic, oto odpowiednia nagroda!"
+  },
+  "Quest.ASistersGift.Name": {
+    "en": "9d8e93b0",
+    "pl": "Siostrzany prezent"
+  },
+  "Quest.DoradoDash.BBDescription": {
+    "en": "d31c628c",
+    "pl": "Dżentelmen musi zjeść kolację. Jeśli ktoś zdoła przynieść mi <color=#3969ff>1 koryfenę w glazurze z czarojagód</color>, postaram się, by z nawiązką się to opłaciło."
+  },
+  "Quest.DoradoDash.Description": {
+    "en": "840e0937",
+    "pl": "Thorian potrzebuje kolacji. Uprzejmie prosi o <color=#3969ff>1 koryfenę w glazurze z czarojagód</color>."
+  },
+  "Quest.DoradoDash.EndText": {
+    "en": "812a55b0",
+    "pl": "Ach, jeśli warto mieszkać w tym mieście z jakiegokolwiek powodu, to dla jedzenia. Serdecznie ci dziękuję, XX. I oczywiście oto zapłata."
+  },
+  "Quest.DoradoDash.Name": {
+    "en": "3b9da6aa",
+    "pl": "Koryfena na cito"
+  },
+  "Quest.ExtraPolish.BBDescription": {
+    "en": "e586be5b",
+    "pl": "Pilnie potrzebuję pasty do butów... W tych okolicznościach wystarczy <color=#3969ff>węgiel</color>. Poproszę <color=#3969ff>10 brył węgla</color>."
+  },
+  "Quest.ExtraPolish.Description": {
+    "en": "6638a0f8",
+    "pl": "Buty Thoriana wymagają wypastowania, ale skoro nie może teraz dostać pasty, wystarczy <color=#3969ff>węgiel</color>. Profesor potrzebuje <color=#3969ff>10 brył węgla</color>, by ukryć rysy na butach."
+  },
+  "Quest.ExtraPolish.EndText": {
+    "en": "7a9becfa",
+    "pl": "Szkoda, że nie mogę już dostać porządnej pasty do butów, ale takie jest życie, prawda? Mam tu twoją zasłużoną nagrodę, dziękuję."
+  },
+  "Quest.ExtraPolish.Name": {
+    "en": "ec142dd6",
+    "pl": "Na wysoki połysk"
+  },
+  "Quest.FeedYourConjuror.BBDescription": {
+    "en": "280cfee8",
+    "pl": "Dostałem niepokojące polecenie od przełożonych z Zakonu Magów. Muszę przygotować bardzo szczególną osłonę, i to szybko! Do jej wyczarowania potrzebuję <color=#3969ff>heksowoców</color>. Nie do samej osłony, po prostu czarowanie wzmaga mi apetyt. <color=#3969ff>5 heksowoców</color> to byłoby coś wspaniałego."
+  },
+  "Quest.FeedYourConjuror.Description": {
+    "en": "6413fcf3",
+    "pl": "Od tworzenia magicznych osłon podobno nabiera się ochoty na owoce. Przynieś Wrynnowi <color=#3969ff>5 heksowoców</color>, by pomóc mu w czarowaniu."
+  },
+  "Quest.FeedYourConjuror.EndText": {
+    "en": "21978618",
+    "pl": "Ach! Dziękuję za przekąski, bardzo mi ich było trzeba. Varris dobitnie dał mi do zrozumienia, że osłona ma być gotowa szybko, hehe... No cóż, oto nagroda w podzięce."
+  },
+  "Quest.FeedYourConjuror.Name": {
+    "en": "d77b05a7",
+    "pl": "Nakarm czarodzieja"
+  },
+  "Quest.ForgottenFoods.BBDescription": {
+    "en": "111d2bf4",
+    "pl": "Muszę kogoś poprosić o pomoc. Ostatnio tak ciężko pracowałem, że zapomniałem zrobić zakupy. Tak, zdarza się. Czy ktoś mógłby przynieść mi <color=#3969ff>5 kryształowych owoców</color>? Bardzo by mi to pomogło."
+  },
+  "Quest.ForgottenFoods.Description": {
+    "en": "2d1d42da",
+    "pl": "Zenn zapomniał zrobić zakupy (znowu). Prosi, by ktoś przyniósł mu <color=#3969ff>5 kryształowych owoców</color>, żeby miał co jeść."
+  },
+  "Quest.ForgottenFoods.EndText": {
+    "en": "1951eaf1",
+    "pl": "Dzięki. Głupio mi prosić o pomoc, ale ojciec zawsze powtarzał, że to żaden wstyd. I tak chcę wynagrodzić ci poświęcony czas."
+  },
+  "Quest.ForgottenFoods.Name": {
+    "en": "c0c0812a",
+    "pl": "Zapomniane zakupy"
+  },
+  "Quest.FruitLuncheon.BBDescription": {
+    "en": "2b92457b",
+    "pl": "Chcę zrobić coś miłego dla moich asystentów, oboje tak ciężko ostatnio pracują. Myślę, że należy im się mały poczęstunek. Czy ktoś życzliwy mógłby mi dostarczyć <color=#3969ff>3 czarodziejskie miseczki z heksowocem</color>? Wszyscy będziemy wdzięczni!"
+  },
+  "Quest.FruitLuncheon.Description": {
+    "en": "67d295ce",
+    "pl": "Elyssia prosi o <color=#3969ff>czarodziejskie miseczki z heksowocem</color> na poczęstunek dla swoich asystentów. Jeśli chcesz się dołożyć, przynieś jej <color=#3969ff>3 czarodziejskie miseczki z heksowocem</color>."
+  },
+  "Quest.FruitLuncheon.EndText": {
+    "en": "154d02b2",
+    "pl": "Hurra, miałam nadzieję, że to właśnie ty przyniesiesz miseczki! Hehe. Moi asystenci naprawdę się ucieszą, może nawet bardziej niż ja! Oto twoja nagroda."
+  },
+  "Quest.FruitLuncheon.Name": {
+    "en": "05f217db",
+    "pl": "Owocowy poczęstunek"
+  },
+  "Quest.ImpatientPotions.BBDescription": {
+    "en": "c2b56f10",
+    "pl": "Te przerwy w dostawach rujnują moje badania!! Jak mam zostać największym alchemikiem świata, skoro nie mogę dostać nawet szczypty smoczej siarki? Moja najnowsza mikstura rozpaczliwie potrzebuje <color=#3969ff>mleka</color>! Tak, dobrze słyszycie! Przynieście mi <color=#3969ff>5 butelek mleka</color>, raz-dwa!"
+  },
+  "Quest.ImpatientPotions.Description": {
+    "en": "d9682a6f",
+    "pl": "Myric warzy miksturę i potrzebuje mocy <color=#3969ff>mleka</color>. Jeśli chcesz pomóc mu ją uratować, przynieś <color=#3969ff>5 butelek mleka</color>."
+  },
+  "Quest.ImpatientPotions.EndText": {
+    "en": "867df3f7",
+    "pl": "Ach, bezcenne mleko! Może jeszcze uda się uratować moją miksturę... Dziękuję! A oto twoja nagroda!"
+  },
+  "Quest.ImpatientPotions.Name": {
+    "en": "812a28f6",
+    "pl": "Mikstura na wczoraj"
+  },
+  "Quest.KeepMoisturized.BBDescription": {
+    "en": "ec06028e",
+    "pl": "Suche miejskie powietrze naprawdę źle działa na moje biedne łuski. Zwracam się do was z prośbą, by ktoś przyniósł mi <color=#3969ff>5 kryształów wody</color>, żebym mogła je nawilżać!"
+  },
+  "Quest.KeepMoisturized.Description": {
+    "en": "15501b54",
+    "pl": "Łuski Elyssii wysychają w powietrzu Wielkiego Miasta. Prosi o <color=#3969ff>kryształy wody</color> do nawilżania, <color=#3969ff>5 kryształów wody</color> w zupełności wystarczy."
+  },
+  "Quest.KeepMoisturized.EndText": {
+    "en": "e43c9003",
+    "pl": "Ratujesz mnie, hehe. Dzięki tym kryształom nie zacznę linieć... A to, delikatnie mówiąc, nigdy nie jest ładny widok. Na pewno należy ci się nagroda!"
+  },
+  "Quest.KeepMoisturized.Name": {
+    "en": "8fa0b682",
+    "pl": "Dbaj o nawilżenie"
+  },
+  "Quest.LensaHand.BBDescription": {
+    "en": "4a47f2be",
+    "pl": "Opiekunom Wielkiego Solarium niebezpiecznie kończy się szkło! Nie do wiary, że w dzisiejszych czasach brakuje nawet <color=#3969ff>szkła</color>! Czy ktoś o obywatelskim sercu może dostarczyć mi <color=#3969ff>10 porcji piasku</color>? Nasi Magowie Ognia wytopią z niego szkło..."
+  },
+  "Quest.LensaHand.Description": {
+    "en": "fa3833b5",
+    "pl": "Kenzie potrzebuje <color=#3969ff>piasku</color> na szkło. <color=#3969ff>10 porcji piasku</color> zaspokoi jej potrzeby."
+  },
+  "Quest.LensaHand.EndText": {
+    "en": "a07a02fa",
+    "pl": "Łał, ale dużo piasku... Ale trudne czasy wymagają trudnych decyzji, prawda? Ta nagroda powinna pokryć i piasek, i twoją pracę, dziękuję."
+  },
+  "Quest.LensaHand.Name": {
+    "en": "eb703997",
+    "pl": "Szklana przysługa"
+  },
+  "Quest.LocalSamples.BBDescription": {
+    "en": "6a1a7526",
+    "pl": "Wielkie Miasto jest fantastyczne! Mogę stąd nigdy nie wyjechać, ale pod jednym warunkiem. Chcę wiedzieć, jak dobre jest tutejsze jedzenie, więc proszę, by ktoś przyniósł mi na próbę <color=#3969ff>ryby</color>! Przynieście mi <color=#3969ff>1 alchemicznego karanksa</color> i <color=#3969ff>1 strzelczyka</color>!"
+  },
+  "Quest.LocalSamples.Description": {
+    "en": "6d67cd09",
+    "pl": "Hallie chce spróbować tutejszego jedzenia z Wielkiego Miasta. Pomóż jej i przynieś <color=#3969ff>1 alchemicznego karanksa</color> i <color=#3969ff>1 strzelczyka</color>."
+  },
+  "Quest.LocalSamples.EndText": {
+    "en": "a8c88175",
+    "pl": "Hmm, nie wyglądają źle... Zobaczymy, jak będą smakować, gdy je ugotuję! Dzięki, oto nagroda."
+  },
+  "Quest.LocalSamples.Name": {
+    "en": "f56373b6",
+    "pl": "Lokalne próbki"
+  },
+  "Quest.NeedMoreKetchup.BBDescription": {
+    "en": "ee38aa7e",
+    "pl": "Trzeba jeść hot dogi. Za mało keczupu. Musi być więcej keczupu, więcej. Amory sam robi keczup, z pomidorów. Więc przynieście Amory'emu <color=#3969ff>pomidory</color>. <color=#3969ff>5 pomidorów</color>. Bez cukru. Amory lubi gorzki keczup. Bardzo gorzki. Bez cukru."
+  },
+  "Quest.NeedMoreKetchup.Description": {
+    "en": "2f711165",
+    "pl": "Amory potrzebuje więcej keczupu do hot dogów. Żeby zrobić go dość, musi mieć <color=#3969ff>5 pomidorów</color>."
+  },
+  "Quest.NeedMoreKetchup.EndText": {
+    "en": "2f93e6ae",
+    "pl": "Dobrze. Tak, dobrze. W porządku. Zrobię z nich keczup. Do hot dogów. Możesz to wziąć, bo mam pomidory."
+  },
+  "Quest.NeedMoreKetchup.Name": {
+    "en": "631759a6",
+    "pl": "Więcej keczupu"
+  },
+  "Quest.OrderfortheOrder.BBDescription": {
+    "en": "8c95c007",
+    "pl": "Zakon Magów składa zamówienie na <color=#3969ff>10 sztuk twardego drewna</color>. Szczegóły nie są wam potrzebne, ale wiedzcie, że nagroda będzie godziwa."
+  },
+  "Quest.OrderfortheOrder.Description": {
+    "en": "5e2d4f3b",
+    "pl": "Zakon Magów potrzebuje <color=#3969ff>twardego drewna</color>. Przynieś Varrisowi <color=#3969ff>10 sztuk twardego drewna</color>, ale nie zadawaj zbyt wielu pytań."
+  },
+  "Quest.OrderfortheOrder.EndText": {
+    "en": "38109e44",
+    "pl": "To się świetnie nada. Oto twoja nagroda."
+  },
+  "Quest.OrderfortheOrder.Name": {
+    "en": "a15ef83e",
+    "pl": "Zakonne zamówienie"
+  },
+  "Quest.SmithtoImpress.BBDescription": {
+    "en": "82a99323",
+    "pl": "Choćbym nie wiem jak się starała, nie mogę dostać pracy w Wielkiej Kuźni! Mówią mi, że i tak ledwo starcza roboty dla wszystkich... Ale ja nie tracę nadziei! Muszę im po prostu pokazać, co jeszcze potrafię! Skończyły mi się jednak sztabki, więc zapłacę każdemu, kto przyniesie mi <color=#3969ff>5 adamantowych sztabek</color>!"
+  },
+  "Quest.SmithtoImpress.Description": {
+    "en": "56b5eff2",
+    "pl": "Thalli nie rezygnuje ze starań o pracę w Wielkiej Kuźni. Potrzebuje <color=#3969ff>5 adamantowych sztabek</color>, by pokazać swój talent, a przy odrobinie szczęścia dostać robotę."
+  },
+  "Quest.SmithtoImpress.EndText": {
+    "en": "2c884b69",
+    "pl": "To chyba najpiękniejszy adamant, jaki widziałam! Kiedy coś wykuję z tych cudeniek, w kuźni na pewno będą pod wrażeniem! Dzięki za pomoc, oto twoja nagroda!"
+  },
+  "Quest.SmithtoImpress.Name": {
+    "en": "33196594",
+    "pl": "Kuj żelazo, póki gorące"
+  },
+  "Quest.SmitherysMisery.BBDescription": {
+    "en": "1e6f3a24",
+    "pl": "Z powodu niedawnej utraty sprzętu Wielka Kuźnia potrzebuje dodatkowych materiałów, by podtrzymać produkcję. Czy znajdzie się ktoś zaradny, kto przyniesie mi <color=#3969ff>10 żelaznych sztabek</color>? Od tego zależy los Wielkiej Kuźni!"
+  },
+  "Quest.SmitherysMisery.Description": {
+    "en": "90530dd1",
+    "pl": "Główny kowal Wielkiej Kuźni prosi o <color=#3969ff>żelazne sztabki</color>. Możesz mu pomóc i przynieść <color=#3969ff>10 żelaznych sztabek</color>."
+  },
+  "Quest.SmitherysMisery.EndText": {
+    "en": "b128bfec",
+    "pl": "Żelazne sztabki! I z tego, co widzę, dobrej jakości. Dziękuję za twoją pracę. Ale po co ci same słowa, weź to!"
+  },
+  "Quest.SmitherysMisery.Name": {
+    "en": "82d9075d",
+    "pl": "Niedola kuźni"
+  },
+  "Quest.RaspberryRefresher.BBDescription": {
+    "en": "cfd7de80",
+    "pl": "Zaprawdę, zapalanie ulicznych latarni jakże jest wyczerpujące! Gdy moi bracia Magowie Ognia zajęci są niedawnymi kłopotami Miasta, to na mój niemały talent spadło, by światła Miasta płonęły ciepłym blaskiem. Przydałoby mi się jednak coś dla ochłody. <color=#3969ff>1 koktajl malinowy</color> będzie w sam raz."
+  },
+  "Quest.RaspberryRefresher.Description": {
+    "en": "857563b0",
+    "pl": "Obowiązki Solricka dają mu się we znaki. Orzeźwiający koktajl pomoże mu zachować zapał, więc przynieś mu <color=#3969ff>1 koktajl malinowy</color>."
+  },
+  "Quest.RaspberryRefresher.EndText": {
+    "en": "15661bb0",
+    "pl": "Koktajl nader orzeźwiający! Wyborna robota, moja przyjazna duszo. Przyjmijże to za swą przysługę, dobrze?"
+  },
+  "Quest.RaspberryRefresher.Name": {
+    "en": "9ed4b468",
+    "pl": "Malinowe orzeźwienie"
+  },
+  "Quest.TeacupsDelivery.BBDescription": {
+    "en": "f786072d",
+    "pl": "Niestety przez nieprzewidziane braki w dostawach w kawiarni Filiżanka skończyły się świeże owoce do naszych słynnych sałatek owocowych. Czy ktoś zaradny i życzliwy przyniesie mi <color=#3969ff>10 czarojagód</color>?"
+  },
+  "Quest.TeacupsDelivery.Description": {
+    "en": "bf1a5170",
+    "pl": "Kawiarnia Filiżanka potrzebuje owoców do swoich miseczek, ale wszystkie się skończyły! Uratuj sytuację i przynieś Lyrze z kawiarni <color=#3969ff>10 czarojagód</color>."
+  },
+  "Quest.TeacupsDelivery.EndText": {
+    "en": "0bea5a5c",
+    "pl": "Och, co za ulga... Cieszę się, że ktoś zdołał dostarczyć owoce! Proszę, tę nagrodę odłożyliśmy dla osoby, która odpowie na naszą prośbę!"
+  },
+  "Quest.TeacupsDelivery.Name": {
+    "en": "3a3d1e75",
+    "pl": "Dostawa dla Filiżanki"
+  },
+  "Quest.ThievesMostFowl.BBDescription": {
+    "en": "cb3b2722",
+    "pl": "Pomożecie mi? Nałowiłam ryb na cały tydzień, a wtedy stado przeklętych mew zwinęło mi cały połów! W sumie to moja wina... Targowałam się ze złomiarzem. No nic, czy ktoś mógłby mi przynieść <color=#3969ff>strzelczyki</color>? <color=#3969ff>3 strzelczyki</color> wystarczą. Dzięki."
+  },
+  "Quest.ThievesMostFowl.Description": {
+    "en": "681edbd5",
+    "pl": "Głodne mewy ukradły Seris wszystkie <color=#3969ff>strzelczyki</color>. Prosi teraz o <color=#3969ff>3 strzelczyki</color> w miejsce skradzionych."
+  },
+  "Quest.ThievesMostFowl.EndText": {
+    "en": "06854e45",
+    "pl": "To za te, które ukradły mi mewy, tak? Dzięki... Tym razem będę ich lepiej pilnować. A to dla ciebie."
+  },
+  "Quest.ThievesMostFowl.Name": {
+    "en": "c242fbbc",
+    "pl": "Skrzydlaci złodzieje"
+  },
+  "Quest.ThinkInk.BBDescription": {
+    "en": "112c69c1",
+    "pl": "Tyle do zrobienia, a czasu na odpoczynek brak! Znowu skończył mi się atrament do notatek. Lubię sama przygotowywać różowy atrament z soku <color=#3969ff>czarmelona</color>. Wolę mieć spory zapas, więc potrzebuję <color=#3969ff>10 czarmelonów</color>."
+  },
+  "Quest.ThinkInk.Description": {
+    "en": "741ff250",
+    "pl": "Elyssia potrzebuje atramentu do notatek. Najchętniej robi go z soku <color=#3969ff>czarmelonów</color>, a <color=#3969ff>10 czarmelonów</color> w zupełności wystarczy."
+  },
+  "Quest.ThinkInk.EndText": {
+    "en": "e0555f64",
+    "pl": "Wiedziałam, że to ty przyniesiesz mi melony, XX! A tak szczerze... do atramentu potrzebowałam tylko <i>dziewięciu</i>... Dziesiąty to przekąska, hehe! Proszę, weź to w nagrodę."
+  },
+  "Quest.ThinkInk.Name": {
+    "en": "785e8bcc",
+    "pl": "Atramentowe myśli"
+  },
+  "Quest.ToilfortheOil.BBDescription": {
+    "en": "9436b3b8",
+    "pl": "Mam parę silników do nasmarowania. Zwykle Zakon Magów dostarcza mi zaklęty smar, ale po kradzieżach artefaktów to już przeszłość. Na razie mogę przerobić na olej <color=#3969ff>awokado</color>. Bez żartów! Jeśli macie ochotę, przynieście mi <color=#3969ff>5 awokado</color>."
+  },
+  "Quest.ToilfortheOil.Description": {
+    "en": "ac9660ba",
+    "pl": "Justine potrzebuje oleju do swoich maszyn i podobno w razie potrzeby nada się olej z <color=#3969ff>awokado</color>. Na swoje oleiste potrzeby chce <color=#3969ff>5 awokado</color>."
+  },
+  "Quest.ToilfortheOil.EndText": {
+    "en": "f68233df",
+    "pl": "Na tłoki i rury wydechowe! Dzięki za awokado! Wierz albo nie, ale da się z nich wycisnąć pierwszorzędny olej, przynajmniej dość dobry, żeby nasmarować moje maszyny! Proszę, coś za fatygę."
+  },
+  "Quest.ToilfortheOil.Name": {
+    "en": "0251d544",
+    "pl": "Oleju w głowie"
+  },
+  "Quest.TomeTask.BBDescription": {
+    "en": "10d92889",
+    "pl": "Od kilku tygodni nie mogę się skontaktować z moim wspólnikiem. To niepokojące, bo dostarcza mi bardzo ważne materiały do interesu. Ale dość o nieobecnym wspólniku: potrzebuję kogoś, kto przyniesie mi <color=#3969ff>5 małych ksiąg many</color>. Proszę i dziękuję."
+  },
+  "Quest.TomeTask.Description": {
+    "en": "6624c4eb",
+    "pl": "Wieloletni wspólnik Gerrela przestał odpowiadać na listy. Gerrel musi teraz zdobyć księgi many od kogoś innego i potrzebuje <color=#3969ff>5 małych ksiąg many</color>."
+  },
+  "Quest.TomeTask.EndText": {
+    "en": "099f450a",
+    "pl": "Ach, można na ciebie liczyć. Naprawdę zastanawiam się, co się stało z moim wspólnikiem. To bardzo znana osobistość w Wielkim Mieście, więc dziwne, że tak po prostu zniknął. Ale jego strata to twój zysk, prawda?"
+  },
+  "Quest.TomeTask.Name": {
+    "en": "98167b70",
+    "pl": "Zlecenie na księgi"
+  },
+  "Quest.TraineeTroubles.BBDescription": {
+    "en": "6d97ff4e",
+    "pl": "Ostatnie braki w dostawach dotykają całe Miasto, a obawiam się, że magów najbardziej. Nasi początkujący magowie są wyczerpani i muszą uzupełnić manę. Bardzo proszę o dostarczenie mi <color=#3969ff>5 mikstur many</color>."
+  },
+  "Quest.TraineeTroubles.Description": {
+    "en": "7f71de1d",
+    "pl": "Początkujący magowie opadają z sił i muszą uzupełnić manę. Belinda prosi o <color=#3969ff>5 mikstur many</color>, by nowicjusze mogli działać dalej."
+  },
+  "Quest.TraineeTroubles.EndText": {
+    "en": "34e06fa2",
+    "pl": "Dziękuję za mikstury. Normalnie nie musielibyśmy się zniżać do proszenia o wsparcie, ale niestety mikstur many nie ma już tyle co kiedyś... Dość jednak gadania, oto twoja nagroda."
+  },
+  "Quest.TraineeTroubles.Name": {
+    "en": "067df395",
+    "pl": "Kłopoty nowicjuszy"
+  },
+  "Quest.TreatDelivery.BBDescription": {
+    "en": "dd232bc2",
+    "pl": "Poproszę o dostarczenie <color=#3969ff>1 cukrowego jabłka brulee z lodami</color>."
+  },
+  "Quest.TreatDelivery.Description": {
+    "en": "0ec12f2a",
+    "pl": "Thorian zamówił z dostawą <color=#3969ff>1 cukrowe jabłko brulee z lodami</color>."
+  },
+  "Quest.TreatDelivery.EndText": {
+    "en": "b24763fa",
+    "pl": "Ach, wybornie. Już to zabieram, stokrotne dzięki.[]<i>Thorian łakomie porywa swój przysmak i znika, zostawiając ci w zamian nagrodę.</i>"
+  },
+  "Quest.TreatDelivery.Name": {
+    "en": "79bed0cc",
+    "pl": "Dostawa łakoci"
+  },
+  "Quest.WarcastersCrystals.BBDescription": {
+    "en": "4b3e44e7",
+    "pl": "Korpusowi Magów Bojowych kończy się bardzo ważny zasób: <color=#3969ff>kryształy ognia</color>. Chyba nikomu nie muszę tłumaczyć, dlaczego dobrze zaopatrzony Korpus Magów Bojowych jest ważny dla bezpieczeństwa miasta! Potrzebujemy kogoś zaradnego, kto dostarczy nam <color=#3969ff>5 kryształów ognia</color>."
+  },
+  "Quest.WarcastersCrystals.Description": {
+    "en": "96f04de7",
+    "pl": "Korpus Magów Bojowych potrzebuje <color=#3969ff>kryształów ognia</color>. Przynieś Donnie, adeptce magii bojowej, <color=#3969ff>5 kryształów ognia</color>, by wspaniali magowie bojowi mogli czarować bojowo... czy co oni tam robią."
+  },
+  "Quest.WarcastersCrystals.EndText": {
+    "en": "672739cd",
+    "pl": "Doskonale, te kryształy świetnie się nadadzą. To naprawdę wstyd, że dumny Korpus Magów Bojowych musi żebrać o materiały, ale odkąd zaczęły znikać artefakty, brakuje dosłownie wszystkiego.[]Zaiste, dziwne czasy... No nic, oto twoja nagroda."
+  },
+  "Quest.WarcastersCrystals.Name": {
+    "en": "c1c98ae3",
+    "pl": "Kryształy magów bojowych"
+  },
+  "Quest.WhenFishFly.BBDescription": {
+    "en": "c10c471f",
+    "pl": "Pracuję nad nowym zaklęciem magii wiatru, które może zmienić świat, jaki znamy i rozumiemy! Oszczędzę wam wspaniałych szczegółów, ale potrzebuję kogoś, kto przyniesie mi kilka obiektów do badań. Poproszę <color=#3969ff>5 alchemicznych karanksów</color>! Oczywiście przewidziana jest nagroda."
+  },
+  "Quest.WhenFishFly.Description": {
+    "en": "5457c459",
+    "pl": "Grennus, Mag Powietrza, potrzebuje \"obiektów do badań\" nad zaklęciem, które opracowuje. Do doświadczeń wystarczy mu <color=#3969ff>5 alchemicznych karanksów</color>."
+  },
+  "Quest.WhenFishFly.EndText": {
+    "en": "53f075f1",
+    "pl": "Dziękuję! Od razu biorę się do zaklęcia. Zdradzę ci nawet mój pomysł! \"Latające ryby\"! Wyobraź to sobie! Gdyby ryby mogły żyć w powietrzu, łowilibyśmy ich dwa razy więcej, i to z zupełnie nowego źródła: z samego nieba![]...Ej, żadne wariactwo! Jeszcze pożałujesz, gdy zobaczysz wielki sukces mojego zaklęcia!"
+  },
+  "Quest.WhenFishFly.Name": {
+    "en": "b87f205b",
+    "pl": "Gdy ryby latają"
+  },
+  "Quest.TracksToTheCityQuest.Description": {
+    "en": "85d76f4f",
+    "pl": "Może nabiorę jeszcze więcej sił, jeśli wyruszę do <color=#3969ff>Wielkiego Miasta</color>. Jest tylko jeden sposób, by się przekonać: muszę porozmawiać z konduktorem na <color=#3969ff>stacji kolejowej w Sun Haven</color>. Stacja leży zaraz na północ od koszar."
+  },
+  "Quest.TracksToTheCityQuest.Name": {
+    "en": "590fbec9",
+    "pl": "Torami do miasta"
+  },
+  "Quest.TracksToTheCityQuest.OverrideTurnInText": {
+    "en": "8ac19ece",
+    "pl": "Porozmawiaj z konduktorem w Sun Haven"
+  },
+  "Quest.LightTheWayQuest.Description": {
+    "en": "262ccef6",
+    "pl": "Pociąg do <color=#3969ff>Wielkiego Miasta</color> mógłby jeździć, gdybyśmy znaleźli światło zdolne przebić się przez ciemność. Może dam radę zrobić dość dużą latarnię, jeśli użyję <color=#3969ff>kowadła</color>."
+  },
+  "Quest.LightTheWayQuest.Name": {
+    "en": "0d9c3b2a",
+    "pl": "Oświetl drogę"
+  },
+  "Quest.LightTheWayQuest.OverrideTurnInText": {
+    "en": "a98a64d5",
+    "pl": "Wróć do konduktora"
+  },
+  "Quest.BettingOnBernardQuest.Description": {
+    "en": "d0ffdcc8",
+    "pl": "Mam już olbrzymią latarnię, ale ciemność jest zbyt silna dla zwykłego światła. Potrzebuję potężnego, magicznego źródła... W Sun Haven jest wiele potężnych artefaktów, może poproszę o pomoc Bernarda?"
+  },
+  "Quest.BettingOnBernardQuest.Name": {
+    "en": "6df9b39a",
+    "pl": "W Bernardzie nadzieja"
+  },
+  "Quest.BettingOnBernardQuest.EndText": {
+    "en": "de06a811",
+    "pl": "Witaj, XX! Hm?[]...[]...Rozumiem, więc szukasz czegoś, co pomoże usunąć ciemność z torów kolejowych? Cóż za szlachetne i bohaterskie przedsięwzięcie![]Dobrze, że przychodzisz z tym do mnie, bo miasteczko Sun Haven chyba posiada coś, co może być dokładnie tym, czego szukasz. Spotkajmy się w głębi ratusza, dobrze? Tam wszystko wyjaśnię."
+  },
+  "Quest.BettingOnBernardQuest.FarewellText": {
+    "en": "225b84a0",
+    "pl": "Do zobaczenia na miejscu."
+  },
+  "Quest.BernardsTreasure01Quest.Description": {
+    "en": "9a67078b",
+    "pl": "Bernard sądzi, że ma coś, co może mi pomóc. Mamy się spotkać w głębi ratusza w Sun Haven."
+  },
+  "Quest.BernardsTreasureQuest.Name": {
+    "en": "20b91e67",
+    "pl": "Skarb Bernarda"
+  },
+  "Quest.BernardsTreasured01Quest.OverrideTurnInText": {
+    "en": "82bc1fe2",
+    "pl": "Porozmawiaj z Bernardem w ratuszu"
+  },
+  "Quest.BernardsTreasure02Quest.Description": {
+    "en": "f2cca182",
+    "pl": "Za wypożyczenie wyjątkowej próbki sunitu Bernard chce zastawu w wysokości 1500 monet. Muszę przynieść 1500 monet i zostawić je w ratuszu w miejscu próbki."
+  },
+  "Quest.BernardsTreasured02Quest.OverrideTurnInText": {
+    "en": "ef8c7aa3",
+    "pl": "Zapłać Bernardowi 1500 monet"
+  },
+  "Quest.BrightLightBigCityQuest.Description": {
+    "en": "b6ba205b",
+    "pl": "Bernard dał mi lśniący kawałek gloritu, który może przebić się przez ciemność na torach. Muszę od razu porozmawiać z konduktorem na stacji kolejowej w Sun Haven."
+  },
+  "Quest.BrightLightBigCityQuest.Name": {
+    "en": "3aefba93",
+    "pl": "Jasne światło, duże miasto"
+  },
+  "Quest.BrightLightBigCityQuest.OverrideTurnInText": {
+    "en": "1bd2a5c9",
+    "pl": "Porozmawiaj z konduktorem"
+  },
+  "Quest.HitTheCityQuest.Description": {
+    "en": "dafa68a1",
+    "pl": "Tory znów są przejezdne. Nareszcie nadszedł czas, by wyruszyć do legendarnego <color=#3969ff>Wielkiego Miasta</color>."
+  },
+  "Quest.HitTheCityQuest.Name": {
+    "en": "85ceeb73",
+    "pl": "Ruszaj w miasto"
+  },
+  "Quest.HitTheCityQuest.OverrideTurnInText": {
+    "en": "44c3f182",
+    "pl": "Jedź do Wielkiego Miasta"
+  },
+  "Quest.FarmerOrDetectiveQuest.Description": {
+    "en": "1164ecc9",
+    "pl": "Mam pomóc w śledztwie! Muszę porozmawiać z główną śledczą, Elyssią. Czeka na mnie przed Wielkim Dworcem w Wielkim Mieście."
+  },
+  "Quest.FarmerOrDetectiveQuest.Name": {
+    "en": "2985df8f",
+    "pl": "Farma czy śledztwo?"
+  },
+  "Quest.FarmerOrDetectiveQuest.OverrideTurnInText": {
+    "en": "5873220a",
+    "pl": "Porozmawiaj z Elyssią przed Wielkim Dworcem"
+  },
+  "Quest.SpeakToCristusQuest.Description": {
+    "en": "47487ef4",
+    "pl": "Cristus z grona magów Wielkiego Miasta ma coś dla mnie. Muszę zapytać, co to takiego. To może być coś naprawdę fajnego, na przykład smok... Albo babeczki!"
+  },
+  "Quest.SpeakToCristusQuest.Name": {
+    "en": "696bda34",
+    "pl": "Rozmowa z Cristusem"
+  },
+  "Quest.SpeakToCristusQuest.OverrideTurnInText": {
+    "en": "59999258",
+    "pl": "Porozmawiaj z magiem Cristusem"
+  },
+  "Quest.SpeakToCristusQuest.EndText": {
+    "en": "97db877b",
+    "pl": "Cześć! Skoro masz pomagać Elyssii i nam w śledztwie, wolno mi dać ci <color=#3969ff>kupon</color> do tutejszego hotelu! Możesz w nim mieszkać, jak długo chcesz. Niech to będzie twój dom w Wielkim Mieście![]Nie jest to najelegantsze miejsce, ale za to darmowe, bez limitu czasu. Hotel znajdziesz <color=#3969ff>po drugiej stronie Głównego Placu</color>. Rozgość się jak u siebie!"
+  },
+  "Quest.SpeakToCristusQuest.FarewellText": {
+    "en": "adf0d01d",
+    "pl": "Ekstra, dzięki!"
+  },
+  "Quest.DebriefingQuest.Description": {
+    "en": "2940ab48",
+    "pl": "Elyssia użyje swoich magicznych zdolności i pokaże mi wizję przeszłości. Mogę porównać ją z tym, jak miejsce wygląda dzisiaj, i znaleźć \"anomalie\", których <color=#3969ff>nie było w wizji przeszłości</color>."
+  },
+  "Quest.DebriefingQuest.Name": {
+    "en": "b51ebcf5",
+    "pl": "Odprawa"
+  },
+  "Quest.DebriefingQuest.OverrideTurnInText": {
+    "en": "bf4131c0",
+    "pl": "Zobacz wizję przeszłości"
+  },
+  "Quest.WhatAnAnomalyQuest.Description": {
+    "en": "e36067b1",
+    "pl": "Znajdź anomalie"
+  },
+  "Quest.WhatAnAnomalyQuest.Name": {
+    "en": "07c9e1c9",
+    "pl": "Co za anomalia"
+  },
+  "Quest.WhatAnAnomalyQuest.ProgressText": {
+    "en": "ed0274e2",
+    "pl": "Muszę teraz znaleźć anomalie i oznaczyć je znakiem Elyssii. Gdy znajdę wszystkie, muszę z nią porozmawiać."
+  },
+  "Quest.WhatAnAnomalyQuest.OverrideTurnInText": {
+    "en": "d5f86388",
+    "pl": "Porozmawiaj z Elyssią"
+  },
+  "Quest.TheGreatSmitheryQuest.Description": {
+    "en": "13db36f1",
+    "pl": "Jest kolejne miejsce zbrodni do zbadania. Muszę spotkać się z Elyssią w zakładzie kowalskim Wielkiego Miasta, w Wielkiej Kuźni."
+  },
+  "Quest.TheGreatSmitheryQuest.Name": {
+    "en": "42884d4f",
+    "pl": "Wielka Kuźnia"
+  },
+  "Quest.TheGreatSmitheryQuest.OverrideTurnInText": {
+    "en": "d5cf5f15",
+    "pl": "Porozmawiaj z Elyssią w Wielkiej Kuźni"
+  },
+  "Quest.MoreAnomaliesQuest.Description": {
+    "en": "0f561299",
+    "pl": "Muszę znaleźć anomalie w Wielkiej Kuźni. Elyssia może pokazać mi obraz przeszłości. Porównam go z obecnym wyglądem Wielkiej Kuźni i wypatrzę różnice."
+  },
+  "Quest.MoreAnomaliesQuest.Name": {
+    "en": "b6316569",
+    "pl": "Więcej anomalii!"
+  },
+  "Quest.DayOfRestQuest.Description": {
+    "en": "3722b96b",
+    "pl": "Po całej tej pracy z Elyssią należy mi się chwila odpoczynku. Do śledztwa wrócimy jutro."
+  },
+  "Quest.DayOfRestQuest.Name": {
+    "en": "315719a1",
+    "pl": "Dzień odpoczynku"
+  },
+  "Quest.TheCaseContinuesQuest.Description": {
+    "en": "2d171286",
+    "pl": "Nastał nowy dzień i czas wrócić do śledztwa. Coś mi mówi, że profesor Thorian będzie czekał na mnie w holu gospody w Wielkim Mieście."
+  },
+  "Quest.TheCaseContinuesQuest.Name": {
+    "en": "10601583",
+    "pl": "Ciąg dalszy śledztwa"
+  },
+  "Quest.DrinksRunQuest.Description": {
+    "en": "4b923d76",
+    "pl": "Profesor Thorian chce na dobry początek dnia czegoś gorącego. Muszę skoczyć do Kawy na Placu i kupić mu ulubiony napój."
+  },
+  "Quest.DrinksRunQuest.Name": {
+    "en": "f40ae40f",
+    "pl": "Kurs po kawę"
+  },
+  "Quest.DrinksRunQuest.OverrideTurnInText": {
+    "en": "9af4c70b",
+    "pl": "Odwiedź kawiarnię"
+  },
+  "Quest.BackToThorianQuest.Description": {
+    "en": "af828360",
+    "pl": "Mam napój Thoriana, ale wygląda na to, że kawiarnia także padła ofiarą złodzieja. Muszę od razu wrócić do Thoriana, byśmy mogli kontynuować śledztwo."
+  },
+  "Quest.BackToThorianQuest.Name": {
+    "en": "9f0e419f",
+    "pl": "Z powrotem do Thoriana"
+  },
+  "Quest.NowToBusinessQuest.Description": {
+    "en": "661da29a",
+    "pl": "Thorian ma już swój napój, więc możemy ruszać dalej. Muszę spotkać się z Elyssią w Dzielnicy Portowej Wielkiego Miasta."
+  },
+  "Quest.NowToBusinessQuest.Name": {
+    "en": "331af114",
+    "pl": "A teraz do rzeczy..."
+  },
+  "Quest.QuestioningTheLocalsQuest.Description": {
+    "en": "0e00fcba",
+    "pl": "Rozdzielamy się z Thorianem, by wypytać o sprawę mieszkańców Dzielnicy Portowej. Muszę zajrzeć w każdy zakątek dzielnicy i porozmawiać z ludźmi."
+  },
+  "Quest.QuestioningTheLocalsQuest.Name": {
+    "en": "fc769ce2",
+    "pl": "Przesłuchiwanie miejscowych"
+  },
+  "Quest.ReturnToElyssiaQuest.Description": {
+    "en": "335ac7d6",
+    "pl": "Mam za sobą bardzo dziwną rozmowę z Thorianem, ale poza tym żadnych ciekawych śladów w Dzielnicy Portowej. Muszę porozmawiać z Elyssią, która czeka przy tutejszym terminalu teleportacyjnym."
+  },
+  "Quest.ReturnToElyssiaQuest.Name": {
+    "en": "4a7b9989",
+    "pl": "Powrót do Elyssii"
+  },
+  "Quest.SmitherysPlightQuest.Description": {
+    "en": "f25a053c",
+    "pl": "Wygląda na to, że w sprawie nie ma teraz żadnych tropów. Elyssia proponuje na razie zrobić przerwę i pomóc Wielkiej Kuźni, która cierpi bez swojego artefaktu. Muszę iść do Wielkiej Kuźni i porozmawiać z głównym kowalem."
+  },
+  "Quest.SmitherysPlightQuest.Name": {
+    "en": "26dd7c6d",
+    "pl": "Kuźnia w potrzebie"
+  },
+  "Quest.SmitherysPlightQuest.OverrideTurnInText": {
+    "en": "41c6cceb",
+    "pl": "Porozmawiaj z głównym kowalem Wielkiej Kuźni"
+  },
+  "Quest.AHelpingHammerQuest.Description": {
+    "en": "9f771949",
+    "pl": "Wiem, kto może mi pomóc wykuć legendarny młot kowalski! Solon! Muszę porozmawiać z nim w kuźni w Sun Haven."
+  },
+  "Quest.AHelpingHammerQuest.Name": {
+    "en": "32f1f188",
+    "pl": "Pomocny młotek"
+  },
+  "Quest.AHelpingHammerQuest.OverrideTurnInText": {
+    "en": "0bf06ce0",
+    "pl": "Porozmawiaj z Solonem"
+  },
+  "Quest.AHelpingHammerQuest.EndText": {
+    "en": "aa58a914",
+    "pl": "Czego chcesz, hę?[]... ... ...[]Czyli kuźnia w tym wielkim Wielkim Mieście straciła swój młot? Wiem dobrze o ich \"specjalnym młocie\", byłem u nich w zakładzie. Mają z pół tuzina kowadeł i kowali więcej niż ja tutaj![] Do zrobienia dobrego młota nie trzeba gloritu Demonów ani elfich zaklęć. Przynieś mi 35 sztuk rudy żelaza na młoty. I nie zapomnij o 40 kłodach, muszą mieć trzonki!"
+  },
+  "Quest.AHelpingHammerQuest.FarewellText": {
+    "en": "7033270d",
+    "pl": "Dobrze, zaraz wracam."
+  },
+  "Quest.ForgingHammersQuest.Description": {
+    "en": "fa7aa01a",
+    "pl": "Solon chce mi pomóc zrobić młot zastępczy dla Wielkiej Kuźni. Muszę tylko zebrać materiały, a potem znów porozmawiać z nim w kuźni w Sun Haven."
+  },
+  "Quest.ForgingHammersQuest.Name": {
+    "en": "ed0eb297",
+    "pl": "Wykuwanie młotów"
+  },
+  "Quest.DeliveringHammersQuest.Description": {
+    "en": "c20da505",
+    "pl": "Uff, Solon zrobił mi całą beczkę młotów i ważą TONĘ! Muszę od razu dostarczyć je głównemu kowalowi w Wielkiej Kuźni!\n\nAby wrócić do Wielkiego Miasta, mogę porozmawiać z konduktorem na stacji kolejowej w Sun Haven."
+  },
+  "Quest.DeliveringHammersQuest.Name": {
+    "en": "84151a76",
+    "pl": "Dostawa młotów"
+  },
+  "Quest.DeliveringHammersQuest.OverrideTurnInText": {
+    "en": "199f0045",
+    "pl": "Porozmawiaj z głównym kowalem"
+  },
+  "Quest.ReportToElyssiaQuest.Description": {
+    "en": "4d385fbf",
+    "pl": "Sprawa młota w Wielkiej Kuźni rozwiązana! Elyssia na pewno chętnie usłyszy dobre wieści. Muszę iść do Dzielnicy Portowej i z nią porozmawiać."
+  },
+  "Quest.ReportToElyssiaQuest.Name": {
+    "en": "b92c253f",
+    "pl": "Raport dla Elyssii"
+  },
+  "Quest.TheCurioBazaarQuest.Description": {
+    "en": "97b83cab",
+    "pl": "Elyssia poprosiła mnie o pomoc dla kolejnego zakładu w Wielkim Mieście: sklepu wielobranżowego, czyli, jak brzmi jego pełna nazwa, Bazaru Osobliwości. Muszę tam iść i zobaczyć, czy da się coś zrobić."
+  },
+  "Quest.TheCurioBazaarQuest.Name": {
+    "en": "f3de5faa",
+    "pl": "Bazar Osobliwości"
+  },
+  "Quest.TheCurioBazaarQuest.OverrideTurnInText": {
+    "en": "678624f1",
+    "pl": "Odwiedź sklep wielobranżowy Wielkiego Miasta"
+  },
+  "Quest.ManForTheJobQuest.Description": {
+    "en": "37efb229",
+    "pl": "Chyba znam kogoś, kogo potrzebuje Bazar Osobliwości! Muszę porozmawiać z Emmettem w sklepie wielobranżowym w Sun Haven."
+  },
+  "Quest.ManForTheJobQuest.Name": {
+    "en": "35de0e7f",
+    "pl": "Właściwy człowiek"
+  },
+  "Quest.ManForTheJobQuest.OverrideTurnInText": {
+    "en": "ee6fa372",
+    "pl": "Porozmawiaj z Emmettem"
+  },
+  "Quest.DayOfRestQuest.OverrideTurnInText": {
+    "en": "94c234d6",
+    "pl": "Zrób sobie dzień wolny"
+  },
+  "Quest.TheCaseContinuesQuest.OverrideTurnInText": {
+    "en": "e6d5cf45",
+    "pl": "Porozmawiaj z Thorianem"
+  }
+}

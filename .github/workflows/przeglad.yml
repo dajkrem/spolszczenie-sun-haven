@@ -1,0 +1,90 @@
+name: Przegląd repozytorium
+on:
+  schedule:
+    - cron: '9 * * * *'
+  workflow_dispatch:
+  pull_request:
+    branches: [main]
+    paths:
+      - '.github/workflows/przeglad.yml'
+
+permissions:
+  contents: read
+  actions: read
+  issues: read
+  pull-requests: read
+
+concurrency:
+  group: przeglad-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  przeglad:
+    if: github.repository == 'dajkrem/spolszczenie-sun-haven'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Sprawdź gałęzie, PR-y, kontrole i zgłoszenia
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          node --input-type=module <<'JS'
+          import { appendFileSync } from 'node:fs';
+          import { sources, fetchRefs, report } from './narzedzia/zakresy.mjs';
+
+          const repo = process.env.GITHUB_REPOSITORY;
+          const url = 'https://github.com/' + repo;
+          async function list(path, key) {
+            const result = [];
+            for (let page = 1; ; page++) {
+              const api = new URL('https://api.github.com/repos/' + repo + '/' + path);
+              api.searchParams.set('per_page', '100');
+              api.searchParams.set('page', page);
+              const response = await fetch(api, {
+                headers: { Authorization: 'Bearer ' + process.env.GH_TOKEN },
+                signal: AbortSignal.timeout(30000)
+              });
+              if (!response.ok) throw Error(path + ' HTTP ' + response.status);
+              const body = await response.json();
+              const rows = key ? body[key] : body;
+              if (!Array.isArray(rows)) throw Error(path);
+              result.push(...rows);
+              if (rows.length < 100 || key) return result;
+            }
+          }
+
+          const [branches, prs, issues, runs] = await Promise.all([
+            list('branches'), list('pulls?state=open&sort=updated&direction=desc'),
+            list('issues?state=open&sort=updated&direction=desc'),
+            list('actions/runs?event=pull_request', 'workflow_runs')
+          ]);
+          const snapshot = sources(branches, prs);
+          fetchRefs(snapshot);
+          const count = report(snapshot);
+          const lines = ['## Przegląd repozytorium', '',
+            'Baza [main](' + url + '/commit/' + snapshot.main + ') · Otwarte PR-y ' + prs.length +
+            ' · Kolizje kluczy **' + count + '**', ''];
+          if (count) {
+            console.log('::warning::Liczba kolizji kluczy ' + count + '. Szczegóły w logu.');
+            lines.push('Przed scaleniem sprawdź kolizje w logu. Widać tam pierwsze 50 kluczy i nazwy gałęzi.', '');
+          }
+          lines.push('### Pull requesty według ostatniej aktywności', '',
+            '| PR | Stan | Kontrola ostatniego commitu | Aktualizacja UTC |',
+            '|---|---|---|---|');
+          for (const p of prs) {
+            const run = runs.find(r => r.path === '.github/workflows/zakresy.yml' && r.head_sha === p.head.sha && r.head_branch === p.head.ref);
+            const state = run ? '[ ' + (run.conclusion || run.status) + ' ](' + url + '/actions/runs/' + run.id + ')' : 'brak w 100 ostatnich uruchomieniach';
+            lines.push('| [#' + p.number + '](' + url + '/pull/' + p.number + ') | ' +
+              (p.draft ? 'szkic' : 'otwarty') + ' | ' + state + ' | ' + p.updated_at + ' |');
+          }
+          lines.push('', '### Otwarte zgłoszenia według ostatniej aktywności', '');
+          for (const i of issues.filter(i => !i.pull_request)) {
+            lines.push('- [#' + i.number + '](' + url + '/issues/' + i.number + ') · ' +
+              i.updated_at + ' · komentarze ' + i.comments);
+          }
+          appendFileSync(process.env.GITHUB_STEP_SUMMARY, lines.join('\n') + '\n');
+          JS

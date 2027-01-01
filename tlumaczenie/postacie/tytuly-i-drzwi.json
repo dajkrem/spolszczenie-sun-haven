@@ -1,0 +1,646 @@
+{
+  "Riddle.NVRiddle.D1": {
+    "en": "cc86facf",
+    "pl": "<i>Przyglądasz się posągowi. Na podstawie wyryto słowa \"H'EO DES OA'J\".</i>[]<i>Hmm, to chyba pradawny język nelvariański. Co może znaczyć pierwsze słowo, H'eo?</i>"
+  },
+  "Riddle.NVRiddle.D2": {
+    "en": "848b7487",
+    "pl": "<i>Co może znaczyć drugie słowo, Des?</i>"
+  },
+  "Riddle.NVRiddle.D3": {
+    "en": "b1137581",
+    "pl": "<i>Co może znaczyć trzecie słowo, Oa'j?</i>"
+  },
+  "Riddle.NVRiddle.D4": {
+    "en": "4a0cff11",
+    "pl": "<i>\"Słońce równoważy księżyc\"? Co to może znaczyć? W każdym razie zagadka rozwiązana. Gratulacje!</i>"
+  },
+  "Riddle.NVRiddle.D5": {
+    "en": "179df262",
+    "pl": "<i>Nie, to chyba nie to. Może gdzieś w wiosce znajdą się jakieś wskazówki?</i>"
+  },
+  "Riddle.NVRiddle.D6": {
+    "en": "cddf79f4",
+    "pl": "<i>Słowa w pradawnym języku nelvariańskim, \"Słońce równoważy księżyc\", we własnym przekładzie!</i>"
+  },
+  "Riddle.NVRiddle.R1A": {
+    "en": "b7c9b5cc",
+    "pl": "Ziemia"
+  },
+  "Riddle.NVRiddle.R1B": {
+    "en": "5fc16525",
+    "pl": "Księżyc"
+  },
+  "Riddle.NVRiddle.R1C": {
+    "en": "4c764cb6",
+    "pl": "Cień"
+  },
+  "Riddle.NVRiddle.R1D": {
+    "en": "db18f17f",
+    "pl": "Słońce"
+  },
+  "Riddle.NVRiddle.R2A": {
+    "en": "caa30902",
+    "pl": "Zwalcza"
+  },
+  "Riddle.NVRiddle.R2B": {
+    "en": "dc327f24",
+    "pl": "Połyka"
+  },
+  "Riddle.NVRiddle.R2C": {
+    "en": "97f69889",
+    "pl": "Równoważy"
+  },
+  "Riddle.NVRiddle.R2D": {
+    "en": "a889a400",
+    "pl": "Gotuje"
+  },
+  "Riddle.NVRiddle.R3A": {
+    "en": "15619338",
+    "pl": "Góra"
+  },
+  "Riddle.NVRiddle.R3B": {
+    "en": "67848024",
+    "pl": "Świątynia"
+  },
+  "HomeSweetHome": {
+    "en": "5973a01d",
+    "pl": "Nie ma jak w domu"
+  },
+  "RNPC.Title.Anne": {
+    "en": "1898b5f2",
+    "pl": "Szanowana kupczyni"
+  },
+  "RNPC.Title.Catherine": {
+    "en": "b3564807",
+    "pl": "Przyjazna czarownica"
+  },
+  "RNPC.Title.Claude": {
+    "en": "5c0172b7",
+    "pl": "Muzyczny geniusz"
+  },
+  "RNPC.Title.Darius": {
+    "en": "b52ff87e",
+    "pl": "Książę Withergate"
+  },
+  "RNPC.Title.Donovan": {
+    "en": "8f1992fe",
+    "pl": "Dziki poszukiwacz przygód"
+  },
+  "RNPC.Title.Iris": {
+    "en": "b68ada82",
+    "pl": "Zaklinaczka z Nel'Vari"
+  },
+  "RNPC.Title.Jun": {
+    "en": "919ac2ea",
+    "pl": "Doradca"
+  },
+  "RNPC.Title.Kai": {
+    "en": "c9866550",
+    "pl": "Krnąbrny Naga"
+  },
+  "RNPC.Title.Karish": {
+    "en": "d4a692ad",
+    "pl": "Kandydat na bohatera"
+  },
+  "RNPC.Title.Kitty": {
+    "en": "6dc257a1",
+    "pl": "Urocza Kitty"
+  },
+  "RNPC.Title.Liam": {
+    "en": "6fb70a97",
+    "pl": "Troskliwy piekarz"
+  },
+  "RNPC.Title.Lucia": {
+    "en": "4a437cda",
+    "pl": "Arcymagini Sun Haven"
+  },
+  "RNPC.Title.Lucius": {
+    "en": "31b53894",
+    "pl": "Sługa księżyca"
+  },
+  "RNPC.Title.Lynn": {
+    "en": "2734ebf8",
+    "pl": "Uczennica kowala"
+  },
+  "RNPC.Title.Miyeon": {
+    "en": "aae2eacd",
+    "pl": "Idealna córka"
+  },
+  "RNPC.Title.Nathaniel": {
+    "en": "6515fc31",
+    "pl": "Kapitan straży"
+  },
+  "RNPC.Title.Shang": {
+    "en": "421f7c85",
+    "pl": "Honorowy szermierz"
+  },
+  "RNPC.Title.Vaan": {
+    "en": "c3e86af1",
+    "pl": "Mag Powietrza z Nel'Vari"
+  },
+  "RNPC.Title.Vivi": {
+    "en": "961bca84",
+    "pl": "Łowczyni nagród"
+  },
+  "RNPC.Title.Wesley": {
+    "en": "0c919773",
+    "pl": "Elfi historyk"
+  },
+  "RNPC.Title.Wornhardt": {
+    "en": "dd795eee",
+    "pl": "Ceniony lekarz"
+  },
+  "RNPC.Title.Xyla": {
+    "en": "9428a44b",
+    "pl": "Królewska architektka"
+  },
+  "RNPC.Title.Zaria": {
+    "en": "3e0b1cc6",
+    "pl": "Korsarka Redwash"
+  },
+  "RNPCName.Anne": {
+    "en": "9a474836",
+    "pl": "Anne"
+  },
+  "RNPC.Anne.Portal.Greeting": {
+    "en": "86927478",
+    "pl": "Hę? O, to ty, XX. Wpadasz pogadać?"
+  },
+  "RNPC.Anne.Portal.HangOut": {
+    "en": "73527500",
+    "pl": "Zaproponuj Anne wspólny wieczór"
+  },
+  "RNPC.Anne.Portal.NoEntry": {
+    "en": "501f2705",
+    "pl": "Anne musi cię lepiej poznać, zanim cię wpuści. <color=red>(Wymagane serca: 5)</color>"
+  },
+  "RNPC.Anne.Portal.Closed": {
+    "en": "1da99c64",
+    "pl": "Otwarte od 8 do 20 we wszystkich sprawach, służbowych i prywatnych.\n- Anne"
+  },
+  "RNPC.Catherine.Portal.Greeting": {
+    "en": "9b945b41",
+    "pl": "Och! No cześć, XX. Co mogę dla ciebie zrobić?"
+  },
+  "RNPC.Catherine.Portal.HangOut": {
+    "en": "7332b0c0",
+    "pl": "Zaproponuj Catherine wspólny wieczór"
+  },
+  "RNPC.Catherine.Portal.NoEntry": {
+    "en": "ba7df32d",
+    "pl": "Catherine musi cię lepiej poznać, zanim cię wpuści. <color=red>(Wymagane serca: 5)</color>"
+  },
+  "RNPC.Catherine.Portal.Closed": {
+    "en": "d5a90e64",
+    "pl": "Przyjaciół zapraszam od 8 do 20.\n- Catherine"
+  },
+  "RNPC.Claude.Portal.Greeting": {
+    "en": "c644732f",
+    "pl": "Kto tam? Ach, XX. To ty."
+  },
+  "RNPC.Claude.Portal.HangOut": {
+    "en": "5cc44f8f",
+    "pl": "Poproś Claude'a, by coś zagrał"
+  },
+  "RNPC.Claude.Portal.NoEntry": {
+    "en": "eecf3512",
+    "pl": "Claude musi cię lepiej poznać, zanim cię wpuści. <color=red>(Wymagane serca: 5)</color>"
+  },
+  "RNPC.Claude.Portal.Closed": {
+    "en": "4a99d1b7",
+    "pl": "Proszę o wizyty tylko od 8 do 22. \n- Claude"
+  },
+  "RNPC.Darius.Portal.Greeting": {
+    "en": "3a74b36b",
+    "pl": "Kto śmie... och, to ty."
+  },
+  "RNPC.Darius.Portal.HangOut": {
+    "en": "37743918",
+    "pl": "Poproś o spotkanie z Dariusem"
+  },
+  "RNPC.Darius.Portal.NoEntry": {
+    "en": "511cbaed",
+    "pl": "Darius musi cię lepiej poznać, zanim cię wpuści. <color=red>(Wymagane serca: 5)</color>"
+  },
+  "RNPC.Darius.Portal.Closed": {
+    "en": "ca8fbad9",
+    "pl": "Uwaga: komnata księcia jest dostępna od 8 do 22, o ile książę tak zechce."
+  },
+  "RNPC.Darius.Portal.Door": {
+    "en": "f420f683",
+    "pl": "Komnaty Dariusa"
+  },
+  "RNPC.Donovan.Portal.Greeting": {
+    "en": "75bf8c2a",
+    "pl": "Siema! Hej, co słychać?"
+  },
+  "RNPC.Donovan.Portal.HangOut": {
+    "en": "b64c70ed",
+    "pl": "Zaproponuj Donovanowi wspólny luz"
+  },
+  "RNPC.Donovan.Portal.NoEntry": {
+    "en": "00cd21fa",
+    "pl": "Donovan musi cię lepiej poznać, zanim cię wpuści. <color=red>(Wymagane serca: 5)</color>"
+  },
+  "RNPC.Donovan.Portal.Closed": {
+    "en": "fa5fb8e7",
+    "pl": "Teraz śpię, więc nie pukać. Można wpadać od 8 do 22. \n- Donovan"
+  },
+  "RNPC.Donovan.Portal.Door": {
+    "en": "f93b01e9",
+    "pl": "Dom Donovana"
+  },
+  "RNPC.Iris.Portal.Greeting": {
+    "en": "6b225927",
+    "pl": "Kto tam? Och, witaj, XX."
+  },
+  "RNPC.Iris.Portal.HangOut": {
+    "en": "8668d7ee",
+    "pl": "Zaproponuj Iris wspólny wieczór"
+  },
+  "RNPC.Iris.Portal.NoEntry": {
+    "en": "ad482bec",
+    "pl": "Iris musi cię lepiej poznać, zanim cię wpuści. <color=red>(Wymagane serca: 5)</color>"
+  },
+  "RNPC.Iris.Portal.Closed": {
+    "en": "e1c112ef",
+    "pl": "Jestem trochę zajęta, proszę przyjść ponownie między 8 a 22. \n- Iris"
+  },
+  "RNPC.Jun.Portal.Greeting": {
+    "en": "74f1a330",
+    "pl": "Halo? Och! Co za miła niespodzianka, XX."
+  },
+  "RNPC.Jun.Portal.HangOut": {
+    "en": "675a95fd",
+    "pl": "Zaproponuj Junowi wspólną herbatę"
+  },
+  "RNPC.Jun.Portal.NoEntry": {
+    "en": "4a9b9d6e",
+    "pl": "Jun musi cię lepiej poznać, zanim cię wpuści. <color=red>(Wymagane serca: 5)</color>"
+  },
+  "RNPC.Jun.Portal.Closed": {
+    "en": "392f5b84",
+    "pl": "Klientów, gości i wszystkich, którzy chcą po prostu porozmawiać, zapraszam od 8 do 22. \n- Jun"
+  },
+  "RNPC.Kai.Portal.Greeting": {
+    "en": "0247bf30",
+    "pl": "Hę? Jak ci się udało zapukać do wejścia jaskini...?"
+  },
+  "RNPC.Kai.Portal.HangOut": {
+    "en": "dac5b85c",
+    "pl": "Poproś Kaia o spotkanie"
+  },
+  "RNPC.Kai.Portal.NoEntry": {
+    "en": "c149fb3b",
+    "pl": "Kai musi cię lepiej poznać, zanim cię wpuści. <color=red>(Wymagane serca: 5)</color>"
+  },
+  "RNPC.Kai.Portal.Closed": {
+    "en": "e55ab341",
+    "pl": "Każdy wie, że Naga musi się porządnie wysypiać dla urody. Wróć między 8 a 22. \n- Kai"
+  },
+  "RNPC.Karish.Portal.Greeting": {
+    "en": "e49e203e",
+    "pl": "XX! Co się dzieje?"
+  },
+  "RNPC.Karish.Portal.HangOut": {
+    "en": "a540d959",
+    "pl": "Poproś Karisha o spotkanie"
+  },
+  "RNPC.Karish.Portal.NoEntry": {
+    "en": "7f41567d",
+    "pl": "Karish musi cię lepiej poznać, zanim cię wpuści. <color=red>(Wymagane serca: 5)</color>"
+  },
+  "RNPC.Karish.Portal.Closed": {
+    "en": "f1cacdce",
+    "pl": "Albo trenuję, albo patroluję miasto, albo zjadł mnie behemot! Tak czy inaczej, w domu będę od 8 do 20. \n- Karish"
+  },
+  "RNPC.Kitty.Portal.Greeting": {
+    "en": "1f358b17",
+    "pl": "Miau! Cześć!"
+  },
+  "RNPC.Kitty.Portal.HangOut": {
+    "en": "9f86fae9",
+    "pl": "Zaproponuj Kitty imprezę"
+  },
+  "RNPC.Kitty.Portal.NoEntry": {
+    "en": "520a6a97",
+    "pl": "Kitty musi cię lepiej poznać, zanim cię wpuści. <color=red>(Wymagane serca: 5)</color>"
+  },
+  "RNPC.Kitty.Portal.Closed": {
+    "en": "ef0bcbd3",
+    "pl": "Kitty można odwiedzać od 8 do 22. Miau! \n- Kitty"
+  },
+  "RNPC.Liam.Portal.Greeting": {
+    "en": "f3707959",
+    "pl": "O, cześć. Co mogę dla ciebie zrobić, XX?"
+  },
+  "RNPC.Liam.Portal.HangOut": {
+    "en": "ad0be223",
+    "pl": "Zaproponuj Liamowi wspólny wieczór"
+  },
+  "RNPC.Liam.Portal.NoEntry": {
+    "en": "6d7fc381",
+    "pl": "Liam musi cię lepiej poznać, zanim cię wpuści. <color=red>(Wymagane serca: 5)</color>"
+  },
+  "RNPC.Liam.Portal.Closed": {
+    "en": "4d8e5249",
+    "pl": "Przepraszamy, teraz nas nie ma! Zapraszamy od 8 do 20. \n- Liam, Emma i Elizabeth"
+  },
+  "RNPC.Lucia.Portal.Greeting": {
+    "en": "395b2038",
+    "pl": "Tak? Ach, XX. Czego ci potrzeba?"
+  },
+  "RNPC.Lucia.Portal.HangOut": {
+    "en": "c414080b",
+    "pl": "Zaproponuj Lucii wspólny wieczór"
+  },
+  "RNPC.Lucia.Portal.NoEntry": {
+    "en": "8ca3b4dc",
+    "pl": "Lucia musi cię lepiej poznać, zanim cię wpuści. <color=red>(Wymagane serca: 5)</color>"
+  },
+  "RNPC.Lucia.Portal.Closed": {
+    "en": "27a0d4c4",
+    "pl": "Ze sprawami, które nie są pilne, i z przyjacielskimi wizytami proszę przychodzić od 8 do 22. \n- Lucia"
+  },
+  "RNPC.Lucius.Portal.Greeting": {
+    "en": "67815667",
+    "pl": "XX? Co cię sprowadza do świątyni o tak późnej porze? Jestem w trakcie pracy, ale dla ciebie znajdę czas."
+  },
+  "RNPC.Lucius.Portal.HangOut": {
+    "en": "9fce50c7",
+    "pl": "Zaproponuj Luciusowi wspólny wieczór"
+  },
+  "RNPC.Lucius.Portal.NoEntry": {
+    "en": "429a84e0",
+    "pl": "Lucius musi cię lepiej poznać, zanim wpuści cię do Świątyni Księżyca. <color=red>(Wymagane serca: 5)</color>"
+  },
+  "RNPC.Lucius.Portal.Closed": {
+    "en": "5cc1118e",
+    "pl": "<i>Wygląda na to, że Elfy ze świątyni wciąż kończą nocną pracę... Lepiej wrócić później.</i>"
+  },
+  "RNPC.Lucius.Portal.Door": {
+    "en": "b81212bf",
+    "pl": "Świątynia Księżyca"
+  },
+  "RNPC.Lynn.Portal.Greeting": {
+    "en": "188cccf4",
+    "pl": "Halo? Och, to ty, XX. Potrzebujesz czegoś?"
+  },
+  "RNPC.Lynn.Portal.HangOut": {
+    "en": "b5eebe76",
+    "pl": "Zaproponuj Lynn wspólny wieczór"
+  },
+  "RNPC.Lynn.Portal.NoEntry": {
+    "en": "ac10fe01",
+    "pl": "Lynn musi cię lepiej poznać, zanim cię wpuści. <color=red>(Wymagane serca: 5)</color>"
+  },
+  "RNPC.Lynn.Portal.Closed": {
+    "en": "f79f3055",
+    "pl": "Przepraszam, teraz nie przyjmuję gości. Zapraszam między 8 a 20. \n- Lynn"
+  },
+  "RNPC.Miyeon.Portal.Greeting": {
+    "en": "aa6087f5",
+    "pl": "H-halo? Kto tam? Och! XX, co ty tu robisz?"
+  },
+  "RNPC.Miyeon.Portal.HangOut": {
+    "en": "429c198e",
+    "pl": "Zaproponuj Miyeon wspólny wieczór"
+  },
+  "RNPC.Miyeon.Portal.NoEntry": {
+    "en": "107cbf6d",
+    "pl": "Miyeon musi cię lepiej poznać, zanim cię wpuści. <color=red>(Wymagane serca: 5)</color>"
+  },
+  "RNPC.Miyeon.Portal.Closed": {
+    "en": "b5f02d17",
+    "pl": "Posiadłość Doyun nie przyjmuje teraz gości. Prosimy zajrzeć później."
+  },
+  "RNPC.Nathaniel.Portal.Greeting": {
+    "en": "2442225f",
+    "pl": "Tak, co się dzieje? O, to ty. Potrzebujesz czegoś?"
+  },
+  "RNPC.Nathaniel.Portal.HangOut": {
+    "en": "eff9a6a1",
+    "pl": "Zaproponuj Nathanielowi wspólny wieczór"
+  },
+  "RNPC.Nathaniel.Portal.NoEntry": {
+    "en": "313a6c0f",
+    "pl": "Nathaniel musi cię lepiej poznać, zanim cię wpuści. <color=red>(Wymagane serca: 5)</color>"
+  },
+  "RNPC.Nathaniel.Portal.Closed": {
+    "en": "ba9cdbf1",
+    "pl": "Szykuję się teraz do patrolu, proszę wrócić między 8 a 20. \n- Nathaniel"
+  },
+  "RNPC.Nathaniel.Portal.Door": {
+    "en": "861490ca",
+    "pl": "Kwatera Nathaniela"
+  },
+  "RNPC.Shang.Portal.Greeting": {
+    "en": "552262a7",
+    "pl": "Hm. O tej godzinie? Czego ci potrzeba?"
+  },
+  "RNPC.Shang.Portal.HangOut": {
+    "en": "9989b8be",
+    "pl": "Zaproponuj Shangowi wspólny wieczór"
+  },
+  "RNPC.Shang.Portal.NoEntry": {
+    "en": "f34d8620",
+    "pl": "Shang musi cię lepiej poznać, zanim cię wpuści. <color=red>(Wymagane serca: 5)</color>"
+  },
+  "RNPC.Shang.Portal.Closed": {
+    "en": "75c17f42",
+    "pl": "Ja i moi ludzie zasłużyliśmy na nocny odpoczynek. Jeśli macie do nas sprawę, wróćcie między 8 a 20. \n- Shang"
+  },
+  "RNPC.Vaan.Portal.Greeting": {
+    "en": "51f684d3",
+    "pl": "Co za miła niespodzianka. Co mogę dla ciebie zrobić?"
+  },
+  "RNPC.Vaan.Portal.HangOut": {
+    "en": "e76b7d1b",
+    "pl": "Poproś o spotkanie z Vaanem"
+  },
+  "RNPC.Vaan.Portal.NoEntry": {
+    "en": "924bb181",
+    "pl": "Vaan musi cię lepiej poznać, zanim cię wpuści. <color=red>(Wymagane serca: 5)</color>"
+  },
+  "RNPC.Vaan.Portal.Closed": {
+    "en": "072d309b",
+    "pl": "Teraz nie mogę rozmawiać, spróbuj między 8 a 20. \n- Vaan"
+  },
+  "RNPC.Vivi.Portal.Greeting": {
+    "en": "63c0fbe7",
+    "pl": "Kto tam?! A, to tylko ty."
+  },
+  "RNPC.Vivi.Portal.HangOut": {
+    "en": "a6e91c11",
+    "pl": "Poproś o spotkanie z Vivi"
+  },
+  "RNPC.Vivi.Portal.NoEntry": {
+    "en": "3fe5bd89",
+    "pl": "Vivi musi cię lepiej poznać, zanim cię wpuści. <color=red>(Wymagane serca: 5)</color>"
+  },
+  "RNPC.Vivi.Portal.Closed": {
+    "en": "08d4df37",
+    "pl": "NA PEWNO NIE SZYKUJĘ W ŚRODKU PUŁAPEK, WRÓĆCIE MIĘDZY 8 A 22. \n- VIVI"
+  },
+  "RNPC.Vivi.Portal.Door": {
+    "en": "a1626ece",
+    "pl": "Namiot Vivi"
+  },
+  "RNPC.Wesley.Portal.Greeting": {
+    "en": "43cd75cc",
+    "pl": "Hmm? Kto puka o tej godzinie?"
+  },
+  "RNPC.Wesley.Portal.HangOut": {
+    "en": "9bded287",
+    "pl": "Poproś Wesleya o spotkanie"
+  },
+  "RNPC.Wesley.Portal.NoEntry": {
+    "en": "e27aaef7",
+    "pl": "Wesley musi cię lepiej poznać, zanim cię wpuści. <color=red>(Wymagane serca: 5)</color>"
+  },
+  "RNPC.Wesley.Portal.Closed": {
+    "en": "dcfaff68",
+    "pl": "Jestem dość zajęty i nie mam czasu na rozmowy, proszę wrócić między 8 a 20. \n- Wesley"
+  },
+  "RNPC.Wornhardt.Portal.Greeting": {
+    "en": "3cca5505",
+    "pl": "Przepraszam, jeśli to nic pilnego, to teraz nie przyjmuję pacjentów."
+  },
+  "RNPC.Wornhardt.Portal.HangOut": {
+    "en": "d0ff54e7",
+    "pl": "Poproś Wornhardta o spotkanie"
+  },
+  "RNPC.Wornhardt.Portal.NoEntry": {
+    "en": "e4690017",
+    "pl": "Wornhardt musi cię lepiej poznać, zanim cię wpuści. <color=red>(Wymagane serca: 5)</color>"
+  },
+  "RNPC.Wornhardt.Portal.Closed": {
+    "en": "12ce830d",
+    "pl": "W nagłych przypadkach proszę zgłosić się do szpitala. Poza tym przyjmuję pacjentów i gości od 8 do 20. \n- Wornhardt"
+  },
+  "RNPC.Xyla.Portal.Greeting": {
+    "en": "f518fd3e",
+    "pl": "Hę? A, to ty. Co tam?"
+  },
+  "RNPC.Xyla.Portal.HangOut": {
+    "en": "716d3d19",
+    "pl": "Zapytaj Xylę, czy zniesie randkę"
+  },
+  "RNPC.Xyla.Portal.NoEntry": {
+    "en": "ac5a2193",
+    "pl": "Xyla musi cię lepiej poznać, zanim cię wpuści. <color=red>(Wymagane serca: 5)</color>"
+  },
+  "RNPC.Xyla.Portal.Closed": {
+    "en": "7e453f5d",
+    "pl": "Jeśli aż tak mnie potrzebujesz, spróbuj przyjść od 8 do 20.\n- Xyla"
+  },
+  "RNPC.Xyla.Portal.Door": {
+    "en": "3930d23c",
+    "pl": "Dom Xyli"
+  },
+  "RNPC.Zaria.Portal.Greeting": {
+    "en": "7b9b19c9",
+    "pl": "Starczyło ci głupoty, żeby atakować mnie w domu? Zaraz ci... Och. To ty, XX. ...Przepraszam, myślałam, że to ktoś inny."
+  },
+  "RNPC.Zaria.Portal.HangOut": {
+    "en": "ac12a82e",
+    "pl": "Poproś Zarię o spotkanie"
+  },
+  "RNPC.Zaria.Portal.NoEntry": {
+    "en": "8338a8e7",
+    "pl": "Zaria musi cię lepiej poznać, zanim cię wpuści. <color=red>(Wymagane serca: 5)</color>"
+  },
+  "RNPC.Zaria.Portal.Closed": {
+    "en": "d50b158c",
+    "pl": "Szukasz mnie? Nie ma mnie teraz w domu. Jeśli to ważne, znajdziesz mnie tu od 8 do 20. \n- Zaria"
+  },
+  "RNPC.Title.Elyssia": {
+    "en": "ee2ac87b",
+    "pl": "Magini Czasu"
+  },
+  "RNPC.Elyssia.Portal.Greeting": {
+    "en": "e09ed385",
+    "pl": "Och, XX! Myślałam, że wzywają mnie w sprawach służbowych. Co za ulga, że to tylko ty."
+  },
+  "RNPC.Elyssia.Portal.HangOut": {
+    "en": "d5e6a599",
+    "pl": "Zapytaj Elyssię, czy ma chwilę"
+  },
+  "RNPC.Elyssia.Portal.NoEntry": {
+    "en": "3d8b4bf9",
+    "pl": "Elyssia musi cię lepiej poznać, zanim cię wpuści. <color=red>(Wymagane serca: 5)</color>"
+  },
+  "RNPC.Elyssia.Portal.Closed": {
+    "en": "e67fb55d",
+    "pl": "Kwatery są teraz zamknięte. Jeśli chcesz odwiedzić kogoś z mieszkańców, przyjdź między 8 a 20."
+  },
+  "RNPC.Title.Thorian": {
+    "en": "3409233e",
+    "pl": "Profesor dżentelmen"
+  },
+  "RNPC.Thorian.Portal.Greeting": {
+    "en": "dcf0486e",
+    "pl": "Ach, przyjazna dusza. Podejrzewałem, że do moich skromnych progów zaraz wtargnie straż miejska. Co mogę dla ciebie zrobić?"
+  },
+  "RNPC.Thorian.Portal.HangOut": {
+    "en": "9309f53c",
+    "pl": "Zaproponuj Thorianowi nocne spotkanie"
+  },
+  "RNPC.Thorian.Portal.NoEntry": {
+    "en": "5ee3aa46",
+    "pl": "Thorian musi cię lepiej poznać, zanim cię wpuści. <color=red>(Wymagane serca: 5)</color>"
+  },
+  "RNPC.Thorian.Portal.Closed": {
+    "en": "ac7e509a",
+    "pl": "Drzwi są zaryglowane i zabarykadowane od środka. W oknie zostawiono karteczkę: \"W interesach proszę przychodzić od 8 do 20\".\n-Thorian"
+  },
+  "SavoryName": {
+    "en": "7d9b2ee7",
+    "pl": "Smakowite zwierzaki"
+  },
+  "TimeKeepsake.Description": {
+    "en": "e5b1c21a",
+    "pl": "Pamiątka dla tych, którzy ponad wszystko cenią swój czas. Dowodzi, że masz już dość tych wszystkich Lynn tęskniących za domem w pociągu z wprowadzenia."
+  },
+  "GoldBar.Name": {
+    "en": "4338f579",
+    "pl": "Złota sztabka"
+  },
+  "SuniteBar.Name": {
+    "en": "f5d66a28",
+    "pl": "Sztabka sunitu"
+  },
+  "RustyWateringCan.Description": {
+    "en": "b4ec97a5",
+    "pl": "Rdza wygryzła w konewce kilka dziur, ale trochę wody jeszcze utrzyma."
+  },
+  "SuniteAxe.Name": {
+    "en": "252d42bc",
+    "pl": "Sunitowy topór"
+  },
+  "SunitePickaxe.Name": {
+    "en": "d14e3c17",
+    "pl": "Sunitowy kilof"
+  },
+  "AdamantAxe.Name": {
+    "en": "b3de313b",
+    "pl": "Adamantowy topór"
+  },
+  "CopperAxe.Name": {
+    "en": "282096b8",
+    "pl": "Miedziany topór"
+  },
+  "MithrilAxe.Name": {
+    "en": "897d2cca",
+    "pl": "Mithrilowy topór"
+  },
+  "MithrilPickaxe.Name": {
+    "en": "4a2a04b5",
+    "pl": "Mithrilowy kilof"
+  },
+  "House.Warning.01": {
+    "en": "47bcfe50",
+    "pl": "Czy na pewno chcesz postawić dom w tym miejscu? Aby go później przenieść, trzeba kupić w ratuszu <color=#39CCFF>zestaw do rozbiórki domu</color>. Po przeniesieniu dom straci całą zawartość i wszystkie ulepszenia."
+  }
+}

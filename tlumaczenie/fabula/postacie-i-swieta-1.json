@@ -1,0 +1,1682 @@
+{
+  "ArenaBossStart.D1": {
+    "en": "f081e2f8",
+    "pl": "W takim razie szykujcie się! Wprowadzić przeciwnika!"
+  },
+  "ArenaBossStart.D2": {
+    "en": "03bfeff4",
+    "pl": "Złowiona w głębi puszczy straszliwa i jadowita tyranożmija! Powodzenia, wojownicy!"
+  },
+  "ArenaBossStart.D3": {
+    "en": "c95d4d46",
+    "pl": "Schwytana w nawiedzonych lasach północy galaretowata masa żywych cukierków! Powodzenia, wojownicy!"
+  },
+  "ArenaBossStart.D4": {
+    "en": "838bfbf3",
+    "pl": "Dudniło wśród zaklętych drzew Elfickiego Lasu, a jest to... naprawdę wielkie chodzące drzewo! Powodzenia, wojownicy!"
+  },
+  "ArenaBossStart.D5": {
+    "en": "eedc5421",
+    "pl": "Bestia padła! Brawo! Piękne ciosy, od początku do końca! A łupy jak zawsze przypadają zwycięzcom!"
+  },
+  "ChildrenGrowing.D1": {
+    "en": "72547e14",
+    "pl": "<i>Twoje dziecko zaraz urośnie!</i>"
+  },
+  "ChildrenGrowing.O1": {
+    "en": "5119548c",
+    "pl": "Łał, skarbie. Jakie ty masz wielkie oczy!"
+  },
+  "ChildrenUnlocked.D": {
+    "en": "27964ffd",
+    "pl": "<i>Z krainy życzeń płynie energia...</i>"
+  },
+  "ChildrenUnlocked.D1": {
+    "en": "2f218584",
+    "pl": "<i>Twoje nowe dziecko już jest... Jak je nazwiesz?!</i>"
+  },
+  "ChildrenUnlocked.D2": {
+    "en": "bbf0215b",
+    "pl": "<i>Jak dziecko będzie cię nazywać?</i>"
+  },
+  "ChildrenUnlocked.D3": {
+    "en": "1244ec57",
+    "pl": "<i>Oto początek podróży bardziej magicznej i niesamowitej niż jakiekolwiek zadanie: rodzicielstwa!</i>"
+  },
+  "ChildrenUnlocked.D4": {
+    "en": "3ab89ff1",
+    "pl": "<i>Oj, wygląda na to, że maleństwo już jest głodne!</i>"
+  },
+  "ChildrenUnlocked.D5": {
+    "en": "bb93e0f3",
+    "pl": "<i>Wszystko, czego potrzebuje twoje dziecko, zrobisz na <color=#3969ff>stole dziecięcym</color>! Pieluchy, zabawki, jedzenie dla niemowląt... Wszystko, o czym maleństwo może zamarzyć!</i>"
+  },
+  "ChildrenUnlocked.O4A": {
+    "en": "84197503",
+    "pl": "Chwileczkę, maleństwo. Zaraz dam ci jeść."
+  },
+  "ChildrenUnlocked.O4B": {
+    "en": "33a7b5cd",
+    "pl": "Mam nakarmić dziecko? Ech, no dooobra."
+  },
+  "EliosShadow.D1": {
+    "en": "c42001d1",
+    "pl": "Pamiętaj, XX. Prawdziwa moc wzrasta od środka. Doskonal swoje umiejętności, a starczy ci sił na wszystko."
+  },
+  "EliosShadow.D2": {
+    "en": "18db5b34",
+    "pl": "<i>Przelatujący smok upuszcza połyskującą <color=#3969ff>Łuskę Smoka Słońca</color>!</i>"
+  },
+  "FairyCowMother.D1": {
+    "en": "1caee7b6",
+    "pl": "Witaaaaj!"
+  },
+  "FairyCowMother.D2": {
+    "en": "8168f244",
+    "pl": "Ach, wybacz, że tak nagle cię tu teleportuję, XX.[]XX, kochanie, jestem twoją Krową Chrzestną. Czuwam nad tobą i twoimi zwierzętami od twojego pierwszego dnia w Sun Haven.[]A teraz mam ci do powiedzenia coś bardzo ważnego."
+  },
+  "FairyCowMother.D3": {
+    "en": "183ba411",
+    "pl": "Oczywiście, że umiem, głuptasku. Jestem twoją Krową Chrzestną! Czuwam nad tobą i twoimi zwierzętami od twojego pierwszego dnia w Sun Haven.[]Wybacz, że tak nagle cię tu teleportuję, ale mam ci do powiedzenia coś bardzo ważnego."
+  },
+  "FairyCowMother.D4": {
+    "en": "ff00beb4",
+    "pl": "XX, twoja podróż po Sun Haven jasno pokazuje, że masz w sobie <i>mleko</i> ludzkiej dobroci i chcesz dawać szczęście sąsiadom oraz zwierzętom pod twoją opieką.[]Po zdobyciu kolejnego poziomu było przed tobą tyle ścieżek rozwoju, a jednak twój wybór, XX, padł właśnie na tę."
+  },
+  "FairyCowMother.D5": {
+    "en": "42cbb629",
+    "pl": "Tak, XX. Zamiast dróg do bogactwa i sławy wybierasz tę, która da szczęście innym.[]Rozumiesz, że w rozwoju nie chodzi tylko o monety i zbroje, lecz o dobro, które wnosisz w ten świat.[]... ...[]XX, masz dobre serce. Życzliwe, szczere, uczciwe i sprawiedliwe. Teraz moja różdżka zrobi, co trzeba.[]Róże są czerwone, fiołki niebieskie mają płatki, kury wciąż gdaczą, a krowy muczą u sąsiadki.[]Machnę różdżką i niech się to po wsze czasy spełni: serca wszystkich twych zwierząt miłość do ciebie wypełni."
+  },
+  "FairyCowMother.D6": {
+    "en": "181784a0",
+    "pl": "I gotowe! Dokonało się."
+  },
+  "FairyCowMother.D7": {
+    "en": "3d0df7e9",
+    "pl": "Moje błogosławieństwo jest z tobą, XX. Od teraz zwierzęta będą widzieć, ile w tobie dobroci.[]Gdy zobaczysz, że uśmiechają się na twój widok, przypomnij sobie tę chwilę. Przypomnij sobie, że to dobroć kazała ci wybrać tę ścieżkę.[]XX, jesteś wspaniałą istotą. A teraz ruszaj i dalej nieś dobro w świat."
+  },
+  "FairyCowMother.D8": {
+    "en": "1237c307",
+    "pl": "Ależ proszę, kochanie. Moje błogosławieństwo jest z tobą, XX.[]Od teraz zwierzęta będą widzieć, ile w tobie dobroci.[]Gdy zobaczysz, że uśmiechają się na twój widok, przypomnij sobie tę chwilę. Przypomnij sobie, że to dobroć kazała ci wybrać tę ścieżkę.[]XX, jesteś wspaniałą istotą. A teraz ruszaj i dalej nieś dobro w świat."
+  },
+  "FairyCowMother.D9": {
+    "en": "cbb8747b",
+    "pl": "Żegnaj, kochanie."
+  },
+  "FairyCowMother.O1A": {
+    "en": "8f420f9d",
+    "pl": "Gdzie ja jestem?"
+  },
+  "FairyCowMother.O1B": {
+    "en": "12654b7a",
+    "pl": "Umiesz mówić??"
+  },
+  "FairyCowMother.O4": {
+    "en": "f39cbeb4",
+    "pl": "Chodzi o tę nową umiejętność Uprawy?"
+  },
+  "FairyCowMother.O6A": {
+    "en": "3a8d5e1f",
+    "pl": "A co dokładnie zrobiło to zaklęcie?"
+  },
+  "FairyCowMother.O6B": {
+    "en": "58476f56",
+    "pl": "Dziękuję, matko."
+  },
+  "FishingNet.D1": {
+    "en": "5ba3fa22",
+    "pl": "Znowu ahoj, XX! Ostatnio na targu jest zatrzęsienie ryb. To nie przypadkiem twoja sprawka, co?"
+  },
+  "FishingNet.D2": {
+    "en": "aec6b1f1",
+    "pl": "Skoro tyle łowisz, mam dla ciebie nowe narzędzie, które naprawdę się przyda...[]To <color=#39CCFF>mała sieć rybacka</color>! Łowi ryby nawet wtedy, gdy nie ma cię w pobliżu."
+  },
+  "FishingNet.D3": {
+    "en": "322d1ee3",
+    "pl": "Takie sieci możesz zarzucać do <color=#39CCFF>wód na swojej farmie</color>. Najpierw jednak potrzebne ci będzie <color=#39CCFF>pozwolenie na sieci</color>.[]Spokojnie, od razu ci je przyniosłem. Proszę, bierz!"
+  },
+  "FishingNet.D4": {
+    "en": "bc5e972a",
+    "pl": "Łowienie siecią jest tak skuteczne, że trzeba pilnować, by nikt nie wyłowił wszystkiego![]Gdy aktywujesz pozwolenie, wystarczy umieścić sieć w wodzie i zajrzeć do niej później!"
+  },
+  "FishingNet.D5": {
+    "en": "6013130c",
+    "pl": "Jeśli zechcesz więcej sieci, wpadnij do mojego sklepu. Sprzedaję też <color=#39CCFF>rozszerzenia pozwolenia</color>.[]Tylko pamiętaj, sieci możesz używać wyłącznie na swojej farmie! Udanych połowów, XX."
+  },
+  "FishingNet.O1A": {
+    "en": "db7c6a44",
+    "pl": "Tak, dzięki wędce od ciebie!"
+  },
+  "FishingNet.O1B": {
+    "en": "0d7ce7bc",
+    "pl": "Łowienie mam we krwi!"
+  },
+  "FishingNet.O2": {
+    "en": "19797cc5",
+    "pl": "Dzięki, Peter!"
+  },
+  "FishingNet.O3": {
+    "en": "e55f33a5",
+    "pl": "Po co mi pozwolenie na łowienie siecią?"
+  },
+  "FishingNet.O4": {
+    "en": "49258e7c",
+    "pl": "Super! Skąd wziąć więcej sieci?"
+  },
+  "GeraldMines.D01": {
+    "en": "030fd6bb",
+    "pl": "Wsiadaaaać!"
+  },
+  "GeraldMines.D02": {
+    "en": "bf046760",
+    "pl": "Hę? A moim metrem to się już jechało?"
+  },
+  "GeraldMines.D03": {
+    "en": "c24f0e5b",
+    "pl": "Metro Withergate kursuje po wszystkich okolicznych lasach, <i>a w dodatku</i> jeździ <i>pod ziemią</i>! Xyla to naprawdę geniusz inżynierii![]Potworzyńcy mogą przyjechać nim prosto do Withergate i znaleźć własny dom w jedynym takim mieście ciemności![]Ty też możesz się z nami przejechać, o ile starczy ci odwagi, hehehe..."
+  },
+  "GeraldMines.D04": {
+    "en": "59d78250",
+    "pl": "Każdego dnia metro jedzie gdzie indziej. Obecnie obsługujemy trzy krainy: <color=#39CCFF>Dyniowe Pola</color>, <color=#39CCFF>Kotlinę Wiedźm</color> i <color=#39CCFF>Cukierkowy Las</color>.[]Chcesz wiedzieć, dokąd jedziemy dzisiaj? Dowiemy się na miejscu, hehehe!! To <i>NIESPODZIANKA</i>![]Jeśli chcesz się przejechać, kup tylko <color=#39CCFF>bilet na pociąg</color> u biletowego potwora. Pamiętaj, im lepszy bilet, tym większa szansa, że trafisz do większej okolicy, w której znajdziesz więcej skarbów!"
+  },
+  "GeraldMines.D05": {
+    "en": "8ffce1b5",
+    "pl": "Masz kilof? Możesz <color=#39CCFF>wydobywać niezwykłe cukierkowe skały</color>. Sprzedawcy na tej stacji mają mnóstwo towarów, które wymienią na <color=#39CCFF>kawałki kukurydzianych cukierków</color>. Nie mówiąc już o miksturach z <color=#39CCFF>cukierkowych klejnotów</color>!"
+  },
+  "GeraldMines.D06": {
+    "en": "c3fb30e9",
+    "pl": "Masz bilet?"
+  },
+  "GeraldMines.D07": {
+    "en": "8bd70dff",
+    "pl": "Świetnie! Pokaż, co tam masz!"
+  },
+  "GeraldMines.D08": {
+    "en": "86be6926",
+    "pl": "No, skoro to mamy z głowy...[]Wsiadaaaać!"
+  },
+  "GeraldMines.D09": {
+    "en": "96dfd365",
+    "pl": "Hm? Chyba nie masz biletu. Bez biletu nie wsiądziesz!"
+  },
+  "GeraldMines.O02": {
+    "en": "f7b0b156",
+    "pl": "Chyba jeszcze nie..."
+  },
+  "GeraldMines.O03": {
+    "en": "4dc10221",
+    "pl": "Dokąd jeździ to metro?"
+  },
+  "GeraldMines.O04": {
+    "en": "e45dc262",
+    "pl": "Co mogę tam znaleźć?"
+  },
+  "GeraldMines.O05": {
+    "en": "aca571ca",
+    "pl": "Dziękuję panu za informacje."
+  },
+  "GeraldMines.O06": {
+    "en": "7e99a842",
+    "pl": "Mam bilet."
+  },
+  "GeraldMines.O07A": {
+    "en": "0fc8c7d0",
+    "pl": "Pokaż bilet ekonomiczny."
+  },
+  "GeraldMines.O07B": {
+    "en": "55423a63",
+    "pl": "Pokaż bilet pierwszej klasy."
+  },
+  "GeraldMines.O07C": {
+    "en": "adfbd1e8",
+    "pl": "Pokaż bilet królewski."
+  },
+  "GeraldMines.O07D": {
+    "en": "a70a6042",
+    "pl": "Przykro mi, dziś bez biletu."
+  },
+  "GeraldMines.O09": {
+    "en": "71a16afd",
+    "pl": "Dziękuję panu za informacje."
+  },
+  "GreatVaultCutscene.D01": {
+    "en": "dcd49881",
+    "pl": "<i>Wchodzisz... do portalu handlowego! Ciśnięcie przez niebiańską tkankę utkaną między czasem a przestrzenią sprawia, że widzisz chyba wszystko naraz, a zarazem nic... Szczerze mówiąc, jak na egzystencjalne doznania poza światem fizycznym, było dość rozczarowująco.</i>"
+  },
+  "GreatVaultCutscene.D02": {
+    "en": "8b5cba3f",
+    "pl": "<i>Pojawiasz się po drugiej stronie portalu! To jakiś... niesamowity skarbiec? O, patrz! Jacyś źli ludzie na ciebie krzyczą!</i>"
+  },
+  "GreatVaultCutscene.D03": {
+    "en": "7eb33762",
+    "pl": "Stać! Kto idzie?"
+  },
+  "GreatVaultCutscene.D04": {
+    "en": "204bb7a5",
+    "pl": "Kapitanie, czy aresztować tę podejrzaną osobę?!"
+  },
+  "GreatVaultCutscene.D05": {
+    "en": "64982fc6",
+    "pl": "Chwila, chwila! Bez pochopnych decyzji. Mam już analizę śladu many i nie ma tu żadnego zagrożenia. To tylko kolejna ciekawska dusza, która podeszła za blisko portalu handlowego. I tyle."
+  },
+  "GreatVaultCutscene.D06": {
+    "en": "55fccf09",
+    "pl": "Ech. Naprawdę musimy coś z nimi zrobić. Nie możecie pracować szybciej, magowie?"
+  },
+  "GreatVaultCutscene.D07": {
+    "en": "95854990",
+    "pl": "Jesteś w <color=#3969ff>Wielkim Skarbcu</color>, w Wieży Kustoszy w <color=#3969ff>Wielkim Mieście</color>. <i>Wszystko</i>, co trafia do portalu handlowego, ląduje <i>tutaj</i>.[]Nie trzeba chyba dodawać, że przechodzą tędy najróżniejsze towary sprzedawane na targu w mieście poniżej. Rządzi tu <color=#3969ff>Wielki Kustosz</color>. Niektóre ze swoich <i>cenniejszych</i> okazów wystawia w skarbcu na sprzedaż.[]Nie chcę, żeby ktoś się tu plątał i sprawiał kłopoty, ale magowie mówią, że jesteś w porządku... Możesz więc zostać. Zobacz, co mają na sprzedaż handlarze w skarbcu, tylko bez numerów. Przez portal tu trafiasz... i przez portal łatwo możemy cię wypchnąć z powrotem."
+  },
+  "GreatVaultCutscene.D07B": {
+    "en": "4e07f0d9",
+    "pl": "Tak jest!"
+  },
+  "GreatVaultCutscene.O03A": {
+    "en": "d391e7db",
+    "pl": "Yyy, jestem XX... Mam farmę w Sun Haven..."
+  },
+  "GreatVaultCutscene.O03B": {
+    "en": "662d2b0d",
+    "pl": "Cześć wam, mogę tu na chwilę wpaść...?"
+  },
+  "GreatVaultCutscene.O06A": {
+    "en": "84e166ab",
+    "pl": "Co to za niesamowite miejsce?"
+  },
+  "GreatVaultCutscene.O06B": {
+    "en": "3965b163",
+    "pl": "To gdzie ja jestem?"
+  },
+  "IHadFunToo": {
+    "en": "86cd8958",
+    "pl": "Ja też miło spędzam czas."
+  },
+  "KaiHouse.D01": {
+    "en": "8d2fc777",
+    "pl": "<i>Wygląda na to, że ktoś wszedł do starej nadmorskiej jaskini. Sądząc po pełzających śladach na piasku, możesz się domyślać, kto to.</i>"
+  },
+  "KaiHouse.D02": {
+    "en": "0bc6f451",
+    "pl": "Ach, to znowu ty."
+  },
+  "KaiHouse.D03": {
+    "en": "97eb4bed",
+    "pl": "Po prostu... rozbijam obóz."
+  },
+  "KaiHouse.D04": {
+    "en": "4b98718c",
+    "pl": "Zgubiłem się. Robię więc to, co robią takie Nagi jak my. Rozbijam obóz."
+  },
+  "KaiHouse.D05": {
+    "en": "d4ae88c0",
+    "pl": "Zgubiłem się. Robię więc to, co robią Nagi. Rozbijam obóz."
+  },
+  "KaiHouse.D06": {
+    "en": "0622b284",
+    "pl": "Może na razie nie, ale wystarczy. Dalej w morzu odkryłem jakiś wrak. Kiedy go oglądałem, coś sobie przypomniałem."
+  },
+  "KaiHouse.D07": {
+    "en": "b1d35513",
+    "pl": "Byłem na statku, na morzu. Statek... się rozbił.[]...Na razie tylko tyle pamiętam."
+  },
+  "KaiHouse.D08": {
+    "en": "d0a56f90",
+    "pl": "Przynajmniej na razie. Powiedz mi, czy to twoje Sun Haven to przyjazne miejsce?"
+  },
+  "KaiHouse.D09": {
+    "en": "6207ae7f",
+    "pl": "Tak myślałem, ale zapytać nie zaszkodzi. Dzięki, że mówisz mi, jak się sprawy mają. Dobrze wiedzieć, że znalazłem schronienie w przyjaznym miejscu."
+  },
+  "KaiHouse.D10": {
+    "en": "47e66453",
+    "pl": "Bibliotekarz, co? Szkoda, lubię czytać. No trudno, przeżyję bez biblioteki. Dzięki, że mówisz mi, jak się sprawy mają. Dobrze wiedzieć, że znalazłem schronienie w na ogół przyjaznym miejscu."
+  },
+  "KaiHouse.D11": {
+    "en": "9db14076",
+    "pl": "Nie martw się o mnie. Nagi mają przetrwanie we krwi. Wierz mi lub nie, ale mieszkałem już w dużo gorszych warunkach niż ciepła nadmorska jaskinia."
+  },
+  "KaiHouse.D12": {
+    "en": "84c42ef3",
+    "pl": "Nie podałem ci swojego imienia, prawda? Może razem z pamięcią straciłem i maniery. Jestem Kai.[]Hej! Pamiętam, jak mam na imię! To już coś.[]A gdybym zapytał o twoje imię?"
+  },
+  "KaiHouse.D13": {
+    "en": "87dcb773",
+    "pl": "XX, tak? Zapamiętam. Wpadaj, kiedy zechcesz. Nauczyłem się, że gdziekolwiek trafię, warto żyć dobrze z miejscowymi. Od dziś to z tobą przyjaźnię się najdłużej w całych Czterech Regionach."
+  },
+  "KaiHouse.O02A": {
+    "en": "8fe31a6f",
+    "pl": "Co robisz w tej jaskini?"
+  },
+  "KaiHouse.O02B": {
+    "en": "67596587",
+    "pl": "Wiesz, że to jaskinia, prawda?"
+  },
+  "KaiHouse.O03": {
+    "en": "c001e00c",
+    "pl": "Obóz?"
+  },
+  "KaiHouse.O05": {
+    "en": "875833e1",
+    "pl": "Marny ten obóz..."
+  },
+  "KaiHouse.O06": {
+    "en": "d5963d80",
+    "pl": "Co sobie przypomniałeś?"
+  },
+  "KaiHouse.O07": {
+    "en": "ced9e5ad",
+    "pl": "Zostajesz tutaj?"
+  },
+  "KaiHouse.O08A": {
+    "en": "a6eb4599",
+    "pl": "Bardzo przyjazne."
+  },
+  "KaiHouse.O08B": {
+    "en": "728684b7",
+    "pl": "Ludzie są tu przyjaźni. No, poza takim jednym bibliotekarzem..."
+  },
+  "KaiHouse.O09": {
+    "en": "b5b74f03",
+    "pl": "Mogę jakoś pomóc?"
+  },
+  "KaiHouse.O10": {
+    "en": "3fdf9a20",
+    "pl": "Czyli będziesz... mieszkać w tej jaskini?"
+  },
+  "KaiHouse.O12A": {
+    "en": "07b73106",
+    "pl": "Mów mi XX. Miło cię poznać, Kai."
+  },
+  "KaiHouse.O12B": {
+    "en": "7d8d7a93",
+    "pl": "Jestem XX. No to miłego siedzenia w jaskini."
+  },
+  "LynnsGoodbye.D01": {
+    "en": "019bedd9",
+    "pl": "J-już prawie kończysz, mamo? Nie mogę się spóźnić na pociąg..."
+  },
+  "LynnsGoodbye.D02": {
+    "en": "4279d495",
+    "pl": "Chwileczkę, Lynn. Jeśli się pospieszyć, metal się wypaczy. Wiesz o tym."
+  },
+  "LynnsGoodbye.D03": {
+    "en": "70035fc7",
+    "pl": "Wiem... Po prostu nie chciałabym się spóźnić na pociąg."
+  },
+  "LynnsGoodbye.D04": {
+    "en": "c1fdea2f",
+    "pl": "Co się stało, Lynn?"
+  },
+  "LynnsGoodbye.D05": {
+    "en": "2577ad3c",
+    "pl": "No... nic...[]...[]Po prostu nie wiem, czy jestem już gotowa przeprowadzić się tak daleko od domu... Do <color=#39CCFF>Sun Haven</color> jedzie się <i>cały dzień</i>..."
+  },
+  "LynnsGoodbye.D06": {
+    "en": "cd364cfa",
+    "pl": "Och, Lynn. Odłożymy trochę grosza i cię odwiedzimy, nie martw się."
+  },
+  "LynnsGoodbye.D07": {
+    "en": "d8608b21",
+    "pl": "Ale przecież wydaliście już wszystko na mój nowy dom w Sun Haven... Przeze mnie nie miałaś nawet tortu na urodziny..."
+  },
+  "LynnsGoodbye.D08": {
+    "en": "9bc2cc3f",
+    "pl": "Heh... nie martw się takimi rzeczami. Masz przed sobą wspaniałą przyszłość, powinnaś się z niej cieszyć![]W Sun Haven mieszka Solon, jeden z najlepszych kowali na świecie. Będziesz u niego świetną czeladniczką i dużo się nauczysz. Nawet nie będziesz miała czasu martwić się o dom, tak myślę.[]Poznasz nowych ludzi, zobaczysz nowe rzeczy..."
+  },
+  "LynnsGoodbye.D09": {
+    "en": "b619c149",
+    "pl": "Kto wie? Może nawet wyjdziesz za mąż."
+  },
+  "LynnsGoodbye.D10": {
+    "en": "0daa7a2c",
+    "pl": "Za mąż?!"
+  },
+  "LynnsGoodbye.D11": {
+    "en": "86614526",
+    "pl": "Zgadza się. To nie tylko szansa, żeby rozwinąć się w kowalstwie, Lynn. Bardzo też dorośniesz. Sun Haven to legendarne miasteczko. Nie bez powodu tylu ludzi jedzie tam znaleźć to, czego szukają."
+  },
+  "LynnsGoodbye.D12": {
+    "en": "d9d77e87",
+    "pl": "A teraz chodź tu, gotowe."
+  },
+  "LynnsGoodbye.D13": {
+    "en": "4a3dfd5e",
+    "pl": "Przymierz szybko, musimy się zbierać."
+  },
+  "LynnsGoodbye.D14": {
+    "en": "0d8de94b",
+    "pl": "Stare naramienniki babci...? D-dla mnie?"
+  },
+  "LynnsGoodbye.D15": {
+    "en": "a66b2b2e",
+    "pl": "Mam szersze ramiona niż ty, ale chyba dobrze je dopasowałam.[]Mają ci przypominać, skąd pochodzisz i dla czego pracujesz. Babcia przekazała mi je, gdy zaczynałam naukę kowalstwa, a teraz pora, żeby trafiły do ciebie."
+  },
+  "LynnsGoodbye.D16": {
+    "en": "476101a2",
+    "pl": "P-pasują idealnie... Dziękuję, mamo..."
+  },
+  "LynnsGoodbye.D17": {
+    "en": "9672719f",
+    "pl": "Będę za wszystkimi bardzo tęsknić. Za babcią i dziadkiem, za całą wioską..."
+  },
+  "LynnsGoodbye.D18": {
+    "en": "ea426e2d",
+    "pl": "My też będziemy za tobą tęsknić, Lynn. Ale wiele się po tobie spodziewamy... Ach, już czas! Musimy iść."
+  },
+  "LynnsGoodbye.D19": {
+    "en": "d33ffa5a",
+    "pl": "Och! T-tak! Chodźmy!"
+  },
+  "Mines.D1": {
+    "en": "42b4f70c",
+    "pl": "W kopalni jest wiele rodzajów skał, rud i klejnotów. Im głębiej kopiesz, tym są cenniejsze.[]Ukryty na tym piętrze <color=#39CCFF>zardzewiały klucz</color> otworzy następne piętro na pewien czas.[]Aby otworzyć następne piętro na stałe, możesz zrobić klucz na kowadle. Na tym piętrze potrzebny jest <color=#39CCFF>miedziany klucz</color>."
+  },
+  "Mirage.D1": {
+    "en": "3c598e15",
+    "pl": "Masz odwagę? Co <i>ty</i> możesz zrobić dla <i>mnie</i>?"
+  },
+  "Mirage.D2": {
+    "en": "6f7c5002",
+    "pl": "Chcesz zamienić <color=#3969ff>10 maks. zdrowia</color> na <color=#3969ff>10 maks. many</color>? Pamiętaj... ta wymiana będzie cię NA STAŁE kosztować <color=#3969ff>10 maks. zdrowia</color>. Innymi słowy, <color=#3969ff>20 zdrowia wymienisz na 10 many</color>. Umowa stoi?"
+  },
+  "Mirage.D3": {
+    "en": "72e08747",
+    "pl": "Chcesz zamienić <color=#3969ff>10 maks. many</color> na <color=#3969ff>10 maks. zdrowia</color>? Pamiętaj... ta wymiana będzie cię NA STAŁE kosztować <color=#3969ff>10 maks. many</color>. Innymi słowy, <color=#3969ff>25 many wymienisz na 10 zdrowia</color>. Umowa stoi?"
+  },
+  "Mirage.D4": {
+    "en": "89a791f4",
+    "pl": "Pff. Zejdź mi z oczu."
+  },
+  "Mirage.D5": {
+    "en": "729730f2",
+    "pl": "Qw'fril'a! <i>Gwwww'lasxa</i>! O'AJ'LOZAAAAaaa...!! Twój sługa wzywa CIEBIE, miasto mroku!!![]Co jest? Trochę ci dziwnie? Tak działa magia dusz, hehe... Twoja esencja jest <i>wyjątkowo</i> pyszna. Wróć tu niedługo na kolejną umowę, dobrze?"
+  },
+  "Mirage.D6": {
+    "en": "c8cc6bfb",
+    "pl": "Qw'fril'a! <i>Gwwww'lasxa</i>! O'AJ'LOZAAAAaaa...!! Twój sługa wzywa CIEBIE, miasto mroku!!![]...Zaraz, co? <color=#3969ff>Masz za mało zdrowia na tę wymianę</i>! Grr, była już mowa o tym, że <color=#3969ff>NIE</color> zamieniam zdrowia ani many <color=#3969ff>poniżej 30</color>. Ugh. Głupie chuchro."
+  },
+  "Mirage.D7": {
+    "en": "8804e23f",
+    "pl": "Qw'fril'a! <i>Gwwww'lasxa</i>! O'AJ'LOZAAAAaaa...!! Twój sługa wzywa CIEBIE, miasto mroku!!![]...Zaraz, co? <color=#3969ff>Masz za mało many na tę wymianę</i>! Grr, była już mowa o tym, że <color=#3969ff>NIE</color> zamieniam zdrowia ani many <color=#3969ff>poniżej 30</color>. Ugh. Głupie chuchro."
+  },
+  "Mirage.O3A": {
+    "en": "456e482a",
+    "pl": "Zrób to."
+  },
+  "Mirage.Option1A": {
+    "en": "b18546ad",
+    "pl": "Zamień moje zdrowie na manę."
+  },
+  "Mirage.Option1B": {
+    "en": "c753f148",
+    "pl": "Zamień moją manę na zdrowie."
+  },
+  "Mirage.Option1C": {
+    "en": "d0ded33c",
+    "pl": "A jednak nie, zmieniam zdanie."
+  },
+  "MiyeonBeanstalk.D1": {
+    "en": "a41345e7",
+    "pl": "Hm, a co my tu mamy? Ktoś wyrzucił całkiem porządną fasolę! Grr! Jak się dowiem, kto tu tak śmieci fasolą, to będzie się musiał gęsto tłumaczyć!"
+  },
+  "MiyeonBeanstalk.D2": {
+    "en": "b5b59ceb",
+    "pl": "C-co?!"
+  },
+  "MiyeonBeanstalk.D3": {
+    "en": "1405ccb9",
+    "pl": "Co się dzieje?! Nie ma mowy, spadam stąd!!"
+  },
+  "MiyeonBeanstalk.D4": {
+    "en": "5416eb22",
+    "pl": "<i>Wygląda na to, że podlana przez ciebie fasola urosła! Idź sprawdzić, co z niej wyrosło...</i>."
+  },
+  "MiyeonPainting.D01": {
+    "en": "bd21e0ec",
+    "pl": "Hmm... <i>Hmmm...</i>"
+  },
+  "MiyeonPainting.D02": {
+    "en": "39bbac4f",
+    "pl": "Hę? O-och, XX, to ty. Trochę się przestraszyłam. Prawie przewróciłam swój obraz..."
+  },
+  "MiyeonPainting.D03": {
+    "en": "ce0b9991",
+    "pl": "Iiik!! Ojej, XX. Ale się przestraszyłam! Prawie przewróciłam swój obraz..."
+  },
+  "MiyeonPainting.D04": {
+    "en": "8e71ad5c",
+    "pl": "Tak... Zastanawiałam się, czy nie spróbować znowu. Jun był bardzo miły i pożyczył mi trochę farb, a park wydał mi się dobrym miejscem do ćwiczeń."
+  },
+  "MiyeonPainting.D05": {
+    "en": "75787fb1",
+    "pl": "Tak... To mój obraz, ten przede mną. Zastanawiałam się, czy nie spróbować znowu. Jun był bardzo miły i pożyczył mi trochę farb, a park wydał mi się dobrym miejscem do ćwiczeń."
+  },
+  "MiyeonPainting.D06": {
+    "en": "7d57109f",
+    "pl": "Zwykle maluję kwiaty, ale Jun powiedział, że powinnam spróbować czegoś poza \"strefą komfortu\". Czegoś, co przyciągnie mój wzrok...[]Próbuję więc namalować tę fontannę, ale marnie mi idzie... Chyba powinnam sobie odpuścić."
+  },
+  "MiyeonPainting.D07": {
+    "en": "6c5c6f00",
+    "pl": "Yyy... jasne...."
+  },
+  "MiyeonPainting.D08": {
+    "en": "57bf61cd",
+    "pl": "<i>Patrzysz na obraz Miyeon. Widać, że ma prawdziwą pasję, ale brak wprawy też zdecydowanie widać...</i>"
+  },
+  "MiyeonPainting.D09": {
+    "en": "37a72b26",
+    "pl": "<i>Wiesz, że to nie arcydzieło, ale Miyeon się stara! Wskazujesz kilka elementów obrazu, które twoim zdaniem się udały, i zachęcasz ją, by dalej ćwiczyła.</i>"
+  },
+  "MiyeonPainting.D10": {
+    "en": "57dde439",
+    "pl": "N-naprawdę tak myślisz, XX? Ale te pociągnięcia pędzla są nie takie, jak trzeba..."
+  },
+  "MiyeonPainting.D11": {
+    "en": "9ea32780",
+    "pl": "To dla mnie naprawdę dużo znaczy, XX... Choć nie wiem, czy masz rację. Prawda jest taka, że ojciec nie pochwala tego, że poświęcam czas sztuce. Wysłał mnie dziś do Juna, żebym się dowiedziała, jak zostać terapeutką.[]Ale, yyy, kiedy zaczęliśmy z Junem rozmawiać... uznał, że może nie jestem jeszcze <i>gotowa</i> myśleć o pracy i że najpierw powinnam \"popracować nad sobą\". Chciałam więc spróbować..."
+  },
+  "MiyeonPainting.D12": {
+    "en": "fea08953",
+    "pl": "<i>Bądźmy szczerzy, obraz jest raczej kiepski. Mówisz Miyeon grzecznie, ale bez ogródek, że czeka ją jeszcze długa droga, jeśli chce lepiej malować.</i>"
+  },
+  "MiyeonPainting.D13": {
+    "en": "f57970b6",
+    "pl": "O-och... Rozumiem. Ale... dziękuję za szczerość, XX. Czasem boję się, że inni nie mówią mi, co naprawdę czują. Cieszę się, że ty mnie nie okłamujesz."
+  },
+  "MiyeonPainting.D14": {
+    "en": "381e793c",
+    "pl": "Och, yyy... Zabawne, że to mówisz. Prawda jest taka, że ojciec<i> nie</i> pochwala tego, że poświęcam czas sztuce. Wysłał mnie dziś do Juna, żebym się dowiedziała, jak zostać terapeutką.[]Ale, yyy, kiedy zaczęliśmy z Junem rozmawiać... uznał, że może nie jestem jeszcze <i>gotowa</i> myśleć o pracy i że najpierw powinnam \"popracować nad sobą\". Chciałam więc spróbować..."
+  },
+  "MiyeonPainting.D15": {
+    "en": "9fba476e",
+    "pl": "Całe szczęście, że ojciec jest dziś zajęty! Miał ważne spotkanie z..."
+  },
+  "MiyeonPainting.D16": {
+    "en": "955a0ceb",
+    "pl": "<b>Miyeon!</b>"
+  },
+  "MiyeonPainting.D17": {
+    "en": "1903444f",
+    "pl": "Wysyłam cię po radę do dorosłego specjalisty i zastaję cię na <i>CZYMŚ TAKIM</i>? Puściłaś mimo uszu wszystko, co ci powiedział?"
+  },
+  "MiyeonPainting.D18": {
+    "en": "b0c9afce",
+    "pl": "N-nie, to... Ale..."
+  },
+  "MiyeonPainting.D19": {
+    "en": "9a9d581b",
+    "pl": "...Przepraszam, ojcze..."
+  },
+  "MiyeonPainting.D20": {
+    "en": "926f993c",
+    "pl": "Powinnaś wiedzieć lepiej, Miyeon. Razem z matką nauczyliśmy cię nie marnować czasu na takie rzeczy. Musisz bardziej troszczyć się o swoją przyszłość."
+  },
+  "MiyeonPainting.D21": {
+    "en": "8697084a",
+    "pl": "Wiem, ojcze. Przepraszam."
+  },
+  "MiyeonPainting.D22": {
+    "en": "264d2b1d",
+    "pl": "Co takiego? Za kogo się uważasz, żeby tak poufale się do mnie odzywać? I mówić mi, jak mam wychowywać córkę?"
+  },
+  "MiyeonPainting.D23": {
+    "en": "d83cd9a3",
+    "pl": "Miyeon jest stworzona do wielkich rzeczy. Musi się skupić na swoim przeznaczeniu, zamiast marnować czas na bezsensowne hobby. Albo, jak widzę, zadawać się z kimś, kto ma na nią zły wpływ.[]Hm! Chodź, Miyeon."
+  },
+  "MiyeonPainting.D24": {
+    "en": "85f599e6",
+    "pl": "Od teraz trzymaj się lepiej z dala od tego towarzystwa."
+  },
+  "MiyeonPainting.D25": {
+    "en": "cb4a2839",
+    "pl": "Ale ojcze..."
+  },
+  "MiyeonPainting.D26": {
+    "en": "d96aa584",
+    "pl": "...Ja..."
+  },
+  "MiyeonPainting.D27": {
+    "en": "2dedee1f",
+    "pl": "...Przepraszam..."
+  },
+  "MiyeonPainting.O01A": {
+    "en": "5ee03700",
+    "pl": "Cześć, Miyeon."
+  },
+  "MiyeonPainting.O01B": {
+    "en": "6f7955e3",
+    "pl": "CZEŚĆ, MIYEON!!"
+  },
+  "MiyeonPainting.O03": {
+    "en": "4867e7e7",
+    "pl": "Twój obraz?"
+  },
+  "MiyeonPainting.O05": {
+    "en": "31d47bf7",
+    "pl": "Co malujesz?"
+  },
+  "MiyeonPainting.O06A": {
+    "en": "3cd0d04b",
+    "pl": "Mogę zobaczyć?"
+  },
+  "MiyeonPainting.O06B": {
+    "en": "ef6cc55d",
+    "pl": "Przesuń się, chcę zobaczyć!"
+  },
+  "MiyeonPainting.O08A": {
+    "en": "a5a77bce",
+    "pl": "(Zachęć Miyeon)"
+  },
+  "MiyeonPainting.O08B": {
+    "en": "3758c1d7",
+    "pl": "(Powiedz szczerze, co myślisz)"
+  },
+  "MiyeonPainting.O10": {
+    "en": "a83ba557",
+    "pl": "Kiedyś będziesz świetną malarką."
+  },
+  "MiyeonPainting.O11": {
+    "en": "4318df84",
+    "pl": "Daj sobie tyle czasu, ile potrzebujesz."
+  },
+  "MiyeonPainting.O13": {
+    "en": "de2031c6",
+    "pl": "Dziwne, że twój tata się nie złości, że \"marnujesz czas\" na malowanie!"
+  },
+  "MiyeonPainting.O14": {
+    "en": "986d5268",
+    "pl": "Oby tylko tata cię nie przyłapał!"
+  },
+  "MiyeonPainting.O16A": {
+    "en": "036d0224",
+    "pl": "Oj..."
+  },
+  "MiyeonPainting.O16B": {
+    "en": "dcc58405",
+    "pl": "O, hej, to twój tata! Dzień dobry, panie Tato Miyeon! Tu jesteśmy! Dzień dobry!"
+  },
+  "MiyeonPainting.O21A": {
+    "en": "9ff1f337",
+    "pl": "Hej, Miyeon świetnie maluje. Niech jej pan nie zniechęca."
+  },
+  "MiyeonPainting.O21B": {
+    "en": "0fd16023",
+    "pl": "Rany, czemu jest pan taki niemiły dla własnej córki?"
+  },
+  "MiyeonPainting.O22A": {
+    "en": "a71c91ff",
+    "pl": "Przyjaźnię się z Miyeon."
+  },
+  "MiyeonPainting.O22B": {
+    "en": "daf34d12",
+    "pl": "Mówię, że jest pan niemiły!"
+  },
+  "MiyeonPainting.O27A": {
+    "en": "f8723d68",
+    "pl": "Nic się nie stało, Miyeon."
+  },
+  "MiyeonPainting.O27B": {
+    "en": "8bbf546b",
+    "pl": "Idziesz z tym niemiłym tatą? Pfff."
+  },
+  "OoeyIntro.D1": {
+    "en": "aa8ed4d9",
+    "pl": "<i>Ekhem</i>."
+  },
+  "OoeyIntro.D10": {
+    "en": "6ab7811a",
+    "pl": "Naprawdę? HURA! XX... myślisz, że mógłbym tu z tobą zostać?[]Znajdę sposób, żeby pomagać na farmie. Możesz na mnie liczyć!"
+  },
+  "OoeyIntro.D2": {
+    "en": "fca89d0e",
+    "pl": "Ja tylko... no, chciałem..."
+  },
+  "OoeyIntro.D3": {
+    "en": "f513b802",
+    "pl": "Aaaaaah![]Och, wystraszyłem cię? Może się przedstawię."
+  },
+  "OoeyIntro.D4": {
+    "en": "7c811787",
+    "pl": "Co? Gdzie?[]Och, chodzi o <i>mnie</i>? Może się przedstawię."
+  },
+  "OoeyIntro.D5": {
+    "en": "c7c8d88f",
+    "pl": "Jestem 'Ooey. Chciałem tylko przeprosić.[]No wiesz, za to, że my, szlamy, zaatakowaliśmy cię razem z Królem Szlamów."
+  },
+  "OoeyIntro.D6": {
+    "en": "8d4aa5f6",
+    "pl": "No, Król Szlamów nienawidzi ludzi! Większość szlamów uważa, że jesteście po prostu najgorsi! Ciągle nas, szlamy, tłuczecie, jakbyście myśleli, że jesteśmy potworami czy coś![]A potem pomyślałem, że może i wy po prostu <i>boicie się</i> szlamów!"
+  },
+  "OoeyIntro.D7": {
+    "en": "7492fc56",
+    "pl": "Tak! Poza tym Króla Szlamów już nie ma i teraz jestem zupełnie sam... a być samemu jest strasznie! Więc... 'Ooey chciał być dzielny!"
+  },
+  "OoeyIntro.D9": {
+    "en": "a2123ee7",
+    "pl": "...Och! Hehe, dałem się nabrać.[]I nie martw się, znajdę sposób, żeby pomagać na farmie. Możesz na mnie liczyć!"
+  },
+  "OoeyIntro.O1": {
+    "en": "994f4c87",
+    "pl": "Aaaaah!"
+  },
+  "OoeyIntro.O10": {
+    "en": "2e2ca0fe",
+    "pl": "Witaj na pokładzie, 'Ooey!"
+  },
+  "OoeyIntro.O2A": {
+    "en": "8fd34584",
+    "pl": "Aaaah!"
+  },
+  "OoeyIntro.O2B": {
+    "en": "711a8245",
+    "pl": "Łoo, to szlam!"
+  },
+  "OoeyIntro.O5": {
+    "en": "507933b9",
+    "pl": "Czemu Król Szlamów mnie zaatakował?"
+  },
+  "OoeyIntro.O6": {
+    "en": "5b118ad8",
+    "pl": "I przychodzisz przeprosić?"
+  },
+  "OoeyIntro.O7A": {
+    "en": "cf7876f0",
+    "pl": "Wszystkie szlamy muszą zginąć!"
+  },
+  "OoeyIntro.O7B": {
+    "en": "766dd7f5",
+    "pl": "Jestem XX. Przeprosiny przyjęte."
+  },
+  "OoeyIntro.O8": {
+    "en": "6a9775f9",
+    "pl": "...Żartuję. Jestem XX, przeprosiny przyjęte."
+  },
+  "OtisIntro.D1": {
+    "en": "753734f8",
+    "pl": "Hej, hej! To ty masz tę farmę, co? Hehe, dobrze, że cię znalazłem!"
+  },
+  "OtisIntro.D2": {
+    "en": "38ebf387",
+    "pl": "Czy ta ciemność nie jest wspaniała? Dynus przechodzi sam siebie. Jak można go <i>nie</i> kochać, tego wielkoluda?!"
+  },
+  "OtisIntro.D3": {
+    "en": "3434af22",
+    "pl": "Hę? Bałagan? Jak to? On tylko robi z tego świata bezpieczne miejsce dla nas, potworów, i tyle. No weź, ciemność nie jest taka zła! Otwórz się na noc, skarbie!"
+  },
+  "OtisIntro.D4": {
+    "en": "44997023",
+    "pl": "Dobra, słuchaj tego: sprzedaję nasiona <color=#39CCFF>niezwykłych kwiatów</color>, które <color=#39CCFF>rosną w ciemności</color>! No, w słońcu też rosną, ale po co sadzić je w <i>słońcu</i>?[]Gdy kwitną, wypada z nich nawet <color=#39CCFF>esencja ciemności</color>! Nieźle, co? No dalej! Uczcij nasz nowy świat ciemności i posadź parę tych ślicznotek!"
+  },
+  "OtisIntro.D5": {
+    "en": "4639d06a",
+    "pl": "No, no! Zgadza się. Zostało mi <color=#39CCFF>300</color> nasion. Bierz, póki są gorące!"
+  },
+  "OtisIntro.O2": {
+    "en": "50e87da2",
+    "pl": "Robi w Sun Haven bałagan."
+  },
+  "OtisIntro.O3A": {
+    "en": "0abf2227",
+    "pl": "A właściwie co ty tu robisz?"
+  },
+  "OtisIntro.O3B": {
+    "en": "cfcac2e5",
+    "pl": "Po co zawracasz głowę na mojej farmie?"
+  },
+  "OtisIntro.O4": {
+    "en": "84199d39",
+    "pl": "Zaraz, esencja ciemności?"
+  },
+  "Prospector.D1": {
+    "en": "5166fb5c",
+    "pl": "Ech, jasne, chłopaki, ja też wolałbym być w <color=#39CCFF>kamieniołomie piaskowca</color>... ale jak się zbierają te wszystkie dziwne czarne chmury... to chyba nie jest tam teraz zbyt bezpiecznie."
+  },
+  "Prospector.D2": {
+    "en": "ee1ec8a3",
+    "pl": "Jesteśmy górnikami z tego kamieniołomu. Wydobywamy <color=#39CCFF>piaskowiec</color> i wysyłamy go do wszystkich czterech regionów.[]Ale potem nadeszła ta dziwna ciemność i, no cóż, na razie niczego nie wydobywamy."
+  },
+  "Prospector.D3": {
+    "en": "d0e2b3f5",
+    "pl": "Hę? Misja? To nie miejsce do zabawy, dzieciaku. Piaskowiec jest naprawdę ciężki. Jeszcze coś ci się stanie! Lepiej zmykaj, aż ta czarna mgła się rozwieje."
+  },
+  "Prospector.D4": {
+    "en": "f9ce4b9a",
+    "pl": "<i>Jaaasne</i>... no, ja i chłopaki nie mamy zamiaru zrobić sobie krzywdy. Zostaniemy tu na przerwie."
+  },
+  "Prospector.O1A": {
+    "en": "41b81e2a",
+    "pl": "Co się stało, panowie?"
+  },
+  "Prospector.O1B": {
+    "en": "d72f9f15",
+    "pl": "Co się tu dzieje?"
+  },
+  "Prospector.O2": {
+    "en": "b060868b",
+    "pl": "Właściwie to mam misję pozbyć się tej ciemności."
+  },
+  "Prospector.O3": {
+    "en": "34624f51",
+    "pl": "Nie, ja naprawdę MAM misję! Dał mi ją Elios!"
+  },
+  "RSHCafe.D1": {
+    "en": "18edfaf1",
+    "pl": "Ta stara kawiarnia naprawdę razi w oczy. Gdybyśmy mieli materiały, żołnierze mogliby ją odnowić, żeby nie wyglądała tak... fuj. Kubek gorącej kawy co rano też by się przydał."
+  },
+  "RSHCafe.D2": {
+    "en": "d8647018",
+    "pl": "No proszę, nic dziwnego, że wszyscy tu tak dobrze o tobie mówią. Daj te materiały, a najlepsi żołnierze od razu wezmą się do pracy."
+  },
+  "RSHCafe.D3": {
+    "en": "b658a946",
+    "pl": "Gdy wesprze nas Korpus Sun Haven, świeżo parzona kawa będzie tu raz-dwa."
+  },
+  "RSHCafe.O1": {
+    "en": "5b26b7d6",
+    "pl": "Mam te materiały tutaj."
+  },
+  "RSHCafe.O2": {
+    "en": "6b7ea026",
+    "pl": "Brzmi świetnie!"
+  },
+  "RSHClothingStore.D1": {
+    "en": "26e42b8d",
+    "pl": "Co jest, Anne? Boisz się małej inwestycji?"
+  },
+  "RSHClothingStore.D2": {
+    "en": "c1d427be",
+    "pl": "Fundament wygląda dobrze, a szkielet <i>może</i> dałoby się uratować, ale całą resztę trzeba by wymienić.[]Gdyby tak materiały magicznie spadły nam z nieba. A inaczej nie ma o czym mówić."
+  },
+  "RSHClothingStore.D3": {
+    "en": "cf71f5c4",
+    "pl": "No, no, <i>co</i> takiego mówiłaś, Anne?"
+  },
+  "RSHClothingStore.D4": {
+    "en": "6db0a9b1",
+    "pl": "No, nie do końca o taką magię mi chodziło... ale XX też może być. Zróbmy to. Wynajmę ekipę, która zajmie się robotą."
+  },
+  "RSHClothingStore.O2": {
+    "en": "2c61ae05",
+    "pl": "Hej, wy tam. Mam tu mnóstwo materiałów."
+  },
+  "RSHDogHouse.D01": {
+    "en": "48f3a11e",
+    "pl": "Hej, XX! Naprawiasz budę dla piesków??"
+  },
+  "RSHDogHouse.D02": {
+    "en": "ad85a3f2",
+    "pl": "Też bym tak umiał, gdybym miał tyle drewna i w ogóle!"
+  },
+  "RSHDogHouse.D03": {
+    "en": "b34cfcd0",
+    "pl": "Co?! Nieprawda, nie ma mowy! Ja bym to zrobił dużo lepiej niż ty i szybciej też!"
+  },
+  "RSHDogHouse.D04": {
+    "en": "ab4252c7",
+    "pl": "Jasne, Pod. Jestem starszy, pamiętasz? Znam się na tym lepiej niż ty!"
+  },
+  "RSHDogHouse.D05": {
+    "en": "17159058",
+    "pl": "To udowodnij!!"
+  },
+  "RSHDogHouse.D06": {
+    "en": "ae31ee2c",
+    "pl": "Dobra! XX, daj nam to wszystko, a naprawimy budę, dobrze? I zrobię to dużo lepiej, niż umie Pod!"
+  },
+  "RSHDogHouse.D07": {
+    "en": "983de45a",
+    "pl": "Nie dawaj mu tego, XX! To kupa!"
+  },
+  "RSHDogHouse.D08": {
+    "en": "f46854e4",
+    "pl": "POWIEM TWOJEJ MAMIE!"
+  },
+  "RSHDogHouse.D09": {
+    "en": "364508b3",
+    "pl": "AKURAT, TO JA POWIEM NA CIEBIE!"
+  },
+  "RSHDogHouse.D10": {
+    "en": "96aa63fe",
+    "pl": "Ha, wygrałem! Dzięki, XX. Raz-dwa skończę tę budę!"
+  },
+  "RSHDogHouse.D11": {
+    "en": "2148c803",
+    "pl": "Zapamiętam to, XX! Do końca życia!!"
+  },
+  "RSHDogHouse.D12": {
+    "en": "3b97dfd3",
+    "pl": "Haha, tak!! A teraz zrobię najfajniejszą budę na świecie!"
+  },
+  "RSHDogHouse.D13": {
+    "en": "d1ea008e",
+    "pl": "Oj, XX, po co mu to dajesz?[]No weź, Pod, podziel się!!"
+  },
+  "RSHDogHouse.O01": {
+    "en": "3a54626c",
+    "pl": "Tak, bez niczyjej pomocy!"
+  },
+  "RSHDogHouse.O09A": {
+    "en": "d5fd0e33",
+    "pl": "(Daj materiały Podowi)"
+  },
+  "RSHDogHouse.O09B": {
+    "en": "d36f3d47",
+    "pl": "(Daj materiały Topiemu)"
+  },
+  "RSHOwlStatue.D1": {
+    "en": "d25360c9",
+    "pl": "Ten posąg od lat nie daje mi spokoju, ale miałem za dużo zajęć przy Topim, żeby go naprawić. Teraz jest starszy i nie trzeba go już tak pilnować, więc mam o wiele więcej czasu![]Och, masz już kamień do naprawy posągu? Idealnie! Wezmę go i od razu biorę się do pracy! Tylko że..."
+  },
+  "RSHOwlStatue.D2": {
+    "en": "51f1560e",
+    "pl": "Nigdy nie pracowałem nad czymś tak wielkim. I, co ważniejsze, na WIDOKU wszystkich..."
+  },
+  "RSHOwlStatue.D3": {
+    "en": "59d750d5",
+    "pl": "Dobrze... tak, masz rację, XX. Dam radę i to udowodnię! Żeby Topi miał przykład![]...I oby tym razem nie zginęła mi znowu skrzynka z narzędziami. No, dzięki, XX."
+  },
+  "RSHOwlStatue.O1": {
+    "en": "4c09ae55",
+    "pl": "Tylko co?"
+  },
+  "RSHOwlStatue.O2A": {
+    "en": "104a0889",
+    "pl": "Po prostu daj z siebie wszystko."
+  },
+  "RSHOwlStatue.O2B": {
+    "en": "596ecc30",
+    "pl": "Dasz radę! Masz nawet swoją skrzynkę z narzędziami."
+  },
+  "RSHSaleStandOneToFour.D1": {
+    "en": "33386f91",
+    "pl": "Och, XX, to od ciebie są te wszystkie materiały do napraw?"
+  },
+  "RSHSaleStandOneToFour.D2": {
+    "en": "b393a2cb",
+    "pl": "Hej, super! Przydadzą się do napraw... ech, tylko że ja w zasadzie nie mam czasu. Ale mój kuzyn mógłby się tym zająć.[]Wielkie dzięki za pomoc!"
+  },
+  "RSHSaleStandOneToFour.O2": {
+    "en": "78c09ceb",
+    "pl": "Zawsze do usług, Emmett!"
+  },
+  "RSHSalon.D1": {
+    "en": "7c14a55a",
+    "pl": "Też masz dość patrzenia na ten stary salon? Od dawna jest nieczynny. A miło by było raz na jakiś czas podciąć rozdwojone końcówki...[]Kurczę, gdyby tylko były materiały, można by go odnowić nawet w pojedynkę!"
+  },
+  "RSHSalon.D2": {
+    "en": "492492cd",
+    "pl": "Do czego zmierzasz?"
+  },
+  "RSHSalon.D3": {
+    "en": "afcd540e",
+    "pl": "Ha! Chcesz, żeby za słowami poszły mięśnie, co? Dobra, przyjmuję wyzwanie! Odnowię to miejsce bez niczyjej pomocy.[]To dawaj te materiały. Nie ma na co czekać, prawda?"
+  },
+  "RSHSalon.O1": {
+    "en": "35e39f85",
+    "pl": "Naprawdę?"
+  },
+  "RSHSalon.O2": {
+    "en": "26808a37",
+    "pl": "Bo mam tu akurat wszystkie materiały..."
+  },
+  "Salon.D1": {
+    "en": "4792031b",
+    "pl": "Wygląda super! Czy o to ci chodziło?"
+  },
+  "Salon.O1A": {
+    "en": "95b8a8c2",
+    "pl": "Tak, bardzo mi się podoba!"
+  },
+  "Salon.O1B": {
+    "en": "acad0fbf",
+    "pl": "Nie, chcę coś zmienić."
+  },
+  "Salon.O1C": {
+    "en": "ffcd3449",
+    "pl": "Nie, chcę wrócić do starego wyglądu."
+  },
+  "Seedil.Dialogue": {
+    "en": "fdd68148",
+    "pl": "<i>A to co? Kolejny chwastowy potwór najeżdża twoją farmę? Kiedy to się skończy?!</i>[]Och, cześć! Czy mój tatuś, Weedil, narobił bałaganu na twojej farmie? Przepraszam! Nie najlepiej mu idzie zawieranie przyjaźni. Ale mówił, że twoja farma bardzo mu się podoba, nawet jeśli przydałoby się na niej więcej chwastów.[]Chwasty są fajne, ale sadź to, co tobie sprawia radość![]Mam nadzieję, że to wynagrodzi ci to, co tatuś zrobił z twoją farmą. Pa!! Pa, pa!"
+  },
+  "ShangConfrontation.D01": {
+    "en": "dd0409fe",
+    "pl": "Dopilnuj, żeby wszystko było gotowe. Wypływamy natychmiast..."
+  },
+  "ShangConfrontation.D02": {
+    "en": "fa5e7af0",
+    "pl": "XX... To ty?[]...Nieważne. Lepiej było się trzymać z daleka."
+  },
+  "ShangConfrontation.D03": {
+    "en": "cd1e89ee",
+    "pl": "Smok Słońca tego nie zrobił. Nawet gdy zajrzał w moją duszę, nawet gdy odpowiedziałem na jego pytania... Powiedział, że nie jestem gotów przyjąć jego błogosławieństwa. Zmarnowałem tu dość czasu. Muszę się teraz zająć tym, co naprawdę ważne: przywróceniem mojemu rodowi należnej potęgi."
+  },
+  "ShangConfrontation.D04": {
+    "en": "eb788aa1",
+    "pl": "Grrr... Może to i prawda, XX. Ale nie mam wyboru. <i>Muszę</i> to zrobić. Ty nigdy tego nie zrozumiesz.[]Duizhangu, szykuj się do odpłynięcia."
+  },
+  "ShangConfrontation.D05": {
+    "en": "78631469",
+    "pl": "To nie takie proste, XX. ...Mam <i>obowiązek</i>."
+  },
+  "ShangConfrontation.D06": {
+    "en": "022f5af1",
+    "pl": "Mówiłem... Nie wchodź mi w drogę!"
+  },
+  "ShangConfrontation.D07": {
+    "en": "5f2fa52c",
+    "pl": "...Jeśli nie zejdziesz mi z drogi, XX..."
+  },
+  "ShangConfrontation.D08": {
+    "en": "f4fe1e7c",
+    "pl": "Bardzo mi na tobie zależy, XX, i zawsze tak będzie. Ale jeśli dalej będziesz stawać mi na przeszkodzie...[]...Proszę, odsuń się."
+  },
+  "ShangConfrontation.D09": {
+    "en": "4ad7deb7",
+    "pl": "Lord Shang nie żartuje! Lepiej się odsuń... już!"
+  },
+  "ShangConfrontation.D10": {
+    "en": "b7883c39",
+    "pl": "Odsuń się. Już."
+  },
+  "ShangConfrontation.D12": {
+    "en": "e52bfaa3",
+    "pl": "...XX..."
+  },
+  "ShangConfrontation.D13": {
+    "en": "4559b6d4",
+    "pl": "L-lordzie Shangu...! Twój miecz!!"
+  },
+  "ShangConfrontation.D14": {
+    "en": "c93b542b",
+    "pl": "Ja... potrzebuję czasu do namysłu."
+  },
+  "ShangConfrontation.D15": {
+    "en": "579a3561",
+    "pl": "Duizhangu, przygotuj statek...[]...by <i>został</i> w Sun Haven."
+  },
+  "ShangConfrontation.D16": {
+    "en": "f3f4d7b9",
+    "pl": "Y-yyy, tak, lordzie Shangu! Wedle życzenia..."
+  },
+  "ShangConfrontation.D17": {
+    "en": "690ebc59",
+    "pl": "...Lord Shang nigdy dotąd nie ustąpił... Jego przekonania <i>nigdy</i> się nie zachwiały..."
+  },
+  "ShangConfrontation.D18": {
+    "en": "f4a0b5fb",
+    "pl": "Cholerne dzieciaki i te ich dramatyczne chwile. Płoszą mi wszystkie ryby..."
+  },
+  "ShangConfrontation.O01A": {
+    "en": "756fe043",
+    "pl": "Shang, czekaj!"
+  },
+  "ShangConfrontation.O01B": {
+    "en": "96e30fbd",
+    "pl": "Hej, zaczekaj chwilę, dobra?"
+  },
+  "ShangConfrontation.O02": {
+    "en": "44efc83b",
+    "pl": "Elios cię nie pobłogosławił?"
+  },
+  "ShangConfrontation.O03A": {
+    "en": "b60f7662",
+    "pl": "Nie chcę, żebyś odpływał, Shang."
+  },
+  "ShangConfrontation.O03B": {
+    "en": "a1f4296f",
+    "pl": "Jeśli teraz odpłyniesz, pewnie dostaniesz po tyłku."
+  },
+  "ShangConfrontation.O04A": {
+    "en": "00b2e175",
+    "pl": "Ale przecież jesteś tu szczęśliwy, Shang."
+  },
+  "ShangConfrontation.O04B": {
+    "en": "a2dbe285",
+    "pl": "Masz tu całkiem niezłe życie, po co wracać?"
+  },
+  "ShangConfrontation.O05A": {
+    "en": "5c390ab1",
+    "pl": "Nie odpływaj, Shang."
+  },
+  "ShangConfrontation.O05B": {
+    "en": "c28ed05e",
+    "pl": "Dobra, koleś, jeśli tego chcesz, to najpierw musisz pokonać mnie!"
+  },
+  "ShangConfrontation.O06A": {
+    "en": "80056585",
+    "pl": "Możemy o tym porozmawiać."
+  },
+  "ShangConfrontation.O06B": {
+    "en": "d157fac7",
+    "pl": "Ach tak? A co, ZMUSISZ mnie, żeby zejść ci z drogi?"
+  },
+  "ShangConfrontation.O07": {
+    "en": "60c03dee",
+    "pl": "Musisz się uspokoić i pomyśleć rozsądnie, Shang."
+  },
+  "ShangConfrontation.O09": {
+    "en": "c9dd982d",
+    "pl": "Nie, Shang. Tak nie można."
+  },
+  "ShangConfrontation.O10A": {
+    "en": "7506fee8",
+    "pl": "(Nie ustępuj!)"
+  },
+  "ShangConfrontation.O10B": {
+    "en": "698ec3a5",
+    "pl": "(Cofnij się...)"
+  },
+  "ShangConfrontation.O11": {
+    "en": "525ec989",
+    "pl": "Po prostu powiedz mi, co czujesz, Shang."
+  },
+  "ShangConfrontation.O17": {
+    "en": "836f90b1",
+    "pl": "...Yyy, no. To ja nie będę przeszkadzać, panowie."
+  },
+  "ShootingStar.D2": {
+    "en": "c5d1fd32",
+    "pl": "<i>Niesamowite! Twoje życzenie chyba się spełniło!</i>"
+  },
+  "ShootingStar.O1": {
+    "en": "02085a2a",
+    "pl": "Dajcie mi ryb. Życzę sobie ryb."
+  },
+  "ShootingStar.O2": {
+    "en": "af46839c",
+    "pl": "Życzę sobie metalu do wykuwania!"
+  },
+  "ShootingStar.O3": {
+    "en": "43db3889",
+    "pl": "Życzę sobie pieniędzy!"
+  },
+  "ShootingStar.O4": {
+    "en": "0257ad4b",
+    "pl": "Życzę sobie potężnych nasion!"
+  },
+  "ShootingStart.D1": {
+    "en": "a904b1c2",
+    "pl": "<i>Spadająca gwiazda! Jakie masz życzenie?</i>"
+  },
+  "TimeTraveler.D1": {
+    "en": "a5237c17",
+    "pl": "Łał, czyli TAK kiedyś wyglądały farmy? Rany, jakie to prymitywne. Gdzie wieże nawozowe i rafinerie nasion? Nie widzę nawet żadnych zraszaczy![]Trzeba coś tu zostawić tym średniowiecznym rolnikom... Zdecydowanie bardziej im się to przyda."
+  },
+  "TimeTraveler.D2": {
+    "en": "813119ae",
+    "pl": "<i>Gość z przyszłości lituje się nad twoją zacofaną technicznie farmą i zostawia ci skromny podarunek!</i>"
+  },
+  "TreeRiddle.D1": {
+    "en": "04758d40",
+    "pl": "Hę, zagadka? Jaka zagadka?[]...<i>Aaach</i>, pewnie chodzi o starą zagadkę Luciana, heh. Stary ognistowłosy uwielbiał zagadki. Będzie ze trzydzieści lat, odkąd wymyślił tę... No nic, myślisz, że znasz odpowiedź?"
+  },
+  "TreeRiddle.D2": {
+    "en": "7a304196",
+    "pl": "No i proszę. Zagadka rozwiązana. Zajęło to tylko jakieś trzy dekady, hehe. Przez cały ten czas trzymałem nawet nagrodę. W końcu mogę przestać ją ze sobą targać..."
+  },
+  "TreeRiddle.D3": {
+    "en": "ff6be2f0",
+    "pl": "Nie. Pomyśl jeszcze trochę i spróbuj znowu, dzieciaku."
+  },
+  "TreeRiddle.D4": {
+    "en": "b43317db",
+    "pl": "Co? Luciano miał tylko jedną zagadkę i jest już rozwiązana.[]Pewnie nie tylko on lubił dobre tajemnice. Idź męczyć innych. Ryby mi płoszysz."
+  },
+  "TreeRiddle.O1A": {
+    "en": "aeeeb4a4",
+    "pl": "To magiczny kij."
+  },
+  "TreeRiddle.O1B": {
+    "en": "fcc0be89",
+    "pl": "To wędka."
+  },
+  "TreeRiddle.O1C": {
+    "en": "1de1f6b0",
+    "pl": "To most z kłody."
+  },
+  "Turtles.D1": {
+    "en": "b68faa26",
+    "pl": "<i>Wygląda na to, że żółwia impreza trochę wymknęła się spod kontroli!! Tym gościom przyda się pomoc...</i>"
+  },
+  "ViviAssassination.D01": {
+    "en": "664b4350",
+    "pl": "<i>Psst, hej!</i>"
+  },
+  "ViviAssassination.D02": {
+    "en": "50401772",
+    "pl": "<i>Ciii!! Nie zadawaj głupich pytań!</i>"
+  },
+  "ViviAssassination.D03": {
+    "en": "5a80c7b5",
+    "pl": "<i>Yyy, tak. Zgadza się. To ja, Helium, Smok Słońca. Czy jakoś tak.</i>"
+  },
+  "ViviAssassination.D04": {
+    "en": "f47a1204",
+    "pl": "<i>Podejdź tylko oooodrobinkę w lewo!</i>"
+  },
+  "ViviAssassination.D05": {
+    "en": "fae9887d",
+    "pl": "<i>NIEEE, ale z ciebie GŁĄB!! Mówię, że w LEWO! Zrób parę kroków w LEWO!!!</i>"
+  },
+  "ViviAssassination.D07": {
+    "en": "1c3dd787",
+    "pl": "<i>Nie, nie! Idź dalej! Jeszcze trochę!!</i>"
+  },
+  "ViviAssassination.D08": {
+    "en": "b2f19eb4",
+    "pl": "<i>NIE, NIE, NIE!! ZA BLISKO!!!!</i>"
+  },
+  "ViviAssassination.D09": {
+    "en": "e0002a72",
+    "pl": "Serio!! Jak można być aż tak TĘPYM?![]Widzisz, gdzie ja jestem? Masz stanąć dokładnie W TYM miejscu! Bo gdy staniesz WŁAŚNIE TU, GDZIE JA, moja genialna i niepowstrzymana pułapka się uruchomi![]Ale nie, PROSTE POLECENIA to za dużo!! Bo masz PUSTO w głowie!! Grrr!!!"
+  },
+  "ViviAssassination.D10": {
+    "en": "33a7ac81",
+    "pl": "No właśnie!!!"
+  },
+  "ViviAssassination.D11": {
+    "en": "c2bc2938",
+    "pl": "...Zaraz."
+  },
+  "ViviAssassination.D12": {
+    "en": "cbe5abbd",
+    "pl": "Au... auć..."
+  },
+  "ViviAssassination.O01B": {
+    "en": "bdcca5f4",
+    "pl": "To znowu ty, Smoku Słońca?"
+  },
+  "ViviAssassination.O04B": {
+    "en": "c35b76de",
+    "pl": "Się robi, upiorny głosie!"
+  },
+  "ViviAssassination.O05A": {
+    "en": "8ad2f1c9",
+    "pl": "Och, ups."
+  },
+  "ViviAssassination.O05B": {
+    "en": "55102b3c",
+    "pl": "Aaa, w TWOJE lewo."
+  },
+  "ViviAssassination.O06": {
+    "en": "08ab4c0c",
+    "pl": "Tak dobrze?"
+  },
+  "ViviAssassination.O09": {
+    "en": "00da8aec",
+    "pl": "Zaraz, czyli chodzi o miejsce, w którym teraz stoisz...?"
+  },
+  "ViviAssassination.O12": {
+    "en": "684e3a4d",
+    "pl": "(Wycofaj się powoli i udawaj, że to się nie dzieje)"
+  },
+  "WelcomeWesley": {
+    "en": "98814d90",
+    "pl": "Nie ma za co, Wesley."
+  },
+  "Intro Furniture Fest Auction Cutscene": {
+    "en": "79f14235",
+    "pl": "Witamy, witamy wszystkich! Oto kolejna fantastyczna aukcja Festiwalu Mebli!"
+  },
+  "Furniture.Fest.Auction.Rug.01": {
+    "en": "f050984d",
+    "pl": "Nasz kolejny przedmiot to ten absolutnie przepiękny <color=#3969ff>luksusowy dywan</color>! Z najlepszego aksamitnego jedwabiu, obszyty prawdziwym, tak, prawdziwym złotem!"
+  },
+  "Furniture.Fest.Auction.Rug.02": {
+    "en": "656677ec",
+    "pl": "No, no! Czy ktoś ośmieli się przebić ofertę królowej handlu?"
+  },
+  "Furniture.Fest.Auction.Rug.03": {
+    "en": "7b3f4f21",
+    "pl": "Uff. XX wyraźnie chce go mieć. Pas."
+  },
+  "Furniture.Fest.Auction.Table.01": {
+    "en": "e632a54b",
+    "pl": "Nasz kolejny przedmiot to ten absolutnie przepiękny <color=#3969ff>luksusowy stół</color>! Najwspanialszy kawał białego marmuru, jaki świat widział, z krawędziami z LITEGO złota!"
+  },
+  "Furniture.Fest.Auction.Table.02": {
+    "en": "30712108",
+    "pl": "Za taką cenę? Daję Item.GOLD_ICON 1111."
+  },
+  "Furniture.Fest.Auction.Table.03": {
+    "en": "9e40ddc9",
+    "pl": "O-ho! Mamy licytację, moi drodzy! To się ogląda!"
+  },
+  "Furniture.Fest.Auction.Table.04": {
+    "en": "4e92c489",
+    "pl": "Daję Item.GOLD_ICON 1111!"
+  },
+  "Furniture.Fest.Auction.Table.05": {
+    "en": "849c606f",
+    "pl": "I to wszystko! Po raz pierwszy, po raz drugi...!"
+  },
+  "Furniture.Fest.Auction.Table.06": {
+    "en": "f23d572e",
+    "pl": "Phi. Nie wydam ani monety więcej na taką marną błyskotkę."
+  },
+  "Furniture.Fest.Auction.End.Table.01": {
+    "en": "bdff0c01",
+    "pl": "Nasz kolejny przedmiot to ten absolutnie przepiękny <color=#3969ff>luksusowy stolik boczny</color>! Niech nazwa was nie zwiedzie, moi drodzy! Przy tym stoliku luksus na pewno nie stoi z BOKU!"
+  },
+  "Furniture.Fest.Auction.End.Table.02": {
+    "en": "835d9e43",
+    "pl": "Och, przepraszam, ale po prostu muszę dać Item.GOLD_ICON 1111!"
+  },
+  "Furniture.Fest.Auction.End.Table.03": {
+    "en": "66a02cf9",
+    "pl": "Nie ma sprawy, Arcymagini. W końcu to aukcja!! Czy ktoś przebije Item.GOLD_ICON 1111?"
+  },
+  "Furniture.Fest.Auction.End.Table.04": {
+    "en": "0478cbc1",
+    "pl": "Kobieta wie, czego chce, moi drodzy! Czy ktoś ośmieli się z nią mierzyć?"
+  },
+  "Furniture.Fest.Auction.End.Table.05": {
+    "en": "f7ed014a",
+    "pl": "Królewska suma! Ba, w tym wypadku MAGICZNA! Po raz pierwszy, po raz drugi..."
+  },
+  "Furniture.Fest.Auction.End.Table.06": {
+    "en": "7e5e6849",
+    "pl": "Ach, widzę, że tobie zależy bardziej, XX. Dobrze rozegrane!"
+  },
+  "Furniture.Fest.Auction.Throne.01": {
+    "en": "dcae0797",
+    "pl": "Nasz kolejny przedmiot to ten absolutnie przepiękny <color=#3969ff>luksusowy tron</color>! Kto nie ma w żyłach ani kropli królewskiej krwi, może chcieć tę licytację przeczekać... Chyba że stać go na starcie z monarchami na sali! "
+  },
+  "Furniture.Fest.Auction.Throne.02": {
+    "en": "f8b0ca3f",
+    "pl": "Odstąpcie. Ten jest mój! Item.GOLD_ICON 1111!!"
+  },
+  "Furniture.Fest.Auction.Throne.03": {
+    "en": "a8750123",
+    "pl": "Chłodno i na temat! Podoba mi się ten Demon! Po raz pierwszy, po raz drugi..."
+  },
+  "Furniture.Fest.Auction.Throne.04": {
+    "en": "c7b2d288",
+    "pl": "Ugh. Kłócicie się jak dzieci. Item.GOLD_ICON 1111!"
+  },
+  "Furniture.Fest.Auction.Throne.05": {
+    "en": "5404ec55",
+    "pl": "Na wszystkie dzwonki! Czy ktoś to przebije?!"
+  },
+  "Furniture.Fest.Auction.Throne.06": {
+    "en": "2e3fe438",
+    "pl": "Stanowcza oferta z naszej farmy! Czy dama i Demon podejmą walkę?!"
+  },
+  "Furniture.Fest.Auction.Throne.07": {
+    "en": "b90373f5",
+    "pl": "Eee."
+  },
+  "Furniture.Fest.Auction.Throne.08": {
+    "en": "a8f2ff5b",
+    "pl": "Phi. Zresztą mam dużo lepszy tron."
+  },
+  "Furniture.Fest.Auction.Fern.01": {
+    "en": "fa9af302",
+    "pl": "Nasz kolejny przedmiot to ta absolutnie przepiękna <color=#3969ff>luksusowa paproć</color>! Rośnie w doniczce z ziemią nasyconą złotem! Po tym POZNACIE, że jest wytworna, moi drodzy!"
+  },
+  "Furniture.Fest.Auction.Fern.02": {
+    "en": "d700348b",
+    "pl": "Item.TICKET_ICON 1111. Płacę oczywiście biletami. Lepiej, żeby to nikomu nie przeszkadzało, bo powybijam zęby!"
+  },
+  "Furniture.Fest.Auction.Fern.03": {
+    "en": "b8f8df30",
+    "pl": "O rany! Bardzo lubię mieć zęby! Czy ktoś na sali zlituje się nade mną i zaproponuje kwotę wyższą niż wartość moich perłowych ząbków? Wierzcie mi, moi drodzy, mnie <i>da się</i> kupić!"
+  },
+  "Furniture.Fest.Auction.Fern.04": {
+    "en": "62d49859",
+    "pl": "Nieważne. I tak miała pójść na karmę dla mojej kłapiącej rośliny."
+  },
+  "Furniture.Fest.Auction.Fern.05": {
+    "en": "24711978",
+    "pl": "Mamy ofertę Item.GOLD_ICON 1111! Czy ktoś da więcej? Nie? No to po raz pierwszy, po raz..."
+  },
+  "Furniture.Fest.Auction.Fern.06": {
+    "en": "8391e6bf",
+    "pl": "Farma walczy o paproć! Czy ktoś da więcej?"
+  },
+  "Furniture.Fest.Auction.Fern.07": {
+    "en": "c2eafcf8",
+    "pl": "Ooo... A może Item.GOLD_ICON 1111?"
+  },
+  "Furniture.Fest.Auction.Fern.08": {
+    "en": "ab8fd625",
+    "pl": "Kurczę... Trochę za drogo jak dla mnie."
+  },
+  "Furniture.Fest.Auction.Bed.01": {
+    "en": "6304290a",
+    "pl": "Nasz kolejny przedmiot to to absolutnie przepiękne <color=#3969ff>luksusowe łóżko</color>! Krzepiący sen jest bezcenny, prawda? Przekonajmy się!"
+  },
+  "Furniture.Fest.Auction.Bed.02": {
+    "en": "5c345346",
+    "pl": "Kto by pomyślał, że to łóżko w jego guście, ale kto by go tam oceniał?!"
+  },
+  "Furniture.Fest.Auction.Bed.03": {
+    "en": "cd6a96d0",
+    "pl": "Komuś naprawdę zależy na tym łóżku! Kto ma głębsze kieszenie? Kto ma więcej zapału?!"
+  },
+  "Furniture.Fest.Auction.Bed.04": {
+    "en": "10015a82",
+    "pl": "Odpadam. Żadne łóżko nie jest tyle warte."
+  },
+  "Furniture.Fest.Auction.Broke": {
+    "en": "4fb85bdb",
+    "pl": "Hej! Nie stać cię na ten zakup! Co to niby ma być, dzieciaku, jakieś przedstawienie?!"
+  },
+  "Furniture.Fest.Auction.Win": {
+    "en": "9666c067",
+    "pl": "Gratulacje, masz fantastyczny nowy nabytek! Nasza wspaniała listonoszka dostarczy go do twojej skrzynki pocztowej!"
+  },
+  "Furniture.Fest.Auction.Master": {
+    "en": "6a0f5d08",
+    "pl": "Licytator"
+  },
+  "Furniture.Fest.Auction.Starting.Bid.01": {
+    "en": "6be731ee",
+    "pl": "Zacznijmy licytację od... Item.GOLD_ICON <color=#3969ff>1111 monet</color>!"
+  },
+  "Furniture.Fest.Auction.Starting.Bid.02": {
+    "en": "5a941b6e",
+    "pl": "Zaczynamy od Item.GOLD_ICON <color=#3969ff>1111 monet</color>!"
+  },
+  "Furniture.Fest.Auction.Bid": {
+    "en": "a30b5d49",
+    "pl": "Licytuj"
+  },
+  "Furniture.Fest.Auction.Pass": {
+    "en": "00fb67e1",
+    "pl": "(Pas)"
+  },
+  "Furniture.Fest.Auction.Pass.Msg": {
+    "en": "2c92f605",
+    "pl": "<i>Rezygnujesz z licytacji... I tak nie na twoją kieszeń.</i>"
+  },
+  "Furniture.Fest.Auction.Hear.Bid": {
+    "en": "45f4f7a8",
+    "pl": "Mamy ofertę! Ten piękny przedmiot idzie za Item.GOLD_ICON 1111 za 3..."
+  },
+  "Furniture.Fest.Auction.Have.Bid": {
+    "en": "9aaf33da",
+    "pl": "Mam ofertę Item.GOLD_ICON 1111! Czy ktoś da więcej?!"
+  },
+  "Furniture.Fest.Auction.Have.Sold": {
+    "en": "db40cc1e",
+    "pl": "A więc Item.GOLD_ICON 1111, po raz pierwszy, po raz drugi... Sprzedane!"
+  },
+  "Furniture.Fest.Auction.Higher.Bid": {
+    "en": "4cc7e45a",
+    "pl": "Mamy Item.GOLD_ICON 1111! Czy ktoś da więcej?!"
+  },
+  "Furniture.Fest.Auction.End": {
+    "en": "bd10dfc5",
+    "pl": "I to już koniec, moi drodzy! Czas leci, gdy się wydaje pieniądze, prawda? Dziękujemy za przybycie i pamiętajcie: wylicytowane towary znajdziecie w skrzynce pocztowej!"
+  },
+  "SnowFest.Invite.D1": {
+    "en": "36cd0d2b",
+    "pl": "Hej."
+  },
+  "SnowFest.Invite.O1": {
+    "en": "f1b34e49",
+    "pl": "Cześć, Emmett."
+  },
+  "SnowFest.Invite.D2": {
+    "en": "62d146dc",
+    "pl": "Lucia prosiła, żebym podszedł i przypomniał ci, że dziś <color=#3969ff>bitwa na śnieżki</color>. Chyba nie chcesz jej przegapić, co?"
+  },
+  "SnowFest.Invite.O2A": {
+    "en": "95c6e793",
+    "pl": "Bitwa na śnieżki?"
+  },
+  "SnowFest.Invite.O23": {
+    "en": "c4fadf30",
+    "pl": "Wiem wszystko o bitwie na śnieżki."
+  },
+  "SnowFest.Invite.D3": {
+    "en": "8aba053c",
+    "pl": "No, nic nie wiesz? Co roku Lucia urządza dla miasteczka bitwę na śnieżki. Kupa zabawy i tak dalej.[]Chyba dostajesz pocztę, co?[]...[]Będę musiał znowu pogadać z Tonyą o zagubionych listach..."
+  },
+  "SnowFest.Invite.D4": {
+    "en": "f1a717b2",
+    "pl": "Świetnie. Mniej roboty dla mnie."
+  },
+  "SnowFest.Invite.O3.O4": {
+    "en": "ae1b8582",
+    "pl": "To gdzie to jest?"
+  },
+  "SnowFest.Invite.D5": {
+    "en": "a8e628e4",
+    "pl": "Jeśli chcesz dołączyć, pamiętaj, by porozmawiać z Bernardem na <color=#3969ff>rynku</color>.[]I to w zasadzie tyle."
+  },
+  "SnowFest.Invite.D6": {
+    "en": "ad65df6d",
+    "pl": "Taka praca. A teraz wybacz, muszę wracać do... kilku różnych miejsc."
+  },
+  "SnowFest.Attend.D1": {
+    "en": "d0ed072d",
+    "pl": "XX! Dziś wielka bitwa na śnieżki! Dołączysz? Wszyscy na ciebie czekamy!"
+  },
+  "SnowFest.Event.Starting.D1": {
+    "en": "171afed1",
+    "pl": "Wszyscy są. Zaczynamy wielką bitwę na śnieżki?"
+  },
+  "SnowFest.Event.Starting.O1": {
+    "en": "e961e9c6",
+    "pl": "Do boju!"
+  },
+  "SnowFest.Event.Starting.D2": {
+    "en": "72ed67cb",
+    "pl": "Drużyny, moi drodzy! Drużyny![]...Ojej, XX nie ma jeszcze drużyny?"
+  },
+  "SnowFest.Event.Starting.D3": {
+    "en": "866429cd",
+    "pl": "Och, nic nie szkodzi! XX może dołączyć do mojej drużyny, Ognistych Dusz!"
+  },
+  "SnowFest.Event.Starting.D4": {
+    "en": "37725f19",
+    "pl": "Nie ma mowy. To oczywiste, że lepsza jest moja drużyna, Lodowe Demony!"
+  },
+  "SnowFest.Event.Starting.D5": {
+    "en": "e40c953e",
+    "pl": "Ojej... A co na to XX?"
+  },
+  "SnowFest.Event.Starting.O5A": {
+    "en": "29a3831a",
+    "pl": "Ogniste Dusze! (Dołącz do drużyny Lucii)"
+  },
+  "SnowFest.Event.Starting.O5B": {
+    "en": "5a812dd3",
+    "pl": "Lodowe Demony! (Dołącz do drużyny Dariusa)"
+  },
+  "SnowFest.Event.Starting.D6": {
+    "en": "50cc3b78",
+    "pl": "Dobrze, drużyno! Gdy XX jest po naszej stronie, nikt nas nie powstrzyma!"
+  },
+  "SnowFest.Event.Starting.D7": {
+    "en": "a016505b",
+    "pl": "Dobry wybór, XX. A teraz zakosztujmy zwycięstwa!"
+  },
+  "SnowFest.Event.Starting.D8": {
+    "en": "18f670ac",
+    "pl": "Witamy na wielkiej bitwie na śnieżki w Sun Haven! Każdy dostanie potężną <color=#3969ff>wyrzutnię śnieżek</color>! Ciskajcie z niej śnieżkami w przeciwną drużynę[]Za każdą śnieżkę, którą oberwiesz od wroga, <color=#3969ff>twoja drużyna straci punkt</color>. Po 5 trafieniach wypadasz z gry![]Za każde twoje trafienie <color=#3969ff>twoja drużyna zyska punkt</color>.[]Gdy czas dobiegnie zera, wygrywa drużyna z największą liczbą punktów!"
+  },
+  "SnowFest.Event.Starting.O10A": {
+    "en": "fec297ac",
+    "pl": "(Zacznij bitwę)"
+  },
+  "SnowFest.Event.Starting.O10B": {
+    "en": "2032999e",
+    "pl": "(Posłuchaj zasad jeszcze raz)"
+  },
+  "SnowFest.Event.Results.D1": {
+    "en": "609b4b7a",
+    "pl": "Wszyscy spisaliście się wspaniale! Ale zwycięzca może być tylko jeden! Po podliczeniu punktów okazuje się, że..."
+  },
+  "SnowFest.Event.Results.D2": {
+    "en": "23f44f0b",
+    "pl": "Bitwę wygrała Lucia i jej Ogniste Dusze!!"
+  },
+  "SnowFest.Event.Results.D3": {
+    "en": "5201ae86",
+    "pl": "Bitwę wygrał Darius i jego Lodowe Demony!!"
+  },
+  "SnowFest.Event.Results.D4": {
+    "en": "96df7cd2",
+    "pl": "Wróg stawił dzielny opór. To była godna bitwa."
+  },
+  "SnowFest.Event.Results.D5": {
+    "en": "67e15c05",
+    "pl": "Wszystko było przesądzone, zanim poleciała pierwsza śnieżka!"
+  },
+  "SnowFest.Event.Results.D6": {
+    "en": "7906d794",
+    "pl": "Ogromny wkład w sukces drużyny ma oczywiście XX! Hurra!"
+  },
+  "SnowFest.Event.Results.D7": {
+    "en": "6e17c877",
+    "pl": "Oczywiście w tym roku twoja drużyna nie wygrała, XX, ale głowa do góry! Zawsze będzie następny raz!"
+  },
+  "MushroomFest.Invite.D1": {
+    "en": "7fe4130d",
+    "pl": "Hejka-hej! Chcesz iść na grzybową imprezę?!"
+  },
+  "MushroomFest.Invite.O1A": {
+    "en": "3eb96dcc",
+    "pl": "Na grzybową imprezę?"
+  },
+  "MushroomFest.Invite.O1B": {
+    "en": "c361bf7d",
+    "pl": "Yyy, niezbyt..."
+  },
+  "MushroomFest.Invite.D2": {
+    "en": "062ac5eb",
+    "pl": "Zgadza się! No chodź, nie bądź zgrzybiałym nudziarzem! Hehe! No chodź, no chodź! To tylko raz w roku, a jakże! Grzybowa impreza! <color=#3969ff>Festiwal Grzybów</color>![]14. dnia tego miesiąca! No chodź, będę czekać na waszym <color=#3969ff>rynku</color>, by porwać cię do krainy grzybowej magii! Nie spóźnij się![]A teraz znikam, grzybowy taniec, naprzód!!"
+  },
+  "MushroomFest.Invite.D3": {
+    "en": "da100b22",
+    "pl": "Oj, no weź! Nie bądź zgrzybiałym nudziarzem! Hehe! No chodź, no chodź! To tylko raz w roku, a jakże! Grzybowa impreza! <color=#3969ff>Festiwal Grzybów</color>![]14. dnia tego miesiąca! No chodź, będę czekać na waszym <color=#3969ff>rynku</color>, by porwać cię do krainy grzybowej magii! Nie spóźnij się![]A teraz znikam, grzybowy taniec, naprzód!!"
+  },
+  "MushroomFest.Attend.D1": {
+    "en": "43f9b268",
+    "pl": "Hejka-hej! Chodźmy, chodźmy! Wszyscy czekają! Niesamowity <color=#3969ff>Festiwal Grzybów</color>, hura, hura, hura!"
+  },
+  "MushroomFest.Attend.O1A": {
+    "en": "40ecc707",
+    "pl": "Niech się dzieje, co ma się dziać."
+  },
+  "MushroomFest.Event.Starting.D1": {
+    "en": "f40cd8c0",
+    "pl": "Witamy, witamy wszystkich! Oto niesamowite polowanie na grzyby!!"
+  },
+  "MushroomFest.Event.Starting.O1A": {
+    "en": "004cfcae",
+    "pl": "Na czym to polega?"
+  },
+  "MushroomFest.Event.Starting.O1B": {
+    "en": "924ce509",
+    "pl": "Dość gadania, od razu na grzyby."
+  },
+  "MushroomFest.Event.Starting.D2": {
+    "en": "7c791591",
+    "pl": "To superproste, miłośnicy grzybów! Będziecie mieli <color=#3969ff>ograniczony czas</color>, żeby biegać po lesie i szukać pysznych, niesamowitych grzybów![]Za każdy znaleziony grzyb dostaniecie 1 punkt, a za każdy złoty 5 punktów.[]Kto zbierze najwięcej punktów, nim skończy się czas, zostanie naszym mistrzem grzybów!! To wszystko, moi drodzy, a jakże!"
+  }
+}

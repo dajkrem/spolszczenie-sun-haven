@@ -1,0 +1,31 @@
+name: Koordynacja zmian
+on:
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: zakresy-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  zakresy:
+    name: Sprawdź nakładanie się kluczy
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - run: node narzedzia/zakresy.test.mjs
+      - if: github.event_name == 'pull_request'
+        run: node narzedzia/zakresy.mjs --pr "${{ github.event.pull_request.number }}"
+      - if: github.event_name == 'workflow_dispatch'
+        run: node narzedzia/zakresy.mjs
+      - name: Kontrola tłumaczeń po dodaniu narzędzia z PR 1
+        if: hashFiles('narzedzia/sunhaven.py') != ''
+        run: python3 narzedzia/sunhaven.py sprawdz

@@ -1,0 +1,294 @@
+{
+  "AdventureKeepsake.Name": {
+    "en": "2aeb4677",
+    "pl": "Pamiątka z przygód"
+  },
+  "IronLegs.Name": {
+    "en": "935795d2",
+    "pl": "Żelazne nogawice"
+  },
+  "TrenchNutTreeSeed.Name": {
+    "en": "f2db5cec",
+    "pl": "Nasiona orzecha głębinowego"
+  },
+  "GreenBeans.Name": {
+    "en": "6ed4cb94",
+    "pl": "Fasolka szparagowa"
+  },
+  "Lettuce.Name": {
+    "en": "c0e80db8",
+    "pl": "Sałata"
+  },
+  "SnowBallCrop.Name": {
+    "en": "92f45284",
+    "pl": "Śnieżna kula z pola"
+  },
+  "Suckerstem.Name": {
+    "en": "0d90d2f4",
+    "pl": "Lizakołodyga"
+  },
+  "BarkFish.Name": {
+    "en": "132f58d6",
+    "pl": "Korowa ryba"
+  },
+  "Dorado.Name": {
+    "en": "c7adec03",
+    "pl": "Koryfena"
+  },
+  "DragonGulper.Name": {
+    "en": "8cc83b88",
+    "pl": "Smoczy połykacz"
+  },
+  "Lobster.Name": {
+    "en": "3bc40696",
+    "pl": "Homar"
+  },
+  "AcaiBowl.Name": {
+    "en": "02a015d3",
+    "pl": "Miseczka acai"
+  },
+  "BabyFood.Name": {
+    "en": "e31cdd00",
+    "pl": "Jedzenie dla niemowląt"
+  },
+  "BasicFishBait.Name": {
+    "en": "38c5a14c",
+    "pl": "Podstawowa przynęta na ryby"
+  },
+  "BeginnersApplePie.Name": {
+    "en": "15019b83",
+    "pl": "Prosta szarlotka"
+  },
+  "Berry.Name": {
+    "en": "ef2a28f0",
+    "pl": "Jagoda"
+  },
+  "Blueberry.Name": {
+    "en": "d2024414",
+    "pl": "Borówka"
+  },
+  "CaliforniaRoll.Name": {
+    "en": "77843591",
+    "pl": "Rolka kalifornijska"
+  },
+  "Cookies.Name": {
+    "en": "141395eb",
+    "pl": "Ciasteczka"
+  },
+  "Egg.Name": {
+    "en": "37c50c93",
+    "pl": "Jajko"
+  },
+  "FathomFruitJam.Name": {
+    "en": "5ff8e4d8",
+    "pl": "Dżem z owocu głębin"
+  },
+  "FishTempura.Name": {
+    "en": "3c956f2f",
+    "pl": "Rybna tempura"
+  },
+  "Flour.Name": {
+    "en": "7c234cbf",
+    "pl": "Mąka"
+  },
+  "FriedCarp.Name": {
+    "en": "18392a78",
+    "pl": "Smażony karp"
+  },
+  "Greenspice.Name": {
+    "en": "0b37e84d",
+    "pl": "Zielone ziele"
+  },
+  "Honeybrew.Name": {
+    "en": "848d3daa",
+    "pl": "Miodowar"
+  },
+  "MashedPotatoes.Name": {
+    "en": "764b9a04",
+    "pl": "Tłuczone ziemniaki"
+  },
+  "Orange.Name": {
+    "en": "78e7771b",
+    "pl": "Pomarańcza"
+  },
+  "PrickletotPearJam.Name": {
+    "en": "c2ac88e6",
+    "pl": "Dżem z kolczatkowych gruszek"
+  },
+  "ShortRibs.Name": {
+    "en": "885bd538",
+    "pl": "Krótkie żeberka"
+  },
+  "Tea.Name": {
+    "en": "017979e8",
+    "pl": "Herbata"
+  },
+  "TomatoBread.Name": {
+    "en": "bd595a02",
+    "pl": "Chleb pomidorowy"
+  },
+  "TomatoSalad.Name": {
+    "en": "590d0f91",
+    "pl": "Sałatka pomidorowa"
+  },
+  "TrenchNut.Name": {
+    "en": "6dedc0c5",
+    "pl": "Orzech głębinowy"
+  },
+  "TrenchNutCrumble.Name": {
+    "en": "f8f1c5d9",
+    "pl": "Kruszonka z orzechów głębinowych"
+  },
+  "TrenchNutJam.Name": {
+    "en": "ada65d43",
+    "pl": "Dżem z orzechów głębinowych"
+  },
+  "TrenchNutMilk.Name": {
+    "en": "1e88db3a",
+    "pl": "Mleko z orzechów głębinowych"
+  },
+  "TunaSashimi.Name": {
+    "en": "5b03131f",
+    "pl": "Sashimi z tuńczyka"
+  },
+  "ManaPotion.Name": {
+    "en": "180e19cf",
+    "pl": "Mikstura many"
+  },
+  "SmallManaPotion.Name": {
+    "en": "e0ae9fdb",
+    "pl": "Mała mikstura many"
+  },
+  "BlueberryPie.Name": {
+    "en": "f2337098",
+    "pl": "Placek borówkowy"
+  },
+  "BabySnaccoonPlushie.Name": {
+    "en": "2b725ce0",
+    "pl": "Pluszowy snaccoon"
+  },
+  "BabysTeddyBear.Name": {
+    "en": "c6a4ebc3",
+    "pl": "Pluszowy miś"
+  },
+  "BunnyLamp.Name": {
+    "en": "d79b7558",
+    "pl": "Lampa króliczek"
+  },
+  "ToyTrain.Name": {
+    "en": "3673678f",
+    "pl": "Zabawkowy pociąg"
+  },
+  "AdamantBar.Name": {
+    "en": "7f7142fb",
+    "pl": "Adamantowa sztabka"
+  },
+  "AdamantKey.Name": {
+    "en": "9a053379",
+    "pl": "Adamantowy klucz"
+  },
+  "Antler.Name": {
+    "en": "14336314",
+    "pl": "Poroże"
+  },
+  "BabyBinky.Name": {
+    "en": "7a704929",
+    "pl": "Smoczek"
+  },
+  "BabyBlanket.Name": {
+    "en": "fa9ecb9d",
+    "pl": "Kocyk"
+  },
+  "BabyBottle.Name": {
+    "en": "7bb3e2f4",
+    "pl": "Butelka dla niemowląt"
+  },
+  "BabyRattle.Name": {
+    "en": "6175738a",
+    "pl": "Grzechotka"
+  },
+  "Clam.Name": {
+    "en": "e64b27ea",
+    "pl": "Małż"
+  },
+  "Diapers.Name": {
+    "en": "b3163b43",
+    "pl": "Pieluchy"
+  },
+  "KeelhaulFin.Name": {
+    "en": "048ad5c3",
+    "pl": "Płetwa kilołomcy"
+  },
+  "LightningInABottle.Name": {
+    "en": "5027e6f1",
+    "pl": "Błyskawica w butelce"
+  },
+  "ManaBabyBottle.Name": {
+    "en": "ad25af70",
+    "pl": "Butelka z maną"
+  },
+  "Sand.Name": {
+    "en": "82855c11",
+    "pl": "Piasek"
+  },
+  "Sapphire.Name": {
+    "en": "d142d3dd",
+    "pl": "Szafir"
+  },
+  "Silk.Name": {
+    "en": "6600bcec",
+    "pl": "Jedwab"
+  },
+  "SmallManaTome.Name": {
+    "en": "b104292e",
+    "pl": "Mała księga many"
+  },
+  "SquashedBanana.Name": {
+    "en": "6c5e3f15",
+    "pl": "Zgnieciony banan"
+  },
+  "Starfish.Name": {
+    "en": "e85c0b9c",
+    "pl": "Rozgwiazda"
+  },
+  "GlassJar.Name": {
+    "en": "a74d07fd",
+    "pl": "Szklany słój"
+  },
+  "LavenderCandle.Name": {
+    "en": "5b436875",
+    "pl": "Lawendowa świeca"
+  },
+  "Medicine.Name": {
+    "en": "c4d3d42e",
+    "pl": "Lekarstwo"
+  },
+  "Toolbox.Name": {
+    "en": "95ddf8e9",
+    "pl": "Skrzynka z narzędziami"
+  },
+  "GroovyRecord.Name": {
+    "en": "4a66d8d9",
+    "pl": "Rytmiczna płyta"
+  },
+  "BasicFishingRod.Name": {
+    "en": "9b1495ce",
+    "pl": "Podstawowa wędka"
+  },
+  "AdamantPickaxe.Name": {
+    "en": "95dd22eb",
+    "pl": "Adamantowy kilof"
+  },
+  "CopperWateringCan.Name": {
+    "en": "2ac7670f",
+    "pl": "Miedziana konewka"
+  },
+  "FlowerWallpaper.Name": {
+    "en": "3ecd825d",
+    "pl": "Kwiecista tapeta"
+  },
+  "TraditionalHoneybrew.Name": {
+    "en": "e28447ea",
+    "pl": "Tradycyjny miodowar"
+  }
+}
