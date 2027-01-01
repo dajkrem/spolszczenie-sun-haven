@@ -26,7 +26,7 @@ PLIK_PL = "otherassets_assets_polish.bundle"
 PREFIKS = "Source_I2Languages_"
 
 # Znaki, których nie ma czcionka gry (Gurajada-Regular).
-BRAK_W_CZCIONCE = "„”–—…’‘“♥\u00a0"
+BRAK_W_CZCIONCE = "„”–—…’‘“♥™\u00a0"
 
 # Fragmenty, które gra podmienia lub interpretuje. Muszą przetrwać tłumaczenie.
 ZNACZNIKI = re.compile(

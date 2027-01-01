@@ -53,7 +53,7 @@ Oryginał przywraca kopia zapasowa pliku albo sprawdzenie spójności plików w 
 
 Plik źródłowy czcionki (`Gurajada-Regular`) zawiera wszystkie polskie litery. Atlas znaków jest dynamiczny, więc gra dorysowuje je w razie potrzeby.
 
-Czcionka **nie ma** znaków: `„` `”` `–` `—` `…` `’` `♥`. Kontrola odrzuca je automatycznie.
+Czcionka **nie ma** znaków: `„` `”` `–` `—` `…` `’` `♥` `™`. Kontrola odrzuca je automatycznie.
 
 ## Znaczniki
 

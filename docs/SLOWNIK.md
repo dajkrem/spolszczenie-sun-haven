@@ -90,8 +90,20 @@ Imion nie tłumaczymy. Odmieniamy je, jeśli brzmi to naturalnie.
 | Żeński | Anne, Catherine, Iris, Kitty, Lucia, Lynn, Miyeon, Vivi, Xyla, Zaria, Nivara |
 | Męski | Claude, Darius, Donovan, Jun, Kai, Karish, Liam, Lucius, Nathaniel, Shang, Vaan, Wesley, Wornhardt, Solon, Peter, Minos, Dynus |
 
+## Ludy i postacie świata
+
+| Angielski | Polski |
+|---|---|
+| Monsterfolk | Potworzyńcy |
+| Archmage | Arcymag, o Lucii: Arcymagini |
+| Moon Dragon, World Dragon | Smok Księżyca, Smoczyca Świata |
+| Guardian Dragon | Smok Strażnik, o Nivarze: Smoczyca Strażniczka |
+| Order of Mages | Zakon Magów |
+| Great Army | Wielka Armia |
+| Elder | Starszy |
+
 ## Do ustalenia
 
-- Monsterfolk
-- nazwy wrogów z grą słów (Peppinch, Scorpepper, Snaccoon)
+- Monsterfolk: czy zostaje „Potworzyńcy”
 - czy Brinestone, Withergate i Nel'Vari mają pozostać nieodmienne
+- czy nazwy Snaccoon, Chimchuck, Weedil i Krusty zostają w oryginale
