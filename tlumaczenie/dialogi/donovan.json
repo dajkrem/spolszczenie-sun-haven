@@ -1,0 +1,1494 @@
+{
+  "RNPC.Donovan.AcceptProposal": {
+    "en": "511c9fab",
+    "pl": "Ach, tak czułem, że to nadchodzi... Dobra, nie będę cię trzymać w niepewności.[]Zróbmy to, XX, pobierzmy się![]Poproszę kogoś, żeby zorganizował miłą ceremonię w twoim ludzkim miasteczku. Wpadnij o 16:00, a resztą zajmę się ja!"
+  },
+  "RNPC.Donovan.Cycle00.D": {
+    "en": "c187194a",
+    "pl": "Hej, hej! No proszę, korzystasz z życia w Withergate! Fajnie, że zostajesz, skoro masz już to mieszkanie."
+  },
+  "RNPC.Donovan.Cycle00.O1": {
+    "en": "3b7ea0bc",
+    "pl": "Jeszcze raz dzięki za pomoc."
+  },
+  "RNPC.Donovan.Cycle00.R1": {
+    "en": "c09c56c4",
+    "pl": "E tam, przestań mi tyle dziękować. Po prostu ciesz się życiem w mieście. Chłoń te światła, te zapachy... To już nie Sun Haven, to na pewno!"
+  },
+  "RNPC.Donovan.Cycle01.D": {
+    "en": "9b49a458",
+    "pl": "To moja nowa ulubiona osoba, XX![]Pogadajmy."
+  },
+  "RNPC.Donovan.Cycle01.O1": {
+    "en": "c9cf0b4c",
+    "pl": "Chyba dobrze znasz to miasto. Co tu robisz dla rozrywki?"
+  },
+  "RNPC.Donovan.Cycle01.O1a": {
+    "en": "8c094474",
+    "pl": "Wesołe miasteczko?"
+  },
+  "RNPC.Donovan.Cycle01.O1b": {
+    "en": "a35ed00f",
+    "pl": "To chyba trochę wredne."
+  },
+  "RNPC.Donovan.Cycle01.O2": {
+    "en": "19c0d2da",
+    "pl": "Czemu postanowiłeś zamieszkać w Withergate?"
+  },
+  "RNPC.Donovan.Cycle01.O2a": {
+    "en": "102dfaff",
+    "pl": "W ciemności żyją tylko Potworzyńcy."
+  },
+  "RNPC.Donovan.Cycle01.O2b": {
+    "en": "02ecc113",
+    "pl": "Może też na jakiś czas zamieszkam w ciemności."
+  },
+  "RNPC.Donovan.Cycle01.R1": {
+    "en": "2f6813c5",
+    "pl": "Dużo przesiaduję w wesołym miasteczku. Czekam, aż ludzie poprzegrywają w grach, a potem wkraczam i od razu wygrywam, hehe.[]Serio, czy tak trudno policzyć żelki?"
+  },
+  "RNPC.Donovan.Cycle01.R1a": {
+    "en": "ee7a41cd",
+    "pl": "Tylko mi nie mów, że jeszcze nie znasz wesołego miasteczka! Rany, to czeka cię uczta. Jedzenie jest niezdrowe, a ludzi tylu, że przed zapachem potu nie ma ucieczki! Spodoba ci się."
+  },
+  "RNPC.Donovan.Cycle01.R1b": {
+    "en": "e2e2cc21",
+    "pl": "Słowo, jestem wredny tylko wtedy, gdy to zabawne."
+  },
+  "RNPC.Donovan.Cycle01.R2": {
+    "en": "4035ea4e",
+    "pl": "A czemu nie? To miasto ciemności! Co, miałbym przepuścić okazję, żeby na zawsze zamieszkać w ciemności? No chyba nie."
+  },
+  "RNPC.Donovan.Cycle01.R2a": {
+    "en": "e14570a4",
+    "pl": "Cóż... Nie. Może sam nie jestem Potworzyńcem, ale rozejrzyj się. Demon, Amari... co za różnica. Wszyscy tu jesteśmy potworami. Lepiej przemyśl te swoje ciasne poglądy. Albo przynajmniej zachowaj je dla siebie!"
+  },
+  "RNPC.Donovan.Cycle01.R2b": {
+    "en": "ccffda21",
+    "pl": "Serio, <i>ty</i>? Chętnie to zobaczę! Możesz pokazać temu ludzkiemu miasteczku, że nie wszystko w ciemności jest straszne."
+  },
+  "RNPC.Donovan.Cycle02.D": {
+    "en": "5d54f158",
+    "pl": "Podoba ci się w Withergate? Tu zawsze jest co robić."
+  },
+  "RNPC.Donovan.Cycle02.O1": {
+    "en": "65fae21f",
+    "pl": "Co tu robisz w wolnych chwilach?"
+  },
+  "RNPC.Donovan.Cycle02.O1a": {
+    "en": "ffd5cf24",
+    "pl": "Zgadzam się, szkoda marnować dzień."
+  },
+  "RNPC.Donovan.Cycle02.O1b": {
+    "en": "e5c4707e",
+    "pl": "Nie lubię być ciągle w biegu."
+  },
+  "RNPC.Donovan.Cycle02.O2": {
+    "en": "fc38f8a0",
+    "pl": "Bardzo lubisz to miasto?"
+  },
+  "RNPC.Donovan.Cycle02.O2a": {
+    "en": "66ba31f3",
+    "pl": "W Sun Haven krążą plotki, że Withergate jest niebezpieczne."
+  },
+  "RNPC.Donovan.Cycle02.O2b": {
+    "en": "bdebef8c",
+    "pl": "Długo tu mieszkasz?"
+  },
+  "RNPC.Donovan.Cycle02.R1": {
+    "en": "15096045",
+    "pl": "Gadam z ludźmi, węszę, szukam czegoś fajnego. Nie przepadam za wolnym czasem, więc jak najszybciej staram się znaleźć sobie zajęcie."
+  },
+  "RNPC.Donovan.Cycle02.R1a": {
+    "en": "bc4c7924",
+    "pl": "No nie? Niektórzy chcą tylko wyciągnąć nogi, ale moje nogi nie umieją usiedzieć w miejscu. Jesteśmy do siebie bardziej podobni, niż myślałem, XX."
+  },
+  "RNPC.Donovan.Cycle02.R1b": {
+    "en": "f46df052",
+    "pl": "Jasne. Wolniejsze życie bywa miłe, ale to nie w moim stylu."
+  },
+  "RNPC.Donovan.Cycle02.R2": {
+    "en": "4c4eec32",
+    "pl": "To świetna baza, kiedy jej potrzebuję. Dużo dobrego jedzenia i nowych ludzi do pogadania. Tak, fajne miejsce, jeśli nie masz gdzie się podziać."
+  },
+  "RNPC.Donovan.Cycle02.R2a": {
+    "en": "b10b4850",
+    "pl": "Ci Ludzie są tacy zabawni! Rozejrzyj się i powiedz, gdzie to niebezpieczeństwo. W sklepie z kapeluszami? A, już wiem, w zoologicznym! Oj, boisz się chomików, jakie to słodkie."
+  },
+  "RNPC.Donovan.Cycle02.R2b": {
+    "en": "868effd2",
+    "pl": "Demony otworzyły miasto dla Potworzyńców dopiero jakieś dziesięć lat temu. Amari niby nie liczą się jako Potworzyńcy, ale możesz się założyć, że byłem tu jednym z pierwszych.[]No weź, miasto ciemności? Jak miałbym się oprzeć!?"
+  },
+  "RNPC.Donovan.Cycle03.D": {
+    "en": "34a71554",
+    "pl": "O, hej, XX... Hę? O, hej, XX...[]Wybacz, jestem trochę śpiący. Trafiła mi się robota i wczoraj prawie nie odpocząłem."
+  },
+  "RNPC.Donovan.Cycle03.O1": {
+    "en": "8af650bd",
+    "pl": "Robota? To ty jednak pracujesz?"
+  },
+  "RNPC.Donovan.Cycle03.O1a": {
+    "en": "60f136b7",
+    "pl": "Brzmisz po prostu jak leń."
+  },
+  "RNPC.Donovan.Cycle03.O1b": {
+    "en": "11ff74ed",
+    "pl": "Chyba nieźle się bawisz!"
+  },
+  "RNPC.Donovan.Cycle03.O2": {
+    "en": "c2e5b072",
+    "pl": "Wyglądasz na bardzo zmęczonego. Co wczoraj robiłeś?"
+  },
+  "RNPC.Donovan.Cycle03.O2a": {
+    "en": "cd9a4e0d",
+    "pl": "Mogę pomóc?"
+  },
+  "RNPC.Donovan.Cycle03.R1": {
+    "en": "ab011365",
+    "pl": "Pracuję? Staram się nie! Biorę tylko dorywcze fuchy, kiedy się trafią. A jeśli na mojej drodze przypadkiem leży jakiś skarb, to jasne, że go biorę. Pies też musi coś jeść, wiesz?"
+  },
+  "RNPC.Donovan.Cycle03.R1a": {
+    "en": "329759a3",
+    "pl": "To, że nie mam stałej roboty, nie znaczy, że nic nie robię. Ci Ludzie z Sun Haven tak się skupiają na pracy, że to niezdrowe."
+  },
+  "RNPC.Donovan.Cycle03.R1b": {
+    "en": "68e57198",
+    "pl": "No i tu masz rację. Hej, zabiorę cię kiedyś na miasto, będzie czad!"
+  },
+  "RNPC.Donovan.Cycle03.R2": {
+    "en": "eeec27bc",
+    "pl": "Nic mi nie jest. Po prostu szukałem jaj gryfów. Jeden facet sprzedaje je jako zwierzaki, ale ktoś ukradł mu gniazdo. No to ruszyłem na poszukiwania.[]Nie znalazłem ich, więc jutro idę znowu. Szkoda faceta."
+  },
+  "RNPC.Donovan.Cycle03.R2a": {
+    "en": "2ab9bd23",
+    "pl": "Jasne, jeśli masz ochotę. Wytropiłem złodzieja aż do południowej części miasta, ale tam zgubiłem trop. Jeśli odzyskasz jaja, znajdź mnie!"
+  },
+  "RNPC.Donovan.Cycle03.R2b": {
+    "en": "3474a9d1",
+    "pl": "No, trochę szumowin w tym mieście jest. Niewiele, ale są. Fajnie, że ty chyba należysz do tych dobrych."
+  },
+  "RNPC.Donovan.Cycle04.D": {
+    "en": "f56ecd8f",
+    "pl": "Hej, XX! Dobrze, że jesteś, już zaczynałem się nudzić."
+  },
+  "RNPC.Donovan.Cycle04.O1": {
+    "en": "d6bbfde7",
+    "pl": "Gadasz ze mną, bo się nudzisz czy bo mnie lubisz?"
+  },
+  "RNPC.Donovan.Cycle04.O1a": {
+    "en": "858894f8",
+    "pl": "Jak to: \"z jakiegoś powodu\"?"
+  },
+  "RNPC.Donovan.Cycle04.O1b": {
+    "en": "b4346f2d",
+    "pl": "Chyba unikasz odpowiedzi..."
+  },
+  "RNPC.Donovan.Cycle04.O2": {
+    "en": "20f4c766",
+    "pl": "Jeśli się nudzisz, opowiedz mi najdzikszą rzecz, jaka ci się przytrafiła w zeszłym tygodniu."
+  },
+  "RNPC.Donovan.Cycle04.O2a": {
+    "en": "22e2d455",
+    "pl": "Niemożliwe, żeby to wszystko była prawda."
+  },
+  "RNPC.Donovan.Cycle04.O2b": {
+    "en": "f79d80f1",
+    "pl": "Jaja harpii? To dla mnie nowość, ale spróbuję wszystkiego."
+  },
+  "RNPC.Donovan.Cycle04.R1": {
+    "en": "3b4520b0",
+    "pl": "Trudne pytanie, XX. Z jednej strony strasznie się nudzę. Z drugiej naprawdę cię z jakiegoś powodu lubię. Chyba po prostu nie wiem, co odpowiedzieć."
+  },
+  "RNPC.Donovan.Cycle04.R1ab": {
+    "en": "9eb38cdd",
+    "pl": "Nie zrozum mnie źle. Chodzi mi o to, że zwykle nie trzymam się zbyt długo z tymi samymi ludźmi. Ale z tobą lubię pogadać."
+  },
+  "RNPC.Donovan.Cycle04.R2": {
+    "en": "267d79cd",
+    "pl": "W zeszłym tygodniu... O, słyszysz czasem o Żywiołakach? Takich ludziach z ognia, lodu czy czegoś tam? Siedziałem sobie na kamieniu, odpoczywałem i... Tak, to był Żywiołak.[]Mówię ci, ta pani nie była zachwycona pobudką pod moim tyłkiem. Cisnęła mną tak daleko, że wylądowałem w gnieździe harpii w połowie wysokości drzewa.[]Plusy? Następnego dnia na śniadanie były omlety z jaj harpii!"
+  },
+  "RNPC.Donovan.Cycle04.R2a": {
+    "en": "38116729",
+    "pl": "Wierz albo nie, wszystko mi jedno. Ja wiem, jak było."
+  },
+  "RNPC.Donovan.Cycle04.R2b": {
+    "en": "a9f9cfe2",
+    "pl": "I to jest właściwe podejście! Kurczę, kiedyś zrobię ci taki omlet."
+  },
+  "RNPC.Donovan.Cycle05.D": {
+    "en": "70a3d802",
+    "pl": "Hej, ludzie, przyszła moja nowa bratnia dusza, XX! Ee, nieważne. Nikt nawet nie słucha.[]Ale hej... weź to."
+  },
+  "RNPC.Donovan.Cycle05.O1": {
+    "en": "e703f4e9",
+    "pl": "C-co to jest?!"
+  },
+  "RNPC.Donovan.Cycle05.O1a": {
+    "en": "2dbb40b9",
+    "pl": "Ja, eee... dzięki!"
+  },
+  "RNPC.Donovan.Cycle05.O1b": {
+    "en": "b68f4ce1",
+    "pl": "Będę... strzec tego jak oka w głowie?"
+  },
+  "RNPC.Donovan.Cycle05.R1": {
+    "en": "a69f46e4",
+    "pl": "To jeden z moich nieśmiertelników! Chcę, żeby był twój."
+  },
+  "RNPC.Donovan.Cycle05.R1ab": {
+    "en": "1b433268",
+    "pl": "Hej, ja też umiem robić miłe rzeczy. Czasem. Słuchaj, nie mogę powiedzieć dlaczego, ale ten nieśmiertelnik jest dla mnie ważny. Nie zgub go, dobra?"
+  },
+  "RNPC.Donovan.Cycle06.D": {
+    "en": "5a84dfec",
+    "pl": "XX... Gapisz się na moje psie części. W sumie mi to zwisa, ale jeśli masz pytanie, to po prostu zapytaj. Nie ma co się tak... gapić."
+  },
+  "RNPC.Donovan.Cycle06.O1": {
+    "en": "6ec22fbc",
+    "pl": "Co, aż tak widać, że się gapię?"
+  },
+  "RNPC.Donovan.Cycle06.O1a": {
+    "en": "ca9ef9ee",
+    "pl": "Skąd wiesz, że chcę gdzieś z tobą wyskoczyć?!"
+  },
+  "RNPC.Donovan.Cycle06.O1b": {
+    "en": "2d7b4428",
+    "pl": "Powinieneś zbadać sobie oczy."
+  },
+  "RNPC.Donovan.Cycle06.R1": {
+    "en": "6d1604fc",
+    "pl": "Mam oczy jak Elf. To znaczy, <i>wzrok</i> mam jak Elf. Widzę mnóstwo rzeczy. Na przykład to, jak bardzo chcesz gdzieś ze mną wyskoczyć."
+  },
+  "RNPC.Donovan.Cycle06.R1a": {
+    "en": "0818449d",
+    "pl": "Heh, mówiłem. Ja widzę różne rzeczy. Spotkajmy się jutro przed apartamentowcem, a potem się zobaczy. Powiedzmy... o 12:00?"
+  },
+  "RNPC.Donovan.Cycle06.R1b": {
+    "en": "a0c41eae",
+    "pl": "Taa, jasne. Cóż, jeśli się mylę, to się mylę. A jeśli nie, spotkajmy się jutro przed apartamentowcem, a potem się zobaczy. Powiedzmy... o 12:00?"
+  },
+  "RNPC.Donovan.Cycle07.D": {
+    "en": "6bd7a911",
+    "pl": "Withergate zaczyna ci się naprawdę podobać, co, XX? Widzę to po twojej twarzy!"
+  },
+  "RNPC.Donovan.Cycle07.O1": {
+    "en": "a01119a6",
+    "pl": "Wiesz, Withergate to właściwie miła społeczność."
+  },
+  "RNPC.Donovan.Cycle07.O1a": {
+    "en": "d88e04c3",
+    "pl": "Naprawdę byś wyjechał z Withergate?"
+  },
+  "RNPC.Donovan.Cycle07.O1b": {
+    "en": "2d943fcb",
+    "pl": "Dobrze mieć różne możliwości."
+  },
+  "RNPC.Donovan.Cycle07.O2": {
+    "en": "595f4da0",
+    "pl": "Ciekawe, jak się mieszka w zamku..."
+  },
+  "RNPC.Donovan.Cycle07.O2a": {
+    "en": "f7bf0d38",
+    "pl": "Królowie powinni mieszkać w zwykłych domach, jak my wszyscy."
+  },
+  "RNPC.Donovan.Cycle07.O2b": {
+    "en": "aaa15009",
+    "pl": "Przy księciu byś tak nie powiedział."
+  },
+  "RNPC.Donovan.Cycle07.R1": {
+    "en": "2e09cbaa",
+    "pl": "Rozumiem. Ale gdziekolwiek jestem, staram się za bardzo nie wsiąkać w społeczność. Kto wie, kiedy będę musiał się zwijać, no nie?"
+  },
+  "RNPC.Donovan.Cycle07.R1a": {
+    "en": "972b49d7",
+    "pl": "Jasne, gdybym musiał. Ale hej, nie żebym miał to w planach. To miasto to najlepszy dom, jaki miałem, może w całym życiu!"
+  },
+  "RNPC.Donovan.Cycle07.R1b": {
+    "en": "d793f7f3",
+    "pl": "Nie gadaj, wczoraj wieczorem mówiłem dokładnie to samo! Rany, XX, naprawdę nadajemy ostatnio na tych samych falach."
+  },
+  "RNPC.Donovan.Cycle07.R2": {
+    "en": "cd0be262",
+    "pl": "Zamek, srameczek. Nikomu nie trzeba tyle miejsca. Rozumiem, że to rodzina królewska, ale... No i co z tego! Mnie wystarczy liściaste drzewo, pod którym można się przespać."
+  },
+  "RNPC.Donovan.Cycle07.R2a": {
+    "en": "9a43267d",
+    "pl": "O, świetny pomysł. Wtedy można by przerobić zamek na wielką karuzelę. Założę się, że w środku już wygląda jak wesołe miasteczko."
+  },
+  "RNPC.Donovan.Cycle07.R2b": {
+    "en": "25dc1a5f",
+    "pl": "Rany, nawet nie zaczynaj z tym księciem. Gość naprawdę musi wyluzować!"
+  },
+  "RNPC.Donovan.Cycle08.D": {
+    "en": "95290428",
+    "pl": "Hej, XX!"
+  },
+  "RNPC.Donovan.Cycle08.O1": {
+    "en": "656e73ff",
+    "pl": "Nigdy nie pytam, ale... jaka jest historia twoich nieśmiertelników?"
+  },
+  "RNPC.Donovan.Cycle08.O1a": {
+    "en": "7a95ce9f",
+    "pl": "Chętnie z tobą wyskoczę, Donovan."
+  },
+  "RNPC.Donovan.Cycle08.R1": {
+    "en": "710f5253",
+    "pl": "Chodzi ci o mój naszyjnik? Żadna historia. Uznałem, że będzie śmiesznie je nosić. No wiesz, to takie metki dla żołnierzy, a psom wiesza się <i>psie</i> blaszki. A ja jestem pół psem. Rozumiesz? Śmieszne![]Ee... może gdzieś razem wyskoczymy. Pasuje ci?"
+  },
+  "RNPC.Donovan.Cycle08.R1a": {
+    "en": "bd48e550",
+    "pl": "Jasne, no to randka. Spotkajmy się jutro o 12:00 w kanałach, tuż przed moim domem. Już mam parę pomysłów!"
+  },
+  "RNPC.Donovan.Cycle08.R1b": {
+    "en": "9dd6bcea",
+    "pl": "Jak chcesz. I tak lepiej się będę bawić sam. Ale jeśli zmienisz zdanie, spotkajmy się jutro o 12:00 w kanałach, tuż przed moim domem."
+  },
+  "RNPC.Donovan.Cycle09.D": {
+    "en": "c088dc16",
+    "pl": "Niezła krzepa, XX. To od farmy czy od walki?[]Tak czy siak, tak trzymaj, a w tym mieście nikt ci nie podskoczy!"
+  },
+  "RNPC.Donovan.Cycle09.O1": {
+    "en": "cc68122d",
+    "pl": "Wyglądasz na nieustraszonego, ale ciekawi mnie... czego się boisz, Donovan?"
+  },
+  "RNPC.Donovan.Cycle09.O1a": {
+    "en": "7f4c7670",
+    "pl": "Możesz mi zaufać."
+  },
+  "RNPC.Donovan.Cycle09.O1b": {
+    "en": "167b6cc0",
+    "pl": "No wyduś to wreszcie."
+  },
+  "RNPC.Donovan.Cycle09.O2": {
+    "en": "fc30e152",
+    "pl": "Czy jest w mieście ktoś, z kim bałbyś się walczyć?"
+  },
+  "RNPC.Donovan.Cycle09.O2a": {
+    "en": "0a3866ef",
+    "pl": "Racja, wgniotę cię w ziemię."
+  },
+  "RNPC.Donovan.Cycle09.O2b": {
+    "en": "d4ef8d27",
+    "pl": "Nie chcę z tobą walczyć, Donovan!"
+  },
+  "RNPC.Donovan.Cycle09.R1": {
+    "en": "68ab099c",
+    "pl": "Dobra, powiem ci. Ale tylko dlatego, że już się całkiem dobrze znamy. I musisz to zachować dla siebie. To test, czy mogę ci zaufać, XX! Nie schrzań tego."
+  },
+  "RNPC.Donovan.Cycle09.R1ab": {
+    "en": "458e23f2",
+    "pl": "Za nic w świecie nie umiem pływać. Z jakiegoś powodu tonę jak worek kamieni. Po prostu nie utrzymam głowy nad wodą.[]Może muszę trochę przytyć czy coś. W każdym razie teraz już wiesz. Tylko nikomu ani słowa!"
+  },
+  "RNPC.Donovan.Cycle09.R2": {
+    "en": "172ad24f",
+    "pl": "Hm... Nie Darius... Nie Xyla... Może Arianella, ta krawcowa... Właściwie przychodzisz mi do głowy tylko ty, XX."
+  },
+  "RNPC.Donovan.Cycle09.R2a": {
+    "en": "4f28aa3b",
+    "pl": "Hola, hola, zupełnie nie o to mi chodziło! Ale dobrze wiedzieć, co o mnie myślisz, rany."
+  },
+  "RNPC.Donovan.Cycle09.R2b": {
+    "en": "2ed63ca6",
+    "pl": "Właśnie o tym mówię, chyba za bardzo cię lubię. Kurczę, wolałbym, żeby zgniótł mnie bramkarz z klubu, niż z tobą walczyć."
+  },
+  "RNPC.Donovan.Cycle10.D": {
+    "en": "68f96874",
+    "pl": "To moja ulubiona osoba spoza miasta! Heh, żartuję. Teraz to już jesteś stąd na całego.[]Coś ci chodzi po głowie?"
+  },
+  "RNPC.Donovan.Cycle10.O1": {
+    "en": "9fba9666",
+    "pl": "Nigdy nie mówisz o rodzinie. Masz tu jakąś?"
+  },
+  "RNPC.Donovan.Cycle10.O1a": {
+    "en": "0d2cf296",
+    "pl": "Gdyby cię teraz zobaczyli, na pewno byliby dumni."
+  },
+  "RNPC.Donovan.Cycle10.O1b": {
+    "en": "65351998",
+    "pl": "Nie chcesz się z nimi zobaczyć?"
+  },
+  "RNPC.Donovan.Cycle10.O2": {
+    "en": "0cde1e69",
+    "pl": "Donovan, byłeś kiedyś w poważnym związku?"
+  },
+  "RNPC.Donovan.Cycle10.O2a": {
+    "en": "4d4c049a",
+    "pl": "Spłaciłeś ten dług?"
+  },
+  "RNPC.Donovan.Cycle10.O2b": {
+    "en": "a56518cc",
+    "pl": "Nie do końca o to pytam..."
+  },
+  "RNPC.Donovan.Cycle10.R1": {
+    "en": "0132d864",
+    "pl": "Mojej rodziny od dawna nie ma na horyzoncie... Ale nie w tym sensie! Nie, żyją. To znaczy, zakładam, że żyją. Po prostu mieszkają daleko stąd."
+  },
+  "RNPC.Donovan.Cycle10.R1a": {
+    "en": "65baa940",
+    "pl": "Miło, że tak mówisz, XX. Zaczynam myśleć, że naprawdę świetnie się z tobą przyjaźnić, i to już nie w żartach!"
+  },
+  "RNPC.Donovan.Cycle10.R1b": {
+    "en": "98d9b352",
+    "pl": "Zabawne, mówisz trochę jak oni. Aż mnie nogi świerzbią!"
+  },
+  "RNPC.Donovan.Cycle10.R2": {
+    "en": "89019ecb",
+    "pl": "Mój najdłuższy związek to ten z Addy, to stara znajomość.[]To nie był żaden romans ani nic, po prostu wisiałem Addy mnóstwo kasy."
+  },
+  "RNPC.Donovan.Cycle10.R2a": {
+    "en": "ed7028ef",
+    "pl": "Tak jakby. Uratowałem Addy życie. O mało nie doszło do wypadku ze spadającą skrzynią, ale w porę się rzuciłem. Skrzynia była pełna klejnotów, więc podzieliliśmy się nimi i uznaliśmy, że jesteśmy kwita."
+  },
+  "RNPC.Donovan.Cycle10.R2b": {
+    "en": "8c6f2a7d",
+    "pl": "Hej, to naprawdę najpoważniejszy związek, w jakim byłem. Pytasz, to odpowiadam. Więcej nie mogę!"
+  },
+  "RNPC.Donovan.Cycle11.D": {
+    "en": "9d24eee0",
+    "pl": "O, moja ulubiona farma na dwóch nogach! Nie wiem czemu, ale to strasznie urocze, że masz farmę."
+  },
+  "RNPC.Donovan.Cycle11.O1": {
+    "en": "139eeca6",
+    "pl": "Nie każdy może żyć tak swobodnie jak ty."
+  },
+  "RNPC.Donovan.Cycle11.O1a": {
+    "en": "9645dbaf",
+    "pl": "Moim zdaniem życie bez stałej pracy nie jest rozsądne."
+  },
+  "RNPC.Donovan.Cycle11.O1b": {
+    "en": "20d3ad90",
+    "pl": "Ludzie byliby szczęśliwsi, gdyby żyli tak jak ty."
+  },
+  "RNPC.Donovan.Cycle11.O2": {
+    "en": "bb77de5f",
+    "pl": "Wiesz, moja praca żywi mnóstwo ludzi."
+  },
+  "RNPC.Donovan.Cycle11.O2a": {
+    "en": "1870c884",
+    "pl": "Nie wiem, czy się ze mnie nabijasz."
+  },
+  "RNPC.Donovan.Cycle11.O2b": {
+    "en": "3db49482",
+    "pl": "Chyba uznam to za komplement?"
+  },
+  "RNPC.Donovan.Cycle11.R1": {
+    "en": "48cecf53",
+    "pl": "Jasne, że może, to łatwe. Po prostu biorę robotę, jaka się trafi. Co w tym trudnego? Ludzie ciągle potrzebują pomocy z różnymi rzeczami."
+  },
+  "RNPC.Donovan.Cycle11.R1a": {
+    "en": "fbf046b7",
+    "pl": "Może w życiu są lepsze rzeczy niż rozsądek. Chodzenie ze mną na pewno nie jest rozsądne, a jednak tu jesteś!"
+  },
+  "RNPC.Donovan.Cycle11.R1b": {
+    "en": "1caead98",
+    "pl": "Powtarzam to od lat! Każdemu przydałoby się trochę luzu."
+  },
+  "RNPC.Donovan.Cycle11.R2": {
+    "en": "09b570ad",
+    "pl": "Wiem, utrzymujesz całą okolicę! Wcale się nie nabijam. Po prostu uważam, że to urocze."
+  },
+  "RNPC.Donovan.Cycle11.R2ab": {
+    "en": "d3270995",
+    "pl": "Oj, kurczę. Nie chcę być dupkiem. Po prostu patrzę, jak zarabiasz na życie, i porównuję to ze sobą. To chyba zabawne, że życie różnych ludzi jest... no, różne."
+  },
+  "RNPC.Donovan.Cycle12.D": {
+    "en": "d2c08734",
+    "pl": "Ostatnio zamiast robić swoje, chcę tylko spędzać czas z tobą. Chyba coś się we mnie przez ciebie zepsuło, XX!"
+  },
+  "RNPC.Donovan.Cycle12.O1": {
+    "en": "66953652",
+    "pl": "Wiesz, dziwię się, że tak dobrze ci idzie w prawdziwym związku."
+  },
+  "RNPC.Donovan.Cycle12.O1a": {
+    "en": "e852aaf1",
+    "pl": "Chodzi mi o to, że to chyba dla ciebie nowość."
+  },
+  "RNPC.Donovan.Cycle12.O1b": {
+    "en": "c9a9b47f",
+    "pl": "Mówię tylko, że doceniam twoje starania."
+  },
+  "RNPC.Donovan.Cycle12.O2": {
+    "en": "43ce0304",
+    "pl": "Czyżby Donovan... tracił pazur??"
+  },
+  "RNPC.Donovan.Cycle12.O2a": {
+    "en": "bbab9257",
+    "pl": "Lubię ciężką pracę."
+  },
+  "RNPC.Donovan.Cycle12.O2b": {
+    "en": "5044236a",
+    "pl": "Masz rację, to okropne."
+  },
+  "RNPC.Donovan.Cycle12.R1": {
+    "en": "b149ec92",
+    "pl": "Brzmi to prawie jak komplement, ale też trochę jak zniewaga. Chyba nie chcesz sprawić mi przykrości, co?"
+  },
+  "RNPC.Donovan.Cycle12.R1ab": {
+    "en": "a4df5b68",
+    "pl": "Rany, aż tak to widać? Próbowałem udawać luzaka.[]Tak, prawdziwy związek to dla mnie trochę dziwna sprawa. Ale dobrze się bawię!"
+  },
+  "RNPC.Donovan.Cycle12.R2": {
+    "en": "f57d33d1",
+    "pl": "Co? No co ty![]Nie ma nic złego w tym, że chce się chwilę odpocząć. Taką malusieńką! Ale ty na farmie pewnie nie masz na to zbyt wiele czasu. Współczuję!"
+  },
+  "RNPC.Donovan.Cycle12.R2a": {
+    "en": "6d18d2a1",
+    "pl": "No tak, mogłem się tego po tobie spodziewać. Mamy zupełnie inne pomysły na zarabianie na życie, to pewne.[]Ale skoro oboje jesteśmy szczęśliwi, to co za różnica!"
+  },
+  "RNPC.Donovan.Cycle12.R2b": {
+    "en": "e8894938",
+    "pl": "Jeśli aż tak tego nie znosisz, to coś zmień. Kto powiedział, że musisz prowadzić farmę? Ruszaj na wyprawę albo... bo ja wiem, na ryby czy coś."
+  },
+  "RNPC.Donovan.Cycle13.D": {
+    "en": "dcf66440",
+    "pl": "Jak długo już jesteśmy razem? Zaczynam zapominać, jak to było bez ciebie!"
+  },
+  "RNPC.Donovan.Cycle13.O1": {
+    "en": "b84d788c",
+    "pl": "Oboje bardzo się zmieniliśmy. Poczekaj tylko, aż zaczniesz się przeze mnie zdrowo odżywiać."
+  },
+  "RNPC.Donovan.Cycle13.O1a": {
+    "en": "2d70dbfc",
+    "pl": "Wiesz, że warzywa też są ci potrzebne, prawda?"
+  },
+  "RNPC.Donovan.Cycle13.O1b": {
+    "en": "ae3a8c1c",
+    "pl": "To... nie tak. Ale mogę ci pomóc z dietą!"
+  },
+  "RNPC.Donovan.Cycle13.O2": {
+    "en": "aa3042ed",
+    "pl": "Brakuje ci włóczęgi bez żadnych zobowiązań?"
+  },
+  "RNPC.Donovan.Cycle13.O2a": {
+    "en": "4d2b1700",
+    "pl": "To dobrze, bo nie podoba mi się, że włóczysz się nie wiadomo gdzie."
+  },
+  "RNPC.Donovan.Cycle13.O2b": {
+    "en": "fe9a0ec6",
+    "pl": "Jeśli kiedyś poczujesz, że musisz gdzieś wyruszyć, nie rezygnuj z tego przeze mnie."
+  },
+  "RNPC.Donovan.Cycle13.R1": {
+    "en": "34a84791",
+    "pl": "Nie bardzo wiem, co to znaczy jeść \"zdrowo\", ale zawsze dobrze się czuję po dużej porcji mięsa. Najbardziej lubię wielki stek.[]Skoro dobrze mi robi, to musi być zdrowy. No nie?"
+  },
+  "RNPC.Donovan.Cycle13.R1a": {
+    "en": "c6cdabe0",
+    "pl": "...Czemu mówisz takie rzeczy? Nawet tak nie żartuj, XX."
+  },
+  "RNPC.Donovan.Cycle13.R1b": {
+    "en": "300ad43a",
+    "pl": "Hm... Dobra, ufam ci. Ale mięsa nie odstawię! Potrzebuję go. Dla duszy, którą mam w żołądku."
+  },
+  "RNPC.Donovan.Cycle13.R2": {
+    "en": "a69c1e17",
+    "pl": "Jeśli pytasz, czy tęsknię za życiem w pojedynkę, bez ciebie, to wielkie, tłuste NIE. Czasem myślę, żeby gdzieś wyruszyć, ale to po prostu zwierzęcy instynkt.[]Tak naprawdę uwielbiam być z tobą, XX."
+  },
+  "RNPC.Donovan.Cycle13.R2a": {
+    "en": "9075e78b",
+    "pl": "Hola, powoli, XX. Nie zrezygnuję ze swoich wypadów tylko dlatego, że jesteśmy razem. Wtedy przestałbym być sobą, a na to się nie zgodzę."
+  },
+  "RNPC.Donovan.Cycle13.R2b": {
+    "en": "2c67cbcd",
+    "pl": "I właśnie dlatego jesteś dla mnie jedyną taką osobą, XX. Dajesz mi być sobą. Ale wilk potrzebuje też stada i naprawdę dobrze, że wreszcie je mam."
+  },
+  "RNPC.Donovan.Cycle14.D": {
+    "en": "d982556c",
+    "pl": "Patrzę, jak żyjesz, i zaczynam to łapać. Może.[]Osiąść w jednym miejscu, to w sumie nie wygląda tak źle."
+  },
+  "RNPC.Donovan.Cycle14.O1": {
+    "en": "65a63df8",
+    "pl": "No, to ostatnie, czego można się było po tobie spodziewać."
+  },
+  "RNPC.Donovan.Cycle14.O1a": {
+    "en": "5b3b9dad",
+    "pl": "Wreszcie dorastasz."
+  },
+  "RNPC.Donovan.Cycle14.O1b": {
+    "en": "9a9b6c82",
+    "pl": "Nie da się zrobić z ciebie większego dziwaka, niż już jesteś."
+  },
+  "RNPC.Donovan.Cycle14.O2": {
+    "en": "9bec7ed8",
+    "pl": "Gdzie byś osiadł, gdybyś mógł?"
+  },
+  "RNPC.Donovan.Cycle14.O2a": {
+    "en": "e38c3632",
+    "pl": "To nie jest odpowiedź na pytanie!"
+  },
+  "RNPC.Donovan.Cycle14.O2b": {
+    "en": "5ef56cb3",
+    "pl": "O, na coś takiego po cichu liczę."
+  },
+  "RNPC.Donovan.Cycle14.R1": {
+    "en": "147f7e58",
+    "pl": "Heh, ja też nie. Chyba zaczynam parę rzeczy przemyślać. To coś nowego. I dziwnego. XX, robisz ze mnie dziwaka."
+  },
+  "RNPC.Donovan.Cycle14.R1a": {
+    "en": "873fb92c",
+    "pl": "Nie wiem, czy to było celowe, ale przykro słyszeć, że masz mnie za dzieciaka."
+  },
+  "RNPC.Donovan.Cycle14.R1b": {
+    "en": "96f680bb",
+    "pl": "I kto to mówi! Poznaliśmy się w mieście, o którym krążyły plotki, że pełno w nim \"krwiożerczych potworów\", pamiętasz? Tylko ktoś naprawdę dziwny szukałby takiego miejsca!"
+  },
+  "RNPC.Donovan.Cycle14.R2": {
+    "en": "47cfbb26",
+    "pl": "Kanały są nie dość dobre? Nie, w sumie pewnie masz rację... Nie chcę spędzić reszty życia wśród szczurów. Nawet jeśli fajnie się je płoszy."
+  },
+  "RNPC.Donovan.Cycle14.R2ab": {
+    "en": "7c2af83b",
+    "pl": "Gdybym mógł wybrać dowolne miejsce, to chyba takie, gdzie jest dużo natury. Miasto jest fajne i w ogóle, ale za dużo tu zasad. Potrzebuję więcej przestrzeni.[]Właściwie farma nie byłaby taka zła. "
+  },
+  "RNPC.Donovan.Cycle15.D": {
+    "en": "daf76db0",
+    "pl": "Hej, XX. Kolejny piękny, leniwy dzień. Mógłbym się do takich przyzwyczaić.[]Ej, myślisz, że Xyla posiłowałaby się ze mną na rękę?"
+  },
+  "RNPC.Donovan.Cycle15.O1": {
+    "en": "f2621190",
+    "pl": "To siłowanie chyba nie skończyłoby się dobrze..."
+  },
+  "RNPC.Donovan.Cycle15.O1a": {
+    "en": "1ed35e26",
+    "pl": "Xyla jest naprawdę straszna."
+  },
+  "RNPC.Donovan.Cycle15.O1b": {
+    "en": "54926cb7",
+    "pl": "Wierzę w ciebie, nawet jeśli to jasne, że przegrasz."
+  },
+  "RNPC.Donovan.Cycle15.O2": {
+    "en": "40834fba",
+    "pl": "Możemy przez chwilę pogadać poważnie? Jesteś ze mną szczęśliwy?"
+  },
+  "RNPC.Donovan.Cycle15.O2b": {
+    "en": "ac69142e",
+    "pl": "Próbuję tylko zaplanować naszą przyszłość."
+  },
+  "RNPC.Donovan.Cycle15.R1": {
+    "en": "f2ab3197",
+    "pl": "No, masz całkowitą rację![]Zaraz, dla mnie czy dla niej? Po czyjej ty właściwie jesteś stronie? "
+  },
+  "RNPC.Donovan.Cycle15.R1a": {
+    "en": "45c718a1",
+    "pl": "To... celna uwaga. I właśnie dlatego muszę pokonać ją na rękę!"
+  },
+  "RNPC.Donovan.Cycle15.R1b": {
+    "en": "43df8480",
+    "pl": "I TAKIE wsparcie lubię od ciebie słyszeć, XX."
+  },
+  "RNPC.Donovan.Cycle15.R2": {
+    "en": "d26bd0a5",
+    "pl": "Hę? Szczęśliwy? No, pewnie. To znaczy, jestem z tobą bardzo szczęśliwy.[]XX, o co właściwie chodzi? "
+  },
+  "RNPC.Donovan.Cycle15.R2a": {
+    "en": "f085668b",
+    "pl": "Wątpliwości? To nie zwódź mnie, XX. Jeśli chcesz odejść, po prostu to zrób. Nie lubię takich gierek."
+  },
+  "RNPC.Donovan.Cycle15.R2b": {
+    "en": "397a4a61",
+    "pl": "Naszą przyszłość? Och... Och! Już rozumiem, co tu się dzieje. Masz do mnie jedno szczególne pytanie, co?[]Nie będę naciskać, nie spiesz się! Pamiętaj tylko, że kiedy zechcesz zapytać, ja będę gotów odpowiedzieć."
+  },
+  "RNPC.Donovan.Cycle16.D": {
+    "en": "7a26f97a",
+    "pl": "Rany... Nie mogę uwierzyć! Patrzę na ciebie i myślę: \"To moja DRUGA POŁÓWKA! Mamy ŚLUB za sobą!\""
+  },
+  "RNPC.Donovan.Cycle16.O1": {
+    "en": "a14e8d11",
+    "pl": "I jak się z tym czujesz?"
+  },
+  "RNPC.Donovan.Cycle16.O1a": {
+    "en": "b2e2e9df",
+    "pl": "To na pewno dziwne."
+  },
+  "RNPC.Donovan.Cycle16.O1b": {
+    "en": "dd2031d2",
+    "pl": "Moim zdaniem to wcale nie jest dziwne."
+  },
+  "RNPC.Donovan.Cycle16.O2": {
+    "en": "37c65665",
+    "pl": "Myślałeś, że kiedyś się ożenisz?"
+  },
+  "RNPC.Donovan.Cycle16.O2a": {
+    "en": "eb3ddc36",
+    "pl": "Uwielbiam twoją logikę."
+  },
+  "RNPC.Donovan.Cycle16.O2b": {
+    "en": "6fe0cbf5",
+    "pl": "To nie ma sensu."
+  },
+  "RNPC.Donovan.Cycle16.R1": {
+    "en": "01d762b7",
+    "pl": "Dziwnie! To dziwne, prawda? Czy robię z igły widły?"
+  },
+  "RNPC.Donovan.Cycle16.R1a": {
+    "en": "28c579c5",
+    "pl": "Dobrze, że ty też tak myślisz. Przynajmniej jest dziwnie razem, no nie?"
+  },
+  "RNPC.Donovan.Cycle16.R1b": {
+    "en": "2a89e246",
+    "pl": "Chyba dla kogoś takiego jak ja to co innego. Ustatkowanie się jest dziwne. Tak się to nazywa, co? \"Statkujemy się\"?"
+  },
+  "RNPC.Donovan.Cycle16.R2": {
+    "en": "5bf6fca3",
+    "pl": "Na pewno nie miałem tego w planach. Z drugiej strony w ogóle nie miałem planu. Więc skoro nigdy nie było planu... to przynajmniej nie wyszło wbrew planowi?"
+  },
+  "RNPC.Donovan.Cycle16.R2a": {
+    "en": "ad1feb93",
+    "pl": "Hah, jeśli można to tak nazwać! Mnie pasuje. Parę swoich najlepszych decyzji podjąłem dzięki kulawej logice. Na przykład tę o ślubie z tobą!"
+  },
+  "RNPC.Donovan.Cycle16.R2b": {
+    "en": "25c3e00f",
+    "pl": "Wiem, że ta logika kuleje, ale spróbuj chociaż za mną nadążyć."
+  },
+  "RNPC.Donovan.Cycle17.D": {
+    "en": "7a342792",
+    "pl": "Uwielbiam twój zapach. Czuję cię na milę!"
+  },
+  "RNPC.Donovan.Cycle17.O1": {
+    "en": "0e7f249a",
+    "pl": "Naprawdę czujesz mnie na milę?"
+  },
+  "RNPC.Donovan.Cycle17.O1a": {
+    "en": "1cc51b6d",
+    "pl": "To nie tak daleko."
+  },
+  "RNPC.Donovan.Cycle17.O1b": {
+    "en": "30c717b3",
+    "pl": "To i tak całkiem daleko!"
+  },
+  "RNPC.Donovan.Cycle17.O2": {
+    "en": "b1e8f32a",
+    "pl": "A jak ja pachnę?"
+  },
+  "RNPC.Donovan.Cycle17.O2a": {
+    "en": "26dd0837",
+    "pl": "Hej, całkiem nieźle!"
+  },
+  "RNPC.Donovan.Cycle17.O2b": {
+    "en": "6f70d66c",
+    "pl": "Mieszkam tuż przy plaży."
+  },
+  "RNPC.Donovan.Cycle17.R1": {
+    "en": "985e960f",
+    "pl": "No, nie na <i>prawdziwą</i> milę. Tak się chyba tylko mówi. Ale naprawdę czuję cię, zanim cię zobaczę... Bo ja wiem, parę przecznic dalej?"
+  },
+  "RNPC.Donovan.Cycle17.R1a": {
+    "en": "cc77c603",
+    "pl": "Przepraszam, nie wiedziałem, że ktoś tu ocenia mój nos. A twój jak daleko sięga?"
+  },
+  "RNPC.Donovan.Cycle17.R1b": {
+    "en": "c791506f",
+    "pl": "Tak myślisz? Heh, dzięki! Ale to nie zawsze dobrze. Sloberta czuję z drugiego końca miasta..."
+  },
+  "RNPC.Donovan.Cycle17.R2": {
+    "en": "52519b23",
+    "pl": "To miła mieszanka świeżej ziemi i potu. I chyba odrobina plaży. Czy twoja farma jest blisko oceanu?"
+  },
+  "RNPC.Donovan.Cycle17.R2a": {
+    "en": "ed374ffc",
+    "pl": "Uwielbiam zapach plaży. U nas najbliżej temu do rzeki albo kanałów. One po prostu śmierdzą. Ale plaża śmierdzi <i>dobrze.</i>"
+  },
+  "RNPC.Donovan.Cycle17.R2b": {
+    "en": "6cb5f7cc",
+    "pl": "No, tak myślałem! Uwielbiam zapach plaży. U nas najbliżej temu do rzeki albo kanałów. One po prostu śmierdzą. Ale plaża śmierdzi <i>dobrze.</i>"
+  },
+  "RNPC.Donovan.Cycle18.D": {
+    "en": "fae6e10c",
+    "pl": "Chcesz usłyszeć coś dziwnego? Nie nudziłem się już od... no, od niepamiętnych czasów!"
+  },
+  "RNPC.Donovan.Cycle18.O1": {
+    "en": "6d83e4df",
+    "pl": "Co robisz, że się nie nudzisz?"
+  },
+  "RNPC.Donovan.Cycle18.O1a": {
+    "en": "51a95baf",
+    "pl": "Robi się z ciebie nudziarz!"
+  },
+  "RNPC.Donovan.Cycle18.O1b": {
+    "en": "0ce7eff5",
+    "pl": "Może po prostu jesteś teraz bardziej zadowolony z życia."
+  },
+  "RNPC.Donovan.Cycle18.O2": {
+    "en": "2b9e78a9",
+    "pl": "A czemu to takie dziwne?"
+  },
+  "RNPC.Donovan.Cycle18.O2a": {
+    "en": "b84fcd81",
+    "pl": "Dla mnie zawsze jesteś ciekawy, Donovan."
+  },
+  "RNPC.Donovan.Cycle18.O2b": {
+    "en": "c6b999b4",
+    "pl": "Za bardzo się przejmujesz tym, jak widzą cię inni."
+  },
+  "RNPC.Donovan.Cycle18.R1": {
+    "en": "4437a6b5",
+    "pl": "Nie umiem tego wyjaśnić, ale nie robię nic innego niż zwykle. Nawet gdy siedzę parę godzin sam w domu, jestem po prostu... wyluzowany?[]Ech, zaczynam zanudzać sam siebie."
+  },
+  "RNPC.Donovan.Cycle18.R1a": {
+    "en": "485903d8",
+    "pl": "Nie ma mowy! Prędzej powącham <i>tyłek</i> Smoka Księżyca, niż do tego dopuszczę!"
+  },
+  "RNPC.Donovan.Cycle18.R1b": {
+    "en": "c96dc8dc",
+    "pl": "Zadowolony, co? Ee, chyba tak. Trochę za bardzo przypomina to \"nudny\", ale może nie jest aż tak źle.[]Kto wie? Może to dla mnie przełom!"
+  },
+  "RNPC.Donovan.Cycle18.R2": {
+    "en": "b67af5a3",
+    "pl": "Zawsze uważałem, że nuda to taka porażka przed samym sobą. No bo skoro nie umiem zainteresować nawet <i>siebie</i>, to jak mam być ciekawy dla innych?"
+  },
+  "RNPC.Donovan.Cycle18.R2ab": {
+    "en": "bd54b434",
+    "pl": "Coś w tym jest. Jeśli ciebie umiem zainteresować, to kogo obchodzi reszta?[]O, poza Arianellą. Musi mnie polubić, żeby nauczyła mnie szyć. Ciągle robię dziury w ubraniach... "
+  },
+  "RNPC.Donovan.Cycle19.D": {
+    "en": "06d3115a",
+    "pl": "Eee, hej, XX. Pytanie z innej beczki, ale... Co myślisz o dziecku? Nie bierz tego zbyt poważnie, tylko pytam. Ciekaw jestem, co o tym sądzisz, i tyle. Większość małżeństw zwykle ma dziecko, no nie?"
+  },
+  "RNPC.Donovan.Cycle19.R1": {
+    "en": "e6d9da20",
+    "pl": "Tak? Naprawdę? Kiedy słyszę, ile masz zapału, to chyba czuję podobnie. Chyba chętnie będę mieć kiedyś dziecko!"
+  },
+  "RNPC.Donovan.Cycle19.R2": {
+    "en": "00beef69",
+    "pl": "Ja też nie. Ale gdyby tobie na tym zależało, to chyba bym się zgodził. Martwię się tylko, że byłbym okropnym wzorem dla malucha, heh."
+  },
+  "RNPC.Donovan.CycleP10.D": {
+    "en": "bd770921",
+    "pl": "Ta cała Xyla zawracała mi dziś głowę. Ciągle pytała, czy nie chcę pracować jako miejski szczurołap. Co za męka!"
+  },
+  "RNPC.Donovan.CycleP10.O1": {
+    "en": "48b90465",
+    "pl": "Czemu Xyla proponuje ci pracę szczurołapa?"
+  },
+  "RNPC.Donovan.CycleP10.O1a": {
+    "en": "6ab3fc4c",
+    "pl": "Co robisz ze szczurem, gdy go złapiesz?"
+  },
+  "RNPC.Donovan.CycleP10.O1b": {
+    "en": "70800a0a",
+    "pl": "Jak pomyślę, że gonisz szczury, to umieram ze śmiechu."
+  },
+  "RNPC.Donovan.CycleP10.O2": {
+    "en": "d59eff07",
+    "pl": "Na pewno nieźle płacą i to stałe zajęcie."
+  },
+  "RNPC.Donovan.CycleP10.O2a": {
+    "en": "9d9488c1",
+    "pl": "Trzymasz się swoich marzeń. Doceniam to."
+  },
+  "RNPC.Donovan.CycleP10.O2b": {
+    "en": "d3ce333b",
+    "pl": "Ale praca dałaby ci jakieś możliwości."
+  },
+  "RNPC.Donovan.CycleP10.R1": {
+    "en": "c798c4c0",
+    "pl": "Nie zrozum mnie źle. Lubię czasem pogonić za szczurem. Są małe i szybkie, więc jak już jakiegoś złapiesz, satysfakcja jest podwójna.[]Xyla chyba uważa, że byłbym w tym niezły. No wiesz, tak \"zawodowo\". Podobno miasto ma ostatnio większy kłopot ze szczurami i w ogóle."
+  },
+  "RNPC.Donovan.CycleP10.R1a": {
+    "en": "483cedad",
+    "pl": "No właśnie o to chodzi! Ja lubię puszczać te maluchy wolno. Szczury nie są zbyt smaczne, więc nie widzę sensu, żeby je krzywdzić. A Xyla chciałaby, żebym się ich 'pozbył'."
+  },
+  "RNPC.Donovan.CycleP10.R1b": {
+    "en": "b684c3bd",
+    "pl": "No tak, wielki zły Donovan, pogromca szczurów, wiem. Ale najpierw spróbuj, potem się śmiej. To świetna zabawa i do tego dobry ruch.[]Kiedy je złapię, to nawet puszczam je wolno, nie widzę sensu, żeby je krzywdzić. A Xyla chciałaby, żebym się ich 'pozbył'."
+  },
+  "RNPC.Donovan.CycleP10.R2": {
+    "en": "65dda476",
+    "pl": "Może. Ale takie rzeczy obchodzą mnie najmniej. Musiałbym codziennie pracować, meldować się jakiemuś 'szefowi', a co najgorsze, siedzieć w kieszeni u księcia![]I po co to wszystko? Dla paru dodatkowych drobniaków? Chcę gonić szczury, kiedy mam ochotę gonić szczury, a nie z obowiązku. Nie ma mowy."
+  },
+  "RNPC.Donovan.CycleP10.R2a": {
+    "en": "749a848b",
+    "pl": "Hehe, dzięki, XX. Wiedziałem, że zrozumiesz. Ty zwykle pracujesz codziennie i ja to rozumiem. Po prostu pod tym względem się różnimy.[]Fajnie mieć kogoś, kto jest inny, ale rozumie. To na pewno rzadkość na tym świecie."
+  },
+  "RNPC.Donovan.CycleP10.R2b": {
+    "en": "e2c7946e",
+    "pl": "Fuj, pogadanka. Nie, dzięki. Może niektórzy potrzebują w życiu takich \"możliwości\", ale ja na pewno nie. Kto jak kto, ale ty przecież to wiesz."
+  },
+  "RNPC.Donovan.CycleP11.D": {
+    "en": "79b9f2c6",
+    "pl": "Myślałem, żeby urządzić grilla. Jakieś napoje i mnóstwo mięsa pieczonego nad ogniem."
+  },
+  "RNPC.Donovan.CycleP11.O1": {
+    "en": "ce8c090e",
+    "pl": "Ale ty mieszkasz w kanałach. Gdzie chcesz zrobić tego grilla?"
+  },
+  "RNPC.Donovan.CycleP11.O1a": {
+    "en": "f6e25353",
+    "pl": "Skąd masz wszystko na tego grilla?"
+  },
+  "RNPC.Donovan.CycleP11.O1b": {
+    "en": "e2973dca",
+    "pl": "Jak rozprowadzisz zaproszenia?"
+  },
+  "RNPC.Donovan.CycleP11.O2": {
+    "en": "04c60e46",
+    "pl": "Co podasz poza mięsem?"
+  },
+  "RNPC.Donovan.CycleP11.O2a": {
+    "en": "24a5555b",
+    "pl": "Świetnie, o ile wszyscy kochają mięso!"
+  },
+  "RNPC.Donovan.CycleP11.O2b": {
+    "en": "4ce4ffa6",
+    "pl": "Spróbuj czasem czegoś nowego."
+  },
+  "RNPC.Donovan.CycleP11.R1": {
+    "en": "53568d78",
+    "pl": "Racja. O tym nie pomyślałem. E tam, żaden problem. Zrobimy go prosto na ulicach Withergate! Zapraszam wszystkich! Mnóstwo napojów, przyjaciół i mięsa. Dużo mięsa."
+  },
+  "RNPC.Donovan.CycleP11.R1a": {
+    "en": "0e41aa5d",
+    "pl": "No właśnie, widzisz. Tu jest haczyk. Jeszcze nie mam wszystkiego. To znaczy, ściśle mówiąc, jeszcze nic nie mam. Ale jak mówiłem, na razie to planuję.[]Najpierw wielkie marzenia, szczegółami będziemy się martwić później."
+  },
+  "RNPC.Donovan.CycleP11.R1b": {
+    "en": "245e5c59",
+    "pl": "O, to akurat proste. Wystarczy szepnąć słówko paru nietoperzom. One wszystko wypaplają. Za parę godzin pół miasta będzie wiedzieć, co jest grane."
+  },
+  "RNPC.Donovan.CycleP11.R2": {
+    "en": "db76cc10",
+    "pl": "A co jeszcze, XX? Mięso to, bo ja wiem, prawie wszystko, co jem. O innym jedzeniu wiem tylko tyle, że nie lubię go tak jak mięsa.[]Skupię się na tym, co umiem najlepiej. Nie ma sensu próbować czegoś nowego i tego schrzanić."
+  },
+  "RNPC.Donovan.CycleP11.R2a": {
+    "en": "2f37c12c",
+    "pl": "Hej, jeśli ktoś nie lubi mięsa, niech sobie urządzi <i>własnego</i> grilla! Ale na grillu u Donovana jest mięso, mięso i mięso!!"
+  },
+  "RNPC.Donovan.CycleP11.R2b": {
+    "en": "1843aed5",
+    "pl": "E tam, próbowałem, nie cierpię. Wiem, co lubię, XX. Nie próbuj tego zmieniać, bo mnie to nie interesuje."
+  },
+  "RNPC.Donovan.CycleP12.D": {
+    "en": "adfd60af",
+    "pl": "Hej, XX. Można liczyć na twoją szczerość, co? No więc, czy ja... śmierdzę?"
+  },
+  "RNPC.Donovan.CycleP12.O1": {
+    "en": "4d6004b9",
+    "pl": "Mam cię powąchać?"
+  },
+  "RNPC.Donovan.CycleP12.O1a": {
+    "en": "be467fa0",
+    "pl": "Dla mnie pachniesz Donovanem."
+  },
+  "RNPC.Donovan.CycleP12.O1b": {
+    "en": "696afacb",
+    "pl": "Trochę śmierdzisz."
+  },
+  "RNPC.Donovan.CycleP12.O2": {
+    "en": "61e85dba",
+    "pl": "Skąd ci to w ogóle przyszło do głowy?"
+  },
+  "RNPC.Donovan.CycleP12.O2a": {
+    "en": "367e704b",
+    "pl": "Ktokolwiek to mówi, nie zwracaj na niego uwagi."
+  },
+  "RNPC.Donovan.CycleP12.O2b": {
+    "en": "f01fa5af",
+    "pl": "Przestań się tym przejmować."
+  },
+  "RNPC.Donovan.CycleP12.R1": {
+    "en": "fe78fb67",
+    "pl": "No, no. Po prostu, eee, wiesz. Powąchaj mnie porządnie. Czym ci pachnę?"
+  },
+  "RNPC.Donovan.CycleP12.R1a": {
+    "en": "159413b4",
+    "pl": "Widzisz! Wiedziałem, że nie śmierdzę!"
+  },
+  "RNPC.Donovan.CycleP12.R1b": {
+    "en": "ba8e0d57",
+    "pl": "Śmierdzę w dobrym sensie czy w złym? W dobrym mogę śmierdzieć, ale błagam, powiedz, że nie w złym..."
+  },
+  "RNPC.Donovan.CycleP12.R2": {
+    "en": "f33db54c",
+    "pl": "Słuchaj, my, wilczy Amari, mamy świetny węch. Na przykład teraz czuję ziemię na twoich butach. To w sumie miłe, jedna z rzeczy, które w tobie lubię.[]Ale powiadomiono mnie, niesłusznie, że <i>pachnę</i>, jakbym mieszkał w kanałach. Tylko że skoro ja tego nie czuję, to na pewno nieprawda! No bo zdecydowanie nieprawda.[]Staram się nie przejmować tym, co inni o mnie myślą, ale nie znoszę, kiedy opowiadają nieprawdę."
+  },
+  "RNPC.Donovan.CycleP12.R2a": {
+    "en": "37399f24",
+    "pl": "Heh. Jasne, masz rację. Ale dobrze słyszeć, że myślisz tak samo."
+  },
+  "RNPC.Donovan.CycleP12.R2b": {
+    "en": "f7fd5aa7",
+    "pl": "Chciałem wsparcia od bliskiej osoby, a nie kazania. Nieważne, trzeba było w ogóle nie pytać."
+  },
+  "RNPC.Donovan.CycleP13.D": {
+    "en": "35d76973",
+    "pl": "Rany, ale jestem zmęczony. Zamek urządził wczoraj jakąś wielką królewską paradę, i to po północy. Wyobraź sobie, cała straż zamkowa tupała po ulicach bez przerwy![]Moje kanały cały czas się trzęsły i zasypiałem całe wieki!"
+  },
+  "RNPC.Donovan.CycleP13.O1": {
+    "en": "fed0808d",
+    "pl": "Parada wojskowa jakoś nie pasuje do Withergate."
+  },
+  "RNPC.Donovan.CycleP13.O1a": {
+    "en": "172f18bf",
+    "pl": "Po co komu parada?"
+  },
+  "RNPC.Donovan.CycleP13.O1b": {
+    "en": "fab5340a",
+    "pl": "Minos pewnie lubi popisywać się władzą."
+  },
+  "RNPC.Donovan.CycleP13.O2": {
+    "en": "88467c67",
+    "pl": "I jak w końcu zasnąłeś?"
+  },
+  "RNPC.Donovan.CycleP13.O2a": {
+    "en": "b66ac3a0",
+    "pl": "W trudnych czasach trzeba sobie radzić po donovańsku."
+  },
+  "RNPC.Donovan.CycleP13.O2b": {
+    "en": "7c980491",
+    "pl": "Może w mieszkaniu lepiej by ci się spało."
+  },
+  "RNPC.Donovan.CycleP13.R1": {
+    "en": "0d7e38ee",
+    "pl": "O, wierz mi, chyba wszyscy myślą tak samo. Nikt tak naprawdę nie chce oglądać, jak wielka, nudna parada opancerzonych sztywniaków łazi w tę i z powrotem po ulicach."
+  },
+  "RNPC.Donovan.CycleP13.R1a": {
+    "en": "f60a9891",
+    "pl": "Podobno chodziło o to, żeby \"uczcić suwerenność Withergate\", cokolwiek to znaczy. Dla mnie to gobliński kit.[]Po prostu król pręży muskuły, a ja nie mogę spać! "
+  },
+  "RNPC.Donovan.CycleP13.R1b": {
+    "en": "4723b83e",
+    "pl": "No widzisz, mówiłem to samo! Parada miała \"uczcić suwerenność Withergate\", cokolwiek to znaczy.[]Ale jak mówisz, to po prostu król popisywał się władzą, a ja nie mogłem spać!"
+  },
+  "RNPC.Donovan.CycleP13.R2": {
+    "en": "a4f1448f",
+    "pl": "Najpierw chciałem to przeczekać. Ale oni w ogóle nie przestawali. W końcu po prostu poszedłem do lasu i znalazłem fajną kłodę do drzemania.[]Dawno nie spałem pod gołym niebem i uznałem, że to dobra okazja jak każda inna."
+  },
+  "RNPC.Donovan.CycleP13.R2a": {
+    "en": "5302eeda",
+    "pl": "Łał, ale powiedzenie! Masz je ode mnie? Mam wrażenie, że już tak mówiłem. Tak czy siak, od teraz będę go używać.[]Dzięki za poprawienie mi humoru po tej wkurzającej paradzie."
+  },
+  "RNPC.Donovan.CycleP13.R2b": {
+    "en": "956645a9",
+    "pl": "Jedna zarwana noc kontra płacenie czynszu... niech pomyślę...[]No, kiepski ten twój pomysł, XX. Wolę już parady."
+  },
+  "RNPC.Donovan.CycleP14.D": {
+    "en": "77694023",
+    "pl": "Hej, chyba czuję zapach twojego ostatniego posiłku. Czy to była... kora? Czekaj, nie, to pewnie coś innego."
+  },
+  "RNPC.Donovan.CycleP14.O1": {
+    "en": "8d3759da",
+    "pl": "Pewnie czujesz moją farmę, Donovan."
+  },
+  "RNPC.Donovan.CycleP14.O1a": {
+    "en": "b26cc4c2",
+    "pl": "Co to jest drzewojad?"
+  },
+  "RNPC.Donovan.CycleP14.O1b": {
+    "en": "8a619b22",
+    "pl": "I tak masz imponujący nos!"
+  },
+  "RNPC.Donovan.CycleP14.O2": {
+    "en": "4bdbbe36",
+    "pl": "A po co ci w ogóle zapach mojego ostatniego posiłku?"
+  },
+  "RNPC.Donovan.CycleP14.O2a": {
+    "en": "1965bf66",
+    "pl": "Na pewno robi wrażenie, kiedy działa!"
+  },
+  "RNPC.Donovan.CycleP14.O2b": {
+    "en": "b773f724",
+    "pl": "To i tak głupia sztuczka."
+  },
+  "RNPC.Donovan.CycleP14.R1": {
+    "en": "c5614260",
+    "pl": "No, dobra, to ma sens. Nie wyglądasz mi na drzewojada."
+  },
+  "RNPC.Donovan.CycleP14.R1a": {
+    "en": "61e39cd3",
+    "pl": "Ktoś, kto je drzewa, to chyba jasne. Nie żebym kiedyś kogoś takiego spotkał..."
+  },
+  "RNPC.Donovan.CycleP14.R1b": {
+    "en": "a62ba861",
+    "pl": "O, dzięki! Staram się mieć czuły nochal na wypadek nagłych sytuacji."
+  },
+  "RNPC.Donovan.CycleP14.R2": {
+    "en": "20aecfa7",
+    "pl": "Zwykle ta sztuczka robi na ludziach wrażenie. Tyle że zwykle też zgaduję. Dziś chyba nie mam szczęścia, co?"
+  },
+  "RNPC.Donovan.CycleP14.R2a": {
+    "en": "8804832d",
+    "pl": "Hehe, no! Może następnym razem spróbuję jeszcze raz i naprawdę ci zaimponuję."
+  },
+  "RNPC.Donovan.CycleP14.R2b": {
+    "en": "27ad703e",
+    "pl": "Hm, może masz rację... Może czas wysłać tę starą sztuczkę na emeryturę."
+  },
+  "RNPC.Donovan.Dating.Accept": {
+    "en": "2a7aa01b",
+    "pl": "Hej, chcesz ze mną chodzić? No, świetna z ciebie osoba, XX. Brzmi jak dobra zabawa, zróbmy to!"
+  },
+  "RNPC.Donovan.Dating.Decline": {
+    "en": "614271d2",
+    "pl": "Fajnie się z tobą gada i w ogóle, ale nie chodzę z ludźmi, których nie znam dość dobrze. Wybacz.<i>(Aby Donovan zgodził się z tobą chodzić, musisz mieć u niego 10 serc!)</i>"
+  },
+  "RNPC.Donovan.GR.Birthday.00": {
+    "en": "52d30693",
+    "pl": "Rany... to marny prezent nawet w zwykły dzień, a co dopiero w moje urodziny. Słabo."
+  },
+  "RNPC.Donovan.GR.Birthday.01": {
+    "en": "ccbc0a0a",
+    "pl": "Ee, bywały gorsze prezenty urodzinowe. Chyba."
+  },
+  "RNPC.Donovan.GR.Birthday.02": {
+    "en": "df23d585",
+    "pl": "Hej, jaki przemyślany prezent na urodziny! Mój wielki dzień właśnie zrobił się trochę weselszy. Dzięki, XX."
+  },
+  "RNPC.Donovan.GR.Birthday.03": {
+    "en": "532b67e0",
+    "pl": "Czekaj, to dla mnie? Na moje urodziny? Rany, XX. Nie ma takiej drugiej osoby jak ty!"
+  },
+  "RNPC.Donovan.GR.Dislike.00": {
+    "en": "cf645566",
+    "pl": "ITEM? Dzięki, ale to śmierdzi."
+  },
+  "RNPC.Donovan.GR.Good.00": {
+    "en": "4cc4fece",
+    "pl": "ITEM, i to dla mnie? Tak w prezencie? Hej, dzięki!"
+  },
+  "RNPC.Donovan.GR.Like.00": {
+    "en": "410d51e2",
+    "pl": "ITEM! Naprawdę miło z twojej strony, XX."
+  },
+  "RNPC.Donovan.GR.Love.00": {
+    "en": "c3680be4",
+    "pl": "ITEM! Nie wierzę, właśnie tego szukałem! Kocham cię za to, XX!"
+  },
+  "RNPC.Donovan.GR.Unique.00": {
+    "en": "93a0ff2b",
+    "pl": "Bardzo śmieszne. To żart, tak? Nie lubię karmy dla zwierząt."
+  },
+  "RNPC.Donovan.GR.Unique.01": {
+    "en": "0dcd9e7d",
+    "pl": "...Nie, podziękuję. Ja i ogień niezbyt się lubimy."
+  },
+  "RNPC.Donovan.GR.Unique.02": {
+    "en": "570b9df2",
+    "pl": "...Wybacz, na chwilę się zamyśliłem. Eee, nie chcę tej pochodni."
+  },
+  "RNPC.Donovan.GR.Unique.03": {
+    "en": "ff5990f3",
+    "pl": "Co? Nie ma mowy, nie dam się wziąć na smycz!"
+  },
+  "RNPC.Donovan.GR.Unique.04": {
+    "en": "8c1fe888",
+    "pl": "Fajnie, jedzenie na śniadanie jest dobre O KAŻDEJ PORZE! Dzięki!"
+  },
+  "RNPC.Donovan.GR.Unique.05": {
+    "en": "6131ced6",
+    "pl": "Czy to bekon?! Nieważne, co jeszcze tam jest! Dzięki!"
+  },
+  "RNPC.Donovan.GR.Unique.06": {
+    "en": "0abeedef",
+    "pl": "Jak można mówić, że Ludzie są źli, skoro wymyślają coś tak genialnego jak burgery? Dzięki!"
+  },
+  "RNPC.Donovan.GR.Unique.07": {
+    "en": "91c3ccfb",
+    "pl": "Nigdy nie mówię 'nie' pizzy, XX! Rzadko mówię 'nie' jedzeniu, ale pizzy to już w ogóle."
+  },
+  "RNPC.Donovan.GR.Unique.08": {
+    "en": "6492e98c",
+    "pl": "Łał! Mięso! Bez chleba, bez warzyw, samo MIĘSO! Argh... czy ja macham ogonem?"
+  },
+  "RNPC.Donovan.GR.Unique.09": {
+    "en": "12857e38",
+    "pl": "Ej, WŁAŚNIE myślałem, że chętnie dostałbym kość! Czytasz mi w myślach, XX!"
+  },
+  "RNPC.Donovan.GR.Unique.10": {
+    "en": "daa22990",
+    "pl": "Jabłko? Ee, nie, dzięki. Następnym razem daj mi coś z mięsem!"
+  },
+  "RNPC.Donovan.GR.Unique.11": {
+    "en": "82703aac",
+    "pl": "Hej, czy ten liść jest z potwora? Ostro! Podoba mi się."
+  },
+  "RNPC.Donovan.GR.Unique.12": {
+    "en": "50660b4d",
+    "pl": "To z lasu w Sun Haven? Super! W Withergate mamy tylko martwe drewno."
+  },
+  "RNPC.Donovan.GR.Unique.13": {
+    "en": "c7529326",
+    "pl": "Rany, to z twojej farmy? Dawaj, zaraz sprawdzę, jak smakuje! Dzięki!"
+  },
+  "RNPC.Donovan.GR.Unique.14": {
+    "en": "a1bd3d9d",
+    "pl": "Dzięki, ale żaden ze mnie rolnik. Następnym razem zatrzymaj nasiona."
+  },
+  "RNPC.Donovan.GR.Unique.15": {
+    "en": "fea2e3e6",
+    "pl": "Hej, czy obrączki się oddaje? Bo to chyba nie tak działa..."
+  },
+  "RNPC.Donovan.GR.Unique.16": {
+    "en": "ddd2e621",
+    "pl": "Hę? Och... może nie są w twoim stylu. Rozumiem..."
+  },
+  "RNPC.Donovan.GR.Unique.17": {
+    "en": "ca1eb883",
+    "pl": "Co? Nie trafiłem w twój gust muzyczny? Ups, moja wina..."
+  },
+  "RNPC.Donovan.GR.Unique.18": {
+    "en": "8399932b",
+    "pl": "Hej, super! Wygląda, jakby zrobił to jakiś dzikorodny. Ci goście to wariaci! Fajnie z nimi pobiegać, ale mieszkać bym z nimi nie chciał."
+  },
+  "RNPC.Donovan.GR.Unique.19": {
+    "en": "e368ec21",
+    "pl": "Łaaał, odjazdowa maska! Wygląda zupełnie jak ta ode mnie. Jak ci się udało ją tak dobrze skopiować? Masz prawdziwy talent, XX."
+  },
+  "RNPC.Donovan.GR.Unique.20": {
+    "en": "b8953534",
+    "pl": "Fajna zabawka. Hm... śmierdzi perfumami i kocią Amari. Skąd to masz?"
+  },
+  "RNPC.Donovan.GR.Unique.21": {
+    "en": "7917cccf",
+    "pl": "Co to za dziwactwo? Ja-... OOSH'A WIXLIASHA! O'AJ'LOZA, O'AJ'LOZA, <color=#880808>O'AJ'LOZZZAAAAAA</color>!!!! RAAAA!![]...Łał!! Co to BYŁO, do licha?! Hę? Nie, nie... Ten kamień jest DZIWNY, ale... Chyba go zatrzymam..."
+  },
+  "RNPC.Donovan.GR.Unique.22": {
+    "en": "3dddfc9f",
+    "pl": "Łał, hot dog? Dzięki! W Withergate nie ma takiego żarcia."
+  },
+  "RNPC.Donovan.GR.Unique.23": {
+    "en": "7782b491",
+    "pl": "Ile tu wszystkiego na tym hot dogu, super! Specjalnie dla mnie, tyle zachodu, co?"
+  },
+  "RNPC.Donovan.GR.Unique.24": {
+    "en": "5249b72f",
+    "pl": "Nie wiedziałem, że hot dog może wyglądać tak drogo! Na pewno smakuje jeszcze lepiej! Wielkie dzięki, XX!"
+  },
+  "RNPC.Donovan.GR.Unique.25": {
+    "en": "be3af3a7",
+    "pl": "Hę? Och, wyglądają na drogie. Dzięki za drogie kwiaty, XX!"
+  },
+  "RNPC.Donovan.Likes": {
+    "en": "0f4dd4eb",
+    "pl": "Mięso, prezent z kości, lody, pizza, nachosy, korowa ryba, drewniana deska, deska z twardego drewna, kłoda twardego drewna, kościopyski okoń, bukiet z czerwonej róży i bukiet niebieskich róż"
+  },
+  "RNPC.Donovan.MLP": {
+    "en": "f5eb5d93",
+    "pl": "Hej, co to? Wygląda całkiem nieźle, zaraz spróbuję![]<i>Donovan wypija miksturę... i zapomina o całym waszym związku!</i>[]...No, to było kompletnie ohydne. Rany, XX. Z takimi przyjaciółmi po co komu wrogowie, no nie?"
+  },
+  "RNPC.Donovan.MLP.Married": {
+    "en": "b8b458d3",
+    "pl": "Hej, co to? Wygląda całkiem nieźle, zaraz spróbuję![]<i>Donovan wypija miksturę... i zapomina o całym waszym małżeństwie!</i>[]Fuj, po co częstujesz mnie czymś tak obrzydliwym, XX? ...Łał, zobacz! Mam obrączkę na palcu. Zabawne, nie pamiętam, żebym gdzieś jakąś znalazł..."
+  },
+  "RNPC.Donovan.OL.Dating1": {
+    "en": "c157060d",
+    "pl": "Jeśli kiedyś znudzi ci się to ludzkie miasteczko, w kanałach zawsze znajdzie się miejsce!"
+  },
+  "RNPC.Donovan.OL.Dating2": {
+    "en": "9d5b5c6b",
+    "pl": "Czy twoi przyjaciele o mnie pytają? Ooo, powiedz im, że jestem duchem, dopiero się przestraszą!"
+  },
+  "RNPC.Donovan.OL.Dating3": {
+    "en": "542f7a06",
+    "pl": "Uwielbiam po prostu włóczyć się tu po ulicach."
+  },
+  "RNPC.Donovan.OL.Dating4": {
+    "en": "070dd55b",
+    "pl": "Większość od razu dałaby sobie spokój z tym miastem, ale nie ty. Po tym poznałem, że masz duszę podróżnika."
+  },
+  "RNPC.Donovan.OL.Dating5": {
+    "en": "f30ee0a6",
+    "pl": "Czy jestem bledszy niż zwykle? Może za długo siedzę w ciemności."
+  },
+  "RNPC.Donovan.OL.Fall1": {
+    "en": "6126c934",
+    "pl": "Podobno macie w Sun Haven jakiś jesienny festiwal. Zazdroszczę!"
+  },
+  "RNPC.Donovan.OL.Fall2": {
+    "en": "efd48ec5",
+    "pl": "Hej, XX! Jeśli zobaczysz Flemmetta, powiedz mu, że mnie tu nie ma, dobra?"
+  },
+  "RNPC.Donovan.OL.Fall3": {
+    "en": "09d41935",
+    "pl": "Zjadłbym teraz zapiekany placek z mięsem. Tak, z dodatkowym sosem! Nie, z <i>bardzo</i> dodatkowym sosem!"
+  },
+  "RNPC.Donovan.OL.Fall4": {
+    "en": "315aa70d",
+    "pl": "O, hej, XX. <i>Wiedziałem</i>, że czuję ziemię i metal. Jasne, że to ty."
+  },
+  "RNPC.Donovan.OL.Fall5": {
+    "en": "985ea4cd",
+    "pl": "Withergate nigdy się nie zmienia i to lubię... ale z drugiej strony Withergate nigdy się nie zmienia i tego <i>nie lubię</i>..."
+  },
+  "RNPC.Donovan.OL.Intro1": {
+    "en": "336fc6fb",
+    "pl": "Mam trochę do obiegnięcia, ale na pewno zobaczymy się na mieście!"
+  },
+  "RNPC.Donovan.OL.Intro2": {
+    "en": "ebd1c416",
+    "pl": "Uff! Ten zapach kanałów naprawdę długo się trzyma, co?"
+  },
+  "RNPC.Donovan.OL.MarriedFall1": {
+    "en": "4ede60c6",
+    "pl": "Hę? Czy ja macham ogonem? O, wybacz. To na twój widok, XX."
+  },
+  "RNPC.Donovan.OL.MarriedFall2": {
+    "en": "4ed589c4",
+    "pl": "Myślę o tym, żeby cały dzień leżeć i nic nie robić. O, leż ze mną!"
+  },
+  "RNPC.Donovan.OL.MarriedFall3": {
+    "en": "5e26e0a5",
+    "pl": "Którejś nocy nie mogłem się powstrzymać i zawyłem do księżyca. Może to dziwne, ale czasem muszę dać upust tej pierwotnej stronie. Dobrze móc ci się do tego przyznać, heh."
+  },
+  "RNPC.Donovan.OL.MarriedFall4": {
+    "en": "24f3f88d",
+    "pl": "Lubię, kiedy drapiesz mnie za uszami. Nikomu nie mów. Serio. Nikomu."
+  },
+  "RNPC.Donovan.OL.MarriedFall5": {
+    "en": "59a014dc",
+    "pl": "Jeśli kiedyś najdzie cię ochota, żeby razem uciec w dzicz, XX... to wchodzę w to!"
+  },
+  "RNPC.Donovan.OL.MarriedSpring1": {
+    "en": "9bc0fa0e",
+    "pl": "Hej, XX! Świetnie dziś wyglądasz, tak trzymaj!"
+  },
+  "RNPC.Donovan.OL.MarriedSpring2": {
+    "en": "dc5e3ad3",
+    "pl": "To, że mamy ślub za sobą, nie znaczy, że zacznę nosić obrożę czy coś."
+  },
+  "RNPC.Donovan.OL.MarriedSpring3": {
+    "en": "64d0c5ab",
+    "pl": "Mam nadzieję, że mi wybaczysz, kiedy zapomnę o naszej rocznicy..."
+  },
+  "RNPC.Donovan.OL.MarriedSpring4": {
+    "en": "e6c1328b",
+    "pl": "Nie rozumiem, czemu nie możemy po prostu iść do lasu i tam sobie zamieszkać."
+  },
+  "RNPC.Donovan.OL.MarriedSpring5": {
+    "en": "eb1d6c3e",
+    "pl": "Ta obrączka to na pewno najdroższa rzecz, jaką mam."
+  },
+  "RNPC.Donovan.OL.MarriedSpring6": {
+    "en": "f943d51a",
+    "pl": "Znałem kiedyś Elfa, który mówił, że wiosna to pora miłości. Odkąd jestem z tobą, myślę, że może coś w tym jest."
+  },
+  "RNPC.Donovan.OL.MarriedSpring7": {
+    "en": "d3044589",
+    "pl": "Wiesz, nawiedzone lasy są o tej porze całkiem przyjemne. Może kiedyś zgubimy się w nich razem?"
+  },
+  "RNPC.Donovan.OL.MarriedSummer1": {
+    "en": "6a0d0085",
+    "pl": "Skoro już jesteśmy razem, to może wizyta w Sun Haven nie będzie taka dziwna? No nic, jest tylko jeden sposób, żeby się przekonać!"
+  },
+  "RNPC.Donovan.OL.MarriedSummer2": {
+    "en": "20660794",
+    "pl": "Skoczymy kiedyś na plażę, XX? No wiesz, tak jakby na randkę?"
+  },
+  "RNPC.Donovan.OL.MarriedSummer3": {
+    "en": "8eb655cd",
+    "pl": "Zrobiło się tu goręcej czy to tylko przez ciebie?"
+  },
+  "RNPC.Donovan.OL.MarriedSummer4": {
+    "en": "ec24869b",
+    "pl": "Ej! Zróbmy grilla! Tylko ty i ja. Będzie romantycznie... i smacznie!"
+  },
+  "RNPC.Donovan.OL.MarriedSummer5": {
+    "en": "4721b737",
+    "pl": "Może Withergate nigdy się nie zmienia, ale dobrze, że moje życie jest inne. Potrzebuję zmian, żeby dobrze się czuć, jeśli wiesz, o co mi chodzi."
+  },
+  "RNPC.Donovan.OL.MarriedWinter1": {
+    "en": "47294332",
+    "pl": "Jeśli myślisz, że uroczo wyglądam w tym futrze, to poczekaj, aż zobaczysz mnie bez niego."
+  },
+  "RNPC.Donovan.OL.MarriedWinter2": {
+    "en": "12734209",
+    "pl": "Dobra, przyznaję. Czasem grasuję nocą po twojej farmie. Po prostu czuję, że muszę pilnować twoich rzeczy! Sam nie wiem czemu."
+  },
+  "RNPC.Donovan.OL.MarriedWinter3": {
+    "en": "7aea0f8e",
+    "pl": "Xyla suszy mi głowę, że <i>jestem z kimś</i> z Sun Haven. Skąd jej przyszło do głowy, że obchodzi mnie jej zdanie?"
+  },
+  "RNPC.Donovan.OL.MarriedWinter4": {
+    "en": "befe2627",
+    "pl": "Czego sobie życzę na zimę? Dalej spędzać czas z tobą!"
+  },
+  "RNPC.Donovan.OL.MarriedWinter5": {
+    "en": "7ef38a83",
+    "pl": "Może zapadnę u siebie w sen zimowy... dołączysz?"
+  },
+  "RNPC.Donovan.OL.Platonic1": {
+    "en": "4a942c04",
+    "pl": "Miej oko na zmiennokształtnego, gość jest mi winien trochę kasy."
+  },
+  "RNPC.Donovan.OL.Platonic2": {
+    "en": "de33d54c",
+    "pl": "Ciekawe, ilu ludzi jeszcze zmieści się w tym mieście? Oby mnóstwo!"
+  },
+  "RNPC.Donovan.OL.Platonic3": {
+    "en": "0e08cb08",
+    "pl": "Mówisz, że mieszkasz blisko plaży? Rany, brakuje mi plaży..."
+  },
+  "RNPC.Donovan.OL.Platonic4": {
+    "en": "2f437ca0",
+    "pl": "Mam przyjaciół na całym świecie, a może i paru wrogów."
+  },
+  "RNPC.Donovan.OL.Platonic5": {
+    "en": "5bc9063b",
+    "pl": "Więcej ludzi powinno spróbować życia włóczęgi."
+  },
+  "RNPC.Donovan.OL.Spring1": {
+    "en": "d0a44fe6",
+    "pl": "...Co? Mam coś między zębami?"
+  },
+  "RNPC.Donovan.OL.Spring2": {
+    "en": "5db1c438",
+    "pl": "Miej oczy szeroko otwarte, XX. W tłumie trudno wszystkich upilnować."
+  },
+  "RNPC.Donovan.OL.Spring3": {
+    "en": "fad23a78",
+    "pl": "Mówisz, że w Sun Haven mieszka kocia Amari? Ciekawe, czy byśmy się dogadali..."
+  },
+  "RNPC.Donovan.OL.Spring4": {
+    "en": "7acc8bb2",
+    "pl": "Od tego całego nicnierobienia robię się głodny!"
+  },
+  "RNPC.Donovan.OL.Spring5": {
+    "en": "45adbdf9",
+    "pl": "Łał, hej! Nie spodziewałem się ciebie."
+  },
+  "RNPC.Donovan.OL.Spring6": {
+    "en": "82a931b5",
+    "pl": "Hmm... pachniesz świeżymi kwiatami. O, niech zgadnę. W Sun Haven jest wiosna?"
+  },
+  "RNPC.Donovan.OL.Spring7": {
+    "en": "92c4fbbe",
+    "pl": "Hę? E tam, nie przeszkadza mi, że w Withergate jest ciemno i ponuro."
+  },
+  "RNPC.Donovan.OL.Summer1": {
+    "en": "175ada85",
+    "pl": "Withergate jest super, ale chciałbym, żeby pory roku... bardziej istniały. Wiesz, brakuje mi słonecznych letnich dni."
+  },
+  "RNPC.Donovan.OL.Summer2": {
+    "en": "0552b5dd",
+    "pl": "Wybacz, mam trochę suchy nos? Zdarza się, gdy robi się gorąco."
+  },
+  "RNPC.Donovan.OL.Summer3": {
+    "en": "3b6e03c6",
+    "pl": "Rany, powinienem odwiedzić to twoje ludzkie miasteczko. Na pewno jest tam świetnie o tej porze roku."
+  },
+  "RNPC.Donovan.OL.Summer4": {
+    "en": "83e58038",
+    "pl": "Można by pomyśleć, że letni upał zatrzyma ludzi w domach, ale w wesołym miasteczku jest tłok jak zawsze!"
+  },
+  "RNPC.Donovan.OL.Summer5": {
+    "en": "cc7b9049",
+    "pl": "Gorąco wyglądasz, XX! Dosłownie! Jak na Withergate to wyjątkowo upalny dzień."
+  },
+  "RNPC.Donovan.OL.Winter1": {
+    "en": "7fc0387c",
+    "pl": "Zimą zawsze robię się głodny. Nawet w takim miejscu jak Withergate. To znaczy, <i>jeszcze bardziej</i> głodny."
+  },
+  "RNPC.Donovan.OL.Winter2": {
+    "en": "42bd1df6",
+    "pl": "Mam już zimowe futro. Łapiesz? Zimowe futro? Bo jestem wilczym Amari? Ee, nieważne..."
+  },
+  "RNPC.Donovan.OL.Winter3": {
+    "en": "d589f48d",
+    "pl": "Co to za dźwięki i zapachy z Sun Haven? To musi być coś ekscytującego!"
+  },
+  "RNPC.Donovan.OL.Winter4": {
+    "en": "3349d97e",
+    "pl": "'He he he'! Czy to tak? Czy tak się śmieje zimą? A może raczej 'Ho ho ho'?"
+  },
+  "RNPC.Donovan.OL.Winter5": {
+    "en": "0bc3d744",
+    "pl": "W Withergate nie ma śniegu i mnie to pasuje. Szczerze mówiąc, mógłbym już nigdy nie oglądać śniegu."
+  }
+}

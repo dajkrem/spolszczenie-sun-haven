@@ -1,0 +1,1510 @@
+{
+  "RNPC.Darius.AcceptProposal": {
+    "en": "0cc39c0e",
+    "pl": "Najwyższy czas, XX. Zaczynałem się już niecierpliwić, ale teraz możesz zająć należne ci miejsce u boku przyszłego króla Withergate.[]To znaczy: przyjmuję twoje oświadczyny! Każę paru sługusom przygotować jutro ceremonię w twoim ludzkim miasteczku. Przyjdź o 16:00 i nie każ mi czekać."
+  },
+  "RNPC.Darius.Cycle01.D": {
+    "en": "358cf04b",
+    "pl": "Ach, ktoś z zewnątrz. Jeśli masz tu zostać, możesz mówić mi \"mój książę\". Cała przyjemność po twojej stronie.[]...No?"
+  },
+  "RNPC.Darius.Cycle01.O1": {
+    "en": "31439b83",
+    "pl": "Czyli jesteś księciem Withergate?"
+  },
+  "RNPC.Darius.Cycle01.O1a": {
+    "en": "f245f6cf",
+    "pl": "Ktoś tu chyba wstał dziś lewą nogą."
+  },
+  "RNPC.Darius.Cycle01.O1b": {
+    "en": "1de64e0d",
+    "pl": "Błagam o wybaczenie, mój książę."
+  },
+  "RNPC.Darius.Cycle01.O2": {
+    "en": "a171b314",
+    "pl": "Czym się tu właściwie zajmujesz?"
+  },
+  "RNPC.Darius.Cycle01.O2a": {
+    "en": "0365a521",
+    "pl": "Przepraszam, skąd mam wiedzieć."
+  },
+  "RNPC.Darius.Cycle01.O2b": {
+    "en": "313a9a47",
+    "pl": "Skoro nie jesteś doradcą, to co robisz?"
+  },
+  "RNPC.Darius.Cycle01.R1": {
+    "en": "0ca8c110",
+    "pl": "To chyba oczywiste. Dowiedz się, do kogo mówisz, zanim otworzysz usta, plebsie."
+  },
+  "RNPC.Darius.Cycle01.R1a": {
+    "en": "d107971e",
+    "pl": "Chyba nie rozumiesz, do kogo się zwracasz. Ujmę to inaczej: chyba nie rozumiesz, jak niewiele brakuje, żebym zamknął cię w swoim lochu."
+  },
+  "RNPC.Darius.Cycle01.R1b": {
+    "en": "54f79700",
+    "pl": "Na razie wystarczy. Tak trzymaj, a może jeszcze zasłużysz tu na swoje miejsce."
+  },
+  "RNPC.Darius.Cycle01.R2": {
+    "en": "0e8f2e60",
+    "pl": "Czy ja ci wyglądam na doradcę? Odpowiadanie na twoje pytania nie należy do moich obowiązków."
+  },
+  "RNPC.Darius.Cycle01.R2a": {
+    "en": "9a52a8e3",
+    "pl": "Uznaj, że ci wybaczam, ale moja cierpliwość do twoich błędów ma granice."
+  },
+  "RNPC.Darius.Cycle01.R2b": {
+    "en": "15c2a638",
+    "pl": "Wolisz zatłoczoną celę czy samotną klatkę pod sufitem? Och, nieważne, zrobię ci niespodziankę."
+  },
+  "RNPC.Darius.Cycle02.D": {
+    "en": "8ec6897d",
+    "pl": "To znowu ty. Liczę, że umiesz już przy mnie trzymać język za zębami.[]Mój ojciec nie zbudował tego miejsca od zera po to, żeby taki plebs jak ty znieważał rodzinę królewską."
+  },
+  "RNPC.Darius.Cycle02.O1": {
+    "en": "dfddb718",
+    "pl": "Withergate robi wielkie wrażenie."
+  },
+  "RNPC.Darius.Cycle02.O1a": {
+    "en": "09eb1485",
+    "pl": "W takim razie masz dobry gust do przyjaciół."
+  },
+  "RNPC.Darius.Cycle02.O1b": {
+    "en": "65e3f504",
+    "pl": "Już ją znam!"
+  },
+  "RNPC.Darius.Cycle02.O2": {
+    "en": "d12a75f9",
+    "pl": "Jak twój ojciec został królem Withergate?"
+  },
+  "RNPC.Darius.Cycle02.O2a": {
+    "en": "156fbecc",
+    "pl": "Nie wiem takich rzeczy. Proszę, wybacz mi niewiedzę!"
+  },
+  "RNPC.Darius.Cycle02.O2b": {
+    "en": "1896444e",
+    "pl": "Pytam tylko z ciekawości."
+  },
+  "RNPC.Darius.Cycle02.R1": {
+    "en": "5e3fd0e3",
+    "pl": "Oczywiście, że robi. Nie projektowałem miasta sam, ale osobiście poleciłem architektkę. Xyla słynie wśród potworów z kunsztu i zaciekłości."
+  },
+  "RNPC.Darius.Cycle02.R1a": {
+    "en": "9c333929",
+    "pl": "Swój czas poświęcam hojnie tylko ludziom pewnej klasy. Klasy, do której nie należysz."
+  },
+  "RNPC.Darius.Cycle02.R1b": {
+    "en": "81c39753",
+    "pl": "To dobrze. Widzisz zatem, kto zasługuje na mój szacunek."
+  },
+  "RNPC.Darius.Cycle02.R2": {
+    "en": "13227309",
+    "pl": "Moja rodzina od zawsze była wśród potworów królewskim rodem i to ona założyła Withergate. Czy tak trudno dodać dwa do dwóch?"
+  },
+  "RNPC.Darius.Cycle02.R2a": {
+    "en": "23717b77",
+    "pl": "Oczywiście, przecież ty nic nie wiesz. Słyszałem, co gadają Ludzie w Sun Haven. Tacy mali, głupi ludzie."
+  },
+  "RNPC.Darius.Cycle02.R2b": {
+    "en": "b6b5cea5",
+    "pl": "Idź marnować swoimi idiotycznymi pytaniami czas kogoś innego."
+  },
+  "RNPC.Darius.Cycle03.D": {
+    "en": "0ce681e3",
+    "pl": "A więc wraca ktoś, komu marzy się obywatelstwo Withergate, i znów zawraca księciu głowę. Czy ty nie wiesz, ile mam na niej spraw?"
+  },
+  "RNPC.Darius.Cycle03.O1": {
+    "en": "a5cb660f",
+    "pl": "Mam nadzieję, że wśród książęcych obowiązków znajdujesz czas na odpoczynek."
+  },
+  "RNPC.Darius.Cycle03.O1a": {
+    "en": "384e5115",
+    "pl": "Mogę sobie tylko wyobrażać, co książę robi w wolnym czasie."
+  },
+  "RNPC.Darius.Cycle03.O1b": {
+    "en": "1c3693a2",
+    "pl": "Zazdroszczę ci, mój książę."
+  },
+  "RNPC.Darius.Cycle03.O2": {
+    "en": "e8414a3d",
+    "pl": "Książęce obowiązki muszą być ciężarem."
+  },
+  "RNPC.Darius.Cycle03.O2a": {
+    "en": "73ae95b9",
+    "pl": "Nie różnimy się tak bardzo."
+  },
+  "RNPC.Darius.Cycle03.O2b": {
+    "en": "9fef113f",
+    "pl": "Pragnę zrozumieć świat, w którym żyjesz."
+  },
+  "RNPC.Darius.Cycle03.R1": {
+    "en": "c1dbda0b",
+    "pl": "Jak było do przewidzenia, wciąż okazujesz swoją ignorancję. Pracuję, kiedy chcę, i odpoczywam, ile mi się podoba, jak na księcia przystało."
+  },
+  "RNPC.Darius.Cycle03.R1ab": {
+    "en": "7a95351e",
+    "pl": "Ponad wszystko lubię obserwować swoich obywateli. Czasem przechadzam się ulicami i okazuję łaskę lojalistom. Jako książę muszę być widoczny."
+  },
+  "RNPC.Darius.Cycle03.R2": {
+    "en": "ba68c6d2",
+    "pl": "Uważam je za przywilej. Na tym polega różnica między nami. Po prostu ulepiono nas z innej gliny."
+  },
+  "RNPC.Darius.Cycle03.R2a": {
+    "en": "c91199c5",
+    "pl": "Co za bezczelność... Brud na moich obcasach zaznał więcej luksusu, niż ty zaznasz przez całe życie."
+  },
+  "RNPC.Darius.Cycle03.R2b": {
+    "en": "83b6b11b",
+    "pl": "Może kiedyś zakosztujesz mojego świata. Jeśli będziesz ciężko pracować i zasłużysz na miejsce przy moim stole."
+  },
+  "RNPC.Darius.Cycle04.D": {
+    "en": "c0a332ae",
+    "pl": "Jesteś dowodem na to, że nawet ktoś z najniższej klasy może nauczyć się szacunku. Od teraz możesz swobodnie zadawać mi pytania, przybłędo. Tylko nie zadzieraj nosa."
+  },
+  "RNPC.Darius.Cycle04.O1": {
+    "en": "fdd71a31",
+    "pl": "Komu w mieście ufasz najbardziej?"
+  },
+  "RNPC.Darius.Cycle04.O1a": {
+    "en": "75809ca7",
+    "pl": "Pewnego dnia tak samo zasłużę na twoje zaufanie."
+  },
+  "RNPC.Darius.Cycle04.O1b": {
+    "en": "9efe13e4",
+    "pl": "A jeśli ona tylko udaje?"
+  },
+  "RNPC.Darius.Cycle04.O2": {
+    "en": "48d13dc8",
+    "pl": "Muszę wiedzieć... Co książę lubi na deser?"
+  },
+  "RNPC.Darius.Cycle04.O2a": {
+    "en": "417d3a6b",
+    "pl": "Brzmi pysznie!"
+  },
+  "RNPC.Darius.Cycle04.O2b": {
+    "en": "17513731",
+    "pl": "Brzmi dziwnie."
+  },
+  "RNPC.Darius.Cycle04.R1": {
+    "en": "073fddb0",
+    "pl": "Oczywiście Xyli. Od lat blisko z nią współpracuję. Co więcej, to dzięki mnie w ogóle tu mieszka.[]Znalazłem ją na samym dnie i wyniosłem na szczyt chwały... Jej lojalność nigdy nie budzi wątpliwości."
+  },
+  "RNPC.Darius.Cycle04.R1a": {
+    "en": "2d52560f",
+    "pl": "Jeśli taka będzie moja wola, to owszem. Ale tylko wtedy."
+  },
+  "RNPC.Darius.Cycle04.R1b": {
+    "en": "1647aee4",
+    "pl": "Jeśli sądzisz, że zdołałaby wystrychnąć na dudka MNIE... to dudkiem jesteś tu tylko ty."
+  },
+  "RNPC.Darius.Cycle04.R2": {
+    "en": "e84bcf01",
+    "pl": "Odkąd byłem mały, nasz kucharz robi mi znakomity placek z księżycowym kremem. Na pewno nie przeszedłby ci przez gardło. To smak, do którego trzeba dorosnąć."
+  },
+  "RNPC.Darius.Cycle04.R2a": {
+    "en": "f54cc2f8",
+    "pl": "Niektórzy uliczni sprzedawcy w Withergate podają jego marną wersję, ale nikt nie robi go tak jak kucharz rodziny królewskiej."
+  },
+  "RNPC.Darius.Cycle04.R2b": {
+    "en": "5750b6dd",
+    "pl": "Nie oczekuję, że doceni go niewyrobione podniebienie."
+  },
+  "RNPC.Darius.Cycle05.O1": {
+    "en": "907d7d4c",
+    "pl": "Zaraz, czy ty właśnie zwracasz się do mnie po imieniu?"
+  },
+  "RNPC.Darius.Cycle05.O1a": {
+    "en": "9c242390",
+    "pl": "Czy to znaczy, że mogę mówić ci Darius?"
+  },
+  "RNPC.Darius.Cycle05.O1b": {
+    "en": "7cd18900",
+    "pl": "To dla mnie zaszczyt, książę Dariusie."
+  },
+  "RNPC.Darius.Cycle05.O2": {
+    "en": "8fbb3f7c",
+    "pl": "Chcę się przyczynić do rozkwitu Withergate, mój książę."
+  },
+  "RNPC.Darius.Cycle05.O2a": {
+    "en": "e31f97dc",
+    "pl": "Skądże, mój książę. Chcę tylko pomóc, jeśli mogę."
+  },
+  "RNPC.Darius.Cycle05.O2b": {
+    "en": "435ea02a",
+    "pl": "Każdy czasem potrzebuje pomocy."
+  },
+  "RNPC.Darius.Cycle05.R1": {
+    "en": "e04566f2",
+    "pl": "Nie przeciągaj struny. Stąpasz teraz po bardzo cienkim lodzie. Podejmuj mądre decyzje."
+  },
+  "RNPC.Darius.Cycle05.R1a": {
+    "en": "cf42753c",
+    "pl": "To już przesada. Nadal jesteś tu kimś obcym."
+  },
+  "RNPC.Darius.Cycle05.R1b": {
+    "en": "cab4d6c1",
+    "pl": "Cieszę się, że czas, który ci poświęcam, nie poszedł całkiem na marne."
+  },
+  "RNPC.Darius.Cycle05.R2": {
+    "en": "9eef2de1",
+    "pl": "Sugerujesz, że Withergate potrzebuje pomocy przybłędy?"
+  },
+  "RNPC.Darius.Cycle05.R2a": {
+    "en": "b1194e41",
+    "pl": "Jeśli chcesz dołączyć do wyższych sfer naszego społeczeństwa, naucz się tak nie poniżać."
+  },
+  "RNPC.Darius.Cycle05.R2b": {
+    "en": "47013299",
+    "pl": "Twoje ludzkie miasteczko może wzywać pomocy, kiedy robi się ciężko, ale Withergate radzi sobie samo. Nie masz nam nic do zaoferowania."
+  },
+  "RNPC.Darius.Cycle06.D": {
+    "en": "886e7b49",
+    "pl": "Witaj, XX. Z zadowoleniem widzę, że dobrze wtapiasz się w moje miasto. Tacy obywatele jak ty zapewnią Withergate pomyślną przyszłość."
+  },
+  "RNPC.Darius.Cycle06.O1": {
+    "en": "cb5bdf64",
+    "pl": "Ciekawi mnie, jakie masz plany na przyszłość Withergate."
+  },
+  "RNPC.Darius.Cycle06.O1a": {
+    "en": "49f840d8",
+    "pl": "Twój ojciec to budzący respekt władca, ale nie mogę się doczekać, aż to ty zasiądziesz na tronie."
+  },
+  "RNPC.Darius.Cycle06.O1b": {
+    "en": "c87d3d06",
+    "pl": "To dobrze, Withergate przydałyby się porządne rządy."
+  },
+  "RNPC.Darius.Cycle06.O2": {
+    "en": "f6429636",
+    "pl": "Wiesz, twoi poddani chyba bardzo cię cenią."
+  },
+  "RNPC.Darius.Cycle06.O2a": {
+    "en": "6f620618",
+    "pl": "Withergate to pierwsza społeczność potworów w dziejach?"
+  },
+  "RNPC.Darius.Cycle06.O2b": {
+    "en": "6b279e87",
+    "pl": "Gdzie potwory mieszkały przed powstaniem Withergate?"
+  },
+  "RNPC.Darius.Cycle06.R1": {
+    "en": "65ff179b",
+    "pl": "Mój ojciec położył podwaliny pod potężne miasto, ale to dopiero początek. Pod rządami króla Dariusa Withergate rozrośnie się w osobny region świata."
+  },
+  "RNPC.Darius.Cycle06.R1a": {
+    "en": "fea42edf",
+    "pl": "Ja również, przybłędo. Mam za sobą dziedzictwo rodu, więc czeka mnie wyłącznie pomyślność. Może i ty to zobaczysz."
+  },
+  "RNPC.Darius.Cycle06.R1b": {
+    "en": "e12b83e2",
+    "pl": "Śmiesz tak mówić o moim ojcu? Pragniesz kary? Twoja opinia jest podła i bezwartościowa, zupełnie jak ty. Gdyby twoje słowa miały choć odrobinę znaczenia, kazałbym cię za taki brak szacunku zamknąć."
+  },
+  "RNPC.Darius.Cycle06.R2": {
+    "en": "e5c1a76e",
+    "pl": "Oczywiście, że tak. Mój ojciec i ja daliśmy im życie, jakiego potwory przed Withergate nie znały. Stworzyliśmy pierwszą na świecie społeczność potworów i to ona rozkwita."
+  },
+  "RNPC.Darius.Cycle06.R2ab": {
+    "en": "eeb963e5",
+    "pl": "Dla twojego dobra mam nadzieję, że przemawia przez ciebie ignorancja, a nie zwątpienie w moje słowa. Nigdy wcześniej nie było takiego miasta jak to. Potworzyńcy żyli dawniej tylko na wygnaniu.[]Teraz, gdy mają miejsce, w którym mogą żyć swobodnie, kwitną jak nigdy dotąd."
+  },
+  "RNPC.Darius.Cycle07.D": {
+    "en": "38480941",
+    "pl": "Dobrze, że jesteś. To był w zamku dzień pełen nudy."
+  },
+  "RNPC.Darius.Cycle07.O1": {
+    "en": "48fc1fb9",
+    "pl": "Jak się mieszka w zamku?"
+  },
+  "RNPC.Darius.Cycle07.O1a": {
+    "en": "8fbda759",
+    "pl": "Jak dawno temu go zbudowano?"
+  },
+  "RNPC.Darius.Cycle07.O1b": {
+    "en": "acae2d0f",
+    "pl": "Dobrze, że mieliście zamek. Bez niego Withergate mogłoby nie powstać."
+  },
+  "RNPC.Darius.Cycle07.O2": {
+    "en": "6a35b482",
+    "pl": "Próbowałeś kiedyś żyć w świetle słońca?"
+  },
+  "RNPC.Darius.Cycle07.O2a": {
+    "en": "b5a9e908",
+    "pl": "Kto by pomyślał, że jesteś taki wrażliwy, Dariusie."
+  },
+  "RNPC.Darius.Cycle07.O2b": {
+    "en": "ae332f5c",
+    "pl": "Trzeba było ugryźć się w język."
+  },
+  "RNPC.Darius.Cycle07.R1": {
+    "en": "5c45b4aa",
+    "pl": "Zamek Withergate to najbezpieczniejsze miejsce na świecie. Owszem, jest wygodny i luksusowy, ale był czas, gdy decydował o życiu i śmierci Demonów."
+  },
+  "RNPC.Darius.Cycle07.R1ab": {
+    "en": "8d565032",
+    "pl": "Mój dziadek wydobył zamek z ziemi swoją magią sto lat temu, z pomocą ojca i moją. Chlubię się tym, że byłem tam tego dnia. Kiedy patrzę na zamek, wciąż czuję tę dumę."
+  },
+  "RNPC.Darius.Cycle07.R2": {
+    "en": "a9c1bc0d",
+    "pl": "XX... Zacząłem cię trochę lubić, ale takie pytanie to zniewaga.[]Demony całymi wiekami musiały żyć w świetle słońca. Wiekami ślepoty i udręki. Dopiero w tej wiecznej nocy zaznaliśmy spokoju."
+  },
+  "RNPC.Darius.Cycle07.R2a": {
+    "en": "de4d3b06",
+    "pl": "Zbyt się przy mnie spoufalasz, XX. Jeśli nie przywołasz się do porządku, będę zmuszony zrobić to sam."
+  },
+  "RNPC.Darius.Cycle07.R2b": {
+    "en": "ceddfbc2",
+    "pl": "XX, moje maleństwo... Szybko odzyskujesz moje względy. Chyba zaczynam mieć do ciebie słabość."
+  },
+  "RNPC.Darius.Cycle08.D": {
+    "en": "3ef318bb",
+    "pl": "XX, dobrze, że jesteś. Przyda mi się coś, co zajmie mi myśli."
+  },
+  "RNPC.Darius.Cycle08.O1": {
+    "en": "afa87bab",
+    "pl": "Jeśli chcesz się rozerwać, to może pójdziesz do wesołego miasteczka?"
+  },
+  "RNPC.Darius.Cycle08.O1a": {
+    "en": "bb1fa123",
+    "pl": "Zwiększanie siły to zawsze dobry pomysł."
+  },
+  "RNPC.Darius.Cycle08.O1b": {
+    "en": "d81f96b7",
+    "pl": "Bezpieczeństwo jest ważne, ale zabawa też."
+  },
+  "RNPC.Darius.Cycle08.O2": {
+    "en": "60beae70",
+    "pl": "Dariusie, jako książę Withergate... spotykasz się z kimś?"
+  },
+  "RNPC.Darius.Cycle08.O2a": {
+    "en": "dcffc143",
+    "pl": "Dziwię się, że nie masz jeszcze nikogo u boku."
+  },
+  "RNPC.Darius.Cycle08.O2b": {
+    "en": "75d5816e",
+    "pl": "Na pewno wkrótce kogoś znajdziesz!"
+  },
+  "RNPC.Darius.Cycle08.R1": {
+    "en": "50df36ac",
+    "pl": "Bo nie mam głowy do dziecinnych zabaw... ale przynajmniej obywatele to lubią.[]Xyla zasugerowała, że to podniesie tu ludzi na duchu. Potworzyńcy są uciśnionym ludem, więc ojciec podjął decyzję.[]W rzeczywistości wolałbym mieć koszary za koszarami pełne wojowników broniących naszego miasta. Może kiedyś będziemy je mieli."
+  },
+  "RNPC.Darius.Cycle08.R1a": {
+    "en": "d50c3063",
+    "pl": "Oczywiście. Zabezpieczyłoby to przyszłość mojej rodziny i wszystkich Potworzyńców. Twoje wsparcie jest bardzo mile widziane."
+  },
+  "RNPC.Darius.Cycle08.R1b": {
+    "en": "a2ea7cae",
+    "pl": "Oczywiście, że tak uważasz. Wciąż jesteś tu kimś obcym i nie masz pojęcia o dziejach mojego ludu."
+  },
+  "RNPC.Darius.Cycle08.R2": {
+    "en": "e6f365e4",
+    "pl": "O? Heh, tego się nie spodziewałem. Nigdy nie wiem, co ci przyjdzie do głowy, XX.[]Otóż nie, nie jestem teraz z nikim związany. Ale jestem na to bardzo otwarty."
+  },
+  "RNPC.Darius.Cycle08.R2a": {
+    "en": "6d67b953",
+    "pl": "Ojciec próbował już aranżować moje związki, ale nigdy nie kończyło się to dobrze. Zdecydowanie wolę podejmować takie decyzje sam."
+  },
+  "RNPC.Darius.Cycle08.R2b": {
+    "en": "8239f65b",
+    "pl": "O? Wiesz coś, o czym ja nie wiem? Mam cię na oku, XX."
+  },
+  "RNPC.Darius.Cycle09.D": {
+    "en": "df879018",
+    "pl": "Naprawdę polubiłem twoje towarzystwo, XX. Dziwne, skoro masz tylko farmę."
+  },
+  "RNPC.Darius.Cycle09.O1": {
+    "en": "4a802fdd",
+    "pl": "Im lepiej cię poznaję, tym bardziej już brzmisz jak król."
+  },
+  "RNPC.Darius.Cycle09.O1a": {
+    "en": "2b26893f",
+    "pl": "Z wielką chęcią, Dariusie."
+  },
+  "RNPC.Darius.Cycle09.O1b": {
+    "en": "d41b43f2",
+    "pl": "Nie sądzę, żeby to było konieczne."
+  },
+  "RNPC.Darius.Cycle09.R1": {
+    "en": "1509d12b",
+    "pl": "Mam nadzieję, że to nie zdziwienie słyszę w twoim głosie. Nie zapominaj, z kim rozmawiasz. Mam królewską krew.[]Może musisz spędzić ze mną trochę czasu sam na sam, żeby lepiej to pojąć."
+  },
+  "RNPC.Darius.Cycle09.R1a": {
+    "en": "0eca6bc7",
+    "pl": "Wiem o tym. Spotkamy się jutro o 17:00 przy diabelskim młynie w wesołym miasteczku. <i>Nie każ</i> mi czekać, XX."
+  },
+  "RNPC.Darius.Cycle09.R1b": {
+    "en": "ee6d6e49",
+    "pl": "To, co uważasz za konieczne, jest bez znaczenia. Spotkamy się jutro o 17:00 przy diabelskim młynie w wesołym miasteczku. <i>Nie każ</i> mi czekać, XX."
+  },
+  "RNPC.Darius.Cycle10.D": {
+    "en": "130a4a46",
+    "pl": "XX, czy myślisz czasem o zmianie zawodu? Szkoda cię na grzebanie w ziemi."
+  },
+  "RNPC.Darius.Cycle10.O1": {
+    "en": "74f6c1b8",
+    "pl": "Nigdy nie mówiłeś, czym zajmujesz się u boku ojca."
+  },
+  "RNPC.Darius.Cycle10.O1a": {
+    "en": "a60ebe51",
+    "pl": "Możesz mi zaufać, nikomu nie powiem."
+  },
+  "RNPC.Darius.Cycle10.O1b": {
+    "en": "e46ae821",
+    "pl": "To chyba zupełnie niesprawiedliwe."
+  },
+  "RNPC.Darius.Cycle10.O2": {
+    "en": "f7269e05",
+    "pl": "Gdybyś nie był z królewskiego rodu, to czym byś się zajmował?"
+  },
+  "RNPC.Darius.Cycle10.O2a": {
+    "en": "08734d5a",
+    "pl": "Rolnikiem? Jakoś tego nie widzę."
+  },
+  "RNPC.Darius.Cycle10.O2b": {
+    "en": "896b53e7",
+    "pl": "Na pewno świetnie byś sobie poradził!"
+  },
+  "RNPC.Darius.Cycle10.R1": {
+    "en": "42997493",
+    "pl": "Słuchaj, powiem ci coś, co musisz zachować dla siebie. Jeśli się dowiem, że ktokolwiek to od ciebie usłyszał, możesz się uznać za osobę wygnaną z Withergate.[]...Mój ojciec prawie nie pracuje. Kiedyś harował bez wytchnienia, ale odkąd Withergate jest gotowe, siedzi sobie i wszystko zostawia mnie. Nazywa to szkoleniem. Mnie to doprowadza do szału."
+  },
+  "RNPC.Darius.Cycle10.R1a": {
+    "en": "900a5ba3",
+    "pl": "Wiem, XX, inaczej w ogóle bym o tym nie wspomniał."
+  },
+  "RNPC.Darius.Cycle10.R1b": {
+    "en": "b062a072",
+    "pl": "Sprawiedliwość nie ma znaczenia. Jest i moim ojcem, i moim królem. Dopóki zasiada na tronie, muszę go szanować w obu tych rolach."
+  },
+  "RNPC.Darius.Cycle10.R2": {
+    "en": "c21a17b0",
+    "pl": "Hm... Nigdy się nad tym nie zastanawiałem. Kto wie? Ty masz farmę, a przy tym klasę. Może byłbym kimś takim jak ty."
+  },
+  "RNPC.Darius.Cycle10.R2a": {
+    "en": "9216f66c",
+    "pl": "Ach, więc masz się za kogoś tak zdolnego? Z pewnością umiałbym uprawiać ziemię i zbierać plony jak każdy rolnik, a nawet lepiej!"
+  },
+  "RNPC.Darius.Cycle10.R2b": {
+    "en": "06001ead",
+    "pl": "Z drugiej strony życiu rolnika brakuje godności. Może raczej kupcem. Na pewno byłbym zamożnym właścicielem kilku świetnie prosperujących sklepów."
+  },
+  "RNPC.Darius.Cycle11.D": {
+    "en": "bb9388dc",
+    "pl": "Ach, moja zaufana bratnia duszo. Zawsze się cieszę na twój widok, XX. Odrywasz mnie od codziennych trosk."
+  },
+  "RNPC.Darius.Cycle11.O1": {
+    "en": "b11f0330",
+    "pl": "Ty też jesteś mi bliski, Dariusie."
+  },
+  "RNPC.Darius.Cycle11.O1a": {
+    "en": "d38f3b17",
+    "pl": "Z wielką chęcią, Dariusie!"
+  },
+  "RNPC.Darius.Cycle11.O1b": {
+    "en": "27569905",
+    "pl": "Obawiam się, że nie."
+  },
+  "RNPC.Darius.Cycle11.R1": {
+    "en": "55d695a8",
+    "pl": "W takim razie powinienem zabrać cię gdzieś wieczorem. Twoja odpowiedź z pewnością brzmi \"tak\"?"
+  },
+  "RNPC.Darius.Cycle11.R1a": {
+    "en": "05c49ac7",
+    "pl": "Wybornie. Spotkamy się jutro o 17:00 przed apartamentowcem. Chciałbym zobaczyć cię wcześniej, ale najpierw muszę dopełnić obowiązków."
+  },
+  "RNPC.Darius.Cycle11.R1b": {
+    "en": "a312793d",
+    "pl": "Rozumiem. Nie każdy może odtrącić księcia Demonów. Jeśli pójdziesz po rozum do głowy, spotkamy się jutro o 17:00 przed apartamentowcem."
+  },
+  "RNPC.Darius.Cycle12.D": {
+    "en": "d1dccb01",
+    "pl": "XX, widać po tobie siłę. To dobrze. Nie chcę, żeby obywatele myśleli, że tracę czas na słabeuszy. Ludzie w Withergate <i>gadają</i>.[]Mam coś dla ciebie, XX. Dzięki tej królewskiej pamiątce rodowej nikt cię nie pokona. Przyjmiesz ją ode mnie w prezencie?"
+  },
+  "RNPC.Darius.Cycle12.O1": {
+    "en": "6ce62168",
+    "pl": "Prezent? Dla mnie? ...A co ludzie o nas mówią?"
+  },
+  "RNPC.Darius.Cycle12.O1a": {
+    "en": "57392fc5",
+    "pl": "Razem nic nas nie powstrzyma, mój książę."
+  },
+  "RNPC.Darius.Cycle12.O1b": {
+    "en": "552c88d8",
+    "pl": "Boję się, że mieszkańcy tego miasta mnie nie zaakceptują."
+  },
+  "RNPC.Darius.Cycle12.R1": {
+    "en": "ee79cc21",
+    "pl": "Tak, prezent dla ciebie. Zasługujesz na niego, XX. Dlatego jest teraz twój.[]Co do drugiego pytania: gadają, bo jestem księciem. Niech gadają. Cóż mogą powiedzieć?[]Wiem, że to dla ciebie nowość, ale należysz teraz do najwyższej klasy, XX. Stoisz ponad pospólstwem. Należysz do elity. Dowodzi tego pamiątka, którą masz."
+  },
+  "RNPC.Darius.Cycle12.R1a": {
+    "en": "84e73eeb",
+    "pl": "Tak, dziedzictwo, które stworzymy, nie będzie miało sobie równych. To nowa era potęgi Withergate!"
+  },
+  "RNPC.Darius.Cycle12.R1b": {
+    "en": "41b55998",
+    "pl": "Nie podoba mi się, że mówisz tak potulnie. Ale nic to. Niebawem nauczysz się żyć zgodnie ze swoim nowym przywilejem."
+  },
+  "RNPC.Darius.Cycle13.D": {
+    "en": "3412666e",
+    "pl": "XX, mój skarbie. W mroku tej nocy jak zawsze olśniewasz."
+  },
+  "RNPC.Darius.Cycle13.O1": {
+    "en": "5ce068de",
+    "pl": "Dotąd nie znam cię od tak słodkiej strony!"
+  },
+  "RNPC.Darius.Cycle13.O1a": {
+    "en": "7e1dc438",
+    "pl": "Podobasz mi się taki prawdziwy."
+  },
+  "RNPC.Darius.Cycle13.O1b": {
+    "en": "fa4f13f8",
+    "pl": "A gdyby wszyscy w Withergate zobaczyli cię takiego?"
+  },
+  "RNPC.Darius.Cycle13.O2": {
+    "en": "c43f626e",
+    "pl": "Czas zapytać... Czy z twoim mieczem wiąże się jakaś historia?"
+  },
+  "RNPC.Darius.Cycle13.O2a": {
+    "en": "8e539890",
+    "pl": "Nie dało się go uczcić w mniej upiorny sposób?"
+  },
+  "RNPC.Darius.Cycle13.O2b": {
+    "en": "d923a343",
+    "pl": "To piękny sposób, żeby go uczcić."
+  },
+  "RNPC.Darius.Cycle13.R1": {
+    "en": "f9cd0101",
+    "pl": "Przed ludem przybieram twardą pozę, jak na księcia przystało. Ale ty to nie \"lud\", XX. Przy tobie chcę być prawdziwy."
+  },
+  "RNPC.Darius.Cycle13.R1a": {
+    "en": "23d8af72",
+    "pl": "Oczywiście, że tak! Tylko nie rozpowiadaj o mnie plotek. Muszę w końcu dbać o swój wizerunek."
+  },
+  "RNPC.Darius.Cycle13.R1b": {
+    "en": "3c6a86aa",
+    "pl": "Tylko nie rozpowiadaj o mnie plotek. Muszę w końcu dbać o swój wizerunek.[]Poza tym i tak nikt by ci nie uwierzył. A gdyby uwierzył, to bym go zamknął."
+  },
+  "RNPC.Darius.Cycle13.R2": {
+    "en": "a12660c8",
+    "pl": "Ten miecz... Owszem, ale nie wiem, jak to przyjmiesz.[]Gdy życie Demona dobiega końca, jego ciało staje się kamieniem. Każdy Demon zmienia się w inny, ale im silniejszy Demon, tym twardszy kamień.[]Ostatnim życzeniem mojego umierającego dziadka było dalej służyć swojemu ludowi. Potem stał się twardym, lśniącym czerwonym kamieniem, niemal jak szkło.[]Aby spełnić jego ostatnią wolę, przekuliśmy go w ten miecz. Dziadek zawsze jest przy mnie i mnie chroni."
+  },
+  "RNPC.Darius.Cycle13.R2a": {
+    "en": "24ec716e",
+    "pl": "Jeśli to jest dla ciebie upiorne, to lepiej nie pytaj, co zrobiliśmy z babcią."
+  },
+  "RNPC.Darius.Cycle13.R2b": {
+    "en": "8bafc3c2",
+    "pl": "Też tak uważam. Właściwie chcę kiedyś tego samego dla siebie. Oczywiście w dalekiej, bardzo dalekiej przyszłości."
+  },
+  "RNPC.Darius.Cycle14.D": {
+    "en": "ce0693e9",
+    "pl": "Jestem nowym człowiekiem, XX. Dawno nie czułem się tak nieustraszony!"
+  },
+  "RNPC.Darius.Cycle14.O1": {
+    "en": "c8ab6eeb",
+    "pl": "Rzeczywiście, bije od ciebie nowa energia."
+  },
+  "RNPC.Darius.Cycle14.O1a": {
+    "en": "469db635",
+    "pl": "Nie zapominaj, że jesteś z krwi i kości jak my wszyscy."
+  },
+  "RNPC.Darius.Cycle14.O1b": {
+    "en": "0fce94c3",
+    "pl": "Razem <i>jesteśmy</i> niezwyciężeni, Dariusie."
+  },
+  "RNPC.Darius.Cycle14.O2": {
+    "en": "6ce942ea",
+    "pl": "Kiedy ostatnio czułeś się tak dobrze?"
+  },
+  "RNPC.Darius.Cycle14.O2a": {
+    "en": "b7b326ee",
+    "pl": "Taka władza musi uderzać do głowy."
+  },
+  "RNPC.Darius.Cycle14.O2b": {
+    "en": "3d5e76c0",
+    "pl": "Nie mogę się doczekać, aż będziesz królem, Dariusie."
+  },
+  "RNPC.Darius.Cycle14.R1": {
+    "en": "054a3843",
+    "pl": "Jestem pewien, że tę siłę czerpię z ciebie, XX. Dziękuję, że mnie wspierasz. Przy tobie czuję się... prawdę mówiąc, niezwyciężony!"
+  },
+  "RNPC.Darius.Cycle14.R1a": {
+    "en": "f9f3c222",
+    "pl": "Czemu musisz studzić moją radość? Ja świętuję i ty też masz świętować."
+  },
+  "RNPC.Darius.Cycle14.R1b": {
+    "en": "8e690c75",
+    "pl": "Haha! Moje serce należy do ciebie, XX. Nikt w tym mieście ani na całym świecie nie ma na mnie takiego wpływu jak ty. To dla mnie błogosławieństwo."
+  },
+  "RNPC.Darius.Cycle14.R2": {
+    "en": "e7c3ce1a",
+    "pl": "Cóż, chyba gdy byłem jeszcze chłopcem. Moje zaprzysiężenie na królewskiego księcia... Pamiętam je tak wyraźnie.[]Zamek wypełniły Demony z całego kraju, które przybyły złożyć mi hołd. Korona spoczęła na mojej głowie i w tej samej chwili wszyscy w sali ugięli przede mną kolana."
+  },
+  "RNPC.Darius.Cycle14.R2ab": {
+    "en": "acbdbcff",
+    "pl": "Cierpliwości, mój słodki skarbie. Pewnego dnia korona spocznie na twojej pięknej głowie i spotka cię ten sam zaszczyt, XX."
+  },
+  "RNPC.Darius.Cycle15.D": {
+    "en": "d7b91d0c",
+    "pl": "Hm? XX, coś cię trapi. Jeśli ktoś wyrządził ci krzywdę, straże dopadną go w mgnieniu oka!"
+  },
+  "RNPC.Darius.Cycle15.O1": {
+    "en": "8fc3707a",
+    "pl": "Nic z tych rzeczy. Myślę tylko o naszej przyszłości."
+  },
+  "RNPC.Darius.Cycle15.O1a": {
+    "en": "517c5877",
+    "pl": "Naprawdę myślisz, że umiem dobrze rządzić?"
+  },
+  "RNPC.Darius.Cycle15.O1b": {
+    "en": "5f1b7252",
+    "pl": "Dopóki jesteśmy razem, nie obchodzi mnie, gdzie będziemy."
+  },
+  "RNPC.Darius.Cycle15.O2a": {
+    "en": "b72ef0a9",
+    "pl": "Jest tylko jeden sposób, żeby tak się stało."
+  },
+  "RNPC.Darius.Cycle15.O2b": {
+    "en": "11c3e97a",
+    "pl": "Czy tak będzie dla nas najlepiej?"
+  },
+  "RNPC.Darius.Cycle15.R1": {
+    "en": "d057c0af",
+    "pl": "Ach, nasza przyszłość. Nie mogę się jej doczekać, XX! Miasto będzie należało do nas obojga. Z twoim urokiem i moją zaciekłością z pewnością przejdziemy do historii jako wielcy władcy."
+  },
+  "RNPC.Darius.Cycle15.R1a": {
+    "en": "2bfd4105",
+    "pl": "Masz w sobie dar przywództwa, XX. Widzę to w tobie. Jeśli ty tego nie widzisz, to nie patrzysz oczami, bo dla mnie jest to jasne jak księżyc."
+  },
+  "RNPC.Darius.Cycle15.R1b": {
+    "en": "ffd50171",
+    "pl": "Niemądre słowa, nie sądzisz? Przecież nigdy nie wyrzekniemy się władzy i odpowiedzialności za Withergate.[]Możemy być razem właśnie tutaj, XX."
+  },
+  "RNPC.Darius.Cycle15.R2": {
+    "en": "13e6fdbc",
+    "pl": "XX, ty mały głuptasie. Jestem z tobą całkiem szczęśliwy. Co więcej, kiedyś zostanę królem Withergate i chcę cię mieć na tronie obok siebie."
+  },
+  "RNPC.Darius.Cycle15.R2a": {
+    "en": "c9d08643",
+    "pl": "No proszę, zaczynasz rozumieć! Hehe, chodzi mi o to, że jestem gotów, gdy tylko ty będziesz chcieć. I nie martw się o pierścionek, nada się każdy, byle od ciebie."
+  },
+  "RNPC.Darius.Cycle15.R2b": {
+    "en": "5dacbb0d",
+    "pl": "Oczywiście, że tak. Wątpisz w moje słowo, XX? A może nie czujesz tego, co ja?"
+  },
+  "RNPC.Darius.Cycle16.D": {
+    "en": "700f5f5f",
+    "pl": "Pragnę, byśmy kiedyś rządzili ramię w ramię. Przyszłość jeszcze nigdy nie rysowała się w tak ciemnych barwach!"
+  },
+  "RNPC.Darius.Cycle16.O1": {
+    "en": "fb0857ac",
+    "pl": "Chyba w jasnych?"
+  },
+  "RNPC.Darius.Cycle16.O1a": {
+    "en": "cf570fa5",
+    "pl": "Nie mogę się doczekać tego dnia."
+  },
+  "RNPC.Darius.Cycle16.O1b": {
+    "en": "b84e92fa",
+    "pl": "Jak myślisz, kiedy nadejdzie ten dzień?"
+  },
+  "RNPC.Darius.Cycle16.O2": {
+    "en": "a89d41b5",
+    "pl": "Myślisz, że obywatele mnie przyjmą?"
+  },
+  "RNPC.Darius.Cycle16.O2a": {
+    "en": "112083ce",
+    "pl": "Brzmi to niemal nikczemnie."
+  },
+  "RNPC.Darius.Cycle16.O2b": {
+    "en": "f51ba308",
+    "pl": "Nie mogę się doczekać takiej władzy jak twoja."
+  },
+  "RNPC.Darius.Cycle16.R1": {
+    "en": "9fb4a630",
+    "pl": "Hm? Wiem, co mówię, XX! Wzdrygam się na myśl o jasnej przyszłości. Rozumiem oczywiście, że ty żyjesz w świetle słońca. Ale kiedyś dołączysz do nas w pięknym mroku."
+  },
+  "RNPC.Darius.Cycle16.R1a": {
+    "en": "49395d18",
+    "pl": "Ja też nie, XX. Mój ojciec będzie jednak rządził jeszcze przez wiele lat. Na razie cieszmy się po prostu swoim towarzystwem. No i oczywiście władzą księcia."
+  },
+  "RNPC.Darius.Cycle16.R1b": {
+    "en": "75c574cd",
+    "pl": "Mój ojciec będzie jednak rządził jeszcze przez wiele lat. Na razie cieszmy się po prostu swoim towarzystwem. No i oczywiście władzą księcia."
+  },
+  "RNPC.Darius.Cycle16.R2": {
+    "en": "3f962f4b",
+    "pl": "Przyjmą cię, już ja tego dopilnuję. Każdy, kto ośmieli się ciebie krytykować, odpowie przede mną. I wierz mi, jeden dobitny przykład wystarczy, żeby całe miasto wyciągnęło wnioski."
+  },
+  "RNPC.Darius.Cycle16.R2a": {
+    "en": "09747a5b",
+    "pl": "Tak, właśnie... choć nie wiem, czemu mówisz to tak, jakby to było coś złego."
+  },
+  "RNPC.Darius.Cycle16.R2b": {
+    "en": "6702f9ce",
+    "pl": "Cierpliwości, kochanie. Najpierw musisz się nauczyć jej używać. Na szczęście twój nauczyciel zna się na wszystkich sposobach sprawowania władzy."
+  },
+  "RNPC.Darius.Cycle17.D": {
+    "en": "e36eba31",
+    "pl": "Smok Księżyca powiedział mi kiedyś, że zawrę silny sojusz, który poprowadzi Withergate ku przyszłości. Skąd mogłem wiedzieć, że z kimś z Sun Haven."
+  },
+  "RNPC.Darius.Cycle17.O1": {
+    "en": "f15dda69",
+    "pl": "Myślisz, że to coś znaczy?"
+  },
+  "RNPC.Darius.Cycle17.O1a": {
+    "en": "3ee592dc",
+    "pl": "Nie do wiary, że grozisz podbojem Sun Haven!"
+  },
+  "RNPC.Darius.Cycle17.O1b": {
+    "en": "03ce2b6c",
+    "pl": "Kiedy przyjdzie czas, razem to rozstrzygniemy."
+  },
+  "RNPC.Darius.Cycle17.O2": {
+    "en": "4d97c543",
+    "pl": "Wiele się nauczyłeś od Smoka Księżyca?"
+  },
+  "RNPC.Darius.Cycle17.O2a": {
+    "en": "f70d6cc6",
+    "pl": "Dynus naprawdę w ogóle nie pomaga wam rządzić Withergate?"
+  },
+  "RNPC.Darius.Cycle17.O2b": {
+    "en": "1d9e44da",
+    "pl": "Marny z niego strażnik."
+  },
+  "RNPC.Darius.Cycle17.R1": {
+    "en": "3da6b176",
+    "pl": "Kto wie? To może oznaczać przyszły sojusz naszych miast. Albo podbój Sun Haven i okolicznych miasteczek przez Withergate.[]Trudno powiedzieć. Może powinienem znów naradzić się ze Smokiem Księżyca."
+  },
+  "RNPC.Darius.Cycle17.R1a": {
+    "en": "ec8b6b9e",
+    "pl": "Jeśli dasz się powstrzymać sentymentom, XX, trudno ci będzie przywyknąć do rządzenia."
+  },
+  "RNPC.Darius.Cycle17.R1b": {
+    "en": "50b8e8c4",
+    "pl": "Otóż to. Masz już zadatki na prawdziwą władzę, XX. Jesteś osobą bezwzględną i stanowczą, ale wiesz też, kiedy potrzeba cierpliwości."
+  },
+  "RNPC.Darius.Cycle17.R2": {
+    "en": "d1f63ab0",
+    "pl": "Dynus ma ogromną wiedzę, ale nie jest nauczycielem. Obdarzył mnie błogosławieństwem, dzięki któremu moja siła znacznie przekroczyła naturalne granice. Poza tym dba tylko o to, żeby niebo było ciemne."
+  },
+  "RNPC.Darius.Cycle17.R2a": {
+    "en": "b13afa3f",
+    "pl": "A po co? Ojciec do tej pory spisywał się całkiem znośnie, a ja spiszę się jeszcze lepiej. Nie ma sensu, żeby smok wtrącał się w miejskie życie Withergate."
+  },
+  "RNPC.Darius.Cycle17.R2b": {
+    "en": "e5fc9dad",
+    "pl": "Dla własnego dobra ugryź się w język, zanim powiesz coś takiego. Gdyby usłyszał cię strażnik, musiałby zgłosić to Dynusowi.[]A wtedy nie wiadomo, jak by zareagował. Smok Księżyca jest i potężny, i porywczy."
+  },
+  "RNPC.Darius.Cycle18.D": {
+    "en": "ed90b926",
+    "pl": "Ach, XX. Bywają dni, gdy po prostu muszę spojrzeć ci w twarz, żeby się uspokoić."
+  },
+  "RNPC.Darius.Cycle18.O1": {
+    "en": "b67a01b8",
+    "pl": "Masz ciężki dzień?"
+  },
+  "RNPC.Darius.Cycle18.O1a": {
+    "en": "f637ec95",
+    "pl": "Widać bardzo im na tym zależy."
+  },
+  "RNPC.Darius.Cycle18.O1b": {
+    "en": "36e2f79a",
+    "pl": "Czy jedna z nich nie jest przełożoną drugiej?"
+  },
+  "RNPC.Darius.Cycle18.O2": {
+    "en": "7fd7accc",
+    "pl": "Naprawdę uspokaja cię samo patrzenie na mnie?"
+  },
+  "RNPC.Darius.Cycle18.O2a": {
+    "en": "d5879023",
+    "pl": "Czyli naprawdę podobam ci się od początku??"
+  },
+  "RNPC.Darius.Cycle18.O2b": {
+    "en": "650058bc",
+    "pl": "Twój widok działa na mnie tak samo, Dariusie."
+  },
+  "RNPC.Darius.Cycle18.R1": {
+    "en": "63cc7ce9",
+    "pl": "Xyla i Cordelia nie mogą przestać się kłócić o miejsce na nową fontannę. Obawiam się, że w tym tempie nigdy nie ujrzy blasku księżyca."
+  },
+  "RNPC.Darius.Cycle18.R1a": {
+    "en": "3d698d03",
+    "pl": "Nie jestem pewien. Prawdę mówiąc, czasem myślę, że walczą ze sobą tylko o to, która będzie górą.[]Widzisz, obie zajmują równorzędną pozycję u boku mojego ojca, ale żadna nie umie się z tym pogodzić. Kłócą się więc jak dzieci."
+  },
+  "RNPC.Darius.Cycle18.R1b": {
+    "en": "1f62addf",
+    "pl": "Właściwie obie zajmują równorzędną pozycję u boku mojego ojca. Ale żadna nie umie się z tym pogodzić, więc kłócą się jak dzieci."
+  },
+  "RNPC.Darius.Cycle18.R2": {
+    "en": "d3f67e65",
+    "pl": "Hah! Uwielbiasz wyciągać ze mnie komplementy, co? Dobrze już, dobrze.[]Tak, XX. Widok twojej twarzy rozprasza wszystkie niechciane myśli. Właściwie zauważyłem to dość wcześnie."
+  },
+  "RNPC.Darius.Cycle18.R2a": {
+    "en": "a803419d",
+    "pl": "Choć bardzo się broniłem, to i tak tak było. No, teraz już wiesz. Tylko nie rozpowiadaj tego dalej. Gdyby wszyscy się dowiedzieli, że wierzę w \"miłość od pierwszego wejrzenia\", moja reputacja nigdy by się nie podniosła."
+  },
+  "RNPC.Darius.Cycle18.R2b": {
+    "en": "d2f2826f",
+    "pl": "Czyżby? Nawet na początku? Ach... Miałem nadzieję budzić w tobie strach. Chyba wychodzę z wprawy."
+  },
+  "RNPC.Darius.Cycle19.D": {
+    "en": "61b0fb93",
+    "pl": "XX, mój skarbie. Ty i ja zbudowaliśmy fundament potężnej nowej przyszłości Withergate i całego rodu Demonów. Coraz częściej myślę jednak o dziedzictwie. Chyba czas, byśmy pomówili o dziecku."
+  },
+  "RNPC.Darius.Cycle19.R1": {
+    "en": "52fb21ce",
+    "pl": "Tego się spodziewałem. Zapewniliśmy pomyślność dzisiejszemu Withergate, a teraz wychowamy dziecko, które zapewni mu przyszłość. Idealnie!"
+  },
+  "RNPC.Darius.Cycle19.R2": {
+    "en": "c6341e9a",
+    "pl": "Nie czuj żadnej presji. Withergate musi mieć następcę, ale niekoniecznie musi to być moje własne dziecko. Chcę tylko tego, co najlepsze dla ciebie, mój skarbie."
+  },
+  "RNPC.Darius.CycleP10.D": {
+    "en": "f8b2821f",
+    "pl": "Ach, XX, chłodne nocne powietrze orzeźwia, prawda?"
+  },
+  "RNPC.Darius.CycleP10.O1": {
+    "en": "1fd22d24",
+    "pl": "Mrok naprawdę dodaje sił."
+  },
+  "RNPC.Darius.CycleP10.O1a": {
+    "en": "10ca4634",
+    "pl": "W takim razie dzięki niebiosom za mrok Withergate."
+  },
+  "RNPC.Darius.CycleP10.O1b": {
+    "en": "d7e30162",
+    "pl": "Przynajmniej wygląda na to, że to już przeszłość."
+  },
+  "RNPC.Darius.CycleP10.O2": {
+    "en": "dbf65aa9",
+    "pl": "Moc Smoka Księżyca stworzyła tu wspaniałą społeczność."
+  },
+  "RNPC.Darius.CycleP10.O2a": {
+    "en": "c5bb1341",
+    "pl": "Myślisz, że umiałbyś wywołać mrok bez magii Dynusa?"
+  },
+  "RNPC.Darius.CycleP10.O2b": {
+    "en": "77fa4820",
+    "pl": "Nie sądzisz, że zawsze będziecie dłużnikami Dynusa?"
+  },
+  "RNPC.Darius.CycleP10.R1": {
+    "en": "a7a9f723",
+    "pl": "Tak, i to bardzo. Czuję się, jakbym mógł własnoręcznie zbudować albo zburzyć zamek.[]Kiedy mój lud musiał znosić światło słońca, niewiele mogliśmy zdziałać, zwłaszcza gdy chodziło o bezpieczeństwo naszego miasta."
+  },
+  "RNPC.Darius.CycleP10.R1a": {
+    "en": "da28657f",
+    "pl": "Hm, tak. To szczęście, choć nie można na nim polegać wiecznie. Przynajmniej dopóki moja rodzina sama nie zdobędzie klucza do wiecznej ciemności."
+  },
+  "RNPC.Darius.CycleP10.R1b": {
+    "en": "befba141",
+    "pl": "Owszem. Ale samozadowolenie to śmierć władzy, XX. Nie spocznę, dopóki moja władza nie będzie absolutna, ale to już wiesz."
+  },
+  "RNPC.Darius.CycleP10.R2": {
+    "en": "7888681b",
+    "pl": "To prawda, że winni jesteśmy Dynusowi wdzięczność, choć dług wobec smoka niezbyt mnie cieszy."
+  },
+  "RNPC.Darius.CycleP10.R2a": {
+    "en": "bc8c5ccc",
+    "pl": "Smoki są wielkie, XX. Ale świat jest o wiele większy. Skoro Dynus umie stworzyć wieczną ciemność, to czemu ja nie miałbym znaleźć gdzieś takiej samej mocy? Może kiedyś..."
+  },
+  "RNPC.Darius.CycleP10.R2b": {
+    "en": "7f5f35a3",
+    "pl": "Na samą myśl czuję w ustach smak stali... Pewnego dnia zerwę naszą zależność od Smoka Księżyca."
+  },
+  "RNPC.Darius.CycleP11.D": {
+    "en": "63b454a5",
+    "pl": "Wygląda na to, że Xyla popełniła błąd w instalacji wodnej zamku. To absolutnie niedopuszczalne."
+  },
+  "RNPC.Darius.CycleP11.O1": {
+    "en": "479032ab",
+    "pl": "Xyla zawsze dobrze ci służyła, prawda? Co się stało?"
+  },
+  "RNPC.Darius.CycleP11.O1a": {
+    "en": "ba644350",
+    "pl": "Potraktuj ją trochę łagodniej."
+  },
+  "RNPC.Darius.CycleP11.O1b": {
+    "en": "3616ee7d",
+    "pl": "Cóż, drobne błędy mogą się nawarstwić."
+  },
+  "RNPC.Darius.CycleP11.O2": {
+    "en": "07be3458",
+    "pl": "Masz kłopoty z rządzeniem miastem?"
+  },
+  "RNPC.Darius.CycleP11.O2a": {
+    "en": "0f1187e9",
+    "pl": "A co, gdy to ty coś zepsujesz?"
+  },
+  "RNPC.Darius.CycleP11.O2b": {
+    "en": "07824124",
+    "pl": "Chyba nic wielkiego się nie stało."
+  },
+  "RNPC.Darius.CycleP11.R1": {
+    "en": "a7aa0c93",
+    "pl": "Pomyliła się w jakimś błahym harmonogramie miejskich spraw. Rzadko się jej to zdarza, ale i tak jest to niedopuszczalne."
+  },
+  "RNPC.Darius.CycleP11.R1a": {
+    "en": "c96c6177",
+    "pl": "Feh! \"Łagodniej\"? Litość to główny składnik lenistwa. Praca Xyli jest zbyt ważna, żeby pozwalać jej na wpadki...[]Dziś to może być drobna pomyłka, a jutro zguba miasta. "
+  },
+  "RNPC.Darius.CycleP11.R1ab": {
+    "en": "6b1322f5",
+    "pl": "Cieszę się, że to rozumiesz, XX. Może jestem przez to surowy, ale co z tego? Nie staram się być najmilszym Demonem w Withergate.[]Czasem ręka, która rządzi, musi to robić... twardo."
+  },
+  "RNPC.Darius.CycleP11.R2": {
+    "en": "9f5bd32a",
+    "pl": "Rządzenie Withergate to zawsze wyzwanie. Dlatego nie toleruje się tu błędów, bez względu na to, kto je popełnia."
+  },
+  "RNPC.Darius.CycleP11.R2a": {
+    "en": "8b3f3655",
+    "pl": "Myślisz, że od siebie nie wymagam tego samego? Ja też nie mogę się mylić. Jestem księciem, a wkrótce będę królem. Za każdy problem ostatecznie odpowiadam ja."
+  },
+  "RNPC.Darius.CycleP11.R2b": {
+    "en": "e77dc426",
+    "pl": "Zdążyłem uwierzyć, że potrafisz patrzeć dalej, XX. Widzę jednak, że po prostu tęsknisz za czasami, gdy twoje zdanie nic dla mnie nie znaczyło."
+  },
+  "RNPC.Darius.CycleP12.D": {
+    "en": "192d2b78",
+    "pl": "Ach, wreszcie dotarła dostawa <i>kremowej</i> oranżady z grobowego melona. W samą porę."
+  },
+  "RNPC.Darius.CycleP12.O1": {
+    "en": "d60744fe",
+    "pl": "Lubisz oranżadę?"
+  },
+  "RNPC.Darius.CycleP12.O1a": {
+    "en": "8548910d",
+    "pl": "Po tobie można się było tego spodziewać."
+  },
+  "RNPC.Darius.CycleP12.O1b": {
+    "en": "07698dd2",
+    "pl": "Masz taki wyrafinowany gust."
+  },
+  "RNPC.Darius.CycleP12.O2": {
+    "en": "4745866e",
+    "pl": "KREMOWA oranżada z grobowego melona? Mogę się nauczyć ją robić?"
+  },
+  "RNPC.Darius.CycleP12.O2a": {
+    "en": "d319430f",
+    "pl": "Czyli to musi być bardzo ważne dla twojej rodziny."
+  },
+  "RNPC.Darius.CycleP12.O2b": {
+    "en": "803d14e0",
+    "pl": "Oranżada z melona i tak brzmi dość dziwnie."
+  },
+  "RNPC.Darius.CycleP12.R1": {
+    "en": "5dc5bab0",
+    "pl": "Owszem, mam swoje upodobania. Nie piję jednak tych pomyj dla plebsu, które podaje się w mieście. Naszą oranżadę robią specjalni królewscy piwowarzy."
+  },
+  "RNPC.Darius.CycleP12.R1ab": {
+    "en": "a258fffe",
+    "pl": "Wiele już o mnie wiesz, XX. A najważniejsze chyba jest to, żeby nigdy nie podważać moich słów.[]Jak się zastanowić, to zdecydowanie jest to najważniejsze."
+  },
+  "RNPC.Darius.CycleP12.R2": {
+    "en": "6b472837",
+    "pl": "Na pewno chętnie gotujesz, XX, ale tego nigdy się nie nauczysz. Przepis znają tylko królewscy piwowarzy Withergate. To napój rodu królewskiego Demonów i wyłącznie jego."
+  },
+  "RNPC.Darius.CycleP12.R2a": {
+    "en": "b81c57b9",
+    "pl": "Są dwa światy, XX. W jednym żyje moja rodzina i nasi sojusznicy, a w drugim cała reszta. Dzieli nas sama kultura.[]Od tego, jak się ubieramy i mówimy, po to, co jemy i pijemy. Na tym polega różnica między tobą a mną. Nie musisz tego rozumieć, ale musisz to uznać."
+  },
+  "RNPC.Darius.CycleP12.R2b": {
+    "en": "0d986fdb",
+    "pl": "Masz gust pospólstwa, XX. Twoja opinia w tej sprawie nie ma znaczenia."
+  },
+  "RNPC.Darius.CycleP13.D": {
+    "en": "05f1f108",
+    "pl": "Moje ostrze straszliwie się stępiło. Cóż, <i>rzeczywiście</i> minęło już pięćdziesiąt lat, odkąd je ostrzono."
+  },
+  "RNPC.Darius.CycleP13.O1": {
+    "en": "1391e2f9",
+    "pl": "Z tym mieczem naprawdę budzisz respekt."
+  },
+  "RNPC.Darius.CycleP13.O1a": {
+    "en": "ddaf6e52",
+    "pl": "Nie jest ciężki?"
+  },
+  "RNPC.Darius.CycleP13.O1b": {
+    "en": "47c481a1",
+    "pl": "Chętnie kiedyś nim machnę."
+  },
+  "RNPC.Darius.CycleP13.O2": {
+    "en": "74047984",
+    "pl": "Od pięćdziesięciu lat miecz nie był ostrzony?"
+  },
+  "RNPC.Darius.CycleP13.O2a": {
+    "en": "65d492d0",
+    "pl": "Tak potężne ostrze chyba do ciebie pasuje."
+  },
+  "RNPC.Darius.CycleP13.O2b": {
+    "en": "da808bdc",
+    "pl": "Lepiej szybko się tym zajmij."
+  },
+  "RNPC.Darius.CycleP13.R1": {
+    "en": "783093d7",
+    "pl": "Naprawdę tak sądzisz, hm? Oczywiście, że tak. Jestem Darius, książę Withergate! Syn Minosa! Siła jest moim prawem, a mój wybór broni to odzwierciedla."
+  },
+  "RNPC.Darius.CycleP13.R1a": {
+    "en": "164b76ef",
+    "pl": "Może dla istot pośledniejszych. Władanie tym ostrzem to moja druga natura."
+  },
+  "RNPC.Darius.CycleP13.R1b": {
+    "en": "2f995514",
+    "pl": "Śmiałe masz pragnienia, XX. Ale to ostrze należy tylko do mnie. Poza tym wątpię, czy w ogóle dałoby ci się je podnieść z ziemi, a co dopiero nim machnąć.[]To ostrze dla kogoś, że tak powiem... większego kalibru."
+  },
+  "RNPC.Darius.CycleP13.R2": {
+    "en": "8607a415",
+    "pl": "To ostrze jest potężniejsze niż prawie każde inne. Wycinałem nim wrogów w pełnym mithrilu jak zboże kosą.[]Rzadko wymaga naprawy, choć tak często go używam.[]To jednak nie tylko broń. To symbol surowej siły mojej rodziny. To, co trzymam, jest dziedzictwem mojego rodu."
+  },
+  "RNPC.Darius.CycleP13.R2a": {
+    "en": "71a4fe1b",
+    "pl": "Masz rację, XX. Muszę utrzymywać się w doskonałej formie, a zwłaszcza swoją broń. W końcu reputacja zawsze musi mnie wyprzedzać.[]Każę Xyli się tym zająć."
+  },
+  "RNPC.Darius.CycleP13.R2b": {
+    "en": "0a830077",
+    "pl": "Uważaj, jak mówisz, XX. Przyjaźnimy się, ale nadal jestem księciem. To nie ty wydajesz rozkazy, tylko <i>ja</i>."
+  },
+  "RNPC.Darius.CycleP14.D": {
+    "en": "719f9b1e",
+    "pl": "Witaj, XX. A teraz zejdź mi z drogi."
+  },
+  "RNPC.Darius.CycleP14.O1": {
+    "en": "b3a0c9f0",
+    "pl": "Wybacz, że stoję ci na drodze."
+  },
+  "RNPC.Darius.CycleP14.O1a": {
+    "en": "d3eb5117",
+    "pl": "Co Minos każe ci robić?"
+  },
+  "RNPC.Darius.CycleP14.O1b": {
+    "en": "c32cf591",
+    "pl": "Rzeczywiście wyglądasz na trochę spiętego."
+  },
+  "RNPC.Darius.CycleP14.O2": {
+    "en": "702663b5",
+    "pl": "Chyba masz zły humor! No, gorszy niż zwykle."
+  },
+  "RNPC.Darius.CycleP14.O2a": {
+    "en": "b1ee77c2",
+    "pl": "Proszę bardzo, mój książę."
+  },
+  "RNPC.Darius.CycleP14.O2b": {
+    "en": "69cafdbe",
+    "pl": "To nie powód, żeby być niegrzecznym."
+  },
+  "RNPC.Darius.CycleP14.R1": {
+    "en": "975bc0a3",
+    "pl": "Zamiary zamiarami, a stoisz mi na drodze. Mam teraz zadanie od ojca... a nie cierpię, gdy obarcza mnie swoimi żądaniami."
+  },
+  "RNPC.Darius.CycleP14.R1a": {
+    "en": "e76bb66c",
+    "pl": "Po pierwsze, dla ciebie to król Minos. Po drugie, to nie twoja sprawa."
+  },
+  "RNPC.Darius.CycleP14.R1b": {
+    "en": "be41b234",
+    "pl": "Wiedz zatem, że jeśli jest pora, by ze mną zadzierać, to na pewno nie teraz. Nie żeby <i>kiedykolwiek</i> była na to dobra pora."
+  },
+  "RNPC.Darius.CycleP14.R2": {
+    "en": "c12c5ccc",
+    "pl": "Oceniaj mnie, jak chcesz, ale mam na głowie sprawy, które cię przerastają. Tak czy inaczej, nie muszę tłumaczyć się komuś takiemu jak ty.[]Ojciec ma swoje życzenia, a ja mam je szanować bez względu na wszystko. A teraz, jak mówiłem, zejdź mi z drogi."
+  },
+  "RNPC.Darius.CycleP14.R2a": {
+    "en": "15655bc2",
+    "pl": "Heh, od razu lepiej. Po prostu się spieszę, ale wiedziałem, że starczy ci rozumu, żeby to pojąć."
+  },
+  "RNPC.Darius.CycleP14.R2b": {
+    "en": "c84869c6",
+    "pl": "Może i uważam cię za kogoś w rodzaju powiernika, XX, ale jeśli zaczniesz sprawiać kłopoty... cóż, znasz zasady. Loch. Łańcuchy. Wieczność.[]A teraz się odsuń."
+  },
+  "RNPC.Darius.CycleP15.D": {
+    "en": "565d8d7f",
+    "pl": "Przybywasz z zewnątrz, a masz tu zasłużone miejsce, więc patrzysz na wszystko inaczej niż my. Powiedz mi zatem: czego twoim zdaniem najbardziej brakuje w Withergate?"
+  },
+  "RNPC.Darius.CycleP15.O1": {
+    "en": "18516459",
+    "pl": "Może... biblioteki?"
+  },
+  "RNPC.Darius.CycleP15.O1a": {
+    "en": "fa2f34c5",
+    "pl": "Czy bibliotekarzowi nic się nie stało?"
+  },
+  "RNPC.Darius.CycleP15.O1b": {
+    "en": "bf9a47b8",
+    "pl": "Czy bibliotekarz został ukarany?"
+  },
+  "RNPC.Darius.CycleP15.O2": {
+    "en": "c3ff344d",
+    "pl": "Trochę więcej światła nie zaszkodzi."
+  },
+  "RNPC.Darius.CycleP15.O2a": {
+    "en": "e2fa614a",
+    "pl": "Na pewno nie brakuje ci oddania sprawie."
+  },
+  "RNPC.Darius.CycleP15.O2b": {
+    "en": "d6c1036e",
+    "pl": "Twoje oddanie ciemności to błąd."
+  },
+  "RNPC.Darius.CycleP15.R1": {
+    "en": "8a61e1bc",
+    "pl": "Mieliśmy kiedyś bibliotekę, ale spłonęła, gdy bibliotekarz postradał zmysły. Smutny koniec... biblioteki, ma się rozumieć."
+  },
+  "RNPC.Darius.CycleP15.R1ab": {
+    "en": "0e69fe45",
+    "pl": "Nigdy go nie znaleźliśmy. Uznaliśmy, że jakoś udało mu się uciec, choć niektórzy mieszkańcy wierzą, że wciąż tu żyje. Pod ulicami, jak pies."
+  },
+  "RNPC.Darius.CycleP15.R2": {
+    "en": "c91a2d0d",
+    "pl": "Jeśli to miał być żart, uprzejmie proszę: daruj sobie karierę w komedii. W Withergate żyjemy w ciemności i w ciemności umrzemy."
+  },
+  "RNPC.Darius.CycleP15.R2a": {
+    "en": "7d799847",
+    "pl": "Hah! Demony i Potworzyńcy żyją w świecie, w którym nikt ich nie chce. Przy życiu trzymają nas oddanie, determinacja i czyny."
+  },
+  "RNPC.Darius.CycleP15.R2b": {
+    "en": "ebaa293b",
+    "pl": "Jak w ogóle możesz tak mówić? Niepotrzebnie tak cię ceniłem. Może od początku jesteś po prostu prostą, nędzną przybłędą."
+  },
+  "RNPC.Darius.Dating.Accept": {
+    "en": "759eae88",
+    "pl": "Sądzisz, że zasługujesz na to, by ze mną chodzić? Heh, taką śmiałość należy nagrodzić. Niech będzie, zostanę twoim chłopakiem."
+  },
+  "RNPC.Darius.Dating.Decline": {
+    "en": "a45fd66a",
+    "pl": "Kolejne żałosne zaloty. Zejdź mi z oczu z tymi swoimi propozycjami.[]<i>(Aby Darius zgodził się z tobą chodzić, musisz mieć u niego 10 serc!)</i>"
+  },
+  "RNPC.Darius.GR.Birthday.00": {
+    "en": "2f842fc3",
+    "pl": "Nikt, kogo znam, nie rozumie mnie tak jak ty, XX. Dziękuję za ten cudowny prezent na moje urodziny."
+  },
+  "RNPC.Darius.GR.Birthday.01": {
+    "en": "e30ce8b2",
+    "pl": "Tylko na tyle cię stać? Zlekceważenie księcia w jego urodziny to rzadko dobry pomysł, zwłaszcza gdy tym księciem jestem <i>ja</i>."
+  },
+  "RNPC.Darius.GR.Birthday.02": {
+    "en": "46799db5",
+    "pl": "Znakomity prezent na moje królewskie urodziny. Dobra robota, a teraz idź już. Czekają na mnie prezenty od innych poddanych."
+  },
+  "RNPC.Darius.GR.Birthday.03": {
+    "en": "7138ddb7",
+    "pl": "Prezent godny Withergate! Rodzina królewska tego nie zapomni, XX. Zapamiętaj moje słowa."
+  },
+  "RNPC.Darius.GR.Dislike.00": {
+    "en": "573d7b5c",
+    "pl": "ITEM?? Chcesz mnie tym obrazić?"
+  },
+  "RNPC.Darius.GR.Good.00": {
+    "en": "0fc9c6e5",
+    "pl": "Hm. ITEM... Dziękuję. Gest jest stosowny, choć niewiele mi po tym."
+  },
+  "RNPC.Darius.GR.Like.00": {
+    "en": "61dd423e",
+    "pl": "ITEM? Godny trybut."
+  },
+  "RNPC.Darius.GR.Love.00": {
+    "en": "61f2d61e",
+    "pl": "ITEM, i to w sam raz dla księcia. To wspaniałe, XX."
+  },
+  "RNPC.Darius.GR.Unique.00": {
+    "en": "62a285a9",
+    "pl": "Co to za śmieć? Zawracasz mi głowę jakąś kłodą?"
+  },
+  "RNPC.Darius.GR.Unique.01": {
+    "en": "2f2cd078",
+    "pl": "Zabawny prezent, tyle mogę przyznać."
+  },
+  "RNPC.Darius.GR.Unique.02": {
+    "en": "6c5a69ce",
+    "pl": "Miecze to znakomity trybut dla przyszłego króla."
+  },
+  "RNPC.Darius.GR.Unique.03": {
+    "en": "feac5bbc",
+    "pl": "Hm. Wygląda na jedzenie Ludzi... ale pachnie pysznie. Przyzwoity prezent."
+  },
+  "RNPC.Darius.GR.Unique.04": {
+    "en": "b4b909e7",
+    "pl": "W Withergate diamenty to kamienie zarezerwowane dla rodziny królewskiej. Skąd to wiesz, XX? Dobra robota."
+  },
+  "RNPC.Darius.GR.Unique.05": {
+    "en": "7cdf58f9",
+    "pl": "Piękne ostrze. To godny prezent, XX."
+  },
+  "RNPC.Darius.GR.Unique.06": {
+    "en": "50d3bb1b",
+    "pl": "Miecz z czystego gloritu? ...Wspaniały. Ogłaszam go królewską pamiątką rodową!"
+  },
+  "RNPC.Darius.GR.Unique.07": {
+    "en": "e4a72606",
+    "pl": "Dobra robota, XX. Zrobię z tego gloritu dobry użytek."
+  },
+  "RNPC.Darius.GR.Unique.08": {
+    "en": "a85167a3",
+    "pl": "Czy ja ci wyglądam na kogoś, kto grzebie w ziemi? Nasiona są mi na nic, chyba że to ty na mój rozkaz je wsadzisz!"
+  },
+  "RNPC.Darius.GR.Unique.09": {
+    "en": "3f96ecb2",
+    "pl": "Liść liściastego potwora? Setkę takich położyłbym bez kropli potu. Następnym razem przynieś mi trofeum, które nie będzie tak śmiesznie żałosne."
+  },
+  "RNPC.Darius.GR.Unique.10": {
+    "en": "953b5eed",
+    "pl": "Jabłko? Co za żałosna namiastka prezentu."
+  },
+  "RNPC.Darius.GR.Unique.11": {
+    "en": "848b9b57",
+    "pl": "Ten pierścień miał zostać przy tobie na zawsze, XX. Czyżbym był głupcem, że ci zaufałem?"
+  },
+  "RNPC.Darius.GR.Unique.12": {
+    "en": "d813a374",
+    "pl": "To był prezent dla ciebie, XX. Co to ma być za zniewaga?"
+  },
+  "RNPC.Darius.GR.Unique.13": {
+    "en": "2b7d0783",
+    "pl": "Śmiesz zwracać mi prezent ode mnie? Nie zapomnę takiej krnąbrności."
+  },
+  "RNPC.Darius.GR.Unique.14": {
+    "en": "ab646001",
+    "pl": "Co to takiego?[]...Masz to KRADZIONE od Xyli, prawda, XX?[]Hehe... Dobra robota. Nie mogę się doczekać jej miny, kiedy pokażę to na następnej naradzie. Prezent naprawdę godny księcia."
+  },
+  "RNPC.Darius.GR.Unique.15": {
+    "en": "ef5aba7d",
+    "pl": "Co to za ohydna błyskotka? Widnieje na niej oblicze jednego z najbardziej znienawidzonych wrogów rodu Demonów. Skąd to masz? Właściwie to bez znaczenia...[]<i>Darius zgniata emblemat w dłoni na kamyki i pył.</i>[]Niech to paskudztwo zniknie mi z oczu."
+  },
+  "RNPC.Darius.GR.Unique.16": {
+    "en": "dc244c13",
+    "pl": "Co to takiego? Feh! Jak Xyla mogła dopuścić, żeby to wpadło w ręce drobnych złodziejaszków? Będzie się musiała gęsto tłumaczyć."
+  },
+  "RNPC.Darius.GR.Unique.17": {
+    "en": "23dbf1e2",
+    "pl": "Co to za papier?[]...\"Król Menos\"? Zdaje się, że jakiś głupiec ma czelność rozprowadzać fałszywe zezwolenia w imieniu króla. Nie omieszkam złożyć mu wizyty, żeby ten drobny problem nie powtórzył się już <i>nigdy</i>."
+  },
+  "RNPC.Darius.GR.Unique.18": {
+    "en": "dcfb8719",
+    "pl": "Hm, bukiet kwiatów? Cóż... przyznaję, że przynajmniej wyglądają na drogie. Uznam to za odpowiedni hołd, dziękuję."
+  },
+  "RNPC.Darius.GR.Unique.19": {
+    "en": "d186c76f",
+    "pl": "Czy tym walczą wojownicy w krainach Ludzi? Może są groźniejsi, niż sądziłem. Dziękuję, że mi to pokazujesz, XX."
+  },
+  "RNPC.Darius.Likes": {
+    "en": "e251b44a",
+    "pl": "Stek, diabłopłetwa, prezent z kości, sunitowy miecz, withertort, krewetki na słodko-ostro, papryczka ghost pepper, gloritowa ruda, gloritowa sztabka, ulepszona gloritowa sztabka, zaczarowana gloritowa sztabka, gloritowy miecz, bukiet z czerwonej róży i bukiet niebieskich róż"
+  },
+  "RNPC.Darius.MLP": {
+    "en": "58809b77",
+    "pl": "Co to? Jakiś napój? Zobaczmy, czy pamiętasz mój ulubiony smak, kochanie.[]<i>Darius wypija miksturę... i zapomina o całym waszym związku!</i>[]Cóż za okropny napój. Czemu ja w ogóle przyjmuję napoje od takiego pospólstwa jak ty?"
+  },
+  "RNPC.Darius.MLP.Married": {
+    "en": "55a1d90e",
+    "pl": "Co to? Jakiś napój? Zobaczmy, czy pamiętasz mój ulubiony smak, kochanie.[]<i>Darius wypija miksturę... i zapomina o całym waszym małżeństwie!</i>[]To było absolutnie okropne. Za taką zniewagę dla mojego podniebienia czekałaby cię prycza w lochu, ale mam pilniejszą sprawę. Ktoś włożył mi na palec dziwną obrączkę. Nie wiem, czy to miał być żart, ale <i>znajdę</i> winowajcę."
+  },
+  "RNPC.Darius.OL.Dating1": {
+    "en": "8902d1f5",
+    "pl": "Ach, XX. Dobrze mieć cię przy sobie."
+  },
+  "RNPC.Darius.OL.Dating2": {
+    "en": "f205e45d",
+    "pl": "Gdy tu jesteś, Withergate staje się coraz mroczniejsze."
+  },
+  "RNPC.Darius.OL.Dating3": {
+    "en": "5c8947aa",
+    "pl": "Co? Boisz się, że pospólstwo zobaczy nas razem? Hah, niech patrzą!"
+  },
+  "RNPC.Darius.OL.Dating4": {
+    "en": "747ff82e",
+    "pl": "Z każdym dniem jesteś tu coraz mniej obcą osobą, XX."
+  },
+  "RNPC.Darius.OL.Dating5": {
+    "en": "41644e73",
+    "pl": "Najwyższy czas, żeby zjawił się ktoś godny mnie, choćby i spoza granic Withergate."
+  },
+  "RNPC.Darius.OL.Fall1": {
+    "en": "a1942cb7",
+    "pl": "Znam wasz zwyczaj z Sun Haven, to udawanie Potworzyńców. Cóż za dziwne i błahe święto."
+  },
+  "RNPC.Darius.OL.Fall2": {
+    "en": "3aec8128",
+    "pl": "To musi być prawdziwa udręka, gdy świat zmienia się przy każdym kaprysie pór roku."
+  },
+  "RNPC.Darius.OL.Fall3": {
+    "en": "f87c28f7",
+    "pl": "Powiesz mi szczerze, że wolisz słońce od Withergate? Niedorzeczne."
+  },
+  "RNPC.Darius.OL.Fall4": {
+    "en": "61c83c54",
+    "pl": "Widziałem, jak poza naszymi mrocznymi lasami liście na drzewach zmieniają barwy. Przyznaję, że to piękne, ale zbędne."
+  },
+  "RNPC.Darius.OL.Fall5": {
+    "en": "ca3c1dca",
+    "pl": "Nie mam teraz czasu na zabawy."
+  },
+  "RNPC.Darius.OL.MarriedFall1": {
+    "en": "25174efd",
+    "pl": "Może kiedyś odwiedzę cię na farmie w Sun Haven i razem popatrzymy, jak liście zmieniają barwy."
+  },
+  "RNPC.Darius.OL.MarriedFall2": {
+    "en": "7ab85d2e",
+    "pl": "Chyba nie tęsknisz za Sun Haven? Withergate jest przecież aż nadto barwne, prawda?"
+  },
+  "RNPC.Darius.OL.MarriedFall3": {
+    "en": "0018a1fd",
+    "pl": "Księżyc jasno świeci... w jego blasku wyglądasz zachwycająco."
+  },
+  "RNPC.Darius.OL.MarriedFall4": {
+    "en": "8abe3b5c",
+    "pl": "Zapoczątkujmy na twoją cześć nowe tradycje Withergate. Będą lepsze niż te z Sun Haven i przetrwają o wiele dłużej."
+  },
+  "RNPC.Darius.OL.MarriedFall5": {
+    "en": "efe96792",
+    "pl": "Przeszedłem się po mrocznym lesie, żeby oczyścić umysł, ale wyznaję, że myślałem tylko o tobie."
+  },
+  "RNPC.Darius.OL.MarriedSpring1": {
+    "en": "e4ffcd40",
+    "pl": "Zleciłem już Xyli projekt twojej korony. Będzie niezrównanie okazała, a tym bardziej na twojej głowie."
+  },
+  "RNPC.Darius.OL.MarriedSpring2": {
+    "en": "53226e83",
+    "pl": "Przyszłość Withergate jest skąpana w chwale, a my zasiądziemy na samym szczycie!"
+  },
+  "RNPC.Darius.OL.MarriedSpring3": {
+    "en": "0fa04bf0",
+    "pl": "Ach, mój promyku ciemności. Dobrze cię widzieć."
+  },
+  "RNPC.Darius.OL.MarriedSpring4": {
+    "en": "9571a661",
+    "pl": "Nie mogę się doczekać, aż zobaczę, jak rozstawiasz po kątach zamkową straż. To będzie prawdziwa uczta dla oczu!"
+  },
+  "RNPC.Darius.OL.MarriedSpring5": {
+    "en": "aaa11caa",
+    "pl": "Dla Withergate jesteś trzecią najważniejszą osobą, ale dla mnie zawsze będziesz najważniejszą."
+  },
+  "RNPC.Darius.OL.MarriedSpring6": {
+    "en": "5d5a5567",
+    "pl": "Czujesz powiew wiosennego wiatru? To nowa era chwały Withergate. <i>Naszej</i> chwały."
+  },
+  "RNPC.Darius.OL.MarriedSpring7": {
+    "en": "2717bc7c",
+    "pl": "Czyżby zima tak szybko się skończyła? Szkoda, będzie mi brakowało chłodu."
+  },
+  "RNPC.Darius.OL.MarriedSummer1": {
+    "en": "1b05b39b",
+    "pl": "Pnącza i drzewa mogą uschnąć i umrzeć, kochanie, ale my będziemy wieczni."
+  },
+  "RNPC.Darius.OL.MarriedSummer2": {
+    "en": "1149fb1d",
+    "pl": "Czyż lato nie jest porą miłości? Jakże to stosowne, skoro mam cię u boku."
+  },
+  "RNPC.Darius.OL.MarriedSummer3": {
+    "en": "e8629ed1",
+    "pl": "Jeśli nie znosisz upału, zawsze możemy ochłodzić się razem w zamku."
+  },
+  "RNPC.Darius.OL.MarriedSummer4": {
+    "en": "7c7e85ab",
+    "pl": "Gdy się zjawiasz, XX, mgły Withergate zdają się skrzyć."
+  },
+  "RNPC.Darius.OL.MarriedSummer5": {
+    "en": "7a453120",
+    "pl": "Mam obowiązki, XX. Wkrótce spotkamy się w bardziej intymnych okolicznościach."
+  },
+  "RNPC.Darius.OL.MarriedWinter1": {
+    "en": "570446d4",
+    "pl": "Marzniesz? Chodź tu, ogrzeję cię."
+  },
+  "RNPC.Darius.OL.MarriedWinter2": {
+    "en": "ee6d4326",
+    "pl": "Niektórzy z mojego dworu nie wychodzą w te zimowe tygodnie z domu. Jestem dumny, że ty do nich nie należysz, XX."
+  },
+  "RNPC.Darius.OL.MarriedWinter3": {
+    "en": "4378fd81",
+    "pl": "Zastanawiam się, czy nie złożyć Dynusowi trybutu. Ciekawe, co uznałby za godny dar."
+  },
+  "RNPC.Darius.OL.MarriedWinter4": {
+    "en": "be8cf668",
+    "pl": "Słyszę echa świątecznej muzyki z Sun Haven. Cóż za irytacja."
+  },
+  "RNPC.Darius.OL.MarriedWinter5": {
+    "en": "9dc40b30",
+    "pl": "Dobrze mieć cię u boku, XX. Masz tu być <i>zawsze</i>, zrozumiano?"
+  },
+  "RNPC.Darius.OL.Platonic1": {
+    "en": "e83865f0",
+    "pl": "Od przybłędy do jednej z najważniejszych osobistości Withergate. Dobra robota, XX."
+  },
+  "RNPC.Darius.OL.Platonic2": {
+    "en": "a25a4262",
+    "pl": "Jesteś w Withergate mile widzianym gościem, ale to się może zmienić, jeśli przyjdzie ci do głowy wejść nam w drogę."
+  },
+  "RNPC.Darius.OL.Platonic3": {
+    "en": "c6c429ee",
+    "pl": "Withergate jest ostatnio wyjątkowo pełne życia. Może to twoja zasługa, XX."
+  },
+  "RNPC.Darius.OL.Platonic4": {
+    "en": "be0e111c",
+    "pl": "Masz szczęście, że zyskujesz moją przyjaźń."
+  },
+  "RNPC.Darius.OL.Platonic5": {
+    "en": "2e5109a6",
+    "pl": "Rozejrzyj się. Wszystko, czego dotyka ciemność, kiedyś będzie moje."
+  },
+  "RNPC.Darius.OL.Spring1": {
+    "en": "f0c7ad26",
+    "pl": "Znaj swoje miejsce, przybłędo."
+  },
+  "RNPC.Darius.OL.Spring2": {
+    "en": "ee251432",
+    "pl": "Nigdy nie podchodź do nikogo z elity, dopóki cię nie przywoła."
+  },
+  "RNPC.Darius.OL.Spring3": {
+    "en": "3947e6ae",
+    "pl": "Och, myślę właśnie, na ile sposobów odpokutujesz za swoją bezczelność."
+  },
+  "RNPC.Darius.OL.Spring4": {
+    "en": "2365ea6d",
+    "pl": "Cuchniesz niższością."
+  },
+  "RNPC.Darius.OL.Spring5": {
+    "en": "74030976",
+    "pl": "Ukorz się przed swoim księciem."
+  },
+  "RNPC.Darius.OL.Spring6": {
+    "en": "70505ab1",
+    "pl": "Cuchniesz świeżą ziemią. W twoim ludzkim miasteczku to pewnie wiosna."
+  },
+  "RNPC.Darius.OL.Spring7": {
+    "en": "07d4417f",
+    "pl": "Co się stało? Tęsknisz za słoneczkiem i tęczą ze swojego ludzkiego miasteczka? Śmiało, wracaj tam i nigdy nie przychodź z powrotem!"
+  },
+  "RNPC.Darius.OL.Summer1": {
+    "en": "cd445d4d",
+    "pl": "Lato? Cóż za niedorzeczna pora. Nasza ciemność położyła kres tej nieznośnej pogodzie."
+  },
+  "RNPC.Darius.OL.Summer2": {
+    "en": "999ca89e",
+    "pl": "Wszystko, co rośnie w letnim słońcu, musi kiedyś uschnąć i umrzeć. Po co komu pora wzrostu?"
+  },
+  "RNPC.Darius.OL.Summer3": {
+    "en": "27516796",
+    "pl": "W Withergate jest gorąco i ciemno. Dokładnie tak, jak lubimy."
+  },
+  "RNPC.Darius.OL.Summer4": {
+    "en": "dddf45cb",
+    "pl": "Musiałem wyjechać z Withergate w interesach... przeklęte lato. Możesz je sobie zatrzymać na tej swojej farmie. W Withergate nie ma dla niego miejsca."
+  },
+  "RNPC.Darius.OL.Summer5": {
+    "en": "2b66fa05",
+    "pl": "Podoba ci się ciemność, XX? Lepiej, żeby tak było."
+  },
+  "RNPC.Darius.OL.Winter1": {
+    "en": "c8c8f05f",
+    "pl": "Straż donosi, że na czubkach najwyższych iglic zamku Withergate widać szron. Domyślam się, że do świata na zewnątrz zawitała zima."
+  },
+  "RNPC.Darius.OL.Winter2": {
+    "en": "a8f9a518",
+    "pl": "Nasz raj zawdzięczamy Dynusowi. Ta pora roku jest równie dobra jak każda inna, żeby mu za to podziękować."
+  },
+  "RNPC.Darius.OL.Winter3": {
+    "en": "d14dcda2",
+    "pl": "Zrobiło się zimno. Może tobie to przeszkadza, ale ja jestem twardszy."
+  },
+  "RNPC.Darius.OL.Winter4": {
+    "en": "b1802fb4",
+    "pl": "Withergate samo w sobie jest widowiskiem, każdego dnia."
+  },
+  "RNPC.Darius.OL.Winter5": {
+    "en": "0e57ebb1",
+    "pl": "Nie obchodzi mnie, jakie mieliście tradycyjki w Sun Haven. Teraz jesteś w Withergate."
+  }
+}

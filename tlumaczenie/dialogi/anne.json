@@ -1,0 +1,1546 @@
+{
+  "RNPC.Anne.AcceptProposal": {
+    "en": "33053762",
+    "pl": "Heh, najwyższy czas, by moja inwestycja się zwróciła. Jak to \"jaka inwestycja?\" Mówię o <i>tobie</i>, XX![]Jasne, że za ciebie wyjdę! Zapłacę komuś, żeby przygotował ceremonię, a ty po prostu bądź jutro o 16:00 przy ołtarzu."
+  },
+  "RNPC.Anne.Cycle01.D": {
+    "en": "cd43c280",
+    "pl": "Hej, to ty jesteś z tej nowej farmy. Czegokolwiek potrzebujesz, mogę pomóc. Za odpowiednią cenę![]A może chcesz tylko pogadać?"
+  },
+  "RNPC.Anne.Cycle01.O1": {
+    "en": "41be3ca1",
+    "pl": "Chyba ci się tu podoba."
+  },
+  "RNPC.Anne.Cycle01.O1a": {
+    "en": "69d16b70",
+    "pl": "Chyba nie wypada oceniać miasteczka po tym, ile na nim zarabiasz."
+  },
+  "RNPC.Anne.Cycle01.O1b": {
+    "en": "48d03696",
+    "pl": "Doceniam ludzi z głową do interesów, takich jak ty."
+  },
+  "RNPC.Anne.Cycle01.O2": {
+    "en": "ae280b81",
+    "pl": "Chyba jeszcze się nie znamy. To ty jesteś Anne?"
+  },
+  "RNPC.Anne.Cycle01.O2a": {
+    "en": "08e1282e",
+    "pl": "Pochodzisz z Sun Haven?"
+  },
+  "RNPC.Anne.Cycle01.O2b": {
+    "en": "5fcb55ce",
+    "pl": "Co cię w ogóle sprowadziło do Sun Haven?"
+  },
+  "RNPC.Anne.Cycle01.R1": {
+    "en": "91f8b0d1",
+    "pl": "A co ma się nie podobać? Dobra pogoda to dużo przechodniów, a sława ośrodka handlu też nie szkodzi interesom. No i gdy ruch jest mały, mogę nacieszyć się słońcem."
+  },
+  "RNPC.Anne.Cycle01.R1a": {
+    "en": "19a07903",
+    "pl": "Nie wiem, ale na pewno nie wypada oceniać ludzi, których dopiero się poznało."
+  },
+  "RNPC.Anne.Cycle01.R1b": {
+    "en": "ec3b75eb",
+    "pl": "Słychać, że naprawdę to rozumiesz. Oby częściej cię tu widywać. W każdym tego słowa znaczeniu!"
+  },
+  "RNPC.Anne.Cycle01.R2": {
+    "en": "84e1028f",
+    "pl": "Ups, nie pierwszy raz mi się to zdarza. Tak, jestem Anne, najlepsza kupczyni w Sun Haven, i niech nikt ci nie wmówi, że jest inaczej!"
+  },
+  "RNPC.Anne.Cycle01.R2ab": {
+    "en": "70c3c8b1",
+    "pl": "Zaczynałam dalej na zachodzie. Dużo jeździłam w interesach. Moim zdaniem wszystkie duże miasta są takie same. Ci sami ludzie, te same brudne ulice, wszystko to samo, to samo, to samo.[]Ale potem usłyszałam o Sun Haven i pomyślałam: \"To brzmi inaczej\".[]Przyjazd tu był ryzykiem, ale ryzyko często się opłaca. Przynajmniej mnie."
+  },
+  "RNPC.Anne.Cycle02.D": {
+    "en": "cba4bd15",
+    "pl": "Hej, XX! Kupujesz coś dzisiaj czy chcesz tylko pogadać?"
+  },
+  "RNPC.Anne.Cycle02.O1": {
+    "en": "918386cf",
+    "pl": "Zawsze próbujesz coś sprzedać, co? Jak to się stało, że handlujesz?"
+  },
+  "RNPC.Anne.Cycle02.O1a": {
+    "en": "cfac97bd",
+    "pl": "To musi być trudne w pojedynkę. Nie bój się polegać na innych."
+  },
+  "RNPC.Anne.Cycle02.O1b": {
+    "en": "8dc950c5",
+    "pl": "To naprawdę inspirujące, prawdziwa historia sukcesu."
+  },
+  "RNPC.Anne.Cycle02.O2": {
+    "en": "b6e7e08c",
+    "pl": "Zostaniesz w Sun Haven na dłużej?"
+  },
+  "RNPC.Anne.Cycle02.O2a": {
+    "en": "15da1dab",
+    "pl": "Można by pomyśleć, że lubisz to miasteczko nie tylko za zyski."
+  },
+  "RNPC.Anne.Cycle02.O2b": {
+    "en": "2e68eac4",
+    "pl": "Mam nadzieję, że uda ci się tu zostać."
+  },
+  "RNPC.Anne.Cycle02.R1": {
+    "en": "4f8d1f02",
+    "pl": "Powiedzmy, że od dawna sama się utrzymuję. Musiałam poznać tajniki handlu, żeby przetrwać, i to od małego.[]Jestem żywym dowodem na to, że przetrwają najsilniejsi!"
+  },
+  "RNPC.Anne.Cycle02.R1a": {
+    "en": "3f4d42b1",
+    "pl": "Nie prosiłam cię o zdanie, więc zachowaj te mądrości dla siebie."
+  },
+  "RNPC.Anne.Cycle02.R1b": {
+    "en": "8e835d6e",
+    "pl": "Wiem, ale miło to usłyszeć na głos![]Chwila, tylko nie myśl sobie, że za komplementy dostaniesz zniżkę. Nie dostaniesz."
+  },
+  "RNPC.Anne.Cycle02.R2": {
+    "en": "88d96e66",
+    "pl": "Jeśli interes wkrótce się nie rozkręci, może będę musiała ruszyć dalej. Ale Sun Haven dobrze mnie przyjęło. Naprawdę kibicuję temu miasteczku."
+  },
+  "RNPC.Anne.Cycle02.R2a": {
+    "en": "fb25f509",
+    "pl": "Nie zrozum mnie źle, zysk to moja Gwiazda Polarna. Ale no dobrze, jakaś część mnie lubi Sun Haven takie, jakie jest.[]A może zdobywanie przyjaciół to część mojej strategii marketingowej? Kto wie!"
+  },
+  "RNPC.Anne.Cycle02.R2b": {
+    "en": "f6283392",
+    "pl": "Ja też, XX. Pakowanie wszystkiego i przeprowadzka to straszny kłopot, a do tego kosztowny.[]Choćbym nie wiem jak mocowała towar na wozie, zawsze coś się poluzuje i robi okropny bałagan..."
+  },
+  "RNPC.Anne.Cycle03.D": {
+    "en": "eaa43598",
+    "pl": "No i proszę, wiedziałam, że cię tu znów zobaczę, XX. W czym mogę pomóc?"
+  },
+  "RNPC.Anne.Cycle03.O1": {
+    "en": "418e3ee7",
+    "pl": "Masz dobry gust, prawda? Jakie jest twoje ulubione danie?"
+  },
+  "RNPC.Anne.Cycle03.O1a": {
+    "en": "dd334369",
+    "pl": "Dobrze wiedzieć."
+  },
+  "RNPC.Anne.Cycle03.O1b": {
+    "en": "021f0f0c",
+    "pl": "Myślisz, że warto spróbować?"
+  },
+  "RNPC.Anne.Cycle03.O2": {
+    "en": "a8d0712e",
+    "pl": "Ciekawi mnie jedno. Byłaś już u Eliosa?"
+  },
+  "RNPC.Anne.Cycle03.O2a": {
+    "en": "e1546745",
+    "pl": "Udawać, że ceni się tradycję miasteczka, to gorzej niż w ogóle jej nie przestrzegać."
+  },
+  "RNPC.Anne.Cycle03.O2b": {
+    "en": "8becc753",
+    "pl": "Wszystko masz przemyślane, nic dziwnego, że tak ci się powodzi."
+  },
+  "RNPC.Anne.Cycle03.R1": {
+    "en": "d7ec5a60",
+    "pl": "Pytałam, w czym mogę pomóc, w sensie towarów, ale...[]Mówimy o ulubionym daniu wszech czasów? To musi być malinowy sernik. Taki kremowy i sycący! Jak można mu odmówić?"
+  },
+  "RNPC.Anne.Cycle03.R1a": {
+    "en": "4b8bc518",
+    "pl": "Nie podoba mi się ta twoja mina. Powiem tylko tyle: cokolwiek kombinujesz, nic z tego nie będzie i lepiej, żeby chodziło o malinowy sernik."
+  },
+  "RNPC.Anne.Cycle03.R1b": {
+    "en": "298a2655",
+    "pl": "Nie znasz go? XX, to absolutnie niedopuszczalne! Idź do piekarni Liama i natychmiast kup kawałek! ...I dla mnie też!"
+  },
+  "RNPC.Anne.Cycle03.R2": {
+    "en": "726bb4f9",
+    "pl": "Poszłam do Smoka Słońca czwartego dnia po przyjeździe. Ale głównie dla rozgłosu, bo nie wypada lekceważyć miejscowych tradycji, prawda?[]W każdym razie nie mam Błogosławieństwa tak jak Lucia. Po co komu magia, gdy ma się stały dochód?"
+  },
+  "RNPC.Anne.Cycle03.R2a": {
+    "en": "2a3b0fb8",
+    "pl": "Masz rację, jak śmiem przyjmować błogosławieństwo Smoka Słońca i uczciwie zarabiać na życie! Tak mi wstyd...[]...Mam nadzieję, że słyszysz, że to sarkazm."
+  },
+  "RNPC.Anne.Cycle03.R2b": {
+    "en": "50fb7afa",
+    "pl": "Ooo, niespodziewane pochlebstwo! Uważaj, XX, zaczynam cię lubić."
+  },
+  "RNPC.Anne.Cycle04.D": {
+    "en": "57f0b708",
+    "pl": "XX, dobrze cię widzieć! Potrzebujesz pomocy z finansami? Mam świetne rady!"
+  },
+  "RNPC.Anne.Cycle04.O1": {
+    "en": "8b26b6de",
+    "pl": "Skoro tyle wiesz, to czemu nie kupisz po prostu sklepu w miasteczku?"
+  },
+  "RNPC.Anne.Cycle04.O1a": {
+    "en": "eac30f93",
+    "pl": "Gdyby tak włożyć ten wysiłek w sklep, to klienci przyjeżdżaliby do ciebie."
+  },
+  "RNPC.Anne.Cycle04.O1b": {
+    "en": "05fde0c5",
+    "pl": "Masz niezły instynkt przetrwania!"
+  },
+  "RNPC.Anne.Cycle04.O2": {
+    "en": "10ff8601",
+    "pl": "Wiem, że dużo jeździsz w interesach. W ilu miastach zdarzyło ci się mieszkać?"
+  },
+  "RNPC.Anne.Cycle04.O2a": {
+    "en": "367c3b45",
+    "pl": "A na południu nigdy?"
+  },
+  "RNPC.Anne.Cycle04.O2b": {
+    "en": "be0063c5",
+    "pl": "Sporo czasu na wschodzie, co?"
+  },
+  "RNPC.Anne.Cycle04.R1": {
+    "en": "3f56274a",
+    "pl": "To, że jestem w ruchu, to klucz do mojego sukcesu. Krótko mówiąc, gdy złoto przestaje napływać, zwijam się. Dzięki temu przetrwałam tak długo.[]O wiele trudniej wyjechać, jeśli mój sklep nie stoi na kołach!"
+  },
+  "RNPC.Anne.Cycle04.R1a": {
+    "en": "cf08c2e1",
+    "pl": "Wkładam w swój sklep wystarczająco dużo wysiłku, XX. Poza tym rady w interesach od kogoś z farmy przyjęłabym na samym końcu."
+  },
+  "RNPC.Anne.Cycle04.R1b": {
+    "en": "0b12824d",
+    "pl": "Jasne, że mam! Ups, to znaczy... dzięki! Przetrwania nauczyłam się najpierw. Interesów zaraz potem."
+  },
+  "RNPC.Anne.Cycle04.R2": {
+    "en": "d8b922cb",
+    "pl": "O rany... Odwiedziłam ich tyle, że nie zliczę, ale mieszkałam może w dziesięciu. Kilka tu, w Zachodnim Regionie, pięć we Wschodnim i trzy na północy."
+  },
+  "RNPC.Anne.Cycle04.R2a": {
+    "en": "d07ef6f5",
+    "pl": "Kiedyś tak, ale dopiero gdy pożegnam się z wozem. Dostać się z nim na wyspy na południu to istna męka. Nie pływa, a transport kosztuje więcej, niż jest wart."
+  },
+  "RNPC.Anne.Cycle04.R2b": {
+    "en": "66b3a64c",
+    "pl": "Ludzie ze wschodu byli dla mnie bardzo mili. No i mają bardzo luźne sakiewki, jeśli wiesz, co mam na myśli! Jak na mój gust są trochę zbyt tradycyjni, ale wszędzie przyjmują cię serdecznie.[]A co dopiero jedzenie. Podają ogromne porcje!"
+  },
+  "RNPC.Anne.Cycle05.D": {
+    "en": "04999434",
+    "pl": "Hej, XX. Tylko wpadasz?"
+  },
+  "RNPC.Anne.Cycle05.O1": {
+    "en": "cbaf8706",
+    "pl": "Och, po prostu odwiedzam najlepszą kupczynię w Sun Haven."
+  },
+  "RNPC.Anne.Cycle05.O1a": {
+    "en": "b7dc8df6",
+    "pl": "Dla mnie to po prostu mądry interes."
+  },
+  "RNPC.Anne.Cycle05.O1b": {
+    "en": "396ded91",
+    "pl": "Wiesz, nie ma się czym chwalić."
+  },
+  "RNPC.Anne.Cycle05.O2": {
+    "en": "6ade51ea",
+    "pl": "Zawsze pracujesz w pojedynkę?"
+  },
+  "RNPC.Anne.Cycle05.O2B": {
+    "en": "b2b0b67a",
+    "pl": "Praca w pojedynkę to na pewno wyzwanie."
+  },
+  "RNPC.Anne.Cycle05.O2a": {
+    "en": "b16da815",
+    "pl": "W pojedynkę na pewno pracuje się łatwiej."
+  },
+  "RNPC.Anne.Cycle05.R1": {
+    "en": "a45883cd",
+    "pl": "Czy nie mówiłam ci już, że nie daję zniżek za komplementy? Ba, ja w ogóle nie daję zniżek."
+  },
+  "RNPC.Anne.Cycle05.R1a": {
+    "en": "30ab241a",
+    "pl": "Łatwo mądrze prowadzić interes, gdy pracuje się samemu. Żadnych współpracowników, którzy się z tobą kłócą, i żadnego dzielenia się zyskiem!"
+  },
+  "RNPC.Anne.Cycle05.R1b": {
+    "en": "2392306c",
+    "pl": "Mów, co chcesz. To dzięki takim decyzjom wspięłam się na szczyt."
+  },
+  "RNPC.Anne.Cycle05.R2": {
+    "en": "73d3f77b",
+    "pl": "Poza dawnym mentorem nikt nigdy ze mną nie pracował. Oprócz mnie."
+  },
+  "RNPC.Anne.Cycle05.R2ab": {
+    "en": "a445d882",
+    "pl": "Ech, zależy od branży. Zaplanowałam własny sukces i jak widać, samej mi najlepiej.[]Czasem myślę o wzięciu wspólnika, ale potem przeliczam pieniądze i daję sobie spokój."
+  },
+  "RNPC.Anne.Cycle06.D": {
+    "en": "2552150c",
+    "pl": "Jak ci się podoba mój naszyjnik? Chcę, żeby ludzie myśleli, że jestem bogata, ale nie za bogata. Chyba trafiłam w punkt!"
+  },
+  "RNPC.Anne.Cycle06.O1": {
+    "en": "d27e25a8",
+    "pl": "A z kim w Sun Haven tak naprawdę lubisz spędzać czas?"
+  },
+  "RNPC.Anne.Cycle06.O1b": {
+    "en": "36a76fd5",
+    "pl": "Z nikim tu nie lubisz spędzać czasu?"
+  },
+  "RNPC.Anne.Cycle06.O2": {
+    "en": "2bd07600",
+    "pl": "Wyglądasz jak królowa z bajki! Czytasz czasem takie historie?"
+  },
+  "RNPC.Anne.Cycle06.O2a": {
+    "en": "9b3d6871",
+    "pl": "Ciekawe! Na pewno wiesz dużo o różnych miejscach."
+  },
+  "RNPC.Anne.Cycle06.O2b": {
+    "en": "a41e2b99",
+    "pl": "To brzmi... no tak, trochę nudno."
+  },
+  "RNPC.Anne.Cycle06.R1": {
+    "en": "a7751c30",
+    "pl": "Nie wiem, czy naprawdę \"spędzam z kimś czas\", ale kilka razy dobrze mi się rozmawiało z doktorem. Wornhardt to dobry człowiek, nawet jeśli sam o tym nie wie."
+  },
+  "RNPC.Anne.Cycle06.R1a": {
+    "en": "7214ed05",
+    "pl": "Nie jestem plotkarą, ale on wciąż próbuje uporać się z przeszłością. Jeśli naprawdę chcesz wiedzieć, porozmawiaj z nim. Tylko nie licz na to, że od razu się otworzy."
+  },
+  "RNPC.Anne.Cycle06.R1b": {
+    "en": "2027f00e",
+    "pl": "W pracy cały dzień widuję mnóstwo ludzi. A potem idę do karczmy. Zawsze jest tam z kim pogadać.[]Ronald i Mari prowadzą dobry interes, więc gawędzę z nimi. Ba, pewnie znają mnie najlepiej ze wszystkich, ale ty jesteś już tuż za nimi!"
+  },
+  "RNPC.Anne.Cycle06.R2": {
+    "en": "9120145f",
+    "pl": "Nie czytam wielu książek z postaciami. Wolę książki o miejscach.[]Zaczęło się od tego, że chciałam poznać miasta, do których jechałam, ale wierz mi lub nie, teraz naprawdę to lubię! Wiem, brzmi nudno, co?[]No cóż, na świecie jest mnóstwo historii. I część z niej jest naprawdę fascynująca!"
+  },
+  "RNPC.Anne.Cycle06.R2a": {
+    "en": "50dc59c9",
+    "pl": "No pewnie. Wiesz, że to miasteczko zaczęło się od wykopalisk? Sun Haven ma ciekawą przeszłość. W bibliotece jest książka, która opowiada całą tę historię. Poczytaj sobie!"
+  },
+  "RNPC.Anne.Cycle06.R2b": {
+    "en": "46a22a4c",
+    "pl": "Hej, to ty zaczynasz rozmowę o czytaniu. Pretensje miej do siebie. Zresztą wiele z tego, co wiem, pomogło mi w interesach.[]Na przykład nie próbuj sprzedawać nauszników we Wschodnim Regionie. Mają tam podanie o kimś, kto nosił nauszniki zbyt długo i udusiła mu się dusza... czy jakoś tak."
+  },
+  "RNPC.Anne.Cycle07.D": {
+    "en": "c8b8e5f3",
+    "pl": "No proszę, kogo ja widzę, jedna z moich ulubionych osób w Sun Haven! Prawdę mówiąc, mam coś dla ciebie."
+  },
+  "RNPC.Anne.Cycle07.O1": {
+    "en": "ce55ddcb",
+    "pl": "Co to jest... jakiś kamień?"
+  },
+  "RNPC.Anne.Cycle07.O1a": {
+    "en": "3b941390",
+    "pl": "Na pewno? To brzmi jak coś ważnego."
+  },
+  "RNPC.Anne.Cycle07.O1b": {
+    "en": "765f6d50",
+    "pl": "Chętnie ją dla ciebie przechowam."
+  },
+  "RNPC.Anne.Cycle07.R1": {
+    "en": "a360a980",
+    "pl": "<i>Kamień</i>? No dobrze, XX, posłuchaj. Gdy po raz pierwszy w życiu miałam dość pieniędzy, żeby kupić sobie coś ładnego, tak dla przyjemności, a nie jedzenie czy dach nad głową, kupiłam sobie perłowe <i>kolczyki</i>.[]To <i>jeden</i> z tych <i>dwóch</i> kolczyków. Drugi zachowam, ale ten chcę dać tobie. Zaczynam uważać cię za kogoś bliskiego i chyba chcę ci pokazać, że to dla mnie ważne.[]Tylko go nie zgub! Włóż do kieszeni czy gdzieś, byle był bezpieczny."
+  },
+  "RNPC.Anne.Cycle07.R1ab": {
+    "en": "c6170c94",
+    "pl": "Pilnuj go, tak jak mówiłam, dobrze? Wiesz, on przynosi szczęście!"
+  },
+  "RNPC.Anne.Cycle08.D": {
+    "en": "b245e6a2",
+    "pl": "Hej, XX. Błądzisz gdzieś myślami... Coś cię trapi?"
+  },
+  "RNPC.Anne.Cycle08.O1": {
+    "en": "968416f8",
+    "pl": "Topi i Pod dali mi do myślenia. Jakie jest twoje ulubione wspomnienie z dzieciństwa?"
+  },
+  "RNPC.Anne.Cycle08.O1a": {
+    "en": "21a58089",
+    "pl": "Ty i ja? Brzmi świetnie!"
+  },
+  "RNPC.Anne.Cycle08.O1b": {
+    "en": "1438ebe7",
+    "pl": "Nie wiem."
+  },
+  "RNPC.Anne.Cycle08.R1": {
+    "en": "a12d8b1a",
+    "pl": "Nie umiem na to odpowiedzieć. Widzisz, miałam trudne dzieciństwo. Nie było przyjęć urodzinowych ani lizaków za każde obtarte kolano. A jeśli nie słychać tego w moim głosie: nie lubię o tym mówić. Wybacz.[]Ale kto ma czas na złe wspomnienia, co? Chętnie zrobiłabym coś fajnego po pracy. Co ty na to, XX? Spędzimy razem czas?"
+  },
+  "RNPC.Anne.Cycle08.R1a": {
+    "en": "a2739397",
+    "pl": "No to randka! Przyjdź jutro o 16:00 do mojego wozu."
+  },
+  "RNPC.Anne.Cycle08.R1b": {
+    "en": "0c689056",
+    "pl": "Brak zdecydowania? To takie nieatrakcyjne. No cóż, jeśli zmienisz zdanie, przyjdź jutro o 16:00 do mojego wozu."
+  },
+  "RNPC.Anne.Cycle09.D": {
+    "en": "0e8094bc",
+    "pl": "Zanim zapytasz: nie, nie zostanę twoją mentorką. Za dużo pracuję, żeby być dla kogoś wzorem!"
+  },
+  "RNPC.Anne.Cycle09.O1": {
+    "en": "4e903f1f",
+    "pl": "A czy jest ktoś, kto jest wzorem dla ciebie?"
+  },
+  "RNPC.Anne.Cycle09.O1a": {
+    "en": "a9e00657",
+    "pl": "Pierwszy raz słyszę o jakimś mentorze."
+  },
+  "RNPC.Anne.Cycle09.O1b": {
+    "en": "442ce862",
+    "pl": "Pamiętam, była już o niej mowa."
+  },
+  "RNPC.Anne.Cycle09.O2": {
+    "en": "f57808fa",
+    "pl": "Moim zdaniem za dużo pracujesz, Anne. Co by to było, gdybyś miała dzień wolny?"
+  },
+  "RNPC.Anne.Cycle09.O2a": {
+    "en": "da805bb4",
+    "pl": "Nigdy nie chcesz mieć dnia wolnego?"
+  },
+  "RNPC.Anne.Cycle09.O2b": {
+    "en": "582d9fdf",
+    "pl": "Ciasto na plaży to ryzykowna sprawa. A co z piaskiem?"
+  },
+  "RNPC.Anne.Cycle09.R1": {
+    "en": "732b665e",
+    "pl": "Muszę przyznać, że Lucia jest świetną przywódczynią. Nie wiem jak, ale owinęła sobie całe miasteczko wokół tych swoich magicznych paluszków.[]A poza nią? Pewnie mój dawny mentor. Przynajmniej kiedyś nim był."
+  },
+  "RNPC.Anne.Cycle09.R1a": {
+    "en": "59381470",
+    "pl": "Właśnie, że już mówiłam. No cóż, nie mogę oczekiwać, że wszystko spamiętasz."
+  },
+  "RNPC.Anne.Cycle09.R1b": {
+    "en": "a4795f64",
+    "pl": "Właściwie mój dawny mentor był mężczyzną, ale chyba ci o tym nie mówiłam. Ba, aż dziwne, że w ogóle pamiętasz, że o nim wspominałam!"
+  },
+  "RNPC.Anne.Cycle09.R2": {
+    "en": "1cec5a14",
+    "pl": "Dzień wolny, co? Nie wyobrażam sobie, po co miałby mi być. Ale gdybym musiała, spędziłabym go na plaży z całym sernikiem tylko dla siebie.[]Aha, a na dnie sernika byłby diament!"
+  },
+  "RNPC.Anne.Cycle09.R2a": {
+    "en": "435eb5cc",
+    "pl": "Nie lubię dni, które nie przynoszą mi pieniędzy. Za dużo takich dni i nie mam co jeść.[]Jakiś czas temu obiecałam sobie, że już nigdy nie pójdę spać głodna. I zamierzam dotrzymać słowa."
+  },
+  "RNPC.Anne.Cycle09.R2b": {
+    "en": "88a4c99b",
+    "pl": "XX, jeśli myślisz, że odrobina piasku stanęłaby między mną a pysznym malinowym sernikiem, to zupełnie mnie nie znasz. Poza tym jadłam już w życiu różne paskudztwa."
+  },
+  "RNPC.Anne.Cycle10.D": {
+    "en": "411e358f",
+    "pl": "Hej, XX. Czyżby przybyło ci mięśni? Świetnie wyglądasz!"
+  },
+  "RNPC.Anne.Cycle10.O1": {
+    "en": "06900013",
+    "pl": "Co dziś porabiasz, Anne?"
+  },
+  "RNPC.Anne.Cycle10.O1a": {
+    "en": "861d15cb",
+    "pl": "Spędzić czas? Z tobą? Bardzo chętnie."
+  },
+  "RNPC.Anne.Cycle10.O1b": {
+    "en": "0147892e",
+    "pl": "Mam za dużo na głowie"
+  },
+  "RNPC.Anne.Cycle10.R1": {
+    "en": "45b1e5b9",
+    "pl": "Załatwiłam już, co miałam załatwić, i teraz jestem wolna. Może dałabym się namówić, żeby spędzić z tobą trochę czasu."
+  },
+  "RNPC.Anne.Cycle10.R1a": {
+    "en": "ade928db",
+    "pl": "No, no. A więc randka. Bądź jutro o 16:00 przy moim wozie. I nie spóźnij się."
+  },
+  "RNPC.Anne.Cycle10.R1b": {
+    "en": "74e771c6",
+    "pl": "Tak? Doskonale to rozumiem. Jeśli coś się zmieni, wpadnij jutro o 16:00 do mojego wozu."
+  },
+  "RNPC.Anne.Cycle11.D": {
+    "en": "a91070c6",
+    "pl": "Hej, piękności!"
+  },
+  "RNPC.Anne.Cycle11.O1": {
+    "en": "6cb97d6e",
+    "pl": "To co, mam teraz mówić do ciebie \"kochanie\"?"
+  },
+  "RNPC.Anne.Cycle11.O1a": {
+    "en": "9b28ab08",
+    "pl": "Nigdy w życiu nie będzie cię na to stać."
+  },
+  "RNPC.Anne.Cycle11.O1b": {
+    "en": "43f2929e",
+    "pl": "To byłoby zabawne, gdyby nie to, że naprawdę cię na to stać."
+  },
+  "RNPC.Anne.Cycle11.O2": {
+    "en": "e167b284",
+    "pl": "Bycie razem to ulga. To flirtowanie zaczynało już męczyć."
+  },
+  "RNPC.Anne.Cycle11.O2a": {
+    "en": "5e5b5a8b",
+    "pl": "Hej, to było nie na miejscu!"
+  },
+  "RNPC.Anne.Cycle11.O2b": {
+    "en": "a8e4e38a",
+    "pl": "Zaraz, czy to znaczy, że kiepsko mi szło?"
+  },
+  "RNPC.Anne.Cycle11.R1": {
+    "en": "dec5e02a",
+    "pl": "Nazwij mnie jakkolwiek inaczej niż Anne, a wykupię ci farmę spod nóg. I zostaniesz bez farmy!"
+  },
+  "RNPC.Anne.Cycle11.R1a": {
+    "en": "0b37b9f3",
+    "pl": "Nie każ mi udowadniać, że się mylisz, XX!"
+  },
+  "RNPC.Anne.Cycle11.R1b": {
+    "en": "fa8e45b9",
+    "pl": "Mądra z ciebie osoba. Naprawdę myślałam kiedyś o kupnie tej ziemi. Dobrze, że tego nie zrobiłam, bo nie byłoby dla ciebie domu."
+  },
+  "RNPC.Anne.Cycle11.R2": {
+    "en": "7265d527",
+    "pl": "Tak, mnie twoje flirty też już męczyły!"
+  },
+  "RNPC.Anne.Cycle11.R2ab": {
+    "en": "e441abe6",
+    "pl": "Spokojnie, tylko się droczę. Też się cieszę, że skończyliśmy z tymi podchodami. Bycie razem jest o niebo łatwiejsze."
+  },
+  "RNPC.Anne.Cycle12.D": {
+    "en": "beca7b06",
+    "pl": "Ostatnio słyszę sporo gadania. Ludzie chyba już o nas wiedzą!"
+  },
+  "RNPC.Anne.Cycle12.O1": {
+    "en": "5f876a5f",
+    "pl": "Martwi cię to? Podobno niczego się nie boisz!"
+  },
+  "RNPC.Anne.Cycle12.O1a": {
+    "en": "f62b000c",
+    "pl": "To powiesz mi, co cię przeraża?"
+  },
+  "RNPC.Anne.Cycle12.O1b": {
+    "en": "3e726d2d",
+    "pl": "A ja tu sobie myślę, że żyjesz bez strachu."
+  },
+  "RNPC.Anne.Cycle12.O2": {
+    "en": "80d50d97",
+    "pl": "Jeszcze nigdy nie było o mnie tak głośno!"
+  },
+  "RNPC.Anne.Cycle12.O2a": {
+    "en": "f4f4ead9",
+    "pl": "Zawsze masz jakiś plan, co?"
+  },
+  "RNPC.Anne.Cycle12.O2b": {
+    "en": "5c6513e8",
+    "pl": "Czy to zainteresowanie cię męczy?"
+  },
+  "RNPC.Anne.Cycle12.R1": {
+    "en": "b81ab1f1",
+    "pl": "A co ja jestem, bohaterka powieści przygodowej? Jasne, że mam swoje lęki, XX. Jestem tylko człowiekiem. Ale gadania się nie boję. Gadanie to tylko gadanie."
+  },
+  "RNPC.Anne.Cycle12.R1a": {
+    "en": "4d2dea36",
+    "pl": "No dobrze. Jakaś część mnie zawsze będzie się bała, że wszystko stracę, zbankrutuję i znów wyląduję na ulicy. A poza tym... kraby trochę mnie przerażają.[]Widzisz, że trzymam się z dala od Petera? Teraz wiesz dlaczego. Nie do wiary, że on żyje z tym morskim robalem na głowie!"
+  },
+  "RNPC.Anne.Cycle12.R1b": {
+    "en": "a8210095",
+    "pl": "Dziwnie się zachowujesz, XX. Jestem zwyczajnym człowiekiem, jak każdy. No, może trochę bardziej atrakcyjnym i z większymi sukcesami."
+  },
+  "RNPC.Anne.Cycle12.R2": {
+    "en": "0fa3d4f6",
+    "pl": "Nie? Zawsze musi być ten pierwszy raz![]Ja do takiej uwagi przywykłam, ale to cię chyba nie dziwi. W końcu to, żeby ludzie o mnie gadali, jest częścią mojego planu na interes."
+  },
+  "RNPC.Anne.Cycle12.R2a": {
+    "en": "0921e109",
+    "pl": "Cóż, nie zawsze. Prawdę mówiąc, często wymyślam wszystko na bieżąco. Po prostu dobrze działam pod presją! Założę się, że też to znasz."
+  },
+  "RNPC.Anne.Cycle12.R2b": {
+    "en": "c42953ed",
+    "pl": "W pewnym sensie tak, ale żyję z tym od lat. To nigdzie nie zniknie, a ja nie pozwolę, żeby mnie to zmęczyło.[]Dobrze trochę o tym porozmawiać. Przed tobą nieczęsto miałam okazję."
+  },
+  "RNPC.Anne.Cycle13.D": {
+    "en": "3a9b8eec",
+    "pl": "W tej chwili niewiele już o mnie nie wiesz. Zabawna sprawa, poznać kogoś tak dobrze."
+  },
+  "RNPC.Anne.Cycle13.O1": {
+    "en": "b8452464",
+    "pl": "Znajdę coś nowego: jaka była najbardziej ekscytująca rzecz w twoim życiu?"
+  },
+  "RNPC.Anne.Cycle13.O1a": {
+    "en": "e63b44b0",
+    "pl": "Już to widzę, przecież i tak skradasz całe przedstawienie!"
+  },
+  "RNPC.Anne.Cycle13.O1b": {
+    "en": "c17274f3",
+    "pl": "Nie wyglądasz mi na kogoś, kto lubi scenę."
+  },
+  "RNPC.Anne.Cycle13.O2": {
+    "en": "1a9f9c48",
+    "pl": "A co jest takiego zabawnego w poznawaniu kogoś?"
+  },
+  "RNPC.Anne.Cycle13.O2a": {
+    "en": "4a8b837b",
+    "pl": "Dziwne, zwykle masz tyle pewności siebie."
+  },
+  "RNPC.Anne.Cycle13.O2b": {
+    "en": "f7c9b554",
+    "pl": "Wkrótce się z tym oswoisz."
+  },
+  "RNPC.Anne.Cycle13.R1": {
+    "en": "a609f277",
+    "pl": "Heh, dobrze ci idzie to całe bycie w związku![]No dobrze, raz wygrałam konkurs talentów we Wschodnim Regionie. Zwykle nie bawię się w takie rzeczy, ale była nagroda pieniężna, a ja mam akurat syreni głos.[]Co, nie umiesz sobie wyobrazić mnie na scenie?"
+  },
+  "RNPC.Anne.Cycle13.R1a": {
+    "en": "45efdbb6",
+    "pl": "O tak, i to jak! Może kiedyś znów znajdę scenę, na której zaśpiewam."
+  },
+  "RNPC.Anne.Cycle13.R1b": {
+    "en": "8d710119",
+    "pl": "Dla twojej wiadomości: gdy skończyłam śpiewać, dostałam owację na stojąco."
+  },
+  "RNPC.Anne.Cycle13.R2": {
+    "en": "71dad6df",
+    "pl": "Nie zabawnego jak dowcip czy mina Nathaniela. Chyba chodzi mi o to, że to... coś nieznanego. W dobrym sensie. Takie przyjemne."
+  },
+  "RNPC.Anne.Cycle13.R2a": {
+    "en": "6a91ad33",
+    "pl": "Tylko się nie myl, zawsze będę pewna siebie. Tak dorastałam, pamiętasz?[]Ale nawet ja umiem przyznać, że wypływam na nieznane wody. Tak właśnie odbieram nasz związek, jak nieprzewidywalną przygodę."
+  },
+  "RNPC.Anne.Cycle13.R2b": {
+    "en": "ad63fcae",
+    "pl": "Nawet ja umiem przyznać, że wypływam na nieznane wody, XX. Tak właśnie odbieram nasz związek, jak nieprzewidywalną przygodę."
+  },
+  "RNPC.Anne.Cycle14.D": {
+    "en": "00b65a89",
+    "pl": "Wiesz, gdybym mogła zainwestować w twoją farmę, naprawdę zwiększylibyśmy produkcję!"
+  },
+  "RNPC.Anne.Cycle14.O1": {
+    "en": "f1357ed9",
+    "pl": "Myślisz, że na farmie potrzebuję pomocy?"
+  },
+  "RNPC.Anne.Cycle14.O1a": {
+    "en": "689953f8",
+    "pl": "Wiem, że po prostu myślisz o tym, co najlepsze dla mojej przyszłości."
+  },
+  "RNPC.Anne.Cycle14.O1b": {
+    "en": "b48362e8",
+    "pl": "Nie potrzebuję twojej pomocy na farmie."
+  },
+  "RNPC.Anne.Cycle14.O2": {
+    "en": "b0c818fa",
+    "pl": "Nie każdy tak bardzo skupia się na wydajności, Anne."
+  },
+  "RNPC.Anne.Cycle14.O2a": {
+    "en": "4affd5bc",
+    "pl": "A czy ty w ogóle lubisz nosić tę całą biżuterię?"
+  },
+  "RNPC.Anne.Cycle14.O2b": {
+    "en": "05a2cb74",
+    "pl": "Ta odpowiedź naprawdę nie powinna mnie dziwić."
+  },
+  "RNPC.Anne.Cycle14.R1": {
+    "en": "c70d898b",
+    "pl": "Nie chodzi o pomoc, tylko o rozwój! Zatrudnij kilka osób, dokup trochę ziemi... Wiesz, zwykle biorę za takie rady pieniądze!"
+  },
+  "RNPC.Anne.Cycle14.R1a": {
+    "en": "5811ad83",
+    "pl": "No jasne, że tak! Wiesz, tylko o tym myślę. O przyszłości. O inwestycjach.[]Przed nami bardzo długa droga, XX, i chcę ją wybrukować złotem."
+  },
+  "RNPC.Anne.Cycle14.R1b": {
+    "en": "1a523b83",
+    "pl": "Wiem, ale... ech, nieważne. Ci uparci rolnicy..."
+  },
+  "RNPC.Anne.Cycle14.R2": {
+    "en": "94faf446",
+    "pl": "I nie każdy nosi biżuterię z litego złota, ale cóż, co kto lubi!"
+  },
+  "RNPC.Anne.Cycle14.R2a": {
+    "en": "26be1a87",
+    "pl": "Hej, muszę dbać o wizerunek! A ten wizerunek błyszczy i dużo kosztuje."
+  },
+  "RNPC.Anne.Cycle14.R2b": {
+    "en": "04697322",
+    "pl": "I słusznie! Wszystkie moje priorytety widać jak na dłoni. I w uszach, i na szyi. Łapiesz?"
+  },
+  "RNPC.Anne.Cycle15.D": {
+    "en": "76e8eea3",
+    "pl": "XX? Ty się we mnie... <i>wpatrujesz</i>. To prawie romantyczne. Prawie."
+  },
+  "RNPC.Anne.Cycle15.O1a": {
+    "en": "5b845972",
+    "pl": "Niczego innego się po tobie nie spodziewam, Anne."
+  },
+  "RNPC.Anne.Cycle15.O1b": {
+    "en": "6cb58c61",
+    "pl": "Uwielbiam to w tobie. Masz w sobie tyle uporu, co młody smok."
+  },
+  "RNPC.Anne.Cycle15.O2": {
+    "en": "fd427eb1",
+    "pl": "Anne, czy jesteś szczęśliwa w naszym związku?"
+  },
+  "RNPC.Anne.Cycle15.O2a": {
+    "en": "debfe200",
+    "pl": "Czy ty kiedykolwiek przestajesz myśleć o pieniądzach?"
+  },
+  "RNPC.Anne.Cycle15.O2b": {
+    "en": "1c8bca18",
+    "pl": "Może w tym wyścigu potrzebujesz kogoś do pary."
+  },
+  "RNPC.Anne.Cycle15.R1": {
+    "en": "9528d573",
+    "pl": "Nasza przyszłość? Na swoją mam plan, XX.[]Jeśli twój plan łączy się z moim, świetnie! Ale w najbliższym czasie kursu nie zmienię."
+  },
+  "RNPC.Anne.Cycle15.R1a": {
+    "en": "0c9595e9",
+    "pl": "To można uznać za obelgę albo za komplement, więc wybieram komplement!"
+  },
+  "RNPC.Anne.Cycle15.R1b": {
+    "en": "76037766",
+    "pl": "Ooo, młody smok, mówisz? Podoba mi się! Może zrobię z tego nowe godło mojego sklepu."
+  },
+  "RNPC.Anne.Cycle15.R2": {
+    "en": "66aa9894",
+    "pl": "Hola, a to skąd? Co, myślisz, że zostawię cię dla jakiejś okazji w interesach?[]Jasne, moje życie to ciągły wyścig, a na mecie czekają pieniądze, ale to interesy. I wciąż chcę się ścigać, wiesz?[]Ale teraz mam ciebie i nagle łapię się na tym, że myślę o czymś innym niż kolejny wielki zarobek.[]Łał... Nawet nie byłam tego pewna, póki nie powiedziałam tego na głos!"
+  },
+  "RNPC.Anne.Cycle15.R2a": {
+    "en": "d9e7b99e",
+    "pl": "Nie. Nigdy nie przestałam i nigdy nie przestanę. Jeśli kiedyś zechcesz spędzić ze mną życie, musisz się z tym liczyć."
+  },
+  "RNPC.Anne.Cycle15.R2b": {
+    "en": "c654548b",
+    "pl": "Ooo, używasz mojego własnego porównania, żeby powiedzieć coś słodkiego! Mało oryginalne, ale słodkie. Wiedziałam, że nie bez powodu straciłam dla ciebie głowę, XX.[]Może masz rację, może przydałby mi się w tym wyścigu ktoś taki jak ty. Ale jeśli do mnie dołączysz, to już na dobre.[]Łapiesz aluzję, XX? To masz kolejną: naprawdę przydałby mi się nowy pierścionek!"
+  },
+  "RNPC.Anne.Cycle16.D": {
+    "en": "ee2b8f5e",
+    "pl": "Chyba nie zdajesz sobie sprawy, ile masz szczęścia, XX. Wiesz, że adoratorów mi nie brakuje. Ale tylko tobie udało się włożyć mi na palec pierścionek."
+  },
+  "RNPC.Anne.Cycle16.O1": {
+    "en": "b38b0b5f",
+    "pl": "Ktoś jeszcze się o ciebie starał?"
+  },
+  "RNPC.Anne.Cycle16.O1a": {
+    "en": "67d2844c",
+    "pl": "Po co mi trofea, skoro mam ciebie?"
+  },
+  "RNPC.Anne.Cycle16.O1b": {
+    "en": "e8acc327",
+    "pl": "Trzeba było wcześniej powiedzieć mi o tych \"adoratorach\"."
+  },
+  "RNPC.Anne.Cycle16.O2": {
+    "en": "fa741617",
+    "pl": "Włożenie ci pierścionka na palec to był nie lada wyczyn!"
+  },
+  "RNPC.Anne.Cycle16.O2a": {
+    "en": "3f817230",
+    "pl": "To samo mogę powiedzieć o tobie, panno słynna kupczyni."
+  },
+  "RNPC.Anne.Cycle16.O2b": {
+    "en": "d0b01030",
+    "pl": "Dla mnie to nie były zawody, tylko to, na co mam ochotę."
+  },
+  "RNPC.Anne.Cycle16.R1": {
+    "en": "f3119f96",
+    "pl": "Cóż, tak im się wydawało. Nigdy mnie nie interesowali, mimo wielu, wielu prezentów, które mi przysyłali.[]Mam wielbicieli w wielu miejscach, ale wszyscy chcą mnie tak, jak chce się góry złota. Tylko przy tobie czuję, że ktoś chce mnie jako człowieka, a nie trofeum."
+  },
+  "RNPC.Anne.Cycle16.R1a": {
+    "en": "095f2613",
+    "pl": "Heh, och, <i>błagam</i>, rozczulaj się dla mnie, XX. Chyba zaczynam lubić te twoje ckliwe teksty!"
+  },
+  "RNPC.Anne.Cycle16.R1b": {
+    "en": "6f700590",
+    "pl": "Naprawdę, XX? Nic dla mnie nie znaczyli, więc po co miałam o nich wspominać?[]Jesteśmy małżeństwem, pamiętasz? Skąd ta niepewność?"
+  },
+  "RNPC.Anne.Cycle16.R2": {
+    "en": "321284f9",
+    "pl": "I dobrze! Całe życie ciężko pracowałam, czas, by ktoś popracował ciężko dla <i>mnie</i>![]W sumie to ma sens, że zdobył mnie ktoś najbardziej pracowity. A nikt nie pracuje ciężej niż ludzie z farmy!"
+  },
+  "RNPC.Anne.Cycle16.R2a": {
+    "en": "5083f6cb",
+    "pl": "Słucham? Teraz to już <i>pani</i> słynna kupczyni!"
+  },
+  "RNPC.Anne.Cycle16.R2b": {
+    "en": "fd91c818",
+    "pl": "Właśnie to odróżnia cię od innych, XX. Słyszysz, co mówisz? Dla ciebie to nawet nie były zawody! No, no, co za styl, co za klasa!"
+  },
+  "RNPC.Anne.Cycle17.D": {
+    "en": "18db2f6c",
+    "pl": "Hej, kochanie. Jak to jest być połową pary numer jeden w Sun Haven?"
+  },
+  "RNPC.Anne.Cycle17.O1": {
+    "en": "e6e0f7a0",
+    "pl": "To jest jakiś ranking?!"
+  },
+  "RNPC.Anne.Cycle17.O1a": {
+    "en": "e57f9ad1",
+    "pl": "Dobrze, wchodzę w to!"
+  },
+  "RNPC.Anne.Cycle17.O1b": {
+    "en": "08ca956a",
+    "pl": "No dobrze, tylko się nie rozpędzaj."
+  },
+  "RNPC.Anne.Cycle17.O2": {
+    "en": "c3ab5838",
+    "pl": "Czy małżeństwo zmienia jakoś twoje plany?"
+  },
+  "RNPC.Anne.Cycle17.O2a": {
+    "en": "b31ee72b",
+    "pl": "Jakie możliwości?"
+  },
+  "RNPC.Anne.Cycle17.O2b": {
+    "en": "3ed0ec51",
+    "pl": "Cieszę się, że jestem dla ciebie inspiracją!"
+  },
+  "RNPC.Anne.Cycle17.R1": {
+    "en": "65d628ef",
+    "pl": "Jasne, że tak! Spójrz, ile robimy w pojedynkę. Praktycznie rządzimy tym miasteczkiem osobno, a pomyśl, co zdziałamy razem! To początek przedsięwzięcia jak żadne inne!"
+  },
+  "RNPC.Anne.Cycle17.R1a": {
+    "en": "6081eb45",
+    "pl": "No jasne, XX, w końcu to zobowiązanie na całe życie. Już widzę, jak nasz sukces wyrasta tuż przed nami..."
+  },
+  "RNPC.Anne.Cycle17.R1b": {
+    "en": "f879abe4",
+    "pl": "Wybacz, XX, ja tylko nabieram rozpędu. Lepiej się przygotuj, bo teraz jedziemy na tym samym wozie!"
+  },
+  "RNPC.Anne.Cycle17.R2": {
+    "en": "95a3991e",
+    "pl": "Chyba niewiele się różni od tego, co było. Ale z tobą u boku mogę osiągnąć wszystko![]To znaczy, <i>my</i> możemy. Wybacz, po głowie krąży mi teraz tyle możliwości."
+  },
+  "RNPC.Anne.Cycle17.R2a": {
+    "en": "5c18ae11",
+    "pl": "Najbardziej oczywista: mogłabym sprzedawać twoje plony na moim wozie. Ba, mogłabym wozić je do okolicznych wiosek i brać więcej!"
+  },
+  "RNPC.Anne.Cycle17.R2b": {
+    "en": "e1a86353",
+    "pl": "Tak to już jest, gdy połączy się dwie wspaniałe osoby, prawda?"
+  },
+  "RNPC.Anne.Cycle18.D": {
+    "en": "8a7d7b09",
+    "pl": "Nie zapomnij, że do końca życia musisz dawać mi prezenty na rocznicę!"
+  },
+  "RNPC.Anne.Cycle18.O1": {
+    "en": "69da6e26",
+    "pl": "Chyba na \"Anne\"-wersarz?"
+  },
+  "RNPC.Anne.Cycle18.O1b": {
+    "en": "ed36fa7e",
+    "pl": "Zmienisz zdanie, gdy usłyszysz moje <i>dobre</i> żarty."
+  },
+  "RNPC.Anne.Cycle18.O2": {
+    "en": "117c9230",
+    "pl": "Całe szczęście, że masz tak szeroki gust!"
+  },
+  "RNPC.Anne.Cycle18.O2a": {
+    "en": "12d34177",
+    "pl": "Czyli drogi gust. Jasne!"
+  },
+  "RNPC.Anne.Cycle18.O2b": {
+    "en": "d0b88dcd",
+    "pl": "A prezenty własnej roboty?"
+  },
+  "RNPC.Anne.Cycle18.R1": {
+    "en": "b62dce0e",
+    "pl": "Bardzo urocze, XX. Nie, serio, to naprawdę uroczy żart![]Ale dla jasności: żarty zamiast prezentów nie przejdą."
+  },
+  "RNPC.Anne.Cycle18.R1a": {
+    "en": "92cf0278",
+    "pl": "Och, nie dąsaj się jak dziecko, bo robi mi się głupio! Przecież nie odsyłam cię za karę do pokoju, na litość."
+  },
+  "RNPC.Anne.Cycle18.R1b": {
+    "en": "95a27984",
+    "pl": "Jakoś w to wątpię, XX... Ale próbuj śmiało!"
+  },
+  "RNPC.Anne.Cycle18.R2": {
+    "en": "fa747f3c",
+    "pl": "Nie tak szybko, XX. Doceniam różne rzeczy, ale wszystkie łączy jedna zaleta: wartość."
+  },
+  "RNPC.Anne.Cycle18.R2a": {
+    "en": "93a2084a",
+    "pl": "Mówiąc wprost... ale przecież między innymi za to cię kocham, prawda?"
+  },
+  "RNPC.Anne.Cycle18.R2b": {
+    "en": "52cf0821",
+    "pl": "Tylko jeśli znasz się na jubilerstwie, XX. Znasz się na jubilerstwie? Tak myślałam."
+  },
+  "RNPC.Anne.Cycle19.D": {
+    "en": "dd67e5f2",
+    "pl": "Wiesz, skarbie, tak sobie myślę. Może czas, żebyśmy mieli dziecko. Wiem, wiem, \"źle dla interesów\" i tak dalej, ale ostatnio się zastanawiam... Może dobrze by nam to zrobiło?"
+  },
+  "RNPC.Anne.Cycle19.R1": {
+    "en": "400df67c",
+    "pl": "Tak? No to na co czekamy?"
+  },
+  "RNPC.Anne.Cycle19.R2": {
+    "en": "31a19954",
+    "pl": "Och, nie rób się tak na twarzy czerwona jak burak! To była tylko propozycja. Mówię ci, że <i>ja</i> jestem na to gotowa, i tyle. Jeśli ty nie, to też w porządku. No już, skarbie, spokojnie."
+  },
+  "RNPC.Anne.CycleP10.D": {
+    "en": "e40320a0",
+    "pl": "Hmf. Dziwne, czyżbym naprawdę się przeliczyła?"
+  },
+  "RNPC.Anne.CycleP10.O1": {
+    "en": "dbacef11",
+    "pl": "Ty i błąd w rachunkach? Jestem w szoku!"
+  },
+  "RNPC.Anne.CycleP10.O1a": {
+    "en": "14b8d005",
+    "pl": "Na pewno jeszcze się znajdzie, a wtedy będzie jak premia!"
+  },
+  "RNPC.Anne.CycleP10.O1b": {
+    "en": "100ee798",
+    "pl": "To pracuj za dwoje i odrób stratę!"
+  },
+  "RNPC.Anne.CycleP10.O2a": {
+    "en": "e4b3cd1c",
+    "pl": "I co z tego? Daj mu tę dodatkową rudę w prezencie."
+  },
+  "RNPC.Anne.CycleP10.O2b": {
+    "en": "eb0c5f91",
+    "pl": "Może Solon by ją kupił?"
+  },
+  "RNPC.Anne.CycleP10.R1": {
+    "en": "7622ff7b",
+    "pl": "Hej, nikt nie jest idealny. Chociaż mój dochód zależy od dokładności..."
+  },
+  "RNPC.Anne.CycleP10.R1a": {
+    "en": "00e57469",
+    "pl": "Heh. XX, podoba mi się, jak myślisz. Wolałabym mieć je teraz, ale cóż, takie czasem jest życie."
+  },
+  "RNPC.Anne.CycleP10.R1b": {
+    "en": "3db03d0e",
+    "pl": "Dobry pomysł. Dobrze, że wpadłam na niego pierwsza! Już liczę, jak odrobić tę małą wpadkę. Ważniejsze jednak, żeby się nie powtórzyła."
+  },
+  "RNPC.Anne.CycleP10.R2": {
+    "en": "90ed76aa",
+    "pl": "Wygląda na to, że przez pomyłkę zamówiłam za dużo żelaznej rudy. Miałam umowę na dostawę dla Rexa, a teraz zostanie mi nadwyżka..."
+  },
+  "RNPC.Anne.CycleP10.R2a": {
+    "en": "5ffdb869",
+    "pl": "Ja... ja... nie wiem, co powiedzieć... To naprawdę okropny pomysł, XX![]Próbuję tu prowadzić interes. Jeśli Rex chce więcej rudy, niech za nią zapłaci."
+  },
+  "RNPC.Anne.CycleP10.R2b": {
+    "en": "9d93580d",
+    "pl": "Oj, XX, bawisz się w handel jak ja.[]Solona interesują tylko gotowe sztabki. Ale gdyby ktoś przetopił mi tę rudę na sztabki, może odzyskałabym pieniądze."
+  },
+  "RNPC.Anne.CycleP11.D": {
+    "en": "fa0a8d1d",
+    "pl": "Mam w ofercie biały piasek, aż z wulkanicznych plaż Wysp Południowych! Podobno ma właściwości lecznicze."
+  },
+  "RNPC.Anne.CycleP11.O1": {
+    "en": "485d6ba6",
+    "pl": "Tego nie wiem, ale brzmi jak luksusowy piasek."
+  },
+  "RNPC.Anne.CycleP11.O1a": {
+    "en": "5dde5ee6",
+    "pl": "To jak odrobina południa."
+  },
+  "RNPC.Anne.CycleP11.O1b": {
+    "en": "5614915b",
+    "pl": "Ładnie wyglądałby w szklanej butelce."
+  },
+  "RNPC.Anne.CycleP11.O2": {
+    "en": "33f403b3",
+    "pl": "Wierzysz, że ten piasek naprawdę leczy?"
+  },
+  "RNPC.Anne.CycleP11.O2a": {
+    "en": "5853eb23",
+    "pl": "Przecież przed chwilą była mowa o tym, że leczy!"
+  },
+  "RNPC.Anne.CycleP11.O2b": {
+    "en": "f3766157",
+    "pl": "Jak zawsze masz wszystko skalkulowane, Anne."
+  },
+  "RNPC.Anne.CycleP11.R1": {
+    "en": "6696437c",
+    "pl": "O tak. Jest niezwykle drobny, nawet jak na piasek z plaży. I do tego śnieżnobiały.[]Żeglarze mówią, że z daleka wygląda jak śnieg. A w słońcu pozostaje przyjemnie chłodny!"
+  },
+  "RNPC.Anne.CycleP11.R1a": {
+    "en": "a480578f",
+    "pl": "...[]Mogę użyć tego jako hasła? Używam tego jako hasła."
+  },
+  "RNPC.Anne.CycleP11.R1b": {
+    "en": "632de52f",
+    "pl": "Hm. Ciekawy pomysł, bardzo elegancki. Większość nazwałaby to \"sztuką dekoracyjną\", a ja nazywam to \"łatwym sposobem, by wziąć więcej, niż to warte\".[]Ciekawe, skąd wziąć jakieś wytworne butelki... Hmm..."
+  },
+  "RNPC.Anne.CycleP11.R2": {
+    "en": "db7c4484",
+    "pl": "No... nie. Myślę, że to zwykły biały piasek. Ładny, ale wciąż tylko piasek.[]Ale to przecież nie ja nazywam go lekarstwem! Niech ludzie wierzą, w co chcą, ja tylko sprzedaję towar."
+  },
+  "RNPC.Anne.CycleP11.R2a": {
+    "en": "49055535",
+    "pl": "Nie, mówiłam, że <i>podobno</i> ma właściwości lecznicze. To zupełnie co innego!"
+  },
+  "RNPC.Anne.CycleP11.R2b": {
+    "en": "72c93f6a",
+    "pl": "Och, dziękuję, XX. Zaraz, to <i>był</i> komplement, prawda?[]Przecież to nie ja wymyśliłam, że ten piasek na cokolwiek działa!"
+  },
+  "RNPC.Anne.CycleP12.D": {
+    "en": "728db44a",
+    "pl": "Myślę o zainwestowaniu w jakąś nieruchomość w okolicach Sun Haven."
+  },
+  "RNPC.Anne.CycleP12.O1": {
+    "en": "73f88ce4",
+    "pl": "Ty i handel nieruchomościami? A to niespodzianka."
+  },
+  "RNPC.Anne.CycleP12.O1a": {
+    "en": "8d17ff9e",
+    "pl": "Kup farmę, tak jak ja!"
+  },
+  "RNPC.Anne.CycleP12.O1b": {
+    "en": "b8317c96",
+    "pl": "Ktoś, kto umie przenosić ziemię? To dopiero szalony pomysł!"
+  },
+  "RNPC.Anne.CycleP12.O2": {
+    "en": "c5243333",
+    "pl": "Którą nieruchomość masz na oku?"
+  },
+  "RNPC.Anne.CycleP12.O2a": {
+    "en": "86538f0b",
+    "pl": "A co dostalibyśmy za te opłaty?"
+  },
+  "RNPC.Anne.CycleP12.O2b": {
+    "en": "76247743",
+    "pl": "To brzmi jak chciwość."
+  },
+  "RNPC.Anne.CycleP12.R1": {
+    "en": "1b5ec565",
+    "pl": "Tylko czasami. To opłacalne, ale wolę móc spakować towar i ruszyć w drogę.[]Dopóki nie znajdę kogoś biegłego w magii, kto umie przenosić ziemię, nieruchomość pozostaje nieruchoma."
+  },
+  "RNPC.Anne.CycleP12.R1a": {
+    "en": "a281b956",
+    "pl": "Hm, nie, dzięki. Kto jak kto, ale ty chyba wiesz, że ziemia pod uprawę wymaga mnóstwa przygotowań i pracy.[]Nie mam ochoty zatrudniać ludzi, żeby zrobili z nieużytków coś wartego odsprzedaży. A już na pewno nie zrobię tego sama!"
+  },
+  "RNPC.Anne.CycleP12.R1b": {
+    "en": "8c756074",
+    "pl": "Hej, to nie był tak do końca żart. Jeśli ktoś potrafi coś wymarzyć, to potrafi to zrobić. A ja mogę mu za to zapłacić![]Jeśli gdzieś jest ktoś, kto naprawdę umie przenosić ziemię, znajdę go, podpiszę umowę i zbiję fortunę!"
+  },
+  "RNPC.Anne.CycleP12.R2": {
+    "en": "09c18f6f",
+    "pl": "Kopalnie! Uwierzysz, że tak naprawdę do nikogo nie należą? Bernard z ratusza może sprzeda mi akt własności. Jest niesamowicie drogi, ale tylko pomyśl![]Mogłabym brać opłatę za wejście, opłatę za wagonik, opłatę za wydobycie rudy... tyle możliwości!"
+  },
+  "RNPC.Anne.CycleP12.R2a": {
+    "en": "266c8a51",
+    "pl": "No więc po pierwsze, czy wiesz, że cała kopalnia grozi zawaleniem? Trzeba tam wstawić podpory, a to nie jest tanie.[]A torów dla wagoników nikt nie czyścił ani nie naprawiał, odkąd położono je wiele lat temu.[]Jest mnóstwo do zrobienia i słono to kosztuje, ale jeśli rozegram to z głową, dam radę."
+  },
+  "RNPC.Anne.CycleP12.R2b": {
+    "en": "a4cb1735",
+    "pl": "Może i brałabym od ludzi opłaty za kopalnie, ale wtedy musiałabym też zadbać o ich bezpieczeństwo, a tego nikt teraz nie robi.[]To coś więcej niż szybki zarobek, ale dzięki, że od razu myślisz o mnie najgorzej, XX."
+  },
+  "RNPC.Anne.CycleP13.D": {
+    "en": "955b21b6",
+    "pl": "Jak tam farma, XX? Nie wyobrażam sobie, ile pracy trzeba w nią włożyć!"
+  },
+  "RNPC.Anne.CycleP13.O1": {
+    "en": "882078df",
+    "pl": "Skąd to zainteresowanie moją farmą?"
+  },
+  "RNPC.Anne.CycleP13.O1a": {
+    "en": "3ac2a2ef",
+    "pl": "Z tobą czasem trudno stwierdzić."
+  },
+  "RNPC.Anne.CycleP13.O1b": {
+    "en": "87df8d2f",
+    "pl": "Przy tobie wolę zachować ostrożność."
+  },
+  "RNPC.Anne.CycleP13.O2": {
+    "en": "3387bf88",
+    "pl": "Ty też ciężko pracujesz."
+  },
+  "RNPC.Anne.CycleP13.O2a": {
+    "en": "d2f675d8",
+    "pl": "Brzmi, jakby to było twoje prawdziwe powołanie."
+  },
+  "RNPC.Anne.CycleP13.O2b": {
+    "en": "98888069",
+    "pl": "Po namyśle brzmi to trochę leniwie."
+  },
+  "RNPC.Anne.CycleP13.R1": {
+    "en": "237734a8",
+    "pl": "No już, nie patrz tak na mnie! Nie <i>zawsze</i> próbuję coś z ciebie wyciągnąć. Pogadać też lubię."
+  },
+  "RNPC.Anne.CycleP13.R1ab": {
+    "en": "e381be17",
+    "pl": "Doprawdy? I dobrze! Lubię trzymać ludzi w niepewności. Nie chcę, żeby myśleli, że mnie rozgryźli, bo wtedy wydaje im się, że mogą się ze mną targować."
+  },
+  "RNPC.Anne.CycleP13.R2": {
+    "en": "10837c4f",
+    "pl": "Jasne, ale minęło bardzo dużo czasu, odkąd sama brudziłam sobie ręce. Ty codziennie grzebiesz w ziemi.[]Prawdę mówiąc, jedyna praca fizyczna, na jaką mam ochotę, to liczenie pieniędzy."
+  },
+  "RNPC.Anne.CycleP13.R2a": {
+    "en": "88dee9b5",
+    "pl": "To prawda, taka jestem. I nie zmieniłabym tego za nic, nawet za górę złota."
+  },
+  "RNPC.Anne.CycleP13.R2b": {
+    "en": "afa73d4e",
+    "pl": "No cóż, to zabawna rzecz z myślami. Możesz mieć ich tyle, ile chcesz, ale to nie znaczy, że są coś warte."
+  },
+  "RNPC.Anne.CycleP14.D": {
+    "en": "3cb90521",
+    "pl": "Muszę przyznać, że Sun Haven ostatnio naprawdę staje na nogi. Podobno to tobie trzeba za to dziękować, XX."
+  },
+  "RNPC.Anne.CycleP14.O1": {
+    "en": "458f7f49",
+    "pl": "Masz w miasteczku ulubionych klientów?"
+  },
+  "RNPC.Anne.CycleP14.O1a": {
+    "en": "036a43cb",
+    "pl": "Kitty wykupuje <i>całą</i> karmę dla zwierząt?"
+  },
+  "RNPC.Anne.CycleP14.O1b": {
+    "en": "567cbc8e",
+    "pl": "Ma wiele pyszczków do wykarmienia."
+  },
+  "RNPC.Anne.CycleP14.O2": {
+    "en": "8c4e5bbb",
+    "pl": "Myślisz, że kiedyś wyjedziesz z Sun Haven?"
+  },
+  "RNPC.Anne.CycleP14.O2a": {
+    "en": "5e03a151",
+    "pl": "Wygląda na to, że masz u mnie dług."
+  },
+  "RNPC.Anne.CycleP14.O2b": {
+    "en": "119fb2ae",
+    "pl": "To dobrze, bez ciebie Sun Haven nie byłoby takie samo."
+  },
+  "RNPC.Anne.CycleP14.R1": {
+    "en": "ae4bb5f4",
+    "pl": "Chyba nie próbujesz podebrać mi klienteli? Hah, żartuję, XX! Mój ulubiony klient to ten, który wręcza mi gotówkę.[]Ale jeśli chcesz konkretnie, to Kitty. Gdy tylko mam karmę dla zwierząt, Kitty od razu wykupuje całą!"
+  },
+  "RNPC.Anne.CycleP14.R1a": {
+    "en": "6938e6fd",
+    "pl": "Może i jest trochę postrzelona, ale w końcu dziewczyna prowadzi własny interes. I chyba całkiem dobrze jej idzie."
+  },
+  "RNPC.Anne.CycleP14.R1b": {
+    "en": "82c1297e",
+    "pl": "To prawda, ale widziałam, jak otwiera worek i od razu sama zaczyna chrupać![]Niezłe z niej ziółko, ale dobrze płaci, więc nie narzekam."
+  },
+  "RNPC.Anne.CycleP14.R2": {
+    "en": "5f202b0f",
+    "pl": "Wiesz, chyba padło już podobne pytanie, gdy się poznaliśmy. Mówiłam wtedy, że jeśli interes się nie rozkręci, będę musiała wyjechać.[]To wciąż prawda, ale szczerze mówiąc, prędko się stąd nie ruszę. Sun Haven naprawdę się podniosło!"
+  },
+  "RNPC.Anne.CycleP14.R2a": {
+    "en": "04e84628",
+    "pl": "Słucham? Posłuchaj, <i>może</i> i przykładasz rękę do tej wielkiej odmiany Sun Haven, ale swój zysk zawdzięczam tylko sobie."
+  },
+  "RNPC.Anne.CycleP14.R2b": {
+    "en": "91c58482",
+    "pl": "Nigdzie beze mnie nie jest tak samo, XX! Nie wiem, czy to widać, ale jestem trochę ikoną."
+  },
+  "RNPC.Anne.CycleP15.D": {
+    "en": "d63fbc3b",
+    "pl": "Naprawdę ciężko pracujesz, co? Ciekawe, czy od przyjazdu do Sun Haven masz na koncie tyle co ja!"
+  },
+  "RNPC.Anne.CycleP15.O1": {
+    "en": "6bc4020d",
+    "pl": "A ile udało ci się zarobić?"
+  },
+  "RNPC.Anne.CycleP15.O1a": {
+    "en": "06e02443",
+    "pl": "Dramatyzujesz."
+  },
+  "RNPC.Anne.CycleP15.O1b": {
+    "en": "af9043b5",
+    "pl": "To rozsądna ostrożność, gdy prowadzi się interes."
+  },
+  "RNPC.Anne.CycleP15.O2": {
+    "en": "79bcfdab",
+    "pl": "A po co ci właściwie te wszystkie pieniądze?"
+  },
+  "RNPC.Anne.CycleP15.O2a": {
+    "en": "3f668cd9",
+    "pl": "Masz w sobie mnóstwo zapału."
+  },
+  "RNPC.Anne.CycleP15.O2b": {
+    "en": "9f231eea",
+    "pl": "Przynajmniej mądrze wszystko inwestuj."
+  },
+  "RNPC.Anne.CycleP15.R1": {
+    "en": "03f58299",
+    "pl": "No cóż, dobra kupczyni nie zdradza, ile zarabia. Nie oddam tak po prostu poufnych informacji![]Nie zapominaj, że informacja może napełnić portfel równie szybko, jak go opróżnić."
+  },
+  "RNPC.Anne.CycleP15.R1a": {
+    "en": "0999d5a8",
+    "pl": "Nazywaj to sobie dramatyzowaniem, XX. Jestem w tej branży od dawna i wiem, że nie rzucam słów na wiatr."
+  },
+  "RNPC.Anne.CycleP15.R1b": {
+    "en": "64ee5813",
+    "pl": "Może to brzmi, jakbym dramatyzowała, ale jestem w tej branży od dawna. Wiem, że nie rzucam słów na wiatr.[]Och, oczywiście nie chodzi o to, że <i>tobie</i> nie ufam."
+  },
+  "RNPC.Anne.CycleP15.R2": {
+    "en": "6b095be8",
+    "pl": "Na początku chodziło po prostu o przetrwanie. Ale potem polubiłam smak sukcesu i wygody, które się z nim wiążą."
+  },
+  "RNPC.Anne.CycleP15.R2a": {
+    "en": "2745ba30",
+    "pl": "To prawda, ale wciąż umiem się bawić! Kiedyś zwolnię. Może w odległej przyszłości, heh."
+  },
+  "RNPC.Anne.CycleP15.R2b": {
+    "en": "72e36272",
+    "pl": "Mądrze? XX, ty prowadzisz farmę! Mam inwestować w ziemniaki? O, zaraz, przecież już to zrobiłam. Nazywa się to obiad!"
+  },
+  "RNPC.Anne.Dating.Accept": {
+    "en": "cca38ae7",
+    "pl": "Wiesz co? Umowa stoi. Będę twoją dziewczyną. Dbasz o mnie, więc to ma sens!"
+  },
+  "RNPC.Anne.Dating.Decline": {
+    "en": "6851133e",
+    "pl": "Naprawdę mi to schlebia, ale chyba nie znamy się na tyle dobrze.[]<i>(Aby Anne zgodziła się z tobą chodzić, musisz mieć u niej 10 serc!)</i>"
+  },
+  "RNPC.Anne.DeclineProposal.00": {
+    "en": "fb1c385a",
+    "pl": "Na kogo ja ci wyglądam? Jestem kupczynią, a nie żoną do pomocy na farmie. Pierścionek jest piękny, ale musisz bardziej się postarać, zanim powiem \"tak\"."
+  },
+  "RNPC.Anne.DeclineProposal.01": {
+    "en": "ec2e2b9a",
+    "pl": "Nie wiem, czy to taki mały żart, ale gest jest naprawdę uroczy. I oczywiście chętnie przyjmę drugi pierścionek!"
+  },
+  "RNPC.Anne.DeclineProposal.02": {
+    "en": "8be17ff9",
+    "pl": "Głęboko wierzę w życie na bogato, ale z małżeństwem to trochę inna sprawa, XX. Zdecydowanie... odmówię."
+  },
+  "RNPC.Anne.GR.Birthday.00": {
+    "en": "b6a7554a",
+    "pl": "...Serio? Mam dziś urodziny, a <i>to</i> jest wszystko, na co cię stać?"
+  },
+  "RNPC.Anne.GR.Birthday.01": {
+    "en": "f5223b82",
+    "pl": "Może jestem rozpieszczona, ale na urodziny liczyłam na coś ładniejszego. No cóż."
+  },
+  "RNPC.Anne.GR.Birthday.02": {
+    "en": "a3c9be0b",
+    "pl": "Ooo, i to w moje urodziny, XX? Jak słodko. Biorę."
+  },
+  "RNPC.Anne.GR.Birthday.03": {
+    "en": "a6af7b94",
+    "pl": "Ktoś tu wie, jak zrobić wrażenie! I to jeszcze w moje urodziny. Za dobrze mnie traktujesz, XX. No, <i>prawie</i> za dobrze."
+  },
+  "RNPC.Anne.GR.Dislike.00": {
+    "en": "07e7f7e7",
+    "pl": "ITEM? Tylko na to cię stać?"
+  },
+  "RNPC.Anne.GR.Good.00": {
+    "en": "7ac1abd9",
+    "pl": "Dzięki, ITEM. Nie to wybrałabym na pierwszym miejscu, ale i tak miło."
+  },
+  "RNPC.Anne.GR.Like.00": {
+    "en": "399b8cde",
+    "pl": "Hej, ITEM, całkiem niezły prezent. Dzięki, XX!"
+  },
+  "RNPC.Anne.GR.Love.00": {
+    "en": "35c2a0e0",
+    "pl": "Naprawdę wiesz, jak traktować damę! ITEM, wielkie dzięki, XX."
+  },
+  "RNPC.Anne.GR.Unique.00": {
+    "en": "260a580b",
+    "pl": "No, no! Mówią, że diamenty są najlepszymi przyjaciółmi kobiety. Ale ty możesz być tuż za nimi, XX."
+  },
+  "RNPC.Anne.GR.Unique.01": {
+    "en": "80fcbd82",
+    "pl": "Ooo, tyle monet </i>tylko</i> dla mnie, XX? Wiesz, czego chcę... To mi się podoba."
+  },
+  "RNPC.Anne.GR.Unique.02": {
+    "en": "4cd1f97d",
+    "pl": "<i>Sernik</i>?! I to o moim ulubionym smaku. Próbujesz mnie podbić, XX? Bo chyba działa."
+  },
+  "RNPC.Anne.GR.Unique.03": {
+    "en": "1e238309",
+    "pl": "Skąd ci przyszło do głowy, że chcę bryłę węgla, XX? Na kimś takim jak ja trudniej zrobić wrażenie."
+  },
+  "RNPC.Anne.GR.Unique.04": {
+    "en": "b0a904b8",
+    "pl": "Och, kawał kamienia. Jaki... bezużyteczny. To bezużyteczny \"prezent\". Dzięki."
+  },
+  "RNPC.Anne.GR.Unique.05": {
+    "en": "954cea0f",
+    "pl": "Jaki śliczny kamyczek. To dla mnie, XX? Wiesz, za dobry prezent możesz dostać prawie wszystko, co chcesz. Nie zapominaj o tym."
+  },
+  "RNPC.Anne.GR.Unique.06": {
+    "en": "b3349419",
+    "pl": "Wolałabym złotą <i>sztabkę</i>, ale i tym nie pogardzę. Dzięki, XX."
+  },
+  "RNPC.Anne.GR.Unique.07": {
+    "en": "7f4b2bd7",
+    "pl": "Hej, skąd wiesz, że złoty to mój ulubiony kolor? I to w wygodnej postaci sztabki. Podoba mi się, XX. Bardzo mi się podoba."
+  },
+  "RNPC.Anne.GR.Unique.08": {
+    "en": "5835b01e",
+    "pl": "Malina? Heh, na pewno nie odmówię. Dzięki, XX."
+  },
+  "RNPC.Anne.GR.Unique.09": {
+    "en": "97933209",
+    "pl": "Jabłko? Jeśli próbujesz mnie podbić, mam nadzieję, że stać cię na lepszy prezent. Ale nie odmówię."
+  },
+  "RNPC.Anne.GR.Unique.10": {
+    "en": "4703cab5",
+    "pl": "Hm, to nie jest moja ulubiona jagoda, ale to pewnie twój własny zbiór, prawda? Liczą się chęci... przynajmniej trochę."
+  },
+  "RNPC.Anne.GR.Unique.11": {
+    "en": "bb557351",
+    "pl": "To od listka? No, no. Ktoś tu ma więcej siły, niż się wydaje."
+  },
+  "RNPC.Anne.GR.Unique.12": {
+    "en": "3ca5a4f6",
+    "pl": "Yyy, dzięki za kłodę. Ale wolałabym, żeby powstało z niej coś ładnego."
+  },
+  "RNPC.Anne.GR.Unique.13": {
+    "en": "eea82da2",
+    "pl": "Ćwiczysz zbieractwo? Grzyby są chyba miłe, ale daj znać, jeśli kiedyś trafisz na worek monet."
+  },
+  "RNPC.Anne.GR.Unique.14": {
+    "en": "45444613",
+    "pl": "Ach, ktoś tu ćwiczy rzemiosło. Wiesz co? Chętnie uwolnię cię od tych desek. Dzięki, XX."
+  },
+  "RNPC.Anne.GR.Unique.15": {
+    "en": "47e2e4e4",
+    "pl": "O, pszenica. Z własnej uprawy i w ogóle? Ktoś tu posłuchał mojej rady."
+  },
+  "RNPC.Anne.GR.Unique.16": {
+    "en": "2df61e51",
+    "pl": "Zielony korzeń? Hm. Znajdę dla niego jakieś zastosowanie. Dzięki, XX."
+  },
+  "RNPC.Anne.GR.Unique.17": {
+    "en": "67c38664",
+    "pl": "Nasiona? Nie wiem, co mam z nimi zrobić. To TOBIE są potrzebne, XX."
+  },
+  "RNPC.Anne.GR.Unique.18": {
+    "en": "8238e8db",
+    "pl": "Nigdy nie hodowałam drzewa i bez obrazy, ale chyba prędko nie spróbuję. Dzięki jednak za nasiona."
+  },
+  "RNPC.Anne.GR.Unique.19": {
+    "en": "7f40369c",
+    "pl": "Fuj, sum? Nie, dziękuję."
+  },
+  "RNPC.Anne.GR.Unique.20": {
+    "en": "c422811e",
+    "pl": "Dlaczego oddajesz mi swoją obrączkę? Ech, kamień był za mały, prawda? Wiedziałam..."
+  },
+  "RNPC.Anne.GR.Unique.21": {
+    "en": "8f267cf1",
+    "pl": "Co? Przecież powierzyłam ci go na przechowanie. Boisz się, że go zgubisz? Dobrze, dawaj."
+  },
+  "RNPC.Anne.GR.Unique.22": {
+    "en": "199c4da1",
+    "pl": "Hm. Chyba źle oceniłam twój gust muzyczny. No cóż."
+  },
+  "RNPC.Anne.GR.Unique.23": {
+    "en": "3555163f",
+    "pl": "Hmm, jaki ciekawy kamień. Ciekawe, czy jest coś war-... OOSH'A WIXLIASHA! O'AJ'LOZA, O'AJ'LOZA, <color=#880808>O'AJ'LOZZZAAAAAA</color>!!!! RAAAA!![]C-co się właśnie stało?! Powiedziałam coś dziwnego...? Co? Nie! NIE możesz go odzyskać! Idź stąd!!"
+  },
+  "RNPC.Anne.GR.Unique.24": {
+    "en": "04dc64c9",
+    "pl": "Dokładnie wiesz, co lubię, XX! To aż z Wielkiego Miasta?"
+  },
+  "RNPC.Anne.GR.Unique.25": {
+    "en": "b8e8c8d1",
+    "pl": "...Fuj. Następnym razem podziękuję."
+  },
+  "RNPC.Anne.GR.Unique.26": {
+    "en": "28c130d5",
+    "pl": "To najdroższy bukiet, jaki w życiu widziałam! Jest absolutnie cudowny! Heheh, dzięki."
+  },
+  "RNPC.Anne.Likes": {
+    "en": "c7bb3244",
+    "pl": "Ametyst, diament, rubin, szafir, złota sztabka, sunitowa ruda, mały worek pieniędzy, ciasto czerwony aksamit, migokorzeń, wino, ciasto perskiej miłości, malinowy sernik, mała księga many, koktajl energetyczny, bukiet z czerwonej róży i bukiet niebieskich róż"
+  },
+  "RNPC.Anne.MLP": {
+    "en": "f15cbd0f",
+    "pl": "Co to? Jakaś mikstura? Wygląda... dziwnie. Mam to wypić? Ech, no dobra. Od ciebie to nie może być nic złego.[]<i>Anne wypija miksturę... i zapomina o całym waszym związku!</i>[]W sumie nie smakowało tak źle. Dziwne, nagle czuję, jakbym o czymś zapomniała... w każdym razie miło się gadało, XX."
+  },
+  "RNPC.Anne.MLP.Married": {
+    "en": "e7db820b",
+    "pl": "Co to? Jakaś mikstura? Wygląda... dziwnie. Mam to wypić? Ech, no dobra. Od ciebie to nie może być nic złego.[]<i>Anne wypija miksturę... i zapomina o całym waszym małżeństwie!</i>[]...Hę, smakowało lepiej, niż myślałam. Hej, skąd ten pierścionek na moim palcu? A co tam, darmowy pierścionek!"
+  },
+  "RNPC.Anne.OL.Dating1": {
+    "en": "cf914f0f",
+    "pl": "Próbuję zorganizować wielką wyprzedaż, a ty tu ze mną flirtujesz! Masz szczęście, że to uwielbiam."
+  },
+  "RNPC.Anne.OL.Dating2": {
+    "en": "7ccc985b",
+    "pl": "Hej, moja \"wspólna inwestycjo\"."
+  },
+  "RNPC.Anne.OL.Dating3": {
+    "en": "5807da1f",
+    "pl": "Sun Haven wciąż jest pełne niespodzianek... Na przykład ty!"
+  },
+  "RNPC.Anne.OL.Dating4": {
+    "en": "0165196b",
+    "pl": "Zobaczmy, dzielimy przez sześć, dwa w pamięci... ech, rozpraszasz mnie przy obliczeniach, XX!"
+  },
+  "RNPC.Anne.OL.Dating5": {
+    "en": "632ee8ee",
+    "pl": "Wiesz, wśród kupców jestem kimś w rodzaju królowej. Tak, chodzisz z koronowaną głową!"
+  },
+  "RNPC.Anne.OL.Fall1": {
+    "en": "5c7573c7",
+    "pl": "Robi się trochę chłodno. Nie mogę się doczekać, aż zamieszkam gdzieś, gdzie nigdy nie jest zimno."
+  },
+  "RNPC.Anne.OL.Fall2": {
+    "en": "517591b4",
+    "pl": "Szelest liści przypomina mi brzęk monet. Uwielbiam go!"
+  },
+  "RNPC.Anne.OL.Fall3": {
+    "en": "9d751f27",
+    "pl": "Muszę przyznać, że w Sun Haven jest świetne jedzenie."
+  },
+  "RNPC.Anne.OL.Fall4": {
+    "en": "34b23aa3",
+    "pl": "Tylko mi się zdaje, czy w miasteczku ostatnio więcej życia?"
+  },
+  "RNPC.Anne.OL.Fall5": {
+    "en": "ce7397ff",
+    "pl": "Lucia wciąż się przepracowuje. Ta dziewczyna musi nauczyć się czasem zwolnić, prawda?"
+  },
+  "RNPC.Anne.OL.MarriedFall1": {
+    "en": "fa9bcb6e",
+    "pl": "Ciekawi cię, jak to jest iść sam na sam z piękną kupczynią po świeżo opadłych liściach? Sprawdźmy!"
+  },
+  "RNPC.Anne.OL.MarriedFall2": {
+    "en": "85f0e63d",
+    "pl": "Tak szybko robi się teraz ciemno. Oczywiście nie narzekam. Mam ciebie!"
+  },
+  "RNPC.Anne.OL.MarriedFall3": {
+    "en": "dd9482a1",
+    "pl": "Próbuję właśnie domknąć umowę handlową... ale dla ciebie znajdę chwilę, XX."
+  },
+  "RNPC.Anne.OL.MarriedFall4": {
+    "en": "bf45e68d",
+    "pl": "Gdy liście zmieniają kolory, myślę o tym, jak zmieniło się nasze życie. Heh, dobrze, że na lepsze."
+  },
+  "RNPC.Anne.OL.MarriedFall5": {
+    "en": "52d3a048",
+    "pl": "Ostatnio jestem dziwnie zadowolona z życia. Ciekawe, czy masz z tym coś wspólnego?"
+  },
+  "RNPC.Anne.OL.MarriedSpring1": {
+    "en": "fcd93f34",
+    "pl": "Nigdy nie myślałam, że będę mieszkać na farmie jako żona... Nie jest tak źle!"
+  },
+  "RNPC.Anne.OL.MarriedSpring2": {
+    "en": "dd49965c",
+    "pl": "Mam mnóstwo własnej pracy, więc wybacz, że nie pomogę ci w polu, skarbie!"
+  },
+  "RNPC.Anne.OL.MarriedSpring3": {
+    "en": "06a4b21f",
+    "pl": "Jak się ma moja ulubiona farmerska dusza?"
+  },
+  "RNPC.Anne.OL.MarriedSpring4": {
+    "en": "3eda35cb",
+    "pl": "Szczerze mówiąc, widziałam już większe pierścionki. Ale ten jest na pewno najważniejszy, bo od ciebie."
+  },
+  "RNPC.Anne.OL.MarriedSpring5": {
+    "en": "8b55b4c8",
+    "pl": "Wyjaśnijmy coś sobie: zniżek dalej nie będzie."
+  },
+  "RNPC.Anne.OL.MarriedSpring6": {
+    "en": "5893b1f1",
+    "pl": "Mówią, że wiosna to pora nowego życia. Chyba pasuje do naszego nowego życia, co?"
+  },
+  "RNPC.Anne.OL.MarriedSpring7": {
+    "en": "e223f385",
+    "pl": "Czy to miłość wisi w powietrzu, czy to tylko ty, XX?"
+  },
+  "RNPC.Anne.OL.MarriedSummer1": {
+    "en": "5c18e818",
+    "pl": "Hej, kochanie. Zrobiło się trochę goręcej czy mi się wydaje?"
+  },
+  "RNPC.Anne.OL.MarriedSummer2": {
+    "en": "30f3cd1e",
+    "pl": "Jak mija lato, XX? Oby tylko cię nie spowalniało!"
+  },
+  "RNPC.Anne.OL.MarriedSummer3": {
+    "en": "95097250",
+    "pl": "Próbujesz flirtować? No weź, czy nie jest już dość gorąco?"
+  },
+  "RNPC.Anne.OL.MarriedSummer4": {
+    "en": "7fbf4d32",
+    "pl": "Jeśli chcesz ochłodzić się na plaży, daj mi znać. Możemy iść razem."
+  },
+  "RNPC.Anne.OL.MarriedSummer5": {
+    "en": "acb38564",
+    "pl": "Lato to świetna pora na randki. Taka tylko aluzja."
+  },
+  "RNPC.Anne.OL.MarriedWinter1": {
+    "en": "809de776",
+    "pl": "No i proszę, do końca życia będę znosić ten śnieg. A wszystko przez ciebie!"
+  },
+  "RNPC.Anne.OL.MarriedWinter2": {
+    "en": "99116016",
+    "pl": "No proszę, moje małe zimowe błogosławieństwo... To znaczy ty, XX!"
+  },
+  "RNPC.Anne.OL.MarriedWinter3": {
+    "en": "b0b3b022",
+    "pl": "Ale zimno na dworze, co? Przynajmniej możemy się nawzajem ogrzać."
+  },
+  "RNPC.Anne.OL.MarriedWinter4": {
+    "en": "afb940e8",
+    "pl": "To, że jesteśmy małżeństwem, nie znaczy, że możesz rzucać we mnie śnieżkami. Zapamiętaj to sobie!"
+  },
+  "RNPC.Anne.OL.MarriedWinter5": {
+    "en": "0738ff81",
+    "pl": "Miasteczko naprawdę powinno zatrudnić kogoś, kto zająłby się tym lodem na ulicach."
+  },
+  "RNPC.Anne.OL.Platonic1": {
+    "en": "f2bb75b4",
+    "pl": "No proszę, świetna farma, a do tego Błogosławieństwo! Długa droga za tobą od tamtej podróży pociągiem."
+  },
+  "RNPC.Anne.OL.Platonic2": {
+    "en": "8e6fc91a",
+    "pl": "Świetna robota, XX. Tak trzymaj, a kiedyś będziesz tam, gdzie ja."
+  },
+  "RNPC.Anne.OL.Platonic3": {
+    "en": "3a0927fa",
+    "pl": "Mam na dłoni okropny pęcherz. Powinnam zatrudnić jakiegoś osiłka do noszenia skrzyń."
+  },
+  "RNPC.Anne.OL.Platonic4": {
+    "en": "7c5648e5",
+    "pl": "Cynthia myśli, że trzyma w garści cały rynek romansów w Sun Haven. Kocham ją, ale jeszcze zobaczy, jak gra prawdziwa kupczyni."
+  },
+  "RNPC.Anne.OL.Platonic5": {
+    "en": "30d13549",
+    "pl": "Jestem w Sun Haven już od jakiegoś czasu. Jeśli interes dalej będzie się kręcił, może zostanę dłużej, niż myślałam."
+  },
+  "RNPC.Anne.OL.Spring1": {
+    "en": "a852e69b",
+    "pl": "Jeśli marnujesz mój czas, marnujesz moje pieniądze."
+  },
+  "RNPC.Anne.OL.Spring2": {
+    "en": "cc31215f",
+    "pl": "Mówię ci, XX, zamieszkaj w wozie. Wychodzi o wiele taniej niż dom!"
+  },
+  "RNPC.Anne.OL.Spring3": {
+    "en": "c49b96e5",
+    "pl": "Bardzo chcę, by to miasteczko odżyło, ale martwi mnie, że otworzy się tu konkurencja."
+  },
+  "RNPC.Anne.OL.Spring4": {
+    "en": "386d5343",
+    "pl": "Na co się gapisz? Damy z klasą nie widać tu na co dzień?"
+  },
+  "RNPC.Anne.OL.Spring5": {
+    "en": "12ecf545",
+    "pl": "Kto nie kupuje ani nie sprzedaje, ten zostaje w tyle."
+  },
+  "RNPC.Anne.OL.Spring6": {
+    "en": "ea019a9c",
+    "pl": "Muszę zrobić w wozie wiosenne porządki... doroczna wyprzedaż to zawsze niezły zysk."
+  },
+  "RNPC.Anne.OL.Spring7": {
+    "en": "4a0315b0",
+    "pl": "Wiosną zaczyna się nowy rok. Masz na farmie tyle pracy co ja tutaj?"
+  },
+  "RNPC.Anne.OL.Summer1": {
+    "en": "b10b4b83",
+    "pl": "W upał interes trochę zwalnia, ale przynajmniej mam wymówkę, żeby odpocząć."
+  },
+  "RNPC.Anne.OL.Summer2": {
+    "en": "83943e21",
+    "pl": "Mam dla ciebie radę, XX. Nie kupuj dwunastu wozów lodów w środku lata. ...Nigdy nie wytrzymają, aż je wszystkie sprzedasz."
+  },
+  "RNPC.Anne.OL.Summer3": {
+    "en": "1d1cf57a",
+    "pl": "Ech, ten upał. Farba spływa z mojego Duke'usia. Już potrzebuje nowej warstwy."
+  },
+  "RNPC.Anne.OL.Summer4": {
+    "en": "e0d50c7c",
+    "pl": "Załatwmy to szybko, XX. Mam gdzieś być."
+  },
+  "RNPC.Anne.OL.Summer5": {
+    "en": "0d547a78",
+    "pl": "Wciąż używasz tych starych narzędzi, które ci sprzedałam, XX? Mam nadzieję, że masz już lepsze."
+  },
+  "RNPC.Anne.OL.Winter1": {
+    "en": "4f516746",
+    "pl": "Śnieg przeszkadza w interesach, ale jest piękny. Więc chyba nie mogę narzekać, prawda?"
+  },
+  "RNPC.Anne.OL.Winter2": {
+    "en": "36b989ec",
+    "pl": "Zima w Sun Haven jest... miła. Wszystko staje się takie przytulne. Ech, mogłabym się przyzwyczaić."
+  },
+  "RNPC.Anne.OL.Winter3": {
+    "en": "a3e7d037",
+    "pl": "Nawet nie myśl o rzucaniu we mnie śnieżkami, XX."
+  },
+  "RNPC.Anne.OL.Winter4": {
+    "en": "c1c7b792",
+    "pl": "Duke'uś nie znosi zimna. Robi się od niego śpiący, biedaczek."
+  },
+  "RNPC.Anne.OL.Winter5": {
+    "en": "75ce17b3",
+    "pl": "Hmmm... jaki interes rozkręcić tej zimy? O, wiem! Będę sprzedawać skarpety i mówić, że to pończochy!"
+  }
+}

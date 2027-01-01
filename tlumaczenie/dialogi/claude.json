@@ -1,0 +1,1498 @@
+{
+  "RNPC.Claude.AcceptProposal": {
+    "en": "f16fffe4",
+    "pl": "Ślub? Ze mną? Nigdy nie sądziłem... Cóż, chyba nie ma już znaczenia, co sądziłem.[]Tak, oczywiście, że się z tobą ożenię, XX. Zapłacę komuś, żeby przygotował ceremonię przy ołtarzu. Przyjdź tam jutro o 16:00. Naprawdę nie mogę się doczekać!"
+  },
+  "RNPC.Claude.Cycle00.D": {
+    "en": "cef1e998",
+    "pl": "Hm, to pewnie ty prowadzisz teraz farmę. Jestem Claude."
+  },
+  "RNPC.Claude.Cycle00.O1": {
+    "en": "a78b5432",
+    "pl": "Jestem XX. Miło cię poznać!"
+  },
+  "RNPC.Claude.Cycle00.R1": {
+    "en": "1828d2c5",
+    "pl": "Jasne. Eee, wzajemnie."
+  },
+  "RNPC.Claude.Cycle01.D": {
+    "en": "f546453d",
+    "pl": "O, to ty, z farmy. Mam na nią ładny widok z piętra.[]Hm, chcesz ze mną o czymś porozmawiać?"
+  },
+  "RNPC.Claude.Cycle01.O1": {
+    "en": "557a2f88",
+    "pl": "Rzadko cię tu widuję."
+  },
+  "RNPC.Claude.Cycle01.O1a": {
+    "en": "84aa4d2d",
+    "pl": "Co cię dziś wyciągnęło z domu?"
+  },
+  "RNPC.Claude.Cycle01.O1b": {
+    "en": "64021882",
+    "pl": "Potrzebujesz w czymś pomocy?"
+  },
+  "RNPC.Claude.Cycle01.O2": {
+    "en": "45576baf",
+    "pl": "Ten ogromny dom jest cały twój??"
+  },
+  "RNPC.Claude.Cycle01.O2a": {
+    "en": "fe50ba66",
+    "pl": "Brzmi przygnębiająco."
+  },
+  "RNPC.Claude.Cycle01.O2b": {
+    "en": "c118a86b",
+    "pl": "Świetnie jest mieć tyle miejsca tylko dla siebie!"
+  },
+  "RNPC.Claude.Cycle01.R1": {
+    "en": "14592b96",
+    "pl": "Nie dziwi mnie to. W domu mam zwykle sporo pracy."
+  },
+  "RNPC.Claude.Cycle01.R1a": {
+    "en": "104786e6",
+    "pl": "Mam nadzieję, że nowa płyta da mi trochę natchnienia... znowu. Niedługo wykupię cały sklep z płytami, słowo daję."
+  },
+  "RNPC.Claude.Cycle01.R1b": {
+    "en": "daebfc69",
+    "pl": "Chyba tak, ale ty mi w tym nie pomożesz.[]Mam nadzieję, że nowa płyta da mi trochę natchnienia... znowu. Niedługo wykupię cały sklep z płytami, słowo daję."
+  },
+  "RNPC.Claude.Cycle01.R2": {
+    "en": "b2b38652",
+    "pl": "Zgadza się. Gdy mieszkam sam w przestronnym domu, łatwiej mi skupić się na pracy."
+  },
+  "RNPC.Claude.Cycle01.R2a": {
+    "en": "b8a4db4c",
+    "pl": "W takim razie jestem przygnębiający."
+  },
+  "RNPC.Claude.Cycle01.R2b": {
+    "en": "cc086006",
+    "pl": "Tak uważasz? No to jest nas dwoje."
+  },
+  "RNPC.Claude.Cycle02.D": {
+    "en": "49eb64ff",
+    "pl": "Witaj ponownie. XX, zgadza się?"
+  },
+  "RNPC.Claude.Cycle02.O1": {
+    "en": "a8670ac6",
+    "pl": "Wspominałeś o swojej pracy. Czym się zajmujesz?"
+  },
+  "RNPC.Claude.Cycle02.O1a": {
+    "en": "c4cba5fc",
+    "pl": "Chętnie posłucham kiedyś twojej muzyki."
+  },
+  "RNPC.Claude.Cycle02.O1b": {
+    "en": "cccdf8bd",
+    "pl": "To dzięki temu jesteś taki bogaty?"
+  },
+  "RNPC.Claude.Cycle02.O2a": {
+    "en": "cf0cdc85",
+    "pl": "Wychodzisz tylko raz dziennie?"
+  },
+  "RNPC.Claude.Cycle02.O2b": {
+    "en": "965fbe69",
+    "pl": "Co lubisz jeść?"
+  },
+  "RNPC.Claude.Cycle02.R1": {
+    "en": "a0700a52",
+    "pl": "Jestem kompozytorem, więc tworzę muzykę. Nigdy nie robiłem nic innego i tak naprawdę nic innego mnie nie obchodzi."
+  },
+  "RNPC.Claude.Cycle02.R1a": {
+    "en": "77460baf",
+    "pl": "...Naprawdę? Zabawne, ludzie zwykle nie interesują się moją pracą."
+  },
+  "RNPC.Claude.Cycle02.R1b": {
+    "en": "a678efa3",
+    "pl": "Typowe. Wszystkich zawsze obchodzą tylko moje pieniądze."
+  },
+  "RNPC.Claude.Cycle02.R2": {
+    "en": "d5a07817",
+    "pl": "Prawie nigdy nie przestaję pracować. Ale kiedy robię sobie przerwę, zaglądam do karczmy coś zjeść albo idę na spacer. Może raz dziennie."
+  },
+  "RNPC.Claude.Cycle02.R2a": {
+    "en": "ae301915",
+    "pl": "Nie każdy może mieszkać na farmie, XX."
+  },
+  "RNPC.Claude.Cycle02.R2b": {
+    "en": "5059bfc1",
+    "pl": "Najbardziej lubię dobrą zupę. Staram się zjeść mięso i warzywa za jednym razem, na wypadek gdybym tego dnia znów zapomniał o jedzeniu."
+  },
+  "RNPC.Claude.Cycle03.D": {
+    "en": "c3120743",
+    "pl": "Witaj, XX. Nadal przyzwyczajasz się do Sun Haven? To trochę trwa."
+  },
+  "RNPC.Claude.Cycle03.O1": {
+    "en": "a26f76af",
+    "pl": "Claude, urodziłeś się w tym miasteczku?"
+  },
+  "RNPC.Claude.Cycle03.O1a": {
+    "en": "631546f1",
+    "pl": "To czemu teraz tu jesteś?"
+  },
+  "RNPC.Claude.Cycle03.O1b": {
+    "en": "94e2ccc9",
+    "pl": "Chodzi ci o Wielkie Miasto, prawda?"
+  },
+  "RNPC.Claude.Cycle03.O2": {
+    "en": "31a70f17",
+    "pl": "Martwisz się o Sun Haven?"
+  },
+  "RNPC.Claude.Cycle03.O2a": {
+    "en": "ed91a6ad",
+    "pl": "To dość nieczułe."
+  },
+  "RNPC.Claude.Cycle03.O2b": {
+    "en": "3a0fabcd",
+    "pl": "A co z ludźmi z miasteczka?"
+  },
+  "RNPC.Claude.Cycle03.R1": {
+    "en": "b7838a9d",
+    "pl": "Mieszkałem przez jakiś czas... w innym mieście. Właściwie spędziłem tam większość życia. Ale ostatnio przeniosłem się tutaj, do Sun Haven."
+  },
+  "RNPC.Claude.Cycle03.R1a": {
+    "en": "c5155954",
+    "pl": "Chciałem mieć do pracy trochę ciszy i spokoju. Uznałem, że w Sun Haven mogę je znaleźć."
+  },
+  "RNPC.Claude.Cycle03.R1b": {
+    "en": "3ff93d8d",
+    "pl": "...Tak, o Wielkie Miasto."
+  },
+  "RNPC.Claude.Cycle03.R2": {
+    "en": "493456d8",
+    "pl": "A czemu miałbym się martwić? Jeśli miasteczko upadnie, po prostu się wyprowadzę. Czym tu się przejmować?"
+  },
+  "RNPC.Claude.Cycle03.R2a": {
+    "en": "d4460c3c",
+    "pl": "Skoro tak mówisz. Tak czy inaczej, nie jestem tu po to, żeby kogoś ratować."
+  },
+  "RNPC.Claude.Cycle03.R2b": {
+    "en": "7144a0d8",
+    "pl": "Chyba rozumiem, o co ci chodzi... ludzie są tu dla mnie dobrzy. Ale to nie znaczy, że mogę cokolwiek zmienić."
+  },
+  "RNPC.Claude.Cycle04.D": {
+    "en": "0a5d89c6",
+    "pl": "Zdaje się, że to dobry dzień na pracę na farmie. Nie żebym się na tym znał."
+  },
+  "RNPC.Claude.Cycle04.O1": {
+    "en": "92eb4e25",
+    "pl": "Miło widzieć cię poza domem."
+  },
+  "RNPC.Claude.Cycle04.O1a": {
+    "en": "000b29e9",
+    "pl": "Nad czym teraz pracujesz?"
+  },
+  "RNPC.Claude.Cycle04.O1b": {
+    "en": "a3e9a84f",
+    "pl": "Co cię gryzie?"
+  },
+  "RNPC.Claude.Cycle04.O2": {
+    "en": "d45cf9d4",
+    "pl": "Oby twój dzień skończył się na dobrą nutę, Claude!"
+  },
+  "RNPC.Claude.Cycle04.O2a": {
+    "en": "7fefd456",
+    "pl": "Jaki żart?"
+  },
+  "RNPC.Claude.Cycle04.O2b": {
+    "en": "08939a88",
+    "pl": "Uznam to za komplement!"
+  },
+  "RNPC.Claude.Cycle04.R1": {
+    "en": "a0b24016",
+    "pl": "Świeże powietrze czasem rozjaśnia mi w głowie, ale dziś nie działa. Chyba jednak nie mam nic przeciwko znajomej twarzy na spacerze."
+  },
+  "RNPC.Claude.Cycle04.R1ab": {
+    "en": "1e9d654b",
+    "pl": "Och, po prostu beznadziejny utwór na fortepian, który ma zrewolucjonizować całą muzykę, jaką znamy..."
+  },
+  "RNPC.Claude.Cycle04.R2": {
+    "en": "c4a4702f",
+    "pl": "To byłoby coś nowego. Zaraz... na dobrą \"nutę\". Rozumiem. Całkiem niezły żart, XX."
+  },
+  "RNPC.Claude.Cycle04.R2a": {
+    "en": "deb2f9a5",
+    "pl": "Och, pewnie źle zrozumiałem. Jak zwykle."
+  },
+  "RNPC.Claude.Cycle04.R2b": {
+    "en": "29ce0157",
+    "pl": "Nie chcę cię urazić, po prostu większość ludzi mnie nie bawi. Tylko irytuje. Dziwię się, że ty mnie nie irytujesz, to wszystko."
+  },
+  "RNPC.Claude.Cycle05.D": {
+    "en": "f44ab9bd",
+    "pl": "...Hm? Och, wybacz, XX. Byłem w innym świecie, rozmyślałem o muzyce."
+  },
+  "RNPC.Claude.Cycle05.O1": {
+    "en": "d5c1730d",
+    "pl": "Nadal niewiele mi mówisz o swojej muzyce."
+  },
+  "RNPC.Claude.Cycle05.O1a": {
+    "en": "7b6cde17",
+    "pl": "Nic wielkiego nigdy nie udało się za pierwszym razem."
+  },
+  "RNPC.Claude.Cycle05.O1b": {
+    "en": "ae4d47b0",
+    "pl": "Może po prostu zajmij się czymś innym."
+  },
+  "RNPC.Claude.Cycle05.O2": {
+    "en": "39f09255",
+    "pl": "Czy pokazujesz komuś swoją muzykę?"
+  },
+  "RNPC.Claude.Cycle05.O2a": {
+    "en": "87804825",
+    "pl": "A nie pomogłoby ci, gdyby posłuchali jej inni?"
+  },
+  "RNPC.Claude.Cycle05.O2b": {
+    "en": "e3b4005a",
+    "pl": "Jeśli kiedyś zechcesz poznać czyjąś opinię o swojej pracy, chętnie pomogę."
+  },
+  "RNPC.Claude.Cycle05.R1": {
+    "en": "11ce7c17",
+    "pl": "Nie wiem, co ci powiedzieć. Tworzę ją, wychodzi źle, więc tworzę ją od nowa."
+  },
+  "RNPC.Claude.Cycle05.R1a": {
+    "en": "5291b711",
+    "pl": "Jest w tym trochę prawdy, choć to dość irytująca prawda. Postaram się to zapamiętać, XX."
+  },
+  "RNPC.Claude.Cycle05.R1b": {
+    "en": "d4a04145",
+    "pl": "Dzięki, XX, ale nie musisz mnie uczyć, jak się poddawać. To już umiem."
+  },
+  "RNPC.Claude.Cycle05.R2": {
+    "en": "fbaec272",
+    "pl": "Nie pokazuję swojej muzyki nikomu."
+  },
+  "RNPC.Claude.Cycle05.R2a": {
+    "en": "ecd379d6",
+    "pl": "Chodzi o to, żeby sprostać własnym wymaganiom, XX. Co mnie obchodzi, co myślą inni?"
+  },
+  "RNPC.Claude.Cycle05.R2b": {
+    "en": "5ac0a12d",
+    "pl": "Na tym etapie pewnie to ciebie poprosiłbym w pierwszej kolejności. Ale nie chcę robić ci nadziei."
+  },
+  "RNPC.Claude.Cycle06.D": {
+    "en": "2cb21c04",
+    "pl": "Wiesz, XX, możesz mnie kiedyś odwiedzić w domu... jeśli chcesz."
+  },
+  "RNPC.Claude.Cycle06.O1": {
+    "en": "60be6545",
+    "pl": "Jeśli mam ci kiedyś dać prezent, co by cię ucieszyło?"
+  },
+  "RNPC.Claude.Cycle06.O1a": {
+    "en": "8d1ee4d9",
+    "pl": "Nic mnie to nie obchodzi!"
+  },
+  "RNPC.Claude.Cycle06.O1b": {
+    "en": "a4429ce3",
+    "pl": "I tak uważam, że to byłoby miłe."
+  },
+  "RNPC.Claude.Cycle06.O2": {
+    "en": "5930384e",
+    "pl": "Czy ktoś już kiedyś dostał od ciebie zaproszenie do domu?"
+  },
+  "RNPC.Claude.Cycle06.O2a": {
+    "en": "72116ee4",
+    "pl": "To dla mnie zaszczyt!"
+  },
+  "RNPC.Claude.Cycle06.O2b": {
+    "en": "a0f99336",
+    "pl": "Dziwnie, że nikt nie był tu wcześniej."
+  },
+  "RNPC.Claude.Cycle06.R1": {
+    "en": "6a82a3da",
+    "pl": "Niewiele mi trzeba rzeczy, których sam nie mogę sobie załatwić, XX. Widzisz mój dom, prawda?"
+  },
+  "RNPC.Claude.Cycle06.R1ab": {
+    "en": "8620f067",
+    "pl": "No dobrze, niech będzie. Świeże jedzenie zawsze się przyda. Właściwie dawno już nie jadłem świeżych cynamonówek."
+  },
+  "RNPC.Claude.Cycle06.R2": {
+    "en": "3691a9fd",
+    "pl": "Właściwie... hm, nie, nikt. Gratuluję, to chyba pierwsze takie zaproszenie."
+  },
+  "RNPC.Claude.Cycle06.R2a": {
+    "en": "ea7c68eb",
+    "pl": "Cieszę się, ale nie musisz robić z tego wielkiej sprawy."
+  },
+  "RNPC.Claude.Cycle06.R2b": {
+    "en": "ea4233a2",
+    "pl": "Cóż, ktoś musi być pierwszy..."
+  },
+  "RNPC.Claude.Cycle07.D": {
+    "en": "d74a5d0d",
+    "pl": "Słuchasz muzyki, XX? To właśnie od słuchania płyt zaczęła się moja przygoda z muzyką."
+  },
+  "RNPC.Claude.Cycle07.O1": {
+    "en": "42666883",
+    "pl": "Jakiej muzyki słuchasz, Claude?"
+  },
+  "RNPC.Claude.Cycle07.O1a": {
+    "en": "e630588a",
+    "pl": "Chętnie posłucham kiedyś twoich ulubionych płyt!"
+  },
+  "RNPC.Claude.Cycle07.O1b": {
+    "en": "77872e0b",
+    "pl": "Trochę nuda. Ja lubię głośną muzykę."
+  },
+  "RNPC.Claude.Cycle07.O2": {
+    "en": "ffe76ae6",
+    "pl": "Od dawna grasz?"
+  },
+  "RNPC.Claude.Cycle07.O2a": {
+    "en": "f65d41e9",
+    "pl": "Chyba rozumiem, czemu twoja praca tyle dla ciebie znaczy."
+  },
+  "RNPC.Claude.Cycle07.R1": {
+    "en": "d5e16126",
+    "pl": "Zwykle słucham instrumentów smyczkowych. Czasem czerpię z płyt natchnienie."
+  },
+  "RNPC.Claude.Cycle07.R1a": {
+    "en": "5a1e04a6",
+    "pl": "Nie mam nic przeciwko, ale muzyka, której słucham, jest nudna.[]Poradź się Arvela ze sklepu z płytami. Ma talent do dobierania ludziom muzyki."
+  },
+  "RNPC.Claude.Cycle07.R1b": {
+    "en": "8e4f011f",
+    "pl": "Chyba masz rację. Poradź się Arvela ze sklepu z płytami. Ma talent do dobierania ludziom muzyki."
+  },
+  "RNPC.Claude.Cycle07.R2": {
+    "en": "6d662b76",
+    "pl": "Muzyka towarzyszy mi przez całe życie, nawet wtedy, gdy nie było przy mnie nikogo. Mam wrażenie, że to już całe wieki..."
+  },
+  "RNPC.Claude.Cycle07.R2ab": {
+    "en": "01c3153e",
+    "pl": "Nie chcę się teraz w to zagłębiać, ale mam dobry powód, żeby dążyć w muzyce do doskonałości."
+  },
+  "RNPC.Claude.Cycle08.D": {
+    "en": "99d6446a",
+    "pl": "Ładnie dziś wyglądasz, XX. Lubię towarzystwo porządnych ludzi."
+  },
+  "RNPC.Claude.Cycle08.O1": {
+    "en": "4476b221",
+    "pl": "Mam wrażenie, że zaczynamy się całkiem dobrze przyjaźnić."
+  },
+  "RNPC.Claude.Cycle08.O1a": {
+    "en": "e651b691",
+    "pl": "To nie brzmi zbyt przyjaźnie."
+  },
+  "RNPC.Claude.Cycle08.O1b": {
+    "en": "617cee1d",
+    "pl": "Cieszę się, że tak mówisz, Claude!"
+  },
+  "RNPC.Claude.Cycle08.O2": {
+    "en": "b6f3c93c",
+    "pl": "Nie chcesz czasem mieć więcej bliskich przyjaciół?"
+  },
+  "RNPC.Claude.Cycle08.O2a": {
+    "en": "18fe7b23",
+    "pl": "Każdy potrzebuje kogoś w swoim życiu."
+  },
+  "RNPC.Claude.Cycle08.O2b": {
+    "en": "90a19de5",
+    "pl": "Każdy znajduje szczęście na swój sposób."
+  },
+  "RNPC.Claude.Cycle08.R1": {
+    "en": "2bbb04cc",
+    "pl": "Cóż... pewnie. Na tym etapie mogę chyba nazwać to przyjaźnią. To znaczy, jeśli ty też tak uważasz."
+  },
+  "RNPC.Claude.Cycle08.R1a": {
+    "en": "03383ab3",
+    "pl": "Bardziej przyjazny już nie będę, XX. Bierz albo nie."
+  },
+  "RNPC.Claude.Cycle08.R1b": {
+    "en": "25ea8e9c",
+    "pl": "Dzięki, że się ze mnie nie nabijasz."
+  },
+  "RNPC.Claude.Cycle08.R2": {
+    "en": "cb96e637",
+    "pl": "Nie, nigdy. Ludzie mnie rozpraszają.[]Przyjaciele i rodzina uszczęśliwiają wiele osób, ale ze mną jest inaczej. Nikt chyba tego nie rozumie."
+  },
+  "RNPC.Claude.Cycle08.R2a": {
+    "en": "6e5c3518",
+    "pl": "Najwyraźniej ty też należysz do ludzi, którzy tego nie pojmują."
+  },
+  "RNPC.Claude.Cycle08.R2b": {
+    "en": "974c7dd5",
+    "pl": "Właśnie tak. Widzę, że masz w sobie i mądrość, i styl."
+  },
+  "RNPC.Claude.Cycle09.D": {
+    "en": "040cc2cf",
+    "pl": "Och![]Wybacz, XX, nie zauważyłem cię. Cieszę się, że to ty, a nie ktoś inny."
+  },
+  "RNPC.Claude.Cycle09.O1": {
+    "en": "98be7ac5",
+    "pl": "Czy jest w Sun Haven ktoś, z kim lubisz spędzać czas?"
+  },
+  "RNPC.Claude.Cycle09.O1a": {
+    "en": "0c47374a",
+    "pl": "Chcę spędzić trochę czasu z tobą, Claude."
+  },
+  "RNPC.Claude.Cycle09.O1b": {
+    "en": "dbfd8ff7",
+    "pl": "Nie dlatego pytam."
+  },
+  "RNPC.Claude.Cycle09.R1": {
+    "en": "069e52d0",
+    "pl": "Poza tobą nikt. Niektórych da się chyba znieść trochę lepiej. Ale pewnie nie o to ci chodzi.[]Czemu pytasz? Chcesz... spędzić ze mną trochę czasu?"
+  },
+  "RNPC.Claude.Cycle09.R1a": {
+    "en": "a8b6a534",
+    "pl": "Naprawdę? Cóż... jeśli nie zmienisz zdania, spotkajmy się jutro o 17:00 przed moim domem."
+  },
+  "RNPC.Claude.Cycle09.R1b": {
+    "en": "bcd79018",
+    "pl": "Rozumiem. Tak myślałem. Ale jeśli zmienisz zdanie, spotkajmy się jutro o 17:00 przed moim domem."
+  },
+  "RNPC.Claude.Cycle10.D": {
+    "en": "89311bd6",
+    "pl": "Kolejny dzień w Sun Haven... czasem wydaje się, że wszystkie są tu takie same. Ale niektóre są wyjątkowe."
+  },
+  "RNPC.Claude.Cycle10.O1": {
+    "en": "b97f2412",
+    "pl": "Wyjątkowe? Czy dziś jest wyjątkowy dzień, Claude?"
+  },
+  "RNPC.Claude.Cycle10.O1b": {
+    "en": "82b6bddb",
+    "pl": "Nie wiem, co powiedzieć, Claude."
+  },
+  "RNPC.Claude.Cycle10.R1": {
+    "en": "7d0e5642",
+    "pl": "Chyba można tak powiedzieć.[]Nie przywykłem do otwierania się przed ludźmi, ale jest w tym coś miłego. Dlatego chcę ci coś dać, XX. To klucz do mojego domu."
+  },
+  "RNPC.Claude.Cycle10.R1a": {
+    "en": "1607c4fe",
+    "pl": "To <i>jest</i> ważne. Klucz do mojego domu jest jak klucz do mojego życia. Pamiętaj, że jest w nim dla ciebie miejsce, XX. Proszę, weź go."
+  },
+  "RNPC.Claude.Cycle10.R1b": {
+    "en": "01164453",
+    "pl": "Klucz do mojego domu jest jak klucz do mojego życia. Pamiętaj, że jest w nim dla ciebie miejsce, XX. Proszę, weź go."
+  },
+  "RNPC.Claude.Cycle11.D": {
+    "en": "824e14eb",
+    "pl": "Nie umiem prawić komplementów, ale naprawdę dobrze dziś wyglądasz."
+  },
+  "RNPC.Claude.Cycle11.O1": {
+    "en": "544cb242",
+    "pl": "Czy lubisz jakieś miejsca poza swoim domem?"
+  },
+  "RNPC.Claude.Cycle11.O1a": {
+    "en": "d6af4d33",
+    "pl": "Z wielką chęcią, Claude."
+  },
+  "RNPC.Claude.Cycle11.O1b": {
+    "en": "1b686c0f",
+    "pl": "Nie, dzięki."
+  },
+  "RNPC.Claude.Cycle11.R1": {
+    "en": "fe260045",
+    "pl": "Pod urwiskiem koło mojego domu jest wodospad. Czasem tam siadam, kiedy muszę oczyścić umysł.[]...Mogę ci go pokazać, jeśli chcesz."
+  },
+  "RNPC.Claude.Cycle11.R1a": {
+    "en": "27c24765",
+    "pl": "Naprawdę? W takim razie spotkajmy się przed moim domem. Powiedzmy, jutro o 12:00. Możemy zrobić sobie coś w rodzaju pikniku... na dworze."
+  },
+  "RNPC.Claude.Cycle11.R1b": {
+    "en": "9f7a56fa",
+    "pl": "Szkoda. Cóż... jeśli zmienisz zdanie, spotkajmy się przed moim domem. Powiedzmy, jutro o 12:00. Możemy zrobić sobie coś w rodzaju pikniku... na dworze."
+  },
+  "RNPC.Claude.Cycle12.D": {
+    "en": "28c6be75",
+    "pl": "To dziwne, nigdy wcześniej nie byłem w związku. A teraz mam ciebie. Miło mi z tym."
+  },
+  "RNPC.Claude.Cycle12.O1": {
+    "en": "7c65e28d",
+    "pl": "Nigdy nie byłeś w związku?"
+  },
+  "RNPC.Claude.Cycle12.O1a": {
+    "en": "4812a6cb",
+    "pl": "Nie, cieszę się, że mi to mówisz."
+  },
+  "RNPC.Claude.Cycle12.O1b": {
+    "en": "a2cc98a2",
+    "pl": "Nie wstydź się."
+  },
+  "RNPC.Claude.Cycle12.O2": {
+    "en": "cee683a8",
+    "pl": "Czy bycie w związku cię stresuje?"
+  },
+  "RNPC.Claude.Cycle12.O2a": {
+    "en": "09dcb68e",
+    "pl": "Nie możesz się po prostu odprężyć?"
+  },
+  "RNPC.Claude.Cycle12.O2b": {
+    "en": "3082a03e",
+    "pl": "Nie martw się tym. Po prostu bądź sobą."
+  },
+  "RNPC.Claude.Cycle12.R1": {
+    "en": "5f66b196",
+    "pl": "Nie... Czy powinienem się tego wstydzić? Może nie trzeba było nic mówić."
+  },
+  "RNPC.Claude.Cycle12.R1a": {
+    "en": "0bc5b9d1",
+    "pl": "Och, to dobrze. Mogłem się domyślić, że nie sprawisz mi przykrości. Naprawdę mogę na ciebie liczyć, XX."
+  },
+  "RNPC.Claude.Cycle12.R1b": {
+    "en": "ec1c8a0e",
+    "pl": "Szczerze mówiąc, wcale się nie wstydzę. Przy tobie nigdy nie czuję się źle."
+  },
+  "RNPC.Claude.Cycle12.R2": {
+    "en": "34a84883",
+    "pl": "Nie denerwuję się, ale może trochę brak mi pewności. Nie bardzo wiem, co mam robić."
+  },
+  "RNPC.Claude.Cycle12.R2a": {
+    "en": "17b813b4",
+    "pl": "O tym właśnie mówię. Staram się, ale nie przychodzi mi to naturalnie. Tylko nie miej do mnie żalu, kiedy cię zawiodę, XX."
+  },
+  "RNPC.Claude.Cycle12.R2b": {
+    "en": "71219cbb",
+    "pl": "Heh, sobą. Od tak dawna próbuję od siebie uciec. Ale może masz rację. Będę sobą... przy tobie."
+  },
+  "RNPC.Claude.Cycle13.D": {
+    "en": "d2c6c160",
+    "pl": "Przysięgam, że widzę ciebie i słyszę muzykę. Może to ty jesteś moją muzą, XX."
+  },
+  "RNPC.Claude.Cycle13.O1": {
+    "en": "71cd25f6",
+    "pl": "Muzą? Co masz na myśli?"
+  },
+  "RNPC.Claude.Cycle13.O1a": {
+    "en": "911f07f7",
+    "pl": "Czy to znaczy, że moją muzą są warzywa?"
+  },
+  "RNPC.Claude.Cycle13.O1b": {
+    "en": "1a450fd1",
+    "pl": "Nie wiem, co jest we mnie takiego inspirującego."
+  },
+  "RNPC.Claude.Cycle13.O2": {
+    "en": "8dcefac2",
+    "pl": "Bzdura, natchnienie płynie z ciebie samego."
+  },
+  "RNPC.Claude.Cycle13.O2a": {
+    "en": "4e8b14fc",
+    "pl": "Zawsze ci pomogę, jak tylko umiem."
+  },
+  "RNPC.Claude.Cycle13.O2b": {
+    "en": "fb21b55f",
+    "pl": "Obawiam się, że traktujesz mnie jak podpórkę."
+  },
+  "RNPC.Claude.Cycle13.R1": {
+    "en": "cdb9f5c6",
+    "pl": "Nie znasz tego słowa? To znaczy, że czerpię z ciebie natchnienie, XX."
+  },
+  "RNPC.Claude.Cycle13.R1a": {
+    "en": "3a123986",
+    "pl": "To nie... cóż, muzą może być chyba wszystko. Ale zwykle to coś trochę bardziej, powiedzmy, wyrafinowanego."
+  },
+  "RNPC.Claude.Cycle13.R1b": {
+    "en": "14af12fe",
+    "pl": "Ja też nie wiem, ale to nieistotne.[]Muzy nie trzeba rozumieć, ma być źródłem twórczej energii. A ty, XX, masz jej aż nadmiar."
+  },
+  "RNPC.Claude.Cycle13.R2": {
+    "en": "55d29739",
+    "pl": "Ostatecznie to prawda. Ale odrobina pomocy z zewnątrz też nie zaszkodzi."
+  },
+  "RNPC.Claude.Cycle13.R2a": {
+    "en": "cd38daac",
+    "pl": "Wystarczy, że będziesz sobą. A to ci wychodzi świetnie. Kto wie, co stworzę, mając cię przy sobie?"
+  },
+  "RNPC.Claude.Cycle13.R2b": {
+    "en": "297cd967",
+    "pl": "Nawet jeśli tak, to czy to coś złego? Nie rozumiem dlaczego. Po prostu chcę mieć cię przy sobie, cały czas."
+  },
+  "RNPC.Claude.Cycle14.D": {
+    "en": "bf7c02fe",
+    "pl": "Może któregoś dnia wyrwiemy się z Sun Haven. Co o tym myślisz, XX?"
+  },
+  "RNPC.Claude.Cycle14.O1": {
+    "en": "de86eaeb",
+    "pl": "Nie wszystko naraz, Claude."
+  },
+  "RNPC.Claude.Cycle14.O1a": {
+    "en": "16564196",
+    "pl": "Nigdy nie wyjadę z tobą z Sun Haven. Tu jest mój dom."
+  },
+  "RNPC.Claude.Cycle14.O1b": {
+    "en": "7f28cbf0",
+    "pl": "Nieważne gdzie, Claude, byle razem."
+  },
+  "RNPC.Claude.Cycle14.O2": {
+    "en": "07a37a2a",
+    "pl": "Ciekawi mnie, gdzie byś mieszkał, gdyby nie Sun Haven?"
+  },
+  "RNPC.Claude.Cycle14.O2a": {
+    "en": "66333e37",
+    "pl": "Zupełnie mnie zaskakujesz."
+  },
+  "RNPC.Claude.Cycle14.O2b": {
+    "en": "cf861b55",
+    "pl": "To do ciebie pasuje."
+  },
+  "RNPC.Claude.Cycle14.R1": {
+    "en": "8d2f858f",
+    "pl": "Masz rację, przepraszam. Nigdy jeszcze tak bardzo nie cieszyłem się na przyszłość. Trudno nie oddawać się marzeniom."
+  },
+  "RNPC.Claude.Cycle14.R1a": {
+    "en": "7a090577",
+    "pl": "Rozumiem. Widocznie Sun Haven naprawdę zapadło ci w serce. Jeśli mam tu zostać dłużej, to przynajmniej z tobą."
+  },
+  "RNPC.Claude.Cycle14.R1b": {
+    "en": "ba855609",
+    "pl": "Wszystko, co mówisz, koi mój umysł. Kiedy tylko myśli zaczynają mi pędzić, zjawiasz się ty i wszystko zwalnia. Bardzo dobrze mi to robi, XX."
+  },
+  "RNPC.Claude.Cycle14.R2": {
+    "en": "e761312a",
+    "pl": "Gdybym mógł wybierać, to pewnie gdzieś w Północnym Regionie. Podobno mróz jest tam bezlitosny. W tym całym zimnie na pewno kryje się jakaś pieśń."
+  },
+  "RNPC.Claude.Cycle14.R2ab": {
+    "en": "6807b98b",
+    "pl": "Cóż, południe to same wyspy, które żerują na turystach. Wschód i zachód to w kółko to samo. Tylko północ ma do zaoferowania coś innego."
+  },
+  "RNPC.Claude.Cycle15.D": {
+    "en": "6bdbe51c",
+    "pl": "Tu jesteś. Mam nadzieję, że dobrze się dziś czujesz. Źle spałem i boli mnie kark, ale czuję się... lepiej niż zwykle."
+  },
+  "RNPC.Claude.Cycle15.O1": {
+    "en": "937d01df",
+    "pl": "Wyglądasz na przyjemnie odprężonego, Claude."
+  },
+  "RNPC.Claude.Cycle15.O1a": {
+    "en": "4a14eda0",
+    "pl": "Rozproszyć? Ale co?"
+  },
+  "RNPC.Claude.Cycle15.O1b": {
+    "en": "e5223afd",
+    "pl": "Czyli naprawdę czujesz się też lepiej?"
+  },
+  "RNPC.Claude.Cycle15.O2a": {
+    "en": "f022c363",
+    "pl": "Mimo wszystko skup się na swojej muzyce."
+  },
+  "RNPC.Claude.Cycle15.O2b": {
+    "en": "fc14110d",
+    "pl": "Czy w twoim życiu jest miejsce i dla mnie, i dla muzyki?"
+  },
+  "RNPC.Claude.Cycle15.R1": {
+    "en": "498a361f",
+    "pl": "Jeśli tak, to tylko dzięki tobie. Przez ciebie myślę nie tylko o pracy. Czasem miło się... rozproszyć."
+  },
+  "RNPC.Claude.Cycle15.R1a": {
+    "en": "254e36d2",
+    "pl": "Po prostu siebie. To ulga.[]Zanim zaczęliśmy spędzać razem czas, chyba zapracowywałem się na śmierć. Właściwie odkąd mam się na czym skupić poza pracą, idzie mi ona o wiele lepiej."
+  },
+  "RNPC.Claude.Cycle15.R1b": {
+    "en": "0965cd9f",
+    "pl": "Zdecydowanie. Zanim zaczęliśmy spędzać razem czas, chyba zapracowywałem się na śmierć. Właściwie odkąd mam się na czym skupić poza pracą, idzie mi ona o wiele lepiej."
+  },
+  "RNPC.Claude.Cycle15.R2": {
+    "en": "6e52b5a3",
+    "pl": "Szczęście przychodziło mi z trudem... ale przy tobie jest naturalne jak oddychanie. Aż nie mogę uwierzyć, jak bardzo jestem dzięki tobie szczęśliwy.[]Kiedy myślę o jutrze, słyszę nie tylko muzykę. Słyszę twój głos, XX."
+  },
+  "RNPC.Claude.Cycle15.R2a": {
+    "en": "bd5e7b7c",
+    "pl": "Naprawdę tak uważasz? Rozumiem."
+  },
+  "RNPC.Claude.Cycle15.R2b": {
+    "en": "041dc13a",
+    "pl": "Dobre pytanie, heh. Dla ciebie miejsca jest aż nadto. A gdyby przyszło co do czego, postawiłbym ciebie przed muzyką. Tyle już dla mnie znaczysz.[]Mam nadzieję, że to nie brzmi przesadnie, XX. Po prostu nie wyobrażam już sobie siebie bez ciebie."
+  },
+  "RNPC.Claude.Cycle16.D": {
+    "en": "fc476e10",
+    "pl": "XX, moja muzo, moja miłości. Moja przyszłości. Czy tylko mnie trudno uwierzyć, że to dzieje się naprawdę?"
+  },
+  "RNPC.Claude.Cycle16.O1": {
+    "en": "235b4e1d",
+    "pl": "Co jest takiego niewiarygodnego w naszym małżeństwie?"
+  },
+  "RNPC.Claude.Cycle16.O1a": {
+    "en": "3ac31f64",
+    "pl": "Wierz lub nie, ale jesteśmy dla siebie stworzeni!"
+  },
+  "RNPC.Claude.Cycle16.O1b": {
+    "en": "d4e019c5",
+    "pl": "Szkoda, że nie cieszysz się bardziej z naszego małżeństwa."
+  },
+  "RNPC.Claude.Cycle16.O2": {
+    "en": "9e5b3f89",
+    "pl": "Nie mogę się doczekać utworów, które skomponujesz w ciągu naszego wspólnego życia."
+  },
+  "RNPC.Claude.Cycle16.O2a": {
+    "en": "88dbdbb5",
+    "pl": "Miło wreszcie widzieć w tobie tyle natchnienia."
+  },
+  "RNPC.Claude.Cycle16.O2b": {
+    "en": "2c8340c1",
+    "pl": "Najwyższy czas, żeby natchnienie wróciło do ciebie z taką siłą."
+  },
+  "RNPC.Claude.Cycle16.R1": {
+    "en": "6c3eed21",
+    "pl": "Nie potrafię wyobrazić sobie doskonałości. Jeśli coś robię, to z natury musi mieć wady. Taki już jestem i tak tworzyłem muzykę.[]Ale... nie umiem znaleźć w nas niczego niedoskonałego. To dla mnie nowość, ale chyba się przyzwyczaję."
+  },
+  "RNPC.Claude.Cycle16.R1a": {
+    "en": "8be2c772",
+    "pl": "Też tak myślę, XX. Oddałem ci całego siebie i wiem, że nigdy tego nie pożałuję."
+  },
+  "RNPC.Claude.Cycle16.R1b": {
+    "en": "78925e96",
+    "pl": "Nie to miałem na myśli, XX. Przepraszam, jeśli sprawiłem ci przykrość."
+  },
+  "RNPC.Claude.Cycle16.R2": {
+    "en": "4f7f5abd",
+    "pl": "Kiedyś po takich słowach mógłbym poczuć presję. Ale teraz czuję radość. Natchnienie. Chyba jeszcze nigdy w życiu nie czułem się tak dobrze.[]Ja też nie mogę się doczekać utworów, które skomponuję podczas naszego małżeństwa."
+  },
+  "RNPC.Claude.Cycle16.R2ab": {
+    "en": "bfdf4132",
+    "pl": "Heh, to dlatego jesteś ze mną? Żeby oglądać mnie w natchnieniu? Żartuję, oczywiście."
+  },
+  "RNPC.Claude.Cycle17.D": {
+    "en": "c110b3a3",
+    "pl": "Napisałem niedawno kawałek muzyki, moja muzo. Nie wiem, czy jest dobry, ale o dziwo nie przejmuję się jego jakością. Komponowanie po prostu sprawiło mi radość."
+  },
+  "RNPC.Claude.Cycle17.O1": {
+    "en": "4a307984",
+    "pl": "Komponowanie dla <i>przyjemności</i>?!"
+  },
+  "RNPC.Claude.Cycle17.O1a": {
+    "en": "74efc43d",
+    "pl": "Nie. Nie mam pojęcia!"
+  },
+  "RNPC.Claude.Cycle17.O1b": {
+    "en": "9f706e10",
+    "pl": "Hm. Masz nową poduszkę?"
+  },
+  "RNPC.Claude.Cycle17.O2": {
+    "en": "3ac799c2",
+    "pl": "Cieszę się, że zaczynasz bardziej cieszyć się życiem."
+  },
+  "RNPC.Claude.Cycle17.O2a": {
+    "en": "cc4790ef",
+    "pl": "Zawsze przy tobie będę, Claude."
+  },
+  "RNPC.Claude.Cycle17.O2b": {
+    "en": "536c0390",
+    "pl": "Nie przesadzaj tak."
+  },
+  "RNPC.Claude.Cycle17.R1": {
+    "en": "2328b2e6",
+    "pl": "Hehe, czy u mnie to naprawdę aż takie dziwne? Po prostu rozpiera mnie ostatnio szczęście, jakbym we wszystkim odnajdywał nową radość, nawet w muzyce.[]Nie wiesz przypadkiem dlaczego, moja muzo?"
+  },
+  "RNPC.Claude.Cycle17.R1ab": {
+    "en": "a77a8b12",
+    "pl": "XX, chyba nigdy nie zdołam ubrać w słowa tego, jak bardzo jestem z tobą szczęśliwy. Może będę musiał wyrazić to w nowym koncercie."
+  },
+  "RNPC.Claude.Cycle17.R2": {
+    "en": "cb1bf660",
+    "pl": "Zawdzięczam to tobie, moja muzo. Bez ciebie widziałbym przed sobą tylko tę samą, szarą przyszłość. Zawdzięczam ci wszystko."
+  },
+  "RNPC.Claude.Cycle17.R2a": {
+    "en": "1b13906f",
+    "pl": "Tak... tak się cieszę, że to słyszę, XX. Kocham cię."
+  },
+  "RNPC.Claude.Cycle17.R2b": {
+    "en": "1305c7a7",
+    "pl": "Wcale nie przesadziłem, XX. Naprawdę tyle dla mnie znaczysz. Czemu mi nie wierzysz?"
+  },
+  "RNPC.Claude.Cycle18.D": {
+    "en": "11c7a7c0",
+    "pl": "Myślę o tym, żeby spróbować czegoś... innego. Może wędkarstwa?"
+  },
+  "RNPC.Claude.Cycle18.O1": {
+    "en": "26d193b0",
+    "pl": "Nie do wiary, że chcesz spróbować czegoś, co nie jest muzyką."
+  },
+  "RNPC.Claude.Cycle18.O1a": {
+    "en": "7b7b5ecf",
+    "pl": "Ty z wędką? Prędzej mi kaktus na dłoni wyrośnie."
+  },
+  "RNPC.Claude.Cycle18.O1b": {
+    "en": "7f28f7b3",
+    "pl": "To wspaniale, że chcesz próbować nowych rzeczy."
+  },
+  "RNPC.Claude.Cycle18.O2": {
+    "en": "4a9f7d36",
+    "pl": "Spróbowanie czegoś nowego może pomóc ci w muzyce."
+  },
+  "RNPC.Claude.Cycle18.O2a": {
+    "en": "ed219029",
+    "pl": "Spróbuj. Nie zaszkodzi."
+  },
+  "RNPC.Claude.Cycle18.O2b": {
+    "en": "330b232c",
+    "pl": "Rób to, z czym ci dobrze."
+  },
+  "RNPC.Claude.Cycle18.R1": {
+    "en": "7083fa9a",
+    "pl": "Cóż, czuję się jak nowy człowiek. Nigdy nie przestanę mieć obsesji na punkcie muzyki, ale może czas poszerzyć horyzonty. Ty przecież ciągle robisz najróżniejsze rzeczy."
+  },
+  "RNPC.Claude.Cycle18.R1a": {
+    "en": "0d5eef4b",
+    "pl": "Liczyłem, że się ucieszysz. To... przykra niespodzianka."
+  },
+  "RNPC.Claude.Cycle18.R1b": {
+    "en": "d480be25",
+    "pl": "Wiedziałem, że się ucieszysz. Może to początek zupełnie nowego Claude'a. U twojego boku, moja muzo."
+  },
+  "RNPC.Claude.Cycle18.R2": {
+    "en": "b4b97335",
+    "pl": "Wiesz, jakiś czas temu rozmawiałem z Junem i mówił coś podobnego. Wtedy uznałem to za bzdury, ale odkąd cię znam, zastanawiam się..."
+  },
+  "RNPC.Claude.Cycle18.R2a": {
+    "en": "2ed74b01",
+    "pl": "Masz rację. Może to naprawdę pomoże. Przynajmniej będę mógł powiedzieć, że próbowałem, choćby po to, żeby ucieszyć Juna."
+  },
+  "RNPC.Claude.Cycle18.R2b": {
+    "en": "98162cc5",
+    "pl": "Bałem się, że będziesz mnie mocno namawiać. Miło, że nie stoisz mi z tym nad głową."
+  },
+  "RNPC.Claude.Cycle19.D": {
+    "en": "c35fc438",
+    "pl": "Tak dobrze się nam układa. Patrzę na inne rodziny w miasteczku i myślę sobie: może założymy własną? No wiesz, dziecko?"
+  },
+  "RNPC.Claude.Cycle19.R1": {
+    "en": "a3e4670a",
+    "pl": "Chciałem tylko sprawdzić, co o tym sądzisz, ale skoro masz <i>aż tyle</i> zapału, to... Na co czekamy, moja muzo?"
+  },
+  "RNPC.Claude.Cycle19.R2": {
+    "en": "d7e1b573",
+    "pl": "To była tylko taka myśl. Nie musimy robić niczego, na co nie masz ochoty."
+  },
+  "RNPC.Claude.CycleP10.D": {
+    "en": "57596157",
+    "pl": "Ostatnio dużo myślę o miłości. To dla mnie dziwne, jak ludziom to się właściwie udaje?"
+  },
+  "RNPC.Claude.CycleP10.O1": {
+    "en": "10718118",
+    "pl": "Skąd te myśli o miłości?"
+  },
+  "RNPC.Claude.CycleP10.O1a": {
+    "en": "4197d950",
+    "pl": "Chyba niektórym przychodzi to po prostu łatwiej."
+  },
+  "RNPC.Claude.CycleP10.O1b": {
+    "en": "2d75a95b",
+    "pl": "Wielu ludzi dorasta w przekonaniu, że się zakocha i weźmie ślub."
+  },
+  "RNPC.Claude.CycleP10.O2": {
+    "en": "3c3bf5f2",
+    "pl": "Nigdy nie chciałeś się zakochać?"
+  },
+  "RNPC.Claude.CycleP10.O2a": {
+    "en": "b4ef0d37",
+    "pl": "Nie zmuszaj się do spełniania oczekiwań, które nie są twoje."
+  },
+  "RNPC.Claude.CycleP10.O2b": {
+    "en": "3798d518",
+    "pl": "Pewnie nigdy porządnie nie szukałeś miłości."
+  },
+  "RNPC.Claude.CycleP10.R1": {
+    "en": "af9c34ed",
+    "pl": "Bo ja wiem. To po prostu dziwne. Zastanawiam się, czemu ludzie wydają się do tego stworzeni.[]Poznać się, pobrać, żyć pod jednym dachem. Takie rzeczy."
+  },
+  "RNPC.Claude.CycleP10.R1a": {
+    "en": "b4d1def4",
+    "pl": "Tak. Ale i tak to dziwne. Ciekawe, czy mnie też się to przydarzy i jak w ogóle miałbym do tego doprowadzić. To wszystko jest chyba takie ulotne."
+  },
+  "RNPC.Claude.CycleP10.R1b": {
+    "en": "844d62f5",
+    "pl": "Pewnie tak. Nigdy się nad tym zbytnio nie zastanawiałem, nawet jako dziecko, więc kiedy dorosłem, chyba też o tym nie myślałem.[]Dla większości ludzi to chyba takie oczywiste."
+  },
+  "RNPC.Claude.CycleP10.R2": {
+    "en": "03340674",
+    "pl": "Siebie przynajmniej nigdy w tym nie widziałem. Bywały chwile, gdy sądziłem, że może coś czuję, ale nic z tego nie wychodziło.[]Kiedy myślę o przyszłości, to głównie o swojej muzyce."
+  },
+  "RNPC.Claude.CycleP10.R2a": {
+    "en": "9efece01",
+    "pl": "Heh, dzięki. Dawno temu powiedziałem sobie coś podobnego, ale dobrze usłyszeć to od kogoś innego."
+  },
+  "RNPC.Claude.CycleP10.R2b": {
+    "en": "9e264478",
+    "pl": "Cóż... nie mylisz się. Pewnie nie szukałem, ale w twoich ustach brzmi to, jakby było w tym coś złego, XX."
+  },
+  "RNPC.Claude.CycleP11.D": {
+    "en": "ad382cf9",
+    "pl": "Trafiłem właśnie na starą recenzję mojego pierwszego koncertu. Krytyk napisał, że \"brakuje mu konkretnego natchnienia\".[]Heh, krytycy..."
+  },
+  "RNPC.Claude.CycleP11.O1": {
+    "en": "a29670c9",
+    "pl": "Zgadzasz się z tym, co napisał krytyk?"
+  },
+  "RNPC.Claude.CycleP11.O1a": {
+    "en": "fdd01f17",
+    "pl": "To dla kogo piszesz muzykę?"
+  },
+  "RNPC.Claude.CycleP11.O1b": {
+    "en": "358acdda",
+    "pl": "Nie obchodzi cię, czy ludziom podoba się twoja muzyka?"
+  },
+  "RNPC.Claude.CycleP11.O2": {
+    "en": "8fc11f03",
+    "pl": "Skąd masz taką starą recenzję?"
+  },
+  "RNPC.Claude.CycleP11.O2a": {
+    "en": "f87601f2",
+    "pl": "To naprawdę niesamowite, Claude!"
+  },
+  "RNPC.Claude.CycleP11.O2b": {
+    "en": "69811c4d",
+    "pl": "To niezdrowa obsesja."
+  },
+  "RNPC.Claude.CycleP11.R1": {
+    "en": "7e0beb5b",
+    "pl": "Niezbyt. Może miał rację, a może się mylił. Tak czy inaczej, nie piszę muzyki dla przyjemności innych."
+  },
+  "RNPC.Claude.CycleP11.R1ab": {
+    "en": "5a1023e1",
+    "pl": "Piszę muzykę dla siebie, XX. Cieszę się, jeśli komuś się podoba, ale nie jest to konieczne.[]Mam wrażenie, że gdybym próbował tworzyć specjalnie pod gust innych, tylko bym się ograniczał."
+  },
+  "RNPC.Claude.CycleP11.R2": {
+    "en": "91766597",
+    "pl": "Mój koncert jest sławny we wszystkich regionach kraju. Setki ludzi napisały, co o nim myślą.[]Czasem, gdy naprawdę rozpamiętuję przeszłość, wracam do tego, co ludzie o nim mówili."
+  },
+  "RNPC.Claude.CycleP11.R2a": {
+    "en": "43231466",
+    "pl": "Tak. Jak mówiłem, był sławny we wszystkich regionach. Jedni piszą, że go uwielbiają, inni, że go nienawidzą.[]Ani jedno, ani drugie mnie nie rusza, ale ciekawe, że ktoś przejmuje się moją muzyką na tyle, by jej nienawidzić."
+  },
+  "RNPC.Claude.CycleP11.R2b": {
+    "en": "1bcfb949",
+    "pl": "Jeśli czegoś nigdy nie zrobię, to nie dam się ograniczyć cudzą opinią. Mogę czytać stare recenzje, ile tylko zechcę."
+  },
+  "RNPC.Claude.CycleP12.D": {
+    "en": "8da55e33",
+    "pl": "Bardzo staram się o tym nie myśleć, ale nie mogę się pozbyć wrażenia, że szczyt mam już za sobą."
+  },
+  "RNPC.Claude.CycleP12.O1": {
+    "en": "fba19df0",
+    "pl": "A co było twoim \"szczytem\"?"
+  },
+  "RNPC.Claude.CycleP12.O1a": {
+    "en": "2d69d8e4",
+    "pl": "Jeśli dalej będziesz komponować, znów tam dotrzesz."
+  },
+  "RNPC.Claude.CycleP12.O1b": {
+    "en": "c0636c50",
+    "pl": "Nigdy więcej nie dotrzesz na szczyt, jeśli dalej będziesz taki zgorzkniały."
+  },
+  "RNPC.Claude.CycleP12.O2": {
+    "en": "f3c7f1c6",
+    "pl": "Czemu tak się martwisz?"
+  },
+  "RNPC.Claude.CycleP12.O2a": {
+    "en": "522d3b88",
+    "pl": "Cała twoja muzyka jest świetna, nie rozmyślaj o tym tyle."
+  },
+  "RNPC.Claude.CycleP12.O2b": {
+    "en": "0c92078f",
+    "pl": "Możesz się wreszcie odprężyć?"
+  },
+  "RNPC.Claude.CycleP12.R1": {
+    "en": "761086a5",
+    "pl": "Oczywiście mój koncert. Napisałem go, gdy byłem o wiele młodszy, to był debiut w mojej karierze kompozytora.[]To był łabędzi śpiew, który rozległ się przed narodzinami, a nie przed śmiercią. Mam wrażenie, że już nigdy mu nie dorównam."
+  },
+  "RNPC.Claude.CycleP12.R1a": {
+    "en": "af38636f",
+    "pl": "Naprawdę tak myślisz, XX? Trudno mi to sobie wyobrazić, ale twoje wsparcie bardzo mnie inspiruje... Dzięki."
+  },
+  "RNPC.Claude.CycleP12.R1b": {
+    "en": "d26f27dd",
+    "pl": "W moją muzykę wkładam każde uczucie, dobre czy złe. Nie tobie o tym decydować."
+  },
+  "RNPC.Claude.CycleP12.R2": {
+    "en": "79b7a006",
+    "pl": "Skoro jako kompozytor osiągnąłem już swój szczyt, to nie mogę przestać się zastanawiać, czy komponowanie czegokolwiek jeszcze ma sens.[]Możliwe, że tylko dramatyzuję, ale i tak się martwię."
+  },
+  "RNPC.Claude.CycleP12.R2a": {
+    "en": "d5798e56",
+    "pl": "Cieszę się, że tak uważasz, ale to mój osobisty kłopot. Nie martw się tym, dobrze?"
+  },
+  "RNPC.Claude.CycleP12.R2b": {
+    "en": "55ca9027",
+    "pl": "Och, chyba naprawdę zanudzam cię swoimi kłopotami. Zupełnie nie miałem takiego zamiaru."
+  },
+  "RNPC.Claude.CycleP13.D": {
+    "en": "0c4e1a31",
+    "pl": "Hej, XX. Jak tam, eee, rosną nasiona?"
+  },
+  "RNPC.Claude.CycleP13.O1": {
+    "en": "688c2e2c",
+    "pl": "Czemu pytasz o moje nasiona?"
+  },
+  "RNPC.Claude.CycleP13.O1a": {
+    "en": "45d97e20",
+    "pl": "Doceniam starania."
+  },
+  "RNPC.Claude.CycleP13.O1b": {
+    "en": "f48ffe11",
+    "pl": "Taa, może od teraz trzymaj się muzyki."
+  },
+  "RNPC.Claude.CycleP13.O2": {
+    "en": "cb3012ef",
+    "pl": "Załóż własny ogród!"
+  },
+  "RNPC.Claude.CycleP13.O2a": {
+    "en": "c3e6b648",
+    "pl": "Mogę ci kiedyś pokazać, co i jak."
+  },
+  "RNPC.Claude.CycleP13.O2b": {
+    "en": "631113e8",
+    "pl": "Może ogrodnictwo nie jest dla każdego."
+  },
+  "RNPC.Claude.CycleP13.R1": {
+    "en": "ab00f71e",
+    "pl": "Heh, to była kiepska próba pogawędki, wiem. Ale ostatnio tyle rozmawiamy. Chciałem spróbować zapytać cię o coś związanego z farmą.[]...Tylko nagle dotarło do mnie, że nic o tym nie wiem. Mam wyrzuty sumienia, bo ty tyle rozmawiasz ze mną o mojej muzyce."
+  },
+  "RNPC.Claude.CycleP13.R1a": {
+    "en": "3687a28b",
+    "pl": "Nigdy nie byłem dobry w zawieraniu przyjaźni, XX. Ale chcę spróbować to zmienić. Więc dzięki, że doceniasz moje starania."
+  },
+  "RNPC.Claude.CycleP13.R1b": {
+    "en": "d20f9e63",
+    "pl": "Jak na ciebie to wyjątkowo szorstkie, XX. Skoro tak myślisz, zapomnij o tym."
+  },
+  "RNPC.Claude.CycleP13.R2": {
+    "en": "3f887a90",
+    "pl": "Chyba nie umiałbym zrobić czegoś takiego. Co ja bym tam w ogóle uprawiał? Kwiaty? Ziemniaki?"
+  },
+  "RNPC.Claude.CycleP13.R2a": {
+    "en": "53dd7dc6",
+    "pl": "To... ciekawa propozycja, ale sam nie wiem. Lubię trzymać się tego, co znam, ale doceniam ofertę."
+  },
+  "RNPC.Claude.CycleP13.R2b": {
+    "en": "826a48bc",
+    "pl": "To prawda. Nigdy nie nadawałem się na rolnika, jeśli nie jest to aż nazbyt oczywiste."
+  },
+  "RNPC.Claude.CycleP14.D": {
+    "en": "898b74f0",
+    "pl": "Hej. Co u ciebie? Ja się ostatnio trochę nudzę."
+  },
+  "RNPC.Claude.CycleP14.O1": {
+    "en": "60e215f1",
+    "pl": "Czemu się nudzisz?"
+  },
+  "RNPC.Claude.CycleP14.O1a": {
+    "en": "1b3fabe7",
+    "pl": "Co robisz, żeby znaleźć natchnienie?"
+  },
+  "RNPC.Claude.CycleP14.O1b": {
+    "en": "bef8eb2c",
+    "pl": "Komponowanie musi zajmować ci dużo czasu."
+  },
+  "RNPC.Claude.CycleP14.O2": {
+    "en": "e5e08494",
+    "pl": "Znajdź sobie jeszcze jakieś hobby."
+  },
+  "RNPC.Claude.CycleP14.O2a": {
+    "en": "4627002b",
+    "pl": "Racja. Znajdź sobie hobby!"
+  },
+  "RNPC.Claude.CycleP14.O2b": {
+    "en": "aa437d63",
+    "pl": "No bo to przecież tylko hobby."
+  },
+  "RNPC.Claude.CycleP14.R1": {
+    "en": "ab7adc60",
+    "pl": "Chyba nudzę się wtedy, gdy brak mi natchnienia. Utknąłem ze swoją muzyką, a nie ma nic gorszego niż na wpół ukończone dzieło. Albo je skończę, albo o nim zapominam."
+  },
+  "RNPC.Claude.CycleP14.R1a": {
+    "en": "853bb34d",
+    "pl": "Czasem słucham płyt. Gdybym umiał przywołać natchnienie na zawołanie, wszystko byłoby o wiele prostsze. Ale to tak nie działa."
+  },
+  "RNPC.Claude.CycleP14.R1b": {
+    "en": "58e90fef",
+    "pl": "To zależy, jak długo uda mi się utrzymać natchnienie. Gdybym umiał przywołać je na zawołanie, wszystko byłoby o wiele prostsze. Ale to tak nie działa."
+  },
+  "RNPC.Claude.CycleP14.R2": {
+    "en": "9fff5b95",
+    "pl": "Jak to \"jeszcze jakieś\" hobby, XX? Uważasz, że moja muzyka to hobby? Muzyka to całe moje życie, nigdy nie była hobby."
+  },
+  "RNPC.Claude.CycleP14.R2a": {
+    "en": "67c8a5a6",
+    "pl": "Hobby, co? Chyba nigdy nie próbowałem robić czegoś poza muzyką. Ale może to trochę uśmierzy tę piekielną nudę. Przynajmniej mam o czym myśleć. Dzięki."
+  },
+  "RNPC.Claude.CycleP14.R2b": {
+    "en": "e187d188",
+    "pl": "Wcale nie, XX. Ale po co ja się w ogóle tłumaczę? Pójdę po prostu cierpieć z nudów gdzie indziej."
+  },
+  "RNPC.Claude.CycleP15.D": {
+    "en": "247c67e8",
+    "pl": "Lucia poprosiła mnie, żebym skomponował \"hymn miasteczka\" dla Sun Haven. Wolałbym odmówić, ale wyglądała na bardzo przejętą."
+  },
+  "RNPC.Claude.CycleP15.O1": {
+    "en": "355fd6d4",
+    "pl": "Nie chcesz skomponować hymnu dla Sun Haven?"
+  },
+  "RNPC.Claude.CycleP15.O1a": {
+    "en": "f951877e",
+    "pl": "Kręcisz na to nosem."
+  },
+  "RNPC.Claude.CycleP15.O1b": {
+    "en": "7f0f6665",
+    "pl": "Poproś Lucię, żeby wyjaśniła, czego chce."
+  },
+  "RNPC.Claude.CycleP15.O2": {
+    "en": "546d0941",
+    "pl": "Skoro Lucia prosiła cię osobiście, to na pewno bardzo jej na tym zależy."
+  },
+  "RNPC.Claude.CycleP15.O2a": {
+    "en": "139540c5",
+    "pl": "Jeśli nie masz natchnienia, to i tak nie wyszłoby z tego nic dobrego."
+  },
+  "RNPC.Claude.CycleP15.O2b": {
+    "en": "081f0d43",
+    "pl": "Lucia cię prosi, więc naprawdę spróbuj."
+  },
+  "RNPC.Claude.CycleP15.R1": {
+    "en": "689a2e9e",
+    "pl": "Nieszczególnie. To uroczy pomysł, ale po prostu nie wiem, czego Lucia by oczekiwała. Mam wrażenie, że to skazane na porażkę."
+  },
+  "RNPC.Claude.CycleP15.R1a": {
+    "en": "3147a0a1",
+    "pl": "Trudno. Nazywaj to, jak chcesz, po prostu tak czuję."
+  },
+  "RNPC.Claude.CycleP15.R1b": {
+    "en": "7b9d1cb0",
+    "pl": "Tak, to jedna z możliwości. Oczywiście jeśli naprawdę mam spełnić tę prośbę. Chyba mogę przynajmniej zapytać, czego dokładnie ode mnie chce."
+  },
+  "RNPC.Claude.CycleP15.R2": {
+    "en": "9db8b02c",
+    "pl": "Zależy. Dużo mówiła o \"dumie z Sun Haven\" i tak dalej. Lubię mieszkać w Sun Haven, ale nie bardzo widzę siebie komponującego na jego cześć."
+  },
+  "RNPC.Claude.CycleP15.R2a": {
+    "en": "0180264a",
+    "pl": "Dobrze, że znasz mnie na tyle, by rozumieć, że nie umiem tworzyć muzyki na siłę. Będę musiał wyjaśnić to Lucii, kiedy znów się zobaczymy."
+  },
+  "RNPC.Claude.CycleP15.R2b": {
+    "en": "6238114a",
+    "pl": "Nie mogę po prostu zmusić się do pisania muzyki, XX. To tak nie działa."
+  },
+  "RNPC.Claude.Dating.Accept": {
+    "en": "1000bf17",
+    "pl": "Zaczynałem się zastanawiać, czy chcesz ze mną chodzić. Chyba odnalazłem w tobie swoją muzę, XX. Oczywiście, że będę twoim chłopakiem."
+  },
+  "RNPC.Claude.Dating.Decline": {
+    "en": "0f45cc03",
+    "pl": "Hę? Nie znam cię wystarczająco dobrze.[]<i>(Aby Claude zgodził się z tobą chodzić, musisz mieć u niego 10 serc!)</i>"
+  },
+  "RNPC.Claude.GR.Birthday.00": {
+    "en": "34e946f3",
+    "pl": "Nie będę kłamać, to rozczarowujący prezent. I to w moje urodziny? No trudno."
+  },
+  "RNPC.Claude.GR.Birthday.01": {
+    "en": "9063d7c6",
+    "pl": "Niezły prezent urodzinowy. Dzięki."
+  },
+  "RNPC.Claude.GR.Birthday.02": {
+    "en": "b113336d",
+    "pl": "Na moje urodziny? Podoba mi się. Dzięki."
+  },
+  "RNPC.Claude.GR.Birthday.03": {
+    "en": "aeac58ba",
+    "pl": "Skąd wiesz, że mam urodziny, XX? To... naprawdę miłe, dzięki."
+  },
+  "RNPC.Claude.GR.Dislike.00": {
+    "en": "73d03e38",
+    "pl": "ITEM? Następnym razem lepiej się nie trudź."
+  },
+  "RNPC.Claude.GR.Good.00": {
+    "en": "1af77ec8",
+    "pl": "ITEM, i to dla mnie? Cóż... dzięki."
+  },
+  "RNPC.Claude.GR.Like.00": {
+    "en": "b485681d",
+    "pl": "ITEM, dobra rzecz. Dzięki, XX."
+  },
+  "RNPC.Claude.GR.Love.00": {
+    "en": "70b2a2e2",
+    "pl": "ITEM... Dzięki za cały trud, żeby mi to zdobyć. Mówię szczerze."
+  },
+  "RNPC.Claude.GR.Unique.00": {
+    "en": "5b6a9bc4",
+    "pl": "Nie wiem, jak komukolwiek przechodzi to przez gardło. Nie, dzięki."
+  },
+  "RNPC.Claude.GR.Unique.01": {
+    "en": "eccd6b84",
+    "pl": "Przydałby mi się drugi gramofon, ale widzę, że mam to z głowy. Dzięki."
+  },
+  "RNPC.Claude.GR.Unique.02": {
+    "en": "5ab86118",
+    "pl": "Dobrym pomidorem nie pogardzę. Dzięki, XX."
+  },
+  "RNPC.Claude.GR.Unique.03": {
+    "en": "3854550d",
+    "pl": "Spaghetti zawsze było dla mnie trochę za 'ciężkie'... ale nie powiem 'nie'. Dzięki."
+  },
+  "RNPC.Claude.GR.Unique.04": {
+    "en": "606f79ef",
+    "pl": "Jabłkowy placek? Z cynamonem? Hmm... dzięki, XX."
+  },
+  "RNPC.Claude.GR.Unique.05": {
+    "en": "ea896496",
+    "pl": "Pachnie... bosko. Skąd wiesz, że lubię taką zupę? Dzięki."
+  },
+  "RNPC.Claude.GR.Unique.06": {
+    "en": "f078bbe5",
+    "pl": "Zupa pomidorowa? Tak, właściwie to z chęcią zjem. Dzięki, XX. Przyznaję, to naprawdę miły prezent."
+  },
+  "RNPC.Claude.GR.Unique.07": {
+    "en": "e016f36b",
+    "pl": "Czyli pamiętasz, co? Heh, nie będę narzekać. Dzięki, XX."
+  },
+  "RNPC.Claude.GR.Unique.08": {
+    "en": "90e9698a",
+    "pl": "Czosnek? Absolutnie nie."
+  },
+  "RNPC.Claude.GR.Unique.09": {
+    "en": "d60f6ad2",
+    "pl": "Po co ty...? Nieważne. Chyba wezmę go z powrotem."
+  },
+  "RNPC.Claude.GR.Unique.10": {
+    "en": "44b31171",
+    "pl": "Dałem ci to nie bez powodu... nieważne. To bez znaczenia."
+  },
+  "RNPC.Claude.GR.Unique.11": {
+    "en": "16ba7ed5",
+    "pl": "Nie podoba ci się ta muzyka? Rozumiem..."
+  },
+  "RNPC.Claude.GR.Unique.12": {
+    "en": "e9e800ec",
+    "pl": "Czy to mój utwór z Festiwalu Muzyki? Heh... dzięki, XX. Skoro chciało ci się go nagrywać, to chyba mogę go zatrzymać."
+  },
+  "RNPC.Claude.GR.Unique.13": {
+    "en": "59802ce4",
+    "pl": "Zaraz... to jest-... OOSH'A WIXLIASHA! O'AJ'LOZA, O'AJ'LOZA, <color=#880808>O'AJ'LOZZZAAAAAA</color>!!!! RAAAA!![]...Ja... Hm. Chyba chcę to zatrzymać. Głosy... Muszę słyszeć głosy."
+  },
+  "RNPC.Claude.GR.Unique.14": {
+    "en": "a6599317",
+    "pl": "Hm, z Wielkiego Miasta, prawda? Naprawdę ładne, dziękuję."
+  },
+  "RNPC.Claude.Likes": {
+    "en": "4a0e6d2a",
+    "pl": "Sok pomidorowy, zupa pomidorowa, sałatka pomidorowa, chleb pomidorowy, jabłkowy placek, spaghetti, wampirza pirania, wampirza kałamarnica, płyty, bukiet z czerwonej róży i bukiet niebieskich róż"
+  },
+  "RNPC.Claude.MLP": {
+    "en": "fb0e32ff",
+    "pl": "Mikstura, XX? Mam ją wypić? Skoro tak mówisz.[]<i>Claude wypija miksturę... i zapomina o całym waszym związku!</i>[]Trochę obrzydliwe. Jeśli będziesz mi dawać więcej takich rzeczy, może będę musiał przemyśleć tę naszą przyjaźń."
+  },
+  "RNPC.Claude.MLP.Married": {
+    "en": "e2015d3d",
+    "pl": "Mikstura, XX? Mam ją wypić? Skoro tak mówisz.[]<i>Claude wypija miksturę... i zapomina o całym waszym małżeństwie!</i>[]No, to było trochę obrzydliwe. Ale dzięki za poczęstunek. Słuchaj, nie wiesz może, czemu noszę tę obrączkę?"
+  },
+  "RNPC.Claude.OL.Dating1": {
+    "en": "2847ab70",
+    "pl": "Nathaniel mówi, że chodzę sprężystym krokiem. Chyba faktycznie czuję się ostatnio trochę lepiej."
+  },
+  "RNPC.Claude.OL.Dating2": {
+    "en": "bd28f3f8",
+    "pl": "Hej, XX. Dla ciebie zawsze mam chwilę."
+  },
+  "RNPC.Claude.OL.Dating3": {
+    "en": "95c4b166",
+    "pl": "Nigdy nie sądziłem, że znajdę kogoś takiego jak ty, XX."
+  },
+  "RNPC.Claude.OL.Dating4": {
+    "en": "2d585892",
+    "pl": "Twój widok budzi we mnie iskrę, której nie spodziewałem się nigdy uchwycić."
+  },
+  "RNPC.Claude.OL.Dating5": {
+    "en": "6da15e9d",
+    "pl": "Za każdym razem, gdy rozmawiamy, słyszę muzykę, XX. Cudowny duet."
+  },
+  "RNPC.Claude.OL.Fall1": {
+    "en": "898a9367",
+    "pl": "Z północy wieją chłodne wiatry. Czuję w nich zimę."
+  },
+  "RNPC.Claude.OL.Fall2": {
+    "en": "9b32ec18",
+    "pl": "Liście zmieniają się z porą roku, tak jak melodia nabiera z czasem kształtu. Och, wybacz. Myślałem na głos."
+  },
+  "RNPC.Claude.OL.Fall3": {
+    "en": "6a06e51b",
+    "pl": "Ten szelest liści... tak mnie rozprasza."
+  },
+  "RNPC.Claude.OL.Fall4": {
+    "en": "1359b6d7",
+    "pl": "Jesień to czas zbiorów. Na farmie to pewnie ważna pora, co?"
+  },
+  "RNPC.Claude.OL.Fall5": {
+    "en": "c62bdeca",
+    "pl": "Tak? Potrzebujesz czegoś?"
+  },
+  "RNPC.Claude.OL.Intro1": {
+    "en": "15f42655",
+    "pl": "Nie mam nastroju do rozmowy, dzięki. Dużo mi chodzi po głowie."
+  },
+  "RNPC.Claude.OL.Intro2": {
+    "en": "be65d026",
+    "pl": "Wybacz, co mówisz? Byłem we własnym świecie."
+  },
+  "RNPC.Claude.OL.MarriedFall1": {
+    "en": "e7c77210",
+    "pl": "Pory roku przychodzą i odchodzą, ale my będziemy trwać wiecznie."
+  },
+  "RNPC.Claude.OL.MarriedFall2": {
+    "en": "e954325a",
+    "pl": "Świat wokół nas się zmienia, ale moja miłość do ciebie zawsze pozostanie taka sama."
+  },
+  "RNPC.Claude.OL.MarriedFall3": {
+    "en": "7ca9e5b8",
+    "pl": "Jeśli szuka się muzycznego natchnienia, mało co dorówna spacerowi po jesiennym lesie. Oczywiście poza byciem z tobą."
+  },
+  "RNPC.Claude.OL.MarriedFall4": {
+    "en": "bcef1c3a",
+    "pl": "Ciekawe, czy drzewa boli to, że liście zmieniają kolor. Heh, przepraszam, XX. Przy tobie łatwo się zamyślić."
+  },
+  "RNPC.Claude.OL.MarriedFall5": {
+    "en": "caf4af1a",
+    "pl": "Natura zwalnia, a ja czuję, że wciąż tylko przyspieszam."
+  },
+  "RNPC.Claude.OL.MarriedSpring1": {
+    "en": "29636465",
+    "pl": "Jak się dziś masz, moja muzo?"
+  },
+  "RNPC.Claude.OL.MarriedSpring2": {
+    "en": "4a2801c9",
+    "pl": "Dzięki tobie poznałem szczęście, o jakim nawet mi się nie śniło, XX."
+  },
+  "RNPC.Claude.OL.MarriedSpring3": {
+    "en": "9886b57b",
+    "pl": "Wszystko wydaje mi się takie złote i nowe. To twoja zasługa."
+  },
+  "RNPC.Claude.OL.MarriedSpring4": {
+    "en": "4653e0dc",
+    "pl": "Jak tam praca, moja miłości?"
+  },
+  "RNPC.Claude.OL.MarriedSpring5": {
+    "en": "c05fd189",
+    "pl": "Za to niewyczerpane źródło natchnienia będę ci dozgonnie wdzięczny."
+  },
+  "RNPC.Claude.OL.MarriedSpring6": {
+    "en": "857d36cd",
+    "pl": "Niech sobie wiosna więdnie i gnije, nic mnie to nie obchodzi. Potrzebuję tylko ciebie."
+  },
+  "RNPC.Claude.OL.MarriedSpring7": {
+    "en": "fdcc1a36",
+    "pl": "Zima minęła, a ja jestem z tobą. Czuję się niemal... rozpalony na nowo."
+  },
+  "RNPC.Claude.OL.MarriedSummer1": {
+    "en": "85e35053",
+    "pl": "Letni upał jest ledwie letni w porównaniu z żarem naszej miłości, XX."
+  },
+  "RNPC.Claude.OL.MarriedSummer2": {
+    "en": "c2dc6211",
+    "pl": "Witaj, moja muzo. Chcesz czegoś?"
+  },
+  "RNPC.Claude.OL.MarriedSummer3": {
+    "en": "481c2044",
+    "pl": "Chętnie się zatrzymam i porozmawiam."
+  },
+  "RNPC.Claude.OL.MarriedSummer4": {
+    "en": "40fd23a9",
+    "pl": "Letnie słońce mniej męczy, kiedy jestem z tobą, XX."
+  },
+  "RNPC.Claude.OL.MarriedSummer5": {
+    "en": "04bc38cd",
+    "pl": "Nic w <i>moim</i> życiu nie świeci jaśniej od ciebie, XX."
+  },
+  "RNPC.Claude.OL.MarriedWinter1": {
+    "en": "4b47ccec",
+    "pl": "Lucia na pewno będzie mnie męczyć, żebym przyszedł w tym roku na Festiwal Zimowy. Takie życie."
+  },
+  "RNPC.Claude.OL.MarriedWinter2": {
+    "en": "0e1e4768",
+    "pl": "Spokojny śnieg idealnie dopełnia twoje towarzystwo, XX, moje kochanie."
+  },
+  "RNPC.Claude.OL.MarriedWinter3": {
+    "en": "842de0a6",
+    "pl": "Mam nadzieję, że zimowy śnieg nie utrudnia ci zbytnio życia na farmie."
+  },
+  "RNPC.Claude.OL.MarriedWinter4": {
+    "en": "65be83b3",
+    "pl": "Nie martw się o mnie, moja muzo. Zimno nie dokucza mi tak jak innym."
+  },
+  "RNPC.Claude.OL.MarriedWinter5": {
+    "en": "414ab6fe",
+    "pl": "Chociaż raz mam za co dziękować w tym sezonie. Oczywiście za ciebie."
+  },
+  "RNPC.Claude.OL.Platonic1": {
+    "en": "bd2411d7",
+    "pl": "Dobrze ci się wiedzie, XX?"
+  },
+  "RNPC.Claude.OL.Platonic2": {
+    "en": "0e851c9d",
+    "pl": "Mam trochę pracy, ale miło cię widzieć."
+  },
+  "RNPC.Claude.OL.Platonic3": {
+    "en": "8230eddc",
+    "pl": "Dobrze mieć przyjaźń taką jak twoja, XX. Mało kto naprawdę mnie rozumie."
+  },
+  "RNPC.Claude.OL.Platonic4": {
+    "en": "3b35d481",
+    "pl": "Śmiało wpadaj czasem w odwiedziny. Mój dom pomieści nas oboje."
+  },
+  "RNPC.Claude.OL.Platonic5": {
+    "en": "b04e1f9a",
+    "pl": "Mam się dziś dobrze. Dzięki, że wpadasz, XX."
+  },
+  "RNPC.Claude.OL.Spring1": {
+    "en": "9721d7b6",
+    "pl": "Wybacz, mam sporo pracy."
+  },
+  "RNPC.Claude.OL.Spring2": {
+    "en": "e616631f",
+    "pl": "Czemu wszyscy koniecznie chcą ze mną rozmawiać, kiedy wychodzę z domu?"
+  },
+  "RNPC.Claude.OL.Spring3": {
+    "en": "ff0820a0",
+    "pl": "...Hm? Och, chyba nie dosłyszałem. Myślałem o interludium w utworze, który piszę."
+  },
+  "RNPC.Claude.OL.Spring4": {
+    "en": "8a68946c",
+    "pl": "Nie, dzięki, nie jestem teraz zbyt rozmowny."
+  },
+  "RNPC.Claude.OL.Spring5": {
+    "en": "f16da962",
+    "pl": "Po prostu nie mam teraz ochoty na rozmowę."
+  },
+  "RNPC.Claude.OL.Spring6": {
+    "en": "19813d2f",
+    "pl": "Hm. Wiosną przebywanie poza domem wcale nie jest dla mnie dużo znośniejsze."
+  },
+  "RNPC.Claude.OL.Spring7": {
+    "en": "79d91d39",
+    "pl": "Robi się gorąco. Chyba nie idzie już lato, co?"
+  },
+  "RNPC.Claude.OL.Summer1": {
+    "en": "1a6196ea",
+    "pl": "Nie przepadam za imprezami w Sun Haven... ale Festiwal Muzyki to wyjątek."
+  },
+  "RNPC.Claude.OL.Summer2": {
+    "en": "94438361",
+    "pl": "Latem jest za dużo słońca. Wolałbym, żeby było go... mniej."
+  },
+  "RNPC.Claude.OL.Summer3": {
+    "en": "ce183659",
+    "pl": "Hm? Och, wybacz. Chyba cię nie zauważyłem."
+  },
+  "RNPC.Claude.OL.Summer4": {
+    "en": "6a8e229c",
+    "pl": "Nie mam nic przeciwko słońcu. Po prostu wolę co innego, to wszystko."
+  },
+  "RNPC.Claude.OL.Summer5": {
+    "en": "6b739fe2",
+    "pl": "Żyjemy tak różnie, że pewnie nie będziemy się zbyt często widywać."
+  },
+  "RNPC.Claude.OL.Winter1": {
+    "en": "b1ec8404",
+    "pl": "W nietkniętym śniegu jest łagodne piękno. Warto dla niego znieść zimno."
+  },
+  "RNPC.Claude.OL.Winter2": {
+    "en": "bbadefc3",
+    "pl": "Czas obdarowywania? Bo ja wiem. Dla mnie to po prostu głupie."
+  },
+  "RNPC.Claude.OL.Winter3": {
+    "en": "324b15a0",
+    "pl": "Nie opłaca mi się ogrzewać całego domu. Kiedy ja w ogóle mam więcej niż paru gości naraz?"
+  },
+  "RNPC.Claude.OL.Winter4": {
+    "en": "06040509",
+    "pl": "Podobno nie ma dwóch takich samych płatków śniegu, a przecież jest ich tak wiele. Jak to możliwe?"
+  },
+  "RNPC.Claude.OL.Winter5": {
+    "en": "6e292b91",
+    "pl": "Trochę za zimno na rozmowy, nie sądzisz?"
+  }
+}
