@@ -1,0 +1,518 @@
+{
+  "PathToNelvari1.D01": {
+    "en": "0df502e9",
+    "pl": "Znowu po ten tekst z Nel'Vari? Lucia powiadomiła mnie, że masz jej wyraźną zgodę, i niestety nie bardzo mogę się z nią spierać.[]Dobra, pójdę po książkę i będziesz móc rzucić na nią okiem."
+  },
+  "PathToNelvari1.D02": {
+    "en": "4db5d542",
+    "pl": "Tak, tak. W końcu to moja praca.[]...Dobra, proszę. Uff, ona <i>naprawdę</i> jest stara. Zobaczmy, co tu jest napisane."
+  },
+  "PathToNelvari1.D03": {
+    "en": "9ef2a58b",
+    "pl": "Ktoś tu jest niecierpliwy, co? Udam, że to dlatego, że tak bardzo lubisz czytać.[]...Dobra, proszę. Uff, ona <i>naprawdę</i> jest stara. Zobaczmy, co tu jest napisane."
+  },
+  "PathToNelvari1.D04": {
+    "en": "a1966f17",
+    "pl": "...No tak, nie rozumiem z tej książki ani słowa. A ty?"
+  },
+  "PathToNelvari1.D05": {
+    "en": "01f7d593",
+    "pl": "To nie \"bełkot\", tylko słowa... co prawda w innym języku. Wygląda na to, że cały ten trud poszedł na książkę, której żadne z nas nie umie przeczytać. Heh, czy to nie zabawne?"
+  },
+  "PathToNelvari1.D06": {
+    "en": "15de450f",
+    "pl": "Można się było domyślić. No cóż, wygląda na to, że cały ten trud poszedł na książkę, której żadne z nas nie umie przeczytać. Heh, czy to nie zabawne?"
+  },
+  "PathToNelvari1.D07": {
+    "en": "65aedae3",
+    "pl": "No, mnie to bawi."
+  },
+  "PathToNelvari1.D08": {
+    "en": "6953ed3a",
+    "pl": "Dobra, nie rwij sobie włosów z głowy. Nie mam pojęcia, co tu napisano, ale znam pewnego Elfa, który mieszka w Sun Haven. Prawie zawsze siedzi w karczmie i pije.[]Na pewno nie jest z Nel'Vari ani nic w tym stylu, ale może go znajdziesz i sprawdzisz, czy coś z tego zrozumie. Przynajmniej warto spróbować."
+  },
+  "PathToNelvari1.O01A": {
+    "en": "30ee0347",
+    "pl": "Dziękuję, Amando."
+  },
+  "PathToNelvari1.O01B": {
+    "en": "51122e19",
+    "pl": "Tylko szybko."
+  },
+  "PathToNelvari1.O04A": {
+    "en": "b2056bf2",
+    "pl": "Wygląda na bełkot."
+  },
+  "PathToNelvari1.O04B": {
+    "en": "0de26ed1",
+    "pl": "Nie mam pojęcia, co to znaczy."
+  },
+  "PathToNelvari1.O07": {
+    "en": "69fdd480",
+    "pl": "Naprawdę muszę wiedzieć, co jest w tej książce."
+  },
+  "PathToNelvari1.O08": {
+    "en": "b18d2eb7",
+    "pl": "Porozmawiam z nim."
+  },
+  "PathToNelvari10.D01": {
+    "en": "9b0f79da",
+    "pl": "Spróbuj, jeśli chcesz... ale jego sen jest głęboki..."
+  },
+  "PathToNelvari10.D02": {
+    "en": "7dd091fa",
+    "pl": "Ktoś obcy...? Dlaczego stajesz przede mną?"
+  },
+  "PathToNelvari10.D03": {
+    "en": "2be448c7",
+    "pl": "Hmm, więc wiesz o Nel'Vari? Leży na końcu tej ścieżki... ale przejść może tylko przyjaciel lasu. Czy jesteś przyjacielem?"
+  },
+  "PathToNelvari10.D04": {
+    "en": "86f05572",
+    "pl": "Może tak, a może nie...[]Czy jesteś <i>przyjacielem</i> Nel'Vari? Skąd las ma wiedzieć, że przychodzisz w pokoju? Jak możesz... tego dowieść?"
+  },
+  "PathToNelvari10.D05": {
+    "en": "db254699",
+    "pl": "Powiedz mi... kim jesteś naprawdę."
+  },
+  "PathToNelvari10.D06": {
+    "en": "e6200acf",
+    "pl": "Uprawiasz ziemię? Hm, to dobrze... Ty uprawiasz ziemię, a ja jestem strażnikiem... Strzegę tej ścieżki.[]Czego szuka w Nel'Vari ktoś, kto uprawia ziemię?"
+  },
+  "PathToNelvari10.D07": {
+    "en": "ac7beef5",
+    "pl": "Jestem strażnikiem i strzegę tej ścieżki.[]Czego szukasz w Nel'Vari?"
+  },
+  "PathToNelvari10.D08": {
+    "en": "f4d0ae1d",
+    "pl": "Smoczyca Świata... Nivara. Spoczywa w swoim sanktuarium w Nel'Vari. Ujrzeć ją może tylko prawdziwy przyjaciel Elfów."
+  },
+  "PathToNelvari10.D09": {
+    "en": "edb43139",
+    "pl": "To... trudne pytanie. Mój przyjaciel zawsze dostrzegał drugą stronę, ale on śpi... uśpiony i milczący."
+  },
+  "PathToNelvari10.D10": {
+    "en": "bad651dd",
+    "pl": "Jesteśmy z drzew. Stworzyły nas Elfy z Nel'Vari. Napędza nas mana... ale tak mało jej już zostało... Mój przyjaciel nie miał many. Musiał... zasnąć.[]Bez niego nie słyszę już głosów drzew. Jestem... sam."
+  },
+  "PathToNelvari10.D11": {
+    "en": "c7d415f6",
+    "pl": "Nie... Nie sądzę, że możesz. A może?"
+  },
+  "PathToNelvari10.O02": {
+    "en": "1a7fe948",
+    "pl": "Szukam miasta Nel'Vari. Czy to ty strzeżesz wejścia?"
+  },
+  "PathToNelvari10.O03": {
+    "en": "f1748c89",
+    "pl": "Mam na imię XX. Przysyła mnie Elios, Smok Słońca."
+  },
+  "PathToNelvari10.O04": {
+    "en": "35b6fe58",
+    "pl": "Jak mam dowieść, że Nel'Vari może mi ufać?"
+  },
+  "PathToNelvari10.O05A": {
+    "en": "5467aa2c",
+    "pl": "Mam na imię XX i prowadzę farmę."
+  },
+  "PathToNelvari10.O05B": {
+    "en": "1ae97d28",
+    "pl": "A kim <i>ty</i> jesteś?"
+  },
+  "PathToNelvari10.O07": {
+    "en": "f1c6490b",
+    "pl": "Przychodzę, by uczyć się u Smoczycy Świata."
+  },
+  "PathToNelvari10.O08": {
+    "en": "267fe949",
+    "pl": "Wciąż mi nie ufasz?"
+  },
+  "PathToNelvari10.O09": {
+    "en": "553d408f",
+    "pl": "Śpi?"
+  },
+  "PathToNelvari10.O10": {
+    "en": "c8761513",
+    "pl": "Rozumiem. Może zdołam pomóc twojemu przyjacielowi."
+  },
+  "PathToNelvari10.O11": {
+    "en": "0a5b901a",
+    "pl": "Zaraz się przekonamy."
+  },
+  "PathToNelvari11.D01": {
+    "en": "c36d5458",
+    "pl": "Imponujący wysiłek, ale chyba się nie udało... Jego sen jest zbyt głęboki."
+  },
+  "PathToNelvari11.D02": {
+    "en": "9b927bbc",
+    "pl": "Nie śpię. Już znów nie śpię."
+  },
+  "PathToNelvari11.D03": {
+    "en": "730be365",
+    "pl": "Ulmusie... przyjacielu. Przebudziłeś się?"
+  },
+  "PathToNelvari11.D04": {
+    "en": "1448c678",
+    "pl": "W rzeczy samej. Ktoś... dał mi manę. Kto?"
+  },
+  "PathToNelvari11.D05": {
+    "en": "fd3cc65f",
+    "pl": "Ta osoba, tutaj... XX."
+  },
+  "PathToNelvari11.D06": {
+    "en": "6276dbbe",
+    "pl": "To tobie zawdzięczam manę, \"XX\"? Dziękuję... nieznajoma duszo."
+  },
+  "PathToNelvari11.D07": {
+    "en": "faf73b9c",
+    "pl": "Ulmusie, przyjacielu, potrzebne jest twoje spojrzenie. XX szuka drogi do Nel'Vari."
+  },
+  "PathToNelvari11.D08": {
+    "en": "6ae890b8",
+    "pl": "Ach... Inna perspektywa.[]Każde drzewo widzi świat tylko z jednej strony... Lecz prawda leży w wielu spojrzeniach. Hmm..."
+  },
+  "PathToNelvari11.D09": {
+    "en": "056ffc24",
+    "pl": "Czy przepuścimy XX?"
+  },
+  "PathToNelvari11.D10": {
+    "en": "49a9bc1e",
+    "pl": "Tylko prawdziwy przyjaciel lasu oddałby własną manę, by obdarzyć nią kogoś innego. XX, jesteś przyjacielem lasu."
+  },
+  "PathToNelvari11.D11": {
+    "en": "33966761",
+    "pl": "Możesz przejść. Natychmiast powiadomię starszego."
+  },
+  "PathToNelvari11.O01": {
+    "en": "36340074",
+    "pl": "Chyba się poruszył."
+  },
+  "PathToNelvari11.O09A": {
+    "en": "abda52bf",
+    "pl": "Naprawdę wciąż mi nie wierzysz?"
+  },
+  "PathToNelvari11.O09B": {
+    "en": "72eb0525",
+    "pl": "Proszę, przepuśćcie mnie."
+  },
+  "PathToNelvari11.O10A": {
+    "en": "d4790a74",
+    "pl": "Czyli mogę przejść?"
+  },
+  "PathToNelvari11.O10B": {
+    "en": "e01074b9",
+    "pl": "Czy to znaczy, że mogę przejść?"
+  },
+  "PathToNelvari2.D01": {
+    "en": "9d38ac7e",
+    "pl": "*hik*... Hę? To ty? Coś czuję, że nie przychodzisz na pogaduszki. Co mogę dla ciebie zrobić?"
+  },
+  "PathToNelvari2.D02": {
+    "en": "f99dc268",
+    "pl": "Heh, <i>*hik*</i>. Trochę to zuchwałe. Myślisz, że skoro jestem Elfem, to mówię po nelvariańsku?[]Ty też masz w sobie elfią krew, nie? To czemu nie mówisz po nelvariańsku, hę? My, Elfy, mamy wiele różnych kultur, a Nelvarianie różnią się od reszty najbardziej, jak się da.[]Żyją na uboczu i trzymają się \"starych obyczajów\", ot co. A ja? Moja rodzina pochodzi z cichej wioski rybackiej pod samym Wielkim Miastem, heh.[]Chcę powiedzieć tyle, że nie mogę ci <i>*hik*</i> pomóc."
+  },
+  "PathToNelvari2.D03": {
+    "en": "f5c8bc90",
+    "pl": "Heh, <i>*hik*</i>. Trochę to zuchwałe. Myślisz, że skoro jestem Elfem, to mówię po nelvariańsku, co?[]A ty znasz wszystkie języki swojej rasy? Każda rasa ma różne kultury, a Nelvarianie różnią się od reszty najbardziej, jak się da.[]Żyją na uboczu i trzymają się \"starych obyczajów\", ot co. A ja? Moja rodzina pochodzi z cichej wioski rybackiej pod samym Wielkim Miastem, heh.[]Chcę powiedzieć tyle, że nie mogę ci <i>*hik*</i> pomóc."
+  },
+  "PathToNelvari2.O01A": {
+    "en": "11060a90",
+    "pl": "Potrzebuję przetłumaczyć nelvariański tekst. Pomożesz mi?"
+  },
+  "PathToNelvari2.O01B": {
+    "en": "dd7b003f",
+    "pl": "Mówisz po nelvariańsku, prawda?"
+  },
+  "PathToNelvari2.O03": {
+    "en": "aca08d30",
+    "pl": "Przepraszam za kłopot."
+  },
+  "PathToNelvari3.D01": {
+    "en": "3be9e408",
+    "pl": "Przepraszam, ale <i>co</i>?! Nie dość, że <color=#39CCFF>Kamień Języków</color> naprawdę <i>istnieje</i>, to jeszcze Anne zamierza go <i>sprzedać</i>?![]...Przepraszam, XX. Daj mi tylko... chwilę, żebym to sobie poukładała.[]...[]Ach, nieważne. Zobaczmy, czy ten magiczny kamień naprawdę działa."
+  },
+  "PathToNelvari3.D02": {
+    "en": "54ca1655",
+    "pl": "No, skoro wiemy już przynajmniej, <i>co</i> tu jest napisane, może ktoś nam to objaśni? Ja bym znowu porozmawiała z Edwinem, może wie, co to znaczy.[]Nie żeby trzeba było mnie słuchać."
+  },
+  "PathToNelvari3.O02": {
+    "en": "7fd5a3f2",
+    "pl": "To chyba moja najlepsza szansa."
+  },
+  "PathToNelvari3.V01": {
+    "en": "66872509",
+    "pl": "W swoim łóżku nasionko złóż,"
+  },
+  "PathToNelvari3.V02": {
+    "en": "a412b60f",
+    "pl": "Niech w twej głowie sen rośnie już."
+  },
+  "PathToNelvari3.V03": {
+    "en": "ca7a16ea",
+    "pl": "W żyznej ziemi zaśnij, gdy zmrok,"
+  },
+  "PathToNelvari3.V04": {
+    "en": "a01c6548",
+    "pl": "Listki zwiń i w korę się włóż."
+  },
+  "PathToNelvari4.D01": {
+    "en": "73c9ef32",
+    "pl": "Co takiego, skarbie? Edwin naprawdę namówił cię, żeby spłacić za niego rachunek? No, nie będę wtykać nosa w cudze sprawy ani nic takiego.[]Mnie obchodzi tylko, żeby ten rachunek był spłacony. Jeśli ty to zrobisz, to mnie wszystko jedno!"
+  },
+  "PathToNelvari4.D02": {
+    "en": "b3b90cb2",
+    "pl": "No więc widzisz, złotko... Nie chodzi o to, \"ile\" jest winien, tylko \"co\" jest winien...[]Kiedy Edwin otwierał u nas rachunek, obiecał, że zamiast płacić monetami, wyhoduje dla nas wyjątkowe <color=#39CCFF>elfie winogrona</color>."
+  },
+  "PathToNelvari4.D03": {
+    "en": "3e8287af",
+    "pl": "Zgadza się, winogrona. Chciałam spróbować robić własny sok! A zrobić go z wyjątkowych elfich winogron, to dopiero byłoby coś.[]Niestety, odkąd otworzył rachunek, Edwin nie wyhodował dla mnie ani jednej winorośli! Ty znasz się na uprawie... więc może ty się tym zajmiesz.[]Mnie tam bez różnicy, kto je wyhoduje. Ja po prostu chcę moje winogrona!"
+  },
+  "PathToNelvari4.O01A": {
+    "en": "8b211a2a",
+    "pl": "Ile jest winien?"
+  },
+  "PathToNelvari4.O01B": {
+    "en": "55a1d7ca",
+    "pl": "Zdobędę złoto, bez obaw."
+  },
+  "PathToNelvari4.O02A": {
+    "en": "96177a8b",
+    "pl": "Elfie winogrona?"
+  },
+  "PathToNelvari4.O02B": {
+    "en": "fdf851d2",
+    "pl": "To znaczy, że nie mogę zapłacić monetami?"
+  },
+  "PathToNelvari4.O03A": {
+    "en": "c60ffbc0",
+    "pl": "Zobaczę, co da się zrobić."
+  },
+  "PathToNelvari4.O03B": {
+    "en": "fdad7c13",
+    "pl": "Porozmawiam z Edwinem."
+  },
+  "PathToNelvari5.D01": {
+    "en": "f133dbf2",
+    "pl": "<i>*hik*</i>. No witaj. Niech zgadnę: masz więcej winogron, niż zdołasz unieść, i można już spłacić rachunek?"
+  },
+  "PathToNelvari5.D02": {
+    "en": "2e122418",
+    "pl": "Hę? Doprawdy? <i>*hik*</i>. No wiesz, jak tak teraz myślę... tym winogronom trzeba czegoś więcej niż wody. Trzeba je jeszcze <i>nasycić manierami</i>."
+  },
+  "PathToNelvari5.D03": {
+    "en": "97df9157",
+    "pl": "No tak, przecież mówię! Manierami![]To dlatego nie mogę wyhodować tych paskud! Myślałem, że skoro całe miasteczko mówi o tobie i tym twoim wymyślnym \"błogosławieństwie Smoka Słońca\", to będziesz wiedzieć, co robić...[]Ale cóż, takie jest życie, nie?[]Czyli chcesz się nauczyć nasycania manierą? Może ta Arcymistrzyni, Arcymagla czy jak jej tam... no wiesz...[]Ta rudowłosa? Jeśli ktoś może ci pomóc <i>*hik*</i> to na pewno ona. A na pewno nie ja, heh..."
+  },
+  "PathToNelvari5.O01": {
+    "en": "f33c44e8",
+    "pl": "Zasadzone winogrona uschły. Co się stało?"
+  },
+  "PathToNelvari5.O02": {
+    "en": "f6cca0e6",
+    "pl": "Chyba chodzi ci o \"manę\"?"
+  },
+  "PathToNelvari5.O03": {
+    "en": "451c3760",
+    "pl": "W takim razie zobaczę, czy Lucia mi pomoże."
+  },
+  "PathToNelvari6.D01": {
+    "en": "77fe5784",
+    "pl": "Po prostu spróbuj, XX. Potrafisz, wiem o tym."
+  },
+  "PathToNelvari6.D02": {
+    "en": "572ef3c2",
+    "pl": "Witaj, XX. Możemy zaczynać lekcję o nasycaniu maną?"
+  },
+  "PathToNelvari6.D03": {
+    "en": "f6c05331",
+    "pl": "Nie ma o czym mówić, XX! Pomagam ci, żeby twoja pomoc pomogła mi pomóc Sun Haven. Hihi, rozumiesz?"
+  },
+  "PathToNelvari6.D04": {
+    "en": "4469647c",
+    "pl": "Podoba mi się twój zapał, XX. Przypomina mi wielu dawnych przywódców Sun Haven."
+  },
+  "PathToNelvari6.D05": {
+    "en": "ec42495c",
+    "pl": "Zacznijmy więc tak...[]Mana istnieje w każdej żywej istocie. W każdej roślinie i zwierzęciu, nawet w nas! Ilekroć rzucasz zaklęcie albo używasz magii, czerpiesz z many, którą masz w sobie.[]Czy na razie to jasne?[]Otóż gdy rzucasz zaklęcie, wydobywasz z siebie manę i uwalniasz ją w postaci wybranego zaklęcia."
+  },
+  "PathToNelvari6.D06": {
+    "en": "434c2de6",
+    "pl": "Tylko nie rozmyślaj o tym za bardzo. Mana to naturalna część wszystkiego, a dla takich jak my to przedłużenie samej naszej istoty.[]Hihi, przepraszam. Mam nadzieję, że dobrze to tłumaczę. Próbuję sobie przypomnieć, co mówił mi dziadek, kiedy mnie szkolił."
+  },
+  "PathToNelvari6.D07": {
+    "en": "421ceddf",
+    "pl": "Spróbuj się rozluźnić, XX. Wiem, że świetnie ci pójdzie.[]Nasycanie maną wyobraź sobie jak rzucanie zaklęcia... tylko bez uwalniania energii na końcu. Zamiast tego wydobądź z siebie manę i ją zatrzymaj.[]...[]Życie jest gąbką, a mana wodą... Więc gdy wydobędziesz manę, życie wokół ciebie samo ją wchłonie."
+  },
+  "PathToNelvari6.D08": {
+    "en": "03a5237a",
+    "pl": "Dziękuję za słowa otuchy, XX. Dziadek zostawił po sobie ogromną wiedzę, którą zamierzam przekazywać dalej.[]Nasycanie maną wyobraź sobie jak rzucanie zaklęcia... tylko bez uwalniania energii na końcu. Zamiast tego wydobądź z siebie manę i ją zatrzymaj.[]...[]Życie jest gąbką, a mana wodą... Więc gdy wydobędziesz manę, życie wokół ciebie samo ją wchłonie."
+  },
+  "PathToNelvari6.D09": {
+    "en": "fb18c3ea",
+    "pl": "Tak myślałam, że to może być trudne do zrozumienia. Nic nie szkodzi, XX. Chyba łatwiej to pojmiesz, jeśli po prostu spróbujesz.[]Widzisz ten kwiat w doniczce? Dawno już zwiędnął, ale maną możesz go ożywić."
+  },
+  "PathToNelvari6.D10": {
+    "en": "80a32f6a",
+    "pl": "Spróbuj skupić manę i nasycić nią tę roślinę. Wiem, że to bardzo szerokie pojęcie, ale pomyśl o tym jak o płynnym ruchu przy prostej czynności... takiej jak machnięcie toporem albo naciśnięcie guzika.[] Uwierz mi, poznasz, jeśli się uda. A teraz skup się, XX."
+  },
+  "PathToNelvari6.O02A": {
+    "en": "629ede0f",
+    "pl": "Dzięki, że mi pomagasz."
+  },
+  "PathToNelvari6.O05B": {
+    "en": "e427ab79",
+    "pl": "To... chyba ma sens."
+  },
+  "PathToNelvari6.O06A": {
+    "en": "eb3f6e17",
+    "pl": "Postaram się pilnie uczyć."
+  },
+  "PathToNelvari6.O06B": {
+    "en": "b1e1e684",
+    "pl": "Świetnie ci idzie."
+  },
+  "PathToNelvari6.O08A": {
+    "en": "e8269b4e",
+    "pl": "Trochę się gubię."
+  },
+  "PathToNelvari6.O08B": {
+    "en": "2f38724d",
+    "pl": "Chyba nie do końca rozumiem."
+  },
+  "PathToNelvari7.D01": {
+    "en": "6784f780",
+    "pl": "Łał... udało się. I to tak szybko. Chyba nie powinnam się dziwić, ale nic na to nie poradzę. Świetna robota, XX!"
+  },
+  "PathToNelvari7.D02": {
+    "en": "80dd7aed",
+    "pl": "W zasadzie tak. Nasycanie maną to jednak coś więcej niż zwykła czynność. To dzielenie się energią i życiem. Przynajmniej tak mówił mój dziadek.[]I miał rację: mana to energia! Jeśli zaczyna ci jej brakować, najlepiej coś zjeść.[]Więc jeśli planujesz zużyć dużo many, weź ze sobą sporo jedzenia. Zdarzyło ci się widzieć, jak grupa magów rzuca zaklęcie, a potem robi przerwę na przekąskę? Ile potem jest brudnych talerzy! Hihi.[]...[]I jeszcze jedno: pojedyncze nasycenie nie zabierze ci dużo many, ale pamiętaj, że kilka kolejnych bardzo szybko się sumuje.[]Gdybym miała oszacować, ile energii pochłania jedno nasycenie, powiedziałabym, że... <color=#39CCFF>\"5\" many</color>. Czy to wszystko jasne?"
+  },
+  "PathToNelvari7.D03": {
+    "en": "5dc7c846",
+    "pl": "Doskonale. Proszę, chcę ci dać te <color=#39CCFF>mikstury many</color>! Pomogą ci uzupełniać manę na bieżąco. Mnie bardzo się przydały, gdy uczyłam się nasycania. Powodzenia."
+  },
+  "PathToNelvari7.O01": {
+    "en": "352f05d6",
+    "pl": "I to wszystko?"
+  },
+  "PathToNelvari7.O02": {
+    "en": "29177997",
+    "pl": "Chyba już wiem, jak to się robi."
+  },
+  "PathToNelvari7.O03": {
+    "en": "eb32bb5b",
+    "pl": "Dziękuję, Lucio."
+  },
+  "PathToNelvari8.D01": {
+    "en": "2c187e8e",
+    "pl": "Hę? To znowu ty? Słuchaj, miałem trochę w czubie, kiedy mówiłem ci o tych winogronach. Wiem, że tak naprawdę nie da się ich wyhodować, ja tylko...[]...Zaraz, <i>naprawdę</i> wyrosły? Chyba... się myliłem. Wygląda na to, że plotki z karczmy o tobie <i>naprawdę</i> są prawdziwe.[]No cóż, umowa to umowa. To spłaca mój rachunek, więc chyba mam u ciebie dług.[]Ale prawda jest taka, że ten wiersz... naprawdę nic nie znaczy. To zwykły elfi wierszyk."
+  },
+  "PathToNelvari8.D02": {
+    "en": "6f369324",
+    "pl": "No, nie wszystko na marne.[]Wiem, że Nelvarianie otaczają czcią pradawne obyczaje Elfów i więź z naturą. Do ich miasta wejdą tylko ci, którzy to rozumieją.[]A jeśli coś dowodzi, że masz tę więź z naturą, to na pewno nie jakiś wierszyk na dobranoc, tylko to, że umiesz wyhodować takie winogrona.[]Tak... założę się, że cię wpuszczą, bez dwóch zdań."
+  },
+  "PathToNelvari8.D03": {
+    "en": "891fddea",
+    "pl": "Ha, widzisz? Głowa do góry. Dobra robota.[]A teraz ruszaj na poszukiwanie pradawnego zaginionego miasta Elfów z Nel'Vari. A ja... Ja chyba otworzę nowy rachunek, heh..."
+  },
+  "PathToNelvari8.O01A": {
+    "en": "30c45eb1",
+    "pl": "Nie rozumiem, w czym mi to pomoże."
+  },
+  "PathToNelvari8.O01B": {
+    "en": "9f966d8c",
+    "pl": "Czyli to wszystko na nic?"
+  },
+  "PathToNelvari8.O02A": {
+    "en": "444f7dd4",
+    "pl": "Cieszę się, że to słyszę."
+  },
+  "PathToNelvari8.O02B": {
+    "en": "709832cf",
+    "pl": "To chyba ma sens."
+  },
+  "PathToNelvari8.O03": {
+    "en": "8270bac9",
+    "pl": "No to chyba dzięki."
+  },
+  "PathToNelvari9.D01": {
+    "en": "0f8f0257",
+    "pl": "Ach, XX, już jesteś. Dziękuję, że przychodzisz!"
+  },
+  "PathToNelvari9.D02": {
+    "en": "5347a7e2",
+    "pl": "Witaj, XX. Ja też się cieszę, że cię widzę."
+  },
+  "PathToNelvari9.D03": {
+    "en": "c79685c8",
+    "pl": "Nie chcę zabierać ci zbyt wiele czasu, XX. Chciałam ci tylko wyrazić uznanie, zanim wyruszysz na poszukiwanie Nel'Vari.[]Sun Haven już bardzo wiele ci zawdzięcza i wiem, że to jeszcze nie koniec. W dowód wdzięczności przyjmij, proszę, ten podarunek w imieniu całego Sun Haven."
+  },
+  "PathToNelvari9.D04": {
+    "en": "2c4535f4",
+    "pl": "Na tę pieczęć rzuciłam zaklęcie, które pomoże ci w nasycaniu maną. No, bez skromności! Należy ci się."
+  },
+  "PathToNelvari9.D05": {
+    "en": "205f8d8e",
+    "pl": "Wygląda na to, że bardzo dbasz o bezpieczeństwo Sun Haven, XX. Dziękuję ci ja i wszyscy, którzy są dziś w koszarach... i poza koszarami też. Czyli... nie tylko ja i Lucia. -ekhem-.[]...I, yyy, skoro nie wiedziałem, że będą prezenty... "
+  },
+  "PathToNelvari9.D07": {
+    "en": "4d236853",
+    "pl": "Nathaniel, chyba nie trzeba..."
+  },
+  "PathToNelvari9.D08": {
+    "en": "94e720ad",
+    "pl": "Ach! Są!"
+  },
+  "PathToNelvari9.D09": {
+    "en": "5c1c223c",
+    "pl": "Proszę, przyjmij te żołnierskie buty w imieniu Straży Sun Haven! Są doskonałe na długie marsze, w żadnych innych nigdzie nie dojdziesz szybciej!"
+  },
+  "PathToNelvari9.D10": {
+    "en": "1eeca108",
+    "pl": "XX, robisz coś, czego nie dokonał jeszcze nikt w historii Sun Haven. Pamiętaj tylko, żeby na siebie uważać. Zachodnie lasy nie są dobrze zbadane ani naniesione na mapy i nikt nie wie na pewno, co cię tam może spotkać."
+  },
+  "PathToNelvari9.D11": {
+    "en": "eaa10250",
+    "pl": "Kilku moich ludzi było na zwiadzie w zachodnich lasach. Mówili, że drzewa przybierają tam dziwne, jaskrawe barwy, a na wietrze czuć czyjąś osobliwą obecność.[]Jak dla mnie trochę to upiorne, więc zachowaj zimną krew, gdy będziesz szukać tych Elfów!"
+  },
+  "PathToNelvari9.D12": {
+    "en": "3e064e23",
+    "pl": "Nie będę cię dłużej zatrzymywać, XX. Przed tobą na pewno bardzo długa droga."
+  },
+  "PathToNelvari9.D13": {
+    "en": "81a93eba",
+    "pl": "Powiedziałam już wszystko, co trzeba. Powodzenia, XX."
+  },
+  "PathToNelvari9.O02A": {
+    "en": "b4088143",
+    "pl": "O co chodzi, Lucio?"
+  },
+  "PathToNelvari9.O02B": {
+    "en": "e8a9f42b",
+    "pl": "Witajcie oboje."
+  },
+  "PathToNelvari9.O11A": {
+    "en": "ea5611dd",
+    "pl": "Dziękuję wam obojgu."
+  },
+  "PathToNelvari9.O11B": {
+    "en": "26291d80",
+    "pl": "Dam z siebie wszystko!"
+  },
+  "PathToNelvari9.O13": {
+    "en": "d25b51dd",
+    "pl": "Ruszam na poszukiwanie Nel'Vari!"
+  },
+  "NPC.Solon.Cycle00.D": {
+    "en": "901d8f65",
+    "pl": "To ty bierzesz tę ziemię? Hm. Na oko za mało krzepy."
+  },
+  "NPC.Solon.Cycle00.O1": {
+    "en": "a640af4d",
+    "pl": "...Dzięki? Mam na imię XX."
+  },
+  "NPC.Solon.Cycle00.R1": {
+    "en": "b6361ba9",
+    "pl": "Miło mi. Jestem Solon. Jak będziesz potrzebować nowego sprzętu, przychodź prosto do mnie."
+  }
+}

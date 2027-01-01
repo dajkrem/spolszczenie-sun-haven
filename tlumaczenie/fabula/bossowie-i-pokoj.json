@@ -1,0 +1,1918 @@
+{
+  "BlossomIntro.D1": {
+    "en": "f8c92db1",
+    "pl": "Cześć!! Czy czujesz więź z energiami Sun Haven?"
+  },
+  "BlossomIntro.D2": {
+    "en": "95368657",
+    "pl": "Mam na imię Blossom! Handluję za bardzo, bardzo szczególną walutę, na którą mogą liczyć tylko najbardziej utalentowani i błogosławieni!"
+  },
+  "BlossomIntro.D3": {
+    "en": "aa076a55",
+    "pl": "Podczas wędrówek możesz czasem trafić na <color=#39CCFF>specjalne żetony pór roku</color>. Każdy żeton <color=#39CCFF>pasuje do pory roku, w której go znajdziesz</color>, tak samo jak moje stoisko![]Za żetony dam ci wyjątkowe rzeczy. Jeśli więc jakieś znajdziesz, pamiętaj, żeby przynieść je na moje śliczne sezonowe stoisko!"
+  },
+  "BlossomIntro.D4": {
+    "en": "59112eb5",
+    "pl": "Zgadza się! Rozstawiłam się w Sun Haven, bo pełno tu magicznej energii i ludzi! Uznałam, że jeśli gdzieś mam znaleźć to, czego szukam, to właśnie tutaj."
+  },
+  "BlossomIntro.D5": {
+    "en": "623eb676",
+    "pl": "Ooo, dobre pytanie! Najprościej mówiąc, to ucieleśnienie pór roku. Kiedy energia planety przenika do świata, powstają z niej bardzo szczególne rodzaje rudy![]Czasem taka ruda przejmuje cechy pory roku, w której powstała... i <color=#39CCFF>tworzy się żeton pory roku</color>! Proste, co?"
+  },
+  "BlossomIntro.O1": {
+    "en": "0ba67002",
+    "pl": "Przepraszam... kim jesteś?"
+  },
+  "BlossomIntro.O2": {
+    "en": "8b742c36",
+    "pl": "Aha..."
+  },
+  "BlossomIntro.O3": {
+    "en": "24863917",
+    "pl": "Czyli handlujesz?"
+  },
+  "BlossomIntro.O5A": {
+    "en": "958d83b5",
+    "pl": "Tak... bardzo proste..."
+  },
+  "BlossomIntro.O5B": {
+    "en": "acdb79a9",
+    "pl": "To co sprzedajesz?"
+  },
+  "BossCraftingBundleReward.D01": {
+    "en": "43656313",
+    "pl": "Hnng!! Masz moje jedzonko?! Dawaj!!"
+  },
+  "BossCraftingBundleReward.D02": {
+    "en": "c8595cb9",
+    "pl": "Mmmmm!![]Mm, tak. Wykwintne rzemiosło... drewno tutejsze, hodowane tradycyjnie w częstym wiosennym słońcu...[]...Słoje delikatnie rozpływają się na języku i zostawiają po sobie niemal orzechowy smak, niczym tęskne wspomnienie dawno utraconej miłości..."
+  },
+  "BossCraftingBundleReward.D03": {
+    "en": "79682c03",
+    "pl": "Mówię... że niezłe!! Ale ja chcę <i>WIĘCEJ</i>! Dawaj więcej, więcej, więcej!!!"
+  },
+  "BossCraftingBundleReward.D04": {
+    "en": "00c0ab84",
+    "pl": "Teraz chcę... hnnngg... <color=#39CCFF>drewnianą szafę</color>, <color=#39CCFF>stół rzemieślniczy</color> i <color=#39CCFF>sztalugę malarską</color>! Dawaj, dawaj! Szybko! Bo ci wszystko oszlamię!"
+  },
+  "BossCraftingBundleReward.D05": {
+    "en": "aa3e4046",
+    "pl": "No już! Za długo! Robię się głodny... i strasznie OŚLIZGŁY!"
+  },
+  "BossCraftingBundleReward.D06": {
+    "en": "407b0081",
+    "pl": "Mmm, mmm!!! Niezłe, ale następnym razem spróbuj z lakierem!"
+  },
+  "BossCraftingBundleReward.D07": {
+    "en": "106be1ae",
+    "pl": "Najedzony? Hnnnnngg!! Nie! Chcę więcej!"
+  },
+  "BossCraftingBundleReward.D08": {
+    "en": "f010f278",
+    "pl": "Daj mi <color=#39CCFF>łóżko</color>! Natychmiast! Pospiesz się!"
+  },
+  "BossCraftingBundleReward.D09": {
+    "en": "97550223",
+    "pl": "Hnnnnnggggg!! Ale się najadłem! Nie zmieszczę... już ani kęsa..."
+  },
+  "BossCraftingBundleReward.D10": {
+    "en": "b2e2816b",
+    "pl": "Hnng. Dobre robisz jedzonko. Przepraszam, że tak niegrzecznie... to głód przeze mnie mówił. Aha, i przepraszam za bałagan![]Ty nie szlam, ale i tak cię lubię."
+  },
+  "BossCraftingBundleReward.D11": {
+    "en": "6b6f3497",
+    "pl": "Może kiedyś wrócę! Po więcej pysznego jedzonka! A ty ćwicz, jak mnie nie będzie!"
+  },
+  "BossCraftingBundleReward.O01": {
+    "en": "639e0cd8",
+    "pl": "Yyy... smacz..."
+  },
+  "BossCraftingBundleReward.O02": {
+    "en": "9243dc68",
+    "pl": "...Przepraszam, że co?"
+  },
+  "BossCraftingBundleReward.O03A": {
+    "en": "34b3b76a",
+    "pl": "Czego jeszcze chcesz?"
+  },
+  "BossCraftingBundleReward.O03B": {
+    "en": "bde108dc",
+    "pl": "Ech, dalej ci mało?"
+  },
+  "BossCraftingBundleReward.O04": {
+    "en": "992d727b",
+    "pl": "Cierpliwości! Zaraz wracam!"
+  },
+  "BossCraftingBundleReward.O05": {
+    "en": "b7f70d7b",
+    "pl": "Proszę, wcinaj!"
+  },
+  "BossCraftingBundleReward.O06": {
+    "en": "4d752302",
+    "pl": "Już najedzony?"
+  },
+  "BossCraftingBundleReward.O07A": {
+    "en": "2cc6854d",
+    "pl": "Czego chcesz teraz?"
+  },
+  "BossCraftingBundleReward.O07B": {
+    "en": "8071cc0a",
+    "pl": "To chyba jakieś żarty."
+  },
+  "BossCraftingBundleReward.O08": {
+    "en": "5e0917be",
+    "pl": "Zaraz wracam."
+  },
+  "BossCraftingBundleReward.O09A": {
+    "en": "7ecee1f3",
+    "pl": "Czy to znaczy, że już koniec?"
+  },
+  "BossCraftingBundleReward.O09B": {
+    "en": "eee888b8",
+    "pl": "Świetnie, to może sobie pójdziesz?"
+  },
+  "BossCraftingBundleReward.O10A": {
+    "en": "44ada19d",
+    "pl": "Dzięki, panie Szlamie!"
+  },
+  "BossCraftingBundleReward.O10B": {
+    "en": "e1a86c21",
+    "pl": "Idziesz już?"
+  },
+  "BossCraftingBundleReward.O11A": {
+    "en": "8368d6ac",
+    "pl": "Jasne... będę ćwiczyć."
+  },
+  "BossCraftingBundleReward.O11B": {
+    "en": "1f32b677",
+    "pl": "Aaalbo trzymaj się z dala od mojej farmy!"
+  },
+  "BossCraftingIntro.D1": {
+    "en": "1724ec08",
+    "pl": "Hnng, hej! Ty! Ty robisz jedzonko! Jestem <b>głooodny</b>!"
+  },
+  "BossCraftingIntro.D2": {
+    "en": "b4f963fa",
+    "pl": "Chcę jeść! Jeść! JEŚĆ!!"
+  },
+  "BossCraftingIntro.D3": {
+    "en": "b8a7be77",
+    "pl": "Nie! Nie pójdę, dopóki mi nie dasz jeść! Jeść! JEŚĆ!"
+  },
+  "BossCraftingIntro.D4": {
+    "en": "b4e93962",
+    "pl": "BossCraftingIntroCutscene"
+  },
+  "BossCraftingIntro.D5": {
+    "en": "21cbb45e",
+    "pl": "Hnng!! Krzesła, stoły, półki!! Dawaj, dawaj! Głodny jestem! Dawaj... BO JAK NIE!"
+  },
+  "BossCraftingIntro.D6": {
+    "en": "ea88bc82",
+    "pl": "Bo... bo... bo jak nie... hnng...[]<i>Szlamowy potwór łamie sobie głowę (czy szlamy mają głowy??), ale nijak nie może wymyślić, czym by ci tu zagrozić...</i>"
+  },
+  "BossCraftingIntro.D7": {
+    "en": "c751a308",
+    "pl": "Hnng!! Nakarm mnie, bo cię oszlamię! Całą farmę ci oszlamię! Więc dawaj, bo jak nie!!"
+  },
+  "BossCraftingIntro.D8": {
+    "en": "f22e72a3",
+    "pl": "<color=#39CCFF>2 drewniane stoły</color>, <color=#39CCFF>4 proste drewniane krzesła</color> i <color=#39CCFF>30 drewnianych płotków</color>! No już! Dawaj! Albo będzie szlam!"
+  },
+  "BossCraftingIntro.O1A": {
+    "en": "e2036863",
+    "pl": "Czego właściwie chcesz?"
+  },
+  "BossCraftingIntro.O1B": {
+    "en": "66b7b1fb",
+    "pl": "Cześć! Możesz natychmiast opuścić moją farmę!?"
+  },
+  "BossCraftingIntro.O3": {
+    "en": "35ce093d",
+    "pl": "Dobra... Może być chleb albo jakieś jabłka?"
+  },
+  "BossCraftingIntro.O4A": {
+    "en": "80988ba5",
+    "pl": "I to chcesz zjeść?"
+  },
+  "BossCraftingIntro.O4B": {
+    "en": "d1931cf7",
+    "pl": "O, to w sumie całkiem rozsądne... ZARAZ, CO?!"
+  },
+  "BossCraftingIntro.O5": {
+    "en": "bde6e66f",
+    "pl": "Bo jak nie, to co?"
+  },
+  "BossCraftingIntro.O7A": {
+    "en": "6fbec808",
+    "pl": "Rany, dobra..."
+  },
+  "BossCraftingIntro.O7B": {
+    "en": "f8d6dcee",
+    "pl": "Gorszy jesteś niż ten od chwastów..."
+  },
+  "BossCraftingIntro.O8": {
+    "en": "06363d7f",
+    "pl": "No to idę chyba do stołu meblarskiego."
+  },
+  "BossCraftingMorning.D1": {
+    "en": "65060ad4",
+    "pl": "Hrrrggh!! Taaaki głoooodny! Nie ignoruj mnie! No już! Nakarm mnie! TAKIEGO szlamu mam więcej!"
+  },
+  "BossCraftingMorning.D2": {
+    "en": "bb51570c",
+    "pl": "Hrrrggh!! Taki <i>głodny</i>! Dawaj, <i>dawaj</i>!"
+  },
+  "BossFishingCannon.D01": {
+    "en": "8b862f2a",
+    "pl": "Dobra robota, XX! Powinno wystarczyć! Ładujmy te ryby bomby do armaty!"
+  },
+  "BossFishingCannon.D02": {
+    "en": "8fab05ed",
+    "pl": "Jeszcze nie... Niech podpłynie trochę bliżej..."
+  },
+  "BossFishingCannon.D03": {
+    "en": "5a1f4370",
+    "pl": "...TERAZ!!"
+  },
+  "BossFishingCannon.D04": {
+    "en": "0962ccf3",
+    "pl": "To za mój szczęśliwy haczyk!"
+  },
+  "BossFishingCannon.D05": {
+    "en": "228035c9",
+    "pl": "No pewnie, że tak. Teraz dwa razy się zastanowi, zanim wróci na wody Sun Haven... ale nie zdziwię się, jeśli za rok znowu tu będzie.[]Mam nadzieję, że wtedy też mi pomożesz, XX."
+  },
+  "BossFishingCannon.D06": {
+    "en": "cdf5854f",
+    "pl": "I to rozumiem!"
+  },
+  "BossFishingCannon.D07": {
+    "en": "70c1f2e4",
+    "pl": "Zobaczymy, czy dalej nie będzie pewności, jak ta potworna kałamarnica zacznie ci zalewać farmę atramentem!"
+  },
+  "BossFishingCannon.D08": {
+    "en": "6d077502",
+    "pl": "Hej, Biała Kałamarnica chyba upuściła skrzynię z łupami. Śmiało, bierz. No wiesz, w nagrodę."
+  },
+  "BossFishingCannon.D09": {
+    "en": "5ec5fb8e",
+    "pl": "No, to mamy ją z głowy! Daj znać, kiedy możemy wracać na brzeg."
+  },
+  "BossFishingCannon.D10": {
+    "en": "3f4d33e2",
+    "pl": "Wracamy na brzeg?"
+  },
+  "BossFishingCannon.O01A": {
+    "en": "55e5eaa1",
+    "pl": "Tam jest, Peter!"
+  },
+  "BossFishingCannon.O01B": {
+    "en": "25b33d28",
+    "pl": "Na co czekasz?! Wysadź ją!"
+  },
+  "BossFishingCannon.O02A": {
+    "en": "2bc5833f",
+    "pl": "Szybko!"
+  },
+  "BossFishingCannon.O02B": {
+    "en": "4ac2d20d",
+    "pl": "Aaa! Zje nas!!"
+  },
+  "BossFishingCannon.O04": {
+    "en": "b71b263e",
+    "pl": "Udało się, Peter!"
+  },
+  "BossFishingCannon.O05A": {
+    "en": "2450fae0",
+    "pl": "Możesz na mnie liczyć, Peter."
+  },
+  "BossFishingCannon.O05B": {
+    "en": "8576f54d",
+    "pl": "Ech... No nie wiem."
+  },
+  "BossFishingCannon.O10A": {
+    "en": "f1f3e532",
+    "pl": "Kotwica w górę!"
+  },
+  "BossFishingCannon.O10B": {
+    "en": "794dbc3e",
+    "pl": "Zostanę jeszcze chwilę."
+  },
+  "BossFishingIntro.D1": {
+    "en": "66491fcb",
+    "pl": "Ahoj, XX! Wybacz, że pływam po twoich wodach, ale poluję na naprawdę ważną rybę!"
+  },
+  "BossFishingIntro.D2": {
+    "en": "8557dbb0",
+    "pl": "No, to nie tyle ryba, co kałamarnica. I to olbrzymia! Ale bez obaw, nie spocznę, dopóki się z nią nie rozprawię."
+  },
+  "BossFishingIntro.D3": {
+    "en": "8531a8ca",
+    "pl": "Czy znam? Do licha, to mój śmiertelny wróg!"
+  },
+  "BossFishingIntro.D4": {
+    "en": "518a58a9",
+    "pl": "Nazywam ją Białą Kałamarnicą. Lata temu zabrała mi szczęśliwy haczyk! Od tamtej pory ścigam ją po całym oceanie...[]No, przynajmniej wtedy, kiedy wraca do Sun Haven."
+  },
+  "BossFishingIntro.D5": {
+    "en": "52710aa2",
+    "pl": "Hę? Pomoc? No... prawdę mówiąc, trochę pomocy wcale by nie zaszkodziło. Myślisz, że dasz radę zmierzyć się ze mną z największą kałamarnicą w morzu?[]Jeśli tak, to zapraszam na pokład! Zagonimy bestię na otwarty ocean i tam stoczymy bój. Resztę wyjaśnię po drodze."
+  },
+  "BossFishingIntro.O1A": {
+    "en": "4e4460d9",
+    "pl": "Mówisz o tej olbrzymiej kałamarnicy?"
+  },
+  "BossFishingIntro.O1B": {
+    "en": "bea72b5b",
+    "pl": "No, zalała mi atramentem całą farmę!"
+  },
+  "BossFishingIntro.O2": {
+    "en": "a86eaca1",
+    "pl": "Znasz tę kałamarnicę?"
+  },
+  "BossFishingIntro.O3A": {
+    "en": "974334e7",
+    "pl": "Śmiertelny wróg?"
+  },
+  "BossFishingIntro.O3B": {
+    "en": "eded3932",
+    "pl": "Twój śmiertelny wróg... to wielka kałamarnica?"
+  },
+  "BossFishingIntro.O5A": {
+    "en": "7f1b387a",
+    "pl": "Ruszajmy! <i>(Przyda ci się najlepsza wędka!)</i>"
+  },
+  "BossFishingIntro.O5B": {
+    "en": "2f04a035",
+    "pl": "Chwilę, jeszcze nie teraz."
+  },
+  "BossFishingMorning.D1": {
+    "en": "080f50cb",
+    "pl": "<i>Ze słonych głębin wyłania się olbrzymia potworna kałamarnica! Może jest przyjazna...?</i>"
+  },
+  "BossFishingMorning.D2": {
+    "en": "f4b57ec5",
+    "pl": "*SKRZEK!!*"
+  },
+  "BossFishingMorning.D3": {
+    "en": "9eabd6ff",
+    "pl": "<i>Nie! Jest wredna!</i>"
+  },
+  "BossFishingMorning.D4": {
+    "en": "1a05c846",
+    "pl": "<i>Co zrobisz z tym rozszalałym potworem? Może coś podpowie pewien rybak z Sun Haven?</i>"
+  },
+  "BossFishingMorning.D5": {
+    "en": "7085a707",
+    "pl": "Co? Kto? Hę?"
+  },
+  "BossFishingMorning.D6": {
+    "en": "139edd19",
+    "pl": "Na oscylujące ośmiornice! Chyba jej nie przespałem, co?!"
+  },
+  "BossFishingMorning.D7": {
+    "en": "c778422f",
+    "pl": "<i>Wróciła! I chyba ma jeszcze więcej atramentu!</i>"
+  },
+  "BossFishingTravel.D1": {
+    "en": "eb98f631",
+    "pl": "Ach, czujesz tę ciepłą, słoną bryzę!"
+  },
+  "BossFishingTravel.D2": {
+    "en": "93e949ad",
+    "pl": "Już prawie jesteśmy, bez obaw! Płyniemy na starą <color=#39CCFF>platformę rybacką</color>, którą dawno temu zbudowałem z braćmi. Stoi daleko na morzu, tam gdzie bestia zwykle się czai, kiedy akurat nie kradnie moich haczyków i nie rozrabia."
+  },
+  "BossFishingTravel.D3": {
+    "en": "f48f6d88",
+    "pl": "Biała Kałamarnica to ostrożna bestia. Skoro tak urosła, musi być naprawdę stara, więc jest wyjątkowo mądra i nie nabierze się na \"zwykłe\" wędkarskie sztuczki...[]Ale bez obaw! Właśnie do tego mam plan!"
+  },
+  "BossFishingTravel.D4": {
+    "en": "76101658",
+    "pl": "Spokojnie, trzymaj małże w wiadrze. Już prawie dopłynęliśmy do platformy. Wyjaśnię, jak przybijemy, nie martw się."
+  },
+  "BossFishingTravel.D5": {
+    "en": "c7325be1",
+    "pl": "Jesteśmy! Tuż przy brzegach Sun Haven. Ta stara konstrukcja trochę się już chwieje, ale da radę.[]Chodź, do roboty."
+  },
+  "BossFishingTravel.D6": {
+    "en": "1937dc07",
+    "pl": "Słuchaj, to naprawdę proste.[]...Wysadzimy tę kałamarnicę."
+  },
+  "BossFishingTravel.D7": {
+    "en": "747c129e",
+    "pl": "No dobra. Może nie <i>wysadzimy</i> Białej Kałamarnicy. Ale damy jej do pyska coś NAPRAWDĘ pikantnego![]Wokół tej platformy pływa wyjątkowy gatunek ryb, <color=#39CCFF>ryby bomby</color>. Złów ich dość, a damy tym przerośniętym kalmarom nauczkę!"
+  },
+  "BossFishingTravel.D8": {
+    "en": "115daa94",
+    "pl": "Ty łów, a ja będę sypał zanętę, żeby przyciągnąć ryby bomby. Wtedy łatwiej je złapiesz."
+  },
+  "BossFishingTravel.D9": {
+    "en": "cf746a08",
+    "pl": "Nie czas na pytania! Ruszamy! Chyba że masz pytania. Wtedy śmiało, pytaj, kiedy chcesz."
+  },
+  "BossFishingTravel.O1": {
+    "en": "488e9c4c",
+    "pl": "Dokąd płyniemy?"
+  },
+  "BossFishingTravel.O2": {
+    "en": "f91d5dd2",
+    "pl": "To jaki masz plan na tę potworną kałamarnicę?"
+  },
+  "BossFishingTravel.O3": {
+    "en": "1cc6f43c",
+    "pl": "To jaki jest ten plan?!"
+  },
+  "BossFishingTravel.O5": {
+    "en": "176645c5",
+    "pl": "Plan, Peter. Jaki jest PLAN?"
+  },
+  "BossFishingTravel.O6": {
+    "en": "d30d56a5",
+    "pl": "CO zrobimy?!"
+  },
+  "BossFishingTravel.O7": {
+    "en": "bde94170",
+    "pl": "Jak dla mnie brzmi dobrze. Łowimy."
+  },
+  "BossFishingTravel.O8": {
+    "en": "448ab730",
+    "pl": "A czemu nie mogę sypać zanęty, a ty łowić?"
+  },
+  "BossFishingTravel.O9": {
+    "en": "9221bda8",
+    "pl": "No dooobra..."
+  },
+  "BossLeft.D1": {
+    "en": "573be1ab",
+    "pl": "Ten wściekły potwór chyba opuścił moją farmę... Oby już nie wrócił!"
+  },
+  "BossRockEnd.DidWeDoIt": {
+    "en": "04508a80",
+    "pl": "Udało się?"
+  },
+  "BossRockEnd.Krusty.D1": {
+    "en": "ff7d9f8c",
+    "pl": "<i><b>Rrrrrraaaaaawwwwwwrrrrrrrrrggggghhhhh!!!</b></i>"
+  },
+  "BossRockEnd.Krusty.D2": {
+    "en": "3a2d3297",
+    "pl": "<i>Wrr...argh</i>?[]<i>Wrargh</i>! <i>Wrargh, wrargh</i>!"
+  },
+  "BossRockEnd.Krusty.O1": {
+    "en": "d7d6610c",
+    "pl": "Zadziałało?!"
+  },
+  "BossRockEnd.Krusty.O2": {
+    "en": "a0499f1b",
+    "pl": "No cześć, chyba humor ci się poprawił."
+  },
+  "BossRockEnd.Krusty.O3": {
+    "en": "9a062833",
+    "pl": "Zostawisz już moją farmę w spokoju?"
+  },
+  "BossRockEnd.KrustyLeaves": {
+    "en": "691c735f",
+    "pl": "<i>Wściekła bestia żywiołów, teraz zadowolona, opuszcza twoją farmę. Rusza w świat, by żyć po swojemu i podążać za swoimi kamiennymi, w całości związanymi z kamieniami marzeniami.</i>"
+  },
+  "BossRockEnd.Lynn.D1": {
+    "en": "cbcbd476",
+    "pl": "Ojej! Chyba temu biedactwu potrzeba było tylko trochę pomocy przy czyszczeniu."
+  },
+  "BossRockEnd.Lynn.D2": {
+    "en": "4511a04a",
+    "pl": "Chyba tak... Na pewno wygląda na mniej wściekłego. Dobrze wiedzieć, że pomogliśmy temu biednemu stworzeniu.[]Ale... chyba pójdę się teraz na chwilę położyć..."
+  },
+  "BossRockEnd.Lynn.D3": {
+    "en": "28a1fa8a",
+    "pl": "O-och, hm, dziękuję za komplement, ale chyba pójdę się... na chwilę położyć."
+  },
+  "BossRockEnd.Lynn.O2": {
+    "en": "76fb2877",
+    "pl": "Dziękuję, Lynn, należy ci się odpoczynek."
+  },
+  "BossRockEnd.Nathaniel.D1": {
+    "en": "b73c58bd",
+    "pl": "Łoo, ale to był wybuch! Dziwne, ale ten potwór wygląda teraz na dużo szczęśliwszego. Przynajmniej nie stanowi już chyba zagrożenia."
+  },
+  "BossRockEnd.Nathaniel.D2": {
+    "en": "6fcfd121",
+    "pl": "Wszystko dobre, co się dobrze kończy! Lecę z powrotem do koszar napisać z tego raport.[]Po takiej bitwie chętnie wziąłbym wolne do końca dnia, ale Roza nigdy by mi tego nie darowała... "
+  },
+  "BossRockEnd.Nathaniel.D3": {
+    "en": "cb5101ee",
+    "pl": "Wszystko dobre, co się dobrze kończy! Lecę z powrotem do koszar napisać z tego raport. Dobra robota, wasze kilofy to natchnienie dla nas wszystkich.[]Może pójdziecie ze mną do koszar i przeszkolicie moich żołnierzy z walki kilofem? Byłby z nich nie lada oddział górniczy!"
+  },
+  "BossRockEnd.Nathaniel.D4": {
+    "en": "4420394c",
+    "pl": "Yy, tak. Może faktycznie czas na odpoczynek. No, dobra robota, wszyscy!"
+  },
+  "BossRockEnd.Nathaniel.O2": {
+    "en": "75b08720",
+    "pl": "Dziękuję, Nathaniel, należy ci się odpoczynek."
+  },
+  "BossRockEnd.Nathaniel.O4": {
+    "en": "27af4163",
+    "pl": "Dziękuję wam obojgu, należy wam się odpoczynek."
+  },
+  "BossRockIntro.D1": {
+    "en": "0b30ab8e",
+    "pl": "<i>Wrrraaawwrghhhh</i>!!!"
+  },
+  "BossRockIntro.D3": {
+    "en": "bd595902",
+    "pl": "<i>Wrargh</i>!"
+  },
+  "BossRockIntro.D4": {
+    "en": "902ff979",
+    "pl": "<i>Potwór chyba nieprędko się stąd ruszy. Lepiej działać szybko, zanim jeszcze bardziej zniszczy mi farmę.</i>"
+  },
+  "BossRockIntro.O1B": {
+    "en": "208d3b07",
+    "pl": "Łoo, a ty to kto?"
+  },
+  "BossRockIntro.O2": {
+    "en": "6ed3aa10",
+    "pl": "Nie jesteś zbyt rozmowny, co?"
+  },
+  "BossRockIntro.O3A": {
+    "en": "16c86155",
+    "pl": "Czy możesz opuścić moją farmę?"
+  },
+  "BossRockIntro.O4": {
+    "en": "e77425cb",
+    "pl": "Chyba znam kogoś, kto może mi pomóc. (Rozpoczyna 2 zadania)"
+  },
+  "BossRockMorning.D1": {
+    "en": "03211aab",
+    "pl": "<i>Wraaawwrghh</i>!!!"
+  },
+  "BossSlime.D1": {
+    "en": "942a3347",
+    "pl": "To dla ciebie zaszczyt, że pożre cię szlam królewskiej krwi! Wraaaarrrgh!!"
+  },
+  "BossSlime.D2": {
+    "en": "4bb6fea7",
+    "pl": "Wraaaarrrgh!..."
+  },
+  "BossSlime.D3": {
+    "en": "c08b0d9e",
+    "pl": "Kolejna przekąska szuka przygód? Wybornie! Tobą też się posilę!"
+  },
+  "BossSlime.D4": {
+    "en": "440bf284",
+    "pl": "Nikt mi nie odmówi! Jestem królem szlamów! Nie widzisz korony?"
+  },
+  "BossSlime.D5": {
+    "en": "6a442bab",
+    "pl": "Poza tym ZJADŁEM króla! Więc to ja jestem królem!"
+  },
+  "BossSlime.Defeat.D1": {
+    "en": "b078f164",
+    "pl": "Hej, czy ja wyglądałem, jakbym potrzebował pomocy? Miałem ten szlam dokładnie tam, gdzie chciałem! Heh, no dobra. Może i nie.[]Wielkolud wyskoczył znikąd i bredził coś o \"zjadaniu, czego dusza zapragnie\"... więc postanowiłem go załatwić.[]Nie spodziewałem się tylko, że będzie aż tak silny... heh.[]No nic, jestem Ryder. A ty?"
+  },
+  "BossSlime.Defeat.D2": {
+    "en": "e86df780",
+    "pl": "XX? Brzmi jak imię kogoś silnego. Też chcesz się sprawdzić w <color=#39CCFF>Lochach Prób</color>?[]...Sądząc po twojej zdziwionej minie, nie masz pojęcia, o czym mówię..."
+  },
+  "BossSlime.Defeat.D3": {
+    "en": "784d2b0c",
+    "pl": "To pradawne lochy, w których wojownicy sprawdzają swoje umiejętności i rosną w siłę. Piętro po piętrze walczą z przeciwnikami w próbie siły i wytrwałości.[]Powiedziałbym więc, że jest tam naprawdę niebezpiecznie. <color=#39CCFF>Ale na tych, którzy mają dość siły, czekają najróżniejsze nagrody</color>. Może się tam zobaczymy, jeśli kiedyś poczujesz się na siłach, co?[]Skoro szlam mamy z głowy, wracam do środka. Do zobaczenia, XX."
+  },
+  "BossSlime.Defeat.D4": {
+    "en": "62e2025c",
+    "pl": "To pradawne lochy, w których wojownicy sprawdzają swoje umiejętności i rosną w siłę. Piętro po piętrze walczą z przeciwnikami w próbie siły i wytrwałości.[]Krótko mówiąc, kupa zabawy. Na <color=#39CCFF>tych, którzy mają dość siły, czekają najróżniejsze nagrody</color>. Może się tam zobaczymy, jeśli kiedyś poczujesz się na siłach, co?[]Skoro szlam mamy z głowy, wracam do środka. Do zobaczenia, XX."
+  },
+  "BossSlime.Defeat.O1": {
+    "en": "93db49c3",
+    "pl": "Mam na imię XX."
+  },
+  "BossSlime.Defeat.O2A": {
+    "en": "6174eff3",
+    "pl": "Czy w Lochach Prób jest niebezpiecznie?"
+  },
+  "BossSlime.Defeat.O2B": {
+    "en": "812669e7",
+    "pl": "Czy w Lochach Prób jest fajnie?"
+  },
+  "BossSlime.O3A": {
+    "en": "b02d8670",
+    "pl": "Łoo, ale wielki szlam!"
+  },
+  "BossSlime.O3B": {
+    "en": "c062b429",
+    "pl": "Mną się nie najesz, koleś!"
+  },
+  "BossSlime.O4": {
+    "en": "08f414ba",
+    "pl": "Masz koronę i to cię czyni królem?"
+  },
+  "BossSlime.O5": {
+    "en": "8028077d",
+    "pl": "Tak, tak, skoro tak mówisz..."
+  },
+  "BossSnake.SoWhatDoWeNeed": {
+    "en": "608eddbc",
+    "pl": "To czego potrzebujemy?"
+  },
+  "BossSnake.WhatsYourPlan": {
+    "en": "66259d12",
+    "pl": "Jaki masz plan?"
+  },
+  "BossSnakeEnd.D1": {
+    "en": "ec8165fe",
+    "pl": "Nie wierzę, to naprawdę zadziałało! A wszystko dzięki mnie, Rastusowi! Największemu ze strażników Withergate!"
+  },
+  "BossSnakeEnd.D2": {
+    "en": "0e1bc8a7",
+    "pl": "Hej, a ja?"
+  },
+  "BossSnakeEnd.D3": {
+    "en": "13e047dd",
+    "pl": "Tak, Linusie. Ty też miałeś w tym jakąś drobną, mierzalną zasługę."
+  },
+  "BossSnakeEnd.D4": {
+    "en": "4423dc90",
+    "pl": "Yy, tak, tak, jasne. Bez ciebie, ech, nie dalibyśmy rady, obca duszo.[]Chodź, Linusie! Musimy natychmiast przygotować raport dla księcia!"
+  },
+  "BossSnakeEnd.D5": {
+    "en": "efc52a0f",
+    "pl": "T-ten potwór <i>naprawdę nie żyje</i>?!"
+  },
+  "BossSnakeEnd.D6": {
+    "en": "ea3170df",
+    "pl": "Czemu się tak dziwisz, Rastusie? Mówiłeś, że pokonasz tę żarożmiję z jedną ręką związaną za plecami."
+  },
+  "BossSnakeEnd.D7": {
+    "en": "ad643b74",
+    "pl": "Ja. Hm. No cóż.[]Yy... dobra robota, obca duszo! Cieszę się, że wydałem rozkaz zgładzenia tej dzikiej bestii."
+  },
+  "BossSnakeEnd.O3": {
+    "en": "1c7ee322",
+    "pl": "Ja też chętnie pomagam."
+  },
+  "BossSnakeEnd.O5A": {
+    "en": "7378bee6",
+    "pl": "Owszem."
+  },
+  "BossSnakeEnd.O5B": {
+    "en": "7b41d0eb",
+    "pl": "Bułka z masłem."
+  },
+  "BossSnakeEnd.O7": {
+    "en": "99268e56",
+    "pl": "To raczej w całości moja zasługa."
+  },
+  "BossSnakeLinus.D1": {
+    "en": "4943d291",
+    "pl": "Cześć. Chcesz posłuchać mojego pomysłu?"
+  },
+  "BossSnakeLinus.D2": {
+    "en": "a5bb80ee",
+    "pl": "Pamiętam, że czytałem kiedyś w książce, że żarożmije mają bardzo grube łuski, tylko nie na głowie. Dlatego Rastus kazał mi zbudować tę katapultę, żebyśmy mogli zrzucić na żarożmiję coś ciężkiego."
+  },
+  "BossSnakeLinus.D3": {
+    "en": "b0fdc756",
+    "pl": "Żeby pokonać żarożmiję, trzeba użyć czegoś <i>naprawdę</i> ciężkiego. <color=#39CCFF>Piaskowcowe ryby</color> są bardzo ciężkie, ale Rastus mówi, że używanie ryb to głupi pomysł. A na pewno wystarczyłoby tylko <color=#39CCFF>50</color>."
+  },
+  "BossSnakeLinus.D4": {
+    "en": "b5a494e2",
+    "pl": "Cześć. Masz <color=#39CCFF>50 piaskowcowych ryb</color>? Żarożmija chyba nieprędko się stąd ruszy."
+  },
+  "BossSnakeLinus.D5": {
+    "en": "7bab919e",
+    "pl": "No, dobra robota! Załadujmy je do katapulty i zobaczmy, czy mój pomysł zadziała!"
+  },
+  "BossSnakeLinus.D7": {
+    "en": "594b59fa",
+    "pl": "Hurra! Wygląda na to, że mój pomysł jednak zadziałał! Mam nadzieję, że Rastus nie będzie teraz na mnie zbyt zły."
+  },
+  "BossSnakeLinus.D8": {
+    "en": "f967eeff",
+    "pl": "Wielkie dzięki za pomoc z żarożmiją. Mamy teraz spokój... przynajmniej do następnego rozkazu."
+  },
+  "BossSnakeLinus.O3": {
+    "en": "40905fbd",
+    "pl": "<color=#39CCFF>Piaskowcowe ryby</color>? Chyba wiem, skąd je wziąć."
+  },
+  "BossSnakeLinus.O4A": {
+    "en": "12312b99",
+    "pl": "(-50 piaskowcowych ryb) Proszę, oto one."
+  },
+  "BossSnakeLinus.O4B": {
+    "en": "aca42ba4",
+    "pl": "(<color=#39CCFF>-50 piaskowcowych ryb</color>) Proszę, oto one."
+  },
+  "BossSnakeLinus.O4C": {
+    "en": "2bf6c51b",
+    "pl": "Przepraszam, jeszcze chwilkę."
+  },
+  "BossSnakeLinus.ReadyAim": {
+    "en": "96115578",
+    "pl": "Gotów![]Cel![]Pociągnij dźwignię! <i>Heh, zawsze chciałem to powiedzieć.</i>"
+  },
+  "BossSnakeRastus.D1": {
+    "en": "702aa8c3",
+    "pl": "Chcesz usłyszeć mój wspaniały plan, obca duszo?"
+  },
+  "BossSnakeRastus.D2": {
+    "en": "949328bc",
+    "pl": "Żarożmije to bardzo wytrzymałe stworzenia, a do tego mają olbrzymie kły i potężne skrzydła... i, no cóż, zjadają, co im się podoba.[]Dzięki mojemu geniuszowi kazałem Linusowi zbudować tę oto znakomitą katapultę. Możemy zbombardować z niej żarożmiję i bezpiecznie ją ogłuszyć."
+  },
+  "BossSnakeRastus.D3": {
+    "en": "b3ed0d5d",
+    "pl": "Żeby pokonać żarożmiję, potrzebujemy <i>mnóstwa</i> ciężkich kamieni. Nada się <color=#39CCFF>ruda piaskowca</color>. Jakieś <color=#39CCFF>250</color> sztuk. Przynieś mi amunicję, a ujrzysz mój geniusz w działaniu!"
+  },
+  "BossSnakeRastus.D4": {
+    "en": "6176e263",
+    "pl": "No i? Masz moje <color=#39CCFF>250 sztuk rudy piaskowca</color>? Bez nich żarożmija się stąd nie ruszy!"
+  },
+  "BossSnakeRastus.D5": {
+    "en": "5a40a87a",
+    "pl": "Aha! Wybornie! Linusie, załaduj to do katapulty! Nadszedł czas, by mój genialny plan się ziścił!"
+  },
+  "BossSnakeRastus.D6": {
+    "en": "a0b43dfa",
+    "pl": "Chodź, Linusie! Musimy natychmiast przygotować raport dla księcia!"
+  },
+  "BossSnakeRastus.D7": {
+    "en": "aee09a82",
+    "pl": "Dokładnie tak, jak planowałem. Czy jestem najinteligentniejszym Demonem, jaki kiedykolwiek żył? Tak. Najprawdopodobniej tak."
+  },
+  "BossSnakeRastus.D8": {
+    "en": "8eb46510",
+    "pl": "Ten sukces to oczywiście głównie moja zasługa. Nie mogę wspomnieć w raporcie, że miał z tym coś wspólnego ktoś obcy, ale nie martw się. Ja osobiście nigdy nie zapomnę twojego dzisiejszego wkładu.[]Choć był znikomy, ekhem."
+  },
+  "BossSnakeRastus.O3": {
+    "en": "ae2ce1c7",
+    "pl": "Piaskowiec? Chyba wiem, skąd go wziąć."
+  },
+  "BossSnakeRastus.O4A": {
+    "en": "99db2344",
+    "pl": "(-250 sztuk rudy piaskowca) Proszę, oto ona."
+  },
+  "BossSnakeRastus.O4B": {
+    "en": "ba9dfedd",
+    "pl": "(<color=#39CCFF>-250 sztuk rudy piaskowca</color>) Proszę, oto ona."
+  },
+  "BossSnakeRastus.O4C": {
+    "en": "47d8fb31",
+    "pl": "Nie. Jeszcze nad tym pracuję."
+  },
+  "BossWeedEnd.D01": {
+    "en": "ad278e0a",
+    "pl": "Ooch, tak blisko! <i>(A tak daleko!)</i>.[]Eee, żartuję! Nawet nie było blisko! Mwhahaha!"
+  },
+  "BossWeedEnd.D02": {
+    "en": "767d9985",
+    "pl": "Masz tu trochę chwastów, mwhahaha!!"
+  },
+  "BossWeedEnd.D03": {
+    "en": "f1b85742",
+    "pl": "T-ty... dotrzymujesz mi kroku?"
+  },
+  "BossWeedEnd.D04": {
+    "en": "f05c89db",
+    "pl": "A wiesz, co jest jeszcze GORSZE?! Chyba naprawdę się... się..."
+  },
+  "BossWeedEnd.D05": {
+    "en": "3c32918d",
+    "pl": "...<i>Dobrze bawiłem</i>... To znaczy, było <i>fajnie</i>. Skaczesz z taką pasją, z takim wdziękiem! W takim stylu![]Czy to możliwe, żebym ja, wielki <i>(i potężny!)</i> Weedil, <i>mylił się</i> co do tych, którzy mają nogi?"
+  },
+  "BossWeedEnd.D06": {
+    "en": "77cee9c7",
+    "pl": "Przekleństwo! Do licha! Do kroćset! <i>(I inne słowa gniewnego zaskoczenia!)</i>.[]Dobrze się bawiłem, więc dziękuję za wspólną zabawę! Ale jeszcze wrócę! <i>(W późniejszym terminie!)<i>. A gdy wrócę, twoja farma znów stanie się rajem dla wszelkich chwastów!! Mwhahaha!"
+  },
+  "BossWeedEnd.D07": {
+    "en": "26b2f685",
+    "pl": "Weedil znika! <i>(Pa, pa!)</i>."
+  },
+  "BossWeedEnd.D08": {
+    "en": "3789e5b8",
+    "pl": "C-co?! Naprawdę dotrzymujesz mi kroku w skakaniu?[]Ale jak to! <i>(Ależ szok!)</i>. <i>Nikt</i> mi jeszcze nigdy nie dotrzymał kroku!"
+  },
+  "BossWeedEnd.D09": {
+    "en": "d28ea946",
+    "pl": "Hurraaa!! Ale było super, panie Weedilu!"
+  },
+  "BossWeedEnd.D10": {
+    "en": "b5e35683",
+    "pl": "<i>Emma przytula wijące się pnącze Weedila i mocno ściska je małymi rączkami.</i>"
+  },
+  "BossWeedEnd.D11": {
+    "en": "dd83bced",
+    "pl": "J-ja... Ja... Co?! Puść mnie, dziwne dziecko!!"
+  },
+  "BossWeedEnd.D12": {
+    "en": "d145e571",
+    "pl": "No, świetnie pan skacze na skakance, panie Weedilu!"
+  },
+  "BossWeedEnd.D13": {
+    "en": "fb04e805",
+    "pl": "<i>Mimo protestów chwastowego żywiołka Elizabeth też go przytula.</i>"
+  },
+  "BossWeedEnd.D14": {
+    "en": "da00854c",
+    "pl": "...Co?[]...<i>Naprawdę</i>?[]...[]...Yy, no, to znaczy... <i>oczywiście</i>, że tak!! <i>(wszyscy to wiedzą!)</i>.[]Ale... yyy... wam też dobrze poszło. <i>(Nogi nie są takie złe?)</i>."
+  },
+  "BossWeedEnd.D15": {
+    "en": "af1e6e2a",
+    "pl": "Hehe... Moje siostry na pewno świetnie się bawiły."
+  },
+  "BossWeedEnd.D16": {
+    "en": "019fd72b",
+    "pl": "Pobawimy się jeszcze kiedyś? Prosimy, panie Weedilu!"
+  },
+  "BossWeedEnd.D17": {
+    "en": "eff05658",
+    "pl": "Ja... Ja...[]Co to za uczucie?! Gdzieś głęboko w łodydze?! Jakieś nieprzyjemne ciepło..."
+  },
+  "BossWeedEnd.D18": {
+    "en": "b013fc43",
+    "pl": "S z c z ę ś c i e?[]...[]No dobra! Dotrzymam umowy! Twoja farma jest chyba bezpieczna od moich chwastów! Ale jeszcze wrócę! <i>(W późniejszym terminie!)<i>. A gdy wrócę, twoja farma znów stanie się rajem dla wszelkich chwastów!! Mwhahaha!"
+  },
+  "BossWeedEnd.D19": {
+    "en": "5828c89d",
+    "pl": "Będziemy tęsknić, panie Weedilu!"
+  },
+  "BossWeedEnd.D20": {
+    "en": "d6fa3650",
+    "pl": "Ja za wami też![]Yy... To znaczy, yyy. Z-zostawcie mnie! Głupie dzieciaki!"
+  },
+  "BossWeedEnd.D22": {
+    "en": "7d9d301e",
+    "pl": "To było... na pewno dziwne przeżycie."
+  },
+  "BossWeedEnd.D23": {
+    "en": "1f366696",
+    "pl": "Hihi, ale się dziś z Emmą bawiłyśmy! Pan Weedil jest najlepszy!"
+  },
+  "BossWeedEnd.D24": {
+    "en": "32536a67",
+    "pl": "Yyy, tak czy inaczej, dziewczynki... wracajmy do domu, zanim jakiś inny dziwny roślinny potwór zechce grać z nami w kółko i krzyżyk."
+  },
+  "BossWeedEnd.O01": {
+    "en": "f938b6b7",
+    "pl": "Au..."
+  },
+  "BossWeedEnd.O02": {
+    "en": "ff2f53c3",
+    "pl": "Nieee, tylko nie chwasty!!"
+  },
+  "BossWeedEnd.O03A": {
+    "en": "7d8fa758",
+    "pl": "Chyba trafiła kosa na kamień, Weedil."
+  },
+  "BossWeedEnd.O03B": {
+    "en": "7d7ec972",
+    "pl": "Dobry był z ciebie przeciwnik."
+  },
+  "BossWeedEnd.O04B": {
+    "en": "d5bfe927",
+    "pl": "Wyduś to z siebie, chwaście."
+  },
+  "BossWeedEnd.O05A": {
+    "en": "4c7bcd5f",
+    "pl": "Nie lekceważ nóg."
+  },
+  "BossWeedEnd.O05B": {
+    "en": "77a75b72",
+    "pl": "...Ale ja NIE MAM nóg!"
+  },
+  "BossWeedEnd.O05C": {
+    "en": "d6a4df26",
+    "pl": "No tak, skaczę całkiem nieźle."
+  },
+  "BossWeedEnd.O06A": {
+    "en": "6194bed0",
+    "pl": "Pobawmy się jeszcze kiedyś!"
+  },
+  "BossWeedEnd.O06B": {
+    "en": "3b355d4b",
+    "pl": "Tak, tak. Będę czekać."
+  },
+  "BossWeedEnd.O08": {
+    "en": "316daa1d",
+    "pl": "Chyba trafiła kosa na kamień, Weedil."
+  },
+  "BossWeedEnd.O14": {
+    "en": "69722431",
+    "pl": "Z boku też fajnie się to oglądało!!"
+  },
+  "BossWeedEnd.O17": {
+    "en": "8ea0ea61",
+    "pl": "To chyba szczęście."
+  },
+  "BossWeedEnd.O20A": {
+    "en": "ba7f2ff4",
+    "pl": "Żegnaj, panie Weedilu."
+  },
+  "BossWeedEnd.O20B": {
+    "en": "580689e8",
+    "pl": "Tak, tak, zmykaj już, Weedil."
+  },
+  "BossWeedEnd.O22": {
+    "en": "27c1196b",
+    "pl": "Ale dzięki twoim siostrom moja farma jest uratowana!"
+  },
+  "BossWeedEnd.O24A": {
+    "en": "803093b2",
+    "pl": "Tobie też dziękuję, Liam."
+  },
+  "BossWeedIntro.D01": {
+    "en": "7e89ad58",
+    "pl": "Och, jaka <i>rozkoszna</i> mała farma! A z <i>tymi wszystkimi chwastami</i> wygląda jeszcze lepiej! Mwahaha!"
+  },
+  "BossWeedIntro.D02": {
+    "en": "84e31594",
+    "pl": "Jestem Weedil, postrach pól![]Zachwaszczacz łąk![]Zarastacz zarośli![]Twórca... yyy... bałaganu! <i>(w myślach brzmiało to lepiej!).</i>"
+  },
+  "BossWeedIntro.D03": {
+    "en": "6b7f8727",
+    "pl": "Pytasz, czego chcę?! ...[]Chcę się ZABAWIĆ!!! A jeśli zabawy nie będzie, całą tę głupią mieścinę i ciebie pokryją chwasty!!"
+  },
+  "BossWeedIntro.D04": {
+    "en": "78da74a1",
+    "pl": "Nic z tego! Nie ruszę się stąd, dopóki się nie zabawię![]A do tego czasu będę siał chwasty wszędzie! Mwhahaha!"
+  },
+  "BossWeedIntro.D05": {
+    "en": "de8fe38c",
+    "pl": "Hmm... niech pomyślę...[]Nawet takie małe nieroślinne coś jak ty na pewno zna skakopnącze! Ja, wielki Weedil, jestem w nim najlepszy! Nie ma mowy, że dotrzymasz mi kroku!"
+  },
+  "BossWeedIntro.D06": {
+    "en": "a9a2f3a9",
+    "pl": "Trochę pokory! Każdy, kto ma nogi, myśli, że jest <i>taaaki</i> wspaniały. Ale <i>nie ma mowy</i>, żeby ktokolwiek dorównał mi w skakaniu!"
+  },
+  "BossWeedIntro.D07": {
+    "en": "fcc92622",
+    "pl": "Bwhahaha! Co za naiwność! Co za głupota! Co za absolutnie naiwna głupota! Naprawdę sądzisz, że dorównasz <i>moim</i> umiejętnościom?![]Przyjmuję twoje śmiechu warte wyzwanie. Jeśli dotrzymasz mi kroku, oszczędzę tej mieścinie mojego chwastowego gniewu. Jeśli nie... no cóż, mam nadzieję, że masz kosę!"
+  },
+  "BossWeedIntro.D08": {
+    "en": "eed7c77e",
+    "pl": "I to mi się podoba! Chodź, czeka nas zabawa! Mwhaha!"
+  },
+  "BossWeedIntro.D09": {
+    "en": "dc19a3e6",
+    "pl": "Z radością pokonam na skakance każdego! Idź i kogoś przyprowadź, mówię!"
+  },
+  "BossWeedIntro.O01B": {
+    "en": "a67117fb",
+    "pl": "Ty potworze!"
+  },
+  "BossWeedIntro.O02": {
+    "en": "7a9d8432",
+    "pl": "Czego ode mnie chcesz?"
+  },
+  "BossWeedIntro.O03A": {
+    "en": "ffde2e5d",
+    "pl": "Zostaw Sun Haven w spokoju!"
+  },
+  "BossWeedIntro.O03B": {
+    "en": "6c4fe7a9",
+    "pl": "Zostaw moją farmę w spokoju!"
+  },
+  "BossWeedIntro.O04": {
+    "en": "85d758ac",
+    "pl": "Dobra, o jaką \"zabawę\" ci chodzi?"
+  },
+  "BossWeedIntro.O05": {
+    "en": "f7ec414d",
+    "pl": "Czyli o \"skakankę\"? I to wszystko?"
+  },
+  "BossWeedIntro.O06": {
+    "en": "3a7d8a5c",
+    "pl": "Dobra, ale jeśli mi się uda, masz sobie pójść."
+  },
+  "BossWeedIntro.O07A": {
+    "en": "be6ccaf5",
+    "pl": "Dobra, skaczemy!"
+  },
+  "BossWeedIntro.O07B": {
+    "en": "eb4b6839",
+    "pl": "Hm, a może skakać z tobą ktoś inny?"
+  },
+  "BossWeedIntro.O07C": {
+    "en": "ede367f8",
+    "pl": "Nie dzisiaj. Mam inne sprawy."
+  },
+  "BossWeedMorning.D1": {
+    "en": "dd3d4a35",
+    "pl": "Co się stało? <i>Strach obleciał</i> przed zabawą z wielkim i groźnym Weedilem?! To może poproś o pomoc któregoś z tych głupich sąsiadów? Zaczynam się trochę niecierpliwić!"
+  },
+  "BossWeedMorning.D2": {
+    "en": "2fb9ef6c",
+    "pl": "No proszę! Co za urocze miejsce![]To znaczy urocze miejsce, żebym ja, wielki Weedil, siał CHWASTY!![]Mwhahaha!!"
+  },
+  "BossWeedRequestHelp.D1": {
+    "en": "6a4b20f8",
+    "pl": "O-och, to ty! Skąd ten pośpiech? Aż się przestraszyłem!"
+  },
+  "BossWeedRequestHelp.D2": {
+    "en": "df798bae",
+    "pl": "Yyy, skakankę?[]N-no, nie, nie bardzo. Ale Emma i Elizabeth uwielbiają się w to bawić."
+  },
+  "BossWeedRequestHelp.D3": {
+    "en": "406cbdbb",
+    "pl": "Teraz? No, myślę, że..."
+  },
+  "BossWeedRequestHelp.D4": {
+    "en": "98abaaf1",
+    "pl": "Czy ktoś powiedział SKAKANKA?!"
+  },
+  "BossWeedRequestHelp.D5": {
+    "en": "08b00ba5",
+    "pl": "Skakanka! Hura, hura!!"
+  },
+  "BossWeedRequestHelp.O1": {
+    "en": "ce0bfe6a",
+    "pl": "To może zabrzmi dziwnie, ale... lubisz skakankę?"
+  },
+  "BossWeedRequestHelp.O2": {
+    "en": "b3572fae",
+    "pl": "Czy chciałyby teraz poskakać?"
+  },
+  "BossWeedRequestHelp.O5": {
+    "en": "6fc9d8f8",
+    "pl": "Za mną, dziewczynki!"
+  },
+  "BossWeedStartJump.D1": {
+    "en": "4c2685f1",
+    "pl": "Dobra! Pora na skakankę![]Zasady są SUPERPROSTE <i>(Takie proste!)</i>[]Nawet ktoś taki jak ty <i>(głupi i śmierdzący)</i> bez trudu je pojmie![]Gdy pnącze się zakołysze, w odpowiednim momencie SKACZEMY. To takie łatwe! Spróbuj tylko dotrzymać mi kroku, mwhahaha!"
+  },
+  "BossWeedStartJump.D2": {
+    "en": "d8c358fb",
+    "pl": "Ech. Zapomniałem, że wam, cielesnym, zawsze zbiera się woskowina w uszach. Obrzydlistwo <i>(okropność!)</i>.[]Zasady są PROSTE. Gdy pnącze się zakołysze, w odpowiednim momencie SKACZEMY. To takie łatwe! Spróbuj tylko dotrzymać mi kroku, mwhahaha!"
+  },
+  "BossWeedStartJump.D3": {
+    "en": "5285f277",
+    "pl": "No to koniec gadania! Zaczynamy zabawę!"
+  },
+  "BossWeedStartJump.D4": {
+    "en": "f0db866b",
+    "pl": "Hah! Na nic lepszego cię nie stać?! Dwie małe ludzkie dziewczynki! Zdaje się, że wielki Weedil choć raz się pomylił... bo będzie jeszcze łatwiej, niż myślałem!"
+  },
+  "BossWeedStartJump.Elizabeth.OL": {
+    "en": "1260296e",
+    "pl": "No już, no już!"
+  },
+  "BossWeedStartJump.Emma.OL": {
+    "en": "71437791",
+    "pl": "Taaak!!"
+  },
+  "BossWeedStartJump.O1B": {
+    "en": "271f6692",
+    "pl": "Wyjaśnij jeszcze raz, proszę."
+  },
+  "BossWeedStartJump.O4": {
+    "en": "151135ed",
+    "pl": "Damy radę, dziewczynki! Moja farma na nas liczy!"
+  },
+  "FriendsToNelvari1.D01": {
+    "en": "906b7989",
+    "pl": "Hm? Och, XX. Czemu zawdzięczam przyjemność tego spotkania?"
+  },
+  "FriendsToNelvari1.D02": {
+    "en": "f63b4625",
+    "pl": "Hoho, pytaj, o co chcesz. Co takiego?"
+  },
+  "FriendsToNelvari1.D03": {
+    "en": "08358b5b",
+    "pl": "C-co?! Skąd TO się nagle wzięło?!"
+  },
+  "FriendsToNelvari1.D04": {
+    "en": "1f0cd129",
+    "pl": "Rozumiem... Ciemność, powiadasz? Tak. Nivara opowiadała mi o swoim krnąbrnym rodzeństwie i jego poczynaniach... i o tym, jak wpływają na nasze lasy. Mówiła, że może to ty powstrzymasz tego Smoka Księżyca, i jak widać, miała rację, hoho..."
+  },
+  "FriendsToNelvari1.D05": {
+    "en": "29368ac7",
+    "pl": "Protestuję! Pokój, owszem, ale przyjaźń? Starszy Gorwinie, w wiosce wciąż jest wielu, którzy nigdy się na coś takiego nie zgodzą..."
+  },
+  "FriendsToNelvari1.D06": {
+    "en": "ced737d3",
+    "pl": "Czyżby, mój uczniu? Pamiętam, że jeszcze niedawno <i>ty</i> sam nie życzyłeś sobie przyjaźni z Sun Haven. Powiedz mi, co się stało, hoho?"
+  },
+  "FriendsToNelvari1.D07": {
+    "en": "a39c123c",
+    "pl": "J-ja... yy... Ja... ekhem... Tak, starszy Gorwinie."
+  },
+  "FriendsToNelvari1.D08": {
+    "en": "0530bf50",
+    "pl": "Wesley nie mówi jednak nieprawdy. <i>Są</i> jeszcze wśród nas tacy, którzy uważają, że przyjaźń z Sun Haven nie byłaby niczym dobrym...[]Ale ja długo czekałem na tę chwilę! Wręcz za długo! Będziemy musieli po prostu im pokazać, że przyjaźń jest dobra, tak jak dzięki tobie odkrył to młody Wesley, hohoho!"
+  },
+  "FriendsToNelvari1.D09": {
+    "en": "05be817f",
+    "pl": "Zacznijmy od prezentu dla Sun Haven. XX, spotkajmy się, proszę, w sanktuarium Nivary, dobrze? Chyba wiem, co się nada... ale najpierw muszę zabrać parę starych narzędzi. Do zobaczenia na miejscu."
+  },
+  "FriendsToNelvari1.D10": {
+    "en": "26e22299",
+    "pl": "Zatem pospieszmy się! Hoho, ale to ekscytujące!"
+  },
+  "FriendsToNelvari1.D11": {
+    "en": "23d1aa12",
+    "pl": "Yyy... To ja po prostu tu zostanę."
+  },
+  "FriendsToNelvari1.O01A": {
+    "en": "d41c0b8f",
+    "pl": "Mam dla ciebie propozycję, Gorwinie!"
+  },
+  "FriendsToNelvari1.O01B": {
+    "en": "acc169bb",
+    "pl": "Chcę cię o coś zapytać."
+  },
+  "FriendsToNelvari1.O02": {
+    "en": "61d645a6",
+    "pl": "Pokój i przyjaźń z Sun Haven."
+  },
+  "FriendsToNelvari1.O03": {
+    "en": "036d56e3",
+    "pl": "Dynus, Smok Księżyca, pokonany. Zgodził się, że ciemność nie będzie się dalej szerzyć."
+  },
+  "FriendsToNelvari1.O04A": {
+    "en": "69f1650f",
+    "pl": "Teraz wszystko jest lepiej. Sun Haven chce przyjaźnić się z Nel'Vari!"
+  },
+  "FriendsToNelvari1.O04B": {
+    "en": "e4bc2274",
+    "pl": "To chodźmy i się wreszcie zaprzyjaźnijmy!"
+  },
+  "FriendsToNelvari1.O09": {
+    "en": "2c4066ba",
+    "pl": "Do zobaczenia na miejscu."
+  },
+  "FriendsToNelvari2.D01": {
+    "en": "186a7457",
+    "pl": "Witaj z powrotem, mały kiełku. Czy mylą mnie moje leśne uszy, czy liście szepczą o przyjaźni?"
+  },
+  "FriendsToNelvari2.D02": {
+    "en": "c950cb9f",
+    "pl": "Długo to trwało. Ale ta chwila nareszcie dla nas świta i szybko przecina ciemność.[]Chyba wiem, po co oboje tu jesteście."
+  },
+  "FriendsToNelvari2.D03": {
+    "en": "01b21127",
+    "pl": "Tak. Klejnot, który wyhodowali razem XX, Iris, Vaan i Wesley. Wciąż go masz, Nivaro?"
+  },
+  "FriendsToNelvari2.D04": {
+    "en": "46a21211",
+    "pl": "Mam. Coś mi mówiło, że nadejdzie dzień, gdy będzie potrzebny...[]Nazwijmy to... szczęśliwym trafem."
+  },
+  "FriendsToNelvari2.D05": {
+    "en": "58077b6f",
+    "pl": "<i>Nivara marszczy nos i cicho się śmieje.</i>"
+  },
+  "FriendsToNelvari2.D06": {
+    "en": "d9eea6f2",
+    "pl": "Chodź, Gorwinie. Weź klejnot."
+  },
+  "FriendsToNelvari2.D07": {
+    "en": "fd044df6",
+    "pl": "Ach, mam wszystko, czego mi trzeba! Dasz mi chwilkę, XX?"
+  },
+  "FriendsToNelvari2.D08": {
+    "en": "b43f6262",
+    "pl": "<i>Patrzysz, jak Gorwin odkłada na moment klejnot many. Spod liściastego płaszcza wyjmuje mały kuferek i otwiera go. W środku lśnią zadbane narzędzia do szlifowania klejnotów.</i>"
+  },
+  "FriendsToNelvari2.D09": {
+    "en": "d1be116a",
+    "pl": "To potrwa tylko chwilę!"
+  },
+  "FriendsToNelvari2.D10": {
+    "en": "6ac5c718",
+    "pl": "...Gotowe! Hoho. Trochę wolniej niż za młodu. Chyba zaczynam się czuć staro."
+  },
+  "FriendsToNelvari2.D11": {
+    "en": "02132e7f",
+    "pl": "Ano tak, hoho. Proszę. To dla Sun Haven."
+  },
+  "FriendsToNelvari2.D12": {
+    "en": "195dba01",
+    "pl": "Niech będzie iskrą, która rozpali płomień przyjaźni. Ufam, że trafi dzięki tobie do właściwej osoby."
+  },
+  "FriendsToNelvari2.D13": {
+    "en": "20d66d45",
+    "pl": "Jestem stary, a nie niedołężny! Wiek dał mi wprawę i nauczył mnie działać szybko.[]Choć zastanawiam się, jak długo będę jeszcze starszym, hoho."
+  },
+  "FriendsToNelvari2.D14": {
+    "en": "6803ef37",
+    "pl": "Ho, mówisz jak Wesley! Zostawmy już te myśli. Idź i zanieś Sun Haven podarunek od Nel'Vari."
+  },
+  "FriendsToNelvari2.D15": {
+    "en": "9a14ea63",
+    "pl": "Ho, nareszcie ktoś, kto mówi prawdę! Jakże to odświeżające, hoho. Ale zostawmy już te myśli. Idź i zanieś Sun Haven podarunek od Nel'Vari."
+  },
+  "FriendsToNelvari2.O01": {
+    "en": "8fd9744c",
+    "pl": "Zgadza się, Nivaro."
+  },
+  "FriendsToNelvari2.O07": {
+    "en": "518d55ce",
+    "pl": "Och! Yyy, jasne!"
+  },
+  "FriendsToNelvari2.O09": {
+    "en": "c2414c19",
+    "pl": "Co chcesz zrobić?"
+  },
+  "FriendsToNelvari2.O10": {
+    "en": "6f9d943c",
+    "pl": "...Już?"
+  },
+  "FriendsToNelvari2.O12": {
+    "en": "fe8b03af",
+    "pl": "Jest piękny, Gorwinie. Tak szybko go oszlifowałeś?!"
+  },
+  "FriendsToNelvari2.O13A": {
+    "en": "af3a4c89",
+    "pl": "Nie opowiadaj głupot, Gorwinie. Będziesz starszym jeszcze przez dziesiątki lat."
+  },
+  "FriendsToNelvari2.O13B": {
+    "en": "60aa7f80",
+    "pl": "Ech, faktycznie masz już swoje lata..."
+  },
+  "FriendsToNelvari2.O15": {
+    "en": "38e6511b",
+    "pl": "Dobrze, Gorwinie, tak zrobię. Dziękuję."
+  },
+  "FriendsToNelvari4.D01": {
+    "en": "6eecdb12",
+    "pl": "Dzień dobry, witamy w bibliotece Sun Hav... Na <i>wszystkich</i> bogów, to znowu ty. Co znowu? Serio. Co ZNOWU?"
+  },
+  "FriendsToNelvari4.D03": {
+    "en": "15aefe12",
+    "pl": "Idź sobie."
+  },
+  "FriendsToNelvari4.D05": {
+    "en": "5b60dd4b",
+    "pl": "Ale tak naprawdę to idź sobie."
+  },
+  "FriendsToNelvari4.D06": {
+    "en": "3b2b3e49",
+    "pl": "<i>\"Wucia Chce, Szeby Im To Oddać W Pweziencie\"</i>. To ty. Tak głupio brzmisz."
+  },
+  "FriendsToNelvari4.D07": {
+    "en": "2296b51a",
+    "pl": "<i>Amanda cię ignoruje, ale wygląda na zadowoloną.</i>"
+  },
+  "FriendsToNelvari4.O01": {
+    "en": "9928837a",
+    "pl": "Amando! Daj mi ten pradawny nelvariański tekst!"
+  },
+  "FriendsToNelvari4.O02": {
+    "en": "8aff5108",
+    "pl": "Tak!"
+  },
+  "FriendsToNelvari4.O04B": {
+    "en": "241400c6",
+    "pl": "Ale tak naprawdę..."
+  },
+  "FriendsToNelvari4.O05": {
+    "en": "b39c45e9",
+    "pl": "To naprawdę, naprawdę ważne. Lucia chce, żeby oddać to Nel'Vari w prezencie."
+  },
+  "FriendsToNelvari4.O06": {
+    "en": "2f08b175",
+    "pl": "Dobra. Idę sobie."
+  },
+  "FriendsToNelvari6.D01": {
+    "en": "310e5a29",
+    "pl": "Dalej cię ignoruję. Idź sobie. Idź bardzo daleko."
+  },
+  "FriendsToNelvari6.D02": {
+    "en": "0ba4c82a",
+    "pl": "Wzywam straż."
+  },
+  "FriendsToNelvari6.D03": {
+    "en": "b5e583b8",
+    "pl": "...[]...[]...Nienawidzę tej pracy. Zostań tu. Przyniosę go."
+  },
+  "FriendsToNelvari6.D04": {
+    "en": "b57dee1f",
+    "pl": "<i>Amanda przynosi ci tekst. Kładzie go na bibliotecznej ladzie, wyraźnie poirytowana, że znowu musiała po niego iść. Otwiera księgę tak, żeby dało się czytać.</i>"
+  },
+  "FriendsToNelvari6.D05": {
+    "en": "e1d940c5",
+    "pl": "<i>Amanda surowo na ciebie patrzy, ale masz plan...</i>"
+  },
+  "FriendsToNelvari6.D06": {
+    "en": "d1a8b2cc",
+    "pl": "Elios? Daj spokój, XX. Nie ma mowy."
+  },
+  "FriendsToNelvari6.D07": {
+    "en": "62cd50f4",
+    "pl": "Nie żartuj sobie. Spaliłam to całe badziewie <i>lata</i> temu."
+  },
+  "FriendsToNelvari6.D08": {
+    "en": "efac0c7f",
+    "pl": "Yyy... Eee... To znaczy, a co mnie to obchodzi?"
+  },
+  "FriendsToNelvari6.D09": {
+    "en": "dffbdd7e",
+    "pl": "<i>Zadziałało! Amanda rozgląda się po bibliotece i wypatruje Petera. Gdy jest zajęta, dochodzisz do wniosku, że podmiana księgi na twoją marną podróbkę to naprawdę głupi pomysł i nikogo nie oszuka.</i>[]<i>Więc zamiast tego po prostu porywasz księgę z lady i uciekasz!</i>"
+  },
+  "FriendsToNelvari6.O01": {
+    "en": "683199c3",
+    "pl": "A może dasz mi na chwilkę ten nelvariański tekst?"
+  },
+  "FriendsToNelvari6.O02": {
+    "en": "7aae4de8",
+    "pl": "Chcę go TYLKO ZOBACZYĆ przez JEDNĄ sekundę."
+  },
+  "FriendsToNelvari6.O05": {
+    "en": "4b3bd5d9",
+    "pl": "Patrz! To Elios!!"
+  },
+  "FriendsToNelvari6.O06": {
+    "en": "eebac33e",
+    "pl": "To znaczy, yyy... Patrz! To wszystkie kiepskie fanfiki z twoich nastoletnich lat!"
+  },
+  "FriendsToNelvari6.O07": {
+    "en": "59bb9c93",
+    "pl": "Patrz! To Peter bez koszuli!!"
+  },
+  "FriendsToNelvari7.D01": {
+    "en": "330e7456",
+    "pl": "Ach, XX. Znowu jesteś! Powiedz, czy wasza przywódczyni ma już mój prezent? Podobał się?"
+  },
+  "FriendsToNelvari7.D02": {
+    "en": "bd548860",
+    "pl": "Doprawdy, hoho! No, pokaż, pokaż!"
+  },
+  "FriendsToNelvari7.D03": {
+    "en": "a8f124fb",
+    "pl": "<i>Wyjmujesz pradawny nelvariański tekst i podajesz go Gorwinowi. Spodziewasz się, że przyjmie go z nabożnym zachwytem, a tymczasem na jego twarzy pojawia się krótkie zdziwienie, a potem uśmiech.</i>"
+  },
+  "FriendsToNelvari7.D04": {
+    "en": "681e179d",
+    "pl": "Ojej, hoho... Ależ to...[]Hohoho..."
+  },
+  "FriendsToNelvari7.D05": {
+    "en": "f3ca92a1",
+    "pl": "Hohohohoho...[]Hohohohoho!!!"
+  },
+  "FriendsToNelvari7.D06": {
+    "en": "c9fec447",
+    "pl": "HOHOHOHOHOHOHOHOHOHOHOHO!!!!!"
+  },
+  "FriendsToNelvari7.D07": {
+    "en": "3da570f3",
+    "pl": "Ohohoho!! Przepraszam, przepraszam! To po prostu strasznie zabawne."
+  },
+  "FriendsToNelvari7.D08": {
+    "en": "409a0844",
+    "pl": "Co jest takie zabawne, starszy Gorwinie?! NIGDY nie widziałem, żebyś się tak śmiał!! N-nawet z <i>moich</i> żartów!!! Coś jest nie tak! Na pewno zaraziłeś się z tej książki jakąś ludzką chorobą!!"
+  },
+  "FriendsToNelvari7.D09": {
+    "en": "042e2f3f",
+    "pl": "Och, Wesley. Nic z tych rzeczy."
+  },
+  "FriendsToNelvari7.D10": {
+    "en": "ff2dc901",
+    "pl": "Ale widzisz, XX, ta księga słusznie należy do <i>Sun Haven</i>."
+  },
+  "FriendsToNelvari7.D11": {
+    "en": "f3802048",
+    "pl": "Bo to <i>ja</i> ją napisałem. To musiało być... hoho, jakieś <i>trzysta lat temu</i>. Hoho, jak ten czas leci."
+  },
+  "FriendsToNelvari7.D12": {
+    "en": "4b017f98",
+    "pl": "W rzeczy samej. Zapisałem w niej wszystko, co dla Nel'Vari ważne. Nasze nauki, obyczaje, opowieści. I podarowałem ją mieszkańcom Sun Haven w nadziei, że ją przeczytają i pewnego dnia... zostaną naszymi przyjaciółmi.[]Wygląda na to, że księga spełniła swoje zadanie, choć nie tak, jak zamierzałem, hohoho..."
+  },
+  "FriendsToNelvari7.D13": {
+    "en": "b6da92d2",
+    "pl": "Zatrzymaj ją, XX. Jej miejsce jest w Sun Haven. A twój prezent? Wystarczy mi ten śmiech. Od bardzo, bardzo dawna tak się nie uśmiałem."
+  },
+  "FriendsToNelvari7.D14": {
+    "en": "e2c53e40",
+    "pl": "Hmpf. No to niech będzie przyjaźń."
+  },
+  "FriendsToNelvari7.O01": {
+    "en": "07f837e1",
+    "pl": "Była zachwycona, Gorwinie. My też mamy dla ciebie prezent!"
+  },
+  "FriendsToNelvari7.O04": {
+    "en": "45337208",
+    "pl": "Yyy, Gorwinie?"
+  },
+  "FriendsToNelvari7.O06": {
+    "en": "5ff4c125",
+    "pl": "S-spokojnie, Gorwinie!!"
+  },
+  "FriendsToNelvari7.O09": {
+    "en": "5151f2ba",
+    "pl": "Ta księga pierwotnie należała do Nel'Vari! Chcemy ją oddać tam, gdzie jej miejsce!"
+  },
+  "FriendsToNelvari7.O10A": {
+    "en": "9bce182d",
+    "pl": "Że co proszę?"
+  },
+  "FriendsToNelvari7.O10B": {
+    "en": "0d146bf8",
+    "pl": "A, to ma sens... Zaraz, co?!"
+  },
+  "FriendsToNelvari7.O11": {
+    "en": "de722d25",
+    "pl": "TY ją napisałeś?!"
+  },
+  "FriendsToNelvari7.O13": {
+    "en": "e7849b5e",
+    "pl": "Dziękuję, Gorwinie. Tobie też, Wesley."
+  },
+  "FriendsToNelvariSummons.D1": {
+    "en": "09721187",
+    "pl": "XX, nadszedł czas. Odwiedź Gorwina w Nel'Vari..."
+  },
+  "FriendsToNelvariSummons.D2": {
+    "en": "d54da121",
+    "pl": "<i>Co za dziwny sen... Czy to była Nivara? Może warto od razu odwiedzić Gorwina w Wielkim Drzewie!</i>"
+  },
+  "LuciusConfrontation.D01": {
+    "en": "7e8f03db",
+    "pl": "Och! Cześć, dziewczyny. Czemu zawdzięczam to spotkanie?"
+  },
+  "LuciusConfrontation.D02": {
+    "en": "9a72ab96",
+    "pl": "Starszy Plato kazał sprawdzić, czy przykładasz się do pracy. Zbierasz mniej many niż zwykle."
+  },
+  "LuciusConfrontation.D03": {
+    "en": "5e005e4b",
+    "pl": "No właśnie, Lucius. O co chodzi? Wiesz, co się stanie, jeśli tak dalej pójdzie. <color=#3969ff>Raz już rozwaliłeś sobie rękę</color>..."
+  },
+  "LuciusConfrontation.D04": {
+    "en": "23866c72",
+    "pl": "Och, hm, przepraszam. Ostatnio jestem po prostu trochę rozkojarzony. Szybko nadrobię zaległości, nie musicie się martwić!"
+  },
+  "LuciusConfrontation.D05": {
+    "en": "bfe90fc6",
+    "pl": "Rozkojarzony? A co niby mogłoby cię rozpraszać? Po prostu rób swoje. Nie lubimy, jak każą nam cię pilnować."
+  },
+  "LuciusConfrontation.D06": {
+    "en": "f506e411",
+    "pl": "No, to żadna frajda. Poza tym mamy własną pracę."
+  },
+  "LuciusConfrontation.D07": {
+    "en": "e02f0ee7",
+    "pl": "Jasne. Tylko się o mnie nie martwcie! Wszystko dobrze! Nic dziwnego się ze mną nie dzieje ani nic takiego."
+  },
+  "LuciusConfrontation.D08": {
+    "en": "9cbb3ef5",
+    "pl": "Jak tam chcesz."
+  },
+  "LuciusConfrontation.D10": {
+    "en": "774e0bf7",
+    "pl": "Uff..."
+  },
+  "LuciusConfrontation.D11": {
+    "en": "7ab605c3",
+    "pl": "Urk!"
+  },
+  "LuciusConfrontation.D12": {
+    "en": "4ce7d7ea",
+    "pl": "...?!"
+  },
+  "LuciusConfrontation.D13": {
+    "en": "116a4632",
+    "pl": "Ja... Och. To tylko ty, XX. Aż mi serce stanęło."
+  },
+  "LuciusConfrontation.D14": {
+    "en": "440377b5",
+    "pl": "Och, t-to była tylko taka rozmowa! Z dziewczynami, które też służą w świątyni! Pytały... o mały festiwal, który co roku u nas urządzamy!"
+  },
+  "LuciusConfrontation.D15": {
+    "en": "0036eef4",
+    "pl": "Ja... Yyy... <i>Och</i>. Czyli wszystko do ciebie dotarło, tak?[]Przepraszam, XX. One tylko... sprawdzają, co u mnie. To trochę krępujące."
+  },
+  "LuciusConfrontation.D16": {
+    "en": "adb22606",
+    "pl": "Ja... Yyy, <i>naprawdę</i> muszę lecieć! Mam, yyy... zebrać takie księżycowe rzeczy. Z... dna tej wody! Pa!"
+  },
+  "LuciusConfrontation.D17": {
+    "en": "e3759ba5",
+    "pl": "<i>Lucius coś ukrywa... Ale chyba nie chce teraz o tym mówić. Może niedługo się przełamie...</i>"
+  },
+  "LuciusConfrontation.O10A": {
+    "en": "fb31773a",
+    "pl": "(Podejdź do Luciusa głośno)"
+  },
+  "LuciusConfrontation.O10B": {
+    "en": "4392dbf2",
+    "pl": "(Podejdź do Luciusa cicho)"
+  },
+  "LuciusConfrontation.O13": {
+    "en": "c67c328d",
+    "pl": "O co chodziło, Lucius?"
+  },
+  "LuciusConfrontation.O14A": {
+    "en": "db64c5b6",
+    "pl": "Na pewno mówisz prawdę, Lucius?"
+  },
+  "LuciusConfrontation.O14B": {
+    "en": "f1f02c5b",
+    "pl": "To brzmiało zupełnie inaczej..."
+  },
+  "LuciusConfrontation.O15": {
+    "en": "d6c618ea",
+    "pl": "Czemu od razu nie powiesz mi prawdy? I co ci się stało w rękę..."
+  },
+  "PeaceWithWithergate2.D1": {
+    "en": "b025c70c",
+    "pl": "Co znowu? Syn mówi mi, że chcesz się bawić w politykę?"
+  },
+  "PeaceWithWithergate2.D2": {
+    "en": "86bb1472",
+    "pl": "Niedorzeczność.[]Withergate to miasto Demonów. Potworzyńców. Jesteśmy ludem znienawidzonym i odrzuconym przez wasze żałosne cywilizacje. Założyliśmy więc własną. Potężne miasto, azyl nocy.[]A ty mówisz o \"przyjaźni\"?"
+  },
+  "PeaceWithWithergate2.D3": {
+    "en": "00bf3a15",
+    "pl": "Twoja propozycja nic dla mnie nie znaczy. Twoja pozycja <i>nic</i> dla mnie nie znaczy. Jestem KRÓLEM. Nie będę paktował z jakimś zadufanym sadzicielem ziemniaków, który bawi się w \"ambasadora\".[]Wysłucham <i>przywódczyni</i> Sun Haven, a nie jej pieska. Jeśli nie możesz mi tego zapewnić ani nawet przysiąc wierności Withergate, to precz stąd, głupcze."
+  },
+  "PeaceWithWithergate2.D4": {
+    "en": "e3fc0cba",
+    "pl": "Milczeć! Nie ty przewodzisz Sun Haven...[]Powiedz więc, jak chcesz opuścić moją salę tronową? Drzwiami...[]...Czy przez <i>podłogę</i>?"
+  },
+  "PeaceWithWithergate2.D5": {
+    "en": "6dd828f0",
+    "pl": "Oto moja rada w sprawach dyplomacji."
+  },
+  "PeaceWithWithergate2.D6": {
+    "en": "357721ba",
+    "pl": "Oto moja rada w sprawach dyplomacji.[]To, że daję ci wybór, nie znaczy, że go uszanuję![]<b><i>KRUUUUUUUUCK!!!</b></i>"
+  },
+  "PeaceWithWithergate2.D7": {
+    "en": "c2f15f79",
+    "pl": "<i>No to klapa! Taki kawał drogi na nic!</i>[]<i>Może warto wrócić do Sun Haven i opowiedzieć Lucii, co się właśnie stało?</i>"
+  },
+  "PeaceWithWithergate2.O1A": {
+    "en": "5d489c1d",
+    "pl": "Przychodzę w imieniu Sun Haven, z misją poselską."
+  },
+  "PeaceWithWithergate2.O1B": {
+    "en": "ecb39898",
+    "pl": "Chcę się z wami zaprzyjaźnić. W imieniu Sun Haven. Taka dyplomacja."
+  },
+  "PeaceWithWithergate2.O3A": {
+    "en": "27d58f19",
+    "pl": "Ależ królu Minosie..."
+  },
+  "PeaceWithWithergate2.O3B": {
+    "en": "1c589189",
+    "pl": "Rany, dobra, dość tych obelg. Ja też mam uczucia!"
+  },
+  "PeaceWithWithergate2.O4": {
+    "en": "14e1a7f2",
+    "pl": "O, to ja poproszę drzwi, dzięki..."
+  },
+  "PeaceWithWithergate4.D01": {
+    "en": "4932b5dc",
+    "pl": "O-ojej!! To... to Potworzyniec? XX, kto to?"
+  },
+  "PeaceWithWithergate4.D02": {
+    "en": "110d75e5",
+    "pl": "Dzień dobry, pani. To pewnie przyjaźń z XX cię tu sprowadza. Musi być powód, dla którego się poznajemy."
+  },
+  "PeaceWithWithergate4.D03": {
+    "en": "e6f707ff",
+    "pl": "Hm, dzień dobry...[]Hm, zaraz, chwileczkę... ta łódź..."
+  },
+  "PeaceWithWithergate4.D04": {
+    "en": "f5564d95",
+    "pl": "...! To PRZEWOŹNIK! To tak dostajesz się do Withergate i z powrotem, prawda? To on cię tam wozi!"
+  },
+  "PeaceWithWithergate4.D05": {
+    "en": "12807911",
+    "pl": "Och, XX! Naprawdę, nigdy nie przestajesz mnie zadziwiać! To niesamowite! To przekracza moje najśmielsze wyobrażenia!! To..."
+  },
+  "PeaceWithWithergate4.D06": {
+    "en": "a5b94998",
+    "pl": "...Hm, zaraz... To znaczy, że mnie też może zabrać?"
+  },
+  "PeaceWithWithergate4.D07": {
+    "en": "e2ab0f5e",
+    "pl": "Moja łódź zabiera każdego, kto zechce nią płynąć. Dwoje pasażerów na pewno się zmieści. Jeśli chcesz płynąć do Withergate, zabiorę cię."
+  },
+  "PeaceWithWithergate4.D08": {
+    "en": "09965782",
+    "pl": "W takim razie postanowione! Ruszajmy, XX!"
+  },
+  "PeaceWithWithergate4.D09": {
+    "en": "f9ec7f19",
+    "pl": "...To naprawdę zdumiewające. Nie mogę uwierzyć, że to wszystko twoja zasługa, XX."
+  },
+  "PeaceWithWithergate4.D10": {
+    "en": "4f9da3e8",
+    "pl": "Wiedziałam, że ciągle robisz coś wielkiego, ale gdy widzę to na własne oczy, nabiera to zupełnie innego wymiaru..."
+  },
+  "PeaceWithWithergate4.D11": {
+    "en": "b99f98ff",
+    "pl": "Powiedz mi więc, XX."
+  },
+  "PeaceWithWithergate4.D12": {
+    "en": "8306835c",
+    "pl": "Czy w drodze do Sun Haven przyszło ci do głowy, że czeka tu taka przygoda? Czy myśli krążyły tylko wokół farmy?"
+  },
+  "PeaceWithWithergate4.D13": {
+    "en": "2ca9c13a",
+    "pl": "Rozumiem. Pochodzisz z Wielkiego Miasta. Zawsze się zastanawiałam, co takiego w Sun Haven cię do nas przyciągnęło. Teraz jestem pewna, że to było przeznaczenie."
+  },
+  "PeaceWithWithergate4.D14": {
+    "en": "e9ec9ff3",
+    "pl": "Uwaga, pasażerowie. Zbliżamy się do Withergate. Byłoby... nierozsądnie wysadzać was przy apartamentowcu."
+  },
+  "PeaceWithWithergate4.D15": {
+    "en": "c0edd2cb",
+    "pl": "Apartamentowcu?!"
+  },
+  "PeaceWithWithergate4.D16": {
+    "en": "6bc559f4",
+    "pl": "Przybiję w kanałach. Będziecie musieli przekonać Straż Withergate, żeby was wpuściła. Wybaczcie, ale nie zaryzykuję swoich głów, przemycając obcych do miasta."
+  },
+  "PeaceWithWithergate4.D17": {
+    "en": "164fb3c8",
+    "pl": "Nic nie szkodzi. Sądzę, że wpuszczą mnie bez zwłoki."
+  },
+  "PeaceWithWithergate4.D18": {
+    "en": "3106c2eb",
+    "pl": "Dopływamy do celu, przyjaciele..."
+  },
+  "PeaceWithWithergate4.D19": {
+    "en": "d49b58ab",
+    "pl": "Dobrze. Pójdę przodem i sama zobaczę tę całą \"Straż Withergate\". Spotkamy się w mieście, XX!"
+  },
+  "PeaceWithWithergate4.O01A": {
+    "en": "adaf303c",
+    "pl": "Lucio, poznaj Charona."
+  },
+  "PeaceWithWithergate4.O01B": {
+    "en": "f8af38cb",
+    "pl": "A, nic złego ci nie zrobi, to tylko Charon."
+  },
+  "PeaceWithWithergate4.O04A": {
+    "en": "a7df3c19",
+    "pl": "Zgadza się!"
+  },
+  "PeaceWithWithergate4.O04B": {
+    "en": "b0eb201f",
+    "pl": "Nic się przed tobą nie ukryje!"
+  },
+  "PeaceWithWithergate4.O08A": {
+    "en": "7e14824b",
+    "pl": "Jestem tuż za tobą, Lucio."
+  },
+  "PeaceWithWithergate4.O08B": {
+    "en": "3756c0a4",
+    "pl": "Oby w łodzi było dość miejsca na łokcie."
+  },
+  "PeaceWithWithergate4.O09A": {
+    "en": "b802bea8",
+    "pl": "Po prostu robię, co trzeba."
+  },
+  "PeaceWithWithergate4.O09B": {
+    "en": "2278b48c",
+    "pl": "Chyba mam przygodę we krwi."
+  },
+  "PeaceWithWithergate4.O12A": {
+    "en": "ceca15d0",
+    "pl": "Szczerze? Skądże. Chodziło mi tylko o farmę."
+  },
+  "PeaceWithWithergate4.O12B": {
+    "en": "25c300e7",
+    "pl": "Coś mi mówiło, że czeka tu przygoda. Może to dlatego."
+  },
+  "PeaceWithWithergate4.O13A": {
+    "en": "66049612",
+    "pl": "Zgadzam się, to musi być przeznaczenie."
+  },
+  "PeaceWithWithergate4.O13B": {
+    "en": "459a0b39",
+    "pl": "Szczerze mówiąc, to chyba ślepy traf."
+  },
+  "PeaceWithWithergate4.O16A": {
+    "en": "b29c5230",
+    "pl": "Rozumiemy, Charonie."
+  },
+  "PeaceWithWithergate4.O16B": {
+    "en": "f83beff9",
+    "pl": "No weź, chłopie, zagraj z nami w jednej drużynie."
+  },
+  "PeaceWithWithergate7.D01": {
+    "en": "7b424b6d",
+    "pl": "Hej, hej! To ta twoja znajoma, XX? Miło. No, w każdym razie pewnie chcecie się dostać do miasta, co?"
+  },
+  "PeaceWithWithergate7.D02": {
+    "en": "45a0337b",
+    "pl": "Dzień dobry! Ty też przyjaźnisz się z XX? Nie miałam pojęcia o takiej... popularności.[]Ale tak, muszę natychmiast dostać się do miasta. Mam sprawę najwyższej wagi dla przyszłości zarówno Withergate, jak i Sun Haven!"
+  },
+  "PeaceWithWithergate7.D03": {
+    "en": "8f73ebf9",
+    "pl": "Spoko. No, jeśli chcesz ratować przyszłość czy coś tam, to przyda ci się to."
+  },
+  "PeaceWithWithergate7.D04": {
+    "en": "2def5354",
+    "pl": "Bez obaw, idź tylko szybko, nie gadaj z nikim i będzie dobrze."
+  },
+  "PeaceWithWithergate7.D05": {
+    "en": "9eb2a0d3",
+    "pl": "Bardzo ci dziękuję. Nie wiem, jak masz na imię ani jak ci się kiedykolwiek odwdzięczę, ale twoja pomoc w tej przełomowej godzinie jest..."
+  },
+  "PeaceWithWithergate7.D06": {
+    "en": "70b3580e",
+    "pl": "...To jest pudło. XX, on dał mi pudło."
+  },
+  "PeaceWithWithergate7.D07": {
+    "en": "7e9a5d06",
+    "pl": "No mówię przecież, mówię. Idź tylko szybko i nie gadaj z nikim. Strażnicy prawie nic nie widzą spod tych wielkich głupich hełmów, a poza tym nie cierpią się ruszać, jak nie muszą."
+  },
+  "PeaceWithWithergate7.D08": {
+    "en": "9be4b6a7",
+    "pl": "Dobrze. Zaufam wam obojgu. Bardzo dziękujemy za pomoc."
+  },
+  "PeaceWithWithergate7.D09": {
+    "en": "92e4b752",
+    "pl": "Serio, nie ma o czym mówić. Każdy powinien móc wchodzić do Withergate i z niego wychodzić. Zamykanie miasta, tak jak robią to Minos i Darius, jest... po prostu głupie. Muszę lecieć, ale dacie sobie radę."
+  },
+  "PeaceWithWithergate7.D10": {
+    "en": "0b818d96",
+    "pl": "Aha, tak w ogóle jestem Donovan! Kiedyś mi się odwdzięczycie, może ucztą w Sun Haven? Z mnóstwem mięsa!"
+  },
+  "PeaceWithWithergate7.D11": {
+    "en": "b99442af",
+    "pl": "Donovan, tak? I Minos, Darius? XX, tyle się wokół ciebie dzieje, a ja prawie nic o tym nie wiem! Ale dość o tym... Chyba pora przymierzyć to \"przebranie\"."
+  },
+  "PeaceWithWithergate7.D12": {
+    "en": "85b63870",
+    "pl": "Hm, i jak wyglądam?"
+  },
+  "PeaceWithWithergate7.D13": {
+    "en": "8dedefc8",
+    "pl": "Hihi. No dobrze. Zobaczmy, czy nabierze tych strażników."
+  },
+  "PeaceWithWithergate7.D14": {
+    "en": "0ffe6e3b",
+    "pl": "Przepraszam, mówisz o Emmetcie? Emmett jest tu, w Withergate? Co?"
+  },
+  "PeaceWithWithergate7.D15": {
+    "en": "7fe01883",
+    "pl": "Hmm...."
+  },
+  "PeaceWithWithergate7.O06A": {
+    "en": "20ee7386",
+    "pl": "Zaufaj mi, Lucio."
+  },
+  "PeaceWithWithergate7.O06B": {
+    "en": "8b22ff52",
+    "pl": "To nie zwykłe pudło! To przebranie potwora!"
+  },
+  "PeaceWithWithergate7.O12A": {
+    "en": "389068c7",
+    "pl": "Łoo, gdzie się podziała Lucia?! Zjadł ją jakiś Potworzyniec!!"
+  },
+  "PeaceWithWithergate7.O12B": {
+    "en": "9fb85d46",
+    "pl": "Ech, Flemmett miał rację. To pudło wygląda głupio."
+  },
+  "PeaceWithWithergate7.O14": {
+    "en": "33f61694",
+    "pl": "Trzymaj się blisko mnie, Lucio. Idziemy!"
+  },
+  "PeaceWithWithergate8.D01": {
+    "en": "8d075210",
+    "pl": "Co to ma znaczyć? Nie widziałem cię dotąd w moim mieście, Potworzyńcze. Ktoś ty?"
+  },
+  "PeaceWithWithergate8.D02": {
+    "en": "db66fab7",
+    "pl": "Ja, yyy, jestem..."
+  },
+  "PeaceWithWithergate8.D03": {
+    "en": "79522d1c",
+    "pl": "Hm. Paskudne imię. W sam raz dla porządnego mieszkańca mojego miasta. Mów, po co przede mną stajesz?"
+  },
+  "PeaceWithWithergate8.D04": {
+    "en": "882fae37",
+    "pl": "Dość tych bzdur! Ojcze, ten \"Potworzyniec\" to najwyraźniej Człowiek w jakimś dziecinnym przebraniu."
+  },
+  "PeaceWithWithergate8.D05": {
+    "en": "a26b7228",
+    "pl": "...Ojej![]Hm. No dobrze."
+  },
+  "PeaceWithWithergate8.D06": {
+    "en": "830e0534",
+    "pl": "To była chyba tylko kwestia czasu, aż ktoś przejrzy moje przebranie."
+  },
+  "PeaceWithWithergate8.D07": {
+    "en": "1dfee7bf",
+    "pl": "<i>CO</i>?! Co to ma znaczyć?! Intruz? W sali tronowej? W MOJEJ sali tronowej?!"
+  },
+  "PeaceWithWithergate8.D08": {
+    "en": "63c6dbba",
+    "pl": "Powściągnij gniew, królu. Jestem Lucia, Arcymagini i przywódczyni Sun Haven."
+  },
+  "PeaceWithWithergate8.D09": {
+    "en": "3279d2e6",
+    "pl": "Hm?! Ach, rozumiem."
+  },
+  "PeaceWithWithergate8.D10": {
+    "en": "9f3b1ad5",
+    "pl": "Więc ten ich ślimaczy ambasador NAPRAWDĘ przekonał przywódczynię Sun Haven, by weszła prosto w moje szpony. Muszę przyznać, że jak się temu stworzeniu coś każe, to można na nie liczyć."
+  },
+  "PeaceWithWithergate8.D11": {
+    "en": "e129cdac",
+    "pl": "Więc to o to chodziło? Pułapka, żeby mnie zwabić i wziąć do niewoli?"
+  },
+  "PeaceWithWithergate8.D12": {
+    "en": "75befff8",
+    "pl": "Hmm. A czemu nie? Z przywódczynią Sun Haven w garści wasze miasteczko będzie musiało ugiąć się przed moimi zachciankami."
+  },
+  "PeaceWithWithergate8.D13": {
+    "en": "b89eb9f1",
+    "pl": "Chyba nie tego naprawdę chcesz? Walki z Sun Haven?"
+  },
+  "PeaceWithWithergate8.D14": {
+    "en": "df0db215",
+    "pl": "Ojcze, pozwól mi powiedzieć tej ludzkiej kobiecie parę słów."
+  },
+  "PeaceWithWithergate8.D15": {
+    "en": "f3da2f68",
+    "pl": "Mów, synu."
+  },
+  "PeaceWithWithergate8.D16": {
+    "en": "79772bf6",
+    "pl": "Powinno być dla nas oczywiste, że skoro ojciec kazał XX sprowadzić przywódczynię Sun Haven, to staniemy twarzą w twarz... z przywódczynią Sun Haven.[]To wyłącznie nasza wina, że nie przygotowaliśmy się na to spotkanie. W imieniu Withergate i jako jego przyszły król przepraszam."
+  },
+  "PeaceWithWithergate8.D17": {
+    "en": "d0f2c344",
+    "pl": "Hm. Przeprosiny przyjęte."
+  },
+  "PeaceWithWithergate8.D18": {
+    "en": "cfe34743",
+    "pl": "Przyszłaś aż tutaj, sama i bez żadnej broni. Ojciec ma rację, weszłaś prosto w nasze szpony.[]Mówisz więc poważnie. Chcesz pokoju między Sun Haven a Withergate?"
+  },
+  "PeaceWithWithergate8.D19": {
+    "en": "bb74f3ef",
+    "pl": "Nie tylko pokoju, ale i przyjaźni! Przepaść między Ludźmi a Potworzyńcami jest..."
+  },
+  "PeaceWithWithergate8.D20": {
+    "en": "108b774c",
+    "pl": "Dość. Marzenia o takiej \"przyjaźni\" są bezcelowe. Nigdy do niej nie dojdzie. A przynajmniej nie teraz. Zgadzam się jednak, że Withergate i Sun Haven mogą żyć w pokoju. Tyle już mnie przekonało."
+  },
+  "PeaceWithWithergate8.D21": {
+    "en": "954aa54c",
+    "pl": "Hmm. Pokój, synu? Naprawdę w to wierzysz?"
+  },
+  "PeaceWithWithergate8.D22": {
+    "en": "758aa100",
+    "pl": "Tak."
+  },
+  "PeaceWithWithergate8.D23": {
+    "en": "c7d9fde8",
+    "pl": "Przemówił nasz przyszły król. Zgodzimy się na rozejm z Sun Haven. My nigdy nie zaatakujemy was, a wy nigdy nie zaatakujecie nas. Uznacie nas za prawdziwe miasto, a wasi ludzie zachowają swój strach dla siebie."
+  },
+  "PeaceWithWithergate8.D24": {
+    "en": "f9697664",
+    "pl": "Zgoda. Nie stawiam Withergate żadnych warunków. Chcę po prostu pokoju. Mam nadzieję, że z czasem przepaść między naszymi ludami zniknie i połączy nas przyjaźń."
+  },
+  "PeaceWithWithergate8.D25": {
+    "en": "bdfa34d5",
+    "pl": "Hmpf. Dobrze więc. Wygląda na to, że spotkanie dobiegło końca. Dziękuję za poświęcony czas, Arcymagini. A teraz bądź tak miła i...[]<i>Wynoś się z mojego miasta</i>."
+  },
+  "PeaceWithWithergate8.D26": {
+    "en": "74e9e396",
+    "pl": "Muszę przyznać... że to była... nie lada przygoda. Withergate to wspaniałe miasto. Demony naprawdę są niezwykłe. Może kiedyś uda mi się tam wrócić i poznać ich wiedzę...[]Może nie dostaliśmy tego, czego chcieliśmy, ale zrobiliśmy krok naprzód! I to wszystko dzięki tobie, XX."
+  },
+  "PeaceWithWithergate8.D27": {
+    "en": "f7100191",
+    "pl": "Hihi. Chyba masz rację. Na razie jednak przyjmę to, co nam dano, i będę dalej czekać na dzień, gdy Withergate i Sun Haven zostaną prawdziwymi przyjaciółmi."
+  },
+  "PeaceWithWithergate8.D28": {
+    "en": "7b0b3439",
+    "pl": "Och! Skoro o tym mowa. Co z Nel'Vari? Czy łączy cię już z nimi prawdziwa przyjaźń? Coś mi mówi, że gdy tak się stanie, to może Nelvarianie odezwą się do ciebie, a nie na odwrót![]To tylko przeczucie, ale jeśli jeszcze nie macie dobrych stosunków, to proszę, dalej o nie dbaj. To chyba przyjazny lud i na pewno dowiesz się, gdy zechcą zaprzyjaźnić się z Sun Haven!"
+  },
+  "PeaceWithWithergate8.O02A": {
+    "en": "6562d887",
+    "pl": "To Luciafur."
+  },
+  "PeaceWithWithergate8.O02B": {
+    "en": "26060ef4",
+    "pl": "To... yyy, yyy... Tron... okno. Tronokno."
+  },
+  "PeaceWithWithergate8.O02C": {
+    "en": "6024f4f7",
+    "pl": "To Bagnostopa."
+  },
+  "PeaceWithWithergate8.O25": {
+    "en": "20e5fecc",
+    "pl": "Zmywam się stąd, zanim znowu polecę przez zapadnię!!"
+  },
+  "PeaceWithWithergate8.O26A": {
+    "en": "d6dd4af2",
+    "pl": "Sama dużo zdziałałaś, Lucio."
+  },
+  "PeaceWithWithergate8.O27A": {
+    "en": "762c20b8",
+    "pl": "Ja też."
+  },
+  "PeaceWithWithergate8.O27B": {
+    "en": "b870a80a",
+    "pl": "Ech, lepiej się nie nastawiaj."
+  },
+  "PeaceWithWithergate8.O28": {
+    "en": "0fdbb56a",
+    "pl": "Dobrze, brzmi sensownie."
+  }
+}
