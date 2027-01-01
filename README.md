@@ -7,14 +7,14 @@ Poprawiamy polską wersję [Sun Haven](https://store.steampowered.com/app/143286
 <!-- status:start -->
 ## Postęp prac
 
-**42 922 z 48 156 unikalnych wpisów (89,1%)** jest już na gałęzi `main`. Do opracowania pozostają 5234 wpisy.
+**43 178 z 48 156 unikalnych wpisów (89,7%)** jest już na gałęzi `main`. Do opracowania pozostaje 4978 wpisów.
 
 Stan na 1 stycznia 2027 r. dla wersji 3.1.3b. Liczymy każdy identyfikator tylko raz. Krótka nazwa i długi dialog mają tę samą wagę. Licznik obejmuje teksty dodane do projektu, także te, które czekają na test w grze.
 
 | Dział w repozytorium | Wpisy na `main` |
 |---|---:|
 | [Przedmioty](tlumaczenie/przedmioty/) | 15 405 |
-| [Dialogi](tlumaczenie/dialogi/) | 10 065 |
+| [Dialogi](tlumaczenie/dialogi/) | 10 321 |
 | [Fabuła](tlumaczenie/fabula/) | 7 562 |
 | [Świat](tlumaczenie/swiat/) | 3 829 |
 | [Zadania](tlumaczenie/zadania/) | 2 864 |
