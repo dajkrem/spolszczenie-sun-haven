@@ -27,15 +27,18 @@ Stan na 1 stycznia 2027 r. dla wersji 3.1.3b. Liczymy każdy identyfikator tylko
 - [Menu, umiejętności, mapa, poczta i rozmowy z Lynn](https://github.com/dajkrem/spolszczenie-sun-haven/issues/12)
 - [Dziennik zadań, tablica ogłoszeń, podróż pociągiem i kreator postaci](https://github.com/dajkrem/spolszczenie-sun-haven/issues/20)
 - [Nel’Vari, Withergate i zakończenie gry](https://github.com/dajkrem/spolszczenie-sun-haven/issues/31) — sprawdzone sceny finału mieszczą się w oknach. Raport zawiera spoilery.
+- [Wybrane rozmowy z Minosem i Dynusem oraz zakładki menu](https://github.com/dajkrem/spolszczenie-sun-haven/issues/57) — teksty sprawdzonych scen mieszczą się w oknach. W grze widać jeszcze błędne nazwy niektórych postaci.
+
+[Automatyczny test](https://github.com/dajkrem/spolszczenie-sun-haven/issues/57#issuecomment-8291775873) porównał z oryginałem 50 045 tekstów gry, w tym także starsze tłumaczenia spoza projektu. W naszych wpisach nie wykrył nowych błędów. Układ napisów i działanie okien sprawdzamy osobno w grze.
 
 ## Nad czym pracujemy
 
-Gotowe są główna fabuła, zadania, poczta, menu i mapa, sklep z dodatkami, wszystkie przedmioty z opisami oraz teksty świata: festiwale, książki, muzeum i rozmowy z mieszkańcami tła. Gotowe są też dialogi wszystkich 25 postaci, z którymi można się związać, razem ze wspólnymi wyjściami i nocnymi scenami. Zostały rozmowy z pozostałymi mieszkańcami.
+Gotowe są główna fabuła, zadania, poczta, menu i mapa, sklep z dodatkami, wszystkie przedmioty z opisami oraz teksty świata: festiwale, książki, muzeum i rozmowy z mieszkańcami tła. Gotowe są też dialogi wszystkich 25 postaci, z którymi można się związać, razem ze wspólnymi wyjściami i nocnymi scenami. Do przetłumaczenia zostały rozmowy z pozostałymi mieszkańcami. Poprawiamy też nazwy wyświetlane nad dialogami.
 
-Świat, sklep, dialogi, sceny i większość menu czekają na test w grze. Niektóre angielskie kwestie są zapisane bezpośrednio w kodzie gry i wymagają osobnego rozwiązania.
+W grze trzeba jeszcze sprawdzić m.in. teksty świata, sklep z dodatkami, wspólne wyjścia i nocne sceny. Niektóre angielskie kwestie są zapisane bezpośrednio w kodzie gry i wymagają osobnego rozwiązania.
 <!-- status:end -->
 
-[Ostatnie zmiany](https://github.com/dajkrem/spolszczenie-sun-haven/commits/main/) · [Otwarte PR-y](https://github.com/dajkrem/spolszczenie-sun-haven/pulls) · [Podział pracy](https://github.com/dajkrem/spolszczenie-sun-haven/issues/25) · [Kolejka testów](https://github.com/dajkrem/spolszczenie-sun-haven/issues/8)
+[Ostatnie zmiany](https://github.com/dajkrem/spolszczenie-sun-haven/commits/main/) · [Otwarte PR-y](https://github.com/dajkrem/spolszczenie-sun-haven/pulls) · [Podział pracy](https://github.com/dajkrem/spolszczenie-sun-haven/issues/25) · [Plan testów](https://github.com/dajkrem/spolszczenie-sun-haven/issues/8)
 
 ## Jak pomóc
 
