@@ -1,0 +1,594 @@
+{
+  "Carnival.ChestersChance.CM": {
+    "en": "1dcfc3ce",
+    "pl": "Spróbuję szczęścia w trybie wyzwania!"
+  },
+  "Carnival.ChestersChance.CM.Opener": {
+    "en": "3d1128ad",
+    "pl": "Ktoś tu lubi emocje, hmm? No dobrze, szykujemy się do kręcenia.[]Skoro idziesz na całość w trybie wyzwania, każda nagroda jest podwójna![]To co, gramy?"
+  },
+  "Carnival.ChestersChance.CM.Rules": {
+    "en": "eb4bd4f9",
+    "pl": "To chyba nie takie skomplikowane, co?[]Skoro idziesz na całość w trybie wyzwania, każda nagroda jest podwójna! Po prostu zakręć kołem."
+  },
+  "Carnival.ChestersChance.Intro": {
+    "en": "425e985b",
+    "pl": "Och, to znowu ty. Chcesz zakręcić?"
+  },
+  "Carnival.ChestersChance.LetsPlay": {
+    "en": "ec0b4960",
+    "pl": "Zobaczmy, czy twoje szczęście dorównuje twojej urodzie..."
+  },
+  "Carnival.ChestersChance.LoseMsg": {
+    "en": "03b94766",
+    "pl": "Pechowy obrót, przykro mi. Ale głowa do góry, czasem tak już w życiu bywa."
+  },
+  "Carnival.ChestersChance.NM": {
+    "en": "2c761b3d",
+    "pl": "Spróbuję szczęścia."
+  },
+  "Carnival.ChestersChance.NM.Opener": {
+    "en": "dbcd0346",
+    "pl": "Tylko mi nie mów, że potrzebujesz instrukcji? Po prostu zakręć kołem, oczywiście."
+  },
+  "Carnival.ChestersChance.NM.Rules": {
+    "en": "38843f45",
+    "pl": "Prościej się nie da. Po prostu zakręć kołem."
+  },
+  "Carnival.ChestersChance.NeedTickets": {
+    "en": "b3ac32ea",
+    "pl": "Ojej, co za rozczarowanie. Wróć z biletami, to może pozwolę ci zakręcić moim kołem."
+  },
+  "Carnival.ChestersChance.PlayAgain": {
+    "en": "e17026de",
+    "pl": "Jeszcze jeden obrót!"
+  },
+  "Carnival.ChestersChance.Start": {
+    "en": "8c6334ba",
+    "pl": "Czuję, że mam dziś szczęście!"
+  },
+  "Carnival.ChestersChance.WinMsg": {
+    "en": "005d2277",
+    "pl": "Wygląda na to, że nagroda jest twoja! Los się do ciebie uśmiecha."
+  },
+  "Carnival.DugansDeadeye.CM": {
+    "en": "59053384",
+    "pl": "Dawaj ten tryb wyzwania!"
+  },
+  "Carnival.DugansDeadeye.CM.Opener": {
+    "en": "4d42600e",
+    "pl": "Próbujesz trybu wyzwania, co? No proszę, mamy tu prawdziwego snajpera![]Zasady takie jak wcześniej. Ale tym razem będzie <b>jeszcze więcej celów!</b> Liczy się szybkość, więc lepiej miej przy sobie porządny łuk!"
+  },
+  "Carnival.DugansDeadeye.CM.Rules": {
+    "en": "2a04dc34",
+    "pl": "Jasne, jasne...[]Jak gra się zacznie, trafisz na strzelnicę. Cele będą biegać z boku na bok, a ty masz do nich strzelać.[]Łatwizna, co? No, na niektóre trzeba więcej niż jednego strzału. Dopilnuj, żeby padły! A jak masz w zanadrzu jakieś magiczne sztuczki, używaj śmiało. Mnie tam wszystko jedno, byle mi płacili.[]Ale tym razem będzie <b>jeszcze więcej celów!</b> Liczy się szybkość, więc lepiej miej przy sobie porządny łuk!"
+  },
+  "Carnival.DugansDeadeye.Intro": {
+    "en": "00972faf",
+    "pl": "W końcu chcesz sobie strzelić, co?"
+  },
+  "Carnival.DugansDeadeye.LetsPlay": {
+    "en": "9ee2aa6f",
+    "pl": "Strzelaj!"
+  },
+  "Carnival.DugansDeadeye.NM": {
+    "en": "97d449bd",
+    "pl": "Spróbuję strzelić!"
+  },
+  "Carnival.DugansDeadeye.NM.Opener": {
+    "en": "6c3bfd76",
+    "pl": "No dobra, to może szybko wyjaśnię zasady? Dobra.[]Jak gra się zacznie, trafisz na strzelnicę. Cele będą biegać z boku na bok, a ty masz do nich strzelać.[]Łatwizna, co? No, na niektóre trzeba więcej niż jednego strzału. Dopilnuj, żeby padły! A jak masz w zanadrzu jakieś magiczne sztuczki, używaj śmiało. Mnie tam wszystko jedno, byle mi płacili."
+  },
+  "Carnival.DugansDeadeye.NM.Rules": {
+    "en": "ccabc899",
+    "pl": "Jasne, jasne...[]Jak gra się zacznie, trafisz na strzelnicę. Cele będą biegać z boku na bok, a ty masz do nich strzelać.[]Łatwizna, co? No, na niektóre trzeba więcej niż jednego strzału. Dopilnuj, żeby padły! A jak masz w zanadrzu jakieś magiczne sztuczki, używaj śmiało. Mnie tam wszystko jedno, byle mi płacili."
+  },
+  "Carnival.DugansDeadeye.NeedTickets": {
+    "en": "904f6ecc",
+    "pl": "Coś mi się widzi, że skończyły ci się bilety. Wróć, jak będzie cię stać."
+  },
+  "Carnival.DugansDeadeye.PlayAgain": {
+    "en": "ee03d595",
+    "pl": "Jeszcze jeden strzał!"
+  },
+  "Carnival.DugansDeadeye.ResultsMsg.01": {
+    "en": "9ccac6e1",
+    "pl": "Nieźle, ale bez szału. Twój wynik to <color=#39CCFF>1111 pkt</color>. Za takie strzelanie jest mała nagroda. Masz, twoja."
+  },
+  "Carnival.DugansDeadeye.ResultsMsg.02": {
+    "en": "f71ec060",
+    "pl": "Ej, nieźle! Twój wynik to <color=#39CCFF>1111 pkt</color>. Należy ci się średnia nagroda. Dobra robota!"
+  },
+  "Carnival.DugansDeadeye.ResultsMsg.03": {
+    "en": "a75f9a6a",
+    "pl": "Cooo jest?? Twój wynik to <color=#39CCFF>1111 pkt</color>. Nikt jeszcze nie ustrzelił tylu celów! Może czas przemyśleć tę moją grę...[]Wybacz. Bierz nagrodę!"
+  },
+  "Carnival.DugansDeadeye.Start": {
+    "en": "c80e8e5c",
+    "pl": "Mierzę w zwycięstwo!"
+  },
+  "Carnival.FerrisWheel": {
+    "en": "904e9033",
+    "pl": "Przejechać się diabelskim młynem?"
+  },
+  "Carnival.Fortune": {
+    "en": "e10e7748",
+    "pl": "Poznać swoją wróżbę?"
+  },
+  "Carnival.FortuneTeller.D1": {
+    "en": "eb6d0b25",
+    "pl": "Witaaaj, obccca issstoto...[]Jessstem wielki Ssssombasssuuu... wróżbita, który czyta z losssu..."
+  },
+  "Carnival.FortuneTeller.D2": {
+    "en": "a02e8696",
+    "pl": "Taaak. Za ssskromną opłatą uchylę zasssłonę nieznanego...[]...I powiem ci, co ssszykuje losss.[]Brzmi jak dobry interesss, prawda?"
+  },
+  "Carnival.FortuneTeller.D3": {
+    "en": "fb09f77f",
+    "pl": "Jak sssobie chcesssz..."
+  },
+  "Carnival.FortuneTeller.D4": {
+    "en": "2106743f",
+    "pl": "Ach... Taaak! Widzę, że twoje kieszssenie są pussste. Wróć, gdy będziesssz mieć bilety."
+  },
+  "Carnival.FortuneTeller.D5": {
+    "en": "a12f4913",
+    "pl": "Losssie! Objaw sssię mnie, wielkiemu i missstycznemu Sssombaaaassssuuu!![]<i>Z nieprzeniknionego mroku stoiska Sombasu ktoś wciska ci do ręki karteczkę z wróżbą!</i>"
+  },
+  "Carnival.FortuneTeller.D6": {
+    "en": "353ab3ef",
+    "pl": "Gdy zechcesssz znów uchylić zasssłonę, wróć...[]...Oczywiśśścieee <i>z biletami</i>... "
+  },
+  "Carnival.FortuneTeller.D7": {
+    "en": "7887f362",
+    "pl": "Słuchaj no, bierz wróżbę albo nie bierz. Tylko zejdź z drogi, jak nie kupujesz następnej.[]Mam tu innych płacących klientów."
+  },
+  "Carnival.FortuneTeller.R1": {
+    "en": "37f0b0b1",
+    "pl": "Możesz mi powróżyć?"
+  },
+  "Carnival.FortuneTeller.R2a": {
+    "en": "8de0656e",
+    "pl": "Zrobię to!"
+  },
+  "Carnival.FortuneTeller.R2b": {
+    "en": "99b73aef",
+    "pl": "Chyba nie."
+  },
+  "Carnival.FortuneTeller.R5a": {
+    "en": "a1e6b7a8",
+    "pl": "Wow, niesamowite!"
+  },
+  "Carnival.FortuneTeller.R5b": {
+    "en": "f0cf854a",
+    "pl": "To chyba jakieś bzdury."
+  },
+  "Carnival.JellybeanJamboree.CM.Opener": {
+    "en": "e52e060f",
+    "pl": "Ojej, mamy wyzwanie dla zaawansowanych! Jakież to ekscytujące!![]No dobrze, słuchaj uważnie. Zasady są takie jak wcześniej, ale w tej rundzie będą dwie dodatkowe fale żelków![]Po twojej niewzruszonej minie widzę, że podołasz. Wybornie!! Zaczynamy?"
+  },
+  "Carnival.JellybeanJamboree.CM.Rules": {
+    "en": "2a5b090f",
+    "pl": "Żelki będą wpadać do mojego słoja falami. Wystarczy policzyć, ile żelków będzie w słoju pod koniec gry. Jeśli podasz właściwą liczbę, wygrywasz! A jeśli nie, cóż, to nie.[]W trybie wyzwania będą <b>dwie dodatkowe fale</b> żelków. Co za emocje![]To co, zaczynamy?"
+  },
+  "Carnival.JellybeanJamboree.Guess.D1": {
+    "en": "4a0de29f",
+    "pl": "No dobrze, czas minął! Ile żelków jest w słoju?"
+  },
+  "Carnival.JellybeanJamboree.Guess.R1": {
+    "en": "4e56b967",
+    "pl": "Tyle: 1111!"
+  },
+  "Carnival.JellybeanJamboree.Intro": {
+    "en": "a645ad70",
+    "pl": "Ach! A jednak szukasz wyzwania, co?"
+  },
+  "Carnival.JellybeanJamboree.LetsPlay": {
+    "en": "35d02976",
+    "pl": "Wybornie, zaczynamy!"
+  },
+  "Carnival.JellybeanJamboree.LoseMsg": {
+    "en": "3439b638",
+    "pl": "Niestety to zła liczba. Tę grę wygrywam ja. Ale bez obaw, zawsze możesz spróbować się odegrać!"
+  },
+  "Carnival.JellybeanJamboree.NM": {
+    "en": "4246717c",
+    "pl": "Podejmuję wyzwanie."
+  },
+  "Carnival.JellybeanJamboree.NM.Opener": {
+    "en": "4344d160",
+    "pl": "Wybornie! Zanim zaczniemy, pozwól, że opiszę zasady.[]Żelki będą wpadać do mojego słoja falami. Wystarczy policzyć, ile żelków będzie w słoju pod koniec gry. Jeśli podasz właściwą liczbę, wygrywasz! A jeśli nie, cóż, to nie.[]Jakieś pytania?"
+  },
+  "Carnival.JellybeanJamboree.NM.Rules": {
+    "en": "bf0a0132",
+    "pl": "Żelki będą wpadać do mojego słoja falami. Wystarczy policzyć, ile żelków będzie w słoju pod koniec gry. Jeśli podasz właściwą liczbę, wygrywasz! A jeśli nie, cóż, to nie.[]Jakieś pytania?"
+  },
+  "Carnival.JellybeanJamboree.NeedTickets": {
+    "en": "e7109d54",
+    "pl": "Ojej, chyba masz odrobinę za mało biletów. Wróć, gdy będzie ich więcej."
+  },
+  "Carnival.JellybeanJamboree.PlayAgain": {
+    "en": "2fa8b59b",
+    "pl": "Chcę jeszcze raz!"
+  },
+  "Carnival.JellybeanJamboree.Start": {
+    "en": "568a5b99",
+    "pl": "Liczę na zwycięstwo!"
+  },
+  "Carnival.JellybeanJamboree.TryAgainRules": {
+    "en": "e3a0be33",
+    "pl": "Żelki będą wpadać do mojego słoja grupami. Wystarczy policzyć, ile żelków będzie w słoju pod koniec gry. Jeśli podasz właściwą liczbę, wygrywasz! A jeśli nie, cóż, to nie.[]Jakieś pytania?"
+  },
+  "Carnival.JellybeanJamboree.WinMsg": {
+    "en": "08b77127",
+    "pl": "Niestety, to... Chwileczkę, to dobra odpowiedź! Ojej, chyba pokonujesz mnie w mojej własnej grze! Świetna gra. Ciesz się wygraną. A może zaryzykujesz ją w kolejnej rundzie?"
+  },
+  "Carnival.MemoryMatch.CM.Opener": {
+    "en": "27d95cfb",
+    "pl": "O rany, masz ochotę na tryb wyzwania? To będzie twój pogrzeb! A uwierz mi, pogrzeby nie są tanie.[]Zasady są te same, ale tym razem możesz popełnić tylko <b>3 błędy</b>. Wciąż chcesz spróbować?"
+  },
+  "Carnival.MemoryMatch.CM.Rules": {
+    "en": "8b2642c0",
+    "pl": "Zasady są proste: znajdź wszystkie pary, zanim skończy się czas. To tryb wyzwania, więc możesz popełnić tylko <b>3 błędy</b>. Uważaj! Daję ci całą minutę.[]Może być?"
+  },
+  "Carnival.MemoryMatch.CardsMatched": {
+    "en": "89fb45af",
+    "pl": "WSZYSTKIE KARTY\nDOBRANE"
+  },
+  "Carnival.MemoryMatch.Intro": {
+    "en": "03462e89",
+    "pl": "Kto następny??"
+  },
+  "Carnival.MemoryMatch.LetsPlay": {
+    "en": "5a8cb431",
+    "pl": "To właśnie lubię słyszeć! Dobieramy karty!"
+  },
+  "Carnival.MemoryMatch.LoseMsg": {
+    "en": "832ea528",
+    "pl": "Ooch, przykro mi. Nie każdy jest swatem! Może jeszcze raz?"
+  },
+  "Carnival.MemoryMatch.NM": {
+    "en": "43412b5c",
+    "pl": "Moja kolej!"
+  },
+  "Carnival.MemoryMatch.NM.Opener": {
+    "en": "82df380f",
+    "pl": "Dobra, dobra, dobra! Zaczynamy przedstawienie![]Zasady są proste: znajdź wszystkie pary, zanim skończy się czas. Możesz popełnić tylko <b>5 błędów</b>, więc uważaj! Daję ci 35 sekund.[]Może być?"
+  },
+  "Carnival.MemoryMatch.NM.Rules": {
+    "en": "19e4bf30",
+    "pl": "Zasady są proste: znajdź wszystkie pary, zanim skończy się czas. Możesz popełnić tylko <b>5 błędów</b>, więc uważaj! Daję ci 35 sekund.[]Może być?"
+  },
+  "Carnival.MemoryMatch.NeedTickets": {
+    "en": "9e77d8c3",
+    "pl": "Przykro mi, nie masz biletów. Wróć, gdy je zdobędziesz."
+  },
+  "Carnival.MemoryMatch.PlayAgain": {
+    "en": "c01449a6",
+    "pl": "Potasuj karty, chcę jeszcze raz!"
+  },
+  "Carnival.MemoryMatch.Start": {
+    "en": "4cc1ed22",
+    "pl": "Trafił swój na <i>swego</i>!"
+  },
+  "Carnival.MemoryMatch.TryAgainRules": {
+    "en": "b86f1cb0",
+    "pl": "Zasady są proste: znajdź wszystkie pasujące karty, zanim skończy się czas. Zwykle możesz popełnić tylko <b>5 błędów</b>, a w trybie wyzwania <b>3 błędy</b>. Może być?"
+  },
+  "Carnival.MemoryMatch.WinMsg": {
+    "en": "fb5c2b41",
+    "pl": "No, no, no, rzeczywiście trafił swój na swego! Heh, co? ... Dobra, bierz nagrodę."
+  },
+  "Carnival.OutOfLives": {
+    "en": "f7ea5cd2",
+    "pl": "KONIEC ŻYĆ"
+  },
+  "Carnival.PlayAGame": {
+    "en": "e1e440ba",
+    "pl": "Mogę w coś zagrać?"
+  },
+  "Carnival.PrizeWon": {
+    "en": "e17cd8e0",
+    "pl": "ZDOBYTA NAGRODA"
+  },
+  "Carnival.Score": {
+    "en": "7c7c8c69",
+    "pl": "WYNIK:"
+  },
+  "Carnival.Switcheroo.CM": {
+    "en": "93c15e4e",
+    "pl": "Spróbuję trybu wyzwania!"
+  },
+  "Carnival.Switcheroo.CM.Opener": {
+    "en": "035930f3",
+    "pl": "Tryb wyzwania? Myślisz, że dasz radę, co? Heh, twój pogrzeb![]Dobra, słuchaj no, to ta sama gra co w zwykłym trybie, TYLKO ŻE laleczka <b>dużo częściej zmienia kapelusze!</b>[]To jak, próbujesz?"
+  },
+  "Carnival.Switcheroo.CM.Rules": {
+    "en": "164d94b4",
+    "pl": "Musisz tylko nie spuszczać z oka laleczki. Przeskakuje między kapeluszami dość szybko, więc patrz uważnie![]Jak na koniec znajdziesz laleczkę, wygrywasz. Jak nie, próbuj dalej![]W trybie wyzwania laleczka <b>dużo częściej zmienia kapelusze!</b>"
+  },
+  "Carnival.Switcheroo.Guess.D1": {
+    "en": "ed4d6bc1",
+    "pl": "Dobra, to gdzie jest laleczka?"
+  },
+  "Carnival.Switcheroo.Guess.R1": {
+    "en": "58eb9032",
+    "pl": "Po lewej"
+  },
+  "Carnival.Switcheroo.Guess.R2": {
+    "en": "d93006ec",
+    "pl": "Pośrodku"
+  },
+  "Carnival.Switcheroo.Guess.R3": {
+    "en": "883361d5",
+    "pl": "Po prawej"
+  },
+  "Carnival.Switcheroo.Intro": {
+    "en": "ec47e378",
+    "pl": "I to mi się podoba! To co, gramy??"
+  },
+  "Carnival.Switcheroo.LetsPlay": {
+    "en": "3dfa0d6f",
+    "pl": "Dobra, jedziemy! Patrz na laleczkę, bo stracisz szansę na nagrodeczkę!"
+  },
+  "Carnival.Switcheroo.LoseMsg": {
+    "en": "95fe547f",
+    "pl": "Pech! Daj znać, jak znowu najdzie cię ochota. Chyba że... Chyba się nie poddajesz, co?"
+  },
+  "Carnival.Switcheroo.NM": {
+    "en": "0670b87e",
+    "pl": "Chcę wygrać!"
+  },
+  "Carnival.Switcheroo.NM.Opener": {
+    "en": "40951784",
+    "pl": "Dobra, nadstaw uszu, bo zaraz omówię zasady.[]To naprawdę proste. Musisz tylko nie spuszczać z oka laleczki. Przeskakuje między kapeluszami dość szybko, więc patrz uważnie![]Jak na koniec znajdziesz laleczkę, wygrywasz. Jak nie, próbuj dalej![]To co, gramy?"
+  },
+  "Carnival.Switcheroo.NM.Rules": {
+    "en": "58640290",
+    "pl": "Dobra, słuchaj uważnie.[]To naprawdę proste. Musisz tylko nie spuszczać z oka laleczki. Przeskakuje między kapeluszami dość szybko, więc patrz uważnie![]Jak na koniec znajdziesz laleczkę, wygrywasz. Jak nie, próbuj dalej!"
+  },
+  "Carnival.Switcheroo.NeedTickets": {
+    "en": "cb4c11b6",
+    "pl": "Ej... Chcesz marnować mój czas? Wróć, jak będziesz mieć bilety do wydania."
+  },
+  "Carnival.Switcheroo.PlayAgain": {
+    "en": "a5a127b8",
+    "pl": "Jeszcze jedna runda."
+  },
+  "Carnival.Switcheroo.Start": {
+    "en": "37d996b2",
+    "pl": "Nie spuszczam oka z nagrody!"
+  },
+  "Carnival.Switcheroo.TryAgainRules": {
+    "en": "d412b9c3",
+    "pl": "Dobra, słuchaj uważnie.[]To naprawdę proste. Musisz tylko nie spuszczać z oka laleczki. Przeskakuje między kapeluszami dość szybko, więc patrz uważnie![]Jak na koniec wiesz, gdzie jest laleczka, wygrywasz. Jak nie, próbuj dalej![]To co, gramy?"
+  },
+  "Carnival.Switcheroo.WinMsg": {
+    "en": "2b218376",
+    "pl": "CO? Jak ty to... Hmph, no dobra. Wygrywasz. Dobra gra, a teraz bierz nagrodę i zmykaj. Chyba że znów chcesz spróbować szczęścia?"
+  },
+  "Carnival.TakeGuess": {
+    "en": "cef01c01",
+    "pl": "NACIŚNIJ SPACJĘ\nI ZGADUJ!"
+  },
+  "Carnival.TestOfStrength.CM": {
+    "en": "52ac8968",
+    "pl": "Sprawdzę swoją siłę w trybie wyzwania!"
+  },
+  "Carnival.TestOfStrength.CM.Opener": {
+    "en": "806b63d6",
+    "pl": "Widzę, że interesuje cię mój <b>TRYB WYZWANIA</b>. Jakie to ekscytujące! Najpierw pozwól, że wyjaśnię, jak działa.[]Zasady są takie same jak w trybie zwykłym, ale tym razem musisz zadać <b>dwa razy więcej obrażeń</b>, aby zdobyć tyle samo punktów. Nagroda też będzie znacznie lepsza![]Co ty na to? Myślisz, że dasz radę?"
+  },
+  "Carnival.TestOfStrength.CM.Rules": {
+    "en": "9e8fa6ce",
+    "pl": "Potraktuj to jak sparing dwojga wojowników. Wyjedzie ze mnie słomiany manekin, a twoim zadaniem jest go obić![]Po prostu zadaj jak najwięcej obrażeń, zanim skończy się czas. Ocenię twój występ i przyznam punkty zależnie od tego, jak mocno umiesz \"przyłożyć\".[]W moim <b>TRYBIE WYZWANIA</b> musisz zadać <b>dwa razy więcej obrażeń</b>, aby zdobyć tyle samo punktów. Nagroda też będzie znacznie lepsza![]Co ty na to? Myślisz, że dasz radę?"
+  },
+  "Carnival.TestOfStrength.Intro": {
+    "en": "9c8bc9d6",
+    "pl": "Myślisz, że masz krzepę? Mogę to udowodnić, tak albo inaczej!"
+  },
+  "Carnival.TestOfStrength.LetsPlay": {
+    "en": "c9e7c2b1",
+    "pl": "Do dzieła, pokaż, na co cię stać!"
+  },
+  "Carnival.TestOfStrength.NM": {
+    "en": "6bc4e6ed",
+    "pl": "Sprawdzę swoją siłę!"
+  },
+  "Carnival.TestOfStrength.NM.Opener": {
+    "en": "39ff0d46",
+    "pl": "Jakie to ekscytujące! Najpierw pozwól, że powiem, jak działam.[]Potraktuj to jak sparing dwojga wojowników. Wyjedzie ze mnie słomiany manekin, a twoim zadaniem jest go obić![]Po prostu zadaj jak najwięcej obrażeń, zanim skończy się czas. Ocenię twój występ i przyznam punkty zależnie od tego, jak mocno umiesz \"przyłożyć\".[]To już koniec wyjaśnień! Jakieś pytania?"
+  },
+  "Carnival.TestOfStrength.NM.Rules": {
+    "en": "185c8ef6",
+    "pl": "Potraktuj to jak sparing dwojga wojowników. Wyjedzie ze mnie słomiany manekin, a twoim zadaniem jest go obić![]Po prostu zadaj jak najwięcej obrażeń, zanim skończy się czas. Ocenię twój występ i przyznam punkty zależnie od tego, jak mocno umiesz \"przyłożyć\".[]To już koniec wyjaśnień! Jakieś pytania?"
+  },
+  "Carnival.TestOfStrength.NeedTickets": {
+    "en": "4fac9136",
+    "pl": "Wygląda na to, że w twoje obliczenia wkradł się błąd. Masz za mało biletów. Wróć, gdy będzie ich dość!"
+  },
+  "Carnival.TestOfStrength.PlayAgain": {
+    "en": "66623728",
+    "pl": "Dawaj go jeszcze raz!"
+  },
+  "Carnival.TestOfStrength.ResultsMsg.01": {
+    "en": "ddda6cfb",
+    "pl": "Czas minął![]Oceniam łomot......[]Analiza zakończona! Zadane obrażenia: <color=#39CCFF>1111.</color>[]"
+  },
+  "Carnival.TestOfStrength.ResultsMsg.02": {
+    "en": "22cb81dc",
+    "pl": "Eh, widziałem lepsze wyniki. DUŻO lepsze. Czy to w ogóle była próba?[]Proszę, oto twoja skromna nagroda. Zagraj znów niebawem!"
+  },
+  "Carnival.TestOfStrength.ResultsMsg.03": {
+    "en": "881fdf3f",
+    "pl": "Nieźle! Twój poziom siły jest najwyższy wśród najsłabszych 30% graczy.[]Proszę, oto twoja nagroda. Zagraj znów niebawem!"
+  },
+  "Carnival.TestOfStrength.ResultsMsg.04": {
+    "en": "9567b595",
+    "pl": "Moje czujniki wskazują 60% potencjału mistrzowskiego. Świetna robota![]Proszę, oto twoja nagroda. Zagraj znów niebawem!"
+  },
+  "Carnival.TestOfStrength.ResultsMsg.05": {
+    "en": "c1630758",
+    "pl": "Twój wynik to około 80% potencjału mistrzowskiego. Gratulacje, prawdziwy z ciebie tytan siły![]Proszę, oto twoja nagroda. Zagraj znów niebawem!"
+  },
+  "Carnival.TestOfStrength.ResultsMsg.06": {
+    "en": "51b34e05",
+    "pl": "<b>!! UWAGA! Mistrzostwo w 100% !!!</b>[]Twój wynik jest w pierwszej dziesiątce wszech czasów! Proszę, oto twoja hojna nagroda! Zagraj znów niebawem!"
+  },
+  "Carnival.TestOfStrength.Start": {
+    "en": "0c6b9606",
+    "pl": "Dam radę!"
+  },
+  "Carnival.TimesUp": {
+    "en": "b6418109",
+    "pl": "KONIEC CZASU"
+  },
+  "Carnival.TimesUpExcited": {
+    "en": "7e8e2c61",
+    "pl": "Koniec czasu!"
+  },
+  "Carnival.UpForChallenge": {
+    "en": "ca1d0c19",
+    "pl": "Podejmuję się trybu wyzwania!"
+  },
+  "Carnivall.AskAboutRules": {
+    "en": "dfe63cac",
+    "pl": "Możesz jeszcze raz wyjaśnić zasady?"
+  },
+  "Cranival.ChestersChance.TryAgain": {
+    "en": "d7efc39b",
+    "pl": "Chyba nigdzie się nie wybieram. Chcesz zakręcić jeszcze raz?"
+  },
+  "Cranival.DugansDeadeye.TryAgain": {
+    "en": "47c3b463",
+    "pl": "Ej, przynajmniej serce masz strzeleckie! To co, strzelasz?"
+  },
+  "Cranival.JellybeanJamboree.TryAgain": {
+    "en": "ffbdcc70",
+    "pl": "Apetyt masz nienasycony! Cóż, taka już natura rywalizacji, prawda?[]Jakieś pytania, zanim znów zaczniemy?"
+  },
+  "Cranival.MemoryMatch.TryAgain": {
+    "en": "f28a4c7a",
+    "pl": "I to rozumiem, tasujemy karty! Może być?"
+  },
+  "Cranival.Switcheroo.TryAgain": {
+    "en": "39d041fe",
+    "pl": "Masz ikrę! To co, gramy jeszcze raz??"
+  },
+  "Cranival.TestOfStrength.TryAgain": {
+    "en": "d5e07243",
+    "pl": "Twój apetyt na rywalizację jest o 32% większy niż u większości graczy. Jakie to ekscytujące![]Jakieś pytania, zanim znów zaczniemy?"
+  },
+  "FerrisWheel.D01": {
+    "en": "e114a888",
+    "pl": "Chcesz się przejechać na diabelskim młynie?"
+  },
+  "FerrisWheel.D02": {
+    "en": "fd094c46",
+    "pl": "Dobra, wsiadaj do wagonika."
+  },
+  "FerrisWheel.D03": {
+    "en": "764794a2",
+    "pl": "Buuuu.[]Nie udaję ducha. Buczę, bo nudzisz."
+  },
+  "FerrisWheel.D04": {
+    "en": "23a10fcd",
+    "pl": "Co jest, nie masz biletów? Bez biletów nie mogę cię wpuścić!"
+  },
+  "FerrisWheel.D05": {
+    "en": "7bd9ffce",
+    "pl": "Diabelski młyn unosi cię ponad dachy miasta, a ty rozmyślasz o swoich podróżach...[]... ... ...[]Wracasz pamięcią do chwili, gdy po raz pierwszy stajesz przed Eliosem. Pamiętasz..."
+  },
+  "FerrisWheel.D06": {
+    "en": "7c3ccda2",
+    "pl": "... jaki był OGROMNY."
+  },
+  "FerrisWheel.D07": {
+    "en": "174db9c4",
+    "pl": "... jak ważne było Błogosławieństwo Eliosa."
+  },
+  "FerrisWheel.D08": {
+    "en": "7caae4a4",
+    "pl": "Choć wiem, że stanąć przed Smokiem Słońca to doniosła chwila, myślę tylko o tym, jaki on jest <i>wielki</i>. Ktoś mógł mnie chociaż uprzedzić: \"A tak przy okazji, Elios to kawał chłopa!\""
+  },
+  "FerrisWheel.D09": {
+    "en": "af47afbd",
+    "pl": "Gdy Elios przekazuje mi swoje błogosławieństwo, czuję, jak wzbiera we mnie magia. Nieznana moc, niczym błyskawica w żyłach, w jednej chwili staje się częścią mnie.[]Wspomnienie potężnego Błogosławieństwa Eliosa dodaje ci ducha i czujesz, jak budzi się w tobie nowa siła."
+  },
+  "FerrisWheel.D10": {
+    "en": "dd32e698",
+    "pl": "Diabelski młyn unosi cię ponad dachy miasta, a ty rozmyślasz o swoich podróżach...[]... ... ...[]Wracasz pamięcią do swojej pierwszej wizyty w Withergate... Samo wejście do miasta nie było łatwą sprawą. Pamiętasz..."
+  },
+  "FerrisWheel.D11": {
+    "en": "627423c8",
+    "pl": "... strach, że dopadną cię potwory."
+  },
+  "FerrisWheel.D12": {
+    "en": "1efeec97",
+    "pl": "... radość na myśl o tak wspaniałym mieście."
+  },
+  "FerrisWheel.D13": {
+    "en": "a31af91a",
+    "pl": "Z powodu plotek ani na chwilę nie zapominam, że to nikczemne Miasto Ciemności. Lepiej dmuchać na zimne, więc odkąd tylko stawiam stopę na ulicach Withergate, mam się na baczności."
+  },
+  "FerrisWheel.D14": {
+    "en": "d015c1f3",
+    "pl": "Withergate jest po prostu zbyt olśniewające, żeby zostawić miejsce na niemądre lęki. Ani przez chwilę nie myślę o potworach jako o zagrożeniu i cieszę się miastem tak samo jak jego potworni mieszkańcy.[]Wspominasz swoje pierwsze kroki w mieście potworów i ogarnia cię ogromna radość na myśl o wszystkich przygodach i nowych przeżyciach, które wciąż na ciebie czekają."
+  },
+  "FerrisWheel.D15": {
+    "en": "b09d347c",
+    "pl": "Diabelski młyn unosi cię ponad dachy miasta, a ty rozmyślasz o swoich podróżach i o tym, dokąd cię zaprowadzą...[]... ... ...[]Zdajesz sobie sprawę, że na horyzoncie majaczy wielka walka z ciemnością. A jednak, mając wsparcie swojej społeczności i samego Smoka Słońca, czujesz..."
+  },
+  "FerrisWheel.D16": {
+    "en": "20ca57a5",
+    "pl": "... że walka ze Smokiem Księżyca nie musi być jedynym wyjściem."
+  },
+  "FerrisWheel.D17": {
+    "en": "53b257ef",
+    "pl": "... zapał do bitwy ze Smokiem Księżyca."
+  },
+  "FerrisWheel.D18": {
+    "en": "fd72b5ae",
+    "pl": "Trudno mi sobie wyobrazić, że staję w pojedynkę przed Dynusem, Smokiem Księżyca. Nawet jeśli moja droga nieuchronnie do niego prowadzi, musi istnieć sposób, by powstrzymać go bez walki.[]Zastanawiasz się, jakimi darami można by zdobyć przychylność Smoka Księżyca, gdy nagle zauważasz na podłodze wagonika mały plik biletów."
+  },
+  "FerrisWheel.D19": {
+    "en": "456a3b90",
+    "pl": "Kiedy wspierają mnie przyjaciele, nie ma przeszkody, której nie pokonam. Liczy się tylko to, by ocalić moich bliskich ze szponów wiecznej ciemności. <i>Pokonam</i> Dynusa.[]Gdy myślisz o wszystkich przyjaciołach i bliskich ze wszystkich krain, przez które wiodła twoja droga, czujesz, jak znów rozpala się w tobie płomień. Niech Dynus szykuje się na walkę... Bo ty na pewno nie ustąpisz."
+  },
+  "FerrisWheel.D20": {
+    "en": "0286bd2d",
+    "pl": "Z wysokości diabelskiego młyna zauważasz Xylę. Mierzy ulice i budynki, bazgrząc coś w notatniku. Na jej rogach krzywo siedzi pomarańczowy kask.[]Xyla przystaje, przygląda się uważnie pustej działce i zaczyna się śmiać, robiąc notatki. Gdy kończy, obraca się na pięcie i odchodzi, wciąż śmiejąc się do siebie.[]Z diabelskiego młyna widać tak wielką część miasta."
+  },
+  "FerrisWheel.D21": {
+    "en": "8e21b41b",
+    "pl": "Z wysokości diabelskiego młyna zauważasz Dariusa, który ze zwykłą sobie butą przechadza się po wesołym miasteczku. Skręca za róg i wpada prosto na Donovana.[]Przez chwilę obaj mierzą się wzrokiem w napięciu, po czym Donovan usuwa się na bok. Z przesadnym szacunkiem gestem zaprasza Dariusa, by przeszedł. Ktoś inny wziąłby to za drwinę, ale Darius chyba niczego nie zauważa.[]Książę idzie dalej i nie widzi, jak Donovan przedrzeźnia za jego plecami chód księcia Demonów.[]Z diabelskiego młyna widać tak wielką część miasta."
+  },
+  "FerrisWheel.D22": {
+    "en": "484c2d97",
+    "pl": "Z wysokości diabelskiego młyna zauważasz Flemmetta, który wpełza do wesołego miasteczka. Podchodzi do stoiska i przegrywa w kole fortuny, choć nie wygląda na przejętego.[]Zerka na zegarek i ze zdziwieniem uderza się w czoło. Pędzi z powrotem do mieszkań, po drodze niegrzecznie potrącając ludzi.[]Z diabelskiego młyna widać tak wielką część miasta."
+  },
+  "FerrisWheel.D23": {
+    "en": "bb48efdf",
+    "pl": "Z wysokości diabelskiego młyna zauważasz troje łobuzów, którzy bawią się na dachach. Jeden z nich chyba namawia pozostałych, żeby przeskoczyli niebezpieczną przerwę między dwoma budynkami. Upadek oznaczałby lot na ulicę daleko w dole.[]Jedna z łobuziar skacze, ale nie dosięga i spada. Po chwili jednak wraca do przyjaciół na dach, unosząc się na czarnych, pierzastych skrzydłach.[]Z diabelskiego młyna widać tak wielką część miasta."
+  },
+  "FerrisWheel.D24": {
+    "en": "e6b32b38",
+    "pl": "Z wysokości diabelskiego młyna zauważasz wielkie stado nietoperzy lecące przez ciemne niebo. Wszystkie lądują na wózku sprzedawcy hot dogów, aż ugina się daszek. Sprzedawca próbuje je przepędzić, ale na próżno. Nietoperze prawie go nie zauważają.[]Sprzedawca rozkłada bezradnie ręce i zrywa z głowy czapkę. Wielkimi krokami rusza w stronę zamku. Chyba zamierza złożyć skargę do królewskiej rady.[]Z diabelskiego młyna widać tak wielką część miasta."
+  },
+  "FerrisWheel.D25": {
+    "en": "e23be38c",
+    "pl": "Z wysokości diabelskiego młyna czujesz podejrzany zapach. Chyba ktoś przejechał się o jeden raz za dużo.[]Podłoga wagonika się klei. Przy każdym ruchu czujesz, jak buty odrywają się od podłogi. Gdy dojeżdżasz na sam szczyt, zapach robi się coraz bardziej mdlący. Nie wiesz, jak długo jeszcze wytrzymasz.[]Przynajmniej widok jest ładny, nawet jeśli ledwo możesz oddychać.[]Z diabelskiego młyna widać tak wielką część miasta."
+  },
+  "FerrisWheel.D26": {
+    "en": "c391ca12",
+    "pl": "Z wysokości diabelskiego młyna czujesz, że zmienia się powietrze. Im wyżej, tym mocniej wieje wiatr. Na samym szczycie dreszcz przebiega ci po plecach od chłodu, który wdziera się do wagonika.[]Para nietoperzy z piskiem przelatuje na wysokości twoich oczu w poszukiwaniu posiłku, nic sobie nie robiąc z pogody.[]Gdy młyn opuszcza cię na dół, wietrzne wysokości odchodzą w niepamięć i wracasz do atmosfery wesołego miasteczka, ciepłej, gęstej, pełnej kuszących zapachów i niesfornych dźwięków.[]Z diabelskiego młyna widać tak wielką część miasta."
+  },
+  "FerrisWheel.R01a": {
+    "en": "2c8d8456",
+    "pl": "Tak, proszę!"
+  },
+  "FerrisWheel.R01b": {
+    "en": "23c8827c",
+    "pl": "Nie teraz."
+  }
+}

@@ -1,0 +1,250 @@
+{
+  "LanternFest.Anne.OL": {
+    "en": "700f010a",
+    "pl": "Lucia mówiła, że każdy ma dziś jedno życzenie, ale ja niezbyt wierzę w takie rzeczy. A ty?"
+  },
+  "LanternFest.AttendEvent": {
+    "en": "8a2fc24f",
+    "pl": "Cudownie, właśnie wybieram się na święto i możemy pójść razem! Chcesz już iść, XX?"
+  },
+  "LanternFest.Bernard.O2": {
+    "en": "7493114d",
+    "pl": "Zaczynajmy! <i>(To rozpocznie wydarzenie.)</i>"
+  },
+  "LanternFest.Bernard.OL1": {
+    "en": "cc2ba3ee",
+    "pl": "O, cudownie, XX, jesteś. Zanim zaczniemy główną część, muszę upewnić się, że wszyscy mogą zaczynać, bo <i>po jej zakończeniu święto się skończy.</i>[]Czy chcesz rozpocząć główną część? Tuż przed nią dostaniesz latarnię. Nie chcę psuć niespodzianki, ale jesteś dziś kimś w rodzaju gościa honorowego, XX."
+  },
+  "LanternFest.Bernard.OL2": {
+    "en": "90a77b1c",
+    "pl": "Oczywiście, po prostu zagadaj do mnie, kiedy zechcesz zacząć."
+  },
+  "LanternFest.Camila.OL": {
+    "en": "a881586b",
+    "pl": "Jak te latarnie wzlatują w powietrze, i to zupełnie bez magii! To zachwycające."
+  },
+  "LanternFest.Catherine.OL": {
+    "en": "6da63891",
+    "pl": "Uwielbiam takie wielkie imprezy. Kiedy wszyscy zbierają się, żeby świętować, przypominają mi się święta z dzieciństwa."
+  },
+  "LanternFest.Claude.OL": {
+    "en": "8778f188",
+    "pl": "Te małe festiwale są urocze, ale nie rozumiem, skąd tyle emocji. Przecież to tylko świeczka w papierowej torbie, prawda?"
+  },
+  "LanternFest.Darius.OL": {
+    "en": "04bcda4c",
+    "pl": "To właśnie Ludzie uważają za świętowanie? W Withergate świętuje się o wiele wspanialej niż... Cokolwiek ma znaczyć ten smętny pokaz. Ale chyba musicie sobie radzić z tym, co macie."
+  },
+  "LanternFest.Donovan.OL": {
+    "en": "3962dd82",
+    "pl": "Pomocy! Zakradłem się na tę imprezę, a ci mali podwładni gonią mnie za ogon!"
+  },
+  "LanternFest.Elizabeth.OL": {
+    "en": "24631c39",
+    "pl": "Czy te życzenia naprawdę się spełniają? Tak naprawdę, naprawdę?"
+  },
+  "LanternFest.Elyssia.OL": {
+    "en": "bb19d92d",
+    "pl": "W Wielkim Mieście mamy podobne święto, na pewno je pamiętasz. Ale nie jest tak przytulne jak to."
+  },
+  "LanternFest.Emma.OL": {
+    "en": "46aba2d5",
+    "pl": "Jakie będzie twoje życzenie? Czekaj, nieważne. Nie zapeszaj!"
+  },
+  "LanternFest.Emmett.OL": {
+    "en": "9177dabf",
+    "pl": "Przynajmniej mogę <i>popatrzeć</i> na święto..."
+  },
+  "LanternFest.EventQuest.D": {
+    "en": "55ae9ef9",
+    "pl": "XX! Dzięki niebiosom, że jesteś, zaczynałem się martwić.[]Jak napisałem w liście, brakuje nam <color=#39CCFF>tkaniny</color> na tegoroczne Święto Latarni. Niestety zapas ze strychu ratusza zjadły częściowo jedwabniki. Obawiam się, że bez małej pomocy z zewnątrz święto nie będzie aż tak wspaniałe.[]Żeby tegoroczne święto się udało, potrzebujemy <color=#39CCFF>2 sztuk tkaniny</color>. Czy uda ci się przygotować je do przyszłego tygodnia?"
+  },
+  "LanternFest.EventQuest.O2": {
+    "en": "d606d735",
+    "pl": "Tym razem cię poratuję, Bernardzie."
+  },
+  "LanternFest.EventQuest.R": {
+    "en": "61cf2118",
+    "pl": "Dzięki niebiosom! Ratujesz mnie z trudnego położenia, XX. Jestem ci szczerze wdzięczny.[]Przynieś mi proszę te materiały do ratusza. Najlepiej przed dniem Święta Latarni, czyli przed <color=#39CCFF>28 dniem tego miesiąca</color>, tak dla przypomnienia."
+  },
+  "LanternFest.Giuseppe.OL": {
+    "en": "affe2eab",
+    "pl": "Ostrożnie ze świątecznym jedzeniem. Kiedy tak dobrze smakuje, łatwo się przejeść!"
+  },
+  "LanternFest.Iris.OL": {
+    "en": "0e0940d9",
+    "pl": "Nigdy nie byłam na takim święcie. Zjadłam już trzy miski makaronu!"
+  },
+  "LanternFest.Jun.OL": {
+    "en": "62bb479e",
+    "pl": "Święto Latarni to miła odmiana od codzienności. O tej porze roku ludzie jakby weseleją."
+  },
+  "LanternFest.Kai.OL": {
+    "en": "5c5acced",
+    "pl": "Mam nadzieję, że życzenia wszystkich będą tak dobre jak moje!"
+  },
+  "LanternFest.Kara.OL": {
+    "en": "50b8d286",
+    "pl": "XX, cieszę się, że jesteś! Nie mogę się doczekać, aż moje życzenie poszybuje we wszechświat."
+  },
+  "LanternFest.Karish.OL": {
+    "en": "90d0852f",
+    "pl": "Czyli... Po prostu wypuszczacie mnóstwo latarni? I to wszystko? Eh, trochę nuda, jak dla mnie."
+  },
+  "LanternFest.Kitty.OL": {
+    "en": "b06ee48c",
+    "pl": "Jeszcze nie próbowałam jedzenia, ale pachnie obłęd-nya!"
+  },
+  "LanternFest.Liam.OL": {
+    "en": "e73c0b26",
+    "pl": "O, cześć, XX. Upiekłem na święto trochę bułeczek, ale ich zapomniałem. Mam nadzieję, że Emma i Elizabeth nie będą złe..."
+  },
+  "LanternFest.Lucia.OL": {
+    "en": "5c3903d4",
+    "pl": "Święto Latarni to moja absolutnie ulubiona noc w roku! Uwierzysz, że to już dziś? Czas tak szybko ucieka."
+  },
+  "LanternFest.Lucius.OL": {
+    "en": "cca33945",
+    "pl": "No dobrze, a kiedy latarnie ulecą w niebo... Myślisz, że dotrą na księżyc? Mam nadzieję, że nie! Nie chciałbym, żebyśmy tam nabałaganili!"
+  },
+  "LanternFest.Lynn.OL": {
+    "en": "3ebb4660",
+    "pl": "Wiesz co? To święto jest dość podobne do tego, które obchodzimy we Wschodnim Regionie, tylko że nasze latarnie odpływają na łódkach, zamiast wzlatywać w powietrze."
+  },
+  "LanternFest.Mari.OL": {
+    "en": "55652253",
+    "pl": "Widzę, że dobrze się bawisz, skarbie!"
+  },
+  "LanternFest.Miyeon.OL": {
+    "en": "6150374a",
+    "pl": "Te światła dorównują nawet gwiazdom Wieczności. To naprawdę piękne spotkanie."
+  },
+  "LanternFest.Nathaniel.OL": {
+    "en": "fdd3b1cf",
+    "pl": "Szkoda, że nie ma tu wszystkich moich żołnierzy. Zasłużyli na wolny wieczór. Z drugiej strony kto wie, co tam broją, kiedy mnie nie ma."
+  },
+  "LanternFest.Peter.OL": {
+    "en": "10abfd5f",
+    "pl": "W zeszłym roku życzyłem sobie, że złowię tę wielką. Nie złowiłem jej, ale byłem bliżej niż kiedykolwiek!!"
+  },
+  "LanternFest.Pod.OL": {
+    "en": "76dbba62",
+    "pl": "Nie mogę gadać, musimy złapać tego psa! Mama będzie taka szczęśliwa, kiedy przyprowadzimy go do domu!!"
+  },
+  "LanternFest.Ronald.OL": {
+    "en": "e3b46de8",
+    "pl": "Nic tak nie wita nowej pory roku jak porządna miska makaronu!"
+  },
+  "LanternFest.Roza.OL": {
+    "en": "e7e48ed1",
+    "pl": "Mam nadzieję, że dobrze się bawisz. Jeśli ktoś zacznie rozrabiać, śmiało mnie znajdź."
+  },
+  "LanternFest.Shang.OL": {
+    "en": "8013b8c0",
+    "pl": "To święto przypomina mi te z mojego dzieciństwa. Ciekawe, czy jedno mogło być natchnieniem dla drugiego?"
+  },
+  "LanternFest.Solon.OL": {
+    "en": "9c3d4dec",
+    "pl": "Nie przepadam za życzeniami, ale za łamaniem tradycji też nie. No więc jestem."
+  },
+  "LanternFest.Stephen.OL": {
+    "en": "abf684cd",
+    "pl": "Nigdy nie byłem częścią tak serdecznej społeczności. Nie wiem, czego sobie życzyć, bo mam wrażenie, że to miasteczko dało mi już wszystko, czego potrzebuję."
+  },
+  "LanternFest.Thorian.OL": {
+    "en": "bbcd8cc4",
+    "pl": "Ach, nocne niebo płonie ogniem tysiąca życzeń. To święto ma w sobie magię, zapamiętaj moje słowa."
+  },
+  "LanternFest.Tonya.OL": {
+    "en": "122e7cc9",
+    "pl": "Dokładnie wiem, czego sobie zażyczę. Ćśś, nie psuj tego!"
+  },
+  "LanternFest.Topi.OL": {
+    "en": "2b96aed1",
+    "pl": "WRACAJ, PIESKU!!"
+  },
+  "LanternFest.Vaan.OL": {
+    "en": "16d1efea",
+    "pl": "Jaka piękna noc na świętowanie. Świetnie wyglądasz w tym świetle, XX."
+  },
+  "LanternFest.Vivi.OL": {
+    "en": "8d3eae2a",
+    "pl": "Jak te latarnie latają same z siebie? To chyba nie jakaś dziwna magia, co?"
+  },
+  "LanternFest.Wesley.OL": {
+    "en": "646fa807",
+    "pl": "Latarnie to fundament kultury Nel'Vari. Hm. Ciekawe, czy Sun Haven wzięło ten pomysł od nas."
+  },
+  "LanternFest.Wornhardt.OL": {
+    "en": "15123b14",
+    "pl": "To przypomina mi letnie noce na Wyspach Południowych. Za dnia było za gorąco, więc wszyscy spotykali się nocą."
+  },
+  "LanternFest.Xyla.OL": {
+    "en": "13ad8845",
+    "pl": "Ludzie tak dziwnie świętują. Po co robić całe wydarzenie, żeby urządzić imprezę? W Withergate to byłaby zwykła noc!"
+  },
+  "LanternFest.Zaria.OL": {
+    "en": "adb7301d",
+    "pl": "Urocze święto i w ogóle, ale nie będę kłamać... Było trochę nudno."
+  },
+  "LanternFest.Zhen.D1": {
+    "en": "b78b12b7",
+    "pl": "Ehehehe... Czy to przypadkiem nie ty prowadzisz tutejszą farmę?"
+  },
+  "LanternFest.Zhen.D2": {
+    "en": "bd20a322",
+    "pl": "Ehehehe... Nie wiedziałem! Dlatego pytam! Podróżuję od jednego Święta Latarni do drugiego i sprzedaję właścicielom farm w każdym regionie <color=#39CCFF>wyjątkowego towarzysza</color>."
+  },
+  "LanternFest.Zhen.D3": {
+    "en": "0dbfb657",
+    "pl": "Takiego, jakiego nie znajdziesz nigdzie indziej! Jestem <i>handlarzem smoków</i>! Przybyłem aż z dalekiej krainy, żeby rozprowadzić te smoki po całym świecie![]Uwielbiają pomagać przy plonach, więc zwykle kupują je ludzie z farm. Dlatego tu jestem, szukam kogoś takiego jak ty! Może rzucisz okiem, co?"
+  },
+  "LanternFest.Zhen.D4": {
+    "en": "682a4e08",
+    "pl": "Ach tak? No cóż, wróć, jeśli zmienisz zdanie."
+  },
+  "LanternFest.Zhen.O1A": {
+    "en": "fb0e9951",
+    "pl": "Zgadza się. Skąd wiesz?"
+  },
+  "LanternFest.Zhen.O1B": {
+    "en": "a26fd607",
+    "pl": "Hej, skąd wiesz?!"
+  },
+  "LanternFest.Zhen.O2A": {
+    "en": "e9af0a82",
+    "pl": "Naprawdę? Jakiego towarzysza?"
+  },
+  "LanternFest.Zhen.O3A": {
+    "en": "2184374a",
+    "pl": "Pokaż mi tego malucha."
+  },
+  "LanternFest.Zhen.O3B": {
+    "en": "454ef869",
+    "pl": "Nie, dziękuję."
+  },
+  "LanternFestIntroCutscene.D1": {
+    "en": "54a8be3b",
+    "pl": "Witajcie wszyscy! To dla mnie zaszczyt, że zebraliście się tu dziś ze mną.[]Jesteśmy tu, by powitać nową porę roku z ogniem w sercach, którego symbolem są świece. To one uniosą nasze życzenia w cudowne wieczorne powietrze. Już czuję w wietrze zapach lata![]Czy wspominałam już, że to moje absolutnie ulubione wydarzenie w roku? Piękne latarnie, obietnica obfitej pory roku... To napełnia mnie nadzieją.[]A skoro tak cierpliwie czekaliście, niech rozpocznie się tegoroczne Święto Latarni! Bernardzie, oddaję ci głos."
+  },
+  "LanternFestIntroCutscene.D2": {
+    "en": "1fc1667d",
+    "pl": "Tak... <i>ekhem</i>... Witam wszystkich. Aby przygotować się na nadchodzące lato, musimy dochować tradycji. Kiedy każdy da znak, wypuścimy nasze <color=#39CCFF>latarnie życzeń</color> w tej samej chwili.[]Co najważniejsze, zanim wypuścicie latarnie, każde z was musi mieć w sercu prawdziwe życzenie. Oczywiście napełni ono latarnię energią dla naszego strażnika Eliosa.[]Jeśli wiatr będzie sprzyjał, a życzenia będą szczere, czeka nas naprawdę pomyślne lato![]I oczywiście dziękuję wszystkim za przybycie. A teraz bawmy się!"
+  },
+  "LanternFestMain.D1": {
+    "en": "bc685944",
+    "pl": "Fantastycznie! Proszę wszystkich o uwagę!!"
+  },
+  "LanternFestMain.D2": {
+    "en": "361de4f4",
+    "pl": "Ufam, że mieliście dotąd dość czasu na zabawę. Teraz chciałabym przejść do finału naszego święta, czyli do życzeń![]Wypuszczamy je nie tylko z nadzieją, że się spełnią, ale i po to, by ich energia połączyła się z energią naszego strażnika, Eliosa, Smoka Słońca.[]Gdy latarnie będą przelatywać obok Smoczego Szczytu, Elios wchłonie energię życzeń i przemieni ją w wielkie błogosławieństwo dla Sun Haven. Jeśli życzeń będzie dość, może nas czekać łatwe lato![]W tym roku chcę, żeby pierwsze życzenie należało do pewnej osoby. Nikt w naszej społeczności nie okazuje innym tyle troski.[]Jej bezinteresowna praca już popchnęła Sun Haven ku lepszemu. XX, oczywiście mówię o tobie![]Zasługujesz na pierwsze życzenie, a my wszyscy pójdziemy w twoje ślady. Proszę, wypuść swoją latarnię życzeń!"
+  },
+  "LanternFestMain.D3": {
+    "en": "45abcf4a",
+    "pl": "A teraz wszyscy razem! Wyślijcie swoje życzenia w niebo!"
+  },
+  "LanternFestMain.D4": {
+    "en": "dbae6a92",
+    "pl": "Dziękuję wam wszystkim! Co za cudowny widok. Już czuję się pełna nadziei. A teraz możecie śmiało wracać do domów i śnić o wspaniałym lecie, które nas czeka. Do zobaczenia za rok!"
+  }
+}

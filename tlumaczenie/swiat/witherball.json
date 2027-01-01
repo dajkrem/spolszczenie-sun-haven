@@ -1,0 +1,498 @@
+{
+  "Witherball.Clothes.Vendor": {
+    "en": "58e79a65",
+    "pl": "Od lat jestem królewskim krawcem króla Minosa! Rzuć okiem na moje towary, a zrozumiesz dlaczego."
+  },
+  "Witherball.Dancing.D1": {
+    "en": "42ecaa00",
+    "pl": "<i>Chcesz tańczyć dalej czy pora już kończyć ten wieczór?</i>"
+  },
+  "Witherball.Dancing.R1": {
+    "en": "d55fb1c4",
+    "pl": "Tańczymy dalej!"
+  },
+  "Witherball.Donovan.PostEvt.FailedCrown.OL": {
+    "en": "c4046154",
+    "pl": "O rany! Przykro mi, XX. Chyba muszę poszukać nowej ofiary do mojego żartu."
+  },
+  "Witherball.Donovan.PostEvt.StoleCrown.OL": {
+    "en": "d42244dc",
+    "pl": "Dzięki za świetne widowisko, XX! Wiedziałem, że warto się tu włamać."
+  },
+  "Witherball.Food.Vender.R1": {
+    "en": "671f3484",
+    "pl": "Dobra, dobra... Mogę kupić coś do jedzenia?"
+  },
+  "Witherball.Food.Vendor": {
+    "en": "a8294517",
+    "pl": "Party-Time(tm), Usługi Rzemieślnicze i Catering, dziękuje za możliwość dostarczenia bezkonkurencyjnego poczęstunku w bezkonkurencyjnej cenie. Jesteśmy niezmiernie dumni, że wraz z królem Minosem możemy zaoferować najwspanialsze jedzenie w...[]<i>Sprzedawca ciągnie tę handlową gadkę jeszcze dość długo...</i>"
+  },
+  "Witherball.Furniture.Vendor": {
+    "en": "9c82e6e5",
+    "pl": "Najlepsze meble w mieście, właśnie tutaj. Tylko dla najlepszych klientów!"
+  },
+  "Witherball.Invite": {
+    "en": "659a664d",
+    "pl": "<i>(Oglądasz ciekawy list... Tak, to zaproszenie na <color=#3969ff>Witherball</color>! Pewnie nie było dla ciebie, ale... Kto się dowie?)</i>[]<i>(Witherball, jak głosi zaproszenie, to szykowne przyjęcie dla najbogatszych i najważniejszych osobistości Withergate, i to w samym Zamku Withergate! Bal odbędzie się <color=#3969ff>siódmego dnia tego miesiąca</color>.)</i>[]<i>(Aby wziąć udział w balu, goście powinni siódmego dnia tego miesiąca porozmawiać ze służącym przed Zamkiem Withergate.</i>)"
+  },
+  "Witherball.Minos.PostEvt.D2": {
+    "en": "d7f361ec",
+    "pl": "Witherball to część pradawnej tradycji, zgodnie z którą demoniczna rodzina królewska gości swoich najpotężniejszych i najważniejszych sojuszników. To w równej mierze przyjęcie, co potwierdzenie lojalności.[]Nie przyjść na Witherball to zniewaga dla rodu, któremu się służy. A na dworze Demonów nie ma miejsca dla nielojalnych pachołków."
+  },
+  "Witherball.Minos.PostEvt.Married.To.Prince.D1": {
+    "en": "9652d3cf",
+    "pl": "Kolejny bal, kolejna ceremonia. Nieźle odgrywasz swoją rolę u boku mojego syna."
+  },
+  "Witherball.Minos.PostEvt.R1": {
+    "en": "30ce5030",
+    "pl": "Jaka jest historia Witherballu?"
+  },
+  "Witherball.Minos.PostEvt.Stolen.Crown.D1": {
+    "en": "87d9415f",
+    "pl": "Z pewnością był to ożywiony Witherball."
+  },
+  "Witherball.Minos.PostEvt.Stolen.Crown.D2": {
+    "en": "63a05043",
+    "pl": "Och, nie daj się zwieść. Mój gniew jest taki, jakiego nikt twojego niskiego stanu nigdy nie pojmie. Ale mój syn wciąż musi się paru rzeczy nauczyć.[]...Na przykład tego, jak ukrywać kipiącą wściekłość. Dowiem się, kto ukradł koronę, i <i>srogo za to zapłaci</i>."
+  },
+  "Witherball.Minos.PostEvt.Stolen.Crown.R1": {
+    "en": "705d269e",
+    "pl": "Nie gniewa cię to, co się stało?"
+  },
+  "Witherball.Minos.PostEvt.Unmarried.To.Prince.D1": {
+    "en": "eb4d619e",
+    "pl": "Kolejny bal, kolejna ceremonia. Pamiętaj, że nie znajdziesz potęgi, której lojalna służba bardziej się opłaca."
+  },
+  "Witherball.Minos.PreEvt.Married.To.Prince.D1": {
+    "en": "0d96e0be",
+    "pl": "Ach, przyszła druga osoba w Withergate. Jesteś na Witherballu, jak należało się spodziewać."
+  },
+  "Witherball.Minos.PreEvt.Married.To.Prince.D2": {
+    "en": "a0e8265c",
+    "pl": "Ufam, że pomożesz zadbać o to, by ceremonia koronacji się udała."
+  },
+  "Witherball.Minos.PreEvt.Married.To.Prince.D3": {
+    "en": "35d4b886",
+    "pl": "Tak. To oczywiście ceremonia symboliczna. Mój syn jest już koronowanym księciem, ale dobrze jest przypomnieć motłochowi, przed kim zgina kolano."
+  },
+  "Witherball.Minos.PreEvt.Married.To.Prince.D4": {
+    "en": "5b39089d",
+    "pl": "Koniec z tym. Skradanie się nie przystoi drugiej połówce księcia."
+  },
+  "Witherball.Minos.PreEvt.Married.To.Prince.D5": {
+    "en": "7341ce92",
+    "pl": "<i>(parska)</i> Dobrze. Dopilnuj tego."
+  },
+  "Witherball.Minos.PreEvt.Married.To.Prince.D6": {
+    "en": "b0d784e1",
+    "pl": "Daj dobry pokaz. Przypomnij zebranym, do kogo należy władza."
+  },
+  "Witherball.Minos.PreEvt.Married.To.Prince.R1A": {
+    "en": "0ce008bd",
+    "pl": "Tak, królu Minosie."
+  },
+  "Witherball.Minos.PreEvt.Married.To.Prince.R1B": {
+    "en": "857d50c7",
+    "pl": "Właściwie to się tu zakradam!"
+  },
+  "Witherball.Minos.PreEvt.Married.To.Prince.R2": {
+    "en": "d9a21f31",
+    "pl": "Ceremonia koronacji?"
+  },
+  "Witherball.Minos.PreEvt.Married.To.Prince.R4": {
+    "en": "71237b5b",
+    "pl": "Tak zrobię, królu Minosie."
+  },
+  "Witherball.Minos.PreEvt.Unmarried.To.Prince.D1": {
+    "en": "3054adc6",
+    "pl": "Hm? Nie kojarzę tej twarzy z dworu Withergate. Albo tracę rachubę w swoich petentach, albo nie powinno cię tu być."
+  },
+  "Witherball.Minos.PreEvt.Unmarried.To.Prince.D2": {
+    "en": "340b92ec",
+    "pl": "<i>(parska)</i>. Najwyraźniej moje wpływy rosną szybciej, niż sądziłem. Z każdym dniem coraz więcej istot staje pod sztandarem Withergate! Nie wiem, jaką masz pozycję na dworze, i nie obchodzą mnie takie szczegóły.[]Wiedz, że to ważny pokaz potęgi mojego rodu i nie będę tolerował żadnych zakłóceń. Bawisz się na własne ryzyko"
+  },
+  "Witherball.Minos.PreEvt.Unmarried.To.Prince.D3": {
+    "en": "1d14c43e",
+    "pl": "Skoro starczyło ci śmiałości, by oszukać moją służbę, to może zasługujesz na miejsce na moim balu. Ale nie sprawiaj kłopotów. To ważny pokaz potęgi mojego rodu i nie będę tolerował żadnych zakłóceń. Bawisz się na własne ryzyko, obca istoto."
+  },
+  "Witherball.Minos.PreEvt.Unmarried.To.Prince.D4": {
+    "en": "2221eb5e",
+    "pl": "Dziś wieczorem ukoronujemy naszego księcia. Oczywiście symbolicznie. Mój syn jest już koronowanym księciem, ale dobrze jest przypomnieć motłochowi, przed kim zgina kolano."
+  },
+  "Witherball.Minos.PreEvt.Unmarried.To.Prince.D5": {
+    "en": "781f4de5",
+    "pl": "\"Ciekawa\" to najmniej, co można o niej powiedzieć. Ma znaczenie polityczne. Zachowuj się więc jak należy."
+  },
+  "Witherball.Minos.PreEvt.Unmarried.To.Prince.D6": {
+    "en": "2bc17ab1",
+    "pl": "Ależ skąd. To <i>przypomnienie</i>, kto sprawuje władzę w Withergate. Zachowuj się więc jak należy."
+  },
+  "Witherball.Minos.PreEvt.Unmarried.To.Prince.D7": {
+    "en": "de6af48d",
+    "pl": "Jedz, pij i się wesel. Ale przestrzegaj prawa Withergate, bo możesz już nigdy nie zobaczyć jego neonowych ulic!"
+  },
+  "Witherball.Minos.PreEvt.Unmarried.To.Prince.R1A": {
+    "en": "5c31b071",
+    "pl": "Należę do szlachty Withergate. Po prostu rzadko się pokazuję."
+  },
+  "Witherball.Minos.PreEvt.Unmarried.To.Prince.R1B": {
+    "en": "3c653ee8",
+    "pl": "Zakradam się na twoje eleganckie przyjęcie!"
+  },
+  "Witherball.Minos.PreEvt.Unmarried.To.Prince.R2.R3": {
+    "en": "1139cfa2",
+    "pl": "Dlaczego ten wieczór jest taki ważny?"
+  },
+  "Witherball.Minos.PreEvt.Unmarried.To.Prince.R4A": {
+    "en": "f041f98e",
+    "pl": "Co za ciekawa ceremonia."
+  },
+  "Witherball.Minos.PreEvt.Unmarried.To.Prince.R4B": {
+    "en": "51381599",
+    "pl": "Czyli to taka udawana koronacja?"
+  },
+  "Witherball.Minos.WhateverYouSay": {
+    "en": "d7a5bc11",
+    "pl": "Skoro tak mówisz, wielkoludzie."
+  },
+  "Witherball.Minos.YesMyKing": {
+    "en": "febb88e7",
+    "pl": "Tak, mój królu."
+  },
+  "Witherball.PostEvt.Married.To.Prince.Archer": {
+    "en": "96b46fce",
+    "pl": "Jak mogę zyskać więcej przychylności korony? Błagam, powiedz mi! Ślicznie proszę? Z pajęczymi nóżkami na wierzchu?"
+  },
+  "Witherball.PostEvt.Married.To.Prince.Cinder": {
+    "en": "d9c0e4a6",
+    "pl": "Tak, ukochana osobo księcia? Chcesz mnie o coś poprosić czy po prostu zadajesz się z plebsem?"
+  },
+  "Witherball.PostEvt.Married.To.Prince.Cordelia": {
+    "en": "1522f8e4",
+    "pl": "Przyzwyczajasz się już do tych wszystkich lizusów? Mam nadzieję, że tak, bo u boku Dariusa będziesz mieć z nimi do czynienia do końca życia."
+  },
+  "Witherball.PostEvt.Married.To.Prince.Darius": {
+    "en": "913ab57b",
+    "pl": "Widzisz, jak błagają o naszą łaskę, XX? Tak się czuje ktoś, kogo uwielbia lojalny lud. Powiedz, czy to dla ciebie słodkie uczucie?"
+  },
+  "Witherball.PostEvt.Married.To.Prince.Ellebore": {
+    "en": "ceb4b7b9",
+    "pl": "Mam nadzieję, że zdajesz sobie sprawę, jak olśniewająco wyglądacie razem z księciem Dariusem podczas koronacji. Cała sala była pod wrażeniem!"
+  },
+  "Witherball.PostEvt.Married.To.Prince.Griss": {
+    "en": "743062f8",
+    "pl": "Ty i książę to ładna para dzieciaków, tyle powiem. Przyszłość Withergate rysuje się naprawdę jasno! To znaczy, no, <i>mrocznie</i>. Wszystko jedno."
+  },
+  "Witherball.PostEvt.Married.To.Prince.Lisera": {
+    "en": "e1764de9",
+    "pl": "To dla nas wszystkich zaszczyt przebywać w towarzystwie księcia i jego ukochanej osoby. Żyjemy tylko po to, by służyć."
+  },
+  "Witherball.PostEvt.Married.To.Prince.Mooela": {
+    "en": "3cae63f0",
+    "pl": "Piękna ceremonia i piękna para. Oby ta noc została zapamiętana na wieki!"
+  },
+  "Witherball.PostEvt.Married.To.Prince.Mothew": {
+    "en": "33cd1763",
+    "pl": "Wznieśmy toast za najlepszą parę w Withergate, księcia Dariusa i jego drugą połówkę, XX!!"
+  },
+  "Witherball.PostEvt.Married.To.Prince.Nelly": {
+    "en": "2bef1dac",
+    "pl": "Taka miła ceremonia, nya. A szczególnie miło było patrzeć, jaki książę Darius jest czuły dla swojej ukochanej osoby."
+  },
+  "Witherball.PostEvt.Married.To.Prince.Ooziel": {
+    "en": "1ccd2c6c",
+    "pl": "Tak, tak. To była śliczna ceremonia. Czy teraz mogę coś zjeść?"
+  },
+  "Witherball.PostEvt.Married.To.Prince.Sasha": {
+    "en": "2a04bba5",
+    "pl": "Książę Darius wręcz promieniował mrokiem. Czy to ty dajesz mu tyle pewności siebie?"
+  },
+  "Witherball.PostEvt.Married.To.Prince.Xyla": {
+    "en": "eaac8226",
+    "pl": "Przetrwaliśmy kolejną ceremonię i ani książę, ani król nie zrobili nic pochopnego. Na szczęście."
+  },
+  "Witherball.PostEvt.Stole.Crown.Archer": {
+    "en": "ba252c7b",
+    "pl": "Jeszcze nigdy nie było widać księcia w takim gniewie. Strach teraz choćby się do niego odezwać."
+  },
+  "Witherball.PostEvt.Stole.Crown.Cinder": {
+    "en": "5ef431df",
+    "pl": "Nie odzywaj się do mnie."
+  },
+  "Witherball.PostEvt.Stole.Crown.Cordelia": {
+    "en": "8a456263",
+    "pl": "Popatrz, jak wiją się te wszystkie niezdary. I pomyśleć, że wystarczy jeden napad złości Dariusa, żeby zatrzęśli się do szpiku kości!"
+  },
+  "Witherball.PostEvt.Stole.Crown.Darius": {
+    "en": "6febb6b3",
+    "pl": "<i>(Darius kipi ze złości... Podchodzenie do niego w tej chwili byłoby dość nierozsądne.)</i>"
+  },
+  "Witherball.PostEvt.Stole.Crown.Ellebore": {
+    "en": "6d92b3bd",
+    "pl": "Co za kompletna katastrofa! A książę wydaje się strasznie zły... Chyba nie masz z tym nic wspólnego, prawda?"
+  },
+  "Witherball.PostEvt.Stole.Crown.Griss": {
+    "en": "57eddf44",
+    "pl": "Uff, ciężka noc. To chyba znaczy, że impreza skończona?"
+  },
+  "Witherball.PostEvt.Stole.Crown.Lisera": {
+    "en": "f34b034f",
+    "pl": "Nawet nie waż się teraz odzywać do księcia. Jedno złe słowo i wszyscy możemy trafić do lochu!"
+  },
+  "Witherball.PostEvt.Stole.Crown.Mooela": {
+    "en": "3c9f423b",
+    "pl": "Mam nadzieję, że to nie ty odpowiadasz za tę hańbę. Witherball jest całkowicie i nieodwracalnie zrujnowany."
+  },
+  "Witherball.PostEvt.Stole.Crown.Mothew": {
+    "en": "eb8cfebf",
+    "pl": "Tak między nami, najlepiej szybko się stąd zmywać. Książę aż kipi ze złości i to tylko kwestia czasu, kiedy zacznie się szukanie winnych."
+  },
+  "Witherball.PostEvt.Stole.Crown.Nelly": {
+    "en": "a58f51d3",
+    "pl": "To miała być wyjątkowa noc, nyan... Założę się, że ukartował to ten wstrętny wilczy Amari! Sama znajdę tego ulicznika, nyan!"
+  },
+  "Witherball.PostEvt.Stole.Crown.Ooziel": {
+    "en": "f5395cda",
+    "pl": "To, co się dziś stało, nie wróży dobrze. Przewiduję finansowe skutki w najbliższej przyszłości. Dobrze, że interes ze szlamem jest odporny na kryzys!"
+  },
+  "Witherball.PostEvt.Stole.Crown.Sasha": {
+    "en": "2bcb2fc7",
+    "pl": "Cały wieczór zrujnowany! A co gorsza, książę jest teraz w piekielnie złym humorze. To wszystko psuje..."
+  },
+  "Witherball.PostEvt.Stole.Crown.Xyla": {
+    "en": "25af5be6",
+    "pl": "Ktoś straci pracę i lepiej, żebym to nie była ja. To wszystko, co mam do powiedzenia."
+  },
+  "Witherball.PostEvt.Unmarried.To.Prince.Archer": {
+    "en": "a8d1640d",
+    "pl": "Książę Darius nigdy nie wygląda tak dostojnie, jak w swojej koronie. Cóż za widok!"
+  },
+  "Witherball.PostEvt.Unmarried.To.Prince.Cinder": {
+    "en": "066c0fdb",
+    "pl": "Taki żałosny wypłosz jak ty nie jest godny oglądać tej ceremonii. Uznaj, że masz szczęście."
+  },
+  "Witherball.PostEvt.Unmarried.To.Prince.Cordelia": {
+    "en": "3d50b0ab",
+    "pl": "Jeśli będę musiała wysiedzieć jeszcze na jednej takiej głupocie, zrobię w końcu coś bardzo złego. Hm? Och, tylko głośno myślę."
+  },
+  "Witherball.PostEvt.Unmarried.To.Prince.Darius": {
+    "en": "b1d13168",
+    "pl": "Najedz się, napij, a potem się wynoś. To przyjęcie trwa chyba już zbyt długo."
+  },
+  "Witherball.PostEvt.Unmarried.To.Prince.Ellebore": {
+    "en": "1c674dca",
+    "pl": "Podczas tegorocznej koronacji książę Darius wyglądał jak monarcha w każdym calu. Nie spodziewam się, że docenisz wszystkie zawiłości królewskich ceremonii."
+  },
+  "Witherball.PostEvt.Unmarried.To.Prince.Griss": {
+    "en": "d71c9af5",
+    "pl": "Nudna ceremonia, co? Przynajmniej możemy się teraz dalej bawić."
+  },
+  "Witherball.PostEvt.Unmarried.To.Prince.Lisera": {
+    "en": "22be2f70",
+    "pl": "Książę jest nieustającą inspiracją dla całego rodu Demonów. To dla nas szczęście i zaszczyt, że możemy przebywać w jego obecności. Na pewno się ze mną zgadzasz."
+  },
+  "Witherball.PostEvt.Unmarried.To.Prince.Mooela": {
+    "en": "8008b8d3",
+    "pl": "Tak między nami, nie jestem pewna, czy książę Darius w ogóle lubi tę ceremonię. Ale i tak wypadł świetnie jak zawsze."
+  },
+  "Witherball.PostEvt.Unmarried.To.Prince.Mothew": {
+    "en": "34bceab9",
+    "pl": "Książę Darius ma to we krwi. Będzie z niego świetny król, więc pamiętaj, żeby pozostać w jego łaskach."
+  },
+  "Witherball.PostEvt.Unmarried.To.Prince.Nelly": {
+    "en": "3e051590",
+    "pl": "Myślisz, że książę Darius wciąż szuka drugiej połówki, nya? Nadawałabym się idealnie!!"
+  },
+  "Witherball.PostEvt.Unmarried.To.Prince.Ooziel": {
+    "en": "0db9d19f",
+    "pl": "Dobry pokaz, dobry pokaz... A teraz, za pozwoleniem, bufet czeka."
+  },
+  "Witherball.PostEvt.Unmarried.To.Prince.Sasha": {
+    "en": "53591a7c",
+    "pl": "Uważasz w ogóle? Ta ceremonia pokazuje, jak zachowuje się rodzina królewska. Król i książę to inspiracja dla nas wszystkich."
+  },
+  "Witherball.PostEvt.Unmarried.To.Prince.Xyla": {
+    "en": "3016d95c",
+    "pl": "Okaż należny szacunek. Skoro już o tym mowa, w ogóle nie powinno cię być w tej sali."
+  },
+  "Witherball.PreEvent.Donovan": {
+    "en": "933e01b0",
+    "pl": "Psst, XX! Pomożesz mi już z tym żartem?"
+  },
+  "Witherball.PreEvt.Married.To.Prince.Archer": {
+    "en": "259a60f1",
+    "pl": "Czy książę czegoś ode mnie oczekuje? Chętnie będę pionkiem w jego grze! Proszę, daj mi szansę to udowodnić."
+  },
+  "Witherball.PreEvt.Married.To.Prince.Cinder": {
+    "en": "7c4d083c",
+    "pl": "Mogę coś dla ciebie zrobić? Twój teść wie, że nikt na dworze nie przewyższa mnie lojalnością."
+  },
+  "Witherball.PreEvt.Married.To.Prince.Cordelia": {
+    "en": "5b9243c1",
+    "pl": "Nie obchodzi mnie, że jesteś obecnie ulubioną zabawką księcia. Koronacja musi pójść gładko, więc mi nie przeszkadzaj."
+  },
+  "Witherball.PreEvt.Married.To.Prince.Darius": {
+    "en": "1627b439",
+    "pl": "Baw się dobrze na balu, moje kochanie. To noc, w której możemy napawać się naszą potęgą."
+  },
+  "Witherball.PreEvt.Married.To.Prince.Ellebore": {
+    "en": "262258c6",
+    "pl": "Ukochana osoba księcia jest tutaj?! Możesz szepnąć o mnie księciu dobre słówko? To... To znaczy, przecież się przyjaźnimy, prawda? Razem na balu i w ogóle..."
+  },
+  "Witherball.PreEvt.Married.To.Prince.Griss": {
+    "en": "00ef7aae",
+    "pl": "Hej, co tam ostatnio u Dariusa? Nigdy się do mnie nie odzywa!"
+  },
+  "Witherball.PreEvt.Married.To.Prince.Lisera": {
+    "en": "3f4c3673",
+    "pl": "Ach, ukochana osoba księcia. Czy mogę o coś prosić? Porozmawiaj z królem Minosem, może dałoby się wygnać Xylę z miasta.[]Eee, tylko nie mów mu, że to moja prośba."
+  },
+  "Witherball.PreEvt.Married.To.Prince.Mooela": {
+    "en": "435cad12",
+    "pl": "Czy królewskie życie jest spełnieniem twoich marzeń? Tylu zabiegało o rękę Dariusa... A przypadła właśnie tobie."
+  },
+  "Witherball.PreEvt.Married.To.Prince.Mothew": {
+    "en": "1a21e4e9",
+    "pl": "Więc książę uległ twoim wdziękom? Sprytnie. A może... To książę uwiódł ciebie?"
+  },
+  "Witherball.PreEvt.Married.To.Prince.Nelly": {
+    "en": "8c087d78",
+    "pl": "Ooch, ukochana osoba księcia, nya! Mogę coś dla ciebie zrobić? COKOLWIEK? Albo dla Dariusa? Cokolwiek, nya!"
+  },
+  "Witherball.PreEvt.Married.To.Prince.Ooziel": {
+    "en": "d533378e",
+    "pl": "Ach, oto mała zabaweczka księcia. Och, nie zrozum mnie źle. To nie obelga. Związać swój los z rodziną królewską to bardzo rozsądna inwestycja."
+  },
+  "Witherball.PreEvt.Married.To.Prince.Sasha": {
+    "en": "bf271051",
+    "pl": "Nie jestem godna twojej obecności. Proszę, obym tylko nie uraziła kogoś z rodziny królewskiej."
+  },
+  "Witherball.PreEvt.Married.To.Xyla": {
+    "en": "a8bcce60",
+    "pl": "Niestety muszę zmarnować wieczór na tym żałosnym przyjątku. Kiedy ten nudny bal się skończy, masz mi zapewnić PRAWDZIWĄ rozrywkę."
+  },
+  "Witherball.PreEvt.Unmarried.To.Prince.Archer": {
+    "en": "98f8cdbc",
+    "pl": "Czy mogę z całym szacunkiem prosić o odrobinę dystansu? Najlepiej parę kroków dalej. W twoim towarzystwie wypadam przed królem Minosem na kogoś biednego."
+  },
+  "Witherball.PreEvt.Unmarried.To.Prince.Cinder": {
+    "en": "d5e97d8a",
+    "pl": "Znamy się? Nie? Nic dziwnego."
+  },
+  "Witherball.PreEvt.Unmarried.To.Prince.Cordelia": {
+    "en": "15d6c9ea",
+    "pl": "Spadaj. Mam większe zmartwienia niż ty. Koronacja księcia musi pójść gładko, więc mi nie przeszkadzaj."
+  },
+  "Witherball.PreEvt.Unmarried.To.Prince.Darius": {
+    "en": "8d52248d",
+    "pl": "Ty? Twój talent do wciskania się tam, gdzie nie trzeba, najwyraźniej nie zna granic. Chyba nie warto psuć przyjęcia z powodu kogoś tak nieistotnego. Po prostu nie rzucaj się w oczy i nie rób scen."
+  },
+  "Witherball.PreEvt.Unmarried.To.Prince.Ellebore": {
+    "en": "6f75dd36",
+    "pl": "Ach... Przepraszam, kim właściwie jesteś? Nie kojarzę tej twarzy z miasta... Na pewno nie z klubów dla VIP-ów. Chcesz zobaczyć koronację księcia?"
+  },
+  "Witherball.PreEvt.Unmarried.To.Prince.Griss": {
+    "en": "43ddae85",
+    "pl": "Chcesz się wygłupić przed tymi snobami? Miej tylko przy sobie kupę forsy! Tylko to szanują!"
+  },
+  "Witherball.PreEvt.Unmarried.To.Prince.Lisera": {
+    "en": "29250ded",
+    "pl": "Xyla zawsze przyćmiewa wszystkich, rok w rok! Gdyby król nie miał słabości do tej egocentrycznej diablicy, gniłaby w kanałach, gdzie jej miejsce.[]To <i>ja</i> powinnam być w Jego radzie, a nie ona!"
+  },
+  "Witherball.PreEvt.Unmarried.To.Prince.Mooela": {
+    "en": "032c8bfc",
+    "pl": "Musisz popracować nad wtapianiem się w tłum, kochanie. Jesteś teraz w samym sercu dworu Withergate. Albo zagrasz swoją rolę, albo pożrą cię żmije.[]Innymi słowy, baw się dobrze. Na pewno niedługo będzie koronacja księcia. Co za gratka."
+  },
+  "Witherball.PreEvt.Unmarried.To.Prince.Mothew": {
+    "en": "bddfeffd",
+    "pl": "Kim ty właściwie jesteś? Potrzebowałem LAT płaszczenia się i MNÓSTWA forsy, żeby trafić na listę gości. Kto wpuścił takiego wypłosza bez klasy?"
+  },
+  "Witherball.PreEvt.Unmarried.To.Prince.Nelly": {
+    "en": "ce322b4e",
+    "pl": "Jeśli jest w roku jedna noc, kiedy trzeba zrobić idealne wrażenie, to właśnie ta, nya. Więc proszę... Zrób idealne wrażenie i spadaj, nyan."
+  },
+  "Witherball.PreEvt.Unmarried.To.Prince.Ooziel": {
+    "en": "7d1cdd14",
+    "pl": "Hmhmhm... Demony każdego potraktują jak szlachtę, byle był dość bogaty. A skoro o tym mowa... Delikatnie mówiąc, nie wyglądasz na kogoś \"dobrze sytuowanego\". Jak udało ci się tu wejść?"
+  },
+  "Witherball.PreEvt.Unmarried.To.Prince.Sasha": {
+    "en": "022da309",
+    "pl": "Hm? Jestem dziedziczką ogromnej fortuny. Mój ojciec jest właścicielem konglomeratu kupieckiego. Właściwie jedynego, który handluje z Withergate. A <i>ty</i> to właściwie <i>kto</i>...?"
+  },
+  "Witherball.PreEvt.Unmarried.To.Xyla": {
+    "en": "6fa29360",
+    "pl": "Ależ te bale są nudne. Ci sztywniacy nie mają pojęcia, jak się porządnie bawić.[]No cóż, przynajmniej mogę wyglądać lepiej niż Darius przed tłumem jego najwierniejszych lizusów. Już dla samego tego prawie warto przychodzić na ten chłam, bwhaha!"
+  },
+  "Witherball.SearchSpot.D1": {
+    "en": "b9bd453b",
+    "pl": "Zajrzeć ukradkiem do środka? Upewnij się, że nikt nie patrzy!"
+  },
+  "Witherball.SearchSpot.D2": {
+    "en": "71e991ea",
+    "pl": "<i>(Szybko rozglądasz się za koroną... Ale znajdujesz tylko osobiste graty Dariusa.)</i>"
+  },
+  "Witherball.SearchSpot.D3": {
+    "en": "49c266ba",
+    "pl": "Szukaj"
+  },
+  "Witherball.SearchSpot.R1A": {
+    "en": "860ede28",
+    "pl": "Do dzieła!"
+  },
+  "Witherball.SearchSpot.R1B": {
+    "en": "c5176878",
+    "pl": "Jeszcze nie..."
+  },
+  "Witherball.SearchSpot.R2": {
+    "en": "2d78df0a",
+    "pl": "(Szukaj dalej...)"
+  },
+  "Witherball.TNPC.Aeacus.Name": {
+    "en": "8cb076e0",
+    "pl": "Aeacus"
+  },
+  "Witherball.TNPC.Archer.Name": {
+    "en": "71f2149b",
+    "pl": "Archer"
+  },
+  "Witherball.TNPC.Cinder.Name": {
+    "en": "06c63533",
+    "pl": "Cinder"
+  },
+  "Witherball.TNPC.Ellebore.Name": {
+    "en": "db8940d2",
+    "pl": "Ellebore"
+  },
+  "Witherball.TNPC.Griss.Name": {
+    "en": "aa40c318",
+    "pl": "Griss"
+  },
+  "Witherball.TNPC.Lisera.Name": {
+    "en": "f844372b",
+    "pl": "Lisera"
+  },
+  "Witherball.TNPC.Mooela.Name": {
+    "en": "2a9232d4",
+    "pl": "Mooela"
+  },
+  "Witherball.TNPC.Mothew.Name": {
+    "en": "9ea25a3a",
+    "pl": "Mothew"
+  },
+  "Witherball.TNPC.Nelly.Name": {
+    "en": "35bfdf65",
+    "pl": "Nelly"
+  },
+  "Witherball.TNPC.Ooziel.Name": {
+    "en": "e7d8a8d3",
+    "pl": "Ooziel"
+  },
+  "Witherball.TNPC.Sasha.Name": {
+    "en": "fabcad3f",
+    "pl": "Sasha"
+  },
+  "Witherball.Wigs.Vendor": {
+    "en": "1587e8ef",
+    "pl": "Szukasz nowej fryzury, od której cały parkiet padnie z wrażenia, fufufu?"
+  }
+}
