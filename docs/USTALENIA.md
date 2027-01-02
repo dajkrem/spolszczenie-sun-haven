@@ -45,7 +45,7 @@ Część kluczy powtarza się w kilku tabelach, zawsze z tym samym tekstem. Unik
 
 ## Jak wczytać nasze tłumaczenie
 
-Wystarczy podmienić `otherassets_assets_polish.bundle`. Katalog Addressables ma dla niego `m_Crc: 0`, czyli gra nie powinna sprawdzać sumy kontrolnej. Mod ani BepInEx nie są potrzebne.
+Wystarczy podmienić `otherassets_assets_polish.bundle`. Katalog Addressables ma dla niego `m_Crc: 0`, czyli gra nie powinna sprawdzać sumy kontrolnej. Mod ani BepInEx nie są potrzebne. Teksty zapisane w kodzie gry wymagają jeszcze podmiany `SunHaven.Core.dll` (niżej).
 
 Oryginał przywraca kopia zapasowa pliku albo sprawdzenie spójności plików w Steam. Aktualizacja gry może nadpisać spolszczenie.
 
@@ -76,7 +76,7 @@ Gra dokleja też własne fragmenty. Przykłady:
 ## Ograniczenia
 
 - Nie znaleźliśmy znaczników płci postaci gracza. Trzeba pisać neutralnie (zobacz [STYL.md](STYL.md)).
-- Część angielskich tekstów jest zapisana na stałe w `SunHaven.Core.dll`, na przykład `Right-Clicking` wstawiane za `KEYBIND`. Podmiana pliku językowego ich nie zmieni.
+- Część angielskich tekstów jest zapisana na stałe w `SunHaven.Core.dll`, na przykład `Right-Clicking` wstawiane za `KEYBIND`. Podmiana pliku językowego ich nie zmieni, robi to `narzedzia/kod_gry.py` (niżej).
 
 ## Co wyszło w testach w grze (#12)
 
@@ -94,7 +94,13 @@ Tych napisów nie ma w pliku językowym, więc sama podmiana pliku ich nie zmien
 - `BonusReward` musi być krótki, inaczej łamie się i nachodzi na dopisek.
 - Studnia życzeń: `ChildrenWishing.X.Y` to odpowiedź po zgodzie, a `.N` po odmowie. U Elyssii i Thoriana angielskie teksty są zamienione, dlatego polskie celowo nie odpowiadają oryginałowi pod tym samym kluczem.
 
-Kolejne angielskie teksty wpisane w kod gry:
+## Angielskie teksty w kodzie gry
 
-- widziane w grze: początek opcji "(Prod the ..." i zdanie o oddaniu jagody gryfowi (polskie `ANewHome4.O9A` i `D10` nie są używane), "I understand." u Nivary, "So tell me, XX." na łodzi, "Thanks!" u Amandy, "Kid" pod portretem w zadaniach od dziecka,
-- znalezione tylko w kodzie: pojedyncze odpowiedzi w `Daybreak1a`, `Daybreak1b`, `FriendsToNelvari4`, `NewJourneyToWithergate14` i `18`, `NivarasLessonCommonality5`, `NivarasLessonGrowth3`, w scenie budy dla psa i na balu w Withergate.
+Podmienia je `narzedzia/kod_gry.py` na podstawie `kod/teksty.json`. Gotowy plik wczytuje się poza grą w Mono, ale w samej grze trzeba go dopiero sprawdzić.
+
+- Przetłumaczone: nocne sceny Karisha i Zarii, rozmowa z Lynn (`LynnHangoutCutscene1`), gryf w `ANewHome4`, "I understand." u Nivary, "So tell me, XX." na łodzi, "Thanks!" u Amandy, pojedyncze odpowiedzi w innych scenach, powiadomienia, burzenie i ulepszanie budynków, kreator dziecka, `Right-Clicking` za `KEYBIND`.
+- `ItemData` szuka w opisach słów "right click" i "left click", żeby wstawić ikonę pada. Po podmianie szuka "prawy przycisk" i "lewy przycisk", więc tak pisz w opisach przedmiotów.
+- Pominięte: stare sceny, które zastąpiły nowsze wersje (`TrainIntroCutscene`, `IntroCutscene`, `LuciaCutscene`, `AnneCutscene`, `ConfrontingDynusCutscene1-5`, `JourneyToWithergateCutscene2-5`, `NelvariGate` i podobne). Nie ma pewności, że żadna nie jest używana. Jeśli ktoś zobaczy taką kwestię w grze, trzeba ją dopisać.
+- Nazwy umiejętności i pór roku w kilku powiadomieniach (np. "Farming") zostają angielskie, bo gra bierze je z nazw w kodzie.
+- Podmieniony plik pokazuje polskie teksty w każdym języku gry.
+- W kodzie nie ma "Kid" pod portretem dziecka ani napisów z listy w części o testach (#12). Są zapewne w scenach w `data.unity3d`.

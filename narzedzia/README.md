@@ -17,12 +17,26 @@ pip install -r narzedzia/requirements.txt
 
 `sprawdz` działa też bez `--gra`, ale wtedy nie porównuje tekstów z oryginałem.
 
+## Angielskie teksty w kodzie gry
+
+Około 300 kwestii i powiadomień jest zapisanych w `SunHaven.Core.dll`, a nie w pliku językowym. Ich polskie wersje są w `kod/teksty.json`, a podmienia je osobny skrypt:
+
+| Polecenie | Działanie |
+|---|---|
+| `python narzedzia/kod_gry.py sprawdz --gra "..."` | sprawdza, czy teksty nadal są w grze i mają te same znaczniki |
+| `python narzedzia/kod_gry.py buduj --gra "..."` | tworzy `dist/SunHaven.Core.dll` z pliku w Twojej kopii gry |
+
+Wpis wygląda tak: `"Klasa": {"skrót oryginału": {"pl": "tekst"}}`. Gdy oryginał jest taki sam jak w pliku językowym, zamiast `pl` podaj `"klucz": "NazwaKlucza"`. Krótkie słowa, np. "Open", bywają też nazwą animacji, więc zawęź je do metody: `"Klasa.metoda"`. Nazw, porównań i zapisów postępu nie wolno podmieniać.
+
+Nie dodawaj pliku DLL do repozytorium. Po aktualizacji gry zbuduj go od nowa z nowego pliku, bo stary może nie działać.
+
 ## Test w grze
 
 1. Zamknij grę.
 2. Zrób kopię pliku `Sun Haven_Data/StreamingAssets/aa/StandaloneWindows64/otherassets_assets_polish.bundle`.
 3. Wstaw w jego miejsce plik z `dist/`.
-4. Uruchom grę i wybierz język polski.
+4. Jeśli testujesz też teksty z kodu, tak samo zrób kopię i podmień `Sun Haven_Data/Managed/SunHaven.Core.dll`.
+5. Uruchom grę i wybierz język polski.
 
 Nieprzetłumaczone wpisy zachowują dotychczasowe polskie brzmienie. Aby wrócić do oryginału, przywróć kopię albo sprawdź spójność plików gry w Steam.
 
