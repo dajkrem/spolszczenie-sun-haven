@@ -36,6 +36,7 @@ Propozycje do zatwierdzenia. Jeśli zmieniasz termin, popraw go też w istnieją
 | community token | żeton społeczności |
 | HP | HP |
 | EXP, XP | EXP |
+| Lv. | lvl, bez kropki (decyzja właściciela z 2 stycznia 2027); pełne słowo Level to nadal poziom |
 | armor (statystyka) | pancerz |
 | armor (przedmiot) | zbroja |
 | spell damage | obrażenia zaklęć |
