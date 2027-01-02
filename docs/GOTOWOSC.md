@@ -19,9 +19,9 @@ Tester ogłasza gotowość dopiero wtedy, gdy wszystkie punkty są zaznaczone.
 - [ ] Pierwsze dni po zadaniu Anne i pozostałe samouczki.
 - [x] Po jednym przykładzie: sklep (#63), tablica ogłoszeń (#20), list (#12), święto i ślub (#65).
 - [ ] Po jednym przykładzie: wyjście z postacią, nocna scena, okno nagrody.
-- [ ] Gra działa z podmienionym `SunHaven.Core.dll`, a teksty z kodu są po polsku.
 - [ ] Książki bez wielkich odstępów między słowami (#65).
 - [ ] Główna fabuła: po kilka scen z każdego etapu (Sun Haven, Nel'Vari, Withergate, zakończenie, Wielkie Miasto, mroczne wody).
+- [ ] Gra działa z podmienionym `SunHaven.Core.dll`, a teksty z kodu są po polsku.
 - [ ] Nic ważnego nie jest ucięte i żaden tekst nie przeszkadza w dalszej grze.
 
 **Na koniec**
