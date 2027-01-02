@@ -289,6 +289,27 @@ Imion nie tłumaczymy. Odmieniamy je, jeśli brzmi to naturalnie.
 
 Wołacze: Lucio, Xylo, Elyssio, Zario, Amando, Cordelio, Dariusie, Nathanielu, Luciusie, Vaanie, Thorianie, Eliosie, Gorwinie, Wesleyu, Wornhardcie. Bez zmiany: Anne, Catherine, Iris, Kitty, Lynn, Miyeon, Vivi, Claude, Donovan, Jun, Kai, Karish, Liam, Shang. Mieszkańcy: Rozo, Solonie, Bernardzie, Emmetcie, Dynusie, Ulmusie, Nivaro; bez zmiany: Peter, Pod, Raimi.
 
+## Nazwy z dialogów mieszkańców A-L
+
+| Angielski | Polski |
+|---|---|
+| Gilded Guard | Złocona Straż |
+| Sky Clearers | Czyściciele Nieba |
+| Tower of Curators | Wieża Kustoszy |
+| Worldly Compendium | Kompendium Świata |
+| Prize Plaza | Plac Nagród |
+| Lurelight Deeps | Głębiny Lurelight |
+| Midnight Isle | Wyspa Północy |
+| Treaty of Nine Glades | Traktat Dziewięciu Polan |
+| Great Librarium | Wielkie Librarium |
+| Guardian Dragon, Earth Dragon (Nivara) | Smoczyca Strażniczka, Smoczyca Ziemi |
+| season tokens | żetony pór roku |
+| Dominus Mortis, Westerport | bez zmian |
+| the darkness calls (Dynus) | Ciemność wzywa |
+| Dragon's Meat (żart z Dragon's Meet) | Smoczy Szczypt |
+| Sud Haven (Fidget myli nazwę) | Sud Haven, bez zmian |
+| poot poot (Darcie, Tabitha) | `*pyt pyt*` |
+
 ## Reguły z testów w grze
 
 - Tytuł zadania: najwyżej 27 znaków.

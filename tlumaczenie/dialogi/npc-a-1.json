@@ -1,0 +1,274 @@
+{
+  "NPC.Arnold.Cycle00.D": {
+    "en": "4903936a",
+    "pl": "Hej, chyba jeszcze nigdy cię nie widziałem. Świetnie! Ktoś nowy do wspólnego prężenia muskułów!"
+  },
+  "NPC.Arnold.Cycle00.O1": {
+    "en": "ab19549e",
+    "pl": "Yyy, hej. Jestem XX."
+  },
+  "NPC.Arnold.Cycle00.R1": {
+    "en": "fb32c14f",
+    "pl": "Hej, super imię, XX! Jestem Arnold. To co, pozujesz ze mną czy nie?"
+  },
+  "NPC.Arnold.Cycle01.D": {
+    "en": "8f1d1e69",
+    "pl": "W Withergate jest trochę ciemno, ale mnie to nie przeszkadza!"
+  },
+  "NPC.Arnold.Cycle01.O1": {
+    "en": "ae11d298",
+    "pl": "Czemu nie przeszkadza ci ciemność?"
+  },
+  "NPC.Arnold.Cycle01.O1a": {
+    "en": "0051959e",
+    "pl": "Na powierzchni musi ci się bardziej podobać niż pod ziemią."
+  },
+  "NPC.Arnold.Cycle01.O1b": {
+    "en": "2330b83c",
+    "pl": "Tyle w tobie optymizmu!"
+  },
+  "NPC.Arnold.Cycle01.O2": {
+    "en": "1455b685",
+    "pl": "Podoba ci się tutaj?"
+  },
+  "NPC.Arnold.Cycle01.O2a": {
+    "en": "a370ac1e",
+    "pl": "Inne miasta mogłyby się uczyć od Withergate."
+  },
+  "NPC.Arnold.Cycle01.O2b": {
+    "en": "b5078cae",
+    "pl": "Withergate jest niebezpieczne."
+  },
+  "NPC.Arnold.Cycle01.R1": {
+    "en": "a088a101",
+    "pl": "Jestem Nagą, nie widać? Wiesz, że wszyscy przez wieki żyliśmy pod ziemią, prawda?[]Tam było jeszcze ciemniej i według mnie to była strata czasu!"
+  },
+  "NPC.Arnold.Cycle01.R1a": {
+    "en": "c3ecadc6",
+    "pl": "Nawet nie wiesz, jak bardzo! Pod ziemią było <i>zupełnie</i> ciemno. W Withergate co prawda panuje wieczny mrok, ale i tak jest tu mnóstwo światła, a co ważniejsze, mnóstwo do roboty!"
+  },
+  "NPC.Arnold.Cycle01.R1b": {
+    "en": "407ed4f5",
+    "pl": "Nadrabiam stracony czas! Chcę, żeby wszyscy zobaczyli, ile pracy włożyłem w te mięśnie.[]Jesteś ze mną, XX? Prężymy się!"
+  },
+  "NPC.Arnold.Cycle01.R2": {
+    "en": "81c85260",
+    "pl": "Jest wspaniale!! Ludzie tutaj akceptują każdego, trzeba ich tylko poznać. Nigdzie nie widziałem takiego miasta. To rewolucyjna społeczność!"
+  },
+  "NPC.Arnold.Cycle01.R2a": {
+    "en": "c80ba988",
+    "pl": "Też tak uważam! Wyobrażasz sobie, gdyby każde miasto na świecie było takie jak to? Raz-dwa mielibyśmy pokój na świecie!"
+  },
+  "NPC.Arnold.Cycle01.R2b": {
+    "en": "7b04fd3c",
+    "pl": "Jak to niebezpieczne? Mam się martwić? Te mięśnie są tylko na pokaz, wiesz!"
+  },
+  "NPC.Arnold.IntroOL1": {
+    "en": "d0e5eede",
+    "pl": "No dalej! Pręż ze mną muskuły! Nie? No to dobra!"
+  },
+  "NPC.Arnold.OL1": {
+    "en": "ca4680ad",
+    "pl": "Mówią, że uśmiech to zwierciadło duszy! A może to oczy? Tak czy owak, spróbuj się uśmiechnąć!"
+  },
+  "NPC.Arnold.OL2": {
+    "en": "a1278656",
+    "pl": "No weź, nie kłam! Kto ma lepsze mięśnie, ja czy Dwayne?"
+  },
+  "NPC.Arnold.OL3": {
+    "en": "d2087ffd",
+    "pl": "Największa zaleta braku nóg? Nigdy nie ma dnia nóg!"
+  },
+  "NPC.Arnold.OL4": {
+    "en": "74bebd53",
+    "pl": "Pręż się ze mną!!"
+  },
+  "NPC.Arnold.OL5": {
+    "en": "549f9011",
+    "pl": "Czy Withergate nie jest po prostu Wither<i>genialne</i>?! Oj no weź, to było dobre!"
+  },
+  "NPC.Arvel.Cycle00.D": {
+    "en": "44786d17",
+    "pl": "Dzień dobry. Chyba się jeszcze nie znamy. Jestem Arvel. Witaj w moim sklepie muzycznym."
+  },
+  "NPC.Arvel.Cycle00.O1": {
+    "en": "56de09b3",
+    "pl": "Cześć, Arvel, jestem XX."
+  },
+  "NPC.Arvel.Cycle00.R1": {
+    "en": "7ced4d65",
+    "pl": "Bardzo mi miło. Proszę, rozejrzyj się na spokojnie i znajdź coś dla siebie."
+  },
+  "NPC.Arvel.Cycle01.D": {
+    "en": "f61979d6",
+    "pl": "Witaj! Mam nadzieję, że twoje plony, yyy, rosną."
+  },
+  "NPC.Arvel.Cycle01.O1": {
+    "en": "72c67d84",
+    "pl": "Aż dziw, że twój sklep przetrwał te ciężkie czasy."
+  },
+  "NPC.Arvel.Cycle01.O1a": {
+    "en": "b2590dc8",
+    "pl": "Wygląda na to, że masz u Claude'a wielki dług."
+  },
+  "NPC.Arvel.Cycle01.O1b": {
+    "en": "87d5cc07",
+    "pl": "Ja też bardzo cenię muzykę!"
+  },
+  "NPC.Arvel.Cycle01.O2": {
+    "en": "ffdfbc82",
+    "pl": "Skąd pomysł na sklep z płytami?"
+  },
+  "NPC.Arvel.Cycle01.O2a": {
+    "en": "1143efc3",
+    "pl": "To mądre, zrobić z pasji zawód."
+  },
+  "NPC.Arvel.Cycle01.O2b": {
+    "en": "b410f5c7",
+    "pl": "I nic innego nie umiesz?"
+  },
+  "NPC.Arvel.Cycle01.R1": {
+    "en": "d9349a6d",
+    "pl": "No cóż, ostrożnie gospodaruję pieniędzmi. Pomaga też to, że w Sun Haven ludzie naprawdę cenią muzykę.[]Prawdę mówiąc, możliwe, że przez te lata to Claude w pojedynkę utrzymał mój sklep."
+  },
+  "NPC.Arvel.Cycle01.R1a": {
+    "en": "4e1de989",
+    "pl": "Tak, może powinienem mu jakoś podziękować. Chyba płytą na koszt firmy? Co się w ogóle daje komuś bogatemu?"
+  },
+  "NPC.Arvel.Cycle01.R1b": {
+    "en": "d02a0069",
+    "pl": "No to świetnie! Kup sobie szafę grającą i parę płyt, i możesz dawać czadu![]Czy teraz się tak mówi? \"Dawać czadu\"? Naprawdę powinienem wiedzieć takie rzeczy."
+  },
+  "NPC.Arvel.Cycle01.R2": {
+    "en": "0c88fa4a",
+    "pl": "Wiem, nie jest to najbezpieczniejszy interes. Pewnie lepiej bym wyszedł, gdybym otworzył na przykład... [] O rany, nawet nie przychodzi mi do głowy żaden inny sklep! No właśnie, muzyka to jedyna rzecz, na której znam się na tyle, żeby zrobić z niej interes."
+  },
+  "NPC.Arvel.Cycle01.R2a": {
+    "en": "5df247c0",
+    "pl": "Hej, dzięki! Gdybym spróbował prowadzić farmę tak jak ty, na pewno zrobiłbym sobie krzywdę. Więc jasne, że cieszę się z tego, co mam!"
+  },
+  "NPC.Arvel.Cycle01.R2b": {
+    "en": "3ec5234f",
+    "pl": "No... Rany, po takim pytaniu mam zupełną pustkę w głowie."
+  },
+  "NPC.Arvel.IntroOL1": {
+    "en": "70039318",
+    "pl": "Muzyka to moja pasja, z której strony by nie puścić. Heh, taki płytowy żarcik."
+  },
+  "NPC.Arvel.OL1": {
+    "en": "f9bcb590",
+    "pl": "Zaglądasz czasem do naszej oferty? Mamy świetne kawałki!"
+  },
+  "NPC.Arvel.OL2": {
+    "en": "2b84842c",
+    "pl": "Kiedy mówię o sklepie, czasem mówię \"my\", ale tak naprawdę jestem tu sam."
+  },
+  "NPC.Arvel.OL3": {
+    "en": "b637fcb1",
+    "pl": "Liczymy, że wkrótce przyjdą nowe płyty. Nie ma to jak zapach nowej płyty."
+  },
+  "NPC.Arvel.OL4": {
+    "en": "05c5c1a7",
+    "pl": "Nie nadaję się do takiej pracy jak twoja. Cieszę się, że mam ten sklep."
+  },
+  "NPC.Arvel.OL5": {
+    "en": "2d1c1004",
+    "pl": "Claude przychodzi tak często, że chyba znam go najlepiej ze wszystkich w Sun Haven... Chyba."
+  },
+  "NPC.Ashley.OL1": {
+    "en": "b7cc514c",
+    "pl": "Czy to w ogóle Halloween, jeśli nie ma ŁAKOCI? Zobacz, jakie sezonowe pyszności tu mam!"
+  },
+  "NPC.Avalora.Cycle00.D": {
+    "en": "59890e95",
+    "pl": "Przepraszam, proszę się odsunąć."
+  },
+  "NPC.Avalora.Cycle00.O1": {
+    "en": "00d94cd4",
+    "pl": "Odsunąć się? Stanowisz zagrożenie?"
+  },
+  "NPC.Avalora.Cycle00.R1": {
+    "en": "5d63165e",
+    "pl": "Ależ skąd... No, <i>mogłabym</i>. Steruję chmurami za pomocą magii powietrza, a to wymaga ogromnego skupienia! Proszę nie przeszkadzać mi w pracy."
+  },
+  "NPC.Avalora.Cycle01.D": {
+    "en": "470fa120",
+    "pl": "Witaj ponownie. To ciebie ostatnio tak szorstko zbyłam, prawda? Przepraszam za to. Mam na imię Avalora i należę do Czyścicieli Nieba. To grupa magów na służbie Zakonu Magów."
+  },
+  "NPC.Avalora.Cycle01.O1": {
+    "en": "3d936620",
+    "pl": "Yyy, przepraszam za tamto zawracanie głowy."
+  },
+  "NPC.Avalora.Cycle01.O1a": {
+    "en": "3bd2a51b",
+    "pl": "Ochroniarze? Twoja praca jest aż tak ważna?"
+  },
+  "NPC.Avalora.Cycle01.O1b": {
+    "en": "4c4dd652",
+    "pl": "Potrzebujesz ochrony, co? Może pomogę?"
+  },
+  "NPC.Avalora.Cycle01.O2": {
+    "en": "a3bb6073",
+    "pl": "Jesteś teraz w pracy?"
+  },
+  "NPC.Avalora.Cycle01.O2a": {
+    "en": "ebcca78b",
+    "pl": "Pewnie trudno przy tym o życie towarzyskie."
+  },
+  "NPC.Avalora.Cycle01.O2b": {
+    "en": "aa610b58",
+    "pl": "Czy twoich talentów nie da się wykorzystać lepiej?"
+  },
+  "NPC.Avalora.Cycle01.R1": {
+    "en": "91faaa9a",
+    "pl": "Nie, nic nie szkodzi. Powinnam nosić tabliczkę \"Uwaga, Mag Powietrza przy pracy\". A już na pewno Zakon Magów mógłby mi opłacić jednego czy dwóch ochroniarzy..."
+  },
+  "NPC.Avalora.Cycle01.R1a": {
+    "en": "f22dc35a",
+    "pl": "Moja praca polega na tym, by magią powietrza usuwać chmury z nieba, żeby w mieście było ciepło, słonecznie i bez deszczu. Czy uważasz to za ważne zadanie, to już inna sprawa. Zakon Magów traktuje moją pracę bardzo poważnie i ja też."
+  },
+  "NPC.Avalora.Cycle01.R1b": {
+    "en": "882aa65c",
+    "pl": "Och, to miła propozycja, ale Zakon raczej nie zgodzi się na pensję ani nie da ci przepustki, żeby tak często być w moim pobliżu. Ani na... kilkanaście innych formalności..."
+  },
+  "NPC.Avalora.Cycle01.R2": {
+    "en": "bb17a69f",
+    "pl": "Na szczęście dziś mam wolne, choć w tej pracy zawsze trzeba być gotową, gdy sytuacja tego wymaga. Zwariowane życie, owszem... Ale nieźle płacą."
+  },
+  "NPC.Avalora.Cycle01.R2a": {
+    "en": "db61b7ab",
+    "pl": "To prawda, ale zarabiam tyle, że całej rodzinie kupiłam mieszkania w Złotych Łanach. Dla mnie to wystarczy, by każda praca była tego warta."
+  },
+  "NPC.Avalora.Cycle01.R2b": {
+    "en": "ed611cab",
+    "pl": "Hmm, nie wiem. Może tak, może nie. Ale zarabiam tyle, że całej rodzinie kupiłam mieszkania w Złotych Łanach. Dla mnie to wystarczy, by każda praca była tego warta."
+  },
+  "NPC.Avalora.IntroOL1": {
+    "en": "1dc21dbe",
+    "pl": "W mieście wszyscy wiedzą, że słońce świeci zawsze... Ciekawe tylko, ilu z nich zastanawia się dlaczego."
+  },
+  "NPC.Avalora.IntroOL2": {
+    "en": "0f37b880",
+    "pl": "Proszę nie przeszkadzać mi w pracy!"
+  },
+  "NPC.Avalora.OL1": {
+    "en": "f237bbba",
+    "pl": "Czy tam w górze to chmura burzowa? Chwileczkę..."
+  },
+  "NPC.Avalora.OL2": {
+    "en": "033e6356",
+    "pl": "Dziś wieje wyjątkowo mocno. To mi utrudnia pracę..."
+  },
+  "NPC.Avalora.OL3": {
+    "en": "192a09ef",
+    "pl": "Słyszałam, że w przestrzeni powietrznej miasta widziano dziwną chmurę. Niektórzy z moich kolegów twierdzą, że steruje nią Elf. Ale kto przy zdrowych zmysłach latałby tak wysoko?"
+  },
+  "NPC.Avalora.OL4": {
+    "en": "d7f84f81",
+    "pl": "Czasem na deszcz nic się nie poradzi. Robię jednak, co mogę, żeby go powstrzymać."
+  },
+  "NPC.Avalora.OL5": {
+    "en": "bc16f8f6",
+    "pl": "Przejście dla Maga Powietrza, sprawa służbowa."
+  }
+}
