@@ -1177,7 +1177,7 @@
   },
   "Signs.StreetArrows.06": {
     "en": "c16fa313",
-    "pl": "Kopalnie Nel'Vari <sprite=\"Right_arrow\" index=0>"
+    "pl": "Kopalnia Nel'Vari <sprite=\"Right_arrow\" index=0>"
   },
   "Signs.WheatField": {
     "en": "8ce724ea",
@@ -1205,7 +1205,7 @@
   },
   "Signs.Wilderness1.03": {
     "en": "30ed25a5",
-    "pl": "Miasto Sun Haven <sprite=\"left_arrow\" index=0>"
+    "pl": "Miasteczko Sun Haven <sprite=\"left_arrow\" index=0>"
   },
   "SoWhoAreYou": {
     "en": "3e02654d",
@@ -1593,11 +1593,11 @@
   },
   "WithergateSewerBarn": {
     "en": "794648b0",
-    "pl": "Stodoła w kanałach Withergate"
+    "pl": "Obora w kanałach Withergate"
   },
   "WithergateSewerBarn.Locked": {
     "en": "9eca92d5",
-    "pl": "Drzwi są zamknięte, ale przez dziurkę od klucza widać jakąś upiorną stodołę w kanałach. Może da się gdzieś w pobliżu kupić klucz do tego zamka..."
+    "pl": "Drzwi są zamknięte, ale przez dziurkę od klucza widać jakąś upiorną oborę w kanałach. Może da się gdzieś w pobliżu kupić klucz do tego zamka..."
   },
   "WithergateSewerBarn.Unlocking": {
     "en": "29797b2f",

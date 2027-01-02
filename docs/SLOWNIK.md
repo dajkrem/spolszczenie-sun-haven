@@ -60,6 +60,7 @@ Propozycje do zatwierdzenia. Jeśli zmieniasz termin, popraw go też w istnieją
 | ore node, gem node | złoże rudy, złoże klejnotów |
 | Hardwood | twarde drewno |
 | Heavystone | ciężki kamień |
+| barn (budynek) | obora; w nazwach mebli „stodoła” |
 | barn animals | zwierzęta gospodarskie |
 | pet | pupil |
 | mount | wierzchowiec |
@@ -286,7 +287,7 @@ Imion nie tłumaczymy. Odmieniamy je, jeśli brzmi to naturalnie.
 | Physical Assessment Machine, PAM | Precyzyjna Analizatorka Mięśni, PAM |
 | Spectacular Sombasu | Spektakularny Sombasu |
 
-Wołacze: Lucio, Xylo, Elyssio, Zario, Amando, Cordelio, Dariusie, Nathanielu, Luciusie, Vaanie, Thorianie, Eliosie, Gorwinie, Wesleyu, Wornhardcie. Bez zmiany: Anne, Catherine, Iris, Kitty, Lynn, Miyeon, Vivi, Claude, Donovan, Jun, Kai, Karish, Liam, Shang.
+Wołacze: Lucio, Xylo, Elyssio, Zario, Amando, Cordelio, Dariusie, Nathanielu, Luciusie, Vaanie, Thorianie, Eliosie, Gorwinie, Wesleyu, Wornhardcie. Bez zmiany: Anne, Catherine, Iris, Kitty, Lynn, Miyeon, Vivi, Claude, Donovan, Jun, Kai, Karish, Liam, Shang. Mieszkańcy: Rozo, Solonie, Bernardzie, Emmetcie, Dynusie, Ulmusie, Nivaro; bez zmiany: Peter, Pod, Raimi.
 
 ## Reguły z testów w grze
 

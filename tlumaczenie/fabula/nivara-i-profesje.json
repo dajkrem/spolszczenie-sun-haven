@@ -13,7 +13,7 @@
   },
   "CombatLevel30.O1": {
     "en": "3e99af7a",
-    "pl": "Cześć, Roza. Co się dzieje?"
+    "pl": "Cześć, Rozo. Co się dzieje?"
   },
   "CombatLevel30.O2": {
     "en": "d19e0fd6",
@@ -33,7 +33,7 @@
   },
   "CombatLevel50.O1": {
     "en": "97fbd1a5",
-    "pl": "Tobie też dzień dobry, Roza."
+    "pl": "Tobie też dzień dobry, Rozo."
   },
   "CombatLevel50.O2A": {
     "en": "496dd58b",
@@ -45,7 +45,7 @@
   },
   "CombatLevel50.O3": {
     "en": "92ed7f60",
-    "pl": "Dzięki, Roza. Chyba znasz się na modzie dla wojowników, co?"
+    "pl": "Dzięki, Rozo. Chyba znasz się na modzie dla wojowników, co?"
   },
   "CombatLevel50.O4A": {
     "en": "3d0b7a20",
@@ -281,11 +281,11 @@
   },
   "MiningLevel30.O1": {
     "en": "fd7effcc",
-    "pl": "Hej, Solon. Każdy dzień jest dobry na kopanie!"
+    "pl": "Hej, Solonie. Każdy dzień jest dobry na kopanie!"
   },
   "MiningLevel30.O2": {
     "en": "3b840685",
-    "pl": "Łał, Solon. Naprawdę miło, że tak mówisz."
+    "pl": "Łał, Solonie. Naprawdę miło, że tak mówisz."
   },
   "MiningLevel30.O3": {
     "en": "38469e60",
@@ -309,11 +309,11 @@
   },
   "MiningLevel50.O1": {
     "en": "fbd4c73d",
-    "pl": "O, hej, Solon, co cię tu sprowadza?"
+    "pl": "O, hej, Solonie, co cię tu sprowadza?"
   },
   "MiningLevel50.O2A": {
     "en": "46e8d8e7",
-    "pl": "Wszystko w porządku, Solon?"
+    "pl": "Wszystko w porządku, Solonie?"
   },
   "MiningLevel50.O2B": {
     "en": "3e0fab31",
@@ -325,7 +325,7 @@
   },
   "MiningLevel50.O4A": {
     "en": "9abbed90",
-    "pl": "Och, Solon, naprawdę nie trzeba było... Dziękuję!"
+    "pl": "Och, Solonie, naprawdę nie trzeba było... Dziękuję!"
   },
   "MiningLevel50.O4B": {
     "en": "f82b1a5c",
