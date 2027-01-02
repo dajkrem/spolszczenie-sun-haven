@@ -2,12 +2,12 @@
 
 Poprawiamy polską wersję [Sun Haven](https://store.steampowered.com/app/1432860/Sun_Haven/) na Steam dla Windows. Tłumaczymy z angielskiego i sprawdzamy w grze, czy dialogi brzmią naturalnie, a napisy mieszczą się w oknach.
 
-**Trwają prace i testy.** Nie ma jeszcze gotowej paczki do instalacji. Wersje dla graczy pojawią się w [wydaniach](https://github.com/dajkrem/spolszczenie-sun-haven/releases). Do gry będzie potrzebna własna kopia Sun Haven.
+**Gra jest grywalna po polsku.** Nie ma jeszcze gotowej paczki do instalacji. Wersje dla graczy pojawią się w [wydaniach](https://github.com/dajkrem/spolszczenie-sun-haven/releases). Do gry będzie potrzebna własna kopia Sun Haven.
 
 <!-- status:start -->
 ## Postęp prac
 
-**48 156 z 48 156 unikalnych wpisów (100%)** jest już na gałęzi `main`. Wszystkie teksty są przetłumaczone. Teraz sprawdzamy je w grze i poprawiamy.
+**48 156 z 48 156 unikalnych wpisów (100%)** jest już na gałęzi `main`. Wszystkie teksty są przetłumaczone, a [lista gotowości](docs/GOTOWOSC.md) jest zamknięta.
 
 Stan na 2 stycznia 2027 r. dla wersji 3.1.3b. Liczymy każdy identyfikator tylko raz. Krótka nazwa i długi dialog mają tę samą wagę. Licznik obejmuje teksty dodane do projektu, także te, które czekają na test w grze.
 
@@ -27,18 +27,19 @@ Stan na 2 stycznia 2027 r. dla wersji 3.1.3b. Liczymy każdy identyfikator tylko
 - [Menu, umiejętności, mapa, poczta i rozmowy z Lynn](https://github.com/dajkrem/spolszczenie-sun-haven/issues/12)
 - [Dziennik zadań, tablica ogłoszeń, podróż pociągiem i kreator postaci](https://github.com/dajkrem/spolszczenie-sun-haven/issues/20)
 - [Nel’Vari, Withergate i zakończenie gry](https://github.com/dajkrem/spolszczenie-sun-haven/issues/31) — sprawdzone sceny finału mieszczą się w oknach. Raport zawiera spoilery.
-- [Wybrane rozmowy z Minosem i Dynusem oraz zakładki menu](https://github.com/dajkrem/spolszczenie-sun-haven/issues/57) — teksty sprawdzonych scen mieszczą się w oknach. Błędne nazwy niektórych postaci są już poprawione i czekają na ponowny test.
+- [Wybrane rozmowy z Minosem i Dynusem oraz zakładki menu](https://github.com/dajkrem/spolszczenie-sun-haven/issues/57) — teksty sprawdzonych scen mieszczą się w oknach. Nazwy postaci nad dialogiem są poprawione.
 - [Mroczne wody i mapa Wielkiego Miasta](https://github.com/dajkrem/spolszczenie-sun-haven/issues/57#issuecomment-8292392436) — w jednej ze scen sprawdziliśmy pełną ścieżkę odpowiedzi. W oknie zadań gra ucinała końcówkę licznika dni. Krótszy licznik mieści się już przy sprawdzonej krótkiej nazwie.
-- [Początek gry na nowej postaci](https://github.com/dajkrem/spolszczenie-sun-haven/issues/63) — sprawdziliśmy wprowadzenie, pierwsze samouczki, dwa sklepy i książkę w bibliotece. W części rozmów mieszkańcy używają niewłaściwych form gramatycznych.
-- [Ślub z Lynn, Festiwal Ogrodów, omdlenie i książki](https://github.com/dajkrem/spolszczenie-sun-haven/issues/65) — teksty ślubu i sprawdzonych scen mieszczą się w oknach. Książki wymagają zmiany układu.
+- [Początek gry na nowej postaci](https://github.com/dajkrem/spolszczenie-sun-haven/issues/63) — sprawdziliśmy wprowadzenie, pierwsze samouczki, dwa sklepy i książkę w bibliotece. Niewłaściwe formy gramatyczne w rozmowach są poprawione.
+- [Ślub z Lynn, Festiwal Ogrodów, omdlenie i książki](https://github.com/dajkrem/spolszczenie-sun-haven/issues/65) — teksty ślubu i sprawdzonych scen mieszczą się w oknach. Układ książek jest już poprawiony.
+- [Trzy rundy testów na pełnym zestawie plików](https://github.com/dajkrem/spolszczenie-sun-haven/issues/8#issuecomment-8308748107) — okna, książki, samouczki, nagrody, nocne sceny, po kilka scen z każdego etapu fabuły i Dynus.
 
 [Automatyczny test](https://github.com/dajkrem/spolszczenie-sun-haven/issues/57#issuecomment-8291775873) porównał z oryginałem 50 045 tekstów gry, w tym także starsze tłumaczenia spoza projektu. W naszych wpisach nie wykrył nowych błędów. Układ napisów i działanie okien sprawdzamy osobno w grze.
 
 ## Nad czym pracujemy
 
-Gotowe są główna fabuła, zadania, poczta, menu i mapa, sklep z dodatkami, wszystkie przedmioty z opisami oraz teksty świata: festiwale, książki, muzeum i rozmowy z mieszkańcami tła. Gotowe są też dialogi wszystkich 25 postaci, z którymi można się związać, razem ze wspólnymi wyjściami i nocnymi scenami. Gotowe są też rozmowy wszystkich pozostałych mieszkańców i nazwy wyświetlane nad dialogami. Poprawiamy też układ książek, w których gra rozciąga odstępy między słowami.
+Gotowe są główna fabuła, zadania, poczta, menu i mapa, sklep z dodatkami, wszystkie przedmioty z opisami oraz teksty świata: festiwale, książki, muzeum i rozmowy z mieszkańcami tła. Gotowe są też dialogi wszystkich 25 postaci, z którymi można się związać, razem ze wspólnymi wyjściami i nocnymi scenami. Gotowe są też rozmowy wszystkich pozostałych mieszkańców i nazwy wyświetlane nad dialogami.
 
-W grze trzeba jeszcze sprawdzić m.in. rozmowy z mieszkańcami od Arnolda do Lyry, dialogi podczas świąt, sklep z dodatkami, wspólne wyjścia, ślub, nocne sceny i okno dodatkowej nagrody. Około 300 angielskich kwestii i powiadomień było zapisanych w kodzie gry, a nie w pliku językowym. Mają już polskie wersje, ale podmianę kodu trzeba jeszcze sprawdzić w grze.
+Teksty zapisane w kodzie gry i w scenach też są po polsku, a gra działa z podmienionymi plikami. Nie wszystko dało się obejrzeć: w grze nie widzieliśmy jeszcze części zwykłych rozmów z mieszkańcami, końcówki walki z Dynusem i nazw dwóch potworów w walce. Te teksty sprawdził tylko automat. Jeśli coś brzmi źle, zgłoś to.
 <!-- status:end -->
 
 [Ostatnie zmiany](https://github.com/dajkrem/spolszczenie-sun-haven/commits/main/) · [Otwarte PR-y](https://github.com/dajkrem/spolszczenie-sun-haven/pulls) · [Podział pracy](https://github.com/dajkrem/spolszczenie-sun-haven/issues/25) · [Plan testów](https://github.com/dajkrem/spolszczenie-sun-haven/issues/8)

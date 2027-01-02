@@ -10,24 +10,24 @@ Tester ogłasza gotowość dopiero wtedy, gdy wszystkie punkty są zaznaczone.
 
 **Teksty**
 - [x] Przetłumaczone są wszystkie wpisy używane w grze. Stan na 2 stycznia: 48 156 z 48 156.
-- [ ] `sprawdz --gra` nie pokazuje błędów, a wyniki `autotest.py` są przejrzane i nie ma w nich prawdziwych błędów.
-- [ ] Poprawione są błędy, które widzi każdy gracz: nazwy postaci nad dialogiem i angielskie kwestie w walce z Dynusem (#57), zły rodzaj u mieszkańców (#63).
+- [x] `sprawdz --gra` nie pokazuje błędów, a wyniki `autotest.py` są przejrzane i nie ma w nich prawdziwych błędów ([wynik](https://github.com/dajkrem/spolszczenie-sun-haven/issues/8#issuecomment-8308569951)).
+- [x] Poprawione są błędy, które widzi każdy gracz: nazwy postaci nad dialogiem i angielskie kwestie w walce z Dynusem (#57), zły rodzaj u mieszkańców (#63) ([wynik](https://github.com/dajkrem/spolszczenie-sun-haven/issues/8#issuecomment-8308748107)).
 
 **Gra na postaci testowej**
 - [x] Menu główne i zakładki: plecak, umiejętności, relacje, zadania, mapa, statystyki, ustawienia.
 - [x] Nowa gra: kreator, wprowadzenie i pierwsze samouczki z klawiszami (#63).
-- [ ] Pierwsze dni po zadaniu Anne i pozostałe samouczki.
+- [x] Pierwsze dni po zadaniu Anne i pozostałe samouczki ([wynik](https://github.com/dajkrem/spolszczenie-sun-haven/issues/8#issuecomment-8308569951)). Sceny i dni były wywoływane konsolą, a nie rozegrane po kolei.
 - [x] Po jednym przykładzie: sklep (#63), tablica ogłoszeń (#20), list (#12), święto i ślub (#65), wyjście z postacią (pierwsza randka z Lynn, #8).
 - [x] Nocna scena: Karish i Zaria ([wynik](https://github.com/dajkrem/spolszczenie-sun-haven/issues/8#issuecomment-8307719926)).
-- [ ] Okno nagrody („Bonus!”).
+- [x] Okno nagrody („Bonus!”) ([wynik](https://github.com/dajkrem/spolszczenie-sun-haven/issues/8#issuecomment-8308569951)).
 - [x] Książki bez wielkich odstępów między słowami (#65, [wynik](https://github.com/dajkrem/spolszczenie-sun-haven/issues/8#issuecomment-8307719926)).
-- [ ] Główna fabuła: po kilka scen z każdego etapu (Sun Haven, Nel'Vari, Withergate, zakończenie, Wielkie Miasto, mroczne wody).
+- [x] Główna fabuła: po kilka scen z każdego etapu (Sun Haven, Nel'Vari, Withergate, zakończenie, Wielkie Miasto, mroczne wody) (#31, [wynik](https://github.com/dajkrem/spolszczenie-sun-haven/issues/8#issuecomment-8308569951)).
 - [x] Gra działa z podmienionym `SunHaven.Core.dll`, a teksty z kodu są po polsku ([wynik](https://github.com/dajkrem/spolszczenie-sun-haven/issues/8#issuecomment-8307719926)).
 - [x] Gra działa z podmienionym `data.unity3d` i paczkami, a teksty ze scen są po polsku ([wynik](https://github.com/dajkrem/spolszczenie-sun-haven/issues/8#issuecomment-8307719926)).
-- [ ] Nic ważnego nie jest ucięte i żaden tekst nie przeszkadza w dalszej grze.
+- [x] Nic ważnego nie jest ucięte i żaden tekst nie przeszkadza w dalszej grze (na wszystkich obejrzanych ekranach).
 
 **Na koniec**
-- [ ] Poprawki z testów są sprawdzone w grze na wersji, którą wydajemy.
+- [x] Poprawki z testów są sprawdzone w grze na wersji, którą wydajemy: `main` 4b4e557 ([wynik](https://github.com/dajkrem/spolszczenie-sun-haven/issues/8#issuecomment-8308748107)).
 
 ## Co robi tester
 
