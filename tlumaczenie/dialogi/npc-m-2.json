@@ -1,0 +1,722 @@
+{
+  "NPC.Nicholas.OL1": {
+    "en": "5ebbfff7",
+    "pl": "Przez całe życie budowałem jedne z najwspanialszych maszyn, jakie działają w tym mieście... A teraz robię zabawki dla dzieci i dla młodych duchem. Może rzucisz okiem na moją kolekcję?"
+  },
+  "NPC.Nim.Cycle00.D": {
+    "en": "fdb7bfcd",
+    "pl": "Witaj, nowa przyjazna duszo. Heh, mów mi Nim. A ciebie jak zwą?"
+  },
+  "NPC.Nim.Cycle00.O1": {
+    "en": "5b552aff",
+    "pl": "Jestem XX. Miło cię poznać, Nim!"
+  },
+  "NPC.Nim.Cycle00.R1": {
+    "en": "38583f98",
+    "pl": "Mnie też bardzo miło! Jeśli będziesz czegoś potrzebować, znajdziesz mnie tutaj."
+  },
+  "NPC.Nim.Cycle01.D": {
+    "en": "44d1aa63",
+    "pl": "Witaj znowu, jak miło cię widzieć!"
+  },
+  "NPC.Nim.Cycle01.O1": {
+    "en": "bf42e396",
+    "pl": "Lubisz tu pracować?"
+  },
+  "NPC.Nim.Cycle01.O1a": {
+    "en": "8a443ca9",
+    "pl": "Jak sobie z tym radzisz?"
+  },
+  "NPC.Nim.Cycle01.O1b": {
+    "en": "8172b374",
+    "pl": "Praca u niej bywa chyba niełatwa."
+  },
+  "NPC.Nim.Cycle01.O2": {
+    "en": "bcc24c8a",
+    "pl": "Nim, jak spędzasz tu czas?"
+  },
+  "NPC.Nim.Cycle01.O2a": {
+    "en": "dae2f9e2",
+    "pl": "Dobra, to dokąd teraz idę?"
+  },
+  "NPC.Nim.Cycle01.O2b": {
+    "en": "ed5f12d1",
+    "pl": "Czemu ich po prostu nie spytasz, dokąd idą?"
+  },
+  "NPC.Nim.Cycle01.R1": {
+    "en": "6c6b526c",
+    "pl": "I niczego nie chcę w tym zmieniać. Kitty często zajmuje się zwierzętami w stodole, więc miło mi, że mogę pomóc.[]Ale tak szczerze, Kitty to bardzo... nietypowa szefowa. Świetnie opiekuje się zwierzętami, ale czasem wpada tu i robi jeszcze większy bałagan niż pupile!"
+  },
+  "NPC.Nim.Cycle01.R1a": {
+    "en": "e074ebdc",
+    "pl": "Nie mów Kitty, ale wystarczy, że wezmę mopa, i już jej nie ma. Nie znosi zapachu płynu do podłóg, więc nigdy nie zostaje, kiedy myję podłogę."
+  },
+  "NPC.Nim.Cycle01.R1b": {
+    "en": "12dd2e74",
+    "pl": "Zwykle świetnie się tu bawię. No chyba że płaci mi rybami zamiast złotem. Wtedy bawię się trochę gorzej."
+  },
+  "NPC.Nim.Cycle01.R2": {
+    "en": "3cdfdd43",
+    "pl": "Prawie zawsze jest tu coś do sprzątania. Ale kiedy nie ma nic do roboty, lubię patrzeć na sąsiadów, którzy przechodzą za oknem.[]Próbuję wymyślić najciekawsze miejsca, do których mogą iść. Na przykład Nathaniel idzie na bitwę! A Lucia na pewno pędzi uspokoić jakiegoś rozszalałego smoka."
+  },
+  "NPC.Nim.Cycle01.R2a": {
+    "en": "68d11c95",
+    "pl": "Ty, prosto z farmy? Moim zdaniem idziesz bronić plonów przed snaccoonami! Uważaj tam na siebie, XX, hehe."
+  },
+  "NPC.Nim.Cycle01.R2b": {
+    "en": "815fefac",
+    "pl": "Chyba nie łapiesz, na czym polega ta gra, XX."
+  },
+  "NPC.Nim.IntroOL1": {
+    "en": "2e3aa5d7",
+    "pl": "Na całym świecie nie ma nic ważniejszego niż ktoś, komu na tobie zależy."
+  },
+  "NPC.Nim.OL1": {
+    "en": "d4ae772d",
+    "pl": "Też kochasz zwierzęta?"
+  },
+  "NPC.Nim.OL2": {
+    "en": "1abde19d",
+    "pl": "Wszystkie zwierzęta są ważne, ale najbardziej kocham te puszyste."
+  },
+  "NPC.Nim.OL3": {
+    "en": "51abbc50",
+    "pl": "Zdarzyło ci się kiedyś spać w stercie króliczków? Musisz spróbować choć raz!"
+  },
+  "NPC.Nim.OL4": {
+    "en": "7e85ee33",
+    "pl": "Kitty mówi, że mam poczucie humoru, ale nie wtedy, gdy opowiadam prawdziwe dowcipy. O co jej chodzi?"
+  },
+  "NPC.Nim.OL5": {
+    "en": "9b8cd986",
+    "pl": "Wyruszasz na przygodę? Mogę to sobie tylko wyobrażać!"
+  },
+  "NPC.Nina.OL1": {
+    "en": "92398737",
+    "pl": "Wybacz, nie ma czasu na pogawędki! Poczta w Wielkim Mieście nigdy nie śpi... I ja też nie!"
+  },
+  "NPC.Nivara.Cycle01.D": {
+    "en": "2e2ea99f",
+    "pl": "Mały kiełku, co cię sprowadza do mojego sanktuarium?"
+  },
+  "NPC.Nivara.Cycle01.O1": {
+    "en": "d5b3b2f4",
+    "pl": "Opowiedz mi więcej o tym, co tu robisz."
+  },
+  "NPC.Nivara.Cycle01.O1a": {
+    "en": "a5fa6bef",
+    "pl": "Nie sądzisz, że gdzie indziej też można by pomóc?"
+  },
+  "NPC.Nivara.Cycle01.O1b": {
+    "en": "5d349214",
+    "pl": "Pod twoją opieką nic dziwnego, że las jest tak bujny."
+  },
+  "NPC.Nivara.Cycle01.O2": {
+    "en": "32401092",
+    "pl": "Chcę się o tobie dowiedzieć czegoś więcej."
+  },
+  "NPC.Nivara.Cycle01.O2a": {
+    "en": "975c3f9e",
+    "pl": "Chyba rozumiem, Nivaro."
+  },
+  "NPC.Nivara.Cycle01.O2b": {
+    "en": "73ede604",
+    "pl": "Co masz na myśli, mówiąc o \"ingerencji\"?"
+  },
+  "NPC.Nivara.Cycle01.R1": {
+    "en": "293f1b81",
+    "pl": "Oczywiście. Kiedy pierwszy raz spotkałam Elfy, były zdolnym ludem... choć duchowo zagubionym.[]Uznałam, że dokądkolwiek się udam, będę dbać o równowagę natury, więc gdy zobaczyłam Elfy w potrzebie, nie mogłam im nie pomóc.[]Z czasem ujrzałam, jak wpływają na tutejszy las. Ich wysiłki sięgają dalej, niż sami wiedzą, bo natura to kaskada przyczyn i skutków.[]Dlatego pozostaję w swoim sanktuarium, by kierować tą kaskadą i strzec harmonii."
+  },
+  "NPC.Nivara.Cycle01.R1a": {
+    "en": "723b18aa",
+    "pl": "Masz czyste intencje, ale ograniczoną wiedzę. Wybrałam to miejsce ze względu na ogromny wpływ, jaki Elfy mają na tę część świata.[]Zaufaj mi, że żyję w zgodzie z całym światem, a równowagi w naturze strzegą też inne siły niż ja."
+  },
+  "NPC.Nivara.Cycle01.R1b": {
+    "en": "72c6a52c",
+    "pl": "Ten las jest z pewnością wyjątkowy. Wybrałam go ze względu na ogromny wpływ, jaki Elfy mają na tę część świata. Zasługują na uznanie nie mniej niż ja."
+  },
+  "NPC.Nivara.Cycle01.R2": {
+    "en": "a15c5b35",
+    "pl": "Jest co opowiadać, mały kiełku. O wiele więcej, niż da się rozsądnie opowiedzieć...[]Tu się urodziłam, wyklułam się wśród gałęzi Wielkiego Drzewa. Szybko rosłam i zrozumiałam, że pragnę chronić naturalny porządek świata.[]Chcę pielęgnować życie, ale chcę też, by toczyło się własnym torem, z jak najmniejszą ingerencją. Rozumiesz, co mam na myśli?"
+  },
+  "NPC.Nivara.Cycle01.R2a": {
+    "en": "2abc55a0",
+    "pl": "Tak myślałam, mały kiełku. Elios zawsze chciał kierować życiem bardziej bezpośrednio i od razu wydobywać z innych ich potencjał. Taki już jest. Ja wolę pozwolić, by życie samo go w sobie odkryło.[]Różnice między nami nie czynią z nas przeciwników. Inaczej patrzymy na świat i dlatego jesteśmy cennymi sojusznikami, gdy działamy razem."
+  },
+  "NPC.Nivara.Cycle01.R2b": {
+    "en": "ab369db4",
+    "pl": "Tak myślałam, że o to zapytasz, mały kiełku. Elios zawsze chciał kierować życiem bardziej bezpośrednio i od razu wydobywać z innych ich potencjał. Taki już jest. Ja wolę pozwolić, by życie samo go w sobie odkryło.[]Różnice między nami nie czynią z nas przeciwników. Inaczej patrzymy na świat i dlatego jesteśmy cennymi sojusznikami, gdy działamy razem."
+  },
+  "NPC.Nivara.Cycle02.D": {
+    "en": "3d5ea183",
+    "pl": "Szukasz wskazówek czy tylko przyjaznej rozmowy?"
+  },
+  "NPC.Nivara.Cycle02.O1": {
+    "en": "a6f84e31",
+    "pl": "Kto był twoim najlepszym uczniem?"
+  },
+  "NPC.Nivara.Cycle02.O1a": {
+    "en": "b08f9f3b",
+    "pl": "Czy to ja?"
+  },
+  "NPC.Nivara.Cycle02.O1b": {
+    "en": "de3cc952",
+    "pl": "Czyli... wszyscy są najlepsi?"
+  },
+  "NPC.Nivara.Cycle02.O2": {
+    "en": "d42d757b",
+    "pl": "Czy Gorwin był twoim uczniem?"
+  },
+  "NPC.Nivara.Cycle02.O2a": {
+    "en": "29dd3a35",
+    "pl": "Dobry był z niego uczeń?"
+  },
+  "NPC.Nivara.Cycle02.O2b": {
+    "en": "907d1761",
+    "pl": "Na pewno wiele się od ciebie nauczył."
+  },
+  "NPC.Nivara.Cycle02.R1": {
+    "en": "c04628a4",
+    "pl": "Nie wiem, jak na to odpowiedzieć, mały kiełku. Przez wieki nauczałam wielu. Nigdy nie przyszło mi do głowy, że ktoś z nich jest lepszy od innych."
+  },
+  "NPC.Nivara.Cycle02.R1a": {
+    "en": "265a7644",
+    "pl": "Przestrzegam cię przed karmieniem własnego ego, XX. Kto nie panuje nad poczuciem własnej ważności, może skończyć jak Dynus."
+  },
+  "NPC.Nivara.Cycle02.R1b": {
+    "en": "581fccc7",
+    "pl": "Można na to spojrzeć i tak. To nawet bardzo dobre spojrzenie. Uznajmy je za odpowiedź na twoje pytanie, mały kiełku."
+  },
+  "NPC.Nivara.Cycle02.R2": {
+    "en": "88f2f05d",
+    "pl": "Był. Bardzo przypominał ciebie. Choć działo się to dawno, dawno temu. Wciąż pamiętam młodego Elfa, który siedział w moim sanktuarium i zadawał mi niekończące się pytania. Teraz jest stary, ale w jego oczach nadal widzę ten sam młodzieńczy błysk."
+  },
+  "NPC.Nivara.Cycle02.R2ab": {
+    "en": "3ffcfe48",
+    "pl": "Zawsze chętnie się uczył. I wciąż się uczy. Spojrzenie Gorwina na świat mogłoby cię wiele nauczyć."
+  },
+  "NPC.Nivara.Cycle03.D": {
+    "en": "2e59ed99",
+    "pl": "Czy masz już za sobą dzisiejsze ćwiczenia i medytację, XX?"
+  },
+  "NPC.Nivara.Cycle03.O1": {
+    "en": "c8f4c362",
+    "pl": "Myślisz, że dla Dynusa jest jeszcze ratunek?"
+  },
+  "NPC.Nivara.Cycle03.O1a": {
+    "en": "483857cf",
+    "pl": "Też myślę, że każdy potrafi się zmienić."
+  },
+  "NPC.Nivara.Cycle03.O1b": {
+    "en": "4735fa79",
+    "pl": "Sprawię, że Dynus dostrzeże swoje błędy."
+  },
+  "NPC.Nivara.Cycle03.O2": {
+    "en": "26a86e46",
+    "pl": "Jaka jest twoja najważniejsza lekcja?"
+  },
+  "NPC.Nivara.Cycle03.O2a": {
+    "en": "ed1421ec",
+    "pl": "To... naprawdę prosta lekcja."
+  },
+  "NPC.Nivara.Cycle03.O2b": {
+    "en": "75be87c0",
+    "pl": "To proste, ale ma sens."
+  },
+  "NPC.Nivara.Cycle03.R1": {
+    "en": "d503f694",
+    "pl": "Zastanawiałam się, kiedy zapytasz mnie o Dynusa. A co do twojego pytania, wierzę, że może jeszcze odkupić swoje winy. Nie ma nikogo, kto nie potrafiłby się zmienić, mały kiełku.[]Elios i ja też musieliśmy się kiedyś wiele nauczyć. Dynus, przy całej mocy, którą zdobył, wciąż musi."
+  },
+  "NPC.Nivara.Cycle03.R1a": {
+    "en": "89ecec6e",
+    "pl": "Cieszę się, że tak myślisz. To dobre spojrzenie na świat i na tych, którzy w nim żyją."
+  },
+  "NPC.Nivara.Cycle03.R1b": {
+    "en": "17519813",
+    "pl": "Mówisz z przekonaniem, mały kiełku. Nie wątpię w twoje słowa."
+  },
+  "NPC.Nivara.Cycle03.R2": {
+    "en": "d91da01b",
+    "pl": "Moja najważniejsza lekcja? Okazuj innym życzliwość."
+  },
+  "NPC.Nivara.Cycle03.R2ab": {
+    "en": "ce18727c",
+    "pl": "A musi być skomplikowana? Życzliwość to korzeń wszystkiego, co dobre, XX. Kogokolwiek spotkasz i cokolwiek robisz, miej dobre serce. Reszta przyjdzie o wiele łatwiej."
+  },
+  "NPC.Nivara.Cycle04.D": {
+    "en": "f9dd7116",
+    "pl": "Zatrzymaj się na chwilę, XX, i posłuchaj."
+  },
+  "NPC.Nivara.Cycle04.O1": {
+    "en": "b66c88dc",
+    "pl": "Co myślisz o przyjaźni Sun Haven i Nel'Vari?"
+  },
+  "NPC.Nivara.Cycle04.O1a": {
+    "en": "6b1021f0",
+    "pl": "Myślę, że Elios ma rację."
+  },
+  "NPC.Nivara.Cycle04.O1b": {
+    "en": "0b634a10",
+    "pl": "Myślę, że masz rację, Nivaro."
+  },
+  "NPC.Nivara.Cycle04.O2": {
+    "en": "31a5f095",
+    "pl": "Opowiedz mi, co cię łączy z Dynusem."
+  },
+  "NPC.Nivara.Cycle04.O2a": {
+    "en": "cab79007",
+    "pl": "Ciebie i Eliosa?"
+  },
+  "NPC.Nivara.Cycle04.O2b": {
+    "en": "037f756d",
+    "pl": "Zaraz... ciebie i Eliosa? Ale jak to?!"
+  },
+  "NPC.Nivara.Cycle04.R1": {
+    "en": "4170edcb",
+    "pl": "To byłoby coś wspaniałego.[]Elios i ja zgadzamy się w tej sprawie od bardzo dawna. On jednak wierzy, że mieszkańcy Sun Haven już od dłuższego czasu są gotowi na spotkanie z Nel'Vari, a ja mam co do tego wątpliwości.[]Nie jestem pewna, czy Nelvarianie są w pełni gotowi na świat zewnętrzny. Nie dążyłam do tego zjednoczenia tak jak Elios."
+  },
+  "NPC.Nivara.Cycle04.R1a": {
+    "en": "bc2d8a0d",
+    "pl": "Być może, mały kiełku. Jestem mądra, ale nie wszechwiedząca. Może Elios ma rację, a ja martwię się na zapas."
+  },
+  "NPC.Nivara.Cycle04.R1b": {
+    "en": "1b9904ea",
+    "pl": "Nigdy się nie dowiem, czy naprawdę mam rację. Kieruję się tym, co uważam za najlepsze. Tak jak ty i wszystkie inne mądre istoty."
+  },
+  "NPC.Nivara.Cycle04.R2": {
+    "en": "2ea379eb",
+    "pl": "Dynus jest mi bardzo drogi. Patrzy na świat po swojemu, a ja staram się go zrozumieć. To niełatwe, ale nie potrafię widzieć w nim złoczyńcy. Tylko... kogoś, kto jeszcze nie dojrzał.[]Za młodu sam ukształtował swoje spojrzenie na świat. Elios i ja ponosimy za to dużą część winy."
+  },
+  "NPC.Nivara.Cycle04.R2ab": {
+    "en": "bdc70954",
+    "pl": "Kiedyś wszyscy troje byliśmy młodymi smokami. Mieliśmy wielką moc już jako pisklęta i rośliśmy o wiele szybciej niż zwykłe smoki. Dlatego stanęliśmy na czele smoczego stada.[]...To bardzo długa historia, XX. Z naszej trójki to Dynus był najbardziej wrażliwy i porywczy. Patrząc wstecz, widzę, że Elios i ja powinniśmy byli bardziej się postarać, by go utemperować. Uważam to za naszą porażkę."
+  },
+  "NPC.Nivara.Cycle05.D": {
+    "en": "92d8b028",
+    "pl": "Dobrze znów cię widzieć, XX. Z radością patrzę, jak wciąż się rozwijasz."
+  },
+  "NPC.Nivara.Cycle05.O1": {
+    "en": "e9da6377",
+    "pl": "Czy łączy nas przyjaźń, Nivaro?"
+  },
+  "NPC.Nivara.Cycle05.O1a": {
+    "en": "a74ebf4a",
+    "pl": "Ty też jesteś mi bliska, Nivaro."
+  },
+  "NPC.Nivara.Cycle05.O1b": {
+    "en": "72bef546",
+    "pl": "Czyli nie ma we mnie nic wyjątkowego?"
+  },
+  "NPC.Nivara.Cycle05.O2": {
+    "en": "634d5c7a",
+    "pl": "Jakie są twoje relacje z Eliosem?"
+  },
+  "NPC.Nivara.Cycle05.O2a": {
+    "en": "7f7b34b6",
+    "pl": "Ty i Elios, nieidealni?"
+  },
+  "NPC.Nivara.Cycle05.O2b": {
+    "en": "e5ef31c3",
+    "pl": "Kto by pomyślał, że wasza przeszłość jest tak... bogata."
+  },
+  "NPC.Nivara.Cycle05.R1": {
+    "en": "17d7be8a",
+    "pl": "Czemu miałoby być inaczej, mały kiełku? Wszystkich w Nel'Vari uważam za przyjaciół. Ciebie też. Uczysz się u mnie i jesteś mi bardzo bliską osobą."
+  },
+  "NPC.Nivara.Cycle05.R1a": {
+    "en": "d8736ca5",
+    "pl": "To dla mnie zaszczyt, XX. W końcu jest w tobie coś wyjątkowego... tak jak w każdym. <i>Nivara śmieje się cicho do siebie</i>."
+  },
+  "NPC.Nivara.Cycle05.R1b": {
+    "en": "7ff306c1",
+    "pl": "Ależ jest. Coś wyjątkowego... tak jak w każdym. <i>Nivara śmieje się cicho do siebie</i>."
+  },
+  "NPC.Nivara.Cycle05.R2": {
+    "en": "0735cb18",
+    "pl": "Elios jest mądry, potężny i pełen dumy. Pod tym względem jesteśmy bardzo podobni. Jest dumny ze swojego ludu, tak jak ja z mojego.[]Różni nas jednak to, że Elios zawsze wolał pomagać swoim uczniom w bardziej bezpośredni sposób.[]W przeszłości miewał z tym kłopoty... choć nie mnie go oceniać, bo ja też miałam kłopoty ze <i>swoimi</i> metodami. Żadne z nas nie było idealne, XX.[]Dziś jesteśmy o wiele mądrzejsi niż za młodu i wciąż łączy nas mocna przyjaźń."
+  },
+  "NPC.Nivara.Cycle05.R2a": {
+    "en": "4bed85a2",
+    "pl": "Tak trudno w to uwierzyć, XX? Każde drzewo jest na początku nasionem. Smoki strażnicze niczym się tu nie różnią."
+  },
+  "NPC.Nivara.Cycle05.R2b": {
+    "en": "835416b1",
+    "pl": "Jest o czym opowiadać, ale to chyba nie pora. Wierzę, że jeśli naprawdę cię to ciekawi, zdołasz dotrzeć do opowieści o mojej przeszłości."
+  },
+  "NPC.Nivara.OL1": {
+    "en": "9c4781ff",
+    "pl": "Niech energia świata płynie przez ciebie tak, jak rzeki płyną przez ziemię."
+  },
+  "NPC.Nivara.OL2": {
+    "en": "6cef91c2",
+    "pl": "Mój czas w Nel'Vari jeszcze się nie skończył."
+  },
+  "NPC.Nivara.OL3": {
+    "en": "e94033e6",
+    "pl": "Z radością oddam tę krainę w pełni w ręce Gorwina i jego ludu."
+  },
+  "NPC.Nivara.OL4": {
+    "en": "9d4422b2",
+    "pl": "Elios to mój odwieczny sojusznik. Wiele się od siebie nauczyliśmy."
+  },
+  "NPC.Nivara.OL5": {
+    "en": "bc93d756",
+    "pl": "Nie przywiązuję się do rzeczy materialnych, ale bardzo lubię spokój swojego sanktuarium."
+  },
+  "NPC.Odie.OL1": {
+    "en": "e4a2541c",
+    "pl": "Dam ci radę za darmo, złotko: nigdy nie ufaj szlamowi!"
+  },
+  "NPC.Odie.OL2": {
+    "en": "45469bea",
+    "pl": "Każdy lubi słodkości!"
+  },
+  "NPC.Odie.OL3": {
+    "en": "e6c8eaac",
+    "pl": "Nieważne, jak głęboko zejdziesz, zawsze znajdzie się coś słodkiego."
+  },
+  "NPC.Odie.OL4": {
+    "en": "2f935a1d",
+    "pl": "Co Odie może ci podać, kochanie? No dalej, śmiało!"
+  },
+  "NPC.Odie.OL5": {
+    "en": "c11b883d",
+    "pl": "Boss Jabbu ciągle zajadał moje słodycze, kiedy był jeszcze małym narybkiem! No... Nie był taki znowu <i>mały</i>, tylko mniejszy niż teraz!"
+  },
+  "NPC.Odie.Slugged.OL1": {
+    "en": "7c93e7b1",
+    "pl": "Och, kochanie, pewnie zimno ci w głowę... Włóż sobie szlam... Jest ciepły... Ehehe...[]<i>Cokolwiek jest tu na sprzedaż, na pewno nie teraz... Może bez tego dziwnego szlamu na głowie sprzedawcy dałoby się przejrzeć towar?</i>"
+  },
+  "NPC.Odie.Slugged.R1": {
+    "en": "7e677bdf",
+    "pl": "Nie, dziękuję, szalona staruszko."
+  },
+  "NPC.OlJimbo.OL1": {
+    "en": "5e0be13d",
+    "pl": "No dalej, trunków starczy dla wszystkich!"
+  },
+  "NPC.OlJimbo.OL2": {
+    "en": "153b7557",
+    "pl": "Moja żona warzy najlepsze mikstury po tej stronie przypływu! Ja tam je tylko sprzedaję, eheh."
+  },
+  "NPC.OlJimbo.OL3": {
+    "en": "e812db86",
+    "pl": "Uważaj no, co pijesz."
+  },
+  "NPC.OlJimbo.OL4": {
+    "en": "27f22500",
+    "pl": "Dużo dziś mikstur z beczki."
+  },
+  "NPC.OlJimbo.OL5": {
+    "en": "47048a5b",
+    "pl": "W moich miksturach nie ma ani kropli morskiej wody! Em, <i>prawie</i>, eheh..."
+  },
+  "NPC.OlJimbo.Slugged.OL1": {
+    "en": "0f087dbc",
+    "pl": "Poczułem dotyk Płonącej Gwiazdy... Ty też go poczujesz...[]<i>Cokolwiek jest tu na sprzedaż, na pewno nie teraz... Może bez tego dziwnego szlamu na głowie sprzedawcy dałoby się przejrzeć towar?</i>"
+  },
+  "NPC.OlJimbo.Slugged.R1": {
+    "en": "12ccd44c",
+    "pl": "Nie, dziękuję..."
+  },
+  "NPC.Opal.Cycle00.D": {
+    "en": "553327e1",
+    "pl": "Witaj. Chyba się jeszcze nie znamy, prawda?"
+  },
+  "NPC.Opal.Cycle00.O1": {
+    "en": "38d9754a",
+    "pl": "Jestem XX, z miasteczka Sun Haven."
+  },
+  "NPC.Opal.Cycle00.R1": {
+    "en": "ebd172aa",
+    "pl": "Nel'Vari to piękne miejsce, a jeszcze piękniejszym czynią je ci, którzy potrafią je docenić. Jestem Opal, miło mi cię poznać."
+  },
+  "NPC.Opal.Cycle01.D": {
+    "en": "8eb5190b",
+    "pl": "Witaj znowu, XX. Czy Nel'Vari jest takie jak w opowieściach?"
+  },
+  "NPC.Opal.Cycle01.O1": {
+    "en": "5c206ccb",
+    "pl": "Różnisz się trochę od innych Elfów."
+  },
+  "NPC.Opal.Cycle01.O1a": {
+    "en": "042aedaa",
+    "pl": "Czy oddajesz cześć Księżycowi?"
+  },
+  "NPC.Opal.Cycle01.O1b": {
+    "en": "abcc67ea",
+    "pl": "Jak się zostaje służką Księżyca?"
+  },
+  "NPC.Opal.Cycle01.O2": {
+    "en": "686913ae",
+    "pl": "Zdarzyło ci się kiedyś opuścić Nel'Vari?"
+  },
+  "NPC.Opal.Cycle01.O2a": {
+    "en": "73c77edd",
+    "pl": "Jakie to piękne spojrzenie na świat."
+  },
+  "NPC.Opal.Cycle01.O2b": {
+    "en": "aa0594ce",
+    "pl": "Z miastami tak się nie da, muszą mieć wyraźne granice."
+  },
+  "NPC.Opal.Cycle01.R1": {
+    "en": "755e161d",
+    "pl": "Jestem służką Księżyca. Pracuję w nocy, gdy większość mieszkańców Nel'Vari śpi. Doglądam drzew i zajmuję się zwierzętami."
+  },
+  "NPC.Opal.Cycle01.R1a": {
+    "en": "b8729509",
+    "pl": "Nic z tych rzeczy. Po prostu żyję i pracuję przy księżycu, tak jak ty żyjesz i pracujesz przy słońcu.[]Kto żyje tak blisko nocy, po tym widać to z czasem nawet z wyglądu. Chcę powiedzieć, że łatwo nas odróżnić od innych."
+  },
+  "NPC.Opal.Cycle01.R1b": {
+    "en": "f93af696",
+    "pl": "Każdy może się zgłosić, jeśli chce. Elfy żyją w bliskiej zgodzie z naturą i z czasem widać to nawet z wyglądu.[]Chcę powiedzieć, że łatwo nas odróżnić od innych."
+  },
+  "NPC.Opal.Cycle01.R2": {
+    "en": "1ec6ec3e",
+    "pl": "Nigdy nie byłam w innej osadzie, ale zapuszczałam się w głąb naszych lasów. Każde miejsce, w którym natura żyje w spokoju, uważam za część Nel'Vari."
+  },
+  "NPC.Opal.Cycle01.R2a": {
+    "en": "8c29b76c",
+    "pl": "O tak. Jeśli spędzisz więcej czasu wśród mieszkańców Nel'Vari, może też nauczysz się tak patrzeć na świat."
+  },
+  "NPC.Opal.Cycle01.R2b": {
+    "en": "68d8958b",
+    "pl": "Hm, ty żyj według swoich zasad, a ja będę żyć według swoich."
+  },
+  "NPC.Opal.IntroOL1": {
+    "en": "c41acfdd",
+    "pl": "Mam nadzieję, że zostaniesz na jakiś czas. Koniecznie zobacz Nel'Vari nocą!"
+  },
+  "NPC.Opal.OL1": {
+    "en": "acf54c1e",
+    "pl": "Śpij dziś dobrze, XX. Albo zostań z nami do rana i skąp się w blasku księżyca."
+  },
+  "NPC.Opal.OL2": {
+    "en": "d7c70de0",
+    "pl": "Najlepsze w pracy nocą jest to, że grzyby do skakania mam tylko dla siebie. Ale nikomu nie mów, że ci to mówię."
+  },
+  "NPC.Opal.OL3": {
+    "en": "3653ac14",
+    "pl": "Nocna cisza daje mi siły."
+  },
+  "NPC.Opal.OL4": {
+    "en": "8b3bb87c",
+    "pl": "W Nel'Vari od zawsze płacimy kulami many. Muszą ci się wydawać dziwne."
+  },
+  "NPC.Opal.OL5": {
+    "en": "f2336a76",
+    "pl": "Chyba napiję się dziś wieczorem herbaty. Zanim to zrobię, ty pewnie będziesz już smacznie spać."
+  },
+  "NPC.Oscar.OL1": {
+    "en": "53ae7aab",
+    "pl": "Nic wielkiego, ale to uczciwe hot dogi. Spróbuj, a się przekonasz!"
+  },
+  "NPC.Otis.Cycle00.D": {
+    "en": "06194056",
+    "pl": "No dalej, farma czeka! Posadź parę nasion i upiększ świat w ciemności!"
+  },
+  "NPC.Otis.Cycle00.O1": {
+    "en": "736cbaeb",
+    "pl": "Co to za nasiona?"
+  },
+  "NPC.Otis.Cycle00.R1": {
+    "en": "4ac72aee",
+    "pl": "Mówiłem ci już wcześniej, no nie? To <color=#39CCFF>niezwykłe kwiaty</color>, które <color=#39CCFF>rosną w ciemności</color>! To znaczy na słońcu też rosną, ale po co sadzić je na <i>słońcu</i>?[]A kiedy zakwitną, wypada z nich nawet <color=#39CCFF>esencja ciemności</color>! Fajnie, co?"
+  },
+  "NPC.Otis.Cycle00.R2": {
+    "en": "b7ce8c7b",
+    "pl": "Jestem zwykłym potworem, który uwielbia Dynusa. Smok Księżyca wszystko naprawi, zobaczysz! Withergate to świetne miejsce, więc wyobraź sobie cały <i>świat</i> jak Withergate!"
+  },
+  "NPC.PAM.Cycle00.D": {
+    "en": "08845085",
+    "pl": "Witaj! Moje sztuczne układy wzrokowe wskazują, że potrafisz przyjąć cios! Jak masz na imię, nieznana istoto?"
+  },
+  "NPC.PAM.Cycle00.O1": {
+    "en": "190036f5",
+    "pl": "Mam na imię XX. A ty kim jesteś? Albo czym?"
+  },
+  "NPC.PAM.Cycle00.R1": {
+    "en": "72d187cc",
+    "pl": "Przekomiczny żart! Jestem Precyzyjną Analizatorką Mięśni, ale możesz mi mówić PAM!"
+  },
+  "NPC.PAM.Cycle01.D": {
+    "en": "f8825f18",
+    "pl": "Witaj znowu, XX! Moje czujniki lęku społecznego wskazują, że interesuje cię swobodna rozmowa!"
+  },
+  "NPC.PAM.Cycle01.O1": {
+    "en": "d5d975d6",
+    "pl": "Czujniki lęku społecznego?"
+  },
+  "NPC.PAM.Cycle01.O1a": {
+    "en": "10bfd7b3",
+    "pl": "To naprawdę wścibskie, PAM."
+  },
+  "NPC.PAM.Cycle01.O1b": {
+    "en": "964cf77e",
+    "pl": "Niesamowita z ciebie maszyna!"
+  },
+  "NPC.PAM.Cycle01.O2": {
+    "en": "27b641ae",
+    "pl": "Kto cię stworzył, PAM?"
+  },
+  "NPC.PAM.Cycle01.O2a": {
+    "en": "8dbea744",
+    "pl": "Brzmi to naprawdę podejrzanie..."
+  },
+  "NPC.PAM.Cycle01.O2b": {
+    "en": "e567a8ea",
+    "pl": "Dlaczego chce być anonimowy?"
+  },
+  "NPC.PAM.Cycle01.R1": {
+    "en": "c8e3cc00",
+    "pl": "Zgadza się! Skanuję każdego, kto podejdzie. Tak mnie zaprogramowano![]Czasami ktoś podchodzi, by swobodnie porozmawiać. U 82% takich osób rośnie aktywność receptorów chemicznych związanych z lękiem."
+  },
+  "NPC.PAM.Cycle01.R1a": {
+    "en": "36367723",
+    "pl": "Zgadzam się! Niestety, zaprogramowano mnie tak, by maksymalnie naruszać prywatność.[]Choć to nieetyczne nadużycie zaufania, daje mi cenne informacje o wynikach w moich próbach siły. Hura, nauka!"
+  },
+  "NPC.PAM.Cycle01.R1b": {
+    "en": "d74080d6",
+    "pl": "Dziękuję, XX! Twój optymizm byłby zaraźliwy, gdybym potrafiła przechowywać cudze emocje."
+  },
+  "NPC.PAM.Cycle01.R2": {
+    "en": "d486da4e",
+    "pl": "Pewien doktor, który mieszka w tym mieście! Poprosił jednak o anonimowość. A mówiąc \"poprosił\", mam na myśli, że skasował swoje nazwisko z moich banków pamięci!"
+  },
+  "NPC.PAM.Cycle01.R2a": {
+    "en": "7b17b5a8",
+    "pl": "W rzeczy samej! Jeśli to uśpi twoje podejrzenia, mogę powiedzieć, że mój twórca chciał zachować tożsamość w tajemnicy, by nikt nie prosił go o zbudowanie kolejnej sztucznej inteligencji takiej jak ja.[]To czyni mnie jedyną w swoim rodzaju!"
+  },
+  "NPC.PAM.Cycle01.R2b": {
+    "en": "a9bd63d4",
+    "pl": "Mój twórca chciał zachować tożsamość w tajemnicy, by nikt nie prosił go o zbudowanie kolejnej sztucznej inteligencji takiej jak ja.[]To czyni mnie jedyną w swoim rodzaju!"
+  },
+  "NPC.PAM.IntroOL1": {
+    "en": "4a40ad17",
+    "pl": "Moje baterie ładuje księżyc, więc mogę działać bez końca!"
+  },
+  "NPC.PAM.OL1": {
+    "en": "ce8a9c00",
+    "pl": "Kto chce podjąć wyzwanie? Może ty? A może ty!"
+  },
+  "NPC.PAM.OL2": {
+    "en": "f653d866",
+    "pl": "Wystarczy, że na ciebie spojrzę, i już wiem, ile masz siły! No i wykonam serię obliczeń matematycznych na podstawie obserwacji biologicznych!"
+  },
+  "NPC.PAM.OL3": {
+    "en": "30bea2dd",
+    "pl": "Czy to ty jako pierwsza osoba zdobędziesz tytuł Góry Mięśni?"
+  },
+  "NPC.PAM.OL4": {
+    "en": "9cd7c55a",
+    "pl": "Nie wyglądasz na zbyt silną osobę, ale pozory mylą! Chyba że jest się zaawansowaną sztuczną inteligencją, rzecz jasna."
+  },
+  "NPC.PAM.OL5": {
+    "en": "76b86d3c",
+    "pl": "Nie zaprogramowano mnie do plotek, ale Arnold wypadł bardzo słabo w moim <b>TRYBIE WYZWANIA</b>."
+  },
+  "NPC.Patrice.Cycle00.D": {
+    "en": "fdf074d8",
+    "pl": "Ahoj! W czym mogę pomóc?"
+  },
+  "NPC.Patrice.Cycle00.R1": {
+    "en": "1b39ff94",
+    "pl": "No więc to jest akwarium. Taki naprawdę elegancki dom dla ryb, w którym są bezpieczne i mają dobrą opiekę. A co ważniejsze, mogę je obserwować do swoich badań![]Wciąż brakuje nam okazów. Mam mnóstwo zbiorników i żadnych ryb, żeby je zapełnić! Umiesz obchodzić się z wędką, co? Pomożesz mi uzupełnić kolekcję?"
+  },
+  "NPC.Patrice.Cycle00.R2": {
+    "en": "a8e10ef1",
+    "pl": "Cała moja rodzina to rybacy. Ojciec, wszyscy bracia, nawet babcia. Tylko mnie chyba coś odbiło, bo wolę <i>badać</i> ryby, zamiast je łowić.[]Covington usłyszał, że fascynują mnie badania nad rybami, i zaproponował mi pracę w tym muzeum. To świetny układ, tylko że, no, sam widok mówi, że brakuje nam okazów.[]Mój brat Peter obiecał, że nałowi ryb do moich zbiorników, ale ciągle się obija. Jeśli chcesz pomóc, obejrzyj zbiorniki i sprawdź, jakich ryb jeszcze potrzebuję. Po prostu przynieś mi zdrowy okaz i wpuść go do zbiornika. Nic trudnego."
+  },
+  "NPC.Patrice.Cycle01.R1": {
+    "en": "2824a863",
+    "pl": "No więc to jest akwarium. Taki naprawdę elegancki dom dla ryb, w którym są bezpieczne i mają dobrą opiekę. A co ważniejsze, mogę je obserwować do swoich badań![]Mam pełny zestaw wszystkich opisanych gatunków ryb, a nawet więcej! Rozejrzyj się."
+  },
+  "NPC.Patrice.Cycle01.R2": {
+    "en": "b39f4aeb",
+    "pl": "Cała moja rodzina to rybacy. Ojciec, wszyscy bracia, nawet babcia. Tylko mnie chyba coś odbiło, bo wolę <i>badać</i> ryby, zamiast je łowić.[]Cieszę się, że teraz mogę robić właśnie to. Serio, rozejrzyj się. Mamy wszystkie znane gatunki!"
+  },
+  "NPC.Paulie.D1": {
+    "en": "42630e78",
+    "pl": "Ja? Nikt taki, heh-heh. Nie zawracaj sobie głowy. Możesz coś kupić albo coś mi sprzedać.[]Pokaż tylko, co masz, a powiem ci, czy to kupię, heh-heh.[]<i>Czego</i> szukam? Dzieciaku, chcę <color=#3969ff>rzeczy osobistych</color>. Czegoś, co ktoś <color=#3969ff>zgubił i ma nadzieję odzyskać</color>.[]To może być zgubiona zabawka, rękawiczka, jakiś list... Cokolwiek. Po co mi takie rzeczy? Hej, nie zadawaj tylu pytań, dobra? Wiesz, co my, koty, mówimy o ciekawości, co? Heh-heh.[]I jeszcze coś ci powiem: niczego u mnie nie kupujesz ani mi nie sprzedajesz. Jeśli ktoś się wkurzy, że to trafiło do mnie, niech się wkurza na CIEBIE, a nie na MNIE. Dotarło? Jasne? To dobrze. Heh-heh..."
+  },
+  "NPC.Paulie.D2": {
+    "en": "62a029f0",
+    "pl": "A co to? Zagubiony list? Heh-heh, poczta słono zapłaci, żeby się nie wydało, że zawalili doręczenie. Dawaj to, dzieciaku.[]"
+  },
+  "NPC.Paulie.D3": {
+    "en": "3aa2deea",
+    "pl": "Ojej, jakaś biedna mała Amari kotka zgubiła swoją kocimiętkę? <i>Nie cierpię</i> kocich Amari. Koci Potworzyńcy są lepsi, nie wiesz, heh-heh? Chętnie cię od tego uwolnię, oczywiście za odpowiednią cenę.[]"
+  },
+  "NPC.Paulie.D4": {
+    "en": "eb02f571",
+    "pl": "Doktorek zgubił rękawiczkę, co? No cóż, znalezione niekradzione, prawda? Heh-heh. Sprzedaj mi ją, dzieciaku. Doktorek może dalej za nią tęsknić.[]"
+  },
+  "NPC.Paulie.D5": {
+    "en": "c3d85dec",
+    "pl": "Zgubione okulary do czytania? To mi się podoba, dzieciaku. Wezmę je od ciebie. Nikt nie musi wiedzieć, heh-heh.[]"
+  },
+  "NPC.Paulie.D6": {
+    "en": "e0ed3d11",
+    "pl": "Wiesz, kto lubi dobre książki? Ja! Zwłaszcza takie, których szuka ktoś inny, jak ta tutaj. Heh-heh. Dawaj ją, dzieciaku. Mam tu godziwą zapłatę.[]"
+  },
+  "NPC.Paulie.D7": {
+    "en": "72e6d8b9",
+    "pl": "Hmm, niezła robota. Wygląda na starą, jakaś rodzinna pamiątka czy coś. Oczywiście zapłacę ci za nią, heh-heh.[]"
+  },
+  "NPC.Paulie.D8": {
+    "en": "b02677ea",
+    "pl": "Mała zgubiona zabawka, całkiem sama i niekochana? Jakie to smutne. Lepiej sprzedaj ją mnie, dzieciaku. Dopilnuję, żeby znalazła dobry dom, heh-heh.[]"
+  },
+  "NPC.Paulie.D9": {
+    "en": "099d4c80",
+    "pl": "Hm, robota wiedźmy, no nie? Heh-heh. Kto by marnował czas na bycie wiedźmą, skoro <i>prawdziwa</i> moc czeka, by ją wziąć? No cóż. I tak kupię ten szmelc, dzieciaku. To jak będzie?[]"
+  },
+  "NPC.Paulie.D10": {
+    "en": "3863d59b",
+    "pl": "Hmmm. Hełm Wielkiej Armii? Co za ciamajda go zgubiła, heh-heh? Znam kogoś, kto słono zapłaci za coś takiego. Dawaj go tu, dzieciaku.[]"
+  },
+  "NPC.Paulie.D11": {
+    "en": "12077e5a",
+    "pl": "Uff. To coś kompletnie zgniło! Ale skoro ktoś tego szuka, chyba będę musiał to wziąć. No dalej, dawaj![]"
+  },
+  "NPC.Paulie.D12": {
+    "en": "351dc047",
+    "pl": "Rybak bez przynęty to zwykły głupek z kijem, heh-heh. Chętnie ją od ciebie wezmę, a ty dostaniesz ode mnie parę marek.[]"
+  },
+  "NPC.Paulie.D13": {
+    "en": "40913e30",
+    "pl": "Wielkie dzięki, dzieciaku. Tylko się nie zdziw, gdy ktoś, kto tego szukał, zwęszy, kto sprzedał jego cenny szmelc. Karma i los lubią płatać takie figle, heh-heh. Ale kogo obchodzi, co oni myślą. Warto było, nie?"
+  },
+  "NPC.Paulie.D14": {
+    "en": "775428f6",
+    "pl": "Co to za szmelc, heh-heh? Nie chcę tego. Chcę <color=#3969ff>rzeczy osobistych</color>. Czegoś, co ktoś <color=#3969ff>zgubił i ma nadzieję odzyskać</color>."
+  },
+  "NPC.Paulie.D15": {
+    "en": "6a72faef",
+    "pl": "Nie mam co kupić! Wróć, jak zechcesz ubić interes."
+  },
+  "NPC.Paulie.D16": {
+    "en": "46af1cb4",
+    "pl": "To zjeżdżaj stąd."
+  },
+  "NPC.Paulie.D17": {
+    "en": "6178062b",
+    "pl": "Pokaż, co masz..."
+  },
+  "NPC.Paulie.D18": {
+    "en": "926fef93",
+    "pl": "A co my tu mamy? Zeszyt? Zerknijmy... Heh-heh... O, <i>to</i> jest dobre. Biedny dzieciak będzie się zastanawiał, gdzie się podział jego pamiętniczek, heh-heh. Biorę.[]"
+  },
+  "NPC.Paulie.D19": {
+    "en": "d4d6c1a2",
+    "pl": "Zgubiony kapelusz? Aż przykro patrzeć. To znaczy, mnie tam miło patrzeć. I chętnie go wezmę, heh-heh. Dawaj, dawaj.[]"
+  },
+  "NPC.Paulie.O1": {
+    "en": "268359f1",
+    "pl": "Co kupujesz?"
+  },
+  "NPC.Paulie.OL1": {
+    "en": "aa0b0c2c",
+    "pl": "Co? Szukasz czegoś? To szukaj szybko. No dalej, nie mam całego dnia."
+  }
+}
