@@ -26,10 +26,16 @@ IMIONA=set('Catherine Gorwin Nivara Nivary Lutair Cordelia Cordelii Dahlia Isero
 def slowo(m):
     w=m.group(0)
     if w[0].isupper() and not w.isupper() and (ORG.search(w) or w in IMIONA): return w
-    return H.inserted(w.lower(),S) if w.islower() else zloz(w,H.positions(w.lower()))
+    return zloz(w,H.positions(w.lower()))
+SAM=re.compile('[aeiouyąęóAEIOUYĄĘÓ]')
 def zloz(w,pos):
-    for p in reversed(pos): w=w[:p]+S+w[p:]
-    return w
+    # część bez samogłoski nie jest sylabą: dołącza do następnej, a na końcu słowa do poprzedniej
+    w=''.join(c+(S if n+1 in pos else '') for n,c in enumerate(w)); cz=w.split(S); w=[]; g=''
+    for c in cz:
+        g+=c
+        if SAM.search(g): w.append(g); g=''
+    if g: w[-1:]=[(w[-1] if w else '')+g]
+    return S.join(w)
 def hy(t): return ''.join(x if re.fullmatch(TAG,x) else re.sub(f"(?<![{LIT}'])[{LIT}]{{6,}}(?!')",slowo,x) for x in re.split(TAG,t))
 def para(t):
     i=t.rstrip().rfind(' ')
