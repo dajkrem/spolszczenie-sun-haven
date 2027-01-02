@@ -1097,11 +1097,11 @@
   },
   "Quest.WarmTheAnimals.BBDescription": {
     "en": "239d39fa",
-    "pl": "Miau! Zwierzątkom w sklepie Kitty jest zimą tak zimno! Na pewno umiałabym im zrobić ciepłe kocyki, gdybym miała z czego. Czy ktoś przyniesie mi <color=#39CCFF>6 sztuk jedwabiu</color>? Wtedy wszystkim zwierzątkom będzie ciepło, miau!"
+    "pl": "Miau! Zwierzątkom w sklepie Kitty jest zimą tak zimno! Na pewno umiałabym im zrobić ciepłe kocyki, gdybym miała z czego. Czy ktoś przyniesie mi <color=#39CCFF>4 sztuki jedwabiu</color>? Wtedy wszystkim zwierzątkom będzie ciepło, miau!"
   },
   "Quest.WarmTheAnimals.Description": {
     "en": "38ea0191",
-    "pl": "Kitty chce, żeby jej zwierzętom było tej zimy ciepło. Przynieś jej <color=#39CCFF>6 sztuk jedwabiu</color>."
+    "pl": "Kitty chce, żeby jej zwierzętom było tej zimy ciepło. Przynieś jej <color=#39CCFF>4 sztuki jedwabiu</color>."
   },
   "Quest.WarmTheAnimals.EndText": {
     "en": "b84289f7",
@@ -1113,7 +1113,7 @@
   },
   "Quest.WarmTheAnimals.OverrideTurnInText": {
     "en": "88b6c40b",
-    "pl": "Przynieś Kitty jedwab"
+    "pl": "Przynieś Kitty 4 sztuki jedwabiu"
   },
   "Quest.WarriorsRequest.Description": {
     "en": "8810f6bc",
