@@ -263,6 +263,29 @@ Imion nie tłumaczymy. Odmieniamy je, jeśli brzmi to naturalnie.
 | Boss Jabbu, Demon King | Boss Jabbu, Król Demonów |
 | spouse | druga połówka |
 
+## Nazwy z dialogów mieszkańców M-Z (PR #69, #70)
+
+| Angielski | Polski |
+|---|---|
+| Order of Architecture, Order of Scholars | Zakon Architektury, Zakon Uczonych |
+| Spellguard | Straż Zaklęć |
+| Scryer, Scrying Sphere | Widzący, Kula Wizji |
+| Jellyfolk | Meduzowiec, l. mn. Meduzowcy |
+| Center Plaza | Plac Centralny |
+| Dungeon of Trials | Lochy Prób |
+| Boss Jabbu's Currency Converter (Toa) | wymieniacz walut |
+| Shinies, Doubloons | błyskotki, dublony |
+| Ticket Monster | Biletowy Potwór |
+| The White Squid (statek) | Biała Kałamarnica |
+| Bomb Fish | ryba bomba |
+| The Burning Star | Płonąca Gwiazda |
+| servant of the Moon (o kobiecie) | służka Księżyca |
+| centipillar | stonogąsienica |
+| little sprout (o graczu) | mały kiełek |
+| Snackers (snaccoon) | Chrupek |
+| Physical Assessment Machine, PAM | Precyzyjna Analizatorka Mięśni, PAM |
+| Spectacular Sombasu | Spektakularny Sombasu |
+
 Wołacze: Lucio, Xylo, Elyssio, Zario, Amando, Cordelio, Dariusie, Nathanielu, Luciusie, Vaanie, Thorianie, Eliosie, Gorwinie, Wesleyu, Wornhardcie. Bez zmiany: Anne, Catherine, Iris, Kitty, Lynn, Miyeon, Vivi, Claude, Donovan, Jun, Kai, Karish, Liam, Shang.
 
 ## Reguły z testów w grze
