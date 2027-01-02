@@ -1,0 +1,1088 @@
+{
+  "ANewHomeCutscene4": {
+    "011a16f9": {
+      "pl": "(Podsuń jagodę  <sprite=\"berry_icon\" index=0> "
+    },
+    "8146c022": {
+      "pl": "<i>(Pochylasz głowę i wpatrujesz się w ziemię. Nie widzisz gryfa, ale po kilku niepewnych chwilach czujesz wreszcie, jak delikatnie bierze jagodę  <sprite=\"berry_icon\" index=0> z twojej dłoni.)</i>"
+    }
+  },
+  "AnimalFoodFeeder": {
+    "8c753424": {
+      "pl": "Wymaga karmy dla zwierząt!"
+    },
+    "e9463dcc": {
+      "pl": "Połóż"
+    }
+  },
+  "AnimalSpawnItem": {
+    "5c1a2073": {
+      "klucz": "Warning.BarnAnimals.01"
+    },
+    "547e4682": {
+      "klucz": "Warning.BarnAnimals.02"
+    }
+  },
+  "ApartmentElevator.get_InteractionPoint": {
+    "77bca2dd": {
+      "klucz": "Elevator"
+    }
+  },
+  "Aquarium": {
+    "75b8a094": {
+      "pl": "Nie zmieści się tu więcej niż 40 ryb!"
+    },
+    "b8c9a796": {
+      "pl": "W tym akwarium jest już: "
+    }
+  },
+  "ArenaChest.get_InteractionPoint": {
+    "ed077f3d": {
+      "klucz": "Open"
+    }
+  },
+  "Barn": {
+    "7402a4e6": {
+      "pl": "Czy na pewno chcesz zburzyć tę oborę? Stracisz całą zawartość i wszystkie ulepszenia obory."
+    },
+    "83acc8d7": {
+      "pl": "Twoja obora ma już ten poziom ulepszenia!"
+    },
+    "3679edbe": {
+      "klucz": "UI.Notifications.BarnLevel"
+    }
+  },
+  "BernardsTreasureCutscene": {
+    "3aa127f4": {
+      "pl": " (-1500  <sprite=\"gold_icon\" index=0>)."
+    }
+  },
+  "BookShelf": {
+    "8156164b": {
+      "pl": "Ta książka jest zbyt krucha, żeby choćby wziąć ją do ręki."
+    }
+  },
+  "BossMiningController": {
+    "03211aab": {
+      "klucz": "BossRockMorning.D1"
+    }
+  },
+  "BulletinBoard": {
+    "be10b2f9": {
+      "pl": "Już wkrótce"
+    }
+  },
+  "Cart": {
+    "36602ac1": {
+      "pl": "Obecne piętro: </b></i>"
+    }
+  },
+  "Chest": {
+    "367a5a6d": {
+      "klucz": "UI.Notifications.Chest"
+    }
+  },
+  "Coop": {
+    "8a15b2ca": {
+      "pl": "Czy na pewno chcesz zburzyć ten kurnik? Stracisz całą zawartość."
+    }
+  },
+  "Crop": {
+    "85191866": {
+      "klucz": "UI.Notifications.CantInfuse"
+    }
+  },
+  "CropWispCutscene": {
+    "a904b1c2": {
+      "klucz": "ShootingStart.D1"
+    },
+    "0257ad4b": {
+      "klucz": "ShootingStar.O4"
+    },
+    "43db3889": {
+      "klucz": "ShootingStar.O3"
+    },
+    "af46839c": {
+      "klucz": "ShootingStar.O2"
+    },
+    "02085a2a": {
+      "klucz": "ShootingStar.O1"
+    },
+    "c5d1fd32": {
+      "klucz": "ShootingStar.D2"
+    }
+  },
+  "Daybreak1aCutscene": {
+    "8569efc4": {
+      "klucz": "ThankYou"
+    },
+    "bbff7b98": {
+      "klucz": "GardenFest.Invite.O1A"
+    }
+  },
+  "Daybreak1bCutscene": {
+    "c47a3dd9": {
+      "pl": "Mhm."
+    },
+    "8b5e6073": {
+      "klucz": "YeahWhatever"
+    },
+    "3e17dbf9": {
+      "klucz": "WhatDoYouWant"
+    }
+  },
+  "Decoration.get_InteractionPoint": {
+    "ed077f3d": {
+      "klucz": "Open"
+    }
+  },
+  "DemonicRushSpell": {
+    "030dab1f": {
+      "pl": "Zwiększa  <sprite=\"movement_speed_icon\" index=0> szybkość ruchu o 60%"
+    }
+  },
+  "DinnerForKaraCutscene2": {
+    "ba98855c": {
+      "klucz": "DinnerForKara2.D1"
+    },
+    "be547beb": {
+      "klucz": "DinnerForKara2.O1"
+    },
+    "6d49d34e": {
+      "klucz": "DinnerForKara2.D2"
+    },
+    "62d3f904": {
+      "klucz": "DinnerForKara2.O2A"
+    },
+    "fd27d815": {
+      "klucz": "DinnerForKara2.O2B"
+    },
+    "b88726de": {
+      "klucz": "DinnerForKara2.D3"
+    },
+    "124eb273": {
+      "klucz": "YoureWelcome"
+    },
+    "4cfd2982": {
+      "klucz": "DontMentionItPeriod"
+    }
+  },
+  "DonationBox": {
+    "0bf87a68": {
+      "pl": "Przekażesz orby many  <sprite=\"orb_icon\" index=0> dla miasta Nel'Vari? (Dotychczasowe datki: "
+    },
+    "b5dfe06f": {
+      "pl": ")"
+    },
+    "c8dfde66": {
+      "pl": "<color=\"red\">Wrzuć 1 orb many  <sprite=\"orb_icon\" index=0></color>"
+    },
+    "b9b967b5": {
+      "pl": "Wrzuć 1 orb many  <sprite=\"orb_icon\" index=0>"
+    },
+    "2cb5f234": {
+      "pl": "<color=\"red\">Wrzuć 10 orbów many  <sprite=\"orb_icon\" index=0></color>"
+    },
+    "5f02351c": {
+      "pl": "Wrzuć 10 orbów many  <sprite=\"orb_icon\" index=0>"
+    },
+    "04ca3391": {
+      "pl": "<color=\"red\">Wrzuć 100 orbów many  <sprite=\"orb_icon\" index=0></color>"
+    },
+    "4e7c6d12": {
+      "pl": "Wrzuć 100 orbów many  <sprite=\"orb_icon\" index=0>"
+    },
+    "c91ee0f2": {
+      "pl": "Wrzuć datek"
+    },
+    "ae24a82c": {
+      "klucz": "SeeYaExcited"
+    }
+  },
+  "ElyssiaHangoutCutscene2": {
+    "00509b14": {
+      "pl": "Wózek ze słodyczami"
+    }
+  },
+  "EncylopediaEnemyItem": {
+    "5ee9606a": {
+      "pl": "Pokonano: {0}"
+    }
+  },
+  "EncylopediaMine": {
+    "1132b9e4": {
+      "pl": "Kopalnia glorytu"
+    }
+  },
+  "FishingNet": {
+    "6169eda0": {
+      "pl": "Zbierz ryby"
+    },
+    "dbfff57b": {
+      "pl": "<color=#39CCFF>Sieć rybacka</color> sama łowi ryby. Wróć później i sprawdź, co się złapało!\n\nWskazówka: <color=#39CCFF>sieci rybackie</color> mają różne rozmiary!"
+    }
+  },
+  "FishingPermit": {
+    "c33a15bc": {
+      "pl": "Nie możesz ulepszyć obory, gdy jesteś w środku!"
+    },
+    "d92474ee": {
+      "pl": "Najpierw ulepsz oborę do poziomu 1!"
+    },
+    "3679edbe": {
+      "klucz": "UI.Notifications.BarnLevel"
+    }
+  },
+  "FishingRoom": {
+    "d5453e88": {
+      "pl": "Pozostały czas: "
+    },
+    "787a3d97": {
+      "pl": "Jesteśmy na miejscu. Wyspa Północy jest przeklęta, więc nie będę tu cumować dłużej niż 5 minut... Ale ilekroć tu przypływam, zawsze łowię mnóstwo cennych ryb.[]Pospiesz się i złów, co się da, maleństwo."
+    }
+  },
+  "FloatingTextManager": {
+    "710285b8": {
+      "pl": "Unik!"
+    }
+  },
+  "Floor": {
+    "8e59a69b": {
+      "pl": "Połóż podłogę"
+    }
+  },
+  "FlyingWitchCutscene": {
+    "a904b1c2": {
+      "klucz": "ShootingStart.D1"
+    },
+    "0257ad4b": {
+      "klucz": "ShootingStar.O4"
+    },
+    "43db3889": {
+      "klucz": "ShootingStar.O3"
+    },
+    "af46839c": {
+      "klucz": "ShootingStar.O2"
+    },
+    "02085a2a": {
+      "klucz": "ShootingStar.O1"
+    },
+    "c5d1fd32": {
+      "klucz": "ShootingStar.D2"
+    }
+  },
+  "Food": {
+    "9172ab7b": {
+      "pl": "Nie możesz jeść resztek!"
+    },
+    "4b23f590": {
+      "pl": "Co godzinę: <color=#B7FFA3>"
+    },
+    "7f692eb1": {
+      "pl": " exp</color>."
+    }
+  },
+  "ForageTree": {
+    "5df96962": {
+      "pl": "Lepiej nie podkradać niczego z ogrodu Claude'a... Może gdy lepiej się poznamy, pozwoli mi zrywać u siebie owoce."
+    }
+  },
+  "ForageableChest.get_InteractionPoint": {
+    "831a9d52": {
+      "klucz": "Pick"
+    }
+  },
+  "FortifySpell": {
+    "f4321e6c": {
+      "pl": "Zwiększa obronę o 15 i przywraca 1 pkt zdrowia na sekundę"
+    },
+    "1984cebc": {
+      "pl": "Zwiększa obronę o "
+    },
+    "b3a3beb1": {
+      "pl": " i przywraca zdrowie (na sekundę: "
+    },
+    "67471448": {
+      "pl": ")"
+    }
+  },
+  "FriendsToNelvari4Cutscene": {
+    "4dcb71f5": {
+      "klucz": "NoExcited"
+    }
+  },
+  "FriendsToNelvari6Cutscene": {
+    "1aa7b1c1": {
+      "klucz": "ThanksExcited"
+    }
+  },
+  "FurnitureFestivalController": {
+    "f8e9e235": {
+      "klucz": "SeeYa"
+    }
+  },
+  "Garden": {
+    "8f0036fa": {
+      "pl": "Czy na pewno chcesz zlikwidować ten ogród? Stracisz całą zawartość."
+    }
+  },
+  "Griffon.get_InteractionPoint": {
+    "80e8f4b8": {
+      "klucz": "Griffon"
+    }
+  },
+  "GrottoDoorCutscene": {
+    "0a36cc20": {
+      "klucz": "GrottoDoor.D04"
+    }
+  },
+  "InspectToyFlashlight": {
+    "09b1798b": {
+      "pl": "Wyłącz"
+    },
+    "1154e7fb": {
+      "pl": "Włącz"
+    }
+  },
+  "ItemData": {
+    "ef32a2fc": {
+      "pl": "prawy przycisk"
+    },
+    "6034b482": {
+      "pl": "lewy przycisk"
+    }
+  },
+  "JumpRopeGameController": {
+    "1ea6384a": {
+      "pl": "Grr... całkiem nieźle wam idzie! Ale co będzie, gdy przyspieszymy?!"
+    },
+    "c8363db2": {
+      "pl": "Hura!! Szybciej, szybciej!!"
+    },
+    "afb3377d": {
+      "pl": "Szybciej? Chcecie szybciej?! Dobra! Dam wam \"szybciej\"!"
+    }
+  },
+  "KaiHangoutCutscene2": {
+    "404cba15": {
+      "klucz": "HO2.Thorian.O21a"
+    },
+    "c0d8a0cd": {
+      "klucz": "GoodnightPlayer"
+    }
+  },
+  "KarishLateNightCutscene": {
+    "ec094164": {
+      "pl": "Gdybym wiedział, że wpadniesz, to bym... No, nie wiem, co bym zrobił! Może jakieś przekąski? Lubisz surowego okonia morskiego, prawda?"
+    },
+    "613432c1": {
+      "pl": "No cóż, to niezapowiedziana wizyta."
+    },
+    "844ee79b": {
+      "pl": "Mam apetyt na coś innego..."
+    },
+    "8d16a526": {
+      "pl": "No tak, ale to zupełnie w porządku! To właśnie w tobie lubię, XX! Robisz to, na co masz ochotę. Ja muszę tylko dotrzymać ci kroku! Ale... Co cię tu w ogóle sprowadza?"
+    },
+    "8f231fc3": {
+      "pl": "Chcę tylko sprawdzić, co u ciebie, wielkoludzie. Bo mi na tobie zależy."
+    },
+    "ea2b828e": {
+      "pl": "O! Na granika, tak? Złowiłem dziś OGROMNEGO granika, tylko że zanim doniosłem go do domu, zjadł go jeszcze WIĘKSZY granik. Taki już krąg życia, no nie? Ale dość o łańcuchach pokarmowych! Co cię tu w ogóle sprowadza?"
+    },
+    "7cae19f7": {
+      "pl": "Chcę pobyć z tobą trochę sam na sam."
+    },
+    "66e185b8": {
+      "pl": "Och, to chyba było oczywiste, co? O rany, XX... Wciąż się przyzwyczajam, że znowu komuś na mnie zależy. Mam nadzieję, że nie idzie mi najgorzej, heh..."
+    },
+    "0f565dff": {
+      "pl": "Świetnie ci idzie, Karish. Naprawdę."
+    },
+    "1ddd40a9": {
+      "pl": "Zamknij się i mnie pocałuj, rekinku."
+    },
+    "e89a9300": {
+      "pl": "No, w takim razie jest coś, czego chciałbym spróbować, XX!"
+    },
+    "3ee86567": {
+      "pl": "O, tak?"
+    },
+    "5db25d42": {
+      "pl": "DOBRA!"
+    },
+    "e7f20807": {
+      "pl": "<i>Karish z zapałem cię całuje. Jest tylko jeden problem: uderza w ciebie jak fala przypływu... To się nazywa powalający pocałunek!</i>"
+    },
+    "d07064d5": {
+      "pl": "Wiesz, XX, tak sobie myślałem i... Chyba cię kocham!"
+    },
+    "887eb31f": {
+      "pl": "<i>Spędzacie z Karishem miły czas sam na sam i wspominacie swoje przygody w Brinestone. Jeśli najsilniejsze więzi wykuwają się w przeciwnościach losu, to zgodnie uznajecie, że wasza musi być najsilniejsza, jaką można sobie wyobrazić.</i>[]<i>Wszystko idzie jak po wodzie, nomen omen, dopóki Karish nie proponuje, żebyście spędzili noc na treningu. Postanawiasz się pożegnać, zanim dasz się wciągnąć w pajacyki do północy...</i>"
+    }
+  },
+  "KidCharacterCrreator": {
+    "b45263a2": {
+      "klucz": "ChooseHair"
+    },
+    "79498eaa": {
+      "klucz": "ChooseEyes"
+    },
+    "9652f7d9": {
+      "klucz": "ChooseOutfit"
+    },
+    "6dfa4893": {
+      "klucz": "ChooseFace"
+    },
+    "6c3b9cdc": {
+      "klucz": "ChooseWings"
+    },
+    "32dcb2ca": {
+      "klucz": "ChooseHead"
+    },
+    "0ea5d82a": {
+      "klucz": "ChooseTail"
+    },
+    "7dec054e": {
+      "klucz": "ChooseBody"
+    }
+  },
+  "LoadCharacterMenu": {
+    "3d60ac96": {
+      "pl": " (kopia zapasowa)?"
+    }
+  },
+  "LynnHangoutCutscene1": {
+    "4c56814f": {
+      "pl": "Jak ci idzie nauka u mistrza?"
+    },
+    "b477cc67": {
+      "pl": "Jak ci się mieszka w miasteczku?"
+    },
+    "ab0be52b": {
+      "pl": "Solon mówi, że dobrze mi idzie, ale sama nie wiem. Czasem ledwo nadążam."
+    },
+    "b256c9d4": {
+      "pl": "Chyba całkiem dobrze znam już Sun Haven, ale wciąż bardzo tęsknię za domem. Za rodziną też. Nie bardzo wiem, gdzie tu jest moje miejsce."
+    },
+    "2c222d2f": {
+      "pl": "Ważne, że w ogóle nadążasz."
+    },
+    "de1caad8": {
+      "pl": "Myślisz, że to zajęcie dla ciebie?"
+    },
+    "9645c9d6": {
+      "pl": "Moim zdaniem świetnie się tu odnajdujesz!"
+    },
+    "70158ea1": {
+      "pl": "To prawda. Powinnam częściej o tym pamiętać."
+    },
+    "117fda7d": {
+      "pl": "Jeśli sugerujesz, że powinnam zrezygnować, to od razu przestań. Nie wyobrażam sobie, że mogłabym zawieść mamę."
+    },
+    "a705859a": {
+      "pl": "Och, naprawdę? Może po prostu za dużo o tym myślę. Dzięki, XX!"
+    },
+    "b3043925": {
+      "pl": "Widać to po mnie? Och... Czy to dlatego mnie zapraszasz? Albo nie, proszę, nie odpowiadaj."
+    },
+    "5ab46fe9": {
+      "pl": "Wiesz, cieszę się, że twoja przeprowadzka wypadła tak niedługo po mojej. Dzięki temu mniej czuję się jak obca, która próbuje się dopasować.[]Prawie jakbyśmy byli w tym razem... Och, ale nie chodzi mi o takie \"razem\" razem! Nie w tym sensie![]Yyy, w każdym razie...[]No więc jak tam twoja farma?"
+    },
+    "4c37546c": {
+      "pl": "Ciężko pracuję na farmie."
+    },
+    "d55eea56": {
+      "pl": "Mam dużo zajęć poza farmą."
+    },
+    "f05dbd28": {
+      "pl": "No pewnie! Nie chcę się narzucać, ale naprawdę uwielbiam świeże warzywa."
+    },
+    "0530f34e": {
+      "pl": "O? To czym się zajmujesz?"
+    },
+    "b6dea2b9": {
+      "pl": "Przyniosę ci trochę!"
+    },
+    "ac5a3f10": {
+      "pl": "Wszystkie plony sprzedaję dla zysku."
+    },
+    "e7ecdefc": {
+      "pl": "Mam dużo zajęć w miasteczku."
+    },
+    "41fb1a9d": {
+      "pl": "Zwiedzam świat."
+    },
+    "4331532a": {
+      "pl": "Naprawdę, dla mnie? Byłoby super!"
+    },
+    "24fc2f12": {
+      "pl": "Och, jasne, oczywiście. W końcu z tego żyjesz. Rozumiem."
+    },
+    "5c941c93": {
+      "pl": "Och, Nathaniel coś o tym wspominał! Podobno robi się tu o tobie całkiem głośno.[]Bycie kimś tak znanym w miasteczku jak ty albo Nathaniel to chyba dla mnie za dużo. I tak mam już dość na głowie."
+    },
+    "e39e09cf": {
+      "pl": "Łał, ja zwiedzam tylko Sun Haven. Jeszcze nawet nie myślałam o wyprawie poza miasteczko. Szczerze mówiąc, to chyba dla mnie za dużo. I tak mam już dość na głowie."
+    },
+    "83d37de2": {
+      "pl": "Wiesz, wygląda na to, że naprawdę łatwo się tu odnajdujesz. XX, mogę cię o coś zapytać? To dość poważne, więc proszę, nie żartuj ze mnie."
+    },
+    "dc39a121": {
+      "pl": "Zasługujesz na to miejsce bardziej niż ktokolwiek inny!"
+    },
+    "26eaf526": {
+      "pl": "Mówisz to na poważnie i ze mnie nie żartujesz? Łał... Chyba naprawdę musiałam to usłyszeć. Dziękuję, XX, dobrze mieć taką przyjaźń jak nasza."
+    },
+    "c9883aec": {
+      "pl": "O rety, nigdy nie wiem, co powiedzieć, gdy słyszę od ciebie takie miłe rzeczy![]Było fajnie, XX. Dzięki za zaproszenie."
+    },
+    "915336fb": {
+      "klucz": "HO1.Lynn.Block01.Opener"
+    },
+    "ce5a4946": {
+      "klucz": "RNPC.Lynn.Cycle07.O2b"
+    },
+    "56824f6b": {
+      "klucz": "HO1.Lynn.Block05.O1"
+    },
+    "bbff7b98": {
+      "klucz": "GardenFest.Invite.O1A"
+    },
+    "dfb1cac2": {
+      "klucz": "HO1.Lynn.Block06.Opener"
+    },
+    "2c335ed1": {
+      "klucz": "HO1.Lynn.Block06.O1"
+    },
+    "fa9cb14f": {
+      "klucz": "HO1.Lynn.Block06.R1"
+    },
+    "29664ad7": {
+      "klucz": "HO1.Lynn.Block07.Opener"
+    },
+    "4b3ebf58": {
+      "klucz": "HO1.Lynn.Block07.O1"
+    },
+    "28f403bc": {
+      "klucz": "HO1.Lynn.Block07.O2"
+    },
+    "b927502e": {
+      "klucz": "HO1.Lynn.Block07.R1"
+    }
+  },
+  "MailboxDemoKit": {
+    "03b25bed": {
+      "klucz": "Okay"
+    }
+  },
+  "MainMenuPopups": {
+    "6a7d6a38": {
+      "pl": "Uwaga!"
+    },
+    "5a4220dd": {
+      "pl": "To nowa wersja Sun Haven. Zanim zaczniesz grę, <b>wyłącz lub zaktualizuj mody</b>!\n\n<align=center>Zmiana wersji: "
+    }
+  },
+  "ManaInfusable": {
+    "85191866": {
+      "klucz": "UI.Notifications.CantInfuse"
+    }
+  },
+  "ManaInfusable.get_InteractionPoint": {
+    "9bc775bc": {
+      "klucz": "Infuse"
+    }
+  },
+  "Map": {
+    "bcfb3448": {
+      "pl": "Oddaj zadanie: "
+    },
+    "086a519f": {
+      "pl": ". Miejsce: "
+    }
+  },
+  "MarriageOvernightCutscene": {
+    "b8baa290": {
+      "klucz": "MarriageOvernight.O1A"
+    },
+    "e69d2d13": {
+      "klucz": "MarriageOvernight.O1B"
+    }
+  },
+  "MiyeonHangoutCutscene1": {
+    "08a70054": {
+      "klucz": "YeahTrailOff"
+    }
+  },
+  "NPC.get_InteractionPoint": {
+    "449f5a77": {
+      "klucz": "Talk"
+    }
+  },
+  "NelvariTree.get_InteractionPoint": {
+    "e0723a86": {
+      "klucz": "Inspect"
+    }
+  },
+  "NelvariWorkshop": {
+    "11c8f13b": {
+      "pl": "Czy na pewno chcesz zburzyć ten warsztat? Stracisz całą zawartość i wszystkie ulepszenia warsztatu."
+    }
+  },
+  "NetworkGamePlayer": {
+    "264971f7": {
+      "pl": "ono!"
+    }
+  },
+  "NetworkWorld": {
+    "6c4ea675": {
+      "pl": "Ktoś rozpoczął walkę ze Szlamowym Bossem.\nChcesz dołączyć?"
+    },
+    "cda9ffc3": {
+      "pl": "Ktoś rozpoczął walkę na arenie.\nChcesz dołączyć?"
+    }
+  },
+  "NewJourneyToWithergate14Cutscene6": {
+    "7962272c": {
+      "klucz": "FromWithergate"
+    },
+    "f51bead4": {
+      "klucz": "Thanks"
+    }
+  },
+  "NewJourneyToWithergate18Cutscene8": {
+    "5de30ee4": {
+      "klucz": "BeFine"
+    }
+  },
+  "NivarasLessonCommonalityCutscene5": {
+    "4dcb71f5": {
+      "klucz": "NoExcited"
+    },
+    "fae1cd1b": {
+      "klucz": "WhyNot"
+    },
+    "03827b84": {
+      "klucz": "HowDoIDoThat"
+    }
+  },
+  "NivarasLessonGrowthCutscene3": {
+    "4cfd2982": {
+      "klucz": "DontMentionItPeriod"
+    }
+  },
+  "NivarasLessonPerspectiveCutscene1": {
+    "7f0271ea": {
+      "klucz": "IUnderstand"
+    }
+  },
+  "NotificationStack": {
+    "c0ded9b1": {
+      "pl": "x nowy przepis!"
+    },
+    "09004ce9": {
+      "pl": "Nowy przepis: "
+    }
+  },
+  "OpenKidCharacterCreator": {
+    "6f8fee16": {
+      "klucz": "CustomizeKidMessage"
+    },
+    "8f8d16b3": {
+      "klucz": "CustomizeKid"
+    }
+  },
+  "PatchNotesHandler": {
+    "8c72403e": {
+      "pl": "Wersja "
+    },
+    "eab8de69": {
+      "pl": " - lista zmian"
+    }
+  },
+  "PeaceWithWithergate4Cutscene": {
+    "8408033c": {
+      "pl": "Powiedz mi więc, XX. "
+    }
+  },
+  "PetStand": {
+    "449f5a77": {
+      "klucz": "Talk"
+    },
+    "7dc56795": {
+      "pl": "Ten zwierzak jest już odblokowany: "
+    },
+    "cffcb314": {
+      "pl": "Chcesz kupić tego zwierzaka ("
+    },
+    "ccb2f8fb": {
+      "pl": ") za "
+    },
+    "a0ee5938": {
+      "pl": " monet?"
+    },
+    "5f9a2b79": {
+      "pl": "Tak."
+    },
+    "38178a20": {
+      "pl": "Nie."
+    }
+  },
+  "Pickaxe": {
+    "03b25bed": {
+      "klucz": "Okay"
+    }
+  },
+  "Player": {
+    "3162d4c5": {
+      "pl": "Zwiększa szybkość ruchu o "
+    },
+    "00c0e8af": {
+      "pl": "%, z czasem coraz słabiej"
+    },
+    "4b23f590": {
+      "pl": "Co godzinę: <color=#B7FFA3>"
+    },
+    "8702243b": {
+      "pl": " exp</color>. Premia do szybkości ruchu: <color=#B7FFA3>"
+    }
+  },
+  "PlayerHouse": {
+    "55ecb2f7": {
+      "pl": "Czy na pewno chcesz zburzyć ten dom? Stracisz całą zawartość i wszystkie ulepszenia domu."
+    },
+    "72c48160": {
+      "pl": "Twój dom ma już ten poziom ulepszenia!"
+    },
+    "2853c610": {
+      "pl": "Najpierw ulepsz dom do poziomu 2!"
+    },
+    "ab885a68": {
+      "pl": "Nie można ulepszyć domu, gdy w środku są zwierzęta!"
+    }
+  },
+  "Present": {
+    "ed077f3d": {
+      "klucz": "Open"
+    },
+    "d8262730": {
+      "pl": "Otrzymujesz <color=#39CCFF>miedzianą siekierę</color> i <color=#39CCFF>miedziany kilof</color>!"
+    }
+  },
+  "ProfessionEXPBars": {
+    "619683f9": {
+      "klucz": "Lv"
+    }
+  },
+  "QuestDialogueOverride": {
+    "f51bead4": {
+      "klucz": "Thanks"
+    },
+    "ae24a82c": {
+      "klucz": "SeeYaExcited"
+    }
+  },
+  "QuestPlaceable": {
+    "e80a63a6": {
+      "klucz": "PlaceJunFlower"
+    }
+  },
+  "RepairedDogHouseFinalCutscene": {
+    "6fdb1085": {
+      "klucz": "SunHavenDogUnlocked.D1"
+    },
+    "c207ed9b": {
+      "klucz": "SunHavenDogUnlocked.D2"
+    },
+    "e7962813": {
+      "klucz": "SunHavenDogUnlocked.R2a"
+    },
+    "7ce1a333": {
+      "klucz": "SunHavenDogUnlocked.R2b"
+    },
+    "a72e6f70": {
+      "klucz": "SunHavenDogUnlocked.D3"
+    },
+    "298014ed": {
+      "klucz": "SunHavenDogUnlocked.R3"
+    },
+    "78970d5d": {
+      "klucz": "SunHavenDogUnlocked.D4"
+    },
+    "483f0c69": {
+      "klucz": "SunHavenDogUnlocked.D5"
+    },
+    "829d0974": {
+      "klucz": "SunHavenDogUnlocked.D6"
+    },
+    "e039fc2f": {
+      "klucz": "SunHavenDogUnlocked.D7"
+    },
+    "317ae36e": {
+      "klucz": "SunHavenDogUnlocked.D8"
+    },
+    "d7dec529": {
+      "klucz": "SunHavenDogUnlocked.R8"
+    }
+  },
+  "RockBreaker": {
+    "627ca0a9": {
+      "pl": "Potrzeba 10 kamieni"
+    }
+  },
+  "RotateCanvas": {
+    "5b9f5146": {
+      "pl": "Naciśnij "
+    },
+    "08014073": {
+      "pl": ", aby obrócić"
+    }
+  },
+  "SavePanel": {
+    "2fcbf37a": {
+      "pl": "{0} {1}, rok {2}"
+    }
+  },
+  "ScenePortalManager": {
+    "865bea80": {
+      "pl": "Wczytywanie scen"
+    },
+    "7c534794": {
+      "klucz": "LoadingWorld"
+    },
+    "58953cef": {
+      "klucz": "LoadingWorldFromHost"
+    }
+  },
+  "ScenePortalSpot": {
+    "1d7bd807": {
+      "pl": "Otwarte od "
+    },
+    "fca87e76": {
+      "pl": " AM do "
+    },
+    "c6c74eeb": {
+      "pl": " PM."
+    },
+    "7df8d3c0": {
+      "klucz": "UI.Notifications.ClosedShop"
+    },
+    "5179dad0": {
+      "klucz": "TheGreatSmithery.O11"
+    }
+  },
+  "Seeds": {
+    "0313a5f9": {
+      "pl": "Tej rośliny nie można teraz sadzić. Pora roku: "
+    },
+    "2a000b89": {
+      "pl": "Limit roślin na tę chwilę: "
+    },
+    "f6a5ea77": {
+      "pl": "! Postaw więcej strachów na wróble albo ulepsz dom."
+    },
+    "8f133cec": {
+      "klucz": "UI.Notifications.CantPlant.Tile"
+    }
+  },
+  "Shed": {
+    "3ff87dea": {
+      "pl": "Czy na pewno chcesz zburzyć tę szopę? Stracisz całą zawartość i wszystkie ulepszenia szopy."
+    }
+  },
+  "SkillNode": {
+    "64cfc3a8": {
+      "pl": "prawy przycisk myszy"
+    },
+    "21d5138c": {
+      "pl": "\n (Umiejętność wspólna w trybie wieloosobowym)"
+    },
+    "f87ce55c": {
+      "pl": "\n (Ktoś inny ma już w niej punkty: "
+    },
+    "d9b59469": {
+      "pl": ")"
+    }
+  },
+  "SkillPotion": {
+    "20595c51": {
+      "pl": " - punkt umiejętności!"
+    }
+  },
+  "SkillTree": {
+    "7807a6cf": {
+      "pl": "Punkty do wydania w tym drzewku, by odblokować ten poziom: <color=#9EFF5D>"
+    },
+    "e58877d0": {
+      "pl": "</color>."
+    }
+  },
+  "SnowFestivalInviteCutscene": {
+    "d7662dcc": {
+      "pl": "Dzięki, Emmett!"
+    }
+  },
+  "SpellSelectionHandler": {
+    "6d00f92a": {
+      "pl": "\n\n <style=\"KeyPress\">Kliknij</style> "
+    },
+    "4739b5c6": {
+      "pl": " <style=\"KeyPress\">kliknij</style> "
+    }
+  },
+  "SpellUseItem": {
+    "d56d36e1": {
+      "pl": "Za mało many."
+    }
+  },
+  "StatTome": {
+    "35481440": {
+      "pl": "Księga zadziałała!"
+    },
+    "8eb55ff7": {
+      "pl": " zdrowia!"
+    },
+    "837c88f2": {
+      "pl": " many!"
+    }
+  },
+  "SunHavenDog": {
+    "af77d461": {
+      "pl": "<i>Ten pies jest chyba bezpański. Pod wyliniałą skórą widać mu żebra.</i>"
+    },
+    "9b010431": {
+      "pl": "(-1  <sprite=\"icon_meat\" index=0>) Podaj mięso."
+    },
+    "5472a44a": {
+      "klucz": "SHDog.Feeding.DogGrowls"
+    },
+    "6b5ffe8d": {
+      "klucz": "SHDog.StrayDog"
+    },
+    "f0bffc63": {
+      "klucz": "SHDog.Feeding.Pet"
+    },
+    "ae24a82c": {
+      "klucz": "SeeYaExcited"
+    }
+  },
+  "Tree.get_InteractionPoint": {
+    "831a9d52": {
+      "klucz": "Pick"
+    }
+  },
+  "Turtle.get_InteractionPoint": {
+    "5171ce30": {
+      "pl": "Żółw"
+    }
+  },
+  "UnderwaterTavernQuestManager": {
+    "aac7977f": {
+      "pl": "Czego chcesz, lądowcu? Nie widzisz, że jestem zajęta?"
+    }
+  },
+  "VendingMachine": {
+    "ae24a82c": {
+      "klucz": "SeeYaExcited"
+    }
+  },
+  "ViviHangout1Cutscene": {
+    "4fee24a4": {
+      "klucz": "YeahMustBeIt"
+    }
+  },
+  "Wall": {
+    "9d5c62ab": {
+      "pl": "Połóż tapetę"
+    }
+  },
+  "Warehouse": {
+    "168f08dc": {
+      "pl": "Czy na pewno chcesz zburzyć ten magazyn? Stracisz całą zawartość."
+    }
+  },
+  "WinterFestivalController": {
+    "f8e9e235": {
+      "klucz": "SeeYa"
+    }
+  },
+  "WitherballHiddenDonovan": {
+    "3680670a": {
+      "klucz": "Witherball.Donovan.Cutscene.D15"
+    },
+    "a17a8814": {
+      "klucz": "Witherball.Donovan.Cutscene.D16"
+    },
+    "944051b3": {
+      "klucz": "Witherball.Donovan.Cutscene.D17"
+    }
+  },
+  "WitherballKingMinos": {
+    "1df55f57": {
+      "pl": "Och, nie daj się zwieść. Mój gniew jest taki, jakiego nikt twojego niskiego stanu nigdy nie pojmie. Ale mój syn wciąż musi się paru rzeczy nauczyć.[]...Na przykład tego, jak ukrywać kipiącą wściekłość. Dowiem się, kto ukradł koronę, i <i>srogo za to zapłaci</i>."
+    }
+  },
+  "WithergateWorkshop": {
+    "11c8f13b": {
+      "pl": "Czy na pewno chcesz zburzyć ten warsztat? Stracisz całą zawartość i wszystkie ulepszenia warsztatu."
+    }
+  },
+  "Workshop": {
+    "11c8f13b": {
+      "pl": "Czy na pewno chcesz zburzyć ten warsztat? Stracisz całą zawartość i wszystkie ulepszenia warsztatu."
+    }
+  },
+  "XylaLateNightCutscene": {
+    "b525b42d": {
+      "pl": "Co? Chce ci się pić? "
+    }
+  },
+  "ZariaLateNightCutscene": {
+    "3325d925": {
+      "pl": "Przychodzisz tu. Żeby spędzić czas. Ze mną?"
+    },
+    "747a069b": {
+      "pl": "Tak! Ruszajmy na super korsarską przygodę!"
+    },
+    "501e0e5a": {
+      "pl": "XX, wróć lepiej do oddychania powietrzem. Z twoją głową zdecydowanie jest coś nie tak."
+    },
+    "92d7184a": {
+      "pl": "Może to brak tlenu, a może po prostu ty. Jakie to ma znaczenie?"
+    },
+    "d5334e5f": {
+      "pl": "Heh. No cóż, takie, że brak tlenu oznacza uszkodzenie mózgu. Tak czy inaczej, zbliżać się do mnie... To dla ciebie za głęboka woda."
+    },
+    "97a5ac13": {
+      "pl": "Widzisz? Przecież wiem, że ci na mnie zależy."
+    },
+    "49397572": {
+      "pl": "Nie ruszam na \"super korsarskie przygody\", a nawet gdyby, to nie z <i>tobą</i> u boku."
+    },
+    "68e96f56": {
+      "pl": "Co jest? Boisz się, że lepiej się nadaję do korsarstwa niż ty?"
+    },
+    "2ce285b8": {
+      "pl": "To OSTATNIA rzecz, jaką KIEDYKOLWIEK bym się przejmowała. Więc odpowiadając na twoje pytanie: nie, nie boję się, że w czymkolwiek mnie prześcigniesz.[]...Uch. Szczerze? Po prostu nie chcę, żeby coś ci się stało. Dlatego."
+    },
+    "47019757": {
+      "pl": "XX, ty głuptasie... To... To coś <i>gorszego</i>."
+    },
+    "bfe3aa62": {
+      "pl": "Gorszego? Jak to? Dlaczego?"
+    },
+    "98cd90b8": {
+      "pl": "<i>Zaria burczy z rezygnacją i przyciska usta do twoich ust. Z początku wydaje się, że miał to być tylko szybki całus, ale mija kilka długich chwil, zanim się odsuwa... Policzki ma ciemnoniebieskie.</i>"
+    },
+    "20227535": {
+      "pl": "Dlatego, głuptasie. Bo... Bo się w tobie zakochałam."
+    },
+    "1ab74433": {
+      "pl": "<i>Zaria szybko odzyskuje panowanie nad sobą i najlepiej jak umie gra nonszalancką gospodynię... ale między wami zdecydowanie coś się zmienia. Masz wrażenie, że próbuje ukryć spore zakłopotanie.</i>[]<i>Prosisz Zarię, żeby opowiedziała ci o swoich korsarskich przygodach, ale ona kieruje rozmowę na ciebie. Opowiadasz jej o życiu w Wielkim Mieście i o przeprowadzce do Sun Haven... Aż w końcu zauważacie, jak bardzo zrobiło się późno. Żegnasz się i wychodzisz.</i>"
+    },
+    "644e298d": {
+      "klucz": "NewTrainIntro.O55A"
+    }
+  }
+}

@@ -38,7 +38,7 @@ Stan na 2 stycznia 2027 r. dla wersji 3.1.3b. Liczymy każdy identyfikator tylko
 
 Gotowe są główna fabuła, zadania, poczta, menu i mapa, sklep z dodatkami, wszystkie przedmioty z opisami oraz teksty świata: festiwale, książki, muzeum i rozmowy z mieszkańcami tła. Gotowe są też dialogi wszystkich 25 postaci, z którymi można się związać, razem ze wspólnymi wyjściami i nocnymi scenami. Gotowe są też rozmowy wszystkich pozostałych mieszkańców i nazwy wyświetlane nad dialogami. Poprawiamy też układ książek, w których gra rozciąga odstępy między słowami.
 
-W grze trzeba jeszcze sprawdzić m.in. rozmowy z mieszkańcami od Arnolda do Lyry, dialogi podczas świąt, sklep z dodatkami, wspólne wyjścia, ślub, nocne sceny i okno dodatkowej nagrody. Niektóre angielskie kwestie są zapisane bezpośrednio w kodzie gry i wymagają osobnego rozwiązania.
+W grze trzeba jeszcze sprawdzić m.in. rozmowy z mieszkańcami od Arnolda do Lyry, dialogi podczas świąt, sklep z dodatkami, wspólne wyjścia, ślub, nocne sceny i okno dodatkowej nagrody. Około 300 angielskich kwestii i powiadomień było zapisanych w kodzie gry, a nie w pliku językowym. Mają już polskie wersje, ale podmianę kodu trzeba jeszcze sprawdzić w grze.
 <!-- status:end -->
 
 [Ostatnie zmiany](https://github.com/dajkrem/spolszczenie-sun-haven/commits/main/) · [Otwarte PR-y](https://github.com/dajkrem/spolszczenie-sun-haven/pulls) · [Podział pracy](https://github.com/dajkrem/spolszczenie-sun-haven/issues/25) · [Plan testów](https://github.com/dajkrem/spolszczenie-sun-haven/issues/8)
