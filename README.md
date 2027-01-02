@@ -7,19 +7,19 @@ Poprawiamy polską wersję [Sun Haven](https://store.steampowered.com/app/143286
 <!-- status:start -->
 ## Postęp prac
 
-**43 178 z 48 156 unikalnych wpisów (89,7%)** jest już na gałęzi `main`. Do opracowania pozostaje 4978 wpisów.
+**45 407 z 48 156 unikalnych wpisów (94,3%)** jest już na gałęzi `main`. Do opracowania pozostaje 2749 wpisów.
 
-Stan na 1 stycznia 2027 r. dla wersji 3.1.3b. Liczymy każdy identyfikator tylko raz. Krótka nazwa i długi dialog mają tę samą wagę. Licznik obejmuje teksty dodane do projektu, także te, które czekają na test w grze.
+Stan na 2 stycznia 2027 r. dla wersji 3.1.3b. Liczymy każdy identyfikator tylko raz. Krótka nazwa i długi dialog mają tę samą wagę. Licznik obejmuje teksty dodane do projektu, także te, które czekają na test w grze.
 
 | Dział w repozytorium | Wpisy na `main` |
 |---|---:|
 | [Przedmioty](tlumaczenie/przedmioty/) | 15 405 |
-| [Dialogi](tlumaczenie/dialogi/) | 10 321 |
+| [Dialogi](tlumaczenie/dialogi/) | 12 268 |
 | [Fabuła](tlumaczenie/fabula/) | 7 562 |
 | [Świat](tlumaczenie/swiat/) | 3 829 |
 | [Zadania](tlumaczenie/zadania/) | 2 864 |
 | [Interfejs](tlumaczenie/interfejs/) | 2 183 |
-| [Postacie](tlumaczenie/postacie/) | 781 |
+| [Postacie](tlumaczenie/postacie/) | 1 063 |
 | [Poczta](tlumaczenie/poczta/) | 233 |
 
 ## Co już sprawdziliśmy
@@ -27,15 +27,16 @@ Stan na 1 stycznia 2027 r. dla wersji 3.1.3b. Liczymy każdy identyfikator tylko
 - [Menu, umiejętności, mapa, poczta i rozmowy z Lynn](https://github.com/dajkrem/spolszczenie-sun-haven/issues/12)
 - [Dziennik zadań, tablica ogłoszeń, podróż pociągiem i kreator postaci](https://github.com/dajkrem/spolszczenie-sun-haven/issues/20)
 - [Nel’Vari, Withergate i zakończenie gry](https://github.com/dajkrem/spolszczenie-sun-haven/issues/31) — sprawdzone sceny finału mieszczą się w oknach. Raport zawiera spoilery.
-- [Wybrane rozmowy z Minosem i Dynusem oraz zakładki menu](https://github.com/dajkrem/spolszczenie-sun-haven/issues/57) — teksty sprawdzonych scen mieszczą się w oknach. W grze widać jeszcze błędne nazwy niektórych postaci.
-- [Mroczne wody i mapa Wielkiego Miasta](https://github.com/dajkrem/spolszczenie-sun-haven/issues/57#issuecomment-8292392436) — w jednej ze scen sprawdziliśmy pełną ścieżkę odpowiedzi. W oknie zadań gra ucina końcówkę licznika dni.
+- [Wybrane rozmowy z Minosem i Dynusem oraz zakładki menu](https://github.com/dajkrem/spolszczenie-sun-haven/issues/57) — teksty sprawdzonych scen mieszczą się w oknach. Błędne nazwy niektórych postaci są już poprawione i czekają na ponowny test.
+- [Mroczne wody i mapa Wielkiego Miasta](https://github.com/dajkrem/spolszczenie-sun-haven/issues/57#issuecomment-8292392436) — w jednej ze scen sprawdziliśmy pełną ścieżkę odpowiedzi. W oknie zadań gra ucinała końcówkę licznika dni. Krótszy licznik mieści się już przy sprawdzonej krótkiej nazwie.
 - [Początek gry na nowej postaci](https://github.com/dajkrem/spolszczenie-sun-haven/issues/63) — sprawdziliśmy wprowadzenie, pierwsze samouczki, dwa sklepy i książkę w bibliotece. W części rozmów mieszkańcy używają niewłaściwych form gramatycznych.
+- [Ślub z Lynn, Festiwal Ogrodów, omdlenie i książki](https://github.com/dajkrem/spolszczenie-sun-haven/issues/65) — teksty ślubu i sprawdzonych scen mieszczą się w oknach. Książki wymagają zmiany układu.
 
 [Automatyczny test](https://github.com/dajkrem/spolszczenie-sun-haven/issues/57#issuecomment-8291775873) porównał z oryginałem 50 045 tekstów gry, w tym także starsze tłumaczenia spoza projektu. W naszych wpisach nie wykrył nowych błędów. Układ napisów i działanie okien sprawdzamy osobno w grze.
 
 ## Nad czym pracujemy
 
-Gotowe są główna fabuła, zadania, poczta, menu i mapa, sklep z dodatkami, wszystkie przedmioty z opisami oraz teksty świata: festiwale, książki, muzeum i rozmowy z mieszkańcami tła. Gotowe są też dialogi wszystkich 25 postaci, z którymi można się związać, razem ze wspólnymi wyjściami i nocnymi scenami. Do przetłumaczenia zostały rozmowy z pozostałymi mieszkańcami. Poprawiamy też nazwy wyświetlane nad dialogami.
+Gotowe są główna fabuła, zadania, poczta, menu i mapa, sklep z dodatkami, wszystkie przedmioty z opisami oraz teksty świata: festiwale, książki, muzeum i rozmowy z mieszkańcami tła. Gotowe są też dialogi wszystkich 25 postaci, z którymi można się związać, razem ze wspólnymi wyjściami i nocnymi scenami. Z pozostałych mieszkańców gotowe są rozmowy od Alberta do Arianelli i od Mae do Zuri oraz wszystkie nazwy wyświetlane nad dialogami. Do przetłumaczenia zostały rozmowy od Arnolda do Lyry. Poprawiamy też układ książek, w których gra rozciąga odstępy między słowami.
 
 W grze trzeba jeszcze sprawdzić m.in. dialogi podczas świąt, sklep z dodatkami, wspólne wyjścia, ślub, nocne sceny i okno dodatkowej nagrody. Niektóre angielskie kwestie są zapisane bezpośrednio w kodzie gry i wymagają osobnego rozwiązania.
 <!-- status:end -->
