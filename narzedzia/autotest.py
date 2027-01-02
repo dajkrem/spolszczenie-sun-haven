@@ -25,7 +25,7 @@ def krotko(x,n=150): x=x.replace('\n','/'); return x[:n]+('…' if len(x)>n else
 odw=collections.defaultdict(list); sl=collections.defaultdict(lambda: collections.defaultdict(list))
 for g in pl:
   for k,p in pl[g].items():
-    e=en[g].get(k); p=s.bez_wyrownania(k,p)
+    e=en[g].get(k); p=s.bez_ukladu(k,p)
     if not e or not e.strip(): continue
     z='repo' if k in tl else 'stare'; c=czysty(p).strip(); ce=czysty(e).strip()
     if not c and ce: dodaj('1 puste',k,ce[:80]); continue

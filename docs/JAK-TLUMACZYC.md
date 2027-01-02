@@ -106,7 +106,6 @@ Kolumna `obecny_polski` w eksporcie pomaga zrozumieć kontekst, ale nie warto je
 
 - złe znaczenie: `Special Swing` to tam „Specjalna huśtawka”,
 - zgubione lub puste znaczniki, na przykład `<color=#39CCFF></color>`,
-- brak `<align="left">…</align>` wokół strony książki (gra justuje tekst i rozciąga słowa, zobacz #65),
 - rodzaj męski u kobiet i zwroty w rodzaju męskim do gracza,
 - mieszanie angielskich i polskich nazw tego samego przedmiotu,
 - powielone wpisy: wszystkie odcienie skóry nazywają się „Odcień skóry 1”.
