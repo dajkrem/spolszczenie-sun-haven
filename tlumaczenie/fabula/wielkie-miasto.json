@@ -709,11 +709,11 @@
   },
   "HitTheCity.D08": {
     "en": "033dbfc8",
-    "pl": "Ale przecież pochodzisz z Great City, więc dobrze to wiesz, prawda?"
+    "pl": "Ale przecież pochodzisz z Wielkiego Miasta, więc dobrze to wiesz, prawda?"
   },
   "HitTheCity.O08": {
     "en": "7979d3b0",
-    "pl": "Zaraz, skąd wiesz, że pochodzę z Great City?!"
+    "pl": "Zaraz, skąd wiesz, że pochodzę z Wielkiego Miasta?!"
   },
   "HitTheCity.D09": {
     "en": "71aefe49",
@@ -821,7 +821,7 @@
   },
   "FarmerOrDetective.D08": {
     "en": "6f66057d",
-    "pl": "Przepraszam, jeśli nie zrobiłam na tobie dobrego wrażenia. Jestem magiem z Zakonu Magów. Zakon Magów często współpracuje z Zakonem Kustoszy i pomaga opisywać, przechowywać i chronić jego artefakty."
+    "pl": "Przepraszam, jeśli nie zrobiłam na tobie dobrego wrażenia. Jestem czarodziejką z Zakonu Magów. Zakon Magów często współpracuje z Zakonem Kustoszy i pomaga opisywać, przechowywać i chronić jego artefakty."
   },
   "FarmerOrDetective.O08": {
     "en": "e95bf3b5",
@@ -837,7 +837,7 @@
   },
   "FarmerOrDetective.D10": {
     "en": "4973b4d5",
-    "pl": "Jestem magiem Zakonu Magów, którym zarządza Arcyrada, a tej przewodzi Arcymistrzyni.[]Płaci mi Zakon Kustoszy, któremu przewodzi Wielki Kustosz, żebym odnalazła skradzione artefakty i zwróciła je Wielkiemu Towarzystwu Muzeów i Zapisków Historycznych, którym, jak pamiętasz, zarządza Zakon Kustoszy. Proste, prawda?"
+    "pl": "Jestem czarodziejką Zakonu Magów, którym zarządza Arcyrada, a tej przewodzi Arcymistrzyni.[]Płaci mi Zakon Kustoszy, któremu przewodzi Wielki Kustosz, żebym odnalazła skradzione artefakty i zwróciła je Wielkiemu Towarzystwu Muzeów i Zapisków Historycznych, którym, jak pamiętasz, zarządza Zakon Kustoszy. Proste, prawda?"
   },
   "FarmerOrDetective.O10": {
     "en": "398581dd",
@@ -845,11 +845,11 @@
   },
   "FarmerOrDetective.D11": {
     "en": "2f7a9856",
-    "pl": "Najpierw wyjaśnię, dlaczego tę sprawę powierzono właśnie mnie. Jestem magiem o szczególnym talencie. Są magowie ognia i magowie powietrza, a ja jestem magiem <i>czasu</i>."
+    "pl": "Najpierw wyjaśnię, dlaczego tę sprawę powierzono właśnie mnie. Jestem czarodziejką o szczególnym talencie. Są magowie ognia i magowie powietrza, a ja jestem Magiem <i>Czasu</i>."
   },
   "FarmerOrDetective.O11": {
     "en": "cc81bf26",
-    "pl": "Magiem czasu?"
+    "pl": "Magiem Czasu?"
   },
   "FarmerOrDetective.D12": {
     "en": "ea2bd1ae",
@@ -1025,7 +1025,7 @@
   },
   "TheCaseContinues.D04": {
     "en": "a8726ccc",
-    "pl": "Oba zakony, magów i kustoszy, to dwa z pięciu filarów władzy Great City. Zawsze toczą ze sobą małostkową rywalizację i walkę o wpływy, zwłaszcza gdy jeden zakon potrzebuje pomocy drugiego."
+    "pl": "Oba zakony, magów i kustoszy, to dwa z pięciu filarów władzy Wielkiego Miasta. Zawsze toczą ze sobą małostkową rywalizację i walkę o wpływy, zwłaszcza gdy jeden zakon potrzebuje pomocy drugiego."
   },
   "TheCaseContinues.O04": {
     "en": "000b621c",
@@ -1053,7 +1053,7 @@
   },
   "TheCaseContinues.D07": {
     "en": "ba70f945",
-    "pl": "Owszem. Chyba przespaceruję się do <color=#3969ff>Kawy na Placu</color> za rogiem i kupię sobie coś do picia."
+    "pl": "Owszem. Chyba przespaceruję się do <color=#3969ff>Kawiarni na Placu</color> za rogiem i kupię sobie coś do picia."
   },
   "TheCaseContinues.O07a": {
     "en": "e524eb73",
@@ -1173,7 +1173,7 @@
   },
   "ThoriansVault.D01": {
     "en": "00cdf59f",
-    "pl": "Hejka! Chcesz wejść do komnaty profesora Thoriana w Miriadzie?"
+    "pl": "Hejka! Chcesz wejść do komnaty profesora Thoriana w Myriad?"
   },
   "ThoriansVault.O01a": {
     "en": "212ee8e0",
@@ -1181,7 +1181,7 @@
   },
   "ThoriansVault.O01b": {
     "en": "3a919313",
-    "pl": "Co to, u licha, jest Miriada?"
+    "pl": "Co to, u licha, jest Myriad?"
   },
   "ThoriansVault.D02": {
     "en": "758cb3f1",
@@ -1189,7 +1189,7 @@
   },
   "ThoriansVault.D03": {
     "en": "ee7aeb87",
-    "pl": "To jedno z najwspanialszych osiągnięć w dziejach magii! Magia portali już sama w sobie jest bardzo przydatna, ale Miriada wznosi ją na nowy poziom![]Jakieś trzysta lat temu Arcymistrz Dorian, zanim jeszcze został Arcymistrzem, stworzył Miriadę podczas swojej próby na Arcymaga. Niedługo potem wybrano go na Arcymistrza, przywódcę Arcymagów![]Miriada przechowuje pojedyncze pomieszczenia wewnątrz portali, a wszystkie te portale są połączone w sieć, która mieści się w jednym maleńkim pokoiku Wieży Magów.[]Efekt to tysiące, tysiące komnat, które dzięki portalom zajmują bez przerwy dokładnie to samo miejsce!"
+    "pl": "To jedno z najwspanialszych osiągnięć w dziejach magii! Magia portali już sama w sobie jest bardzo przydatna, ale Myriad wznosi ją na nowy poziom![]Jakieś trzysta lat temu Arcymistrz Dorian, zanim jeszcze został Arcymistrzem, stworzył Myriad podczas swojej próby na Arcymaga. Niedługo potem wybrano go na Arcymistrza, przywódcę Arcymagów![]Myriad przechowuje pojedyncze pomieszczenia wewnątrz portali, a wszystkie te portale są połączone w sieć, która mieści się w jednym maleńkim pokoiku Wieży Magów.[]Efekt to tysiące, tysiące komnat, które dzięki portalom zajmują bez przerwy dokładnie to samo miejsce!"
   },
   "ThoriansVault.D04": {
     "en": "205eeaa9",
@@ -1205,7 +1205,7 @@
   },
   "ThoriansVault.D06": {
     "en": "7daffd58",
-    "pl": "Witaj w Miriadzie!"
+    "pl": "Witaj w Myriad!"
   },
   "ThoriansVault.O06": {
     "en": "5e7f86ad",
@@ -1213,7 +1213,7 @@
   },
   "ThoriansVault.D07": {
     "en": "d6fa012d",
-    "pl": "Pamiętaj, to Miriada. Komnata, którą widzisz, to tylko jedna z <i>tysięcy</i>, które zajmują to samo miejsce.[]Ale o cudownej naturze portali porozmawiamy później. Musimy przejść do rzeczy.[]Tak jak wcześniej pokażę ci wizję. Będzie się trochę różnić od tego, co widzisz w skarbcu Thoriana. Musisz doprowadzić skarbiec do takiego stanu jak w wizji, usuwając anomalie."
+    "pl": "Pamiętaj, to Myriad. Komnata, którą widzisz, to tylko jedna z <i>tysięcy</i>, które zajmują to samo miejsce.[]Ale o cudownej naturze portali porozmawiamy później. Musimy przejść do rzeczy.[]Tak jak wcześniej pokażę ci wizję. Będzie się trochę różnić od tego, co widzisz w skarbcu Thoriana. Musisz doprowadzić skarbiec do takiego stanu jak w wizji, usuwając anomalie."
   },
   "ThoriansVault.O07": {
     "en": "77e3c278",
@@ -1225,7 +1225,7 @@
   },
   "ThoriansVault.D09": {
     "en": "bc5d9481",
-    "pl": "Chcesz jeszcze raz zobaczyć moją wizję, XX? Jeśli musisz wyjść, porozmawiaj z maginią Cristus."
+    "pl": "Chcesz jeszcze raz zobaczyć moją wizję, XX? Jeśli musisz wyjść, porozmawiaj z czarodziejką Cristus."
   },
   "ThoriansVault.D10": {
     "en": "22304ce4",
@@ -1233,7 +1233,7 @@
   },
   "ThoriansVault.O10a": {
     "en": "46e1fb92",
-    "pl": "Chcę na razie opuścić Miriadę."
+    "pl": "Chcę na razie opuścić Myriad."
   },
   "ThoriansVault.O10b": {
     "en": "c13bb57e",
@@ -1437,7 +1437,7 @@
   },
   "TheFinalScene.D27": {
     "en": "84f2e401",
-    "pl": "...Nie oczekuję, że wybaczysz mi od razu, a może i kiedykolwiek. Ale musisz wiedzieć, że bez ciebie nie udałoby się przerwać kradzieży Thoriana.[]To tobie Great City zawdzięcza spokój i bezpieczeństwo mieszkańców. Takich jak ty nazywa się bohaterami."
+    "pl": "...Nie oczekuję, że wybaczysz mi od razu, a może i kiedykolwiek. Ale musisz wiedzieć, że bez ciebie nie udałoby się przerwać kradzieży Thoriana.[]To tobie Wielkie Miasto zawdzięcza spokój i bezpieczeństwo mieszkańców. Takich jak ty nazywa się bohaterami."
   },
   "TheFinalScene.O27a": {
     "en": "8e836958",
@@ -1469,7 +1469,7 @@
   },
   "TheFinalScene.D30": {
     "en": "7ed90e6d",
-    "pl": "Jakikolwiek miał powód, to go nie usprawiedliwia! Zakłócił jedyną rzecz, która daje Great City bezpieczeństwo i dobrobyt: <i>porządek</i>.[]Jeśli uważał, że artefakty \"skradziono\", no cóż... Można to było załatwić zgodnie z prawem.[]...Zresztą nieważne. Teraz to już bez znaczenia, prawda? Co się stało, to się nie odstanie, i to dotyczy tak profesora Thoriana, jak i mnie.[]XX, muszę już iść. Przełożeni będą chcieli wysłuchać mojego raportu. Jeśli mogę jakoś odpokutować za to, co zrobiłam... dasz mi znać?"
+    "pl": "Jakikolwiek miał powód, to go nie usprawiedliwia! Zakłócił jedyną rzecz, która daje Wielkiemu Miastu bezpieczeństwo i dobrobyt: <i>porządek</i>.[]Jeśli uważał, że artefakty \"skradziono\", no cóż... Można to było załatwić zgodnie z prawem.[]...Zresztą nieważne. Teraz to już bez znaczenia, prawda? Co się stało, to się nie odstanie, i to dotyczy tak profesora Thoriana, jak i mnie.[]XX, muszę już iść. Przełożeni będą chcieli wysłuchać mojego raportu. Jeśli mogę jakoś odpokutować za to, co zrobiłam... dasz mi znać?"
   },
   "TheFinalScene.O30a": {
     "en": "e37e0e5e",
@@ -1481,7 +1481,7 @@
   },
   "TheFinalScene.D31": {
     "en": "bffa863e",
-    "pl": "...Jasne. Jeszcze raz dziękuję, XX. Twoja pomoc była dla Great City bezcenna. A dla mnie ważniejsza, niż może kiedykolwiek się dowiesz. Żegnaj."
+    "pl": "...Jasne. Jeszcze raz dziękuję, XX. Twoja pomoc była dla Wielkiego Miasta bezcenna. A dla mnie ważniejsza, niż może kiedykolwiek się dowiesz. Żegnaj."
   },
   "TheFinalScene.D32": {
     "en": "e9fcf942",
@@ -1521,7 +1521,7 @@
   },
   "TheFinalScene.D41": {
     "en": "1777e82c",
-    "pl": "<i>Bez względu na to, jak się to wszystko potoczyło, mieszkańcy Great City wiele ci zawdzięczają. To powód do dumy.</i>"
+    "pl": "<i>Bez względu na to, jak się to wszystko potoczyło, mieszkańcy Wielkiego Miasta wiele ci zawdzięczają. To powód do dumy.</i>"
   },
   "ChildrenWishing.Elyssia.Intro": {
     "en": "72ca5a00",
@@ -1549,11 +1549,11 @@
   },
   "FarmerOrDetective.D17": {
     "en": "e627960a",
-    "pl": "Zanim pójdziesz, magini Cristus ma coś dla ciebie, XX."
+    "pl": "Zanim pójdziesz, czarodziejka Cristus ma coś dla ciebie, XX."
   },
   "FarmerOrDetective.D18": {
     "en": "97db877b",
-    "pl": "Cześć! Skoro masz pomagać Elyssii i nam w śledztwie, pozwolono mi dać ci <color=#3969ff>kupon</color> do tutejszego hotelu! Możesz się w nim zatrzymać, na jak długo chcesz. Potraktuj go jak swój dom w Great City![]To nie jest najbardziej wytworne miejsce, ale jest za darmo, jak długo zechcesz. Hotel znajdziesz <color=#3969ff>po drugiej stronie Głównego Placu</color>. Rozgość się!"
+    "pl": "Cześć! Skoro masz pomagać Elyssii i nam w śledztwie, pozwolono mi dać ci <color=#3969ff>kupon</color> do tutejszego hotelu! Możesz się w nim zatrzymać, na jak długo chcesz. Potraktuj go jak swój dom w Wielkim Mieście![]To nie jest najbardziej wytworne miejsce, ale jest za darmo, jak długo zechcesz. Hotel znajdziesz <color=#3969ff>po drugiej stronie Głównego Placu</color>. Rozgość się!"
   },
   "FarmerOrDetective.D19": {
     "en": "adf0d01d",
@@ -1561,11 +1561,11 @@
   },
   "FarmerOrDetective.D20": {
     "en": "5a2c8ec4",
-    "pl": "Dziękuję, magini Cristus. A teraz, XX, daj mi znać, kiedy zechcesz zacząć i obejrzeć anomalię."
+    "pl": "Dziękuję, czarodziejko Cristus. A teraz, XX, daj mi znać, kiedy zechcesz zacząć i obejrzeć anomalię."
   },
   "ThoriansVault.D13": {
     "en": "3d26bde1",
-    "pl": "Porozmawiaj z maginią Cristus, by wyruszyć do Miriady."
+    "pl": "Porozmawiaj z czarodziejką Cristus, by wyruszyć do Myriad."
   },
   "ThoriansVault.D14": {
     "en": "bbe85a89",
@@ -1573,7 +1573,7 @@
   },
   "WelcomeToTheGreatCity.D01": {
     "en": "75b0d470",
-    "pl": "Witaj w Great City! Witaj, witaj, witaj! Jestem tu, by odpowiedzieć na KAŻDE twoje pytanie!"
+    "pl": "Witaj w Wielkim Mieście! Witaj, witaj, witaj! Jestem tu, by odpowiedzieć na KAŻDE twoje pytanie!"
   },
   "WelcomeToTheGreatCity.O01a": {
     "en": "772dc8ad",
@@ -1581,7 +1581,7 @@
   },
   "WelcomeToTheGreatCity.D02": {
     "en": "f5f87e08",
-    "pl": "Jesteś na Wielkim Placu, w centralnej dzielnicy Great City! To tutaj trafia się po wyjściu z pociągu![]No dalej, Zenn, zgotujmy takie naprawdę wielkie powitanie w Great City!"
+    "pl": "Jesteś na Wielkim Placu, w centralnej dzielnicy Wielkiego Miasta! To tutaj trafia się po wyjściu z pociągu![]No dalej, Zenn, zgotujmy takie naprawdę wielkie powitanie w Wielkim Mieście!"
   },
   "WelcomeToTheGreatCity.D03": {
     "en": "38178a20",
@@ -1589,15 +1589,15 @@
   },
   "WelcomeToTheGreatCity.D04": {
     "en": "a1824cd4",
-    "pl": "Witaj, witaj, wejdź w te progi! Great City, gościu drogi! Jeeee![]Z Wielkiego Placu dostaniesz się w każde miejsce w mieście!"
+    "pl": "Witaj, witaj, wejdź w te progi! Wielkie Miasto, gościu drogi! Jeeee![]Z Wielkiego Placu dostaniesz się w każde miejsce w mieście!"
   },
   "WelcomeToTheGreatCity.O01b": {
     "en": "67ef6780",
-    "pl": "Co warto zobaczyć w Great City?"
+    "pl": "Co warto zobaczyć w Wielkim Mieście?"
   },
   "WelcomeToTheGreatCity.D05": {
     "en": "4d034b33",
-    "pl": "Jest tu. Tyle. Sklepów. Sklep z miksturami znajdziesz w Dzielnicy Magów, a tu, na Wielkim Placu, nie zapomnij o sklepie wielobranżowym, legendarnym Bazarze Osobliwości![]Wielki Sklep z Pupilami, Wielka Kuźnia... Znajdź czas, żeby zajrzeć wszędzie!"
+    "pl": "Jest tu. Tyle. Sklepów. Sklep z miksturami znajdziesz w Dzielnicy Magów, a tu, na Wielkim Placu, nie zapomnij o sklepie wielobranżowym, legendarnym Targu Osobliwości![]Wielki Sklep z Pupilami, Wielka Kuźnia... Znajdź czas, żeby zajrzeć wszędzie!"
   },
   "WelcomeToTheGreatCity.O01c": {
     "en": "5ab0898e",
@@ -1613,7 +1613,7 @@
   },
   "WelcomeToTheGreatCity.D08": {
     "en": "052aa7e0",
-    "pl": "Great City dzieli się na osobne dzielnice. Możesz swobodnie się między nimi przenosić, wystarczy użyć terminali teleportacyjnych rozmieszczonych po mieście! To najłatwiejszy i najszybszy sposób podróżowania, i najfajniejszy! Więc pamiętaj: jeśli nie możesz czegoś znaleźć w jednej dzielnicy, przeskocz do innej! Na pewno będzie tam to, czego szukasz!"
+    "pl": "Wielkie Miasto dzieli się na osobne dzielnice. Możesz swobodnie się między nimi przenosić, wystarczy użyć terminali teleportacyjnych rozmieszczonych po mieście! To najłatwiejszy i najszybszy sposób podróżowania, i najfajniejszy! Więc pamiętaj: jeśli nie możesz czegoś znaleźć w jednej dzielnicy, przeskocz do innej! Na pewno będzie tam to, czego szukasz!"
   },
   "WelcomeToTheGreatCity.O01d": {
     "en": "c330978d",

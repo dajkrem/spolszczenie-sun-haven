@@ -273,7 +273,7 @@
   },
   "Quest.YourNewFarm.OverrideTurnInText": {
     "en": "d6be1d44",
-    "pl": "Porozmawiaj z Gorwinem, starszym Elfów"
+    "pl": "Porozmawiaj z Gorwinem, Starszym Elfów"
   },
   "Quest.YourNewFarm.ProgressRequirements": {
     "en": "9d8676e0",
@@ -465,19 +465,19 @@
   },
   "Quest.Witherball.Name": {
     "en": "f4534bc0",
-    "pl": "Idź na Witherball"
+    "pl": "Idź na Bal Withergate"
   },
   "Quest.Witherball1.Description": {
     "en": "89af2c40",
-    "pl": "Jutro Witherball! Nie spóźnij się, zaczyna się po 18:00. Idź do zamku Withergate i znajdź zamkowego służącego."
+    "pl": "Jutro Bal Withergate! Nie spóźnij się, zaczyna się po 18:00. Idź do zamku Withergate i znajdź zamkowego służącego."
   },
   "Quest.Witherball1.OverrideTurnInText": {
     "en": "31830ff3",
-    "pl": "Witherball już jutro!"
+    "pl": "Bal Withergate już jutro!"
   },
   "Quest.Witherball2.Description": {
     "en": "6c4975e5",
-    "pl": "Dzisiaj Witherball! Nie spóźnij się, zaczyna się po 18:00. Idź do zamku Withergate i znajdź zamkowego służącego."
+    "pl": "Dzisiaj Bal Withergate! Nie spóźnij się, zaczyna się po 18:00. Idź do zamku Withergate i znajdź zamkowego służącego."
   },
   "Quest.Witherball2OverrideTurnInText": {
     "en": "3508bed1",
@@ -485,15 +485,15 @@
   },
   "Quest.Witherball3OverrideTurnInText": {
     "en": "db866b6c",
-    "pl": "Baw się dobrze na Witherballu!"
+    "pl": "Baw się dobrze na Balu Withergate!"
   },
   "Quest.Witherball0.Name": {
     "en": "a26fef6f",
-    "pl": "Zbliża się Witherball!"
+    "pl": "Zbliża się Bal Withergate!"
   },
   "Quest.Witherball0.Description": {
     "en": "c31f4aaf",
-    "pl": "Witherball odbywa się 7. dnia jesieni po 18:00. Przyjdź wtedy do zamku Withergate i porozmawiaj z zamkowym służącym."
+    "pl": "Bal Withergate odbywa się 7. dnia jesieni po 18:00. Przyjdź wtedy do zamku Withergate i porozmawiaj z zamkowym służącym."
   },
   "Quest.SnaccoonFestival.Name": {
     "en": "2eb5ed25",
@@ -649,7 +649,7 @@
   },
   "Quest.KeepMoisturized.Description": {
     "en": "15501b54",
-    "pl": "Łuski Elyssii wysychają w powietrzu Great City. Prosi o <color=#3969ff>kryształy wody</color> do nawilżania, <color=#3969ff>5 kryształów wody</color> w zupełności wystarczy."
+    "pl": "Łuski Elyssii wysychają w powietrzu Wielkiego Miasta. Prosi o <color=#3969ff>kryształy wody</color> do nawilżania, <color=#3969ff>5 kryształów wody</color> w zupełności wystarczy."
   },
   "Quest.KeepMoisturized.EndText": {
     "en": "e43c9003",
@@ -677,11 +677,11 @@
   },
   "Quest.LocalSamples.BBDescription": {
     "en": "6a1a7526",
-    "pl": "Great City jest fantastyczne! Mogę stąd nigdy nie wyjechać, ale pod jednym warunkiem. Chcę wiedzieć, jak dobre jest tutejsze jedzenie, więc proszę, by ktoś przyniósł mi na próbę <color=#3969ff>ryby</color>! Przynieście mi <color=#3969ff>1 alchemika</color> i <color=#3969ff>1 strzelczyka</color>!"
+    "pl": "Wielkie Miasto jest fantastyczne! Mogę stąd nigdy nie wyjechać, ale pod jednym warunkiem. Chcę wiedzieć, jak dobre jest tutejsze jedzenie, więc proszę, by ktoś przyniósł mi na próbę <color=#3969ff>ryby</color>! Przynieście mi <color=#3969ff>1 alchemika</color> i <color=#3969ff>1 strzelczyka</color>!"
   },
   "Quest.LocalSamples.Description": {
     "en": "6d67cd09",
-    "pl": "Hallie chce spróbować tutejszego jedzenia z Great City. Pomóż jej i przynieś <color=#3969ff>1 alchemika</color> i <color=#3969ff>1 strzelczyka</color>."
+    "pl": "Hallie chce spróbować tutejszego jedzenia z Wielkiego Miasta. Pomóż jej i przynieś <color=#3969ff>1 alchemika</color> i <color=#3969ff>1 strzelczyka</color>."
   },
   "Quest.LocalSamples.EndText": {
     "en": "a8c88175",
@@ -845,7 +845,7 @@
   },
   "Quest.TomeTask.EndText": {
     "en": "099f450a",
-    "pl": "Ach, można na ciebie liczyć. Naprawdę zastanawiam się, co się stało z moim wspólnikiem. To bardzo znana osobistość w Great City, więc dziwne, że tak po prostu zniknął. Ale jego strata to twój zysk, prawda?"
+    "pl": "Ach, można na ciebie liczyć. Naprawdę zastanawiam się, co się stało z moim wspólnikiem. To bardzo znana osobistość w Wielkim Mieście, więc dziwne, że tak po prostu zniknął. Ale jego strata to twój zysk, prawda?"
   },
   "Quest.TomeTask.Name": {
     "en": "98167b70",
@@ -917,7 +917,7 @@
   },
   "Quest.TracksToTheCityQuest.Description": {
     "en": "85d76f4f",
-    "pl": "Może nabiorę jeszcze więcej sił, jeśli wyruszę do <color=#3969ff>Great City</color>. Jest tylko jeden sposób, by się przekonać: muszę porozmawiać z konduktorem na <color=#3969ff>stacji kolejowej w Sun Haven</color>. Stacja leży zaraz na północ od koszar."
+    "pl": "Może nabiorę jeszcze więcej sił, jeśli wyruszę do <color=#3969ff>Wielkiego Miasta</color>. Jest tylko jeden sposób, by się przekonać: muszę porozmawiać z konduktorem na <color=#3969ff>stacji kolejowej w Sun Haven</color>. Stacja leży zaraz na północ od koszar."
   },
   "Quest.TracksToTheCityQuest.Name": {
     "en": "590fbec9",
@@ -929,7 +929,7 @@
   },
   "Quest.LightTheWayQuest.Description": {
     "en": "262ccef6",
-    "pl": "Pociąg do <color=#3969ff>Great City</color> mógłby jeździć, gdybyśmy znaleźli światło zdolne przebić się przez ciemność. Może dam radę zrobić dość dużą latarnię, jeśli użyję <color=#3969ff>kowadła</color>."
+    "pl": "Pociąg do <color=#3969ff>Wielkiego Miasta</color> mógłby jeździć, gdybyśmy znaleźli światło zdolne przebić się przez ciemność. Może dam radę zrobić dość dużą latarnię, jeśli użyję <color=#3969ff>kowadła</color>."
   },
   "Quest.LightTheWayQuest.Name": {
     "en": "0d9c3b2a",
@@ -989,7 +989,7 @@
   },
   "Quest.HitTheCityQuest.Description": {
     "en": "dafa68a1",
-    "pl": "Tory znów są przejezdne. Nareszcie nadszedł czas, by wyruszyć do legendarnego <color=#3969ff>Great City</color>."
+    "pl": "Tory znów są przejezdne. Nareszcie nadszedł czas, by wyruszyć do legendarnego <color=#3969ff>Wielkiego Miasta</color>."
   },
   "Quest.HitTheCityQuest.Name": {
     "en": "85ceeb73",
@@ -997,11 +997,11 @@
   },
   "Quest.HitTheCityQuest.OverrideTurnInText": {
     "en": "44c3f182",
-    "pl": "Jedź do Great City"
+    "pl": "Jedź do Wielkiego Miasta"
   },
   "Quest.FarmerOrDetectiveQuest.Description": {
     "en": "1164ecc9",
-    "pl": "Mam pomóc w śledztwie! Muszę porozmawiać z główną śledczą, Elyssią. Czeka na mnie przed Wielkim Dworcem w Great City."
+    "pl": "Mam pomóc w śledztwie! Muszę porozmawiać z główną śledczą, Elyssią. Czeka na mnie przed Wielkim Dworcem w Wielkim Mieście."
   },
   "Quest.FarmerOrDetectiveQuest.Name": {
     "en": "2985df8f",
@@ -1013,7 +1013,7 @@
   },
   "Quest.SpeakToCristusQuest.Description": {
     "en": "47487ef4",
-    "pl": "Cristus z grona magów Great City ma coś dla mnie. Muszę zapytać, co to takiego. To może być coś naprawdę fajnego, na przykład smok... Albo babeczki!"
+    "pl": "Cristus z grona magów Wielkiego Miasta ma coś dla mnie. Muszę zapytać, co to takiego. To może być coś naprawdę fajnego, na przykład smok... Albo babeczki!"
   },
   "Quest.SpeakToCristusQuest.Name": {
     "en": "696bda34",
@@ -1021,11 +1021,11 @@
   },
   "Quest.SpeakToCristusQuest.OverrideTurnInText": {
     "en": "59999258",
-    "pl": "Porozmawiaj z maginią Cristus"
+    "pl": "Porozmawiaj z czarodziejką Cristus"
   },
   "Quest.SpeakToCristusQuest.EndText": {
     "en": "97db877b",
-    "pl": "Cześć! Skoro masz pomagać Elyssii i nam w śledztwie, wolno mi dać ci <color=#3969ff>kupon</color> do tutejszego hotelu! Możesz w nim mieszkać, jak długo chcesz. Niech to będzie twój dom w Great City![]Nie jest to najelegantsze miejsce, ale za to darmowe, bez limitu czasu. Hotel znajdziesz <color=#3969ff>po drugiej stronie Głównego Placu</color>. Rozgość się jak u siebie!"
+    "pl": "Cześć! Skoro masz pomagać Elyssii i nam w śledztwie, wolno mi dać ci <color=#3969ff>kupon</color> do tutejszego hotelu! Możesz w nim mieszkać, jak długo chcesz. Niech to będzie twój dom w Wielkim Mieście![]Nie jest to najelegantsze miejsce, ale za to darmowe, bez limitu czasu. Hotel znajdziesz <color=#3969ff>po drugiej stronie Głównego Placu</color>. Rozgość się jak u siebie!"
   },
   "Quest.SpeakToCristusQuest.FarewellText": {
     "en": "adf0d01d",
@@ -1061,7 +1061,7 @@
   },
   "Quest.TheGreatSmitheryQuest.Description": {
     "en": "13db36f1",
-    "pl": "Jest kolejne miejsce zbrodni do zbadania. Muszę spotkać się z Elyssią w zakładzie kowalskim Great City, w Wielkiej Kuźni."
+    "pl": "Jest kolejne miejsce zbrodni do zbadania. Muszę spotkać się z Elyssią w zakładzie kowalskim Wielkiego Miasta, w Wielkiej Kuźni."
   },
   "Quest.TheGreatSmitheryQuest.Name": {
     "en": "42884d4f",
@@ -1089,7 +1089,7 @@
   },
   "Quest.TheCaseContinuesQuest.Description": {
     "en": "2d171286",
-    "pl": "Nastał nowy dzień i czas wrócić do śledztwa. Coś mi mówi, że profesor Thorian będzie czekał na mnie w holu gospody w Great City."
+    "pl": "Nastał nowy dzień i czas wrócić do śledztwa. Coś mi mówi, że profesor Thorian będzie czekał na mnie w holu gospody w Wielkim Mieście."
   },
   "Quest.TheCaseContinuesQuest.Name": {
     "en": "10601583",
@@ -1097,7 +1097,7 @@
   },
   "Quest.DrinksRunQuest.Description": {
     "en": "4b923d76",
-    "pl": "Profesor Thorian chce na dobry początek dnia czegoś gorącego. Muszę skoczyć do Kawy na Placu i kupić mu ulubiony napój."
+    "pl": "Profesor Thorian chce na dobry początek dnia czegoś gorącego. Muszę skoczyć do Kawiarni na Placu i kupić mu ulubiony napój."
   },
   "Quest.DrinksRunQuest.Name": {
     "en": "f40ae40f",
@@ -1117,7 +1117,7 @@
   },
   "Quest.NowToBusinessQuest.Description": {
     "en": "661da29a",
-    "pl": "Thorian ma już swój napój, więc możemy ruszać dalej. Muszę spotkać się z Elyssią w Dzielnicy Portowej Great City."
+    "pl": "Thorian ma już swój napój, więc możemy ruszać dalej. Muszę spotkać się z Elyssią w Dzielnicy Portowej Wielkiego Miasta."
   },
   "Quest.NowToBusinessQuest.Name": {
     "en": "331af114",
@@ -1165,7 +1165,7 @@
   },
   "Quest.AHelpingHammerQuest.EndText": {
     "en": "aa58a914",
-    "pl": "Czego chcesz, hę?[]... ... ...[]Czyli kuźnia w tym wielkim Great City straciła swój młot? Wiem dobrze o ich \"specjalnym młocie\", byłem u nich w zakładzie. Mają z pół tuzina kowadeł i kowali więcej niż ja tutaj![] Do zrobienia dobrego młota nie trzeba gloritu Demonów ani elfich zaklęć. Przynieś mi 35 sztuk rudy żelaza na młoty. I nie zapomnij o 40 kłodach, muszą mieć trzonki!"
+    "pl": "Czego chcesz, hę?[]... ... ...[]Czyli kuźnia w tym wielkim Wielkim Mieście straciła swój młot? Wiem dobrze o ich \"specjalnym młocie\", byłem u nich w zakładzie. Mają z pół tuzina kowadeł i kowali więcej niż ja tutaj![] Do zrobienia dobrego młota nie trzeba gloritu Demonów ani elfich zaklęć. Przynieś mi 35 sztuk rudy żelaza na młoty. I nie zapomnij o 40 kłodach, muszą mieć trzonki!"
   },
   "Quest.AHelpingHammerQuest.FarewellText": {
     "en": "7033270d",
@@ -1181,7 +1181,7 @@
   },
   "Quest.DeliveringHammersQuest.Description": {
     "en": "c20da505",
-    "pl": "Uff, Solon zrobił mi całą beczkę młotów i ważą TONĘ! Muszę od razu dostarczyć je głównemu kowalowi w Wielkiej Kuźni!\n\nAby wrócić do Great City, mogę porozmawiać z konduktorem na stacji kolejowej w Sun Haven."
+    "pl": "Uff, Solon zrobił mi całą beczkę młotów i ważą TONĘ! Muszę od razu dostarczyć je głównemu kowalowi w Wielkiej Kuźni!\n\nAby wrócić do Wielkiego Miasta, mogę porozmawiać z konduktorem na stacji kolejowej w Sun Haven."
   },
   "Quest.DeliveringHammersQuest.Name": {
     "en": "84151a76",
@@ -1201,19 +1201,19 @@
   },
   "Quest.TheCurioBazaarQuest.Description": {
     "en": "97b83cab",
-    "pl": "Elyssia poprosiła mnie o pomoc dla kolejnego zakładu w Great City: sklepu wielobranżowego, czyli, jak brzmi jego pełna nazwa, Bazaru Osobliwości. Muszę tam iść i zobaczyć, czy da się coś zrobić."
+    "pl": "Elyssia poprosiła mnie o pomoc dla kolejnego zakładu w Wielkim Mieście: sklepu wielobranżowego, czyli, jak brzmi jego pełna nazwa, Targu Osobliwości. Muszę tam iść i zobaczyć, czy da się coś zrobić."
   },
   "Quest.TheCurioBazaarQuest.Name": {
     "en": "f3de5faa",
-    "pl": "Bazar Osobliwości"
+    "pl": "Targ Osobliwości"
   },
   "Quest.TheCurioBazaarQuest.OverrideTurnInText": {
     "en": "678624f1",
-    "pl": "Odwiedź sklep wielobranżowy Great City"
+    "pl": "Odwiedź sklep wielobranżowy Wielkiego Miasta"
   },
   "Quest.ManForTheJobQuest.Description": {
     "en": "37efb229",
-    "pl": "Chyba znam kogoś, kogo potrzebuje Bazar Osobliwości! Muszę porozmawiać z Emmettem w sklepie wielobranżowym w Sun Haven."
+    "pl": "Chyba znam kogoś, kogo potrzebuje Targ Osobliwości! Muszę porozmawiać z Emmettem w sklepie wielobranżowym w Sun Haven."
   },
   "Quest.ManForTheJobQuest.Name": {
     "en": "35de0e7f",

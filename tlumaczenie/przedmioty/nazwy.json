@@ -5729,15 +5729,15 @@
   },
   "ElderinTrainingWig.Name": {
     "en": "df409e0f",
-    "pl": "Peruka ucznia na starszego"
+    "pl": "Peruka ucznia na Starszego"
   },
   "ElderinTrainingCoat.Name": {
     "en": "d767a0b7",
-    "pl": "Płaszcz ucznia na starszego"
+    "pl": "Płaszcz ucznia na Starszego"
   },
   "ElderinTrainingPants.Name": {
     "en": "ae338b4d",
-    "pl": "Spodnie ucznia na starszego"
+    "pl": "Spodnie ucznia na Starszego"
   },
   "GrandTreeVineHeadband.Name": {
     "en": "97804977",
@@ -6757,7 +6757,7 @@
   },
   "Blazeel.Name": {
     "en": "84839d17",
-    "pl": "Blazeel"
+    "pl": "Węgorz ognisty"
   },
   "BlazingHerring.Name": {
     "en": "bf1bfa57",
@@ -6845,7 +6845,7 @@
   },
   "Earlygator.Name": {
     "en": "771d0311",
-    "pl": "Rannygator"
+    "pl": "Porannygator"
   },
   "EelLikeThing.Name": {
     "en": "5233a3d7",
@@ -6921,7 +6921,7 @@
   },
   "Haloopbut.Name": {
     "en": "7392578d",
-    "pl": "Halopibut"
+    "pl": "Kołoryba"
   },
   "Hayfish.Name": {
     "en": "198b1b24",
@@ -7141,7 +7141,7 @@
   },
   "Snobfish.Name": {
     "en": "46d8162f",
-    "pl": "Snobfish"
+    "pl": "Ryba snob"
   },
   "SpikedSalmon.Name": {
     "en": "10317965",
@@ -7645,7 +7645,7 @@
   },
   "EarlygatorRoll.Name": {
     "en": "fc168473",
-    "pl": "Rolka z rannygatora"
+    "pl": "Rolka z porannygatora"
   },
   "Eclair.Name": {
     "en": "4e52d5a2",
@@ -7977,7 +7977,7 @@
   },
   "GrilledEarlygator.Name": {
     "en": "5ab6ccd6",
-    "pl": "Rannygator z rusztu"
+    "pl": "Porannygator z rusztu"
   },
   "GrilledPineapple.Name": {
     "en": "6c2785c8",
@@ -7989,7 +7989,7 @@
   },
   "HaloopbutSashimi.Name": {
     "en": "94456057",
-    "pl": "Sashimi z halopibuta"
+    "pl": "Sashimi z kołoryby"
   },
   "HardButterscotchGem.Name": {
     "en": "a9228e5c",
@@ -8113,7 +8113,7 @@
   },
   "LeafWrappedHaloopbut.Name": {
     "en": "09a8b62b",
-    "pl": "Halopibut w liściach"
+    "pl": "Kołoryba w liściach"
   },
   "LeafWrappedSquawkmouthBass.Name": {
     "en": "cc120dc1",
@@ -8513,7 +8513,7 @@
   },
   "RoastedEarlygator.Name": {
     "en": "ad60dd0a",
-    "pl": "Pieczony rannygator"
+    "pl": "Pieczony porannygator"
   },
   "RoastedOldBoot.Name": {
     "en": "98418bd4",
@@ -8589,7 +8589,7 @@
   },
   "SearedHaloopbut.Name": {
     "en": "20539f1c",
-    "pl": "Obsmażony halopibut"
+    "pl": "Obsmażona kołoryba"
   },
   "SeaweedIceCream.Name": {
     "en": "78fc1d9c",
@@ -25497,7 +25497,7 @@
   },
   "GreatCityPoster.Name": {
     "en": "922e59ae",
-    "pl": "Plakat z Great City"
+    "pl": "Plakat z Wielkiego Miasta"
   },
   "GrimeCoveredMagicCharm.Name": {
     "en": "ddc22264",
@@ -29509,7 +29509,7 @@
   },
   "WitherballInvitation.Name": {
     "en": "91cf2294",
-    "pl": "Zaproszenie na Witherball"
+    "pl": "Zaproszenie na Bal Withergate"
   },
   "AncientDemonShirt.Name": {
     "en": "3c89ec4c",
@@ -29597,23 +29597,23 @@
   },
   "WithergateBallEliteCorndog.Name": {
     "en": "75fe88d3",
-    "pl": "Elitarny corn dog z balu Withergate"
+    "pl": "Elitarny corn dog z Balu Withergate"
   },
   "WithergateBallChocolateBanana.Name": {
     "en": "d0c14c8f",
-    "pl": "Banan w czekoladzie z balu Withergate"
+    "pl": "Banan w czekoladzie z Balu Withergate"
   },
   "WithergateBallGlowingBobaTea.Name": {
     "en": "ad7eaf98",
-    "pl": "Świecąca herbata boba z balu Withergate"
+    "pl": "Świecąca herbata boba z Balu Withergate"
   },
   "WithergateBallSweetCreamPie.Name": {
     "en": "c77f6ebd",
-    "pl": "Placek ze słodką śmietanką z balu Withergate"
+    "pl": "Placek ze słodką śmietanką z Balu Withergate"
   },
   "WithergateBallTaco.Name": {
     "en": "aad9343b",
-    "pl": "Taco z balu Withergate"
+    "pl": "Taco z Balu Withergate"
   },
   "GreenGummyBearPlushie.Name": {
     "en": "0854b9a4",
@@ -29705,27 +29705,27 @@
   },
   "WitherballBed.Name": {
     "en": "15890494",
-    "pl": "Łóżko na Witherball"
+    "pl": "Łóżko na Bal Withergate"
   },
   "WitherballCouch.Name": {
     "en": "b3559e60",
-    "pl": "Kanapa na Witherball"
+    "pl": "Kanapa na Bal Withergate"
   },
   "WitherballChair.Name": {
     "en": "58f64b11",
-    "pl": "Krzesło na Witherball"
+    "pl": "Krzesło na Bal Withergate"
   },
   "WitherballCandlestick.Name": {
     "en": "8c5d3e06",
-    "pl": "Świecznik na Witherball"
+    "pl": "Świecznik na Bal Withergate"
   },
   "WitherballBlossom.Name": {
     "en": "8b2c1ee0",
-    "pl": "Kwiat z Witherballu"
+    "pl": "Kwiat z Balu Withergate"
   },
   "WitherballBookshelf.Name": {
     "en": "8ad31998",
-    "pl": "Regał na książki na Witherball"
+    "pl": "Regał na książki na Bal Withergate"
   },
   "AncientDemonWigBlack.Name": {
     "en": "05a6b53a",
@@ -31205,27 +31205,27 @@
   },
   "GreatCityBrickFlooring.Name": {
     "en": "92a6fe6a",
-    "pl": "Ceglana podłoga z Great City"
+    "pl": "Ceglana podłoga z Wielkiego Miasta"
   },
   "GreatCityRoof.Name": {
     "en": "ec036ffa",
-    "pl": "Dach z Great City"
+    "pl": "Dach z Wielkiego Miasta"
   },
   "GreatCityWindow.Name": {
     "en": "aabba17a",
-    "pl": "Okno z Great City"
+    "pl": "Okno z Wielkiego Miasta"
   },
   "GreatCityDoor.Name": {
     "en": "ac9ff7a5",
-    "pl": "Drzwi z Great City"
+    "pl": "Drzwi z Wielkiego Miasta"
   },
   "GreatCityPatio.Name": {
     "en": "537fbb1e",
-    "pl": "Taras z Great City"
+    "pl": "Taras z Wielkiego Miasta"
   },
   "GreatCityWalls.Name": {
     "en": "2750b65b",
-    "pl": "Ściany z Great City"
+    "pl": "Ściany z Wielkiego Miasta"
   },
   "PotofChrysanthemums.Name": {
     "en": "7cbab029",
@@ -31777,7 +31777,7 @@
   },
   "GreatCityCarWhistle.Name": {
     "en": "972e482b",
-    "pl": "Gwizdek: auto z Great City"
+    "pl": "Gwizdek: auto z Wielkiego Miasta"
   },
   "MechaLionWhistle.Name": {
     "en": "808dedfc",
@@ -32001,15 +32001,15 @@
   },
   "GreatCitySellingPortal.Name": {
     "en": "8f8cb439",
-    "pl": "Portal handlowy z Great City"
+    "pl": "Portal handlowy z Wielkiego Miasta"
   },
   "GreatCityRegalFence.Name": {
     "en": "0470cf32",
-    "pl": "Królewski płot z Great City"
+    "pl": "Królewski płot z Wielkiego Miasta"
   },
   "GreatCityRegalGate.Name": {
     "en": "bb79a22e",
-    "pl": "Królewska furtka z Great City"
+    "pl": "Królewska furtka z Wielkiego Miasta"
   },
   "SteamPunkFence.Name": {
     "en": "9952db5b",
@@ -32141,7 +32141,7 @@
   },
   "GreatCityTeleportation.Name": {
     "en": "9668821c",
-    "pl": "Teleport do Great City"
+    "pl": "Teleport do Wielkiego Miasta"
   },
   "GearworkGlamourTable.Name": {
     "en": "b4f55ee0",
@@ -32913,7 +32913,7 @@
   },
   "GreatCityMailbox.Name": {
     "en": "afd20c1c",
-    "pl": "Skrzynka pocztowa z Great City"
+    "pl": "Skrzynka pocztowa z Wielkiego Miasta"
   },
   "HistoricElvenTotem.Name": {
     "en": "217096a0",

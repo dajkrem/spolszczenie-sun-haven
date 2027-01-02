@@ -33,11 +33,11 @@
   },
   "Witherball.Invite": {
     "en": "659a664d",
-    "pl": "<i>(Oglądasz ciekawy list... Tak, to zaproszenie na <color=#3969ff>Witherball</color>! Pewnie nie było dla ciebie, ale... Kto się dowie?)</i>[]<i>(Witherball, jak głosi zaproszenie, to szykowne przyjęcie dla najbogatszych i najważniejszych osobistości Withergate, i to w samym Zamku Withergate! Bal odbędzie się <color=#3969ff>siódmego dnia tego miesiąca</color>.)</i>[]<i>(Aby wziąć udział w balu, goście powinni siódmego dnia tego miesiąca porozmawiać ze służącym przed Zamkiem Withergate.</i>)"
+    "pl": "<i>(Oglądasz ciekawy list... Tak, to zaproszenie na <color=#3969ff>Bal Withergate</color>! Pewnie nie było dla ciebie, ale... Kto się dowie?)</i>[]<i>(Bal Withergate, jak głosi zaproszenie, to szykowne przyjęcie dla najbogatszych i najważniejszych osobistości Withergate, i to w samym Zamku Withergate! Bal odbędzie się <color=#3969ff>siódmego dnia tego miesiąca</color>.)</i>[]<i>(Aby wziąć udział w balu, goście powinni siódmego dnia tego miesiąca porozmawiać ze służącym przed Zamkiem Withergate.</i>)"
   },
   "Witherball.Minos.PostEvt.D2": {
     "en": "d7f361ec",
-    "pl": "Witherball to część pradawnej tradycji, zgodnie z którą demoniczna rodzina królewska gości swoich najpotężniejszych i najważniejszych sojuszników. To w równej mierze przyjęcie, co potwierdzenie lojalności.[]Nie przyjść na Witherball to zniewaga dla rodu, któremu się służy. A na dworze Demonów nie ma miejsca dla nielojalnych pachołków."
+    "pl": "Bal Withergate to część pradawnej tradycji, zgodnie z którą demoniczna rodzina królewska gości swoich najpotężniejszych i najważniejszych sojuszników. To w równej mierze przyjęcie, co potwierdzenie lojalności.[]Nie przyjść na Bal Withergate to zniewaga dla rodu, któremu się służy. A na dworze Demonów nie ma miejsca dla nielojalnych pachołków."
   },
   "Witherball.Minos.PostEvt.Married.To.Prince.D1": {
     "en": "9652d3cf",
@@ -45,11 +45,11 @@
   },
   "Witherball.Minos.PostEvt.R1": {
     "en": "30ce5030",
-    "pl": "Jaka jest historia Witherballu?"
+    "pl": "Jaka jest historia Balu Withergate?"
   },
   "Witherball.Minos.PostEvt.Stolen.Crown.D1": {
     "en": "87d9415f",
-    "pl": "Z pewnością był to ożywiony Witherball."
+    "pl": "Z pewnością był to ożywiony Bal Withergate."
   },
   "Witherball.Minos.PostEvt.Stolen.Crown.D2": {
     "en": "63a05043",
@@ -65,7 +65,7 @@
   },
   "Witherball.Minos.PreEvt.Married.To.Prince.D1": {
     "en": "0d96e0be",
-    "pl": "Ach, przyszła druga osoba w Withergate. Jesteś na Witherballu, jak należało się spodziewać."
+    "pl": "Ach, przyszła druga osoba w Withergate. Jesteś na Balu Withergate, jak należało się spodziewać."
   },
   "Witherball.Minos.PreEvt.Married.To.Prince.D2": {
     "en": "a0e8265c",
@@ -241,7 +241,7 @@
   },
   "Witherball.PostEvt.Stole.Crown.Mooela": {
     "en": "3c9f423b",
-    "pl": "Mam nadzieję, że to nie ty odpowiadasz za tę hańbę. Witherball jest całkowicie i nieodwracalnie zrujnowany."
+    "pl": "Mam nadzieję, że to nie ty odpowiadasz za tę hańbę. Bal Withergate jest całkowicie i nieodwracalnie zrujnowany."
   },
   "Witherball.PostEvt.Stole.Crown.Mothew": {
     "en": "eb8cfebf",

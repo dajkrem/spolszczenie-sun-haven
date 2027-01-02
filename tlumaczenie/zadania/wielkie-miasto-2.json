@@ -13,7 +13,7 @@
   },
   "Quest.BackToTheBazaarQuest.Description": {
     "en": "bf8f5420",
-    "pl": "Gemmett powinna lada dzień dotrzeć do Bazaru Osobliwości. Muszę tam wrócić i przekazać sklepikarzowi dobre wieści."
+    "pl": "Gemmett powinna lada dzień dotrzeć do Targu Osobliwości. Muszę tam wrócić i przekazać sklepikarzowi dobre wieści."
   },
   "Quest.BackToTheBazaarQuest.Name": {
     "en": "344e8397",
@@ -21,11 +21,11 @@
   },
   "Quest.BackToTheBazaarQuest.OverrideTurnInText": {
     "en": "5e057953",
-    "pl": "Wróć do sklepikarza z Bazaru Osobliwości"
+    "pl": "Wróć do sklepikarza z Targu Osobliwości"
   },
   "Quest.OnceMoreToElyssiaQuest.Description": {
     "en": "aa1107d0",
-    "pl": "Kolejny problem w Great City rozwiązany. Teraz muszę wrócić do Dzielnicy Portowej i naradzić się z Elyssią."
+    "pl": "Kolejny problem w Wielkim Mieście rozwiązany. Teraz muszę wrócić do Dzielnicy Portowej i naradzić się z Elyssią."
   },
   "Quest.OnceMoreToElyssiaQuest.Name": {
     "en": "4b79e840",
@@ -45,7 +45,7 @@
   },
   "Quest.ThoriansVaultQuest.Description": {
     "en": "48f700ed",
-    "pl": "Profesor Thorian jest teraz głównym podejrzanym Elyssii. Prosi mnie, by znaleźć wszystkie anomalie w skarbcu Thoriana w Miriadzie.\n\nAby wrócić do Miriady, mogę porozmawiać z maginią Cristus w Dzielnicy Portowej Great City."
+    "pl": "Profesor Thorian jest teraz głównym podejrzanym Elyssii. Prosi mnie, by znaleźć wszystkie anomalie w skarbcu Thoriana w Myriad.\n\nAby wrócić do Myriad, mogę porozmawiać z czarodziejką Cristus w Dzielnicy Portowej Wielkiego Miasta."
   },
   "Quest.ThoriansVaultQuest.Name": {
     "en": "280b0b10",
@@ -53,7 +53,7 @@
   },
   "Quest.GettingWarmerQuest.Description": {
     "en": "f099fdcd",
-    "pl": "Mam już wszystkie anomalie ze skarbca Thoriana w Miriadzie. Muszę znów porozmawiać z Elyssią."
+    "pl": "Mam już wszystkie anomalie ze skarbca Thoriana w Myriad. Muszę znów porozmawiać z Elyssią."
   },
   "Quest.GettingWarmerQuest.Name": {
     "en": "8cb4965f",
@@ -61,7 +61,7 @@
   },
   "Quest.HelloPotionSellerQuest.Description": {
     "en": "730f37fc",
-    "pl": "Elyssia ma dla mnie kolejne zadanie: pomoc jednemu z poszkodowanych zakładów Great City. Tym razem muszę wesprzeć Mistrza Mikstur z tutejszego sklepu. Pójdę do sklepu z miksturami i z nim porozmawiam."
+    "pl": "Elyssia ma dla mnie kolejne zadanie: pomoc jednemu z poszkodowanych zakładów Wielkiego Miasta. Tym razem muszę wesprzeć Mistrza Mikstur z tutejszego sklepu. Pójdę do sklepu z miksturami i z nim porozmawiam."
   },
   "Quest.HelloPotionSellerQuest.Name": {
     "en": "398c4269",
@@ -73,7 +73,7 @@
   },
   "Quest.CatherinesKnowledgeQuest.Description": {
     "en": "f59f00d3",
-    "pl": "Catherine może znać rozwiązanie problemu sklepu z miksturami w Great City. Muszę wrócić do Sun Haven i z nią porozmawiać."
+    "pl": "Catherine może znać rozwiązanie problemu sklepu z miksturami w Wielkim Mieście. Muszę wrócić do Sun Haven i z nią porozmawiać."
   },
   "Quest.CatherinesKnowledgeQuest.Name": {
     "en": "088f6974",
@@ -81,7 +81,7 @@
   },
   "Quest.CatherinesKnowledgeQuest.EndText": {
     "en": "1f6f237d",
-    "pl": "Och, łał! Sklep z miksturami w Great City potrzebuje pomocy? Zabawne... Właśnie myślałam o napisaniu księgi o warzeniu mikstur. Z radością podzielę się w niej moją wiedzą![]Eee, tylko że potrzebuję materiałów... Czegoś trwałego do pisania, co długo przetrwa. Może <color=#3969ff>tkaniny</color>? A, i na atrament będę potrzebować więcej <color=#3969ff>niebieskich róż</color>! Zdobędziesz je dla mnie, prawda?"
+    "pl": "Och, łał! Sklep z miksturami w Wielkim Mieście potrzebuje pomocy? Zabawne... Właśnie myślałam o napisaniu księgi o warzeniu mikstur. Z radością podzielę się w niej moją wiedzą![]Eee, tylko że potrzebuję materiałów... Czegoś trwałego do pisania, co długo przetrwa. Może <color=#3969ff>tkaniny</color>? A, i na atrament będę potrzebować więcej <color=#3969ff>niebieskich róż</color>! Zdobędziesz je dla mnie, prawda?"
   },
   "Quest.CatherinesKnowledgeQuest.FarewellText": {
     "en": "74dc9890",
@@ -109,7 +109,7 @@
   },
   "Quest.RequiredReadingQuest.Description": {
     "en": "5d4adf7e",
-    "pl": "Catherine napisała całą księgę o warzeniu mikstur! Muszę od razu zanieść ją Mistrzowi Mikstur do sklepu w Great City!\n\nAby wrócić do Great City, mogę porozmawiać z konduktorem przed stacją kolejową w Sun Haven."
+    "pl": "Catherine napisała całą księgę o warzeniu mikstur! Muszę od razu zanieść ją Mistrzowi Mikstur do sklepu w Wielkim Mieście!\n\nAby wrócić do Wielkiego Miasta, mogę porozmawiać z konduktorem przed stacją kolejową w Sun Haven."
   },
   "Quest.RequiredReadingQuest.Name": {
     "en": "e079de9b",
@@ -129,7 +129,7 @@
   },
   "Quest.TheFinalSceneQuest.Description": {
     "en": "e6b63a4e",
-    "pl": "Mistrz Mikstur nabrał zaufania do magii czarownic. Czas wrócić do Elyssii, choć mam przeczucie, że zaraz wydarzy się coś bardzo ważnego. Muszę porozmawiać z nią w Dzielnicy Portowej w Great City."
+    "pl": "Mistrz Mikstur nabrał zaufania do magii czarownic. Czas wrócić do Elyssii, choć mam przeczucie, że zaraz wydarzy się coś bardzo ważnego. Muszę porozmawiać z nią w Dzielnicy Portowej w Wielkim Mieście."
   },
   "Quest.TheFinalSceneQuest.Name": {
     "en": "d2616949",
@@ -185,7 +185,7 @@
   },
   "Quest.ThoriansTreatQuest.Description": {
     "en": "4cf67df4",
-    "pl": "Thorian dał do zrozumienia, że chętnie napiłby się <color=#3969ff>espresso</color> z Kawy na Placu, z Głównego Placu Great City."
+    "pl": "Thorian dał do zrozumienia, że chętnie napiłby się <color=#3969ff>espresso</color> z Kawiarni na Placu, z Głównego Placu Wielkiego Miasta."
   },
   "Quest.ThoriansTreatQuest.EndText": {
     "en": "dd7964a6",
@@ -269,7 +269,7 @@
   },
   "Quest.ThorianWantsLavaBrew.Description": {
     "en": "1e66a54b",
-    "pl": "Mój drogi mąż Thorian chce <color=#39CCFF>lawowej kawy</color>! Muszę mu przynieść <color=#39CCFF>1 lawową kawę</color> z kawiarni w Great City."
+    "pl": "Mój drogi mąż Thorian chce <color=#39CCFF>lawowej kawy</color>! Muszę mu przynieść <color=#39CCFF>1 lawową kawę</color> z kawiarni w Wielkim Mieście."
   },
   "Quest.ThorianWantsLavaBrew.EndText": {
     "en": "8d3d9fd8",
@@ -293,7 +293,7 @@
   },
   "Quest.ThorianWantsLavaBrew.R1": {
     "en": "a8f8f6e4",
-    "pl": "Podają go w kawiarni w Great City... Nazywa się chyba \"<color=#39CCFF>lawowa kawa</color>\"?"
+    "pl": "Podają go w kawiarni w Wielkim Mieście... Nazywa się chyba \"<color=#39CCFF>lawowa kawa</color>\"?"
   },
   "Quest.ThorianWantsLavaBrew.O1a": {
     "en": "a55491cd",
@@ -317,7 +317,7 @@
   },
   "Quest.DrinksRun.OverrideTurnInText": {
     "en": "411cc1be",
-    "pl": "Odwiedź Kawę na Placu"
+    "pl": "Odwiedź Kawiarnię na Placu"
   },
   "Quest.NowToBusiness.OverrideTurnInText": {
     "en": "1ad3a48e",
@@ -333,7 +333,7 @@
   },
   "Quest.AMsGemmettQuest.EndText": {
     "en": "3f9042ab",
-    "pl": "List do kuzynki Emmetta? Jasne, zaraz go wyślę. Możesz śmiało iść i przekazać temu sklepikarzowi z Great City, że pomoc jest w drodze!"
+    "pl": "List do kuzynki Emmetta? Jasne, zaraz go wyślę. Możesz śmiało iść i przekazać temu sklepikarzowi z Wielkiego Miasta, że pomoc jest w drodze!"
   },
   "Quest.AMsGemmettQuest.FarewellText01": {
     "en": "3d9f3ec8",
@@ -345,7 +345,7 @@
   },
   "Quest.ThoriansVault.Progress": {
     "en": "6aad8935",
-    "pl": "Zbadaj Miriadę"
+    "pl": "Zbadaj Myriad"
   },
   "Quest.RequiredReading.OverrideTurnInText": {
     "en": "233884fc",

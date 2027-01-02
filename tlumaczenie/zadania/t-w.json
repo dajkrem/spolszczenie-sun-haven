@@ -65,7 +65,7 @@
   },
   "Quest.TheElder.EndText": {
     "en": "2e976e2e",
-    "pl": "Ach, witaj, XX. Jak idzie szkolenie u Nivary?[]... ... ...[]Och?! Wybacz, XX. Nie spodziewałem się, że będę częścią twojej lekcji![]...Vaan jak zwykle uwielbia swoje psoty, hoho.[]Ale skoro już tu jesteś, to coś ci powiem, XX. W Nel'Vari mieszka wielu i każdy czuje po swojemu. Każde z tych odczuć jest dla mnie tak samo ważne.[]Jedni cenią sobie ukrycie przed światem i szanuję ich powody. Inni chcą poznać świat i zmierzyć się z zagrożeniami, które czekają na zewnątrz. Ich także nie zniechęcam.[]Jestem starszym, więc muszę nie tylko znać wszystkie punkty widzenia, ale też je uznawać.[]Mój młody uczeń Wesley ma z tym trudności, ale wciąż pamiętam, jak sam byłem młody. Wierzę, że potrafi zrozumieć wartość innych perspektyw, i wierzę też w ciebie.[]A twoje \"specjalne zadanie\"? Hm, no to może tak... wróć do Nivary i przekaż jej ode mnie pozdrowienia, hohoho."
+    "pl": "Ach, witaj, XX. Jak idzie szkolenie u Nivary?[]... ... ...[]Och?! Wybacz, XX. Nie spodziewałem się, że będę częścią twojej lekcji![]...Vaan jak zwykle uwielbia swoje psoty, hoho.[]Ale skoro już tu jesteś, to coś ci powiem, XX. W Nel'Vari mieszka wielu i każdy czuje po swojemu. Każde z tych odczuć jest dla mnie tak samo ważne.[]Jedni cenią sobie ukrycie przed światem i szanuję ich powody. Inni chcą poznać świat i zmierzyć się z zagrożeniami, które czekają na zewnątrz. Ich także nie zniechęcam.[]Jestem Starszym, więc muszę nie tylko znać wszystkie punkty widzenia, ale też je uznawać.[]Mój młody uczeń Wesley ma z tym trudności, ale wciąż pamiętam, jak sam byłem młody. Wierzę, że potrafi zrozumieć wartość innych perspektyw, i wierzę też w ciebie.[]A twoje \"specjalne zadanie\"? Hm, no to może tak... wróć do Nivary i przekaż jej ode mnie pozdrowienia, hohoho."
   },
   "Quest.TheElder.FarewellText.00": {
     "en": "29de964c",
@@ -873,7 +873,7 @@
   },
   "Quest.VaansTreasure.FarewellText.01": {
     "en": "96a8ef0e",
-    "pl": "Idę do starszego."
+    "pl": "Idę do Starszego."
   },
   "Quest.VaansTreasure.FarewellText.02": {
     "en": "bc489d7a",
@@ -1177,7 +1177,7 @@
   },
   "Quest.WesleysEmergency.Description": {
     "en": "539d3cb8",
-    "pl": "Wesley prosi o <color=#39CCFF>ptasie gniazdo</color> do ceremonii duchowego wyciszenia starszego. Zapytaj o <color=#39CCFF>ptasie gniazdo</color> Salixa, zaraz na południe od wioski, i zanieś je Wesleyowi do Wielkiego Drzewa."
+    "pl": "Wesley prosi o <color=#39CCFF>ptasie gniazdo</color> do ceremonii duchowego wyciszenia Starszego. Zapytaj o <color=#39CCFF>ptasie gniazdo</color> Salixa, zaraz na południe od wioski, i zanieś je Wesleyowi do Wielkiego Drzewa."
   },
   "Quest.WesleysEmergency.DialogueOverride": {
     "en": "e22a70d9",
@@ -1185,7 +1185,7 @@
   },
   "Quest.WesleysEmergency.EndText": {
     "en": "d4fb3520",
-    "pl": "Dzięki niebiosom, masz <color=#39CCFF>ptasie gniazdo</color>![]Tak, świetnie się nada. XX, dzięki tobie starszego ominie straszliwe rozchwianie duchowe. W podzięce proszę przyjąć te orby many."
+    "pl": "Dzięki niebiosom, masz <color=#39CCFF>ptasie gniazdo</color>![]Tak, świetnie się nada. XX, dzięki tobie Starszego ominie straszliwe rozchwianie duchowe. W podzięce proszę przyjąć te orby many."
   },
   "Quest.WesleysEmergency.Name": {
     "en": "dce09546",
