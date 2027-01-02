@@ -49,6 +49,18 @@ ZAMIENIONE = {
 DOSLOWNE_N = {"Tooltips.Armor.Text", "Tooltips.FishingNet.Text", "Food.BuffDescription.02"}
 
 
+# Gra justuje strony książek, więc polskie słowa rozjeżdżają się na szerokość
+# linijki (#65). Całą polską stronę obejmujemy znacznikiem wyrównania do lewej.
+STRONA = re.compile(r"(?:\.Page\d+|\.Book[A-C]?\d+|Page\d+)$")
+DO_LEWEJ = re.compile(r'<align="left">(.*)</align>', re.DOTALL)
+
+
+def bez_wyrownania(klucz, pl):
+    """Zdejmuje znacznik dodany do polskiej strony książki, żeby porównać resztę."""
+    m = DO_LEWEJ.fullmatch(pl) if STRONA.search(klucz) else None
+    return m[1] if m else pl
+
+
 def znaczniki(tekst):
     # W kilku oryginałach brakuje ">" po "</color". Traktujemy je jak poprawne.
     tekst = re.sub(r"</color(?!>)", "</color>", tekst)
@@ -138,7 +150,7 @@ def sprawdz(tlum, en=None):
         a = znaczniki(en[ZAMIENIONE.get(klucz, klucz)])
         if klucz in DOSLOWNE_N:
             del a["\\n"]
-        b = znaczniki(pl)
+        b = znaczniki(bez_wyrownania(klucz, pl))
         if a != b:
             bledy.append(f"{plik}: {klucz}: znaczniki: brakuje {dict(a - b)}, nadmiar {dict(b - a)}")
     return bledy
