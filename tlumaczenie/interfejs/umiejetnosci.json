@@ -233,7 +233,7 @@
   },
   "Skills.AdventurersCookbook.Info": {
     "en": "33b1de57",
-    "pl": "Odblokowuje wyjątkowe przepisy kulinarne: ITEM1/ITEM2/ITEM3. Można je zdobyć tylko dzięki tej umiejętności. Wszystkie wymagają darów natury."
+    "pl": "Odblokowuje wyjątkowe przepisy kulinarne: ITEM1/ITEM2/ITEM3. Można je zdobyć tylko dzięki tej umiejętności. Wszystkie wymagają składników ze zbieractwa."
   },
   "Skills.Agility": {
     "en": "49796694",
@@ -2077,7 +2077,7 @@
   },
   "Skills.GCTeleport": {
     "en": "be958dff",
-    "pl": "Znasz już zaklęcie teleportacji do Great City! Możesz teraz przenieść się prosto do Złotej Gospody."
+    "pl": "Znasz już zaklęcie teleportacji do Wielkiego Miasta! Możesz teraz przenieść się prosto do Złotej Gospody."
   },
   "WellRestedBonusFarmingEXP": {
     "en": "0770496c",

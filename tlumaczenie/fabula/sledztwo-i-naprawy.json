@@ -505,7 +505,7 @@
   },
   "WhatAnAnomaly.D08": {
     "en": "1ace41b9",
-    "pl": "Trochę szkoda, że nosi gruby płaszcz. Wizja urywa mi się, gdy tylko sprawca kładzie pierwszą anomalię, ale zakładając, że nikogo z nim nie było, znamy przynajmniej jego sylwetkę.[]Wysoki i szeroki w barach... Hmm. Wyższy niż przeciętny mieszkaniec Great City. Prawdopodobnie nie Człowiek..."
+    "pl": "Trochę szkoda, że nosi gruby płaszcz. Wizja urywa mi się, gdy tylko sprawca kładzie pierwszą anomalię, ale zakładając, że nikogo z nim nie było, znamy przynajmniej jego sylwetkę.[]Wysoki i szeroki w barach... Hmm. Wyższy niż przeciętny mieszkaniec Wielkiego Miasta. Prawdopodobnie nie Człowiek..."
   },
   "WhatAnAnomaly.O08": {
     "en": "8e9c2393",
@@ -905,7 +905,7 @@
   },
   "ReturnToElyssia.D07": {
     "en": "289eb63a",
-    "pl": "Powiem tylko, że miło widzieć, jak pracowici są mieszkańcy Great City, gdziekolwiek by mieszkali!"
+    "pl": "Powiem tylko, że miło widzieć, jak pracowici są mieszkańcy Wielkiego Miasta, gdziekolwiek by mieszkali!"
   },
   "ReturnToElyssia.O07": {
     "en": "6e8aa482",
@@ -1149,7 +1149,7 @@
   },
   "ReportToElyssia.D11": {
     "en": "39b76c12",
-    "pl": "W niczym! Ale kiedy my tu pracujemy, może pomożesz innemu miejskiemu zakładowi, który cierpi z powodu braku skradzionego artefaktu?[]Bazar Osobliwości, sklep wielobranżowy na Głównym Placu, jest w opłakanym stanie. Kuźnia ma się lepiej dzięki tobie, więc może pomożesz i Bazarowi?"
+    "pl": "W niczym! Ale kiedy my tu pracujemy, może pomożesz innemu miejskiemu zakładowi, który cierpi z powodu braku skradzionego artefaktu?[]Targ Osobliwości, sklep wielobranżowy na Głównym Placu, jest w opłakanym stanie. Kuźnia ma się lepiej dzięki tobie, więc może pomożesz i Bazarowi?"
   },
   "ReportToElyssia.O11a": {
     "en": "4ca03c55",
@@ -1165,7 +1165,7 @@
   },
   "ReportToElyssia.D12": {
     "en": "867e42a8",
-    "pl": "Twoja hojność chyba nie zna granic, XX! Na pewno pomożesz Bazarowi Osobliwości wyjść z kłopotów! Byłam tak pewna twojej zgody, że wysłałam już do sklepu profesora Thoriana. Spotkacie się na miejscu!"
+    "pl": "Twoja hojność chyba nie zna granic, XX! Na pewno pomożesz Targowi Osobliwości wyjść z kłopotów! Byłam tak pewna twojej zgody, że wysłałam już do sklepu profesora Thoriana. Spotkacie się na miejscu!"
   },
   "ReportToElyssia.D13": {
     "en": "25265f34",
@@ -1181,7 +1181,7 @@
   },
   "TheCurioBazaar.D01": {
     "en": "90287c71",
-    "pl": "Przykro mi, Bazar Osobliwości jest nieczynny do odwołania!"
+    "pl": "Przykro mi, Targ Osobliwości jest nieczynny do odwołania!"
   },
   "TheCurioBazaar.O01": {
     "en": "9d036090",
@@ -1213,7 +1213,7 @@
   },
   "TheCurioBazaar.D05": {
     "en": "fd736626",
-    "pl": "Wielki Skarbiec wypożyczył go nam w drodze wyjątku. W rozpaczliwej potrzebie kustosze go zabierają i używają do ważniejszych celów. Ale na co dzień pomaga nam prowadzić Bazar Osobliwości!"
+    "pl": "Wielki Skarbiec wypożyczył go nam w drodze wyjątku. W rozpaczliwej potrzebie kustosze go zabierają i używają do ważniejszych celów. Ale na co dzień pomaga nam prowadzić Targ Osobliwości!"
   },
   "TheCurioBazaar.D06": {
     "en": "7efe278e",
@@ -1229,7 +1229,7 @@
   },
   "ManForTheJob.D01": {
     "en": "3f17844b",
-    "pl": "Hę? W jakimś sklepie w Great City brakuje rąk do pracy? Rany, chętnie bym pomógł, ale obiecałem Wornhardtowi naostrzyć skalpele, potem muszę poprawić dach u Judith, a Lucia prosiła, żebym zastąpił Bernarda w ratuszu...[]Co jest o tyle trudne, że pracujemy z Bernardem w tych samych godzinach. Ale to już moje zmartwienie.[]Ale wiesz co? Mam kuzynkę, która szuka dodatkowej pracy, wyślę jej list. Zaniesiesz go Tonyi? Bo ja nie mam kiedy."
+    "pl": "Hę? W jakimś sklepie w Wielkim Mieście brakuje rąk do pracy? Rany, chętnie bym pomógł, ale obiecałem Wornhardtowi naostrzyć skalpele, potem muszę poprawić dach u Judith, a Lucia prosiła, żebym zastąpił Bernarda w ratuszu...[]Co jest o tyle trudne, że pracujemy z Bernardem w tych samych godzinach. Ale to już moje zmartwienie.[]Ale wiesz co? Mam kuzynkę, która szuka dodatkowej pracy, wyślę jej list. Zaniesiesz go Tonyi? Bo ja nie mam kiedy."
   },
   "ManForTheJob.D02": {
     "en": "4ab07833",
@@ -1381,7 +1381,7 @@
   },
   "ToElyssiaRightAway.D05": {
     "en": "479391a6",
-    "pl": "Przejdę do rzeczy, XX. Mamy nakaz, który daje nam dostęp do skarbca profesora Thoriana w Miriadzie."
+    "pl": "Przejdę do rzeczy, XX. Mamy nakaz, który daje nam dostęp do skarbca profesora Thoriana w Myriad."
   },
   "ToElyssiaRightAway.O05": {
     "en": "a67fd36f",
@@ -1389,7 +1389,7 @@
   },
   "ToElyssiaRightAway.D06": {
     "en": "d196e032",
-    "pl": "W Miriadzie. To magiczny bank w Wieży Magów. Dzięki magii portali może pomieścić <i>niemal nieskończoną</i> liczbę prywatnych skarbców, w których ludzie trzymają swój dobytek. Profesor Thorian ma skarbiec w Miriadzie.[]W rejestrach musi być jednak błąd... Wynika z nich, że profesor otworzył ten skarbiec ponad 200 lat temu."
+    "pl": "W Myriad. To magiczny bank w Wieży Magów. Dzięki magii portali może pomieścić <i>niemal nieskończoną</i> liczbę prywatnych skarbców, w których ludzie trzymają swój dobytek. Profesor Thorian ma skarbiec w Myriad.[]W rejestrach musi być jednak błąd... Wynika z nich, że profesor otworzył ten skarbiec ponad 200 lat temu."
   },
   "ToElyssiaRightAway.O06a": {
     "en": "cea3a7c9",
@@ -1401,11 +1401,11 @@
   },
   "ToElyssiaRightAway.D07": {
     "en": "f2d9b248",
-    "pl": "Może... Ale to szczegół bez znaczenia.[]Wracając do rzeczy: Thorian jest teraz głównym podejrzanym. Byłam już w jego skarbcu w Miriadzie...[]Chciałam zajrzeć w przeszłość i sprawdzić, czy nie złożył tam aktu własności biura w Dzielnicy Portowej. Ale, <i>co najciekawsze</i>, w jego komnacie są anomalie."
+    "pl": "Może... Ale to szczegół bez znaczenia.[]Wracając do rzeczy: Thorian jest teraz głównym podejrzanym. Byłam już w jego skarbcu w Myriad...[]Chciałam zajrzeć w przeszłość i sprawdzić, czy nie złożył tam aktu własności biura w Dzielnicy Portowej. Ale, <i>co najciekawsze</i>, w jego komnacie są anomalie."
   },
   "ToElyssiaRightAway.D08": {
     "en": "015f976e",
-    "pl": "Hmm, na pewno nie wygląda na <i>aż tak</i> starego. Ale to szczegół bez znaczenia.[]Wracając do rzeczy: Thorian jest teraz głównym podejrzanym. Byłam już w jego skarbcu w Miriadzie...[]Chciałam zajrzeć w przeszłość i sprawdzić, czy nie złożył tam aktu własności biura w Dzielnicy Portowej. Ale, <i>co najciekawsze</i>, w jego komnacie są anomalie."
+    "pl": "Hmm, na pewno nie wygląda na <i>aż tak</i> starego. Ale to szczegół bez znaczenia.[]Wracając do rzeczy: Thorian jest teraz głównym podejrzanym. Byłam już w jego skarbcu w Myriad...[]Chciałam zajrzeć w przeszłość i sprawdzić, czy nie złożył tam aktu własności biura w Dzielnicy Portowej. Ale, <i>co najciekawsze</i>, w jego komnacie są anomalie."
   },
   "ToElyssiaRightAway.O08": {
     "en": "3e847e26",
@@ -1413,7 +1413,7 @@
   },
   "ToElyssiaRightAway.D09": {
     "en": "95199abc",
-    "pl": "Bardzo cię o nią proszę. Jeśli zechcesz nam pomóc, porozmawiaj z moją asystentką Cristus. Magią przeniesie cię do Miriady i z powrotem."
+    "pl": "Bardzo cię o nią proszę. Jeśli zechcesz nam pomóc, porozmawiaj z moją asystentką Cristus. Magią przeniesie cię do Myriad i z powrotem."
   },
   "ToElyssiaRightAway.O09": {
     "en": "fa6bb507",
@@ -1421,7 +1421,7 @@
   },
   "ToElyssiaRightAway.D10": {
     "en": "10131115",
-    "pl": "Jeśli zechcesz nam pomóc, porozmawiaj z moją asystentką Cristus. Magią przeniesie cię do Miriady i z powrotem."
+    "pl": "Jeśli zechcesz nam pomóc, porozmawiaj z moją asystentką Cristus. Magią przeniesie cię do Myriad i z powrotem."
   },
   "GettingWarmer.D01": {
     "en": "8d39d391",

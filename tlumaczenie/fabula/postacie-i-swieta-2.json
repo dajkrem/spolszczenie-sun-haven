@@ -669,7 +669,7 @@
   },
   "Witherball.StartDance.Cutscene.D2": {
     "en": "9aad951a",
-    "pl": "<i>Chcesz zacząć ostatni taniec? To zakończy Witherball.</i>"
+    "pl": "<i>Chcesz zacząć ostatni taniec? To zakończy Bal Withergate.</i>"
   },
   "Witherball.StartDance.Cutscene.R2A": {
     "en": "4b76c0f6",
@@ -709,7 +709,7 @@
   },
   "Witherball.StartDance.Cutscene.D6": {
     "en": "e27c0042",
-    "pl": "Myślisz, że zwykły taniec odwróci moją uwagę od tego, co się dziś stało? Odegram swoją rolę dla dobra Witherballu, ale <i>dowiem się</i>, kto ukradł moją koronę. Zapamiętaj te słowa."
+    "pl": "Myślisz, że zwykły taniec odwróci moją uwagę od tego, co się dziś stało? Odegram swoją rolę dla dobra Balu Withergate, ale <i>dowiem się</i>, kto ukradł moją koronę. Zapamiętaj te słowa."
   },
   "Witherball.StartDance.Cutscene.D7": {
     "en": "aced74fc",
@@ -733,7 +733,7 @@
   },
   "Witherball.Invite.D1": {
     "en": "28d29d2e",
-    "pl": "Szybko, Linusie! Jeśli nie dostarczymy Xyli <color=#3969ff>zaproszenia na Witherball</color>, będziesz miał WIELKIE kłopoty!"
+    "pl": "Szybko, Linusie! Jeśli nie dostarczymy Xyli <color=#3969ff>zaproszenia na Bal Withergate</color>, będziesz miał WIELKIE kłopoty!"
   },
   "Witherball.Invite.D2": {
     "en": "5ec3fe9c",
@@ -749,7 +749,7 @@
   },
   "Witherball.Invite.D5": {
     "en": "af037dbe",
-    "pl": "Czekaj, Rastusie! Upuściłeś <color=#3969ff>zaproszenie na Witherball</color>!"
+    "pl": "Czekaj, Rastusie! Upuściłeś <color=#3969ff>zaproszenie na Bal Withergate</color>!"
   },
   "Witherball.Invite.D6": {
     "en": "e9f8d305",
@@ -757,7 +757,7 @@
   },
   "Witherball.Invite.D7": {
     "en": "485f7af9",
-    "pl": "Yyy... No, skoro tak mówisz! Mam tylko nadzieję, że nikt nie podniesie tego <color=#3969ff>zaproszenia na Witherball</color>!"
+    "pl": "Yyy... No, skoro tak mówisz! Mam tylko nadzieję, że nikt nie podniesie tego <color=#3969ff>zaproszenia na Bal Withergate</color>!"
   },
   "Witherball.Invite.D8": {
     "en": "bdc9a119",
@@ -765,11 +765,11 @@
   },
   "Witherball.Attend.D1": {
     "en": "148c045d",
-    "pl": "Co taki plebs robi na dziedzińcu zamku? Każę Straży Withergate wyrzucić cię na...[]Och! Masz <color=#3969ff>zaproszenie na Witherball</color>?! Najmocniej przepraszam! Tyle nieokrzesanej hołoty próbuje się ostatnio wepchnąć do zamku, że ostrożności nigdy za wiele.[]Proszę, jeśli chcesz już iść na Witherball, zaprowadzę cię."
+    "pl": "Co taki plebs robi na dziedzińcu zamku? Każę Straży Withergate wyrzucić cię na...[]Och! Masz <color=#3969ff>zaproszenie na Bal Withergate</color>?! Najmocniej przepraszam! Tyle nieokrzesanej hołoty próbuje się ostatnio wepchnąć do zamku, że ostrożności nigdy za wiele.[]Proszę, jeśli chcesz już iść na Bal Withergate, zaprowadzę cię."
   },
   "Witherball.Attend.D2": {
     "en": "141530c9",
-    "pl": "Ach, oto ukochana osoba księcia Dariusa. I oczywiście z <color=#3969ff>zaproszeniem na Witherball</color>. Proszę, jeśli chcesz już iść na Witherball, zaprowadzę cię."
+    "pl": "Ach, oto ukochana osoba księcia Dariusa. I oczywiście z <color=#3969ff>zaproszeniem na Bal Withergate</color>. Proszę, jeśli chcesz już iść na Bal Withergate, zaprowadzę cię."
   },
   "Witherball.Attend.R1a": {
     "en": "81dd0b06",
@@ -793,7 +793,7 @@
   },
   "Witherball.Attend.D6": {
     "en": "4929ac21",
-    "pl": "Chwila, masz maskę, prawda? Witherball to maskarada! Phi, nieważne. Mam tu kilka masek, powiedz tylko, w jakim stylu chcesz się dziś pokazać!"
+    "pl": "Chwila, masz maskę, prawda? Bal Withergate to maskarada! Phi, nieważne. Mam tu kilka masek, powiedz tylko, w jakim stylu chcesz się dziś pokazać!"
   },
   "Witherball.Attend.R6a": {
     "en": "95865be1",
@@ -1021,7 +1021,7 @@
   },
   "ElvenFurnitureTable.D3": {
     "en": "22c57fe6",
-    "pl": "Załatwmy to szybko. Skoro jesteś już w Nel'Vari, starszy Gorwin prosi, by powiedzieć ci o <color=#39CCFF>elfickim stole meblarskim</color>."
+    "pl": "Załatwmy to szybko. Skoro jesteś już w Nel'Vari, Starszy Gorwin prosi, by powiedzieć ci o <color=#39CCFF>elfickim stole meblarskim</color>."
   },
   "ElvenFurnitureTable.R3a": {
     "en": "38f93738",
@@ -1285,11 +1285,11 @@
   },
   "JunAndGiuseppePainting.D9": {
     "en": "7503427e",
-    "pl": "Do Great City też przeprowadzają się ludzie zewsząd... Choć tam jest <i>wszystko</i>."
+    "pl": "Do Wielkiego Miasta też przeprowadzają się ludzie zewsząd... Choć tam jest <i>wszystko</i>."
   },
   "JunAndGiuseppePainting.D10": {
     "en": "ce625386",
-    "pl": "Och, byłeś już w Great City?"
+    "pl": "Och, byłeś już w Wielkim Mieście?"
   },
   "JunAndGiuseppePainting.D11": {
     "en": "d5b2970e",

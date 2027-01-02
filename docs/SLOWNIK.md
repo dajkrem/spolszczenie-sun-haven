@@ -8,7 +8,7 @@ Propozycje do zatwierdzenia. Jeśli zmieniasz termin, popraw go też w istnieją
 |---|---|
 | Sun Haven, Withergate, Nel'Vari, Brinestone | bez zmian, nieodmienne |
 | The Deeps | Głębiny |
-| Great City | Great City, nieodmienne |
+| Great City | Wielkie Miasto, odmienne |
 | Eastern Region | Wschodni Region |
 | Grand Tree | Wielkie Drzewo |
 | Town Hall | ratusz |
@@ -19,10 +19,10 @@ Propozycje do zatwierdzenia. Jeśli zmieniasz termin, popraw go też w istnieją
 | Dock District | Dzielnica Portowa |
 | Main Plaza | Główny Plac |
 | Great Smithery | Wielka Kuźnia |
-| Curio Bazaar | Bazar Osobliwości |
-| Plaza Coffee, Teacup Cafe | Kawa na Placu, kawiarnia Filiżanka |
+| Curio Bazaar | Targ Osobliwości |
+| Plaza Coffee, Teacup Cafe | Kawiarnia na Placu, kawiarnia Filiżanka |
 | Great Station | Wielki Dworzec |
-| the Myriad | Miriada |
+| the Myriad | Myriad, bez zmian |
 | altar room | sala ołtarzowa |
 | sanctum, sanctuary (Nivary) | sanktuarium |
 
@@ -149,7 +149,7 @@ Imion nie tłumaczymy. Odmieniamy je, jeśli brzmi to naturalnie.
 | Guardian Dragon | Smok Strażnik, o Nivarze: Smoczyca Strażniczka |
 | Order of Mages | Zakon Magów |
 | Great Army | Wielka Armia |
-| Elder | starszy, starszy elfów |
+| Elder | Starszy, Starszy Elfów (tytuł wielką literą) |
 | Enchantress, Air Mage | Zaklinaczka, Mag Powietrza |
 | Warcasters | magowie bojowi |
 | dry-lander | lądowiec |
@@ -169,8 +169,8 @@ Imion nie tłumaczymy. Odmieniamy je, jeśli brzmi to naturalnie.
 | Great Station, Great Plaza, Main Plaza | Wielki Dworzec, Wielki Plac, Główny Plac |
 | Mage District, Dock District, Golden Acres | Dzielnica Magów, Dzielnica Portowa, Złote Łany |
 | the Font, Broken Cobbles | Źródło, Spękany Bruk |
-| Great Smithery, Curio Bazaar, Great Vault | Wielka Kuźnia, Bazar Osobliwości, Wielki Skarbiec |
-| Myriad | Miriada |
+| Great Smithery, Curio Bazaar, Great Vault | Wielka Kuźnia, Targ Osobliwości, Wielki Skarbiec |
+| Myriad | Myriad, bez zmian |
 | Great Time Keeper, Great Forger, The Wind's Breath | Wielki Czasomierz, Wielki Kowal, Tchnienie Wiatru |
 | Witherstone | Witherstone, bez zmian |
 | the Artifactor | Artefaktor |
@@ -223,7 +223,7 @@ Imion nie tłumaczymy. Odmieniamy je, jeśli brzmi to naturalnie.
 | scrapper | złomiarz |
 | Boss Arena | Arena Bossów |
 | snaccoon | przekąszop |
-| Witherball | Witherball, odmienny |
+| Witherball | Bal Withergate |
 | Ferris wheel, carnival | diabelski młyn, wesołe miasteczko |
 | Lantern Fest, Music Fest, Furniture Fest | Święto Latarni, Festiwal Muzyki, Festiwal Mebli |
 | Boulder (pies) | Głaz |
@@ -307,6 +307,21 @@ Zatwierdzone ostatecznie są wszystkie formy z tego pliku, które Kromczak wybra
 | Arcbug | iskrzyk |
 | dry-lander | lądowiec, w wołaczu: lądowcze |
 | candy corn | kukurydziane cukierki |
-| tavern, inn | karczma, w Great City gospoda |
+| tavern, inn | karczma, w Wielkim Mieście gospoda |
 | Switcheroo | Podmianka |
 | Withergate, Brinestone, Nel'Vari | nieodmienne |
+
+Druga lista (2 stycznia 2027):
+
+| Angielski | Polski |
+|---|---|
+| Mage (o kobiecie) | czarodziejka; Archmage i Chrono Mage zostają: Arcymag, Mag Czasu |
+| World Dragon | Smoczyca Świata |
+| Witherguard, Withercourt | Straż Withergate, dwór Withergate |
+| Seedil | Pestek |
+| Snobfish, Blazeel | ryba snob, węgorz ognisty |
+| Duorado, Pyrelus, mithril, adamant, Amari | bez zmian |
+| Earlygator, Haloopbut | porannygator, kołoryba |
+| Alchemyjack | alchemik |
+| Mount Whistle | Gwizdek: nietoperz |
+| Trinket | zależnie od kontekstu: figurka stworka, błyskotka |

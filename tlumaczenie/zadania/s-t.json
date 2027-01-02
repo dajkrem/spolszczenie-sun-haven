@@ -429,7 +429,7 @@
   },
   "Quest.SeekAdvice.EndText": {
     "en": "1ea73576",
-    "pl": "Witaj, XX. Czego ci potrzeba?[]... ... ...[]Claude? Elios?[]... ... ...[]Rozumiem. Mogę ci powiedzieć jedno, XX. Claude tak naprawdę nie pochodzi <i>stąd</i>, przeprowadził się do Sun Haven kilka lat temu. Pamiętam, że mówił, że przyjechał z \"miasta\", czyli z <i>Great City</i>.[]To także twoje rodzinne strony, prawda? Claude mówił mi, że był tam dość sławny. Może jego nazwisko coś ci mówi?[]Tak czy inaczej, Claude to dobry człowiek. Skoro Elios uważa, że może pomóc, to może porozmawiaj z naszym doradcą, Junem? Ma znakomite podejście do ludzi. Na pewno doradzi, jak sprawić, żeby Claude trochę się otworzył."
+    "pl": "Witaj, XX. Czego ci potrzeba?[]... ... ...[]Claude? Elios?[]... ... ...[]Rozumiem. Mogę ci powiedzieć jedno, XX. Claude tak naprawdę nie pochodzi <i>stąd</i>, przeprowadził się do Sun Haven kilka lat temu. Pamiętam, że mówił, że przyjechał z \"miasta\", czyli z <i>Wielkiego Miasta</i>.[]To także twoje rodzinne strony, prawda? Claude mówił mi, że był tam dość sławny. Może jego nazwisko coś ci mówi?[]Tak czy inaczej, Claude to dobry człowiek. Skoro Elios uważa, że może pomóc, to może porozmawiaj z naszym doradcą, Junem? Ma znakomite podejście do ludzi. Na pewno doradzi, jak sprawić, żeby Claude trochę się otworzył."
   },
   "Quest.SeekAdvice.FarewellText.00": {
     "en": "4487fff0",
@@ -437,7 +437,7 @@
   },
   "Quest.SeekAdvice.FarewellText.01": {
     "en": "60279614",
-    "pl": "Nikt w Great City nie wspominał mi o Claudzie..."
+    "pl": "Nikt w Wielkim Mieście nie wspominał mi o Claudzie..."
   },
   "Quest.SeekAdvice.Name": {
     "en": "ef02c5ae",
@@ -473,7 +473,7 @@
   },
   "Quest.SeekTheElder.Name": {
     "en": "90173ee0",
-    "pl": "Do starszego"
+    "pl": "Do Starszego"
   },
   "Quest.SeekTheElder.OverrideTurnInText": {
     "en": "ba75690c",
