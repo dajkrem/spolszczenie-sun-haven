@@ -45,7 +45,7 @@ Część kluczy powtarza się w kilku tabelach, zawsze z tym samym tekstem. Unik
 
 ## Jak wczytać nasze tłumaczenie
 
-Wystarczy podmienić `otherassets_assets_polish.bundle`. Katalog Addressables ma dla niego `m_Crc: 0`, czyli gra nie powinna sprawdzać sumy kontrolnej. Mod ani BepInEx nie są potrzebne. Teksty zapisane w kodzie gry wymagają jeszcze podmiany `SunHaven.Core.dll` (niżej).
+Wystarczy podmienić `otherassets_assets_polish.bundle`. Katalog Addressables ma dla niego `m_Crc: 0`, czyli gra nie powinna sprawdzać sumy kontrolnej. Mod ani BepInEx nie są potrzebne. Teksty zapisane w kodzie gry wymagają jeszcze podmiany `SunHaven.Core.dll`, a teksty zapisane w scenach podmiany `data.unity3d` (niżej).
 
 Oryginał przywraca kopia zapasowa pliku albo sprawdzenie spójności plików w Steam. Aktualizacja gry może nadpisać spolszczenie.
 
@@ -85,7 +85,7 @@ Gra dokleja też własne fragmenty. Przykłady:
 - Przyciski i podsumowanie dnia mają mało miejsca. Krótki tekst jest ważniejszy niż dosłowny, np. "ODBIERZ I ZAMKNIJ", "Dalej: E".
 - Klucz `Chest` to zakładka tułowia w kreatorze postaci, a skrzynia to `Chest.Name`.
 
-Tych napisów nie ma w pliku językowym, więc sama podmiana pliku ich nie zmieni: ekran "Zmień sterowanie", okno zgody przy zmianie języka, "Loading Scenes..", nagłówek "Food Stats", "Chest" w polu nazwy skrzyni, litery dni tygodnia w kalendarzu, przyciski SAME i ALL.
+Tych napisów nie ma w pliku językowym, więc sama podmiana pliku ich nie zmieni: ekran "Zmień sterowanie", okno zgody przy zmianie języka, "Loading Scenes..", nagłówek "Food Stats", "Chest" w polu nazwy skrzyni, litery dni tygodnia w kalendarzu, przyciski SAME i ALL. Większość podmienia `narzedzia/sceny.py` (niżej).
 
 ## Co wyszło w testach fabuły (#31)
 
@@ -103,4 +103,13 @@ Podmienia je `narzedzia/kod_gry.py` na podstawie `kod/teksty.json`. Gotowy plik 
 - Pominięte: stare sceny, które zastąpiły nowsze wersje (`TrainIntroCutscene`, `IntroCutscene`, `LuciaCutscene`, `AnneCutscene`, `ConfrontingDynusCutscene1-5`, `JourneyToWithergateCutscene2-5`, `NelvariGate` i podobne). Nie ma pewności, że żadna nie jest używana. Jeśli ktoś zobaczy taką kwestię w grze, trzeba ją dopisać.
 - Nazwy umiejętności i pór roku w kilku powiadomieniach (np. "Farming") zostają angielskie, bo gra bierze je z nazw w kodzie.
 - Podmieniony plik pokazuje polskie teksty w każdym języku gry.
-- W kodzie nie ma "Kid" pod portretem dziecka ani napisów z listy w części o testach (#12). Są zapewne w scenach w `data.unity3d`.
+- W kodzie nie ma "Kid" pod portretem dziecka ani większości napisów z listy w części o testach (#12). Są w scenach (niżej).
+
+## Angielskie teksty w scenach gry
+
+Gra szuka tłumaczenia po kluczu wpisanym w scenie. Gdy klucza brakuje albo ma literówkę, pokazuje angielski tekst zapisany obok, nawet jeśli w pliku językowym jest polski. Te teksty są w `Sun Haven_Data/data.unity3d`. Podmienia je `narzedzia/sceny.py` na podstawie `sceny/teksty.json`. Gotowy plik jest sprawdzony poza grą, ale w samej grze trzeba go dopiero obejrzeć.
+
+- Przetłumaczone: ekran "Zmień sterowanie", okno zgody przy zmianie języka, nagłówek "Food Stats", "Chest" w nazwie skrzyni, litery dni tygodnia w kalendarzu, podpisy przejść i przedmiotów, tablice pamiątkowe, podpisy pod portretami ("Kid", "Bully"), 15 ksiąg Obserwatora Orphiela, dziennik z biura fabryki, pięć stron dziennika Xyli, pojedyncze odpowiedzi w rozmowach (np. pierwsza rozmowa z Clemmettem w Nel'Vari) i stare zadania, których gra już raczej nie daje.
+- Nazwy techniczne zostają angielskie, bo po nich gra rozpoznaje postacie, wrogów i zakupy: `_npcName`, `enemyName`, `vendorName`, `npcToTurnInTo`, `m_Name`, `_name` w ustawieniach klawiszy. Polska nazwa trafia do osobnego pola.
+- Zostają po angielsku: Beetle Boss i Tentacle (nie mają pola na polską nazwę) oraz przyciski SAME i ALL. Tych dwóch napisów nie ma ani w kodzie, ani w scenach, więc to najpewniej obrazki.
+- Podmieniony plik pokazuje polskie teksty w każdym języku gry.

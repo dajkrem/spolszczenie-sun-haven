@@ -1,0 +1,391 @@
+#!/usr/bin/env python3
+"""Podmiana angielskich napisów zapisanych w scenach gry (data.unity3d).
+
+Użycie (z katalogu głównego repozytorium):
+  python narzedzia/sceny.py sprawdz [--gra "D:\\...\\Sun Haven"]
+  python narzedzia/sceny.py buduj    --gra "D:\\...\\Sun Haven"
+
+Polskie teksty są w sceny/teksty.json: {"Klasa": {"pole": {skrót oryginału: wpis}}}.
+Wpis to {"pl": "tekst"} albo {"klucz": "Klucz"}, gdy oryginał jest taki sam jak
+pod kluczem z folderu tlumaczenie/. Pole może mieć dopisek:
+  "pole^"       tylko początek tekstu, do pierwszego ": " albo końca linii,
+  "pole$"       tylko ostatnia linia tekstu,
+  "pole>inne"   pole zostaje bez zmian (jest nazwą techniczną), a tekst trafia do
+                pola "inne". Wpis {"id": "Klucz"} wstawia tam sam klucz gry,
+  "pole@nazwa"  tylko w obiekcie sceny o tej nazwie (np. litery dni tygodnia).
+Książkom (Wish.Book, Wish.BookShelf) skrypt sam nadaje układ jak uklad_ksiazek.py.
+
+Skrypt czyta pliki gry i zapisuje wynik w dist/. Niczego nie zmienia w folderze gry.
+"""
+import argparse
+import bisect
+import json
+import re
+import struct
+import sys
+from pathlib import Path
+
+from sunhaven import BRAK_W_CZCIONCE, REPO, skrot, wczytaj_tlumaczenie, znaczniki
+
+TEKSTY = REPO / "sceny" / "teksty.json"
+PLIK = Path("Sun Haven_Data/data.unity3d")
+MANAGED = Path("Sun Haven_Data/Managed")
+KSIAZKI = {("Wish.Book", "text"), ("Wish.BookShelf", "page[].text")}
+SKRYPTY = "globalgamemanagers.assets"
+BLOK = 0x20000
+WYKONAWCA = {}
+
+
+class Blad(Exception):
+    """Problem, przy którym trzeba przerwać. Wyjątek przechodzi też z procesów puli."""
+
+
+def wczytaj_teksty():
+    """Zwraca {klasa: {pole: {skrót: (rodzaj, tekst)}}} i listę błędów."""
+    tlum, bledy = wczytaj_tlumaczenie()
+    wynik = {}
+    for klasa, pola in json.loads(TEKSTY.read_text(encoding="utf-8")).items():
+        for pole, wpisy in pola.items():
+            cel = wynik.setdefault(klasa, {})[pole] = {}
+            for en, wpis in wpisy.items():
+                gdzie = f"{klasa}.{pole}: {en}"
+                rodzaj = next(iter(wpis), None)
+                if len(wpis) != 1 or rodzaj not in ("pl", "klucz", "id") or (rodzaj == "id" and ">" not in pole):
+                    bledy.append(f"{gdzie}: potrzebne jest jedno pole: pl, klucz albo id (tylko przy \">\")")
+                    continue
+                tekst = wpis[rodzaj]
+                if rodzaj != "pl" and tekst not in tlum:
+                    bledy.append(f"{gdzie}: nie ma klucza {tekst}")
+                    continue
+                if rodzaj == "klucz":
+                    if tlum[tekst][0]["en"] != en:
+                        bledy.append(f"{gdzie}: inny oryginał niż pod kluczem {tekst}")
+                    tekst = tlum[tekst][0]["pl"]
+                if not tekst.strip() or set(tekst) & set(BRAK_W_CZCIONCE):
+                    bledy.append(f"{gdzie}: pusty tekst albo znak spoza czcionki")
+                cel[en] = rodzaj, tekst
+    return wynik, bledy
+
+
+def uloz_ksiazki(teksty):
+    from uklad_ksiazek import para
+
+    for klasa, pole in KSIAZKI:
+        for en, (rodzaj, pl) in teksty.get(klasa, {}).get(pole, {}).items():
+            if rodzaj == "pl":
+                pl = "".join(c if c in ("\n", "<page>") else para(c) for c in re.split(r"(\n|<page>)", pl))
+                teksty[klasa][pole][en] = rodzaj, pl
+
+
+# --- plik data.unity3d ---
+
+class Paczka:
+    """Plik UnityFS czytany po kawałku: cały po rozpakowaniu ma prawie 9 GB."""
+
+    def __init__(self, sciezka):
+        if not sciezka.is_file():
+            raise Blad(f"Nie znaleziono pliku: {sciezka}")
+        self.f = open(sciezka, "rb")
+        podpis = self.f.read(8)
+        if podpis != b"UnityFS\0":
+            raise Blad(f"To nie jest plik UnityFS: {sciezka}")
+        self.wstep = podpis + self.f.read(4)
+        for _ in range(2):  # wersja odtwarzacza i silnika
+            while True:
+                z = self.f.read(1)
+                self.wstep += z
+                if z == b"\0":
+                    break
+        self.pole_rozmiaru = len(self.wstep)
+        self.rozmiar, spak, rozp, self.flagi = struct.unpack(">QIII", self.f.read(20))
+        if struct.unpack(">I", self.wstep[8:12])[0] < 7 or self.flagi & 0x80:
+            raise Blad("Nieznany układ pliku data.unity3d. Gra się zmieniła, skrypt trzeba dostosować.")
+        self.f.seek(_wyrownaj(self.f.tell(), 16))
+        info = _rozpakuj(self.f.read(spak), rozp, self.flagi)
+        if self.flagi & 0x200:
+            self.f.seek(_wyrownaj(self.f.tell(), 16))
+        self.start = self.f.tell()
+        self.skrot_danych, p = info[:16], 16
+        n, = struct.unpack_from(">I", info, p)
+        p += 4
+        self.bloki = [struct.unpack_from(">IIH", info, p + 10 * i) for i in range(n)]
+        p += 10 * n
+        n, = struct.unpack_from(">I", info, p)
+        p += 4
+        self.pliki = {}
+        for _ in range(n):
+            poz, rozm, fl = struct.unpack_from(">QQI", info, p)
+            k = info.index(b"\0", p + 20)
+            self.pliki[info[p + 20:k].decode()] = poz, rozm, fl
+            p = k + 1
+        self.u, self.s = [0], [self.start]
+        for a, b, _ in self.bloki:
+            self.u.append(self.u[-1] + a)
+            self.s.append(self.s[-1] + b)
+        if any(a != BLOK for a, _, _ in self.bloki[:-1]):
+            raise Blad("Nieznany podział na bloki w data.unity3d. Skrypt trzeba dostosować.")
+
+    def blok(self, i):
+        a, b, fl = self.bloki[i]
+        self.f.seek(self.s[i])
+        return _rozpakuj(self.f.read(b), a, fl)
+
+    def czytaj(self, nazwa):
+        poz, rozm, _ = self.pliki[nazwa]
+        i = bisect.bisect_right(self.u, poz) - 1
+        pocz, dane, zebrane = self.u[i], [], 0
+        while zebrane < poz - pocz + rozm:
+            d = self.blok(i)
+            dane.append(d)
+            zebrane += len(d)
+            i += 1
+        return b"".join(dane)[poz - pocz:poz - pocz + rozm]
+
+    def zapisz(self, cel, zmienione):
+        """Kopiuje bloki bez zmian, a zmienione pliki dopisuje na końcu.
+
+        Spis treści wskazuje potem nowe miejsca. Stara treść tych plików zostaje
+        w pliku, ale nic się już do niej nie odwołuje.
+        """
+        import lz4.block
+
+        ogon = bytearray(self.blok(len(self.bloki) - 1))
+        poz0 = self.u[-2]
+        pliki = dict(self.pliki)
+        for nazwa, dane in sorted(zmienione.items()):
+            ogon += bytes(-(poz0 + len(ogon)) % 16)
+            pliki[nazwa] = poz0 + len(ogon), len(dane), self.pliki[nazwa][2]
+            ogon += dane
+        nowe = []
+        for i in range(0, len(ogon), BLOK):
+            k = bytes(ogon[i:i + BLOK])
+            s = lz4.block.compress(k, store_size=False)
+            nowe.append((len(k), s, 2) if len(s) < len(k) else (len(k), k, 0))
+        bloki = self.bloki[:-1] + [(a, len(b), fl) for a, b, fl in nowe]
+        info = bytearray(self.skrot_danych + struct.pack(">I", len(bloki)))
+        for b in bloki:
+            info += struct.pack(">IIH", *b)
+        info += struct.pack(">I", len(pliki))
+        for nazwa, (poz, rozm, fl) in pliki.items():
+            info += struct.pack(">QQI", poz, rozm, fl) + nazwa.encode() + b"\0"
+        spak = lz4.block.compress(bytes(info), mode="high_compression", store_size=False)
+        start = _wyrownaj(_wyrownaj(self.pole_rozmiaru + 20, 16) + len(spak), 16 if self.flagi & 0x200 else 1)
+        rozmiar = start + self.s[-2] - self.start + sum(len(b) for _, b, _ in nowe)
+        with open(cel, "wb") as g:
+            g.write(self.wstep + struct.pack(">QIII", rozmiar, len(spak), len(info), self.flagi & ~0x3F | 3))
+            g.write(bytes(-g.tell() % 16) + spak)
+            g.write(bytes(start - g.tell()))
+            self.f.seek(self.start)
+            zostalo = self.s[-2] - self.start
+            while zostalo:
+                k = self.f.read(min(zostalo, 1 << 24))
+                g.write(k)
+                zostalo -= len(k)
+            for _, b, _ in nowe:
+                g.write(b)
+        assert cel.stat().st_size == rozmiar
+
+
+def _wyrownaj(n, a):
+    return (n + a - 1) // a * a
+
+
+def _rozpakuj(dane, rozmiar, flagi):
+    import lz4.block
+
+    rodzaj = flagi & 0x3F
+    if rodzaj == 0:
+        return dane
+    if rodzaj not in (2, 3):
+        raise Blad("Nieznany sposób kompresji w data.unity3d. Skrypt trzeba dostosować.")
+    return lz4.block.decompress(dane, uncompressed_size=rozmiar)
+
+
+# --- obiekty w scenach ---
+
+def przygotuj():
+    """Raz w każdym procesie: spis klas i opis ich pól z plików .dll gry."""
+    import UnityPy
+    from UnityPy.helpers.TypeTreeGenerator import TypeTreeGenerator
+
+    gra, teksty = WYKONAWCA["gra"], WYKONAWCA["teksty"]
+    if not (gra / MANAGED).is_dir():
+        raise Blad(f"Nie znaleziono folderu: {gra / MANAGED}")
+    paczka = Paczka(gra / PLIK)
+    skrypty = {}
+    for i, o in _obiekty(UnityPy, paczka.czytaj(SKRYPTY)).objects.items():
+        if o.type.name == "MonoScript":
+            d = o.read()
+            klasa = f"{d.m_Namespace}.{d.m_ClassName}" if d.m_Namespace else d.m_ClassName
+            if klasa in teksty:
+                skrypty[i] = d.m_AssemblyName, klasa
+    gen = TypeTreeGenerator("2022.3.62f2")
+    for p in sorted((gra / MANAGED).glob("*.dll")):
+        gen.load_dll(p.read_bytes())
+    WYKONAWCA.update(UnityPy=UnityPy, paczka=paczka, skrypty=skrypty, gen=gen, wezly={})
+
+
+def _obiekty(UnityPy, dane):
+    return next(iter(UnityPy.load(dane).files.values()))
+
+
+def _pola(wartosc, wzor):
+    """Zwraca (słownik, nazwa) dla tekstów pod ścieżką "a.b[].c"."""
+    nazwa, _, reszta = wzor.partition(".")
+    lista = nazwa.endswith("[]")
+    nazwa = nazwa[:-2] if lista else nazwa
+    if not isinstance(wartosc, dict) or nazwa not in wartosc:
+        return
+    if not reszta and not lista:
+        yield wartosc, nazwa
+        return
+    for w in wartosc[nazwa] if lista else [wartosc[nazwa]]:
+        yield from _pola(w, reszta)
+
+
+def podmien(drzewo, klasa, wpisy, slady, nazwa_obiektu):
+    """Zmienia teksty w obiekcie. Do slady dopisuje (klasa, pole, skrót, oryginał, wpis)."""
+    zmiana = False
+    for pole, mapa in wpisy.items():
+        pole_en, _, obiekt = pole.partition("@")
+        if obiekt and obiekt != nazwa_obiektu(drzewo["m_GameObject"]["m_PathID"]):
+            continue
+        pole_en, _, cel = pole_en.partition(">")
+        koncowka = pole_en[-1] if pole_en[-1] in "^$" else ""
+        for d, nazwa in list(_pola(drzewo, pole_en.rstrip("^$"))):
+            en = d[nazwa]
+            if not isinstance(en, str) or not en:
+                continue
+            a, b = 0, len(en)
+            if koncowka == "^":
+                m = re.search(r": |\n", en)
+                b = m.end() if m else b
+            elif koncowka == "$":
+                a = en.rfind("\n") + 1
+            s = skrot(en[a:b])
+            if s not in mapa:
+                continue
+            if cel and cel not in d:
+                raise Blad(f"{klasa}: nie ma pola {cel}")
+            d[cel or nazwa] = mapa[s][1] if cel else en[:a] + mapa[s][1] + en[b:]
+            slady.append((klasa, pole, s, en[a:b], mapa[s]))
+            zmiana = True
+    return zmiana
+
+
+def plik_sceny(nazwa):
+    """Zwraca (nazwa, nowa treść albo None, ślady podmian)."""
+    from UnityPy.helpers import TypeTreeHelper
+    from UnityPy.streams import EndianBinaryWriter
+
+    w = WYKONAWCA
+    if "gen" not in w:
+        przygotuj()
+    dane = w["paczka"].czytaj(nazwa)
+    plik = _obiekty(w["UnityPy"], dane)
+    zew = [x.path for x in plik.externals]
+    slady, zmienione = [], {}
+
+    def bajty(o, drzewo, wezly):
+        zapis = EndianBinaryWriter(endian=o.reader.endian)
+        TypeTreeHelper.write_typetree(drzewo, wezly, zapis, plik)
+        return zapis.bytes
+
+    for i, o in plik.objects.items():
+        if o.type.name != "MonoBehaviour":
+            continue
+        surowe = o.get_raw_data()
+        nr, skrypt = struct.unpack_from("<iq", surowe, 16)
+        if nr:
+            obcy = zew[nr - 1].endswith(SKRYPTY)
+        else:
+            obcy = nazwa == SKRYPTY
+        if not obcy or skrypt not in w["skrypty"]:
+            continue
+        dll, klasa = w["skrypty"][skrypt]
+        if klasa not in w["wezly"]:
+            w["wezly"][klasa] = w["gen"].get_nodes_up(dll if dll.endswith(".dll") else dll + ".dll", klasa)
+        wezly = w["wezly"][klasa]
+        drzewo = o.read_typetree(wezly)
+        nowe = []
+        if not podmien(drzewo, klasa, w["teksty"][klasa], nowe, lambda nr: plik.objects[nr].read().m_Name):
+            continue
+        # Nietknięty obiekt musi dać się zapisać bajt w bajt, inaczej opis pól jest zły.
+        if bajty(o, o.read_typetree(wezly), wezly) != surowe:
+            raise Blad(f"{nazwa}, obiekt {i} ({klasa}): zapis różni się od oryginału, przerywam")
+        zmienione[i] = bajty(o, drzewo, wezly)
+        slady += nowe
+    if not zmienione:
+        return nazwa, None, []
+    stare = {i: zmienione.get(i) or o.get_raw_data() for i, o in plik.objects.items()}
+    for i, b in zmienione.items():
+        plik.objects[i].set_raw_data(b)
+    nowa = plik.save()
+    po = _obiekty(w["UnityPy"], nowa)
+    if [x.path for x in po.externals] != zew or {i: o.get_raw_data() for i, o in po.objects.items()} != stare:
+        raise Blad(f"{nazwa}: po zapisie zmieniło się coś poza tekstami, przerywam")
+    return nazwa, nowa, slady
+
+
+def _porownywalne(tekst):
+    # Książki mają własny układ: podział na strony i odstępy między słowami.
+    return sorted(z for z in znaczniki(tekst) if z not in ("<br>", "<page>", "<space=0.1em>"))
+
+
+def porownaj(gra, teksty):
+    """Zwraca {plik: nowa treść}, liczbę miejsc i błędy."""
+    import multiprocessing
+
+    nazwy = [n for n in Paczka(gra / PLIK).pliki if not n.endswith((".resS", ".resource"))]
+    zmienione, bledy, uzyte, miejsca = {}, [], set(), 0
+    with multiprocessing.Pool(min(4, multiprocessing.cpu_count()), WYKONAWCA.update, ({"gra": gra, "teksty": teksty},)) as pula:
+        for nazwa, nowa, slady in pula.imap_unordered(plik_sceny, nazwy, 4):
+            if nowa is None:
+                continue
+            zmienione[nazwa] = nowa
+            miejsca += len(slady)
+            for klasa, pole, s, en, (rodzaj, pl) in slady:
+                if (klasa, pole, s) not in uzyte and rodzaj != "id" and _porownywalne(en) != _porownywalne(pl):
+                    bledy.append(f"{klasa}.{pole}: {s}: inne znaczniki niż w oryginale")
+                uzyte.add((klasa, pole, s))
+    bledy += [f"{klasa}.{pole}: {s}: nie ma takiego tekstu w grze"
+              for klasa, pola in teksty.items() for pole, mapa in pola.items()
+              for s in mapa if (klasa, pole, s) not in uzyte]
+    return zmienione, miejsca, bledy
+
+
+def main():
+    p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    s = p.add_subparsers(dest="polecenie", required=True)
+    for nazwa in ("sprawdz", "buduj"):
+        q = s.add_parser(nazwa)
+        q.add_argument("--gra", type=Path, required=nazwa == "buduj", help="folder z Sun Haven.exe")
+        if nazwa == "buduj":
+            q.add_argument("--wyjscie", type=Path, default=REPO / "dist")
+    a = p.parse_args()
+    teksty, bledy = wczytaj_teksty()
+    if a.gra:
+        uloz_ksiazki(teksty)
+        zmienione, miejsca, nowe = porownaj(a.gra, teksty)
+        bledy += nowe
+    print("\n".join(bledy))
+    print(f"Teksty: {sum(len(m) for x in teksty.values() for m in x.values())}, błędy: {len(bledy)}"
+          + (f", miejsca w scenach: {miejsca}" if a.gra else " (bez porównania z grą)"))
+    if bledy:
+        sys.exit(1)
+    if a.polecenie == "buduj":
+        a.wyjscie.mkdir(parents=True, exist_ok=True)
+        cel = a.wyjscie / PLIK.name
+        paczka = Paczka(a.gra / PLIK)
+        paczka.zapisz(cel, zmienione)
+        nowa = Paczka(cel)
+        if set(nowa.pliki) != set(paczka.pliki) or any(nowa.czytaj(n) != d for n, d in zmienione.items()):
+            raise Blad("Zapisany plik ma inną treść, niż powinien. Nie wgrywaj go do gry.")
+        print(f"Gotowy plik: {cel} (zmienione pliki w środku: {len(zmienione)})")
+
+
+if __name__ == "__main__":
+    try:
+        main()
+    except Blad as e:
+        sys.exit(str(e))

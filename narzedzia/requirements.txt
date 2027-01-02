@@ -1,3 +1,6 @@
 UnityPy>=1.20
+TypeTreeGeneratorAPI>=0.0.10
+lz4>=4.3
+pyphen>=0.15
 dnfile>=0.15
 dncil>=1.0.2
