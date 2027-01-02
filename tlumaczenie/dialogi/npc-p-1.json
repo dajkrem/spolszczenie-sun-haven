@@ -1,4 +1,92 @@
 {
+  "NPC.Phoebe.Cycle00.D": {
+    "en": "f5d2fe68",
+    "pl": "Hm? A, to znaczy... Roar! Lękaj się mego nieludzkiego wycia!"
+  },
+  "NPC.Phoebe.Cycle00.O1": {
+    "en": "4c4caf90",
+    "pl": "No dobra... Jestem XX."
+  },
+  "NPC.Phoebe.Cycle00.R1": {
+    "en": "96cdb530",
+    "pl": "Zaraz, czy to nie ty przybywasz z Sun Haven? Nareszcie ktoś, komu mogę zaufać.[]Mam na imię Phoebe. Działam tu pod przykrywką. Nikt nie wie, że jestem Człowiekiem, więc mnie nie wydaj!"
+  },
+  "NPC.Phoebe.Cycle01.D": {
+    "en": "bf1312e3",
+    "pl": "Witaj znowu. Cieszę się, że ktoś w tym mieście zna mój sekret. Udawanie Potworzyńca bywa męczące."
+  },
+  "NPC.Phoebe.Cycle01.O1": {
+    "en": "2eadadeb",
+    "pl": "Czy ktoś naprawdę wierzy, że nie jesteś Człowiekiem?"
+  },
+  "NPC.Phoebe.Cycle01.O1a": {
+    "en": "b199f0fd",
+    "pl": "Może nikogo nie obchodzi, że jesteś Człowiekiem?"
+  },
+  "NPC.Phoebe.Cycle01.O1b": {
+    "en": "ec1b9e7d",
+    "pl": "Sprytnie, że wykorzystujesz swój niski wzrost."
+  },
+  "NPC.Phoebe.Cycle01.O2": {
+    "en": "8889b509",
+    "pl": "Dlaczego udajesz, że nie jesteś Człowiekiem?"
+  },
+  "NPC.Phoebe.Cycle01.O2a": {
+    "en": "86ed51c9",
+    "pl": "Jakich dowodów szukasz?"
+  },
+  "NPC.Phoebe.Cycle01.O2b": {
+    "en": "5e527b0f",
+    "pl": "Czyli chodzi ci tylko o awans?"
+  },
+  "NPC.Phoebe.Cycle01.R1": {
+    "en": "4bce8708",
+    "pl": "Większości nie chce się zaglądać pod mój wielki kapelusz. Bez niego chyba nie zaszłabym tak daleko."
+  },
+  "NPC.Phoebe.Cycle01.R1a": {
+    "en": "f971f9cc",
+    "pl": "Żartujesz sobie?? Widzisz te potwory? Pożarłyby mnie w jednej chwili!"
+  },
+  "NPC.Phoebe.Cycle01.R1b": {
+    "en": "5f3aa130",
+    "pl": "Hej, nie jestem aż taka niska![]Ale, ee, dzięki. Tak, to dobry plan. I na pewno wkrótce się opłaci."
+  },
+  "NPC.Phoebe.Cycle01.R2": {
+    "en": "31dc48ad",
+    "pl": "Nie mówiłam ci, że działam pod przykrywką? Tak naprawdę należę do zarządu Wielkiego Miasta... a raczej będę należeć, gdy wrócę z dowodami, których mi trzeba."
+  },
+  "NPC.Phoebe.Cycle01.R2a": {
+    "en": "33b4332e",
+    "pl": "Mam tu udowodnić, że Potworzyńcy planują atak na Wielkie Miasto albo jakieś inne ludzkie miasto. Jeśli zdobędę takie informacje, na pewno dostanę awans, na który poluję![]Słuchaj, nie wiesz przypadkiem o jakimś ataku? Jestem tu już od jakiegoś czasu i wciąż nie mam żadnych dowodów..."
+  },
+  "NPC.Phoebe.Cycle01.R2b": {
+    "en": "a8cf494e",
+    "pl": "Nie o byle jaki awans, tylko na sam szczyt! Potrzebuję jedynie dowodu, że Potworzyńcy planują atak na Wielkie Miasto albo jakieś inne ludzkie miasto.[]Słuchaj, nie wiesz przypadkiem o czymś takim? Jestem tu już od jakiegoś czasu i wciąż nie mam żadnych dowodów..."
+  },
+  "NPC.Phoebe.IntroOL1": {
+    "en": "3edf1984",
+    "pl": "To nasz sekret, dobrze? Ufam ci!"
+  },
+  "NPC.Phoebe.OL1": {
+    "en": "e2d8de49",
+    "pl": "Roar... Uuu... Odgłosy potwora..."
+  },
+  "NPC.Phoebe.OL2": {
+    "en": "4f0855c0",
+    "pl": "Zwracasz na mnie za dużo uwagi. Zachowuj się naturalnie!"
+  },
+  "NPC.Phoebe.OL3": {
+    "en": "865236b4",
+    "pl": "Miej oczy i uszy otwarte, XX. Nigdy nie wiadomo, kto jest w pobliżu."
+  },
+  "NPC.Phoebe.OL4": {
+    "en": "de987d6b",
+    "pl": "Kiedy wrócę do Wielkiego Miasta, przyjmą mnie jak bohaterkę."
+  },
+  "NPC.Phoebe.OL5": {
+    "en": "44d52b8e",
+    "pl": "Śledziłam pewnego Amari z wojskową przeszłością, ale zniknął mi prosto z ulicy. To na pewno zawodowiec."
+  },
   "NPC.Peter.Boat.D1": {
     "en": "dbac5911",
     "pl": "Czy ją znam? Do licha, to mój śmiertelny wróg![]Nazywam ją Białą Kałamarnicą. Lata temu zabrała mi szczęśliwy haczyk! Od tamtej pory ścigam ją po całym oceanie...[]No, przynajmniej zawsze wtedy, gdy wraca do Sun Haven."
