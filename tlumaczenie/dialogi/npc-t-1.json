@@ -1,0 +1,1878 @@
+{
+  "NPC.TicketMonster.Name": {
+    "en": "da26c706",
+    "pl": "Biletowy Potwór"
+  },
+  "NPC.TicketMonster.O1": {
+    "en": "287d1295",
+    "pl": "Chcę kupić parę biletów na metro."
+  },
+  "NPC.TicketMonster.OL1": {
+    "en": "3533de56",
+    "pl": "Grrr... chcesz do metra? Lepiej miej <color=#39CCFF>bilet na metro</color>."
+  },
+  "NPC.Toa.D1": {
+    "en": "ef679968",
+    "pl": "Złoto, kule, bilety.... Pokaż mi swoje niezwykłe błyskotki, a ja pokażę ci dublony, tak..."
+  },
+  "NPC.Toa.D2": {
+    "en": "72e988b5",
+    "pl": "Jestem oficjalnym <color=#3969ff>wymieniaczem walut</color> Bossa Jabbu. Boss dał mi całą masę <color=#3969ff>dublonów</color>, czyli waluty, którą handlujemy tu, w Głębinach. Boss Jabbu kazał mi szukać obcych z <color=#3969ff>błyskotkami</color> do wymiany na dublony![]Boss Jabbu lubi być obrzydliwie bogaty, hehe... <color=#3969ff>Złote monety</color>, <color=#3969ff>kule many</color>, <color=#3969ff>bilety</color>... Wszystko wymieniam na dublony. Przyjdź do mnie, jeśli zechcesz coś wymienić, dobrze? To dobry pomysł, bo tutejsi kupcy przyjmują tylko dublony, tak..."
+  },
+  "NPC.Toa.D3": {
+    "en": "d924fc76",
+    "pl": "N-nie? Och, no dobrze... Przyjdź do mnie, jeśli zechcesz coś wymienić, dobrze? To dobry pomysł, bo tutejsi kupcy przyjmują tylko dublony, tak..."
+  },
+  "NPC.Toa.O1": {
+    "en": "ead63a38",
+    "pl": "Chcę wymienić waluty na dublony."
+  },
+  "NPC.Toa.OL1": {
+    "en": "b3328b33",
+    "pl": "Ahoj! Szukasz <color=#3969ff>dublonów</color>? Wymieniam dublony na błyskotki. <color=#3969ff>Złoto</color>, <color=#3969ff>kule many</color>, <color=#3969ff>bilety</color>... Może masz błyskotki na wymianę, tak?"
+  },
+  "NPC.Toa.Slugged.O1": {
+    "en": "b32c0e39",
+    "pl": "Yyy... Nie, dziękuję!"
+  },
+  "NPC.Toa.Slugged.OL1": {
+    "en": "653da031",
+    "pl": "Dobrze... Rzeczy dla ciebie... Patrz... KAPELUSZ...[]<i>Cokolwiek jest tu na sprzedaż, na pewno nie teraz... Może bez tego dziwnego szlamu na głowie sprzedawcy dałoby się przejrzeć towar?</i>"
+  },
+  "NPC.Tony.Cycle00.D": {
+    "en": "84da0b69",
+    "pl": "Masz coś, w czym mogę ci pomóc?"
+  },
+  "NPC.Tony.Cycle00.O1": {
+    "en": "68e18201",
+    "pl": "Jestem XX, z Sun Haven. Jesteś Amari?"
+  },
+  "NPC.Tony.Cycle00.R1": {
+    "en": "9f9d5150",
+    "pl": "Łoo, tak od razu z pytaniami. Nie, jestem kocim potworem. Jeśli nie znasz różnicy, nie licz, że ci wytłumaczę.[]Na imię mam Tony. Właściwie to zapomnij, że w ogóle mam imię."
+  },
+  "NPC.Tony.Cycle01.D": {
+    "en": "a2897cbf",
+    "pl": "Masz szczęście. Withergate to ostatnio całkiem bezpieczne miejsce. Przynajmniej na tyle, żeby mógł tu spacerować ktoś obcy, tak jak ty. Nie pakuj się w kłopoty, a tak zostanie."
+  },
+  "NPC.Tony.Cycle01.O1a": {
+    "en": "8284c109",
+    "pl": "Nikomu nie zdradzę twojego sekretu."
+  },
+  "NPC.Tony.Cycle01.O1b": {
+    "en": "873a4cef",
+    "pl": "Coś mi tu śmierdzi rybą."
+  },
+  "NPC.Tony.Cycle01.O2": {
+    "en": "cbf4d78b",
+    "pl": "Twoja kurtka wygląda na wygodną."
+  },
+  "NPC.Tony.Cycle01.O2a": {
+    "en": "3e0a1278",
+    "pl": "Przyjaźnisz się z Arianellą?"
+  },
+  "NPC.Tony.Cycle01.O2b": {
+    "en": "44cde735",
+    "pl": "Chyba naprawdę lubisz to, co robi Arianella."
+  },
+  "NPC.Tony.Cycle01.R1": {
+    "en": "a1a013c9",
+    "pl": "Wiesz, jak to jest w Withergate. Król nie lubi niczego, co ma związek z Ludźmi.[]Ale jeśli jakiś klient chce akurat czegoś z ludzkiego miasta, to skąd król ma wiedzieć, skąd to jest?"
+  },
+  "NPC.Tony.Cycle01.R1a": {
+    "en": "23fb3b92",
+    "pl": "Dzięki, że umiesz trzymać język za zębami, ale żadnych sekretów ci nie mówiłem. Najlepiej udawajmy, że nigdy nie rozmawialiśmy."
+  },
+  "NPC.Tony.Cycle01.R1b": {
+    "en": "5fe6bb0d",
+    "pl": "To miał być jakiś koci żart? Bo mnie to nie rusza, nie zamiauczę."
+  },
+  "NPC.Tony.Cycle01.R2": {
+    "en": "5f0e2b2d",
+    "pl": "Tak? Znasz ten sklep z ubraniami? Arianella ma złote ręce do szycia. Wpadnij kiedyś i zobacz, co ma."
+  },
+  "NPC.Tony.Cycle01.R2a": {
+    "en": "97a57258",
+    "pl": "Mam przyjaciół tu i tam. Ale nie zadaję się z nikim, kto pyta o zbyt wiele."
+  },
+  "NPC.Tony.Cycle01.R2b": {
+    "en": "83888f1f",
+    "pl": "Co mam powiedzieć? Jest dobra w tym, co robi. Wiesz to ode mnie. Chyba że zapyta któryś ze strażników. Wtedy zapomnij, że w ogóle rozmawialiśmy."
+  },
+  "NPC.Tony.IntroOL1": {
+    "en": "2116c724",
+    "pl": "Siema. Mogę coś dla ciebie zrobić?"
+  },
+  "NPC.Tony.OL1": {
+    "en": "c5fc95aa",
+    "pl": "Patrzcie, co tu pies przywlókł, znowu ktoś obcy. Tylko tego temu miastu brakowało."
+  },
+  "NPC.Tony.OL2": {
+    "en": "af85c1de",
+    "pl": "U mnie wszystko gra, dzięki. Możesz już nie pytać."
+  },
+  "NPC.Tony.OL3": {
+    "en": "862afb9f",
+    "pl": "Nareszcie, ile można czekać. Jeśli masz bilety, to ja mam... zaraz, to nie z tobą się umawiałem! Yyy, nieważne!"
+  },
+  "NPC.Tony.OL4": {
+    "en": "df2829c1",
+    "pl": "Możesz tak nade mną nie stać, dzieciaku? Strażnicy mają cię na oku, odkąd tu jesteś. Nie lubię, jak się interesują."
+  },
+  "NPC.Tony.OL5": {
+    "en": "a2f226b0",
+    "pl": "U ciebie spoko? U mnie spoko."
+  },
+  "NPC.Tonya.Cycle00.D": {
+    "en": "6994d237",
+    "pl": "To o tobie opowiadała mi Lucia? Podobno mieszkamy teraz po sąsiedzku. Jestem Tonya, miło mi cię poznać."
+  },
+  "NPC.Tonya.Cycle00.O1": {
+    "en": "6cc67781",
+    "pl": "Mnie też miło! Jestem XX."
+  },
+  "NPC.Tonya.Cycle00.R1": {
+    "en": "d4383db4",
+    "pl": "Mieszkasz na farmie, prawda? Roznoszę w miasteczku pocztę, więc będę ci tam dostarczać listy."
+  },
+  "NPC.Tonya.Cycle01.D": {
+    "en": "94f2ffa8",
+    "pl": "Hej, ale z ciebie okaz zdrowia! To od pracy na farmie, czy też masz bzika na punkcie formy, jak ja? Założę się, że jedno i drugie."
+  },
+  "NPC.Tonya.Cycle01.O1": {
+    "en": "4a4b5256",
+    "pl": "Lubisz roznosić pocztę?"
+  },
+  "NPC.Tonya.Cycle01.O1a": {
+    "en": "5dc7851c",
+    "pl": "Prędzej czy później ci się znudzi."
+  },
+  "NPC.Tonya.Cycle01.O1b": {
+    "en": "0b7d4248",
+    "pl": "Nic dziwnego, że jesteś świetną listonoszką. Masz świetne podejście."
+  },
+  "NPC.Tonya.Cycle01.O2": {
+    "en": "f5d6373d",
+    "pl": "To nie męczące, tak ciągle dbać o zdrowie?"
+  },
+  "NPC.Tonya.Cycle01.O2a": {
+    "en": "b59a78f6",
+    "pl": "Jakie ćwiczenia lubisz najbardziej?"
+  },
+  "NPC.Tonya.Cycle01.O2b": {
+    "en": "1eb8fc41",
+    "pl": "Gdzie w miasteczku zwykle ćwiczysz?"
+  },
+  "NPC.Tonya.Cycle01.R1": {
+    "en": "28994336",
+    "pl": "No, raz dziennie widzę wszystkich w miasteczku i mam z tego świetny trening kondycyjny. Same zalety!"
+  },
+  "NPC.Tonya.Cycle01.R1a": {
+    "en": "42cbd07f",
+    "pl": "Chyba słabo mnie znasz."
+  },
+  "NPC.Tonya.Cycle01.R1b": {
+    "en": "714fd6ed",
+    "pl": "To prawda, podejście wpływa na pracę! Skoro o tym mowa, założę się, że na farmie idzie ci pierwszorzędnie."
+  },
+  "NPC.Tonya.Cycle01.R2": {
+    "en": "f75e7812",
+    "pl": "Jasne, że męczące, ale zmęczenie mnie uszczęśliwia. Najlepiej czuję się wtedy, gdy po naprawdę dobrym treningu bolą mnie wszystkie mięśnie."
+  },
+  "NPC.Tonya.Cycle01.R2ab": {
+    "en": "570426bd",
+    "pl": "Lubię biegać po plaży rano, kiedy wschodzi słońce. Wyobrażam sobie, że ten wschód to moja nagroda."
+  },
+  "NPC.Tonya.Cycle02.D": {
+    "en": "7e52877a",
+    "pl": "Hej. Mam dziś świetny dzień na trening kondycyjny. Oto moja rada na dobrą kondycję: dziecko!"
+  },
+  "NPC.Tonya.Cycle02.O1": {
+    "en": "d3e696f2",
+    "pl": "To niesamowite, że w takich czasach jesteś taka pogodna."
+  },
+  "NPC.Tonya.Cycle02.O1a": {
+    "en": "7c7da7bb",
+    "pl": "Ważne, żeby skupiać się na tym, co daje szczęście."
+  },
+  "NPC.Tonya.Cycle02.O1b": {
+    "en": "133154a2",
+    "pl": "Brzmi to tak, jakby rzeczywistość do ciebie nie docierała."
+  },
+  "NPC.Tonya.Cycle02.O2": {
+    "en": "fc23c18b",
+    "pl": "Co jest twoim zdaniem najtrudniejsze w byciu mamą?"
+  },
+  "NPC.Tonya.Cycle02.O2a": {
+    "en": "daaa4163",
+    "pl": "Czy to bywa męczące?"
+  },
+  "NPC.Tonya.Cycle02.O2b": {
+    "en": "dcbc0afd",
+    "pl": "Przynajmniej Topi jest z nim szczęśliwy, prawda?"
+  },
+  "NPC.Tonya.Cycle02.R1": {
+    "en": "931b59e3",
+    "pl": "Masz na myśli to, że Sun Haven ma teraz trochę pod górkę?[]Wiesz, mogłabym tracić siły na martwienie się, ale nie widzę w tym sensu. Więc skupiam się na innych rzeczach, na przykład na pracy i rodzinie."
+  },
+  "NPC.Tonya.Cycle02.R1a": {
+    "en": "d4fc2647",
+    "pl": "Właśnie. Zamartwianie się jeszcze nikomu nie pomogło."
+  },
+  "NPC.Tonya.Cycle02.R1b": {
+    "en": "cfed65b9",
+    "pl": "Mów, co chcesz. Każdy musi jakoś dawać radę."
+  },
+  "NPC.Tonya.Cycle02.R2": {
+    "en": "f2c9dc06",
+    "pl": "Najtrudniejsze? Hm, niech pomyślę... Chyba to, że nie wiem, co się wyrabia w domu, gdy w dzień mnie nie ma.[]Giuseppe świetnie sprawdza się jako tata, ale nie zawsze jako dorosły."
+  },
+  "NPC.Tonya.Cycle02.R2a": {
+    "en": "d37ca052",
+    "pl": "Jasne, ale za to też go kocham. Przypomina mi, że ja też mogę się dobrze bawić."
+  },
+  "NPC.Tonya.Cycle02.R2b": {
+    "en": "421b2355",
+    "pl": "W gruncie rzeczy tylko to się naprawdę liczy... ale pomaga też to, że pilnuje Topiego, kiedy po południu się zdrzemnę."
+  },
+  "NPC.Tonya.Cycle03.D": {
+    "en": "76ca961c",
+    "pl": "O, proszę, najlepsza farma w Sun Haven!"
+  },
+  "NPC.Tonya.Cycle03.O1": {
+    "en": "9bbf70ea",
+    "pl": "Właściwie to jedyna farma w Sun Haven."
+  },
+  "NPC.Tonya.Cycle03.O1a": {
+    "en": "05194f7e",
+    "pl": "Cieszę się, że mogę pomóc!"
+  },
+  "NPC.Tonya.Cycle03.O1b": {
+    "en": "816477fe",
+    "pl": "Czyli jest najlepsza tylko dlatego, że nie ma innej?"
+  },
+  "NPC.Tonya.Cycle03.O2": {
+    "en": "1fbf71d5",
+    "pl": "Skoro moja farma jest najlepsza, to z ciebie jest najlepsza listonoszka!"
+  },
+  "NPC.Tonya.Cycle03.O2a": {
+    "en": "2f5970ae",
+    "pl": "Naprawdę zjesz rzeźbę??"
+  },
+  "NPC.Tonya.Cycle03.O2b": {
+    "en": "379ba5ff",
+    "pl": "Masz taką kondycję, że trudno wyobrazić sobie kogoś szybszego."
+  },
+  "NPC.Tonya.Cycle03.R1": {
+    "en": "f498816f",
+    "pl": "No właśnie! Czyli najlepsza też musi być, prawda?[]Tak czy inaczej, bieganie z pocztą aż na twoją farmę świetnie mi robi z rana."
+  },
+  "NPC.Tonya.Cycle03.R1a": {
+    "en": "2f06bf0c",
+    "pl": "Ja też się cieszę! Mój poranny bieg robił się już trochę za łatwy."
+  },
+  "NPC.Tonya.Cycle03.R1b": {
+    "en": "5663de61",
+    "pl": "Oj, nie obrażaj się. Przynajmniej ludzie cię lubią!"
+  },
+  "NPC.Tonya.Cycle03.R2": {
+    "en": "b3e9a5cc",
+    "pl": "No pewnie, że jestem! Pokaż mi kogoś, kto szybciej roznosi pocztę, a zjem jedną z rzeźb Giuseppe."
+  },
+  "NPC.Tonya.Cycle03.R2a": {
+    "en": "fd1a09a3",
+    "pl": "No nie tak naprawdę, XX. Nawet nie wiedziałabym, jak zacząć... Może od widelca i młotka?"
+  },
+  "NPC.Tonya.Cycle03.R2b": {
+    "en": "8fa4946a",
+    "pl": "Szczerze mówiąc, miło byłoby mieć się z kim ścigać. Uwielbiam zdrową rywalizację!"
+  },
+  "NPC.Tonya.Cycle04.D": {
+    "en": "7098b644",
+    "pl": "Za każdym razem, kiedy cię widzę, masz chyba trochę więcej siły! Na pewno nieźle się uwijasz na tej farmie."
+  },
+  "NPC.Tonya.Cycle04.O1": {
+    "en": "b108f13b",
+    "pl": "Naprawdę uważasz, że przybyło mi siły?"
+  },
+  "NPC.Tonya.Cycle04.O1a": {
+    "en": "990225e6",
+    "pl": "Brzmi fajnie!"
+  },
+  "NPC.Tonya.Cycle04.O1b": {
+    "en": "3b8d5694",
+    "pl": "Nie mam czasu na takie rzeczy."
+  },
+  "NPC.Tonya.Cycle04.O2": {
+    "en": "5cc6d23c",
+    "pl": "Na farmie nigdy nie brakuje roboty."
+  },
+  "NPC.Tonya.Cycle04.O2a": {
+    "en": "b99a3df4",
+    "pl": "Macie szczęście, że jesteście razem."
+  },
+  "NPC.Tonya.Cycle04.O2b": {
+    "en": "266ba6d7",
+    "pl": "A nie warto, jeśli Giuseppe będzie dzięki temu zdrowszy?"
+  },
+  "NPC.Tonya.Cycle04.R1": {
+    "en": "22275882",
+    "pl": "Nie żartuję, jeśli tak myślisz. Traktuję formę poważnie i widzę, że ty też.[]O, może poprowadzimy razem zajęcia! Najwyższa pora, żeby okolica zadbała o kondycję."
+  },
+  "NPC.Tonya.Cycle04.R1a": {
+    "en": "07d8ca40",
+    "pl": "Naprawdę? Nikt w miasteczku nigdy tak się nie cieszy na ćwiczenia. Oczywiście poza mną."
+  },
+  "NPC.Tonya.Cycle04.R1b": {
+    "en": "863a136a",
+    "pl": "A myślałam, że to na ciebie czekam w Sun Haven, na kogoś z takim samym bzikiem na punkcie zdrowia. No cóż, może namówię Giuseppe na parę brzuszków... akurat!"
+  },
+  "NPC.Tonya.Cycle04.R2": {
+    "en": "865ae212",
+    "pl": "Widzę! Czasem myślę, że Giuseppe też przydałoby się więcej pracy. Ale potem widzę, jak świetnie radzi sobie z dziećmi, i cóż, szkoda byłoby to poświęcić."
+  },
+  "NPC.Tonya.Cycle04.R2a": {
+    "en": "e4f1683c",
+    "pl": "Ja coś o tym wiem! Nawet gdy się posprzeczamy, na koniec zawsze mnie rozśmieszy."
+  },
+  "NPC.Tonya.Cycle04.R2b": {
+    "en": "7cb4074d",
+    "pl": "Hm, chyba nie. Łatwo jest być zdrowym, ale trudno jest być dobrym rodzicem."
+  },
+  "NPC.Tonya.Cycle05.D": {
+    "en": "269981f1",
+    "pl": "Jeśli kiedyś znajdziesz wolny wieczór, koniecznie musisz wpaść do nas na kolację."
+  },
+  "NPC.Tonya.Cycle05.O1": {
+    "en": "534f1bea",
+    "pl": "Co lubisz robić w wolnym czasie?"
+  },
+  "NPC.Tonya.Cycle05.O1a": {
+    "en": "60e04338",
+    "pl": "To dopiero spokojne zajęcie."
+  },
+  "NPC.Tonya.Cycle05.O1b": {
+    "en": "503e08b0",
+    "pl": "Brzmi strasznie nudno."
+  },
+  "NPC.Tonya.Cycle05.O2": {
+    "en": "3335a886",
+    "pl": "Co byś zrobiła, gdybyś nie mogła już roznosić poczty?"
+  },
+  "NPC.Tonya.Cycle05.O2a": {
+    "en": "002d6c1d",
+    "pl": "Umiem sobie wyobrazić ciebie przy kowadle."
+  },
+  "NPC.Tonya.Cycle05.O2b": {
+    "en": "2be62ae3",
+    "pl": "Mogłabyś trenować innych."
+  },
+  "NPC.Tonya.Cycle05.R1": {
+    "en": "0f9eb139",
+    "pl": "Czasem pozuję Giuseppe, kiedy potrzebuje modelki do nowej rzeźby albo obrazu, zależy, na jakim etapie twórczości akurat jest.[]A kiedy jestem zupełnie sama? Właściwie to lubię poobserwować ptaki! Na drzewach przy moim domu zawsze jakiś świergocze, więc robię sobie herbatę i patrzę prosto przez okno."
+  },
+  "NPC.Tonya.Cycle05.R1a": {
+    "en": "11977915",
+    "pl": "Heh, wszyscy się dziwią, gdy się o tym dowiadują. Nawet ja wiem, że czasem trzeba zwolnić."
+  },
+  "NPC.Tonya.Cycle05.R1b": {
+    "en": "966f7cb7",
+    "pl": "Tak? No, to nie dla każdego. Za to Kitty to <i>uwielbia</i>. Widziałam nawet, jak czekała na drzewie, aż przylecą ptaki![]Wiesz, zastanawiam się, czy na pewno chodziło jej tylko o patrzenie..."
+  },
+  "NPC.Tonya.Cycle05.R2": {
+    "en": "408438d0",
+    "pl": "Zabawne pytanie. Ta praca tak dobrze pasuje do mojego trybu życia, że nie wiem, czym mogłabym ją zastąpić. Hm, może pracowałabym z Solonem w kuźni?[]<i>To</i> by było dopiero wyzwanie dla mięśni."
+  },
+  "NPC.Tonya.Cycle05.R2a": {
+    "en": "322e4771",
+    "pl": "Naprawdę? Giuseppe ma swoje rzeźby, więc może ja spróbowałabym pracy w metalu. Na pewno by się ucieszył, bo ciągle mnie zachęca, żebym szukała nowych sposobów wyrażania siebie."
+  },
+  "NPC.Tonya.Cycle05.R2b": {
+    "en": "2e15c8aa",
+    "pl": "Czyli ktoś jak nauczycielka, tylko od ćwiczeń? To... naprawdę dobry pomysł! Może kiedyś odwieszę torbę listonoszki na kołek i otworzę własny ośrodek treningowy!"
+  },
+  "NPC.Tonya.IntroOL1": {
+    "en": "9b7e3b5a",
+    "pl": "Zaglądaj do skrzynki. Szkoda byłoby przegapić list!"
+  },
+  "NPC.Tonya.IntroOL2": {
+    "en": "536b405b",
+    "pl": "Gdy dołożę do trasy starą farmę, moja kondycja nieźle na tym zyska!"
+  },
+  "NPC.Tonya.OL1": {
+    "en": "46d71370",
+    "pl": "Lubię być w formie. Staram się ćwiczyć codziennie, także poza pracą."
+  },
+  "NPC.Tonya.OL2": {
+    "en": "450092f2",
+    "pl": "Szukasz kogoś do wspólnego biegania? Daj znać, jeśli masz ochotę!"
+  },
+  "NPC.Tonya.OL3": {
+    "en": "d317a156",
+    "pl": "Dość dobrze znam wszystkich. Łatwiej kogoś poznać, kiedy rozmawia się z nim codziennie."
+  },
+  "NPC.Tonya.OL4": {
+    "en": "6ac667e9",
+    "pl": "Giuseppe ma takie miękkie serce. Uwielbiam to!"
+  },
+  "NPC.Tonya.OL5": {
+    "en": "ee54c91c",
+    "pl": "Miałam nadzieję, że dziecko będzie podobne do mnie, ale Topi odziedziczył włosy po ojcu..."
+  },
+  "NPC.Topi.Cycle00.D": {
+    "en": "68433cd3",
+    "pl": "Em, cześć... Kim jesteś?"
+  },
+  "NPC.Topi.Cycle00.O1": {
+    "en": "6f89a846",
+    "pl": "Mam na imię XX. Mieszkam teraz na farmie."
+  },
+  "NPC.Topi.Cycle00.R1": {
+    "en": "9fad4ac8",
+    "pl": "Ktoś zamieszkał na farmie? Nikt mi nie powiedział!"
+  },
+  "NPC.Topi.Cycle01.D": {
+    "en": "40e5e4b1",
+    "pl": "Fajnie, że ktoś tu teraz mieszka. Mam nadzieję, że lubisz się bawić!"
+  },
+  "NPC.Topi.Cycle01.O1": {
+    "en": "f77d390c",
+    "pl": "Co najbardziej lubisz w mieszkaniu tutaj?"
+  },
+  "NPC.Topi.Cycle01.O1a": {
+    "en": "f36de94f",
+    "pl": "Powiem wszystkim!"
+  },
+  "NPC.Topi.Cycle01.O1b": {
+    "en": "3435b605",
+    "pl": "Nikomu nie powiem."
+  },
+  "NPC.Topi.Cycle01.O2": {
+    "en": "d9c97d07",
+    "pl": "Na pewno dużo wiesz o Sun Haven. Co powinno się wiedzieć?"
+  },
+  "NPC.Topi.Cycle01.O2a": {
+    "en": "114512be",
+    "pl": "Co z nimi robisz?"
+  },
+  "NPC.Topi.Cycle01.O2b": {
+    "en": "15f9e1c6",
+    "pl": "Zbiorę jeszcze większą kolekcję!"
+  },
+  "NPC.Topi.Cycle01.R1": {
+    "en": "b9df570b",
+    "pl": "To, że mieszkam tuż obok Poda. Łatwiej nam się razem bawić. No i Lucia jest bardzo ładna.[]Oj, tylko nikomu nie mów, że tak powiedziałem!"
+  },
+  "NPC.Topi.Cycle01.R1a": {
+    "en": "1e83a014",
+    "pl": "Nieeee! Jeśli to zrobisz, koniec z przyjaźnią!"
+  },
+  "NPC.Topi.Cycle01.R1b": {
+    "en": "daa616f2",
+    "pl": "Uff, to dobrze... Gdyby przyjaciele się dowiedzieli, nigdy nie przestaliby się ze mnie śmiać."
+  },
+  "NPC.Topi.Cycle01.R2": {
+    "en": "4bff43e3",
+    "pl": "Muszelek najlepiej szukać na plaży. Mam największą kolekcję w miasteczku!"
+  },
+  "NPC.Topi.Cycle01.R2a": {
+    "en": "2650eb86",
+    "pl": "Ee, chyba nic. Po prostu są ładne."
+  },
+  "NPC.Topi.Cycle01.R2b": {
+    "en": "79295c61",
+    "pl": "Akurat! No to zobaczymy!"
+  },
+  "NPC.Topi.Cycle02.D": {
+    "en": "1c54ae45",
+    "pl": "Cześć, XX. Idę się bawić z Podem w smoki!"
+  },
+  "NPC.Topi.Cycle02.O1": {
+    "en": "de712a48",
+    "pl": "Rodzice pozwalają ci się bawić bez ich opieki?"
+  },
+  "NPC.Topi.Cycle02.O1a": {
+    "en": "c8725386",
+    "pl": "Na pewno jesteś bardzo odpowiedzialny jak na swój wiek."
+  },
+  "NPC.Topi.Cycle02.O1b": {
+    "en": "b5978139",
+    "pl": "Czy tata dobrze cię pilnuje?"
+  },
+  "NPC.Topi.Cycle02.O2": {
+    "en": "029db0cd",
+    "pl": "Jak się w to bawi?"
+  },
+  "NPC.Topi.Cycle02.O2a": {
+    "en": "c49a3e11",
+    "pl": "Wybieram... smoka błyskawic!"
+  },
+  "NPC.Topi.Cycle02.O2b": {
+    "en": "3fbbb7f7",
+    "pl": "Wybieram... smoka ognia!"
+  },
+  "NPC.Topi.Cycle02.R1": {
+    "en": "57a2fd8c",
+    "pl": "Chyba tak. Zresztą tata zwykle rzeźbi na dworze, więc widzi, jak bawię się z Podem."
+  },
+  "NPC.Topi.Cycle02.R1ab": {
+    "en": "cfbc747c",
+    "pl": "Chyba tak. Nie wiem."
+  },
+  "NPC.Topi.Cycle02.R2": {
+    "en": "b4ab548c",
+    "pl": "Najpierw trzeba wymyślić smoka. Mój jest lodowy, więc tego nie możesz wybrać. A potem jest bitwa smoków!"
+  },
+  "NPC.Topi.Cycle02.R2a": {
+    "en": "90ce39a9",
+    "pl": "Łoo, super! Nikt jeszcze nigdy nie grał smokiem błyskawic!"
+  },
+  "NPC.Topi.Cycle02.R2b": {
+    "en": "717faf52",
+    "pl": "To nie fair, wybierasz go tylko dlatego, że ja mam lodowego. Bawisz się zupełnie jak Pod!"
+  },
+  "NPC.Topi.Cycle03.D": {
+    "en": "4676d1ee",
+    "pl": "Strasznie się nudzę w szkole. Zadania są łatwe, bo jestem najstarszy w klasie."
+  },
+  "NPC.Topi.Cycle03.O1": {
+    "en": "46990d16",
+    "pl": "W miasteczku też jesteś najstarszym dzieckiem?"
+  },
+  "NPC.Topi.Cycle03.O1a": {
+    "en": "a3ad5654",
+    "pl": "A czemu Kitty miałaby się liczyć?"
+  },
+  "NPC.Topi.Cycle03.O1b": {
+    "en": "b5615fd5",
+    "pl": "Właściwie to Kitty też się liczy."
+  },
+  "NPC.Topi.Cycle03.O2": {
+    "en": "b793f6d7",
+    "pl": "Możesz poprosić o trudniejsze zadania."
+  },
+  "NPC.Topi.Cycle03.O2a": {
+    "en": "ddf0f1b6",
+    "pl": "Jesteś bystry, poradzisz sobie."
+  },
+  "NPC.Topi.Cycle03.O2b": {
+    "en": "3836cf9c",
+    "pl": "Wtedy pracujesz ciężej!"
+  },
+  "NPC.Topi.Cycle03.R1": {
+    "en": "3618d81f",
+    "pl": "Jestem najstarszy, chyba że Kitty też się liczy."
+  },
+  "NPC.Topi.Cycle03.R1ab": {
+    "en": "04e9c065",
+    "pl": "Dziwnie się zachowuje. Czasem nawet się z nami bawi!"
+  },
+  "NPC.Topi.Cycle03.R2": {
+    "en": "d42d6e79",
+    "pl": "Chyba tak... ale co, jeśli wtedy będą za trudne?"
+  },
+  "NPC.Topi.Cycle03.R2a": {
+    "en": "b868a81e",
+    "pl": "Jeśli dzięki temu będę się mniej nudził, to może poproszę. Dzięki, XX!"
+  },
+  "NPC.Topi.Cycle03.R2b": {
+    "en": "6cd7b690",
+    "pl": "Nieeee, XX, wcale tego nie chcę."
+  },
+  "NPC.Topi.Cycle04.D": {
+    "en": "551adcda",
+    "pl": "Ale masz fajnie, możesz się bawić na farmie całymi dniami!"
+  },
+  "NPC.Topi.Cycle04.O1": {
+    "en": "fed58259",
+    "pl": "Wiesz, że to, co robię, to ciężka praca?"
+  },
+  "NPC.Topi.Cycle04.O1a": {
+    "en": "7e7dae66",
+    "pl": "Staram się za bardzo nie pobrudzić."
+  },
+  "NPC.Topi.Cycle04.O1b": {
+    "en": "664709c7",
+    "pl": "Zgadza się, na farmie jest mnóstwo zabawy!"
+  },
+  "NPC.Topi.Cycle04.O2": {
+    "en": "106e0bbf",
+    "pl": "Ty też całymi dniami się bawisz, prawda?"
+  },
+  "NPC.Topi.Cycle04.O2a": {
+    "en": "a4b36f32",
+    "pl": "Tacie to nie przeszkadza?"
+  },
+  "NPC.Topi.Cycle04.O2b": {
+    "en": "aa561989",
+    "pl": "Po prostu się umyj, zanim mama wróci do domu."
+  },
+  "NPC.Topi.Cycle04.R1": {
+    "en": "6a2fd7e0",
+    "pl": "Jasne, ale jest fajnie, bo można się bawić w ziemi, w błocie i w ogóle. No nie?"
+  },
+  "NPC.Topi.Cycle04.R1a": {
+    "en": "f536a5dc",
+    "pl": "No tak, dorośli zawsze są tacy nudni."
+  },
+  "NPC.Topi.Cycle04.R1b": {
+    "en": "ab50d9ac",
+    "pl": "Wiedziałem! Teraz ja też chcę mieć farmę, tak jak ty, XX."
+  },
+  "NPC.Topi.Cycle04.R2": {
+    "en": "a429e235",
+    "pl": "To nie to samo. Jak się za bardzo pobrudzę, mama się na mnie złości."
+  },
+  "NPC.Topi.Cycle04.R2a": {
+    "en": "fb32e43c",
+    "pl": "Zwykle też jest brudny, hi hi hi."
+  },
+  "NPC.Topi.Cycle04.R2b": {
+    "en": "56ad56c2",
+    "pl": "Ooo, to brzmi jak coś, co powiedziałby Pod. Masz głowę na karku, XX!"
+  },
+  "NPC.Topi.Cycle05.D": {
+    "en": "04a1001b",
+    "pl": "Chcę mieć siostrzyczkę, ale mama mówi, że tacie nie chce się po nią pójść!"
+  },
+  "NPC.Topi.Cycle05.O1": {
+    "en": "246350bd",
+    "pl": "Powiedz tacie, żeby bardziej się postarał!"
+  },
+  "NPC.Topi.Cycle05.O1a": {
+    "en": "b2cd39b7",
+    "pl": "Założę się, że ani się obejrzysz, a będziesz mieć siostrzyczkę."
+  },
+  "NPC.Topi.Cycle05.O1b": {
+    "en": "b4a68fc0",
+    "pl": "Nie marudź tak."
+  },
+  "NPC.Topi.Cycle05.O2": {
+    "en": "263c29b0",
+    "pl": "Co byś robił, gdybyś miał siostrzyczkę?"
+  },
+  "NPC.Topi.Cycle05.O2a": {
+    "en": "ed45daab",
+    "pl": "A jeśli będzie lepsza od ciebie w smoki?"
+  },
+  "NPC.Topi.Cycle05.O2b": {
+    "en": "af7e5ac5",
+    "pl": "Gdzie są twoje najlepsze kryjówki?"
+  },
+  "NPC.Topi.Cycle05.R1": {
+    "en": "399147b8",
+    "pl": "Próbuję, ale nigdy mnie nie słucha. Mówi tylko \"niedługo się tym zajmiemy\", a ja chcę siostrę teraz!"
+  },
+  "NPC.Topi.Cycle05.R1a": {
+    "en": "e4b13038",
+    "pl": "Naprawdę tak myślisz, XX? Mam nadzieję, że to będzie siostra, a nie brat, bo Pod będzie zazdrosny!"
+  },
+  "NPC.Topi.Cycle05.R1b": {
+    "en": "eb733cf3",
+    "pl": "Mówisz jak moja mama."
+  },
+  "NPC.Topi.Cycle05.R2": {
+    "en": "8676a9ae",
+    "pl": "To proste. Pokazałbym jej swoje najlepsze kryjówki i nauczyłbym ją bawić się w smoki!"
+  },
+  "NPC.Topi.Cycle05.R2a": {
+    "en": "e026ad79",
+    "pl": "Wtedy bylibyśmy najlepszą smoczą drużyną brata i siostry na świecie!"
+  },
+  "NPC.Topi.Cycle05.R2b": {
+    "en": "95da16e6",
+    "pl": "No, jedna jest tuż za sklepem z płytami, tam gdzie... żartuję! Nigdy ci nie powiem, XX!"
+  },
+  "NPC.Topi.IntroOL1": {
+    "en": "14ef6342",
+    "pl": "To chyba znaczy, że nie powinienem się już bawić na farmie."
+  },
+  "NPC.Topi.IntroOL2": {
+    "en": "7ec8072b",
+    "pl": "Może jak dorosnę, będzie mnie stać na własną farmę."
+  },
+  "NPC.Topi.OL.Fall1": {
+    "en": "63c9271a",
+    "pl": "Myślisz, że niedługo spadnie śnieg?"
+  },
+  "NPC.Topi.OL.Fall2": {
+    "en": "328ad043",
+    "pl": "Ja i Pod weszliśmy wczoraj na drzewo. Utknął, ale pomogłem mu zejść!"
+  },
+  "NPC.Topi.OL.Fall3": {
+    "en": "e722af04",
+    "pl": "Często cię widzę, jak idziesz do kopalni. Weźmiesz mnie tam kiedyś ze sobą? Nie boję się!"
+  },
+  "NPC.Topi.OL.Fall4": {
+    "en": "378d9bdc",
+    "pl": "Lubię, jak liście chrupią, kiedy się po nich chodzi. Szkoda, że nie spadają przez cały rok!"
+  },
+  "NPC.Topi.OL.Fall5": {
+    "en": "be269c87",
+    "pl": "Tata mówi, że jesienią trzeba zwolnić, ale on zwalnia przez cały rok."
+  },
+  "NPC.Topi.OL.Spring1": {
+    "en": "3b0e5d56",
+    "pl": "Mama dała mi złotą monetę, ale zgubiłem ją na plaży... Nikomu nie mów!"
+  },
+  "NPC.Topi.OL.Spring2": {
+    "en": "f09072c5",
+    "pl": "Zapytałem tatę, czy możemy mieć smoka. Powiedział, że może!"
+  },
+  "NPC.Topi.OL.Spring3": {
+    "en": "1320af3f",
+    "pl": "Raz widziałem, jak jakaś pani skoczyła do oceanu i zniknęła, i chyba miała rybi ogon. Nie, serio!"
+  },
+  "NPC.Topi.OL.Spring4": {
+    "en": "c5051f4a",
+    "pl": "Odrabianie lekcji jest okropne..."
+  },
+  "NPC.Topi.OL.Spring5": {
+    "en": "2f0f2601",
+    "pl": "Kiedyś będę bogatym kupcem, tak jak Anne!"
+  },
+  "NPC.Topi.OL.Spring6": {
+    "en": "e376ad26",
+    "pl": "Wiosna jest w porządku, ale wolę zimę! Wiosną nie da się lepić śnieżek."
+  },
+  "NPC.Topi.OL.Summer1": {
+    "en": "ba996a4a",
+    "pl": "Mama mówi, że lato to najlepszy czas na bieganie. Nie wiem, jak ona to robi!"
+  },
+  "NPC.Topi.OL.Summer2": {
+    "en": "e49e6144",
+    "pl": "Ja i Pod idziemy popływać w oceanie. Na pewno zobaczę rekina!"
+  },
+  "NPC.Topi.OL.Summer3": {
+    "en": "38abc7a2",
+    "pl": "Ale pięknie pachnie z tych grillów! Od samego myślenia robię się głodny..."
+  },
+  "NPC.Topi.OL.Summer4": {
+    "en": "6324b11f",
+    "pl": "Poprosiłem Nathaniela, żeby nauczył mnie walczyć mieczem. Powiedział, żebym zaczął od patyków."
+  },
+  "NPC.Topi.OL.Summer5": {
+    "en": "ca5f9722",
+    "pl": "Latem całe dobre błoto strasznie szybko wysycha."
+  },
+  "NPC.Topi.OL.Winter1": {
+    "en": "75a8f65a",
+    "pl": "Nie jest mi zimno! Jestem twardy jak smok!"
+  },
+  "NPC.Topi.OL.Winter2": {
+    "en": "0710bed6",
+    "pl": "Chcesz porzucać się śnieżkami?"
+  },
+  "NPC.Topi.OL.Winter3": {
+    "en": "213d4a73",
+    "pl": "Lubię, jak woda zamarza, bo wtedy można się po niej ślizgać!"
+  },
+  "NPC.Topi.OL.Winter4": {
+    "en": "8c6edc95",
+    "pl": "Ulepiliśmy ze śniegu Potworzyńców. Nathaniel się przestraszył, jak ich zobaczył!"
+  },
+  "NPC.Topi.OL.Winter5": {
+    "en": "b31d57f3",
+    "pl": "Ale bym się teraz napił gorącego kakao."
+  },
+  "NPC.Tornn.Cycle00.D": {
+    "en": "724013b7",
+    "pl": "Hm? A, witaj. Nazywam się Tornn, sprzedaję tu peleryny."
+  },
+  "NPC.Tornn.Cycle00.O1": {
+    "en": "29b13ddf",
+    "pl": "Cześć, Tornn, mam na imię XX. Miło cię poznać."
+  },
+  "NPC.Tornn.Cycle00.R1": {
+    "en": "1a41cc3f",
+    "pl": "Wzajemnie."
+  },
+  "NPC.Tornn.Cycle01.D": {
+    "en": "5e8521de",
+    "pl": "Pamiętam cię, jesteś XX. Szukasz peleryny czy tylko rozmowy?"
+  },
+  "NPC.Tornn.Cycle01.O1": {
+    "en": "61f2186e",
+    "pl": "Sam robisz te peleryny?"
+  },
+  "NPC.Tornn.Cycle01.O1a": {
+    "en": "d198cfc6",
+    "pl": "Naprawdę dbasz o las."
+  },
+  "NPC.Tornn.Cycle01.O1b": {
+    "en": "38c2c9cf",
+    "pl": "To tylko pająki."
+  },
+  "NPC.Tornn.Cycle01.O2": {
+    "en": "a48262d0",
+    "pl": "Od zawsze sprzedajesz peleryny?"
+  },
+  "NPC.Tornn.Cycle01.O2a": {
+    "en": "a467e87e",
+    "pl": "Dla kogo były te zlecenia?"
+  },
+  "NPC.Tornn.Cycle01.O2b": {
+    "en": "20537744",
+    "pl": "Brzmi to jak niebezpieczna praca."
+  },
+  "NPC.Tornn.Cycle01.R1": {
+    "en": "29f38b45",
+    "pl": "Z najlepszego jedwabiu, jaki uda mi się zebrać, zgadza się. Oczywiście zawsze sprawdzam, czy pajęczyny są puste, zanim je zabiorę. Nie chcę nikomu ukraść domu."
+  },
+  "NPC.Tornn.Cycle01.R1a": {
+    "en": "84c23ee7",
+    "pl": "Pająki to ważna część łańcucha pokarmowego, jak wszystko inne. Tobie może się to wydawać troskliwe, ale dla Elfów to po prostu oczywistość."
+  },
+  "NPC.Tornn.Cycle01.R1b": {
+    "en": "58a77663",
+    "pl": "Od razu widać, jak bardzo dbasz o las. Pająki to ważna część łańcucha pokarmowego."
+  },
+  "NPC.Tornn.Cycle01.R2": {
+    "en": "05f04925",
+    "pl": "Kiedyś brałem zlecenia razem z Rel'Tarem, ale już z tym skończyliśmy. Zdecydowanie wolę ciszę i spokój Nel'Vari od tego, co się dzieje poza tutejszym lasem."
+  },
+  "NPC.Tornn.Cycle01.R2a": {
+    "en": "d9263f23",
+    "pl": "Ceniliśmy się wysoko, bo praca często bywała niebezpieczna. Dlatego wynajmowali nas głównie urzędnicy z innych miast, bo tylko ich było na nas stać.[]Widzę, że cię to ciekawi, więc od razu powiem, że wolę nie wracać do tamtych czasów. Dodam tylko jedno: w gruncie rzeczy po prostu pomagaliśmy ludziom."
+  },
+  "NPC.Tornn.Cycle01.R2b": {
+    "en": "389cb2e3",
+    "pl": "Masz rację, praca była niebezpieczna, ale naprawdę wolę nie wracać do tamtych czasów.[]Widzę, że cię to ciekawi. Dodam tylko jedno: w gruncie rzeczy po prostu pomagaliśmy ludziom."
+  },
+  "NPC.Tornn.IntroOL1": {
+    "en": "c334c7b6",
+    "pl": "Dlaczego peleryny? Są przydatne i stylowe, więc nie mają wad."
+  },
+  "NPC.Tornn.OL1": {
+    "en": "48345e1d",
+    "pl": "Wyglądasz całkiem stylowo, ale jedna z moich peleryn naprawdę dopełniłaby całości."
+  },
+  "NPC.Tornn.OL2": {
+    "en": "210f005e",
+    "pl": "Najlepsze peleryny z najlepszego jedwabiu. Sam zbieram go z pajęczyn i od dzikich stonogąsienic."
+  },
+  "NPC.Tornn.OL3": {
+    "en": "118a1252",
+    "pl": "Mam nadzieję, że doceniasz Nel'Vari, bo niewielu obcych ma zaszczyt oglądać naszą wioskę."
+  },
+  "NPC.Tornn.OL4": {
+    "en": "b19a8570",
+    "pl": "Marzę o tym, by uszyć piękną pelerynę dla Nivary... ale potrzebowałbym tyle jedwabiu, że nie wiem, czy to możliwe."
+  },
+  "NPC.Tornn.OL5": {
+    "en": "6c1f2ad5",
+    "pl": "Mój lud jest ostrożny, ale nie niegościnny. Na pewno jesteś tu mile widzianym gościem."
+  },
+  "NPC.Trent.Cycle00.D": {
+    "en": "e6cbb1b5",
+    "pl": "Ciesz się życiem! Czuj dobre wibracje, rozumiesz, co mówię?"
+  },
+  "NPC.Trent.Cycle00.O1": {
+    "en": "ce3e61d3",
+    "pl": "Wesoły z ciebie gość."
+  },
+  "NPC.Trent.Cycle00.R1": {
+    "en": "25c733b1",
+    "pl": "Lepiej być wesołym niż jakimkolwiek innym! Brinestone miało ostatnio trochę kłopotów, ale dobro zwyciężyło zło, jak zawsze! Teraz możemy się wyluzować i cieszyć prądem!"
+  },
+  "NPC.Trent.Cycle01.D": {
+    "en": "90e72015",
+    "pl": "Jesteś z powierzchni, tak? Super! Ja pochodzę z Morza Południowego! Woda jest tam zawsze ciepła, a mieszkańcy zawsze życzliwi!"
+  },
+  "NPC.Trent.Cycle01.O1": {
+    "en": "7d1073b7",
+    "pl": "Jak jest w Morzu Południowym?"
+  },
+  "NPC.Trent.Cycle01.O1a": {
+    "en": "5f70fe7e",
+    "pl": "To po co przypływać do takiego miejsca jak Brinestone?"
+  },
+  "NPC.Trent.Cycle01.O1b": {
+    "en": "77074276",
+    "pl": "Szukasz przygód?"
+  },
+  "NPC.Trent.Cycle01.O2": {
+    "en": "fa0cab4e",
+    "pl": "Przydałaby mi się teraz cieplejsza woda."
+  },
+  "NPC.Trent.Cycle01.O2a": {
+    "en": "971821e0",
+    "pl": "Nigdy nie gotuję garnków... Tylko wodę w garnku."
+  },
+  "NPC.Trent.Cycle01.O2b": {
+    "en": "e1690791",
+    "pl": "A gdyby cała woda była ciepła?"
+  },
+  "NPC.Trent.Cycle01.R1": {
+    "en": "4616cab4",
+    "pl": "Jasno, przejrzyście i nigdy nie jest zimno! Byłem w całych Głębinach i choć kocham podróże, muszę powiedzieć, że nic nie przebije powrotu do rodzinnych wód. Jeśli kiedyś poczujesz zew świata, koniecznie wybierz się na trochę na południe!"
+  },
+  "NPC.Trent.Cycle01.R1a": {
+    "en": "c8a118ca",
+    "pl": "Bo jestem Meduzowcem, a my z natury wędrujemy. Nie walczymy z prądem, tylko płyniemy tam, gdzie nas niesie. I nigdy nie zaniesie nas w złe miejsce! Miejsca, które widzę, i ci, których spotykam, zawsze są dobrzy!"
+  },
+  "NPC.Trent.Cycle01.R1b": {
+    "en": "276f5ffe",
+    "pl": "Coś w tym stylu. Jestem Meduzowcem, a my z natury wędrujemy. Nie walczymy z prądem, tylko płyniemy tam, gdzie nas niesie. I nigdy nie zaniesie nas w złe miejsce! Miejsca, które widzę, i ci, których spotykam, zawsze są dobrzy!"
+  },
+  "NPC.Trent.Cycle01.R2": {
+    "en": "cacb337d",
+    "pl": "Hej, chcesz cieplejszej wody? Zagotuj garnek, hahaha! Żartuję tylko! Choć gdyby ją zagotować, to <i>byłaby</i> cieplejsza, nie?"
+  },
+  "NPC.Trent.Cycle01.R2a": {
+    "en": "6218417e",
+    "pl": "Hah, tu mnie masz! Nigdy nie umiałem mówić ładnie i dokładnie, hehehe."
+  },
+  "NPC.Trent.Cycle01.R2b": {
+    "en": "99e14a56",
+    "pl": "To byłoby straszne. Cały świat byłby taki sam, a co to za zabawa? Nawet jeśli gdzieś nie jest ciepło, to miejsce ma coś swojego, co warto zobaczyć!"
+  },
+  "NPC.Trent.OL1": {
+    "en": "9a18a694",
+    "pl": "Czujesz już ten prąd?"
+  },
+  "NPC.Trent.OL2": {
+    "en": "2c6202d0",
+    "pl": "Wibruj ze mną!"
+  },
+  "NPC.Trent.OL3": {
+    "en": "d7dd4d4f",
+    "pl": "Czuję, jak morze ciągnie mnie za galaretkę. Może niedługo pora płynąć dalej."
+  },
+  "NPC.Trent.OL4": {
+    "en": "16a34409",
+    "pl": "Niech nic nigdy cię nie zdołuje! Nigdy!"
+  },
+  "NPC.Trent.OL5": {
+    "en": "b2b76a78",
+    "pl": "Trzeba ci poprawić humor? Utknęło się w dołku? Chcesz złapać rytm? Stary Trent zawsze pomoże!"
+  },
+  "NPC.Triberius.Cycle00.D": {
+    "en": "79fc14e3",
+    "pl": "Witaj![]<b>Witaj.</b>[]<i>Witaaaaj...</i>"
+  },
+  "NPC.Triberius.Cycle00.O1": {
+    "en": "a6fcf664",
+    "pl": "Cześć... i cześć, i cześć. Mam na imię XX!"
+  },
+  "NPC.Triberius.Cycle00.R1": {
+    "en": "b73c8729",
+    "pl": "<b>XX, silne imię.</b>[]Możesz mówić na nas Triberius. Witaj w naszym salonie modniarskim![]<i>Och, na litośśśść, powiedz po prostu \"sklep z kapeluszami\"...</i>[]<b>Miło cię poznać.</b>"
+  },
+  "NPC.Triberius.Cycle01.D": {
+    "en": "7dec07de",
+    "pl": "Oto znowu ty! Może przymierzysz coś z naszych towarów?[]<i>Taaaak, przymierz cośśśś.</i>[]<b>A może masz ochotę na małą pogawędkę?</b>"
+  },
+  "NPC.Triberius.Cycle01.O1": {
+    "en": "f59125ff",
+    "pl": "Triberiusie, czy zajęliście się kapeluszami dlatego, że..."
+  },
+  "NPC.Triberius.Cycle01.O1a": {
+    "en": "becf5321",
+    "pl": "Chyba całkiem sporo się kłócicie, wy troje."
+  },
+  "NPC.Triberius.Cycle01.O1b": {
+    "en": "ee25f001",
+    "pl": "Wszyscy jesteście na siebie źli?"
+  },
+  "NPC.Triberius.Cycle01.O2": {
+    "en": "210f73a2",
+    "pl": "Muszę zapytać, czy już się tacy urodziliście?"
+  },
+  "NPC.Triberius.Cycle01.O2a": {
+    "en": "5be91477",
+    "pl": "To straszne, przykro mi."
+  },
+  "NPC.Triberius.Cycle01.O2b": {
+    "en": "ed871a14",
+    "pl": "Przynajmniej macie siebie nawzajem."
+  },
+  "NPC.Triberius.Cycle01.R1": {
+    "en": "b8862f3e",
+    "pl": "<b>Że mamy trzy głowy? Haha!</b>[]Nie przejmuj się nim, żyje po to, żeby wprawiać innych w zakłopotanie. Tak naprawdę zaczęliśmy robić kapelusze, żeby zarobić na nowy dom.[]<i>Ale wtedy ussssłyszeliśmy o Withergate i uznaliśmy, że to miejsssce w ssssam raz dla nassss.</i>[]Skoro umieliśmy już robić kapelusze, otworzyliśmy salon modniarski![]<b>Naprawdę, nikt nie wie, co to jest salon modniarski. Proszę, mów po prostu \"sklep z kapeluszami\"!</b>"
+  },
+  "NPC.Triberius.Cycle01.R1a": {
+    "en": "a4451cb5",
+    "pl": "A czego się spodziewasz? Jesteśmy na siebie skazani bez przerwy, cały czas, na zawsze![]<b>Musi dochodzić do drobnych konfliktów.</b>"
+  },
+  "NPC.Triberius.Cycle01.R1b": {
+    "en": "bc3b30f6",
+    "pl": "<i>Bzdura. Drobna ssssprzeczka to część zabawy.</i>[]<b>To prawda, kłócimy się tylko dla zabawy. Może to dziecinne, ale przynajmniej się nie nudzimy.</b>"
+  },
+  "NPC.Triberius.Cycle01.R2": {
+    "en": "3e35c7ad",
+    "pl": "Właściwie to zmienił nas tak mroczny czarodziej. Był czas, gdy byliśmy trzema osobnymi stworzeniami.[]<i>Mroczny czarodzzzziej zrobił nassss takimi, żebyśmy sssstrzegli jego ssssskładu bezcennych zzzzwojów. Przykuł nassss u wejśśśścia, ale nikt nigdy nie przyszzzzedł ich ukraśśśść.</i>[]<b>W istocie, zadanie to dość nas znudziło.</b>[]Zerwaliśmy więc łańcuchy i uciekliśmy, żeby żyć po swojemu."
+  },
+  "NPC.Triberius.Cycle01.R2a": {
+    "en": "d8cb5a8f",
+    "pl": "<i>Nie jessst tak źle.</i>[]<b>Tak, zdążyliśmy już do siebie przywyknąć.</b>"
+  },
+  "NPC.Triberius.Cycle01.R2b": {
+    "en": "573a6740",
+    "pl": "<i>Dokładnie tak to widzzzzimy.</i>[]Postanowiliśmy patrzeć na to z dobrej strony.[]<b>Jestem dumny, że utknąłem z tak wspaniałymi stworzeniami.</b>"
+  },
+  "NPC.Triberius.IntroOL1": {
+    "en": "4944d2a9",
+    "pl": "Kto tyle podróżuje, powinien wyglądać dystyngowanie.[]<b>A nie ma nic bardziej dystyngowanego niż porządny kapelusz, prawda?</b>"
+  },
+  "NPC.Triberius.OL1": {
+    "en": "75ac1d32",
+    "pl": "<i>Możemy wiele zdziałać, kiedy pogłówkujemy razzzzem.</i>[]Opowiada ten żart każdemu nowemu klientowi."
+  },
+  "NPC.Triberius.OL2": {
+    "en": "f36ca99f",
+    "pl": "Mamy dla ciebie najlepsze porady kapelusznicze.[]<i>I najlepsze kapelusssze, których można uchylać.</i>"
+  },
+  "NPC.Triberius.OL3": {
+    "en": "14133416",
+    "pl": "<b>Z naszej trójki to ja mam największą wiedzę.</b>[]<i>Ale ja mammmm najwięcej wdzzzzięku.</i>"
+  },
+  "NPC.Triberius.OL4": {
+    "en": "0c229058",
+    "pl": "Rozejrzyj się i daj znać, jeśli trzeba ci pomocnej dłoni.[]<b>Albo sześciu!</b>"
+  },
+  "NPC.Triberius.OL5": {
+    "en": "a2b59622",
+    "pl": "<i>Każżżżdy kapelusz robimy ręęęęcznie.</i>[]<b>Nigdzie indziej nie znajdziesz lepszej jakości.</b>"
+  },
+  "NPC.Ulmas.OL1": {
+    "en": "8e2ecc8f",
+    "pl": "Salix wiele mnie nauczył o trzymaniu tu straży."
+  },
+  "NPC.Ulmas.OL2": {
+    "en": "fc6ae7aa",
+    "pl": "Wystarczą mi słońce i ziemia."
+  },
+  "NPC.Ulmas.OL3": {
+    "en": "dbc44d66",
+    "pl": "Całymi dniami widzę, jak obok przebiegają małe zwierzątka... Jaki spokój."
+  },
+  "NPC.Ulmas.OL4": {
+    "en": "5fea91fb",
+    "pl": "Gdybym miał wybór, zostałbym tu do końca życia."
+  },
+  "NPC.Ulmas.OL5": {
+    "en": "87ee2f47",
+    "pl": "Poczułem twoje kroki w ziemi, zanim cię zobaczyłem."
+  },
+  "NPC.Ur.Cycle00.D": {
+    "en": "9c77c5dc",
+    "pl": "Heh, może kupisz to i owo?"
+  },
+  "NPC.Ur.Cycle00.O1": {
+    "en": "0b3d6cad",
+    "pl": "Czy ty... coś sprzedajesz?"
+  },
+  "NPC.Ur.Cycle00.R1": {
+    "en": "7b643239",
+    "pl": "Zgadza się. \"Coś\". No dalej, rozejrzyj się. Mam wszystko, czego trzeba do miłego i wygodnego życia w Withergate, hehehe..."
+  },
+  "NPC.Ur.IntroOL1": {
+    "en": "4463738c",
+    "pl": "Szybko, szybko. Nie mogę tu stać cały dzień, wiesz?"
+  },
+  "NPC.Ur.OL1": {
+    "en": "bae7f181",
+    "pl": "Co kupujesz?"
+  },
+  "NPC.Ur.OL2": {
+    "en": "0eca0900",
+    "pl": "Mam dla ciebie mnóstwo dobrych rzeczy."
+  },
+  "NPC.Ur.OL3": {
+    "en": "f8a9f4a6",
+    "pl": "Patrz szybko, kupuj szybko, idź szybko."
+  },
+  "NPC.Ur.OL4": {
+    "en": "83853646",
+    "pl": "Wszystko, co sprzedaję, jest legalne. Zaufaj mi, heh..."
+  },
+  "NPC.Ur.OL5": {
+    "en": "3db0c7ef",
+    "pl": "Tony, udało ci się odebrać te...-... Ach, wybacz, biorę cię za kogoś innego."
+  },
+  "NPC.Varris.Cycle00.D": {
+    "en": "f428be3b",
+    "pl": "Nie zatrzymywać się."
+  },
+  "NPC.Varris.Cycle00.O1": {
+    "en": "0feab304",
+    "pl": "Ciebie też miło widzieć."
+  },
+  "NPC.Varris.Cycle00.R1": {
+    "en": "ac7a4c45",
+    "pl": "Ostrożnie, jeszcze trochę takiego pyskowania i trafisz do pokoju przesłuchań."
+  },
+  "NPC.Varris.Cycle01.D": {
+    "en": "df69528b",
+    "pl": "Mówiłem już, nie zatrzymywać się."
+  },
+  "NPC.Varris.Cycle01.O1": {
+    "en": "6b5d5d8d",
+    "pl": "A może to TY się nie zatrzymuj?"
+  },
+  "NPC.Varris.Cycle01.O1a": {
+    "en": "e622047e",
+    "pl": "Zgrywasz twardziela, ale ciekawe..."
+  },
+  "NPC.Varris.Cycle01.O1b": {
+    "en": "46df40f1",
+    "pl": "Spróbuj być trochę mniej niegrzeczny."
+  },
+  "NPC.Varris.Cycle01.O2": {
+    "en": "5fbb0d54",
+    "pl": "Nie musisz być taki agresywny."
+  },
+  "NPC.Varris.Cycle01.O2a": {
+    "en": "4c51ecc3",
+    "pl": "Może to ty jesteś prawdziwym zagrożeniem!"
+  },
+  "NPC.Varris.Cycle01.O2b": {
+    "en": "2f0d2cb1",
+    "pl": "Ludzie na pewno się ciebie boją."
+  },
+  "NPC.Varris.Cycle01.R1": {
+    "en": "1ea1cdeb",
+    "pl": "Udam, że tego nie słyszę, bo naprawdę nie warto tracić na ciebie czasu."
+  },
+  "NPC.Varris.Cycle01.R1a": {
+    "en": "557efc19",
+    "pl": "Jedno pstryknięcie palcami i będzie tu Straż Zaklęć. No dalej, daj mi powód."
+  },
+  "NPC.Varris.Cycle01.R1b": {
+    "en": "dfa9257d",
+    "pl": "Robię dokładnie to, czego wymaga moja praca. Nic mniej i <i>nic</i> więcej."
+  },
+  "NPC.Varris.Cycle01.R2": {
+    "en": "05f0e135",
+    "pl": "Dzieją się rzeczy, których nie zdołasz nawet zacząć rozumieć. Zależy ci na bezpieczeństwie? To nie wchodź mi w drogę."
+  },
+  "NPC.Varris.Cycle01.R2a": {
+    "en": "756ed705",
+    "pl": "Kto przestrzega prawa, nie ma się czego bać. Ale jeśli choćby <i>pomyślisz</i> o tym, żeby zaszkodzić miastu, przekonasz się, co potrafię."
+  },
+  "NPC.Varris.Cycle01.R2b": {
+    "en": "099aef06",
+    "pl": "Kogo to obchodzi? Brudne pospólstwo, które myśli tylko o następnej herbatce. Nie mają pojęcia, ile trzeba, żeby byli bezpieczni, gdy napychają się babeczkami i \"hot dogami\"."
+  },
+  "NPC.Varris.IntroOL1": {
+    "en": "a3b042c1",
+    "pl": "Nic w tym mieście nie dzieje się bez naszej wiedzy. Pamiętaj o tym."
+  },
+  "NPC.Varris.IntroOL2": {
+    "en": "eaca10b0",
+    "pl": "Dojdę do sedna wszystkiego. O to się nie martw."
+  },
+  "NPC.Varris.OL1": {
+    "en": "e2c59c87",
+    "pl": "Mniej gadania, więcej chodzenia."
+  },
+  "NPC.Varris.OL2": {
+    "en": "fdb439b1",
+    "pl": "Widzę więcej, niż kiedykolwiek się dowiesz."
+  },
+  "NPC.Varris.OL3": {
+    "en": "01d214cc",
+    "pl": "Jeśli coś wiesz, lepiej postąp właściwie i mi to powiedz."
+  },
+  "NPC.Varris.OL4": {
+    "en": "f60bbc78",
+    "pl": "Wyplenię wszystkie zagrożenia, i te z zewnątrz, i te od środka."
+  },
+  "NPC.Varris.OL5": {
+    "en": "4f3045aa",
+    "pl": "Zejdź mi z drogi."
+  },
+  "NPC.Viktor.D1": {
+    "en": "703ffcc2",
+    "pl": "No, mam trochę towaru. Możesz popatrzeć... Jeśli nie jesteś ze straży."
+  },
+  "NPC.Viktor.D2": {
+    "en": "6aecaebf",
+    "pl": "Jestem Demonem, który nie lubi pytań. Albo coś kup, albo spadaj. I nawet <i>nie myśl</i> o zawracaniu głowy Mirage.[]...Właściwie, jak się zastanowić, to śmiało, zawracaj. Gdy zobaczy, jak ścieram ci z twarzy ten głupi wyraz, na pewno <i>wreszcie</i> się ze mną umówi, hehehe..."
+  },
+  "NPC.Viktor.OL1": {
+    "en": "5ac8df6f",
+    "pl": "Nie jesteś ze straży, co? Nie lubię strażników. To znaczy lubię <i>wbijać ich w kanałową breję</i>. Mirage płaci mi kupę kasy za to, żeby w jej kanałach było czysto."
+  },
+  "NPC.VitasVarnas.Cycle00.D": {
+    "en": "09a0545a",
+    "pl": "Hm?! Och, przepraszam. Jak się miewasz?"
+  },
+  "NPC.VitasVarnas.Cycle00.O1": {
+    "en": "5223b02d",
+    "pl": "Nerwowo reagujesz. To przeze mnie?"
+  },
+  "NPC.VitasVarnas.Cycle00.R1": {
+    "en": "750eda6f",
+    "pl": "Och, nic nie szkodzi. Odkąd przybyłem do tego miasteczka, ciągle pogrążam się w głębokich rozmyślaniach. Szczerze mówiąc, świetnie to robi badaniom, które prowadzę...[]Ale nie będę cię teraz zanudzał szczegółami, heh."
+  },
+  "NPC.VitasVarnas.Cycle01.D": {
+    "en": "142356b2",
+    "pl": "Witaj. Zdaje się, że ostatnio byłem zajęty myśleniem i nie przedstawiłem się, jak należy. Teraz mam czas, jeśli chcesz porozmawiać."
+  },
+  "NPC.VitasVarnas.Cycle01.O1": {
+    "en": "50465948",
+    "pl": "Więc kim jesteś?"
+  },
+  "NPC.VitasVarnas.Cycle01.O1a": {
+    "en": "e3eafbeb",
+    "pl": "Czy to twoje prawdziwe nazwisko?"
+  },
+  "NPC.VitasVarnas.Cycle01.O1b": {
+    "en": "152ef6a5",
+    "pl": "Dziwne nazwisko."
+  },
+  "NPC.VitasVarnas.Cycle01.O2": {
+    "en": "2547c48a",
+    "pl": "Co robisz tu, w Sun Haven?"
+  },
+  "NPC.VitasVarnas.Cycle01.O2a": {
+    "en": "60a8ba73",
+    "pl": "Mam nadzieję, że znajdziesz to, czego szukasz, Vitasie."
+  },
+  "NPC.VitasVarnas.Cycle01.O2b": {
+    "en": "6cb45d68",
+    "pl": "Twoja przygoda brzmi nudno."
+  },
+  "NPC.VitasVarnas.Cycle01.R1": {
+    "en": "12c9af3a",
+    "pl": "Nazywam się Vitas Varnas, jestem odkrywcą i uczonym. W pogoni za swoimi badaniami przemierzyłem wiele różnych krain. Takich, jakich nawet sobie nie wyobrażasz!"
+  },
+  "NPC.VitasVarnas.Cycle01.R1ab": {
+    "en": "1269e54a",
+    "pl": "Bo <i>jest</i> egzotyczne, prawda? Może to fałszywa tożsamość! Heh, odkrycie prawdy zostawiam tobie."
+  },
+  "NPC.VitasVarnas.Cycle01.R2": {
+    "en": "f9892ce7",
+    "pl": "Wiele słyszałem o Sun Haven, dość, by spakować torbę i je zobaczyć. Choć tyle już widziałem i w tylu miejscach byłem, droga przywiodła mnie właśnie tutaj. Liczę na to, że Sun Haven pomoże mi znaleźć to, czego szukam."
+  },
+  "NPC.VitasVarnas.Cycle01.R2a": {
+    "en": "3b8edcb9",
+    "pl": "Wielkie dzięki! Mam za sobą długą podróż i przewiduję, że jeszcze wiele przede mną."
+  },
+  "NPC.VitasVarnas.Cycle01.R2b": {
+    "en": "71894f1e",
+    "pl": "Przykro mi to słyszeć. Może od teraz będę mniej o sobie opowiadał."
+  },
+  "NPC.VitasVarnas.IntroOL1": {
+    "en": "65c6cf8c",
+    "pl": "...Hm... Może gdyby...[]Ale jak mam to <i>udowodnić</i>?[]Myślę, myślę..."
+  },
+  "NPC.VitasVarnas.OL1": {
+    "en": "bde302eb",
+    "pl": "Hm... Przejrzałem już każdą książkę w bibliotece, ale może jakąś przeoczyłem. Muszę to później sprawdzić."
+  },
+  "NPC.VitasVarnas.OL2": {
+    "en": "f1fe009b",
+    "pl": "Ciekawe, czy Smok Słońca mógłby mi jakoś pomóc? Ach, tylko nie wiem, czy wolno mi zawracać mu głowę."
+  },
+  "NPC.VitasVarnas.OL3": {
+    "en": "783bb509",
+    "pl": "Jakie interesujące miasteczko, to całe Sun Haven. Nie mogę uwierzyć, że tak długo zwlekałem z odwiedzinami."
+  },
+  "NPC.VitasVarnas.OL4": {
+    "en": "a96dd03d",
+    "pl": "Odpowiedzi na moje pytania są blisko. Szkoda tylko, że nie jeszcze bliżej!"
+  },
+  "NPC.VitasVarnas.OL5": {
+    "en": "27d403e4",
+    "pl": "Hm?! Och, przepraszam. Pewnie znowu się zamyśliłem i cię nie zauważyłem."
+  },
+  "NPC.Wade.OL1": {
+    "en": "fbbd4079",
+    "pl": "Czołem! Może rzucisz okiem na to, co mam."
+  },
+  "NPC.Wade.OL2": {
+    "en": "096ba0bf",
+    "pl": "W promieniu wielu mil nie ma tu nic poza piaskiem, koralem i morskimi potworami! Zrób u mnie zapasy, zanim zrobisz coś tak śmiałego, że się zgubisz albo coś cię zje."
+  },
+  "NPC.Wade.OL3": {
+    "en": "a637e326",
+    "pl": "Dla przyjaciół zawsze mam otwarte, a ty wyglądasz mi na bratnią duszę!"
+  },
+  "NPC.Wade.OL4": {
+    "en": "cb29981e",
+    "pl": "Za dużo gotówki ci ciąży? Zobaczmy, czy pomogę ci się jej pozbyć!"
+  },
+  "NPC.Wade.OL5": {
+    "en": "5303cdf6",
+    "pl": "O rany, ale ten mój plecak jest ciężki. Gdyby tylko ktoś kupił trochę moich zapasów, lżej by mi się go nosiło... O, witaj!"
+  },
+  "NPC.Wade.Slugged.OL1": {
+    "en": "287f9722",
+    "pl": "Płonąca Gwiazda cię widzi, wiesz... Nie ukryjesz się... Równie dobrze możesz... <i>Dołączyć</i>... Tak jak <i>my</i>...[]<i>Cokolwiek jest tu na sprzedaż, na pewno nie teraz... Może bez tego dziwnego szlamu na głowie sprzedawcy dałoby się przejrzeć towar?</i>"
+  },
+  "NPC.Walter.OL1": {
+    "en": "5a0d88c0",
+    "pl": "Rety, ale dziś gorąco! No... Przynajmniej na tyle, żeby zjeść lody! Hoho!"
+  },
+  "NPC.Warwick.OL1": {
+    "en": "38bfa422",
+    "pl": "Chyba nie chcesz być jak te biedne gapy, które chodzą po mieście pieszo? No dalej, załatwię ci przejażdżkę z klasą! Najlepszy transport, jaki można kupić za twoje pieniądze, gwarantuję!"
+  },
+  "NPC.Weedil.D2": {
+    "en": "8f001050",
+    "pl": "Im więcej głupców padnie na twarz, tym lepiej! Idź i ich dorwij, mówię ci!"
+  },
+  "NPC.Weedil.D3": {
+    "en": "efb9c79b",
+    "pl": "Co się stało? Mało ci upokorzeń? <i>(Co za wstyd!)</i>. Tylko mi nie mów, że chcesz </i>więcej</i>?!"
+  },
+  "NPC.Weedil.D4": {
+    "en": "a36a3b4a",
+    "pl": "Już z powrotem? Wiedziałem, że nie oprzesz się pokusom Weedila, wielkiego i potężnego <i>(i jakiego przystojnego!)</i> chwastowego potwora![]Poskacz ze mną na skakance albo poczuj mój chwastowy gniew!"
+  },
+  "NPC.Weedil.O2": {
+    "en": "185fcf61",
+    "pl": "Pójdę zapytać paru sąsiadów... (Rozpocznij zadanie)"
+  },
+  "NPC.Weedil.O3": {
+    "en": "24e420f2",
+    "pl": "Chcę rewanżu."
+  },
+  "NPC.Weedil.O4": {
+    "en": "c86b1119",
+    "pl": "Dobra, skaczemy! (Rozpocznij starcie)"
+  },
+  "NPC.Wen.OL1": {
+    "en": "18029d0b",
+    "pl": "Dziś wędzona ryba czy wędzona szynka? No cóż, w razie wątpliwości zrobię jedno i drugie! Na to Lord Shang nigdy nie narzeka."
+  },
+  "NPC.Wen.OL2": {
+    "en": "5304f62e",
+    "pl": "Tylko mi nie mów, że mam gotować i dla Lorda Shanga, I dla ciebie! Och, <i>nigdy</i> się nie zdecyduję, co zrobić."
+  },
+  "NPC.Willie.Cycle01.D": {
+    "en": "9a9c48b1",
+    "pl": "Oj, co to była za zwariowana jazda. Nie chciałbym przechodzić przez <i>to</i> jeszcze raz. Koszmar na jawie, ot co... Ee, zaraz, potrzebujesz czegoś?"
+  },
+  "NPC.Willie.Cycle01.O1": {
+    "en": "44bed705",
+    "pl": "Co podajesz?"
+  },
+  "NPC.Willie.Cycle01.O2": {
+    "en": "a30c7b7c",
+    "pl": "Dobrze, że wszystko wróciło do normy, prawda?"
+  },
+  "NPC.Willie.Cycle01.O2a": {
+    "en": "1bcc46af",
+    "pl": "Przynajmniej udało mi się ich pozbyć."
+  },
+  "NPC.Willie.Cycle01.R1": {
+    "en": "094ad38a",
+    "pl": "Podaję trunki, oczywiście. I to sporo."
+  },
+  "NPC.Willie.Cycle01.R2": {
+    "en": "069072aa",
+    "pl": "Święte słowa. Strażnicy trochę przyciskają nas, maluczkich, bo Boss Jabbu chce pewnie ustalić, kto pomógł przemycić te wszystkie szlamy do miasta. Podejrzanych typów w Brinestone nie brakuje, więc mają pełne ręce roboty."
+  },
+  "NPC.Willie.Cycle01.R2a": {
+    "en": "1a0da391",
+    "pl": "Nie powiem, żeby ci się spieszyło! Ale, ach... Ja też za bardzo nie pomogłem. Nie mam co narzekać, co? Siadaj, napij się. Na koszt firmy. ...No, może jednak nie na koszt firmy. I tak musisz zapłacić."
+  },
+  "NPC.Willie.PreSlugged.O1": {
+    "en": "c124b91a",
+    "pl": "Co się dzieje?"
+  },
+  "NPC.Willie.PreSlugged.OL1": {
+    "en": "7a545e6f",
+    "pl": "Dziwne rzeczy się tu dzieją, lądowcze. Może lepiej wracaj tam, gdzie twoje miejsce."
+  },
+  "NPC.Willie.PreSlugged.R1": {
+    "en": "3fd91ce1",
+    "pl": "Ludzie nie są sobą, a po wodach rozchodzi się dziwna ciemność. W Głębinach często dzieje się coś złego, ale nigdy aż tak. Posłuchaj mojej rady i zmykaj, póki się da!"
+  },
+  "NPC.Willie.Slugged.OL1": {
+    "en": "de813d96",
+    "pl": "Puść... Wszystko... Przyjmij koniec światła...[]<i>Cokolwiek jest tu na sprzedaż, na pewno nie teraz... Może bez tego dziwnego szlamu na głowie sprzedawcy dałoby się przejrzeć towar?</i>"
+  },
+  "NPC.Willie.Slugged.R1": {
+    "en": "22d983ea",
+    "pl": "Em, chyba przyda ci się chwila w samotności. To ja już pójdę..."
+  },
+  "NPC.Willow.Cycle00.D": {
+    "en": "2d9eeda2",
+    "pl": "Hmm? Chyba cię tu jeszcze nie widziałam..."
+  },
+  "NPC.Willow.Cycle00.O1": {
+    "en": "40a966e7",
+    "pl": "Jestem w Nel'Vari od niedawna. Mam na imię XX."
+  },
+  "NPC.Willow.Cycle00.R1": {
+    "en": "dc6bdffe",
+    "pl": "XX, ja jestem Willow. Zapamiętaj moje imię, bo kiedyś będę najpotężniejszą zaklinaczką na świecie!"
+  },
+  "NPC.Willow.Cycle01.D": {
+    "en": "b912d8c0",
+    "pl": "Na pewno przychodzisz ocenić moją moc zaklinaczki, prawda?"
+  },
+  "NPC.Willow.Cycle01.O1": {
+    "en": "e3f798d2",
+    "pl": "Nie będę cię oceniać, jesteś jeszcze dzieckiem."
+  },
+  "NPC.Willow.Cycle01.O1a": {
+    "en": "e176a425",
+    "pl": "Proszę się nie gniewać, panienko."
+  },
+  "NPC.Willow.Cycle01.O1b": {
+    "en": "0936d104",
+    "pl": "Powodzenia, mała."
+  },
+  "NPC.Willow.Cycle01.O2": {
+    "en": "946a4515",
+    "pl": "Co chcesz robić dzięki zaklinaniu?"
+  },
+  "NPC.Willow.Cycle01.O2a": {
+    "en": "0a48c17c",
+    "pl": "Wszyscy kochają Iris?"
+  },
+  "NPC.Willow.Cycle01.O2b": {
+    "en": "0bf169d7",
+    "pl": "Czyli chcesz po prostu, żeby inni cię lubili?"
+  },
+  "NPC.Willow.Cycle01.R1": {
+    "en": "d48e544c",
+    "pl": "Dzieckiem?? Tego już za wiele! Kiedy nauczę się tak potężnych zaklęć jak Iris, to ja ci pokażę! Właśnie robisz sobie ze mnie wroga na całe życie."
+  },
+  "NPC.Willow.Cycle01.R1a": {
+    "en": "c3735976",
+    "pl": "Panienko? ...Dobra, wybaczam ci! Bycie wrogami na całe życie i tak brzmi męcząco."
+  },
+  "NPC.Willow.Cycle01.R1b": {
+    "en": "00869c47",
+    "pl": "Nie trzeba mi szczęścia, żeby dać ci nauczkę!"
+  },
+  "NPC.Willow.Cycle01.R2": {
+    "en": "69e830ac",
+    "pl": "Chcę być kiedyś jeszcze silniejsza niż Iris. Wtedy będę pomagać osadzie i wszyscy będą mnie kochać, tak jak ją!"
+  },
+  "NPC.Willow.Cycle01.R2a": {
+    "en": "462c8f72",
+    "pl": "No pewnie! Ale chyba niektórzy trochę się jej boją.[]Ale nie ja, to moja bohaterka!"
+  },
+  "NPC.Willow.Cycle01.R2b": {
+    "en": "a223610d",
+    "pl": "Nie tylko to, chcę też mieć w domu fajne magiczne rzeczy, tak jak ona. Ona jest po prostu <i>taka super</i>."
+  },
+  "NPC.Willow.IntroOL1": {
+    "en": "c1435957",
+    "pl": "Wiem, że wyglądam uroczo, ale nie żartuję!"
+  },
+  "NPC.Willow.OL1": {
+    "en": "6996f240",
+    "pl": "Przeczytałam tylko jedną książkę o zaklinaniu. To znaczy <i>mam</i> jedną książkę o zaklinaniu. Jeszcze jej nie przeczytałam."
+  },
+  "NPC.Willow.OL2": {
+    "en": "7e1e83d4",
+    "pl": "Czasem w nocy światła mnie mylą."
+  },
+  "NPC.Willow.OL3": {
+    "en": "dece8e3c",
+    "pl": "Na razie nic nie rozumiem z magii. Ale zrozumiem!"
+  },
+  "NPC.Willow.OL4": {
+    "en": "79836e06",
+    "pl": "Szkoda, że nie umiem zakląć brzuszka, żeby przestał burczeć..."
+  },
+  "NPC.Willow.OL5": {
+    "en": "1ec0d8c2",
+    "pl": "Moje siostry w ogóle nie interesują się magią, ale mi to nie przeszkadza, bo nie muszę się dzielić książką."
+  },
+  "NPC.Wilt.OL1": {
+    "en": "0a3d9154",
+    "pl": "Ptaki w moich włosach śpiewają takie słodkie piosenki..."
+  },
+  "NPC.Wilt.OL2": {
+    "en": "4e7f10ce",
+    "pl": "Przypominasz mi moją dawną bratnią duszę, Wiewiórkę."
+  },
+  "NPC.Wilt.OL3": {
+    "en": "2643186a",
+    "pl": "Ja tu stoję, takie mam zadanie, więc musisz sobie znaleźć inne miejsce."
+  },
+  "NPC.Wilt.OL4": {
+    "en": "9d47072f",
+    "pl": "Mogę ci pomóc? Nie wiem, czy mogę."
+  },
+  "NPC.Wilt.OL5": {
+    "en": "354da95b",
+    "pl": "W tym miejscu jest najsmaczniejsza ziemia."
+  },
+  "NPC.Wyatt.Cycle00.D": {
+    "en": "aca3b0db",
+    "pl": "Na co się gapisz? Pierwszy raz widzisz potężnego smoka?[]Dobra, może nie jestem smokiem strażniczym jak Smok Księżyca... ale i tak umiem ziać ogniem! Trochę."
+  },
+  "NPC.Wyatt.Cycle00.O1": {
+    "en": "1a46ae23",
+    "pl": "Mam na imię XX. Wybacz, że się gapię."
+  },
+  "NPC.Wyatt.Cycle00.R1": {
+    "en": "37558307",
+    "pl": "Ee, nic się nie stało. Mam na imię Wyatt. Nie mogę się przecież złościć, że patrzysz. W końcu <i>jestem</i> imponującym smokiem!"
+  },
+  "NPC.Wyatt.Cycle01.D": {
+    "en": "3c93a800",
+    "pl": "O, to ty, obca duszo. Właściwie to całkiem super, że jesteś z daleka. Sporo moich rzeczy sprowadzam z zewnątrz."
+  },
+  "NPC.Wyatt.Cycle01.O1": {
+    "en": "acea48b1",
+    "pl": "A co takiego sprowadzasz?"
+  },
+  "NPC.Wyatt.Cycle01.O1a": {
+    "en": "9c0f0ce3",
+    "pl": "To... brzmi ciekawie."
+  },
+  "NPC.Wyatt.Cycle01.O1b": {
+    "en": "4bcbbfa4",
+    "pl": "Brzmi głupio."
+  },
+  "NPC.Wyatt.Cycle01.O2": {
+    "en": "12997a2f",
+    "pl": "Czy smoki nie powinny być trochę bardziej... imponujące?"
+  },
+  "NPC.Wyatt.Cycle01.O2a": {
+    "en": "d36b9e02",
+    "pl": "Ilu ludzi składa ci daninę?"
+  },
+  "NPC.Wyatt.Cycle01.O2b": {
+    "en": "89a6aeb4",
+    "pl": "Chyba nikt nie składa ci daniny."
+  },
+  "NPC.Wyatt.Cycle01.R1": {
+    "en": "0a9d0111",
+    "pl": "Mówi ci coś <i>Raj Magicznej Kociej Księżniczki: Wyspa Ekstremalnych Marzeń i Śmiałych Przygód</i>? Ach, kogo ja próbuję nabrać. Jasne, że nie.[]W każdym razie uwielbiam zbierać figurki wszystkich postaci. Tylko że nigdzie tu ich nie sprzedają, więc muszę je sprowadzać."
+  },
+  "NPC.Wyatt.Cycle01.R1a": {
+    "en": "66bb2119",
+    "pl": "Och, nawet nie masz pojęcia! Wpadnij kiedyś do mnie, możesz przeczytać pierwsze czterysta tomów.[]Oczywiście potem jest jeszcze sześćset. Aha, i nie zapomnij o serii pobocznej!"
+  },
+  "NPC.Wyatt.Cycle01.R1b": {
+    "en": "d7fc26a5",
+    "pl": "To wcale nie jest głupie!! R.M.K.K.W.E.M.I.Ś.P to sztuka! Poza tym smoki z natury gromadzą skarby. Popatrz tylko na Dynusa!"
+  },
+  "NPC.Wyatt.Cycle01.R2": {
+    "en": "e157126e",
+    "pl": "Myślisz, że każdy smok jest jak Smok Księżyca albo Smok Słońca? To smoki strażnicze! Może nie jestem Dynusem, ale i tak tłumy walą do mnie z daniną."
+  },
+  "NPC.Wyatt.Cycle01.R2ab": {
+    "en": "05f1fec8",
+    "pl": "Ee, no dobra, tu mnie masz. Nikt nie składa mi daniny tak jak Dynusowi. To nie moja wina, że nie urodziłem się wysoki na trzydzieści metrów!"
+  },
+  "NPC.Wyatt.IntroOL1": {
+    "en": "302f4cc8",
+    "pl": "Hej, patrz, jak chodzisz, dobra? W tym tygodniu już raz stłukłem okulary, nie chcę ich stłuc znowu!"
+  },
+  "NPC.Wyatt.OL1": {
+    "en": "7b596975",
+    "pl": "Wiesz, bez trudu pokonałbym księcia Dariusa w walce. Może i jest silny, ale ja od lat studiuję sztukę walki.[]Co? Wyzwać go na pojedynek? Em, muszę lecieć..."
+  },
+  "NPC.Wyatt.OL2": {
+    "en": "9c98e217",
+    "pl": "Jasne, że umiem latać na tych skrzydłach! Po prostu łatwiej jest chodzić, i tyle."
+  },
+  "NPC.Wyatt.OL3": {
+    "en": "66f6f057",
+    "pl": "Ja i Dynus rządzimy tym miastem. No, Dynus rządzi. Ale ja jestem jego prawą ręką, to znaczy łapą."
+  },
+  "NPC.Wyatt.OL4": {
+    "en": "c66259d3",
+    "pl": "Ugh, gdziekolwiek przejdzie ten cały Slobert, wszystko robi się mokre i lepkie."
+  },
+  "NPC.Wyatt.OL5": {
+    "en": "721c825e",
+    "pl": "O kurczę, masz własne mieszkanie? Ja wciąż mieszkam z m... ee, nieważne, nic nie mówiłem."
+  },
+  "NPC.Wynn.Cycle00.D": {
+    "en": "fe874005",
+    "pl": "Pozdrawiam. W imieniu Zakonu Magów życzę fantastycznego dnia."
+  },
+  "NPC.Wynn.Cycle00.O1": {
+    "en": "d42773de",
+    "pl": "Jaka elegancka ta twoja kryształowa kula."
+  },
+  "NPC.Wynn.Cycle00.R1": {
+    "en": "49de6d1e",
+    "pl": "To moja Kula Wizji. Jestem zdalnym wsparciem Widzących i dbam o to, by miasto było pod stałym magicznym nadzorem. Jeśli mnie gdzieś widzisz, to znaczy, że magicznie cię widzę!"
+  },
+  "NPC.Wynn.Cycle01.D": {
+    "en": "108803da",
+    "pl": "Masz mi coś do powiedzenia?"
+  },
+  "NPC.Wynn.Cycle01.O1": {
+    "en": "948a8520",
+    "pl": "Czyli twoja praca to szpiegowanie ludzi?"
+  },
+  "NPC.Wynn.Cycle01.O1a": {
+    "en": "cc6986c6",
+    "pl": "Naprawdę grozi nam, że ktoś użyje tu takiej magii?"
+  },
+  "NPC.Wynn.Cycle01.O1b": {
+    "en": "7100ee65",
+    "pl": "Łał. Dziękuję za twoją służbę."
+  },
+  "NPC.Wynn.Cycle01.O2": {
+    "en": "05dfa600",
+    "pl": "Nie można było powstrzymać złodzieja artefaktów?"
+  },
+  "NPC.Wynn.Cycle01.O2a": {
+    "en": "d418d812",
+    "pl": "Czyli w sumie do niczego się nie nadajecie?"
+  },
+  "NPC.Wynn.Cycle01.O2b": {
+    "en": "7872f095",
+    "pl": "Czy Widzący kogoś już kiedyś złapali?"
+  },
+  "NPC.Wynn.Cycle01.R1": {
+    "en": "6eb2b923",
+    "pl": "Widzimy, nie śledzimy! Wybacz, to dewiza Widzących. Została \"opracowana\", by \"tworzyć przyjazną i swobodną atmosferę wokół osób, którym służymy i które chronimy\", czy coś takiego. Ale krótko mówiąc: nie, tak naprawdę nie \"szpieguję\".[]Moje wizje ostrzegą mnie przed każdym, kto używa nielegalnej magii, na przykład zaklęć niewidzialności albo przemiany, a także przed każdym, kto używa <i>magii ciemności</i>."
+  },
+  "NPC.Wynn.Cycle01.R1a": {
+    "en": "bb26672f",
+    "pl": "Nigdy nie wiadomo! W Wielkim Mieście znajdują się jedne z najcenniejszych i najpotężniejszych rzeczy na całym świecie. Mnóstwo złych ludzi chętnie położyłoby na nich łapę, a Widzący to jedna z pierwszych linii obrony."
+  },
+  "NPC.Wynn.Cycle01.R1b": {
+    "en": "40204ba3",
+    "pl": "Heh, dzięki. Ale ja tak naprawdę niewiele <i>robię</i>. Wystarczy, że spaceruję, gawędzę z ludźmi i chodzę po kawiarniach. Kula robi wszystko za mnie, a do tego ma wbudowane zaklęcia ochronne, na wypadek gdyby zaatakował mnie jakiś złoczyńca.[]Sprytne, prawda?"
+  },
+  "NPC.Wynn.Cycle01.R2": {
+    "en": "9bf6d78b",
+    "pl": "Ech, chciałoby się! To byłby prawdziwy triumf i świetna reklama dla Widzących, gdyby nam się to udało. No i mielibyście we mnie bohaterską sławę! Ale niektóre magiczne sztuczki przerastają nawet Kulę Wizji, a to straszna myśl..."
+  },
+  "NPC.Wynn.Cycle01.R2a": {
+    "en": "b8cf0c84",
+    "pl": "Hej, leniuchować to ja lubię, ale umiem się przydać! Nie uwierzysz, ale wciąż jakiś tępy mroczny czarodziej próbuje z jakiegoś powodu wślizgnąć się do miasta albo złodzieje próbują wyczarować portal do tego czy innego skarbca.[]Dopiero w zeszłym tygodniu złapaliśmy maga, który nielegalną magią zamieniał rybie łuski w złote monety! Nigdy byśmy go nie znaleźli, gdyby nie wykryły tego Kule Wizji. Wierz mi, robimy dobrą robotę."
+  },
+  "NPC.Wynn.Cycle01.R2b": {
+    "en": "8a857ac1",
+    "pl": "O, MNÓSTWO osób. Nie uwierzysz, ale wciąż jakiś tępy mroczny czarodziej próbuje z jakiegoś powodu wślizgnąć się do miasta albo złodzieje próbują wyczarować portal do tego czy innego skarbca.[]Dopiero w zeszłym tygodniu złapaliśmy maga, który nielegalną magią zamieniał rybie łuski w złote monety! Nigdy byśmy go nie znaleźli, gdyby nie wykryły tego Kule Wizji. Wierz mi, robimy dobrą robotę."
+  },
+  "NPC.Wynn.IntroOL1": {
+    "en": "1642f090",
+    "pl": "Wystarczy, że sobie stoję, a kula robi swoje. Bułka z masłem."
+  },
+  "NPC.Wynn.IntroOL2": {
+    "en": "32c10f64",
+    "pl": "Wywoływanie wizji nie jest łatwe. Jest BARDZO łatwe!"
+  },
+  "NPC.Wynn.OL1": {
+    "en": "c44e2fe1",
+    "pl": "Wizja raz... dwa... trzy. I gotowe!"
+  },
+  "NPC.Wynn.OL2": {
+    "en": "01e6db1c",
+    "pl": "W tej chwili nikt nie używa nielegalnej magii."
+  },
+  "NPC.Wynn.OL3": {
+    "en": "c53b1800",
+    "pl": "Przepraszam, właśnie rozmyślam nad swoją kulą."
+  },
+  "NPC.Wynn.OL4": {
+    "en": "381cf835",
+    "pl": "Czy ten ptak to mroczny czarodziej w przebraniu?!... Nie, zwykły ptak. Uff."
+  },
+  "NPC.Wynn.OL5": {
+    "en": "1608c40b",
+    "pl": "Widzimy, nie śledzimy! Ups, wybacz. Czasem mówię to z przyzwyczajenia. Jak się dziś miewasz?"
+  },
+  "NPC.Zack.Cycle01.D": {
+    "en": "147d8e31",
+    "pl": "Nie ma to jak odpoczynek po dniu ciężkiej pracy. Zawsze mam wrażenie, że palce zaraz mi się rozpadną w stawach, ale powtarzam sobie, że po robocie czeka na mnie herbata."
+  },
+  "NPC.Zack.Cycle01.O1": {
+    "en": "a052a8a6",
+    "pl": "Czym się zajmujesz?"
+  },
+  "NPC.Zack.Cycle01.R1": {
+    "en": "10e83245",
+    "pl": "Ja? Obróbką metalu, robię części do miejskich pociągów... A pociągi tyle jeżdżą, że ZAWSZE potrzebują części zamiennych. W domu, we Wschodnim Regionie, byłem kowalem.[]...Ale nie dość dobrym, by legendarny kowal, który odwiedził wioskę, wziął mnie na ucznia. Jakaś dziewczyna sprzątnęła mi to sprzed nosa! No i jestem tutaj, robię części do pociągów w Wielkim Mieście. Ale płaca jest dobra, więc nie jest tak źle."
+  },
+  "NPC.Zeke.Cycle00.D": {
+    "en": "b3600d0c",
+    "pl": "Hę? A ty niby kim jesteś?"
+  },
+  "NPC.Zeke.Cycle00.O1": {
+    "en": "df3f717c",
+    "pl": "Mam na imię XX. A ty?"
+  },
+  "NPC.Zeke.Cycle00.R1": {
+    "en": "fc4793aa",
+    "pl": "Ja? Jestem Zeke."
+  },
+  "NPC.Zeke.Cycle01.D": {
+    "en": "9a83861f",
+    "pl": "Czy my się już nie znamy? Trudno tu spamiętać wszystkie twarze."
+  },
+  "NPC.Zeke.Cycle01.O1": {
+    "en": "0f52c7ba",
+    "pl": "Lubisz mieszkać w Withergate?"
+  },
+  "NPC.Zeke.Cycle01.O1a": {
+    "en": "18f15a91",
+    "pl": "Czyli liczysz na bójkę?"
+  },
+  "NPC.Zeke.Cycle01.O1b": {
+    "en": "2ba8fd6f",
+    "pl": "Wygląda na to, że lubisz przemoc."
+  },
+  "NPC.Zeke.Cycle01.O2a": {
+    "en": "f3b13785",
+    "pl": "To ty pilnujesz tu porządku? To wiele wyjaśnia..."
+  },
+  "NPC.Zeke.Cycle01.O2b": {
+    "en": "e6247922",
+    "pl": "Żeby trzymać innych w ryzach, trzeba silnej woli."
+  },
+  "NPC.Zeke.Cycle01.R1": {
+    "en": "68d5dc92",
+    "pl": "Ludzie w tym mieście są coś warci, to pewne. Uprawiam sztuki walki, więc umiem rozpoznać tych, którzy mają potencjał.[]Uwielbiam, gdy otacza mnie ta energia, jakby każdy wokół mógł zaraz zacząć bójkę."
+  },
+  "NPC.Zeke.Cycle01.R1a": {
+    "en": "57318a74",
+    "pl": "Nie do końca o to mi chodzi. Nie <i>chcę</i> pakować się w żadne kłopoty. Tak nie postępuje mistrz sztuk walki.[]Ale gdy wiem, że są tu osoby, których siła dorównuje mojej... <i>to</i> dopiero dreszczyk."
+  },
+  "NPC.Zeke.Cycle01.R1b": {
+    "en": "6dea522b",
+    "pl": "To chyba prawda, ale nie próbuję wywoływać żadnych kłopotów. Jestem tu na wypadek, gdyby jakieś wybuchły. Ale i tak miło wiedzieć, że są tu osoby, których siła dorównuje mojej."
+  },
+  "NPC.Zeke.Cycle01.R2": {
+    "en": "7dd71078",
+    "pl": "Pracuję w wesołym miasteczku. Nic ekscytującego, głównie pilnuję porządku.[]Lubię to, bo mam dużo wolnych chwil. Ćwiczę wtedy sztuki walki."
+  },
+  "NPC.Zeke.Cycle01.R2a": {
+    "en": "ecd12bfb",
+    "pl": "Słucham??[]Zaraz... nieważne. Szkoda na ciebie czasu."
+  },
+  "NPC.Zeke.Cycle01.R2b": {
+    "en": "4a1a8ce0",
+    "pl": "Hm? Gdy tak mówisz, brzmi to prawie jak słowa mistrza sztuk walki! Zaczynam cię lubić, XX."
+  },
+  "NPC.Zeke.IntroOL1": {
+    "en": "4a5fbd57",
+    "pl": "Nie chcę być niegrzeczny, ale nie lubię tracić czasu na pogaduszki."
+  },
+  "NPC.Zeke.OL1": {
+    "en": "abadaf5b",
+    "pl": "Jeśli na karuzelach robi ci się niedobrze, oddychaj równo."
+  },
+  "NPC.Zeke.OL2": {
+    "en": "479114a0",
+    "pl": "Jeśli boisz się diabelskiego młyna, pamiętaj, że strach bierze się z wnętrza."
+  },
+  "NPC.Zeke.OL3": {
+    "en": "d5925bc0",
+    "pl": "W wesołym miasteczku każda noc jest dobra!"
+  },
+  "NPC.Zeke.OL4": {
+    "en": "059e8342",
+    "pl": "Hm? A, to ty. Dobrze znów cię widzieć."
+  },
+  "NPC.Zeke.OL5": {
+    "en": "1bd8ad30",
+    "pl": "Czy w tym mieście nie ma nikogo, kto naprawdę by mi dorównał?"
+  },
+  "NPC.Zenn.Cycle01.D": {
+    "en": "71e1b76d",
+    "pl": "Tak, tak, to, co mówi Rinari."
+  },
+  "NPC.Zenn.Cycle01.O2": {
+    "en": "5d35eaa0",
+    "pl": "Nie słychać w tobie entuzjazmu."
+  },
+  "NPC.Zenn.Cycle01.R1": {
+    "en": "ba9ff408",
+    "pl": "Jest ku temu naprawdę ciekawy powód.[]Bo <i>go nie mam</i>."
+  },
+  "NPC.Zhen.OL1": {
+    "en": "d91c94b6",
+    "pl": "Ehehehe... czy to ty masz farmę w tym miasteczku? To chodź tu, chodź! Podróżuję po świecie z niezwykłym pupilem, którego potrzebuje każda farma! Ehehehe!"
+  },
+  "NPC.Zhen.OL2": {
+    "en": "d6c23dd7",
+    "pl": "Ehehehe, czemu podróżuję po świecie i szukam farm, którym można sprzedać smoki? Bo życie to przygoda!"
+  },
+  "NPC.Zuri.Cycle00.D": {
+    "en": "0983c0ef",
+    "pl": "Nie poznaję cię. Jesteś tu od niedawna?"
+  },
+  "NPC.Zuri.Cycle00.O1": {
+    "en": "d1dbd32d",
+    "pl": "Jestem XX. A ty?"
+  },
+  "NPC.Zuri.Cycle00.R1": {
+    "en": "8b0de236",
+    "pl": "Mów mi Zuri. Daj znać, jeśli chcesz się przejechać na kole, co?"
+  },
+  "NPC.Zuri.Cycle01.D": {
+    "en": "df2ab8f0",
+    "pl": "Co tam?"
+  },
+  "NPC.Zuri.Cycle01.O1": {
+    "en": "d9ba85ce",
+    "pl": "Dlaczego właściwie obsługujesz ten diabelski młyn?"
+  },
+  "NPC.Zuri.Cycle01.O1a": {
+    "en": "78c85ed9",
+    "pl": "Nie sądzisz, że pora ruszyć dalej?"
+  },
+  "NPC.Zuri.Cycle01.O1b": {
+    "en": "46088fbd",
+    "pl": "Też uwielbiam diabelski młyn."
+  },
+  "NPC.Zuri.Cycle01.O2a": {
+    "en": "4ef06704",
+    "pl": "Nie chcesz \"odejść\"?"
+  },
+  "NPC.Zuri.Cycle01.O2b": {
+    "en": "65dbb3cb",
+    "pl": "Czyli będziesz pracować w wesołym miasteczku na zawsze?"
+  },
+  "NPC.Zuri.Cycle01.R1": {
+    "en": "d348bfbf",
+    "pl": "Jako żywa dziewczyna uwieeelbiałam diabelskie młyny. Pewne rzeczy nie zmieniają się chyba nawet po śmierci, co?"
+  },
+  "NPC.Zuri.Cycle01.R1a": {
+    "en": "9f0d912d",
+    "pl": "Nie, ale może to <i>na ciebie</i> już pora."
+  },
+  "NPC.Zuri.Cycle01.R1b": {
+    "en": "4d8b93a1",
+    "pl": "Miło, że ktoś jeszcze docenia klasykę. Szkoda przegapić taki widok z góry!"
+  },
+  "NPC.Zuri.Cycle01.R2": {
+    "en": "04f17914",
+    "pl": "Kiedy umarłam, miałam wreszcie czas odwiedzić wszystkie parki rozrywki, o których marzyłam. Po śmierci wychodzi o wiele taniej![]W końcu trafiłam do wesołego miasteczka w Withergate i jest zdecydowanie najlepsze ze wszystkich, jakie widziałam. Więc czemu nie zostać i się nim nie nacieszyć, co?"
+  },
+  "NPC.Zuri.Cycle01.R2a": {
+    "en": "c9c340d3",
+    "pl": "Mm, na to będzie jeszcze mnóstwo czasu. Po co ten pośpiech? To moje życie po życiu, więc chyba mogę je spędzać, jak mi się podoba."
+  },
+  "NPC.Zuri.Cycle01.R2b": {
+    "en": "d22d0657",
+    "pl": "Nie na zawsze, tylko na jakiś czas. Może na jakieś kilkaset lat. Po co ten pośpiech? To moje życie po życiu, więc chyba mogę je spędzać, jak mi się podoba."
+  },
+  "NPC.Zuri.IntroOL1": {
+    "en": "88cea3ae",
+    "pl": "Każdy może się kręcić w kółko i w kółko, ile tylko chce."
+  },
+  "NPC.Zuri.OL1": {
+    "en": "115ff7d2",
+    "pl": "Podobno Cordelia nie chce jeździć na diabelskim młynie, bo ma lęk wysokości!"
+  },
+  "NPC.Zuri.OL2": {
+    "en": "eb4b074a",
+    "pl": "Ze szczytu koła sporo widać."
+  },
+  "NPC.Zuri.OL3": {
+    "en": "721e9d71",
+    "pl": "Wesołe miasteczko w Withergate jest najlepsze, a widziałam wszystkie!"
+  },
+  "NPC.Zuri.OL4": {
+    "en": "191ff013",
+    "pl": "Spokojnie, te wagoniki to nie są prawdziwe duchy."
+  },
+  "NPC.Zuri.OL5": {
+    "en": "3c50e899",
+    "pl": "Piękna noc na przejażdżkę, co?"
+  }
+}
