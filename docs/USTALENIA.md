@@ -96,12 +96,12 @@ Tych napisów nie ma w pliku językowym, więc sama podmiana pliku ich nie zmien
 
 ## Angielskie teksty w kodzie gry
 
-Podmienia je `narzedzia/kod_gry.py` na podstawie `kod/teksty.json`. Gotowy plik wczytuje się poza grą w Mono, ale w samej grze trzeba go dopiero sprawdzić.
+Podmienia je `narzedzia/kod_gry.py` na podstawie `kod/teksty.json`. Gra działa z podmienionym plikiem: uruchamia się, wczytuje postać i zapisuje dzień (#8). Zmianę pory roku trzeba jeszcze sprawdzić w grze.
 
 - Przetłumaczone: nocne sceny Karisha i Zarii, rozmowa z Lynn (`LynnHangoutCutscene1`), gryf w `ANewHome4`, "I understand." u Nivary, "So tell me, XX." na łodzi, "Thanks!" u Amandy, pojedyncze odpowiedzi w innych scenach, powiadomienia, burzenie i ulepszanie budynków, kreator dziecka, `Right-Clicking` za `KEYBIND`.
 - `ItemData` szuka w opisach słów "right click" i "left click", żeby wstawić ikonę pada. Po podmianie szuka "prawy przycisk" i "lewy przycisk", więc tak pisz w opisach przedmiotów.
 - Pominięte: stare sceny, które zastąpiły nowsze wersje (`TrainIntroCutscene`, `IntroCutscene`, `LuciaCutscene`, `AnneCutscene`, `ConfrontingDynusCutscene1-5`, `JourneyToWithergateCutscene2-5`, `NelvariGate` i podobne). Nie ma pewności, że żadna nie jest używana. Jeśli ktoś zobaczy taką kwestię w grze, trzeba ją dopisać.
-- Nazwy umiejętności i pór roku w kilku powiadomieniach (np. "Farming") zostają angielskie, bo gra bierze je z nazw w kodzie.
+- Nazwy umiejętności w kilku powiadomieniach (np. "Farming") zostają angielskie, bo gra bierze je z nazw w kodzie. Porę roku na liście zapisów i przy sadzeniu skrypt podmienia osobno (`PORY_ROKU`).
 - Podmieniony plik pokazuje polskie teksty w każdym języku gry.
 - W kodzie nie ma "Kid" pod portretem dziecka ani większości napisów z listy w części o testach (#12). Są w scenach (niżej).
 
