@@ -30,12 +30,25 @@ Wpis wygląda tak: `"Klasa": {"skrót oryginału": {"pl": "tekst"}}`. Gdy orygin
 
 Nie dodawaj pliku DLL do repozytorium. Po aktualizacji gry zbuduj go od nowa z nowego pliku, bo stary może nie działać.
 
+## Angielskie teksty w scenach gry
+
+Około 800 napisów jest zapisanych w scenach, w pliku `data.unity3d`. Gra pokazuje je, gdy scena nie ma klucza tłumaczenia albo ma błędny. Ich polskie wersje są w `sceny/teksty.json`:
+
+| Polecenie | Działanie |
+|---|---|
+| `python narzedzia/sceny.py sprawdz --gra "..."` | sprawdza, czy teksty nadal są w scenach i mają te same znaczniki |
+| `python narzedzia/sceny.py buduj --gra "..."` | tworzy `dist/data.unity3d` z pliku w Twojej kopii gry (około 620 MB, zwykle poniżej minuty) |
+
+Wpis wygląda tak: `"Klasa": {"pole": {"skrót oryginału": {"pl": "tekst"}}}`. Zamiast `pl` podaj `"klucz": "NazwaKlucza"`, gdy oryginał jest taki sam jak w pliku językowym. Dopiski przy nazwie pola (`^`, `$`, `>`, `@`) opisuje początek skryptu. Nazw technicznych nie wolno podmieniać, ich listę podaje `docs/USTALENIA.md`. Książkom skrypt sam nadaje układ.
+
+Nie dodawaj pliku `data.unity3d` do repozytorium. Buduj go zawsze z oryginału, a po aktualizacji gry od nowa.
+
 ## Test w grze
 
 1. Zamknij grę.
 2. Zrób kopię pliku `Sun Haven_Data/StreamingAssets/aa/StandaloneWindows64/otherassets_assets_polish.bundle`.
 3. Wstaw w jego miejsce plik z `dist/`.
-4. Jeśli testujesz też teksty z kodu, tak samo zrób kopię i podmień `Sun Haven_Data/Managed/SunHaven.Core.dll`.
+4. Jeśli testujesz też teksty z kodu, tak samo zrób kopię i podmień `Sun Haven_Data/Managed/SunHaven.Core.dll`. Dla tekstów ze scen zrób kopię i podmień `Sun Haven_Data/data.unity3d`.
 5. Uruchom grę i wybierz język polski.
 
 Nieprzetłumaczone wpisy zachowują dotychczasowe polskie brzmienie. Aby wrócić do oryginału, przywróć kopię albo sprawdź spójność plików gry w Steam.

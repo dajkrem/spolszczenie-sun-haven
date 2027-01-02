@@ -55,32 +55,34 @@ def para(t):
             if n<len(cz)-1 and len(re.findall(f'[{LIT}]',re.sub(TAG,'',''.join(cz[n+1:]))))>=5: g+=S
         t=hy(t[:i])+g
     return ''.join(x if re.fullmatch(TAG,x) else x.replace(' ','<space=0.1em> ') for x in re.split(TAG,t))
-P={}; b=collections.OrderedDict()
-for f in sorted(glob.glob('tlumaczenie/swiat/*.json'))+sorted(glob.glob('tlumaczenie/**/*.json',recursive=True)):
-    if f in P: continue
-    P[f]=json.load(open(f,encoding='utf-8'))
-    for k in P[f]:
-        m=KL.match(k)
-        if m and not k.startswith('Quest.'): b.setdefault(m.group(1)+m.group(2),[]).append((int(m.group(3)),f,k))
-for l in b.values():
-    for _,f,k in l: P[f][k]['pl']=UKLAD_STRONY.sub('',P[f][k]['pl'])
-ksiegi=collections.OrderedDict(); zm=set()
-for n,l in b.items():
-    l=[x for x in sorted(l) if P[x[1]][x[2]]['pl'].strip()]; t=''
-    for i,(_,f,k) in enumerate(l):
-        o=P[f][k]['pl']; kon=len(o)-len(o.rstrip('\n')) if i<len(l)-1 else 0; o=o[:len(o)-kon]; x='\n'.join(para(z) for z in o.split('\n'))
-        if i and n in CIAGLE: x='</line-height>'+x
-        if i<len(l)-1 and n in CIAGLE:
-            nast=P[l[i+1][1]][l[i+1][2]]['pl']
-            x+=('<page>' if n in OSOBNE or nast.startswith('ROZDZIAŁ') else '\n')+'<line-height=0>'
-        x+='\n'*kon
-        P[f][k]['pl2']=x; zm.add(f); t+=x+('\n'*6 if i<len(l)-1 else '')
-    ksiegi[n]=t
-for f in P:
-    for v in P[f].values():
-        if 'pl2' in v: v['pl']=v.pop('pl2')
-if len(sys.argv)>1:
-    d=P['tlumaczenie/swiat/ksiegi.json']
-    d['EliosSunDragon.Page01']['pl']='<page>'.join(f'## {n}\n{t}' for n,t in ksiegi.items() if len(sys.argv)<3 or n in sys.argv[2].split(',')); d['EliosSunDragon.Page02']['pl']='.'
-for f in zm: json.dump(P[f],open(f,'w',encoding='utf-8'),ensure_ascii=False,indent=2)
-print(len(ksiegi),list(ksiegi),sorted(zm))
+def main():
+    P={}; b=collections.OrderedDict()
+    for f in sorted(glob.glob('tlumaczenie/swiat/*.json'))+sorted(glob.glob('tlumaczenie/**/*.json',recursive=True)):
+        if f in P: continue
+        P[f]=json.load(open(f,encoding='utf-8'))
+        for k in P[f]:
+            m=KL.match(k)
+            if m and not k.startswith('Quest.'): b.setdefault(m.group(1)+m.group(2),[]).append((int(m.group(3)),f,k))
+    for l in b.values():
+        for _,f,k in l: P[f][k]['pl']=UKLAD_STRONY.sub('',P[f][k]['pl'])
+    ksiegi=collections.OrderedDict(); zm=set()
+    for n,l in b.items():
+        l=[x for x in sorted(l) if P[x[1]][x[2]]['pl'].strip()]; t=''
+        for i,(_,f,k) in enumerate(l):
+            o=P[f][k]['pl']; kon=len(o)-len(o.rstrip('\n')) if i<len(l)-1 else 0; o=o[:len(o)-kon]; x='\n'.join(para(z) for z in o.split('\n'))
+            if i and n in CIAGLE: x='</line-height>'+x
+            if i<len(l)-1 and n in CIAGLE:
+                nast=P[l[i+1][1]][l[i+1][2]]['pl']
+                x+=('<page>' if n in OSOBNE or nast.startswith('ROZDZIAŁ') else '\n')+'<line-height=0>'
+            x+='\n'*kon
+            P[f][k]['pl2']=x; zm.add(f); t+=x+('\n'*6 if i<len(l)-1 else '')
+        ksiegi[n]=t
+    for f in P:
+        for v in P[f].values():
+            if 'pl2' in v: v['pl']=v.pop('pl2')
+    if len(sys.argv)>1:
+        d=P['tlumaczenie/swiat/ksiegi.json']
+        d['EliosSunDragon.Page01']['pl']='<page>'.join(f'## {n}\n{t}' for n,t in ksiegi.items() if len(sys.argv)<3 or n in sys.argv[2].split(',')); d['EliosSunDragon.Page02']['pl']='.'
+    for f in zm: json.dump(P[f],open(f,'w',encoding='utf-8'),ensure_ascii=False,indent=2)
+    print(len(ksiegi),list(ksiegi),sorted(zm))
+if __name__=='__main__': main()

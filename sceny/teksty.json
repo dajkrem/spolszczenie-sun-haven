@@ -1,0 +1,2904 @@
+{
+  "OpenDoor": {
+    "interactionText": {
+      "4e6504b5": {
+        "pl": "Otwórz drzwi pałacu"
+      }
+    }
+  },
+  "OpenKidCharacterCreator": {
+    "interactionText": {
+      "8f8d16b3": {
+        "klucz": "CustomizeKid"
+      }
+    }
+  },
+  "OpenVirtualKeyboard": {
+    "question": {
+      "66c458fa": {
+        "pl": "Wpisz swoje imię:"
+      },
+      "9f3d7a29": {
+        "pl": "Zmień imię pupila:"
+      },
+      "bd689c15": {
+        "pl": "Szukaj:"
+      },
+      "e856b3d0": {
+        "pl": "Wpisz nazwę skrzyni:"
+      },
+      "f394c80d": {
+        "pl": "Imię dziecka:"
+      }
+    }
+  },
+  "Rewired.InputManager": {
+    "_userData.actions[]._descriptiveName": {
+      "01820fdf": {
+        "pl": "Pole ekwipunku 4"
+      },
+      "021bfc69": {
+        "pl": "Prawy drążek: zamach"
+      },
+      "04adda4a": {
+        "pl": "Interakcja"
+      },
+      "07688c9e": {
+        "pl": "Mysz 2"
+      },
+      "0abba441": {
+        "pl": "Poziomo"
+      },
+      "113d589e": {
+        "pl": "Interfejs: pionowo"
+      },
+      "142d0fb0": {
+        "pl": "Emotka 4"
+      },
+      "155f816c": {
+        "pl": "Zatwierdź"
+      },
+      "19766ed6": {
+        "pl": "Anuluj"
+      },
+      "25923ce7": {
+        "pl": "Prawy drążek: pionowo"
+      },
+      "268e76a6": {
+        "pl": "Mysz 1"
+      },
+      "291873e3": {
+        "pl": "Przewijanie"
+      },
+      "2df05225": {
+        "pl": "Pole ekwipunku 6"
+      },
+      "31fbef16": {
+        "pl": "Kontynuuj"
+      },
+      "429b8d66": {
+        "pl": "Emotka 3"
+      },
+      "4945b3b9": {
+        "pl": "Zaklęcie 1"
+      },
+      "5026b956": {
+        "pl": "Prawy drążek: poziomo"
+      },
+      "5aec2042": {
+        "pl": "Pole ekwipunku 1"
+      },
+      "5fa9ba0b": {
+        "pl": "Użycie 2"
+      },
+      "60d40d9b": {
+        "pl": "Zadania"
+      },
+      "66250019": {
+        "pl": "Pole ekwipunku 7"
+      },
+      "66d0f523": {
+        "pl": "Umiejętności"
+      },
+      "6b56edc3": {
+        "pl": "Następna karta"
+      },
+      "6e444bff": {
+        "pl": "Interfejs: poziomo"
+      },
+      "727cd3a6": {
+        "pl": "Pionowo"
+      },
+      "74a883a0": {
+        "pl": "Ustawienia"
+      },
+      "758f487f": {
+        "pl": "Ekwipunek"
+      },
+      "7d9eb7ac": {
+        "pl": "Zamknij"
+      },
+      "816f0656": {
+        "pl": "Zamach"
+      },
+      "851dc592": {
+        "pl": "Emotka 1"
+      },
+      "86e50d22": {
+        "pl": "Podnieś pupila"
+      },
+      "8e9f5e35": {
+        "pl": "Pole ekwipunku 2"
+      },
+      "99ea8a67": {
+        "pl": "Pole ekwipunku 5"
+      },
+      "9a96d4fb": {
+        "pl": "Pole ekwipunku 8"
+      },
+      "9ba65469": {
+        "pl": "Emotka 2"
+      },
+      "9ee0ca3e": {
+        "pl": "Skok"
+      },
+      "a0423f63": {
+        "pl": "Pole ekwipunku 3"
+      },
+      "a0cb7dd0": {
+        "pl": "Zaklęcie 4"
+      },
+      "a2a8be9b": {
+        "pl": "Zaklęcie 2"
+      },
+      "ad67cb08": {
+        "pl": "Emotka 6"
+      },
+      "bb3a119c": {
+        "pl": "Zaklęcie 3"
+      },
+      "be176b00": {
+        "pl": "Mapa"
+      },
+      "bef498ce": {
+        "pl": "Emotka 5"
+      },
+      "c3613b17": {
+        "pl": "Obrót"
+      },
+      "c835be85": {
+        "pl": "Poprzednie narzędzie"
+      },
+      "e951aa4e": {
+        "pl": "Szybkie przeniesienie"
+      },
+      "ed077f3d": {
+        "pl": "Otwórz"
+      },
+      "f4743751": {
+        "pl": "Pole ekwipunku 9"
+      },
+      "f75326b2": {
+        "pl": "Następne narzędzie"
+      },
+      "f9772716": {
+        "pl": "Poprzednia karta"
+      },
+      "fe990b8f": {
+        "pl": "Pole ekwipunku 10"
+      }
+    },
+    "_userData.actions[]._negativeDescriptiveName": {
+      "4697efec": {
+        "pl": "Interfejs: w dół"
+      },
+      "58eb9032": {
+        "pl": "W lewo"
+      },
+      "7dc8b920": {
+        "pl": "Przewiń w dół"
+      },
+      "b86d11af": {
+        "pl": "W dół"
+      },
+      "d2c87487": {
+        "pl": "Interfejs: w lewo"
+      }
+    },
+    "_userData.actions[]._positiveDescriptiveName": {
+      "0198c228": {
+        "pl": "Interfejs: w prawo"
+      },
+      "55490a4b": {
+        "pl": "W górę"
+      },
+      "6ab2caa8": {
+        "pl": "Interfejs: w górę"
+      },
+      "883361d5": {
+        "pl": "W prawo"
+      },
+      "a40022de": {
+        "pl": "Przewiń w górę"
+      }
+    }
+  },
+  "Rewired.UI.ControlMapper.LanguageData": {
+    "_actionColumnLabel": {
+      "ff8059dc": {
+        "pl": "Czynności"
+      }
+    },
+    "_add": {
+      "9fd728c6": {
+        "pl": "Dodaj"
+      }
+    },
+    "_assignControllerButtonLabel": {
+      "de789816": {
+        "pl": "Przypisz kontroler"
+      }
+    },
+    "_assignControllerWindowMessage": {
+      "d82cbe81": {
+        "pl": "Naciśnij dowolny przycisk albo porusz osią na kontrolerze, którego chcesz używać."
+      }
+    },
+    "_assignControllerWindowTitle": {
+      "e41e12c9": {
+        "pl": "Wybierz kontroler"
+      }
+    },
+    "_assignedControllersGroupLabel": {
+      "c14b2691": {
+        "pl": "Przypisane kontrolery:"
+      }
+    },
+    "_calibrateAxisStep1WindowMessage": {
+      "41351220": {
+        "pl": "Ustaw na środku: {0}, a potem naciśnij dowolny przycisk albo poczekaj, aż skończy się czas."
+      }
+    },
+    "_calibrateAxisStep1WindowTitle": {
+      "b0bcb24e": {
+        "pl": "Kalibracja zera"
+      }
+    },
+    "_calibrateAxisStep2WindowMessage": {
+      "311b1788": {
+        "pl": "Przesuń w pełnym zakresie: {0}, a potem naciśnij dowolny przycisk albo poczekaj, aż skończy się czas."
+      }
+    },
+    "_calibrateAxisStep2WindowTitle": {
+      "27743211": {
+        "pl": "Kalibracja zakresu"
+      }
+    },
+    "_calibrateControllerButtonLabel": {
+      "9604ba0c": {
+        "pl": "Kalibruj"
+      }
+    },
+    "_calibrateControllerWindowTitle": {
+      "1ab4539c": {
+        "pl": "Kalibracja kontrolera"
+      }
+    },
+    "_calibrateWindow_calibrateButtonLabel": {
+      "9604ba0c": {
+        "pl": "Kalibruj"
+      }
+    },
+    "_calibrateWindow_deadZoneSliderLabel": {
+      "82da6970": {
+        "pl": "Martwa strefa:"
+      }
+    },
+    "_calibrateWindow_invertToggleLabel": {
+      "7e04f2ff": {
+        "pl": "Odwróć"
+      }
+    },
+    "_calibrateWindow_sensitivitySliderLabel": {
+      "ddea500d": {
+        "pl": "Czułość:"
+      }
+    },
+    "_cancel": {
+      "19766ed6": {
+        "pl": "Anuluj"
+      }
+    },
+    "_controllerAssignmentConflictWindowMessage": {
+      "d2028ef9": {
+        "pl": "{0} ma już przypisanie: {1}. Czy przypisać ten kontroler do: {2}?"
+      }
+    },
+    "_controllerAssignmentConflictWindowTitle": {
+      "1f6cf1be": {
+        "pl": "Przypisanie kontrolera"
+      }
+    },
+    "_controllerColumnLabel": {
+      "31df66dc": {
+        "pl": "Kontroler"
+      }
+    },
+    "_controllerSettingsGroupLabel": {
+      "aa362c66": {
+        "pl": "Kontroler:"
+      }
+    },
+    "_default": {
+      "21b111cb": {
+        "pl": "Domyślne"
+      }
+    },
+    "_done": {
+      "11a6767d": {
+        "pl": "Gotowe"
+      }
+    },
+    "_doneButtonLabel": {
+      "11a6767d": {
+        "pl": "Gotowe"
+      }
+    },
+    "_elementAlreadyInUseBlocked": {
+      "11f206f2": {
+        "pl": "{0}: już w użyciu, nie można zastąpić."
+      }
+    },
+    "_elementAlreadyInUseCanReplace": {
+      "294059cd": {
+        "pl": "{0}: już w użyciu. Czy zastąpić?"
+      }
+    },
+    "_elementAlreadyInUseCanReplace_conflictAllowed": {
+      "3d727e7e": {
+        "pl": "{0}: już w użyciu. Czy zastąpić? Możesz też mimo to dodać przypisanie."
+      }
+    },
+    "_elementAssignmentConflictWindowMessage": {
+      "89847aae": {
+        "pl": "Konflikt przypisania"
+      }
+    },
+    "_elementAssignmentPrePollingWindowMessage": {
+      "3fb243b8": {
+        "pl": "Najpierw ustaw wszystkie drążki i osie na środku, a potem naciśnij dowolny przycisk albo poczekaj, aż skończy się czas."
+      }
+    },
+    "_inputBehaviorSettingsButtonLabel": {
+      "ebb57a26": {
+        "pl": "Czułość"
+      }
+    },
+    "_inputBehaviorSettingsWindowTitle": {
+      "39ff7592": {
+        "pl": "Ustawienia czułości"
+      }
+    },
+    "_joystickElementAssignmentPollingWindowMessage": {
+      "4715fb64": {
+        "pl": "Teraz naciśnij przycisk albo porusz osią, aby przypisać czynność: {0}."
+      }
+    },
+    "_joystickElementAssignmentPollingWindowMessage_fullAxisFieldOnly": {
+      "2fcc7ba3": {
+        "pl": "Teraz porusz osią, aby przypisać czynność: {0}."
+      }
+    },
+    "_keyboardColumnLabel": {
+      "2316810a": {
+        "pl": "Klawiatura"
+      }
+    },
+    "_keyboardElementAssignmentPollingWindowMessage": {
+      "69d5d654": {
+        "pl": "Naciśnij klawisz, aby przypisać czynność: {0}. Możesz też użyć klawiszy modyfikujących. Aby przypisać sam klawisz modyfikujący, przytrzymaj go przez sekundę."
+      }
+    },
+    "_mapCategoriesGroupLabel": {
+      "977ebee6": {
+        "pl": "Kategorie:"
+      }
+    },
+    "_mouseAssignmentConflictWindowMessage": {
+      "e713edde": {
+        "pl": "Mysz ma już przypisanie: {0}. Czy przypisać ją do: {1}?"
+      }
+    },
+    "_mouseAssignmentConflictWindowTitle": {
+      "1f5847dc": {
+        "pl": "Przypisanie myszy"
+      }
+    },
+    "_mouseColumnLabel": {
+      "55c15208": {
+        "pl": "Mysz"
+      }
+    },
+    "_mouseElementAssignmentPollingWindowMessage": {
+      "d05dc508": {
+        "pl": "Naciśnij przycisk myszy albo porusz osią, aby przypisać czynność: {0}."
+      }
+    },
+    "_mouseElementAssignmentPollingWindowMessage_fullAxisFieldOnly": {
+      "527e7d61": {
+        "pl": "Porusz osią, aby przypisać czynność: {0}."
+      }
+    },
+    "_no": {
+      "1ea442a1": {
+        "pl": "Nie"
+      }
+    },
+    "_none": {
+      "dc937b59": {
+        "pl": "Brak"
+      }
+    },
+    "_okay": {
+      "16584052": {
+        "pl": "OK"
+      }
+    },
+    "_playersGroupLabel": {
+      "981bc21a": {
+        "pl": "Gracze:"
+      }
+    },
+    "_remove": {
+      "c3812fc4": {
+        "pl": "Usuń"
+      }
+    },
+    "_removeControllerButtonLabel": {
+      "c3812fc4": {
+        "pl": "Usuń"
+      }
+    },
+    "_replace": {
+      "95e15439": {
+        "pl": "Zastąp"
+      }
+    },
+    "_restoreDefaultsButtonLabel": {
+      "33a3925b": {
+        "pl": "Przywróć domyślne"
+      }
+    },
+    "_restoreDefaultsWindowMessage_multiPlayer": {
+      "03f3df1d": {
+        "pl": "To przywróci domyślne sterowanie u wszystkich graczy. Czy na pewno chcesz to zrobić?"
+      }
+    },
+    "_restoreDefaultsWindowMessage_onePlayer": {
+      "46d0e6bc": {
+        "pl": "To przywróci domyślne sterowanie. Czy na pewno chcesz to zrobić?"
+      }
+    },
+    "_restoreDefaultsWindowTitle": {
+      "33a3925b": {
+        "pl": "Przywróć domyślne"
+      }
+    },
+    "_settingsGroupLabel": {
+      "aa28a1f7": {
+        "pl": "Ustawienia:"
+      }
+    },
+    "_swap": {
+      "6ec282d4": {
+        "pl": "Zamień"
+      }
+    },
+    "_yes": {
+      "85a39ab3": {
+        "pl": "Tak"
+      }
+    }
+  },
+  "SunHaven.DataSystems.DialogueDataType": {
+    "block1.option": {
+      "33ea2ce8": {
+        "klucz": "Quest.ElyssiaWantsSand.O1"
+      },
+      "631089e6": {
+        "klucz": "NPC.Beeanca.Cycle00.O1"
+      },
+      "70e110a2": {
+        "klucz": "RNPC.Wornhardt.Cycle11.O1"
+      },
+      "affb847e": {
+        "klucz": "NPC.Clemmett.Cycle00.O1"
+      },
+      "c6c4a210": {
+        "klucz": "GardenFest.Married.Invite.O1"
+      },
+      "f18433a6": {
+        "klucz": "NPC.MiyeonsParents.O"
+      }
+    },
+    "block1.response": {
+      "0b1aec2a": {
+        "klucz": "NPC.Beeanca.Cycle00.R1"
+      },
+      "2b5927d6": {
+        "klucz": "Quest.ElyssiaWantsSand.R1"
+      },
+      "a8f8f6e4": {
+        "klucz": "Quest.ThorianWantsLavaBrew.R1"
+      },
+      "b597306a": {
+        "klucz": "RNPC.Wornhardt.Cycle11.R1"
+      },
+      "ba9ee945": {
+        "klucz": "NPC.Belinda.Cycle00.R1"
+      }
+    },
+    "block1a.option": {
+      "a55491cd": {
+        "klucz": "Quest.ThorianWantsLavaBrew.O1a"
+      },
+      "a8004a5d": {
+        "klucz": "Quest.ElyssiaWantsSand.O1a"
+      },
+      "e7af2ddb": {
+        "klucz": "RNPC.Wornhardt.Cycle11.O1a"
+      }
+    },
+    "block1a.response": {
+      "58865ea2": {
+        "klucz": "Quest.ThorianWantsLavaBrew.R1a"
+      },
+      "bb90f1b7": {
+        "klucz": "RNPC.Wornhardt.Cycle11.R1a"
+      },
+      "dbda49d4": {
+        "klucz": "Quest.ElyssiaWantsSand.R1a"
+      }
+    },
+    "block1b.option": {
+      "8b9409d3": {
+        "klucz": "RNPC.Wornhardt.Cycle11.O1b"
+      },
+      "b3a5620b": {
+        "klucz": "Quest.ThorianWantsLavaBrew.O1b"
+      },
+      "b735afbc": {
+        "klucz": "Quest.ElyssiaWantsSand.O1b"
+      }
+    },
+    "block1b.response": {
+      "1e7b9e9e": {
+        "klucz": "Quest.ElyssiaWantsSand.R1b"
+      },
+      "93c07494": {
+        "klucz": "RNPC.Wornhardt.Cycle11.R1b"
+      },
+      "9839c3e6": {
+        "klucz": "Quest.ThorianWantsLavaBrew.R1b"
+      }
+    },
+    "block2.option": {
+      "f18433a6": {
+        "klucz": "NPC.MiyeonsParents.O"
+      }
+    },
+    "opening": {
+      "0f491216": {
+        "klucz": "NPC.Cordelia.OL4"
+      },
+      "1481c35f": {
+        "pl": "Niczego tak nie pragnę jak jednego z twoich wybornych dań. Chyba że zjeść je razem z tobą."
+      },
+      "4a8dfe06": {
+        "klucz": "NowToBusiness.D15"
+      },
+      "4cb1a61c": {
+        "klucz": "Quest.ThorianWantsLavaBrew.D"
+      },
+      "5cf31ae7": {
+        "pl": "...Przepraszam, ja po prostu...<i>(Catherine chyba nie ma teraz ochoty na rozmowę...)</i>"
+      },
+      "c241cbcc": {
+        "klucz": "NPC.Cordelia.OL2"
+      },
+      "d11c5d10": {
+        "klucz": "NPC.Cordelia.OL1"
+      },
+      "daef281e": {
+        "klucz": "RNPC.Wornhardt.Cycle11.D"
+      },
+      "ea025f08": {
+        "klucz": "Quest.ElyssiaWantsSand.D"
+      },
+      "f3190c80": {
+        "pl": "Uważaj na kałuże. Na tym bruku jest ich pełno."
+      },
+      "f343220a": {
+        "klucz": "NPC.Cordelia.OL3"
+      }
+    }
+  },
+  "TMPro.TextMeshProUGUI": {
+    "m_text": {
+      "0160733d": {
+        "klucz": "Angel"
+      },
+      "0458d6dc": {
+        "klucz": "Shop.HalloweenPets"
+      },
+      "066012f3": {
+        "pl": "     \nGloritowa jaskinia <sprite=\"Up_arrow\" index=0>\n  Miasto Withergate <sprite=\"right_arrow\" index=0>\n Las Withergate <sprite=\"down_arrow\" index=0>\n  \n"
+      },
+      "0922ad07": {
+        "klucz": "CopperSword.Name"
+      },
+      "0d2a2f8c": {
+        "pl": "\tDzisiaj\t\tUrodziny\t      Wydarzenie"
+      },
+      "0d8ce155": {
+        "pl": "Statystyki jedzenia"
+      },
+      "0da00b60": {
+        "klucz": "Deposit"
+      },
+      "1028d0eb": {
+        "klucz": "ByPlayerInventory"
+      },
+      "11a6767d": {
+        "klucz": "Keybinds.Calibration.Done"
+      },
+      "11d3d98d": {
+        "klucz": "ChooseProfession"
+      },
+      "124d1a75": {
+        "klucz": "GlowRing.Name"
+      },
+      "13a150e3": {
+        "klucz": "Profession"
+      },
+      "152bbdc6": {
+        "pl": "MIEJSCE: "
+      },
+      "155f816c": {
+        "pl": "Zatwierdź"
+      },
+      "18e70325": {
+        "klucz": "Spellcaster"
+      },
+      "190efa5d": {
+        "pl": "Aby włączyć kody, musisz podać hasło"
+      },
+      "19766ed6": {
+        "klucz": "Cancel"
+      },
+      "19f3adb5": {
+        "klucz": "PressAnyKey"
+      },
+      "1a2303ed": {
+        "klucz": "Connect"
+      },
+      "1a3c2b73": {
+        "klucz": "BarnAnimalShop"
+      },
+      "1d92e9d8": {
+        "klucz": "Orchardist"
+      },
+      "2196f183": {
+        "pl": "Tryb zrzutu ekranu"
+      },
+      "21b111cb": {
+        "klucz": "Default"
+      },
+      "21babfed": {
+        "pl": "Nazwa serwera"
+      },
+      "2316810a": {
+        "klucz": "Keyboard"
+      },
+      "2392d8e5": {
+        "pl": "Kończenie wczytywania!\\n<size=65%>(To może chwilę potrwać)</size>"
+      },
+      "24ed1ad9": {
+        "pl": "Domyślnie nazwa ze Steam"
+      },
+      "27400998": {
+        "klucz": "Angler"
+      },
+      "28626dfa": {
+        "klucz": "AlfonzosShop"
+      },
+      "297fa03c": {
+        "klucz": "Anvil.Name"
+      },
+      "298daec8": {
+        "klucz": "SortBySeason"
+      },
+      "29fc71f6": {
+        "klucz": "ShiiwalkiMushroomSeeds.Name"
+      },
+      "2aeb4677": {
+        "klucz": "AdventureKeepsake.Name"
+      },
+      "2b14b068": {
+        "pl": "Żywiołak ognia 1"
+      },
+      "2ca8837b": {
+        "klucz": "IronSword.Name"
+      },
+      "2cc452e2": {
+        "klucz": "CopperRing.Name"
+      },
+      "2f6b66ef": {
+        "klucz": "Rancher"
+      },
+      "2fa46a93": {
+        "klucz": "Outfit"
+      },
+      "304afc32": {
+        "klucz": "Face"
+      },
+      "30b9abfa": {
+        "pl": "Ktoś rozpoczął walkę ze Szlamowym Bossem.\nChcesz dołączyć?"
+      },
+      "31df66dc": {
+        "klucz": "Keybinds.Controller"
+      },
+      "31eca015": {
+        "klucz": "LegitimateShop"
+      },
+      "31fbef16": {
+        "klucz": "Continue"
+      },
+      "33a3925b": {
+        "klucz": "RestoreDefaults"
+      },
+      "378d8380": {
+        "klucz": "Chest.Name"
+      },
+      "385d8f81": {
+        "klucz": "Amari.Dog1"
+      },
+      "3b2fe03e": {
+        "klucz": "Queue"
+      },
+      "3d131368": {
+        "klucz": "Tickets"
+      },
+      "4309e83a": {
+        "klucz": "Elemental"
+      },
+      "43742add": {
+        "klucz": "OptionalPresets"
+      },
+      "44f05d34": {
+        "klucz": "Crossbow.Name"
+      },
+      "4538bd81": {
+        "klucz": "EnterName"
+      },
+      "4553f4d3": {
+        "klucz": "NameCharacterMsg"
+      },
+      "477edefd": {
+        "klucz": "SortItemsCap"
+      },
+      "489c04f2": {
+        "pl": "     \nWielkie Drzewo <sprite=\"Up_arrow\" index=0>\nKopalnia Nel'Vari <sprite=\"Right_arrow\" index=0>\n  \n  \n"
+      },
+      "4a823118": {
+        "klucz": "Host"
+      },
+      "4ac6e5a4": {
+        "pl": "Kule"
+      },
+      "4cabad0c": {
+        "klucz": "UI.Rotate"
+      },
+      "515d8683": {
+        "klucz": "Move"
+      },
+      "52cbccdc": {
+        "pl": "Rodzaj gry"
+      },
+      "54976f08": {
+        "klucz": "Name"
+      },
+      "57935231": {
+        "klucz": "Culture"
+      },
+      "591935b1": {
+        "klucz": "Public"
+      },
+      "59afe47d": {
+        "klucz": "Rewards"
+      },
+      "5aa605ce": {
+        "klucz": "Angel1"
+      },
+      "5c96f516": {
+        "klucz": "ChooseRace"
+      },
+      "5e9d560c": {
+        "klucz": "ChooseBirthday"
+      },
+      "5fa9b26f": {
+        "klucz": "JamMaker.Name"
+      },
+      "5fdc6f8a": {
+        "pl": "Dary natury"
+      },
+      "606fd137": {
+        "klucz": "Altar.HelpText"
+      },
+      "60c89fc6": {
+        "pl": "Zresetuj postępy"
+      },
+      "60d40d9b": {
+        "klucz": "Quests"
+      },
+      "64e3cb0e": {
+        "klucz": "Buy"
+      },
+      "6563d346": {
+        "klucz": "Amari.Cat1"
+      },
+      "6635b365": {
+        "klucz": "NelVariMines"
+      },
+      "66609440": {
+        "klucz": "Encyclopedia"
+      },
+      "671d8024": {
+        "pl": "Żywiołak wody 2"
+      },
+      "67bc4844": {
+        "klucz": "Random"
+      },
+      "68cf7f38": {
+        "pl": "Jasne!"
+      },
+      "698cad15": {
+        "klucz": "Amari.Lizard1"
+      },
+      "6a6e19f8": {
+        "pl": "Żywiołak ognia 2"
+      },
+      "6a7d6a38": {
+        "pl": "Uwaga!"
+      },
+      "6afb77d7": {
+        "klucz": "Human2"
+      },
+      "6ccaa641": {
+        "klucz": "Body"
+      },
+      "72465bd7": {
+        "klucz": "ByRestoration"
+      },
+      "73134ce1": {
+        "klucz": "Race"
+      },
+      "7411e6c6": {
+        "pl": "Wpisz polecenie..."
+      },
+      "76900f1b": {
+        "klucz": "Back"
+      },
+      "790e3ad3": {
+        "pl": "Kup   1"
+      },
+      "790e831a": {
+        "klucz": "Sort.SortByAToZ"
+      },
+      "79604c07": {
+        "klucz": "MithrilRing.Name"
+      },
+      "7a9de755": {
+        "klucz": "HallOfGems"
+      },
+      "7ae57d9d": {
+        "klucz": "Coins.Name"
+      },
+      "7bded2c3": {
+        "pl": "Kup\n5"
+      },
+      "7bfe6690": {
+        "pl": "Kup \n20"
+      },
+      "7c6f21b2": {
+        "pl": "Wpisz swoje imię:"
+      },
+      "7c73a366": {
+        "pl": "Sterowanie"
+      },
+      "7d9eb7ac": {
+        "klucz": "MinesGate.Close"
+      },
+      "7e04f2ff": {
+        "klucz": "Keybinds.Calibration.Invert"
+      },
+      "7f553822": {
+        "klucz": "Search.Placeholder"
+      },
+      "7f9620b9": {
+        "pl": "Obrażenia ataku:"
+      },
+      "804eafb7": {
+        "klucz": "Human1"
+      },
+      "80d40c8d": {
+        "klucz": "HeavyCrossbow.Name"
+      },
+      "81ffdc87": {
+        "pl": "CZY NA PEWNO CHCESZ ZRESETOWAĆ POSTĘPY FABUŁY?\n\nJeśli to potwierdzisz, <color=#39CCFF>zresetujesz</color> postępy swojej postaci w głównym wątku Sun Haven! Trzeba będzie ponownie ukończyć większość głównych zadań i<b> stracisz dostęp do Nel'Vari i Withergate, dopóki znów ich nie odblokujesz!</b>\n\n\n\n\nCzy na pewno chcesz zresetować postępy fabuły?"
+      },
+      "828d1493": {
+        "klucz": "ByRarity"
+      },
+      "82da6970": {
+        "klucz": "Keybinds.Calibration.DeadZone"
+      },
+      "83b12c22": {
+        "pl": "Wyczyść"
+      },
+      "843ac011": {
+        "pl": "OK"
+      },
+      "858e4ba7": {
+        "klucz": "Pause"
+      },
+      "85d3d0fe": {
+        "klucz": "Aquarium"
+      },
+      "8609edaa": {
+        "klucz": "Amari.Fish1"
+      },
+      "89713b9c": {
+        "klucz": "Accept"
+      },
+      "8a06d69f": {
+        "klucz": "HasMaterials"
+      },
+      "8df14bfc": {
+        "pl": "Kluczowe przedmioty"
+      },
+      "8e387746": {
+        "klucz": "Amari.Fish2"
+      },
+      "8e46d06b": {
+        "klucz": "HalloweenShop"
+      },
+      "8f563338": {
+        "klucz": "CancelAll"
+      },
+      "90ee3057": {
+        "pl": "Stajnia"
+      },
+      "910b8420": {
+        "klucz": "NameBaby"
+      },
+      "91d456d2": {
+        "klucz": "Shop.WeaponMerhcant"
+      },
+      "9381b236": {
+        "pl": "Wczytywanie świata..."
+      },
+      "952bb665": {
+        "pl": "Wszystkie zadania"
+      },
+      "954f93fe": {
+        "klucz": "Presets"
+      },
+      "9604ba0c": {
+        "klucz": "Keybinds.Calibrate"
+      },
+      "96850b2f": {
+        "klucz": "Skills.Duelist"
+      },
+      "977ebee6": {
+        "klucz": "Keybinds.Categories"
+      },
+      "97ec0abc": {
+        "pl": "Rozumiem i akceptuję, że tłumaczenia Sun Haven na języki inne niż angielski tworzą komputer i społeczność i nie są to tłumaczenia oficjalne. Zmieniając język gry, akceptuję, że tłumaczenia mogą być słabe lub niskiej jakości i w niezamierzony sposób zmieniać sens oryginału, przez co tekst może okazać się niestosowny, prowokacyjny lub obraźliwy. Znam i akceptuję (albo zna i akceptuje mój rodzic lub opiekun, jeśli nie mam 18 lat) warunki umowy licencyjnej użytkownika końcowego Sun Haven, zgodnie z którą aby grać w Sun Haven w języku innym niż angielski, trzeba mieć ukończone 18 lat albo zgodę rodzica."
+      },
+      "981bc21a": {
+        "klucz": "Keybinds.Players"
+      },
+      "9883b618": {
+        "pl": "Gratulacje!\n\n\nTo na razie koniec tej linii zadań. Przyszłe aktualizacje ją rozwiną, więc śledź nowości i tymczasem baw się dobrze w Sun Haven!\n\n\n- Pixel Sprout Studios"
+      },
+      "9b06d3d4": {
+        "klucz": "SunHavenMine"
+      },
+      "9bb0aacc": {
+        "klucz": "Head"
+      },
+      "9ffa865f": {
+        "klucz": "Human"
+      },
+      "a008e3a0": {
+        "pl": "Włącz kody"
+      },
+      "a0f9e4e9": {
+        "pl": "Znajdź grę"
+      },
+      "a2d285b3": {
+        "pl": "Odrzuć"
+      },
+      "a329184e": {
+        "klucz": "Settings.Video.UIScale"
+      },
+      "a39e9d98": {
+        "klucz": "Eyes"
+      },
+      "a3a802e4": {
+        "pl": "Żywiołak wody 1"
+      },
+      "a453835c": {
+        "klucz": "LowToHigh"
+      },
+      "a462b8c5": {
+        "klucz": "EnterText"
+      },
+      "a59ff9c8": {
+        "klucz": "RichesKeepsake.Name"
+      },
+      "a829acd3": {
+        "klucz": "Shop.GeneralMerchant"
+      },
+      "a843fa0b": {
+        "klucz": "Royalty"
+      },
+      "aa28a1f7": {
+        "pl": "Ustawienia:"
+      },
+      "aa362c66": {
+        "pl": "Kontroler:"
+      },
+      "aa53ef02": {
+        "klucz": "Shop.MusicalFoods"
+      },
+      "ababed48": {
+        "klucz": "Hair"
+      },
+      "accdb0a9": {
+        "klucz": "SortFoods"
+      },
+      "ae9c3bd1": {
+        "klucz": "Tail"
+      },
+      "aedd3c22": {
+        "klucz": "Amari.Cat2"
+      },
+      "b269dc4e": {
+        "klucz": "Commands"
+      },
+      "b393c1bc": {
+        "klucz": "ByName"
+      },
+      "b45263a2": {
+        "klucz": "ChooseHair"
+      },
+      "b685076a": {
+        "klucz": "Pickup"
+      },
+      "b7020b8d": {
+        "klucz": "ProfessionInfo"
+      },
+      "b730e39b": {
+        "pl": "RZADKOŚĆ:"
+      },
+      "b7b9be5f": {
+        "klucz": "Baker"
+      },
+      "bf90634a": {
+        "klucz": "Mail.NextMail"
+      },
+      "c0414d8d": {
+        "klucz": "Amari.Bird1"
+      },
+      "c14b2691": {
+        "klucz": "Keybinds.AssignedControllers"
+      },
+      "c29563be": {
+        "pl": "Czekamy, aż wszyscy będą gotowi..."
+      },
+      "c3812fc4": {
+        "klucz": "Keybinds.Remove"
+      },
+      "c39d646f": {
+        "klucz": "Explorer"
+      },
+      "c46ff8f7": {
+        "pl": "     \nSklep z wierzchowcami <sprite=\"Up_arrow\" index=0>\n  \n  \n"
+      },
+      "c510df3f": {
+        "pl": "Główne zadania"
+      },
+      "c6138abf": {
+        "klucz": "Birthday"
+      },
+      "c790927b": {
+        "pl": "ZASTRZEŻENIE"
+      },
+      "c9a6e2dc": {
+        "pl": "Zadania poboczne"
+      },
+      "cd3943f3": {
+        "pl": "Wyjdź z gry"
+      },
+      "d1f86385": {
+        "klucz": "Amari.Dog2"
+      },
+      "d56a7925": {
+        "pl": "Nagrody:"
+      },
+      "d57836e2": {
+        "pl": "Nazwa serwera:"
+      },
+      "d5c42d2b": {
+        "klucz": "ToolMaster"
+      },
+      "d62fd404": {
+        "pl": "Jesień, dzień 1"
+      },
+      "d74622e9": {
+        "pl": "Zalogowano jako"
+      },
+      "d80f7da0": {
+        "klucz": "Wings"
+      },
+      "d9bbcdf9": {
+        "klucz": "DisplayMount.AssignMount"
+      },
+      "da288642": {
+        "pl": "Zgadzam się"
+      },
+      "daee7606": {
+        "pl": "Resetuj"
+      },
+      "dc01da54": {
+        "klucz": "Farmer"
+      },
+      "dc937b59": {
+        "klucz": "None.MenuName"
+      },
+      "ddd6fec7": {
+        "klucz": "IronRing.Name"
+      },
+      "ddea500d": {
+        "klucz": "Keybinds.Calibration.Sensitivitiy"
+      },
+      "de789816": {
+        "klucz": "Keybinds.AssignController"
+      },
+      "e3b35488": {
+        "klucz": "Amari.Lizard2"
+      },
+      "e4633585": {
+        "klucz": "Pants"
+      },
+      "eca5f458": {
+        "pl": "Lucia: \nArcymag Sun Haven"
+      },
+      "ecb07054": {
+        "klucz": "Name..."
+      },
+      "ed25eddc": {
+        "pl": "[Poprzednia]"
+      },
+      "edc982cf": {
+        "pl": "Wpisz kod..."
+      },
+      "ede76cea": {
+        "pl": "Tryb gry"
+      },
+      "eebdd24a": {
+        "klucz": "Confirm"
+      },
+      "eecd3d6b": {
+        "klucz": "WithergateMines"
+      },
+      "ef7f8c54": {
+        "pl": "Loch bojowy 1"
+      },
+      "efe8139e": {
+        "klucz": "Sort.SortByZToA"
+      },
+      "f08e7f4a": {
+        "klucz": "Skills.Exploration"
+      },
+      "f237ac85": {
+        "klucz": "TrainingDummy.Name"
+      },
+      "f3b1633d": {
+        "pl": "Jak grać"
+      },
+      "f4a8cef8": {
+        "klucz": "HighToLow"
+      },
+      "f7ea5cd2": {
+        "klucz": "Carnival.OutOfLives"
+      },
+      "fb8e7a1a": {
+        "klucz": "Items"
+      },
+      "fd30fe68": {
+        "pl": "Dołącz"
+      },
+      "fe534339": {
+        "pl": "[Następna]"
+      },
+      "fec20ab6": {
+        "klucz": "Angel2"
+      },
+      "ff1eb306": {
+        "klucz": "Amari.Bird2"
+      }
+    },
+    "m_text@FridayTMP": {
+      "f67ab10a": {
+        "pl": "P"
+      }
+    },
+    "m_text@MondayTMP": {
+      "08f27188": {
+        "pl": "P"
+      }
+    },
+    "m_text@SundayTMP": {
+      "8de0b3c4": {
+        "pl": "N"
+      }
+    },
+    "m_text@ThursdayTMP": {
+      "e632b709": {
+        "pl": "C"
+      }
+    },
+    "m_text@TuesdayTMp": {
+      "e632b709": {
+        "pl": "W"
+      }
+    },
+    "m_text@WenesdayTMP": {
+      "fcb5f40d": {
+        "pl": "Ś"
+      }
+    }
+  },
+  "UnityEngine.UI.Text": {
+    "m_Text": {
+      "4a823118": {
+        "klucz": "Host"
+      },
+      "daee7606": {
+        "pl": "Resetuj"
+      }
+    }
+  },
+  "UnlockWithergateBarn": {
+    "inspectionText": {
+      "9eca92d5": {
+        "klucz": "WithergateSewerBarn.Locked"
+      }
+    },
+    "interactionText": {
+      "8898b9f2": {
+        "klucz": "Examine"
+      }
+    }
+  },
+  "Wish.AncientNVRiddleStatue": {
+    "interactionText": {
+      "8898b9f2": {
+        "klucz": "Examine"
+      }
+    }
+  },
+  "Wish.BabyCribController": {
+    "interactionText": {
+      "1dbc63cf": {
+        "pl": "Zajmij się dzieckiem"
+      }
+    }
+  },
+  "Wish.Book": {
+    "text": {
+      "02f1eb79": {
+        "pl": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n<align=\"center\">ZAPISKI OBSERWATORA ORPHIELA\n\nPoczątki Dynusa i cieni\nKsięga IV</align><page>Na bagnach rozdziera się portal. Smok pierwszy reaguje na jego obecność. Patrzę, jak przez szczelinę maszeruje niewielka armia Demonów i staje przed wielkim smokiem. Nikt dotąd nie słyszał, by Demony opuszczały swój Witherrealm, lecz będę dalej patrzeć i zapisywać, co się dzieje.<page>Na czele demonicznego zastępu stoi potężny Demon, choć nawet on jest maleńki przy smoku, u którego stóp stanął. To z pewnością ich król. Demon przemawia do smoka. O dziwo, smok bez zwłoki mu odpowiada. Jak nauczył się języka ludu, którego nigdy wcześniej nie spotkał?"
+      },
+      "0cee5ef5": {
+        "pl": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n<align=\"center\">ZAPISKI OBSERWATORA ORPHIELA\n\nPoczątki Wielkiego Drzewa i Nivary\nKsięga III</align><page>Dziś trafił mi się rzadki widok, nawet jak na Obserwatora. W Wielkim Drzewie powstało smocze gniazdo, a w nim leżą trzy jaja. Smoki nieczęsto składają jaja. Z niecierpliwością czekam, aż się wyklują.<page>Zdumiewające. Z jaj, skąpanych w manie Wielkiego Drzewa, pisklęta wykluły się o wiele szybciej, niż każe natura. Wyglądają z gniazda na świat z wyraźną bystrością i namysłem. Co mana Wielkiego Drzewa zrobiła z tymi pisklętami?"
+      },
+      "2053060d": {
+        "pl": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n<align=\"center\">ZAPISKI OBSERWATORA ORPHIELA\n\nPoczątki Dynusa i cieni\nKsięga II</align><page>Smok wybrał miejsce, choć zupełnie nie wiem, dlaczego akurat to. Zakłada leże na cienistych bagnach i od razu trafia na ich mieszkańców. To okrutne istoty, które przybyły do ziemskiego królestwa z innego świata, a ich usta z macek wypowiadają tylko mroczne słowa. Od innych Obserwatorów wiem, że te obce stworzenia osiadły w tym świecie jakiś czas temu i magią cienia przemieniały schwytanych tubylców w potwory.<page>Smoka chyba ciekawi magia, którą władają obcy, choć najwyraźniej nie zamierzają z nim współpracować. Na pokaz siły niszczy mroczne świątynie mackowatych istot, a zniewoleni przez nie Potworzanie uciekają w bagna. Pokonane jednym ciosem stworzenia szybko się wycofują. Dokąd odeszły, nie wie chyba żaden Obserwator."
+      },
+      "33a70df0": {
+        "pl": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n<align=\"center\">ZAPISKI OBSERWATORA ORPHIELA\n\nPoczątki Sun Haven i Eliosa\nKsięga IV</align><page>Mieszkańców Sun Haven wciąż przybywa. Niektórzy zaczęli odchodzić, najwyraźniej po to, by zakładać osady daleko poza granicami Sun Haven. Może nie mnie się nad tym rozwodzić, lecz ciekawi mnie, czy Elios zdaje sobie sprawę, jak wielką przewagę dał rasie Ludzi. Nie ma to jednak większego znaczenia.<page>Niektórzy Ludzie zaczęli czcić Eliosa i ogłosili smoka bogiem. Elios karci tych, którzy chcą go wielbić, i mówi im, że nie jest bogiem, by oddawać mu cześć. To działa, lecz tylko na krótko. Niebawem grupa Ludzi wznosi na cześć Eliosa wielką świątynię na skalistym pogórzu za miasteczkiem Sun Haven."
+      },
+      "84c52477": {
+        "pl": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n<align=\"center\">ZAPISKI OBSERWATORA ORPHIELA\n\nPoczątki Wielkiego Drzewa i Nivary\nKsięga IV</align><page>Trzy pisklęta szybko rosną. Już teraz przerastają pozostałe smoki. To naprawdę niezwykłe okazy. Przemieniła je skoncentrowana mana, którą chłonęły jeszcze w jajach. Stały się czymś o wiele... większym.<page>Pisklęta osiągnęły ogromne rozmiary i objęły swego rodzaju przywództwo nad pomniejszymi smokami. Zdają się być przewodnikami i wspólnie władają smoczym stadem. Widzę jednak, że między trojgiem rodzeństwa rodzi się wyraźny rozłam. Różnią się w opiniach i w osądach. Idą na ustępstwa, lecz im są starsi i potężniejsi..."
+      },
+      "87ff2781": {
+        "pl": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n<align=\"center\">ZAPISKI OBSERWATORA ORPHIELA\n\nPoczątki Dynusa i cieni\nKsięga III</align><page>Smok przegnał dawnych mieszkańców i ogłasza bagna swoim królestwem. Patroluje je z powietrza, a czasem zniża się nad grząską ziemię, by wyrwać z niej głaz pełen lśniącego światła. Inni Obserwatorzy mówią mi, że ta ruda nazywa się \"glorit\".<page>Potworzanie, nieszczęsne stworzenia, które uwolniły się od swoich panów, z ciekawością patrzą na smoka z daleka. Ci biedacy nie mają dokąd pójść, a inni im nie ufają i ich nienawidzą. Chyba przyciąga ich ciemność, którą tworzy smok, a jego niemałą moc wzmacniają jeszcze kryształy gloritu."
+      },
+      "8bc032ee": {
+        "pl": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n<align=\"center\">ZAPISKI OBSERWATORA ORPHIELA\n\nPoczątki Dynusa i cieni\nKsięga I</align><page>Nie wiem, dlaczego trójka smoczego rodzeństwa rozeszła się w różne strony. Elios i Nivara regularnie się porozumiewają, lecz trzeci z rodzeństwa, bestia mrocznych cieni i magii, jak dotąd trzyma się z dala i żyje po swojemu. Czyżby odrzucał brata i siostrę? Wiem, że nie powinno mnie to tak zajmować, lecz po tylu latach patrzenia, jak dorastają, trudno nie przejmować się tym, co czują.<page>Smok lata daleko nad krainą i ogląda kolejne możliwe domeny. Nie mam pewności, czego szuka. Co próbuje znaleźć? Będę obserwować dalej."
+      },
+      "94838e93": {
+        "pl": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n<align=\"center\">ZAPISKI OBSERWATORA ORPHIELA\n\nPoczątki Sun Haven i Eliosa\nKsięga III</align><page>Elios odbywa wiele narad na swoim górskim tronie. Ludzie zaczęli nazywać go \"Smoczym Szczytem\". Mijają lata, a ja patrzę, jak maleńkie osady wokół góry zmieniają się w prawdziwą cywilizację. Ludzie zawdzięczają szybki postęp Eliosowi, który chętnie obdarza ich Błogosławieństwami, wydobywa ich wewnętrzną moc i budzi ukryte zdolności.<page>Wyznawcy Eliosa nie muszą sami szlifować umiejętności ani naturalnie rosnąć w siłę. Błogosławieństwa smoczego bóstwa wystarczą, by opanowali swoje wrodzone talenty: magię, rzemiosło i budowanie miast. Gdy ich nowe miasteczko jest gotowe, Ludzie proszą samego Eliosa, by nadał mu nazwę. Patrzę, jak ląduje na samym rynku i ogląda przystań, którą zbudowali jego ukochani uczniowie. Spogląda w słońce nad sobą i nadaje miasteczku imię \"Przystań Słońca\", czyli \"<i>Sun Haven</i>\"."
+      },
+      "b19baeae": {
+        "pl": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n<align=\"center\">ZAPISKI OBSERWATORA ORPHIELA\n\nPoczątki Sun Haven i Eliosa\nKsięga II</align><page>Potężny głos smoka grzmi, gdy uczy się on mowy swoich nowych wyznawców. To fascynujące, że aby ich uczyć, sam musi najpierw pobierać nauki. Smok pyta ten lud, jak siebie nazywa, a wódz odziany w skóry i futra odpowiada: \"Ludzie\".<page>Ludzie pytają smoka, jak mają go nazywać. Smok rozważa pytanie, po czym spogląda w płonące słońce. Pyta wodza Ludzi, jakie imię jego lud nadał gorącej kuli, która otula świat ciepłem i życiem. Wódz przytacza legendę swojego ludu o bogu, który mieszkał w słońcu. O bogu imieniem \"Elios\"."
+      },
+      "d702735d": {
+        "pl": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n<align=\"center\">ZAPISKI OBSERWATORA ORPHIELA\n\nPoczątki Wielkiego Drzewa i Nivary\nKsięga I</align><page>Minęło wiele lat, odkąd w krainie pod nami, z gęstych lasów many, wykiełkowało Wielkie Drzewo. To mnie powierzono czuwanie nad wzrostem wzbogaconej sadzonki. Widzę, jak żywi i rozrasta drzewa wokół siebie, niczym matka. Inni Obserwatorzy opowiadają mi o innych wielkich drzewach w świecie pod naszą domeną, które pielęgnują własne zielone lasy.<page>Moim obowiązkiem jest obserwować to jedno Wielkie Drzewo, choć przyznaję, że ciekawość ciągnie mnie dalej. Te \"wielkie drzewa\" to fascynujące zjawisko, a wyrosły już z nich rozległe i cudowne lasy. Cóż jeszcze mogłyby wykarmić?"
+      },
+      "dae91fde": {
+        "pl": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n<align=\"center\">ZAPISKI OBSERWATORA ORPHIELA\n\nPoczątki Wielkiego Drzewa i Nivary\nKsięga II</align><page>Przez kolejne długie lata Wielkie Drzewo rosło w cieple słońca. Jego ogromna korona coraz bardziej zbliża się do naszej domeny. Niektóre młodsze Anioły martwią się, że urośnie tak wysoko, iż przebije chmury. Nie mnie o tym rozmyślać. Będę pełnić straż bez względu na to, co nadejdzie.<page>Na konarach Wielkiego Drzewa zebrało się stado smoków. Te majestatyczne, lecz dzikie bestie najwyraźniej uczyniły z niego swój nowy dom. Latają i polują wokół drzewa, a przy gałęziach wielkich jak góry wyglądają niczym drobne ptaszki."
+      },
+      "e2bfcfbd": {
+        "pl": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n<align=\"center\">ZAPISKI OBSERWATORA ORPHIELA\n\nPoczątki Dynusa i cieni\nKsięga V</align><page>Demony próbują żyć na tych ziemiach i odmawiają smokowi posłuszeństwa. Z portalu w ziemi wyciągają swój wielki zamek, wyrwany między światami. Inni Obserwatorzy mówią mi o wielkich zniszczeniach w dalekich zakątkach świata... Nie wątpię, że winna jest temu ogromna energia many, którą pochłonął portal.<page>Widzę, że smok bacznie obserwuje Demony, gdy trudzą się i cierpią w świetle słońca. Musi czuć, że długo nie wytrzymają. Niektórzy wasale króla Demonów porzucają posterunki i rozchodzą się w nieznane. Wygląda na to, że Demonom pisane jest stać się częścią tego świata.<page>Jeśli smok zakładał, że Demony się chwieją, miał rację. Wracają do niego z pokorą. Tym razem zawierają układ i zaczynają mu służyć oraz składać daninę. Król Demonów pyta, jak mają go nazywać. Smok odpowiada, że będą go znać jako \"Dynusa\". To słowo z ojczystej mowy Demonów. Znaczy \"Moc\".<page>Dynus swoją magią tworzy zasłonę gęstej ciemności i okrywa nią bagna. Demony łakną ciemności, bo słońce je pali i dręczy. Cokolwiek dzieje się pod całunem mroku, moje anielskie oczy już tego nie widzą.<page>Widzę całą drogę tych smoków, od narodzin w Wielkim Drzewie aż po chwilę, gdy stały się smokami strażnikami. Te zapiski to ich pełna historia, a moja długa straż dobiegła końca.\n\n- Obserwator Orphiel, kronikarz smoków"
+      },
+      "e812b88b": {
+        "pl": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n<align=\"center\">ZAPISKI OBSERWATORA ORPHIELA\n\nPoczątki Sun Haven i Eliosa\nKsięga V</align><page>Elios odkrywa świątynię Ludzi. Wielki smok ryczy w napadzie szału, rozgniewany tym, co znalazł. Jego zbłąkani wyznawcy rozbiegają się na wszystkie strony, a Elios rozdziera samą ziemię i grzebie świątynię ze wszystkimi jej artefaktami głęboko pod powierzchnią. Nigdy dotąd nie było w nim widać takiego gniewu.<page>Kurz opada, a Elios chyba się wstydzi. Patrzy na przerażonych wyznawców i nisko zwiesza głowę. Choć głos ma ściszony i łagodny, bez trudu niesie się on aż do niebios. Smok przeprasza i tłumaczy, że musi się jeszcze wiele nauczyć, zanim stanie się prawdziwym strażnikiem. Zebrani zdają się to rozumieć i godzą się ze swoim opiekunem. Elios tak bardzo pragnął rozkwitu swoich wyznawców, że dał im zbyt wiele. Ciekawe, jak ta lekcja pokieruje młodym strażnikiem w przyszłości.<page>Życie w miasteczku Sun Haven wraca do normy, a Elios dzień po dniu uczy się, jak najlepiej nauczać i rozwijać swój lud. Od innych Obserwatorów słyszę niepokojące słowa: Ludzie rozprzestrzenili się po krainach, których oni strzegą, budują wielkie miasta i stają się dominującą rasą. Nie będę oceniać ani wróżyć. Będę tylko patrzeć, tak jak zawsze."
+      },
+      "f049419a": {
+        "pl": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n<align=\"center\">ZAPISKI OBSERWATORA ORPHIELA\n\nPoczątki Wielkiego Drzewa i Nivary\nKsięga V</align><page>Trójka smoczego rodzeństwa rozeszła się, czy to przez niezgodę, czy za wspólną decyzją. Dwaj olbrzymi bracia, jeden w łuskach z lśniącego złota, drugi w bladej ciemności, odlecieli daleko od Wielkiego Drzewa, pod którym się urodzili... w przeciwne strony. Zostawili siostrę, która chyba z radością zostanie i będzie dalej troszczyć się o krainę swoich narodzin.<page>Minęły wieki, a z Wielkiego Drzewa wyłoniła się nowa rasa istot. Nie było mnie jeszcze w ich ziemskim królestwie, lecz widzę obrzędy i dary, które składają smoczej siostrze. Gdy smoczyca zasiada wśród nowych wyznawców, widzę, jak zmienia się jej ciało.<page>Jest jakby coraz mniej smoczycą, a coraz bardziej częścią swojego leśnego sanktuarium. Zdaje się tę przemianę witać z radością, może jest dla niej najbardziej naturalna. Słyszę jej słowa, słodkie i matczyne, gdy mówi do tych, którzy chcą słuchać. Prowadzi swoich wyznawców, lecz nie ingeruje wprost w ich rozwój. Jest bierna, patrzy. Niemal tak jak ja.<page>Słucham imienia, które wołają, gdy szukają jej przewodnictwa i opieki. \"<i>Nivara, Nivara, Nivara</i>...\"\n\nZastanawia mnie jednak, dokąd odeszli jej smoczy bracia. W końcu to ja mam ich obserwować..."
+      },
+      "f7d1b1a7": {
+        "pl": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n<align=\"center\">ZAPISKI OBSERWATORA ORPHIELA\n\nPoczątki Sun Haven i Eliosa\nKsięga I</align><page>Złoty smok się odnalazł. Co ciekawe, nie poleciał zbyt daleko. Przekroczył granice bujnych zielonych lasów, w których się urodził, po czym się zatrzymał. Zamieszkał na szczycie wysokiej góry i kąpał się w żarze słońca, a jego łuski lśniły jak bursztynowe diamenty.<page>Smok wygląda niemal jak drugie słońce. To płomienna i potężna istota, która pragnie dzielić się mocą i mądrością. Wędrowne gromady ludzi, członków młodej rasy, zbierają się u stóp wysokiej góry smoka. Bez wątpienia to on ich przyciąga, bo jest jak latarnia na niebie, której nie sposób przeoczyć. Może właśnie teraz będzie mógł przekazać im swoją moc i mądrość."
+      }
+    }
+  },
+  "Wish.BookShelf": {
+    "bookName": {
+      "838544d2": {
+        "klucz": "Wesley.BookCTitle"
+      }
+    },
+    "page[].text": {
+      "065a8ae9": {
+        "pl": "Ta chwila nadchodzi, bliższa z każdą sekundą. Nająłem Żywiołaczkę, by dostarczała glorit do mojego zakładu. Gdybym fizycznie umiał się śmiać, zakrztusiłbym się słoną wodą. <i>ŻYWIOŁACZKA</i> pomaga w zagładzie tej sadzonki. Złym ludziom naprawdę przytrafia się dobro.<page>"
+      },
+      "15fd9bee": {
+        "pl": "Będę pielęgnować i wspierać kiełkujące źródło ciemności, które leży pod skalnym dnem morza. Wkrótce wytryśnie ze skorupy sadzonki. Wierzę, że to wystarczy, by rozerwać przejście i znów wpuścić moich pobratymców na płaszczyznę fizyczną.<page>"
+      },
+      "18fa73f2": {
+        "pl": "Szczęśliwa chwila. Wspaniała chwila. Zaprawdę, przeszła moje oczekiwania. To nie źródło ciemności odkryłem, lecz coś o wiele większego. To potężny <color=#3969ff>Qwiz'lothra</color>, czempion O'aj'lozy. Długo uważaliśmy tę bestię za straconą, lecz ja ją odnalazłem. Znalazłem go na nowo. I nawiązałem z nim kontakt.<page>"
+      },
+      "1c3b095d": {
+        "pl": "Ech. Tutejszy kamień to TOTALNY SZAJS. Jest za twardy, żeby Potworzanie go wydobywali, za twardy, żeby go obrabiać, i słabo znosi obciążenie... A Potworzanie wciąż jęczą, że \"dziwnie się przy nim czują\" i że \"szepcze dziwne rzeczy\". Boją się do niego nawet zbliżyć, a gdy już muszą, oblewa ich zimny pot. Przesądni kretyni.\r"
+      },
+      "240bb5ad": {
+        "pl": "Mimo to zadanie jest trudne. Muszę kryć się w morskich głębinach tego świata, by uniknąć Obserwatorów i ich przeklętych spojrzeń.<page>"
+      },
+      "392e6e87": {
+        "pl": "Qwiz'lothra mówi, że uwięziły go Anioły. Nic dziwnego. Z pewnością po schwytaniu zamierzały kiedyś zadać mu ostateczny cios. Widać jednak nigdy nie zdążyły wrócić i dokończyć dzieła. Może były wśród tych płochych głupców, którzy na oślep rzucili się w ciemność i niebyt, a potem własny lud wygnał ich z odrazą. Ja to nazywam sprawiedliwością losu.<page>"
+      },
+      "4472418e": {
+        "pl": "Minos od niechcenia zgodził się ze mną, że szlamy powinny móc zamieszkać w nowym mieście na stałe. Widziałam, że Darius jest wściekły. Ledwo powstrzymałam śmiech.\r"
+      },
+      "4763e24d": {
+        "pl": "Bez braci nie jest mi łatwo. Codziennie przeklinam Uzurpatora. On siedzi na stercie bezużytecznych błyskotek i okruchów mocy, tłusty i zadowolony z siebie, a moi wygnani pobratymcy drapią krańce świata i rozpaczliwie pragną wrócić do krucjaty.<page>"
+      },
+      "47ca5f88": {
+        "pl": "<i>To dziennik. Oprawiono go w dziwnie gładką skórę, słowa kreśliła chorobliwie elegancka ręka, a atrament mieni się i porusza, jakby nigdy do końca nie wysechł. Trzeba sporo odwagi, by w ogóle uchylić okładkę...</i><page>"
+      },
+      "5bb309e5": {
+        "pl": "Kłopot. Bardzo drobny kłopot. Z niepojętych dla mnie powodów na obrzeżach miasta podobno nagle powstał dziwny wir. Wiadomość bez znaczenia, tyle że ciemność zdaje się na ten wir <i>reagować</i>. Coś ją do niego ciągnie...<page>"
+      },
+      "61273610": {
+        "pl": "ROZDZIAŁ I: Portale\n\nMagia portali to być może największe osiągnięcie sztuk magicznych. W fizycznym świecie, w którym żyjemy, istnieją niewidzialne i nieskończone \"plany\". Zajmują całą przestrzeń i łączą je kanały energii, które nazwano Tajemnymi Nićmi."
+      },
+      "671391c3": {
+        "pl": "No i jest jeszcze Cordelia. Ciągle podlizuje się królowi i ciągle próbuje podstawić mi nogę. Książę jest zbyt zajęty waleniem całymi dniami w kukły treningowe, by mi przeszkadzać. Ale gdy zrobi się tu ciekawiej, też stanie mi cierniem w boku. Mieszkałam w jaskini, żeby UCIEC od takich rzeczy. My, Demony, mamy za dużo ambicji, by wyszło nam to na dobre. Nie żebym specjalnie narzekała.\r"
+      },
+      "7591ae54": {
+        "pl": "Odnalazłem potężne źródło ciemności. Gdy wypływa z otchłani sadzonki, miesza się z naturalną maną. Krystalizuje się i twardnieje, a nędzni mieszkańcy sadzonki nazwali je <color=#3969ff>gloritem</color>. Są oczywiście zbyt ciemni, by wiedzieć, jaką naprawdę ma moc.<page>"
+      },
+      "7e37e311": {
+        "pl": "Tkwię na tej sadzonce tak długo, że piszę już nawet w języku kundlich ras. Nie wszystko jest tu jednak nieznośne. Obracam przeciw nim ich własną mowę i tak kieruję ich marnymi umysłami, by sami wyreżyserowali ostatni zmierzch swojego świata.<page>"
+      },
+      "8238b731": {
+        "pl": "Gdy kanały już działają, wypompujemy całą tę ohydną bagienną wodę i zrobimy z tych ziem coś, na czym warto postawić miasto. A do tego mój beton wychodzi I-D-E-A-L-N-I-E. Zamienimy to pustkowie w raj. MÓJ raj. Ten świat czeka, aż JA go podbiję. Stanę na szczycie najwyższego budynku i będę się śmiać z całego świata. <i>To dlatego</i> wyszłam z jaskini.\r"
+      },
+      "8c9677d1": {
+        "pl": "Qwiz'lothra szepcze do mnie w czarnej mowie. Nareszcie znów słyszę właściwe słowa mojego rodzaju. Łaskoczą i rażą prądem mój mózg. Brakuje mu już tylko odrobiny mocy, by całkiem zrzucić kajdany, w które go zakuto.<page>"
+      },
+      "b212d544": {
+        "pl": "W miejscu źródła ciemności powstała jakaś zgniła cywilizacja. Nieważne. Lud fal ma śmiesznie słabą wolę. Ślubuje wierność jednemu przywódcy, więc wystarczy, że opanuję przywódcę, a stado pójdzie za nim. Chyba użyję szlamów mózgowych. Tak, szlamy mózgowe. Świetna rzecz, gdy trzeba podbijać i niszczyć.<page>"
+      },
+      "ce553c90": {
+        "pl": "Szczenięta tej sadzonki fascynują mnie swoją głupotą. Wystarczy nazwać coś kapeluszem, a bez namysłu włożą to na głowę. Skoro miejscowy przywódca jest pod moją kontrolą, zbuduję zakład, który będzie przerabiał ten ich \"glorit\" z powrotem w czystą energię.<page>"
+      },
+      "d22e8413": {
+        "pl": "Jestem sam od owego strasznego dnia, gdy Uzurpator wygnał moich pobratymców z płaszczyzny fizycznej i uwięził ich na zewnętrznych krańcach Wither. Nasza wielka krucjata stanęła, a pożeranie tak kusząco nieskazitelnej sadzonki ustało.<page>"
+      },
+      "d888f854": {
+        "pl": "Czy to sam wir? Nie. Wyczuwam coś poza nim. Jakąś nową obecność, gdzieś nad falami. Co to jest? Dlaczego ma władzę nad ciemnością? Czy to Uzurpator? Nie. On jest na to zbyt leniwy i nie ma pojęcia, co robię.<page>"
+      },
+      "daa6e0f8": {
+        "pl": "Czy on naprawdę myśli, że zainteresuje mnie podstarzały nierób, który całymi dniami tylko siedzi? Chętnie zostałabym z nim sam na sam na kilka minut. Powiedziałabym mu, gdzie może sobie wsadzić tę koronę.\r"
+      },
+      "dca5d71f": {
+        "pl": "Podwoję wysiłki. Trzeba zaszlamić więcej mieszkańców. Zakład musi pracować dzień i noc. Jeśli ktoś ośmieli się zakłócić mój wielki plan, sam rzucę go Qwiz'lothrze na pożarcie! Ach, ale najpierw filiżanka atramentowej herbaty. Ukoi mój rozszalały mózg. A potem pora zniszczyć tę żałosną planetę."
+      },
+      "f4704c22": {
+        "pl": "Okazuje się jednak, że pod falami znalazłem istny skarb. Ta sadzonka chyba zaznała już kiedyś dotyku mojego rodzaju. Jacyś dawni poprzednicy zostawili głęboko w jej jądrze znamię ciemności.<page>"
+      },
+      "fccd6a64": {
+        "pl": "Ileż to już lat? Uwięziony tu, na tej żałosnej kulce many, w milczeniu cierpię, bo nie mogę kontynuować wielkiej i szlachetnej krucjaty mojego ludu. Ten świat kwitnie już zbyt długo. Zbyt długo każe się nam znosić jego istnienie.<page>"
+      }
+    }
+  },
+  "Wish.BossFishingSquidChest": {
+    "inspectionText": {
+      "ed077f3d": {
+        "klucz": "Open"
+      }
+    }
+  },
+  "Wish.CandyBoss": {
+    "enemyName>keyEnemyName": {
+      "96740f44": {
+        "id": "Enemy.CandySlime"
+      }
+    }
+  },
+  "Wish.Chest": {
+    "interactText": {
+      "123cf5bd": {
+        "klucz": "Fridge"
+      },
+      "378d8380": {
+        "klucz": "Chest.Name"
+      },
+      "c9ce92f0": {
+        "klucz": "Wardrobe"
+      }
+    }
+  },
+  "Wish.CornRiddleStatue": {
+    "interactionText": {
+      "8898b9f2": {
+        "klucz": "Examine"
+      }
+    }
+  },
+  "Wish.CraftingTable": {
+    "interactText": {
+      "10a844da": {
+        "klucz": "Examinable.LynnAnvil.Inspect"
+      },
+      "35b79366": {
+        "klucz": "WithergateFurnace"
+      },
+      "61101b19": {
+        "klucz": "WithergateAnvil"
+      },
+      "d18e054c": {
+        "klucz": "CookingPot.Name"
+      }
+    }
+  },
+  "Wish.CutsceneInspectTrigger": {
+    "inspectionText": {
+      "f7b8e2bd": {
+        "pl": "Czas zdmuchnąć świeczki na moim urodzinowym torcie!"
+      }
+    },
+    "interactionText": {
+      "63b91a5a": {
+        "pl": "Zdmuchnij świeczki!"
+      }
+    }
+  },
+  "Wish.DLCMerchants": {
+    "vendorName>keyVendorName": {
+      "0dfec300": {
+        "id": "SavoryName"
+      },
+      "46c17843": {
+        "id": "SweetName"
+      },
+      "a3d20c52": {
+        "id": "SakuraName"
+      }
+    }
+  },
+  "Wish.DarkWaters13CutsceneChest": {
+    "interactionText": {
+      "8898b9f2": {
+        "klucz": "Examine"
+      },
+      "dc8659db": {
+        "klucz": "Enter"
+      }
+    }
+  },
+  "Wish.DragonRiddleChest": {
+    "inspectionText": {
+      "ed077f3d": {
+        "klucz": "Open"
+      }
+    }
+  },
+  "Wish.DragonRiddleStatue": {
+    "interactionText": {
+      "8898b9f2": {
+        "klucz": "Examine"
+      }
+    }
+  },
+  "Wish.EliosSnowmanController": {
+    "interactionText": {
+      "8898b9f2": {
+        "klucz": "Examine"
+      }
+    }
+  },
+  "Wish.EliosSnowmanObjects": {
+    "inspectionText": {
+      "2f99e6f2": {
+        "pl": "<i>Te połamane gałęzie byłyby idealne dla bałwana! Nadałyby się na ręce albo nogi... a może nawet na rogi! Tylko jaki bałwan ma rogi?</i>"
+      },
+      "3f256767": {
+        "pl": "<i>To kupka sypkiego śniegu. Nie znasz się na śniegu, ale chyba świetnie nadałby się na śnieżną rzeźbę.</i>"
+      },
+      "f6f230b8": {
+        "pl": "<i>No proszę! Te kawałki potłuczonego bruku wyglądają DOKŁADNIE jak oczy Eliosa! Co za traf!</i>"
+      }
+    },
+    "interactionText": {
+      "394f6262": {
+        "klucz": "PileOfSnow.Name"
+      },
+      "9c9d7d71": {
+        "klucz": "BrokenBranches.Name"
+      },
+      "ca9cddc3": {
+        "klucz": "Pebbles.Name"
+      }
+    }
+  },
+  "Wish.ExaminableRewards": {
+    "examinableInteractions[].TextDialogue": {
+      "5615a8dc": {
+        "klucz": "Examinable.PurpleMushrooms.02"
+      },
+      "7980d077": {
+        "pl": "No tak... To naprawdę wielki koci zadek..."
+      },
+      "85355874": {
+        "klucz": "Examinable.DogHouse"
+      },
+      "8b56eab7": {
+        "klucz": "Examinable.PurpleMushrooms.01"
+      },
+      "e81daa4e": {
+        "pl": "Czujesz sosnę zmieszaną z zapachem lakieru, który od dziesięcioleci opiera się soli...[]Co? Myślisz, że powinno pachnieć... czymś innym?"
+      },
+      "f73a3fd3": {
+        "klucz": "Examinable.FarmingStoreCat"
+      }
+    },
+    "inspectionText": {
+      "8898b9f2": {
+        "klucz": "Examine"
+      },
+      "8f0d1b30": {
+        "klucz": "Pet"
+      },
+      "e5c6cd64": {
+        "pl": "...Powąchaj"
+      }
+    }
+  },
+  "Wish.ExplorationLevel30Chest": {
+    "inspectionText": {
+      "4ac709aa": {
+        "klucz": "Unlock"
+      }
+    }
+  },
+  "Wish.FoodData": {
+    "helpDescription": {
+      "4af237ed": {
+        "klucz": "AttackPotion.Buff.Description"
+      }
+    },
+    "statBuff.description": {
+      "0155ecc9": {
+        "klucz": "BasicFishBait.Buff.Description"
+      },
+      "0c8e8418": {
+        "klucz": "MovementSpeed.Buff.Help.06"
+      },
+      "169da4f3": {
+        "klucz": "MovementSpeed.Buff.Help.04"
+      },
+      "22bb5ffa": {
+        "klucz": "MovementSpeed.Buff.Help.03"
+      },
+      "4716f435": {
+        "klucz": "MovementSpeed.Buff.Help.01"
+      },
+      "4af237ed": {
+        "klucz": "AttackPotion.Buff.Description"
+      },
+      "6cd0073b": {
+        "klucz": "MovementSpeed.Buff.Help.05"
+      },
+      "7444a887": {
+        "klucz": "MovementSpeed.Buff.Help.07"
+      },
+      "9512c364": {
+        "klucz": "MovementSpeed.Buff.Help.02"
+      },
+      "a7c42ab8": {
+        "klucz": "DefensePotion.HelpDescription"
+      },
+      "bed6a0fe": {
+        "klucz": "MovementSpeed.Buff.Help.00"
+      }
+    }
+  },
+  "Wish.FountainRiddleStatue": {
+    "interactionText": {
+      "1458e8ef": {
+        "pl": "Obejrzyj lewy posąg"
+      },
+      "6a2e4c31": {
+        "pl": "Obejrzyj prawy posąg"
+      },
+      "df1af55c": {
+        "pl": "Obejrzyj środkowy posąg"
+      }
+    }
+  },
+  "Wish.FriendsToNelvariTrashInspect": {
+    "inspectionText": {
+      "5a08f392": {
+        "pl": "<i>Gorączkowo myślisz, jak podstępem wyciągnąć od Amandy tę księgę. Zaglądasz do kosza i widzisz stertę wyrzuconych papierów.</i>[]<i>Nie ma szans, żeby tak głupi pomysł wypalił... a jednak...</i>[]<i>Szybko układasz luźne kartki w plik mniej więcej tak gruby jak księga z Nel'Vari. Czas znów porozmawiać z Amandą...</i>"
+      }
+    },
+    "interactionText": {
+      "8898b9f2": {
+        "klucz": "Examine"
+      }
+    }
+  },
+  "Wish.Ghost": {
+    "enemyName>keyEnemyName": {
+      "ae3f7c93": {
+        "id": "Enemy.Slime"
+      }
+    }
+  },
+  "Wish.GreenhousePortal": {
+    "enterOverrideText": {
+      "ed50283c": {
+        "pl": "Teleportuj się do domu"
+      }
+    }
+  },
+  "Wish.HelpTooltipZone": {
+    "description": {
+      "6c5efbcf": {
+        "pl": "Aby dać komuś prezent, wybierz\n\n<style=\"ButtonPress\">> Daj prezent</style>\n\nw oknie rozmowy. Przeciągnij przedmiot do pola prezentu obok ekwipunku i <style=\"KeyPress\">lewym przyciskiem myszy</style> kliknij <style=\"ButtonPress\">'Podaruj'</style>!"
+      }
+    },
+    "title": {
+      "6e70f33a": {
+        "klucz": "Tooltips.Gifting.Title"
+      }
+    }
+  },
+  "Wish.HungryMonster": {
+    "interactText": {
+      "378d8380": {
+        "klucz": "Chest.Name"
+      },
+      "f2daa188": {
+        "pl": "Zestaw"
+      }
+    }
+  },
+  "Wish.Inspectable": {
+    "inspectionText": {
+      "06cb31a9": {
+        "pl": "Ten posąg poświęcono Trinket, która wniosła do Nel'Vari promyk słońca."
+      },
+      "08ea0291": {
+        "pl": "Dla ClemFwhe. Bez tej pomocy Withergate nigdy by nie powstało."
+      },
+      "090161da": {
+        "pl": "Dla Williama Plavina, który wniósł do Nel'Vari śmiech."
+      },
+      "0d0947d3": {
+        "pl": "<i>Doroczny konkurs rzeźbienia w lodzie na Zimowym Festiwalu!! Przyjdź i zobacz, jak artyści zamieniają zwykłe bryły lodu w dzieła sztuki!</i>"
+      },
+      "110020b0": {
+        "klucz": "Examinable.PicnicTable.01"
+      },
+      "19338c8c": {
+        "pl": "Rany, Shang i jego załoga na pewno nie zbiednieli podczas swoich morskich przygód!"
+      },
+      "1bd82388": {
+        "pl": "Kawa bardzo by mi się teraz przydała, ale chyba trzeba zmienić plany."
+      },
+      "23bd0abe": {
+        "pl": "Są tu godziny pracy Anne: od 10:00 do 16:00. Dobrze wiedzieć."
+      },
+      "24b9f8d1": {
+        "pl": "UWAGA! W tej jaskini wykryto silne wstrząsy. Jeśli cenisz swoje bezpieczeństwo, zawróć.\nI pod żadnym pozorem NIE próbuj wydobywać kryształów..."
+      },
+      "273f834a": {
+        "klucz": "Examinable.SH.PetStorePlushies"
+      },
+      "3326c3e6": {
+        "pl": "Na cześć Taylor i Devlina, którzy pomogli stworzyć Withergate."
+      },
+      "39dbf109": {
+        "pl": "Na cześć dr Giny DiCecca, bez której Sun Haven nigdy by nie powstało."
+      },
+      "3aff8918": {
+        "pl": "Wygląda na to, że przy gotowaniu pomagają tu wszyscy. Shang najpewniej też."
+      },
+      "46c0015b": {
+        "klucz": "NothingOfInterest"
+      },
+      "51bb0da4": {
+        "pl": "Na grządce rośnie piękna kompozycja kwiatów. Zwykle mają żywe barwy, ale na tak wielkiej wysokości wyblakły do niemal nieziemskiej bladości."
+      },
+      "528367d2": {
+        "pl": "Ogromna kadź, kiedyś pełna gloritu. Co to za maszyneria i do czego służył jej glorit?"
+      },
+      "53e0e501": {
+        "pl": "Fontanna wyrzeźbiona w nieskazitelnym kamieniu z Niebiańskiej Krainy. Musiała kosztować FORTUNĘ![]Jest na niej napis... <i>\"Najsłodsza Nari, moje serce wylewa się dla ciebie jak bezkresny, wieczny ocean\".</i>[]Ech, może trochę pretensjonalne. Ale urocze."
+      },
+      "5cb9c659": {
+        "pl": "Ten posąg poświęcono Raine, zaufanemu finansiście rodziny królewskiej."
+      },
+      "5f7687af": {
+        "pl": "Beczki i skrzynie pełne wszelkich gadżetów do przetrwania i innych gratów. Wybuchający koral? Małż, który zmienia się w łom? Komu to potrzebne?!"
+      },
+      "738115ae": {
+        "pl": "Uwaga! W tych wodach czai się biała kałamarnica! Nie podchodź, jeśli nie chcesz oberwać atramentem! - Peter\n<color=#39CCFF><i>(Jeśli nikt jej nie pokona, biała kałamarnica opuści twoją farmę 19. dnia miesiąca)</i></color>\""
+      },
+      "7458c8d8": {
+        "pl": "Mapa, która ledwo przetrwała starcie z bezlitosnym morzem. Pomarszczony pergamin przedstawia kontynent <color=#3969ff>Czterech Regionów</color> oraz drugi kontynent, leżący daleko za Morzem Wschodnim."
+      },
+      "754e6a89": {
+        "pl": "<i>W sumie nie wiadomo, co taka żaba miałaby powiedzieć. \"Kum\"? Może nawet \"rech, rech\"...</i>[]<i>Ech, samo życie, co?</i>"
+      },
+      "783d0df5": {
+        "klucz": "Repair.Barrel.Inspect02"
+      },
+      "7f9cc8f1": {
+        "pl": "Sun Haven brakuje tylko jednego: sklepu z ubraniami."
+      },
+      "8af1586d": {
+        "pl": "Ten posąg poświęcono Jacobowi Van Stone, który od pokoleń doradza rodzinie królewskiej."
+      },
+      "8f3ac672": {
+        "klucz": "Examinable.ClaudeHedges"
+      },
+      "90015568": {
+        "klucz": "WG.Examinable.38"
+      },
+      "955baaf6": {
+        "klucz": "Repair.Birdhouse.Inspect02"
+      },
+      "9e41a43d": {
+        "pl": "\"<color=#39CCFF>Ogniste kryształy</color> to ważny składnik dla każdego, kto chce coś znaczyć w kuchni.\"[]\"<color=#39CCFF>Małe księgi many</color> to najszybszy sposób na większą moc magiczną! Przenieś swoje zaklęcia na wyższy poziom dzięki <color=#39CCFF>małym księgom many</color>!\"[]Do czasopisma ktoś wsunął karteczkę: \"Pamiętaj: kupić <color=#39CCFF>papryki</color>!\"[]Czasopismo jest otwarte na artykule o najlepszym sposobie uprawy <color=#39CCFF>zielonego korzenia</color>.[]To chyba przepis na <color=#39CCFF>energetyczny koktajl</color>.[]Jest tu zdjęcie <color=#39CCFF>pikantnego ramenu</color> z dopiskiem: \"MNIAM!\"[]"
+      },
+      "a9454357": {
+        "klucz": "Repair.PottedPlant.Inspect02"
+      },
+      "ad6f2415": {
+        "pl": "Na cześć żywej legendy: Scotland Kemper."
+      },
+      "c222dad6": {
+        "klucz": "Lynn.Examinable04"
+      },
+      "c506e952": {
+        "pl": "Dwuosobowa huśtawka ogrodowa. Na złotym obramowaniu widnieją słowa: <i>\"Dla przepracowanego Anioła i jego idealnej córki\"</i>. Wygląda na to, że nikt dawno się na niej nie huśtał."
+      },
+      "ca037352": {
+        "klucz": "Examinable.KittyBarnAnimals"
+      },
+      "cd2bc3b2": {
+        "klucz": "Repair.Swingset.Inspect02"
+      },
+      "dc59f9ef": {
+        "pl": "Dla Giny DiCecca, która kochała wszystkich i którą kochali wszyscy."
+      },
+      "e2b5e252": {
+        "pl": "Przydałaby mi się jakaś odmiana. Temu salonowi zresztą też."
+      },
+      "e8dbc5ab": {
+        "pl": "Starożytny posąg, który przetrwał pod falami próbę czasu. Przedstawia legendarną bohaterkę Głębin, która podbija bezlitosny podwodny świat."
+      },
+      "eff7d73e": {
+        "klucz": "Repair.Windmill.Inspect02"
+      },
+      "f3668170": {
+        "pl": "Tyle broni i zbroi, że starczyłoby dla całego imperium! Albo żeby jakieś odbić."
+      },
+      "f9768abe": {
+        "pl": "Piękny obraz, choć temat ma dziwnie niepokojący. Przedstawia armię Aniołów, która odlatuje w dziką dal. Ale potem Anioły spadają. Spadają, spadają, spadaaają... A tam, gdzie spadną, powstają Demony.[]Ha! To pewnie o to chodzi z tym całym \"obraz jest wart tysiąca słów\"."
+      },
+      "fb19faf8": {
+        "klucz": "TNPC.Olivia"
+      }
+    },
+    "inspectionText$": {
+      "6d5b69b8": {
+        "pl": "Bez tak hojnych założycieli Sun Haven nie byłoby tym, czym jest! Dziękujemy!"
+      }
+    },
+    "inspectionText^": {
+      "024e035b": {
+        "pl": "Na cześć pierwszego mieszkańca Sun Haven: "
+      },
+      "0a525b7b": {
+        "pl": "Dla jednego z pierwszych inwestorów Sun Haven: "
+      },
+      "1dbe7b99": {
+        "pl": "Dla jednego z wielu podróżnych, dzięki którym Sun Haven stało się kwitnącym miastem handlu: "
+      },
+      "30ebc010": {
+        "pl": "Ku czci jednego z wielu podróżnych, dzięki którym Sun Haven stało się kwitnącym miastem handlu: "
+      },
+      "3b2e8d4e": {
+        "pl": "Na cześć pierwszych założycieli Sun Haven: "
+      },
+      "5302c63f": {
+        "pl": "Ku czci jednego z pierwszych kupców Sun Haven: "
+      },
+      "55d7d7b5": {
+        "pl": "Ku czci pierwszych kupców Sun Haven: "
+      },
+      "5bbd447b": {
+        "pl": "Dla pierwszych inwestorów Sun Haven: "
+      },
+      "5d901c43": {
+        "pl": "Okazała tablica z imionami wszystkich, dzięki którym Sun Haven ożyło...\r\n"
+      },
+      "6ca9d308": {
+        "pl": "Ku czci tych, którzy zbudowali Sun Haven od podstaw: "
+      },
+      "8a39f9e6": {
+        "pl": "Dla jednego z pierwszych gości Sun Haven: "
+      },
+      "aad1c9df": {
+        "pl": "Na cześć Pierwszych Obrońców Sun Haven: "
+      },
+      "abe0bc6d": {
+        "pl": "Ku czci tych, dzięki którym Sun Haven jest dziś takie, jakie jest: "
+      },
+      "bd79a4ef": {
+        "pl": "Dla hojnego inwestora Sun Haven: "
+      },
+      "de9302fa": {
+        "pl": "Na cześć jednego z pierwszych mieszkańców Sun Haven: "
+      },
+      "defa154c": {
+        "pl": "Dla hojnych inwestorów Sun Haven: "
+      },
+      "e42f490d": {
+        "pl": "Na cześć jednego z pierwszych założycieli Sun Haven: "
+      },
+      "f8098fdf": {
+        "pl": "Dla pierwszych gości Sun Haven: "
+      },
+      "fe4b5326": {
+        "pl": "Dla podróżnych, dzięki którym Sun Haven stało się kwitnącym miastem handlu: "
+      }
+    },
+    "interactionText": {
+      "21e194fc": {
+        "pl": "Powąchaj"
+      },
+      "37288e2d": {
+        "pl": "Podziwiaj łupy"
+      },
+      "7c0d1b1b": {
+        "klucz": "ReadSign"
+      },
+      "8898b9f2": {
+        "klucz": "Examine"
+      },
+      "9b9a8d05": {
+        "klucz": "Read"
+      },
+      "a3889df2": {
+        "pl": "Przeczytaj mapę"
+      },
+      "a3b6cb52": {
+        "pl": "Kwiaty"
+      },
+      "bd6a1394": {
+        "pl": "Porozmawiaj z żabą"
+      }
+    }
+  },
+  "Wish.IntroKaiController": {
+    "inspectionText": {
+      "e0723a86": {
+        "klucz": "Inspect"
+      }
+    }
+  },
+  "Wish.ItemData": {
+    "description": {
+      "0c4ea86e": {
+        "pl": "Powstały, by kierować ruchem wierzchowców w Withergate, ale to też świetna ozdoba albo lampa na imprezę. "
+      },
+      "51720142": {
+        "pl": "Dywan z wyhaftowanym bladożółtym księżycem. Bez niego twój apartament byłby praktycznie goły. "
+      },
+      "84d0a7b3": {
+        "pl": "Maszyna, która rozłupuje kamienie i odsłania ukryte w środku skarby. "
+      }
+    }
+  },
+  "Wish.LockjawController": {
+    "dialogueName": {
+      "3aea0578": {
+        "klucz": "TNPCName.Lockjaw"
+      }
+    },
+    "inspectionText": {
+      "09672030": {
+        "klucz": "TNPC.Lockjaw"
+      }
+    },
+    "interactionText": {
+      "3aea0578": {
+        "klucz": "TNPCName.Lockjaw"
+      }
+    }
+  },
+  "Wish.MailAsset": {
+    "postScript": {
+      "116ab256": {
+        "pl": "PS Nie musisz ich jeść, jeśli ci nie smakują."
+      },
+      "3aa07b11": {
+        "pl": "PS Mam nadzieję, że doda ci to sił do pracy na farmie."
+      }
+    },
+    "senderName": {
+      "5c83b3eb": {
+        "klucz": "Mail.JudithAndAlbert"
+      }
+    }
+  },
+  "Wish.NPCAI": {
+    "_npcName>_overrideNPCName": {
+      "52fbd777": {
+        "pl": "Młoda Cordelia"
+      },
+      "555d9a3f": {
+        "pl": "Uczeń magii"
+      },
+      "5ac45c94": {
+        "pl": "Dziecko"
+      },
+      "acc14ef9": {
+        "pl": "Wielki Kustosz"
+      },
+      "c1ed3de1": {
+        "pl": "Osiłek"
+      }
+    },
+    "_npcName>npcNameKey": {
+      "70326908": {
+        "id": "FairyCowMother"
+      },
+      "a9d99fb2": {
+        "id": "TNPCName.YoungZaria"
+      },
+      "b34ab1ce": {
+        "id": "TNPCName.OfficiatorArtus"
+      },
+      "da26c706": {
+        "id": "NPC.TicketMonster.Name"
+      },
+      "f29128c1": {
+        "id": "ShadyGuy"
+      }
+    },
+    "_overrideNPCName>npcNameKey": {
+      "f08b5207": {
+        "id": "NPCName.BrinestoneGuard"
+      }
+    }
+  },
+  "Wish.NPCGiftTable": {
+    "uniqueGifts2[].response": {
+      "2d459ebb": {
+        "pl": "Mikstura, która zwiększy moje umiejętności bojowe? Bardzo się przyda. Serdecznie dziękuję.Piękno tego pierścienia nie tkwi w wykonaniu, lecz w wyjątkowej wytrzymałości, którą w nim czuję. Dziękuję."
+      },
+      "7db512a2": {
+        "pl": "Hm? Cóż to za roślina? Jakie to... ciekawe...[]...Nie mogę... przestać...[]...Muszę...[]<i>NAME wyrywa ci z rąk dzwonki wietrzne. Jedną ręką trzyma je w górze, a drugą trąca jak kot. Jest... całkowicie oczarowany ich ruchem i dźwiękiem...</i>"
+      },
+      "aea976e7": {
+        "pl": "Co za głupi prezent, nawet nie są trujące! Będę o nie dbać. Głuptasie, XX.\r"
+      },
+      "b04efbb8": {
+        "pl": "Nathaniel... Kwiaty, aż z moich stron? Dziękuję, to dla mnie bardzo wiele znaczy, XX."
+      },
+      "da8cc530": {
+        "pl": "I co mam zrobić z taką bryłą metalu?"
+      }
+    }
+  },
+  "Wish.NPCSpawnManager": {
+    "npcSpawnInfos[].npcDialogueText": {
+      "0cd0cd43": {
+        "klucz": "HO1.Catherine.Spawn"
+      },
+      "0ef9d34b": {
+        "klucz": "HO1.Iris.Spawn"
+      },
+      "141aad4a": {
+        "klucz": "HO2.Anne.Spawn"
+      },
+      "1bb895aa": {
+        "klucz": "HO2.Wornhardt.Spawn"
+      },
+      "2de2fff3": {
+        "klucz": "HO2.Vaan.Spawn"
+      },
+      "32681038": {
+        "klucz": "HO2.Thorian.D01"
+      },
+      "3875417b": {
+        "klucz": "HO1.Darius.Spawn"
+      },
+      "4f0deb96": {
+        "klucz": "HO1.Thorian.D01"
+      },
+      "50db3527": {
+        "klucz": "HO2.Lynn.Spawn"
+      },
+      "51bf59db": {
+        "klucz": "HO1.Anne.Spawn"
+      },
+      "6bdf2094": {
+        "klucz": "HO2.Nathaniel.Spawn"
+      },
+      "7904ff59": {
+        "klucz": "HO1.Vaan.Spawn"
+      },
+      "7b403e23": {
+        "klucz": "HO1.Lucia.Spawn"
+      },
+      "82ef534d": {
+        "klucz": "HO1.Nathaniel.Spawn"
+      },
+      "90a62ece": {
+        "klucz": "HO2.Darius.Spawn"
+      },
+      "9e36b29f": {
+        "klucz": "HO2.Catherine.Spawn"
+      },
+      "c69eb064": {
+        "klucz": "HO2.Iris.Spawn"
+      },
+      "cfcf3f2d": {
+        "klucz": "HO1.Lynn.Spawn"
+      },
+      "d6f8376b": {
+        "klucz": "HO1.Wornhardt.Spawn"
+      },
+      "d98d23d6": {
+        "klucz": "HO1.Donovan.Spawn"
+      },
+      "e9737312": {
+        "klucz": "HO2.Donovan.Spawn"
+      }
+    }
+  },
+  "Wish.PetFestInspectPetEgg": {
+    "interactionText": {
+      "8898b9f2": {
+        "klucz": "Examine"
+      }
+    }
+  },
+  "Wish.Poacher": {
+    "_npcName>_overrideNPCName": {
+      "0b0129a4": {
+        "pl": "Gloritowy Boss"
+      }
+    },
+    "_npcName>npcNameKey": {
+      "f08b5207": {
+        "id": "NPCName.BrinestoneGuard"
+      }
+    },
+    "enemyName>keyEnemyName": {
+      "f08b5207": {
+        "id": "NPCName.BrinestoneGuard"
+      }
+    }
+  },
+  "Wish.Popup": {
+    "description": {
+      "0682f2b8": {
+        "klucz": "Swords.Description"
+      },
+      "49bf61b1": {
+        "pl": "Jeśli masz kod na specjalne przedmioty, wpisz go tutaj!"
+      },
+      "4c467a17": {
+        "pl": "Reguluje głośność odgłosów otoczenia w Sun Haven.\nChodzi o dźwięki tła, takie jak śpiew ptaków czy padający deszcz."
+      },
+      "690c0cdb": {
+        "klucz": "Crossbows.Description"
+      },
+      "82592060": {
+        "pl": "Wymaga 5 poziomu walki"
+      },
+      "82b056bc": {
+        "pl": "Przemoc nie zawsze jest rozwiązaniem! "
+      },
+      "9126662b": {
+        "klucz": "Woodcutting.Description"
+      },
+      "920b6c18": {
+        "pl": "Resetuje wszystkie postępy twojej postaci"
+      },
+      "cf6a7492": {
+        "klucz": "HaveMaterials.Description"
+      },
+      "d0fd3f47": {
+        "klucz": "Foraging.Description"
+      },
+      "d655775a": {
+        "pl": " Pokonuj dzikie i nieznane krainy szybko i zwinnie. "
+      },
+      "de75f443": {
+        "klucz": "Magic.Description"
+      },
+      "fb113215": {
+        "pl": "Zjedzono: 10."
+      }
+    },
+    "text": {
+      "03ba8391": {
+        "klucz": "SortBySellPrice"
+      },
+      "1bc17ad1": {
+        "klucz": "Pacifism"
+      },
+      "325d2556": {
+        "klucz": "UndoSortBySellPrice"
+      },
+      "36b9f51c": {
+        "pl": "Zrealizuj kod"
+      },
+      "393d1406": {
+        "klucz": "SortByRarity"
+      },
+      "477730fc": {
+        "klucz": "AllItems"
+      },
+      "55d0c34a": {
+        "klucz": "UndoSortByName"
+      },
+      "5919dcd4": {
+        "klucz": "Swords"
+      },
+      "60c89fc6": {
+        "pl": "Zresetuj postępy"
+      },
+      "62ec953b": {
+        "klucz": "PetStore"
+      },
+      "64aee8c6": {
+        "klucz": "Player"
+      },
+      "806891f5": {
+        "klucz": "Crossbows"
+      },
+      "a2d4071c": {
+        "klucz": "Woodcutting"
+      },
+      "a424e33d": {
+        "klucz": "Locked"
+      },
+      "a4966b4b": {
+        "klucz": "Foraging"
+      },
+      "b058ef94": {
+        "klucz": "ComingSoon"
+      },
+      "b7255508": {
+        "klucz": "SortByName"
+      },
+      "bd223c81": {
+        "klucz": "Iron"
+      },
+      "c6138abf": {
+        "klucz": "Birthday"
+      },
+      "cb43dd64": {
+        "klucz": "HaveMaterials"
+      },
+      "d35b0efe": {
+        "klucz": "Copper"
+      },
+      "d4055faf": {
+        "pl": "Rozdzielczość"
+      },
+      "e8f000ee": {
+        "klucz": "Mobility"
+      },
+      "ed1a5a81": {
+        "klucz": "Magic"
+      },
+      "f223faa9": {
+        "klucz": "Apple.Name"
+      }
+    }
+  },
+  "Wish.QuestAsset": {
+    "bulletinBoardDescription": {
+      "0d4de181": {
+        "pl": "Przynieś Nathanielowi <color=#39CCFF>30 kamieni</color> i <color=#39CCFF>1000 szt. złota</color>, by dokończyć naprawę placu festynowego."
+      },
+      "7ecc808c": {
+        "pl": "Kończą mi się <color=#3969ff>mikstury many</color>, a bez nich nie mogę zaklinać zbroi, które wykuwam. Kto przyniesie mi <color=#3969ff>10 małych mikstur many</color>, tego hojnie wynagrodzę."
+      },
+      "80b55ced": {
+        "pl": "Interes w Withergate idzie tak dobrze, że potrzebuję więcej skrzyń na zapas nasion! Sama je zbuduję, tylko niech ktoś przyniesie mi <color=#39CCFF>kłody</color>! Skrzyń musi być sporo, więc 30 <color=#39CCFF>kłód</color> powinno wystarczyć.\n"
+      }
+    },
+    "bulletinBoardNPC": {
+      "0160733d": {
+        "klucz": "Angel"
+      },
+      "0ed470d2": {
+        "klucz": "NPCName.DrHopsanBarley"
+      },
+      "4f0063d4": {
+        "klucz": "Kitty.Name"
+      },
+      "64c1a516": {
+        "klucz": "NPCName.SpectralKnight"
+      },
+      "9e137b0c": {
+        "klucz": "NPCName.MrWoopers"
+      },
+      "c0a66b22": {
+        "pl": "Główny kowal Wielkiej Kuźni"
+      },
+      "cfbdb7c5": {
+        "klucz": "Mail.DrWornhardt"
+      },
+      "d1176e6d": {
+        "klucz": "NPCName.Kid"
+      },
+      "e46334f3": {
+        "klucz": "NPCName.CapnBlackfin"
+      }
+    },
+    "bulletinBoardPS": {
+      "05923572": {
+        "klucz": "Quest.HomesForBees.BBDescription.PS"
+      },
+      "9bddebf7": {
+        "klucz": "Quest.SpotOfTea.BBDescription.PS"
+      }
+    },
+    "endTex": {
+      "3c462c50": {
+        "pl": "Kitty ma ochotę na świeżą <color=#39CCFF>koryfenę</color>. Nie trzeba jej gotować. Złów <color=#39CCFF>1 koryfenę</color> i przynieś ją Kitty. "
+      },
+      "4205ecb4": {
+        "pl": "...Hę? Długo tu już tak stoisz?[]A, to znowu ty. Spłacasz mieszkanie, tak? No, najwyższy czas.[]Co, czekasz na medal czy jak? Nagroda jest taka, że nie wyrzucam cię na bruk. Gratuluję, a teraz zmiataj."
+      },
+      "49c9fefd": {
+        "pl": "A to co? Nathaniel to zamówił? Ale ja już... Nic mi nie mówił... Ech, nieważne...[]No, dzięki za dostawę, XX. Żołnierze mają teraz mnóstwo śniadania. W sumie ze dwa razy więcej, niż potrzebują."
+      },
+      "87694801": {
+        "pl": "Bardzo dziękuję, weź to za pomoc."
+      },
+      "917e2bf6": {
+        "pl": "Podobno pikantne jedzenie dodaje sił. Rośnij w siłę, moja miłości. Aż przyćmimy i słońce, i księżyc."
+      },
+      "9dff4707": {
+        "pl": "Czego właściwie chcesz?[]...<i>Tak</i>, nazywam się Cordelia, mózg ci odjęło?[]...Co? Skąd TY wiesz...?[]...Czy to jakiś dziwaczny żart? Masz zwidy od ścieków? Jeśli kłamiesz choćby w JEDNYM słowie, to ja cię...[]...Zaprowadzisz mnie do niej. JUŻ. Muszę powiedzieć królowi, że na jakiś czas wyjeżdżam z miasta. Spotkamy się na tym twoim obrzydliwym spłachetku ziemi w Sun Haven. I NAPRAWDĘ lepiej, żeby to nie było kłamstwo...\t\t"
+      },
+      "ca130899": {
+        "pl": "Dziś rano zjadłem najpyszniejszą muffinkę. Spokojnie, dla ciebie oczywiście też mam jedną!"
+      },
+      "dc73be74": {
+        "pl": "O rany, to już cały kamień, jakiego potrzebujemy! Z twoją pomocą poszło dużo szybciej, XX. Nowi kupcy powinni zjechać do miasteczka lada dzień."
+      },
+      "fe911f52": {
+        "pl": "Fantastyczna robota, XX! Wygląda na to, że takie życie będzie ci służyć.[]Jeśli potrzebujesz więcej nasion, kupisz je w sklepie wielobranżowym. Zajrzyj tam, gdy znajdziesz chwilę.[]Chyba dobrze sobie tu już radzisz. Nie mogę się doczekać, co zrobisz z tym miejscem. Powodzenia, XX!"
+      }
+    },
+    "farewellMessages[].farewellText": {
+      "39a14caf": {
+        "pl": "Rany, teraz już wiem, po kim Zaria to ma."
+      },
+      "d781a133": {
+        "pl": "Do zobaczenia na miejscu!"
+      }
+    },
+    "overrideTurnInText": {
+      "1fbee84d": {
+        "pl": "Porozmawiaj z Eliosem"
+      },
+      "2a515299": {
+        "pl": "Odwiedź sklep wielobranżowy"
+      },
+      "43cc67d1": {
+        "pl": "Spotkaj się z Cordelią przy wirze"
+      },
+      "4bc31d12": {
+        "pl": "Wróć do Amandy w bibliotece"
+      },
+      "52435979": {
+        "pl": "Porozmawiaj z Dariusem"
+      },
+      "88ebd784": {
+        "pl": "Wróć do Rozy "
+      },
+      "919f6e7b": {
+        "pl": "Prezent od Vaana dla Bernarda: 0/1"
+      },
+      "a8313d5f": {
+        "pl": "Porozmawiaj z Elyssią"
+      },
+      "b285827e": {
+        "pl": "Zrób sobie wolne do końca dnia! "
+      },
+      "c80be8ea": {
+        "pl": "Znajdź Cordelię"
+      }
+    },
+    "questDescription": {
+      "0d4de181": {
+        "pl": "Przynieś Nathanielowi <color=#39CCFF>30 kamieni</color> i <color=#39CCFF>1000 szt. złota</color>, by dokończyć naprawę placu festynowego."
+      },
+      "112ba9bf": {
+        "pl": "Wejdź do Withergate. Z lewej strony twojej farmy Charon może zabrać cię z powrotem do kanałów Withergate!"
+      },
+      "11cf1f34": {
+        "pl": "Twoje rolnicze życie dopiero się zaczyna. Oswój się z nim: posadź i podlej 10 sztuk <color=#39CCFF>pszenicy</color> i zbierz 10 <color=#39CCFF>kłód</color>."
+      },
+      "1a6292fb": {
+        "pl": "Pomóż Judith zadbać o podwórko i zetnij wszystkie <color=#39CCFF>chwasty</color> przed jej domem."
+      },
+      "2f2e6d83": {
+        "pl": "Dołącz do Eliosa na Smoczym Szczycie"
+      },
+      "2ff94d1c": {
+        "pl": "Przygotuj <color=#39CCFF>10 zapiekanek z jajkiem</color> i zanieś je Rozie do koszar."
+      },
+      "3698ca4d": {
+        "pl": "Poszukaj w zachodnim lesie śladów Nel'Vari."
+      },
+      "47e9f7f7": {
+        "pl": "Ta roślina w doniczce wymaga naprawy."
+      },
+      "565bba55": {
+        "pl": "Król Demonów Minos nie dopuści cię do Dynusa bez obywatelstwa Withergate. Znajdź apartamentowiec i kup w nim mieszkanie, by zdobyć obywatelstwo. Z lewej strony twojej farmy Charon może zabrać cię z powrotem do kanałów Withergate!"
+      },
+      "5f0287df": {
+        "pl": "Popłyń z Charonem do Withergate."
+      },
+      "5f95070e": {
+        "pl": "Ta ławka wymaga naprawy."
+      },
+      "6358aa98": {
+        "pl": "Przejdź przez mgłę i znajdź drogę do Withergate."
+      },
+      "662ce17a": {
+        "pl": "Idź dalej na północ, w stronę Withergate."
+      },
+      "67213582": {
+        "pl": "Jeśli potrzebujesz więcej nasion, kupisz je w sklepie wielobranżowym. Odwiedź go."
+      },
+      "6b5e8f0b": {
+        "pl": "Ten wiatrak wymaga naprawy."
+      },
+      "7864272b": {
+        "pl": "Przyjaciółka Zarii się znalazła: Cordelia pracowała jako doradczyni na królewskim dworze Withergate. Czeka na mnie przy wirze, żebyśmy razem odszukali Zarię. Muszę spotkać się z nią przy wirze na mojej farmie w Sun Haven."
+      },
+      "7ef08562": {
+        "pl": "Masz już legalne obywatelstwo Withergate, więc możesz porozmawiać z Królem Demonów Minosem. Idź do zamku i porozmawiaj z królem."
+      },
+      "9927c27d": {
+        "pl": "Ta beczka wymaga naprawy."
+      },
+      "a1407279": {
+        "pl": "Trent ma ochotę na <color=#3969ff>orzechy głębinowe</color>. Przynieś mu <color=#3969ff>5 orzechów głębinowych</color>."
+      },
+      "a652760b": {
+        "pl": "Minos, Król Demonów, wciąż ci nie ufa. Zbierz 10 <color=#39CCFF>kryształów gloritu</color> w lesie na południe od Withergate i zanieś je królowi, by zdobyć jego zaufanie."
+      },
+      "a83c978f": {
+        "pl": "Poszukaj w zachodnim lesie wejścia do miasta Elfów, Nel'Vari."
+      },
+      "af2dd7cd": {
+        "pl": "Bramę do Nel'Vari zamyka zagadka, która wydaje się dziwnie znajoma. Obejrzyj drzewa przy bramie, znajdź wskazówki i rozwiąż zagadkę, by wejść do Nel'Vari."
+      },
+      "bb51f09e": {
+        "pl": "Zacznij szukać Withergate: wyrusz z Sun Haven na północ."
+      },
+      "bd779fc4": {
+        "pl": "Poczytaj o kulturze Nel'Vari i znajdź wskazówki, które pomogą odszukać wejście do tajemniczego miasta Elfów."
+      },
+      "bef9641b": {
+        "pl": "Starszy Elfów oddał mi do użytku farmę w Nel'Vari. Chciałby, żeby wyrosło na niej 10 żołędzi. Posadzę je i pokażę mu, że znam się na uprawie."
+      },
+      "bf764e45": {
+        "pl": "Harris, mag powietrza, potrzebuje \"obiektów testowych\" do zaklęcia, nad którym pracuje. Do eksperymentów przydałoby mu się <color=#3969ff>5 alchemików</color>."
+      },
+      "c5c74a7f": {
+        "pl": "Te huśtawki wymagają naprawy."
+      },
+      "c6db615a": {
+        "pl": "Masz już legalne obywatelstwo Withergate, więc możesz porozmawiać z Królem Demonów Minosem. Idź na północ od karnawału Withergate, znajdź zamek Withergate i porozmawiaj z królem."
+      },
+      "d2e09411": {
+        "pl": "Ten domek dla ptaków wymaga naprawy."
+      },
+      "d4d61fc9": {
+        "pl": "Zbierz 10 sztuk <color=#39CCFF>pszenicy</color> i 10 <color=#39CCFF>ziemniaków</color>, by obudzić śpiącego potwora i oczyścić drogę na północ."
+      },
+      "db50d3bf": {
+        "pl": "Spłać mieszkanie, by zdobyć obywatelstwo Withergate. Zarób 500 <color=#39CCFF>biletów</color>. Zdobądź po 2 serca u 2 mieszkańców Withergate. Z lewej strony twojej farmy Charon może zabrać cię z powrotem do kanałów Withergate!"
+      },
+      "dd826555": {
+        "pl": "Dawno zaginiona przyjaciółka Zarii to Cordelia, żywiołaczka wody i czarodziejka, która marzyła o wielkości. Będę wypatrywać kogoś, kto pasuje do tego opisu."
+      },
+      "e0c53e83": {
+        "pl": "Anne prosi, by odwiedzić sklep wielobranżowy."
+      },
+      "f3dec669": {
+        "pl": "Znajdź wejście do miasta Elfów, Nel'Vari."
+      }
+    },
+    "questName": {
+      "048e9db4": {
+        "pl": "Dieta żołnierza"
+      },
+      "06a49d5b": {
+        "pl": "Napraw domek dla ptaków"
+      },
+      "06f08ab3": {
+        "pl": "Katar Raimiego"
+      },
+      "081a63e6": {
+        "pl": "Tajemnica Nel'Vari (3/4)"
+      },
+      "0e83f8ca": {
+        "pl": "Relikt syreny"
+      },
+      "12418c1f": {
+        "pl": "Podróż do Withergate (5/8)"
+      },
+      "154e487e": {
+        "pl": "Podróż do Withergate (3/8)"
+      },
+      "160bd969": {
+        "pl": "Tajemnica Nel'Vari (4/4)"
+      },
+      "1dde0e71": {
+        "pl": "Dotrzymana obietnica"
+      },
+      "200c23ba": {
+        "pl": "Nauki u Słonecznego Smoka (1/4)"
+      },
+      "22ac0789": {
+        "pl": "Napraw roślinę w doniczce"
+      },
+      "25191da4": {
+        "pl": "Nauki u Słonecznego Smoka (2/4)"
+      },
+      "2c33b832": {
+        "pl": "Podróż do Withergate (6/8)"
+      },
+      "3658c295": {
+        "pl": "Zastrzyk sił dla Petera"
+      },
+      "38875d46": {
+        "pl": "Starcie z Dynusem (3/6)"
+      },
+      "45c80b0a": {
+        "pl": "Złożona obietnica"
+      },
+      "506c19b6": {
+        "pl": "Podróż do Withergate (1/8)"
+      },
+      "5737a49e": {
+        "pl": "Eksperyment Iris"
+      },
+      "61703f47": {
+        "pl": "Napraw ławkę przy drodze do Miyeon"
+      },
+      "6a816997": {
+        "pl": "Napraw ławkę w miasteczku"
+      },
+      "7406e8c5": {
+        "pl": "Starcie z Dynusem (2/6)"
+      },
+      "7fbc460d": {
+        "pl": "Napraw beczkę"
+      },
+      "885cae73": {
+        "pl": "Chwasty Judith"
+      },
+      "8d9ddb44": {
+        "pl": "Asystent "
+      },
+      "9088059a": {
+        "pl": "Tajemnica Nel'Vari (2/4)"
+      },
+      "96210c9a": {
+        "pl": "Gdy życie daje ci cytryny..."
+      },
+      "98201c63": {
+        "pl": "Początki na farmie (3/3)"
+      },
+      "9aad37fc": {
+        "pl": "Napraw wiatrak"
+      },
+      "9d0bdbeb": {
+        "pl": "Przygotuj plac festynowy"
+      },
+      "a591391b": {
+        "pl": "Nauki u Słonecznego Smoka (4/4)"
+      },
+      "b24cfb96": {
+        "pl": "Podróż do Withergate (8/8)"
+      },
+      "b9514ee3": {
+        "pl": "Podróż do Withergate (2/8)"
+      },
+      "bd980437": {
+        "pl": "Napraw ławkę na polu pszenicy"
+      },
+      "bff717be": {
+        "pl": "Napraw huśtawki"
+      },
+      "c8f9cf3e": {
+        "pl": "Początki na farmie (1/3)"
+      },
+      "dd411b0a": {
+        "pl": "Podróż do Withergate (4/8)"
+      },
+      "e36fe5b1": {
+        "pl": "Nauki u Słonecznego Smoka (3/4)"
+      },
+      "e6b9afa0": {
+        "pl": "Tajemnica Nel'Vari (1/4)"
+      },
+      "ea3c9326": {
+        "pl": "Starcie z Dynusem (1/6)"
+      },
+      "ef3b16a4": {
+        "pl": "Wyślij list Lynn"
+      },
+      "f779e70c": {
+        "pl": "Podróż do Withergate (7/8)"
+      },
+      "f879ceb7": {
+        "pl": "Początki na farmie (2/3)"
+      }
+    },
+    "questProgressRequirements[].progressName": {
+      "08c67afb": {
+        "pl": "Przez resztę dnia rozgość się na farmie!"
+      },
+      "113473e9": {
+        "pl": "Wycięte chwasty"
+      },
+      "1751174c": {
+        "pl": "Zasadź 10 nasion pszenicy"
+      },
+      "1a56bc2d": {
+        "pl": "Znajdź apartamentowiec i kup mieszkanie."
+      },
+      "1fbee84d": {
+        "pl": "Porozmawiaj z Eliosem"
+      },
+      "224a3417": {
+        "pl": "Podlej 10 nasion pszenicy"
+      },
+      "29c41376": {
+        "pl": "Poszukaj w bibliotece książki o historii Elfów."
+      },
+      "5d0c2417": {
+        "pl": "Sprawdź drogę na północ od Sun Haven"
+      },
+      "5ecda612": {
+        "pl": "Znajdź drogę na północ"
+      },
+      "6f6e56c9": {
+        "pl": "Rozwiąż zagadkę Nel'Vari"
+      },
+      "7f2d1cee": {
+        "pl": "Znajdź wejście do Nel'Vari"
+      },
+      "7f93a051": {
+        "pl": "Wejdź do sali tronowej i porozmawiaj z Królem Demonów"
+      },
+      "b02acf07": {
+        "pl": "Przejdź przez mgłę"
+      },
+      "ccf5dc0a": {
+        "pl": "Przeszukaj zachodni las"
+      },
+      "da2d69a3": {
+        "pl": "Spotkaj się z Eliosem na Smoczym Szczycie"
+      },
+      "edf25f8a": {
+        "pl": "Idź na północ do zamku i porozmawiaj z Królem Demonów Minosem"
+      },
+      "eff24a5d": {
+        "pl": "Odwiedź sklep wielobranżowy w miasteczku"
+      },
+      "f44ad52c": {
+        "pl": "Poszukaj w zachodnim lesie wejścia do miasta Elfów, Nel'Vari"
+      },
+      "f9b4c2d3": {
+        "pl": "Skorzystaj z przeprawy"
+      }
+    }
+  },
+  "Wish.QuestDialogueOverride": {
+    "overrideText": {
+      "0517bd0f": {
+        "klucz": "Quest.ReedsNeeds.DialogueOverride"
+      },
+      "05cc8854": {
+        "klucz": "Quest.SneakyTonic.DialogueOverride"
+      },
+      "285ffac4": {
+        "klucz": "Quest.StickySituation.DialogueOverride"
+      },
+      "3599d189": {
+        "klucz": "Quest.PiratesCompass.DialogueOverride"
+      },
+      "4195cc53": {
+        "klucz": "Quest.SickAsASlime.DialogueOverride"
+      },
+      "447573f4": {
+        "pl": "Wesley mówi, że mam <color=#39CCFF>ptasie gniazdo</color>? Ale ja nie mam żadnego <color=#39CCFF>ptasiego gniazda</color>.[]Czekaj, zajrzę do korony...[]......[]Hej! <color=#39CCFF>Ptasie gniazdo</color>! Wygląda na stare. Od jak dawna tam jest?[]Weź je sobie, XX. Nie jest mi potrzebne."
+      },
+      "45c4c496": {
+        "klucz": "Quest.PestControl.DialogueOverride"
+      },
+      "4faaac9d": {
+        "klucz": "Quest.MirrorMirror.DialogueOverride"
+      },
+      "73407fbd": {
+        "klucz": "Quest.SweetAsHoney.DialogueOverride"
+      },
+      "7740b7d3": {
+        "klucz": "Quest.NightSight.DialogueOverride"
+      },
+      "a4093be4": {
+        "klucz": "Quest.YouScratchMyBack.DialogueOverride"
+      },
+      "e3712bec": {
+        "klucz": "Quest.PollenNation.DialogueOverride"
+      },
+      "ef5b3c5f": {
+        "klucz": "Quest.HoldACandle.DialogueOverride"
+      }
+    }
+  },
+  "Wish.RepairSign": {
+    "inspectionText": {
+      "9b9a8d05": {
+        "klucz": "Read"
+      }
+    },
+    "text": {
+      "86242a46": {
+        "pl": "Naprawić zepsuty most za 20 drewnianych desek?"
+      }
+    }
+  },
+  "Wish.ScenePortalSpot": {
+    "_cantEnterNotificiation": {
+      "19112669": {
+        "pl": "Lepiej teraz nie wchodzić, bo zdradzę kryjówkę Karisha."
+      },
+      "4a12ba8a": {
+        "pl": "Na razie nie możesz tu wejść"
+      },
+      "558a8cc6": {
+        "pl": "Lepiej nie przeszkadzać teraz Eliosowi."
+      },
+      "60c9da48": {
+        "pl": "Aby wejść do domu Vaana, musisz się z nim bardziej zaprzyjaźnić!"
+      },
+      "aec6489f": {
+        "pl": "Magiczne siły nie pozwalają ci wyjść"
+      },
+      "b0e0fff3": {
+        "pl": "Karczma jest zamknięta. Spokojnie, jutro otwieramy, od 8:00 do 20:00. - Ronald"
+      },
+      "c3de6659": {
+        "klucz": "UnderwaterPalaceRoadBlock"
+      },
+      "d40c7682": {
+        "klucz": "NV.Examinable.26"
+      }
+    },
+    "_doorClosedNotification": {
+      "679dd4bd": {
+        "pl": "<i>Na drzwiach wisi kartka...</i>[]\"Na dziś kończymy służbę! Gości przyjmujemy między 8:00 a 23:00, w tych godzinach możecie nam przeszkadzać do woli\"[]<i>Podpisano: pierwszy oficer Duizhang.</i>"
+      },
+      "80443469": {
+        "klucz": "Portal.SH.Salon"
+      },
+      "a86f9bae": {
+        "pl": "Wierzchowce śpią dla urody. Wróć jutro między 8:00 a 22:00."
+      },
+      "c1dfbbc4": {
+        "pl": "Koszary są otwarte dla zwiedzających od 8:00 do 20:00. \\n- Nathaniel, kapitan straży"
+      }
+    },
+    "enterOverrideText": {
+      "0e3e4f00": {
+        "klucz": "VaansHouse"
+      },
+      "1b441a7b": {
+        "klucz": "BrinestoneArmorStore"
+      },
+      "255a70fd": {
+        "klucz": "Tavern"
+      },
+      "2678ca56": {
+        "pl": "Szczyty chmur"
+      },
+      "2d886e6a": {
+        "pl": "Wyjdź od krawca"
+      },
+      "3473523f": {
+        "klucz": "GeneralStore"
+      },
+      "4e353fad": {
+        "klucz": "Salon"
+      },
+      "5063a962": {
+        "pl": "Dom Liama"
+      },
+      "62ec953b": {
+        "klucz": "PetStore"
+      },
+      "940d74b5": {
+        "pl": "Pałac"
+      },
+      "9f47bbe9": {
+        "pl": "Sklep z kosturami"
+      },
+      "c4b97afe": {
+        "pl": "Fabryka"
+      },
+      "cbf746c6": {
+        "klucz": "Elevator.UpRooftop"
+      },
+      "d17d84a6": {
+        "klucz": "Exit"
+      },
+      "e8bdeb56": {
+        "pl": "Sklep Kitty dla zwierząt"
+      },
+      "ea10b5ff": {
+        "pl": "Zejdź na dół"
+      },
+      "f7980d32": {
+        "klucz": "WithergateOutskirts"
+      },
+      "f9ec5f13": {
+        "pl": "Wejdź na górę"
+      }
+    }
+  },
+  "Wish.Shop": {
+    "shopName": {
+      "5b4a4e9d": {
+        "klucz": "SweetPack"
+      },
+      "6bf7a77a": {
+        "klucz": "SavoryPack"
+      },
+      "9c629d7e": {
+        "klucz": "SakuraPack"
+      },
+      "c1a76908": {
+        "pl": "Elfi sklep dla pupili"
+      }
+    }
+  },
+  "Wish.SlimeBoss": {
+    "enemyName>keyEnemyName": {
+      "168422f7": {
+        "id": "NPCName.KingSlimius"
+      }
+    }
+  },
+  "Wish.SnakeBoss": {
+    "enemyName>keyEnemyName": {
+      "35a9ba08": {
+        "id": "Enemy.Tyrantviper"
+      }
+    }
+  },
+  "Wish.SoupBundleController": {
+    "interactionText": {
+      "8898b9f2": {
+        "klucz": "Examine"
+      }
+    }
+  },
+  "Wish.SubwayTrain": {
+    "enterOverrideText": {
+      "6b0143d0": {
+        "klucz": "Return"
+      }
+    }
+  },
+  "Wish.TreeBoss": {
+    "enemyName>keyEnemyName": {
+      "27076ded": {
+        "id": "Enemy.OakGuardian"
+      }
+    }
+  },
+  "Wish.TreeRiddleCarvings": {
+    "interactionText": {
+      "8898b9f2": {
+        "klucz": "Examine"
+      }
+    }
+  },
+  "Wish.TreeRiddleCutscene": {
+    "interactionText": {
+      "8898b9f2": {
+        "klucz": "Examine"
+      }
+    }
+  },
+  "Wish.WindTunnel": {
+    "_cantEnterNotificiation": {
+      "24c7d135": {
+        "pl": "Magia, która zasilała tę <color=#39CCFF>wietrzną windę</color>, wyczerpała się. Aby naładować <color=#39CCFF>wietrzną windę</color> i wyjść z kopalni, potrzebujesz <color=#39CCFF>wietrznej kuli</color>."
+      }
+    },
+    "enterOverrideText": {
+      "6bada2b6": {
+        "klucz": "NV.Examinable.25"
+      }
+    }
+  },
+  "Wish.WitherballSearchSpot": {
+    "interactionText": {
+      "49c266ba": {
+        "klucz": "Witherball.SearchSpot.D3"
+      }
+    }
+  }
+}
