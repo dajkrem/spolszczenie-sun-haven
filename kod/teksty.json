@@ -62,6 +62,11 @@
       "pl": "Ta książka jest zbyt krucha, żeby choćby wziąć ją do ręki."
     }
   },
+  "BookShelf.get_InteractionPoint": {
+    "36a9e7f1": {
+      "pl": ": "
+    }
+  },
   "BossMiningController": {
     "03211aab": {
       "klucz": "BossRockMorning.D1"

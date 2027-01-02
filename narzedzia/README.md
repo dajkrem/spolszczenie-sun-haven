@@ -30,25 +30,25 @@ Wpis wygląda tak: `"Klasa": {"skrót oryginału": {"pl": "tekst"}}`. Gdy orygin
 
 Nie dodawaj pliku DLL do repozytorium. Po aktualizacji gry zbuduj go od nowa z nowego pliku, bo stary może nie działać.
 
-## Angielskie teksty w scenach gry
+## Angielskie teksty w scenach i paczkach gry
 
-Około 800 napisów jest zapisanych w scenach, w pliku `data.unity3d`. Gra pokazuje je, gdy scena nie ma klucza tłumaczenia albo ma błędny. Ich polskie wersje są w `sceny/teksty.json`:
+Około 950 napisów jest zapisanych w scenach (`data.unity3d`) i w paczkach z przedmiotami (`StreamingAssets/aa/StandaloneWindows64/*.bundle`). Gra pokazuje je, gdy scena albo przedmiot nie ma klucza tłumaczenia albo ma błędny. Ich polskie wersje są w `sceny/teksty.json`:
 
 | Polecenie | Działanie |
 |---|---|
-| `python narzedzia/sceny.py sprawdz --gra "..."` | sprawdza, czy teksty nadal są w scenach i mają te same znaczniki |
-| `python narzedzia/sceny.py buduj --gra "..."` | tworzy `dist/data.unity3d` z pliku w Twojej kopii gry (około 620 MB, zwykle poniżej minuty) |
+| `python narzedzia/sceny.py sprawdz --gra "..."` | sprawdza, czy teksty nadal są w grze i mają te same znaczniki |
+| `python narzedzia/sceny.py buduj --gra "..."` | tworzy `dist/data.unity3d` (około 620 MB) i folder `dist/aa` ze zmienionymi paczkami. Trwa kilka minut |
 
 Wpis wygląda tak: `"Klasa": {"pole": {"skrót oryginału": {"pl": "tekst"}}}`. Zamiast `pl` podaj `"klucz": "NazwaKlucza"`, gdy oryginał jest taki sam jak w pliku językowym. Dopiski przy nazwie pola (`^`, `$`, `>`, `@`) opisuje początek skryptu. Nazw technicznych nie wolno podmieniać, ich listę podaje `docs/USTALENIA.md`. Książkom skrypt sam nadaje układ.
 
-Nie dodawaj pliku `data.unity3d` do repozytorium. Buduj go zawsze z oryginału, a po aktualizacji gry od nowa.
+Nie dodawaj tych plików do repozytorium. Buduj je zawsze z oryginałów, a po aktualizacji gry od nowa. Na już podmienionych plikach skrypt zgłosi, że nie ma takich tekstów w grze, więc przed pierwszą podmianą zachowaj kopię `data.unity3d` i całego folderu `StreamingAssets/aa` (około 670 MB).
 
 ## Test w grze
 
 1. Zamknij grę.
 2. Zrób kopię pliku `Sun Haven_Data/StreamingAssets/aa/StandaloneWindows64/otherassets_assets_polish.bundle`.
 3. Wstaw w jego miejsce plik z `dist/`.
-4. Jeśli testujesz też teksty z kodu, tak samo zrób kopię i podmień `Sun Haven_Data/Managed/SunHaven.Core.dll`. Dla tekstów ze scen zrób kopię i podmień `Sun Haven_Data/data.unity3d`.
+4. Jeśli testujesz też teksty z kodu, tak samo zrób kopię i podmień `Sun Haven_Data/Managed/SunHaven.Core.dll`. Dla tekstów ze scen i paczek zrób kopie, podmień `Sun Haven_Data/data.unity3d` i skopiuj zawartość `dist/aa` do `Sun Haven_Data/StreamingAssets/aa`.
 5. Uruchom grę i wybierz język polski.
 
 Nieprzetłumaczone wpisy zachowują dotychczasowe polskie brzmienie. Aby wrócić do oryginału, przywróć kopię albo sprawdź spójność plików gry w Steam.
@@ -66,7 +66,7 @@ Folder `local/` utwórz wcześniej. Git go pomija, bo wynik i plik stanu zawiera
 
 ## Konsola twórców jednym klawiszem
 
-`konsola/Konsola Sun Haven.cmd` (Windows) zastępuje skrót włączający konsolę. Uruchom go i zostaw okno otwarte, otwórz ustawienia w grze i przytrzymaj F8 przez około pół sekundy. Działa tylko, gdy okno gry jest na wierzchu, i nie zmienia plików gry. Konsoli używaj tylko na postaci testowej.
+`konsola/Konsola Sun Haven.cmd` (Windows) zastępuje skrót włączający konsolę. Uruchom go i zostaw okno otwarte, otwórz ustawienia w grze i przytrzymaj F8 przez około pół sekundy. Działa tylko, gdy okno gry jest na wierzchu, i nie zmienia plików gry. Konsoli używaj tylko na postaci testowej. Po każdym wczytaniu postaci włącz ją od nowa. Przydatne: `/additembyid 10110` (skrzynia; `/additem` z nazwą bywa zawodne) i `/noclip true`, po którym trzeba dać `/noclip false`, bo bez tego nie ma dymków z klawiszem E.
 
 ## Układ książek
 
