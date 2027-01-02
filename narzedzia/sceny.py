@@ -17,7 +17,7 @@ pod kluczem z folderu tlumaczenie/. Pole może mieć dopisek:
 Poza tekstami skrypt włącza jedną rzecz w czcionce (CZCIONKA), bo bez niej na ekranie
 "Zmień sterowanie" zamiast polskich liter są kwadraciki.
 Klasa "Texture2D" to napisy na obrazkach przycisków: {"nazwa obrazka": {skrót pikseli: wpis}}.
-Litery rysuje napis_na_obrazku, dostępne są tylko te z LITERY.
+Litery rysuje napis_na_obrazku, dostępne są tylko te z LITERY. Spacja dzieli napis na dwie linie.
 Książkom (Wish.Book, Wish.BookShelf) skrypt sam nadaje układ jak uklad_ksiazek.py.
 
 Skrypt czyta pliki gry i zapisuje wynik w dist/: data.unity3d i folder aa ze zmienionymi
@@ -53,6 +53,8 @@ LITERY = {
     "E": ("###", "#..", "##.", "#..", "###"),
     "I": ("#", "#", "#", "#", "#"),
     "K": ("#.#", "#.#", "##.", "#.#", "#.#"),
+    "M": ("#...#", "##.##", "#.#.#", "#...#", "#...#"),
+    "O": ("###", "#.#", "#.#", "#.#", "###"),
     "S": ("####", "#...", "####", "...#", "####"),
     "T": ("###", ".#.", ".#.", ".#.", ".#."),
     "W": ("#.#.#", "#.#.#", "#.#.#", "#.#.#", ".#.#."),
@@ -321,10 +323,11 @@ def napis_na_obrazku(piksele, szer, wys, napis):
         return 4 * ((wys - 1 - y) * szer + x)  # Unity zapisuje wiersze od dołu
 
     wynik, (kadr, wysokosc), (x0, y0, x1, y1) = bytearray(piksele), KADR, RAMKA
-    if wys != wysokosc or szer % kadr or set(napis) - set(LITERY):
+    linie = napis.split(" ")
+    if wys != wysokosc or szer % kadr or len(linie) > 2 or set("".join(linie)) - set(LITERY):
         raise Blad(f"Obrazek z napisem {napis}: inny rozmiar albo brak litery w LITERY")
-    litery = [".".join(LITERY[z][w] for z in napis) for w in range(5)]
-    if len(litery[0]) > x1 - x0 - 2:
+    linie = [[".".join(LITERY[z][w] for z in linia) for w in range(5)] for linia in linie]
+    if max(len(litery[0]) for litery in linie) > x1 - x0 - 2:
         raise Blad(f"Napis {napis} nie mieści się na przycisku")
     for k in range(szer // kadr):
         lewy, dol = k * kadr, k // 2  # wciśnięty przycisk jest piksel niżej
@@ -333,16 +336,23 @@ def napis_na_obrazku(piksele, szer, wys, napis):
         jasny = bytes(piksele[adres(lewy + 14, y):][:4])
         while (cien := bytes(piksele[adres(lewy + 14, y):][:4])) == jasny:
             y -= 1
-        for y in range(y0, y1):
-            for x in range(x0, x1):
-                a = adres(lewy + x, y + dol)
-                wynik[a:a + 4] = cien
-        poczatek = x0 + (x1 - x0 - len(litery[0])) // 2
-        for w, wiersz in enumerate(litery):
-            for x, z in enumerate(wiersz):
-                if z == "#":
-                    a = adres(lewy + poczatek + x, y0 + 1 + w + dol)
-                    wynik[a:a + 4] = jasny
+        if len(linie) == 2:  # miejsce na górną linię: strzałka niższa o dwa wiersze i wyżej
+            for cel, skad in enumerate((7, 8, 9, 11, 13, 14, 15) + (16,) * 6, 4):
+                a, b = adres(lewy + 8, cel + dol), adres(lewy + 8, skad + dol)
+                wynik[a:a + 56] = piksele[b:b + 56]
+        for nr, litery in enumerate(reversed(linie)):
+            gora, poczatek = y0 - 6 * nr + dol, x0 + (x1 - x0 - len(litery[0])) // 2
+            # Pod dolną linią cień na całą szerokość, pod górną tylko pod literami.
+            lewa, prawa, dolna = (poczatek - 1, poczatek + len(litery[0]) + 1, 6) if nr else (x0, x1, y1 - y0)
+            for y in range(gora, gora + dolna):
+                for x in range(lewa, prawa):
+                    a = adres(lewy + x, y)
+                    wynik[a:a + 4] = cien
+            for w, wiersz in enumerate(litery):
+                for x, z in enumerate(wiersz):
+                    if z == "#":
+                        a = adres(lewy + poczatek + x, gora + 1 + w)
+                        wynik[a:a + 4] = jasny
     return bytes(wynik)
 
 
