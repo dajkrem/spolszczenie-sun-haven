@@ -225,7 +225,7 @@
   },
   "CapeOfExploration.Name": {
     "en": "2a916a6f",
-    "pl": "Peleryna odkrywania"
+    "pl": "Peleryna eksploracji"
   },
   "CapeOfFarming.Name": {
     "en": "7c02abd9",
@@ -1917,23 +1917,23 @@
   },
   "SnaccoonGloves.Name": {
     "en": "cf286df7",
-    "pl": "Rękawiczki snaccoona"
+    "pl": "Rękawiczki przekąszopa"
   },
   "SnaccoonHat.Name": {
     "en": "51b2bb95",
-    "pl": "Kapelusz snaccoona"
+    "pl": "Kapelusz przekąszopa"
   },
   "SnaccoonPants.Name": {
     "en": "2c55bc07",
-    "pl": "Spodnie snaccoona"
+    "pl": "Spodnie przekąszopa"
   },
   "SnaccoonShirt.Name": {
     "en": "47f1952c",
-    "pl": "Koszula snaccoona"
+    "pl": "Koszula przekąszopa"
   },
   "SnaccoonTail.Name": {
     "en": "26a192d5",
-    "pl": "Ogon snaccoona"
+    "pl": "Ogon przekąszopa"
   },
   "SpiritRuffleBracelets.Name": {
     "en": "df7182b5",
@@ -2281,7 +2281,7 @@
   },
   "Snaccoon.Name": {
     "en": "02dcc527",
-    "pl": "Snaccoon"
+    "pl": "Przekąszop"
   },
   "TarSlime.Name": {
     "en": "00ccf2dd",
@@ -4781,15 +4781,15 @@
   },
   "NyaWig.Name": {
     "en": "75b02f79",
-    "pl": "Peruka miau"
+    "pl": "Peruka nya"
   },
   "NyaShirt.Name": {
     "en": "4772c176",
-    "pl": "Koszula miau"
+    "pl": "Koszula nya"
   },
   "NyaPants.Name": {
     "en": "8bee9b0e",
-    "pl": "Spodnie miau"
+    "pl": "Spodnie nya"
   },
   "KittyPopWig.Name": {
     "en": "ebd5effe",
@@ -6709,7 +6709,7 @@
   },
   "ManaOrbs.Name": {
     "en": "33c91e1e",
-    "pl": "Kule many"
+    "pl": "Orby many"
   },
   "Ticket.Name": {
     "en": "567a8b5f",
@@ -7581,7 +7581,7 @@
   },
   "DeadEyeShrimpCocktail.Name": {
     "en": "b193ca5e",
-    "pl": "Koktajl z celnookich krewetek"
+    "pl": "Koktajl ze strzelnych krewetek"
   },
   "DefenseEssence.Name": {
     "en": "856043c5",
@@ -8629,7 +8629,7 @@
   },
   "SnappyJuice.Name": {
     "en": "bf8946ac",
-    "pl": "Sok kłapiącej rośliny"
+    "pl": "Sok kłapacza"
   },
   "SnowCone.Name": {
     "en": "f7b8296d",
@@ -9421,7 +9421,7 @@
   },
   "AnglerSnaccoonPlush.Name": {
     "en": "b7c63a57",
-    "pl": "Pluszowy snaccoon wędkarz"
+    "pl": "Pluszowy przekąszop wędkarz"
   },
   "AppleAndWormPlushie.Name": {
     "en": "3eda7e36",
@@ -9581,7 +9581,7 @@
   },
   "BeachSnaccoonPlush.Name": {
     "en": "2eb7550f",
-    "pl": "Plażowy pluszak snaccoona"
+    "pl": "Plażowy pluszak przekąszopa"
   },
   "BeachTable.Name": {
     "en": "cfb46596",
@@ -9889,7 +9889,7 @@
   },
   "BunnySnaccoonPlush.Name": {
     "en": "467981e6",
-    "pl": "Króliczy pluszak snaccoona"
+    "pl": "Króliczy pluszak przekąszopa"
   },
   "BunnyTable.Name": {
     "en": "a483a841",
@@ -9913,7 +9913,7 @@
   },
   "CamperSnaccoonPlush.Name": {
     "en": "1247c19c",
-    "pl": "Pluszowy snaccoon biwakowicz"
+    "pl": "Pluszowy przekąszop biwakowicz"
   },
   "CampFire.Name": {
     "en": "5ecd6a9f",
@@ -10209,7 +10209,7 @@
   },
   "CowboySnaccoonPlush.Name": {
     "en": "3f19c338",
-    "pl": "Kowbojski pluszak snaccoona"
+    "pl": "Kowbojski pluszak przekąszopa"
   },
   "CowPlushie.Name": {
     "en": "0b29c18e",
@@ -10565,7 +10565,7 @@
   },
   "ExplorerSnaccoonPlush.Name": {
     "en": "1c936561",
-    "pl": "Pluszak snaccoona odkrywcy"
+    "pl": "Pluszak przekąszopa odkrywcy"
   },
   "ExplorersTrophy.Name": {
     "en": "4e13edcf",
@@ -10629,7 +10629,7 @@
   },
   "FarmerSnaccoonPlush.Name": {
     "en": "9e0e1dca",
-    "pl": "Wiejski pluszak snaccoona"
+    "pl": "Wiejski pluszak przekąszopa"
   },
   "FarmWateringCan.Name": {
     "en": "56d4aab1",
@@ -10773,7 +10773,7 @@
   },
   "GhostSnaccoonPlush.Name": {
     "en": "1bfaf9a0",
-    "pl": "Widmowy pluszak snaccoona"
+    "pl": "Widmowy pluszak przekąszopa"
   },
   "GiantGoldenTimeTurner.Name": {
     "en": "742efbfb",
@@ -11437,7 +11437,7 @@
   },
   "MinerSnaccoonPlush.Name": {
     "en": "fe5ed82d",
-    "pl": "Pluszowy snaccoon górnik"
+    "pl": "Pluszowy przekąszop górnik"
   },
   "MiniDukeStatue.Name": {
     "en": "1d998999",
@@ -11601,7 +11601,7 @@
   },
   "NelVariSnaccoonPlush.Name": {
     "en": "0b13a7e7",
-    "pl": "Pluszak snaccoona z Nel'Vari"
+    "pl": "Pluszak przekąszopa z Nel'Vari"
   },
   "NelvariTreehouseBed.Name": {
     "en": "cb8e5552",
@@ -11797,7 +11797,7 @@
   },
   "PajamaSnaccoonPlush.Name": {
     "en": "9b25e169",
-    "pl": "Pluszowy snaccoon w piżamie"
+    "pl": "Pluszowy przekąszop w piżamie"
   },
   "PaperLanternStrand.Name": {
     "en": "1d6ceacb",
@@ -12513,7 +12513,7 @@
   },
   "ScarfSnaccoonPlush.Name": {
     "en": "0a607f80",
-    "pl": "Pluszowy snaccoon w szaliku"
+    "pl": "Pluszowy przekąszop w szaliku"
   },
   "ScuzzyPlushie.Name": {
     "en": "71adb57d",
@@ -12681,35 +12681,35 @@
   },
   "SnaccoonBed.Name": {
     "en": "2f2a5cd7",
-    "pl": "Łóżko snaccoona"
+    "pl": "Łóżko przekąszopa"
   },
   "SnaccoonChair.Name": {
     "en": "e6ef845c",
-    "pl": "Krzesło snaccoona"
+    "pl": "Krzesło przekąszopa"
   },
   "SnaccoonCouch.Name": {
     "en": "22867f73",
-    "pl": "Kanapa snaccoona"
+    "pl": "Kanapa przekąszopa"
   },
   "SnaccoonNightstand.Name": {
     "en": "61d486db",
-    "pl": "Szafka nocna snaccoona"
+    "pl": "Szafka nocna przekąszopa"
   },
   "SnaccoonPlushie.Name": {
     "en": "9833fc89",
-    "pl": "Pluszowy snaccoon"
+    "pl": "Pluszowy przekąszop"
   },
   "SnaccoonPoster.Name": {
     "en": "1dfdc652",
-    "pl": "Plakat snaccoona"
+    "pl": "Plakat przekąszopa"
   },
   "SnaccoonTable.Name": {
     "en": "be95a3b5",
-    "pl": "Stół snaccoona"
+    "pl": "Stół przekąszopa"
   },
   "SnaccoonWardrobe.Name": {
     "en": "7b1b3292",
-    "pl": "Szafa snaccoona"
+    "pl": "Szafa przekąszopa"
   },
   "SnailPlushie.Name": {
     "en": "f4e19ac9",
@@ -13261,7 +13261,7 @@
   },
   "VampireSnaccoonPlush.Name": {
     "en": "c6e855d0",
-    "pl": "Wampirzy pluszak snaccoona"
+    "pl": "Wampirzy pluszak przekąszopa"
   },
   "VanillaMilkshake.Name": {
     "en": "84e269f9",
@@ -13485,7 +13485,7 @@
   },
   "WithergateSnaccoonPlush.Name": {
     "en": "bb389487",
-    "pl": "Pluszak snaccoona z Withergate"
+    "pl": "Pluszak przekąszopa z Withergate"
   },
   "WithergateTable.Name": {
     "en": "0e60294f",
@@ -16145,7 +16145,7 @@
   },
   "ExplorationTotem.Name": {
     "en": "8e96db85",
-    "pl": "Totem odkrywania"
+    "pl": "Totem eksploracji"
   },
   "FallScarecrow.Name": {
     "en": "aec1811f",
@@ -16221,7 +16221,7 @@
   },
   "MeowWelcomeMat.Name": {
     "en": "61e524f4",
-    "pl": "Wycieraczka \"Miau\""
+    "pl": "Wycieraczka \"Nya\""
   },
   "WoofWelcomeMat.Name": {
     "en": "cdfd1a36",
@@ -17665,7 +17665,7 @@
   },
   "CombatEXP.Name": {
     "en": "615071a5",
-    "pl": "PD walki"
+    "pl": "EXP walki"
   },
   "CopperKey.Name": {
     "en": "841daeaf",
@@ -17805,7 +17805,7 @@
   },
   "ElixirOfExploration.Name": {
     "en": "ed272941",
-    "pl": "Eliksir odkrywania"
+    "pl": "Eliksir eksploracji"
   },
   "ElixirOfFarming.Name": {
     "en": "50586c63",
@@ -17925,11 +17925,11 @@
   },
   "ExplorationEXP.Name": {
     "en": "f3e1fbcc",
-    "pl": "PD odkrywania"
+    "pl": "EXP eksploracji"
   },
   "ExplorationSkillTome.Name": {
     "en": "f240daf6",
-    "pl": "Księga umiejętności odkrywania"
+    "pl": "Księga umiejętności eksploracji"
   },
   "FabledFabric.Name": {
     "en": "4b38a4e8",
@@ -17949,7 +17949,7 @@
   },
   "FarmingEXP.Name": {
     "en": "bfc10f9e",
-    "pl": "PD rolnictwa"
+    "pl": "EXP rolnictwa"
   },
   "FarmingSkillTome.Name": {
     "en": "72630563",
@@ -17977,7 +17977,7 @@
   },
   "FishingEXP.Name": {
     "en": "5eef6b1a",
-    "pl": "PD wędkarstwa"
+    "pl": "EXP wędkarstwa"
   },
   "FishingPermitTier1.Name": {
     "en": "ede62968",
@@ -18253,7 +18253,7 @@
   },
   "MiningEXP.Name": {
     "en": "f31912ae",
-    "pl": "PD górnictwa"
+    "pl": "EXP górnictwa"
   },
   "MiningSkillTome.Name": {
     "en": "dcf15f35",
@@ -18273,7 +18273,7 @@
   },
   "NyaPotion.Name": {
     "en": "ab8f3b6d",
-    "pl": "Mikstura miau"
+    "pl": "Mikstura nya"
   },
   "OceanShoresChest.Name": {
     "en": "8e26628d",
@@ -18477,7 +18477,7 @@
   },
   "SnaccoonCostumeChest.Name": {
     "en": "d6b67acf",
-    "pl": "Skrzynia z kostiumu snaccoona"
+    "pl": "Skrzynia z kostiumu przekąszopa"
   },
   "SnakeOilPotion.Name": {
     "en": "ee06441c",
@@ -25497,7 +25497,7 @@
   },
   "GreatCityPoster.Name": {
     "en": "922e59ae",
-    "pl": "Plakat z Wielkiego Miasta"
+    "pl": "Plakat z Great City"
   },
   "GrimeCoveredMagicCharm.Name": {
     "en": "ddc22264",
@@ -26065,7 +26065,7 @@
   },
   "SnappySeeds.Name": {
     "en": "87939f8f",
-    "pl": "Nasiona kłapiącej rośliny"
+    "pl": "Nasiona kłapacza"
   },
   "SnowBallSeeds.Name": {
     "en": "ad7087ae",
@@ -27349,7 +27349,7 @@
   },
   "WeedilBed.Name": {
     "en": "2ef03c86",
-    "pl": "Łóżko Weedila"
+    "pl": "Łóżko Chwastyla"
   },
   "EliosBed.Name": {
     "en": "57c5b429",
@@ -28761,7 +28761,7 @@
   },
   "GardenFestivalSnaccoon.Name": {
     "en": "7867e16c",
-    "pl": "Snaccoon z Festiwalu Ogrodów"
+    "pl": "Przekąszop z Festiwalu Ogrodów"
   },
   "JumboFrogPlushie.Name": {
     "en": "f91a0cd2",
@@ -28929,7 +28929,7 @@
   },
   "PetFestivalSnaccoonPlushie.Name": {
     "en": "4e57bbf6",
-    "pl": "Pluszak snaccoona z Wyścigu Pupili"
+    "pl": "Pluszak przekąszopa z Wyścigu Pupili"
   },
   "JumboSharkPlushie.Name": {
     "en": "c9374584",
@@ -29161,7 +29161,7 @@
   },
   "MushroomFestivalSnaccoonPlushie.Name": {
     "en": "646c53be",
-    "pl": "Pluszak snaccoona z Festiwalu Grzybów"
+    "pl": "Pluszak przekąszopa z Festiwalu Grzybów"
   },
   "MushroomWindow.Name": {
     "en": "93d29141",
@@ -29313,7 +29313,7 @@
   },
   "WinterSnaccoonPlushie.Name": {
     "en": "e5a071fe",
-    "pl": "Zimowy pluszak snaccoona"
+    "pl": "Zimowy pluszak przekąszopa"
   },
   "GiantPolarBearPlushie.Name": {
     "en": "3f5ea04a",
@@ -29765,147 +29765,147 @@
   },
   "SnaccoonRiderBlouse.Name": {
     "en": "f07d0bf7",
-    "pl": "Bluzka jeźdźca snaccoona"
+    "pl": "Bluzka jeźdźca przekąszopa"
   },
   "SnaccoonRiderGloves.Name": {
     "en": "00b31078",
-    "pl": "Rękawiczki jeźdźca snaccoona"
+    "pl": "Rękawiczki jeźdźca przekąszopa"
   },
   "SnaccoonRidingSkirt.Name": {
     "en": "b809f050",
-    "pl": "Spódnica do jazdy na snaccoonie"
+    "pl": "Spódnica do jazdy na przekąszopie"
   },
   "SnaccoonPalShirt.Name": {
     "en": "b8aff7a3",
-    "pl": "Koszula przyjaciela snaccoona"
+    "pl": "Koszula przyjaciela przekąszopa"
   },
   "SnaccoonPalPants.Name": {
     "en": "fd67c665",
-    "pl": "Spodnie kumpla snaccoona"
+    "pl": "Spodnie kumpla przekąszopa"
   },
   "SnaccoonPalTail.Name": {
     "en": "d9390a45",
-    "pl": "Ogon przyjaciela snaccoona"
+    "pl": "Ogon przyjaciela przekąszopa"
   },
   "SnaccoonFestivalJuiceBox.Name": {
     "en": "4c4c65e1",
-    "pl": "Soczek ze święta snaccoonów"
+    "pl": "Soczek ze święta przekąszopów"
   },
   "SnaccoonFestivalPopsicle.Name": {
     "en": "b91af877",
-    "pl": "Lód na patyku ze święta snaccoonów"
+    "pl": "Lód na patyku ze święta przekąszopów"
   },
   "SnaccoonFestivalDumpling.Name": {
     "en": "ac57a3b9",
-    "pl": "Pierożek ze święta snaccoonów"
+    "pl": "Pierożek ze święta przekąszopów"
   },
   "SnaccoonFestivalGummy.Name": {
     "en": "b0f590cf",
-    "pl": "Żelek ze święta snaccoonów"
+    "pl": "Żelek ze święta przekąszopów"
   },
   "SnaccoonFestivalPancakes.Name": {
     "en": "5bdfffbd",
-    "pl": "Naleśniki ze święta snaccoonów"
+    "pl": "Naleśniki ze święta przekąszopów"
   },
   "SnaccoonSquishyPlushie.Name": {
     "en": "45a68383",
-    "pl": "Pluszak do ściskania snaccoona"
+    "pl": "Pluszak do ściskania przekąszopa"
   },
   "CutesySnaccoonSquishyPlushie.Name": {
     "en": "429a2312",
-    "pl": "Słodziutki pluszak do ściskania snaccoona"
+    "pl": "Słodziutki pluszak do ściskania przekąszopa"
   },
   "JumboSleepySnaccoonPlushie.Name": {
     "en": "ff94dee3",
-    "pl": "Pluszak olbrzymiego śpiącego snaccoona"
+    "pl": "Pluszak olbrzymiego śpiącego przekąszopa"
   },
   "JumboSnaccoonTeddyBear.Name": {
     "en": "a3e57a90",
-    "pl": "Olbrzymi pluszowy snaccoon"
+    "pl": "Olbrzymi pluszowy przekąszop"
   },
   "SnaccoonofLovePainting.Name": {
     "en": "90b6a184",
-    "pl": "Obraz ze snaccoonem miłości"
+    "pl": "Obraz z przekąszopem miłości"
   },
   "SnaccoonPainting.Name": {
     "en": "69a82960",
-    "pl": "Obraz snaccoona"
+    "pl": "Obraz przekąszopa"
   },
   "SnaccooninaMeadowPainting.Name": {
     "en": "86f2f069",
-    "pl": "Obraz ze snaccoonem na łące"
+    "pl": "Obraz z przekąszopem na łące"
   },
   "RenaissanceSnaccoonPainting.Name": {
     "en": "92867c9b",
-    "pl": "Obraz z renesansowym snaccoonem"
+    "pl": "Obraz z renesansowym przekąszopem"
   },
   "SleepingSnaccoonPainting.Name": {
     "en": "8a443c92",
-    "pl": "Obraz ze śpiącym snaccoonem"
+    "pl": "Obraz ze śpiącym przekąszopem"
   },
   "SnaccoonPawPrintWindow.Name": {
     "en": "bddd10ae",
-    "pl": "Okno w odciski łapek snaccoona"
+    "pl": "Okno w odciski łapek przekąszopa"
   },
   "SnaccoonSnackTimeWindow.Name": {
     "en": "b7a9fc23",
-    "pl": "Okno z przekąską snaccoona"
+    "pl": "Okno z przekąską przekąszopa"
   },
   "SnaccoonHeadWallpaper.Name": {
     "en": "d0abdb29",
-    "pl": "Tapeta z głową snaccoona"
+    "pl": "Tapeta z głową przekąszopa"
   },
   "LoveSnaccoonWallpaper.Name": {
     "en": "1b37a468",
-    "pl": "Tapeta zakochanego snaccoona"
+    "pl": "Tapeta zakochanego przekąszopa"
   },
   "SummerSnaccoonWallpaper.Name": {
     "en": "d15cc547",
-    "pl": "Letnia tapeta snaccoona"
+    "pl": "Letnia tapeta przekąszopa"
   },
   "SleepySnaccoonRug.Name": {
     "en": "5f92b9a3",
-    "pl": "Dywan śpiącego snaccoona"
+    "pl": "Dywan śpiącego przekąszopa"
   },
   "SnaccoonFestivalRug.Name": {
     "en": "ce7e316d",
-    "pl": "Dywan ze święta snaccoonów"
+    "pl": "Dywan ze święta przekąszopów"
   },
   "SnaccoonFestivalBed.Name": {
     "en": "d1ee488a",
-    "pl": "Łóżko ze święta snaccoonów"
+    "pl": "Łóżko ze święta przekąszopów"
   },
   "SnaccoonFestivalCouch.Name": {
     "en": "2c8bd964",
-    "pl": "Kanapa ze święta snaccoonów"
+    "pl": "Kanapa ze święta przekąszopów"
   },
   "SnaccoonFestivalChair.Name": {
     "en": "dd64551f",
-    "pl": "Krzesło ze święta snaccoonów"
+    "pl": "Krzesło ze święta przekąszopów"
   },
   "SnaccoonFestivalLamp.Name": {
     "en": "8a19def3",
-    "pl": "Lampa ze święta snaccoonów"
+    "pl": "Lampa ze święta przekąszopów"
   },
   "SnaccoonFestivalWallClock.Name": {
     "en": "d1efbf11",
-    "pl": "Ścienny zegar ze święta snaccoonów"
+    "pl": "Ścienny zegar ze święta przekąszopów"
   },
   "SnaccoonRiderPigtailsWig.Name": {
     "en": "0879ad7e",
-    "pl": "Peruka z kucykami jeźdźca snaccoona"
+    "pl": "Peruka z kucykami jeźdźca przekąszopa"
   },
   "SnaccoonPalWig.Name": {
     "en": "f2ec4cb3",
-    "pl": "Peruka przyjaciela snaccoona"
+    "pl": "Peruka przyjaciela przekąszopa"
   },
   "HugeSnaccoonPigtailsWig.Name": {
     "en": "451f69d2",
-    "pl": "Ogromna peruka z kucykami snaccoona"
+    "pl": "Ogromna peruka z kucykami przekąszopa"
   },
   "HugeSnaccoonPalWig.Name": {
     "en": "c7aa0897",
-    "pl": "Ogromna peruka przyjaciela snaccoona"
+    "pl": "Ogromna peruka przyjaciela przekąszopa"
   },
   "OnceUponaTimeBed.Name": {
     "en": "913763b6",
@@ -30233,15 +30233,15 @@
   },
   "HungrySnaccoonPlushie.Name": {
     "en": "b2db8d76",
-    "pl": "Pluszak głodnego snaccoona"
+    "pl": "Pluszak głodnego przekąszopa"
   },
   "FedSnaccoonPlushie.Name": {
     "en": "8bec6390",
-    "pl": "Pluszak nakarmionego snaccoona"
+    "pl": "Pluszak nakarmionego przekąszopa"
   },
   "WellFedSnaccoonPlushie.Name": {
     "en": "4e2530d0",
-    "pl": "Pluszak najedzonego snaccoona"
+    "pl": "Pluszak najedzonego przekąszopa"
   },
   "PurpleCheckeredFlooring.Name": {
     "en": "21446f1f",
@@ -30313,7 +30313,7 @@
   },
   "SnaccoonFurCarpetFlooring.Name": {
     "en": "5f1ed73d",
-    "pl": "Podłoga z futra snaccoona"
+    "pl": "Podłoga z futra przekąszopa"
   },
   "FallLeavesRug.Name": {
     "en": "4f1eff01",
@@ -31205,27 +31205,27 @@
   },
   "GreatCityBrickFlooring.Name": {
     "en": "92a6fe6a",
-    "pl": "Ceglana podłoga z Wielkiego Miasta"
+    "pl": "Ceglana podłoga z Great City"
   },
   "GreatCityRoof.Name": {
     "en": "ec036ffa",
-    "pl": "Dach z Wielkiego Miasta"
+    "pl": "Dach z Great City"
   },
   "GreatCityWindow.Name": {
     "en": "aabba17a",
-    "pl": "Okno z Wielkiego Miasta"
+    "pl": "Okno z Great City"
   },
   "GreatCityDoor.Name": {
     "en": "ac9ff7a5",
-    "pl": "Drzwi z Wielkiego Miasta"
+    "pl": "Drzwi z Great City"
   },
   "GreatCityPatio.Name": {
     "en": "537fbb1e",
-    "pl": "Taras z Wielkiego Miasta"
+    "pl": "Taras z Great City"
   },
   "GreatCityWalls.Name": {
     "en": "2750b65b",
-    "pl": "Ściany z Wielkiego Miasta"
+    "pl": "Ściany z Great City"
   },
   "PotofChrysanthemums.Name": {
     "en": "7cbab029",
@@ -31777,7 +31777,7 @@
   },
   "GreatCityCarWhistle.Name": {
     "en": "972e482b",
-    "pl": "Gwizdek: auto z Wielkiego Miasta"
+    "pl": "Gwizdek: auto z Great City"
   },
   "MechaLionWhistle.Name": {
     "en": "808dedfc",
@@ -31841,7 +31841,7 @@
   },
   "RoastedHexfruitSalad.Name": {
     "en": "a303f9ae",
-    "pl": "Sałatka z pieczonego heksowocu"
+    "pl": "Sałatka z pieczonego klątwowocu"
   },
   "CrystalFruitMousse.Name": {
     "en": "24685e79",
@@ -31865,7 +31865,7 @@
   },
   "GoldenHexfruit.Name": {
     "en": "97632dd5",
-    "pl": "Złoty heksowoc"
+    "pl": "Złoty klątwowoc"
   },
   "GoldenCrystalFruit.Name": {
     "en": "5471db6d",
@@ -31901,7 +31901,7 @@
   },
   "HexfruitJam.Name": {
     "en": "db07d6e1",
-    "pl": "Dżem z heksowocu"
+    "pl": "Dżem z klątwowocu"
   },
   "SpellberryJam.Name": {
     "en": "ad09ffcc",
@@ -31937,7 +31937,7 @@
   },
   "GrilledAlchemyjack.Name": {
     "en": "a51c3cc4",
-    "pl": "Alchemiczny karanks z rusztu"
+    "pl": "Alchemik z rusztu"
   },
   "SearedSpectralDrifter.Name": {
     "en": "4666e8f7",
@@ -31965,7 +31965,7 @@
   },
   "AlchemyjackSashimi.Name": {
     "en": "8c184d30",
-    "pl": "Sashimi z alchemicznego karanksa"
+    "pl": "Sashimi z alchemika"
   },
   "ArcherfishRoll.Name": {
     "en": "704e304c",
@@ -31981,7 +31981,7 @@
   },
   "HexfruitTreeSeeds.Name": {
     "en": "dd5b0b30",
-    "pl": "Nasiona heksowoca"
+    "pl": "Nasiona klątwowoca"
   },
   "CrystalFruitTreeSeeds.Name": {
     "en": "0a312d07",
@@ -32001,15 +32001,15 @@
   },
   "GreatCitySellingPortal.Name": {
     "en": "8f8cb439",
-    "pl": "Portal handlowy z Wielkiego Miasta"
+    "pl": "Portal handlowy z Great City"
   },
   "GreatCityRegalFence.Name": {
     "en": "0470cf32",
-    "pl": "Królewski płot z Wielkiego Miasta"
+    "pl": "Królewski płot z Great City"
   },
   "GreatCityRegalGate.Name": {
     "en": "bb79a22e",
-    "pl": "Królewska furtka z Wielkiego Miasta"
+    "pl": "Królewska furtka z Great City"
   },
   "SteamPunkFence.Name": {
     "en": "9952db5b",
@@ -32129,7 +32129,7 @@
   },
   "ChronoMagesPotion.Name": {
     "en": "4569fbae",
-    "pl": "Mikstura magini czasu"
+    "pl": "Mikstura Maga Czasu"
   },
   "AgedGift.Name": {
     "en": "98f05eed",
@@ -32141,7 +32141,7 @@
   },
   "GreatCityTeleportation.Name": {
     "en": "9668821c",
-    "pl": "Teleport do Wielkiego Miasta"
+    "pl": "Teleport do Great City"
   },
   "GearworkGlamourTable.Name": {
     "en": "b4f55ee0",
@@ -32913,7 +32913,7 @@
   },
   "GreatCityMailbox.Name": {
     "en": "afd20c1c",
-    "pl": "Skrzynka pocztowa z Wielkiego Miasta"
+    "pl": "Skrzynka pocztowa z Great City"
   },
   "HistoricElvenTotem.Name": {
     "en": "217096a0",

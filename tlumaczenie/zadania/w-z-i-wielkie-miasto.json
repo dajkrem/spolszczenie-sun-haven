@@ -1,7 +1,7 @@
 {
   "Quest.WiltsMedicine.Description": {
     "en": "94fa3edb",
-    "pl": "Iris zaklęła duszosok, który ode mnie dostała. Mogę już \"nałożyć\" go na Wilta, co powinno rozwiązać jego problem. Muszę do niego iść i mu pomóc."
+    "pl": "Iris zaklęła sok duszy, który ode mnie dostała. Mogę już \"nałożyć\" go na Wilta, co powinno rozwiązać jego problem. Muszę do niego iść i mu pomóc."
   },
   "Quest.WiltsMedicine.Name": {
     "en": "a9eb60f3",
@@ -9,7 +9,7 @@
   },
   "Quest.WiltsMedicine.OverrideTurnInText": {
     "en": "c2d5636c",
-    "pl": "Zanieś Wiltowi zaklęty duszosok"
+    "pl": "Zanieś Wiltowi zaklęty sok duszy"
   },
   "Quest.WindmillRepair.BBDescription": {
     "en": "b92df5c7",
@@ -497,19 +497,19 @@
   },
   "Quest.SnaccoonFestival.Name": {
     "en": "2eb5ed25",
-    "pl": "Idź na Festiwal Snaccoonów"
+    "pl": "Festiwal Przekąszopów"
   },
   "Quest.SnaccoonFestival1.Description": {
     "en": "ea867520",
-    "pl": "Jutro Festiwal Snaccoonów! Nie spóźnij się, zaczyna się po 12:00. Lily będzie czekać na ciebie na farmie w Nel'Vari i zaprowadzi cię na miejsce."
+    "pl": "Jutro Festiwal Przekąszopów! Nie spóźnij się, zaczyna się po 12:00. Lily będzie czekać na ciebie na farmie w Nel'Vari i zaprowadzi cię na miejsce."
   },
   "Quest.SnaccoonFestival1.OverrideTurnInText": {
     "en": "04012784",
-    "pl": "Festiwal Snaccoonów już jutro!"
+    "pl": "Festiwal Przekąszopów już jutro!"
   },
   "Quest.SnaccoonFestival2.Description": {
     "en": "c9ca5d9e",
-    "pl": "Dzisiaj Festiwal Snaccoonów! Nie spóźnij się, zaczyna się po 12:00. Lily będzie czekać na ciebie na farmie w Nel'Vari i zaprowadzi cię na miejsce."
+    "pl": "Dzisiaj Festiwal Przekąszopów! Nie spóźnij się, zaczyna się po 12:00. Lily będzie czekać na ciebie na farmie w Nel'Vari i zaprowadzi cię na miejsce."
   },
   "Quest.SnaccoonFestival2OverrideTurnInText": {
     "en": "7cc19247",
@@ -517,11 +517,11 @@
   },
   "Quest.SnaccoonFestival0.Name": {
     "en": "0b07e016",
-    "pl": "Nadchodzi święto snaccoonów"
+    "pl": "Festiwal już tuż-tuż!"
   },
   "Quest.SnaccoonFestival0.Description": {
     "en": "1ac557cd",
-    "pl": "Festiwal Snaccoonów odbywa się 7. dnia zimy po 12:00. Lily będzie czekać na ciebie na farmie w Nel'Vari i zaprowadzi cię na miejsce."
+    "pl": "Festiwal Przekąszopów odbywa się 7. dnia zimy po 12:00. Lily będzie czekać na ciebie na farmie w Nel'Vari i zaprowadzi cię na miejsce."
   },
   "Quest.ZariaHasAGift": {
     "en": "f315d549",
@@ -581,11 +581,11 @@
   },
   "Quest.FeedYourConjuror.BBDescription": {
     "en": "280cfee8",
-    "pl": "Dostałem niepokojące polecenie od przełożonych z Zakonu Magów. Muszę przygotować bardzo szczególną osłonę, i to szybko! Do jej wyczarowania potrzebuję <color=#3969ff>heksowoców</color>. Nie do samej osłony, po prostu czarowanie wzmaga mi apetyt. <color=#3969ff>5 heksowoców</color> to byłoby coś wspaniałego."
+    "pl": "Dostałem niepokojące polecenie od przełożonych z Zakonu Magów. Muszę przygotować bardzo szczególną osłonę, i to szybko! Do jej wyczarowania potrzebuję <color=#3969ff>klątwowoców</color>. Nie do samej osłony, po prostu czarowanie wzmaga mi apetyt. <color=#3969ff>5 klątwowoców</color> to byłoby coś wspaniałego."
   },
   "Quest.FeedYourConjuror.Description": {
     "en": "6413fcf3",
-    "pl": "Od tworzenia magicznych osłon podobno nabiera się ochoty na owoce. Przynieś Wrynnowi <color=#3969ff>5 heksowoców</color>, by pomóc mu w czarowaniu."
+    "pl": "Od tworzenia magicznych osłon podobno nabiera się ochoty na owoce. Przynieś Wrynnowi <color=#3969ff>5 klątwowoców</color>, by pomóc mu w czarowaniu."
   },
   "Quest.FeedYourConjuror.EndText": {
     "en": "21978618",
@@ -613,11 +613,11 @@
   },
   "Quest.FruitLuncheon.BBDescription": {
     "en": "2b92457b",
-    "pl": "Chcę zrobić coś miłego dla moich asystentów, oboje tak ciężko ostatnio pracują. Myślę, że należy im się mały poczęstunek. Czy ktoś życzliwy mógłby mi dostarczyć <color=#3969ff>3 czarodziejskie miseczki z heksowocem</color>? Wszyscy będziemy wdzięczni!"
+    "pl": "Chcę zrobić coś miłego dla moich asystentów, oboje tak ciężko ostatnio pracują. Myślę, że należy im się mały poczęstunek. Czy ktoś życzliwy mógłby mi dostarczyć <color=#3969ff>3 czarodziejskie miseczki z klątwowocem</color>? Wszyscy będziemy wdzięczni!"
   },
   "Quest.FruitLuncheon.Description": {
     "en": "67d295ce",
-    "pl": "Elyssia prosi o <color=#3969ff>czarodziejskie miseczki z heksowocem</color> na poczęstunek dla swoich asystentów. Jeśli chcesz się dołożyć, przynieś jej <color=#3969ff>3 czarodziejskie miseczki z heksowocem</color>."
+    "pl": "Elyssia prosi o <color=#3969ff>czarodziejskie miseczki z klątwowocem</color> na poczęstunek dla swoich asystentów. Jeśli chcesz się dołożyć, przynieś jej <color=#3969ff>3 czarodziejskie miseczki z klątwowocem</color>."
   },
   "Quest.FruitLuncheon.EndText": {
     "en": "154d02b2",
@@ -649,7 +649,7 @@
   },
   "Quest.KeepMoisturized.Description": {
     "en": "15501b54",
-    "pl": "Łuski Elyssii wysychają w powietrzu Wielkiego Miasta. Prosi o <color=#3969ff>kryształy wody</color> do nawilżania, <color=#3969ff>5 kryształów wody</color> w zupełności wystarczy."
+    "pl": "Łuski Elyssii wysychają w powietrzu Great City. Prosi o <color=#3969ff>kryształy wody</color> do nawilżania, <color=#3969ff>5 kryształów wody</color> w zupełności wystarczy."
   },
   "Quest.KeepMoisturized.EndText": {
     "en": "e43c9003",
@@ -677,11 +677,11 @@
   },
   "Quest.LocalSamples.BBDescription": {
     "en": "6a1a7526",
-    "pl": "Wielkie Miasto jest fantastyczne! Mogę stąd nigdy nie wyjechać, ale pod jednym warunkiem. Chcę wiedzieć, jak dobre jest tutejsze jedzenie, więc proszę, by ktoś przyniósł mi na próbę <color=#3969ff>ryby</color>! Przynieście mi <color=#3969ff>1 alchemicznego karanksa</color> i <color=#3969ff>1 strzelczyka</color>!"
+    "pl": "Great City jest fantastyczne! Mogę stąd nigdy nie wyjechać, ale pod jednym warunkiem. Chcę wiedzieć, jak dobre jest tutejsze jedzenie, więc proszę, by ktoś przyniósł mi na próbę <color=#3969ff>ryby</color>! Przynieście mi <color=#3969ff>1 alchemika</color> i <color=#3969ff>1 strzelczyka</color>!"
   },
   "Quest.LocalSamples.Description": {
     "en": "6d67cd09",
-    "pl": "Hallie chce spróbować tutejszego jedzenia z Wielkiego Miasta. Pomóż jej i przynieś <color=#3969ff>1 alchemicznego karanksa</color> i <color=#3969ff>1 strzelczyka</color>."
+    "pl": "Hallie chce spróbować tutejszego jedzenia z Great City. Pomóż jej i przynieś <color=#3969ff>1 alchemika</color> i <color=#3969ff>1 strzelczyka</color>."
   },
   "Quest.LocalSamples.EndText": {
     "en": "a8c88175",
@@ -845,7 +845,7 @@
   },
   "Quest.TomeTask.EndText": {
     "en": "099f450a",
-    "pl": "Ach, można na ciebie liczyć. Naprawdę zastanawiam się, co się stało z moim wspólnikiem. To bardzo znana osobistość w Wielkim Mieście, więc dziwne, że tak po prostu zniknął. Ale jego strata to twój zysk, prawda?"
+    "pl": "Ach, można na ciebie liczyć. Naprawdę zastanawiam się, co się stało z moim wspólnikiem. To bardzo znana osobistość w Great City, więc dziwne, że tak po prostu zniknął. Ale jego strata to twój zysk, prawda?"
   },
   "Quest.TomeTask.Name": {
     "en": "98167b70",
@@ -901,11 +901,11 @@
   },
   "Quest.WhenFishFly.BBDescription": {
     "en": "c10c471f",
-    "pl": "Pracuję nad nowym zaklęciem magii wiatru, które może zmienić świat, jaki znamy i rozumiemy! Oszczędzę wam wspaniałych szczegółów, ale potrzebuję kogoś, kto przyniesie mi kilka obiektów do badań. Poproszę <color=#3969ff>5 alchemicznych karanksów</color>! Oczywiście przewidziana jest nagroda."
+    "pl": "Pracuję nad nowym zaklęciem magii wiatru, które może zmienić świat, jaki znamy i rozumiemy! Oszczędzę wam wspaniałych szczegółów, ale potrzebuję kogoś, kto przyniesie mi kilka obiektów do badań. Poproszę <color=#3969ff>5 alchemików</color>! Oczywiście przewidziana jest nagroda."
   },
   "Quest.WhenFishFly.Description": {
     "en": "5457c459",
-    "pl": "Grennus, Mag Powietrza, potrzebuje \"obiektów do badań\" nad zaklęciem, które opracowuje. Do doświadczeń wystarczy mu <color=#3969ff>5 alchemicznych karanksów</color>."
+    "pl": "Grennus, Mag Powietrza, potrzebuje \"obiektów do badań\" nad zaklęciem, które opracowuje. Do doświadczeń wystarczy mu <color=#3969ff>5 alchemików</color>."
   },
   "Quest.WhenFishFly.EndText": {
     "en": "53f075f1",
@@ -917,7 +917,7 @@
   },
   "Quest.TracksToTheCityQuest.Description": {
     "en": "85d76f4f",
-    "pl": "Może nabiorę jeszcze więcej sił, jeśli wyruszę do <color=#3969ff>Wielkiego Miasta</color>. Jest tylko jeden sposób, by się przekonać: muszę porozmawiać z konduktorem na <color=#3969ff>stacji kolejowej w Sun Haven</color>. Stacja leży zaraz na północ od koszar."
+    "pl": "Może nabiorę jeszcze więcej sił, jeśli wyruszę do <color=#3969ff>Great City</color>. Jest tylko jeden sposób, by się przekonać: muszę porozmawiać z konduktorem na <color=#3969ff>stacji kolejowej w Sun Haven</color>. Stacja leży zaraz na północ od koszar."
   },
   "Quest.TracksToTheCityQuest.Name": {
     "en": "590fbec9",
@@ -929,7 +929,7 @@
   },
   "Quest.LightTheWayQuest.Description": {
     "en": "262ccef6",
-    "pl": "Pociąg do <color=#3969ff>Wielkiego Miasta</color> mógłby jeździć, gdybyśmy znaleźli światło zdolne przebić się przez ciemność. Może dam radę zrobić dość dużą latarnię, jeśli użyję <color=#3969ff>kowadła</color>."
+    "pl": "Pociąg do <color=#3969ff>Great City</color> mógłby jeździć, gdybyśmy znaleźli światło zdolne przebić się przez ciemność. Może dam radę zrobić dość dużą latarnię, jeśli użyję <color=#3969ff>kowadła</color>."
   },
   "Quest.LightTheWayQuest.Name": {
     "en": "0d9c3b2a",
@@ -989,7 +989,7 @@
   },
   "Quest.HitTheCityQuest.Description": {
     "en": "dafa68a1",
-    "pl": "Tory znów są przejezdne. Nareszcie nadszedł czas, by wyruszyć do legendarnego <color=#3969ff>Wielkiego Miasta</color>."
+    "pl": "Tory znów są przejezdne. Nareszcie nadszedł czas, by wyruszyć do legendarnego <color=#3969ff>Great City</color>."
   },
   "Quest.HitTheCityQuest.Name": {
     "en": "85ceeb73",
@@ -997,11 +997,11 @@
   },
   "Quest.HitTheCityQuest.OverrideTurnInText": {
     "en": "44c3f182",
-    "pl": "Jedź do Wielkiego Miasta"
+    "pl": "Jedź do Great City"
   },
   "Quest.FarmerOrDetectiveQuest.Description": {
     "en": "1164ecc9",
-    "pl": "Mam pomóc w śledztwie! Muszę porozmawiać z główną śledczą, Elyssią. Czeka na mnie przed Wielkim Dworcem w Wielkim Mieście."
+    "pl": "Mam pomóc w śledztwie! Muszę porozmawiać z główną śledczą, Elyssią. Czeka na mnie przed Wielkim Dworcem w Great City."
   },
   "Quest.FarmerOrDetectiveQuest.Name": {
     "en": "2985df8f",
@@ -1013,7 +1013,7 @@
   },
   "Quest.SpeakToCristusQuest.Description": {
     "en": "47487ef4",
-    "pl": "Cristus z grona magów Wielkiego Miasta ma coś dla mnie. Muszę zapytać, co to takiego. To może być coś naprawdę fajnego, na przykład smok... Albo babeczki!"
+    "pl": "Cristus z grona magów Great City ma coś dla mnie. Muszę zapytać, co to takiego. To może być coś naprawdę fajnego, na przykład smok... Albo babeczki!"
   },
   "Quest.SpeakToCristusQuest.Name": {
     "en": "696bda34",
@@ -1021,11 +1021,11 @@
   },
   "Quest.SpeakToCristusQuest.OverrideTurnInText": {
     "en": "59999258",
-    "pl": "Porozmawiaj z magiem Cristusem"
+    "pl": "Porozmawiaj z maginią Cristus"
   },
   "Quest.SpeakToCristusQuest.EndText": {
     "en": "97db877b",
-    "pl": "Cześć! Skoro masz pomagać Elyssii i nam w śledztwie, wolno mi dać ci <color=#3969ff>kupon</color> do tutejszego hotelu! Możesz w nim mieszkać, jak długo chcesz. Niech to będzie twój dom w Wielkim Mieście![]Nie jest to najelegantsze miejsce, ale za to darmowe, bez limitu czasu. Hotel znajdziesz <color=#3969ff>po drugiej stronie Głównego Placu</color>. Rozgość się jak u siebie!"
+    "pl": "Cześć! Skoro masz pomagać Elyssii i nam w śledztwie, wolno mi dać ci <color=#3969ff>kupon</color> do tutejszego hotelu! Możesz w nim mieszkać, jak długo chcesz. Niech to będzie twój dom w Great City![]Nie jest to najelegantsze miejsce, ale za to darmowe, bez limitu czasu. Hotel znajdziesz <color=#3969ff>po drugiej stronie Głównego Placu</color>. Rozgość się jak u siebie!"
   },
   "Quest.SpeakToCristusQuest.FarewellText": {
     "en": "adf0d01d",
@@ -1061,7 +1061,7 @@
   },
   "Quest.TheGreatSmitheryQuest.Description": {
     "en": "13db36f1",
-    "pl": "Jest kolejne miejsce zbrodni do zbadania. Muszę spotkać się z Elyssią w zakładzie kowalskim Wielkiego Miasta, w Wielkiej Kuźni."
+    "pl": "Jest kolejne miejsce zbrodni do zbadania. Muszę spotkać się z Elyssią w zakładzie kowalskim Great City, w Wielkiej Kuźni."
   },
   "Quest.TheGreatSmitheryQuest.Name": {
     "en": "42884d4f",
@@ -1089,7 +1089,7 @@
   },
   "Quest.TheCaseContinuesQuest.Description": {
     "en": "2d171286",
-    "pl": "Nastał nowy dzień i czas wrócić do śledztwa. Coś mi mówi, że profesor Thorian będzie czekał na mnie w holu gospody w Wielkim Mieście."
+    "pl": "Nastał nowy dzień i czas wrócić do śledztwa. Coś mi mówi, że profesor Thorian będzie czekał na mnie w holu gospody w Great City."
   },
   "Quest.TheCaseContinuesQuest.Name": {
     "en": "10601583",
@@ -1117,7 +1117,7 @@
   },
   "Quest.NowToBusinessQuest.Description": {
     "en": "661da29a",
-    "pl": "Thorian ma już swój napój, więc możemy ruszać dalej. Muszę spotkać się z Elyssią w Dzielnicy Portowej Wielkiego Miasta."
+    "pl": "Thorian ma już swój napój, więc możemy ruszać dalej. Muszę spotkać się z Elyssią w Dzielnicy Portowej Great City."
   },
   "Quest.NowToBusinessQuest.Name": {
     "en": "331af114",
@@ -1165,7 +1165,7 @@
   },
   "Quest.AHelpingHammerQuest.EndText": {
     "en": "aa58a914",
-    "pl": "Czego chcesz, hę?[]... ... ...[]Czyli kuźnia w tym wielkim Wielkim Mieście straciła swój młot? Wiem dobrze o ich \"specjalnym młocie\", byłem u nich w zakładzie. Mają z pół tuzina kowadeł i kowali więcej niż ja tutaj![] Do zrobienia dobrego młota nie trzeba gloritu Demonów ani elfich zaklęć. Przynieś mi 35 sztuk rudy żelaza na młoty. I nie zapomnij o 40 kłodach, muszą mieć trzonki!"
+    "pl": "Czego chcesz, hę?[]... ... ...[]Czyli kuźnia w tym wielkim Great City straciła swój młot? Wiem dobrze o ich \"specjalnym młocie\", byłem u nich w zakładzie. Mają z pół tuzina kowadeł i kowali więcej niż ja tutaj![] Do zrobienia dobrego młota nie trzeba gloritu Demonów ani elfich zaklęć. Przynieś mi 35 sztuk rudy żelaza na młoty. I nie zapomnij o 40 kłodach, muszą mieć trzonki!"
   },
   "Quest.AHelpingHammerQuest.FarewellText": {
     "en": "7033270d",
@@ -1181,7 +1181,7 @@
   },
   "Quest.DeliveringHammersQuest.Description": {
     "en": "c20da505",
-    "pl": "Uff, Solon zrobił mi całą beczkę młotów i ważą TONĘ! Muszę od razu dostarczyć je głównemu kowalowi w Wielkiej Kuźni!\n\nAby wrócić do Wielkiego Miasta, mogę porozmawiać z konduktorem na stacji kolejowej w Sun Haven."
+    "pl": "Uff, Solon zrobił mi całą beczkę młotów i ważą TONĘ! Muszę od razu dostarczyć je głównemu kowalowi w Wielkiej Kuźni!\n\nAby wrócić do Great City, mogę porozmawiać z konduktorem na stacji kolejowej w Sun Haven."
   },
   "Quest.DeliveringHammersQuest.Name": {
     "en": "84151a76",
@@ -1201,7 +1201,7 @@
   },
   "Quest.TheCurioBazaarQuest.Description": {
     "en": "97b83cab",
-    "pl": "Elyssia poprosiła mnie o pomoc dla kolejnego zakładu w Wielkim Mieście: sklepu wielobranżowego, czyli, jak brzmi jego pełna nazwa, Bazaru Osobliwości. Muszę tam iść i zobaczyć, czy da się coś zrobić."
+    "pl": "Elyssia poprosiła mnie o pomoc dla kolejnego zakładu w Great City: sklepu wielobranżowego, czyli, jak brzmi jego pełna nazwa, Bazaru Osobliwości. Muszę tam iść i zobaczyć, czy da się coś zrobić."
   },
   "Quest.TheCurioBazaarQuest.Name": {
     "en": "f3de5faa",
@@ -1209,7 +1209,7 @@
   },
   "Quest.TheCurioBazaarQuest.OverrideTurnInText": {
     "en": "678624f1",
-    "pl": "Odwiedź sklep wielobranżowy Wielkiego Miasta"
+    "pl": "Odwiedź sklep wielobranżowy Great City"
   },
   "Quest.ManForTheJobQuest.Description": {
     "en": "37efb229",

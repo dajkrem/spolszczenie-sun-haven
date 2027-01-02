@@ -17,7 +17,7 @@
   },
   "Quest.InformTheArchmage.Name": {
     "en": "e1e8d236",
-    "pl": "Powiadom Arcymaginię"
+    "pl": "Powiadom Arcymag"
   },
   "Quest.InnocentEggs.BBDescription": {
     "en": "7ec7bc3f",
@@ -93,7 +93,7 @@
   },
   "Quest.IrissAid.EndText": {
     "en": "539c83bb",
-    "pl": "Wilt dziwnie się zachowuje? ...Tego się obawiałam.[]Drzewce mają ostatnio... kłopoty. Nie jestem do końca pewna dlaczego, ale to problem na inny dzień.[]Teraz Wilt potrzebuje pomocy, bo inaczej zapadnie w uśpienie i trzeba będzie nasycić go maną. Liczy się czas, więc musisz się pospieszyć. W lasach tuż za Nel'Vari rosną drzewa duszosoku.[]Wyglądają prawie jak zwykłe drzewa, ale ich sok ma potężne właściwości, które pomogą Wiltowi.[]Zetnij drzewa duszosoku i przynieś mi sześć porcji soku. Dasz radę? Poszłabym z tobą, ale... lepiej, żebym została w Nel'Vari, dobrze?[]Pamiętaj, drzewa duszosoku znajdziesz w całym lesie za miastem."
+    "pl": "Wilt dziwnie się zachowuje? ...Tego się obawiałam.[]Drzewce mają ostatnio... kłopoty. Nie jestem do końca pewna dlaczego, ale to problem na inny dzień.[]Teraz Wilt potrzebuje pomocy, bo inaczej zapadnie w uśpienie i trzeba będzie nasycić go maną. Liczy się czas, więc musisz się pospieszyć. W lasach tuż za Nel'Vari rosną drzewa soku duszy.[]Wyglądają prawie jak zwykłe drzewa, ale ich sok ma potężne właściwości, które pomogą Wiltowi.[]Zetnij drzewa soku duszy i przynieś mi sześć porcji soku. Dasz radę? Poszłabym z tobą, ale... lepiej, żebym została w Nel'Vari, dobrze?[]Pamiętaj, drzewa soku duszy znajdziesz w całym lesie za miastem."
   },
   "Quest.IrissAid.FarewellText.01": {
     "en": "5304cd5c",
@@ -165,7 +165,7 @@
   },
   "Quest.IWantToys.EndText": {
     "en": "aca524d2",
-    "pl": "Hę? <i>Kłody</i>?? Nie chcę ich! Wujek Jabbu dał mi nowiutką DROGĄ zabawkę prosto z głupiego Wielkiego Miasta! No, wujek Jabbu zabrał ją jakiemuś frajerowi, który wypadł ze statku... Ale statek PŁYNĄŁ do głupiego Wielkiego Miasta![]Hę? Nagroda? Nieważne! Wzięłam to z sakiewki wujka Jabbu. Możesz zabrać, tylko sobie idź! Ech, czy <i>ktoś</i> może się pozbyć tych głupich kłód??"
+    "pl": "Hę? <i>Kłody</i>?? Nie chcę ich! Wujek Jabbu dał mi nowiutką DROGĄ zabawkę prosto z głupiego Great City! No, wujek Jabbu zabrał ją jakiemuś frajerowi, który wypadł ze statku... Ale statek PŁYNĄŁ do głupiego Great City![]Hę? Nagroda? Nieważne! Wzięłam to z sakiewki wujka Jabbu. Możesz zabrać, tylko sobie idź! Ech, czy <i>ktoś</i> może się pozbyć tych głupich kłód??"
   },
   "Quest.IWantToys.Name": {
     "en": "2f99ee26",
@@ -605,7 +605,7 @@
   },
   "Quest.KittysAdvice.EndText": {
     "en": "02bca43a",
-    "pl": "Witaj znowu! Czy w twoim plecaku pachnie duża, pyszna rybka, hehe? Daj mi ją, a zrobię z niej pyszną karmę dla smoczątka, miau![]Zajrzyj do mnie jutro, dobrze? Będę mieć gotową pyszną karmę dla smoczątka!"
+    "pl": "Witaj znowu! Czy w twoim plecaku pachnie duża, pyszna rybka, hehe? Daj mi ją, a zrobię z niej pyszną karmę dla smoczątka, nya![]Zajrzyj do mnie jutro, dobrze? Będę mieć gotową pyszną karmę dla smoczątka!"
   },
   "Quest.KittysAdvice.FarewellText.01": {
     "en": "db6f0e74",
@@ -629,7 +629,7 @@
   },
   "Quest.KittysDress.EndText": {
     "en": "86de7bec",
-    "pl": "O rety, jak on błyszczy, miau! To najlepszy szafir na suknię Kitty, tak, tak. Dziękuję, XX!"
+    "pl": "O rety, jak on błyszczy, nya! To najlepszy szafir na suknię Kitty, tak, tak. Dziękuję, XX!"
   },
   "Quest.KittysDress.Name": {
     "en": "dbd5ad47",
@@ -645,7 +645,7 @@
   },
   "Quest.KittysDress.R1": {
     "en": "a3d04891",
-    "pl": "Robię eleeegancką suknię. Tak, tak elegancką, że ma nawet klejnot! Tylko że jeszcze go nie mam, miau."
+    "pl": "Robię eleeegancką suknię. Tak, tak elegancką, że ma nawet klejnot! Tylko że jeszcze go nie mam, nyan."
   },
   "Quest.KittysDress.R2": {
     "en": "6cde557b",
@@ -653,11 +653,11 @@
   },
   "Quest.KittysDress.R2a": {
     "en": "527d6887",
-    "pl": "Och, super! Nie mogę się doczekać, miau!"
+    "pl": "Och, super! Nie mogę się doczekać, nya!"
   },
   "Quest.KittysDress.R2b": {
     "en": "7d6467e7",
-    "pl": "Jaka szkoda, miau..."
+    "pl": "Jaka szkoda, nyan..."
   },
   "Quest.KittysGarden.D": {
     "en": "62715212",
@@ -713,7 +713,7 @@
   },
   "Quest.KittysSecretStarfish.EndText": {
     "en": "c43b7558",
-    "pl": "Moje rozgwiazdy! XX, to naprawdę dla Kitty? Nie ma lepszych od ciebie, miau![]Skoro tak, to ci powiem... Mój tajny projekt to kapelusz![]Wszystko jest fajniejsze, kiedy jest tajne, miau. Proszę, to dla ciebie!"
+    "pl": "Moje rozgwiazdy! XX, to naprawdę dla Kitty? Nie ma lepszych od ciebie, nya![]Skoro tak, to ci powiem... Mój tajny projekt to kapelusz![]Wszystko jest fajniejsze, kiedy jest tajne, nya. Proszę, to dla ciebie!"
   },
   "Quest.KittysSecretStarfish.Name": {
     "en": "9f5ee506",
@@ -721,7 +721,7 @@
   },
   "Quest.KittyWantsBait.D": {
     "en": "979c221e",
-    "pl": "Miau, XX, moje słońce!! Mogę cię o coś poprosić?"
+    "pl": "Nya, XX, moje słońce!! Mogę cię o coś poprosić?"
   },
   "Quest.KittyWantsBait.Description": {
     "en": "1de30c99",
@@ -729,7 +729,7 @@
   },
   "Quest.KittyWantsBait.EndText": {
     "en": "9a13b11b",
-    "pl": "Miau! Strasznie ci dziękuję, kocham cię! No to jak się ją zakłada na ten mały haczyk...?"
+    "pl": "Nya! Strasznie ci dziękuję, kocham cię! No to jak się ją zakłada na ten mały haczyk...?"
   },
   "Quest.KittyWantsBait.ItemRequirements": {
     "en": "37da3013",
@@ -761,11 +761,11 @@
   },
   "Quest.KittyWantsBait.R1a": {
     "en": "c376ec6e",
-    "pl": "Z tobą i Peterem wygląda to tak łaaatwo, miau. Też chcę nałapać dużo rybek!"
+    "pl": "Z tobą i Peterem wygląda to tak łaaatwo, nya. Też chcę nałapać dużo rybek!"
   },
   "Quest.KittyWantsBait.R1b": {
     "en": "a2fc6be5",
-    "pl": "Nie? Ojej, dobrze. Może innym razem, miau?"
+    "pl": "Nie? Ojej, dobrze. Może innym razem, nyan?"
   },
   "Quest.KittyWantsFish.Description": {
     "en": "b1fa76c2",
@@ -897,7 +897,7 @@
   },
   "Quest.LettuceGo.BBDescription": {
     "en": "95b500ea",
-    "pl": "Miau! Na wiosnę lubię dawać moim krówkom wyjątkowy przysmak: sałatę! Chcę im dać dużo smakołyków, więc potrzebuję <color=#39CCFF>6 sałat</color>! Jeśli ktoś mi pomoże, TEŻ dostanie smakołyk! Miau!"
+    "pl": "Nya! Na wiosnę lubię dawać moim krówkom wyjątkowy przysmak: sałatę! Chcę im dać dużo smakołyków, więc potrzebuję <color=#39CCFF>6 sałat</color>! Jeśli ktoś mi pomoże, TEŻ dostanie smakołyk! Nya!"
   },
   "Quest.LettuceGo.Description": {
     "en": "dbac609f",
@@ -905,7 +905,7 @@
   },
   "Quest.LettuceGo.EndText": {
     "en": "f99d9ce2",
-    "pl": "Ooo, to wygląda na dobrą sałatę! Krówki ci dziękują i Kitty też, miau! Weź to!"
+    "pl": "Ooo, to wygląda na dobrą sałatę! Krówki ci dziękują i Kitty też, nya! Weź to!"
   },
   "Quest.LettuceGo.Name": {
     "en": "c4446593",
@@ -1077,11 +1077,11 @@
   },
   "Quest.LovelyTrinkets.Description": {
     "en": "e16acd82",
-    "pl": "Caspiana zaintrygowała <color=#39CCFF>błyskawica w butelce</color>. Pokonaj iskrożuki, by zdobyć <color=#39CCFF>5 błyskawic w butelce</color>, o które prosi."
+    "pl": "Caspiana zaintrygowała <color=#39CCFF>błyskawica w butelce</color>. Pokonaj iskrzyki, by zdobyć <color=#39CCFF>5 błyskawic w butelce</color>, o które prosi."
   },
   "Quest.LovelyTrinkets.EndText": {
     "en": "aef3ff63",
-    "pl": "Och, tylko spójrz! Są takie urocze, nie sądzisz? Dziękuję, XX, będą z nich prześliczne ozdoby. Przyjmij w zamian trochę moich kul many!"
+    "pl": "Och, tylko spójrz! Są takie urocze, nie sądzisz? Dziękuję, XX, będą z nich prześliczne ozdoby. Przyjmij w zamian trochę moich orbów many!"
   },
   "Quest.LovelyTrinkets.Name": {
     "en": "92586522",
@@ -1117,7 +1117,7 @@
   },
   "Quest.LuciasInsight.EndText": {
     "en": "14cbd54e",
-    "pl": "Dzień dobry, XX. [] ...Och? Smok Słońca powierzył ci odkrycie drogi do Nel'Vari? To... co najmniej niezwykłe! [] Wiem jednak, że jeśli ktoś podoła takiemu zadaniu, to właśnie ty! Innymi słowy, jako Arcymagini i jako przyjaciółka z radością pomogę ci wszystkim, co w mojej mocy. [] Co do księgi, której szukasz: to starożytny artefakt Sun Haven i zwykle nikomu nie wolno jej dotykać. [] Skoro jednak to zadanie od Eliosa, dam ci do niej dostęp. Pod jednym warunkiem. Tekst jest tak stary, a strony tak kruche, że nie można ich dotykać gołymi rękami. [] Aby ich nie uszkodzić, użyj specjalnych, delikatnych rękawiczek z jedwabiu. [] Może to brzmieć niemądrze, ale chodzi tylko o ochronę jednego z najstarszych i najcenniejszych tekstów Sun Haven. [] Spokojnie, bez trudu zrobisz taką parę na krośnie! Gdy pokażesz Amandzie odpowiednie rękawiczki, będziesz móc oglądać księgę z Nel'Vari do woli."
+    "pl": "Dzień dobry, XX. [] ...Och? Smok Słońca powierzył ci odkrycie drogi do Nel'Vari? To... co najmniej niezwykłe! [] Wiem jednak, że jeśli ktoś podoła takiemu zadaniu, to właśnie ty! Innymi słowy, jako Arcymag i jako przyjaciółka z radością pomogę ci wszystkim, co w mojej mocy. [] Co do księgi, której szukasz: to starożytny artefakt Sun Haven i zwykle nikomu nie wolno jej dotykać. [] Skoro jednak to zadanie od Eliosa, dam ci do niej dostęp. Pod jednym warunkiem. Tekst jest tak stary, a strony tak kruche, że nie można ich dotykać gołymi rękami. [] Aby ich nie uszkodzić, użyj specjalnych, delikatnych rękawiczek z jedwabiu. [] Może to brzmieć niemądrze, ale chodzi tylko o ochronę jednego z najstarszych i najcenniejszych tekstów Sun Haven. [] Spokojnie, bez trudu zrobisz taką parę na krośnie! Gdy pokażesz Amandzie odpowiednie rękawiczki, będziesz móc oglądać księgę z Nel'Vari do woli."
   },
   "Quest.LuciasInsight.FarewellText": {
     "en": "03f7daef",
@@ -1185,7 +1185,7 @@
   },
   "Quest.LuciaWantsManaPotions.R1a": {
     "en": "9ebbd9fe",
-    "pl": "We wszystkim mogę na ciebie liczyć, XX. Jestem najszczęśliwszą Arcymaginią na świecie..."
+    "pl": "We wszystkim mogę na ciebie liczyć, XX. Jestem najszczęśliwszym Arcymagiem na świecie..."
   },
   "Quest.LuciaWantsManaPotions.R1b": {
     "en": "3c61cb66",
@@ -1241,7 +1241,7 @@
   },
   "Quest.LuciusWantsPie.R1": {
     "en": "2d4427c1",
-    "pl": "Mam ochotę na coś twojej roboty, moje Gwiezdne Światełko! Może coś z borówkami i z ciastem... Na przykład <color=#3969ff>placek borówkowy</color>? Jeśli brakuje ci czasu, w pełni to rozumiem, ale gdyby się udało... mój brzuszek <i>byłby</i> bardzo wdzięczny..."
+    "pl": "Mam ochotę na coś twojej roboty, moja gwiazdko! Może coś z borówkami i z ciastem... Na przykład <color=#3969ff>placek borówkowy</color>? Jeśli brakuje ci czasu, w pełni to rozumiem, ale gdyby się udało... mój brzuszek <i>byłby</i> bardzo wdzięczny..."
   },
   "Quest.LuciusWantsPie.R1a": {
     "en": "8010db23",

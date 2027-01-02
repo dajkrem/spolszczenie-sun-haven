@@ -129,7 +129,7 @@
   },
   "BossSign.Krusty": {
     "en": "13fbc37d",
-    "pl": "Raaarrgh!!! RAAAAAARGH! Rargh.\n<i>(W wolnym tłumaczeniu: \"Nie zbliżać się, nie-skały! Rargh.\")</i>\n<color=#39CCFF><i>(Niepokonany Krusty opuści twoją farmę 20. dnia)</i></color>"
+    "pl": "Raaarrgh!!! RAAAAAARGH! Rargh.\n<i>(W wolnym tłumaczeniu: \"Nie zbliżać się, nie-skały! Rargh.\")</i>\n<color=#39CCFF><i>(Niepokonany Skorupek opuści twoją farmę 20. dnia)</i></color>"
   },
   "BossSign.Viper": {
     "en": "7dec836e",
@@ -137,7 +137,7 @@
   },
   "BossSign.Weedil": {
     "en": "5025a522",
-    "pl": "Podejdźcie, jeśli macie odwagę, żałośni farmerzy! Waszymi kosami wydłubię sobie resztki z zębów!\n- Weedil, wielki i potężny\n<color=#39CCFF><i>(Niepokonany Weedil opuści twoją farmę 9. dnia)</i></color>"
+    "pl": "Podejdźcie, jeśli macie odwagę, żałośni farmerzy! Waszymi kosami wydłubię sobie resztki z zębów!\n- Chwastyl, wielki i potężny\n<color=#39CCFF><i>(Niepokonany Chwastyl opuści twoją farmę 9. dnia)</i></color>"
   },
   "BossWeed.Elizabeth.Inspect": {
     "en": "ed7a3ef3",
@@ -437,7 +437,7 @@
   },
   "GuardRoadBlock01": {
     "en": "132cc19c",
-    "pl": "Stać! Z rozkazu Arcymagini Lucii nie mogę cię przepuścić!"
+    "pl": "Stać! Z rozkazu Arcymag Lucii nie mogę cię przepuścić!"
   },
   "GuardRoadBlock02": {
     "en": "c470e972",
@@ -929,7 +929,7 @@
   },
   "QuestioningTheLocals.DirtyScrapper": {
     "en": "c1702ee8",
-    "pl": "Chyba że masz coś ciekawego ze Zdroju. Inaczej nie mamy o czym gadać."
+    "pl": "Chyba że masz coś ciekawego ze Źródła. Inaczej nie mamy o czym gadać."
   },
   "QuestioningTheLocals.LowlyScrapper": {
     "en": "031e2691",
@@ -1273,7 +1273,7 @@
   },
   "Teleporter.GC.Name": {
     "en": "2d6f5aed",
-    "pl": "Teleport w Wielkim Mieście"
+    "pl": "Teleport w Great City"
   },
   "ThankYou": {
     "en": "8569efc4",

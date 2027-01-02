@@ -121,7 +121,7 @@
   },
   "ChildrenWishing.Kitty.Intro": {
     "en": "e5fcb616",
-    "pl": "Nagle poczułam dziwne ciągnięcie w sercu i wiedziałam, że tu na mnie czekasz, XX! Czuję twoje życzenie i też tego chcę![]A <i>ty</i> na pewno tego chcesz, XX? Będziemy dobrymi rodzicami, prawda, miau?"
+    "pl": "Nagle poczułam dziwne ciągnięcie w sercu i wiedziałam, że tu na mnie czekasz, XX! Czuję twoje życzenie i też tego chcę![]A <i>ty</i> na pewno tego chcesz, XX? Będziemy dobrymi rodzicami, prawda, nya?"
   },
   "ChildrenWishing.Kitty.N": {
     "en": "4c1b09aa",
@@ -129,7 +129,7 @@
   },
   "ChildrenWishing.Kitty.Y": {
     "en": "319defa4",
-    "pl": "Tak się cieszę, miau! Możemy mieć dziecko od razu? ...Ojej, nie chcę czekać, miau... Wygląda na to, że trzeba będzie jakoś zabić ten czas, hihi."
+    "pl": "Tak się cieszę, nya! Możemy mieć dziecko od razu? ...Ojej, nie chcę czekać, nyan... Wygląda na to, że trzeba będzie jakoś zabić ten czas, hihi."
   },
   "ChildrenWishing.Liam.Intro": {
     "en": "2a7cafaa",
@@ -161,11 +161,11 @@
   },
   "ChildrenWishing.Lucius.N": {
     "en": "3a0453f8",
-    "pl": "Przyznam, że słyszę to z ulgą. Zastanawiam się... Co byśmy zrobili, gdyby nasze dziecko było Naznaczone Księżycem, tak jak jego ojciec?"
+    "pl": "Przyznam, że słyszę to z ulgą. Zastanawiam się... Co byśmy zrobili, gdyby nasze dziecko było Naznaczone przez Księżyc, tak jak jego ojciec?"
   },
   "ChildrenWishing.Lucius.Y": {
     "en": "66215e94",
-    "pl": "Dobrze, całkowicie ci ufam. Ale... A jeśli będzie Naznaczone Księżycem, tak jak ja? Nie... Nie myślmy o tym. Na pewno nasze dziecko będzie szczęśliwe i zdrowe, XX!"
+    "pl": "Dobrze, całkowicie ci ufam. Ale... A jeśli będzie Naznaczone przez Księżyc, tak jak ja? Nie... Nie myślmy o tym. Na pewno nasze dziecko będzie szczęśliwe i zdrowe, XX!"
   },
   "ChildrenWishing.Lynn.Intro": {
     "en": "332ff370",
@@ -709,11 +709,11 @@
   },
   "HitTheCity.D08": {
     "en": "033dbfc8",
-    "pl": "Ale przecież pochodzisz z Wielkiego Miasta, więc dobrze to wiesz, prawda?"
+    "pl": "Ale przecież pochodzisz z Great City, więc dobrze to wiesz, prawda?"
   },
   "HitTheCity.O08": {
     "en": "7979d3b0",
-    "pl": "Zaraz, skąd wiesz, że pochodzę z Wielkiego Miasta?!"
+    "pl": "Zaraz, skąd wiesz, że pochodzę z Great City?!"
   },
   "HitTheCity.D09": {
     "en": "71aefe49",
@@ -821,7 +821,7 @@
   },
   "FarmerOrDetective.D08": {
     "en": "6f66057d",
-    "pl": "Przepraszam, jeśli nie zrobiłam na tobie dobrego wrażenia. Jestem maginią z Zakonu Magów. Zakon Magów często współpracuje z Zakonem Kustoszy i pomaga opisywać, przechowywać i chronić jego artefakty."
+    "pl": "Przepraszam, jeśli nie zrobiłam na tobie dobrego wrażenia. Jestem magiem z Zakonu Magów. Zakon Magów często współpracuje z Zakonem Kustoszy i pomaga opisywać, przechowywać i chronić jego artefakty."
   },
   "FarmerOrDetective.O08": {
     "en": "e95bf3b5",
@@ -837,7 +837,7 @@
   },
   "FarmerOrDetective.D10": {
     "en": "4973b4d5",
-    "pl": "Jestem maginią Zakonu Magów, którym zarządza Arcyrada, a tej przewodzi Arcymistrzyni.[]Płaci mi Zakon Kustoszy, któremu przewodzi Wielki Kustosz, żebym odnalazła skradzione artefakty i zwróciła je Wielkiemu Towarzystwu Muzeów i Zapisków Historycznych, którym, jak pamiętasz, zarządza Zakon Kustoszy. Proste, prawda?"
+    "pl": "Jestem magiem Zakonu Magów, którym zarządza Arcyrada, a tej przewodzi Arcymistrzyni.[]Płaci mi Zakon Kustoszy, któremu przewodzi Wielki Kustosz, żebym odnalazła skradzione artefakty i zwróciła je Wielkiemu Towarzystwu Muzeów i Zapisków Historycznych, którym, jak pamiętasz, zarządza Zakon Kustoszy. Proste, prawda?"
   },
   "FarmerOrDetective.O10": {
     "en": "398581dd",
@@ -845,11 +845,11 @@
   },
   "FarmerOrDetective.D11": {
     "en": "2f7a9856",
-    "pl": "Najpierw wyjaśnię, dlaczego tę sprawę powierzono właśnie mnie. Jestem maginią o szczególnym talencie. Są magowie ognia i magowie powietrza, a ja jestem maginią <i>czasu</i>."
+    "pl": "Najpierw wyjaśnię, dlaczego tę sprawę powierzono właśnie mnie. Jestem magiem o szczególnym talencie. Są magowie ognia i magowie powietrza, a ja jestem magiem <i>czasu</i>."
   },
   "FarmerOrDetective.O11": {
     "en": "cc81bf26",
-    "pl": "Maginią czasu?"
+    "pl": "Magiem czasu?"
   },
   "FarmerOrDetective.D12": {
     "en": "ea2bd1ae",
@@ -1025,7 +1025,7 @@
   },
   "TheCaseContinues.D04": {
     "en": "a8726ccc",
-    "pl": "Oba zakony, magów i kustoszy, to dwa z pięciu filarów władzy Wielkiego Miasta. Zawsze toczą ze sobą małostkową rywalizację i walkę o wpływy, zwłaszcza gdy jeden zakon potrzebuje pomocy drugiego."
+    "pl": "Oba zakony, magów i kustoszy, to dwa z pięciu filarów władzy Great City. Zawsze toczą ze sobą małostkową rywalizację i walkę o wpływy, zwłaszcza gdy jeden zakon potrzebuje pomocy drugiego."
   },
   "TheCaseContinues.O04": {
     "en": "000b621c",
@@ -1093,7 +1093,7 @@
   },
   "QuestioningTheLocals.D02": {
     "en": "84daeda7",
-    "pl": "Ach, nic. Patrzę po prostu na wody Zdroju i rozmyślam nad naszą sprawą.[]Jeśli szukasz ludzi do wypytania, wielu tu nie znajdziesz. W tej dzielnicy większość zarabia nocą: grzebie w śmieciach, które spływają do jeziora... albo robi cokolwiek innego, co pozwala przeżyć."
+    "pl": "Ach, nic. Patrzę po prostu na wody Źródła i rozmyślam nad naszą sprawą.[]Jeśli szukasz ludzi do wypytania, wielu tu nie znajdziesz. W tej dzielnicy większość zarabia nocą: grzebie w śmieciach, które spływają do jeziora... albo robi cokolwiek innego, co pozwala przeżyć."
   },
   "QuestioningTheLocals.O02": {
     "en": "0730a7c1",
@@ -1121,7 +1121,7 @@
   },
   "QuestioningTheLocals.D06": {
     "en": "3ee2c066",
-    "pl": "To tylko rada co do towarzystwa, w którym się obracasz.[]...Ale po co ci rady człowieka, którego ledwie znasz, prawda? Porozmawiajmy trochę, ty i ja. Bez magini czasu."
+    "pl": "To tylko rada co do towarzystwa, w którym się obracasz.[]...Ale po co ci rady człowieka, którego ledwie znasz, prawda? Porozmawiajmy trochę, ty i ja. Bez Mag Czasu."
   },
   "QuestioningTheLocals.O06a": {
     "en": "0ebe1f44",
@@ -1293,7 +1293,7 @@
   },
   "TheFinalScene.D06": {
     "en": "5be8db1e",
-    "pl": "Ona już wie. Prawda, \"Magini Czasu\"?"
+    "pl": "Ona już wie. Prawda, \"Mag Czasu\"?"
   },
   "TheFinalScene.D07": {
     "en": "103f2e2e",
@@ -1309,7 +1309,7 @@
   },
   "TheFinalScene.D09": {
     "en": "6f628bb6",
-    "pl": "Tak, wrzucenie brudnych butów do Zdroju było, przyznaję, dość marną próbą uniknięcia podejrzeń. Ostatecznie nie miało to większego znaczenia, bo od dawna mnie podejrzewasz, prawda, magini czasu?[]Oczywiście XX nic o tym nie wie, podobnie jak wielu innych. Zajrzałaś teraz w moją przyszłość, ale od przyszłości XX będziesz się trzymać z daleka. I od przeszłości też."
+    "pl": "Tak, wrzucenie brudnych butów do Źródła było, przyznaję, dość marną próbą uniknięcia podejrzeń. Ostatecznie nie miało to większego znaczenia, bo od dawna mnie podejrzewasz, prawda, Mag Czasu?[]Oczywiście XX nic o tym nie wie, podobnie jak wielu innych. Zajrzałaś teraz w moją przyszłość, ale od przyszłości XX będziesz się trzymać z daleka. I od przeszłości też."
   },
   "TheFinalScene.D10": {
     "en": "b91dd9db",
@@ -1317,7 +1317,7 @@
   },
   "TheFinalScene.O10a": {
     "en": "2e3a875e",
-    "pl": "(Powiedz jej o kamieniu uwiądu)"
+    "pl": "(Powiedz jej o Witherstone)"
   },
   "TheFinalScene.O10b": {
     "en": "18de9a03",
@@ -1437,7 +1437,7 @@
   },
   "TheFinalScene.D27": {
     "en": "84f2e401",
-    "pl": "...Nie oczekuję, że wybaczysz mi od razu, a może i kiedykolwiek. Ale musisz wiedzieć, że bez ciebie nie udałoby się przerwać kradzieży Thoriana.[]To tobie Wielkie Miasto zawdzięcza spokój i bezpieczeństwo mieszkańców. Takich jak ty nazywa się bohaterami."
+    "pl": "...Nie oczekuję, że wybaczysz mi od razu, a może i kiedykolwiek. Ale musisz wiedzieć, że bez ciebie nie udałoby się przerwać kradzieży Thoriana.[]To tobie Great City zawdzięcza spokój i bezpieczeństwo mieszkańców. Takich jak ty nazywa się bohaterami."
   },
   "TheFinalScene.O27a": {
     "en": "8e836958",
@@ -1469,7 +1469,7 @@
   },
   "TheFinalScene.D30": {
     "en": "7ed90e6d",
-    "pl": "Jakikolwiek miał powód, to go nie usprawiedliwia! Zakłócił jedyną rzecz, która daje Wielkiemu Miastu bezpieczeństwo i dobrobyt: <i>porządek</i>.[]Jeśli uważał, że artefakty \"skradziono\", no cóż... Można to było załatwić zgodnie z prawem.[]...Zresztą nieważne. Teraz to już bez znaczenia, prawda? Co się stało, to się nie odstanie, i to dotyczy tak profesora Thoriana, jak i mnie.[]XX, muszę już iść. Przełożeni będą chcieli wysłuchać mojego raportu. Jeśli mogę jakoś odpokutować za to, co zrobiłam... dasz mi znać?"
+    "pl": "Jakikolwiek miał powód, to go nie usprawiedliwia! Zakłócił jedyną rzecz, która daje Great City bezpieczeństwo i dobrobyt: <i>porządek</i>.[]Jeśli uważał, że artefakty \"skradziono\", no cóż... Można to było załatwić zgodnie z prawem.[]...Zresztą nieważne. Teraz to już bez znaczenia, prawda? Co się stało, to się nie odstanie, i to dotyczy tak profesora Thoriana, jak i mnie.[]XX, muszę już iść. Przełożeni będą chcieli wysłuchać mojego raportu. Jeśli mogę jakoś odpokutować za to, co zrobiłam... dasz mi znać?"
   },
   "TheFinalScene.O30a": {
     "en": "e37e0e5e",
@@ -1481,7 +1481,7 @@
   },
   "TheFinalScene.D31": {
     "en": "bffa863e",
-    "pl": "...Jasne. Jeszcze raz dziękuję, XX. Twoja pomoc była dla Wielkiego Miasta bezcenna. A dla mnie ważniejsza, niż może kiedykolwiek się dowiesz. Żegnaj."
+    "pl": "...Jasne. Jeszcze raz dziękuję, XX. Twoja pomoc była dla Great City bezcenna. A dla mnie ważniejsza, niż może kiedykolwiek się dowiesz. Żegnaj."
   },
   "TheFinalScene.D32": {
     "en": "e9fcf942",
@@ -1505,7 +1505,7 @@
   },
   "TheFinalScene.D37": {
     "en": "a474d94f",
-    "pl": "Hej! Słyszysz mnie, Magini Czasu?"
+    "pl": "Hej! Słyszysz mnie, Mag Czasu?"
   },
   "TheFinalScene.D38": {
     "en": "1ac0622d",
@@ -1513,7 +1513,7 @@
   },
   "TheFinalScene.D39": {
     "en": "2c50d1c9",
-    "pl": "Hmhm... Koniec z kamieniem uwiądu, koniec z alibi, koniec z profesorem Thorianem... Choć myślę, że przez te wszystkie lata to dzięki XX coś naprawdę zmieniło się na lepsze."
+    "pl": "Hmhm... Koniec z Witherstone, koniec z alibi, koniec z profesorem Thorianem... Choć myślę, że przez te wszystkie lata to dzięki XX coś naprawdę zmieniło się na lepsze."
   },
   "TheFinalScene.D40": {
     "en": "0f51b93f",
@@ -1521,7 +1521,7 @@
   },
   "TheFinalScene.D41": {
     "en": "1777e82c",
-    "pl": "<i>Bez względu na to, jak się to wszystko potoczyło, mieszkańcy Wielkiego Miasta wiele ci zawdzięczają. To powód do dumy.</i>"
+    "pl": "<i>Bez względu na to, jak się to wszystko potoczyło, mieszkańcy Great City wiele ci zawdzięczają. To powód do dumy.</i>"
   },
   "ChildrenWishing.Elyssia.Intro": {
     "en": "72ca5a00",
@@ -1553,7 +1553,7 @@
   },
   "FarmerOrDetective.D18": {
     "en": "97db877b",
-    "pl": "Cześć! Skoro masz pomagać Elyssii i nam w śledztwie, pozwolono mi dać ci <color=#3969ff>kupon</color> do tutejszego hotelu! Możesz się w nim zatrzymać, na jak długo chcesz. Potraktuj go jak swój dom w Wielkim Mieście![]To nie jest najbardziej wytworne miejsce, ale jest za darmo, jak długo zechcesz. Hotel znajdziesz <color=#3969ff>po drugiej stronie Głównego Placu</color>. Rozgość się!"
+    "pl": "Cześć! Skoro masz pomagać Elyssii i nam w śledztwie, pozwolono mi dać ci <color=#3969ff>kupon</color> do tutejszego hotelu! Możesz się w nim zatrzymać, na jak długo chcesz. Potraktuj go jak swój dom w Great City![]To nie jest najbardziej wytworne miejsce, ale jest za darmo, jak długo zechcesz. Hotel znajdziesz <color=#3969ff>po drugiej stronie Głównego Placu</color>. Rozgość się!"
   },
   "FarmerOrDetective.D19": {
     "en": "adf0d01d",
@@ -1573,7 +1573,7 @@
   },
   "WelcomeToTheGreatCity.D01": {
     "en": "75b0d470",
-    "pl": "Witaj w Wielkim Mieście! Witaj, witaj, witaj! Jestem tu, by odpowiedzieć na KAŻDE twoje pytanie!"
+    "pl": "Witaj w Great City! Witaj, witaj, witaj! Jestem tu, by odpowiedzieć na KAŻDE twoje pytanie!"
   },
   "WelcomeToTheGreatCity.O01a": {
     "en": "772dc8ad",
@@ -1581,7 +1581,7 @@
   },
   "WelcomeToTheGreatCity.D02": {
     "en": "f5f87e08",
-    "pl": "Jesteś na Wielkim Placu, w centralnej dzielnicy Wielkiego Miasta! To tutaj trafia się po wyjściu z pociągu![]No dalej, Zenn, zgotujmy takie naprawdę wielkie powitanie w Wielkim Mieście!"
+    "pl": "Jesteś na Wielkim Placu, w centralnej dzielnicy Great City! To tutaj trafia się po wyjściu z pociągu![]No dalej, Zenn, zgotujmy takie naprawdę wielkie powitanie w Great City!"
   },
   "WelcomeToTheGreatCity.D03": {
     "en": "38178a20",
@@ -1589,11 +1589,11 @@
   },
   "WelcomeToTheGreatCity.D04": {
     "en": "a1824cd4",
-    "pl": "Witaj, witaj, wejdź w te progi! Wielkie Miasto, gościu drogi! Jeeee![]Z Wielkiego Placu dostaniesz się w każde miejsce w mieście!"
+    "pl": "Witaj, witaj, wejdź w te progi! Great City, gościu drogi! Jeeee![]Z Wielkiego Placu dostaniesz się w każde miejsce w mieście!"
   },
   "WelcomeToTheGreatCity.O01b": {
     "en": "67ef6780",
-    "pl": "Co warto zobaczyć w Wielkim Mieście?"
+    "pl": "Co warto zobaczyć w Great City?"
   },
   "WelcomeToTheGreatCity.D05": {
     "en": "4d034b33",
@@ -1613,7 +1613,7 @@
   },
   "WelcomeToTheGreatCity.D08": {
     "en": "052aa7e0",
-    "pl": "Wielkie Miasto dzieli się na osobne dzielnice. Możesz swobodnie się między nimi przenosić, wystarczy użyć terminali teleportacyjnych rozmieszczonych po mieście! To najłatwiejszy i najszybszy sposób podróżowania, i najfajniejszy! Więc pamiętaj: jeśli nie możesz czegoś znaleźć w jednej dzielnicy, przeskocz do innej! Na pewno będzie tam to, czego szukasz!"
+    "pl": "Great City dzieli się na osobne dzielnice. Możesz swobodnie się między nimi przenosić, wystarczy użyć terminali teleportacyjnych rozmieszczonych po mieście! To najłatwiejszy i najszybszy sposób podróżowania, i najfajniejszy! Więc pamiętaj: jeśli nie możesz czegoś znaleźć w jednej dzielnicy, przeskocz do innej! Na pewno będzie tam to, czego szukasz!"
   },
   "WelcomeToTheGreatCity.O01d": {
     "en": "c330978d",

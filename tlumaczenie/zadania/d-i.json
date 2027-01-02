@@ -193,7 +193,7 @@
   },
   "Quest.ExplorersTreasure.Description": {
     "en": "ed10e225",
-    "pl": "Lucia dała mi starą mapę, na której zaznaczono skarb ukryty na Podejściu. Znajdę go w północnej części Podejścia, przy drodze na Smoczy Szczyt."
+    "pl": "Lucia dała mi starą mapę, na której zaznaczono skarb ukryty na Smoczej Ścieżce. Znajdę go w północnej części Smoczej Ścieżki, przy drodze na Smoczy Szczyt."
   },
   "Quest.ExplorersTreasure.Name": {
     "en": "e505645b",
@@ -205,7 +205,7 @@
   },
   "Quest.ExplorersTreasure.ProgressRequirements": {
     "en": "67d196a9",
-    "pl": "Znajdź zaginiony skarb na Podejściu"
+    "pl": "Znajdź zaginiony skarb na Smoczej Ścieżce"
   },
   "Quest.FallSpice.BBDescription": {
     "en": "a67d8061",
@@ -885,7 +885,7 @@
   },
   "Quest.GrowingAFamilyDay2.EndText": {
     "en": "56552e31",
-    "pl": "<i>Na dziś twoje maleństwo ma wszystko! Jutro jednak znów trzeba będzie się nim zająć. Przewidujesz, że będzie potrzebować 1 <color=#3969ff>smoczka</color>, 1 <color=#3969ff>pluszowego snaccoona</color>, 1 <color=#3969ff>kocyka</color> i 12 <color=#3969ff>pieluch</color>!</i>"
+    "pl": "<i>Na dziś twoje maleństwo ma wszystko! Jutro jednak znów trzeba będzie się nim zająć. Przewidujesz, że będzie potrzebować 1 <color=#3969ff>smoczka</color>, 1 <color=#3969ff>pluszowego przekąszopa</color>, 1 <color=#3969ff>kocyka</color> i 12 <color=#3969ff>pieluch</color>!</i>"
   },
   "Quest.GrowingAFamilyDay2.Name": {
     "en": "8f5f00ec",
@@ -893,7 +893,7 @@
   },
   "Quest.GrowingAFamilyDay3.Description": {
     "en": "0ceb510d",
-    "pl": "<i>Trzeba zająć się twoim maleństwem! Potrzebuje 1 <color=#3969ff>smoczka</color>, 1 <color=#3969ff>pluszowego snaccoona</color>, 1 <color=#3969ff>kocyka</color> i 12 <color=#3969ff>pieluch</color>!</i>"
+    "pl": "<i>Trzeba zająć się twoim maleństwem! Potrzebuje 1 <color=#3969ff>smoczka</color>, 1 <color=#3969ff>pluszowego przekąszopa</color>, 1 <color=#3969ff>kocyka</color> i 12 <color=#3969ff>pieluch</color>!</i>"
   },
   "Quest.GrowingAFamilyDay3.EndText": {
     "en": "cef0a15c",
@@ -1045,7 +1045,7 @@
   },
   "Quest.GrubHogs.BBDescription": {
     "en": "bbf1c64a",
-    "pl": "Te przeklęte rogowęże wyjadają wszystkie dobre larwy w lesie! Ktoś musi je nauczyć, że lasem trzeba się dzielić. Dam kule many każdemu, kto da im nauczkę. Na dowód przynieście mi 5 <color=#39CCFF>poroży</color>. To im pokaże."
+    "pl": "Te przeklęte rogowęże wyjadają wszystkie dobre larwy w lesie! Ktoś musi je nauczyć, że lasem trzeba się dzielić. Dam orby many każdemu, kto da im nauczkę. Na dowód przynieście mi 5 <color=#39CCFF>poroży</color>. To im pokaże."
   },
   "Quest.GrubHogs.Description": {
     "en": "c9bf4c1c",
@@ -1389,7 +1389,7 @@
   },
   "Quest.HungryRoadblock.Description": {
     "en": "54d79e39",
-    "pl": "Na drodze do północnego lasu drzemie snaccoon. Obudzi się, jeśli nakarmię go 10 <color=#39CCFF>pszenicami</color> i 10 <color=#39CCFF>ziemniakami</color>."
+    "pl": "Na drodze do północnego lasu drzemie przekąszop. Obudzi się, jeśli nakarmię go 10 <color=#39CCFF>pszenicami</color> i 10 <color=#39CCFF>ziemniakami</color>."
   },
   "Quest.HungryRoadblock.Name": {
     "en": "7b3e61b8",
@@ -1397,7 +1397,7 @@
   },
   "Quest.HungryRoadblock.ProgressRequirements": {
     "en": "88befebf",
-    "pl": "Nakarm snaccoona na północ od Sun Haven"
+    "pl": "Nakarm przekąszopa na północ od Sun Haven"
   },
   "Quest.IfTheShirtFits.BBDescription": {
     "en": "050c0bed",

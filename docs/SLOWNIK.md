@@ -8,14 +8,14 @@ Propozycje do zatwierdzenia. Jeśli zmieniasz termin, popraw go też w istnieją
 |---|---|
 | Sun Haven, Withergate, Nel'Vari, Brinestone | bez zmian, nieodmienne |
 | The Deeps | Głębiny |
-| Great City | Wielkie Miasto |
+| Great City | Great City, nieodmienne |
 | Eastern Region | Wschodni Region |
 | Grand Tree | Wielkie Drzewo |
 | Town Hall | ratusz |
 | General Store | sklep wielobranżowy |
 | Solon's Smithery | Kuźnia Solona |
-| Gilded Rest Inn | gospoda Pozłacany Spoczynek |
-| the Ascent | Podejście |
+| Gilded Rest Inn | Złota Gospoda |
+| the Ascent | Smocza Ścieżka |
 | Dock District | Dzielnica Portowa |
 | Main Plaza | Główny Plac |
 | Great Smithery | Wielka Kuźnia |
@@ -32,10 +32,10 @@ Propozycje do zatwierdzenia. Jeśli zmieniasz termin, popraw go też w istnieją
 |---|---|
 | gold | złoto, skrót `szt. złota` |
 | ticket | bilet |
-| mana orb | kula many |
+| mana orb | orb many |
 | community token | żeton społeczności |
-| HP | PŻ (punkty życia) |
-| EXP, XP | PD (punkty doświadczenia) |
+| HP | HP |
+| EXP, XP | EXP |
 | armor (statystyka) | pancerz |
 | armor (przedmiot) | zbroja |
 | spell damage | obrażenia zaklęć |
@@ -46,7 +46,7 @@ Propozycje do zatwierdzenia. Jeśli zmieniasz termin, popraw go też w istnieją
 | Angielski | Polski |
 |---|---|
 | Combat | walka |
-| Exploration | odkrywanie |
+| Exploration | eksploracja |
 | Farming | rolnictwo |
 | Fishing | wędkarstwo |
 | Mining | górnictwo |
@@ -55,7 +55,7 @@ Propozycje do zatwierdzenia. Jeśli zmieniasz termin, popraw go też w istnieją
 
 | Angielski | Polski |
 |---|---|
-| forageable | dar natury |
+| forageable, forageable items, Foraging, Forage | surowce naturalne, surowce do zebrania, zbieractwo, zbierz |
 | stone node | skała |
 | ore node, gem node | złoże rudy, złoże klejnotów |
 | Hardwood | twarde drewno |
@@ -71,38 +71,38 @@ Propozycje do zatwierdzenia. Jeśli zmieniasz termin, popraw go też w istnieją
 | Seed Maker | nasieniarka |
 | Bee Box | ul |
 | Keg | beczka |
-| buff | premia |
+| buff | buff |
 
 ## Przedmioty i istoty z grą słów
 
 | Angielski | Polski |
 |---|---|
-| Armoranth | pancerant |
+| Armoranth | zbrojnik |
 | Cuddlefish | przytulmątwa |
 | Cinnaberry | cynamonówka |
 | Heart Berry | serduszkowa jagoda |
 | Trenchnut | orzech głębinowy |
 | Greenroot | zielony korzeń |
-| honeybrew | miodowar |
+| honeybrew | miód pitny |
 | heatviper | żarożmija |
 | elementi | żywiołek |
 | Dragon's Meet | Smoczy Szczyt |
 | Stone of Tongues | Kamień Języków |
-| Soul Sap | duszosok |
+| Soul Sap | sok duszy |
 | brain slime | mózgoszlam |
-| brinebrew | solowar |
+| brinebrew | sól pitna |
 | Brine Berry | słonojagoda |
 | Walk Choy | drep choi, nieodmienne |
-| Deadeye Shrimp | celnooka krewetka |
+| Deadeye Shrimp | strzelna krewetka |
 | Citrus Star | cytrusowa gwiazdka |
 | Scallo-Papaya | muszlopapaja |
 | Brr-nana | brr-nan |
 | Kraken Kale | krakeni jarmuż |
-| Snappy Plant | kłapiąca roślina |
-| Hexfruit | heksowoc |
+| Snappy Plant | kłapacz |
+| Hexfruit | klątwowoc |
 | Conjurmelon | czarmelon |
 | Spellberry | czarojagoda |
-| Alchemyjack | alchemiczny karanks |
+| Alchemyjack | alchemik |
 | Leafie, Leafie's Leaf | listek, liść Listka |
 | Scorpepper, Peppinch | skorpieprz, szczypieprz |
 | Prickletot | kolczatek |
@@ -142,8 +142,8 @@ Imion nie tłumaczymy. Odmieniamy je, jeśli brzmi to naturalnie.
 
 | Angielski | Polski |
 |---|---|
-| Monsterfolk | Potworzyńcy |
-| Archmage | Arcymag, o Lucii: Arcymagini |
+| Monsterfolk | Potworzanie (l. poj. Potworzanin) |
+| Archmage | Arcymag, także o Lucii |
 | Moon Dragon, World Dragon | Smok Księżyca, Smoczyca Świata |
 | Guardian Dragon | Smok Strażnik, o Nivarze: Smoczyca Strażniczka |
 | Order of Mages | Zakon Magów |
@@ -159,22 +159,22 @@ Imion nie tłumaczymy. Odmieniamy je, jeśli brzmi to naturalnie.
 
 | Angielski | Polski |
 |---|---|
-| Heavenscape | Niebiosa |
-| Everbeyond | Wieczność |
+| Heavenscape | Niebiańska Kraina |
+| Everbeyond | Bezkres |
 | Great Academia | Wielka Akademia |
 | Order of Curators, Great Curator | Zakon Kustoszy, Wielki Kustosz |
 | Archmaster, Archcouncil | Arcymistrzyni (dawniej Arcymistrz), Arcyrada |
-| Chrono Mage | Magini Czasu |
+| Chrono Mage | Mag Czasu |
 | Great Station, Great Plaza, Main Plaza | Wielki Dworzec, Wielki Plac, Główny Plac |
 | Mage District, Dock District, Golden Acres | Dzielnica Magów, Dzielnica Portowa, Złote Łany |
-| the Font, Broken Cobbles | Zdrój, Wyszczerbiony Bruk |
+| the Font, Broken Cobbles | Źródło, Spękany Bruk |
 | Great Smithery, Curio Bazaar, Great Vault | Wielka Kuźnia, Bazar Osobliwości, Wielki Skarbiec |
 | Myriad | Miriada |
 | Great Time Keeper, Great Forger, The Wind's Breath | Wielki Czasomierz, Wielki Kowal, Tchnienie Wiatru |
-| Witherstone | kamień uwiądu |
+| Witherstone | Witherstone, bez zmian |
 | the Artifactor | Artefaktor |
 | tentacle-face | mackogębny |
-| bitterbrine | solowar |
+| bitterbrine | sól pitna |
 | slime hat, brain slime | szlamowy kapelusz, mózgoszlam |
 | Breath Stone | kamień oddechu |
 | mega urchin | megajeżowiec |
@@ -185,7 +185,7 @@ Imion nie tłumaczymy. Odmieniamy je, jeśli brzmi to naturalnie.
 | Phantom Plate Armor | Widmowa Zbroja Płytowa |
 | altar room | sala ołtarzowa |
 | Witherguard | Straż Withergate |
-| Moon Marked | Naznaczony Księżycem |
+| Moon Marked | Naznaczeni przez Księżyc |
 | Pet Race, Mushroom Festival, Garden Festival | Wyścig Pupili, Festiwal Grzybów, Festiwal Ogrodów |
 | Fairy Cow Mother | Krowa Chrzestna |
 | Pumpkin Fields, Witch's Hollow, Candy Woods | Dyniowe Pola, Kotlina Wiedźm, Cukierkowy Las |
@@ -207,7 +207,7 @@ Imion nie tłumaczymy. Odmieniamy je, jeśli brzmi to naturalnie.
 | Department of Magi | Departament Magów |
 | Great Society of Museums and Historical Recordings | Wielkie Towarzystwo Muzeów i Zapisków Historycznych |
 | Arcanic Threads | Tajemne Nici |
-| Wither Gate, Witherrealm, the Witherkey | Brama Uwiądu, Kraina Uwiądu, Klucz Uwiądu |
+| Wither Gate, Witherrealm, the Witherkey | bez zmian |
 | Wildborn | dzikorodny |
 | Warlock, Darkflame | czarnoksiężnik, Mroczny Płomień |
 | Dark Wizard (Mirage) | Mroczna Czarodziejka |
@@ -218,10 +218,10 @@ Imion nie tłumaczymy. Odmieniamy je, jeśli brzmi to naturalnie.
 | Temple of the Moon | Świątynia Księżyca |
 | mana shard | odłamek many |
 | woad | urzet |
-| cinderhead (o Lucii) | żarogłowa |
+| cinderhead (o Lucii) | żarogłówka |
 | scrapper | złomiarz |
 | Boss Arena | Arena Bossów |
-| snaccoon | snaccoon, odmienny |
+| snaccoon | przekąszop |
 | Witherball | Witherball, odmienny |
 | Ferris wheel, carnival | diabelski młyn, wesołe miasteczko |
 | Lantern Fest, Music Fest, Furniture Fest | Święto Latarni, Festiwal Muzyki, Festiwal Mebli |
@@ -242,21 +242,21 @@ Imion nie tłumaczymy. Odmieniamy je, jeśli brzmi to naturalnie.
 | Stinkwort | smrodziec |
 | Order of Engineers | Zakon Inżynierów |
 | apartment building | apartamentowiec |
-| nya, nyan (Kitty) | miau |
+| nya, nyan (Kitty) | nya, nyan |
 
 ## Nazwy ze wspólnych wyjść i nocnych scen (PR #51-#54)
 
 | Angielski | Polski |
 |---|---|
 | Masatana, Ba'orai | bez zmian |
-| Restoration Society | Towarzystwo Odnowy |
+| Restoration Society | Stowarzyszenie Odnowy |
 | sewer rat (o graczu) | szczur kanałowy, przybłęda |
-| outsider (Xyla o graczu) | obca dusza |
+| outsider (Xyla o graczu) | przybłęda |
 | mailfish | rybonosz |
-| honeybrew | miodowar |
+| honeybrew | miód pitny |
 | servant of the Moon | sługa Księżyca |
 | domiciles | kwatery |
-| my starlight (Lucius) | Moje Gwiezdne Światełko |
+| my starlight (Lucius) | moja gwiazdka, w wołaczu: moja gwiazdko |
 | cloudberry tea | herbata z moroszki |
 | haberdashery | zakład kapeluszniczy |
 | World's End (ocean) | Kraniec Świata |
@@ -295,8 +295,17 @@ Wołacze: Lucio, Xylo, Elyssio, Zario, Amando, Cordelio, Dariusie, Nathanielu, L
 - Nigdy dwie spacje obok siebie, także po `</i>`, nawet jeśli tak jest w oryginale.
 - Po nazwie klawisza gra dodaje spację, więc dalszy tekst nie może zaczynać się od przecinka.
 
-## Do ustalenia
+## Decyzje Kromczaka z 2 stycznia 2027
 
-- Monsterfolk: czy zostaje „Potworzyńcy”
-- czy Brinestone, Withergate i Nel'Vari mają pozostać nieodmienne
-- czy nazwy Snaccoon, Chimchuck, Weedil i Krusty zostają w oryginale
+Zatwierdzone ostatecznie są wszystkie formy z tego pliku, które Kromczak wybrał z listy trudnych słów, oraz te:
+
+| Angielski | Polski |
+|---|---|
+| chimchuck, batsmith | bez zmian |
+| Weedil, Krusty | Chwastyl, Skorupek |
+| Arcbug | iskrzyk |
+| dry-lander | lądowiec, w wołaczu: lądowcze |
+| candy corn | kukurydziane cukierki |
+| tavern, inn | karczma, w Great City gospoda |
+| Switcheroo | Podmianka |
+| Withergate, Brinestone, Nel'Vari | nieodmienne |

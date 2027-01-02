@@ -505,7 +505,7 @@
   },
   "WhatAnAnomaly.D08": {
     "en": "1ace41b9",
-    "pl": "Trochę szkoda, że nosi gruby płaszcz. Wizja urywa mi się, gdy tylko sprawca kładzie pierwszą anomalię, ale zakładając, że nikogo z nim nie było, znamy przynajmniej jego sylwetkę.[]Wysoki i szeroki w barach... Hmm. Wyższy niż przeciętny mieszkaniec Wielkiego Miasta. Prawdopodobnie nie Człowiek..."
+    "pl": "Trochę szkoda, że nosi gruby płaszcz. Wizja urywa mi się, gdy tylko sprawca kładzie pierwszą anomalię, ale zakładając, że nikogo z nim nie było, znamy przynajmniej jego sylwetkę.[]Wysoki i szeroki w barach... Hmm. Wyższy niż przeciętny mieszkaniec Great City. Prawdopodobnie nie Człowiek..."
   },
   "WhatAnAnomaly.O08": {
     "en": "8e9c2393",
@@ -569,7 +569,7 @@
   },
   "MoreAnomalies.D06": {
     "en": "72fe6579",
-    "pl": "Też tak myślę. Jest w mieście jedno miejsce, gdzie wody nie brakuje: <color=#3969ff>Dzielnica Portowa</color>. Leży niżej niż reszta miasta, nad samymi wodami Zdroju, i nie da się tamtędy przejść, nie mocząc butów.[]Przeniesiemy tam śledztwo... Ale na razie wszyscy odpocznijmy. Spotkamy się jutro i zaczniemy działać w Dzielnicy Portowej."
+    "pl": "Też tak myślę. Jest w mieście jedno miejsce, gdzie wody nie brakuje: <color=#3969ff>Dzielnica Portowa</color>. Leży niżej niż reszta miasta, nad samymi wodami Źródła, i nie da się tamtędy przejść, nie mocząc butów.[]Przeniesiemy tam śledztwo... Ale na razie wszyscy odpocznijmy. Spotkamy się jutro i zaczniemy działać w Dzielnicy Portowej."
   },
   "MoreAnomalies.O06": {
     "en": "81713ebc",
@@ -581,7 +581,7 @@
   },
   "MoreAnomalies.D08": {
     "en": "666aca97",
-    "pl": "No, to <i>niezły</i> strzał, ale sądzę, że to raczej <i>woda</i> niż syrop klonowy, hehe.[]Jest w mieście jedno miejsce, gdzie wody nie brakuje: <color=#3969ff>Dzielnica Portowa</color>. Leży niżej niż reszta miasta, nad samymi wodami Zdroju, i nie da się tamtędy przejść, nie mocząc butów.[]Przeniesiemy tam śledztwo... Ale na razie wszyscy odpocznijmy. Spotkamy się jutro i zaczniemy działać w Dzielnicy Portowej."
+    "pl": "No, to <i>niezły</i> strzał, ale sądzę, że to raczej <i>woda</i> niż syrop klonowy, hehe.[]Jest w mieście jedno miejsce, gdzie wody nie brakuje: <color=#3969ff>Dzielnica Portowa</color>. Leży niżej niż reszta miasta, nad samymi wodami Źródła, i nie da się tamtędy przejść, nie mocząc butów.[]Przeniesiemy tam śledztwo... Ale na razie wszyscy odpocznijmy. Spotkamy się jutro i zaczniemy działać w Dzielnicy Portowej."
   },
   "MoreAnomalies.O08a": {
     "en": "113c6792",
@@ -625,7 +625,7 @@
   },
   "DayOfRest.D02": {
     "en": "fc40a49c",
-    "pl": "Magini czasu."
+    "pl": "Mag Czasu."
   },
   "DayOfRest.D03": {
     "en": "ffc8b2a4",
@@ -793,7 +793,7 @@
   },
   "NowToBusiness.D02": {
     "en": "57b1d192",
-    "pl": "Jesteśmy teraz na Wyszczerbionym Bruku, głównej ulicy Dzielnicy Portowej. Proponuję zajrzeć w przeszłość właśnie tu i zobaczyć, kto tędy chodził w noc włamania do kuźni."
+    "pl": "Jesteśmy teraz na Spękanym Bruku, głównej ulicy Dzielnicy Portowej. Proponuję zajrzeć w przeszłość właśnie tu i zobaczyć, kto tędy chodził w noc włamania do kuźni."
   },
   "NowToBusiness.O02": {
     "en": "93d95457",
@@ -801,7 +801,7 @@
   },
   "NowToBusiness.D03": {
     "en": "a44d92c2",
-    "pl": "Chwyć moją rękę, a zajrzymy w przeszłość Wyszczerbionego Bruku."
+    "pl": "Chwyć moją rękę, a zajrzymy w przeszłość Spękanego Bruku."
   },
   "NowToBusiness.D04": {
     "en": "ccd5c6be",
@@ -809,7 +809,7 @@
   },
   "NowToBusiness.D05": {
     "en": "c6afe709",
-    "pl": "Chodziło mi tylko o to, że masz ważny udział w moim śledztwie, więc cenię twoje zdanie.[]Chwyć moją rękę, a zajrzymy w przeszłość Wyszczerbionego Bruku."
+    "pl": "Chodziło mi tylko o to, że masz ważny udział w moim śledztwie, więc cenię twoje zdanie.[]Chwyć moją rękę, a zajrzymy w przeszłość Spękanego Bruku."
   },
   "NowToBusiness.D06": {
     "en": "ab5df625",
@@ -865,7 +865,7 @@
   },
   "NowToBusiness.D15": {
     "en": "4a8dfe06",
-    "pl": "Magini czasu aż pali się do pracy. Chyba i my powinniśmy spróbować, co?"
+    "pl": "Mag Czasu aż pali się do pracy. Chyba i my powinniśmy spróbować, co?"
   },
   "ReturnToElyssia.D01": {
     "en": "6a37cb70",
@@ -905,7 +905,7 @@
   },
   "ReturnToElyssia.D07": {
     "en": "289eb63a",
-    "pl": "Powiem tylko, że miło widzieć, jak pracowici są mieszkańcy Wielkiego Miasta, gdziekolwiek by mieszkali!"
+    "pl": "Powiem tylko, że miło widzieć, jak pracowici są mieszkańcy Great City, gdziekolwiek by mieszkali!"
   },
   "ReturnToElyssia.O07": {
     "en": "6e8aa482",
@@ -1105,7 +1105,7 @@
   },
   "ReportToElyssia.D04": {
     "en": "6ee0d947",
-    "pl": "No pewnie! Właśnie je znalazłem. Nawet nie leżały w Zdroju zbyt długo! Założę się, że są z któregoś z tych wytwornych sklepów w Złotych Łanach! No, no! Chcesz je kupić? Nie codziennie się znajduje coś takiego!"
+    "pl": "No pewnie! Właśnie je znalazłem. Nawet nie leżały w Źródle zbyt długo! Założę się, że są z któregoś z tych wytwornych sklepów w Złotych Łanach! No, no! Chcesz je kupić? Nie codziennie się znajduje coś takiego!"
   },
   "ReportToElyssia.O04a": {
     "en": "124d096a",
@@ -1137,7 +1137,7 @@
   },
   "ReportToElyssia.D09": {
     "en": "e502bf14",
-    "pl": "Rozumiem... To z pewnością wyjątkowo dziwne znalezisko jak na Zdrój. Zwykle do tej wody trafiają głównie śmieci. Ciekawe, skąd wzięła się tu tak porządna część garderoby?"
+    "pl": "Rozumiem... To z pewnością wyjątkowo dziwne znalezisko jak na Źródło. Zwykle do tej wody trafiają głównie śmieci. Ciekawe, skąd wzięła się tu tak porządna część garderoby?"
   },
   "ReportToElyssia.D10": {
     "en": "c98a13b1",
@@ -1229,7 +1229,7 @@
   },
   "ManForTheJob.D01": {
     "en": "3f17844b",
-    "pl": "Hę? W jakimś sklepie w Wielkim Mieście brakuje rąk do pracy? Rany, chętnie bym pomógł, ale obiecałem Wornhardtowi naostrzyć skalpele, potem muszę poprawić dach u Judith, a Lucia prosiła, żebym zastąpił Bernarda w ratuszu...[]Co jest o tyle trudne, że pracujemy z Bernardem w tych samych godzinach. Ale to już moje zmartwienie.[]Ale wiesz co? Mam kuzynkę, która szuka dodatkowej pracy, wyślę jej list. Zaniesiesz go Tonyi? Bo ja nie mam kiedy."
+    "pl": "Hę? W jakimś sklepie w Great City brakuje rąk do pracy? Rany, chętnie bym pomógł, ale obiecałem Wornhardtowi naostrzyć skalpele, potem muszę poprawić dach u Judith, a Lucia prosiła, żebym zastąpił Bernarda w ratuszu...[]Co jest o tyle trudne, że pracujemy z Bernardem w tych samych godzinach. Ale to już moje zmartwienie.[]Ale wiesz co? Mam kuzynkę, która szuka dodatkowej pracy, wyślę jej list. Zaniesiesz go Tonyi? Bo ja nie mam kiedy."
   },
   "ManForTheJob.D02": {
     "en": "4ab07833",
@@ -1325,7 +1325,7 @@
   },
   "OnceMoreToElyssia.D07": {
     "en": "18cf322b",
-    "pl": "To <color=#3969ff>kamień uwiądu</color>. Jest niezwykle rzadki i bardzo potężny. Dopóki go trzymasz, magia Elyssii nie ma nad tobą władzy."
+    "pl": "To <color=#3969ff>Witherstone</color>. Jest niezwykle rzadki i bardzo potężny. Dopóki go trzymasz, magia Elyssii nie ma nad tobą władzy."
   },
   "OnceMoreToElyssia.O07": {
     "en": "38b223ec",
@@ -1333,7 +1333,7 @@
   },
   "OnceMoreToElyssia.D08": {
     "en": "9991aa18",
-    "pl": "Właśnie tym blokowano magię magini czasu."
+    "pl": "Właśnie tym blokowano magię Mag Czasu."
   },
   "OnceMoreToElyssia.O08a": {
     "en": "ceae862e",
@@ -1349,7 +1349,7 @@
   },
   "OnceMoreToElyssia.D10": {
     "en": "a7d7b293",
-    "pl": "<i>Thorian... znika w mgnieniu oka! Musisz natychmiast znaleźć Elyssię.</i>[]<i>...Ale najpierw chowasz dziwny <color=#3969ff>kamień uwiądu</color> głęboko do kieszeni...</i>"
+    "pl": "<i>Thorian... znika w mgnieniu oka! Musisz natychmiast znaleźć Elyssię.</i>[]<i>...Ale najpierw chowasz dziwny <color=#3969ff>Witherstone</color> głęboko do kieszeni...</i>"
   },
   "ToElyssiaRightAway.O01a": {
     "en": "dfaffe27",
@@ -1949,11 +1949,11 @@
   },
   "RepairedBarrel.D04": {
     "en": "164bc951",
-    "pl": "Trzymamy w niej zapas paszy dla koni ze stajni. Taki miły gest mój i Ronalda dla gości karczmy... Ale ktoś ją rozbił! I ukradł całą paszę...[]Ronald jest pewien, że to jakiś Potworzyniec narozrabiał, ale ja zawsze podejrzewałam, że Anne nie pilnuje tego swojego wielkiego jaszczura![]Tak czy inaczej, dziękuję, że ci się chciało naprawić beczkę. Zaraz napełnię ją świeżym ziarnem i sianem dla koni!"
+    "pl": "Trzymamy w niej zapas paszy dla koni ze stajni. Taki miły gest mój i Ronalda dla gości karczmy... Ale ktoś ją rozbił! I ukradł całą paszę...[]Ronald jest pewien, że to jakiś Potworzanin narozrabiał, ale ja zawsze podejrzewałam, że Anne nie pilnuje tego swojego wielkiego jaszczura![]Tak czy inaczej, dziękuję, że ci się chciało naprawić beczkę. Zaraz napełnię ją świeżym ziarnem i sianem dla koni!"
   },
   "RepairedBarrel.D05": {
     "en": "c042f72c",
-    "pl": "Nie, nie! To nie pasza Ronalda! To pasza dla <i>koni</i>! Trzymaliśmy w tej beczce zapas dla koni ze stajni. Taki miły gest mój i Ronalda dla gości karczmy... Ale ktoś ją rozbił! I ukradł całą paszę...[]Ronald jest pewien, że to jakiś Potworzyniec narozrabiał, ale ja zawsze podejrzewałam, że Anne nie pilnuje tego swojego wielkiego jaszczura![]Tak czy inaczej, dziękuję, że ci się chciało naprawić beczkę. Zaraz napełnię ją świeżym ziarnem i sianem dla koni!"
+    "pl": "Nie, nie! To nie pasza Ronalda! To pasza dla <i>koni</i>! Trzymaliśmy w tej beczce zapas dla koni ze stajni. Taki miły gest mój i Ronalda dla gości karczmy... Ale ktoś ją rozbił! I ukradł całą paszę...[]Ronald jest pewien, że to jakiś Potworzanin narozrabiał, ale ja zawsze podejrzewałam, że Anne nie pilnuje tego swojego wielkiego jaszczura![]Tak czy inaczej, dziękuję, że ci się chciało naprawić beczkę. Zaraz napełnię ją świeżym ziarnem i sianem dla koni!"
   },
   "RepairedBarrel.R05a": {
     "en": "50f1d71b",
@@ -1969,7 +1969,7 @@
   },
   "RepairedWheatFieldBench.D01": {
     "en": "724daaca",
-    "pl": "Miau! Łał, ławka jest naprawiona?!"
+    "pl": "Nya! Łał, ławka jest naprawiona?!"
   },
   "RepairedWheatFieldBench.R01a": {
     "en": "358d1b39",
@@ -1981,7 +1981,7 @@
   },
   "RepairedWheatFieldBench.D02": {
     "en": "e238d7e7",
-    "pl": "Co za ulga, miau. Bałam się, że będę musiała komuś zapłacić, bo jedna z moich niemądrych krów próbowała się na niej zdrzemnąć. Ale na szczęście jesteś ty! To prawda, co mówią: w Sun Haven wszyscy sobie pomagają!"
+    "pl": "Co za ulga, nya. Bałam się, że będę musiała komuś zapłacić, bo jedna z moich niemądrych krów próbowała się na niej zdrzemnąć. Ale na szczęście jesteś ty! To prawda, co mówią: w Sun Haven wszyscy sobie pomagają!"
   },
   "RepairedWheatFieldBench.R02a": {
     "en": "93faec3d",
@@ -1997,15 +1997,15 @@
   },
   "RepairedWheatFieldBench.D03": {
     "en": "71b780ba",
-    "pl": "Yyy, ja też chyba nie rozumiem, miau... Ale najważniejsze, że zepsuta ławka jest jak nowa, miau!"
+    "pl": "Yyy, ja też chyba nie rozumiem, nyan... Ale najważniejsze, że zepsuta ławka jest jak nowa, nya!"
   },
   "RepairedWheatFieldBench.D04": {
     "en": "f86d6d8b",
-    "pl": "To cudowne, miau! Też będę tak myśleć i razem sprawimy, że Sun Haven będzie jeszcze piękniejsze!"
+    "pl": "To cudowne, nya! Też będę tak myśleć i razem sprawimy, że Sun Haven będzie jeszcze piękniejsze!"
   },
   "RepairedWheatFieldBench.D05": {
     "en": "00ffd9a3",
-    "pl": "Krowy są bardzo, bardzo duże! Nie znasz tego starego powiedzenia, miau? \"Gdzie drzemie krowa?\"... \"Gdzie tylko chce!\". Ale nic się nie stało, bo ławka jest jak nowa, miau!"
+    "pl": "Krowy są bardzo, bardzo duże! Nie znasz tego starego powiedzenia, nya? \"Gdzie drzemie krowa?\"... \"Gdzie tylko chce!\". Ale nic się nie stało, bo ławka jest jak nowa, nya!"
   },
   "RepairedWheatFieldBench.R05a": {
     "en": "708d6fb9",
@@ -2017,11 +2017,11 @@
   },
   "RepairedWheatFieldBench.D06": {
     "en": "06bbfda6",
-    "pl": "Miau, naprzód, XX, naprzód!"
+    "pl": "Nya, naprzód, XX, naprzód!"
   },
   "RepairedWheatFieldBench.D07": {
     "en": "eb70044d",
-    "pl": "Miau, się robi!"
+    "pl": "Nya, się robi!"
   },
   "RepairedSwingset.D01": {
     "en": "8f321a52",
