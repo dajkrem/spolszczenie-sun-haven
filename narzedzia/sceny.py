@@ -203,6 +203,11 @@ def _rozpakuj(dane, rozmiar, flagi):
 
 # --- obiekty w scenach ---
 
+def ustaw(gra, teksty):
+    """Zwykła funkcja, bo na Windows proces dostałby kopię metody WYKONAWCA.update."""
+    WYKONAWCA.update(gra=gra, teksty=teksty)
+
+
 def przygotuj():
     """Raz w każdym procesie: spis klas i opis ich pól z plików .dll gry."""
     import UnityPy
@@ -338,7 +343,7 @@ def porownaj(gra, teksty):
 
     nazwy = [n for n in Paczka(gra / PLIK).pliki if not n.endswith((".resS", ".resource"))]
     zmienione, bledy, uzyte, miejsca = {}, [], set(), 0
-    with multiprocessing.Pool(min(4, multiprocessing.cpu_count()), WYKONAWCA.update, ({"gra": gra, "teksty": teksty},)) as pula:
+    with multiprocessing.Pool(min(4, multiprocessing.cpu_count()), ustaw, (gra, teksty)) as pula:
         for nazwa, nowa, slady in pula.imap_unordered(plik_sceny, nazwy, 4):
             if nowa is None:
                 continue
