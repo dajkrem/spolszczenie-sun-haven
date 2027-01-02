@@ -34,7 +34,7 @@ import struct
 import sys
 from pathlib import Path
 
-from sunhaven import BRAK_W_CZCIONCE, REPO, skrot, wczytaj_tlumaczenie, znaczniki
+from sunhaven import BRAK_W_CZCIONCE, REPO, folder_wyjscia, skrot, wczytaj_tlumaczenie, znaczniki
 
 TEKSTY = REPO / "sceny" / "teksty.json"
 PLIK = Path("Sun Haven_Data/data.unity3d")
@@ -551,7 +551,7 @@ def main():
     if bledy:
         sys.exit(1)
     if a.polecenie == "buduj":
-        a.wyjscie.mkdir(parents=True, exist_ok=True)
+        folder_wyjscia(a.gra, a.wyjscie)
         cel = a.wyjscie / PLIK.name
         paczka = Paczka(a.gra / PLIK)
         with open(cel, "wb") as g:
@@ -561,8 +561,11 @@ def main():
             raise Blad("Zapisany plik ma inną treść, niż powinien. Nie wgrywaj go do gry.")
         print(f"Gotowy plik: {cel} (zmienione pliki w środku: {len(zmienione)})")
         aa = a.wyjscie / PACZKI.name
-        for stara in aa.rglob("*.bundle"):
-            stara.unlink()
+        # Usuwa tylko to, co sam zapisał poprzednio. Inne paczki w tym folderze zostają.
+        spis = a.wyjscie / "aa-spis.json"
+        for stara in json.loads(spis.read_text(encoding="utf-8")) if spis.is_file() else []:
+            (aa / stara).unlink(missing_ok=True)
+        spis.write_text(json.dumps(sorted(n.as_posix() for n in paczki), indent=0), encoding="utf-8")
         for nazwa, dane in paczki.items():
             (aa / nazwa).parent.mkdir(parents=True, exist_ok=True)
             (aa / nazwa).write_bytes(dane)
