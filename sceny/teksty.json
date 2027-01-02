@@ -1317,24 +1317,14 @@
     }
   },
   "Texture2D": {
-    "button_all_left_normal-hover-push": {
-      "590d4916": {
-        "pl": "WSZ."
-      }
-    },
-    "button_all_right_normal-hover-push": {
-      "3d3cb3b3": {
-        "pl": "WSZ."
-      }
-    },
     "button_same_left_normal-hover-push": {
       "98dfc3ca": {
-        "pl": "TAKIE"
+        "pl": "TO SAMO"
       }
     },
     "button_same_right_normal-hover-push": {
       "e501457d": {
-        "pl": "TAKIE"
+        "pl": "TO SAMO"
       }
     }
   },
