@@ -16,6 +16,8 @@ pod kluczem z folderu tlumaczenie/. Pole może mieć dopisek:
                 obiekcie (np. litery dni tygodnia).
 Poza tekstami skrypt włącza jedną rzecz w czcionce (CZCIONKA), bo bez niej na ekranie
 "Zmień sterowanie" zamiast polskich liter są kwadraciki.
+Klasa "Texture2D" to napisy na obrazkach przycisków: {"nazwa obrazka": {skrót pikseli: wpis}}.
+Litery rysuje napis_na_obrazku, dostępne są tylko te z LITERY.
 Książkom (Wish.Book, Wish.BookShelf) skrypt sam nadaje układ jak uklad_ksiazek.py.
 
 Skrypt czyta pliki gry i zapisuje wynik w dist/: data.unity3d i folder aa ze zmienionymi
@@ -24,6 +26,7 @@ Wynik buduj zawsze z oryginalnych plików, także paczek.
 """
 import argparse
 import bisect
+import hashlib
 import io
 import json
 import re
@@ -31,7 +34,7 @@ import struct
 import sys
 from pathlib import Path
 
-from sunhaven import BRAK_W_CZCIONCE, REPO, skrot, wczytaj_tlumaczenie, znaczniki
+from sunhaven import BRAK_W_CZCIONCE, REPO, folder_wyjscia, skrot, wczytaj_tlumaczenie, znaczniki
 
 TEKSTY = REPO / "sceny" / "teksty.json"
 PLIK = Path("Sun Haven_Data/data.unity3d")
@@ -42,6 +45,20 @@ SKRYPTY = "globalgamemanagers.assets"
 BLOK = 0x20000
 # Zapasowa czcionka ma zapełniony obrazek z literami. To pozwala grze dodać następny.
 CZCIONKA = "TMPro.TMP_FontAsset", "LiberationSans SDF - Fallback", "m_IsMultiAtlasTexturesEnabled"
+# Przyciski w oknach skrzyń: trzy kadry 30x29 obok siebie, napis ma litery wysokie na 5 pikseli.
+OBRAZEK = "Texture2D"
+KADR, RAMKA = (30, 29), (4, 17, 26, 24)
+LITERY = {
+    "A": ("###", "#.#", "###", "#.#", "#.#"),
+    "E": ("###", "#..", "##.", "#..", "###"),
+    "I": ("#", "#", "#", "#", "#"),
+    "K": ("#.#", "#.#", "##.", "#.#", "#.#"),
+    "S": ("####", "#...", "####", "...#", "####"),
+    "T": ("###", ".#.", ".#.", ".#.", ".#."),
+    "W": ("#.#.#", "#.#.#", "#.#.#", "#.#.#", ".#.#."),
+    "Z": ("####", "...#", ".##.", "#...", "####"),
+    ".": (".", ".", ".", ".", "#"),
+}
 WYKONAWCA = {}
 
 
@@ -143,8 +160,9 @@ class Paczka:
         self.f.seek(self.s[i])
         return _rozpakuj(self.f.read(b), a, fl)
 
-    def czytaj(self, nazwa):
+    def czytaj(self, nazwa, od=0, ile=None):
         poz, rozm, _ = self.pliki[nazwa]
+        poz, rozm = poz + od, rozm - od if ile is None else ile
         i = bisect.bisect_right(self.u, poz) - 1
         pocz, dane, zebrane = self.u[i], [], 0
         while zebrane < poz - pocz + rozm:
@@ -297,7 +315,53 @@ def podmien(drzewo, klasa, wpisy, slady, nazwa_obiektu):
     return zmiana
 
 
-def podmien_plik(plik, nazwa, UnityPy, klasa_skryptu, opis_pol):
+def napis_na_obrazku(piksele, szer, wys, napis):
+    """Zamienia napis na przycisku. Kolory liter i cienia bierze z samego obrazka."""
+    def adres(x, y):
+        return 4 * ((wys - 1 - y) * szer + x)  # Unity zapisuje wiersze od dołu
+
+    wynik, (kadr, wysokosc), (x0, y0, x1, y1) = bytearray(piksele), KADR, RAMKA
+    if wys != wysokosc or szer % kadr or set(napis) - set(LITERY):
+        raise Blad(f"Obrazek z napisem {napis}: inny rozmiar albo brak litery w LITERY")
+    litery = [".".join(LITERY[z][w] for z in napis) for w in range(5)]
+    if len(litery[0]) > x1 - x0 - 2:
+        raise Blad(f"Napis {napis} nie mieści się na przycisku")
+    for k in range(szer // kadr):
+        lewy, dol = k * kadr, k // 2  # wciśnięty przycisk jest piksel niżej
+        # Kolor litery: środek strzałki. Kolor cienia: pierwszy inny piksel nad nim.
+        y = 11 + dol
+        jasny = bytes(piksele[adres(lewy + 14, y):][:4])
+        while (cien := bytes(piksele[adres(lewy + 14, y):][:4])) == jasny:
+            y -= 1
+        for y in range(y0, y1):
+            for x in range(x0, x1):
+                a = adres(lewy + x, y + dol)
+                wynik[a:a + 4] = cien
+        poczatek = x0 + (x1 - x0 - len(litery[0])) // 2
+        for w, wiersz in enumerate(litery):
+            for x, z in enumerate(wiersz):
+                if z == "#":
+                    a = adres(lewy + poczatek + x, y0 + 1 + w + dol)
+                    wynik[a:a + 4] = jasny
+    return bytes(wynik)
+
+
+def podmien_obraz(drzewo, wpisy, slady, czytaj):
+    """Wpisuje zmieniony obrazek wprost do obiektu, więc plik .resS zostaje bez zmian."""
+    nazwa, dane = drzewo["m_Name"], drzewo["m_StreamData"]
+    piksele = czytaj(dane["path"].rsplit("/", 1)[-1], dane["offset"], dane["size"])
+    s = hashlib.sha256(piksele).hexdigest()[:8]
+    if s not in wpisy[nazwa]:
+        return False
+    if drzewo["m_TextureFormat"] != 4 or drzewo["m_MipCount"] != 1:
+        raise Blad(f"{nazwa}: inny format obrazka. Skrypt trzeba dostosować.")
+    nowe = napis_na_obrazku(piksele, drzewo["m_Width"], drzewo["m_Height"], wpisy[nazwa][s][1])
+    drzewo.update({"image data": nowe, "m_StreamData": {"offset": 0, "size": 0, "path": ""}})
+    slady.append((OBRAZEK, nazwa, s, "", wpisy[nazwa][s]))
+    return True
+
+
+def podmien_plik(plik, nazwa, UnityPy, klasa_skryptu, opis_pol, czytaj):
     """Podmienia teksty w jednym pliku z obiektami. Zwraca ślady podmian i nową treść albo None."""
     from UnityPy.helpers import TypeTreeHelper
     from UnityPy.streams import EndianBinaryWriter
@@ -311,16 +375,21 @@ def podmien_plik(plik, nazwa, UnityPy, klasa_skryptu, opis_pol):
 
     zmienione = {}
     for i, o in plik.objects.items():
-        if o.type.name != "MonoBehaviour":
+        surowe = b""
+        if o.type.name == OBRAZEK and o.peek_name() in WYKONAWCA["teksty"].get(OBRAZEK, ()):
+            surowe, klasa, wezly = o.get_raw_data(), OBRAZEK, o._get_typetree_node()
+        elif o.type.name == "MonoBehaviour":
+            surowe = o.get_raw_data()
+            klasa = klasa_skryptu(*struct.unpack_from("<iq", surowe, 16))
+            wezly = opis_pol(o, klasa) if klasa else None
+        if not surowe or not klasa:
             continue
-        surowe = o.get_raw_data()
-        klasa = klasa_skryptu(*struct.unpack_from("<iq", surowe, 16))
-        if not klasa:
-            continue
-        wezly = opis_pol(o, klasa)
         drzewo = o.read_typetree(wezly)
         nowe = []
-        if klasa == CZCIONKA[0]:
+        if klasa == OBRAZEK:
+            if not podmien_obraz(drzewo, WYKONAWCA["teksty"][OBRAZEK], nowe, czytaj):
+                continue
+        elif klasa == CZCIONKA[0]:
             if drzewo["m_Name"] != CZCIONKA[1]:
                 continue
             drzewo[CZCIONKA[2]] = 1
@@ -363,24 +432,26 @@ def plik_sceny(nazwa):
             w["wezly"][klasa] = w["gen"].get_nodes_up(dll if dll.endswith(".dll") else dll + ".dll", klasa)
         return w["wezly"][klasa]
 
-    slady, nowa = podmien_plik(plik, nazwa, w["UnityPy"], klasa_skryptu, opis_pol)
+    slady, nowa = podmien_plik(plik, nazwa, w["UnityPy"], klasa_skryptu, opis_pol, w["paczka"].czytaj)
     return nazwa, nowa, slady
 
 
 # --- paczki (*.bundle) ---
 
 def skrypty_paczki(sciezka):
-    """Zwraca (ścieżka, {numer skryptu: klasa}, numery skryptów użytych w paczce)."""
+    """Zwraca (ścieżka, {numer skryptu: klasa}, numery użytych skryptów, czy jest obrazek z napisem)."""
     import UnityPy
 
-    skrypty, uzyte = {}, set()
+    skrypty, uzyte, obrazek = {}, set(), False
     for o in UnityPy.load(str(sciezka)).objects:
         if o.type.name == "MonoScript":
             d = o.read()
             skrypty[o.path_id] = f"{d.m_Namespace}.{d.m_ClassName}" if d.m_Namespace else d.m_ClassName
         elif o.type.name == "MonoBehaviour":
             uzyte.add(struct.unpack_from("<q", o.get_raw_data(), 20)[0])
-    return sciezka, skrypty, uzyte
+        elif o.type.name == OBRAZEK:
+            obrazek |= o.peek_name() in WYKONAWCA["teksty"].get(OBRAZEK, ())
+    return sciezka, skrypty, uzyte, obrazek
 
 
 def plik_paczki(sciezka):
@@ -397,7 +468,8 @@ def plik_paczki(sciezka):
         # Paczki mają w sobie opis pól, więc pliki .dll nie są potrzebne.
         nowe, zmienione[cab] = podmien_plik(
             _obiekty(UnityPy, paczka.czytaj(cab)), f"{nazwa}/{cab}", UnityPy,
-            lambda nr, skrypt: w["klasy"].get(skrypt), lambda o, klasa: o.serialized_type.node)
+            lambda nr, skrypt: w["klasy"].get(skrypt), lambda o, klasa: o.serialized_type.node,
+            paczka.czytaj)
         slady += nowe
     zmienione = {n: d for n, d in zmienione.items() if d}
     if not zmienione:
@@ -445,10 +517,10 @@ def porownaj(gra, teksty):
     procesy = min(4, multiprocessing.cpu_count())
     with multiprocessing.Pool(procesy, ustaw, (gra, teksty)) as pula:
         zbierz(pula.imap_unordered(plik_sceny, nazwy, 4), sceny)
-    with multiprocessing.Pool(procesy) as pula:
+    with multiprocessing.Pool(procesy, ustaw, (gra, teksty)) as pula:
         spis = list(pula.imap_unordered(skrypty_paczki, pliki, 16))
-    klasy = {nr: klasa for _, skrypty, _ in spis for nr, klasa in skrypty.items() if klasa in teksty}
-    wybrane = sorted(p for p, _, numery in spis if numery & klasy.keys())
+    klasy = {nr: klasa for _, skrypty, _, _ in spis for nr, klasa in skrypty.items() if klasa in teksty}
+    wybrane = sorted(p for p, _, numery, obrazek in spis if obrazek or numery & klasy.keys())
     with multiprocessing.Pool(procesy, ustaw, (gra, teksty, klasy)) as pula:
         zbierz(pula.imap_unordered(plik_paczki, wybrane, 16), paczki)
     bledy += [f"{klasa}.{pole}: {s}: nie ma takiego tekstu w grze"
@@ -479,7 +551,7 @@ def main():
     if bledy:
         sys.exit(1)
     if a.polecenie == "buduj":
-        a.wyjscie.mkdir(parents=True, exist_ok=True)
+        folder_wyjscia(a.gra, a.wyjscie)
         cel = a.wyjscie / PLIK.name
         paczka = Paczka(a.gra / PLIK)
         with open(cel, "wb") as g:
@@ -489,8 +561,11 @@ def main():
             raise Blad("Zapisany plik ma inną treść, niż powinien. Nie wgrywaj go do gry.")
         print(f"Gotowy plik: {cel} (zmienione pliki w środku: {len(zmienione)})")
         aa = a.wyjscie / PACZKI.name
-        for stara in aa.rglob("*.bundle"):
-            stara.unlink()
+        # Usuwa tylko to, co sam zapisał poprzednio. Inne paczki w tym folderze zostają.
+        spis = a.wyjscie / "aa-spis.json"
+        for stara in json.loads(spis.read_text(encoding="utf-8")) if spis.is_file() else []:
+            (aa / stara).unlink(missing_ok=True)
+        spis.write_text(json.dumps(sorted(n.as_posix() for n in paczki), indent=0), encoding="utf-8")
         for nazwa, dane in paczki.items():
             (aa / nazwa).parent.mkdir(parents=True, exist_ok=True)
             (aa / nazwa).write_bytes(dane)

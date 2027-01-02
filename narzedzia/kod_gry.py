@@ -21,7 +21,7 @@ import struct
 import sys
 from pathlib import Path
 
-from sunhaven import BRAK_W_CZCIONCE, REPO, skrot, wczytaj_tlumaczenie, znaczniki
+from sunhaven import BRAK_W_CZCIONCE, REPO, folder_wyjscia, skrot, wczytaj_tlumaczenie, znaczniki
 
 TEKSTY = REPO / "kod" / "teksty.json"
 DLL = Path("Sun Haven_Data/Managed/SunHaven.Core.dll")
@@ -228,7 +228,7 @@ def main():
     if bledy:
         sys.exit(1)
     if a.polecenie == "buduj":
-        a.wyjscie.mkdir(parents=True, exist_ok=True)
+        folder_wyjscia(a.gra, a.wyjscie)
         cel = a.wyjscie / DLL.name
         cel.write_bytes(modul.zapisz(zmiany, kod))
         print(f"Gotowy plik: {cel}")

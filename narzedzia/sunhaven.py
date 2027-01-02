@@ -166,6 +166,14 @@ def sprawdz(tlum, en=None):
     return bledy
 
 
+def folder_wyjscia(gra, wyjscie):
+    """Tworzy folder na wynik. Odmawia, gdy leży w folderze gry albo go zawiera."""
+    cel, gra = wyjscie.resolve(), gra.resolve()
+    if cel == gra or gra in cel.parents or cel in gra.parents:
+        sys.exit(f"Folder na wynik nie może się nakładać z folderem gry: {cel}")
+    wyjscie.mkdir(parents=True, exist_ok=True)
+
+
 def plaski(grupy):
     return {k: v for g in grupy.values() for k, v in g.items()}
 
@@ -174,7 +182,7 @@ def cmd_eksport(a):
     en = teksty(wczytaj_paczke(a.gra / PACZKI / PLIK_EN))
     pl = plaski(teksty(wczytaj_paczke(a.gra / PACZKI / PLIK_PL)))
     nowe, _ = wczytaj_tlumaczenie()
-    a.wyjscie.mkdir(parents=True, exist_ok=True)
+    folder_wyjscia(a.gra, a.wyjscie)
     for grupa, wpisy in en.items():
         if not wpisy:
             continue
@@ -216,7 +224,7 @@ def cmd_buduj(a):
             obiekt.save_typetree(drzewo)
     if len(uzyte) != len(tlum):
         sys.exit(f"Brak w polskiej paczce: {sorted(set(tlum) - uzyte)[:10]}")
-    a.wyjscie.mkdir(parents=True, exist_ok=True)
+    folder_wyjscia(a.gra, a.wyjscie)
     cel = a.wyjscie / PLIK_PL
     cel.write_bytes(paczka.file.save(packer="lz4"))
     print(f"Podmieniono {len(uzyte)} wpisów. Gotowy plik: {cel}")
