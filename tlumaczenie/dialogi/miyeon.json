@@ -41,7 +41,7 @@
   },
   "RNPC.Miyeon.Cycle01.R1": {
     "en": "0f78449e",
-    "pl": "Przepraszam. Aż tak to widać? Na pewno tak, prawda? Ojej...[]Po prostu... przyniosłam rodzicom wstyd, bo spóźniłam się na spotkanie z Arcymaginią. A potem jeszcze potknęłam się przy lądowaniu. <i>Miało</i> być idealnie, a ja wszystko zepsułam..."
+    "pl": "Przepraszam. Aż tak to widać? Na pewno tak, prawda? Ojej...[]Po prostu... przyniosłam rodzicom wstyd, bo spóźniłam się na spotkanie z Arcymag. A potem jeszcze potknęłam się przy lądowaniu. <i>Miało</i> być idealnie, a ja wszystko zepsułam..."
   },
   "RNPC.Miyeon.Cycle01.R1a": {
     "en": "718a3bc5",
@@ -105,7 +105,7 @@
   },
   "RNPC.Miyeon.Cycle02.R2": {
     "en": "b43ca5a4",
-    "pl": "Mam talent do wykrywania pól magicznych. Sun Haven zupełnie mnie przytłacza... A do tego mieszka tu tylu imponujących ludzi. Nie wiem, czy ktoś taki jak ja naprawdę tu pasuje...[]Lucia jest Arcymaginią <i>i</i> przywódczynią Sun Haven, legendarnego miasteczka. Ty masz własną farmę... Każdy coś tu osiągnął albo wie, co chce robić. To naprawdę niesamowite..."
+    "pl": "Mam talent do wykrywania pól magicznych. Sun Haven zupełnie mnie przytłacza... A do tego mieszka tu tylu imponujących ludzi. Nie wiem, czy ktoś taki jak ja naprawdę tu pasuje...[]Lucia jest Arcymagiem <i>i</i> przywódczynią Sun Haven, legendarnego miasteczka. Ty masz własną farmę... Każdy coś tu osiągnął albo wie, co chce robić. To naprawdę niesamowite..."
   },
   "RNPC.Miyeon.Cycle02.R2a": {
     "en": "fb4b407d",
@@ -157,7 +157,7 @@
   },
   "RNPC.Miyeon.Cycle03.R2": {
     "en": "38de630d",
-    "pl": "No, wiesz już, że jest tu mój ojciec. Bada magię i to praca go tu sprowadziła. Przez nią dużo podróżujemy, ale to nic. W końcu nasz dom stoi na chmurze, więc leci wszędzie tam, gdzie trzeba.[]Ale czasem tęsknię za Niebiosami, ojczyzną Aniołów. Dorastałam tam, zanim ojciec zaczął przenosić się z nami z miejsca na miejsce. W Niebiosach Anioły żyją pod bezkresnymi gwiazdami Wieczności."
+    "pl": "No, wiesz już, że jest tu mój ojciec. Bada magię i to praca go tu sprowadziła. Przez nią dużo podróżujemy, ale to nic. W końcu nasz dom stoi na chmurze, więc leci wszędzie tam, gdzie trzeba.[]Ale czasem tęsknię za Niebiańską Krainą, ojczyzną Aniołów. Dorastałam tam, zanim ojciec zaczął przenosić się z nami z miejsca na miejsce. W Niebiańskiej Krainie Anioły żyją pod nieskończonymi gwiazdami Bezkresu."
   },
   "RNPC.Miyeon.Cycle03.R2a": {
     "en": "32680dc5",
@@ -481,7 +481,7 @@
   },
   "RNPC.Miyeon.Cycle10.R2": {
     "en": "5a2748c6",
-    "pl": "Wiesz, kim są Obserwatorzy, prawda? To anielscy skrybowie, którzy patrzą na świat i go opisują.[]No, mój ojciec <i>był</i> jednym z nich. Chciał, żebym <i>ja</i> też została Obserwatorką. Ale potem przyjął posadę profesora Wielkiej Akademii w Wielkim Mieście."
+    "pl": "Wiesz, kim są Obserwatorzy, prawda? To anielscy skrybowie, którzy patrzą na świat i go opisują.[]No, mój ojciec <i>był</i> jednym z nich. Chciał, żebym <i>ja</i> też została Obserwatorką. Ale potem przyjął posadę profesora Wielkiej Akademii w Great City."
   },
   "RNPC.Miyeon.Cycle10.R2a": {
     "en": "3b7206eb",
@@ -993,7 +993,7 @@
   },
   "RNPC.Miyeon.CycleP08.R1": {
     "en": "b2d2d1fd",
-    "pl": "Są po prostu takie jasne i ładne! Wciąż pamiętam, jak zobaczyłam pierwszą. Byłam małą dziewczynką, a moja rodzina właśnie wyprowadziła się z Niebios. Bardzo się bałam... Nigdy wcześniej stamtąd nie wyjeżdżałam.[]I wtedy zobaczyłam tęcze. Pomyślałam, że skoro w Krainie Ziemskiej jest coś tak pięknego, to nie może tu być <i>aż tak</i> źle."
+    "pl": "Są po prostu takie jasne i ładne! Wciąż pamiętam, jak zobaczyłam pierwszą. Byłam małą dziewczynką, a moja rodzina właśnie wyprowadziła się z Niebiańskiej Krainy. Bardzo się bałam... Nigdy wcześniej stamtąd nie wyjeżdżałam.[]I wtedy zobaczyłam tęcze. Pomyślałam, że skoro w Krainie Ziemskiej jest coś tak pięknego, to nie może tu być <i>aż tak</i> źle."
   },
   "RNPC.Miyeon.CycleP08.R1a": {
     "en": "af2023d3",
@@ -1345,7 +1345,7 @@
   },
   "RNPC.Miyeon.Likes": {
     "en": "b3ddf69f",
-    "pl": "Wiciokrzew, herbata, herbata z indiglowu, herbata z dzwonków wietrznych, herbata bąbelkowa, sok kłapiącej rośliny, ciasto z niebieskiej róży, kwietna flądra, mały krzew w doniczce, babeczka z hortensją, anielskopłetwa, kruche ciastko z truskawkami, cukrowe ciasto, ciasto cytrynowe, ciasto z plastra miodu, ciasto truskawkowe, borówkowe ciasto, ciasto z kremem pomarańczowym, jagodowe ciasto, bukiet czerwonych róż i bukiet niebieskich róż"
+    "pl": "Wiciokrzew, herbata, herbata z indiglowu, herbata z dzwonków wietrznych, herbata bąbelkowa, sok kłapacza, ciasto z niebieskiej róży, kwietna flądra, mały krzew w doniczce, babeczka z hortensją, anielskopłetwa, kruche ciastko z truskawkami, cukrowe ciasto, ciasto cytrynowe, ciasto z plastra miodu, ciasto truskawkowe, borówkowe ciasto, ciasto z kremem pomarańczowym, jagodowe ciasto, bukiet czerwonych róż i bukiet niebieskich róż"
   },
   "RNPC.Miyeon.MLP": {
     "en": "aa052a8f",
@@ -1529,7 +1529,7 @@
   },
   "RNPC.Miyeon.OL.Summer2": {
     "en": "4e74edb4",
-    "pl": "Jak Arcymagini może ćwiczyć magię ognia w taki upał? Jest niesamowita!"
+    "pl": "Jak Arcymag może ćwiczyć magię ognia w taki upał? Jest niesamowita!"
   },
   "RNPC.Miyeon.OL.Summer3": {
     "en": "82292c38",

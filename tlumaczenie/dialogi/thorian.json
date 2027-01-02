@@ -9,7 +9,7 @@
   },
   "RNPC.Thorian.Cycle01.R1": {
     "en": "168eb1bf",
-    "pl": "Mam tu mnóstwo niedokończonych spraw. A dzięki twojej współpracy z maginią czasu doszło mi ich jeszcze więcej. Oczywiście nie mam ci tego za złe. Jest, jak jest.[]Co do tych, których wysłano, by mnie pojmali... Cóż, schwytania można uniknąć na wiele sposobów: przemykać ukrytymi zaułkami albo trzymać się miejsc, gdzie straż jest najsłabsza. A gdy wszystko inne zawodzi, wystarczy zapłacić strażnikom, by \"niczego nie znaleźli\". Działa cuda.[]Tak, prędzej czy później się przekonasz, że koła tego miasta kręcą się dzięki smarowi zwanemu \"korupcją\"."
+    "pl": "Mam tu mnóstwo niedokończonych spraw. A dzięki twojej współpracy z Mag Czasu doszło mi ich jeszcze więcej. Oczywiście nie mam ci tego za złe. Jest, jak jest.[]Co do tych, których wysłano, by mnie pojmali... Cóż, schwytania można uniknąć na wiele sposobów: przemykać ukrytymi zaułkami albo trzymać się miejsc, gdzie straż jest najsłabsza. A gdy wszystko inne zawodzi, wystarczy zapłacić strażnikom, by \"niczego nie znaleźli\". Działa cuda.[]Tak, prędzej czy później się przekonasz, że koła tego miasta kręcą się dzięki smarowi zwanemu \"korupcją\"."
   },
   "RNPC.Thorian.Cycle01.O1a": {
     "en": "f59e48ca",
@@ -157,7 +157,7 @@
   },
   "RNPC.Thorian.Cycle04.D": {
     "en": "de872616",
-    "pl": "Skoro już tu jesteś, spróbuj herbaty. Parzy się ją na wodzie prosto ze Zdroju. Okropieństwo, ale gdy wypije się jej dość dużo, naprawdę można się przekonać."
+    "pl": "Skoro już tu jesteś, spróbuj herbaty. Parzy się ją na wodzie prosto ze Źródła. Okropieństwo, ale gdy wypije się jej dość dużo, naprawdę można się przekonać."
   },
   "RNPC.Thorian.Cycle04.O1": {
     "en": "8d52fcaf",
@@ -173,7 +173,7 @@
   },
   "RNPC.Thorian.Cycle04.R1a": {
     "en": "b20a44d9",
-    "pl": "Jeśli miałbym wskazać miejsce, które lubię, to właśnie te doki. Nad wodami Zdroju, gdzie słychać odległe wodospady... Ludzie w tej dzielnicy nie są tak zadufani. Próbują po prostu związać koniec z końcem."
+    "pl": "Jeśli miałbym wskazać miejsce, które lubię, to właśnie te doki. Nad wodami Źródła, gdzie słychać odległe wodospady... Ludzie w tej dzielnicy nie są tak zadufani. Próbują po prostu związać koniec z końcem."
   },
   "RNPC.Thorian.Cycle04.O1b": {
     "en": "65e39aec",
@@ -181,7 +181,7 @@
   },
   "RNPC.Thorian.Cycle04.R1b": {
     "en": "2d5cae41",
-    "pl": "Jeśli miałbym wskazać miejsce, które lubię, to właśnie te doki. Nad wodami Zdroju, gdzie słychać odległe wodospady... Rosną tu drzewa, a ludzie nie są tak zadufani. Próbują po prostu związać koniec z końcem."
+    "pl": "Jeśli miałbym wskazać miejsce, które lubię, to właśnie te doki. Nad wodami Źródła, gdzie słychać odległe wodospady... Rosną tu drzewa, a ludzie nie są tak zadufani. Próbują po prostu związać koniec z końcem."
   },
   "RNPC.Thorian.Cycle04.O2": {
     "en": "b339e31c",
@@ -609,7 +609,7 @@
   },
   "RNPC.Thorian.Cycle13.R1": {
     "en": "e3e8e44d",
-    "pl": "Zorganizowałem wywóz z miasta łodzią pewnego bardzo dużego i ważnego <i>przedmiotu</i>. Załadują go tutaj, na Zdroju, i wywiozą. Muszę tylko dopilnować, by trafił na pokład i odpłynął. Resztą drogi \"przedmiotu\" zajmą się moi współpracownicy.[]Czuję się jak głupiec, że w ogóle rozważam wciągnięcie cię w coś tak niebezpiecznego i... bezprawnego. Ale potrzebuję kogoś zdolnego, komu mogę całkowicie zaufać. W całym tym mieście całkowicie ufam tylko tobie.[]Dołączysz do mnie?"
+    "pl": "Zorganizowałem wywóz z miasta łodzią pewnego bardzo dużego i ważnego <i>przedmiotu</i>. Załadują go tutaj, na Źródle, i wywiozą. Muszę tylko dopilnować, by trafił na pokład i odpłynął. Resztą drogi \"przedmiotu\" zajmą się moi współpracownicy.[]Czuję się jak głupiec, że w ogóle rozważam wciągnięcie cię w coś tak niebezpiecznego i... bezprawnego. Ale potrzebuję kogoś zdolnego, komu mogę całkowicie zaufać. W całym tym mieście całkowicie ufam tylko tobie.[]Dołączysz do mnie?"
   },
   "RNPC.Thorian.Cycle13.O1a": {
     "en": "00b6c1b3",
@@ -689,7 +689,7 @@
   },
   "RNPC.Thorian.Cycle15.R2": {
     "en": "c0332f26",
-    "pl": "Moje znaki to część mojego ciała, kultury i dziedzictwa. Kiedyś znów je pokażę, ale na razie chcę dalej działać w przebraniu skromnego profesora z Wielkiego Miasta.[]Albo raczej, po niedawnych wydarzeniach, skromnego profesora, który stał się poszukiwanym przestępcą, hmhm."
+    "pl": "Moje znaki to część mojego ciała, kultury i dziedzictwa. Kiedyś znów je pokażę, ale na razie chcę dalej działać w przebraniu skromnego profesora z Great City.[]Albo raczej, po niedawnych wydarzeniach, skromnego profesora, który stał się poszukiwanym przestępcą, hmhm."
   },
   "RNPC.Thorian.Cycle15.O2a": {
     "en": "c71f5a58",
@@ -737,7 +737,7 @@
   },
   "RNPC.Thorian.Cycle16.O2": {
     "en": "c2350832",
-    "pl": "Gdybyś przeniósł się do Sun Haven, tęskniłbyś za Wielkim Miastem?"
+    "pl": "Gdybyś przeniósł się do Sun Haven, tęskniłbyś za Great City?"
   },
   "RNPC.Thorian.Cycle16.R2": {
     "en": "38178a20",
@@ -885,7 +885,7 @@
   },
   "RNPC.Thorian.CycleP7.D": {
     "en": "179a5339",
-    "pl": "Rozmawiasz czasem z naszą znajomą maginią czasu? Pewnie nie może się doczekać, aż mnie wytropi."
+    "pl": "Rozmawiasz czasem z naszą znajomą Mag Czasu? Pewnie nie może się doczekać, aż mnie wytropi."
   },
   "RNPC.Thorian.CycleP7.O1": {
     "en": "34ad79fb",
@@ -1157,7 +1157,7 @@
   },
   "RNPC.Thorian.GR.Unique.02": {
     "en": "aa438c9d",
-    "pl": "A już się bałem, że nigdy więcej nie poczuję wykwintnego smaku dobrze obsmażonego homara... Ten wygląda nawet lepiej niż w najlepszych restauracjach Wielkiego Miasta. Bardzo ci dziękuję, XX."
+    "pl": "A już się bałem, że nigdy więcej nie poczuję wykwintnego smaku dobrze obsmażonego homara... Ten wygląda nawet lepiej niż w najlepszych restauracjach Great City. Bardzo ci dziękuję, XX."
   },
   "RNPC.Thorian.GR.Unique.03": {
     "en": "dde046ae",
@@ -1169,7 +1169,7 @@
   },
   "RNPC.Thorian.GR.Unique.05": {
     "en": "d8057e2d",
-    "pl": "Co za piękny suflet. Skoro przynosisz mi takie pyszności, chyba nigdy nie zatęsknię za restauracjami Wielkiego Miasta."
+    "pl": "Co za piękny suflet. Skoro przynosisz mi takie pyszności, chyba nigdy nie zatęsknię za restauracjami Great City."
   },
   "RNPC.Thorian.GR.Unique.06": {
     "en": "e9f66e75",
@@ -1349,7 +1349,7 @@
   },
   "RNPC.Thorian.OL.Winter1": {
     "en": "fc8a7b84",
-    "pl": "W dokach chłód jest jeszcze dotkliwszy niż w reszcie miasta. To zimne powietrze znad Zdroju."
+    "pl": "W dokach chłód jest jeszcze dotkliwszy niż w reszcie miasta. To zimne powietrze znad Źródła."
   },
   "RNPC.Thorian.OL.Winter2": {
     "en": "211db06d",
@@ -1385,7 +1385,7 @@
   },
   "RNPC.Thorian.OL.Fall5": {
     "en": "f4bb8a0a",
-    "pl": "Wody Zdroju zwalniają. Robi się coraz chłodniej."
+    "pl": "Wody Źródła zwalniają. Robi się coraz chłodniej."
   },
   "RNPC.Thorian.OL.Dating1": {
     "en": "c0229cd6",
@@ -1421,7 +1421,7 @@
   },
   "RNPC.Thorian.OL.MarriedSpring4": {
     "en": "9092a2bf",
-    "pl": "Czyżbym wreszcie zostawiał za sobą plugawe ulice \"Wielkiego\" Miasta?"
+    "pl": "Czyżbym wreszcie zostawiał za sobą plugawe ulice \"Great\" City?"
   },
   "RNPC.Thorian.OL.MarriedSpring5": {
     "en": "61a43a4d",

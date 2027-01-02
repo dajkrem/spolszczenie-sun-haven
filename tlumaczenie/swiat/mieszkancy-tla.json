@@ -5,7 +5,7 @@
   },
   "StoneOfTongues.Auria.D2": {
     "en": "31547e64",
-    "pl": "Żaden widok nie dorówna temu ze skraju Niebios, ale czasem miło odwiedzić miejsca, które oglądam z wysoka."
+    "pl": "Żaden widok nie dorówna temu ze skraju Niebiańskiej Krainy, ale czasem miło odwiedzić miejsca, które oglądam z wysoka."
   },
   "StoneOfTongues.Auria.Name": {
     "en": "ba4eec2d",
@@ -81,7 +81,7 @@
   },
   "TNPC.Beethany": {
     "en": "ca8a7605",
-    "pl": "Szukam najładniejszych wiosennych stokrotek. Zrobię wianek dla Arcymagini!"
+    "pl": "Szukam najładniejszych wiosennych stokrotek. Zrobię wianek dla Arcymag!"
   },
   "TNPC.Bernold": {
     "en": "8d4e61d3",
@@ -97,7 +97,7 @@
   },
   "TNPC.BrinedJellyfish": {
     "en": "3dcce817",
-    "pl": "<i>Ta meduza wygląda, jakby wypiła o kilka solowarów za dużo...</i>"
+    "pl": "<i>Ta meduza wygląda, jakby wypiła o kilka kufli soli pitnej za dużo...</i>"
   },
   "TNPC.Bullies": {
     "en": "b5c64a9c",
@@ -265,7 +265,7 @@
   },
   "TNPC.Jackson": {
     "en": "54a8a0c4",
-    "pl": "Buu! Jestem strasznym Potworzyńcem! Przychodzę z miasta potworów, żeby cię zjeść!![]Hah, nie, to tylko dynia na głowie. Ale strach, co? ...Jak to nie?!"
+    "pl": "Buu! Jestem strasznym Potworzaninem! Przychodzę z miasta potworów, żeby cię zjeść!![]Hah, nie, to tylko dynia na głowie. Ale strach, co? ...Jak to nie?!"
   },
   "TNPC.Jerry": {
     "en": "57334b71",
@@ -285,7 +285,7 @@
   },
   "TNPC.JunStudent03": {
     "en": "60815c6b",
-    "pl": "W takim tempie moje obrazy trafią wkrótce do galerii sztuki w Wielkim Mieście![]...Ech, no dobrze, <i>tak</i> wspaniałe jeszcze nie są, ale może kiedyś...!"
+    "pl": "W takim tempie moje obrazy trafią wkrótce do galerii sztuki w Great City![]...Ech, no dobrze, <i>tak</i> wspaniałe jeszcze nie są, ale może kiedyś...!"
   },
   "TNPC.JuniorCadetAron": {
     "en": "9d83ee4e",
@@ -341,7 +341,7 @@
   },
   "TNPC.LowlyScrapper": {
     "en": "54c5088a",
-    "pl": "Nigdy nie wiadomo, co znajdzie się w Zdroju. Ci z górnego miasta są tacy rozrzutni... Wyrzucają do śmieci mnóstwo cennych rzeczy."
+    "pl": "Nigdy nie wiadomo, co znajdzie się w Źródle. Ci z górnego miasta są tacy rozrzutni... Wyrzucają do śmieci mnóstwo cennych rzeczy."
   },
   "TNPC.MageClass": {
     "en": "9a36de19",
@@ -389,7 +389,7 @@
   },
   "TNPC.MonsterFolk": {
     "en": "fb4a6684",
-    "pl": "Ach, jak cudofnie! Mrok Smoka Księżyca sięga już tak daleko, że Potworzyńcy mogą wreszcie zwiedzać świat![]<b>Hahaha, no! Moc Smoka Ksienżyca jest niesamofita!</b>"
+    "pl": "Ach, jak cudofnie! Mrok Smoka Księżyca sięga już tak daleko, że Potworzanie mogą wreszcie zwiedzać świat![]<b>Hahaha, no! Moc Smoka Ksienżyca jest niesamofita!</b>"
   },
   "TNPC.MonsterfolkChild": {
     "en": "442b9a7c",
@@ -477,7 +477,7 @@
   },
   "TNPC.Schreyer.OL5": {
     "en": "736349ef",
-    "pl": "Wydział Turystyki Miejskiej ogłosił Wielkie Miasto \"najlepszym miejscem na hot doga\"! Wielka Rada dziękuje obywatelom za wspieranie miejscowych firm z branży hot dogów!"
+    "pl": "Wydział Turystyki Miejskiej ogłosił Great City \"najlepszym miejscem na hot doga\"! Wielka Rada dziękuje obywatelom za wspieranie miejscowych firm z branży hot dogów!"
   },
   "TNPC.ScrapperBoy": {
     "en": "b274f889",
@@ -765,7 +765,7 @@
   },
   "TNPCName.GreatCityGuard": {
     "en": "37848242",
-    "pl": "Strażnik z Wielkiego Miasta"
+    "pl": "Strażnik z Great City"
   },
   "TNPCName.GreatCityGuard01": {
     "en": "bb26f9be",
@@ -917,11 +917,11 @@
   },
   "TNPCName.Monsterfolk": {
     "en": "e2b0b488",
-    "pl": "Potworzyńcy"
+    "pl": "Potworzanie"
   },
   "TNPCName.MonsterfolkChild": {
     "en": "bc152770",
-    "pl": "Dziecko Potworzyńców"
+    "pl": "Dziecko Potworzan"
   },
   "TNPCName.Morton": {
     "en": "72cbf7fe",

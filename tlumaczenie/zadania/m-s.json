@@ -409,7 +409,7 @@
   },
   "Quest.OnYourOwn.ProgressRequirements.01": {
     "en": "0ecb0536",
-    "pl": "Pokonaj Podejście"
+    "pl": "Pokonaj Smoczą Ścieżkę"
   },
   "Quest.OopsyDaisy.BBDescription": {
     "en": "da6d0154",
@@ -745,11 +745,11 @@
   },
   "Quest.Plantkeeping.BBDescription": {
     "en": "f79d28c2",
-    "pl": "Lubię mieć w komnacie roślinę, bo ją ożywia, ale przez natłok obowiązków służbowych zapomniałam podlewać tę, którą mam. Dlatego szukam <color=#39CCFF>kłapiącej rośliny</color>. Tylko <color=#39CCFF>1 kłapiąca roślina</color>, nie mam ochoty opiekować się większą liczbą żywych istot."
+    "pl": "Lubię mieć w komnacie roślinę, bo ją ożywia, ale przez natłok obowiązków służbowych zapomniałam podlewać tę, którą mam. Dlatego szukam <color=#39CCFF>kłapacza</color>. Tylko <color=#39CCFF>1 kłapacz</color>, nie mam ochoty opiekować się większą liczbą żywych istot."
   },
   "Quest.Plantkeeping.Description": {
     "en": "a09d8aec",
-    "pl": "Cordelia chce nową roślinę! Przynieś Cordelii <color=#39CCFF>1 kłapiącą roślinę</color> w miejsce tej, której zapomniała podlać."
+    "pl": "Cordelia chce nową roślinę! Przynieś Cordelii <color=#39CCFF>1 kłapacza</color> w miejsce tej, której zapomniała podlać."
   },
   "Quest.Plantkeeping.EndText": {
     "en": "fec90421",
@@ -873,7 +873,7 @@
   },
   "Quest.PollenNation.EndText": {
     "en": "f8df6ac0",
-    "pl": "Ach, czujesz ten zapach? <i>To</i> dopiero dobry pyłek. Po nim moje kwiaty rozrosną się jak szalone![]Dzięki, XX. Wzrusza mnie, że znajdujesz czas, by mi pomóc. Proszę, przyjmij w zamian trochę kul many."
+    "pl": "Ach, czujesz ten zapach? <i>To</i> dopiero dobry pyłek. Po nim moje kwiaty rozrosną się jak szalone![]Dzięki, XX. Wzrusza mnie, że znajdujesz czas, by mi pomóc. Proszę, przyjmij w zamian trochę orbów many."
   },
   "Quest.PollenNation.Name": {
     "en": "7a0a5d0a",
@@ -1005,7 +1005,7 @@
   },
   "Quest.QuincysFoodService.EndText": {
     "en": "56b6f4df",
-    "pl": "Masz <color=#39CCFF>paszę dla zwierząt</color>? Doskonale, dziękuję, XX! Głupio mi, że nie płacę Sylvii, ale ona upiera się, że to nasz obowiązek jako Elfów.[]Ale tobie i tak zapłacę! Proszę, weź trochę kul many."
+    "pl": "Masz <color=#39CCFF>paszę dla zwierząt</color>? Doskonale, dziękuję, XX! Głupio mi, że nie płacę Sylvii, ale ona upiera się, że to nasz obowiązek jako Elfów.[]Ale tobie i tak zapłacę! Proszę, weź trochę orbów many."
   },
   "Quest.QuincysFoodService.Name": {
     "en": "2a65cfb3",
@@ -1061,7 +1061,7 @@
   },
   "Quest.ReedsNeeds.BBDescription": {
     "en": "cc61411a",
-    "pl": "Skóra zaczyna mi trochę drewnieć. Wiem, że Iris robi dla swoich roślin <color=#39CCFF>odżywczą maść</color>, i to chyba coś w sam raz dla mnie. Każdemu, kto mi ją dostarczy, oferuję kule many. Im szybciej, tym lepiej, bo to strasznie drażniące!"
+    "pl": "Skóra zaczyna mi trochę drewnieć. Wiem, że Iris robi dla swoich roślin <color=#39CCFF>odżywczą maść</color>, i to chyba coś w sam raz dla mnie. Każdemu, kto mi ją dostarczy, oferuję orby many. Im szybciej, tym lepiej, bo to strasznie drażniące!"
   },
   "Quest.ReedsNeeds.Description": {
     "en": "2acf98ed",
@@ -1073,7 +1073,7 @@
   },
   "Quest.ReedsNeeds.EndText": {
     "en": "6421ee16",
-    "pl": "Dzięki niebiosom, może wreszcie poczuję ulgę. Oby to zadziałało i nie zmieniło mnie na przykład w bananowca![]A, racja, proszę, XX. Należą ci się te kule many."
+    "pl": "Dzięki niebiosom, może wreszcie poczuję ulgę. Oby to zadziałało i nie zmieniło mnie na przykład w bananowca![]A, racja, proszę, XX. Należą ci się te orby many."
   },
   "Quest.ReedsNeeds.Name": {
     "en": "918ca74c",
@@ -1101,7 +1101,7 @@
   },
   "Quest.Rematch.Description": {
     "en": "f6c1a5fe",
-    "pl": "Trafiła mi się meduza, która uwielbia solowar. Powinna się świetnie nadać. Muszę wyzwać Zarię na rewanż."
+    "pl": "Trafiła mi się meduza, która uwielbia sól pitną. Powinna się świetnie nadać. Muszę wyzwać Zarię na rewanż."
   },
   "Quest.Rematch.Name": {
     "en": "a9726193",
@@ -1369,7 +1369,7 @@
   },
   "Quest.SapForTheSoul.Description": {
     "en": "ff27951d",
-    "pl": "Iris poprosiła mnie o 6 duszosoków z duszosokowych drzew, które rosną za Nel'Vari. Muszę zebrać sok w elfim lesie i znów porozmawiać z Iris."
+    "pl": "Iris poprosiła mnie o 6 porcji soku duszy z drzew, które rosną za Nel'Vari. Muszę zebrać sok w elfim lesie i znów porozmawiać z Iris."
   },
   "Quest.SapForTheSoul.EndText": {
     "en": "df7b1def",
@@ -1393,6 +1393,6 @@
   },
   "Quest.SapForTheSoul.ProgressRequirements": {
     "en": "82c382b8",
-    "pl": "Zbierz duszosok w elfim lesie"
+    "pl": "Zbierz sok duszy w elfim lesie"
   }
 }

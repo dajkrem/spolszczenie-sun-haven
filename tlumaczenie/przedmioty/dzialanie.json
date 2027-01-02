@@ -5,7 +5,7 @@
   },
   "MoneyMaker.HelpDescription": {
     "en": "26814178",
-    "pl": "Zwiększa ilość złota, kul many i biletów ze wszystkich źródeł o 2%."
+    "pl": "Zwiększa ilość złota, orbów many i biletów ze wszystkich źródeł o 2%."
   },
   "BarnAnimal.HelpDescription.01": {
     "en": "d0e3d2e8",
@@ -309,7 +309,7 @@
   },
   "ExplorationTotem.HelpDescription": {
     "en": "96b47c46",
-    "pl": "Plony zebrane do 5 pól od totemu dają 2 punkty doświadczenia odkrywania."
+    "pl": "Plony zebrane do 5 pól od totemu dają 2 punkty doświadczenia eksploracji."
   },
   "FallScarecrow.HelpDescription": {
     "en": "2c4801b3",
@@ -1289,7 +1289,7 @@
   },
   "ExplorationSkillTome.UseDescription": {
     "en": "7b07b2a1",
-    "pl": "(Prawy przycisk: +1 punkt umiejętności odkrywania)"
+    "pl": "(Prawy przycisk: +1 punkt umiejętności eksploracji)"
   },
   "FarmingSkillTome.UseDescription": {
     "en": "5678afce",
@@ -1485,7 +1485,7 @@
   },
   "ExplorationSkillTome.UseDescription.Controller": {
     "en": "7b07b2a1",
-    "pl": "(Prawy przycisk: +1 punkt umiejętności odkrywania)"
+    "pl": "(Prawy przycisk: +1 punkt umiejętności eksploracji)"
   },
   "FarmingSkillTome.UseDescription.Controller": {
     "en": "5678afce",
@@ -1601,7 +1601,7 @@
   },
   "GreatCityWindow.Descriptions": {
     "en": "ac535a51",
-    "pl": "Nadaje oknom twojego domu styl Wielkiego Miasta."
+    "pl": "Nadaje oknom twojego domu styl Great City."
   },
   "SimpleSpellDamageTome.UseDescription": {
     "en": "ff4d7048",

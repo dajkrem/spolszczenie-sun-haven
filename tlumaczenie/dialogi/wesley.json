@@ -161,7 +161,7 @@
   },
   "RNPC.Wesley.Cycle02.D": {
     "en": "ec08eccb",
-    "pl": "Hm? Och, przepraszam, XX. Nie zauważyłem cię. A tak przy okazji, znasz już nasz miodowar? Ostatnia partia jest wyjątkowo słodka."
+    "pl": "Hm? Och, przepraszam, XX. Nie zauważyłem cię. A tak przy okazji, znasz już nasz miód pitny? Ostatnia partia jest wyjątkowo słodka."
   },
   "RNPC.Wesley.Cycle02.O1": {
     "en": "5bfd4c23",
@@ -353,7 +353,7 @@
   },
   "RNPC.Wesley.Cycle05.R2b": {
     "en": "96ff8389",
-    "pl": "Gdybym miał wybrać coś poza pracą, to picie miodowaru w karczmie. Slate, karczmarz, słucha nawet moich opowieści i zmartwień, choć podejrzewam, że tylko dlatego, że wspieram jego karczmę.[]Zastanawiam się, co moglibyśmy zrobić, by Nel'Vari w przyszłości się rozwijało. Stąd moje pytanie do ciebie."
+    "pl": "Gdybym miał wybrać coś poza pracą, to picie miodu pitnego w karczmie. Slate, karczmarz, słucha nawet moich opowieści i zmartwień, choć podejrzewam, że tylko dlatego, że wspieram jego karczmę.[]Zastanawiam się, co moglibyśmy zrobić, by Nel'Vari w przyszłości się rozwijało. Stąd moje pytanie do ciebie."
   },
   "RNPC.Wesley.Cycle06.D": {
     "en": "a5313a82",
@@ -429,11 +429,11 @@
   },
   "RNPC.Wesley.Cycle07.O2a": {
     "en": "baae1d26",
-    "pl": "A czym właściwie JEST Towarzystwo Odnowy?"
+    "pl": "A czym właściwie JEST Stowarzyszenie Odnowy?"
   },
   "RNPC.Wesley.Cycle07.O2b": {
     "en": "99fe737e",
-    "pl": "Nie do końca wiem, czym jest Towarzystwo Odnowy."
+    "pl": "Nie do końca wiem, czym jest Stowarzyszenie Odnowy."
   },
   "RNPC.Wesley.Cycle07.R1": {
     "en": "f4e18156",
@@ -449,7 +449,7 @@
   },
   "RNPC.Wesley.Cycle07.R2": {
     "en": "943f1abf",
-    "pl": "Tylko to, co zwykle. Kilku członków Towarzystwa Odnowy potrzebuje mojej pomocy przy składaniu odłamków many, które niedawno zdobyli.[]Tak w ogóle to ja jestem <i>przewodniczącym</i> Towarzystwa Odnowy. Gdyby nie było to jasne."
+    "pl": "Tylko to, co zwykle. Kilku członków Stowarzyszenia Odnowy potrzebuje mojej pomocy przy składaniu odłamków many, które niedawno zdobyli.[]Tak w ogóle to ja jestem <i>przewodniczącym</i> Stowarzyszenia Odnowy. Gdyby nie było to jasne."
   },
   "RNPC.Wesley.Cycle07.R2ab": {
     "en": "86726ac9",
@@ -577,7 +577,7 @@
   },
   "RNPC.Wesley.Cycle11.O2a": {
     "en": "5b93e992",
-    "pl": "Nawet rogowęże i iskrożuki?"
+    "pl": "Nawet rogowęże i iskrzyki?"
   },
   "RNPC.Wesley.Cycle11.O2b": {
     "en": "a5bb156b",
@@ -781,7 +781,7 @@
   },
   "RNPC.Wesley.Cycle15.R2": {
     "en": "6c23432b",
-    "pl": "Myślę, że może spróbowałbym zaklinania. Gdy byłem chłopcem, mówiono mi, że mam do niego talent, ale to sztuka zbyt złożona, by opanować ją bez całkowitego oddania.[]A poza tym... może warzyłbym napoje? Soki z jagód, miodowar, koktajle z żołędzi..."
+    "pl": "Myślę, że może spróbowałbym zaklinania. Gdy byłem chłopcem, mówiono mi, że mam do niego talent, ale to sztuka zbyt złożona, by opanować ją bez całkowitego oddania.[]A poza tym... może warzyłbym napoje? Soki z jagód, miód pitny, koktajle z żołędzi..."
   },
   "RNPC.Wesley.Cycle15.R2a": {
     "en": "fde97a9b",
@@ -941,11 +941,11 @@
   },
   "RNPC.Wesley.Cycle18.R2a": {
     "en": "74bf7dc9",
-    "pl": "Mamy swoje legendy, ale w dawne opowieści nie wierzę bezkrytycznie. Mówi się, że Wielkie Drzewo nie <i>wyrosło</i> w Nel'Vari, lecz tu <i>przybyło</i>.[]To bardzo niedorzeczne, więc Towarzystwo Odnowy bada tajemnice naszej zamierzchłej przeszłości. Jeśli istnieje odpowiedź, kiedyś ją znajdziemy."
+    "pl": "Mamy swoje legendy, ale w dawne opowieści nie wierzę bezkrytycznie. Mówi się, że Wielkie Drzewo nie <i>wyrosło</i> w Nel'Vari, lecz tu <i>przybyło</i>.[]To bardzo niedorzeczne, więc Stowarzyszenie Odnowy bada tajemnice naszej zamierzchłej przeszłości. Jeśli istnieje odpowiedź, kiedyś ją znajdziemy."
   },
   "RNPC.Wesley.Cycle18.R2b": {
     "en": "3befd67e",
-    "pl": "To niesamowity pomysł, choć nie wiem, skąd wziąć nasiona Wielkiego Drzewa. O ile wiemy, nigdy żadnych nie wydało. To drzewo jedyne w swoim rodzaju, i to bardzo delikatnie mówiąc.[]Mówi się, że Wielkie Drzewo nie <i>wyrosło</i> w Nel'Vari, lecz tu <i>przybyło</i>. To bardzo niedorzeczne, więc Towarzystwo Odnowy bada tajemnice naszej zamierzchłej przeszłości. Jeśli istnieje odpowiedź, kiedyś ją znajdziemy."
+    "pl": "To niesamowity pomysł, choć nie wiem, skąd wziąć nasiona Wielkiego Drzewa. O ile wiemy, nigdy żadnych nie wydało. To drzewo jedyne w swoim rodzaju, i to bardzo delikatnie mówiąc.[]Mówi się, że Wielkie Drzewo nie <i>wyrosło</i> w Nel'Vari, lecz tu <i>przybyło</i>. To bardzo niedorzeczne, więc Stowarzyszenie Odnowy bada tajemnice naszej zamierzchłej przeszłości. Jeśli istnieje odpowiedź, kiedyś ją znajdziemy."
   },
   "RNPC.Wesley.Cycle19.D": {
     "en": "df2c257c",
@@ -1045,11 +1045,11 @@
   },
   "RNPC.Wesley.CycleP07.D": {
     "en": "d3419c61",
-    "pl": "Ach, w tym tygodniu jest comiesięczne zebranie Towarzystwa Odnowy, prawda? Muszę wyjąć ze schowka kapelusz..."
+    "pl": "Ach, w tym tygodniu jest comiesięczne zebranie Stowarzyszenia Odnowy, prawda? Muszę wyjąć ze schowka kapelusz..."
   },
   "RNPC.Wesley.CycleP07.O1": {
     "en": "9b0844c8",
-    "pl": "Co to jest Towarzystwo Odnowy?"
+    "pl": "Co to jest Stowarzyszenie Odnowy?"
   },
   "RNPC.Wesley.CycleP07.O1a": {
     "en": "03619d05",
@@ -1061,7 +1061,7 @@
   },
   "RNPC.Wesley.CycleP07.O2": {
     "en": "b5ab8d1f",
-    "pl": "Czym się zajmuje Towarzystwo Odnowy?"
+    "pl": "Czym się zajmuje Stowarzyszenie Odnowy?"
   },
   "RNPC.Wesley.CycleP07.O2a": {
     "en": "6a11785b",
@@ -1081,7 +1081,7 @@
   },
   "RNPC.Wesley.CycleP07.R1b": {
     "en": "a119a112",
-    "pl": "Właściwe określenie to \"Elfeolog\". W starym języku znaczy to \"Poszukiwacz Przeszłości\". Przewodniczę Towarzystwu Odnowy, tak jak przede mną ojciec. Trudno mu dorównać, a problemy do rozwiązania są jeszcze trudniejsze."
+    "pl": "Właściwe określenie to \"Elfeolog\". W starym języku znaczy to \"Poszukiwacz Przeszłości\". Przewodniczę Stowarzyszeniu Odnowy, tak jak przede mną ojciec. Trudno mu dorównać, a problemy do rozwiązania są jeszcze trudniejsze."
   },
   "RNPC.Wesley.CycleP07.R2": {
     "en": "4a55bc68",
@@ -1377,7 +1377,7 @@
   },
   "RNPC.Wesley.GR.Unique.22": {
     "en": "f07e0d14",
-    "pl": "Ach... miodowar?! No... jeden mały łyk chyba nie zaszkodzi. Dziękuję!"
+    "pl": "Ach... miód pitny?! No... jeden mały łyk chyba nie zaszkodzi. Dziękuję!"
   },
   "RNPC.Wesley.GR.Unique.23": {
     "en": "c3ae82dd",
@@ -1433,7 +1433,7 @@
   },
   "RNPC.Wesley.Likes": {
     "en": "f0da5324",
-    "pl": "Miód liliowy, miód, snobfish, winogrona, miód lotosowy, miodowy kwiat, miód lawendowy, miodowar, herbata z indiglowu, wiciokrzew, jagodowa sałatka, smocza herbata, winogronowy sok, bukiet czerwonych róż i bukiet niebieskich róż"
+    "pl": "Miód liliowy, miód, snobfish, winogrona, miód lotosowy, miodowy kwiat, miód lawendowy, miód pitny, herbata z indiglowu, wiciokrzew, jagodowa sałatka, smocza herbata, winogronowy sok, bukiet czerwonych róż i bukiet niebieskich róż"
   },
   "RNPC.Wesley.MLP": {
     "en": "d353a110",
@@ -1533,7 +1533,7 @@
   },
   "RNPC.Wesley.OL.MarriedSummer3": {
     "en": "2221d817",
-    "pl": "O tej porze roku miodowar jest wspaniały. Jeśli mi nie wierzysz, przyjdź dziś wieczorem do karczmy."
+    "pl": "O tej porze roku miód pitny jest wspaniały. Jeśli mi nie wierzysz, przyjdź dziś wieczorem do karczmy."
   },
   "RNPC.Wesley.OL.MarriedSummer4": {
     "en": "71f62c37",
@@ -1545,7 +1545,7 @@
   },
   "RNPC.Wesley.OL.MarriedWinter1": {
     "en": "29639a69",
-    "pl": "Gdy noce są wyjątkowo zimne, lubię miodowar z dodatkiem korzeni."
+    "pl": "Gdy noce są wyjątkowo zimne, lubię miód pitny z dodatkiem korzeni."
   },
   "RNPC.Wesley.OL.MarriedWinter2": {
     "en": "274fd3e8",
@@ -1613,7 +1613,7 @@
   },
   "RNPC.Wesley.OL.Summer2": {
     "en": "6faa39c8",
-    "pl": "Jedyne, co lubię w lecie? Miód jest wyjątkowo słodki, a z takiego powstaje najlepszy miodowar."
+    "pl": "Jedyne, co lubię w lecie? Miód jest wyjątkowo słodki, a z takiego powstaje najlepszy miód pitny."
   },
   "RNPC.Wesley.OL.Summer3": {
     "en": "3ee08090",
@@ -1637,7 +1637,7 @@
   },
   "RNPC.Wesley.OL.Winter3": {
     "en": "c89bee1a",
-    "pl": "W chłodniejsze noce nelvariańskiej zimy miło pracuje się przy ciepłym miodowarze. To darmowa rada, jeśli chcesz."
+    "pl": "W chłodniejsze noce nelvariańskiej zimy miło pracuje się przy ciepłym miodzie pitnym. To darmowa rada, jeśli chcesz."
   },
   "RNPC.Wesley.OL.Winter4": {
     "en": "3bc897bc",

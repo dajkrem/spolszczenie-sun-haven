@@ -193,7 +193,7 @@
   },
   "BananaJam.Description": {
     "en": "c1692b49",
-    "pl": "Słodki dżem z bananów i dużej ilości cukru, nasycony maną. Po zjedzeniu zwiększa umiejętność rolnictwa i odkrywania."
+    "pl": "Słodki dżem z bananów i dużej ilości cukru, nasycony maną. Po zjedzeniu zwiększa umiejętność rolnictwa i eksploracji."
   },
   "BananaPeelPie.Description": {
     "en": "822c70cd",
@@ -261,7 +261,7 @@
   },
   "BlueberrySmoothie.Description": {
     "en": "c50428b2",
-    "pl": "Niesamowity nowy napój ze zmiksowanych owoców i soku, przebój Wielkiego Miasta! Ten koktajl jest z borówek."
+    "pl": "Niesamowity nowy napój ze zmiksowanych owoców i soku, przebój Great City! Ten koktajl jest z borówek."
   },
   "BlueRoseCake.Description": {
     "en": "044272bf",
@@ -285,7 +285,7 @@
   },
   "BrineBerryJam.Description": {
     "en": "50bd31c7",
-    "pl": "Słony dżem z słonojagód i dużej ilości cukru, nasycony maną. Po zjedzeniu zwiększa umiejętność odkrywania."
+    "pl": "Słony dżem z słonojagód i dużej ilości cukru, nasycony maną. Po zjedzeniu zwiększa umiejętność eksploracji."
   },
   "BrineBerrySalad.Description": {
     "en": "47de6e1f",
@@ -305,7 +305,7 @@
   },
   "BrrnanaSmoothie.Description": {
     "en": "40e6aa09",
-    "pl": "Niesamowity nowy napój ze zmiksowanych owoców i soku, przebój Wielkiego Miasta! Ten koktajl jest z brr-nanów."
+    "pl": "Niesamowity nowy napój ze zmiksowanych owoców i soku, przebój Great City! Ten koktajl jest z brr-nanów."
   },
   "BubbleTea.Description": {
     "en": "c9cc13b0",
@@ -477,7 +477,7 @@
   },
   "CinnamonSpiceLatte.Description": {
     "en": "e0adb872",
-    "pl": "Nowy napój z Wielkiego Miasta. Szybko podbił wszystkie Cztery Regiony."
+    "pl": "Nowy napój z Great City. Szybko podbił wszystkie Cztery Regiony."
   },
   "CitrusSalad.Description": {
     "en": "ee67811c",
@@ -753,7 +753,7 @@
   },
   "FathomFruitJam.Description": {
     "en": "0e0a4074",
-    "pl": "Słony dżem z owoców głębin i dużej ilości cukru, nasycony maną. Po zjedzeniu zwiększa umiejętność wędkarstwa i odkrywania."
+    "pl": "Słony dżem z owoców głębin i dużej ilości cukru, nasycony maną. Po zjedzeniu zwiększa umiejętność wędkarstwa i eksploracji."
   },
   "FathomFruitLinguine.Description": {
     "en": "3459946e",
@@ -825,7 +825,7 @@
   },
   "FruitBlastSmoothie.Description": {
     "en": "80f8dbe3",
-    "pl": "Niesamowity nowy napój ze zmiksowanych owoców i soku, przebój Wielkiego Miasta! Ten koktajl smakuje wybuchowo... dosłownie!"
+    "pl": "Niesamowity nowy napój ze zmiksowanych owoców i soku, przebój Great City! Ten koktajl smakuje wybuchowo... dosłownie!"
   },
   "FruitCupcake.Description": {
     "en": "51b8df01",
@@ -937,7 +937,7 @@
   },
   "GoldenPomegranateJam.Description": {
     "en": "18fe657c",
-    "pl": "Złoty dżem z złotych granatów, nasycony maną. Po zjedzeniu zwiększa umiejętność odkrywania i rolnictwa."
+    "pl": "Złoty dżem z złotych granatów, nasycony maną. Po zjedzeniu zwiększa umiejętność eksploracji i rolnictwa."
   },
   "GoldenRaspberry.Description": {
     "en": "362f236e",
@@ -1085,15 +1085,15 @@
   },
   "IncredibleAttackPotion.Description": {
     "en": "b0ce6a16",
-    "pl": "Potężna mikstura z cukierkowych klejnotów z krainy Potworzyńców.\n\nIleż mocy jest w tym \"cukierku\"... Może jednak Potworzyńcy mają mi coś do zaoferowania. - Dynus"
+    "pl": "Potężna mikstura z cukierkowych klejnotów z krainy Potworzan.\n\nIleż mocy jest w tym \"cukierku\"... Może jednak Potworzanie mają mi coś do zaoferowania. - Dynus"
   },
   "IncredibleDefensePotion.Description": {
     "en": "9647b0e1",
-    "pl": "Potężna mikstura z cukierkowych klejnotów z krainy Potworzyńców.\n\nPotworzyńcy będą mieć dom w Withergate... a ja będę mieć ich daninę. - Dynus"
+    "pl": "Potężna mikstura z cukierkowych klejnotów z krainy Potworzan.\n\nPotworzanie będą mieć dom w Withergate... a ja będę mieć ich daninę. - Dynus"
   },
   "IncredibleSpellDamagePotion.Description": {
     "en": "261290d1",
-    "pl": "Potężna mikstura z cukierkowych klejnotów z krainy Potworzyńców.\n\nChcecie mojej łaski... a dajecie mi zwykłe cukierki? Potworzyńcy... są tacy głupi. - Dynus"
+    "pl": "Potężna mikstura z cukierkowych klejnotów z krainy Potworzan.\n\nChcecie mojej łaski... a dajecie mi zwykłe cukierki? Potworzanie... są tacy głupi. - Dynus"
   },
   "IndiglowTea.Description": {
     "en": "5c7b7aa5",
@@ -1169,7 +1169,7 @@
   },
   "LivingJellySalad.Description": {
     "en": "09eb967c",
-    "pl": "Popularne danie na piknikach i zjazdach rodzinnych Potworzyńców. Dzieci zwykle trzymają się od niego z daleka."
+    "pl": "Popularne danie na piknikach i zjazdach rodzinnych Potworzan. Dzieci zwykle trzymają się od niego z daleka."
   },
   "LobsterBisque.Description": {
     "en": "cc4d6389",
@@ -1253,7 +1253,7 @@
   },
   "MixedBerrySmoothie.Description": {
     "en": "b5d620b9",
-    "pl": "Niesamowity nowy napój ze zmiksowanych owoców i soku, przebój Wielkiego Miasta! Ten koktajl jest z owoców leśnych."
+    "pl": "Niesamowity nowy napój ze zmiksowanych owoców i soku, przebój Great City! Ten koktajl jest z owoców leśnych."
   },
   "Mochi.Description": {
     "en": "ac04b4a2",
@@ -1397,7 +1397,7 @@
   },
   "OrangeJam.Description": {
     "en": "da77b57f",
-    "pl": "Słodki dżem z pomarańczy i dużej ilości cukru, nasycony maną. Po zjedzeniu zwiększa umiejętność odkrywania."
+    "pl": "Słodki dżem z pomarańczy i dużej ilości cukru, nasycony maną. Po zjedzeniu zwiększa umiejętność eksploracji."
   },
   "OrangeJuice.Description": {
     "en": "6718e709",
@@ -1465,7 +1465,7 @@
   },
   "PineappleJam.Description": {
     "en": "0b12d7b4",
-    "pl": "Słodki cytrusowy dżem ze świeżo zmiażdżonych ananasów. Po zjedzeniu zwiększa umiejętność odkrywania."
+    "pl": "Słodki cytrusowy dżem ze świeżo zmiażdżonych ananasów. Po zjedzeniu zwiększa umiejętność eksploracji."
   },
   "PineappleJuice.Description": {
     "en": "5ece3c74",
@@ -1513,7 +1513,7 @@
   },
   "PricklepopPearJam.Description": {
     "en": "d9acaa58",
-    "pl": "Zaskakująco słodki dżem z dojrzałej kolczatkowej gruszki, nasycony maną. Po zjedzeniu zwiększa umiejętność odkrywania."
+    "pl": "Zaskakująco słodki dżem z dojrzałej kolczatkowej gruszki, nasycony maną. Po zjedzeniu zwiększa umiejętność eksploracji."
   },
   "PrickletotPearJam.Description": {
     "en": "e7347184",
@@ -1533,7 +1533,7 @@
   },
   "PurpleVelvetPancakes.Description": {
     "en": "8686a333",
-    "pl": "Wytworne aksamitne naleśniki, zupełnie jak z klubów kolacyjnych Wielkiego Miasta."
+    "pl": "Wytworne aksamitne naleśniki, zupełnie jak z klubów kolacyjnych Great City."
   },
   "RainbowRoll.Description": {
     "en": "8917f3b1",
@@ -1557,7 +1557,7 @@
   },
   "RaspberrySmoothie.Description": {
     "en": "443a07b1",
-    "pl": "Niesamowity nowy napój ze zmiksowanych owoców i soku, przebój Wielkiego Miasta! Ten koktajl jest z malin."
+    "pl": "Niesamowity nowy napój ze zmiksowanych owoców i soku, przebój Great City! Ten koktajl jest z malin."
   },
   "RaspberrySorbet.Description": {
     "en": "adf69ecb",
@@ -1681,7 +1681,7 @@
   },
   "ShimmerootJam.Description": {
     "en": "f6fe919f",
-    "pl": "Pikantny dżem z migokorzeni i kryształów ognia, nasycony maną. Po zjedzeniu zwiększa umiejętność odkrywania."
+    "pl": "Pikantny dżem z migokorzeni i kryształów ognia, nasycony maną. Po zjedzeniu zwiększa umiejętność eksploracji."
   },
   "ShimmerootTreat.Description": {
     "en": "c3612e2c",
@@ -1769,7 +1769,7 @@
   },
   "SombasusFortune4.Description": {
     "en": "eb1b4c4d",
-    "pl": "Gdzieś tam snaccoon czeka, aż go nakarmisz...\n\n...Twoje szczęśliwe liczby to 83, 21, 67..."
+    "pl": "Gdzieś tam przekąszop czeka, aż go nakarmisz...\n\n...Twoje szczęśliwe liczby to 83, 21, 67..."
   },
   "SombasusFortune5.Description": {
     "en": "1befa0fe",
@@ -1885,7 +1885,7 @@
   },
   "StrawberryBananaSmoothie.Description": {
     "en": "bc65ab0e",
-    "pl": "Niesamowity nowy napój ze zmiksowanych owoców i soku, przebój Wielkiego Miasta! Ten koktajl jest z truskawek i bananów."
+    "pl": "Niesamowity nowy napój ze zmiksowanych owoców i soku, przebój Great City! Ten koktajl jest z truskawek i bananów."
   },
   "StrawberryIceCream.Description": {
     "en": "29e05ca5",
@@ -1937,7 +1937,7 @@
   },
   "SugarPlumJam.Description": {
     "en": "07b86446",
-    "pl": "Supersłodki dżem z cukrowych śliwek i dużej ilości cukru, nasycony maną. Po zjedzeniu zwiększa umiejętność odkrywania."
+    "pl": "Supersłodki dżem z cukrowych śliwek i dużej ilości cukru, nasycony maną. Po zjedzeniu zwiększa umiejętność eksploracji."
   },
   "SugarPlumJuice.Description": {
     "en": "917719cf",

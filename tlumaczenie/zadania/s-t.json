@@ -17,11 +17,11 @@
   },
   "Quest.SayHello.BBDescription": {
     "en": "009d1815",
-    "pl": "Potrzebuję, żeby ktoś mi coś przyniósł. To do niczego takiego, nie ma się czym przejmować. Chodzi tylko o <color=#39CCFF>1 celnooką krewetkę</color>. Byle świeżą, jasne? I nie przejmujcie się, po co mi ona."
+    "pl": "Potrzebuję, żeby ktoś mi coś przyniósł. To do niczego takiego, nie ma się czym przejmować. Chodzi tylko o <color=#39CCFF>1 strzelną krewetkę</color>. Byle świeżą, jasne? I nie przejmujcie się, po co mi ona."
   },
   "Quest.SayHello.Description": {
     "en": "56c6aa10",
-    "pl": "Tony potrzebuje <color=#39CCFF>celnookiej krewetki</color>, podobno bez powodu. Przynieś Tony'emu <color=#39CCFF>1 celnooką krewetkę</color>, żeby mógł podobno nic z nią nie robić."
+    "pl": "Tony potrzebuje <color=#39CCFF>strzelnej krewetki</color>, podobno bez powodu. Przynieś Tony'emu <color=#39CCFF>1 strzelną krewetkę</color>, żeby mógł podobno nic z nią nie robić."
   },
   "Quest.SayHello.EndText": {
     "en": "79e43f15",
@@ -429,7 +429,7 @@
   },
   "Quest.SeekAdvice.EndText": {
     "en": "1ea73576",
-    "pl": "Witaj, XX. Czego ci potrzeba?[]... ... ...[]Claude? Elios?[]... ... ...[]Rozumiem. Mogę ci powiedzieć jedno, XX. Claude tak naprawdę nie pochodzi <i>stąd</i>, przeprowadził się do Sun Haven kilka lat temu. Pamiętam, że mówił, że przyjechał z \"miasta\", czyli z <i>Wielkiego Miasta</i>.[]To także twoje rodzinne strony, prawda? Claude mówił mi, że był tam dość sławny. Może jego nazwisko coś ci mówi?[]Tak czy inaczej, Claude to dobry człowiek. Skoro Elios uważa, że może pomóc, to może porozmawiaj z naszym doradcą, Junem? Ma znakomite podejście do ludzi. Na pewno doradzi, jak sprawić, żeby Claude trochę się otworzył."
+    "pl": "Witaj, XX. Czego ci potrzeba?[]... ... ...[]Claude? Elios?[]... ... ...[]Rozumiem. Mogę ci powiedzieć jedno, XX. Claude tak naprawdę nie pochodzi <i>stąd</i>, przeprowadził się do Sun Haven kilka lat temu. Pamiętam, że mówił, że przyjechał z \"miasta\", czyli z <i>Great City</i>.[]To także twoje rodzinne strony, prawda? Claude mówił mi, że był tam dość sławny. Może jego nazwisko coś ci mówi?[]Tak czy inaczej, Claude to dobry człowiek. Skoro Elios uważa, że może pomóc, to może porozmawiaj z naszym doradcą, Junem? Ma znakomite podejście do ludzi. Na pewno doradzi, jak sprawić, żeby Claude trochę się otworzył."
   },
   "Quest.SeekAdvice.FarewellText.00": {
     "en": "4487fff0",
@@ -437,7 +437,7 @@
   },
   "Quest.SeekAdvice.FarewellText.01": {
     "en": "60279614",
-    "pl": "Nikt w Wielkim Mieście nie wspominał mi o Claudzie..."
+    "pl": "Nikt w Great City nie wspominał mi o Claudzie..."
   },
   "Quest.SeekAdvice.Name": {
     "en": "ef02c5ae",
@@ -513,7 +513,7 @@
   },
   "Quest.ShangWantsSwordfish.EndText": {
     "en": "c1ee0e53",
-    "pl": "Czyżbym czuł miecznika? Cały dzień czekam na tę chwilę! Ryba pachnie tak świeżo i soczyście, miau! Yy! P-przepraszam. Chciałem powiedzieć, że wygląda doskonale, dziękuję. Ekhem.[]<i>Shang błyskawicznie porywa ci sashimi z rąk. Jest dość zmieszany, ale i tak zadowolony...</i>"
+    "pl": "Czyżbym czuł miecznika? Cały dzień czekam na tę chwilę! Ryba pachnie tak świeżo i soczyście, nya! Yy! P-przepraszam. Chciałem powiedzieć, że wygląda doskonale, dziękuję. Ekhem.[]<i>Shang błyskawicznie porywa ci sashimi z rąk. Jest dość zmieszany, ale i tak zadowolony...</i>"
   },
   "Quest.ShangWantsSwordfish.ItemRequirements": {
     "en": "e8bd92df",
@@ -753,7 +753,7 @@
   },
   "Quest.SneakyTonic.EndText": {
     "en": "50e56b0d",
-    "pl": "Nareszcie! Dzięki, XX. Teraz bez trudu przemknę obok tych nieznośnych iskrożuków. Proszę, to za pomoc."
+    "pl": "Nareszcie! Dzięki, XX. Teraz bez trudu przemknę obok tych nieznośnych iskrzyków. Proszę, to za pomoc."
   },
   "Quest.SneakyTonic.Name": {
     "en": "a8a0dcdb",
@@ -941,7 +941,7 @@
   },
   "Quest.SpotOfTea.BBDescription": {
     "en": "a0b3bb2c",
-    "pl": "Pancerant to idealny letni kwiat do parzenia herbaty. Nie musicie mi wierzyć, ale to najprawdziwsza prawda! Z chęcią zaparzyłabym herbatę z pancerantu, ale akurat skończyły mi się kwiaty. Czy ktoś mógłby przynieść mi <color=#39CCFF>1 pancerant</color>?"
+    "pl": "Zbrojnik to idealny letni kwiat do parzenia herbaty. Nie musicie mi wierzyć, ale to najprawdziwsza prawda! Z chęcią zaparzyłabym herbatę z zbrojnika, ale akurat skończyły mi się kwiaty. Czy ktoś mógłby przynieść mi <color=#39CCFF>1 zbrojnik</color>?"
   },
   "Quest.SpotOfTea.BBDescription.PS": {
     "en": "9bddebf7",
@@ -949,11 +949,11 @@
   },
   "Quest.SpotOfTea.Description": {
     "en": "ebeea9c2",
-    "pl": "Judith chce zaparzyć herbatę! Przynieś jej <color=#39CCFF>1 pancerant</color>."
+    "pl": "Judith chce zaparzyć herbatę! Przynieś jej <color=#39CCFF>1 zbrojnik</color>."
   },
   "Quest.SpotOfTea.EndText": {
     "en": "303622cb",
-    "pl": "Czy to ten pancerant, o który prosiłam? Wspaniale! Proszę, mały drobiazg za fatygę."
+    "pl": "Czy to ten zbrojnik, o który prosiłam? Wspaniale! Proszę, mały drobiazg za fatygę."
   },
   "Quest.SpotOfTea.Name": {
     "en": "70546a81",
@@ -961,7 +961,7 @@
   },
   "Quest.SpotOfTea.OverrideTurnInText": {
     "en": "6949233e",
-    "pl": "Przynieś Judith 1 pancerant"
+    "pl": "Przynieś Judith 1 zbrojnik"
   },
   "Quest.SpringCleaning.BBDescription": {
     "en": "ae3a1738",
@@ -1005,7 +1005,7 @@
   },
   "Quest.SprucingSeason.BBDescription": {
     "en": "84a33d55",
-    "pl": "Cześć wszystkiiiim!! Chcę tylko ociupinkę odświeżyć swój dom. Czy ktoś mógłby przynieść mi nowy <color=#39CCFF>drewniany stół</color>? Będę was za to kochać do końca życia! Wiecie, gdzie mnie znaleźć, miau!"
+    "pl": "Cześć wszystkiiiim!! Chcę tylko ociupinkę odświeżyć swój dom. Czy ktoś mógłby przynieść mi nowy <color=#39CCFF>drewniany stół</color>? Będę was za to kochać do końca życia! Wiecie, gdzie mnie znaleźć, nya!"
   },
   "Quest.SprucingSeason.Description": {
     "en": "e968895a",

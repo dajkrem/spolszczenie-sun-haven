@@ -213,7 +213,7 @@
   },
   "EngineerSet.Description": {
     "en": "8faead11",
-    "pl": "Inżynierowie ze Wschodniego Regionu może nie mają wymyślnej techniki z Wielkiego Miasta na zachodzie, ale to dzięki nim pociągi w Czterech Regionach jeżdżą na czas."
+    "pl": "Inżynierowie ze Wschodniego Regionu może nie mają wymyślnej techniki z Great City na zachodzie, ale to dzięki nim pociągi w Czterech Regionach jeżdżą na czas."
   },
   "LynnWig.Description": {
     "en": "c8b88b04",
@@ -237,7 +237,7 @@
   },
   "AngelicFloralWig.Description": {
     "en": "11125429",
-    "pl": "Fryzura spięta koralikami z białego obsydianu z dalekiej Wieczności."
+    "pl": "Fryzura spięta koralikami z białego obsydianu z dalekiego Bezkresu."
   },
   "WideSpreadWings.Description": {
     "en": "71a83fbb",
@@ -253,7 +253,7 @@
   },
   "ClassyAngelicWig.Description": {
     "en": "c7675b74",
-    "pl": "Najbardziej szykowne Anioły z Niebios często wplatają we fryzurę skrzydła. No przecież to wygląda super!"
+    "pl": "Najbardziej szykowne Anioły z Niebiańskiej Krainy często wplatają we fryzurę skrzydła. No przecież to wygląda super!"
   },
   "ClassyAngelicDress.Description": {
     "en": "a65a2ef9",
@@ -261,11 +261,11 @@
   },
   "ClassyAngelicShoes.Description": {
     "en": "10ce2966",
-    "pl": "Wyrzeźbione z najlepszego białego obsydianu po tej stronie Niebios (no, szczerze mówiąc, po każdej ich stronie)."
+    "pl": "Wyrzeźbione z najlepszego białego obsydianu po tej stronie Niebiańskiej Krainy (no, szczerze mówiąc, po każdej jej stronie)."
   },
   "ShootingStarWig.Description": {
     "en": "484aff8b",
-    "pl": "Migocząca gwiazda, którą złapano, gdy spadała przez Wieczność, i posadzono na tej uroczej fryzurce."
+    "pl": "Migocząca gwiazda, którą złapano, gdy spadała przez Bezkres, i posadzono na tej uroczej fryzurce."
   },
   "ShootingStarSet.Description": {
     "en": "ed61fd6d",
@@ -277,7 +277,7 @@
   },
   "SettingSunWig.Description": {
     "en": "e9655c68",
-    "pl": "Aureola w stylu \"zachodzące słońce\", bardzo popularna wśród zbuntowanych nastolatków w Niebiosach."
+    "pl": "Aureola w stylu \"zachodzące słońce\", bardzo popularna wśród zbuntowanych nastolatków w Niebiańskiej Krainie."
   },
   "SettingSunDress.Description": {
     "en": "1e33f8c5",
@@ -293,7 +293,7 @@
   },
   "RisingSunWig.Description": {
     "en": "9107487b",
-    "pl": "Aureola w stylu \"wschodzące słońce\", klasyczny wybór porządnych obywateli Niebios."
+    "pl": "Aureola w stylu \"wschodzące słońce\", klasyczny wybór porządnych obywateli Niebiańskiej Krainy."
   },
   "RisingSunDress.Description": {
     "en": "a0cac09d",
@@ -309,7 +309,7 @@
   },
   "TraditionalAngelicGown.Description": {
     "en": "e3fa4435",
-    "pl": "Zwiewna suknia, często noszona na wytwornych wieczorach w Niebiosach."
+    "pl": "Zwiewna suknia, często noszona na wytwornych wieczorach w Niebiańskiej Krainie."
   },
   "SimpleSunWig.Description": {
     "en": "a9df4b97",
@@ -333,7 +333,7 @@
   },
   "AngelicPants.Description": {
     "en": "d2252e32",
-    "pl": "Spodnie bez wątpienia godne Niebios."
+    "pl": "Spodnie bez wątpienia godne Niebiańskiej Krainy."
   },
   "BasicClassyWig.Description": {
     "en": "0106284b",
@@ -353,7 +353,7 @@
   },
   "MessyShortWig.Description": {
     "en": "21b62eb8",
-    "pl": "Jak widać, nawet w Niebiosach wstaje się z potarganymi włosami."
+    "pl": "Jak widać, nawet w Niebiańskiej Krainie wstaje się z potarganymi włosami."
   },
   "DraggingWings.Description": {
     "en": "b237503a",
@@ -361,11 +361,11 @@
   },
   "AngelicHanbok.Description": {
     "en": "8465bb84",
-    "pl": "Szata w stylu hanboku, dostosowana do mody w Niebiosach."
+    "pl": "Szata w stylu hanboku, dostosowana do mody w Niebiańskiej Krainie."
   },
   "AngelicHanbokPants.Description": {
     "en": "be07de11",
-    "pl": "Spodnie do szaty w stylu hanboku, dostosowane do mody w Niebiosach."
+    "pl": "Spodnie do szaty w stylu hanboku, dostosowane do mody w Niebiańskiej Krainie."
   },
   "AgedAngelWig.Description": {
     "en": "b57897a2",
@@ -381,7 +381,7 @@
   },
   "ElegantBowlCut.Description": {
     "en": "7390f8eb",
-    "pl": "Taa... Przykro nam, ale nawet w Niebiosach fryzura od garnka nie wygląda dobrze."
+    "pl": "Taa... Przykro nam, ale nawet w Niebiańskiej Krainie fryzura od garnka nie wygląda dobrze."
   },
   "ElegantFlowySet.Description": {
     "en": "869fa0a0",
@@ -913,19 +913,19 @@
   },
   "SunRisingHalo.Description": {
     "en": "787ee48b",
-    "pl": "Prosta aureola z Niebios, stworzona ze schwytanego blasku wschodzącego słońca."
+    "pl": "Prosta aureola z Niebiańskiej Krainy, stworzona ze schwytanego blasku wschodzącego słońca."
   },
   "SimpleSunHalo.Description": {
     "en": "aa62dd34",
-    "pl": "Prosta aureola z Niebios, stworzona ze schwytanego blasku płonącego słońca."
+    "pl": "Prosta aureola z Niebiańskiej Krainy, stworzona ze schwytanego blasku płonącego słońca."
   },
   "SunSettingHalo.Description": {
     "en": "b4d44d3a",
-    "pl": "Prosta aureola z Niebios, stworzona ze schwytanego blasku zachodzącego słońca."
+    "pl": "Prosta aureola z Niebiańskiej Krainy, stworzona ze schwytanego blasku zachodzącego słońca."
   },
   "ShootingStarHalo.Description": {
     "en": "b18ec111",
-    "pl": "Prosta aureola z Niebios, stworzona ze schwytanego blasku spadającej gwiazdy."
+    "pl": "Prosta aureola z Niebiańskiej Krainy, stworzona ze schwytanego blasku spadającej gwiazdy."
   },
   "ElegantHalo.Description": {
     "en": "9aa57057",
@@ -1069,11 +1069,11 @@
   },
   "ManaSiphoner.Description": {
     "en": "33759013",
-    "pl": "Zasilany węglem albo runami ognia zaklęty kwiat wysysa z ziemi energię many i skrapla ją w kule many."
+    "pl": "Zasilany węglem albo runami ognia zaklęty kwiat wysysa z ziemi energię many i skrapla ją w orby many."
   },
   "MonsterAnvil.Description": {
     "en": "cb44814c",
-    "pl": "Niezbędne, by przekuwać metale z Withergate na przydatne rzeczy.\n\nPotworzyńcy mogą wydawać się brutalni i nieokrzesani, ale mają własne zaawansowane techniki rzemieślnicze."
+    "pl": "Niezbędne, by przekuwać metale z Withergate na przydatne rzeczy.\n\nPotworzanie mogą wydawać się brutalni i nieokrzesani, ale mają własne zaawansowane techniki rzemieślnicze."
   },
   "MonsterComposter.Description": {
     "en": "bc202372",
@@ -1089,7 +1089,7 @@
   },
   "MonsterFurnitureTable.Description": {
     "en": "44640c4e",
-    "pl": "Stół meblarski ze specjalistycznymi narzędziami do wyrobu mebli w stylu Demonów i Potworzyńców z Withergate."
+    "pl": "Stół meblarski ze specjalistycznymi narzędziami do wyrobu mebli w stylu Demonów i Potworzan z Withergate."
   },
   "MonsterJuicer.Description": {
     "en": "16865de4",
@@ -1105,7 +1105,7 @@
   },
   "MonsterSushiTable.Description": {
     "en": "57d2e671",
-    "pl": "Potworny stół ze wszystkimi specjalnymi narzędziami do sushi.\n\n\"Potworzyńcy KOCHAJĄ sushi... ale gdzie się u licha nauczyli je robić?!\" - Phoebe"
+    "pl": "Potworny stół ze wszystkimi specjalnymi narzędziami do sushi.\n\n\"Potworzanie KOCHAJĄ sushi... ale gdzie się u licha nauczyli je robić?!\" - Phoebe"
   },
   "NurseryCraftingTable.Description": {
     "en": "327f427e",
@@ -1117,7 +1117,7 @@
   },
   "RecyclingMachine.Description": {
     "en": "7bc8b0d7",
-    "pl": "Nawet Potworzyńcy dbają o recykling! Ta maszyna przerabia dary natury z Withergate na przydatne materiały."
+    "pl": "Nawet Potworzanie dbają o recykling! Ta maszyna przerabia surowce naturalne z Withergate na przydatne materiały."
   },
   "SeltzerKeg.Description": {
     "en": "9058f0b6",
@@ -1417,7 +1417,7 @@
   },
   "SnappyPlant.Description": {
     "en": "6b02791b",
-    "pl": "Kłapie i gryzie wszystko, co się do niej zbliży. Dla wielu w Withergate to ulubiona roślina doniczkowa."
+    "pl": "Kłapie i gryzie wszystko, co się do niego zbliży. Dla wielu w Withergate to ulubiona roślina doniczkowa."
   },
   "SnowBallCrop.Description": {
     "en": "083c77af",
@@ -1501,7 +1501,7 @@
   },
   "BagOfDoubloons.Description": {
     "en": "b91f2bb8",
-    "pl": "Sakiewka z 10 dublonami. Dostaniesz ją w kantorze w Głębinach Brinestone za złoto, kule many lub bilety."
+    "pl": "Sakiewka z 10 dublonami. Dostaniesz ją w kantorze w Głębinach Brinestone za złoto, orby many lub bilety."
   },
   "BlackBottleCap.Description": {
     "en": "96152e89",

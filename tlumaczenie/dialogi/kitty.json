@@ -1,11 +1,11 @@
 {
   "RNPC.Kitty.AcceptProposal": {
     "en": "a54d214c",
-    "pl": "OCH... o rety, rety! XX, wezmę z tobą ślub! Kitty weźmie ślub z XX, miau, miau![]Nie martw się, Kitty przygotuje ceremonię. Po prostu przyjdź do ołtarza jutro o 16:00! Nie mogę się doczekać!"
+    "pl": "OCH... o rety, rety! XX, wezmę z tobą ślub! Kitty weźmie ślub z XX, nya, nya![]Nie martw się, Kitty przygotuje ceremonię. Po prostu przyjdź do ołtarza jutro o 16:00! Nie mogę się doczekać!"
   },
   "RNPC.Kitty.Cycle00.D": {
     "en": "81559d11",
-    "pl": "Heeej! Jestem Kitty! To ty od niedawna masz tu farmę, prawda? Miau, miau!"
+    "pl": "Heeej! Jestem Kitty! To ty od niedawna masz tu farmę, prawda? Nya, nya!"
   },
   "RNPC.Kitty.Cycle00.O1": {
     "en": "196a9c12",
@@ -13,15 +13,15 @@
   },
   "RNPC.Kitty.Cycle00.R1": {
     "en": "1fbc2ed0",
-    "pl": "XX, XX! Tak się cieszę, że się poznajemy, miau."
+    "pl": "XX, XX! Tak się cieszę, że się poznajemy, nya."
   },
   "RNPC.Kitty.Cycle01.D": {
     "en": "8975f73a",
-    "pl": "Witaj znowu, miau![]Co słychać??"
+    "pl": "Witaj znowu, nya![]Co słychać??"
   },
   "RNPC.Kitty.Cycle01.O1": {
     "en": "7465d98d",
-    "pl": "Czy to było \"miau\"?"
+    "pl": "Czy to było \"nya\"?"
   },
   "RNPC.Kitty.Cycle01.O1a": {
     "en": "f708d329",
@@ -45,11 +45,11 @@
   },
   "RNPC.Kitty.Cycle01.R1": {
     "en": "3fc416ae",
-    "pl": "Miau, zgadza się! Nie znasz żadnego kota takiego jak ja? Tylko nie mów, że jestem pierwsza, miau? O rety, to co myślisz o moich uszach??"
+    "pl": "Nya, zgadza się! Nie znasz żadnego kota takiego jak ja? Tylko nie mów, że jestem pierwsza, nya? O rety, to co myślisz o moich uszach??"
   },
   "RNPC.Kitty.Cycle01.R1ab": {
     "en": "11b84857",
-    "pl": "Miau?! Naprawdę?! Tylko nie gap się za długo, okejka?"
+    "pl": "Nya?! Naprawdę?! Tylko nie gap się za długo, okejka?"
   },
   "RNPC.Kitty.Cycle01.R2": {
     "en": "e452fd4b",
@@ -57,7 +57,7 @@
   },
   "RNPC.Kitty.Cycle01.R2a": {
     "en": "f1b4b5f9",
-    "pl": "Nie sama, miau! Pomaga mi Nim. I nie tylko to, bo opiekuję się wszystkimi zwierzętami w Sun Haven! Sprzedaję nawet zwierzęta, które przydadzą ci się na farmie."
+    "pl": "Nie sama, nya! Pomaga mi Nim. I nie tylko to, bo opiekuję się wszystkimi zwierzętami w Sun Haven! Sprzedaję nawet zwierzęta, które przydadzą ci się na farmie."
   },
   "RNPC.Kitty.Cycle01.R2b": {
     "en": "dad2f8f7",
@@ -65,7 +65,7 @@
   },
   "RNPC.Kitty.Cycle02.D": {
     "en": "d2e73e90",
-    "pl": "Heeej, XX. Cieszysz się już z przeprowadzki do Sun Haven, miau?"
+    "pl": "Heeej, XX. Cieszysz się już z przeprowadzki do Sun Haven, nya?"
   },
   "RNPC.Kitty.Cycle02.O1": {
     "en": "53d4d18e",
@@ -97,7 +97,7 @@
   },
   "RNPC.Kitty.Cycle02.R1a": {
     "en": "eec31318",
-    "pl": "Mooooże Wielkie Miasto, miau. Ale jeszcze nigdy nie widziałam Wielkiego Miasta. To by była dopiero przygoda Kitty!"
+    "pl": "Mooooże Great City, nya. Ale jeszcze nigdy nie widziałam Great City. To by była dopiero przygoda Kitty!"
   },
   "RNPC.Kitty.Cycle02.R1b": {
     "en": "b777e2e9",
@@ -105,7 +105,7 @@
   },
   "RNPC.Kitty.Cycle02.R2": {
     "en": "bb68191f",
-    "pl": "Lubię wszystkie ptaszki, które zatrzymują się przy poidełku przed domem Catherine. Ale ona prosi, żebym zostawiła je w spokoju, miau. Po prostu nie mogę się powstrzymać, żeby nie machnąć na nie łapką, hihi."
+    "pl": "Lubię wszystkie ptaszki, które zatrzymują się przy poidełku przed domem Catherine. Ale ona prosi, żebym zostawiła je w spokoju, nyan. Po prostu nie mogę się powstrzymać, żeby nie machnąć na nie łapką, hihi."
   },
   "RNPC.Kitty.Cycle02.R2a": {
     "en": "49d12bfb",
@@ -113,7 +113,7 @@
   },
   "RNPC.Kitty.Cycle02.R2b": {
     "en": "41840e8c",
-    "pl": "O tak, miau! Ale nie martw się, nie robię tym słodziakom krzywdy!"
+    "pl": "O tak, nya! Ale nie martw się, nie robię tym słodziakom krzywdy!"
   },
   "RNPC.Kitty.Cycle03.D": {
     "en": "9557ee58",
@@ -145,7 +145,7 @@
   },
   "RNPC.Kitty.Cycle03.R1": {
     "en": "1d3e39de",
-    "pl": "Mówisz o Withergate, miau? Miasto potworów brzmi źle! Ale może to miłe potwory? Najstraszniejsze jest chyba to, że nie wiadomo!"
+    "pl": "Mówisz o Withergate, nya? Miasto potworów brzmi źle! Ale może to miłe potwory? Najstraszniejsze jest chyba to, że nie wiadomo!"
   },
   "RNPC.Kitty.Cycle03.R1a": {
     "en": "56cd54f5",
@@ -153,15 +153,15 @@
   },
   "RNPC.Kitty.Cycle03.R1b": {
     "en": "6b8e39e7",
-    "pl": "Miau!! Dziękuję, XX! Tyle w tobie odwagi!"
+    "pl": "Nya!! Dziękuję, XX! Tyle w tobie odwagi!"
   },
   "RNPC.Kitty.Cycle03.R2": {
     "en": "e33744a4",
-    "pl": "Zawsze fajnie mi się zwiedzało Sun Haven, miau. Wiesz, jest tu mnóstwo drzew do wspinaczki. W sam raz dla dorastającej kotki, miau, miau![]Raz utknęłam i musiał mnie ratować Nathaniel, hihi!"
+    "pl": "Zawsze fajnie mi się zwiedzało Sun Haven, nya. Wiesz, jest tu mnóstwo drzew do wspinaczki. W sam raz dla dorastającej kotki, nya, nya![]Raz utknęłam i musiał mnie ratować Nathaniel, hihi!"
   },
   "RNPC.Kitty.Cycle03.R2a": {
     "en": "2c7e4e0a",
-    "pl": "Ach!! Jak miło, miau! Dzięki tobie Sun Haven też jest jeszcze lepsze niż dawniej."
+    "pl": "Ach!! Jak miło, nya! Dzięki tobie Sun Haven też jest jeszcze lepsze niż dawniej."
   },
   "RNPC.Kitty.Cycle03.R2b": {
     "en": "05bd227f",
@@ -169,7 +169,7 @@
   },
   "RNPC.Kitty.Cycle04.D": {
     "en": "d4dc841e",
-    "pl": "Cześć, XX! Trochę się nudzę. Masz jakieś pomysły, miau?"
+    "pl": "Cześć, XX! Trochę się nudzę. Masz jakieś pomysły, nya?"
   },
   "RNPC.Kitty.Cycle04.O1a": {
     "en": "321aa0d6",
@@ -197,7 +197,7 @@
   },
   "RNPC.Kitty.Cycle04.R1a": {
     "en": "c26f2d05",
-    "pl": "Koty są bardzo zręczne. A zresztą nie znasz jeszcze rzeczy, które robię, miau."
+    "pl": "Koty są bardzo zręczne. A zresztą nie znasz jeszcze rzeczy, które robię, nyan."
   },
   "RNPC.Kitty.Cycle04.R1b": {
     "en": "0d34d7e5",
@@ -209,7 +209,7 @@
   },
   "RNPC.Kitty.Cycle04.R2a": {
     "en": "dce505de",
-    "pl": "Szybka, bez dwóch zdań. Lubię szybki rytm, miau! Wtedy łapki same przytupują!"
+    "pl": "Szybka, bez dwóch zdań. Lubię szybki rytm, nya! Wtedy łapki same przytupują!"
   },
   "RNPC.Kitty.Cycle04.R2b": {
     "en": "9025d593",
@@ -249,23 +249,23 @@
   },
   "RNPC.Kitty.Cycle05.R1a": {
     "en": "8992c757",
-    "pl": "Masz rację, całkiem dobrze się już wspinam, miau! Jak miło mieć obok kogoś tak pogodnego, kto mi kibicuje. Dzięki, XX!"
+    "pl": "Masz rację, całkiem dobrze się już wspinam, nya! Jak miło mieć obok kogoś tak pogodnego, kto mi kibicuje. Dzięki, XX!"
   },
   "RNPC.Kitty.Cycle05.R1b": {
     "en": "7adf43cb",
-    "pl": "Masz rację, miau! Rety, jaka mądra rada, XX!"
+    "pl": "Masz rację, nya! Rety, jaka mądra rada, XX!"
   },
   "RNPC.Kitty.Cycle05.R2": {
     "en": "031ac73e",
-    "pl": "Magicznymi ziołami, miau? Nie przepadam za miksturami Catherine. Smakują tak... fuj! Paskudnie."
+    "pl": "Magicznymi ziołami, nya? Nie przepadam za miksturami Catherine. Smakują tak... fuj! Paskudnie."
   },
   "RNPC.Kitty.Cycle05.R2a": {
     "en": "b847389e",
-    "pl": "Uch, to już wolę koszmary, miau..."
+    "pl": "Uch, to już wolę koszmary, nyan..."
   },
   "RNPC.Kitty.Cycle05.R2b": {
     "en": "6a074114",
-    "pl": "O! Albo ryba! Chyba pójdę ją poprosić, żeby spróbowała, miau. Dobry pomysł, XX!"
+    "pl": "O! Albo ryba! Chyba pójdę ją poprosić, żeby spróbowała, nya. Dobry pomysł, XX!"
   },
   "RNPC.Kitty.Cycle06.D": {
     "en": "1de4b94b",
@@ -285,7 +285,7 @@
   },
   "RNPC.Kitty.Cycle06.R1ab": {
     "en": "11b8c8ea",
-    "pl": "Zrobiłam ją własnoręcznie! To zabawka, żeby nigdy ci się nie nudziło, miau. Moja ulubiona, i jest dla ciebie, bo uwieeelbiam się z tobą przyjaźnić! No, bierz, bierz!"
+    "pl": "Zrobiłam ją własnoręcznie! To zabawka, żeby nigdy ci się nie nudziło, nya. Moja ulubiona, i jest dla ciebie, bo uwieeelbiam się z tobą przyjaźnić! No, bierz, bierz!"
   },
   "RNPC.Kitty.Cycle07.D": {
     "en": "3dd76cc8",
@@ -305,11 +305,11 @@
   },
   "RNPC.Kitty.Cycle07.R1a": {
     "en": "ee4aa8da",
-    "pl": "Miau, taaak się cieszę, że ci się podoba! Spotkajmy się jutro o 10:00 przed moim domem, dobraaa?"
+    "pl": "Nya, taaak się cieszę, że ci się podoba! Spotkajmy się jutro o 10:00 przed moim domem, dobraaa?"
   },
   "RNPC.Kitty.Cycle07.R1b": {
     "en": "d667b520",
-    "pl": "Nie, nie? Miau... Rozumiem. Jeśli zmienisz zdanie, możemy się spotkać jutro o 10:00 przed moim domem, dobraaa?"
+    "pl": "Nie, nie? Nyan... Rozumiem. Jeśli zmienisz zdanie, możemy się spotkać jutro o 10:00 przed moim domem, dobraaa?"
   },
   "RNPC.Kitty.Cycle08.D": {
     "en": "35c70dd0",
@@ -329,11 +329,11 @@
   },
   "RNPC.Kitty.Cycle08.R1": {
     "en": "11cac3fb",
-    "pl": "Ja z tobą też, XX! Powinniśmy się gdzieś razem wybrać, miau! Tak jakby na randkę!"
+    "pl": "Ja z tobą też, XX! Powinniśmy się gdzieś razem wybrać, nya! Tak jakby na randkę!"
   },
   "RNPC.Kitty.Cycle08.R1a": {
     "en": "93649fec",
-    "pl": "ACH! Tak, z przyjemnością! Och, ale fajnie, miau. Przyjdź do mnie jutro o 17:00!"
+    "pl": "ACH! Tak, z przyjemnością! Och, ale fajnie, nya. Przyjdź do mnie jutro o 17:00!"
   },
   "RNPC.Kitty.Cycle08.R1b": {
     "en": "1d98df35",
@@ -341,7 +341,7 @@
   },
   "RNPC.Kitty.Cycle09.D": {
     "en": "9ff5baca",
-    "pl": "Kitty uważa, że XX wygląda dziś szczególnie dobrze, miau!"
+    "pl": "Kitty uważa, że XX wygląda dziś szczególnie dobrze, nya!"
   },
   "RNPC.Kitty.Cycle09.O1": {
     "en": "da0d801a",
@@ -369,7 +369,7 @@
   },
   "RNPC.Kitty.Cycle09.R1": {
     "en": "4fdd3be5",
-    "pl": "Już to kiedyś słyszałam, miau! Myślę, że to komplement. Podoba ci się to?"
+    "pl": "Już to kiedyś słyszałam, nya! Myślę, że to komplement. Podoba ci się to?"
   },
   "RNPC.Kitty.Cycle09.R1a": {
     "en": "ceadc3d8",
@@ -381,11 +381,11 @@
   },
   "RNPC.Kitty.Cycle09.R2": {
     "en": "d9d267a2",
-    "pl": "Wczoraj cały dzień czatowałam w okolicach twojej farmy, miaau. Chciałam jej dla ciebie pilnować, skoro jesteśmy teraz parą! Może to dziwne... Ups, hihi. Ale farma jest bezpieczna, miau!"
+    "pl": "Wczoraj cały dzień czatowałam w okolicach twojej farmy, miaau. Chciałam jej dla ciebie pilnować, skoro jesteśmy teraz parą! Może to dziwne... Ups, hihi. Ale farma jest bezpieczna, nya!"
   },
   "RNPC.Kitty.Cycle09.R2a": {
     "en": "110db763",
-    "pl": "Miau! Bardzo, bardzo proszę! Muszę chronić ciebie i twoją ziemię, miau.[]A poza tym to fajne! Mogę przeganiać nieznośne wiewiórki i króliki, hihi."
+    "pl": "Nya! Bardzo, bardzo proszę! Muszę chronić ciebie i twoją ziemię, nya.[]A poza tym to fajne! Mogę przeganiać nieznośne wiewiórki i króliki, hihi."
   },
   "RNPC.Kitty.Cycle09.R2b": {
     "en": "87ab9ecc",
@@ -425,11 +425,11 @@
   },
   "RNPC.Kitty.Cycle10.R1a": {
     "en": "62f7bc1b",
-    "pl": "O nie... Nie wiem, czy umiałabym wyjechać, XX. Jeśli stąd wyjedziesz, mogę z tobą nie pojechać, miau!"
+    "pl": "O nie... Nie wiem, czy umiałabym wyjechać, XX. Jeśli stąd wyjedziesz, mogę z tobą nie pojechać, nyan!"
   },
   "RNPC.Kitty.Cycle10.R1b": {
     "en": "0b9562a6",
-    "pl": "Ach! XX, jak miło o tym pomyśleć, miau. Będzie mi tu o wiele fajniej, skoro mam z kim dzielić to miasteczko!"
+    "pl": "Ach! XX, jak miło o tym pomyśleć, nya. Będzie mi tu o wiele fajniej, skoro mam z kim dzielić to miasteczko!"
   },
   "RNPC.Kitty.Cycle10.R2": {
     "en": "e6f979b0",
@@ -437,7 +437,7 @@
   },
   "RNPC.Kitty.Cycle10.R2a": {
     "en": "5d96c24d",
-    "pl": "Ile w tobie odwagi!! Zróbmy to kiedyś, miau. A na razie możemy po prostu gonić motyle po trawie, tak, tak!"
+    "pl": "Ile w tobie odwagi!! Zróbmy to kiedyś, nya. A na razie możemy po prostu gonić motyle po trawie, tak, tak!"
   },
   "RNPC.Kitty.Cycle10.R2b": {
     "en": "675c5e50",
@@ -445,7 +445,7 @@
   },
   "RNPC.Kitty.Cycle11.D": {
     "en": "6c581f10",
-    "pl": "Mam dziś dużo wolnego czasu, miau! Zostań i pogadaj z Kitty, dobra?"
+    "pl": "Mam dziś dużo wolnego czasu, nya! Zostań i pogadaj z Kitty, dobra?"
   },
   "RNPC.Kitty.Cycle11.O1": {
     "en": "aee2a2d1",
@@ -473,7 +473,7 @@
   },
   "RNPC.Kitty.Cycle11.R1": {
     "en": "b1c74e46",
-    "pl": "<i>Idealmiauny</i>, mówisz? Spędziłabym go tak jak wtedy, gdy byłam kociakiem, miau, miau: biegałabym z przyjaciółmi, wspinałabym się na drzewa i goniłabym wiewiórki!"
+    "pl": "<i>Idealmiauny</i>, mówisz? Spędziłabym go tak jak wtedy, gdy byłam kociakiem, nya, nya: biegałabym z przyjaciółmi, wspinałabym się na drzewa i goniłabym wiewiórki!"
   },
   "RNPC.Kitty.Cycle11.R1a": {
     "en": "06dda644",
@@ -485,11 +485,11 @@
   },
   "RNPC.Kitty.Cycle11.R2": {
     "en": "7db8ebb4",
-    "pl": "Lynn jest naprawdę najlepsza, miau! Pozwala mi gadać bez końca i jeszcze dłużej. Nie znam nikogo innego, kto robi to dla Kitty."
+    "pl": "Lynn jest naprawdę najlepsza, nya! Pozwala mi gadać bez końca i jeszcze dłużej. Nie znam nikogo innego, kto robi to dla Kitty."
   },
   "RNPC.Kitty.Cycle11.R2a": {
     "en": "ab0d4875",
-    "pl": "Tak! Nawet mi nie przerywa, kiedy gadam o czymś bez końca. Naprawdę, naprawdę dobrze słucha, miau!"
+    "pl": "Tak! Nawet mi nie przerywa, kiedy gadam o czymś bez końca. Naprawdę, naprawdę dobrze słucha, nya!"
   },
   "RNPC.Kitty.Cycle11.R2b": {
     "en": "6f8930e2",
@@ -521,19 +521,19 @@
   },
   "RNPC.Kitty.Cycle12.R1": {
     "en": "2aecf92e",
-    "pl": "Jestem bardzo, bardzo dumna ze swojej sukienki. Uszyłam ją tak, żeby pasowała do moich uszu i ogona. Widać, miau??"
+    "pl": "Jestem bardzo, bardzo dumna ze swojej sukienki. Uszyłam ją tak, żeby pasowała do moich uszu i ogona. Widać, nya??"
   },
   "RNPC.Kitty.Cycle12.R1a": {
     "en": "4e79b1e2",
-    "pl": "Hę? To wszystko, XX? Wcale ci się nie podoba, miau..."
+    "pl": "Hę? To wszystko, XX? Wcale ci się nie podoba, nyan..."
   },
   "RNPC.Kitty.Cycle12.R1b": {
     "en": "50394538",
-    "pl": "Ach, nie, nie mów tak, jestem tylko przeciętna! Jesteś dla mnie zbyt, zbyt dobrą osobą, XX. Dziękuję, że dzięki tobie Kitty zawsze jest szczęśliwa, miau!"
+    "pl": "Ach, nie, nie mów tak, jestem tylko przeciętna! Jesteś dla mnie zbyt, zbyt dobrą osobą, XX. Dziękuję, że dzięki tobie Kitty zawsze jest szczęśliwa, nya!"
   },
   "RNPC.Kitty.Cycle12.R2": {
     "en": "429ff29e",
-    "pl": "No, od naszej ostatniej rozmowy potajemnie ćwiczę, żeby wrócić do takiej formy jak wtedy, gdy występowałam w wesołym miasteczku. Ale nikomu nie mów, miau! To zostaje między nami, dobra??"
+    "pl": "No, od naszej ostatniej rozmowy potajemnie ćwiczę, żeby wrócić do takiej formy jak wtedy, gdy występowałam w wesołym miasteczku. Ale nikomu nie mów, nya! To zostaje między nami, dobra??"
   },
   "RNPC.Kitty.Cycle12.R2a": {
     "en": "08b10f67",
@@ -577,7 +577,7 @@
   },
   "RNPC.Kitty.Cycle13.R1ab": {
     "en": "705c7ec0",
-    "pl": "Oj, oczywiście! A niby kim mają być? Należą do moich najlepszych przyjaciół, miau!"
+    "pl": "Oj, oczywiście! A niby kim mają być? Należą do moich najlepszych przyjaciół, nya!"
   },
   "RNPC.Kitty.Cycle13.R2": {
     "en": "72662392",
@@ -621,7 +621,7 @@
   },
   "RNPC.Kitty.Cycle14.R1": {
     "en": "3f5cfc25",
-    "pl": "Po prostu rozejrzyj się, XX, cały świat jest szczęśliwy, miau! Popatrz tylko na słońce i kwiaty. Są takie jasne i radosne, że po prostu je naśladuję!"
+    "pl": "Po prostu rozejrzyj się, XX, cały świat jest szczęśliwy, nya! Popatrz tylko na słońce i kwiaty. Są takie jasne i radosne, że po prostu je naśladuję!"
   },
   "RNPC.Kitty.Cycle14.R1a": {
     "en": "41ebceaa",
@@ -629,7 +629,7 @@
   },
   "RNPC.Kitty.Cycle14.R1b": {
     "en": "a13aea93",
-    "pl": "Hihi, XX! Nie wierzę, że nigdy na to nie wpadłam. Prawdziwy ze mnie papugokot. Ale śmieszne, miau, miau!"
+    "pl": "Hihi, XX! Nie wierzę, że nigdy na to nie wpadłam. Prawdziwy ze mnie papugokot. Ale śmieszne, nya, nya!"
   },
   "RNPC.Kitty.Cycle14.R2": {
     "en": "9a7ad625",
@@ -669,7 +669,7 @@
   },
   "RNPC.Kitty.Cycle15.R1": {
     "en": "b4c8a239",
-    "pl": "Bo w głębi serca wciąż jestem kociakiem, miau, miau. Nawet kiedy odpoczywam, jestem gotowa do skoku!"
+    "pl": "Bo w głębi serca wciąż jestem kociakiem, nya, nya. Nawet kiedy odpoczywam, jestem gotowa do skoku!"
   },
   "RNPC.Kitty.Cycle15.R1a": {
     "en": "d7bfc7d6",
@@ -677,7 +677,7 @@
   },
   "RNPC.Kitty.Cycle15.R1b": {
     "en": "f32da2b3",
-    "pl": "To dobrze, że ze sobą chodzimy, miau! Zawsze możemy się razem bawić!"
+    "pl": "To dobrze, że ze sobą chodzimy, nya! Zawsze możemy się razem bawić!"
   },
   "RNPC.Kitty.Cycle15.R2": {
     "en": "1456ccc5",
@@ -685,7 +685,7 @@
   },
   "RNPC.Kitty.Cycle15.R2a": {
     "en": "cca1bea5",
-    "pl": "O miau... Może to jednak nie jest odpowiednia chwila."
+    "pl": "O nyan... Może to jednak nie jest odpowiednia chwila."
   },
   "RNPC.Kitty.Cycle15.R2b": {
     "en": "a84b0b5b",
@@ -721,7 +721,7 @@
   },
   "RNPC.Kitty.Cycle16.R1": {
     "en": "7cc4ab31",
-    "pl": "Nie udawaj, że nie wiesz! Tylko droczysz się z Kitty, miau!"
+    "pl": "Nie udawaj, że nie wiesz! Tylko droczysz się z Kitty, nya!"
   },
   "RNPC.Kitty.Cycle16.R1ab": {
     "en": "bad2e2c2",
@@ -729,15 +729,15 @@
   },
   "RNPC.Kitty.Cycle16.R2": {
     "en": "9350b0f8",
-    "pl": "Hm, chyba tak. Przychodzi mi na myśl tylko jeden inny raz, kiedy byłam w cyrku. Kitty ześlizgnęła się z liny i spadła z bardzo, bardzo wysoka, miau.[]Myślałam, że wszyscy będą rozczarowani, a oni bili mi brawo, gdy wylądowałam na czterech łapach!"
+    "pl": "Hm, chyba tak. Przychodzi mi na myśl tylko jeden inny raz, kiedy byłam w cyrku. Kitty ześlizgnęła się z liny i spadła z bardzo, bardzo wysoka, nyan.[]Myślałam, że wszyscy będą rozczarowani, a oni bili mi brawo, gdy wylądowałam na czterech łapach!"
   },
   "RNPC.Kitty.Cycle16.R2a": {
     "en": "ceb5fe8e",
-    "pl": "Mm, nie zgadzam się! Zmienić pomyłkę w szczęśliwą chwilę to wspaniała rzecz, miau! Może po prostu tego nie rozumiesz?"
+    "pl": "Mm, nie zgadzam się! Zmienić pomyłkę w szczęśliwą chwilę to wspaniała rzecz, nya! Może po prostu tego nie rozumiesz?"
   },
   "RNPC.Kitty.Cycle16.R2b": {
     "en": "1a469396",
-    "pl": "Bo Kitty nic się nie stało? Dla mnie to normalne! Ciągle spadam i jeszcze ani razu nic mi się nie stało, miau!"
+    "pl": "Bo Kitty nic się nie stało? Dla mnie to normalne! Ciągle spadam i jeszcze ani razu nic mi się nie stało, nya!"
   },
   "RNPC.Kitty.Cycle17.D": {
     "en": "2c55b9e7",
@@ -769,15 +769,15 @@
   },
   "RNPC.Kitty.Cycle17.R1": {
     "en": "4a6e0b12",
-    "pl": "Hę? Nie, głuptasie! Nie żartuj, XX, po prostu widzę, jaki mają nastrój, miau.[]Dziś kury dużo kiwały głowami i gadały ze sobą. A jeśli kury są szczęśliwe, to dzień jest szczęśliwy!"
+    "pl": "Hę? Nie, głuptasie! Nie żartuj, XX, po prostu widzę, jaki mają nastrój, nya.[]Dziś kury dużo kiwały głowami i gadały ze sobą. A jeśli kury są szczęśliwe, to dzień jest szczęśliwy!"
   },
   "RNPC.Kitty.Cycle17.R1a": {
     "en": "d0fb7a51",
-    "pl": "Trzeba tylko czasu, żeby je poznać, miau. Ty też tak umiesz, to łatwe, łatwiutkie. Po prostu spędzaj czas ze zwierzętami na swojej farmie, a zobaczysz!"
+    "pl": "Trzeba tylko czasu, żeby je poznać, nya. Ty też tak umiesz, to łatwe, łatwiutkie. Po prostu spędzaj czas ze zwierzętami na swojej farmie, a zobaczysz!"
   },
   "RNPC.Kitty.Cycle17.R1b": {
     "en": "20e34564",
-    "pl": "Nie rozumiesz zwierząt tak jak ja, XX. Przyjaźnię się ze wszystkimi moimi zwierzętami, miau, miau!"
+    "pl": "Nie rozumiesz zwierząt tak jak ja, XX. Przyjaźnię się ze wszystkimi moimi zwierzętami, nya, nya!"
   },
   "RNPC.Kitty.Cycle17.R2": {
     "en": "a31c50d1",
@@ -789,7 +789,7 @@
   },
   "RNPC.Kitty.Cycle17.R2b": {
     "en": "09ffe805",
-    "pl": "Albo jeszcze lepiej: kogoś pogonić! Tylko kogo... Wiewiórkę? Ptaszka? Poda? Tyle możliwości, miau..."
+    "pl": "Albo jeszcze lepiej: kogoś pogonić! Tylko kogo... Wiewiórkę? Ptaszka? Poda? Tyle możliwości, nya..."
   },
   "RNPC.Kitty.Cycle18.D": {
     "en": "67e1ff0d",
@@ -821,11 +821,11 @@
   },
   "RNPC.Kitty.Cycle18.R1": {
     "en": "339de07f",
-    "pl": "Tak? Wiedziałam, że uwierzysz Kitty, XX! Dziękuję, że zawsze masz dla mnie tyle serca, miau.[]Powiedział, że nazywa się Vaan. To był Elf z lasu!"
+    "pl": "Tak? Wiedziałam, że uwierzysz Kitty, XX! Dziękuję, że zawsze masz dla mnie tyle serca, nya.[]Powiedział, że nazywa się Vaan. To był Elf z lasu!"
   },
   "RNPC.Kitty.Cycle18.R1a": {
     "en": "6340b9fd",
-    "pl": "Miau!? Czyli jednak mi nie wierzysz..."
+    "pl": "Nyan!? Czyli jednak mi nie wierzysz..."
   },
   "RNPC.Kitty.Cycle18.R1b": {
     "en": "f653392f",
@@ -833,7 +833,7 @@
   },
   "RNPC.Kitty.Cycle18.R2": {
     "en": "a0aea64f",
-    "pl": "Chyba nic nie chciał, miau. Powiedział, że tylko zwiedza. Ale gdy nadeszli strażnicy, schował się przed nimi, a potem odleciał! Śmieszny był z niego gość, hihi."
+    "pl": "Chyba nic nie chciał, nya. Powiedział, że tylko zwiedza. Ale gdy nadeszli strażnicy, schował się przed nimi, a potem odleciał! Śmieszny był z niego gość, hihi."
   },
   "RNPC.Kitty.Cycle18.R2a": {
     "en": "082ca2f9",
@@ -841,23 +841,23 @@
   },
   "RNPC.Kitty.Cycle18.R2b": {
     "en": "dabc456a",
-    "pl": "Ja też nie, miau! Też tak pomyślałam, kiedy odleciał. Sun Haven wszystkich przyciąga, nawet podniebne Elfy!"
+    "pl": "Ja też nie, nya! Też tak pomyślałam, kiedy odleciał. Sun Haven wszystkich przyciąga, nawet podniebne Elfy!"
   },
   "RNPC.Kitty.Cycle19.D": {
     "en": "be8c86c0",
-    "pl": "XX, muszę cię o coś zapytać, miau. Skoro nasze małżeństwo tak gładko się układa, to może pomyślimy o dziecku? Taka mała wersja nas, która będzie biegać i psocić, hihi."
+    "pl": "XX, muszę cię o coś zapytać, nya. Skoro nasze małżeństwo tak gładko się układa, to może pomyślimy o dziecku? Taka mała wersja nas, która będzie biegać i psocić, hihi."
   },
   "RNPC.Kitty.Cycle19.R1": {
     "en": "80787ce4",
-    "pl": "To na co czekamy, miau? Sprawmy sobie naszego własnego małego psotnika!"
+    "pl": "To na co czekamy, nya? Sprawmy sobie naszego własnego małego psotnika!"
   },
   "RNPC.Kitty.Cycle19.R2": {
     "en": "a63ca691",
-    "pl": "Nie? To nic, miau. Nigdy nie rób czegoś tylko po to, żeby uszczęśliwić kogoś innego. Jeśli nie chcesz dziecka, sami też świetnie damy sobie radę!"
+    "pl": "Nie? To nic, nyan. Nigdy nie rób czegoś tylko po to, żeby uszczęśliwić kogoś innego. Jeśli nie chcesz dziecka, sami też świetnie damy sobie radę!"
   },
   "RNPC.Kitty.CycleP10.D": {
     "en": "4f3032e6",
-    "pl": "Ostatnio moje kociaki goni wielki, wredny pies, miau!"
+    "pl": "Ostatnio moje kociaki goni wielki, wredny pies, nyan!"
   },
   "RNPC.Kitty.CycleP10.O1": {
     "en": "2fa4721a",
@@ -885,27 +885,27 @@
   },
   "RNPC.Kitty.CycleP10.R1": {
     "en": "9e15cb1b",
-    "pl": "Teraz wszystkie są całe i zdrowe, miau! Ale gdy ten pies zjawił się pierwszy raz, było strasznie! Kociaki uciekły i Kitty musiała szukać ich wszędzie!"
+    "pl": "Teraz wszystkie są całe i zdrowe, nya! Ale gdy ten pies zjawił się pierwszy raz, było strasznie! Kociaki uciekły i Kitty musiała szukać ich wszędzie!"
   },
   "RNPC.Kitty.CycleP10.R1ab": {
     "en": "7d78db20",
-    "pl": "Miau. Zwykle jest dobrze. Teraz zawsze szybko, szybciutko je zgarniam, gdy tylko słyszę psa. Wiesz, Kitty ma bardzo dobry słuch!"
+    "pl": "Nya. Zwykle jest dobrze. Teraz zawsze szybko, szybciutko je zgarniam, gdy tylko słyszę psa. Wiesz, Kitty ma bardzo dobry słuch!"
   },
   "RNPC.Kitty.CycleP10.R2": {
     "en": "5aaae524",
-    "pl": "Wcale nie <i>nie cierpię</i> pieska, nawet jeśli goni moje kociaki. Kitty próbowała już zaprzyjaźnić się z psami, ale to takie trudne, miau! Zwykle chcą tylko Kitty gonić![]Kitty przyjaźniła się kiedyś z psią Amari, więc czemu koty i psy nie mogą się lubić?!"
+    "pl": "Wcale nie <i>nie cierpię</i> pieska, nawet jeśli goni moje kociaki. Kitty próbowała już zaprzyjaźnić się z psami, ale to takie trudne, nyan! Zwykle chcą tylko Kitty gonić![]Kitty przyjaźniła się kiedyś z psią Amari, więc czemu koty i psy nie mogą się lubić?!"
   },
   "RNPC.Kitty.CycleP10.R2a": {
     "en": "5ae92eb8",
-    "pl": "Widzisz, miau? Ty to rozumiesz, XX! Kotki i pieski, przyjaciele, przyjaciele, przyjaciele! Bardzo urocze, prawda?"
+    "pl": "Widzisz, nya? Ty to rozumiesz, XX! Kotki i pieski, przyjaciele, przyjaciele, przyjaciele! Bardzo urocze, prawda?"
   },
   "RNPC.Kitty.CycleP10.R2b": {
     "en": "f19a9bad",
-    "pl": "Miau. To nie jest dobry sposób patrzenia na świat. Jak smutno musi być komuś, kto myśli, że nie może się z kimś zaprzyjaźnić tylko dlatego, jaki ten ktoś jest!"
+    "pl": "Nyan. To nie jest dobry sposób patrzenia na świat. Jak smutno musi być komuś, kto myśli, że nie może się z kimś zaprzyjaźnić tylko dlatego, jaki ten ktoś jest!"
   },
   "RNPC.Kitty.CycleP11.D": {
     "en": "42622658",
-    "pl": "Kiedy ostatnio była u ciebie wspinaczka na ładne, wysokie drzewo, XX? Powinniśmy kiedyś powspinać się razem, miau!"
+    "pl": "Kiedy ostatnio była u ciebie wspinaczka na ładne, wysokie drzewo, XX? Powinniśmy kiedyś powspinać się razem, nya!"
   },
   "RNPC.Kitty.CycleP11.O1": {
     "en": "9edf1fab",
@@ -925,27 +925,27 @@
   },
   "RNPC.Kitty.CycleP11.O2a": {
     "en": "d7f79e67",
-    "pl": "Snaccoon byłby uroczym pupilem, tylko trudno go wykarmić!"
+    "pl": "Przekąszop byłby uroczym pupilem, tylko trudno go wykarmić!"
   },
   "RNPC.Kitty.CycleP11.O2b": {
     "en": "99a5eb2e",
-    "pl": "Nie żartuj, nie da się trzymać snaccoona jako pupila!"
+    "pl": "Nie żartuj, nie da się trzymać przekąszopa jako pupila!"
   },
   "RNPC.Kitty.CycleP11.R1": {
     "en": "d7aa013b",
-    "pl": "Miau?! No to zacznij! To świetna rozrywka!"
+    "pl": "Nya?! No to zacznij! To świetna rozrywka!"
   },
   "RNPC.Kitty.CycleP11.R1a": {
     "en": "efba3dfe",
-    "pl": "Po prostu lądujesz na czterech łapach, głuptasie! Zaraz, umiesz to, prawda? Kitty umie! Jeszcze nigdy nie wylądowałam inaczej, miau!"
+    "pl": "Po prostu lądujesz na czterech łapach, głuptasie! Zaraz, umiesz to, prawda? Kitty umie! Jeszcze nigdy nie wylądowałam inaczej, nya!"
   },
   "RNPC.Kitty.CycleP11.R1b": {
     "en": "fb3e1dea",
-    "pl": "Hihi, chyba się nie mylisz! Wspinam się na drzewa całe życie i jestem w tym bardzo dobra, miau!"
+    "pl": "Hihi, chyba się nie mylisz! Wspinam się na drzewa całe życie i jestem w tym bardzo dobra, nya!"
   },
   "RNPC.Kitty.CycleP11.R2": {
     "en": "def31486",
-    "pl": "Każde drzewo nadaje się do wspinaczki, miau. W lesie pod drzewami zawsze śpią wielkie, mięciutkie, leniwe snaccoony![]Są takie wieeelkie i słodkie, że chciałabym mieć jednego jako pupila, tak jak moje kotki!"
+    "pl": "Każde drzewo nadaje się do wspinaczki, nya. W lesie pod drzewami zawsze śpią wielkie, mięciutkie, leniwe przekąszopy![]Są takie wieeelkie i słodkie, że chciałabym mieć jednego jako pupila, tak jak moje kotki!"
   },
   "RNPC.Kitty.CycleP11.R2a": {
     "en": "ce8e4d84",
@@ -957,7 +957,7 @@
   },
   "RNPC.Kitty.CycleP12.D": {
     "en": "06c1c95d",
-    "pl": "Chcę nauczyć się łowić! Ale Peter mówi, że nie ma czasu mnie uczyć, a Rupert zawsze za bardzo się wstydzi, żeby pogadać z Kitty, miau!"
+    "pl": "Chcę nauczyć się łowić! Ale Peter mówi, że nie ma czasu mnie uczyć, a Rupert zawsze za bardzo się wstydzi, żeby pogadać z Kitty, nya!"
   },
   "RNPC.Kitty.CycleP12.O1": {
     "en": "e17a75cb",
@@ -993,11 +993,11 @@
   },
   "RNPC.Kitty.CycleP12.R2": {
     "en": "52329eef",
-    "pl": "Ryby to moje ulubione jedzenie, wiesz o tym, prawda? Zwykle łowię po prostu pazurami, ale ludzie z wędkami łowią o wieeele więcej ryb!![]To wbrew instynktowi Kitty jako Amari, ale muszę poznać sekret wędek, miau!"
+    "pl": "Ryby to moje ulubione jedzenie, wiesz o tym, prawda? Zwykle łowię po prostu pazurami, ale ludzie z wędkami łowią o wieeele więcej ryb!![]To wbrew instynktowi Kitty jako Amari, ale muszę poznać sekret wędek, nya!"
   },
   "RNPC.Kitty.CycleP12.R2a": {
     "en": "4de74a6d",
-    "pl": "Miau?! Czy to takie dziwne, że Kitty chce nauczyć się czegoś nowego, XX?"
+    "pl": "Nyan?! Czy to takie dziwne, że Kitty chce nauczyć się czegoś nowego, XX?"
   },
   "RNPC.Kitty.CycleP12.R2b": {
     "en": "54af9a34",
@@ -1033,7 +1033,7 @@
   },
   "RNPC.Kitty.CycleP13.R1": {
     "en": "5550590f",
-    "pl": "Miau! Czasem chciałabym nie mieć żadnych obowiązków, ale potem przypominam sobie, że ktoś musi dbać o te wszystkie słodkie małe zwierzaki!"
+    "pl": "Nya! Czasem chciałabym nie mieć żadnych obowiązków, ale potem przypominam sobie, że ktoś musi dbać o te wszystkie słodkie małe zwierzaki!"
   },
   "RNPC.Kitty.CycleP13.R1a": {
     "en": "32e99624",
@@ -1041,11 +1041,11 @@
   },
   "RNPC.Kitty.CycleP13.R1b": {
     "en": "1a57c9b9",
-    "pl": "Miau?! Kitty <i>nigdy</i> nie zrobiłaby czegoś takiego! XX chyba gada od rzeczy! To, że jest ciepło, wcale nie znaczy, że Kitty MUSI drzemać!"
+    "pl": "Nya?! Kitty <i>nigdy</i> nie zrobiłaby czegoś takiego! XX chyba gada od rzeczy! To, że jest ciepło, wcale nie znaczy, że Kitty MUSI drzemać!"
   },
   "RNPC.Kitty.CycleP13.R2": {
     "en": "9d13fa18",
-    "pl": "Mnóstwo słonecznych, słonecznych dni w słonecznym, słonecznym Sun Haven! W końcu \"Sun\" to \"słońce\", miau! Deszcz też jest miły, ale Kitty ma od niego całe mokre uszy i ogon!"
+    "pl": "Mnóstwo słonecznych, słonecznych dni w słonecznym, słonecznym Sun Haven! W końcu \"Sun\" to \"słońce\", nya! Deszcz też jest miły, ale Kitty ma od niego całe mokre uszy i ogon!"
   },
   "RNPC.Kitty.CycleP13.R2a": {
     "en": "25445627",
@@ -1053,7 +1053,7 @@
   },
   "RNPC.Kitty.CycleP13.R2b": {
     "en": "bc18e8db",
-    "pl": "Oooch, dobre pytanie! Czasem Kitty lubi drzemać na drzewie albo przy ptasim poidełku Catherine! Raz próbowałam się zdrzemnąć z kurkami-kureczkami, ale to... nie wyszło zbyt dobrze, miau..."
+    "pl": "Oooch, dobre pytanie! Czasem Kitty lubi drzemać na drzewie albo przy ptasim poidełku Catherine! Raz próbowałam się zdrzemnąć z kurkami-kureczkami, ale to... nie wyszło zbyt dobrze, nyan..."
   },
   "RNPC.Kitty.CycleP14.D": {
     "en": "83d05bde",
@@ -1089,15 +1089,15 @@
   },
   "RNPC.Kitty.CycleP14.R1a": {
     "en": "a3b294c8",
-    "pl": "A jak myślisz, czemu mam na imię <i>Kitty</i>, miau?!"
+    "pl": "A jak myślisz, czemu mam na imię <i>Kitty</i>, nya?!"
   },
   "RNPC.Kitty.CycleP14.R1b": {
     "en": "358d1eb0",
-    "pl": "Oczywiście, oczywiście! Kitty bez trudu umie być cichutko! Oczywiście tylko wtedy, kiedy Kitty chce! A kiedy indziej Kitty dzwoni, dzwoni i dzwoni! Miau!"
+    "pl": "Oczywiście, oczywiście! Kitty bez trudu umie być cichutko! Oczywiście tylko wtedy, kiedy Kitty chce! A kiedy indziej Kitty dzwoni, dzwoni i dzwoni! Nya!"
   },
   "RNPC.Kitty.CycleP14.R2": {
     "en": "2bd934d9",
-    "pl": "Po prostu podoba mi się ich dźwięk! Dzyń, dzyń! Kitty może grać kiedykolwiek i gdziekolwiek! Claude mówi, że dzwoneczki Kitty to nie muzyka, ale Kitty się nie zgadza! Miau!"
+    "pl": "Po prostu podoba mi się ich dźwięk! Dzyń, dzyń! Kitty może grać kiedykolwiek i gdziekolwiek! Claude mówi, że dzwoneczki Kitty to nie muzyka, ale Kitty się nie zgadza! Nya!"
   },
   "RNPC.Kitty.CycleP14.R2a": {
     "en": "03ec1e05",
@@ -1105,7 +1105,7 @@
   },
   "RNPC.Kitty.CycleP14.R2b": {
     "en": "41048a7a",
-    "pl": "Miau? Kitty nie wiedziała, że XX też tak sztywno do tego podchodzi! Chyba za dużo czasu spędzasz z Claude'em, miau!"
+    "pl": "Nyan? Kitty nie wiedziała, że XX też tak sztywno do tego podchodzi! Chyba za dużo czasu spędzasz z Claude'em, nya!"
   },
   "RNPC.Kitty.CycleP15.D": {
     "en": "1cc3ddd6",
@@ -1137,43 +1137,43 @@
   },
   "RNPC.Kitty.CycleP15.R1a": {
     "en": "f26a91f3",
-    "pl": "No, nie swędziały mnie tak uszy. Wiesz, że uszy ciągle mnie bardzo, bardzo swędzą, miau? Kiedy wiatr potarga mi futerko, to swędzi, swędzi i swędzi!"
+    "pl": "No, nie swędziały mnie tak uszy. Wiesz, że uszy ciągle mnie bardzo, bardzo swędzą, nya? Kiedy wiatr potarga mi futerko, to swędzi, swędzi i swędzi!"
   },
   "RNPC.Kitty.CycleP15.R1b": {
     "en": "0098c493",
-    "pl": "Prawda, prawda! Gdyby Kitty musiała być taka cały czas... Nawet nie chcę o tym myśleć, miau!"
+    "pl": "Prawda, prawda! Gdyby Kitty musiała być taka cały czas... Nawet nie chcę o tym myśleć, nyan!"
   },
   "RNPC.Kitty.CycleP15.R2": {
     "en": "f3b19240",
-    "pl": "Nie aż takie, miau. Ale miewam sny! Najbardziej lubię ten, w którym latam w powietrzu i łapię ptaszki prosto z nieba!"
+    "pl": "Nie aż takie, nya. Ale miewam sny! Najbardziej lubię ten, w którym latam w powietrzu i łapię ptaszki prosto z nieba!"
   },
   "RNPC.Kitty.CycleP15.R2a": {
     "en": "bfb62427",
-    "pl": "Jak następnym razem przyśni ci się latanie, to też spróbuj złapać ptaszka! A potem opowiedz o tym Kitty wszyyystko, miau!"
+    "pl": "Jak następnym razem przyśni ci się latanie, to też spróbuj złapać ptaszka! A potem opowiedz o tym Kitty wszyyystko, nya!"
   },
   "RNPC.Kitty.CycleP15.R2b": {
     "en": "6aa6a890",
-    "pl": "Miau? One nie są prawdziwe, XX, głuptasie.[]Kitty nie robi krzywdy zwierzętom w prawdziwym życiu. No, może oprócz ryb na obiad..."
+    "pl": "Nyan? One nie są prawdziwe, XX, głuptasie.[]Kitty nie robi krzywdy zwierzętom w prawdziwym życiu. No, może oprócz ryb na obiad..."
   },
   "RNPC.Kitty.Dating.Accept": {
     "en": "3d269233",
-    "pl": "Miau! Nareszcie pytasz! Naprawdę cię lubię, XX. Cieszę się, że chcesz, żebym była twoją dziewczyną."
+    "pl": "Nya! Nareszcie pytasz! Naprawdę cię lubię, XX. Cieszę się, że chcesz, żebym była twoją dziewczyną."
   },
   "RNPC.Kitty.Dating.Decline": {
     "en": "bdfb7ae5",
-    "pl": "Przepraszam, ale jeszcze za słabo cię znam, miau. Może najpierw lepiej się poznajmy?[]<i>(Aby Kitty zgodziła się z tobą chodzić, musisz mieć u niej 10 serc!)</i>"
+    "pl": "Przepraszam, ale jeszcze za słabo cię znam, nyan. Może najpierw lepiej się poznajmy?[]<i>(Aby Kitty zgodziła się z tobą chodzić, musisz mieć u niej 10 serc!)</i>"
   },
   "RNPC.Kitty.GR.Birthday.00": {
     "en": "a0e2538e",
-    "pl": "Miau... Nie ma nic lepszego na urodziny Kitty?"
+    "pl": "Nyan... Nie ma nic lepszego na urodziny Kitty?"
   },
   "RNPC.Kitty.GR.Birthday.01": {
     "en": "6ace2777",
-    "pl": "Pamiętasz o moich urodzinach, XX! Jakie to słodkie, miau. Prezent nawet nie ma znaczenia!"
+    "pl": "Pamiętasz o moich urodzinach, XX! Jakie to słodkie, nya. Prezent nawet nie ma znaczenia!"
   },
   "RNPC.Kitty.GR.Birthday.02": {
     "en": "6408deb7",
-    "pl": "Skąd wiesz, że właśnie to chciałam na urodziny?! SZPIEGUJESZ Kitty, miau?! Chyba świetnie ci idzie, bo nic nie zauważyłam!"
+    "pl": "Skąd wiesz, że właśnie to chciałam na urodziny?! SZPIEGUJESZ Kitty, nya?! Chyba świetnie ci idzie, bo nic nie zauważyłam!"
   },
   "RNPC.Kitty.GR.Birthday.03": {
     "en": "31a85336",
@@ -1181,11 +1181,11 @@
   },
   "RNPC.Kitty.GR.Dislike.00": {
     "en": "d8932431",
-    "pl": "ITEM. Miau..."
+    "pl": "ITEM. Nyan..."
   },
   "RNPC.Kitty.GR.Good.00": {
     "en": "54ab0e30",
-    "pl": "ITEM? Nie przepadam za takimi rzeczami, ale dzięki za dobre chęci, miau!"
+    "pl": "ITEM? Nie przepadam za takimi rzeczami, ale dzięki za dobre chęci, nya!"
   },
   "RNPC.Kitty.GR.Like.00": {
     "en": "b45a482d",
@@ -1193,11 +1193,11 @@
   },
   "RNPC.Kitty.GR.Love.00": {
     "en": "65b3a9a5",
-    "pl": "ITEM! XX! Dziękuję, dziękuję! Abso-LUT-nie to uwielbiam, miau!!"
+    "pl": "ITEM! XX! Dziękuję, dziękuję! Abso-LUT-nie to uwielbiam, nya!!"
   },
   "RNPC.Kitty.GR.Unique.00": {
     "en": "67b82a11",
-    "pl": "Uch, nie lubię węgla! Pył wchodzi wszędzie, miau..."
+    "pl": "Uch, nie lubię węgla! Pył wchodzi wszędzie, nyan..."
   },
   "RNPC.Kitty.GR.Unique.01": {
     "en": "9a5ba2ae",
@@ -1205,23 +1205,23 @@
   },
   "RNPC.Kitty.GR.Unique.02": {
     "en": "8dd75836",
-    "pl": "Miau, nie lubię takich rzeczy, XX..."
+    "pl": "Nyan, nie lubię takich rzeczy, XX..."
   },
   "RNPC.Kitty.GR.Unique.03": {
     "en": "87794c1e",
-    "pl": "Oj, ta deska jest z twojego własnego warsztatu? Zrobię z niej mały domek dla ptaszków, miau."
+    "pl": "Oj, ta deska jest z twojego własnego warsztatu? Zrobię z niej mały domek dla ptaszków, nya."
   },
   "RNPC.Kitty.GR.Unique.04": {
     "en": "3e1616ec",
-    "pl": "To z twojej farmy? Łał, dzięki, że dzielisz się z Kitty, miau!"
+    "pl": "To z twojej farmy? Łał, dzięki, że dzielisz się z Kitty, nya!"
   },
   "RNPC.Kitty.GR.Unique.05": {
     "en": "3d35e7a6",
-    "pl": "Ja nie mam farmy, miau. Może zatrzymaj je i posadź u siebie?"
+    "pl": "Ja nie mam farmy, nya. Może zatrzymaj je i posadź u siebie?"
   },
   "RNPC.Kitty.GR.Unique.06": {
     "en": "9b1d2ee4",
-    "pl": "Catherine mówi, że zielony korzeń to dobra przyprawa do potraw. Może sprawdzę, czy ma rację, miau!"
+    "pl": "Catherine mówi, że zielony korzeń to dobra przyprawa do potraw. Może sprawdzę, czy ma rację, nya!"
   },
   "RNPC.Kitty.GR.Unique.07": {
     "en": "71a04335",
@@ -1233,11 +1233,11 @@
   },
   "RNPC.Kitty.GR.Unique.09": {
     "en": "728ad2df",
-    "pl": "Ooch, jakie błyszczące jabłko! Szkoda tylko, że to nie ładna, soczysta ryba, miau!"
+    "pl": "Ooch, jakie błyszczące jabłko! Szkoda tylko, że to nie ładna, soczysta ryba, nya!"
   },
   "RNPC.Kitty.GR.Unique.10": {
     "en": "c895542a",
-    "pl": "Ta jagódka jest z lasu? Tyle rzeczy można tam zebrać, miau!"
+    "pl": "Ta jagódka jest z lasu? Tyle rzeczy można tam zebrać, nya!"
   },
   "RNPC.Kitty.GR.Unique.11": {
     "en": "115d0218",
@@ -1249,7 +1249,7 @@
   },
   "RNPC.Kitty.GR.Unique.13": {
     "en": "e07fca64",
-    "pl": "Miau, nie przepadam za grzybami, ale to uroczy prezent."
+    "pl": "Nyan, nie przepadam za grzybami, ale to uroczy prezent."
   },
   "RNPC.Kitty.GR.Unique.14": {
     "en": "89f90bd1",
@@ -1257,39 +1257,39 @@
   },
   "RNPC.Kitty.GR.Unique.15": {
     "en": "18c51fe3",
-    "pl": "Ale... ale... to miało być twoje na zawsze, XX... miau..."
+    "pl": "Ale... ale... to miało być twoje na zawsze, XX... nyan..."
   },
   "RNPC.Kitty.GR.Unique.16": {
     "en": "08f77586",
-    "pl": "Och, miau... Może ta zabawka wcale nie jest dla ciebie taka fajna?"
+    "pl": "Och, nyan... Może ta zabawka wcale nie jest dla ciebie taka fajna?"
   },
   "RNPC.Kitty.GR.Unique.17": {
     "en": "2d5d7ff6",
-    "pl": "Myślałam, że ta płyta na pewno ci się spodoba, miau..."
+    "pl": "Myślałam, że ta płyta na pewno ci się spodoba, nyan..."
   },
   "RNPC.Kitty.GR.Unique.18": {
     "en": "a02b17ce",
-    "pl": "Ooj, lubisz zespół Kitty? Na pewno posłucham tego dziś wieczorem, miau!"
+    "pl": "Ooj, lubisz zespół Kitty? Na pewno posłucham tego dziś wieczorem, nya!"
   },
   "RNPC.Kitty.GR.Unique.19": {
     "en": "df30da5c",
-    "pl": "Ooch, to dla mnie? Dzięk-... OOSH'A WIXLIASHA! O'AJ'LOZA, O'AJ'LOZA, <color=#880808>O'AJ'LOZZZAAAAAA</color>!!!! RAAAA!![]...Miau... Co się stało... Czemu kręci mi się w głowie? Co to był za głos... Hę? Nie! Kitty tego nie odda! Miau! Nigdy, nigdy!!"
+    "pl": "Ooch, to dla mnie? Dzięk-... OOSH'A WIXLIASHA! O'AJ'LOZA, O'AJ'LOZA, <color=#880808>O'AJ'LOZZZAAAAAA</color>!!!! RAAAA!![]...Nyan... Co się stało... Czemu kręci mi się w głowie? Co to był za głos... Hę? Nie! Kitty tego nie odda! Nyan! Nigdy, nigdy!!"
   },
   "RNPC.Kitty.GR.Unique.20": {
     "en": "32e50e8c",
-    "pl": "Te kwiaty są przeeepiękne, miau! Kocham je, kocham! Bardzo, bardzo dziękuję, XX!"
+    "pl": "Te kwiaty są przeeepiękne, nya! Kocham je, kocham! Bardzo, bardzo dziękuję, XX!"
   },
   "RNPC.Kitty.GR.Unique.21": {
     "en": "eed3c959",
-    "pl": "Hihi, kto nosi we włosach koło zębate? Jaka śmieszna peruka, miau!"
+    "pl": "Hihi, kto nosi we włosach koło zębate? Jaka śmieszna peruka, nya!"
   },
   "RNPC.Kitty.GR.Unique.22": {
     "en": "db7104e9",
-    "pl": "Nie podoba mi się, jak to na mnie patrzy, miau..."
+    "pl": "Nie podoba mi się, jak to na mnie patrzy, nyan..."
   },
   "RNPC.Kitty.IntroOL1": {
     "en": "c2c940ea",
-    "pl": "Miau, miau, miaaau..."
+    "pl": "Nya, nya, miaaau..."
   },
   "RNPC.Kitty.IntroOL2": {
     "en": "bcb10918",
@@ -1301,11 +1301,11 @@
   },
   "RNPC.Kitty.MLP": {
     "en": "89db6e9c",
-    "pl": "Ooch, jaka śliczna mikstura, miau! Chcesz, żebym ją wypiła? Dobrze, XX, ufam ci!![]<i>Kitty wypija miksturę... i zapomina o całym waszym związku!</i>[]Fuj! Ale paskudztwo, XX! To chyba nie był głupi żart, miau? Przecież mamy się przyjaźnić..."
+    "pl": "Ooch, jaka śliczna mikstura, nya! Chcesz, żebym ją wypiła? Dobrze, XX, ufam ci!![]<i>Kitty wypija miksturę... i zapomina o całym waszym związku!</i>[]Fuj! Ale paskudztwo, XX! To chyba nie był głupi żart, nyan? Przecież mamy się przyjaźnić..."
   },
   "RNPC.Kitty.MLP.Married": {
     "en": "68af1309",
-    "pl": "Ooch, jaka śliczna mikstura, miau! Chcesz, żebym ją wypiła? Dobrze, XX, ufam ci!![]<i>Kitty wypija miksturę... i zapomina o całym waszym małżeństwie!</i>[]Ble! Niezbyt to było pyszne, miau... Hę, skąd mam na palcu tę obrączkę? Hihi, przecież nie mam męża ani żony! Może kiedyś, jeśli znajdę kogoś, kto naprawdęęę mnie pokocha, miau."
+    "pl": "Ooch, jaka śliczna mikstura, nya! Chcesz, żebym ją wypiła? Dobrze, XX, ufam ci!![]<i>Kitty wypija miksturę... i zapomina o całym waszym małżeństwie!</i>[]Ble! Niezbyt to było pyszne, nyan... Hę, skąd mam na palcu tę obrączkę? Hihi, przecież nie mam męża ani żony! Może kiedyś, jeśli znajdę kogoś, kto naprawdęęę mnie pokocha, nya."
   },
   "RNPC.Kitty.OL.Dating1": {
     "en": "c7df598a",
@@ -1317,11 +1317,11 @@
   },
   "RNPC.Kitty.OL.Dating3": {
     "en": "7ea95e01",
-    "pl": "Zwierzęta są dziś wyjątkowo skore do zabawy, miau!"
+    "pl": "Zwierzęta są dziś wyjątkowo skore do zabawy, nya!"
   },
   "RNPC.Kitty.OL.Dating4": {
     "en": "26683561",
-    "pl": "Usłyszałam piosenkę w sklepie z płytami i teraz nie mogę przestać jej nucić, miau..."
+    "pl": "Usłyszałam piosenkę w sklepie z płytami i teraz nie mogę przestać jej nucić, nyan..."
   },
   "RNPC.Kitty.OL.Dating5": {
     "en": "0dedcdc0",
@@ -1333,19 +1333,19 @@
   },
   "RNPC.Kitty.OL.Fall2": {
     "en": "8e016fad",
-    "pl": "Uwielbiam zasypiać przy szumie deszczu. To takie kojące, miau."
+    "pl": "Uwielbiam zasypiać przy szumie deszczu. To takie kojące, nya."
   },
   "RNPC.Kitty.OL.Fall3": {
     "en": "f61dccaf",
-    "pl": "Tyle soczystych, soczystych ryb w rzece! I w oceanie! I w stawach! Wszędzie ryby, miau!"
+    "pl": "Tyle soczystych, soczystych ryb w rzece! I w oceanie! I w stawach! Wszędzie ryby, nya!"
   },
   "RNPC.Kitty.OL.Fall4": {
     "en": "5941ba20",
-    "pl": "Kitty jest dobra w chowanego! Nie schowasz się przede mną, miau!"
+    "pl": "Kitty jest dobra w chowanego! Nie schowasz się przede mną, nya!"
   },
   "RNPC.Kitty.OL.Fall5": {
     "en": "39c3de30",
-    "pl": "Liście mają taaakie ładne kolory. I fajnie się w nich bawić, miau."
+    "pl": "Liście mają taaakie ładne kolory. I fajnie się w nich bawić, nya."
   },
   "RNPC.Kitty.OL.MarriedFall1": {
     "en": "0c1b671c",
@@ -1353,15 +1353,15 @@
   },
   "RNPC.Kitty.OL.MarriedFall2": {
     "en": "6f98bcb1",
-    "pl": "Wciąż pamiętam dzień, w którym WPADŁAM po uszy, miau. Wpadłam, tak jak opadają liście! Łapiesz żart??"
+    "pl": "Wciąż pamiętam dzień, w którym WPADŁAM po uszy, nya. Wpadłam, tak jak opadają liście! Łapiesz żart??"
   },
   "RNPC.Kitty.OL.MarriedFall3": {
     "en": "72fd6a31",
-    "pl": "Ugotujesz Kitty rybną tempurę? Samej zbyt trudno ją zrobić, miau..."
+    "pl": "Ugotujesz Kitty rybną tempurę? Samej zbyt trudno ją zrobić, nyan..."
   },
   "RNPC.Kitty.OL.MarriedFall4": {
     "en": "72d1f2ef",
-    "pl": "Chcę iść z tobą na przygodę! Czemu zawsze zostawiasz swoją Kitty w domu, miau..."
+    "pl": "Chcę iść z tobą na przygodę! Czemu zawsze zostawiasz swoją Kitty w domu, nyan..."
   },
   "RNPC.Kitty.OL.MarriedFall5": {
     "en": "f11a3c39",
@@ -1369,7 +1369,7 @@
   },
   "RNPC.Kitty.OL.MarriedSpring1": {
     "en": "28491c3f",
-    "pl": "Uśmiecham się teraz dużo, dużo częściej. A to już coś, miau!"
+    "pl": "Uśmiecham się teraz dużo, dużo częściej. A to już coś, nya!"
   },
   "RNPC.Kitty.OL.MarriedSpring2": {
     "en": "64282bd2",
@@ -1389,11 +1389,11 @@
   },
   "RNPC.Kitty.OL.MarriedSpring6": {
     "en": "0959f89d",
-    "pl": "Zeszła zima była ziiimna! Obiecaj, że następnej zimy mnie ogrzejesz, miau?"
+    "pl": "Zeszła zima była ziiimna! Obiecaj, że następnej zimy mnie ogrzejesz, nya?"
   },
   "RNPC.Kitty.OL.MarriedSpring7": {
     "en": "ad1dcdf8",
-    "pl": "Pozwól Kitty wskoczyć ci na kolana jak WIOSENNY zajączek! Łapiesz? Bo jest wiosna? Miau!"
+    "pl": "Pozwól Kitty wskoczyć ci na kolana jak WIOSENNY zajączek! Łapiesz? Bo jest wiosna? Nya!"
   },
   "RNPC.Kitty.OL.MarriedSummer1": {
     "en": "89c57c76",
@@ -1401,27 +1401,27 @@
   },
   "RNPC.Kitty.OL.MarriedSummer2": {
     "en": "531fdb21",
-    "pl": "XX dba o farmę, a Kitty dba o zwierzęta! Pasujemy do siebie idealnie, miau!"
+    "pl": "XX dba o farmę, a Kitty dba o zwierzęta! Pasujemy do siebie idealnie, nya!"
   },
   "RNPC.Kitty.OL.MarriedSummer3": {
     "en": "17ba94a3",
-    "pl": "Powinniśmy iść razem na ryby! Nawet jeśli nic nie złowimy, to nic, miau. Byle razem!"
+    "pl": "Powinniśmy iść razem na ryby! Nawet jeśli nic nie złowimy, to nic, nya. Byle razem!"
   },
   "RNPC.Kitty.OL.MarriedSummer4": {
     "en": "3f46de2e",
-    "pl": "Jaki jest twój ulubiony kolor, XX? Kitty chce ci uszyć nowe ubrania, miau, miau!"
+    "pl": "Jaki jest twój ulubiony kolor, XX? Kitty chce ci uszyć nowe ubrania, nya, nya!"
   },
   "RNPC.Kitty.OL.MarriedSummer5": {
     "en": "13bacf93",
-    "pl": "Złowię nam ryby na kolację! Możesz liczyć na Kitty, miau!"
+    "pl": "Złowię nam ryby na kolację! Możesz liczyć na Kitty, nya!"
   },
   "RNPC.Kitty.OL.MarriedWinter1": {
     "en": "1a9ca53f",
-    "pl": "Jest zimno, ale przy tobie robi mi się tak ciepło w środku, XX! Miau!"
+    "pl": "Jest zimno, ale przy tobie robi mi się tak ciepło w środku, XX! Nya!"
   },
   "RNPC.Kitty.OL.MarriedWinter2": {
     "en": "90724319",
-    "pl": "Miau, miau, miau. Kocham cię, XX!"
+    "pl": "Nya, nya, nya. Kocham cię, XX!"
   },
   "RNPC.Kitty.OL.MarriedWinter3": {
     "en": "f9f41fea",
@@ -1433,7 +1433,7 @@
   },
   "RNPC.Kitty.OL.MarriedWinter5": {
     "en": "4bf6832f",
-    "pl": "Wiesz, Kitty wie, jak się rozgrzać zimą, miau..."
+    "pl": "Wiesz, Kitty wie, jak się rozgrzać zimą, nya..."
   },
   "RNPC.Kitty.OL.Platonic1": {
     "en": "52084277",
@@ -1445,7 +1445,7 @@
   },
   "RNPC.Kitty.OL.Platonic3": {
     "en": "eb90dfc0",
-    "pl": "Jeśli kiedyś zechcesz się ścigać, to po prostu daj znać, miau!"
+    "pl": "Jeśli kiedyś zechcesz się ścigać, to po prostu daj znać, nya!"
   },
   "RNPC.Kitty.OL.Platonic4": {
     "en": "3a281500",
@@ -1457,19 +1457,19 @@
   },
   "RNPC.Kitty.OL.Spring1": {
     "en": "a6453cf2",
-    "pl": "Hej, hej!! Mamy dziś superekstra dzień, miau?"
+    "pl": "Hej, hej!! Mamy dziś superekstra dzień, nya?"
   },
   "RNPC.Kitty.OL.Spring2": {
     "en": "7df3da2e",
-    "pl": "Widać po tobie zmęczenie, XX. Potrzebujesz kociej drzemki, miau!"
+    "pl": "Widać po tobie zmęczenie, XX. Potrzebujesz kociej drzemki, nya!"
   },
   "RNPC.Kitty.OL.Spring3": {
     "en": "54a8367b",
-    "pl": "Dokąd idziesz, miau? Mogę iść z tobą? Oj, czekaj, zapomniałam, że mam bardzo, bardzo dużo pracy!"
+    "pl": "Dokąd idziesz, nya? Mogę iść z tobą? Oj, czekaj, zapomniałam, że mam bardzo, bardzo dużo pracy!"
   },
   "RNPC.Kitty.OL.Spring4": {
     "en": "55ca38a6",
-    "pl": "Trzeba dbać o ostre pazury, miau!"
+    "pl": "Trzeba dbać o ostre pazury, nya!"
   },
   "RNPC.Kitty.OL.Spring5": {
     "en": "38753bff",
@@ -1477,7 +1477,7 @@
   },
   "RNPC.Kitty.OL.Spring6": {
     "en": "bef3580a",
-    "pl": "W Sun Haven są najpiękniejsze wiosny, miau! Też tak myślisz?"
+    "pl": "W Sun Haven są najpiękniejsze wiosny, nya! Też tak myślisz?"
   },
   "RNPC.Kitty.OL.Spring7": {
     "en": "b8deb91e",
@@ -1493,27 +1493,27 @@
   },
   "RNPC.Kitty.OL.Summer3": {
     "en": "d70d0d2b",
-    "pl": "Kitty złapała dziś wielką rozdymkę! Trochę są straszne, miau..."
+    "pl": "Kitty złapała dziś wielką rozdymkę! Trochę są straszne, nyan..."
   },
   "RNPC.Kitty.OL.Summer4": {
     "en": "81f53cfe",
-    "pl": "Na ciepłej trawie tak miło ćwiczy się fikołki, miau."
+    "pl": "Na ciepłej trawie tak miło ćwiczy się fikołki, nya."
   },
   "RNPC.Kitty.OL.Summer5": {
     "en": "5535d2af",
-    "pl": "Dużo gotujesz na swojej farmie? Chyba czuję zapach najróżniejszych pyszności, miau!!"
+    "pl": "Dużo gotujesz na swojej farmie? Chyba czuję zapach najróżniejszych pyszności, nya!!"
   },
   "RNPC.Kitty.OL.Winter1": {
     "en": "4ad63fc2",
-    "pl": "Biedne zwierzęta ze sklepu nie lubią śniegu, Kitty musi je zabierać na noc do środka, miau."
+    "pl": "Biedne zwierzęta ze sklepu nie lubią śniegu, Kitty musi je zabierać na noc do środka, nyan."
   },
   "RNPC.Kitty.OL.Winter2": {
     "en": "b527fb54",
-    "pl": "Niektórzy Amari lubią przesypiać zimę, ale dla mnie to za dużo snu, miau."
+    "pl": "Niektórzy Amari lubią przesypiać zimę, ale dla mnie to za dużo snu, nyan."
   },
   "RNPC.Kitty.OL.Winter3": {
     "en": "0bbe2ad8",
-    "pl": "Ulepię kotka ze śniegu! Miau!"
+    "pl": "Ulepię kotka ze śniegu! Nya!"
   },
   "RNPC.Kitty.OL.Winter4": {
     "en": "72a32686",

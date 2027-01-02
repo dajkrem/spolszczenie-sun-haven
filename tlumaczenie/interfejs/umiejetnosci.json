@@ -9,7 +9,7 @@
   },
   "Aegis.SpellInfo": {
     "en": "3491e6e9",
-    "pl": "Egida trwa 5 minut, zwiększa pancerz o 1111 i leczy o 0.2222 PŻ na sekundę"
+    "pl": "Egida trwa 5 minut, zwiększa pancerz o 1111 i leczy o 0.2222 HP na sekundę"
   },
   "BubbleNet.Description": {
     "en": "ae8cac67",
@@ -141,7 +141,7 @@
   },
   "Exploration.Description": {
     "en": "559b67e8",
-    "pl": "Każdy poziom daje 1 punkt umiejętności odkrywania."
+    "pl": "Każdy poziom daje 1 punkt umiejętności eksploracji."
   },
   "Farming.Description": {
     "en": "8a771978",
@@ -253,7 +253,7 @@
   },
   "Skills.AlchemyTable": {
     "en": "e7259e2b",
-    "pl": "Odblokowuje recepturę: ITEM1. Stół alchemiczny pozwala warzyć mikstury dające tymczasowe premie, a także wydobywać magię ze sztabek metalu."
+    "pl": "Odblokowuje recepturę: ITEM1. Stół alchemiczny pozwala warzyć mikstury dające tymczasowe buffy, a także wydobywać magię ze sztabek metalu."
   },
   "Skills.Appreciation": {
     "en": "106a0f38",
@@ -449,7 +449,7 @@
   },
   "Skills.CombatEXPTitle": {
     "en": "615071a5",
-    "pl": "PD walki"
+    "pl": "EXP walki"
   },
   "Skills.CombatInsight": {
     "en": "4553494a",
@@ -561,7 +561,7 @@
   },
   "Skills.DoubleTake.Info": {
     "en": "db7c6d26",
-    "pl": "Przy zbieraniu darów natury masz ITEM1/ITEM2/ITEM3% szans na dodatkowy przedmiot."
+    "pl": "Przy zbieraniu surowców naturalnych masz ITEM1/ITEM2/ITEM3% szans na dodatkowy przedmiot."
   },
   "Skills.Duelist": {
     "en": "96850b2f",
@@ -621,7 +621,7 @@
   },
   "Skills.ExpensiveYield.Info": {
     "en": "187117ef",
-    "pl": "Wszystkie plony mają 25% szans, że przy zbiorze dadzą kule many lub bilety: ITEM1/ITEM2/ITEM3."
+    "pl": "Wszystkie plony mają 25% szans, że przy zbiorze dadzą orby many lub bilety: ITEM1/ITEM2/ITEM3."
   },
   "Skills.ExperiencedArtisan": {
     "en": "b3172e8d",
@@ -641,11 +641,11 @@
   },
   "Skills.Exploration": {
     "en": "f08e7f4a",
-    "pl": "Odkrywanie"
+    "pl": "Eksploracja"
   },
   "Skills.ExplorationEXPTitle": {
     "en": "f3e1fbcc",
-    "pl": "PD odkrywania"
+    "pl": "EXP eksploracji"
   },
   "Skills.ExtraPlating": {
     "en": "d244329b",
@@ -669,7 +669,7 @@
   },
   "Skills.FarmingEXPTitle": {
     "en": "bfc10f9e",
-    "pl": "PD rolnictwa"
+    "pl": "EXP rolnictwa"
   },
   "Skills.FengShInfo": {
     "en": "aa185c5d",
@@ -737,7 +737,7 @@
   },
   "Skills.FishingEXPTitle": {
     "en": "5eef6b1a",
-    "pl": "PD wędkarstwa"
+    "pl": "EXP wędkarstwa"
   },
   "Skills.FlowerFarm": {
     "en": "02b25432",
@@ -993,7 +993,7 @@
   },
   "Skills.Leadership.Info": {
     "en": "8c9cd8a5",
-    "pl": "Odblokowuje zaklęcie Egida. Zwiększa pancerz wszystkich graczy na tej samej mapie o ITEM1/ITEM2/ITEM3 i leczy ich o ITEM4/ITEM5/ITEM6 PŻ na sekundę.\nEgida trwa 5 minut, koszt many: ITEMA/ITEMB/ITEMC"
+    "pl": "Odblokowuje zaklęcie Egida. Zwiększa pancerz wszystkich graczy na tej samej mapie o ITEM1/ITEM2/ITEM3 i leczy ich o ITEM4/ITEM5/ITEM6 HP na sekundę.\nEgida trwa 5 minut, koszt many: ITEMA/ITEMB/ITEMC"
   },
   "Skills.Leftovers": {
     "en": "c0d10b7d",
@@ -1117,7 +1117,7 @@
   },
   "Skills.MinersLuck.Info": {
     "en": "585322e4",
-    "pl": "Każdego dnia otrzymujesz 1 z 5 potężnych premii, która działa w kopalni. Siła premii: ITEM1/ITEM2/ITEM3%."
+    "pl": "Każdego dnia otrzymujesz 1 z 5 potężnych buffów, który działa w kopalni. Siła buffa: ITEM1/ITEM2/ITEM3%."
   },
   "Skills.Mining": {
     "en": "bf94ba9e",
@@ -1125,7 +1125,7 @@
   },
   "Skills.MiningEXPTitle": {
     "en": "f31912ae",
-    "pl": "PD górnictwa"
+    "pl": "EXP górnictwa"
   },
   "Skills.MonsterHunter": {
     "en": "1614b61c",
@@ -1185,7 +1185,7 @@
   },
   "Skills.OnTheRun.Info": {
     "en": "c517b489",
-    "pl": "Zebranie daru natury lub zniszczenie przedmiotu zwiększa szybkość ruchu o ITEM1/ITEM2/ITEM3% na 3 sekundy."
+    "pl": "Zebranie surowca naturalnego lub zniszczenie przedmiotu zwiększa szybkość ruchu o ITEM1/ITEM2/ITEM3% na 3 sekundy."
   },
   "Skills.Organic": {
     "en": "89b8cb68",
@@ -1201,7 +1201,7 @@
   },
   "Skills.Outdoorsman.Info": {
     "en": "57450fb2",
-    "pl": "Zjedzenie ryby daje na 5 minut premię Sytość, która zwiększa regenerację many i szybkość ruchu. Siła premii: ITEM1/ITEM2/ITEM3%."
+    "pl": "Zjedzenie ryby daje na 5 minut buff Sytość, który zwiększa regenerację many i szybkość ruchu. Siła buffa: ITEM1/ITEM2/ITEM3%."
   },
   "Skills.Outfitter": {
     "en": "6e754fea",
@@ -1289,7 +1289,7 @@
   },
   "Skills.Promenade.Info": {
     "en": "dab92c7f",
-    "pl": "Spacer z pupilem na smyczy zwiększa szybkość ruchu o ITEM1/ITEM2/ITEM3%. Co godzinę w grze daje też ITEM4/ITEM5/ITEM6 doświadczenia w odkrywaniu."
+    "pl": "Spacer z pupilem na smyczy zwiększa szybkość ruchu o ITEM1/ITEM2/ITEM3%. Co godzinę w grze daje też ITEM4/ITEM5/ITEM6 doświadczenia w eksploracji."
   },
   "Skills.Propagation": {
     "en": "70723ab6",
@@ -1333,7 +1333,7 @@
   },
   "Skills.RareFinds.Info": {
     "en": "59cbf337",
-    "pl": "Zwiększa cenę sprzedaży wszystkich darów natury o ITEM1/ITEM2/ITEM3%."
+    "pl": "Zwiększa cenę sprzedaży wszystkich surowców naturalnych o ITEM1/ITEM2/ITEM3%."
   },
   "Skills.ReinforcedArmor": {
     "en": "ece71967",
@@ -1357,7 +1357,7 @@
   },
   "Skills.Replenishment.Info": {
     "en": "2cdaeb8f",
-    "pl": "Zebranie daru natury lub zniszczenie przedmiotu przywraca ITEM1/ITEM2/ITEM3 zdrowia i ITEM4/ITEM5/ITEM6 many."
+    "pl": "Zebranie surowca naturalnego lub zniszczenie przedmiotu przywraca ITEM1/ITEM2/ITEM3 zdrowia i ITEM4/ITEM5/ITEM6 many."
   },
   "Skills.Resourceful": {
     "en": "f7dd1743",
@@ -1497,7 +1497,7 @@
   },
   "Skills.SoulFood.Info": {
     "en": "432bb671",
-    "pl": "Zjedzenie daru natury zwiększa maksymalną manę o 0,25.\n(Maks. +ITEM1/ITEM2/ITEM3 maksymalnej many)"
+    "pl": "Zjedzenie surowca naturalnego zwiększa maksymalną manę o 0,25.\n(Maks. +ITEM1/ITEM2/ITEM3 maksymalnej many)"
   },
   "Skills.SpawningSeason": {
     "en": "5f1349ee",
@@ -1601,7 +1601,7 @@
   },
   "Skills.TokenCitizen.Info": {
     "en": "42a33dae",
-    "pl": "Każde zadanie z tablicy ogłoszeń daje dodatkowo ITEM1/ITEM2 doświadczenia w odkrywaniu."
+    "pl": "Każde zadanie z tablicy ogłoszeń daje dodatkowo ITEM1/ITEM2 doświadczenia w eksploracji."
   },
   "Skills.TomesOfMana": {
     "en": "229068e8",
@@ -1657,7 +1657,7 @@
   },
   "Skills.TreasureHunter.Info": {
     "en": "c78225b6",
-    "pl": "Skrzynie ze skarbami w kopalni odnawiają się ITEM1x/ITEM2x/ITEM3x częściej. Otwarcie dowolnej skrzyni na stałe zwiększa maks. PŻ o 1."
+    "pl": "Skrzynie ze skarbami w kopalni odnawiają się ITEM1x/ITEM2x/ITEM3x częściej. Otwarcie dowolnej skrzyni na stałe zwiększa maks. HP o 1."
   },
   "Skills.TripleShot": {
     "en": "103a99a0",
@@ -1705,7 +1705,7 @@
   },
   "Skills.WellRested.Info": {
     "en": "07c795ea",
-    "pl": "Na początku każdego dnia otrzymujesz 1 z 6 potężnych premii do odkrywania. Czas działania: ITEM1/ITEM2/ITEM3."
+    "pl": "Na początku każdego dnia otrzymujesz 1 z 6 potężnych buffów do eksploracji. Czas działania: ITEM1/ITEM2/ITEM3."
   },
   "Skills.WellRested.Item.00": {
     "en": "4105ae3b",
@@ -1813,7 +1813,7 @@
   },
   "UI.Stats.HPRegen": {
     "en": "a5b703be",
-    "pl": "Regeneracja PŻ/s"
+    "pl": "Regeneracja HP/s"
   },
   "UI.Stats.ManaRegen": {
     "en": "c6ee196e",
@@ -1841,7 +1841,7 @@
   },
   "Stats.ExplorationLevel": {
     "en": "c812487b",
-    "pl": "Poziom odkrywania"
+    "pl": "Poziom eksploracji"
   },
   "Stats.FarmingLevel": {
     "en": "6bfcacc2",
@@ -1873,7 +1873,7 @@
   },
   "Stats.OrbsCollected": {
     "en": "e0217b60",
-    "pl": "Zebrane kule many"
+    "pl": "Zebrane orby many"
   },
   "Stats.TicketsCollected": {
     "en": "55377eb9",
@@ -1885,7 +1885,7 @@
   },
   "HPSec": {
     "en": "3501c2ed",
-    "pl": "PŻ/s"
+    "pl": "HP/s"
   },
   "ManaSec": {
     "en": "650a9096",
@@ -1913,23 +1913,23 @@
   },
   "BonusFarmingEXP": {
     "en": "399f4bca",
-    "pl": "Dodatkowe PD rolnictwa"
+    "pl": "Dodatkowe EXP rolnictwa"
   },
   "BonusFishingEXP": {
     "en": "85b5937e",
-    "pl": "Dodatkowe PD wędkarstwa"
+    "pl": "Dodatkowe EXP wędkarstwa"
   },
   "BonusCombatEXP": {
     "en": "a27b0be2",
-    "pl": "Dodatkowe PD walki"
+    "pl": "Dodatkowe EXP walki"
   },
   "BonusMiningEXP": {
     "en": "4f128b41",
-    "pl": "Dodatkowe PD górnictwa"
+    "pl": "Dodatkowe EXP górnictwa"
   },
   "BonusCraftingEXP": {
     "en": "3af23f51",
-    "pl": "Dodatkowe PD rzemiosła"
+    "pl": "Dodatkowe EXP rzemiosła"
   },
   "ChanceToSun": {
     "en": "7191a883",
@@ -1969,7 +1969,7 @@
   },
   "IncreaseGoldOrbsTickets": {
     "en": "6a503818",
-    "pl": "Więcej złota, kul many i biletów ze wszystkich źródeł"
+    "pl": "Więcej złota, orbów many i biletów ze wszystkich źródeł"
   },
   "ChanceForAirskip": {
     "en": "1696cd0e",
@@ -2077,7 +2077,7 @@
   },
   "Skills.GCTeleport": {
     "en": "be958dff",
-    "pl": "Znasz już zaklęcie teleportacji do Wielkiego Miasta! Możesz teraz przenieść się prosto do gospody Pozłacany Spoczynek."
+    "pl": "Znasz już zaklęcie teleportacji do Great City! Możesz teraz przenieść się prosto do Złotej Gospody."
   },
   "WellRestedBonusFarmingEXP": {
     "en": "0770496c",

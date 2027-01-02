@@ -141,7 +141,7 @@
   },
   "Tooltips.ManaOrbs.Text": {
     "en": "09aa82b9",
-    "pl": "Te <color=#39CCFF>kule many</color> nie są tu nic warte, ale gdzie indziej mogą się przydać."
+    "pl": "Te <color=#39CCFF>orby many</color> nie są tu nic warte, ale gdzie indziej mogą się przydać."
   },
   "Tooltips.Map.Text01": {
     "en": "f7fb8297",
@@ -253,7 +253,7 @@
   },
   "Tooltips.SellingPortal.Text": {
     "en": "7bac6a81",
-    "pl": "<color=#39CCFF>Portal handlowy</color> w Sun Haven wysyła przedmioty prosto do Wielkiego Miasta, gdzie zostaną <color=#39CCFF>sprzedane w ciągu nocy</color>."
+    "pl": "<color=#39CCFF>Portal handlowy</color> w Sun Haven wysyła przedmioty prosto do Great City, gdzie zostaną <color=#39CCFF>sprzedane w ciągu nocy</color>."
   },
   "Tooltips.SellingPortal.Title": {
     "en": "afee3078",
@@ -365,11 +365,11 @@
   },
   "Tooltips.KrustyHelp.Text": {
     "en": "901199a4",
-    "pl": "<i>Jeśli masz kłopot z Krustym, poproś o pomoc Lynn albo Nathaniela!</i>"
+    "pl": "<i>Jeśli masz kłopot ze Skorupkiem, poproś o pomoc Lynn albo Nathaniela!</i>"
   },
   "Tooltips.WeedilHelp.Text": {
     "en": "503bfca8",
-    "pl": "<i>Jeśli masz kłopot ze skakanką Weedila, poproś o pomoc kogoś z sąsiadów!</i>"
+    "pl": "<i>Jeśli masz kłopot ze skakanką Chwastyla, poproś o pomoc kogoś z sąsiadów!</i>"
   },
   "Tooltips.BasicFurnitureTable.Text": {
     "en": "86ba07c6",
@@ -625,7 +625,7 @@
   },
   "EndOfDay.Orbs": {
     "en": "fb0735c4",
-    "pl": "Zdobyte kule many"
+    "pl": "Zdobyte orby many"
   },
   "EndOfDay.Summary": {
     "en": "8e76a94a",
@@ -637,7 +637,7 @@
   },
   "EndOfDay.XP": {
     "en": "a01faaeb",
-    "pl": "Zdobyte PD"
+    "pl": "Zdobyte EXP"
   },
   "Sleep.Continue": {
     "en": "ed5c28d9",
@@ -1205,7 +1205,7 @@
   },
   "EOD.EXP": {
     "en": "a01faaeb",
-    "pl": "Zdobyte PD"
+    "pl": "Zdobyte EXP"
   },
   "EOD.GoldEarned": {
     "en": "f117dd6b",
@@ -1213,7 +1213,7 @@
   },
   "EOD.OrbsEarned": {
     "en": "fb0735c4",
-    "pl": "Zdobyte kule many"
+    "pl": "Zdobyte orby many"
   },
   "EOD.TicketsEarned": {
     "en": "ba6b1e0b",

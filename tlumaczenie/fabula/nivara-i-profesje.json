@@ -5,7 +5,7 @@
   },
   "CombatLevel30.D2": {
     "en": "ff5deb57",
-    "pl": "Dzięki twojej walce z potworami w Sun Haven jest bezpieczniej niż kiedykolwiek. Nie spodziewałam się, że z farmy wyjdzie ktoś tak biegły w boju. Właśnie dlatego chciałam porozmawiać.[]Do kapitana dotarły meldunki o potencjalnie niebezpiecznym stadzie kolczatków na wschodnim Podejściu.[]Trzeba pokonać <color=#39CCFF>15 kolczatków</color>. Oczywiście za tę robotę należy się nagroda. Mogę na ciebie liczyć, XX?"
+    "pl": "Dzięki twojej walce z potworami w Sun Haven jest bezpieczniej niż kiedykolwiek. Nie spodziewałam się, że z farmy wyjdzie ktoś tak biegły w boju. Właśnie dlatego chciałam porozmawiać.[]Do kapitana dotarły meldunki o potencjalnie niebezpiecznym stadzie kolczatków na wschodnim odcinku Smoczej Ścieżki.[]Trzeba pokonać <color=#39CCFF>15 kolczatków</color>. Oczywiście za tę robotę należy się nagroda. Mogę na ciebie liczyć, XX?"
   },
   "CombatLevel30.D3": {
     "en": "510a6377",
@@ -65,7 +65,7 @@
   },
   "ExplorationLevel30.D3": {
     "en": "f27c4566",
-    "pl": "No, masz do tego odpowiednie umiejętności. Może tobie lepiej się powiedzie...[]W końcu po co komu zaginiony skarb, jeśli nikt go nie szuka? Jeśli chcesz spróbować, skarb jest chyba <color=#39CCFF>na Podejściu, przy drodze na Smoczy Szczyt, obok mostu</color>."
+    "pl": "No, masz do tego odpowiednie umiejętności. Może tobie lepiej się powiedzie...[]W końcu po co komu zaginiony skarb, jeśli nikt go nie szuka? Jeśli chcesz spróbować, skarb jest chyba <color=#39CCFF>na Smoczej Ścieżce, przy drodze na Smoczy Szczyt, obok mostu</color>."
   },
   "ExplorationLevel30.D4": {
     "en": "e6b4896a",
@@ -93,11 +93,11 @@
   },
   "ExplorationLevel50.D2": {
     "en": "0c36b0a7",
-    "pl": "Tylko się droczę! Całe miasteczko mówi o tym, jak często zapuszczasz się w dzicz... Uchodzisz za osobę, która nie zna strachu.[]Powiedziałabym, że mamy w Sun Haven mistrzostwo odkrywania, XX!"
+    "pl": "Tylko się droczę! Całe miasteczko mówi o tym, jak często zapuszczasz się w dzicz... Uchodzisz za osobę, która nie zna strachu.[]Powiedziałabym, że mamy w Sun Haven mistrzostwo eksploracji, XX!"
   },
   "ExplorationLevel50.D3": {
     "en": "c1ae3394",
-    "pl": "Kto by pomyślał, że na naszej farmie mieszka taki talent do odkrywania? Hihi... Prowadzisz niesamowite życie, XX. Dziękuję, że prowadzisz je z nami w Sun Haven.[]Właściwie to chciałam ci coś dać... by uczcić twoje mistrzostwo! Mam nadzieję, że to w twoim stylu, hihi."
+    "pl": "Kto by pomyślał, że na naszej farmie mieszka taki talent do eksploracji? Hihi... Prowadzisz niesamowite życie, XX. Dziękuję, że prowadzisz je z nami w Sun Haven.[]Właściwie to chciałam ci coś dać... by uczcić twoje mistrzostwo! Mam nadzieję, że to w twoim stylu, hihi."
   },
   "ExplorationLevel50.O1": {
     "en": "f6781ece",
@@ -105,7 +105,7 @@
   },
   "ExplorationLevel50.O2A": {
     "en": "b1688f17",
-    "pl": "Mistrzostwo odkrywania?"
+    "pl": "Mistrzostwo eksploracji?"
   },
   "ExplorationLevel50.O2B": {
     "en": "fe4c6e93",

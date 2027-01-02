@@ -13,7 +13,7 @@
   },
   "OrbsPerDay": {
     "en": "863eab62",
-    "pl": "Kule many na dzień"
+    "pl": "Orby many na dzień"
   },
   "WinAreaLarger": {
     "en": "8137a767",
@@ -25,7 +25,7 @@
   },
   "ChanceForExtraForageable": {
     "en": "bf69841a",
-    "pl": "szans na dodatkowy dar natury"
+    "pl": "szans na dodatkowy surowiec naturalny"
   },
   "ChanceForExtraCrop": {
     "en": "c90244b0",
@@ -593,11 +593,11 @@
   },
   "EventSnaccoonFestival": {
     "en": "6cc6683c",
-    "pl": "Festiwal Snaccoonów"
+    "pl": "Festiwal Przekąszopów"
   },
   "GreatCity": {
     "en": "b0118b8f",
-    "pl": "Wielkie Miasto"
+    "pl": "Great City"
   },
   "BirthdayElyssia": {
     "en": "7858b992",
@@ -665,7 +665,7 @@
   },
   "BonusForageable": {
     "en": "666272ae",
-    "pl": "O 20% większa szansa na dodatkowy dar natury."
+    "pl": "O 20% większa szansa na dodatkowy surowiec naturalny."
   },
   "BonusMovement": {
     "en": "ece8f1b7",
@@ -745,7 +745,7 @@
   },
   "Teleport.GreatCity": {
     "en": "b0118b8f",
-    "pl": "Wielkie Miasto"
+    "pl": "Great City"
   },
   "Teleport.BrinestoneDeeps": {
     "en": "f820831e",

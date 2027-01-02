@@ -225,11 +225,11 @@
   },
   "Quest.AGiftForYou.Kitty.01": {
     "en": "3050cf5b",
-    "pl": "Weź to, XX. Chciałam pomóc, żeby zwierzątka były dziś najedzone i zadowolone, miau."
+    "pl": "Weź to, XX. Chciałam pomóc, żeby zwierzątka były dziś najedzone i zadowolone, nya."
   },
   "Quest.AGiftForYou.Kitty.02": {
     "en": "72b96757",
-    "pl": "Zrobiłam TEMPURRRĘ! Wiem, jak lubisz rybki na ciepło, miau."
+    "pl": "Zrobiłam TEMPURRRĘ! Wiem, jak lubisz rybki na ciepło, nya."
   },
   "Quest.AGiftForYou.Kitty.03": {
     "en": "18a40ac9",
@@ -237,7 +237,7 @@
   },
   "Quest.AGiftForYou.Kitty.04": {
     "en": "307b87db",
-    "pl": "Patrz, co upolowałam dla miłości mojego życia, miau! To ładny, tłusty karp!"
+    "pl": "Patrz, co upolowałam dla miłości mojego życia, nya! To ładny, tłusty karp!"
   },
   "Quest.AGiftForYou.Liam.01": {
     "en": "e88e1ac9",
@@ -277,7 +277,7 @@
   },
   "Quest.AGiftForYou.Lucius.02": {
     "en": "02b41947",
-    "pl": "Moje Gwiezdne Światełko! Znalazłem wczoraj w nocy świeże borówki. Oczywiście sporo ci zostawiłem."
+    "pl": "Moja gwiazdko! Znalazłem wczoraj w nocy świeże borówki. Oczywiście sporo ci zostawiłem."
   },
   "Quest.AGiftForYou.Lucius.03": {
     "en": "4dae019b",
@@ -285,7 +285,7 @@
   },
   "Quest.AGiftForYou.Lucius.04": {
     "en": "4e21df1e",
-    "pl": "Jesteś moją gwiazdą, moim Gwiezdnym Światełkiem. A to gwiezdne owoce. Są dla ciebie! ...Łapiesz?"
+    "pl": "Jesteś moją gwiazdą, moją gwiazdką. A to gwiezdne owoce. Są dla ciebie! ...Łapiesz?"
   },
   "Quest.AGiftForYou.Lynn.01": {
     "en": "3925672a",
@@ -329,7 +329,7 @@
   },
   "Quest.AGiftForYou.Nathaniel.02": {
     "en": "8d35dff2",
-    "pl": "Zerwałem rano pancerant. Przypomniał mi o tobie i o mojej obietnicy, że będę cię chronić."
+    "pl": "Zerwałem rano zbrojnik. Przypomniał mi o tobie i o mojej obietnicy, że będę cię chronić."
   },
   "Quest.AGiftForYou.Nathaniel.03": {
     "en": "68130839",
@@ -757,7 +757,7 @@
   },
   "Quest.ArchmagesAdvice.Name": {
     "en": "4e2cb219",
-    "pl": "Rada Arcymagini"
+    "pl": "Rada Arcymag"
   },
   "Quest.ArchmagesAdvice.OverrideTurnInText": {
     "en": "588951bf",
@@ -769,7 +769,7 @@
   },
   "Quest.ArchmagesGift.Name": {
     "en": "5458910e",
-    "pl": "Dar Arcymagini"
+    "pl": "Dar Arcymag"
   },
   "Quest.ArchmagesGift.OverrideTurnInText": {
     "en": "01d77841",
@@ -789,7 +789,7 @@
   },
   "Quest.ASmallDonation.Description": {
     "en": "25e6f7a0",
-    "pl": "Podobno Wesley bardzo się napracował, żeby przygotować dla mnie farmę w Nel'Vari. Wypada zrobić coś miłego dla wszystkich i okazać wdzięczność. Dobrym pomysłem będzie datek: 1000 kul many do skrzynki na datki na środku Nel'Vari, obok tablicy ogłoszeń."
+    "pl": "Podobno Wesley bardzo się napracował, żeby przygotować dla mnie farmę w Nel'Vari. Wypada zrobić coś miłego dla wszystkich i okazać wdzięczność. Dobrym pomysłem będzie datek: 1000 orbów many do skrzynki na datki na środku Nel'Vari, obok tablicy ogłoszeń."
   },
   "Quest.ASmallDonation.Name": {
     "en": "409f56cc",
@@ -797,11 +797,11 @@
   },
   "Quest.ASmallDonation.OverrideTurnInText": {
     "en": "3c7ef940",
-    "pl": "Wrzuć 1000 kul many do skrzynki na datki"
+    "pl": "Wrzuć 1000 orbów many do skrzynki na datki"
   },
   "Quest.ASmallDonation.ProgressRequirements": {
     "en": "0f9604ac",
-    "pl": "Wrzuć kule many do skrzynki na datki na środku Nel'Vari"
+    "pl": "Wrzuć orby many do skrzynki na datki na środku Nel'Vari"
   },
   "Quest.ASpecialFish.Description": {
     "en": "b1cf7b7a",
@@ -1049,7 +1049,7 @@
   },
   "Quest.BabyDragonChow.EndText": {
     "en": "97c30bdf",
-    "pl": "Wracasz po karmę dla smoka, miau? Dobrze, że pamiętasz, bo twoje smoczątko ją pokooocha, miau! Proszę!"
+    "pl": "Wracasz po karmę dla smoka, nya? Dobrze, że pamiętasz, bo twoje smoczątko ją pokooocha, nya! Proszę!"
   },
   "Quest.BabyDragonChow.FarewellText.00": {
     "en": "1fafca32",
@@ -1141,7 +1141,7 @@
   },
   "Quest.BagOfKittenNip.EndText": {
     "en": "6b503145",
-    "pl": "Dla Kitty, miau?[]CHWILA! Nawet nie wiedziałam, że to zgubiłam!! Bardzo, bardzo dziękuję, XX! Kitty używa tego czasem w nocy, żeby lepiej zasnąć, miau."
+    "pl": "Dla Kitty, nya?[]CHWILA! Nawet nie wiedziałam, że to zgubiłam!! Bardzo, bardzo dziękuję, XX! Kitty używa tego czasem w nocy, żeby lepiej zasnąć, nya."
   },
   "Quest.BakerAtWork.Description": {
     "en": "dd658c72",

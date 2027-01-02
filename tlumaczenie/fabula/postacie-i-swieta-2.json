@@ -841,7 +841,7 @@
   },
   "SnaccoonFest.Event.Starting.D1": {
     "en": "3e67db57",
-    "pl": "Ach, jesteś, XX! Wiedziałem, że bez trudu znajdziesz krainę snaccoonów.[]Zebrane snaccoony liczą, że przygotujesz im wielką ucztę. Na pewno nie chcesz im odmówić.[]Jeśli masz już za sobą rozmowy ze wszystkimi, to może pora zebrać jedzenie?"
+    "pl": "Ach, jesteś, XX! Wiedziałem, że bez trudu znajdziesz krainę przekąszopów.[]Zebrane przekąszopy liczą, że przygotujesz im wielką ucztę. Na pewno nie chcesz im odmówić.[]Jeśli masz już za sobą rozmowy ze wszystkimi, to może pora zebrać jedzenie?"
   },
   "SnaccoonFest.Event.Starting.R1a": {
     "en": "850fdb49",
@@ -849,11 +849,11 @@
   },
   "SnaccoonFest.Event.Starting.D2": {
     "en": "4e772234",
-    "pl": "Snaccoony bardzo się cieszą, że to ty przygotujesz ich ucztę! Podobno uważają, że jak mało kto umiesz zbierać smakołyki i frykasy. Jeśli zechcesz sprawić im przyjemność, wiem, jak zdobyć mnóstwo jedzenia.[]Widzisz tu drzewa? W krainie snaccoonów są zawsze pełne dojrzałych owoców, które sypią się z nich całymi garściami! Po prostu łap je, gdy spadają z gałęzi![]To jak, możemy zaczynać?"
+    "pl": "Przekąszopy bardzo się cieszą, że to ty przygotujesz ich ucztę! Podobno uważają, że jak mało kto umiesz zbierać smakołyki i frykasy. Jeśli zechcesz sprawić im przyjemność, wiem, jak zdobyć mnóstwo jedzenia.[]Widzisz tu drzewa? W krainie przekąszopów są zawsze pełne dojrzałych owoców, które sypią się z nich całymi garściami! Po prostu łap je, gdy spadają z gałęzi![]To jak, możemy zaczynać?"
   },
   "SnaccoonFest.Event.Starting.D3": {
     "en": "1290fe2d",
-    "pl": "Rozumiem. Nie spiesz się. Snaccoonom chyba nigdzie nie pilno."
+    "pl": "Rozumiem. Nie spiesz się. Przekąszopom chyba nigdzie nie pilno."
   },
   "SnaccoonFest.Event.Starting.R2": {
     "en": "fc47029a",
@@ -865,7 +865,7 @@
   },
   "SnaccoonFest.Event.Starting.D5": {
     "en": "60ebd624",
-    "pl": "Zebrane snaccoony liczą, że przygotujesz im wielką ucztę. Na pewno nie chcesz im odmówić.[]Jeśli masz już za sobą rozmowy ze wszystkimi, to może pora zebrać jedzenie?"
+    "pl": "Zebrane przekąszopy liczą, że przygotujesz im wielką ucztę. Na pewno nie chcesz im odmówić.[]Jeśli masz już za sobą rozmowy ze wszystkimi, to może pora zebrać jedzenie?"
   },
   "SnaccoonFest.Event.Info.D1": {
     "en": "20d812d6",
@@ -873,27 +873,27 @@
   },
   "SnaccoonFest.Event.Results.D1": {
     "en": "a4e7a8ba",
-    "pl": "Ojej, XX... Niewiele tych owoców, prawda? Cóż, taki zbiór musi wystarczyć. Snaccoony na pewno i tak będą wdzięczne!"
+    "pl": "Ojej, XX... Niewiele tych owoców, prawda? Cóż, taki zbiór musi wystarczyć. Przekąszopy na pewno i tak będą wdzięczne!"
   },
   "SnaccoonFest.Event.Results.D2": {
     "en": "69a41dbc",
-    "pl": "Przyzwoita ilość owoców i niezłe widowisko! Snaccoony na pewno okażą ci wdzięczność."
+    "pl": "Przyzwoita ilość owoców i niezłe widowisko! Przekąszopy na pewno okażą ci wdzięczność."
   },
   "SnaccoonFest.Event.Results.D3": {
     "en": "cfb2d28c",
-    "pl": "Hoho! Ile owoców, XX! Świetnie ci poszło i wiem, że snaccoony godnie cię wynagrodzą za te niesamowite zbiory."
+    "pl": "Hoho! Ile owoców, XX! Świetnie ci poszło i wiem, że przekąszopy godnie cię wynagrodzą za te niesamowite zbiory."
   },
   "SnaccoonFest.Event.Results.D4": {
     "en": "5e59faf5",
-    "pl": "Hohoho!! Przez całe swoje długie życie nie widziałem, żeby ktoś się tak poruszał! Nasi gospodarze, snaccoony, mają dzięki tobie zatrzęsienie owoców. Nie mogę się doczekać twojej nagrody!"
+    "pl": "Hohoho!! Przez całe swoje długie życie nie widziałem, żeby ktoś się tak poruszał! Nasi gospodarze, przekąszopy, mają dzięki tobie zatrzęsienie owoców. Nie mogę się doczekać twojej nagrody!"
   },
   "SnaccoonFest.Event.Results.D5": {
     "en": "b731ecee",
-    "pl": "<i>(Snaccoony są zadowolone z darów i wyczarowują nagrodę godną twoich zbiorów!)</i>"
+    "pl": "<i>(Przekąszopy są zadowolone z darów i wyczarowują nagrodę godną twoich zbiorów!)</i>"
   },
   "SnaccoonFest.Invite.D1": {
     "en": "107355a0",
-    "pl": "Ooo, cześć, XX! Gorwin przysłał mnie, żebym zaprowadziła cię do magicznej <color=#3969ff>Krainy Snaccoonów</color>! Możemy już iść, prawda?"
+    "pl": "Ooo, cześć, XX! Gorwin przysłał mnie, żebym zaprowadziła cię do magicznej <color=#3969ff>Krainy Przekąszopów</color>! Możemy już iść, prawda?"
   },
   "SnaccoonFest.Invite.R1a": {
     "en": "8815dd55",
@@ -917,7 +917,7 @@
   },
   "SnaccoonFest.Invite.R4a": {
     "en": "d7274bd9",
-    "pl": "...To jest \"kraina snaccoonów\"?"
+    "pl": "...To jest \"kraina przekąszopów\"?"
   },
   "SnaccoonFest.Invite.R4b": {
     "en": "4397bc14",
@@ -933,7 +933,7 @@
   },
   "SnaccoonFest.Invite.D6": {
     "en": "2668ac81",
-    "pl": "Gorwin mówił, że to proste... Trzeba tylko \"myśleć jak snaccoon\". Yyy, ale o czym myśli snaccoon?"
+    "pl": "Gorwin mówił, że to proste... Trzeba tylko \"myśleć jak przekąszop\". Yyy, ale o czym myśli przekąszop?"
   },
   "SnaccoonFest.Invite.D7": {
     "en": "982d4291",
@@ -941,7 +941,7 @@
   },
   "SnaccoonFest.Invite.D8": {
     "en": "98dd18d6",
-    "pl": "<i>(...Hej! Udało się! Oto magiczna kraina snaccoonów!)</i>"
+    "pl": "<i>(...Hej! Udało się! Oto magiczna kraina przekąszopów!)</i>"
   },
   "SnaccoonFest.Event.Info.R1": {
     "en": "797cee66",
@@ -1209,7 +1209,7 @@
   },
   "NathanielTrainingCamp.D5": {
     "en": "8b61df38",
-    "pl": "No nie, serio? A jeśli na miasteczko napadnie armia Potworzyńców?! Mamy wygrać zupełnie sami?"
+    "pl": "No nie, serio? A jeśli na miasteczko napadnie armia Potworzan?! Mamy wygrać zupełnie sami?"
   },
   "NathanielTrainingCamp.D6": {
     "en": "1902a9b5",
@@ -1225,7 +1225,7 @@
   },
   "NathanielTrainingCamp.D9": {
     "en": "6b510d8c",
-    "pl": "Nie zachowuj się jak dziecko. Nigdy się nie zastanawiałeś, czemu w Sun Haven stacjonuje Arcymagini?[]Phi. Gdyby dziadek Lucii miał kręgosłup, wykonałby rozkaz i lata temu usunął zagrożenie ze strony Potworzyńców. Ale tego nie zrobił i teraz miasteczko przez to cierpi."
+    "pl": "Nie zachowuj się jak dziecko. Nigdy się nie zastanawiałeś, czemu w Sun Haven stacjonuje Arcymag?[]Phi. Gdyby dziadek Lucii miał kręgosłup, wykonałby rozkaz i lata temu usunął zagrożenie ze strony Potworzan. Ale tego nie zrobił i teraz miasteczko przez to cierpi."
   },
   "NathanielTrainingCamp.D10": {
     "en": "528f2213",
@@ -1233,7 +1233,7 @@
   },
   "NathanielTrainingCamp.D11": {
     "en": "4a6db96a",
-    "pl": "Hmm. Może to i Potworzyńcy, ale to dość ponura myśl."
+    "pl": "Hmm. Może to i Potworzanie, ale to dość ponura myśl."
   },
   "NathanielTrainingCamp.D12": {
     "en": "dcbbbbbf",
@@ -1285,11 +1285,11 @@
   },
   "JunAndGiuseppePainting.D9": {
     "en": "7503427e",
-    "pl": "Do Wielkiego Miasta też przeprowadzają się ludzie zewsząd... Choć tam jest <i>wszystko</i>."
+    "pl": "Do Great City też przeprowadzają się ludzie zewsząd... Choć tam jest <i>wszystko</i>."
   },
   "JunAndGiuseppePainting.D10": {
     "en": "ce625386",
-    "pl": "Och, byłeś już w Wielkim Mieście?"
+    "pl": "Och, byłeś już w Great City?"
   },
   "JunAndGiuseppePainting.D11": {
     "en": "d5b2970e",
@@ -1417,7 +1417,7 @@
   },
   "CatherineAndKittyAmari.D3": {
     "en": "049f4f2c",
-    "pl": "Ojej, ale ja nie robię ptaszkom <i>krzywdy</i>. Chcę je tylko gonić, miau."
+    "pl": "Ojej, ale ja nie robię ptaszkom <i>krzywdy</i>. Chcę je tylko gonić, nyan."
   },
   "CatherineAndKittyAmari.D4": {
     "en": "baac4e92",
@@ -1425,7 +1425,7 @@
   },
   "CatherineAndKittyAmari.D5": {
     "en": "49c556f2",
-    "pl": "Hmm, może i nie, miau. Ale ty i ja nie jesteśmy cywilizowanymi ludźmi! Jesteśmy Amari, miau!"
+    "pl": "Hmm, może i nie, nyan. Ale ty i ja nie jesteśmy cywilizowanymi ludźmi! Jesteśmy Amari, nya!"
   },
   "CatherineAndKittyAmari.D6": {
     "en": "d80a6c23",
@@ -1433,7 +1433,7 @@
   },
   "CatherineAndKittyAmari.D7": {
     "en": "e8ab3f27",
-    "pl": "Oj, ale czy ty nigdy nie masz ochoty tak po prostu pobiegać po trawie, miau? Lubię mój dom i sukienki, ale łażenie po drzewach i łapanie pysznych ryb też jest fajne, miau!"
+    "pl": "Oj, ale czy ty nigdy nie masz ochoty tak po prostu pobiegać po trawie, nya? Lubię mój dom i sukienki, ale łażenie po drzewach i łapanie pysznych ryb też jest fajne, nya!"
   },
   "CatherineAndKittyAmari.D8": {
     "en": "5e92ffe3",
@@ -1441,7 +1441,7 @@
   },
   "CatherineAndKittyAmari.D9": {
     "en": "df599ae6",
-    "pl": "Hmm...[]Nie, miau. Nie rozumiem, czemu Amari miałaby przestać słuchać instynktu. To jakieś niemądre."
+    "pl": "Hmm...[]Nie, nyan. Nie rozumiem, czemu Amari miałaby przestać słuchać instynktu. To jakieś niemądre."
   },
   "CatherineAndKittyAmari.D10": {
     "en": "554266ec",
@@ -1449,7 +1449,7 @@
   },
   "CatherineAndKittyAmari.D11": {
     "en": "3a9a6441",
-    "pl": "Miau..."
+    "pl": "Nyan..."
   },
   "CatherineAndKittyAmari.D12": {
     "en": "6ca4b70d",
@@ -1465,11 +1465,11 @@
   },
   "CatherineAndKittyAmari.D15": {
     "en": "258165db",
-    "pl": "Dobrze, miau... "
+    "pl": "Dobrze, nyan... "
   },
   "CatherineAndKittyAmari.D16": {
     "en": "40dea1b1",
-    "pl": "Ja po prostu nie rozumiem, czemu Amari mają powstrzymywać swoje zwierzęce pragnienia, miau..."
+    "pl": "Ja po prostu nie rozumiem, czemu Amari mają powstrzymywać swoje zwierzęce pragnienia, nyan..."
   },
   "CatherineAndKittyAmari.D17": {
     "en": "e61f41da",
@@ -1577,11 +1577,11 @@
   },
   "LuciaAndBernardTea.D1": {
     "en": "dac3710c",
-    "pl": "<i>(Jedna z filiżanek Lucii. Arcymagini najgłębsze przemyślenia snuje pewnie nad skromną filiżanką herbaty...)</i>"
+    "pl": "<i>(Jedna z filiżanek Lucii. Arcymag najgłębsze przemyślenia snuje pewnie nad skromną filiżanką herbaty...)</i>"
   },
   "LuciaAndBernardTea.D2": {
     "en": "a0f013bb",
-    "pl": "Przepraszam, Arcymagini. Pomyślałem, że przyda się świeża filiżanka herbaty."
+    "pl": "Przepraszam, Arcymag. Pomyślałem, że przyda się świeża filiżanka herbaty."
   },
   "LuciaAndBernardTea.D3": {
     "en": "9e6c187b",
@@ -1609,7 +1609,7 @@
   },
   "LuciaAndBernardTea.D9": {
     "en": "1948ae72",
-    "pl": "Tak. Czarna mgła czy nie, nie skrzywdzę Potworzyńców.[]...Nawet jeśli stracę przez to poparcie Arcyrady. Wszyscy będziemy ciężko pracować, żeby Sun Haven znów było piękne. To prawdziwe błogosławieństwo mieć nie tylko Eliosa, ale i tylu wspaniałych ludzi, którzy trwają z nami w tej burzy."
+    "pl": "Tak. Czarna mgła czy nie, nie skrzywdzę Potworzan.[]...Nawet jeśli stracę przez to poparcie Arcyrady. Wszyscy będziemy ciężko pracować, żeby Sun Haven znów było piękne. To prawdziwe błogosławieństwo mieć nie tylko Eliosa, ale i tylu wspaniałych ludzi, którzy trwają z nami w tej burzy."
   },
   "LuciaAndBernardTea.D10": {
     "en": "fe41c9ab",
@@ -1625,7 +1625,7 @@
   },
   "LuciaAndBernardTea.D13": {
     "en": "acbcdd91",
-    "pl": "To dla mnie zaszczyt, Arcymagini. Jest pani wnuczką samego Luciana i jego uczennicą. Był najlepszym Arcymagiem, jakiego znało to miasteczko, oczywiście zaraz po pani.[]Nie zawiedzie go pani. Czuję to w kościach."
+    "pl": "To dla mnie zaszczyt, Arcymag. Jest pani wnuczką samego Luciana i jego uczennicą. Był najlepszym Arcymagiem, jakiego znało to miasteczko, oczywiście zaraz po pani.[]Nie zawiedzie go pani. Czuję to w kościach."
   },
   "LuciaAndBernardTea.D14": {
     "en": "4a3562e6",
@@ -1633,7 +1633,7 @@
   },
   "LuciaAndBernardTea.D15": {
     "en": "60e86332",
-    "pl": "Proszę wybaczyć, Arcymagini. Czekają na mnie sprawy papierkowe."
+    "pl": "Proszę wybaczyć, Arcymag. Czekają na mnie sprawy papierkowe."
   },
   "LuciaAndBernardTea.D16": {
     "en": "4688af23",
