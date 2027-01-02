@@ -6,7 +6,7 @@ Gra ma wbudowaną konsolę twórców. Można nią przeskoczyć do wybranego miej
 
 - **Tylko postać testowa.** Komendy trwale zmieniają zapis, a część z nich kasuje listę zadań.
 - **Osiągnięcia Steam.** Konsola ich nie blokuje, więc przeskakiwanie fabuły może odblokować osiągnięcia na koncie właściciela gry. Potrzebna jest jego zgoda.
-- Obowiązuje kolejka z `WSPOLPRACA.md`: jedna gra, jeden tester.
+- Obowiązuje podział testów z `WSPOLPRACA.md` (#8): można testować na kilku urządzeniach naraz przez Steam w trybie offline, ale przed startem wpisz `START` z planem, żeby nie powtarzać cudzego zakresu.
 
 ## Włączenie konsoli
 
