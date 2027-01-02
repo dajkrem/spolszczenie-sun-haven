@@ -1,0 +1,1646 @@
+{
+  "NPC.Faeyon.Cycle00.D": {
+    "en": "081bb591",
+    "pl": "Czyli jednak udało ci się trafić do miasta?[]Widziałam wcześniej, jak idziesz przez mgłę. Jestem Faeyon Tarrin, ale możesz mi mówić po prostu Faeyon."
+  },
+  "NPC.Faeyon.Cycle00.O1": {
+    "en": "c453a0d4",
+    "pl": "Miło cię poznać, Faeyon. Mam na imię XX."
+  },
+  "NPC.Faeyon.Cycle00.R1": {
+    "en": "e4bb0e01",
+    "pl": "XX, witaj w Withergate. Jak się przekonasz, to osobliwe miasto. Ciekawi mnie, jak ci się tu powiedzie."
+  },
+  "NPC.Faeyon.Cycle01.D": {
+    "en": "f34429a1",
+    "pl": "Pewnie się zastanawiasz: \"Co tu robi Anielica?\".[]Jestem Obserwatorką, więc moją misją jest przyglądać się światu i temu, co się w nim dzieje. Szczególnie w takich miejscach jak to."
+  },
+  "NPC.Faeyon.Cycle01.O1": {
+    "en": "3b67b294",
+    "pl": "Kim są \"Obserwatorzy\"?"
+  },
+  "NPC.Faeyon.Cycle01.O1a": {
+    "en": "73172248",
+    "pl": "Trzeba pomagać, kiedy tylko się da."
+  },
+  "NPC.Faeyon.Cycle01.O1b": {
+    "en": "7501eef4",
+    "pl": "Podtrzymywanie tradycji jest ważne."
+  },
+  "NPC.Faeyon.Cycle01.O2": {
+    "en": "e181f6aa",
+    "pl": "Co masz na myśli, mówiąc \"w takich miejscach jak to\"?"
+  },
+  "NPC.Faeyon.Cycle01.O2a": {
+    "en": "a0601eeb",
+    "pl": "Dlaczego myślisz, że tu może zdarzyć się wszystko?"
+  },
+  "NPC.Faeyon.Cycle01.O2b": {
+    "en": "da2defc3",
+    "pl": "Jesteś tu od lat?"
+  },
+  "NPC.Faeyon.Cycle01.R1": {
+    "en": "21958dc3",
+    "pl": "Do pewnego stopnia wszystkie Anioły są zaprzysiężonymi Obserwatorami. Spisujemy historię świata, ale sami jej nie zmieniamy.[]Myśl o nas po prostu jak o historykach. Uważam jednak, że mogę choć trochę pomóc bezbronnym, takim jak niektórzy tutejsi mieszkańcy."
+  },
+  "NPC.Faeyon.Cycle01.R1a": {
+    "en": "bdb5f7d2",
+    "pl": "W głębi serca się zgadzam. Ale przysięga mojego ludu wymaga, bym pozostała bezstronna.[]Myślę, że obrona słabszych spada na barki prawych poszukiwaczy przygód, takich jak ty!"
+  },
+  "NPC.Faeyon.Cycle01.R1b": {
+    "en": "61a4e44e",
+    "pl": "Tak, ale i tak chciałabym móc pomagać bardziej bezpośrednio. Zazdroszczę takim jak ty... takim, których nie pętają prawa własnego ludu."
+  },
+  "NPC.Faeyon.Cycle01.R2": {
+    "en": "37d95401",
+    "pl": "Withergate to wciąż dość młode miasto. Za wcześnie, by powiedzieć, co z niego wyrośnie. Ale z tego, co widziałam przez ostatnie lata, tu może zdarzyć się wszystko."
+  },
+  "NPC.Faeyon.Cycle01.R2a": {
+    "en": "ad13f7bd",
+    "pl": "W tym mieście pełno jest Potworzan z całego świata. Nie są aż tacy niebezpieczni, ale potrafią być nieprzewidywalni.[]Spójrz tylko, czego dokonali w jedną krótką dekadę... te światła, te budynki... Niczego takiego nigdy nie widziałam."
+  },
+  "NPC.Faeyon.Cycle01.R2b": {
+    "en": "30608870",
+    "pl": "Owszem. Dla doświadczonej obserwatorki to nie tak długo, szkolimy się, by znosić upływ czasu. Musimy zachować czujność, skoro mamy być bezstronni."
+  },
+  "NPC.Faeyon.IntroOL1": {
+    "en": "d9050eba",
+    "pl": "Uczono mnie, że silni czuwają nad bezbronnymi. Nie jestem jednak całkiem pewna, czy tutaj to tak działa."
+  },
+  "NPC.Faeyon.OL1": {
+    "en": "a3768820",
+    "pl": "Przydałoby się w tym mieście więcej takich jak ty."
+  },
+  "NPC.Faeyon.OL2": {
+    "en": "00d4bb07",
+    "pl": "Tutejsi Potworzanie są niewyczerpanie pomysłowi. Nigdy nie wiem, czego się po nich spodziewać."
+  },
+  "NPC.Faeyon.OL3": {
+    "en": "5cae4ea7",
+    "pl": "Ta wieczna ciemność... Wciąż do niej nie przywykłam."
+  },
+  "NPC.Faeyon.OL4": {
+    "en": "d23f37b7",
+    "pl": "Anioły ślubowały działać dla dobra wszystkich ras. Wiesz, do Sun Haven też zaglądam od czasu do czasu!"
+  },
+  "NPC.Faeyon.OL5": {
+    "en": "2aafabbc",
+    "pl": "Anioły zwykle nie są skore do walki... Chyba po prostu nie jestem taka jak inne."
+  },
+  "NPC.Felicity.Cycle00.D": {
+    "en": "58da4c3c",
+    "pl": "O, hej! Czy my się już znamy? Jestem Felicity! A ty?"
+  },
+  "NPC.Felicity.Cycle00.O1": {
+    "en": "11fdaee3",
+    "pl": "Hej, Felicity. Mam na imię XX."
+  },
+  "NPC.Felicity.Cycle00.R1": {
+    "en": "9671b570",
+    "pl": "O, to ty przybywasz z tego miasteczka Ludzi? Ja też miałam trochę kłopotów, kiedy się tu wprowadziłam, ale na pewno świetnie się tu odnajdujesz!"
+  },
+  "NPC.Felicity.Cycle01.D": {
+    "en": "526139f5",
+    "pl": "Hej znowu, XX! Odnajdujesz się już? Nie martw się, mnie też zajęło to trochę czasu."
+  },
+  "NPC.Felicity.Cycle01.O1": {
+    "en": "a46b49f0",
+    "pl": "Dlaczego Withergate traktuje inne Demony jak obcych?"
+  },
+  "NPC.Felicity.Cycle01.O1a": {
+    "en": "95c8f0f9",
+    "pl": "Czemu zamieszkałaś w Withergate?"
+  },
+  "NPC.Felicity.Cycle01.O1b": {
+    "en": "d689b51f",
+    "pl": "Jak sobie z tym poradziłaś?"
+  },
+  "NPC.Felicity.Cycle01.O2": {
+    "en": "c9d02052",
+    "pl": "Nie przypominasz żadnego znanego mi Demona."
+  },
+  "NPC.Felicity.Cycle01.O2a": {
+    "en": "bec4d21f",
+    "pl": "Masz bardzo wyjątkowy styl!"
+  },
+  "NPC.Felicity.Cycle01.O2b": {
+    "en": "16195f57",
+    "pl": "Czy to naprawdę dobry pomysł, tak się tu wyróżniać?"
+  },
+  "NPC.Felicity.Cycle01.R1": {
+    "en": "ae9e6334",
+    "pl": "Jestem Demonem, ale pochodzę z wioski, w której Ludzie i Demony żyją obok siebie. Kiedy tu przyjechałam, mnie też wszyscy nazywali obcą!"
+  },
+  "NPC.Felicity.Cycle01.R1a": {
+    "en": "23e11662",
+    "pl": "Poznałam mojego chłopaka Felixa, kiedy parę lat temu odwiedził moją wioskę. Opowiedział mi wszystko o Withergate i musiałam to zobaczyć! No i jestem."
+  },
+  "NPC.Felicity.Cycle01.R1b": {
+    "en": "fac93938",
+    "pl": "Po prostu dałam temu czas. Wkrótce wszyscy poznali mnie na tyle, że mnie zaakceptowali. Byle nie być wredotą, a ludzie się przekonają!"
+  },
+  "NPC.Felicity.Cycle01.R2": {
+    "en": "c2ebe422",
+    "pl": "Hehe, tam, skąd pochodzę, kultura Demonów jest trochę inna. W odróżnieniu od Demonów z Withergate jesteśmy lepiej przystosowani do życia w słońcu. Ale i tak uuuwielbiam ciemność!!"
+  },
+  "NPC.Felicity.Cycle01.R2a": {
+    "en": "400b9e8d",
+    "pl": "Naprawdę się tu przez niego wyróżniam, co?! I dobrze! Uwielbiam przyciągać spojrzenia i uwielbiam dotrzymywać kroku szalonemu stylowi Withergate!"
+  },
+  "NPC.Felicity.Cycle01.R2b": {
+    "en": "40b61f82",
+    "pl": "Co za głupie pytanie. Kocham swój styl i nieważne, co o nim myślisz. Ani co myśli ktokolwiek inny!"
+  },
+  "NPC.Felicity.Cycle02.D": {
+    "en": "73f5b787",
+    "pl": "Hej, XX! Chcę cię o coś zapytać... jak jest w Sun Haven?"
+  },
+  "NPC.Felicity.Cycle02.O1": {
+    "en": "2f24182a",
+    "pl": "Dlaczego pytasz o Sun Haven?"
+  },
+  "NPC.Felicity.Cycle02.O1a": {
+    "en": "ded68d06",
+    "pl": "Świetnie byś pasowała do Sun Haven."
+  },
+  "NPC.Felicity.Cycle02.O1b": {
+    "en": "253b9128",
+    "pl": "Możesz być dla nich trochę zbyt... błyszcząca."
+  },
+  "NPC.Felicity.Cycle02.O2": {
+    "en": "4083cd75",
+    "pl": "Gdzie leży twoja dawna wioska?"
+  },
+  "NPC.Felicity.Cycle02.O2a": {
+    "en": "cb22a734",
+    "pl": "Ja też pochodzę z Wielkiego Miasta!"
+  },
+  "NPC.Felicity.Cycle02.O2b": {
+    "en": "b9b454e3",
+    "pl": "Jaki ten świat mały. Ja też jestem z Wielkiego Miasta."
+  },
+  "NPC.Felicity.Cycle02.R1": {
+    "en": "9c7de975",
+    "pl": "No, tak jak mówiłam. Kiedyś mieszkałam w miasteczku, w którym Ludzie i Demony żyli obok siebie. Słyszałam, że w Sun Haven nie ma wielu Demonów. Myślisz, że polubiliby mnie tam?"
+  },
+  "NPC.Felicity.Cycle02.R1a": {
+    "en": "746aee92",
+    "pl": "Naprawdę tak myślisz? Wiem, że Ludzie i Demony mogą się świetnie dogadywać, muszą tylko sobie zaufać. Czy to naprawdę aż tak wiele?"
+  },
+  "NPC.Felicity.Cycle02.R1b": {
+    "en": "7a32c583",
+    "pl": "Ach tak? W takim razie POTRZEBUJĄ tam kogoś takiego jak ja, kto pokaże im nowy styl! Będę męczyć Felixa, żeby wybrał się kiedyś ze mną do Sun Haven!"
+  },
+  "NPC.Felicity.Cycle02.R2": {
+    "en": "4fa1e542",
+    "pl": "Tutaj, w Zachodnim Regionie! Szczerze mówiąc, trzymam to w tajemnicy, bo <i>trochę</i> mi wstyd przyznać, skąd naprawdę jestem, ale tobie mogę zaufać.[]Widzisz, tak naprawdę nie pochodzę z wioski... Jestem z Wielkiego Miasta!"
+  },
+  "NPC.Felicity.Cycle02.R2ab": {
+    "en": "da0c4d06",
+    "pl": "Nie. Gadaj. No nie!! Cóż, to chyba nie aż takie dziwne. W końcu to NAJWIĘKSZE miasto na świecie. A przynajmniej w Czterech Regionach.[]Czyli dobrze wiesz, że Demony, Ludzie, Amari i cała reszta MOGĄ się ze sobą świetnie dogadywać! W Withergate nie przepadają za Sun Haven... ale Wielkiego Miasta to już NAPRAWDĘ nie lubią. To takie smutne."
+  },
+  "NPC.Felicity.Cycle03.D": {
+    "en": "6ba43b9f",
+    "pl": "Hej, bratnia duszo z Wielkiego Miasta! Ups, nie powinnam mówić tego tak głośno, co?"
+  },
+  "NPC.Felicity.Cycle03.O1": {
+    "en": "eec166b6",
+    "pl": "Co wolisz? Withergate czy Wielkie Miasto?"
+  },
+  "NPC.Felicity.Cycle03.O1a": {
+    "en": "ad246c98",
+    "pl": "A może to Wielkie Miasto będzie dzielnicą Withergate?"
+  },
+  "NPC.Felicity.Cycle03.O1b": {
+    "en": "22bcec26",
+    "pl": "Może Wielkie Miasto powinno zatrudnić Xylę."
+  },
+  "NPC.Felicity.Cycle03.O2": {
+    "en": "99b3a237",
+    "pl": "Co najbardziej lubisz robić w Withergate?"
+  },
+  "NPC.Felicity.Cycle03.O2a": {
+    "en": "50041860",
+    "pl": "Ha, Felix przyjaźni się z Tonym. Urocze."
+  },
+  "NPC.Felicity.Cycle03.O2b": {
+    "en": "0f4e5169",
+    "pl": "Czyli Felix dużo rozmawia z Tonym? Yyy..."
+  },
+  "NPC.Felicity.Cycle03.R1": {
+    "en": "e8e3b596",
+    "pl": "Ojej, nie każ mi wybierać! No dobra... powiedziałabym... no... hm... nie jestem pewna![]Withergate to zdecydowanie miasto zbudowane przez Demony dla Demonów. Jest coś takiego w tej wiecznej ciemności, po prostu czuję się tu... przytulniej. Ale Wielkie Miasto jest o tyle większe i ma o tyle WIĘCEJ niż nawet Withergate![]Ech, czemu Withergate nie może być po prostu dzielnicą Wielkiego Miasta? Byłoby idealnie."
+  },
+  "NPC.Felicity.Cycle03.R1a": {
+    "en": "ecc84618",
+    "pl": "Hehe, dobra, tak też może być!"
+  },
+  "NPC.Felicity.Cycle03.R1b": {
+    "en": "fe4ab74f",
+    "pl": "O, to jest DOPIERO pomysł. Ale Xyla to Demon naprawdę starej daty. Nie wiem, czy przetrwałaby w Wielkim Mieście... ani czy Wielkie Miasto przetrwałoby <i>ją</i>."
+  },
+  "NPC.Felicity.Cycle03.R2": {
+    "en": "937ee939",
+    "pl": "Zdecydowanie chodzić do klubów nocnych. Felix ma WSZYSTKIE dojścia do najlepszych klubów. Nie wiem, jak to robi, ale naprawdę umie gadać z ludźmi! Ciągle rozmawia z takim śmiesznym kocim potworem.[]Kojarzysz go? Chodzi w takim wielkim płaszczu. Jest przesłodki. On i Felix STRASZNIE dużo ze sobą szepczą. To chyba najlepsi kumple."
+  },
+  "NPC.Felicity.Cycle03.R2a": {
+    "en": "f9e78f39",
+    "pl": "No nie?! Przesłodkie!"
+  },
+  "NPC.Felicity.Cycle03.R2b": {
+    "en": "ff125996",
+    "pl": "Hę? O co ci chodzi? No weź, nie bądź wredotą! O co ci chodzi?"
+  },
+  "NPC.Felicity.IntroOL1": {
+    "en": "bc85b6bd",
+    "pl": "Znasz już Felixa? To mój chłopak!"
+  },
+  "NPC.Felicity.OL1": {
+    "en": "e3bad4c3",
+    "pl": "Patrz, gdzie idziesz. Łatwo tu na kogoś wpaść."
+  },
+  "NPC.Felicity.OL2": {
+    "en": "c0266a86",
+    "pl": "Czy moje włosy teraz błyszczą? Chcę, żeby błyszczały."
+  },
+  "NPC.Felicity.OL3": {
+    "en": "3a00152c",
+    "pl": "Tutejsze Demony straaasznie się przejmują wielkością swoich rogów. A ja uważam, że moje małe różki są urocze!"
+  },
+  "NPC.Felicity.OL4": {
+    "en": "4f69e860",
+    "pl": "Odnajdujesz się już, XX?"
+  },
+  "NPC.Felicity.OL5": {
+    "en": "55761e67",
+    "pl": "Kiedy trochę zatęsknię za swoją wioską, myślę o wszystkim, co kocham w Withergate. Na przykład o muzyce!"
+  },
+  "NPC.Felix.Cycle00.D": {
+    "en": "859e6250",
+    "pl": "Hm? O, czego chcesz?"
+  },
+  "NPC.Felix.Cycle00.O1": {
+    "en": "9a0a79f6",
+    "pl": "Chcę się tylko przedstawić. Mam na imię XX."
+  },
+  "NPC.Felix.Cycle00.R1": {
+    "en": "eea2f85f",
+    "pl": "Ciekawe imię. Ja jestem Felix."
+  },
+  "NPC.Felix.Cycle01.D": {
+    "en": "f896c104",
+    "pl": "Witaj ponownie. Przepraszam, jeśli przy pierwszej rozmowie trzymałem się trochę na dystans. Coraz lepiej wychodzi mi bycie... bardziej przyjaznym."
+  },
+  "NPC.Felix.Cycle01.O1": {
+    "en": "bd6fa3d0",
+    "pl": "Nieśmiałość to nic złego, nie musisz przepraszać."
+  },
+  "NPC.Felix.Cycle01.O1a": {
+    "en": "84cb3c81",
+    "pl": "Po prostu przyznaj, że jesteś nieśmiały."
+  },
+  "NPC.Felix.Cycle01.O1b": {
+    "en": "e0ed699d",
+    "pl": "Trzeba odwagi, żeby wyjść ze swojej strefy komfortu."
+  },
+  "NPC.Felix.Cycle01.O2": {
+    "en": "75e4c005",
+    "pl": "Wiesz, że masz we włosach tęczę?"
+  },
+  "NPC.Felix.Cycle01.O2a": {
+    "en": "afb02adc",
+    "pl": "To słodkie, że tak dbasz o szczęście swojej dziewczyny."
+  },
+  "NPC.Felix.Cycle01.O2b": {
+    "en": "0b64b38c",
+    "pl": "Przynajmniej jej się podoba."
+  },
+  "NPC.Felix.Cycle01.R1": {
+    "en": "051204a9",
+    "pl": "Kto powiedział, że jestem nieśmiały? Po prostu zwykle nie lubię za dużo rozmawiać z innymi.[]Kiedyś skupiałem się głównie na sobie, ale ostatnio uczę się trochę bardziej otwierać."
+  },
+  "NPC.Felix.Cycle01.R1a": {
+    "en": "95e4584c",
+    "pl": "To, że ludzie mnie nie słuchają, to jeden z głównych powodów, dla których nie lubię gadać."
+  },
+  "NPC.Felix.Cycle01.R1b": {
+    "en": "39a0f674",
+    "pl": "Tak, Felicity też mi to mówi. Może powinienem się trochę bardziej postarać..."
+  },
+  "NPC.Felix.Cycle01.R2": {
+    "en": "6846e420",
+    "pl": "Ee, tak. Wiem. Moja dziewczyna Felicity chciała, żebym spróbował. Ciągle mówi o jaskrawych kolorach i takich rzeczach. Nie wiem, czy mi się to podoba, ale ją to naprawdę uszczęśliwia."
+  },
+  "NPC.Felix.Cycle01.R2a": {
+    "en": "2760d049",
+    "pl": "Niektóre tutejsze Demony by się z tym nie zgodziły, ale ich zdanie przestało mnie obchodzić lata temu."
+  },
+  "NPC.Felix.Cycle01.R2b": {
+    "en": "1b7d349a",
+    "pl": "Jak na Demona to ckliwe, ale Felicity wiele dla mnie znaczy. Kiedyś byłem dużo chłodniejszy, ale naprawdę mnie zmieniła. Nie sądziłem, że istnieją takie Demony jak ona."
+  },
+  "NPC.Felix.Cycle02.O1": {
+    "en": "38959f76",
+    "pl": "Długo mieszkasz w Withergate?"
+  },
+  "NPC.Felix.Cycle02.O1a": {
+    "en": "c0fb8568",
+    "pl": "Pasowałbyś do Dariusa."
+  },
+  "NPC.Felix.Cycle02.O1b": {
+    "en": "a906292e",
+    "pl": "Wow, naprawdę musisz szanować swojego dziadka."
+  },
+  "NPC.Felix.Cycle02.O2": {
+    "en": "488b1379",
+    "pl": "Gdzie jeszcze na świecie byłeś?"
+  },
+  "NPC.Felix.Cycle02.O2a": {
+    "en": "8a23955f",
+    "pl": "Interesów?"
+  },
+  "NPC.Felix.Cycle02.O2b": {
+    "en": "033ed5db",
+    "pl": "Co cię tak gna po całym świecie?"
+  },
+  "NPC.Felix.Cycle02.R1": {
+    "en": "c8c2c24e",
+    "pl": "Całe życie. Mój dziadek służył w straży królewskiej poprzedniego króla Demonów, Astera. Mam więc w żyłach trochę królewskiej krwi. A przynajmniej krwi z królewskiego otoczenia."
+  },
+  "NPC.Felix.Cycle02.R1a": {
+    "en": "c3f80e5f",
+    "pl": "Nie ma mowy. Brak mi lepszego słowa, ale moim zdaniem Darius to palant. Szarogęsi się jak \"prawdziwy\" Demon. Ja za takim puszeniem się nie przepadam."
+  },
+  "NPC.Felix.Cycle02.R1b": {
+    "en": "0b686ca4",
+    "pl": "Hm, chyba tak. Nie miałem okazji go poznać, bo zginął w bitwie przed moim narodzeniem. To nie jest dla mnie drażliwy temat, tak tylko mówię."
+  },
+  "NPC.Felix.Cycle02.R2": {
+    "en": "2ac8c211",
+    "pl": "Dużo podróżowałem po Zachodnim Regionie. Trochę po Wschodnim. Raz czy dwa dotarłem do Północnego. Na Wyspach Południowych nie miałem jeszcze żadnych interesów."
+  },
+  "NPC.Felix.Cycle02.R2a": {
+    "en": "428e4059",
+    "pl": "O. Nic takiego. Robię dostawy, to wszystko."
+  },
+  "NPC.Felix.Cycle02.R2b": {
+    "en": "06951e2a",
+    "pl": "Nic takiego. Po prostu praca. Zajmuję się... dostawami. Poza tym lubię zwiedzać świat. W końcu tak poznałem Felicity."
+  },
+  "NPC.Felix.Cycle03.D": {
+    "en": "167ebdb4",
+    "pl": "Chyba dobrze ci się ostatnio wiedzie, XX."
+  },
+  "NPC.Felix.Cycle03.O1": {
+    "en": "c175d6f3",
+    "pl": "Chyba zaczynam pasować do Withergate."
+  },
+  "NPC.Felix.Cycle03.O1a": {
+    "en": "69ec9a69",
+    "pl": "Wyrzutków?"
+  },
+  "NPC.Felix.Cycle03.O1b": {
+    "en": "c94822c2",
+    "pl": "Demony to wyrzutki?"
+  },
+  "NPC.Felix.Cycle03.O2": {
+    "en": "e1847508",
+    "pl": "Gdzie mieszkasz w Withergate?"
+  },
+  "NPC.Felix.Cycle03.O2a": {
+    "en": "1ce97d8a",
+    "pl": "O, ja też mieszkam w kamienicy!"
+  },
+  "NPC.Felix.Cycle03.O2b": {
+    "en": "82b6f424",
+    "pl": "A tak, kamienica! Które mieszkanie jest twoje?"
+  },
+  "NPC.Felix.Cycle03.R1": {
+    "en": "bd2225f3",
+    "pl": "Mimo szorstkiej powierzchowności Withergate to naprawdę bardzo otwarte miejsce. To miasto stworzone przez wyrzutków, żeby mogli w nim żyć wyrzutki."
+  },
+  "NPC.Felix.Cycle03.R1ab": {
+    "en": "1bcdcfe4",
+    "pl": "Potworzanie zewsząd byli wyrzucani. A co do Demonów, cóż, nasza rasa ma bardzo bogatą historię. Warto kiedyś o tym poczytać."
+  },
+  "NPC.Felix.Cycle03.R2": {
+    "en": "825a9815",
+    "pl": "Mieszkamy z Felicity w mieszkaniu. Nie jest to nic wielkiego, ale jest wygodnie... i wystarczająco dużo miejsca dla nas dwojga."
+  },
+  "NPC.Felix.Cycle03.R2ab": {
+    "en": "1c6b308b",
+    "pl": "O... Nie chodziło mi o kamienicę Flemmetta. Mieszkamy w mieszkaniu nad klubem nocnym. Mamy tyle miejsca, ile nam potrzeba.[]...Przykro mi, tych mieszkań nie mogę ci raczej polecić. Są, eee, wszystkie zajęte. Przykro mi."
+  },
+  "NPC.Felix.IntroOL1": {
+    "en": "1771c9ca",
+    "pl": "O, to znowu ty. Wybacz, jeśli kiepsko mi idzie rozmowa. Moja dziewczyna Felicity jest w tym dużo lepsza ode mnie."
+  },
+  "NPC.Felix.OL1": {
+    "en": "43a7a7a3",
+    "pl": "Felicity ciągle każe mi się zabierać na randki. Dobrze, że mam pełno biletów."
+  },
+  "NPC.Felix.OL2": {
+    "en": "50103694",
+    "pl": "Znasz już Donovana? Jak na Amari jest w porządku. Dobrze się z nim wymienia historiami z podróży."
+  },
+  "NPC.Felix.OL3": {
+    "en": "cc1ae9e8",
+    "pl": "Hej, XX. Chyba wypada życzyć ci dobrej nocy."
+  },
+  "NPC.Felix.OL4": {
+    "en": "48f40072",
+    "pl": "Niektórzy tutaj nie są zbyt mili dla przybyszów z ludzkich miast, ale pewnie już to wiesz."
+  },
+  "NPC.Felix.OL5": {
+    "en": "d46d17a2",
+    "pl": "Chyba zaczynam się przekonywać do tej fryzury..."
+  },
+  "NPC.Fidget.Cycle00.D": {
+    "en": "3cda97ca",
+    "pl": "Ej, nie brzmisz znajomo. Kto tam?!"
+  },
+  "NPC.Fidget.Cycle00.O1": {
+    "en": "dc1304ce",
+    "pl": "Jestem XX i jeszcze nic nie mówię."
+  },
+  "NPC.Fidget.Cycle00.R1": {
+    "en": "505ed58e",
+    "pl": "Nie, nie chodzi o twój głos! Nie widzisz, że jestem nietoperzym potworem? Widzę dzięki echu. Kiedy usłyszałem, jak się od ciebie odbija, wiedziałem, że jeszcze cię nie słyszałem.[]Nazywam się Fidget. Może jeszcze cię kiedyś usłyszę."
+  },
+  "NPC.Fidget.Cycle01.D": {
+    "en": "959c8b35",
+    "pl": "Czy to ciebie słyszę, XX? Nie byłem pewien, czy tu zostaniesz, kekeke."
+  },
+  "NPC.Fidget.Cycle01.O1": {
+    "en": "e44d7db2",
+    "pl": "Jak to jest widzieć świat dzięki echu?"
+  },
+  "NPC.Fidget.Cycle01.O1a": {
+    "en": "4ad0cac9",
+    "pl": "Brzmi idealnie do życia w ciemności."
+  },
+  "NPC.Fidget.Cycle01.O1b": {
+    "en": "edf09b24",
+    "pl": "Wolę patrzeć oczami."
+  },
+  "NPC.Fidget.Cycle01.O2": {
+    "en": "a8d5fc8d",
+    "pl": "Dlaczego nie miałoby mnie tu być?"
+  },
+  "NPC.Fidget.Cycle01.O2a": {
+    "en": "3a2bbae6",
+    "pl": "Właściwie to <i>Sun</i> Haven."
+  },
+  "NPC.Fidget.Cycle01.O2b": {
+    "en": "6d235bd4",
+    "pl": "To komplement, tak?"
+  },
+  "NPC.Fidget.Cycle01.R1": {
+    "en": "b27dbf2c",
+    "pl": "Ciekawska z ciebie istota. Podoba mi się to![]Dobra, wyobraź sobie, że kiedy krzykniesz, widzisz obraz wszystkiego dookoła. Łapiesz to? Cóż, każdy nietoperz by złapał, kekeke."
+  },
+  "NPC.Fidget.Cycle01.R1a": {
+    "en": "4fea51b4",
+    "pl": "No właśnie. A jak myślisz, po co przybyłem do takiego miejsca jak Withergate? Mnóstwo ciemności, pełno zajęć i tyle widoków do słuchania."
+  },
+  "NPC.Fidget.Cycle01.R1b": {
+    "en": "9c5c37b0",
+    "pl": "No pewnie, dopóki nie utkniesz w ciemności. Wtedy zamarzy ci się moje echo, kekeke."
+  },
+  "NPC.Fidget.Cycle01.R2": {
+    "en": "1eb1783d",
+    "pl": "No, brzmisz jak ktoś z tego miasteczka Ludzi. Jak ono się nazywa? <i>Sud</i> Haven?[]W każdym razie nie doceniłem cię. Jak na kogoś z Sud Haven, masz w sobie więcej, niż się na pierwszy słuch wydaje."
+  },
+  "NPC.Fidget.Cycle01.R2a": {
+    "en": "bbc44a4e",
+    "pl": "Na pewno? Coś mi to nie brzmi."
+  },
+  "NPC.Fidget.Cycle01.R2b": {
+    "en": "67181f5f",
+    "pl": "Kekeke, oczywiście! Nie wiem, jak się mówi u was w Sud Haven, ale wśród moich to szczery komplement."
+  },
+  "NPC.Fidget.IntroOL1": {
+    "en": "d1350b43",
+    "pl": "Hę?! O, wybacz, przez chwilę cię nie słyszałem, kekeke."
+  },
+  "NPC.Fidget.OL1": {
+    "en": "af4f444e",
+    "pl": "Wada życia w Withergate? Od tych migających świateł mroczy mi się w oczach, jeśli za długo na nie patrzę."
+  },
+  "NPC.Fidget.OL2": {
+    "en": "ee24c661",
+    "pl": "Hej, XX. Słyszałem cię już z drugiego końca ulicy, kekeke."
+  },
+  "NPC.Fidget.OL3": {
+    "en": "925ba801",
+    "pl": "Moje echo jest o wiele za wysokie, żeby ktoś taki jak ty mógł je usłyszeć, więc się nie przejmuj!"
+  },
+  "NPC.Fidget.OL4": {
+    "en": "da3c7e86",
+    "pl": "Withergate ma świetną akustykę. Z takimi uszami jak moje też by ci się podobała."
+  },
+  "NPC.Fidget.OL5": {
+    "en": "00cf6126",
+    "pl": "Kiedy rozbolą mnie nogi, mogę po prostu wzbić się i polecieć! Dopóki nie rozbolą mnie skrzydła..."
+  },
+  "NPC.Flemmett.Cycle01.D": {
+    "en": "2ad29b7d",
+    "pl": "Ech, znowu ty? O co chodzi?"
+  },
+  "NPC.Flemmett.Cycle01.O1": {
+    "en": "7d9ece07",
+    "pl": "Ty to ciągle masz zły humor."
+  },
+  "NPC.Flemmett.Cycle01.O1a": {
+    "en": "058fa304",
+    "pl": "Nie musisz być taki sarkastyczny."
+  },
+  "NPC.Flemmett.Cycle01.O1b": {
+    "en": "153c117f",
+    "pl": "Ale ty jesteś zabawny!"
+  },
+  "NPC.Flemmett.Cycle01.O2": {
+    "en": "984e636c",
+    "pl": "A te węże na twojej głowie..."
+  },
+  "NPC.Flemmett.Cycle01.O2a": {
+    "en": "fed1a28d",
+    "pl": "O, no jasne, przecież wiem."
+  },
+  "NPC.Flemmett.Cycle01.O2b": {
+    "en": "49b7d38c",
+    "pl": "Przepraszam, nie mam pojęcia o wężach na głowie."
+  },
+  "NPC.Flemmett.Cycle01.R1": {
+    "en": "654a7152",
+    "pl": "Ojej, dzięki. Takie gadanie naprawdę podnosi mnie na duchu. Dzięki tobie, dzieciaku, przeszedłem przemianę. A teraz wybacz, z tym nowym spojrzeniem na świat lecę działać charytatywnie."
+  },
+  "NPC.Flemmett.Cycle01.R1a": {
+    "en": "a60d1faa",
+    "pl": "Właśnie że muszę. To mój mechanizm obronny. Innymi słowy, tak się pozbywam wkurzających dzieciaków, takich jak ty."
+  },
+  "NPC.Flemmett.Cycle01.R1b": {
+    "en": "0d928ae2",
+    "pl": "To cię bawi? Ech, rany... Nie widzisz, że próbuję się ciebie pozbyć? No, przynajmniej jedno z nas dobrze się bawi."
+  },
+  "NPC.Flemmett.Cycle01.R2": {
+    "en": "20c656a4",
+    "pl": "No co z nimi? Wiesz chyba, że wyrastają mi z głowy, nie? To nie jest jakaś peruka z węży."
+  },
+  "NPC.Flemmett.Cycle01.R2a": {
+    "en": "715e73df",
+    "pl": "Słuchaj, jak już kłamiesz, to przynajmniej się postaraj. Rany, co za żart."
+  },
+  "NPC.Flemmett.Cycle01.R2b": {
+    "en": "91d999e7",
+    "pl": "Człowiek uczy się całe życie. Tylko nie denerwuj ich tym gapieniem się. To wkurzające, kiedy za bardzo się wiją. Głowa mnie od tego swędzi."
+  },
+  "NPC.Flemmett.OL1": {
+    "en": "bfa04b02",
+    "pl": "I teraz jeszcze ty? Mało ci zawracania mi głowy?"
+  },
+  "NPC.Flemmett.OL2": {
+    "en": "3d3ae6e0",
+    "pl": "Nie gap się za długo na moje węże, bo się denerwują."
+  },
+  "NPC.Flemmett.OL3": {
+    "en": "60122749",
+    "pl": "Wygląda na to, że energii ci nie brakuje. Raczej się nie dogadamy."
+  },
+  "NPC.Flemmett.OL4": {
+    "en": "daa2d33a",
+    "pl": "Emmett? Nie, jestem <i>Flemmett</i>."
+  },
+  "NPC.Flemmett.OL5": {
+    "en": "8373c6bd",
+    "pl": "Pracuję to tu, to tam, po całym mieście. Nie zawsze jest łatwo, ale bilety wpadają."
+  },
+  "NPC.Fonzo.Cycle00.D": {
+    "en": "0100b085",
+    "pl": "Wejdź, wejdź![]Miło mi gościć cię w moim sklepie. Rozejrzyj się, poznaj zwierzaki!"
+  },
+  "NPC.Fonzo.Cycle00.O1": {
+    "en": "0f45372b",
+    "pl": "Dziękuję! Mam na imię XX, a ty?"
+  },
+  "NPC.Fonzo.Cycle00.R1": {
+    "en": "54b5ed1a",
+    "pl": "Mam na imię Alfonse, ale przyjaciele mówią mi Fonzo. Więc mów mi Fonzo!"
+  },
+  "NPC.Fonzo.Cycle01.D": {
+    "en": "dc0be480",
+    "pl": "O, znowu ty! Czyli zostajesz w okolicy? Ale wspaniale![]Chcesz o czymś porozmawiać?"
+  },
+  "NPC.Fonzo.Cycle01.O1": {
+    "en": "78bc62df",
+    "pl": "Ależ ty nosisz dużo ozdób!"
+  },
+  "NPC.Fonzo.Cycle01.O1a": {
+    "en": "0b5ace17",
+    "pl": "Masz za sobą ciekawe życie."
+  },
+  "NPC.Fonzo.Cycle01.O1b": {
+    "en": "9c773e23",
+    "pl": "Warto pamiętać o tym, co dobrego nas spotkało."
+  },
+  "NPC.Fonzo.Cycle01.O2": {
+    "en": "ad5a3a0d",
+    "pl": "Skoro chcesz chronić przyrodę, to czemu sprzedajesz tu zwierzęta?"
+  },
+  "NPC.Fonzo.Cycle01.O2a": {
+    "en": "dcdb1674",
+    "pl": "Czy posiadanie zwierzęcia to i tak nie jest coś złego?"
+  },
+  "NPC.Fonzo.Cycle01.O2b": {
+    "en": "3ffbf07f",
+    "pl": "Prawdziwy z ciebie bohater!"
+  },
+  "NPC.Fonzo.Cycle01.R1": {
+    "en": "7b2f15c1",
+    "pl": "Znany jestem z zamiłowania do ozdób. Każda ma też swoją historię.[]Pióro na moim kapeluszu należało do potężnego gryfa, który uratował mi życie. A te kolczyki? Wygrałem je w zawodach łuczniczych.[]Takie pamiątki pomagają mi pamiętać o tym, co dobrego mnie spotkało."
+  },
+  "NPC.Fonzo.Cycle01.R1a": {
+    "en": "02a5d20b",
+    "pl": "Kiedy żyje się tak długo jak Elfy, musi się uzbierać historia czy dwie!"
+  },
+  "NPC.Fonzo.Cycle01.R1b": {
+    "en": "d9f4111b",
+    "pl": "Sam bym tego lepiej nie ujął. Cieszę się, że jesteś w Nel'Vari, XX."
+  },
+  "NPC.Fonzo.Cycle01.R2": {
+    "en": "6ccbd9e2",
+    "pl": "Świetne pytanie, uwielbiam na nie odpowiadać![]Każde stworzonko w tym pomieszczeniu zostało uratowane. Ranne albo porzucone nie poradziłyby sobie same w dziczy. Ale pod dobrą opieką rozkwitną!"
+  },
+  "NPC.Fonzo.Cycle01.R2a": {
+    "en": "108dd1bd",
+    "pl": "Jeśli nie widzisz różnicy między chciwością a dobrocią, to może porozmawiaj ze Smoczycą Świata. Ona poukłada ci w głowie."
+  },
+  "NPC.Fonzo.Cycle01.R2b": {
+    "en": "9f43f9aa",
+    "pl": "Ach! Heh, dziękuję, XX! Ale sam bym tak o sobie nie powiedział.[]Okrucieństwem byłoby minąć stworzenie w potrzebie. Jak dla mnie to najmniej, co mogę zrobić."
+  },
+  "NPC.Fonzo.IntroOL1": {
+    "en": "79f03167",
+    "pl": "Przychodzisz dać nowy dom któremuś z tych szlachetnych zwierząt?"
+  },
+  "NPC.Fonzo.OL1": {
+    "en": "9f9a5203",
+    "pl": "Proszę, nie śpiesz się, poznaj zwierzaki!"
+  },
+  "NPC.Fonzo.OL2": {
+    "en": "f70ada85",
+    "pl": "To ważne, by te łagodne stworzenia znalazły kochający dom."
+  },
+  "NPC.Fonzo.OL3": {
+    "en": "88d0042b",
+    "pl": "Nowy strój? Świetnie wygląda!"
+  },
+  "NPC.Fonzo.OL4": {
+    "en": "9c9a80a2",
+    "pl": "Życie jest piękne, XX."
+  },
+  "NPC.Fonzo.OL5": {
+    "en": "bbda01cc",
+    "pl": "Całe Nel'Vari to naturalny azyl, ale i tak pomagam zwierzętom, kiedy mogę."
+  },
+  "NPC.Frank.OL1": {
+    "en": "80dabdc5",
+    "pl": "Komu zwykłego hot doga? Chodź, spróbuj czegoś natchnionego! Dopracowanego! ...Drogiego!"
+  },
+  "NPC.Gemmett.OL1": {
+    "en": "5a6c95a1",
+    "pl": "Nie mam czasu na rozmowy... Muszę tu posortować i rozłożyć zamówienia z całego miesiąca, a potem idę pomóc ułożyć alfabetycznie zwrócone książki w tej dużej szkole. Ale dzięki za pomoc w znalezieniu tej pracy! W tym tempie kupię sobie dom przed Emmettem."
+  },
+  "NPC.Generic.D": {
+    "en": "682d692f",
+    "pl": "Czegokolwiek sobie życzysz, na pewno to tu znajdziesz."
+  },
+  "NPC.GenericGuard.OL1": {
+    "en": "10ebd5e3",
+    "pl": "Nie zatrzymuj się."
+  },
+  "NPC.GenericGuard.OL2": {
+    "en": "bb0a141e",
+    "pl": "Jest tam kto? Ledwo co przez to widzę..."
+  },
+  "NPC.GenericGuard.OL3": {
+    "en": "2490e421",
+    "pl": "Spokojne społeczeństwo zaczyna się od obywateli."
+  },
+  "NPC.GenericGuard.OL4": {
+    "en": "0387d57f",
+    "pl": "Obowiązek przez służbę!"
+  },
+  "NPC.GenericGuard.OL5": {
+    "en": "06284e35",
+    "pl": "Kolejny spokojny dzień."
+  },
+  "NPC.Gerrel.Cycle01.D": {
+    "en": "55abd3dd",
+    "pl": "Ach, czyż to wszystko nie jest absolutnie cudownym bałaganem?"
+  },
+  "NPC.Gerrel.Cycle01.O1": {
+    "en": "9cbeb172",
+    "pl": "Coś nie tak?"
+  },
+  "NPC.Gerrel.Cycle01.R1": {
+    "en": "d752f0dc",
+    "pl": "Należę do Zakonu Kustoszy. Jeden z naszych najbogatszych i najbardziej wpływowych członków zaniedbał ostatnio wszystkie swoje obowiązki wobec naszej organizacji.[]To zupełna katastrofa, i to oprócz... poważniejszej kompromitacji, z jaką się teraz mierzymy, *<i>ekhem</i>*. Ale chyba i tak powiedziałem już za dużo. Miłego dnia."
+  },
+  "NPC.Gil.Cycle00.D": {
+    "en": "7a5129c3",
+    "pl": "Wszystko tu na dole już w porządku? Przypłynąłem na ryby, a zastałem miasto pełne ciemności."
+  },
+  "NPC.Gil.Cycle00.O1": {
+    "en": "c51cf47a",
+    "pl": "Już po wszystkim. Ciemności nie ma."
+  },
+  "NPC.Gil.Cycle00.R1": {
+    "en": "b0fb65c7",
+    "pl": "Dobra. Chcę łowić w spokoju, słyszysz? Nie trzeba mi ciemności, co psuje dzień."
+  },
+  "NPC.Gil.Cycle01.D": {
+    "en": "38fcce39",
+    "pl": "No? Co mogę dla ciebie zrobić?"
+  },
+  "NPC.Gil.Cycle01.O1a": {
+    "en": "5c04861d",
+    "pl": "Jak w ogóle działa łowienie ryb pod wodą?"
+  },
+  "NPC.Gil.Cycle01.O1b": {
+    "en": "3894f04c",
+    "pl": "Dzięki, wolę łowić z brzegu."
+  },
+  "NPC.Gil.Cycle01.O2": {
+    "en": "dfb7b76f",
+    "pl": "A co to za śmieszne ciuchy?"
+  },
+  "NPC.Gil.Cycle01.O2a": {
+    "en": "a259c7a6",
+    "pl": "Chętnie odwiedzę kiedyś Morze Północne."
+  },
+  "NPC.Gil.Cycle01.O2b": {
+    "en": "96bac7ec",
+    "pl": "Brr, nie, dzięki. Zostanę tam, gdzie ciepło."
+  },
+  "NPC.Gil.Cycle01.R1": {
+    "en": "932d89be",
+    "pl": "Kim jestem? Łowię ryby. Tym właśnie jestem. Nie patrz tak na mnie, lądowcze! Najlepiej łowi się zawsze <i>pod</i> falami. Ty możesz sobie dalej łowić z brzegu, skoro tak kochasz powietrze. Eee, bez urazy, lądowcze."
+  },
+  "NPC.Gil.Cycle01.R1a": {
+    "en": "aeeac131",
+    "pl": "Wyobraź sobie, jak łowisz tam na brzegu, lądowcze. A teraz wyobraź sobie, że robisz to pod wodą. I masz odpowiedź."
+  },
+  "NPC.Gil.Cycle01.R1b": {
+    "en": "17fbc000",
+    "pl": "No cóż, jak to mówią, co kto lubi, nie?"
+  },
+  "NPC.Gil.Cycle01.R2": {
+    "en": "89766b2c",
+    "pl": "Śmieszne ciuchy? Aa, mówisz o moim sprzęcie? Jestem z Morza Północnego, u wybrzeży Północnego Regionu. Tam jest dużo zimniej i większość musi nosić trochę więcej na kościach, żeby jakoś przeżyć."
+  },
+  "NPC.Gil.Cycle01.R2a": {
+    "en": "1d719a48",
+    "pl": "Czyżby? Trzeba mieć twardy kręgosłup, żeby przetrwać na mroźnej północy. Jeśli kiedyś się tam wybierzesz, pamiętaj: nie porywaj się na więcej, niż zdołasz przełknąć. Większe ryby od ciebie kończyły w tych lodowatych wodach."
+  },
+  "NPC.Gil.Cycle01.R2b": {
+    "en": "524ca3c7",
+    "pl": "No, tak myślałem. Trzeba mieć twardy kręgosłup, żeby przetrwać na mroźnej północy. Jeśli kiedyś się tam wybierzesz, pamiętaj: nie porywaj się na więcej, niż zdołasz przełknąć. Większe ryby od ciebie kończyły w tych lodowatych wodach."
+  },
+  "NPC.Gil.OL1": {
+    "en": "1b0b4bca",
+    "pl": "No? Szukasz mądrej wędkarskiej porady? To szukaj dalej!"
+  },
+  "NPC.Gil.OL2": {
+    "en": "cb8ad8ea",
+    "pl": "Złowię sobie lewiatana! Jeszcze zobaczysz!"
+  },
+  "NPC.Gil.OL3": {
+    "en": "93c02046",
+    "pl": "Nigdy nie wychodź z domu bez zapasowego haczyka."
+  },
+  "NPC.Gil.OL4": {
+    "en": "4c5efa40",
+    "pl": "Łowić z brzegu... Niedorzeczne!"
+  },
+  "NPC.Gil.OL5": {
+    "en": "fb955cc7",
+    "pl": "Ciii... Medytuję! To mnie wprawia w rybacki nastrój."
+  },
+  "NPC.Giuseppe.Cycle00.D": {
+    "en": "3f17fe38",
+    "pl": "Słyszałem, że będziemy mieć nowe sąsiedztwo. Witaj w Sun Haven, jestem Giuseppe."
+  },
+  "NPC.Giuseppe.Cycle00.O1": {
+    "en": "abb67b4e",
+    "pl": "Jakie ciekawe imię! Ja mam na imię XX."
+  },
+  "NPC.Giuseppe.Cycle00.R1": {
+    "en": "41ae7a46",
+    "pl": "Tak uważasz? Pochodzę z miasteczka na granicy Północnego i Wschodniego Regionu. Tam to całkiem zwyczajne imię."
+  },
+  "NPC.Giuseppe.Cycle01.D": {
+    "en": "68fd7697",
+    "pl": "Cześć, witam zza płotu. Coś ci chodzi po głowie?"
+  },
+  "NPC.Giuseppe.Cycle01.O1": {
+    "en": "9fac91d1",
+    "pl": "Czy Sun Haven to według ciebie dobre miejsce, żeby założyć rodzinę?"
+  },
+  "NPC.Giuseppe.Cycle01.O1b": {
+    "en": "761112f7",
+    "pl": "Na nic w tym miasteczku nie narzekasz?"
+  },
+  "NPC.Giuseppe.Cycle01.O2": {
+    "en": "c407dbf6",
+    "pl": "Czyli jesteś artystą?"
+  },
+  "NPC.Giuseppe.Cycle01.O2a": {
+    "en": "198d56c4",
+    "pl": "Rok to za mało?"
+  },
+  "NPC.Giuseppe.Cycle01.O2b": {
+    "en": "a89f7f28",
+    "pl": "Nieważne, ile to potrwa, postęp to postęp."
+  },
+  "NPC.Giuseppe.Cycle01.R1": {
+    "en": "2f00206f",
+    "pl": "Tonya i ja mieszkamy tu od zawsze. Poza tym tu urodził się Topi. To trzy pokolenia rodziny i wszyscy jesteśmy szczęśliwi jak ryby w wodzie!"
+  },
+  "NPC.Giuseppe.Cycle01.R1ab": {
+    "en": "a76fc183",
+    "pl": "Przydałby się chyba sklep dla plastyków. Muszę zbierać jagody, żeby samemu robić farby. Straszny się przy tym robi bałagan..."
+  },
+  "NPC.Giuseppe.Cycle01.R2": {
+    "en": "3afc76ef",
+    "pl": "O tak, jestem artystą, odkąd byłem, no, mniej więcej w twoim wieku. Rzeźbić zacząłem dopiero jakiś rok temu, więc wciąż doskonalę warsztat."
+  },
+  "NPC.Giuseppe.Cycle01.R2a": {
+    "en": "64e14014",
+    "pl": "Nie wiedziałem, że rozmawiam z kimś tak krytycznym. Artystyczna ekspresja nie zna terminów."
+  },
+  "NPC.Giuseppe.Cycle01.R2b": {
+    "en": "6fd99aab",
+    "pl": "Ja też tak mówię! No, nie dokładnie tymi słowami. Właściwie to mówię coś zupełnie innego. Ale twoje też mi się podoba!"
+  },
+  "NPC.Giuseppe.Cycle02.D": {
+    "en": "ecafe155",
+    "pl": "Sztuki piękne to przyjemny sposób wyrażania siebie, ale uprawa roli też wydaje się całkiem twórcza."
+  },
+  "NPC.Giuseppe.Cycle02.O1": {
+    "en": "ab374791",
+    "pl": "Co jest twórczego w uprawie roli?"
+  },
+  "NPC.Giuseppe.Cycle02.O1a": {
+    "en": "ad0d222d",
+    "pl": "To prawda, daje dużo satysfakcji."
+  },
+  "NPC.Giuseppe.Cycle02.O1b": {
+    "en": "7c48a9da",
+    "pl": "Nie myślę o tym w ten sposób."
+  },
+  "NPC.Giuseppe.Cycle02.O2": {
+    "en": "d915bc82",
+    "pl": "Jaką jeszcze sztuką się zajmujesz?"
+  },
+  "NPC.Giuseppe.Cycle02.O2a": {
+    "en": "735d2f49",
+    "pl": "Która dziedzina sztuki to twoja ulubiona?"
+  },
+  "NPC.Giuseppe.Cycle02.O2b": {
+    "en": "6f825f09",
+    "pl": "Jak wybierasz dziedzinę, którą się zajmiesz?"
+  },
+  "NPC.Giuseppe.Cycle02.R1": {
+    "en": "ca1e761a",
+    "pl": "Cały dzień hodujesz tam żywe rzeczy. Jeśli chcesz znać moje zdanie, nie ma nic bardziej twórczego niż tworzenie życia!"
+  },
+  "NPC.Giuseppe.Cycle02.R1a": {
+    "en": "51478f01",
+    "pl": "Wiem, co czujesz. Moja sztuka też daje mi spełnienie, ale to nic w porównaniu z Topim. To jak dotąd moje najlepsze dzieło!"
+  },
+  "NPC.Giuseppe.Cycle02.R1b": {
+    "en": "a9d173ee",
+    "pl": "Ach, to może nie masz w sobie zbyt wiele z artysty."
+  },
+  "NPC.Giuseppe.Cycle02.R2": {
+    "en": "acca97cf",
+    "pl": "Przez lata próbowałem tego i owego. Sporo malowałem i dalej maluję. Strugałem też w drewnie, ale przestałem, bo ciągle kaleczyłem sobie palce."
+  },
+  "NPC.Giuseppe.Cycle02.R2a": {
+    "en": "a586abd7",
+    "pl": "Rzeźbię od niedawna, ale mam na tym punkcie zupełnego bzika. Pewnie to po prostu miesiąc miodowy. Za parę miesięcy na pewno odkryję coś nowego."
+  },
+  "NPC.Giuseppe.Cycle02.R2b": {
+    "en": "c8f9774d",
+    "pl": "Kiedy znajdzie mnie coś nowego, dostaję na tym punkcie zupełnego bzika. Wiem, że z rzeźbieniem mam teraz po prostu miesiąc miodowy. Za parę miesięcy pewnie odkryję coś nowego."
+  },
+  "NPC.Giuseppe.Cycle03.D": {
+    "en": "2dd8b598",
+    "pl": "Co u ciebie, XX? Dobre towarzystwo zawsze jest u mnie mile widziane."
+  },
+  "NPC.Giuseppe.Cycle03.O1": {
+    "en": "4c736d6a",
+    "pl": "Jest tu ktoś, kogo towarzystwa nie lubisz?"
+  },
+  "NPC.Giuseppe.Cycle03.O1a": {
+    "en": "78104572",
+    "pl": "A Calvin?"
+  },
+  "NPC.Giuseppe.Cycle03.O1b": {
+    "en": "7f9f269e",
+    "pl": "A Solon?"
+  },
+  "NPC.Giuseppe.Cycle03.O2": {
+    "en": "0662297d",
+    "pl": "Martwisz się czasem o przyszłość Sun Haven?"
+  },
+  "NPC.Giuseppe.Cycle03.O2a": {
+    "en": "5c1a0e86",
+    "pl": "Brzmi to, jakbyś uciekał od problemu."
+  },
+  "NPC.Giuseppe.Cycle03.O2b": {
+    "en": "45720104",
+    "pl": "Zgadzam się, Sun Haven będzie miało się dobrze."
+  },
+  "NPC.Giuseppe.Cycle03.R1": {
+    "en": "9203c61b",
+    "pl": "Ani trochę! Kocham Sun Haven między innymi za to, że każdego tutaj uważam za przyjaciela."
+  },
+  "NPC.Giuseppe.Cycle03.R1a": {
+    "en": "66096140",
+    "pl": "Calvin jest przezabawny! Znasz go już? Ciągle udaje takiego zrzędę, boki zrywać!"
+  },
+  "NPC.Giuseppe.Cycle03.R1b": {
+    "en": "e3ad8e68",
+    "pl": "Oczywiście, że dogaduję się z Solonem, przecież to artysta jak ja! Nie sposób nie szanować mistrzostwa, jakie osiągnął w kowalstwie."
+  },
+  "NPC.Giuseppe.Cycle03.R2": {
+    "en": "b40a10d2",
+    "pl": "Chodzi ci o te wszystkie plotki, które krążą o mieście potworów? To trochę niepokojące, więc staram się za dużo o tym nie myśleć. Zresztą Sun Haven chyba radzi sobie całkiem dobrze!"
+  },
+  "NPC.Giuseppe.Cycle03.R2a": {
+    "en": "786af633",
+    "pl": "Heh, może i tak. Czasem muszę robić dobrą minę ze względu na Topiego. Myślę, że nie ma sensu się martwić, dopóki Nathaniel albo Lucia nam nie każą."
+  },
+  "NPC.Giuseppe.Cycle03.R2b": {
+    "en": "b3b6cfa9",
+    "pl": "Nawet jeśli to nieprawda, miło usłyszeć, że ktoś inny też tak mówi!"
+  },
+  "NPC.Giuseppe.Cycle04.D": {
+    "en": "66d74a37",
+    "pl": "Dobrze się dziś czujesz, XX? Ja wypróbowuję nowe tworzywo rzeźbiarskie."
+  },
+  "NPC.Giuseppe.Cycle04.O1": {
+    "en": "299f6f44",
+    "pl": "Co to jest tworzywo rzeźbiarskie?"
+  },
+  "NPC.Giuseppe.Cycle04.O1a": {
+    "en": "063457f4",
+    "pl": "Dobrze smakuje?"
+  },
+  "NPC.Giuseppe.Cycle04.O1b": {
+    "en": "041b6533",
+    "pl": "Naprawdę da się rzeźbić w cieście?"
+  },
+  "NPC.Giuseppe.Cycle04.O2": {
+    "en": "72d48d98",
+    "pl": "Jaka jest twoja najnowsza rzeźba?"
+  },
+  "NPC.Giuseppe.Cycle04.O2a": {
+    "en": "3f3279bb",
+    "pl": "Elios na pewno poczułby się zaszczycony taką rzeźbą."
+  },
+  "NPC.Giuseppe.Cycle04.O2b": {
+    "en": "c4437c31",
+    "pl": "To raczej ci się nie uda."
+  },
+  "NPC.Giuseppe.Cycle04.R1": {
+    "en": "1ec1eafb",
+    "pl": "To wymyślny sposób, by powiedzieć \"to, z czego rzeźbię\". Zwykle używam gliny, ale rzeźby można robić prawie ze wszystkiego, co da się uformować.[]Dziś używam ciasta na chleb. Nie, naprawdę! Ulep coś z ciasta, upiecz i proszę, masz chlebową rzeźbę!"
+  },
+  "NPC.Giuseppe.Cycle04.R1a": {
+    "en": "42f6960d",
+    "pl": "Nie jestem pewien. Kiedy kupowałem ciasto od Liama, powiedział, że raczej nie powinienem go jeść. Ale przez to tylko bardziej mam na nie ochotę... I kto powie, że nie głoduję dla sztuki!"
+  },
+  "NPC.Giuseppe.Cycle04.R1b": {
+    "en": "a60a6caa",
+    "pl": "Rzeźbić można z najróżniejszych rzeczy. Mokry piasek świetnie się nadaje. Uwielbiam budować z Topim zamki, kiedy idziemy na plażę."
+  },
+  "NPC.Giuseppe.Cycle04.R2": {
+    "en": "6d6a9628",
+    "pl": "Chcę lepiej oddawać w rzeźbie żywe istoty, więc próbowałem z małymi zwierzętami. Głównie z ptakami i wiewiórkami. Ale następne dzieło chcę zrobić ambitniejsze... Może Elios?"
+  },
+  "NPC.Giuseppe.Cycle04.R2a": {
+    "en": "001a7d86",
+    "pl": "To potężny strażnik, ale wydaje mi się też bardzo skromny.[]Może kiedy skończę rzeźbę, wybiorę się na Smoczy Szczyt i mu ją pokażę? E, za bardzo bym się denerwował..."
+  },
+  "NPC.Giuseppe.Cycle04.R2b": {
+    "en": "d9125f05",
+    "pl": "Nie wiem, czy mówisz poważnie, czy tylko próbujesz mnie zmotywować... Tak czy inaczej, porażka to nic złego. Ludzie się na niej uczą. Wierz mi, przez lata wiele się nauczyłem!"
+  },
+  "NPC.Giuseppe.Cycle05.D": {
+    "en": "3a2c6e17",
+    "pl": "Znasz już wszystkich? Nie jesteśmy największym miastem na mapie, ale ducha na pewno nam nie brakuje."
+  },
+  "NPC.Giuseppe.Cycle05.O1": {
+    "en": "f125d85f",
+    "pl": "Jesteś jedną z najbardziej żywiołowych osób w miasteczku, Giuseppe."
+  },
+  "NPC.Giuseppe.Cycle05.O1a": {
+    "en": "335836b1",
+    "pl": "To brzmi niezdrowo."
+  },
+  "NPC.Giuseppe.Cycle05.O1b": {
+    "en": "cec351e1",
+    "pl": "To wiele o tobie mówi."
+  },
+  "NPC.Giuseppe.Cycle05.O2": {
+    "en": "98aab899",
+    "pl": "Kim według ciebie Topi powinien zostać, kiedy dorośnie?"
+  },
+  "NPC.Giuseppe.Cycle05.O2a": {
+    "en": "4f2f7539",
+    "pl": "A ty utrzymujesz swoją rodzinę?"
+  },
+  "NPC.Giuseppe.Cycle05.O2b": {
+    "en": "94e2b5eb",
+    "pl": "W takim razie jesteś dla niego dobrym wzorem."
+  },
+  "NPC.Giuseppe.Cycle05.R1": {
+    "en": "67e1edcc",
+    "pl": "O rany, tak myślisz? Heh, dzięki! Nieczęsto zdarza mi się usłyszeć komplement ni z tego, ni z owego.[]Staram się myśleć pozytywnie. Jeśli kiedyś mam gorszy nastrój, po prostu przelewam go na sztukę."
+  },
+  "NPC.Giuseppe.Cycle05.R1a": {
+    "en": "d82f1317",
+    "pl": "Hę? Ale Jun mówił mi, że to dobry zwyczaj. Może powinienem sprawdzić, co u niego."
+  },
+  "NPC.Giuseppe.Cycle05.R1b": {
+    "en": "e0b7aeba",
+    "pl": "O, nie zrozum mnie źle! Nie <i>cała</i> moja sztuka bierze się z mroku. Tworzenie to raczej coś w rodzaju medytacji, która mnie uspokaja. W każdym razie tak mi to wyjaśnił Jun."
+  },
+  "NPC.Giuseppe.Cycle05.R2": {
+    "en": "ead9b3ef",
+    "pl": "Nie chcę, żeby był kimś konkretnym. Sam musi do tego dojść. Jeśli będzie robił to, co kocha, i utrzymywał rodzinę, będę dumny."
+  },
+  "NPC.Giuseppe.Cycle05.R2a": {
+    "en": "43696636",
+    "pl": "No dobrze, ujmę to inaczej: jeśli będzie robił to, co kocha, i chociaż ożeni się z kimś, kto utrzyma rodzinę, będę dumny.[]Ja po prostu chcę kiedyś zostać dziadkiem!"
+  },
+  "NPC.Giuseppe.Cycle05.R2b": {
+    "en": "b774907d",
+    "pl": "No pewnie! Poza tym kawałkiem o, hm, \"utrzymywaniu rodziny\", bo wszystkie pieniądze przynosi Tonya.[]Jeśli Topi będzie miał szczęście i znajdzie kogoś, kto wesprze jego marzenia, tak jak Tonya wspiera moje, to też będę dumny. Tak naprawdę po prostu chcę kiedyś zostać dziadkiem!"
+  },
+  "NPC.Giuseppe.IntroOL1": {
+    "en": "5322ad41",
+    "pl": "Tonya ciężko pracuje, roznosząc pocztę, więc chętnie pilnuję Topiego w ciągu dnia."
+  },
+  "NPC.Giuseppe.IntroOL2": {
+    "en": "29feee09",
+    "pl": "Zawsze szukam nowego sposobu, by wyrazić siebie."
+  },
+  "NPC.Giuseppe.OL1": {
+    "en": "9996be25",
+    "pl": "Ten Pod to rozrabiaka, ale mi to nie przeszkadza. Topi jest taki spokojny, że przydałoby mu się trochę napsocić."
+  },
+  "NPC.Giuseppe.OL2": {
+    "en": "615bac00",
+    "pl": "Kiedy rzeźbię, próbuję sobie wyobrazić rzeźbę ukrytą w kamieniu. A potem usuwam to, co do niej nie należy."
+  },
+  "NPC.Giuseppe.OL3": {
+    "en": "1e2e59c2",
+    "pl": "Oddychać świeżym powietrzem, doskonalić warsztat i spędzać czas z rodziną... O to właśnie w życiu chodzi."
+  },
+  "NPC.Giuseppe.OL4": {
+    "en": "3c117df3",
+    "pl": "Tonya pilnuje, żebym dobrze się odżywiał i trzymał formę... ale co jakiś czas wymykam się do Liama na coś słodkiego. O, tylko nikomu nie mów!"
+  },
+  "NPC.Giuseppe.OL5": {
+    "en": "87fe179c",
+    "pl": "Miły dzień? Trudno, żeby nie był!"
+  },
+  "NPC.Gorwin.Cycle01.D": {
+    "en": "4a0cc53a",
+    "pl": "Ach, XX! Cudownie cię widzieć. W czym mogę ci dziś pomóc?"
+  },
+  "NPC.Gorwin.Cycle01.O1": {
+    "en": "d45849a8",
+    "pl": "Ciekawi mnie historia Nel'Vari."
+  },
+  "NPC.Gorwin.Cycle01.O1a": {
+    "en": "5a047890",
+    "pl": "Czyli jesteście po prostu ludźmi drzewa?"
+  },
+  "NPC.Gorwin.Cycle01.O1b": {
+    "en": "d8fc727d",
+    "pl": "Nic dziwnego, że otacza się je taką czcią."
+  },
+  "NPC.Gorwin.Cycle01.O2": {
+    "en": "f93d70dd",
+    "pl": "Ciekawią mnie Elfy z Nel'Vari."
+  },
+  "NPC.Gorwin.Cycle01.O2a": {
+    "en": "f4b3dd26",
+    "pl": "Myślisz, że tak jest lepiej?"
+  },
+  "NPC.Gorwin.Cycle01.O2b": {
+    "en": "26c156b0",
+    "pl": "Nikt z was nigdy stąd nie odszedł?"
+  },
+  "NPC.Gorwin.Cycle01.R1": {
+    "en": "da66b985",
+    "pl": "By poznać naszą historię, wystarczy poznać dzieje Wielkiego Drzewa. Jesteśmy przy nim, odkąd pierwsze Elfy postawiły stopę na tej ziemi.[]Tak, nasze początki splatają się z drzewem niczym kwitnące pnącza, hoho!"
+  },
+  "NPC.Gorwin.Cycle01.R1a": {
+    "en": "23674c69",
+    "pl": "Wygląda na to, że myślisz tak samo jak wielu dawnych przybyszów, którzy mieli to drzewo za zwykły pień. Szkoda, że nie możesz spojrzeć na świat moimi oczami."
+  },
+  "NPC.Gorwin.Cycle01.R1b": {
+    "en": "40dfcb74",
+    "pl": "Owszem, i cieszę się, że ty też tak to widzisz. Dawni przybysze mieli to drzewo za zwykły pień.[]Tylko ci, którzy poświęcili czas, by zrozumieć nasz lud, pojęli też, jak ważne jest drzewo.[]Chcę powiedzieć, że masz w sobie ducha prawdziwego Elfa z Nel'Vari! Hohoho!"
+  },
+  "NPC.Gorwin.Cycle01.R2": {
+    "en": "fff6baa9",
+    "pl": "Ach, wspaniale! Ale uważaj, XX, jeśli będzie ci tu zbyt wygodnie, możesz już nigdy nie zechcieć odejść, hoho![]Na pewno już wiesz, że są różne plemiona Elfów, prawda? Wiele Elfów prowadzi koczownicze życie. Nigdy nie osiadają, zawsze są w drodze.[]My z Nel'Vari jesteśmy jednak inni, bo trwamy przy Wielkim Drzewie od początku naszej cywilizacji!"
+  },
+  "NPC.Gorwin.Cycle01.R2a": {
+    "en": "7cec7a89",
+    "pl": "Nie wiem, czy lepiej, ale na pewno spokojnie. Zapytaj tylko tych bardziej ciekawskich spośród nas, którzy zawędrowali w las. Przekonasz się, że zawsze odnajdują drogę do domu.[]Życie w Nel'Vari jest słodkie, cóż mogę rzec? Hoho!"
+  },
+  "NPC.Gorwin.Cycle01.R2b": {
+    "en": "b241a9f1",
+    "pl": "Hoho, garstka co bardziej ciekawskich spośród nas oczywiście zawędrowała w las, ale zawsze odnajdują drogę do domu.[]Życie w Nel'Vari jest słodkie, cóż mogę rzec? Hoho!"
+  },
+  "NPC.Gorwin.OL.Fall1": {
+    "en": "ab03c942",
+    "pl": "Widzę, jak liście w waszych lasach wokół Sun Haven zmieniają barwy na jesień. Doprawdy piękny widok, hoho."
+  },
+  "NPC.Gorwin.OL.Fall2": {
+    "en": "e64c1a2f",
+    "pl": "Jesienią strażnicy drzewa jakby trochę wolniej się poruszają."
+  },
+  "NPC.Gorwin.OL.Fall3": {
+    "en": "cb77e636",
+    "pl": "XX, czy wolno spytać, znasz smak prażonych orzechów włoskich? Po prostu pyszne, hoho."
+  },
+  "NPC.Gorwin.OL.Fall4": {
+    "en": "e8ccb72e",
+    "pl": "Jak ci się podoba w Nel'Vari?"
+  },
+  "NPC.Gorwin.OL.Fall5": {
+    "en": "21541111",
+    "pl": "Nivara wydaje się szczęśliwsza niż zwykle, a jednak mam wrażenie, że ciąży na niej jakieś brzemię..."
+  },
+  "NPC.Gorwin.OL.Spring1": {
+    "en": "51530a76",
+    "pl": "Jako przywódca prowadzę swój lud ku życiu w pełni."
+  },
+  "NPC.Gorwin.OL.Spring2": {
+    "en": "56f22d67",
+    "pl": "Staram się być sprawiedliwym przywódcą, ale to Nivara naprawdę prowadzi nas w przyszłość."
+  },
+  "NPC.Gorwin.OL.Spring3": {
+    "en": "54b301bc",
+    "pl": "Czuję, jakby las kurczył się z każdym mijającym dniem."
+  },
+  "NPC.Gorwin.OL.Spring4": {
+    "en": "47c3012c",
+    "pl": "Pewnego dnia będziemy musieli opuścić Nel'Vari. Hoho, ale ten dzień jest jeszcze daleko."
+  },
+  "NPC.Gorwin.OL.Spring5": {
+    "en": "2263bce9",
+    "pl": "Niczym korzenie Wielkiego Drzewa, nasza więź ze światem jest nierozerwalna."
+  },
+  "NPC.Gorwin.OL.Spring6": {
+    "en": "93d5a942",
+    "pl": "Ach, czuć od ciebie woń przebudzonego życia. Czyżby w Sun Haven była wiosna?"
+  },
+  "NPC.Gorwin.OL.Summer1": {
+    "en": "d765e3af",
+    "pl": "Gorąco tu czy tylko mnie się tak zdaje? Hohoho."
+  },
+  "NPC.Gorwin.OL.Summer2": {
+    "en": "85d19e73",
+    "pl": "Strażnicy mówią mi, że ziemia wysycha. To musi być lato."
+  },
+  "NPC.Gorwin.OL.Summer3": {
+    "en": "a5666981",
+    "pl": "Hm? O, wybacz, XX. Zamyśliłem się."
+  },
+  "NPC.Gorwin.OL.Summer4": {
+    "en": "91e650d1",
+    "pl": "Może by tak łyk miodu pitnego dla ugaszenia pragnienia."
+  },
+  "NPC.Gorwin.OL.Summer5": {
+    "en": "750c73d8",
+    "pl": "Ciepłe wiatry wieją w Nel'Vari. Czasem nieco zbyt ciepłe jak na mój gust, hoho."
+  },
+  "NPC.Gorwin.OL.Winter1": {
+    "en": "06977d22",
+    "pl": "Raz widziałem śnieg. Chciałbym go jeszcze kiedyś zobaczyć."
+  },
+  "NPC.Gorwin.OL.Winter2": {
+    "en": "9984051a",
+    "pl": "Wesołej zimy, XX! Hoho!"
+  },
+  "NPC.Gorwin.OL.Winter3": {
+    "en": "fed74aa3",
+    "pl": "Jak to: mój śmiech idealnie pasuje do zimy? Hohoho!"
+  },
+  "NPC.Gorwin.OL.Winter4": {
+    "en": "335b8681",
+    "pl": "Nel'Vari pozostaje niemal takie samo, nawet gdy świat na zewnątrz wciąż się zmienia i rozwija."
+  },
+  "NPC.Gorwin.OL.Winter5": {
+    "en": "f55df9a8",
+    "pl": "Czuję się dziś zmęczony. Może czas na drzemkę, hoho."
+  },
+  "NPC.Granny.Cycle00.D": {
+    "en": "a2a08340",
+    "pl": "Witaj, serdeńko. Któż to taki?"
+  },
+  "NPC.Granny.Cycle00.O1": {
+    "en": "d1969ef0",
+    "pl": "Mam na imię XX, miło mi poznać."
+  },
+  "NPC.Granny.Cycle00.R1": {
+    "en": "59f4e443",
+    "pl": "Co za dobre maniery, jak miło. Mów mi po prostu Babcia. Wszyscy tak mówią!"
+  },
+  "NPC.Granny.Cycle01.D": {
+    "en": "2cbc7197",
+    "pl": "Jak miło znów cię widzieć![]Ojej, mam nadzieję, że nic ci nie dolega."
+  },
+  "NPC.Granny.Cycle01.O1": {
+    "en": "c9d2683d",
+    "pl": "Nic mi nie jest, to tylko odwiedziny."
+  },
+  "NPC.Granny.Cycle01.O1a": {
+    "en": "b304edda",
+    "pl": "Nudzisz się tu czasem?"
+  },
+  "NPC.Granny.Cycle01.O1b": {
+    "en": "c7a32caf",
+    "pl": "Na farmie też bywa cicho."
+  },
+  "NPC.Granny.Cycle01.O2": {
+    "en": "d7fe2986",
+    "pl": "Co tu robisz, Babciu?"
+  },
+  "NPC.Granny.Cycle01.O2a": {
+    "en": "9b9112f7",
+    "pl": "Podtrzymywanie na duchu to ważna praca."
+  },
+  "NPC.Granny.Cycle01.O2b": {
+    "en": "c11f2332",
+    "pl": "Nie wygląda na to, żeby cię tu potrzebowali."
+  },
+  "NPC.Granny.Cycle01.R1": {
+    "en": "f1fe5633",
+    "pl": "O, jak cudownie. Chciałabym, żeby częściej ktoś nas odwiedzał. Z drugiej strony może to nie najlepsze dla pacjentów.[]Cóż, cisza i spokój też są miłe!"
+  },
+  "NPC.Granny.Cycle01.R1a": {
+    "en": "9eee9ece",
+    "pl": "Pewnie, czasami. Ale te spokojne chwile pomagają mi docenić życiowe emocje. Pamiętaj o tym, kiedy następnym razem będziesz kręcić młynka palcami, młodości ty moja!"
+  },
+  "NPC.Granny.Cycle01.R1b": {
+    "en": "9fd020d5",
+    "pl": "No tak, przecież ty masz farmę. Jak miło! Na pewno dobrze znasz ciszę i spokój.[]Czuję to też w twojej energii. Masz w sobie tak spokojnego, silnego ducha."
+  },
+  "NPC.Granny.Cycle01.R2": {
+    "en": "578e33e8",
+    "pl": "Pomagam, jak tylko mogę. Ostatnio to znaczy, że piekę całe góry ciasteczek dla naszego głodnego przyjaciela!"
+  },
+  "NPC.Granny.Cycle01.R2a": {
+    "en": "6cace706",
+    "pl": "Otóż to, kochanie! Ojej, mówisz jak stara dusza. Tak miło znów cię widzieć."
+  },
+  "NPC.Granny.Cycle01.R2b": {
+    "en": "90dfcb04",
+    "pl": "Boli mnie, gdy widzę, że młodsze pokolenia są tak źle wychowane..."
+  },
+  "NPC.Granny.IntroOL1": {
+    "en": "fd7f0712",
+    "pl": "Tak miło, gdy ktoś nas odwiedza."
+  },
+  "NPC.Granny.OL1": {
+    "en": "586e0e73",
+    "pl": "Wiem, czego ci trzeba: ciepłego ciasteczka!"
+  },
+  "NPC.Granny.OL2": {
+    "en": "58e5b3a7",
+    "pl": "Gdy byłam małą dziewczynką, całymi dniami wspinałam się na drzewa. Chyba niewiele się zmieniło!"
+  },
+  "NPC.Granny.OL3": {
+    "en": "cbc54ec5",
+    "pl": "Jak miło cię widzieć, serdeńko."
+  },
+  "NPC.Granny.OL4": {
+    "en": "9377b2bf",
+    "pl": "Jeśli będzie ci smutno, po prostu przyjdź do Babci!"
+  },
+  "NPC.Granny.OL5": {
+    "en": "bd2e2192",
+    "pl": "Pewnie nogi cię bolą, kochanie. Może zostaniesz na chwilę?"
+  },
+  "NPC.GreatCurator.Cycle01.D": {
+    "en": "85ea0708",
+    "pl": "Tak? Jesteśmy umówieni?"
+  },
+  "NPC.GreatCurator.Cycle01.O1": {
+    "en": "2589b6b7",
+    "pl": "Czy możesz mi powiedzieć, gdzie jest to miejsce?"
+  },
+  "NPC.GreatCurator.Cycle01.O1a": {
+    "en": "a301da4c",
+    "pl": "Hm, dobra..."
+  },
+  "NPC.GreatCurator.Cycle01.O2": {
+    "en": "6e61e7fc",
+    "pl": "Opowiesz mi więcej o Wielkim Skarbcu?"
+  },
+  "NPC.GreatCurator.Cycle01.O2a": {
+    "en": "a013bc4e",
+    "pl": "Czyli... Mogę wyjść na zewnątrz i zwiedzić miasto?"
+  },
+  "NPC.GreatCurator.Cycle01.R1": {
+    "en": "9ec5f7f3",
+    "pl": "To \"miejsce\"? To \"<i>miejsce</i>\", jak raczysz je nazywać, to <color=#3969ff>Wielki Skarbiec</color>. Najpilniej strzeżona skarbnica, a mieści się w <color=#3969ff>Wieży Kustoszy</color>, nigdzie indziej niż w Wielkim Mieście![]A <i>ja</i> jestem Wielkim Kustoszem! Zajmuję jedno z pięciu miejsc w <color=#3969ff>Wielkiej Radzie</color>. Praktycznie rzecz biorąc, stoisz przed jednym z <i>przywódców</i> Wielkiego Miasta! Załatwiaj więc swoją sprawę szybko, bo spisywania i porządkowania mam bez końca."
+  },
+  "NPC.GreatCurator.Cycle01.R1a": {
+    "en": "b420ea03",
+    "pl": "Możesz odejść!"
+  },
+  "NPC.GreatCurator.Cycle01.R2": {
+    "en": "172637c2",
+    "pl": "Hmf. Niech będzie. Wielki Skarbiec to <i>najlepiej</i> strzeżone miejsce na świecie. Widzisz, że nie ma tu żadnych drzwi, ani do środka, ani na zewnątrz? To celowe. Wejść i wyjść można tylko dzięki magii portali, a takie podróże przysługują jedynie zaufanym osobom.[]To niezbędna ostrożność, zapewniam. Niejeden Mroczny Czarodziej próbował już wślizgnąć się do stolicy przez portal towarowy jakiegoś nieuważnego kupca."
+  },
+  "NPC.GreatCurator.Cycle01.R2a": {
+    "en": "2d3717a8",
+    "pl": "STANOWCZO NIE! Kto przybył tu portalem, moja droga osobo, musi tym samym portalem wyjść! Jestem Wielkim Kustoszem i to <i>ja</i> decyduję, kto może chodzić tu, a kto tam! Gdybyśmy pozwolili ci tak po prostu wyjść ze skarbca, byłoby to ogromne naruszenie bezpieczeństwa.[]No już, nie rób takiej kwaśnej miny. Wielki Skarbiec mieści najbardziej niezwykłe rzeczy na świecie. Rozejrzyj się, a przekonasz się, że bardzo chętnie rozstajemy się z okazami z mojej kolekcji. Wzbogać się o najcudowniejsze i najwspanialsze skarby świata."
+  },
+  "NPC.GreatVaultGuard.OL1": {
+    "en": "92fb1c5b",
+    "pl": "<i>Strażnik nic nie mówi. Stoi sztywno na baczność i niemal nie zwraca na ciebie uwagi.</i>"
+  },
+  "NPC.Gren.Cycle00.D": {
+    "en": "810e96d8",
+    "pl": "Wyglądasz znajomo. Czy to nie ciebie widuję, jak pływasz w rzece?"
+  },
+  "NPC.Gren.Cycle00.O1": {
+    "en": "6bdd947b",
+    "pl": "... Nie? Mam na imię XX i prowadzę farmę w Sun Haven."
+  },
+  "NPC.Gren.Cycle00.R1": {
+    "en": "0d366d87",
+    "pl": "O! Przepraszam, pomyliłem cię z kimś znajomym, też z płazów. Nazywam się Gren."
+  },
+  "NPC.Gren.Cycle01.D": {
+    "en": "5f4f043b",
+    "pl": "O, cześć! Nie byłem pewien, czy jeszcze cię zobaczę, skoro nie jesteś stąd."
+  },
+  "NPC.Gren.Cycle01.O1": {
+    "en": "4f0da897",
+    "pl": "Czyli pochodzisz z Nel'Vari?"
+  },
+  "NPC.Gren.Cycle01.O1a": {
+    "en": "1dcd0665",
+    "pl": "Mieszkasz <i>pod</i> Wielkim Drzewem?"
+  },
+  "NPC.Gren.Cycle01.O1b": {
+    "en": "289cd252",
+    "pl": "To brzmi trochę... brudno."
+  },
+  "NPC.Gren.Cycle01.O2": {
+    "en": "f527b0be",
+    "pl": "Elfy przyjmowały już wcześniej gości, prawda?"
+  },
+  "NPC.Gren.Cycle01.O2a": {
+    "en": "85a5e7c7",
+    "pl": "Czyli wszyscy Amari się dogadują?"
+  },
+  "NPC.Gren.Cycle01.O2b": {
+    "en": "41ac6e77",
+    "pl": "Wygląda na to, że dobrze ci się tu mieszka."
+  },
+  "NPC.Gren.Cycle01.R1": {
+    "en": "c796ca63",
+    "pl": "Moja rodzina od lat mieszka tu pod Wielkim Drzewem. Byliśmy tu, zanim Elfów było dość, żeby w ogóle założyć miasto!"
+  },
+  "NPC.Gren.Cycle01.R1a": {
+    "en": "fd250573",
+    "pl": "Oczywiście! Nie zobaczysz mnie mieszkającego w gałęziach. W końcu nie jestem rzekotką."
+  },
+  "NPC.Gren.Cycle01.R1b": {
+    "en": "7dad8101",
+    "pl": "Tylko o tyle, że mieszkamy w ziemnej norze. Ale jest o wiele wspanialsza, niż się wydaje! Chyba zdążyliśmy ją już ładnie urządzić, nie sądzisz?[]Jasne, to wciąż ziemna nora. Najładniejsza ziemna nora w całym lesie!"
+  },
+  "NPC.Gren.Cycle01.R2": {
+    "en": "94e67520",
+    "pl": "No jasne! Elfy z Nel'Vari są gościnne. Całkiem sporo Amari znalazło tu wspaniałe życie. Coś w tym miejscu sprawia, że po prostu czujemy się jak w domu."
+  },
+  "NPC.Gren.Cycle01.R2ab": {
+    "en": "bf93488f",
+    "pl": "Z Elfami? Jak najbardziej! Choć przyznam, że między mną a niektórymi owadzimi Amari bywało trochę napięć.[]Kiedy poznałem Beeancę, zadziałał mój odruch i... no, za dużo nie rozmawiamy."
+  },
+  "NPC.Gren.IntroOL1": {
+    "en": "c11fbc31",
+    "pl": "Podałbym ci rękę, ale jestem teraz trochę oślizgły."
+  },
+  "NPC.Gren.OL1": {
+    "en": "2019e238",
+    "pl": "O! Aż podskoczyłem!"
+  },
+  "NPC.Gren.OL2": {
+    "en": "0e7cd958",
+    "pl": "Zjadłbym teraz soczystą larwę."
+  },
+  "NPC.Gren.OL3": {
+    "en": "168a877f",
+    "pl": "Mam nadzieję, że wygasiłem piec..."
+  },
+  "NPC.Gren.OL4": {
+    "en": "175bdc6b",
+    "pl": "Od takiej pogody moja skóra zawsze ładnie lśni."
+  },
+  "NPC.Gren.OL5": {
+    "en": "b37c8376",
+    "pl": "Widzę, że korzystasz z gościnności Elfów!"
+  },
+  "NPC.Grennus.Cycle01.D": {
+    "en": "da5f0797",
+    "pl": "Niebo jest czyste! W każdym razie dość czyste, żeby pociągi mogły jeździć. Opóźnień nie będzie, my, Czyściciele Nieba, już o to zadbamy!"
+  },
+  "NPC.Grennus.Cycle01.R1": {
+    "en": "dc825c9d",
+    "pl": "Jestem Magiem Wody i należę do Czyścicieli Nieba. Oczyszczamy niebo z gęstych chmur i strasznych burz. A co najważniejsze, dbamy, żeby pociągi kursowały do miasta i z miasta!"
+  },
+  "NPC.Grep.Cycle00.D": {
+    "en": "4f2f720e",
+    "pl": "Hej, to dzięki tobie miasto jest uratowane! Nie sądziłem, że Karisha stać na coś tak bohaterskiego. Chyba potrzebował kogoś takiego jak ty, żeby nie stracić głowy. Świetna z was drużyna!"
+  },
+  "NPC.Grep.Cycle00.O1": {
+    "en": "bcc72bbf",
+    "pl": "Drobiazg. Miło było pomóc."
+  },
+  "NPC.Grep.Cycle00.R1": {
+    "en": "93e03440",
+    "pl": "Ale mieliśmy szczęście z tym twoim przybyciem! Inaczej wszyscy bylibyśmy niewolnikami jakiegoś niecnego spisku."
+  },
+  "NPC.Grep.Cycle01.D": {
+    "en": "11fa451d",
+    "pl": "Jak ci służy solanka, lądowcze? Komuś takiemu jak ty pewnie niełatwo znieść takie miejsce jak Głębiny."
+  },
+  "NPC.Grep.Cycle01.O1": {
+    "en": "0aa4d5ef",
+    "pl": "Co jest takiego złego w Głębinach?"
+  },
+  "NPC.Grep.Cycle01.O1a": {
+    "en": "8a267f90",
+    "pl": "Pochodzisz z powierzchni?"
+  },
+  "NPC.Grep.Cycle01.O1b": {
+    "en": "32b58e71",
+    "pl": "Brzmisz, jakbyś też nie był z Głębin."
+  },
+  "NPC.Grep.Cycle01.O2": {
+    "en": "6a1ce859",
+    "pl": "Szybko przywykam do Głębin."
+  },
+  "NPC.Grep.Cycle01.O2a": {
+    "en": "14adcb14",
+    "pl": "Tęsknię za trawą, drzewami i krowami..."
+  },
+  "NPC.Grep.Cycle01.O2b": {
+    "en": "1bc05fb8",
+    "pl": "No co ty. Chętnie zostanę tu na zawsze!"
+  },
+  "NPC.Grep.Cycle01.R1": {
+    "en": "ab5c3087",
+    "pl": "Nic <i>złego</i>, ale widoki są trochę inne niż na powierzchni. Ani zielonej trawy, ani wysokich drzew, tylko... Głębiny! Lilii wodnych ani bzyczących robali też nie ma..."
+  },
+  "NPC.Grep.Cycle01.R1a": {
+    "en": "bc138fe0",
+    "pl": "No. Sam jestem z góry. Kiedyś mieszkałem z bratem w cichej elfiej wiosce. Ale wplątałem się w złe towarzystwo i, no cóż... Życie mnie tu przywiodło. Zabawnie się to wszystko plecie, co?"
+  },
+  "NPC.Grep.Cycle01.R1b": {
+    "en": "61a5dddd",
+    "pl": "No. Jestem z góry. Kiedyś mieszkałem z bratem w cichej elfiej wiosce. Ale wplątałem się w złe towarzystwo i, no cóż... Życie mnie tu przywiodło. Zabawnie się to wszystko plecie, co?"
+  },
+  "NPC.Grep.Cycle01.R2": {
+    "en": "100f8300",
+    "pl": "Hehe, mów za siebie. Jedni schodzą tu na dół i nie wytrzymują dłużej niż minutę. Inni schodzą i już nigdy nie wracają. No i jak, lądowcze? Tęsknisz tu za swoim przytulnym domem na lądzie?"
+  },
+  "NPC.Grep.Cycle01.R2a": {
+    "en": "5f77d362",
+    "pl": "No to załatw swoje sprawy i wracaj do tego, co dobre! Po co tracić czas na gadanie z taką starą ropuchą jak ja?"
+  },
+  "NPC.Grep.Cycle01.R2b": {
+    "en": "717fdcf1",
+    "pl": "Serio? Czyli jednak głębina jest dla ciebie stworzona. Jeszcze nie widziałem, żeby ktoś tak się rwał do życia w takim miejscu, to na pewno..."
+  },
+  "NPC.Grep.OL1": {
+    "en": "61339871",
+    "pl": "Ale bym teraz zjadł soczystą larwę."
+  },
+  "NPC.Grep.OL2": {
+    "en": "bb964e5d",
+    "pl": "Piractwo to sama frajda i zabawa, dopóki nie ścigają cię w każdym kraju..."
+  },
+  "NPC.Grep.OL3": {
+    "en": "51fd17fa",
+    "pl": "Napijesz się ze mną, lądowcze? Ty stawiasz!"
+  },
+  "NPC.Grep.OL4": {
+    "en": "93d82ddc",
+    "pl": "Od tej solanki strasznie wysycha mi skóra."
+  },
+  "NPC.Grep.OL5": {
+    "en": "a713f546",
+    "pl": "Ciekawe, co u mojego brata..."
+  },
+  "NPC.Grep.Slugged.OL1": {
+    "en": "df2df928",
+    "pl": "Przychodzisz... do nas dołączyć? Zawsze... potrzeba nam... więcej..."
+  },
+  "NPC.Grep.Slugged.R1": {
+    "en": "b498eafc",
+    "pl": "Cokolwiek sprzedajesz, nie kupuję..."
+  },
+  "NPC.Guppie.Cycle00.D": {
+    "en": "20a02896",
+    "pl": "Witaj. Mam. Na. Imię. Guppie. Rozmawiam. Z. Tobą. Przez. Mój. Zaawansowany. Skafander. Czyż. Nie. Jest. Niesamowity."
+  },
+  "NPC.Guppie.Cycle00.O1": {
+    "en": "1c2eca57",
+    "pl": "Yyy. Cześć? Możesz mi powiedzieć, co się dzieje w mieście?"
+  },
+  "NPC.Guppie.Cycle00.R1": {
+    "en": "bfc06d9d",
+    "pl": "Mieszkańcy. Padli. Ofiarą. Niezwykle. Złowrogiego. Spisku.[]Bardzo. Niepokojące."
+  },
+  "NPC.Guppie.Cycle01.D": {
+    "en": "ae818411",
+    "pl": "Wszystko. Wróciło. Do. Normy. To. Dobrze."
+  },
+  "NPC.Guppie.Cycle01.O1": {
+    "en": "b7b34014",
+    "pl": "A... mogę zapytać o ten skafander?"
+  },
+  "NPC.Guppie.Cycle01.O1a": {
+    "en": "69715ef4",
+    "pl": "Wow, mogę go poznać?"
+  },
+  "NPC.Guppie.Cycle01.O1b": {
+    "en": "8fc319af",
+    "pl": "Gdzie on jest?"
+  },
+  "NPC.Guppie.Cycle01.O2": {
+    "en": "6d410283",
+    "pl": "Czemu. Mówisz. Tak. Dziwnie?"
+  },
+  "NPC.Guppie.Cycle01.O2a": {
+    "en": "66ea74a9",
+    "pl": "Co za dziwny skafander."
+  },
+  "NPC.Guppie.Cycle01.O2b": {
+    "en": "c51b824d",
+    "pl": "Gadająca ryba... No, to już chyba wszystko na tym świecie."
+  },
+  "NPC.Guppie.Cycle01.R1": {
+    "en": "d09874a3",
+    "pl": "Mój. Mistrz. Jest. Magiem. Który. Badał. Robotykę.[]Zbudował. Ten. Niesamowity. Skafander."
+  },
+  "NPC.Guppie.Cycle01.R1ab": {
+    "en": "c231a380",
+    "pl": "Mojego. Mistrza. Niestety. Nie. Ma. Już. Z. Nami.[]Jestem. Owocem. Jego. Ostatniego. Eksperymentu.[]Teraz. Mogę. Swobodnie. Oglądać. Świat."
+  },
+  "NPC.Guppie.Cycle01.R2": {
+    "en": "ae224c30",
+    "pl": "Moje. Rybie. Ciało. Nie. Umie. Mówić.[]Ale. Mój. Skafander. Potrafi. Tworzyć. Głos. Dzięki. Technologii. I. Magii."
+  },
+  "NPC.Guppie.Cycle01.R2a": {
+    "en": "6a1a5b47",
+    "pl": "Pozwala. Mi. Widzieć. I. Poznawać. Ludzi. Tak. Jak. Żadnej. Innej. Rybie. Przedtem.[]Kocham. Mój. Skafander."
+  },
+  "NPC.Guppie.Cycle01.R2b": {
+    "en": "5d4fe60d",
+    "pl": "Chciałbym. Kiedyś. Zobaczyć. Tyle. Co. Ty. Sądzę. Że. Mam. Przed. Sobą. Długą. Drogę."
+  },
+  "NPC.Guppie.OL1": {
+    "en": "ebd69398",
+    "pl": "Podziwiam. Widoki."
+  },
+  "NPC.Guppie.OL3": {
+    "en": "8fca13df",
+    "pl": "Czy. To. Już. Pora. Karmienia."
+  },
+  "NPC.Guppie.OL4": {
+    "en": "f10fe721",
+    "pl": "Mam. Nadzieję. Że. Nie. Zobaczę. Żadnych. Rekinów."
+  },
+  "NPC.Guppie.OL5": {
+    "en": "66356781",
+    "pl": "Myślę. Że. Zostanę. W. Swoim. Akwarium."
+  }
+}

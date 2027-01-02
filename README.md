@@ -7,14 +7,14 @@ Poprawiamy polską wersję [Sun Haven](https://store.steampowered.com/app/143286
 <!-- status:start -->
 ## Postęp prac
 
-**45 407 z 48 156 unikalnych wpisów (94,3%)** jest już na gałęzi `main`. Do opracowania pozostaje 2749 wpisów.
+**48 156 z 48 156 unikalnych wpisów (100%)** jest już na gałęzi `main`. Wszystkie teksty są przetłumaczone. Teraz sprawdzamy je w grze i poprawiamy.
 
 Stan na 2 stycznia 2027 r. dla wersji 3.1.3b. Liczymy każdy identyfikator tylko raz. Krótka nazwa i długi dialog mają tę samą wagę. Licznik obejmuje teksty dodane do projektu, także te, które czekają na test w grze.
 
 | Dział w repozytorium | Wpisy na `main` |
 |---|---:|
 | [Przedmioty](tlumaczenie/przedmioty/) | 15 405 |
-| [Dialogi](tlumaczenie/dialogi/) | 12 268 |
+| [Dialogi](tlumaczenie/dialogi/) | 15 017 |
 | [Fabuła](tlumaczenie/fabula/) | 7 562 |
 | [Świat](tlumaczenie/swiat/) | 3 829 |
 | [Zadania](tlumaczenie/zadania/) | 2 864 |
@@ -36,9 +36,9 @@ Stan na 2 stycznia 2027 r. dla wersji 3.1.3b. Liczymy każdy identyfikator tylko
 
 ## Nad czym pracujemy
 
-Gotowe są główna fabuła, zadania, poczta, menu i mapa, sklep z dodatkami, wszystkie przedmioty z opisami oraz teksty świata: festiwale, książki, muzeum i rozmowy z mieszkańcami tła. Gotowe są też dialogi wszystkich 25 postaci, z którymi można się związać, razem ze wspólnymi wyjściami i nocnymi scenami. Z pozostałych mieszkańców gotowe są rozmowy od Alberta do Arianelli i od Mae do Zuri oraz wszystkie nazwy wyświetlane nad dialogami. Do przetłumaczenia zostały rozmowy od Arnolda do Lyry. Poprawiamy też układ książek, w których gra rozciąga odstępy między słowami.
+Gotowe są główna fabuła, zadania, poczta, menu i mapa, sklep z dodatkami, wszystkie przedmioty z opisami oraz teksty świata: festiwale, książki, muzeum i rozmowy z mieszkańcami tła. Gotowe są też dialogi wszystkich 25 postaci, z którymi można się związać, razem ze wspólnymi wyjściami i nocnymi scenami. Gotowe są też rozmowy wszystkich pozostałych mieszkańców i nazwy wyświetlane nad dialogami. Poprawiamy też układ książek, w których gra rozciąga odstępy między słowami.
 
-W grze trzeba jeszcze sprawdzić m.in. dialogi podczas świąt, sklep z dodatkami, wspólne wyjścia, ślub, nocne sceny i okno dodatkowej nagrody. Niektóre angielskie kwestie są zapisane bezpośrednio w kodzie gry i wymagają osobnego rozwiązania.
+W grze trzeba jeszcze sprawdzić m.in. rozmowy z mieszkańcami od Arnolda do Lyry, dialogi podczas świąt, sklep z dodatkami, wspólne wyjścia, ślub, nocne sceny i okno dodatkowej nagrody. Niektóre angielskie kwestie są zapisane bezpośrednio w kodzie gry i wymagają osobnego rozwiązania.
 <!-- status:end -->
 
 [Ostatnie zmiany](https://github.com/dajkrem/spolszczenie-sun-haven/commits/main/) · [Otwarte PR-y](https://github.com/dajkrem/spolszczenie-sun-haven/pulls) · [Podział pracy](https://github.com/dajkrem/spolszczenie-sun-haven/issues/25) · [Plan testów](https://github.com/dajkrem/spolszczenie-sun-haven/issues/8)

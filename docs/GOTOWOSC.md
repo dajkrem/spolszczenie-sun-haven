@@ -9,7 +9,7 @@ Nie oglądamy 100% gry. Wszystkie teksty sprawdza automat (`narzedzia/autotest.p
 Tester ogłasza gotowość dopiero wtedy, gdy wszystkie punkty są zaznaczone.
 
 **Teksty**
-- [ ] Przetłumaczone są wszystkie wpisy używane w grze. Stan na 2 stycznia: 45 407 z 48 156.
+- [x] Przetłumaczone są wszystkie wpisy używane w grze. Stan na 2 stycznia: 48 156 z 48 156.
 - [ ] `sprawdz --gra` nie pokazuje błędów, a wyniki `autotest.py` są przejrzane i nie ma w nich prawdziwych błędów.
 - [ ] Poprawione są błędy, które widzi każdy gracz: nazwy postaci nad dialogiem i angielskie kwestie w walce z Dynusem (#57), zły rodzaj u mieszkańców (#63).
 

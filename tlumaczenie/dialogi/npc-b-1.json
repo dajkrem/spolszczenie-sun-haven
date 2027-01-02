@@ -1,0 +1,1110 @@
+{
+  "NPC.Barbara.Cycle00.D": {
+    "en": "ae54e090",
+    "pl": "Nya, hej! Mam na uszach pył skalny, nyan?"
+  },
+  "NPC.Barbara.Cycle00.O1": {
+    "en": "762dd91a",
+    "pl": "Pył skalny...?"
+  },
+  "NPC.Barbara.Cycle00.R1": {
+    "en": "db419cc8",
+    "pl": "Właśnie skończyłam kopać w tunelach, nya! Kopu, kopu, kopu. Ale to fajne! Ale jak kiedyś będę mieć pył na uszach, musisz mi powiedzieć! Dobra?"
+  },
+  "NPC.Barbara.Cycle01.D": {
+    "en": "a7a1e398",
+    "pl": "Hej! Dobrze cię znowu widzieć!"
+  },
+  "NPC.Barbara.Cycle01.O1": {
+    "en": "7b236fdb",
+    "pl": "Rzeczywiście wyglądasz na górniczkę."
+  },
+  "NPC.Barbara.Cycle01.O1a": {
+    "en": "c7a8ea61",
+    "pl": "Nie, nie. Nie gówniarę, tylko gór...-"
+  },
+  "NPC.Barbara.Cycle01.O1b": {
+    "en": "e287ab01",
+    "pl": "Serio? Bo mówisz jak małe dziecko."
+  },
+  "NPC.Barbara.Cycle01.O2": {
+    "en": "6441b748",
+    "pl": "Fajny ten twój górniczy kask."
+  },
+  "NPC.Barbara.Cycle01.O2a": {
+    "en": "153f4b83",
+    "pl": "Im przynajmniej nie wpada pył do uszu..."
+  },
+  "NPC.Barbara.Cycle01.O2b": {
+    "en": "9b764192",
+    "pl": "No tak, twoje oczy są jak wbudowane górnicze latarki!"
+  },
+  "NPC.Barbara.Cycle01.R1": {
+    "en": "8c477e80",
+    "pl": "Co??? Gówniarę? Ej, ja jestem dorosła! Nya!"
+  },
+  "NPC.Barbara.Cycle01.R1a": {
+    "en": "275edda4",
+    "pl": "Hihihi, wiem, o co ci chodzi, nya! Tylko się z tobą droczę! Jestem górniczką w tunelach z rudą pod miastem! Wydobywamy najróżniejsze cenne, piękne skały i klejnoty, a żyły nigdy się nie kończą!"
+  },
+  "NPC.Barbara.Cycle01.R1b": {
+    "en": "571590c3",
+    "pl": "Nyan, nie dokuczaj mi... Jestem górniczką w tunelach z rudą pod miastem! Wydobywamy najróżniejsze cenne, piękne skały i klejnoty, a żyły nigdy się nie kończą!"
+  },
+  "NPC.Barbara.Cycle01.R2": {
+    "en": "118b1411",
+    "pl": "Dzięki, nya! W sumie go nie potrzebuję, bo świetnie widzę w ciemności, ale dzięki niemu widzą mnie inni górnicy! W Wielkim Mieście tylu niemądrych Ludzi gubi się po ciemku, hihi."
+  },
+  "NPC.Barbara.Cycle01.R2a": {
+    "en": "6ed5ee00",
+    "pl": "Nyan... No dobra, tu mnie masz..."
+  },
+  "NPC.Barbara.Cycle01.R2b": {
+    "en": "8ff2e449",
+    "pl": "Nya, zgadza się! Wystarczą mi odrobinki słońca, które odbijają się od klejnotów. Bycie kotem ma mnóstwo zalet!"
+  },
+  "NPC.Barbara.IntroOL1": {
+    "en": "45aa2378",
+    "pl": "Widzisz gdzieś pył, nya?"
+  },
+  "NPC.Barbara.IntroOL2": {
+    "en": "da491b3b",
+    "pl": "Też lubisz kopać, nya?!"
+  },
+  "NPC.Barbara.OL1": {
+    "en": "754af67b",
+    "pl": "Lubię włączać i wyłączać światło w kasku, hihi. Jest światło, nie ma światła..."
+  },
+  "NPC.Barbara.OL2": {
+    "en": "44033de5",
+    "pl": "Nie potrzebuję kilofa, nya! Wystarczą mi pazurki!"
+  },
+  "NPC.Barbara.OL3": {
+    "en": "31d37c8d",
+    "pl": "Chciałabym pokazać ci kopalnię, w której pracuję, ale strażnicy nie wpuszczają nikogo, kto nie ma tam nic do roboty."
+  },
+  "NPC.Barbara.OL4": {
+    "en": "767582c4",
+    "pl": "Wczoraj widziałam największy rubin na świecie! Żeby go wywieźć, trzeba było całego drewnianego wózka!"
+  },
+  "NPC.Barbara.OL5": {
+    "en": "a3a6d514",
+    "pl": "*<i>A PSIK</i>*! Oj, przepraszam, nyan... Chyba pył węglowy wleciał mi do noska..."
+  },
+  "NPC.Barry.OL1": {
+    "en": "c4c873bc",
+    "pl": "<b>ROOAAR!</b>"
+  },
+  "NPC.Barry.OL2": {
+    "en": "dff8744f",
+    "pl": "*niuch, niuch*"
+  },
+  "NPC.Barry.OL3": {
+    "en": "800d664a",
+    "pl": "Wrrr...rr...."
+  },
+  "NPC.Batrick.Cycle00.D": {
+    "en": "c870a449",
+    "pl": "Co? Czego chcieć od Batricka?"
+  },
+  "NPC.Batrick.Cycle00.O1": {
+    "en": "94b9c732",
+    "pl": "Cześć... kim jesteś?"
+  },
+  "NPC.Batrick.Cycle00.R1": {
+    "en": "1a5dfbbc",
+    "pl": "Batrick jest <i>batsmith</i>. Znać sztukę kowalską nietoperzych potworów, <i>skriiiii</i>. BATSMITH! Sprzedawać wyroby batsmitha... ale tylko za <color=#39CCFF>kukurydziane cukierki</color>!"
+  },
+  "NPC.Batrick.Cycle01.D": {
+    "en": "76bf71c4",
+    "pl": "Skri, skri! Batsmith! BATSMITH! Skriiii!!"
+  },
+  "NPC.Batrick.Cycle01.O1": {
+    "en": "618ea626",
+    "pl": "To kim jest ten \"batsmith\"?"
+  },
+  "NPC.Batrick.Cycle01.O1a": {
+    "en": "3818486e",
+    "pl": "To... ciekawe."
+  },
+  "NPC.Batrick.Cycle01.O1b": {
+    "en": "78ba81a3",
+    "pl": "Ale suchar."
+  },
+  "NPC.Batrick.Cycle01.O2": {
+    "en": "30159986",
+    "pl": "Mogę się tego nauczyć?"
+  },
+  "NPC.Batrick.Cycle01.O2a": {
+    "en": "a1d289bd",
+    "pl": "Jestem XX i wiem już sporo o kowalstwie."
+  },
+  "NPC.Batrick.Cycle01.O2b": {
+    "en": "5467aa2c",
+    "pl": "Mam na imię XX i prowadzę farmę."
+  },
+  "NPC.Batrick.Cycle01.R1": {
+    "en": "48954e6b",
+    "pl": "Ciekawość, skri? Nietoperze potwory same uczyć się wielu sztuczek, skri. Takich jak kowalstwo... ale Batrick kuć jak <i>batsmith</i>, bo \"bat\" to nietoperz. Skri!"
+  },
+  "NPC.Batrick.Cycle01.R1a": {
+    "en": "f3971756",
+    "pl": "Skrihehe... tak, ciekawe. Przyjdź kiedyś do krainy nietoperzych potworów, skri. Dużo się nauczyć. Jeśli nie przeszkadzać ci wiszenie pod sufitem jaskini, skriiii."
+  },
+  "NPC.Batrick.Cycle01.R1b": {
+    "en": "82ce2cd5",
+    "pl": "<i>Suchar</i>? Batrick nie wiedzieć, co to \"<i>suchar</i>\", skri. Nie suchar, tylko BATSMITH! Skriiii!!"
+  },
+  "NPC.Batrick.Cycle01.R2": {
+    "en": "ffd69787",
+    "pl": "Skri, skri! Tylko nietoperzy potwór może być batsmith! Ty możesz być... hmmm... czym ty jesteś?"
+  },
+  "NPC.Batrick.Cycle01.R2a": {
+    "en": "b5cd9088",
+    "pl": "Batsmith kuć <i>zupełnie</i> inaczej, skri! Trzeba być <i>nietoperzym potworem</i>, żeby tak kuć, skriii!"
+  },
+  "NPC.Batrick.Cycle01.R2b": {
+    "en": "98a25e7c",
+    "pl": "Co? Już mieć farmę, a chcieć zostać batsmith? Skri! Ty mieć za dużo wolnego czasu!"
+  },
+  "NPC.Batrick.IntroOL1": {
+    "en": "45999a11",
+    "pl": "Skri! Batrick mieć dużo wyrobów batsmitha, skri! Kupować!"
+  },
+  "NPC.Batrick.OL1": {
+    "en": "a286096f",
+    "pl": "Widzieć Fidgeta? Skri! Też nietoperzy potwór. Ale za bardzo <i>cywilizowany</i>, skri! Zapominać, kim naprawdę być nietoperze potwory!"
+  },
+  "NPC.Batrick.OL2": {
+    "en": "5ddd5d20",
+    "pl": "W Withergate zawsze ciemno, skri! Nigdy nie wiedzieć, kiedy spać!"
+  },
+  "NPC.Batrick.OL3": {
+    "en": "3e8b9d69",
+    "pl": "<i>Batrick uważnie węszy, a jego uszy nastawiają się, by chwytać ciche dźwięki, o których istnieniu nie masz pojęcia.</i>"
+  },
+  "NPC.Batrick.OL4": {
+    "en": "37af4ba9",
+    "pl": "Jechać dziś pociągiem, skri? Przywieźć kukurydziane cukierki! Skri!"
+  },
+  "NPC.Batrick.OL5": {
+    "en": "0fbd9857",
+    "pl": "Cicho! Skri! Batrick pracować! Batrick kuć jak batsmith, skri! BATSMITH!"
+  },
+  "NPC.Beeanca.Cycle00.D": {
+    "en": "594f75ad",
+    "pl": "O, hej! Mów mi Beeanca.[]Wyglądasz na kogoś, kto nie boi się pracy. Zawsze szukam nowych rąk do roboty!"
+  },
+  "NPC.Beeanca.Cycle00.O1": {
+    "en": "631089e6",
+    "pl": "Nazywam się XX. Czym się zajmujesz?"
+  },
+  "NPC.Beeanca.Cycle00.R1": {
+    "en": "0b1aec2a",
+    "pl": "Żartujesz? Zapylaniem! Wystarczy na mnie spojrzeć, głuptasku."
+  },
+  "NPC.Beeanca.Cycle01.D": {
+    "en": "6ea05d7f",
+    "pl": "Czujesz, jak drżą moje skrzydła? Aż miło tak sobie pobzyczeć!"
+  },
+  "NPC.Beeanca.Cycle01.O1": {
+    "en": "f5807d40",
+    "pl": "Co cię sprowadza do Nel'Vari?"
+  },
+  "NPC.Beeanca.Cycle01.O1a": {
+    "en": "ab2d3813",
+    "pl": "Skoro wezwała cię sama Nivara, to na pewno ogromnie pomagasz!"
+  },
+  "NPC.Beeanca.Cycle01.O1b": {
+    "en": "0b83318d",
+    "pl": "Czyli tylko pracujesz?"
+  },
+  "NPC.Beeanca.Cycle01.O2": {
+    "en": "b73d70aa",
+    "pl": "Podobno zajmujesz się zapylaniem?"
+  },
+  "NPC.Beeanca.Cycle01.O2a": {
+    "en": "4e9955ab",
+    "pl": "To powiesz mi czy nie?"
+  },
+  "NPC.Beeanca.Cycle01.O2b": {
+    "en": "6b6c248f",
+    "pl": "Już mnie to nie obchodzi."
+  },
+  "NPC.Beeanca.Cycle01.R1": {
+    "en": "3191d575",
+    "pl": "Och, pewnego dnia zajmowałam się swoimi sprawami i pilnowałam, czy wszystkie pszczoły pilnie pracują, aż tu nagle miałam wizję! Mówię ci, ale mnie to zaskoczyło.[]Ujrzałam w niej smoka oplecionego kwiatami i pnączami. Okazało się, że to Nivara wzywa mnie osobiście! Szukała kogoś, kto pomoże jej dbać o zdrowie roślin. Oczywiście z radością się zgodziłam.[]Elfy ciężko pracują, ale nikt nie pracuje tak ciężko jak pszczoła!"
+  },
+  "NPC.Beeanca.Cycle01.R1a": {
+    "en": "560399f7",
+    "pl": "Nie każdy lubi aż tyle pracować, ale mnie i moim pszczołom dobrze wykonana robota daje taką satysfakcję. Rozejrzyj się tylko! Tyle zdrowych roślin, a większość to zasługa moja i moich pszczół!"
+  },
+  "NPC.Beeanca.Cycle01.R1b": {
+    "en": "45689ee3",
+    "pl": "Tylko nie mów tego tak, jakby to było coś <i>złego</i>! Nie każdy lubi aż tyle pracować, ale mnie i moim pszczołom dobrze wykonana robota daje taką satysfakcję.[]Spójrz tylko na te wszystkie zdrowe rośliny. Większość z nich to zasługa moja i moich pszczół!"
+  },
+  "NPC.Beeanca.Cycle01.R2": {
+    "en": "61fb3349",
+    "pl": "Zgadza się! Ale zaraz, zaraz... Po twojej minie widzę, że nawet nie wiesz, co to znaczy![]Łał, naprawdę nie masz zielonego pojęcia, co? Spokojnie, miodku, Beeanca ci pomoże."
+  },
+  "NPC.Beeanca.Cycle01.R2a": {
+    "en": "a876d614",
+    "pl": "Każdy wie, że świat kręci się dzięki pszczołom! Roznosimy pyłek, żeby wszystkie rośliny mogły rosnąć.[]Naprawdę nie wiesz takich rzeczy? Gdzie ty <i>bzzzywasz</i>?"
+  },
+  "NPC.Beeanca.Cycle01.R2b": {
+    "en": "12c3f354",
+    "pl": "No to dobrze. Przepraszam, że poświęcam swój czas, by <i>ciebie</i> czegoś nauczyć i ulepszyć <i>twoje</i> życie."
+  },
+  "NPC.Beeanca.Cycle02.D": {
+    "en": "13a94896",
+    "pl": "Dzień dziś zapiera dech, prawda? Ale w Nel'Vari każdy dzień zapiera dech, czyż nie?"
+  },
+  "NPC.Beeanca.Cycle02.O1": {
+    "en": "9e381da4",
+    "pl": "To... należysz do Amari?"
+  },
+  "NPC.Beeanca.Cycle02.O1a": {
+    "en": "99b59636",
+    "pl": "O tak!"
+  },
+  "NPC.Beeanca.Cycle02.O1b": {
+    "en": "ca3a3a88",
+    "pl": "Strasznie naciągany ten żart."
+  },
+  "NPC.Beeanca.Cycle02.O2": {
+    "en": "72929f45",
+    "pl": "Jesteś jak królowa pszczół!"
+  },
+  "NPC.Beeanca.Cycle02.O2a": {
+    "en": "4f148eff",
+    "pl": "A jest jakiś król pszczół?"
+  },
+  "NPC.Beeanca.Cycle02.O2b": {
+    "en": "1fa5e155",
+    "pl": "Mieszkasz w ulu?"
+  },
+  "NPC.Beeanca.Cycle02.R1": {
+    "en": "4c0c0733",
+    "pl": "Oczywiście, że jestem Amari! Ojej, co za niemądre pytanie. Pszczele Amari takie jak ja są rzadkością i mają z natury lepszą więź ze swoimi zwierzęcymi kuzynami. Spójrz, pszczoły lecą za mną wszędzie![]Czyż nie jesteśmy po prostu bzz-konkurencyjne?"
+  },
+  "NPC.Beeanca.Cycle02.R1a": {
+    "en": "c54d2ef1",
+    "pl": "Otóż to!"
+  },
+  "NPC.Beeanca.Cycle02.R1b": {
+    "en": "77fa00e7",
+    "pl": "Odleć stąd. Nie każdy żart może być pierwszo<i>bzz</i>ędny."
+  },
+  "NPC.Beeanca.Cycle02.R2": {
+    "en": "b1ea7211",
+    "pl": "Och, miodku, ja <i>jestem</i> królową pszczół! Takiej jak ja nie ma drugiej, rozumiesz? Nikt mi nie dorówna zapałem, stylem ani wdziękiem! Nel'Vari ma ogromne szczęście, że tu jestem."
+  },
+  "NPC.Beeanca.Cycle02.R2a": {
+    "en": "79454535",
+    "pl": "Próbujesz ze mną flirtować? Urocze. Ale jestem teraz zbyt zajęta na randki."
+  },
+  "NPC.Beeanca.Cycle02.R2b": {
+    "en": "9deb425a",
+    "pl": "Yyy. Nie. W ulu byłoby mi o wiele za ciasno. Mieszkam w wielkim, magicznie powiększonym pniu, jak każdy <i>normalny</i> człowiek."
+  },
+  "NPC.Beeanca.Cycle03.D": {
+    "en": "0888e611",
+    "pl": "Znasz smak miodu z Wielkiego Drzewa? Coś naprawdę niezwykłego."
+  },
+  "NPC.Beeanca.Cycle03.O1": {
+    "en": "266574d2",
+    "pl": "Czy miód Wielkiego Drzewa robią twoje pszczoły?"
+  },
+  "NPC.Beeanca.Cycle03.O1a": {
+    "en": "b21ce705",
+    "pl": "Ach tak, chyba znam to miejsce!"
+  },
+  "NPC.Beeanca.Cycle03.O1b": {
+    "en": "b8c403c3",
+    "pl": "Nie wiem, o czym mówisz."
+  },
+  "NPC.Beeanca.Cycle03.O2": {
+    "en": "3aceee6e",
+    "pl": "Jaki jest twój ulubiony napój w karczmie?"
+  },
+  "NPC.Beeanca.Cycle03.O2a": {
+    "en": "730804fa",
+    "pl": "Może mnie by nauczył?"
+  },
+  "NPC.Beeanca.Cycle03.O2b": {
+    "en": "cc408d87",
+    "pl": "A może zrobisz własny?"
+  },
+  "NPC.Beeanca.Cycle03.R1": {
+    "en": "4a4c35c0",
+    "pl": "To akurat nie moja zasługa. Miód, który płynie w Wielkim Drzewie, robi pradawny rój pszczół żyjący głęboko pod ziemią, w korzeniach.[]Robią go od... no, od <i>naprawdę</i> dawna. Dlatego jest go OGROMNIE dużo."
+  },
+  "NPC.Beeanca.Cycle03.R1a": {
+    "en": "21007cb4",
+    "pl": "Czyli znasz już podziemia Wielkiego Drzewa? To się nazywa żyłka przygody, ale mam nadzieję, że na siebie uważasz. Moje pszczoły mówią, że pszczoły Wielkiego Drzewa walczą ze sobą od wielu pokoleń.[]Nie daj się wciągnąć w tę wojnę, miodku!"
+  },
+  "NPC.Beeanca.Cycle03.R1b": {
+    "en": "80b916b3",
+    "pl": "Jeśli masz ochotę na przygodę, możesz to zobaczyć na własne oczy. W innej części Nel'Vari, na szczycie klifu, jest wejście do korzeni Wielkiego Drzewa.[]Jeśli je znajdziesz, może uda ci się wejść i zbadać podziemne ule. Ale uważaj na siebie. Moje pszczoły mówią, że pszczoły Wielkiego Drzewa walczą ze sobą od wielu pokoleń."
+  },
+  "NPC.Beeanca.Cycle03.R2": {
+    "en": "4f437fbe",
+    "pl": "Mam słabość do miodu pitnego Slate'a. Nie wiem, jak on to robi, ale z miodu powstaje u niego napój lekki i pienisty, a wciąż pełen pysznego miodowego smaku.[]Próbowałam wyciągnąć od niego przepis, ale jest zbyt opanowany, by ulec mojemu urokowi. Ech."
+  },
+  "NPC.Beeanca.Cycle03.R2a": {
+    "en": "0cee1972",
+    "pl": "Ha! Powodzenia, miodku. Skoro <i>mnie</i> nie zdradził przepisu, to ty nie masz szans. Bez urazy, oczywiście."
+  },
+  "NPC.Beeanca.Cycle03.R2b": {
+    "en": "8f43be20",
+    "pl": "Mogłabym spróbować. Ale to wymaga zbyt wielu prób. Poza tym nie mam pojęcia o robieniu napojów. Najlepiej kupować go u Slate'a na beczki."
+  },
+  "NPC.Beeanca.Cycle04.D": {
+    "en": "352e7cb3",
+    "pl": "Zobaczmy... od czego by tu dziś zacząć? Zebrać nektar czy może posortować pyłek? Och, tyle roboty!"
+  },
+  "NPC.Beeanca.Cycle04.O1": {
+    "en": "04f12122",
+    "pl": "Mogę ci w czymś pomóc?"
+  },
+  "NPC.Beeanca.Cycle04.O1a": {
+    "en": "ab1986e6",
+    "pl": "Och. Rozumiem."
+  },
+  "NPC.Beeanca.Cycle04.O1b": {
+    "en": "de337260",
+    "pl": "Tego nie wiesz."
+  },
+  "NPC.Beeanca.Cycle04.O2": {
+    "en": "d148b084",
+    "pl": "Co masz dziś do zrobienia?"
+  },
+  "NPC.Beeanca.Cycle04.O2a": {
+    "en": "85901ad3",
+    "pl": "Po co ja w ogóle pytam..."
+  },
+  "NPC.Beeanca.Cycle04.O2b": {
+    "en": "ab04fb19",
+    "pl": "Jak ty to wszystko ogarniasz?!"
+  },
+  "NPC.Beeanca.Cycle04.R1": {
+    "en": "e133e7c5",
+    "pl": "To przekochane, że pytasz, tylko nie zrozum mnie źle...[]Jeśli nagle nie zmalejesz, nie wyrosną ci skrzydła i nie zmienisz się w pszczołę, to w żaden sposób nie pomożesz mi w pracy."
+  },
+  "NPC.Beeanca.Cycle04.R1a": {
+    "en": "962b6d45",
+    "pl": "Przykro mi, miodku. Ale dziękuję za wyrozumiałość. I nie martw się! Mam wszystko pod kontrolą."
+  },
+  "NPC.Beeanca.Cycle04.R1b": {
+    "en": "df5ff741",
+    "pl": "Och, ależ <i>wiem</i>. Do pszczelej pracy nadają się tylko pszczoły. To się nazywa natura, miodku. Poczytaj o niej kiedyś."
+  },
+  "NPC.Beeanca.Cycle04.R2": {
+    "en": "394176d9",
+    "pl": "Ojej, od czego by tu zacząć? Trzeba zebrać nektar, posortować pyłek kolorami, przerobić nektar, rozlać miód do słoików, dopilnować, żeby pszczoły się zdrzemnęły, pomieszać kolory pyłku z powrotem...[]...Wyszorować słoiki po wczorajszym miodzie, podlać wszystkie kwiaty, ułożyć pyłek alfabetycznie, wysłać wieczorną zmianę po nektar z wieczornych kwiatów, zaplanować trasę lotu dla porannej zmiany...[]...Pomieszać alfabetycznie ułożony pyłek, przygotować słoiki na jutrzejszy miód..."
+  },
+  "NPC.Beeanca.Cycle04.R2a": {
+    "en": "d2857b44",
+    "pl": "Hej, było nie pytać, miodku."
+  },
+  "NPC.Beeanca.Cycle04.R2b": {
+    "en": "0e762cd6",
+    "pl": "Bardzo szybko i z całą masą maleńkich pomocników."
+  },
+  "NPC.Beeanca.IntroOL1": {
+    "en": "08adcf65",
+    "pl": "Dziś mnóstwo pracy. Jak codziennie!"
+  },
+  "NPC.Beeanca.OL1": {
+    "en": "7d8c80bf",
+    "pl": "Co to za bzyczenie?"
+  },
+  "NPC.Beeanca.OL2": {
+    "en": "f42f523a",
+    "pl": "Dobrze cię widzieć, miodku!"
+  },
+  "NPC.Beeanca.OL3": {
+    "en": "3f7f84b4",
+    "pl": "Odleć stąd...[]Tylko żartuję!!"
+  },
+  "NPC.Beeanca.OL4": {
+    "en": "65526cce",
+    "pl": "Chyba przyda ci się wielki, puchaty uścisk!"
+  },
+  "NPC.Beeanca.OL5": {
+    "en": "e8035b77",
+    "pl": "Może jednak nie nadajesz się do takiej pracy jak moja. Przykro mi, miodku, prawda potrafi użądlić!"
+  },
+  "NPC.Belinda.Cycle00.D": {
+    "en": "493cf4e1",
+    "pl": "Polecić ci dobrą książkę? Może dzieło o historii magii portali?"
+  },
+  "NPC.Belinda.Cycle00.O1": {
+    "en": "90817a73",
+    "pl": "Dzięki... ale tylko zwiedzam."
+  },
+  "NPC.Belinda.Cycle00.R1": {
+    "en": "ba9ee945",
+    "pl": "Zwiedzanie nogami jest dobre, ale zwiedzanie oczami jest o wiele wydajniejsze. Nigdy nie lekceważ wiedzy, jaką kryje każda książka."
+  },
+  "NPC.Belinda.Cycle01.D": {
+    "en": "14ab2bad",
+    "pl": "Jeśli chcesz porządnie zwiedzić nasze miasto, koniecznie zajrzyj do Wielkiego Librarium."
+  },
+  "NPC.Belinda.Cycle01.O1": {
+    "en": "70c837ba",
+    "pl": "Yyy, a gdzie jest to \"Wielkie Librarium\"?"
+  },
+  "NPC.Belinda.Cycle01.O1a": {
+    "en": "c64b04c9",
+    "pl": "To... niedorzecznie imponujące."
+  },
+  "NPC.Belinda.Cycle01.O1b": {
+    "en": "bf90a537",
+    "pl": "Dobra, to jak się dostać do Wielkiej Akademii?"
+  },
+  "NPC.Belinda.Cycle01.O2": {
+    "en": "e673de36",
+    "pl": "O czym jest książka, którą trzymasz?"
+  },
+  "NPC.Belinda.Cycle01.O2a": {
+    "en": "537af0c0",
+    "pl": "Czy ten Viscar Rowell był przy podpisaniu traktatu?"
+  },
+  "NPC.Belinda.Cycle01.O2b": {
+    "en": "46e67ee9",
+    "pl": "Masz coś bardziej... ciekawego?"
+  },
+  "NPC.Belinda.Cycle01.R1": {
+    "en": "a22bb258",
+    "pl": "To najniższe poziomy gmachu Wielkiej Akademii. Wbudowano je w samą górę, setki kilometrów w głąb skały. W zbiorach jest ponad milion różnych książek."
+  },
+  "NPC.Belinda.Cycle01.R1a": {
+    "en": "5ac2a48e",
+    "pl": "Dobrze powiedziane. Budowniczowie przez ponad sto lat wykuwali w skale komnaty i sale Librarium. Do tego jest tam cichutko i nikt ci nie przeszkadza. Prawdziwy raj na ziemi."
+  },
+  "NPC.Belinda.Cycle01.R1b": {
+    "en": "fe2ffb79",
+    "pl": "No, <i>ty</i> właściwie nie możesz. Do Akademii wpuszczają tylko studentów i profesorów, a przyjęcie na studia to bardzo żmudny proces. Niestety, chyba nigdy nie ujrzysz czcigodnych otchłani Wielkiego Librarium.[]Ale mogę polecić ci kilka fantastycznych książek o jego budowie!"
+  },
+  "NPC.Belinda.Cycle01.R2": {
+    "en": "a5655de8",
+    "pl": "Ach, ta? To jedna z moich ulubionych. Profesor Viscar Rowell opisuje w niej historię Traktatu Dziewięciu Polan, w którym Ludzie i Elfy zawarli pakt o handlu i pokoju. Od tego czasu Elfy zaczęły na dobre wyruszać w świat."
+  },
+  "NPC.Belinda.Cycle01.R2a": {
+    "en": "390d76c0",
+    "pl": "No, niezupełnie. Żył jakieś 300 lat temu, a Traktat Dziewięciu Polan podpisano mniej więcej 600 lat wcześniej.[]Ale był tak wybitnym historykiem i miał tak genialny umysł, że na pewno opisał to najjaśniej i najdokładniej, jak się da. Jeśli kiedyś uda ci się odwiedzić Wielkie Librarium, przeczytaj wszystkie jego dzieła!"
+  },
+  "NPC.Belinda.Cycle01.R2b": {
+    "en": "bb47cd92",
+    "pl": "To może <i>\"Pocałunek kłów\"</i>? To romans o zupełnie zwyczajnej dwórce. Księżniczka, której służy, ma wkrótce wyjść za przystojnego i potężnego władcę sąsiedniego królestwa...[]...Tylko że on okazuje się <i>wampirem</i>, a do tego zakochuje się w dwórce, a potem wychodzi na jaw, że są sobie przeznaczeni przez Księżycową Przepowiednię, a w dodatku...[]<i>(Dziewczyna opowiada bez końca... Mimo jej zapału masz jednak wrażenie, że istnieją lepsze historie miłosne...</i>)"
+  },
+  "NPC.Belinda.IntroOL1": {
+    "en": "0d992678",
+    "pl": "Mogę polecić mnóstwo książek. Powieści, podręczniki, teksty historyczne... Wszystko, czego dusza zapragnie."
+  },
+  "NPC.Belinda.IntroOL2": {
+    "en": "6a3fc35e",
+    "pl": "Hmm? Och, przepraszam, czytałam."
+  },
+  "NPC.Belinda.OL1": {
+    "en": "6fb5b890",
+    "pl": "Wszechświat to papier i atrament, a do tego mieści się w dłoni!"
+  },
+  "NPC.Belinda.OL2": {
+    "en": "2d7eb224",
+    "pl": "Bez względu na to, ile masz lat i jak bardzo się zmieniasz, nigdy nie przestawaj się uczyć."
+  },
+  "NPC.Belinda.OL3": {
+    "en": "e6afbbc6",
+    "pl": "Mama mówiła mi, że od tylu książek rozbolą mnie oczy, ale po jakimś czasie człowiek przyzwyczaja się do tego tępego bólu."
+  },
+  "NPC.Belinda.OL4": {
+    "en": "7014c7e1",
+    "pl": "Słyszałam, że jesteś z Sun Haven. Możesz powiedzieć tamtejszej bibliotekarce, Amandzie, żeby oddała mi moją \"<i>Historię błota: pierwszego budulca ludzkości</i>\"?"
+  },
+  "NPC.Belinda.OL5": {
+    "en": "711edba9",
+    "pl": "Zajrzyj tylko do środka, tam jest wszystko!"
+  },
+  "NPC.Benny.Cycle00.D": {
+    "en": "460bb423",
+    "pl": "Hej tam! Szukasz rozrywki?[]Zaraz, nie kojarzę cię. Jesteś tu od niedawna czy jak?"
+  },
+  "NPC.Benny.Cycle00.O1": {
+    "en": "b2051bdf",
+    "pl": "Jestem XX, z Sun Haven."
+  },
+  "NPC.Benny.Cycle00.R1": {
+    "en": "24bf163c",
+    "pl": "Z jakiego Haven? Nie wiem, o czym mówisz, ale możesz mi mówić Benny. Ta budka to całe moje życie! No, całe moje życie <i>po</i> życiu."
+  },
+  "NPC.Benny.Cycle01.D": {
+    "en": "456a5020",
+    "pl": "Kolejny fan przyszedł zobaczyć najlepszego kuglarza w Withergate? Przykro mi, nie rozdaję autografów!"
+  },
+  "NPC.Benny.Cycle01.O1": {
+    "en": "171d9231",
+    "pl": "Masz dużo fanów?"
+  },
+  "NPC.Benny.Cycle01.O1a": {
+    "en": "6f8d2c1b",
+    "pl": "To się nigdy nie stanie."
+  },
+  "NPC.Benny.Cycle01.O1b": {
+    "en": "64fecfa4",
+    "pl": "Na pewno masz już więcej fanów, niż ci się wydaje!"
+  },
+  "NPC.Benny.Cycle01.O2": {
+    "en": "a9d6e666",
+    "pl": "Kto to jest kuglarz?"
+  },
+  "NPC.Benny.Cycle01.O2a": {
+    "en": "5119cf8c",
+    "pl": "Chyba to dla ciebie powód do dumy."
+  },
+  "NPC.Benny.Cycle01.O2b": {
+    "en": "148b9092",
+    "pl": "Fajna to praca?"
+  },
+  "NPC.Benny.Cycle01.R1": {
+    "en": "8bae3c5a",
+    "pl": "No, nie. Jeszcze nie! Ale wkrótce będę mieć. Na zdobywanie fanów mam całą wieczność!"
+  },
+  "NPC.Benny.Cycle01.R1a": {
+    "en": "0c997132",
+    "pl": "Z takim nastawieniem to na pewno... Poza tym jestem duchem, więc mogę czekać na sukces w nieskończoność!"
+  },
+  "NPC.Benny.Cycle01.R1b": {
+    "en": "ae20513d",
+    "pl": "Naprawdę? Obiło ci się coś o uszy?? To jest to! Kuglarz Benny wreszcie wkracza na wielką scenę!!"
+  },
+  "NPC.Benny.Cycle01.R2": {
+    "en": "0316e849",
+    "pl": "Co? To ty nie znasz się na kuglarzach? Hmf, prosto w moje ego...[]Kuglarz to artysta uliczny, to chyba oczywiste!"
+  },
+  "NPC.Benny.Cycle01.R2ab": {
+    "en": "80cff1d8",
+    "pl": "To nie jest zwykła praca, wiesz. To jedyny powód, dla którego tu jestem! Jasne, mógłbym odlecieć w zaświaty, gdybym chciał... <i>ziew!</i>[]Zanim jednak stąd odejdę, muszę wyrobić sobie nazwisko. Wkrótce wszyscy będą wiedzieć, że Benny to najlepszy kuglarz w Withergate!"
+  },
+  "NPC.Benny.IntroOL1": {
+    "en": "a7f38a85",
+    "pl": "Jeśli nie grasz, możesz się przesunąć? Próbuję tu zarobić."
+  },
+  "NPC.Benny.OL1": {
+    "en": "386cd165",
+    "pl": "Jak trzyma się moja muszka? Jest zawiązana na szyi, to chyba oczywiste!"
+  },
+  "NPC.Benny.OL2": {
+    "en": "45936053",
+    "pl": "Po prostu uwielbiam szukać par! Czy to takie złe?"
+  },
+  "NPC.Benny.OL3": {
+    "en": "eb32025a",
+    "pl": "Największa zaleta bycia duchem? Ile ja oszczędzam na butach![]Co tak patrzysz? Nie mam stóp!"
+  },
+  "NPC.Benny.OL4": {
+    "en": "a2e0de91",
+    "pl": "Co tak patrzysz? Nie mam stóp!"
+  },
+  "NPC.Benny.OL5": {
+    "en": "cc973a33",
+    "pl": "Sprawdzimy twoją pamięć? To trudniejsze, niż się wydaje!"
+  },
+  "NPC.Benny.OL6": {
+    "en": "b97df57b",
+    "pl": "Kto ma dziś szczęśliwy dzień? Ty czy ja? Przekonajmy się!"
+  },
+  "NPC.Benson.Cycle00.D": {
+    "en": "d0fe5e5a",
+    "pl": "Przepraszam, przejście dla zawodowego pszczelarza."
+  },
+  "NPC.Benson.Cycle00.O1": {
+    "en": "11e43417",
+    "pl": "Ale przecież jesteś królikiem!"
+  },
+  "NPC.Benson.Cycle00.R1": {
+    "en": "f0908e89",
+    "pl": "Zgadza się, jestem zawodowym pszczelarzem, który jest królikiem. Dzięki za spostrzegawczość!"
+  },
+  "NPC.Benson.Cycle01.D": {
+    "en": "fe77054c",
+    "pl": "\"Nie ma miodu, nie ma dochodu\". Tak przynajmniej mówi zawsze moja babcia."
+  },
+  "NPC.Benson.Cycle01.O1": {
+    "en": "b3ce7ec9",
+    "pl": "Kim jest twoja babcia?"
+  },
+  "NPC.Benson.Cycle01.O1a": {
+    "en": "38c1ded8",
+    "pl": "Dlaczego są tam dwie głowy rodu?"
+  },
+  "NPC.Benson.Cycle01.O1b": {
+    "en": "c2aba35e",
+    "pl": "Czy wasza farma naprawdę potrzebuje DWÓCH głów rodu?"
+  },
+  "NPC.Benson.Cycle01.O2": {
+    "en": "f607b8e3",
+    "pl": "Dlaczego zajmujesz się pszczołami?"
+  },
+  "NPC.Benson.Cycle01.O2a": {
+    "en": "a9503703",
+    "pl": "Też uwielbiam miód!"
+  },
+  "NPC.Benson.Cycle01.O2b": {
+    "en": "d0ebbe67",
+    "pl": "Robienie dżemów jest fajniejsze."
+  },
+  "NPC.Benson.Cycle01.R1": {
+    "en": "a4337274",
+    "pl": "Oj, ma na imię Edna. To jedna z dwóch głów rodu na naszej farmie."
+  },
+  "NPC.Benson.Cycle01.R1ab": {
+    "en": "184c8ed3",
+    "pl": "My, króliczy Amari, zawsze mamy duże rodziny. Jedna babcia chyba by sobie z tym nie poradziła! No to mamy dwie, a co."
+  },
+  "NPC.Benson.Cycle01.R2": {
+    "en": "52229cb3",
+    "pl": "Jako dzieciak uwielbiałem miód. Pomyślałem: czemu nie dołączyć do rodzinnego interesu? To na pewno o wiele fajniejsze niż robienie dżemów."
+  },
+  "NPC.Benson.Cycle01.R2a": {
+    "en": "d70fae06",
+    "pl": "Hej, a kto <i>nie</i> uwielbia miodu? Pasuje do wszystkiego!"
+  },
+  "NPC.Benson.Cycle01.R2b": {
+    "en": "80d71712",
+    "pl": "O nie, dziękuję. Od tego całego rozgniatania i przecierania owoców można oszaleć. Spójrz choćby na Darwina!"
+  },
+  "NPC.Benson.IntroOL1": {
+    "en": "d59470af",
+    "pl": "Ule czekają na opróżnienie, a garnki na napełnienie!"
+  },
+  "NPC.Benson.OL1": {
+    "en": "1912e1c4",
+    "pl": "Czego używa pszczoła, żeby dobrze wyglądać? GRZEBIENIA... i PLASTRA! Łapiesz?"
+  },
+  "NPC.Benson.OL2": {
+    "en": "20af7b76",
+    "pl": "Nigdy nie rozumiałem, czemu nasze stroje pszczelarskie nie zakrywają uszu... E, i tak nigdy mnie w nie nie użądliły."
+  },
+  "NPC.Benson.OL3": {
+    "en": "45ddffe3",
+    "pl": "Znasz smak potraw z miodem? To odmieni twój świat."
+  },
+  "NPC.Benson.OL4": {
+    "en": "62f1faba",
+    "pl": "Te pszczoły to mają tu dobrze. Robią tylko miód, a całą resztą zajmujemy się my."
+  },
+  "NPC.Benson.OL5": {
+    "en": "17020d5d",
+    "pl": "Miodu nigdy za wiele! Chyba że rozboli cię od niego brzuch."
+  },
+  "NPC.Bernard.ChangeBDay.01": {
+    "en": "fc20ff70",
+    "pl": "Chcę zmienić datę moich urodzin."
+  },
+  "NPC.Bernard.ChangeBDay.02": {
+    "en": "a6758fbe",
+    "pl": "Chcę zmienić datę urodzin."
+  },
+  "NPC.Bernard.ChangeBDay.03": {
+    "en": "d4e90756",
+    "pl": "A właściwie nie trzeba. Lubię mieć złą datę urodzin."
+  },
+  "NPC.Bernard.ChangeBDay.04": {
+    "en": "a9666a1a",
+    "pl": "<i>Zmienić</i> datę urodzin? Ojej, być może przy jej zapisywaniu doszło do błędu w papierach. Przepraszam, XX. Zła data urodzin to poważna pomyłka, prawda?[]Jeśli chcesz, mogę otworzyć księgi i <color=#3969ff>zmienić datę twoich urodzin</color>. Pamiętaj jednak, że <color=#3969ff>mogę to zrobić tylko raz</color>, więc wybierz rozważnie!"
+  },
+  "NPC.Bernard.ChangeBDay.05": {
+    "en": "0b7035d8",
+    "pl": "Dobrze, jeden ruch pióra... i gotowe! <color=#3969ff>Data twoich urodzin została zmieniona</color>! Cieszę się, że załatwiliśmy tę drobną sprawę i że mogłem pomóc."
+  },
+  "NPC.Bernard.ChangeBDay.06": {
+    "en": "b91152a6",
+    "pl": "Na pewno chcesz zmienić datę urodzin na"
+  },
+  "NPC.Bernard.ChangeBDay.07": {
+    "en": "3a55bfea",
+    "pl": "? <color=#3969ff>Pamiętaj, datę urodzin można zmienić tylko raz</color>!"
+  },
+  "NPC.Bernard.ChangeBDay.08": {
+    "en": "2b20cecb",
+    "pl": "Zmień ją."
+  },
+  "NPC.Bernard.ChangeBDay.09": {
+    "en": "4e755e02",
+    "pl": "Sto lat dla mnie!"
+  },
+  "NPC.Bernard.ChangeBDay.10": {
+    "en": "38194175",
+    "pl": "Miłego dnia!"
+  },
+  "NPC.Bernard.ConfirmDivorce": {
+    "en": "e11dfca7",
+    "pl": "Na pewno chcesz wziąć rozwód?"
+  },
+  "NPC.Bernard.ConfirmServices": {
+    "en": "3a391f53",
+    "pl": "Oto, co mam do zaoferowania."
+  },
+  "NPC.Bernard.Cycle00.D": {
+    "en": "3421118e",
+    "pl": "Hm? Tak, w czym mogę pomóc?"
+  },
+  "NPC.Bernard.Cycle00.O1": {
+    "en": "80d892e8",
+    "pl": "Jestem XX, prowadzę tu farmę od niedawna."
+  },
+  "NPC.Bernard.Cycle00.R1": {
+    "en": "c8d943c2",
+    "pl": "Ach tak, chyba się jeszcze nie znamy. Mam na imię Bernard. Bardzo mi miło."
+  },
+  "NPC.Bernard.Cycle01.D": {
+    "en": "c87af224",
+    "pl": "A, to ty, z farmy. Witaj ponownie."
+  },
+  "NPC.Bernard.Cycle01.O1": {
+    "en": "532819fc",
+    "pl": "Długo pracujesz z Lucią?"
+  },
+  "NPC.Bernard.Cycle01.O1a": {
+    "en": "c887ce3d",
+    "pl": "Czy to można nazwać przyjaźnią?"
+  },
+  "NPC.Bernard.Cycle01.O1b": {
+    "en": "ef10fbfc",
+    "pl": "Czyli znałeś ją prywatnie, zanim została Arcymagiem?"
+  },
+  "NPC.Bernard.Cycle01.O2": {
+    "en": "aeb2f3c5",
+    "pl": "Czym właściwie się zajmujesz?"
+  },
+  "NPC.Bernard.Cycle01.O2a": {
+    "en": "e283727d",
+    "pl": "Twoja praca brzmi poważnie!"
+  },
+  "NPC.Bernard.Cycle01.O2b": {
+    "en": "081a9239",
+    "pl": "Nie nudzi cię ta praca?"
+  },
+  "NPC.Bernard.Cycle01.R1": {
+    "en": "e33888d1",
+    "pl": "Można tak powiedzieć. Przyjaźniłem się z jej dziadkami, więc znam ją, odkąd dorastała tu jako mała dziewczynka."
+  },
+  "NPC.Bernard.Cycle01.R1a": {
+    "en": "eab72d68",
+    "pl": "To chyba dobre słowo. Czuję się niemal jak jej opiekun, choć wiem, że moich rad nie potrzebuje.[]A jednak wciąż mam przed oczami dziecko, które drepcze po rynku w pieluszce.[]Och, tylko nie mów jej, że o tym wspomniałem. Z oczywistych powodów nie znosi, gdy to robię."
+  },
+  "NPC.Bernard.Cycle01.R1b": {
+    "en": "304ee9b0",
+    "pl": "Gdy nadszedł dzień, w którym została Arcymagiem miasteczka, nie mogłem w to uwierzyć. Wciąż widzę, jak drepcze po rynku w pieluszce, a teraz przewodzi całemu Sun Haven.[]Tak, dobrze ją znam. Ma niezłomnego ducha. Wyciągnie nas z kłopotów, w których się znaleźliśmy. A ja obiecałem jej pomagać na każdym kroku."
+  },
+  "NPC.Bernard.Cycle01.R2": {
+    "en": "8e59b8fb",
+    "pl": "Jestem zarządcą miasteczka, to znaczy, że załatwiam wszystkie sprawy urzędowe, na które Lucia nie ma czasu. Udzielam też ślubów, jeśli komuś się poszczęści."
+  },
+  "NPC.Bernard.Cycle01.R2a": {
+    "en": "cfef7503",
+    "pl": "W rzeczy samej, choć wszystko to dzieje się za kulisami. Nie potrzebuję jednak rozgłosu, by robić coś dobrego dla Sun Haven."
+  },
+  "NPC.Bernard.Cycle01.R2b": {
+    "en": "a21d042b",
+    "pl": "Aż tak nudno to brzmi? To dobrze, że to nie twoja praca. Lubię pomagać miasteczku, więc lubię też swoje obowiązki."
+  },
+  "NPC.Bernard.Divorce": {
+    "en": "47933db6",
+    "pl": "Chcę się rozwieść."
+  },
+  "NPC.Bernard.IntroOL1": {
+    "en": "2e027535",
+    "pl": "Chętnie pomogę, ale jestem dość zajęty."
+  },
+  "NPC.Bernard.IntroOL2": {
+    "en": "a1e4a388",
+    "pl": "Blisko współpracuję z naszą Arcymag. Możesz uznać, że jestem jej mieczem."
+  },
+  "NPC.Bernard.OL1": {
+    "en": "f0adbf34",
+    "pl": "Dawno temu postanowiłem poświęcić życie służbie dla Sun Haven."
+  },
+  "NPC.Bernard.OL2": {
+    "en": "7cd0c157",
+    "pl": "Mam nadzieję, że planujesz tu zostać. Nie potrzebujemy letników, tylko mieszkańców."
+  },
+  "NPC.Bernard.OL3": {
+    "en": "c47cb50d",
+    "pl": "Lucia jest stanowcza, a zarazem życzliwa. To urodzona przywódczyni."
+  },
+  "NPC.Bernard.OL4": {
+    "en": "ba4f0d31",
+    "pl": "Oby wkrótce spadł deszcz."
+  },
+  "NPC.Bernard.OL5": {
+    "en": "0c3b1ce9",
+    "pl": "Bardzo polubiłem ciszę i spokój ratusza."
+  },
+  "NPC.Bernard.Services": {
+    "en": "9133f73d",
+    "pl": "Jakie sprawy można tu załatwić?"
+  },
+  "NPC.Bernard.WinterFest.02": {
+    "en": "375fb59b",
+    "pl": "Możemy porozmawiać o Festiwalu Zimowym?"
+  },
+  "NPC.Bernard.WinterFest.03": {
+    "en": "26903938",
+    "pl": "O, zmieniasz zdanie? Nic nie szkodzi, na wybór prezentu na festiwal masz czas do 28. Pamiętaj tylko, że kto nie daje prezentu, ten żadnego nie dostaje!"
+  },
+  "NPC.Bernard.WinterFest.04": {
+    "en": "2727151a",
+    "pl": "Fantastycznie! Ta osoba na pewno będzie zachwycona. Od razu zapakuję prezent, żeby był gotowy na festiwal 28."
+  },
+  "NPC.Bernard.WinterFest.05": {
+    "en": "c47d28df",
+    "pl": "Wyjaśnisz mi jeszcze raz, na czym polega wymiana prezentów?"
+  },
+  "NPC.Bernard.WinterFest.06": {
+    "en": "503717f6",
+    "pl": "Nie mogę się doczekać festiwalu!"
+  },
+  "NPC.Bernard.WinterFest.07": {
+    "en": "14ec6918",
+    "pl": "Mam tu prezent na festiwal!"
+  },
+  "NPC.Bernard.WinterFest.08": {
+    "en": "8249738e",
+    "pl": "Oby trafił mi się drogi prezent."
+  },
+  "NPC.Bernard.WinterFest.09": {
+    "en": "6ff05846",
+    "pl": "Czego chcesz się dowiedzieć o Festiwalu Zimowym?"
+  },
+  "NPC.Betty.OL1": {
+    "en": "c5f70980",
+    "pl": "W Wielkim Mieście jest tyle ludzi, a i tak można czuć się samotnie, jeśli nie ma się przyjaciela. Dzięki naszym pupilom ulice miasta jakby trochę jaśnieją... Zwłaszcza dzięki tym, które świecą!"
+  },
+  "NPC.Billie.Cycle00.D": {
+    "en": "8994aa4c",
+    "pl": "Hej, jestem Billie! Dopiero zaczęłam tu pracę. Dzięki, że wpadasz!"
+  },
+  "NPC.Billie.Cycle00.O1": {
+    "en": "5cea0f95",
+    "pl": "Jestem XX. Miło mi cię poznać."
+  },
+  "NPC.Billie.Cycle00.R1": {
+    "en": "6e3033c8",
+    "pl": "Mnie też miło, XX. Na pewno masz dużo na głowie, więc nie będę cię zatrzymywać. Jakby co, daj znać, dobra?"
+  },
+  "NPC.Billie.Cycle01.D": {
+    "en": "865d88dc",
+    "pl": "Lubię myśleć, że zmieniając komuś wygląd, zmieniam mu życie. Naprawdę powinnam się tobą zająć!"
+  },
+  "NPC.Billie.Cycle01.O1": {
+    "en": "785a149b",
+    "pl": "Skąd się wzięłaś w tej branży?"
+  },
+  "NPC.Billie.Cycle01.O1a": {
+    "en": "1640f254",
+    "pl": "Łucznictwo? To robi wrażenie!"
+  },
+  "NPC.Billie.Cycle01.O1b": {
+    "en": "eb3c32fb",
+    "pl": "Za co lubisz łucznictwo?"
+  },
+  "NPC.Billie.Cycle01.O2": {
+    "en": "c7c88f6e",
+    "pl": "Mówisz, że \"naprawdę\" powinnaś się mną zająć..."
+  },
+  "NPC.Billie.Cycle01.O2a": {
+    "en": "f924357b",
+    "pl": "Nie obchodzi mnie, co myślisz o moim wyglądzie."
+  },
+  "NPC.Billie.Cycle01.O2b": {
+    "en": "30a73a7c",
+    "pl": "Podoba mi się, że mówisz to wprost."
+  },
+  "NPC.Billie.Cycle01.R1": {
+    "en": "38cd36ed",
+    "pl": "Kiedyś strzygłam całą rodzinę. Oprócz łucznictwa to jedyne, co umiem, a na strzelaniu z łuku wiele się nie zarobi."
+  },
+  "NPC.Billie.Cycle01.R1a": {
+    "en": "e3c2e0c8",
+    "pl": "Dzięki! Cały czas ćwiczę, żeby dostać się do wojska. Myślę, że jako łuczniczka mam największe szanse, by za darmo zwiedzić świat!"
+  },
+  "NPC.Billie.Cycle01.R1b": {
+    "en": "79dd89f7",
+    "pl": "Cały czas ćwiczę, żeby dostać się do wojska. Myślę, że jako łuczniczka mam największe szanse, by za darmo zwiedzić świat!"
+  },
+  "NPC.Billie.Cycle01.R2": {
+    "en": "1b00245f",
+    "pl": "Ups, znowu mówię, co mi ślina na język przyniesie. Nie chcę cię obrazić. Ale wiesz, na odświeżenie wyglądu zawsze jest dobra pora."
+  },
+  "NPC.Billie.Cycle01.R2a": {
+    "en": "a4278ca8",
+    "pl": "Dobra, rany. Chciałam tylko pomóc. Ale z ciebie wrażliwa dusza, co?"
+  },
+  "NPC.Billie.Cycle01.R2b": {
+    "en": "56b312e1",
+    "pl": "Niektórzy mówią, że jestem obcesowa, a ja po prostu jestem szczera. Cieszę się, że to znosisz."
+  },
+  "NPC.Billie.IntroOL1": {
+    "en": "402bbeec",
+    "pl": "Jako nastolatce moda pomogła mi odnaleźć siebie, więc teraz dzielę się tym uczuciem ze światem."
+  },
+  "NPC.Billie.IntroOL2": {
+    "en": "1a16fe35",
+    "pl": "Słyszałam, jak ludzie gadają o jakimś mieście potworów, Withergate? Nie brzmi to dobrze."
+  },
+  "NPC.Billie.O1": {
+    "en": "cd5c584e",
+    "pl": "Chcę zmienić wygląd."
+  },
+  "NPC.Billie.OL1": {
+    "en": "99cefd19",
+    "pl": "Uuu, niezły wygląd! Ale nie sądzisz, że przydałoby się go odświeżyć?"
+  },
+  "NPC.Billie.OL2": {
+    "en": "9d3d701c",
+    "pl": "Niektórzy tworzą sztukę na płótnie albo w kamieniu, a moją ludzie noszą po całym miasteczku!"
+  },
+  "NPC.Billie.OL3": {
+    "en": "a14b9b39",
+    "pl": "Ten wygląd to w stu procentach ty!"
+  },
+  "NPC.Billie.OL4": {
+    "en": "5eebdcb9",
+    "pl": "Odważny dobór kolorów. Uwielbiam, gdy ktoś ryzykuje."
+  },
+  "NPC.Billie.OL5": {
+    "en": "dc51361b",
+    "pl": "Gdy mam cel, biorę go na muszkę i zawsze trafiam."
+  },
+  "NPC.Bloberta.Cycle00.D": {
+    "en": "3a7934c9",
+    "pl": "Co? Ktoś do sklepu? O. Czego potrzeba?"
+  },
+  "NPC.Bloberta.Cycle00.O1": {
+    "en": "a02c34f1",
+    "pl": "Cześć! Co to za miejsce?"
+  },
+  "NPC.Bloberta.Cycle00.R1": {
+    "en": "2103018f",
+    "pl": "Dobre pytanie... yyy... zaraz sprawdzę...[]...A, no tak, <i>mikstury</i>. Ta, chyba sprzedaję mikstury. Tylko że tu płaci się wyłącznie <color=#39CCFF>kukurydzianymi cukierkami</color>...[]Nie pytaj czemu, ja tu tylko pracuję. Nie ja tu rządzę ani nic."
+  },
+  "NPC.Bloberta.Cycle01.D": {
+    "en": "4a3edb76",
+    "pl": "Witamy ponownie w Emporium Mikstur na Dworcu Withergate czy coś tam. Kupujesz coś?"
+  },
+  "NPC.Bloberta.Cycle01.O1": {
+    "en": "c62a4bfe",
+    "pl": "Nienawidzisz swojej pracy?"
+  },
+  "NPC.Bloberta.Cycle01.O1a": {
+    "en": "3744cd8a",
+    "pl": "Może znajdź nową pracę."
+  },
+  "NPC.Bloberta.Cycle01.O1b": {
+    "en": "df31b800",
+    "pl": "Może traktuj swoją pracę poważniej."
+  },
+  "NPC.Bloberta.Cycle01.O2": {
+    "en": "ebd318c5",
+    "pl": "Czy robienie mikstur jest fajne?"
+  },
+  "NPC.Bloberta.Cycle01.O2a": {
+    "en": "8e007140",
+    "pl": "Też mam na koncie parę mikstur."
+  },
+  "NPC.Bloberta.Cycle01.O2b": {
+    "en": "4c8b0b6f",
+    "pl": "Gdybyś mogła zrobić miksturę, to jaką?"
+  },
+  "NPC.Bloberta.Cycle01.R1": {
+    "en": "05cec561",
+    "pl": "Łaał, aż <i>tak</i> to widać? Kuzyn Slobert mówił, że to będzie bardzo łatwa praca, ale nie powiedział, że będzie też <i>strasznie</i> nudna."
+  },
+  "NPC.Bloberta.Cycle01.R1a": {
+    "en": "a4537a0c",
+    "pl": "To dobry pomysł. Ale mam lepszy: nie mieć <i>żadnej</i> pracy i całymi dniami siedzieć w wesołym miasteczku z moimi szlamami."
+  },
+  "NPC.Bloberta.Cycle01.R1b": {
+    "en": "aaf832fb",
+    "pl": "Pff, jasne."
+  },
+  "NPC.Bloberta.Cycle01.R2": {
+    "en": "b01cfcaa",
+    "pl": "A skąd mam wiedzieć? Ja tego nie robię, tylko sprzedaję. Ale to pewnie dość trudne. Inaczej wszyscy by to robili, nie?"
+  },
+  "NPC.Bloberta.Cycle01.R2a": {
+    "en": "3be70aa3",
+    "pl": "Łał, ale emocje.[]<i>Szlamowa dziewczyna udaje, że ziewa</i>."
+  },
+  "NPC.Bloberta.Cycle01.R2b": {
+    "en": "f142983d",
+    "pl": "Yyy, nie wiem. Szlamy to już i tak najdoskonalsza forma życia. Po co mi mikstura? Ooo, może taka, po której jestem <i>jeszcze bardziej szlamowata</i>? Ale by było!"
+  },
+  "NPC.Bloberta.IntroOL1": {
+    "en": "2aabde8e",
+    "pl": "Hej. Kupujesz coś? Czy coś?"
+  },
+  "NPC.Bloberta.OL1": {
+    "en": "16b888c8",
+    "pl": "Witamy serdecznie w naszym sklepie. W czym mogę dziś pomóc? ...Błagam, powiedz, że w niczym."
+  },
+  "NPC.Bloberta.OL2": {
+    "en": "c40f475d",
+    "pl": "Nie ma darmowych próbek. Sorki, szef właśnie kazał mi to mówić wszystkim."
+  },
+  "NPC.Bloberta.OL3": {
+    "en": "23e50645",
+    "pl": "Może poszukam pracy w wesołym miasteczku? Załatwiłabym wszystkim moim szlamom darmowe bilety!"
+  },
+  "NPC.Bloberta.OL4": {
+    "en": "cabc1bcc",
+    "pl": "<i>Ech</i>. Jest już przerwa na lunch?"
+  },
+  "NPC.Bloberta.OL5": {
+    "en": "03a7349c",
+    "pl": "...Co? A, to znowu ty. Chcesz coś kupić?"
+  },
+  "NPC.Blossom.Cycle00.O2": {
+    "en": "a1eb7136",
+    "pl": "Co to są żetony pór roku?"
+  },
+  "NPC.Blossom.Cycle00.R1": {
+    "en": "0dad97d9",
+    "pl": "Jestem kupcową! Rozstawiłam swoje wyjątkowe stoisko w Sun Haven, bo jest tu mnóstwo magicznej energii i ludzi! Pomyślałam, że jeśli gdzieś znajdę to, czego szukam, to właśnie tutaj.[]Mam własne plany, ale nimi się nie przejmuj, hehe. Jeśli przyniesiesz mi to, czego szukam, wymienię to na bajeczne nagrody sezonowe!"
+  },
+  "NPC.Blossom.Cycle00.R2": {
+    "en": "03b52e75",
+    "pl": "Gdy energia planety wypływa spod ziemi, zamienia się w kryształ. Czasem powstaje z niej ruda... a czasem <color=#39CCFF>specjalne żetony pór roku</color>![]Żetony <color=#39CCFF>pasują do pory roku, w której je znaleziono</color>, tak samo jak moje stoisko![]Można je znaleźć na wiele sposobów... <color=#39CCFF>przy uprawianiu ziemi, na drzewach, a nawet w dojrzałych plonach</color>! Przyciągają też potwory, które <color=#39CCFF>czasem upuszczają je po pokonaniu</color>! Przynoś mi wszystkie, jakie znajdziesz, dobrze? Dobrze!"
+  },
+  "NPC.Blossom.OLFall": {
+    "en": "034e12ff",
+    "pl": "Witaj w Sklepie Sezonowym Blossom! Jesień to pora zbiorów i obfitości, więc korzystaj z moich towarów! O ile masz żetony, rzecz jasna!"
+  },
+  "NPC.Blossom.OLSpring": {
+    "en": "1623fee5",
+    "pl": "Witaj w Sklepie Sezonowym Blossom! Jak ci mija wiosna? Mam mnóstwo cudownych rzeczy na tę porę, chodź, zobacz!"
+  },
+  "NPC.Blossom.OLSummer": {
+    "en": "9716bcf0",
+    "pl": "Witaj w Sklepie Sezonowym Blossom! Mamy chłodne towary na letnie upały! A \"mamy\" znaczy \"mam\", bo jestem tu tylko ja! Chodź, zobacz!"
+  },
+  "NPC.Blossom.OLWinter": {
+    "en": "fd4f17c2",
+    "pl": "Witaj w Sklepie Sezonowym Blossom! Zimą jest ciągle zimno, więc ubieraj się ciepło! A jeśli wciąż szukasz idealnego prezentu na zimę, to może zobacz, co mam w ofercie?"
+  },
+  "NPC.BrinestoneGuard.PreSlugged.OL1": {
+    "en": "b8b991a0",
+    "pl": "Proszę... się... rozejść..."
+  },
+  "NPC.BrinestoneGuard.Slugged.OL1": {
+    "en": "15ff54a6",
+    "pl": "Proszę się rozejść."
+  },
+  "NPC.BrinestoneGuard.Slugged.R1": {
+    "en": "e9a163e4",
+    "pl": "Chyba wolę was ze szlamami na głowach."
+  }
+}
