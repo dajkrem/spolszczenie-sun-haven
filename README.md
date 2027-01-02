@@ -2,7 +2,18 @@
 
 Poprawiamy polską wersję [Sun Haven](https://store.steampowered.com/app/1432860/Sun_Haven/) na Steam dla Windows. Tłumaczymy z angielskiego i sprawdzamy w grze, czy dialogi brzmią naturalnie, a napisy mieszczą się w oknach.
 
-**Gra jest grywalna po polsku.** Nie ma jeszcze gotowej paczki do instalacji. Wersje dla graczy pojawią się w [wydaniach](https://github.com/dajkrem/spolszczenie-sun-haven/releases). Do gry będzie potrzebna własna kopia Sun Haven.
+**Gra jest grywalna po polsku.** Potrzebna jest własna kopia Sun Haven w wersji 3.1.3b.
+
+## Instalacja
+
+**[Pobierz spolszczenie 1.0](https://github.com/dajkrem/spolszczenie-sun-haven/releases/download/v1.0/spolszczenie-sun-haven-1.0.zip)** (ZIP, 35 MB) · [Opis wydania](https://github.com/dajkrem/spolszczenie-sun-haven/releases/latest)
+
+1. Zamknij grę i rozpakuj całe archiwum poza folderem gry, np. na pulpit.
+2. Uruchom `Zainstaluj spolszczenie.cmd`. Instalator sam znajdzie grę w Steam. Jeśli Windows ostrzeże przed nieznanym wydawcą, wybierz „Więcej informacji”, a potem „Uruchom mimo to”.
+3. Poczekaj kilka minut, aż pojawi się napis „Gotowe!”. Potrzeba około 2 GB wolnego miejsca na dysku.
+4. Uruchom grę i w ustawieniach wybierz język polski.
+
+Niczego nie trzeba doinstalowywać. Instalator tworzy polskie pliki z Twojej kopii gry i zachowuje oryginały, a zapisów gry nie rusza. Oryginalną wersję przywraca `Odinstaluj spolszczenie.cmd`. Jeśli po aktualizacji gry wrócą angielskie napisy, uruchom instalator jeszcze raz.
 
 <!-- status:start -->
 ## Postęp prac

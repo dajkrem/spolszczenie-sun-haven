@@ -78,3 +78,14 @@ python narzedzia/uklad_ksiazek.py
 ```
 
 Łączników i znaczników układu nie pisz ręcznie. Skrypt można uruchamiać wiele razy.
+
+## Paczka dla graczy
+
+`wydanie/zbuduj.py` składa ZIP do [wydań](https://github.com/dajkrem/spolszczenie-sun-haven/releases): tłumaczenie, skrypty, instalator oraz Pythona z bibliotekami dla Windows. Nie ma w nim plików gry, bo instalator buduje je z kopii gry gracza.
+
+```
+python narzedzia/wydanie/test_instalator.py
+python narzedzia/wydanie/zbuduj.py 1.0
+```
+
+Wynik to `dist/spolszczenie-sun-haven-1.0.zip`. Przed publikacją zainstaluj i odinstaluj go na kopii gry: `"Zainstaluj spolszczenie.cmd" --gra "..."`. Instalator robi kopię oryginałów w folderze gry i pamięta sumy plików, więc instalację można powtórzyć, przerwać i cofnąć.

@@ -1,0 +1,31 @@
+SPOLSZCZENIE SUN HAVEN @WERSJA@
+Dla gry w wersji 3.1.3b (Steam, Windows 64-bit)
+
+INSTALACJA
+1. Zamknij grę.
+2. Rozpakuj całe archiwum ZIP w dowolne miejsce poza folderem gry, np. na pulpit.
+3. Uruchom "Zainstaluj spolszczenie.cmd". Instalator sam znajdzie grę w Steam.
+   Gdy Windows zapyta o nieznanego wydawcę, wybierz "Więcej informacji",
+   a potem "Uruchom mimo to".
+4. Poczekaj kilka minut. Potrzeba około 2 GB wolnego miejsca na dysku.
+5. Uruchom grę i w ustawieniach wybierz język polski.
+
+Nie musisz niczego doinstalowywać. Spolszczenie powstaje na Twoim komputerze
+z plików Twojej kopii gry. Zapisów gry instalator nie rusza.
+
+ODINSTALOWANIE
+Uruchom "Odinstaluj spolszczenie.cmd". Oryginalne pliki wrócą z kopii,
+która leży w folderze gry:
+"Spolszczenie - kopia oryginalnych plikow".
+Nie usuwaj tego folderu, dopóki grasz po polsku.
+
+PO AKTUALIZACJI GRY
+Aktualizacja w Steam może przywrócić oryginalne pliki. Uruchom wtedy instalator
+jeszcze raz. Jeśli zgłosi, że gra się zmieniła, sprawdź, czy jest nowe wydanie:
+https://github.com/dajkrem/spolszczenie-sun-haven/releases
+
+BŁĘDY W TŁUMACZENIU
+https://github.com/dajkrem/spolszczenie-sun-haven/issues/new/choose
+
+To niezależny, darmowy projekt fanowski. Wymaga własnej kopii Sun Haven.
+Folder "pliki\python" zawiera Pythona i biblioteki. Ich licencje są w środku.
