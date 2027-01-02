@@ -1,0 +1,18 @@
+# Biblioteki dołączane do paczki dla graczy (Windows 64-bit, Python 3.12), z sumami plików.
+# Bez fmod-toolkit i pyfmodex: UnityPy używa ich tylko do dźwięku, a FMOD ma własną licencję.
+archspec==0.2.9 --hash=sha256:67351c3a1284f965d3c610ba0c1f793718c207ecb9b071779090372eb2884c6c
+astc-encoder-py==0.1.12 --hash=sha256:a45d375fc6b0ff2cd3d772aab3eef19a6b7f3e067306e11fab37820ea9576121
+attrs==26.2.0 --hash=sha256:8ce5fc34601b12750c76ec11f80e940ae90a292b2f881d7f20a2a5a7a6a5f410
+brotli==1.2.1 --hash=sha256:f5342b8256476554b4045db8b7bf4dc4044d0405485f220f0cd80764bc0d7faf
+dncil==1.0.2 --hash=sha256:69d389e9b850fa9afa2e37ca252b01476379991eee88fd33ab76f924d36dd68d
+dnfile==0.18.0 --hash=sha256:7579fe2d6bb1d854aa154929c309fbf34e70b622053a043a51d42f079fad1772
+etcpak==0.9.15 --hash=sha256:669d902eeb774bc6d4df226183c09c3d03c9fc0f47b4c0c20030fc2b39eec2f2
+fsspec==2026.9.0 --hash=sha256:8dd6e646e99ea382bd85f97a45e6b526a442d79423a7dc673f1e2756d05fcb5f
+lz4==4.4.5 --hash=sha256:713a777de88a73425cf08eb11f742cd2c98628e79a8673d6a52e3c5f0c116f33
+pefile==2024.8.26 --hash=sha256:76f8b485dcd3b1bb8166f1128d395fa3d87af26360c2358fb75b80019b957c6f
+pillow==13.1.0 --hash=sha256:286d847c7cd91a73d687cceaaf8e5407b2c51021690336c111c71fefa7a1c5e9
+pyphen==0.19.0 --hash=sha256:2e0551b3ac0073fdde50524d9a60f7a7489553790ab5e92d848b924ba800babb
+texture2ddecoder==1.0.6 --hash=sha256:1bad8209d9dfbfc7daf13ea2e545236ea2bbc1e423b2992b6e7563909975a47b
+typetreegeneratorapi==0.0.10 --hash=sha256:e96003e973c8d52d221b4ae50f377bcaf7538f2098e437d5383a1b7f13fa72ba
+unitypy==1.25.2 --hash=sha256:29c7921240b49f9affe46266382b96e18cfadb8ab81f8004fea03c7316f12989
+msvc-runtime==14.51.36231 --hash=sha256:89f70d1a37bb64164cdb09d02dd82d6b1400e1310be2995b4ed5a9f23efe2222
