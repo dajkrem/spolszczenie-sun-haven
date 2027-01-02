@@ -17,8 +17,8 @@ Tester ogłasza gotowość dopiero wtedy, gdy wszystkie punkty są zaznaczone.
 - [x] Menu główne i zakładki: plecak, umiejętności, relacje, zadania, mapa, statystyki, ustawienia.
 - [x] Nowa gra: kreator, wprowadzenie i pierwsze samouczki z klawiszami (#63).
 - [ ] Pierwsze dni po zadaniu Anne i pozostałe samouczki.
-- [x] Po jednym przykładzie: sklep (#63), tablica ogłoszeń (#20), list (#12), święto i ślub (#65).
-- [ ] Po jednym przykładzie: wyjście z postacią, nocna scena, okno nagrody.
+- [x] Po jednym przykładzie: sklep (#63), tablica ogłoszeń (#20), list (#12), święto i ślub (#65), wyjście z postacią (pierwsza randka z Lynn, #8).
+- [ ] Po jednym przykładzie: nocna scena, okno nagrody.
 - [ ] Gra działa z podmienionym `SunHaven.Core.dll`, a teksty z kodu są po polsku.
 - [ ] Książki bez wielkich odstępów między słowami (#65).
 - [ ] Główna fabuła: po kilka scen z każdego etapu (Sun Haven, Nel'Vari, Withergate, zakończenie, Wielkie Miasto, mroczne wody).

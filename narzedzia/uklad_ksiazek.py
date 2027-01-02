@@ -27,7 +27,7 @@ OSOBNE={'ChildrensBook','PotioncraftTome'}   # kazda strona ma zostac osobna
 # Ciągły tekst działa tylko wtedy, gdy gra znajduje tłumaczenie obu sąsiednich stron. Inaczej
 # wstawia angielski tekst ze sceny, bez znacznika </line-height>, i linijki nachodzą na siebie.
 # Dopisz tu książkę dopiero po obejrzeniu jej w grze na swoim miejscu (#65).
-CIAGLE={'EliosSunDragon','HowToBeAMage','LuciusA','LuciusB','WesleyB'}
+CIAGLE={'EliosSunDragon','HowToBeAMage','LuciusA','LuciusB','WesleyB','WesleyC','Catherine','Kai','Lucia','Miyeon','Shang','Wornhardt'}
 ORG=re.compile(r"[vxqVXQ]|th|sh|ll|ee|oo|tt|gh|ck|ae|ph|ia$|ey$",re.I)
 IMIONA=set('Catherine Gorwin Nivara Nivary Lutair Cordelia Cordelii Dahlia Iseron Minos Minosa Astera Lucius Miyeon Wesley Plato Elios Eliosa Dynus Dynusa Withergate Haven Snaccoon Darius Duizhang Morgan Hadley'.split())
 def slowo(m):
