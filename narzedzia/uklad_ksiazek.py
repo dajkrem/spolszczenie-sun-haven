@@ -8,6 +8,9 @@ Uruchom z głównego folderu repo po każdej zmianie tekstu książek:
 Stary układ jest najpierw zdejmowany, więc skrypt można uruchamiać wiele razy.
 Łączników i znaczników układu nie trzeba pisać ręcznie.
 
+Strony łączą się w ciągły tekst tylko w książkach z listy CIAGLE. Pozostałe mają
+samo dzielenie słów i odstępy, a każda strona tekstu zaczyna się jak w oryginale.
+
 Do testu w grze (wynik tylko lokalnie, nie dodawaj do repo):
   python narzedzia/uklad_ksiazek.py wszystkie [Ksiazka1,Ksiazka2]
 wkłada wszystkie albo wybrane książki do jednej, EliosSunDragon.
@@ -21,6 +24,10 @@ LIT='A-Za-zĄĆĘŁŃÓŚŹŻąćęłńóśźż'
 TAG=r'(</?(?:i|b|u|s|color|size|align|sprite|space|line-height|page|br)\b[^<>]*>|<#[^<>]*>)'
 KL=re.compile(r'^(.+?)(?:\.Page|\.Book(?=[ABC]?\d)|(?<=DancesWithSlimes)Page)([ABC]?)(\d+)$')
 OSOBNE={'ChildrensBook','PotioncraftTome'}   # kazda strona ma zostac osobna
+# Ciągły tekst działa tylko wtedy, gdy gra znajduje tłumaczenie obu sąsiednich stron. Inaczej
+# wstawia angielski tekst ze sceny, bez znacznika </line-height>, i linijki nachodzą na siebie.
+# Dopisz tu książkę dopiero po obejrzeniu jej w grze na swoim miejscu (#65).
+CIAGLE={'EliosSunDragon','HowToBeAMage','LuciusA','LuciusB','WesleyB'}
 ORG=re.compile(r"[vxqVXQ]|th|sh|ll|ee|oo|tt|gh|ck|ae|ph|ia$|ey$",re.I)
 IMIONA=set('Catherine Gorwin Nivara Nivary Lutair Cordelia Cordelii Dahlia Iseron Minos Minosa Astera Lucius Miyeon Wesley Plato Elios Eliosa Dynus Dynusa Withergate Haven Snaccoon Darius Duizhang Morgan Hadley'.split())
 def slowo(m):
@@ -62,11 +69,11 @@ for n,l in b.items():
     l=[x for x in sorted(l) if P[x[1]][x[2]]['pl'].strip()]; t=''
     for i,(_,f,k) in enumerate(l):
         o=P[f][k]['pl']; kon=len(o)-len(o.rstrip('\n')) if i<len(l)-1 else 0; o=o[:len(o)-kon]; x='\n'.join(para(z) for z in o.split('\n'))
-        if i: x='</line-height>'+x
-        if i<len(l)-1:
+        if i and n in CIAGLE: x='</line-height>'+x
+        if i<len(l)-1 and n in CIAGLE:
             nast=P[l[i+1][1]][l[i+1][2]]['pl']
-            lam='<page>' if n in OSOBNE or nast.startswith('ROZDZIAŁ') else '\n'
-            x+=lam+'<line-height=0>'+'\n'*kon
+            x+=('<page>' if n in OSOBNE or nast.startswith('ROZDZIAŁ') else '\n')+'<line-height=0>'
+        x+='\n'*kon
         P[f][k]['pl2']=x; zm.add(f); t+=x+('\n'*6 if i<len(l)-1 else '')
     ksiegi[n]=t
 for f in P:
