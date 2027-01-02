@@ -107,7 +107,7 @@ Podmienia je `narzedzia/kod_gry.py` na podstawie `kod/teksty.json`. Gra działa 
 
 ## Angielskie teksty w scenach gry
 
-Gra szuka tłumaczenia po kluczu wpisanym w scenie. Gdy klucza brakuje albo ma literówkę, pokazuje angielski tekst zapisany obok, nawet jeśli w pliku językowym jest polski. Te teksty są w `Sun Haven_Data/data.unity3d`. Podmienia je `narzedzia/sceny.py` na podstawie `sceny/teksty.json`. Gotowy plik jest sprawdzony poza grą, ale w samej grze trzeba go dopiero obejrzeć.
+Gra szuka tłumaczenia po kluczu wpisanym w scenie. Gdy klucza brakuje albo ma literówkę, pokazuje angielski tekst zapisany obok, nawet jeśli w pliku językowym jest polski. Te teksty są w `Sun Haven_Data/data.unity3d`. Podmienia je `narzedzia/sceny.py` na podstawie `sceny/teksty.json`. Gra uruchamia się z podmienionym plikiem i wczytuje nową postać.
 
 - Przetłumaczone: ekran "Zmień sterowanie", okno zgody przy zmianie języka, nagłówek "Food Stats", "Chest" w nazwie skrzyni, litery dni tygodnia w kalendarzu, podpisy przejść i przedmiotów, tablice pamiątkowe, podpisy pod portretami ("Kid", "Bully"), 15 ksiąg Obserwatora Orphiela, dziennik z biura fabryki, pięć stron dziennika Xyli, pojedyncze odpowiedzi w rozmowach (np. pierwsza rozmowa z Clemmettem w Nel'Vari) i stare zadania, których gra już raczej nie daje.
 - Nazwy techniczne zostają angielskie, bo po nich gra rozpoznaje postacie, wrogów i zakupy: `_npcName`, `enemyName`, `vendorName`, `npcToTurnInTo`, `m_Name`, `_name` w ustawieniach klawiszy. Polska nazwa trafia do osobnego pola.

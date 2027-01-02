@@ -12,7 +12,10 @@ pod kluczem z folderu tlumaczenie/. Pole może mieć dopisek:
   "pole$"       tylko ostatnia linia tekstu,
   "pole>inne"   pole zostaje bez zmian (jest nazwą techniczną), a tekst trafia do
                 pola "inne". Wpis {"id": "Klucz"} wstawia tam sam klucz gry,
-  "pole@nazwa"  tylko w obiekcie sceny o tej nazwie (np. litery dni tygodnia).
+  "pole@nazwa"  tylko w obiekcie sceny o tej nazwie albo leżącym wprost w takim
+                obiekcie (np. litery dni tygodnia).
+Poza tekstami skrypt włącza jedną rzecz w czcionce (CZCIONKA), bo bez niej na ekranie
+"Zmień sterowanie" zamiast polskich liter są kwadraciki.
 Książkom (Wish.Book, Wish.BookShelf) skrypt sam nadaje układ jak uklad_ksiazek.py.
 
 Skrypt czyta pliki gry i zapisuje wynik w dist/. Niczego nie zmienia w folderze gry.
@@ -33,6 +36,8 @@ MANAGED = Path("Sun Haven_Data/Managed")
 KSIAZKI = {("Wish.Book", "text"), ("Wish.BookShelf", "page[].text")}
 SKRYPTY = "globalgamemanagers.assets"
 BLOK = 0x20000
+# Zapasowa czcionka ma zapełniony obrazek z literami. To pozwala grze dodać następny.
+CZCIONKA = "TMPro.TMP_FontAsset", "LiberationSans SDF - Fallback", "m_IsMultiAtlasTexturesEnabled"
 WYKONAWCA = {}
 
 
@@ -222,7 +227,7 @@ def przygotuj():
         if o.type.name == "MonoScript":
             d = o.read()
             klasa = f"{d.m_Namespace}.{d.m_ClassName}" if d.m_Namespace else d.m_ClassName
-            if klasa in teksty:
+            if klasa in teksty or klasa == CZCIONKA[0]:
                 skrypty[i] = d.m_AssemblyName, klasa
     gen = TypeTreeGenerator("2022.3.62f2")
     for p in sorted((gra / MANAGED).glob("*.dll")):
@@ -248,12 +253,19 @@ def _pola(wartosc, wzor):
         yield from _pola(w, reszta)
 
 
+def nazwy_obiektow(plik, nr):
+    """Zwraca nazwę obiektu sceny i nazwę obiektu, w którym leży."""
+    go = plik.objects[nr].read()
+    rodzic = go.m_Component[0].component.read().m_Father
+    return go.m_Name, rodzic.read().m_GameObject.read().m_Name if rodzic.path_id else None
+
+
 def podmien(drzewo, klasa, wpisy, slady, nazwa_obiektu):
     """Zmienia teksty w obiekcie. Do slady dopisuje (klasa, pole, skrót, oryginał, wpis)."""
     zmiana = False
     for pole, mapa in wpisy.items():
         pole_en, _, obiekt = pole.partition("@")
-        if obiekt and obiekt != nazwa_obiektu(drzewo["m_GameObject"]["m_PathID"]):
+        if obiekt and obiekt not in nazwa_obiektu(drzewo["m_GameObject"]["m_PathID"]):
             continue
         pole_en, _, cel = pole_en.partition(">")
         koncowka = pole_en[-1] if pole_en[-1] in "^$" else ""
@@ -313,7 +325,12 @@ def plik_sceny(nazwa):
         wezly = w["wezly"][klasa]
         drzewo = o.read_typetree(wezly)
         nowe = []
-        if not podmien(drzewo, klasa, w["teksty"][klasa], nowe, lambda nr: plik.objects[nr].read().m_Name):
+        if klasa == CZCIONKA[0]:
+            if drzewo["m_Name"] != CZCIONKA[1]:
+                continue
+            drzewo[CZCIONKA[2]] = 1
+            nowe.append(CZCIONKA)
+        elif not podmien(drzewo, klasa, w["teksty"][klasa], nowe, lambda nr: nazwy_obiektow(plik, nr)):
             continue
         # Nietknięty obiekt musi dać się zapisać bajt w bajt, inaczej opis pól jest zły.
         if bajty(o, o.read_typetree(wezly), wezly) != surowe:
@@ -342,12 +359,15 @@ def porownaj(gra, teksty):
     import multiprocessing
 
     nazwy = [n for n in Paczka(gra / PLIK).pliki if not n.endswith((".resS", ".resource"))]
-    zmienione, bledy, uzyte, miejsca = {}, [], set(), 0
+    zmienione, bledy, uzyte, miejsca, czcionki = {}, [], set(), 0, 0
     with multiprocessing.Pool(min(4, multiprocessing.cpu_count()), ustaw, (gra, teksty)) as pula:
         for nazwa, nowa, slady in pula.imap_unordered(plik_sceny, nazwy, 4):
             if nowa is None:
                 continue
             zmienione[nazwa] = nowa
+            if CZCIONKA in slady:
+                slady.remove(CZCIONKA)
+                czcionki += 1
             miejsca += len(slady)
             for klasa, pole, s, en, (rodzaj, pl) in slady:
                 if (klasa, pole, s) not in uzyte and rodzaj != "id" and _porownywalne(en) != _porownywalne(pl):
@@ -356,6 +376,8 @@ def porownaj(gra, teksty):
     bledy += [f"{klasa}.{pole}: {s}: nie ma takiego tekstu w grze"
               for klasa, pola in teksty.items() for pole, mapa in pola.items()
               for s in mapa if (klasa, pole, s) not in uzyte]
+    if czcionki != 1:
+        bledy.append(f"Zapasowa czcionka: znaleziono {czcionki}, powinna być 1. Popraw CZCIONKA.")
     return zmienione, miejsca, bledy
 
 

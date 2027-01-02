@@ -221,6 +221,14 @@
       "a40022de": {
         "pl": "Przewiń w górę"
       }
+    },
+    "_userData.mapCategories[]._descriptiveName": {
+      "21b111cb": {
+        "pl": "Domyślne"
+      },
+      "64aee8c6": {
+        "pl": "Postać"
+      }
     }
   },
   "Rewired.UI.ControlMapper.LanguageData": {
@@ -757,9 +765,6 @@
       "33a3925b": {
         "klucz": "RestoreDefaults"
       },
-      "378d8380": {
-        "klucz": "Chest.Name"
-      },
       "385d8f81": {
         "klucz": "Amari.Dog1"
       },
@@ -1241,6 +1246,16 @@
         "klucz": "Amari.Bird2"
       }
     },
+    "m_text@Chest": {
+      "378d8380": {
+        "klucz": "Chest"
+      }
+    },
+    "m_text@ExternalInventoryTitle": {
+      "378d8380": {
+        "klucz": "Chest.Name"
+      }
+    },
     "m_text@FridayTMP": {
       "f67ab10a": {
         "pl": "P"
@@ -1249,6 +1264,11 @@
     "m_text@MondayTMP": {
       "08f27188": {
         "pl": "P"
+      }
+    },
+    "m_text@Placeholder": {
+      "378d8380": {
+        "klucz": "Chest.Name"
       }
     },
     "m_text@SundayTMP": {
