@@ -30,7 +30,7 @@ BRAK_W_CZCIONCE = "„”–—…’‘“♥™\u00a0"
 
 # Fragmenty, które gra podmienia lub interpretuje. Muszą przetrwać tłumaczenie.
 ZNACZNIKI = re.compile(
-    r"\[\]|</?(?:color|style|i|b|size|alpha|line-height|align|sprite)\b[^>]*>"
+    r"\[\]|</?(?:color|style|i|b|size|alpha|line-height|align|sprite|s|u|space|page|reward)\b[^>]*>"
     r"|</?(?:temp|perm|item|count)_?\w*>|<STALL>"
     r"|\{\w+\}|(?-i:\bXX\b|\bPPP\b|ITEM(?:\d|[ABC])|\bKEYBIND\b|\bUNLOCK\b)"
     r"|(?:1111|2222|3333|4444)|\n|\\n",
@@ -49,16 +49,26 @@ ZAMIENIONE = {
 DOSLOWNE_N = {"Tooltips.Armor.Text", "Tooltips.FishingNet.Text", "Food.BuffDescription.02"}
 
 
-# Gra justuje strony książek, więc polskie słowa rozjeżdżają się na szerokość
-# linijki (#65). Całą polską stronę obejmujemy znacznikiem wyrównania do lewej.
+# Gra justuje strony książek, więc długie polskie słowa rozjeżdżają się na
+# szerokość linijki. Układ sprawdzony w grze (#65) dodaje do polskich stron
+# tylko cztery rzeczy i tylko te przepuszcza kontrola:
 STRONA = re.compile(r"(?:\.Page\d+|\.Book[A-C]?\d+|Page\d+)$")
-DO_LEWEJ = re.compile(r'<align="left">(.*)</align>', re.DOTALL)
+UKLAD_STRONY = re.compile(
+    r"\u00ad"                               # miękki łącznik w słowie
+    r"|<space=0\.1em>(?= )"                 # odstęp, zawsze tuż przed spacją
+    r"|\A</line-height>"                    # dalszy ciąg poprzedniej strony
+    r"|(?:\n<line-height=0>|<page>)\Z"      # przejście do następnej strony
+)
+
+# W oryginale znacznik nie jest domknięty: "<i>" zamiast "</i>" (#65).
+NIEDOMKNIETE = {"Vaan.Book15"}
 
 
-def bez_wyrownania(klucz, pl):
-    """Zdejmuje znacznik dodany do polskiej strony książki, żeby porównać resztę."""
-    m = DO_LEWEJ.fullmatch(pl) if STRONA.search(klucz) else None
-    return m[1] if m else pl
+def bez_ukladu(klucz, pl):
+    """Zdejmuje z polskiej strony książki dozwolone znaczniki układu."""
+    if klucz in NIEDOMKNIETE:
+        pl = re.sub(r"</i>(?=(?:\n<line-height=0>|<page>)?\Z)", "<i>", pl)
+    return UKLAD_STRONY.sub("", pl) if STRONA.search(klucz) else pl
 
 
 def znaczniki(tekst):
@@ -150,7 +160,7 @@ def sprawdz(tlum, en=None):
         a = znaczniki(en[ZAMIENIONE.get(klucz, klucz)])
         if klucz in DOSLOWNE_N:
             del a["\\n"]
-        b = znaczniki(bez_wyrownania(klucz, pl))
+        b = znaczniki(bez_ukladu(klucz, pl))
         if a != b:
             bledy.append(f"{plik}: {klucz}: znaczniki: brakuje {dict(a - b)}, nadmiar {dict(b - a)}")
     return bledy
