@@ -117,7 +117,7 @@
   },
   "Woodcutting.Tooltip.MaxStat": {
     "en": "e6ef612d",
-    "pl": "<sprite=\"exploration_bonus_icon\" index=0> <color=#FFC332>Obrażenia rąbania</color>"
+    "pl": "<sprite=\"exploration_bonus_icon\" index=0> <color=#FFC332>Obrażenia ścinania drzew</color>"
   },
   "MovementSpeed.Buff.Help.00": {
     "en": "bed6a0fe",
@@ -905,7 +905,7 @@
   },
   "ElementalTap.HelpDescription": {
     "en": "6e46f900",
-    "pl": "Kurek żywiołów odnawia się 3 minuty."
+    "pl": "Dotyk żywiołu odnawia się 3 minuty."
   },
   "ElvenEyes.HelpDescription": {
     "en": "65ebd056",

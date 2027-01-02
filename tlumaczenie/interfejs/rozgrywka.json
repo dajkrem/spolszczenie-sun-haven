@@ -373,7 +373,7 @@
   },
   "Tooltips.BasicFurnitureTable.Text": {
     "en": "86ba07c6",
-    "pl": "Otrzymujesz stół do <color=#39CCFF>podstawowych mebli</color>! Podobnie jak stół rzemieślniczy możesz postawić go na farmie i tworzyć na nim wiele różnych mebli i dekoracji. Jeśli będziesz potrzebować kolejnego, kupisz go w sklepie wielobranżowym!"
+    "pl": "Otrzymujesz <color=#39CCFF>podstawowy stół meblarski</color>! Podobnie jak stół rzemieślniczy możesz postawić go na farmie i tworzyć na nim wiele różnych mebli i dekoracji. Jeśli będziesz potrzebować kolejnego, kupisz go w sklepie wielobranżowym!"
   },
   "Tooltips.Inventory.01": {
     "en": "7a5fb647",
@@ -701,7 +701,7 @@
   },
   "UI.Notifications.BarnLevel": {
     "en": "3679edbe",
-    "pl": "Najpierw ulepsz stodołę do poziomu 2!"
+    "pl": "Najpierw ulepsz oborę do poziomu 2!"
   },
   "UI.Notifications.CantInfuse": {
     "en": "85191866",
@@ -881,11 +881,11 @@
   },
   "Shop.CyberPop": {
     "en": "8bcc61ad",
-    "pl": "Zestaw CyberPop"
+    "pl": "Dodatek \"Cyberpop\""
   },
   "Shop.DreamyRam": {
     "en": "d25a5f91",
-    "pl": "Zestaw Senny Baranek"
+    "pl": "Dodatek \"Rozmarzony baran\""
   },
   "Shop.FallGoods": {
     "en": "df97a075",
@@ -901,7 +901,7 @@
   },
   "Shop.FunkyMonkey": {
     "en": "01deac47",
-    "pl": "Zestaw Odjazdowa Małpka"
+    "pl": "Dodatek \"Odlotowa małpa\""
   },
   "Shop.GeneralMerchant": {
     "en": "a829acd3",
@@ -953,7 +953,7 @@
   },
   "Shop.RockNRoll": {
     "en": "210260fc",
-    "pl": "Zestaw Rock 'N' Roll"
+    "pl": "Dodatek \"Rock and roll\""
   },
   "Shop.Romana": {
     "en": "8f56195a",
@@ -965,11 +965,11 @@
   },
   "Shop.SetSail": {
     "en": "e5b59529",
-    "pl": "Zestaw Cała Naprzód"
+    "pl": "Dodatek \"Żagle w górę\""
   },
   "Shop.SpiritPetal": {
     "en": "9f67660d",
-    "pl": "Zestaw Duchowy Płatek"
+    "pl": "Dodatek \"Płatki ducha\""
   },
   "Shop.SpringGoods": {
     "en": "c10c4356",
@@ -981,7 +981,7 @@
   },
   "Shop.TrickOrTreat": {
     "en": "8ed493c2",
-    "pl": "Zestaw Cukierek albo Psikus"
+    "pl": "Dodatek \"Cukierek albo psikus\""
   },
   "Shop.WeaponMerhcant": {
     "en": "91d456d2",
@@ -1049,7 +1049,7 @@
   },
   "LostKeyRequirement": {
     "en": "77c60b15",
-    "pl": "Do uruchomienia potrzebny jest <color=#39CCFF>zgubiony klucz do królewskiej kopalni</color>."
+    "pl": "Do uruchomienia potrzebny jest <color=#39CCFF>klucz do zaginionej kopalni króla</color>."
   },
   "Quarry": {
     "en": "2f42610c",
