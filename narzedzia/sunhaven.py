@@ -57,7 +57,7 @@ UKLAD_STRONY = re.compile(
     r"\u00ad"                               # miękki łącznik w słowie
     r"|<space=0\.1em>(?= )"                 # odstęp, zawsze tuż przed spacją
     r"|\A</line-height>"                    # dalszy ciąg poprzedniej strony
-    r"|(?:\n<line-height=0>|<page>)\Z"      # przejście do następnej strony
+    r"|(?:\n|<page>)<line-height=0>(?=\n?\Z)"  # przejście do następnej strony
 )
 
 # W oryginale znacznik nie jest domknięty: "<i>" zamiast "</i>" (#65).
@@ -67,7 +67,7 @@ NIEDOMKNIETE = {"Vaan.Book15"}
 def bez_ukladu(klucz, pl):
     """Zdejmuje z polskiej strony książki dozwolone znaczniki układu."""
     if klucz in NIEDOMKNIETE:
-        pl = re.sub(r"</i>(?=(?:\n<line-height=0>|<page>)?\Z)", "<i>", pl)
+        pl = re.sub(r"</i>(?=(?:(?:\n|<page>)<line-height=0>)?\Z)", "<i>", pl)
     return UKLAD_STRONY.sub("", pl) if STRONA.search(klucz) else pl
 
 

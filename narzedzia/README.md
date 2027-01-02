@@ -40,3 +40,14 @@ Folder `local/` utwórz wcześniej. Git go pomija, bo wynik i plik stanu zawiera
 ## Konsola twórców jednym klawiszem
 
 `konsola/Konsola Sun Haven.cmd` (Windows) zastępuje skrót włączający konsolę. Uruchom go i zostaw okno otwarte, otwórz ustawienia w grze i przytrzymaj F8 przez około pół sekundy. Działa tylko, gdy okno gry jest na wierzchu, i nie zmienia plików gry. Konsoli używaj tylko na postaci testowej.
+
+## Układ książek
+
+Gra rozciąga każdą linijkę książki do pełnej szerokości. Skrypt dzieli długie słowa, wyrównuje odstępy i łączy strony w ciągły tekst. Uruchom go po każdej zmianie tekstu książek:
+
+```
+pip install pyphen
+python narzedzia/uklad_ksiazek.py
+```
+
+Łączników i znaczników układu nie pisz ręcznie. Skrypt można uruchamiać wiele razy.
