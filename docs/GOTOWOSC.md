@@ -18,11 +18,12 @@ Tester ogłasza gotowość dopiero wtedy, gdy wszystkie punkty są zaznaczone.
 - [x] Nowa gra: kreator, wprowadzenie i pierwsze samouczki z klawiszami (#63).
 - [ ] Pierwsze dni po zadaniu Anne i pozostałe samouczki.
 - [x] Po jednym przykładzie: sklep (#63), tablica ogłoszeń (#20), list (#12), święto i ślub (#65), wyjście z postacią (pierwsza randka z Lynn, #8).
-- [ ] Po jednym przykładzie: nocna scena, okno nagrody.
-- [ ] Książki bez wielkich odstępów między słowami (#65).
+- [x] Nocna scena: Karish i Zaria ([wynik](https://github.com/dajkrem/spolszczenie-sun-haven/issues/8#issuecomment-8307719926)).
+- [ ] Okno nagrody („Bonus!”).
+- [x] Książki bez wielkich odstępów między słowami (#65, [wynik](https://github.com/dajkrem/spolszczenie-sun-haven/issues/8#issuecomment-8307719926)).
 - [ ] Główna fabuła: po kilka scen z każdego etapu (Sun Haven, Nel'Vari, Withergate, zakończenie, Wielkie Miasto, mroczne wody).
-- [ ] Gra działa z podmienionym `SunHaven.Core.dll`, a teksty z kodu są po polsku.
-- [ ] Gra działa z podmienionym `data.unity3d`, a teksty ze scen są po polsku.
+- [x] Gra działa z podmienionym `SunHaven.Core.dll`, a teksty z kodu są po polsku ([wynik](https://github.com/dajkrem/spolszczenie-sun-haven/issues/8#issuecomment-8307719926)).
+- [x] Gra działa z podmienionym `data.unity3d` i paczkami, a teksty ze scen są po polsku ([wynik](https://github.com/dajkrem/spolszczenie-sun-haven/issues/8#issuecomment-8307719926)).
 - [ ] Nic ważnego nie jest ucięte i żaden tekst nie przeszkadza w dalszej grze.
 
 **Na koniec**
