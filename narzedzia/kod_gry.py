@@ -10,6 +10,9 @@ Wpis to {"pl": "tekst"} albo {"klucz": "Klucz"}, gdy oryginał jest taki sam jak
 pod kluczem z folderu tlumaczenie/. "Klasa.metoda" zawęża podmianę do metody,
 bo ten sam tekst bywa też nazwą animacji albo zapisem postępu.
 
+W miejscach z listy PORY_ROKU gra wstawia angielską nazwę pory roku wprost z kodu.
+Skrypt zamienia to na funkcję gry, która zwraca nazwę z pliku językowego.
+
 Skrypt nigdy nie zapisuje niczego w folderze gry.
 """
 import argparse
@@ -23,6 +26,7 @@ from sunhaven import BRAK_W_CZCIONCE, REPO, skrot, wczytaj_tlumaczenie, znacznik
 TEKSTY = REPO / "kod" / "teksty.json"
 DLL = Path("Sun Haven_Data/Managed/SunHaven.Core.dll")
 LDSTR = 0x72
+PORY_ROKU = [("SavePanel", "DisplaySaveData"), ("Seeds", "Use1")]
 
 
 def wczytaj_teksty():
@@ -103,13 +107,41 @@ class Modul:
                     if ins.opcode.value == LDSTR:
                         yield klasa, metoda, ins.offset + 1, self.pe.net.user_strings.get(ins.operand.rid).value
 
-    def zapisz(self, zmiany):
+    def pory_roku(self):
+        """Zwraca {pozycja w pliku: nowe bajty} tej samej długości co stare."""
+        tab = self.pe.net.mdtables
+        typy = {str(t.TypeName): (i, t) for i, t in enumerate(tab.TypeDef.rows, 1)
+                if str(t.TypeNamespace) == "Wish" and str(t.TypeName) in ("Season", "Utilities", "SavePanel", "Seeds")}
+        funkcja = [m.row_index for m in typy["Utilities"][1].MethodList if str(m.row.Name) == "TranslateSeason"]
+        wynik = {}
+        if "Season" not in typy or len(funkcja) != 1:
+            return wynik
+        sezon = struct.pack("<I", 0x02000000 | typy["Season"][0])
+        wywolanie = b"\x28" + struct.pack("<I", 0x06000000 | funkcja[0])
+        for klasa, metoda in PORY_ROKU:
+            for m in typy[klasa][1].MethodList:
+                if str(m.row.Name) != metoda:
+                    continue
+                for ins in self._cialo(self.pe.get_offset_from_rva(m.row.Rva)):
+                    p = ins.offset
+                    if self.dane[p:p + 5] == b"\x8c" + sezon:  # box Season
+                        wynik[p] = wywolanie
+                    elif self.dane[p:p + 1] == b"\x12" and self.dane[p + 2:p + 9] == b"\xfe\x16" + sezon + b"\x6f":
+                        # ldloca.s, constrained. Season, callvirt ToString
+                        wynik[p] = b"\x11" + self.dane[p + 1:p + 2] + wywolanie + bytes(6)
+        return wynik
+
+    def zapisz(self, zmiany, kod):
         """Zwraca plik, w którym operandy z {pozycja: tekst} wskazują nowe teksty.
+
+        kod to {pozycja: bajty} z pory_roku().
 
         Metadane z powiększoną stertą #US trafiają na koniec pliku.
         Reszta pliku, z wyjątkiem nagłówka i samych operandów, się nie zmienia.
         """
         pe, d = self.pe, bytearray(self.dane)
+        for p, b in kod.items():
+            d[p:p + len(b)] = b
         meta = pe.net.struct
         rva, dl = meta.MetaDataRva, meta.MetaDataSize
         poz = pe.get_offset_from_rva(rva)
@@ -187,6 +219,9 @@ def main():
     if a.gra:
         modul, zmiany, nowe = porownaj(a.gra, teksty)
         bledy += nowe
+        kod = modul.pory_roku()
+        if len(kod) != len(PORY_ROKU):
+            bledy.append("Nie znaleziono miejsc z porą roku. Gra się zmieniła, popraw PORY_ROKU.")
     print("\n".join(bledy))
     print(f"Teksty: {sum(map(len, teksty.values()))}, błędy: {len(bledy)}"
           + (f", miejsca w kodzie: {len(zmiany)}" if a.gra else " (bez porównania z grą)"))
@@ -195,7 +230,7 @@ def main():
     if a.polecenie == "buduj":
         a.wyjscie.mkdir(parents=True, exist_ok=True)
         cel = a.wyjscie / DLL.name
-        cel.write_bytes(modul.zapisz(zmiany))
+        cel.write_bytes(modul.zapisz(zmiany, kod))
         print(f"Gotowy plik: {cel}")
 
 
