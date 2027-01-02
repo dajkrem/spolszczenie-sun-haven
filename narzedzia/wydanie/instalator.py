@@ -29,9 +29,9 @@ DANE = Path("Sun Haven_Data")
 AA = DANE / "StreamingAssets/aa"
 # Kod gry jest pierwszy, bo ten skrypt od razu rozpoznaje pliki już podmienione.
 KROKI = [
-    ("kod_gry.py", "Teksty z kodu gry", "kilkanaście sekund"),
-    ("sunhaven.py", "Dialogi, zadania, przedmioty i interfejs", "około minuty"),
-    ("sceny.py", "Napisy ze scen i przedmiotów", "kilka minut, najdłuższy krok"),
+    ("kod_gry.py", "Teksty z kodu gry"),
+    ("sunhaven.py", "Dialogi, zadania, przedmioty i interfejs"),
+    ("sceny.py", "Napisy ze scen i przedmiotów"),
 ]
 POTRZEBNE_MIEJSCE = 2 * 1024 ** 3
 SPRAWDZ_PLIKI = ("W Steam kliknij grę prawym przyciskiem: Właściwości > Zainstalowane pliki > "
@@ -171,9 +171,10 @@ def przywroc(gra):
 
 
 def buduj(gra, dist, dziennik):
+    print("Przygotowywanie polskich plików. Całość trwa zwykle około 5 minut.")
     with open(dziennik, "w", encoding="utf-8") as log:
-        for nr, (skrypt, opis, czas) in enumerate(KROKI, 1):
-            print(f"[{nr}/{len(KROKI)}] {opis} ({czas})")
+        for nr, (skrypt, opis) in enumerate(KROKI, 1):
+            print(f"[{nr}/{len(KROKI)}] {opis}")
             log.write(f"== {skrypt}\n")
             log.flush()
             start = time.monotonic()
@@ -190,9 +191,10 @@ def buduj(gra, dist, dziennik):
                 raise
             print("\r      gotowe    " if p.returncode == 0 else "\r      błąd      ")
             if p.returncode:
+                powod = dziennik.read_text(encoding="utf-8", errors="replace").strip().splitlines()[-1]
                 raise Blad(
-                    "Nie udało się przygotować spolszczenia z plików Twojej gry. Gra działa jak przed instalacją, "
-                    "z oryginalnymi plikami.\n\n"
+                    "Nie udało się przygotować spolszczenia z plików Twojej gry. Niczego w niej nie podmieniono.\n"
+                    f"Powód: {powod}\n\n"
                     f"1. {SPRAWDZ_PLIKI}\n"
                     "2. Jeśli to nie pomoże, gra ma pewnie nowszą wersję niż spolszczenie. Sprawdź, czy jest nowe "
                     "wydanie:\n   https://github.com/dajkrem/spolszczenie-sun-haven/releases\n"

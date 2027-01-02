@@ -69,6 +69,33 @@ class Test(unittest.TestCase):
             i.przywroc(self.gra)
         self.assertEqual(self.stan_gry(), po)
 
+    def test_ponowna_instalacja(self):
+        import shutil
+
+        def buduj(gra, dist, dziennik):
+            # Budowa musi zawsze zaczynać się od oryginałów.
+            self.assertEqual(self.stan_gry(), self.przed)
+            shutil.copytree(self.dist, dist, dirs_exist_ok=True)
+
+        with mock.patch.object(i, "buduj", buduj), \
+                mock.patch.object(i, "ROBOCZY", self.gra.parent / "robocze"), \
+                mock.patch.object(i, "POTRZEBNE_MIEJSCE", 0), mock.patch("builtins.print"):
+            i.zainstaluj(self.gra)
+            i.zainstaluj(self.gra)
+            self.assertTrue((self.gra / DLL).read_text().startswith("polski"))
+            i.odinstaluj(self.gra)
+        self.assertEqual(self.stan_gry(), self.przed)
+
+    def test_blad_budowy_podaje_powod(self):
+        with tempfile.TemporaryDirectory() as t, mock.patch.object(i, "REPO", Path(t)), mock.patch("builtins.print"):
+            (Path(t) / "narzedzia").mkdir()
+            (Path(t) / "narzedzia/kod_gry.py").write_text("import sys; sys.exit('Ten plik jest już podmieniony.')")
+            with self.assertRaisesRegex(i.Blad, "Powód: Ten plik jest już podmieniony."):
+                i.buduj(self.gra, self.dist, Path(t) / "dziennik.txt")
+            for s, _ in i.KROKI:
+                (Path(t) / "narzedzia" / s).write_text("")
+            i.buduj(self.gra, self.dist, Path(t) / "dziennik.txt")
+
     def test_szukanie_w_bibliotekach_steam(self):
         steam, dysk = self.gra.parent / "steam", self.gra.parent / "dysk"
         (steam / "steamapps").mkdir(parents=True)
