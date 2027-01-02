@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Podmiana angielskich napisów zapisanych w scenach gry (data.unity3d).
+"""Podmiana angielskich napisów zapisanych w scenach (data.unity3d) i paczkach gry.
 
 Użycie (z katalogu głównego repozytorium):
   python narzedzia/sceny.py sprawdz [--gra "D:\\...\\Sun Haven"]
@@ -18,10 +18,13 @@ Poza tekstami skrypt włącza jedną rzecz w czcionce (CZCIONKA), bo bez niej na
 "Zmień sterowanie" zamiast polskich liter są kwadraciki.
 Książkom (Wish.Book, Wish.BookShelf) skrypt sam nadaje układ jak uklad_ksiazek.py.
 
-Skrypt czyta pliki gry i zapisuje wynik w dist/. Niczego nie zmienia w folderze gry.
+Skrypt czyta pliki gry i zapisuje wynik w dist/: data.unity3d i folder aa ze zmienionymi
+paczkami (*.bundle, m.in. przedmioty stawiane na farmie). Niczego nie zmienia w folderze gry.
+Wynik buduj zawsze z oryginalnych plików, także paczek.
 """
 import argparse
 import bisect
+import io
 import json
 import re
 import struct
@@ -33,6 +36,7 @@ from sunhaven import BRAK_W_CZCIONCE, REPO, skrot, wczytaj_tlumaczenie, znacznik
 TEKSTY = REPO / "sceny" / "teksty.json"
 PLIK = Path("Sun Haven_Data/data.unity3d")
 MANAGED = Path("Sun Haven_Data/Managed")
+PACZKI = Path("Sun Haven_Data/StreamingAssets/aa")
 KSIAZKI = {("Wish.Book", "text"), ("Wish.BookShelf", "page[].text")}
 SKRYPTY = "globalgamemanagers.assets"
 BLOK = 0x20000
@@ -82,18 +86,22 @@ def uloz_ksiazki(teksty):
                 teksty[klasa][pole][en] = rodzaj, pl
 
 
-# --- plik data.unity3d ---
+# --- pliki UnityFS: data.unity3d i *.bundle ---
 
 class Paczka:
-    """Plik UnityFS czytany po kawałku: cały po rozpakowaniu ma prawie 9 GB."""
+    """Plik UnityFS czytany po kawałku: data.unity3d po rozpakowaniu ma prawie 9 GB."""
 
-    def __init__(self, sciezka):
-        if not sciezka.is_file():
-            raise Blad(f"Nie znaleziono pliku: {sciezka}")
-        self.f = open(sciezka, "rb")
+    def __init__(self, zrodlo):
+        """Przyjmuje ścieżkę albo całą treść pliku."""
+        if isinstance(zrodlo, bytes):
+            self.f = io.BytesIO(zrodlo)
+        elif zrodlo.is_file():
+            self.f = open(zrodlo, "rb")
+        else:
+            raise Blad(f"Nie znaleziono pliku: {zrodlo}")
         podpis = self.f.read(8)
         if podpis != b"UnityFS\0":
-            raise Blad(f"To nie jest plik UnityFS: {sciezka}")
+            raise Blad("To nie jest plik UnityFS")
         self.wstep = podpis + self.f.read(4)
         for _ in range(2):  # wersja odtwarzacza i silnika
             while True:
@@ -104,7 +112,7 @@ class Paczka:
         self.pole_rozmiaru = len(self.wstep)
         self.rozmiar, spak, rozp, self.flagi = struct.unpack(">QIII", self.f.read(20))
         if struct.unpack(">I", self.wstep[8:12])[0] < 7 or self.flagi & 0x80:
-            raise Blad("Nieznany układ pliku data.unity3d. Gra się zmieniła, skrypt trzeba dostosować.")
+            raise Blad("Nieznany układ pliku UnityFS. Gra się zmieniła, skrypt trzeba dostosować.")
         self.f.seek(_wyrownaj(self.f.tell(), 16))
         info = _rozpakuj(self.f.read(spak), rozp, self.flagi)
         if self.flagi & 0x200:
@@ -128,7 +136,7 @@ class Paczka:
             self.u.append(self.u[-1] + a)
             self.s.append(self.s[-1] + b)
         if any(a != BLOK for a, _, _ in self.bloki[:-1]):
-            raise Blad("Nieznany podział na bloki w data.unity3d. Skrypt trzeba dostosować.")
+            raise Blad("Nieznany podział na bloki w pliku UnityFS. Skrypt trzeba dostosować.")
 
     def blok(self, i):
         a, b, fl = self.bloki[i]
@@ -146,7 +154,7 @@ class Paczka:
             i += 1
         return b"".join(dane)[poz - pocz:poz - pocz + rozm]
 
-    def zapisz(self, cel, zmienione):
+    def zapisz(self, g, zmienione):
         """Kopiuje bloki bez zmian, a zmienione pliki dopisuje na końcu.
 
         Spis treści wskazuje potem nowe miejsca. Stara treść tych plików zostaje
@@ -176,19 +184,18 @@ class Paczka:
         spak = lz4.block.compress(bytes(info), mode="high_compression", store_size=False)
         start = _wyrownaj(_wyrownaj(self.pole_rozmiaru + 20, 16) + len(spak), 16 if self.flagi & 0x200 else 1)
         rozmiar = start + self.s[-2] - self.start + sum(len(b) for _, b, _ in nowe)
-        with open(cel, "wb") as g:
-            g.write(self.wstep + struct.pack(">QIII", rozmiar, len(spak), len(info), self.flagi & ~0x3F | 3))
-            g.write(bytes(-g.tell() % 16) + spak)
-            g.write(bytes(start - g.tell()))
-            self.f.seek(self.start)
-            zostalo = self.s[-2] - self.start
-            while zostalo:
-                k = self.f.read(min(zostalo, 1 << 24))
-                g.write(k)
-                zostalo -= len(k)
-            for _, b, _ in nowe:
-                g.write(b)
-        assert cel.stat().st_size == rozmiar
+        g.write(self.wstep + struct.pack(">QIII", rozmiar, len(spak), len(info), self.flagi & ~0x3F | 3))
+        g.write(bytes(-g.tell() % 16) + spak)
+        g.write(bytes(start - g.tell()))
+        self.f.seek(self.start)
+        zostalo = self.s[-2] - self.start
+        while zostalo:
+            k = self.f.read(min(zostalo, 1 << 24))
+            g.write(k)
+            zostalo -= len(k)
+        for _, b, _ in nowe:
+            g.write(b)
+        assert g.tell() == rozmiar
 
 
 def _wyrownaj(n, a):
@@ -202,15 +209,15 @@ def _rozpakuj(dane, rozmiar, flagi):
     if rodzaj == 0:
         return dane
     if rodzaj not in (2, 3):
-        raise Blad("Nieznany sposób kompresji w data.unity3d. Skrypt trzeba dostosować.")
+        raise Blad("Nieznany sposób kompresji w pliku UnityFS. Skrypt trzeba dostosować.")
     return lz4.block.decompress(dane, uncompressed_size=rozmiar)
 
 
 # --- obiekty w scenach ---
 
-def ustaw(gra, teksty):
+def ustaw(gra, teksty, klasy=None):
     """Zwykła funkcja, bo na Windows proces dostałby kopię metody WYKONAWCA.update."""
-    WYKONAWCA.update(gra=gra, teksty=teksty)
+    WYKONAWCA.update(gra=gra, teksty=teksty, klasy=klasy)
 
 
 def przygotuj():
@@ -290,39 +297,27 @@ def podmien(drzewo, klasa, wpisy, slady, nazwa_obiektu):
     return zmiana
 
 
-def plik_sceny(nazwa):
-    """Zwraca (nazwa, nowa treść albo None, ślady podmian)."""
+def podmien_plik(plik, nazwa, UnityPy, klasa_skryptu, opis_pol):
+    """Podmienia teksty w jednym pliku z obiektami. Zwraca ślady podmian i nową treść albo None."""
     from UnityPy.helpers import TypeTreeHelper
     from UnityPy.streams import EndianBinaryWriter
 
-    w = WYKONAWCA
-    if "gen" not in w:
-        przygotuj()
-    dane = w["paczka"].czytaj(nazwa)
-    plik = _obiekty(w["UnityPy"], dane)
-    zew = [x.path for x in plik.externals]
-    slady, zmienione = [], {}
+    slady = []
 
     def bajty(o, drzewo, wezly):
         zapis = EndianBinaryWriter(endian=o.reader.endian)
         TypeTreeHelper.write_typetree(drzewo, wezly, zapis, plik)
         return zapis.bytes
 
+    zmienione = {}
     for i, o in plik.objects.items():
         if o.type.name != "MonoBehaviour":
             continue
         surowe = o.get_raw_data()
-        nr, skrypt = struct.unpack_from("<iq", surowe, 16)
-        if nr:
-            obcy = zew[nr - 1].endswith(SKRYPTY)
-        else:
-            obcy = nazwa == SKRYPTY
-        if not obcy or skrypt not in w["skrypty"]:
+        klasa = klasa_skryptu(*struct.unpack_from("<iq", surowe, 16))
+        if not klasa:
             continue
-        dll, klasa = w["skrypty"][skrypt]
-        if klasa not in w["wezly"]:
-            w["wezly"][klasa] = w["gen"].get_nodes_up(dll if dll.endswith(".dll") else dll + ".dll", klasa)
-        wezly = w["wezly"][klasa]
+        wezly = opis_pol(o, klasa)
         drzewo = o.read_typetree(wezly)
         nowe = []
         if klasa == CZCIONKA[0]:
@@ -330,7 +325,7 @@ def plik_sceny(nazwa):
                 continue
             drzewo[CZCIONKA[2]] = 1
             nowe.append(CZCIONKA)
-        elif not podmien(drzewo, klasa, w["teksty"][klasa], nowe, lambda nr: nazwy_obiektow(plik, nr)):
+        elif not podmien(drzewo, klasa, WYKONAWCA["teksty"][klasa], nowe, lambda nr: nazwy_obiektow(plik, nr)):
             continue
         # Nietknięty obiekt musi dać się zapisać bajt w bajt, inaczej opis pól jest zły.
         if bajty(o, o.read_typetree(wezly), wezly) != surowe:
@@ -338,15 +333,82 @@ def plik_sceny(nazwa):
         zmienione[i] = bajty(o, drzewo, wezly)
         slady += nowe
     if not zmienione:
-        return nazwa, None, []
+        return [], None
+    zew = [x.path for x in plik.externals]
     stare = {i: zmienione.get(i) or o.get_raw_data() for i, o in plik.objects.items()}
     for i, b in zmienione.items():
         plik.objects[i].set_raw_data(b)
     nowa = plik.save()
-    po = _obiekty(w["UnityPy"], nowa)
+    po = _obiekty(UnityPy, nowa)
     if [x.path for x in po.externals] != zew or {i: o.get_raw_data() for i, o in po.objects.items()} != stare:
         raise Blad(f"{nazwa}: po zapisie zmieniło się coś poza tekstami, przerywam")
+    return slady, nowa
+
+
+def plik_sceny(nazwa):
+    """Zwraca (nazwa, nowa treść albo None, ślady podmian)."""
+    w = WYKONAWCA
+    if "gen" not in w:
+        przygotuj()
+    plik = _obiekty(w["UnityPy"], w["paczka"].czytaj(nazwa))
+    zew = [x.path for x in plik.externals]
+
+    def klasa_skryptu(nr, skrypt):
+        obcy = zew[nr - 1].endswith(SKRYPTY) if nr else nazwa == SKRYPTY
+        return w["skrypty"][skrypt][1] if obcy and skrypt in w["skrypty"] else None
+
+    def opis_pol(o, klasa):
+        if klasa not in w["wezly"]:
+            dll = next(d for d, k in w["skrypty"].values() if k == klasa)
+            w["wezly"][klasa] = w["gen"].get_nodes_up(dll if dll.endswith(".dll") else dll + ".dll", klasa)
+        return w["wezly"][klasa]
+
+    slady, nowa = podmien_plik(plik, nazwa, w["UnityPy"], klasa_skryptu, opis_pol)
     return nazwa, nowa, slady
+
+
+# --- paczki (*.bundle) ---
+
+def skrypty_paczki(sciezka):
+    """Zwraca (ścieżka, {numer skryptu: klasa}, numery skryptów użytych w paczce)."""
+    import UnityPy
+
+    skrypty, uzyte = {}, set()
+    for o in UnityPy.load(str(sciezka)).objects:
+        if o.type.name == "MonoScript":
+            d = o.read()
+            skrypty[o.path_id] = f"{d.m_Namespace}.{d.m_ClassName}" if d.m_Namespace else d.m_ClassName
+        elif o.type.name == "MonoBehaviour":
+            uzyte.add(struct.unpack_from("<q", o.get_raw_data(), 20)[0])
+    return sciezka, skrypty, uzyte
+
+
+def plik_paczki(sciezka):
+    """Zwraca (ścieżka od folderu aa, nowa treść albo None, ślady podmian)."""
+    import UnityPy
+
+    w = WYKONAWCA
+    nazwa = sciezka.relative_to(w["gra"] / PACZKI)
+    paczka = Paczka(sciezka)
+    slady, zmienione = [], {}
+    for cab in paczka.pliki:
+        if cab.endswith((".resS", ".resource")):
+            continue
+        # Paczki mają w sobie opis pól, więc pliki .dll nie są potrzebne.
+        nowe, zmienione[cab] = podmien_plik(
+            _obiekty(UnityPy, paczka.czytaj(cab)), f"{nazwa}/{cab}", UnityPy,
+            lambda nr, skrypt: w["klasy"].get(skrypt), lambda o, klasa: o.serialized_type.node)
+        slady += nowe
+    zmienione = {n: d for n, d in zmienione.items() if d}
+    if not zmienione:
+        return nazwa, None, []
+    wynik = io.BytesIO()
+    paczka.zapisz(wynik, zmienione)
+    nowa = Paczka(wynik.getvalue())
+    if set(nowa.pliki) != set(paczka.pliki) or any(
+            nowa.czytaj(n) != (zmienione.get(n) or paczka.czytaj(n)) for n in paczka.pliki):
+        raise Blad(f"{nazwa}: zapisana paczka ma inną treść, niż powinna, przerywam")
+    return nazwa, wynik.getvalue(), slady
 
 
 def _porownywalne(tekst):
@@ -355,16 +417,22 @@ def _porownywalne(tekst):
 
 
 def porownaj(gra, teksty):
-    """Zwraca {plik: nowa treść}, liczbę miejsc i błędy."""
+    """Zwraca {plik w data.unity3d: nowa treść}, {paczka: nowa treść}, liczbę miejsc i błędy."""
     import multiprocessing
 
     nazwy = [n for n in Paczka(gra / PLIK).pliki if not n.endswith((".resS", ".resource"))]
-    zmienione, bledy, uzyte, miejsca, czcionki = {}, [], set(), 0, 0
-    with multiprocessing.Pool(min(4, multiprocessing.cpu_count()), ustaw, (gra, teksty)) as pula:
-        for nazwa, nowa, slady in pula.imap_unordered(plik_sceny, nazwy, 4):
+    pliki = sorted((gra / PACZKI).rglob("*.bundle"))
+    if not pliki:
+        raise Blad(f"Nie znaleziono paczek w folderze: {gra / PACZKI}")
+    bledy, uzyte, miejsca, czcionki = [], set(), 0, 0
+    sceny, paczki = {}, {}
+
+    def zbierz(wyniki, cel):
+        nonlocal miejsca, czcionki
+        for nazwa, nowa, slady in wyniki:
             if nowa is None:
                 continue
-            zmienione[nazwa] = nowa
+            cel[nazwa] = nowa
             if CZCIONKA in slady:
                 slady.remove(CZCIONKA)
                 czcionki += 1
@@ -373,12 +441,22 @@ def porownaj(gra, teksty):
                 if (klasa, pole, s) not in uzyte and rodzaj != "id" and _porownywalne(en) != _porownywalne(pl):
                     bledy.append(f"{klasa}.{pole}: {s}: inne znaczniki niż w oryginale")
                 uzyte.add((klasa, pole, s))
+
+    procesy = min(4, multiprocessing.cpu_count())
+    with multiprocessing.Pool(procesy, ustaw, (gra, teksty)) as pula:
+        zbierz(pula.imap_unordered(plik_sceny, nazwy, 4), sceny)
+    with multiprocessing.Pool(procesy) as pula:
+        spis = list(pula.imap_unordered(skrypty_paczki, pliki, 16))
+    klasy = {nr: klasa for _, skrypty, _ in spis for nr, klasa in skrypty.items() if klasa in teksty}
+    wybrane = sorted(p for p, _, numery in spis if numery & klasy.keys())
+    with multiprocessing.Pool(procesy, ustaw, (gra, teksty, klasy)) as pula:
+        zbierz(pula.imap_unordered(plik_paczki, wybrane, 16), paczki)
     bledy += [f"{klasa}.{pole}: {s}: nie ma takiego tekstu w grze"
               for klasa, pola in teksty.items() for pole, mapa in pola.items()
               for s in mapa if (klasa, pole, s) not in uzyte]
     if czcionki != 1:
         bledy.append(f"Zapasowa czcionka: znaleziono {czcionki}, powinna być 1. Popraw CZCIONKA.")
-    return zmienione, miejsca, bledy
+    return sceny, paczki, miejsca, bledy
 
 
 def main():
@@ -393,22 +471,30 @@ def main():
     teksty, bledy = wczytaj_teksty()
     if a.gra:
         uloz_ksiazki(teksty)
-        zmienione, miejsca, nowe = porownaj(a.gra, teksty)
+        zmienione, paczki, miejsca, nowe = porownaj(a.gra, teksty)
         bledy += nowe
     print("\n".join(bledy))
     print(f"Teksty: {sum(len(m) for x in teksty.values() for m in x.values())}, błędy: {len(bledy)}"
-          + (f", miejsca w scenach: {miejsca}" if a.gra else " (bez porównania z grą)"))
+          + (f", miejsca w grze: {miejsca}" if a.gra else " (bez porównania z grą)"))
     if bledy:
         sys.exit(1)
     if a.polecenie == "buduj":
         a.wyjscie.mkdir(parents=True, exist_ok=True)
         cel = a.wyjscie / PLIK.name
         paczka = Paczka(a.gra / PLIK)
-        paczka.zapisz(cel, zmienione)
+        with open(cel, "wb") as g:
+            paczka.zapisz(g, zmienione)
         nowa = Paczka(cel)
         if set(nowa.pliki) != set(paczka.pliki) or any(nowa.czytaj(n) != d for n, d in zmienione.items()):
             raise Blad("Zapisany plik ma inną treść, niż powinien. Nie wgrywaj go do gry.")
         print(f"Gotowy plik: {cel} (zmienione pliki w środku: {len(zmienione)})")
+        aa = a.wyjscie / PACZKI.name
+        for stara in aa.rglob("*.bundle"):
+            stara.unlink()
+        for nazwa, dane in paczki.items():
+            (aa / nazwa).parent.mkdir(parents=True, exist_ok=True)
+            (aa / nazwa).write_bytes(dane)
+        print(f"Gotowy folder: {aa} (zmienione paczki: {len(paczki)})")
 
 
 if __name__ == "__main__":

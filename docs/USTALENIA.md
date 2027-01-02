@@ -8,6 +8,7 @@ Sun Haven działa na silniku Unity. Kod jest w zwykłych bibliotekach .NET (Mono
 
 | Plik lub folder | Zawartość |
 |---|---|
+| `Sun Haven_Data/StreamingAssets/aa/StandaloneWindows64/*.bundle` | prawie 22 tysiące paczek: każdy przedmiot, ozdoby na pory roku, nazwy miejsc. Część ma w sobie angielskie napisy |
 | `Sun Haven_Data/data.unity3d` | sceny i zasoby podstawowe, w tym główny zasób `I2Languages` |
 | `Sun Haven_Data/Managed/SunHaven.Core.dll` | logika gry: dialogi, zadania, interfejs |
 | `Sun Haven_Data/Managed/I2Localization.dll` | wczytywanie języków i wyszukiwanie tekstów |
@@ -83,7 +84,7 @@ Gra dokleja też własne fragmenty. Przykłady:
 - Podmiana jednego pliku działa. Polskie litery i znaczniki wyświetlają się poprawnie.
 - W samouczkach gra wstawia spację po nazwie klawisza. Tekst po klawiszu nie może zaczynać się od przecinka: pisz "Naciśnij [klawisz] i otwórz mapę".
 - Przyciski i podsumowanie dnia mają mało miejsca. Krótki tekst jest ważniejszy niż dosłowny, np. "ODBIERZ I ZAMKNIJ", "Dalej: E".
-- Klucz `Chest` to zakładka tułowia w kreatorze postaci, a skrzynia to `Chest.Name`.
+- Klucz `Chest` to zakładka tułowia w kreatorze postaci, a skrzynia to `Chest.Name`. W `sceny/teksty.json` ten sam angielski napis ma więc dwa tłumaczenia, zależnie od obiektu (dopisek `@nazwa`).
 
 Tych napisów nie ma w pliku językowym, więc sama podmiana pliku ich nie zmieni: ekran "Zmień sterowanie", okno zgody przy zmianie języka, "Loading Scenes..", nagłówek "Food Stats", "Chest" w polu nazwy skrzyni, litery dni tygodnia w kalendarzu, przyciski SAME i ALL. Większość podmienia `narzedzia/sceny.py` (niżej).
 
@@ -105,11 +106,15 @@ Podmienia je `narzedzia/kod_gry.py` na podstawie `kod/teksty.json`. Gra działa 
 - Podmieniony plik pokazuje polskie teksty w każdym języku gry.
 - W kodzie nie ma "Kid" pod portretem dziecka ani większości napisów z listy w części o testach (#12). Są w scenach (niżej).
 
-## Angielskie teksty w scenach gry
+## Angielskie teksty w scenach i paczkach gry
 
-Gra szuka tłumaczenia po kluczu wpisanym w scenie. Gdy klucza brakuje albo ma literówkę, pokazuje angielski tekst zapisany obok, nawet jeśli w pliku językowym jest polski. Te teksty są w `Sun Haven_Data/data.unity3d`. Podmienia je `narzedzia/sceny.py` na podstawie `sceny/teksty.json`. Gra uruchamia się z podmienionym plikiem i wczytuje nową postać.
+Gra szuka tłumaczenia po kluczu wpisanym w scenie albo w przedmiocie. Gdy klucza brakuje albo ma literówkę, pokazuje angielski tekst zapisany obok, nawet jeśli w pliku językowym jest polski. Te teksty są w `Sun Haven_Data/data.unity3d` i w paczkach `*.bundle`. Podmienia je `narzedzia/sceny.py` na podstawie `sceny/teksty.json`. Gra uruchamia się z podmienionym plikiem i wczytuje nową postać.
 
 - Przetłumaczone: ekran "Zmień sterowanie", okno zgody przy zmianie języka, nagłówek "Food Stats", "Chest" w nazwie skrzyni, litery dni tygodnia w kalendarzu, podpisy przejść i przedmiotów, tablice pamiątkowe, podpisy pod portretami ("Kid", "Bully"), 15 ksiąg Obserwatora Orphiela, dziennik z biura fabryki, pięć stron dziennika Xyli, pojedyncze odpowiedzi w rozmowach (np. pierwsza rozmowa z Clemmettem w Nel'Vari) i stare zadania, których gra już raczej nie daje.
 - Nazwy techniczne zostają angielskie, bo po nich gra rozpoznaje postacie, wrogów i zakupy: `_npcName`, `enemyName`, `vendorName`, `npcToTurnInTo`, `m_Name`, `_name` w ustawieniach klawiszy. Polska nazwa trafia do osobnego pola.
-- Zostają po angielsku: Beetle Boss i Tentacle (nie mają pola na polską nazwę) oraz przyciski SAME i ALL. Tych dwóch napisów nie ma ani w kodzie, ani w scenach, więc to najpewniej obrazki.
+- Zostają po angielsku: Beetle Boss i Tentacle (nie mają pola na polską nazwę) oraz przyciski SAME i ALL, które są obrazkami. Nazwy klawiszy i myszy na ekranie "Zmień sterowanie" też zostają, bo podaje je biblioteka `Rewired_Core.dll`.
+- Ekran "Zmień sterowanie" używa innej czcionki, bez polskich liter. Pokazuje je zapasowa czcionka, w której `sceny.py` włącza dokładanie liter (`CZCIONKA`).
+- Przedmioty postawione przez gracza (skrzynie, stoły, szafy, zwierzęta) gra bierze z paczek, a nie ze scen. Okno skrzyni stojącej w domu od początku gry i okno skrzyni z plecaka to dwa różne pliki, dlatego podmieniamy oba.
+- Nazwy miejsc na mapie (`SceneSettings.formalSceneName`) nie mają kluczy. Gra dokleja je po "Obecnie tutaj: " i "miejsce: ", więc muszą być w mianowniku. Nazwę "Greenhouse" kod porównuje w `GreenhouseUtilities`, ale wszystkie szklarnie rozpoznaje wcześniej po nazwie sceny, więc można ją przetłumaczyć.
+- Nie podmieniaj w paczkach: `CraftingTab.FilterBy` (filtr w stole), `Animal.animalName`, `decorationName` (zapis postępu). Napisy typu "Really long name" i "30 Minutes" to wartości zastępcze, gra wpisuje w ich miejsce własne.
 - Podmieniony plik pokazuje polskie teksty w każdym języku gry.

@@ -1011,6 +1011,9 @@
       "97ec0abc": {
         "pl": "Rozumiem i akceptuję, że tłumaczenia Sun Haven na języki inne niż angielski tworzą komputer i społeczność i nie są to tłumaczenia oficjalne. Zmieniając język gry, akceptuję, że tłumaczenia mogą być słabe lub niskiej jakości i w niezamierzony sposób zmieniać sens oryginału, przez co tekst może okazać się niestosowny, prowokacyjny lub obraźliwy. Znam i akceptuję (albo zna i akceptuje mój rodzic lub opiekun, jeśli nie mam 18 lat) warunki umowy licencyjnej użytkownika końcowego Sun Haven, zgodnie z którą aby grać w Sun Haven w języku innym niż angielski, trzeba mieć ukończone 18 lat albo zgodę rodzica."
       },
+      "981408d8": {
+        "pl": "Włóż paszę dla zwierząt, a w nocy trafi do stacji karmienia"
+      },
       "981bc21a": {
         "klucz": "Keybinds.Players"
       },
@@ -1031,6 +1034,9 @@
       },
       "a0f9e4e9": {
         "pl": "Znajdź grę"
+      },
+      "a112cc1b": {
+        "pl": "W nocy produkty od zwierząt zbiorą się same"
       },
       "a2d285b3": {
         "pl": "Odrzuć"
@@ -1128,6 +1134,9 @@
       "c6138abf": {
         "klucz": "Birthday"
       },
+      "c77de299": {
+        "pl": "Wybierz most, który zastąpi obecny."
+      },
       "c790927b": {
         "pl": "ZASTRZEŻENIE"
       },
@@ -1187,6 +1196,9 @@
       },
       "e4633585": {
         "klucz": "Pants"
+      },
+      "ea5160c4": {
+        "klucz": "Snaccoon.HelpText"
       },
       "eca5f458": {
         "pl": "Lucia: \nArcymag Sun Haven"
@@ -1318,6 +1330,27 @@
     "interactionText": {
       "8898b9f2": {
         "klucz": "Examine"
+      }
+    }
+  },
+  "Wish.Animal": {
+    "petInteractText": {
+      "8f0d1b30": {
+        "klucz": "Pet"
+      }
+    }
+  },
+  "Wish.AnimalFeeder": {
+    "interactText": {
+      "b12737d5": {
+        "klucz": "AnimalFeeder.Name"
+      }
+    }
+  },
+  "Wish.AutoCollector": {
+    "interactText": {
+      "845f8d8f": {
+        "klucz": "AutomaticCollector.Name"
       }
     }
   },
@@ -1465,6 +1498,19 @@
       }
     }
   },
+  "Wish.BuildingPlaceable": {
+    "inGameBuildingName": {
+      "77aa8309": {
+        "klucz": "Portal.NVWorkshop"
+      },
+      "985fd2ef": {
+        "klucz": "WithergateWorkshop.Name"
+      },
+      "c0086f23": {
+        "pl": "Warsztat"
+      }
+    }
+  },
   "Wish.CandyBoss": {
     "enemyName>keyEnemyName": {
       "96740f44": {
@@ -1497,11 +1543,20 @@
       "10a844da": {
         "klucz": "Examinable.LynnAnvil.Inspect"
       },
+      "1c875539": {
+        "klucz": "Furnace.Name"
+      },
+      "297fa03c": {
+        "klucz": "Anvil.Name"
+      },
       "35b79366": {
         "klucz": "WithergateFurnace"
       },
       "61101b19": {
         "klucz": "WithergateAnvil"
+      },
+      "7f4a1e5b": {
+        "pl": "Gotowanie"
       },
       "d18e054c": {
         "klucz": "CookingPot.Name"
@@ -1540,6 +1595,13 @@
       },
       "dc8659db": {
         "klucz": "Enter"
+      }
+    }
+  },
+  "Wish.DecorationAnimations": {
+    "interactionText": {
+      "e0723a86": {
+        "klucz": "Inspect"
       }
     }
   },
@@ -1721,6 +1783,13 @@
       }
     }
   },
+  "Wish.Hopper": {
+    "interactText": {
+      "6dd609d6": {
+        "klucz": "AutomaticFeeder.Name"
+      }
+    }
+  },
   "Wish.HungryMonster": {
     "interactText": {
       "378d8380": {
@@ -1728,6 +1797,13 @@
       },
       "f2daa188": {
         "pl": "Zestaw"
+      }
+    }
+  },
+  "Wish.InspectToyFlashlight": {
+    "interactionText": {
+      "5a1f096a": {
+        "pl": "Włącz"
       }
     }
   },
@@ -1747,6 +1823,9 @@
       },
       "110020b0": {
         "klucz": "Examinable.PicnicTable.01"
+      },
+      "13fbc37d": {
+        "klucz": "BossSign.Krusty"
       },
       "19338c8c": {
         "pl": "Rany, Shang i jego załoga na pewno nie zbiednieli podczas swoich morskich przygód!"
@@ -1775,6 +1854,9 @@
       "46c0015b": {
         "klucz": "NothingOfInterest"
       },
+      "5025a522": {
+        "klucz": "BossSign.Weedil"
+      },
       "51bb0da4": {
         "pl": "Na grządce rośnie piękna kompozycja kwiatów. Zwykle mają żywe barwy, ale na tak wielkiej wysokości wyblakły do niemal nieziemskiej bladości."
       },
@@ -1789,6 +1871,9 @@
       },
       "5f7687af": {
         "pl": "Beczki i skrzynie pełne wszelkich gadżetów do przetrwania i innych gratów. Wybuchający koral? Małż, który zmienia się w łom? Komu to potrzebne?!"
+      },
+      "6e7b5555": {
+        "klucz": "Examinable.Anne.Duke"
       },
       "738115ae": {
         "pl": "Uwaga! W tych wodach czai się biała kałamarnica! Nie podchodź, jeśli nie chcesz oberwać atramentem! - Peter\n<color=#39CCFF><i>(Jeśli nikt jej nie pokona, biała kałamarnica opuści twoją farmę 19. dnia miesiąca)</i></color>\""
@@ -2805,6 +2890,9 @@
       "5063a962": {
         "pl": "Dom Liama"
       },
+      "5973a01d": {
+        "klucz": "HomeSweetHome"
+      },
       "62ec953b": {
         "klucz": "PetStore"
       },
@@ -2813,6 +2901,9 @@
       },
       "9f47bbe9": {
         "pl": "Sklep z kosturami"
+      },
+      "b2ee6813": {
+        "pl": "Obora w Nel'Vari"
       },
       "c4b97afe": {
         "pl": "Fabryka"
@@ -2834,6 +2925,304 @@
       },
       "f9ec5f13": {
         "pl": "Wejdź na górę"
+      }
+    }
+  },
+  "Wish.SceneSettings": {
+    "formalSceneName": {
+      "01a46521": {
+        "klucz": "BrinestoneMansion"
+      },
+      "0ae04375": {
+        "pl": "Głębiny Brinestone"
+      },
+      "1218763a": {
+        "pl": "Wejście do Groty"
+      },
+      "158f4626": {
+        "pl": "Sklep ze zbrojami"
+      },
+      "197ed16e": {
+        "pl": "Szczyt Wielkiego Drzewa"
+      },
+      "19bd2746": {
+        "pl": "Ratusz"
+      },
+      "1bac576a": {
+        "pl": "Śródmieście Withergate"
+      },
+      "1ce4a689": {
+        "klucz": "KittysHouse"
+      },
+      "2063e54a": {
+        "pl": "Sala rzemiosła w Wielkim Drzewie"
+      },
+      "215c350f": {
+        "pl": "Sala Kultury"
+      },
+      "21db483a": {
+        "pl": "Sklep odzieżowy"
+      },
+      "22d13bbc": {
+        "pl": "Wejście do Wielkiego Drzewa"
+      },
+      "25bdd036": {
+        "pl": "Karczma w Wielkim Drzewie"
+      },
+      "29ecba06": {
+        "klucz": "ZariasHouse"
+      },
+      "2b8fa32c": {
+        "pl": "Sklep wielobranżowy w Nel'Vari"
+      },
+      "2f9a6a4e": {
+        "pl": "Dom Donovana"
+      },
+      "3260f2c5": {
+        "pl": "Dom Juna"
+      },
+      "3473523f": {
+        "klucz": "GeneralStore"
+      },
+      "34fe41ce": {
+        "pl": "Koszary"
+      },
+      "3573d6e6": {
+        "klucz": "WesleysHouse"
+      },
+      "397821a7": {
+        "pl": "Sala rady w Wielkim Drzewie"
+      },
+      "3aa32851": {
+        "pl": "Karczma"
+      },
+      "3b7ef4c1": {
+        "klucz": "WornhardtsHouse"
+      },
+      "45618b7b": {
+        "pl": "Sklep rolniczy"
+      },
+      "4adc511c": {
+        "pl": "Grota"
+      },
+      "4c01903b": {
+        "pl": "Pole pszenicy"
+      },
+      "4d5715cd": {
+        "klucz": "Quest.TheWhirlpool.Name"
+      },
+      "4fde482d": {
+        "pl": "Pokój Xyli"
+      },
+      "4ff79e39": {
+        "pl": "Kamieniołom ciężkiego kamienia"
+      },
+      "5063a962": {
+        "pl": "Dom Liama"
+      },
+      "52ee2dff": {
+        "klucz": "KaisHome"
+      },
+      "541c8c4c": {
+        "klucz": "KarishsHideout"
+      },
+      "582aa5b5": {
+        "pl": "Kamieniołom"
+      },
+      "5e989a8c": {
+        "klucz": "SunHaven"
+      },
+      "5f207540": {
+        "pl": "Sklep dla pupili"
+      },
+      "621bfa48": {
+        "pl": "Nel'Vari"
+      },
+      "64fc8a4b": {
+        "pl": "Szpital"
+      },
+      "664a6916": {
+        "pl": "Karczma w Brinestone"
+      },
+      "67cbed80": {
+        "pl": "Farma w Nel'Vari"
+      },
+      "6c1a6c9d": {
+        "pl": "Centrum wydarzeń"
+      },
+      "6cc9098a": {
+        "klucz": "Portal.Shed"
+      },
+      "6d0b7d0a": {
+        "pl": "Przejście w Wielkim Drzewie"
+      },
+      "6f7ff9c2": {
+        "pl": "Wesołe miasteczko w Withergate"
+      },
+      "776941cf": {
+        "klucz": "Portal.ButterflyGarden"
+      },
+      "776af52a": {
+        "pl": "Sad"
+      },
+      "77aa8309": {
+        "klucz": "Portal.NVWorkshop"
+      },
+      "78ccb8c4": {
+        "pl": "Leże Nivary"
+      },
+      "7a347641": {
+        "klucz": "Quest.DragonsMeet.Name"
+      },
+      "8405e958": {
+        "pl": "Farma"
+      },
+      "843b4a4b": {
+        "pl": "Kajuta Shanga"
+      },
+      "86f3d974": {
+        "pl": "Biblioteka"
+      },
+      "8a4cf64c": {
+        "pl": "Salon fryzjerski"
+      },
+      "8b69076c": {
+        "pl": "Środek Wielkiego Drzewa, część 1"
+      },
+      "8ca616ba": {
+        "pl": "Piwnica"
+      },
+      "8e4e89c1": {
+        "pl": "Czarny rynek"
+      },
+      "8eb3b931": {
+        "pl": "Pokój Elyssii"
+      },
+      "925d2fc4": {
+        "pl": "Sklep odzieżowy w Nel'Vari"
+      },
+      "962190bb": {
+        "klucz": "LynnsHouse"
+      },
+      "985fd2ef": {
+        "klucz": "WithergateWorkshop.Name"
+      },
+      "98c04570": {
+        "pl": "Sklep z płytami"
+      },
+      "9a9a3671": {
+        "pl": "Małż"
+      },
+      "9c6952e7": {
+        "pl": "Piekarnia"
+      },
+      "9dc854b1": {
+        "pl": "Pokój Thoriana"
+      },
+      "9f47bbe9": {
+        "pl": "Sklep z kosturami"
+      },
+      "a092c97b": {
+        "pl": "Dom"
+      },
+      "a1626ece": {
+        "klucz": "RNPC.Vivi.Portal.Door"
+      },
+      "a9ff7b22": {
+        "pl": "Wejście do fabryki"
+      },
+      "ac3c4636": {
+        "pl": "Dom Poda"
+      },
+      "af6b4f9e": {
+        "pl": "Akwarium"
+      },
+      "b2ee6813": {
+        "pl": "Obora w Nel'Vari"
+      },
+      "b46d236a": {
+        "pl": "Muzeum"
+      },
+      "b5859f8d": {
+        "pl": "Sklep wielobranżowy"
+      },
+      "b5b11d6a": {
+        "klucz": "CatherinesHouse"
+      },
+      "b5dc7a26": {
+        "pl": "Areszt na statku Shanga"
+      },
+      "b6811f2c": {
+        "klucz": "ChickenCoop.Name"
+      },
+      "b81212bf": {
+        "klucz": "RNPC.Lucius.Portal.Door"
+      },
+      "b8d2e467": {
+        "klucz": "CraftingWorkshop.Name"
+      },
+      "babeac77": {
+        "pl": "Dom Nathaniela"
+      },
+      "badf0fd6": {
+        "pl": "Fabryka"
+      },
+      "bb59e798": {
+        "pl": "Kambuz na statku Shanga"
+      },
+      "bbe432a8": {
+        "pl": "Sklep z kuszami w Nel'Vari"
+      },
+      "bca1e525": {
+        "pl": "Salon gier w Withergate"
+      },
+      "bde8f81d": {
+        "pl": "Sklep z pelerynami w Nel'Vari"
+      },
+      "bfd6f202": {
+        "pl": "Dworzec w Sun Haven"
+      },
+      "c23f0ecb": {
+        "klucz": "MiyeonsHouse"
+      },
+      "c40a8db5": {
+        "pl": "Środek Wielkiego Drzewa, część 2"
+      },
+      "c954c176": {
+        "pl": "Dom Topiego"
+      },
+      "cdfa4b7b": {
+        "pl": "Sala Klejnotów"
+      },
+      "cecfd38c": {
+        "pl": "Sklep dla pupili w Nel'Vari"
+      },
+      "d2c2990e": {
+        "pl": "Centrum Withergate"
+      },
+      "d44cb379": {
+        "klucz": "LuciasHouse"
+      },
+      "d5150bb6": {
+        "pl": "Szklarnia"
+      },
+      "d53f5836": {
+        "pl": "Centrum handlowe Sun Haven"
+      },
+      "db43f3ea": {
+        "klucz": "AnnesHouse"
+      },
+      "e6d16991": {
+        "pl": "Plaża w Sun Haven"
+      },
+      "f28bec0e": {
+        "klucz": "KarishsHouse"
+      },
+      "f7980d32": {
+        "klucz": "WithergateOutskirts"
+      },
+      "fd8c0f08": {
+        "pl": "Kuźnia"
       }
     }
   },

@@ -697,7 +697,7 @@
   },
   "Map.QuestAvailableFromNPC": {
     "en": "2bc97b04",
-    "pl": "Zadanie <temp_quest></temp_quest>: porozmawiaj z postacią <temp_npc_name></temp_npc_name> w miejscu <temp_location></temp_location>"
+    "pl": "Zadanie <temp_quest></temp_quest>: porozmawiaj z postacią <temp_npc_name></temp_npc_name>, miejsce: <temp_location></temp_location>"
   },
   "Map.TurnInQuestToNPC": {
     "en": "c6838140",
@@ -705,7 +705,7 @@
   },
   "Map.Roaming": {
     "en": "ae30dab2",
-    "pl": "Wędruje po okolicy"
+    "pl": "Wędruje po okolicy: "
   },
   "Map.Strolling": {
     "en": "57792c78",
